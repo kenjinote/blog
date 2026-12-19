@@ -41,27 +41,25 @@ Pada 2000, Bill Gates menyerahkan jabatan CEO kepada kolega dekatnya, Steve Ball
 Namun, dari akhir 2000-an hingga awal 2010-an, banyak pihak di industri teknologi menilai Microsoft sedang mengalami stagnasi inovasi, masa yang sering disebut “dekade yang hilang”. Penyebab utamanya adalah lambatnya perusahaan menghadapi pergeseran paradigma besar: pusat teknologi berpindah dari “PC di atas meja” ke ponsel pintar dan tablet yang digenggam.
 Apple mengumumkan iPhone pada 2007. Google dan Open Handset Alliance mengumumkan Android pada November tahun itu, lalu kode sumber platformnya dirilis pada Oktober 2008. Microsoft melanjutkan dari Windows Mobile ke Windows Phone dan menyelesaikan akuisisi atas hampir seluruh bisnis Devices and Services Nokia pada April 2014. Pada Juli 2015, Microsoft mengumumkan penurunan nilai sekitar US$7,6 miliar atas aset yang terkait dengan akuisisi itu serta rencana pengurangan hingga 7.800 posisi, terutama di bisnis telepon.
 Windows Vista tersedia bagi pelanggan lisensi volume pada November 2006 dan bagi konsumen pada Januari 2007. Windows 8 tersedia pada Oktober 2012 dengan antarmuka baru untuk PC dan tablet.
-## 4. Perubahan besar Satya Nadella: “cloud dan perangkat seluler lebih dulu” serta pembaruan budaya
+## 4. Satya Nadella menjadi CEO dan Microsoft mengubah arah
 
-Satya Nadella, yang menjadi CEO ketiga Microsoft pada 2014, menyelamatkan perusahaan ketika reputasinya sedang terpuruk. Penunjukannya bisa dibilang titik balik terbesar dalam sejarah Microsoft yang telah berlangsung setengah abad.
+Microsoft menunjuk Satya Nadella sebagai CEO pada Februari 2014. Sebelumnya, ia memimpin grup Cloud and Enterprise. Nadella menjelaskan arah “mobile first, cloud first”, sementara Microsoft memperluas layanan cloud, aplikasi untuk berbagai perangkat, dan layanan bagi pengembang.
 
-Tak lama setelah menjabat, Nadella dengan tegas memperkenalkan visi baru, “mobile first, cloud first”. Ia juga berupaya mengurangi ketergantungan berlebihan pada Windows, yang selama bertahun-tahun menjadi pusat dan hampir tak tersentuh di Microsoft. Perubahan yang didorongnya mencakup beberapa bidang:
+### Azure dan layanan cloud
 
-### Fokus besar pada bisnis cloud (Azure)
+Microsoft memperluas Azure. Pada tahun fiskal 2024, perusahaan melaporkan pertumbuhan tahunan 30% untuk pendapatan Azure dan layanan cloud lainnya. Angka ini untuk kategori yang dilaporkan perusahaan, bukan peringkat seluruh pasar.
 
-Nadella memanfaatkan pengalamannya memimpin divisi cloud untuk berinvestasi besar-besaran dan secara terarah pada Microsoft Azure. Amazon Web Services (AWS) sudah menjadi pemimpin pasar yang kuat, tetapi Microsoft mengejarnya dengan mengandalkan keunggulannya: kepercayaan perusahaan besar dan cloud hibrida yang menghubungkan sistem lokal dengan layanan cloud secara mulus. Hasilnya, Microsoft mengukuhkan posisi kedua di pasar infrastruktur cloud dan mencapai pertumbuhan pendapatan yang sangat pesat.
+### Aplikasi lintas platform dan sumber terbuka
 
-### Pendekatan yang lebih terbuka terhadap platform pesaing dan open source
+Pada 2014, Microsoft mengumumkan Office untuk iPad serta Office Mobile untuk ponsel iPhone dan Android. Pada 2018, Microsoft mengumumkan akuisisi GitHub senilai US$7,5 miliar dan menyelesaikannya pada Oktober. GitHub akan tetap beroperasi mandiri sebagai platform terbuka.
 
-Sikap perusahaan berubah drastis dari masa ketika Steve Ballmer menyebut Linux sebagai “kanker” dan memusuhinya. Nadella secara terbuka menyatakan, “Microsoft Loves Linux”. Microsoft mengubah arah dan aktif menawarkan perangkat lunak terpentingnya, termasuk Office, di platform pesaing seperti iOS dari Apple dan Android dari Google. Pada 2018, perusahaan juga membeli GitHub, platform pengembangan perangkat lunak terbesar di dunia, seharga 7,5 miliar dolar AS, sehingga memulihkan sebagian besar kepercayaan yang sempat hilang dari komunitas pengembang.
+### Perluasan layanan berlangganan
 
-### Peralihan penuh ke model berlangganan
+Microsoft meluncurkan Office 365 secara global pada 2011 sebagai layanan cloud berlangganan. Langganan menjadi salah satu modelnya, tetapi edisi pembelian satu kali seperti Office 2024 tetap tersedia.
 
-Microsoft dengan berani mengalihkan paket Office utamanya dari perangkat lunak kemasan berlisensi permanen, yang diganti setiap beberapa tahun, ke Office 365 (sekarang Microsoft 365), layanan berlangganan berbasis cloud. Pengguna memperoleh fitur yang terus diperbarui, sementara perusahaan membangun basis pendapatan berulang yang sangat stabil dan berkelanjutan.
+### Growth mindset sebagai nilai budaya yang dinyatakan
 
-### Perubahan mendasar pada budaya perusahaan dan pola pikir berkembang
-
-Nadella memperkenalkan konsep “growth mindset” yang dikembangkan Carol Dweck, profesor Stanford, ke seluruh perusahaan. Ia mendorong peralihan dari budaya arogan “tahu segalanya” (know-it-all) menuju budaya rendah hati “mau terus belajar” (learn-it-all). Peninjauan sistem penilaian karyawan, pengurangan konflik antardivisi, peningkatan kolaborasi, dan pembangunan organisasi yang berlandaskan empati menjadi fondasi penting bagi lahirnya kembali inovasi di Microsoft.
+Microsoft mencantumkan growth mindset sebagai atribut budaya dan menyatakan pentingnya pembelajaran berkelanjutan. Standar perilakunya mendorong karyawan belajar dari kesalahan dan meminta bantuan bila diperlukan.
 
 ## 5. Microsoft dan OpenAI: kemitraan dan produk Copilot
 

@@ -37,672 +37,672 @@
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "EN compared with Japanese: Introduction: products and services, company timeline, lost-decade framing, and cloud/AI coverage.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "999376b3001a3babae0d052ee491fa30e7dfe4e3afba2c29a7a75e8bf90a5e33"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "26da1c2ff4702f816a3ff3d67c8df1932a7632ac5eb4297e440fa4f755fb8d63"
     },
     "section1_en": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "EN compared with Japanese: section 1 founding/Altair wording and DOS chronology; specifically corrected the SCP 86-DOS license, 1981 rights acquisition, IBM PC DOS naming, and Microsoft licensing MS-DOS to other manufacturers. AI review; article remains incomplete.",
-      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
-      "translationHash": "e61a1589b005e40931b30c12f6866cad5b941be2c3ae10abe08ac385c350f4c5"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "26da1c2ff4702f816a3ff3d67c8df1932a7632ac5eb4297e440fa4f755fb8d63"
     },
     "section2_en": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "EN compared with Japanese: Section 2: Windows 95 browser distribution and U.S./EU antitrust procedural chronology; partial fact-check.",
-      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
-      "translationHash": "70b03b9f901bc6eccc7bc2b7528e39aca898d73045686b56be12a5715d219259"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "26da1c2ff4702f816a3ff3d67c8df1932a7632ac5eb4297e440fa4f755fb8d63"
     },
     "section3_en": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "EN compared with Japanese: Section 3: Android announcement/source release, Nokia acquisition and 2015 impairment/staff figures, Vista and Windows 8 dates; partial fact-check.",
-      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
-      "translationHash": "70b03b9f901bc6eccc7bc2b7528e39aca898d73045686b56be12a5715d219259"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "26da1c2ff4702f816a3ff3d67c8df1932a7632ac5eb4297e440fa4f755fb8d63"
     },
     "section4_en": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "EN compared with Japanese: Section 4: Nadella appointment/strategy; Azure; competitor platforms/open source; GitHub; Microsoft 365; growth mindset.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "999376b3001a3babae0d052ee491fa30e7dfe4e3afba2c29a7a75e8bf90a5e33"
+      "scope": "EN compared with Japanese: section 4 CEO appointment, cloud-service reporting, cross-platform Office/GitHub, subscription versus one-time-purchase licensing, and stated culture; targeted fact review.",
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "26da1c2ff4702f816a3ff3d67c8df1932a7632ac5eb4297e440fa4f755fb8d63"
     },
     "section5_en": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "Section 5: 2019 Microsoft–OpenAI investment and Azure arrangement; April 2026 amended cloud and IP terms; dated ChatGPT, Bing/Copilot, Microsoft 365 Copilot, Security Copilot, GitHub Copilot, and Copilot+ PC/NPU events.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "999376b3001a3babae0d052ee491fa30e7dfe4e3afba2c29a7a75e8bf90a5e33"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "26da1c2ff4702f816a3ff3d67c8df1932a7632ac5eb4297e440fa4f755fb8d63"
     },
     "section6_en": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "EN compared with Japanese: Section 6: historical summary, mission statement, AI infrastructure, quantum computing, and AGI outlook.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "999376b3001a3babae0d052ee491fa30e7dfe4e3afba2c29a7a75e8bf90a5e33"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "26da1c2ff4702f816a3ff3d67c8df1932a7632ac5eb4297e440fa4f755fb8d63"
     },
     "section0_es": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "ES compared with Japanese: Introduction: products and services, company timeline, lost-decade framing, and cloud/AI coverage.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "b040b38334a7a8d1e10822169d418e25761452444128e1ed2d37cd10cb3d1cf0"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "956ece217329e134b3d012d4af4ad9157f10e15489d5c64359884ccabb7c4488"
     },
     "section1_es": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "ES compared with Japanese: section 1 founding/Altair wording and DOS chronology; specifically corrected the SCP 86-DOS license, 1981 rights acquisition, IBM PC DOS naming, and Microsoft licensing MS-DOS to other manufacturers. AI review; article remains incomplete.",
-      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
-      "translationHash": "f2cbcb68b7dd87500e9f344a68652e3a0654f98fd051832c085a10b73812d314"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "956ece217329e134b3d012d4af4ad9157f10e15489d5c64359884ccabb7c4488"
     },
     "section2_es": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "ES compared with Japanese: Section 2: Windows 95 browser distribution and U.S./EU antitrust procedural chronology; partial fact-check.",
-      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
-      "translationHash": "216f3ef35d0174e2eaad2a76f41592b146ed49acc6a44580ae569a4f3254c491"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "956ece217329e134b3d012d4af4ad9157f10e15489d5c64359884ccabb7c4488"
     },
     "section3_es": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "ES compared with Japanese: Section 3: Android announcement/source release, Nokia acquisition and 2015 impairment/staff figures, Vista and Windows 8 dates; partial fact-check.",
-      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
-      "translationHash": "216f3ef35d0174e2eaad2a76f41592b146ed49acc6a44580ae569a4f3254c491"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "956ece217329e134b3d012d4af4ad9157f10e15489d5c64359884ccabb7c4488"
     },
     "section4_es": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "ES compared with Japanese: Section 4: Nadella appointment/strategy; Azure; competitor platforms/open source; GitHub; Microsoft 365; growth mindset.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "b040b38334a7a8d1e10822169d418e25761452444128e1ed2d37cd10cb3d1cf0"
+      "scope": "ES compared with Japanese: section 4 CEO appointment, cloud-service reporting, cross-platform Office/GitHub, subscription versus one-time-purchase licensing, and stated culture; targeted fact review.",
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "956ece217329e134b3d012d4af4ad9157f10e15489d5c64359884ccabb7c4488"
     },
     "section5_es": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "Section 5: 2019 Microsoft–OpenAI investment and Azure arrangement; April 2026 amended cloud and IP terms; dated ChatGPT, Bing/Copilot, Microsoft 365 Copilot, Security Copilot, GitHub Copilot, and Copilot+ PC/NPU events.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "b040b38334a7a8d1e10822169d418e25761452444128e1ed2d37cd10cb3d1cf0"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "956ece217329e134b3d012d4af4ad9157f10e15489d5c64359884ccabb7c4488"
     },
     "section6_es": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "ES compared with Japanese: Section 6: historical summary, mission statement, AI infrastructure, quantum computing, and AGI outlook.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "b040b38334a7a8d1e10822169d418e25761452444128e1ed2d37cd10cb3d1cf0"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "956ece217329e134b3d012d4af4ad9157f10e15489d5c64359884ccabb7c4488"
     },
     "section0_fr": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "FR compared with Japanese: Introduction: products and services, company timeline, lost-decade framing, and cloud/AI coverage.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "baafca57045166c22261698edc19485fbf279ce33f1804d21a78bfb1f2b84c3e"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "2a770a5f12cf8cf43ff8669883c37b42fdf1b09e9dfde54ce289f3fc5edb9bac"
     },
     "section1_fr": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "FR compared with Japanese: section 1 founding/Altair wording and DOS chronology; specifically corrected the SCP 86-DOS license, 1981 rights acquisition, IBM PC DOS naming, and Microsoft licensing MS-DOS to other manufacturers. AI review; article remains incomplete.",
-      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
-      "translationHash": "c5db8ceaf6351aee14a6897cccc2d37bbab88c229831270d62f62891ae3650fd"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "2a770a5f12cf8cf43ff8669883c37b42fdf1b09e9dfde54ce289f3fc5edb9bac"
     },
     "section2_fr": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "FR compared with Japanese: Section 2: Windows 95 browser distribution and U.S./EU antitrust procedural chronology; partial fact-check.",
-      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
-      "translationHash": "57d4cd2d7b17eb7f38e24e4ad54dabaec25f0132e8fe4906a1087d29befcf759"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "2a770a5f12cf8cf43ff8669883c37b42fdf1b09e9dfde54ce289f3fc5edb9bac"
     },
     "section3_fr": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "FR compared with Japanese: Section 3: Android announcement/source release, Nokia acquisition and 2015 impairment/staff figures, Vista and Windows 8 dates; partial fact-check.",
-      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
-      "translationHash": "57d4cd2d7b17eb7f38e24e4ad54dabaec25f0132e8fe4906a1087d29befcf759"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "2a770a5f12cf8cf43ff8669883c37b42fdf1b09e9dfde54ce289f3fc5edb9bac"
     },
     "section4_fr": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "FR compared with Japanese: Section 4: Nadella appointment/strategy; Azure; competitor platforms/open source; GitHub; Microsoft 365; growth mindset.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "baafca57045166c22261698edc19485fbf279ce33f1804d21a78bfb1f2b84c3e"
+      "scope": "FR compared with Japanese: section 4 CEO appointment, cloud-service reporting, cross-platform Office/GitHub, subscription versus one-time-purchase licensing, and stated culture; targeted fact review.",
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "2a770a5f12cf8cf43ff8669883c37b42fdf1b09e9dfde54ce289f3fc5edb9bac"
     },
     "section5_fr": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "Section 5: 2019 Microsoft–OpenAI investment and Azure arrangement; April 2026 amended cloud and IP terms; dated ChatGPT, Bing/Copilot, Microsoft 365 Copilot, Security Copilot, GitHub Copilot, and Copilot+ PC/NPU events.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "baafca57045166c22261698edc19485fbf279ce33f1804d21a78bfb1f2b84c3e"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "2a770a5f12cf8cf43ff8669883c37b42fdf1b09e9dfde54ce289f3fc5edb9bac"
     },
     "section6_fr": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "FR compared with Japanese: Section 6: historical summary, mission statement, AI infrastructure, quantum computing, and AGI outlook.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "baafca57045166c22261698edc19485fbf279ce33f1804d21a78bfb1f2b84c3e"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "2a770a5f12cf8cf43ff8669883c37b42fdf1b09e9dfde54ce289f3fc5edb9bac"
     },
     "section0_de": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "DE compared with Japanese: Introduction: products and services, company timeline, lost-decade framing, and cloud/AI coverage.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "228d940c0de50c3a27a2078a3a8ccbdf19e80947fc6f510ae24543120a73805a"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "cf95cc929f71f49c794b5773e81e9f83464e5b301536b520c91586d254de731a"
     },
     "section1_de": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "DE compared with Japanese: section 1 founding/Altair wording and DOS chronology; specifically corrected the SCP 86-DOS license, 1981 rights acquisition, IBM PC DOS naming, and Microsoft licensing MS-DOS to other manufacturers. AI review; article remains incomplete.",
-      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
-      "translationHash": "5f87a8aba8c2b1ec652e7dda4eee43138205a1be26b7cccdec53c23bb858905e"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "cf95cc929f71f49c794b5773e81e9f83464e5b301536b520c91586d254de731a"
     },
     "section2_de": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "DE compared with Japanese: Section 2: Windows 95 browser distribution and U.S./EU antitrust procedural chronology; partial fact-check.",
-      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
-      "translationHash": "f6f242354ad7e10bd1ba26dea22d0d04d75c497604b5f197c29ce754f192c127"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "cf95cc929f71f49c794b5773e81e9f83464e5b301536b520c91586d254de731a"
     },
     "section3_de": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "DE compared with Japanese: Section 3: Android announcement/source release, Nokia acquisition and 2015 impairment/staff figures, Vista and Windows 8 dates; partial fact-check.",
-      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
-      "translationHash": "f6f242354ad7e10bd1ba26dea22d0d04d75c497604b5f197c29ce754f192c127"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "cf95cc929f71f49c794b5773e81e9f83464e5b301536b520c91586d254de731a"
     },
     "section4_de": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "DE compared with Japanese: Section 4: Nadella appointment/strategy; Azure; competitor platforms/open source; GitHub; Microsoft 365; growth mindset.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "228d940c0de50c3a27a2078a3a8ccbdf19e80947fc6f510ae24543120a73805a"
+      "scope": "DE compared with Japanese: section 4 CEO appointment, cloud-service reporting, cross-platform Office/GitHub, subscription versus one-time-purchase licensing, and stated culture; targeted fact review.",
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "cf95cc929f71f49c794b5773e81e9f83464e5b301536b520c91586d254de731a"
     },
     "section5_de": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "Section 5: 2019 Microsoft–OpenAI investment and Azure arrangement; April 2026 amended cloud and IP terms; dated ChatGPT, Bing/Copilot, Microsoft 365 Copilot, Security Copilot, GitHub Copilot, and Copilot+ PC/NPU events.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "228d940c0de50c3a27a2078a3a8ccbdf19e80947fc6f510ae24543120a73805a"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "cf95cc929f71f49c794b5773e81e9f83464e5b301536b520c91586d254de731a"
     },
     "section6_de": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "DE compared with Japanese: Section 6: historical summary, mission statement, AI infrastructure, quantum computing, and AGI outlook.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "228d940c0de50c3a27a2078a3a8ccbdf19e80947fc6f510ae24543120a73805a"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "cf95cc929f71f49c794b5773e81e9f83464e5b301536b520c91586d254de731a"
     },
     "section0_pt": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "PT compared with Japanese: Introduction: products and services, company timeline, lost-decade framing, and cloud/AI coverage.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "c2e6653e5278f6b07945c875b24bd8056d08f14fb190ca23561bc0d7a4e888c5"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "3a65597ac340f36383dabf3baa783051bcaba146c12c31565c52a640d4814ec4"
     },
     "section1_pt": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "PT compared with Japanese: section 1 founding/Altair wording and DOS chronology; specifically corrected the SCP 86-DOS license, 1981 rights acquisition, IBM PC DOS naming, and Microsoft licensing MS-DOS to other manufacturers. AI review; article remains incomplete.",
-      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
-      "translationHash": "b128943f1277442afd3316b3ed5060347377bbefce48f0107c5275c4939e899b"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "3a65597ac340f36383dabf3baa783051bcaba146c12c31565c52a640d4814ec4"
     },
     "section2_pt": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "PT compared with Japanese: Section 2: Windows 95 browser distribution and U.S./EU antitrust procedural chronology; partial fact-check.",
-      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
-      "translationHash": "60f90c6a7e405ef281eb8b943afbb823f3f3eda121e411e6121da12fd2c689da"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "3a65597ac340f36383dabf3baa783051bcaba146c12c31565c52a640d4814ec4"
     },
     "section3_pt": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "PT compared with Japanese: Section 3: Android announcement/source release, Nokia acquisition and 2015 impairment/staff figures, Vista and Windows 8 dates; partial fact-check.",
-      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
-      "translationHash": "60f90c6a7e405ef281eb8b943afbb823f3f3eda121e411e6121da12fd2c689da"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "3a65597ac340f36383dabf3baa783051bcaba146c12c31565c52a640d4814ec4"
     },
     "section4_pt": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "PT compared with Japanese: Section 4: Nadella appointment/strategy; Azure; competitor platforms/open source; GitHub; Microsoft 365; growth mindset.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "c2e6653e5278f6b07945c875b24bd8056d08f14fb190ca23561bc0d7a4e888c5"
+      "scope": "PT compared with Japanese: section 4 CEO appointment, cloud-service reporting, cross-platform Office/GitHub, subscription versus one-time-purchase licensing, and stated culture; targeted fact review.",
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "3a65597ac340f36383dabf3baa783051bcaba146c12c31565c52a640d4814ec4"
     },
     "section5_pt": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "Section 5: 2019 Microsoft–OpenAI investment and Azure arrangement; April 2026 amended cloud and IP terms; dated ChatGPT, Bing/Copilot, Microsoft 365 Copilot, Security Copilot, GitHub Copilot, and Copilot+ PC/NPU events.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "c2e6653e5278f6b07945c875b24bd8056d08f14fb190ca23561bc0d7a4e888c5"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "3a65597ac340f36383dabf3baa783051bcaba146c12c31565c52a640d4814ec4"
     },
     "section6_pt": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "PT compared with Japanese: Section 6: historical summary, mission statement, AI infrastructure, quantum computing, and AGI outlook.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "c2e6653e5278f6b07945c875b24bd8056d08f14fb190ca23561bc0d7a4e888c5"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "3a65597ac340f36383dabf3baa783051bcaba146c12c31565c52a640d4814ec4"
     },
     "section0_ru": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "RU compared with Japanese: Introduction: products and services, company timeline, lost-decade framing, and cloud/AI coverage.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "4faa24fe9fad8d6418d586094b085602d14630d54e32f446a943de91955e4d23"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "4cb4ac42eb0b5c733ec827ec2a25bd3eab1d33bb1bbd5fd0a3f5a150860ab4f6"
     },
     "section1_ru": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "RU compared with Japanese: section 1 founding/Altair wording and DOS chronology; specifically corrected the SCP 86-DOS license, 1981 rights acquisition, IBM PC DOS naming, and Microsoft licensing MS-DOS to other manufacturers. AI review; article remains incomplete.",
-      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
-      "translationHash": "51dd0432a8086dd3ebdd5b346bf466851b8e7902b8b8dd81d8da0194e808baf2"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "4cb4ac42eb0b5c733ec827ec2a25bd3eab1d33bb1bbd5fd0a3f5a150860ab4f6"
     },
     "section2_ru": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "RU compared with Japanese: Section 2: Windows 95 browser distribution and U.S./EU antitrust procedural chronology; partial fact-check.",
-      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
-      "translationHash": "9fa9c6a958d8f05b5a92413c1bbaafc915e14aa0850abd2474d18dceaa317e14"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "4cb4ac42eb0b5c733ec827ec2a25bd3eab1d33bb1bbd5fd0a3f5a150860ab4f6"
     },
     "section3_ru": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "RU compared with Japanese: Section 3: Android announcement/source release, Nokia acquisition and 2015 impairment/staff figures, Vista and Windows 8 dates; partial fact-check.",
-      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
-      "translationHash": "9fa9c6a958d8f05b5a92413c1bbaafc915e14aa0850abd2474d18dceaa317e14"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "4cb4ac42eb0b5c733ec827ec2a25bd3eab1d33bb1bbd5fd0a3f5a150860ab4f6"
     },
     "section4_ru": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "RU compared with Japanese: Section 4: Nadella appointment/strategy; Azure; competitor platforms/open source; GitHub; Microsoft 365; growth mindset.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "4faa24fe9fad8d6418d586094b085602d14630d54e32f446a943de91955e4d23"
+      "scope": "RU compared with Japanese: section 4 CEO appointment, cloud-service reporting, cross-platform Office/GitHub, subscription versus one-time-purchase licensing, and stated culture; targeted fact review.",
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "4cb4ac42eb0b5c733ec827ec2a25bd3eab1d33bb1bbd5fd0a3f5a150860ab4f6"
     },
     "section5_ru": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "Section 5: 2019 Microsoft–OpenAI investment and Azure arrangement; April 2026 amended cloud and IP terms; dated ChatGPT, Bing/Copilot, Microsoft 365 Copilot, Security Copilot, GitHub Copilot, and Copilot+ PC/NPU events.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "4faa24fe9fad8d6418d586094b085602d14630d54e32f446a943de91955e4d23"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "4cb4ac42eb0b5c733ec827ec2a25bd3eab1d33bb1bbd5fd0a3f5a150860ab4f6"
     },
     "section6_ru": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "RU compared with Japanese: Section 6: historical summary, mission statement, AI infrastructure, quantum computing, and AGI outlook.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "4faa24fe9fad8d6418d586094b085602d14630d54e32f446a943de91955e4d23"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "4cb4ac42eb0b5c733ec827ec2a25bd3eab1d33bb1bbd5fd0a3f5a150860ab4f6"
     },
     "section0_id": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "ID compared with Japanese: Introduction: products and services, company timeline, lost-decade framing, and cloud/AI coverage.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "6385098e5c6956c7c80ef918d43d6508d6944f967a115986ca960b36bc692d7a"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "e7e9e218d7559dfc89aaacac71edc20798f32f595a391c1492302c676f87f215"
     },
     "section1_id": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "ID compared with Japanese: section 1 founding/Altair wording and DOS chronology; specifically corrected the SCP 86-DOS license, 1981 rights acquisition, IBM PC DOS naming, and Microsoft licensing MS-DOS to other manufacturers. AI review; article remains incomplete.",
-      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
-      "translationHash": "9a19c9f658943d2f06c02a415dda1b7162fde6783f06e14e8853f1047f31ce09"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "e7e9e218d7559dfc89aaacac71edc20798f32f595a391c1492302c676f87f215"
     },
     "section2_id": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "ID compared with Japanese: Section 2: Windows 95 browser distribution and U.S./EU antitrust procedural chronology; partial fact-check.",
-      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
-      "translationHash": "6fa464561c0781b9866aaec251579adb38022ae5432a94d47e4e6da0b03f42b1"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "e7e9e218d7559dfc89aaacac71edc20798f32f595a391c1492302c676f87f215"
     },
     "section3_id": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "ID compared with Japanese: Section 3: Android announcement/source release, Nokia acquisition and 2015 impairment/staff figures, Vista and Windows 8 dates; partial fact-check.",
-      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
-      "translationHash": "6fa464561c0781b9866aaec251579adb38022ae5432a94d47e4e6da0b03f42b1"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "e7e9e218d7559dfc89aaacac71edc20798f32f595a391c1492302c676f87f215"
     },
     "section4_id": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "ID compared with Japanese: Section 4: Nadella appointment/strategy; Azure; competitor platforms/open source; GitHub; Microsoft 365; growth mindset.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "6385098e5c6956c7c80ef918d43d6508d6944f967a115986ca960b36bc692d7a"
+      "scope": "ID compared with Japanese: section 4 CEO appointment, cloud-service reporting, cross-platform Office/GitHub, subscription versus one-time-purchase licensing, and stated culture; targeted fact review.",
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "e7e9e218d7559dfc89aaacac71edc20798f32f595a391c1492302c676f87f215"
     },
     "section5_id": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "Section 5: 2019 Microsoft–OpenAI investment and Azure arrangement; April 2026 amended cloud and IP terms; dated ChatGPT, Bing/Copilot, Microsoft 365 Copilot, Security Copilot, GitHub Copilot, and Copilot+ PC/NPU events.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "6385098e5c6956c7c80ef918d43d6508d6944f967a115986ca960b36bc692d7a"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "e7e9e218d7559dfc89aaacac71edc20798f32f595a391c1492302c676f87f215"
     },
     "section6_id": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "ID compared with Japanese: Section 6: historical summary, mission statement, AI infrastructure, quantum computing, and AGI outlook.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "6385098e5c6956c7c80ef918d43d6508d6944f967a115986ca960b36bc692d7a"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "e7e9e218d7559dfc89aaacac71edc20798f32f595a391c1492302c676f87f215"
     },
     "section0_hi": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "HI compared with Japanese: Introduction: products and services, company timeline, lost-decade framing, and cloud/AI coverage.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "774532c3d83a96a4233d860a821bf83485571f640c7f82a8d3ad8f900e54bd6d"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "3afdde796666e4bb3e4443aec13cb72949c790c155db86d18a438ca9c8c3580b"
     },
     "section1_hi": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "HI compared with Japanese: section 1 founding/Altair wording and DOS chronology; specifically corrected the SCP 86-DOS license, 1981 rights acquisition, IBM PC DOS naming, and Microsoft licensing MS-DOS to other manufacturers. AI review; article remains incomplete.",
-      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
-      "translationHash": "9bdaad8924905ed5bab11ed40ebf6c3c20342cc5190c93a070c70890325b5f5a"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "3afdde796666e4bb3e4443aec13cb72949c790c155db86d18a438ca9c8c3580b"
     },
     "section2_hi": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "HI compared with Japanese: Section 2: Windows 95 browser distribution and U.S./EU antitrust procedural chronology; partial fact-check.",
-      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
-      "translationHash": "f9eacb2cfa2c0baf8ab17e2c99cfd730a16d39161ad45a716c4460fed8312061"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "3afdde796666e4bb3e4443aec13cb72949c790c155db86d18a438ca9c8c3580b"
     },
     "section3_hi": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "HI compared with Japanese: Section 3: Android announcement/source release, Nokia acquisition and 2015 impairment/staff figures, Vista and Windows 8 dates; partial fact-check.",
-      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
-      "translationHash": "f9eacb2cfa2c0baf8ab17e2c99cfd730a16d39161ad45a716c4460fed8312061"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "3afdde796666e4bb3e4443aec13cb72949c790c155db86d18a438ca9c8c3580b"
     },
     "section4_hi": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "HI compared with Japanese: Section 4: Nadella appointment/strategy; Azure; competitor platforms/open source; GitHub; Microsoft 365; growth mindset.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "774532c3d83a96a4233d860a821bf83485571f640c7f82a8d3ad8f900e54bd6d"
+      "scope": "HI compared with Japanese: section 4 CEO appointment, cloud-service reporting, cross-platform Office/GitHub, subscription versus one-time-purchase licensing, and stated culture; targeted fact review.",
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "3afdde796666e4bb3e4443aec13cb72949c790c155db86d18a438ca9c8c3580b"
     },
     "section5_hi": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "Section 5: 2019 Microsoft–OpenAI investment and Azure arrangement; April 2026 amended cloud and IP terms; dated ChatGPT, Bing/Copilot, Microsoft 365 Copilot, Security Copilot, GitHub Copilot, and Copilot+ PC/NPU events.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "774532c3d83a96a4233d860a821bf83485571f640c7f82a8d3ad8f900e54bd6d"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "3afdde796666e4bb3e4443aec13cb72949c790c155db86d18a438ca9c8c3580b"
     },
     "section6_hi": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "HI compared with Japanese: Section 6: historical summary, mission statement, AI infrastructure, quantum computing, and AGI outlook.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "774532c3d83a96a4233d860a821bf83485571f640c7f82a8d3ad8f900e54bd6d"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "3afdde796666e4bb3e4443aec13cb72949c790c155db86d18a438ca9c8c3580b"
     },
     "section0_ar": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "AR compared with Japanese: Introduction: products and services, company timeline, lost-decade framing, and cloud/AI coverage.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "8e5f017a69d96f118b6249ea482c3b00295c224192e3dcf45d6a4e48725444d7"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "b0a64306a1d6a2bdb67ba441a251685fc1353d69acaaa110ccbd820378b39144"
     },
     "section1_ar": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "AR compared with Japanese: section 1 founding/Altair wording and DOS chronology; specifically corrected the SCP 86-DOS license, 1981 rights acquisition, IBM PC DOS naming, and Microsoft licensing MS-DOS to other manufacturers. AI review; article remains incomplete.",
-      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
-      "translationHash": "dfa973b63f1c9a09059ae3b862a2d6f7e8fcd5d9ae4222dfaf98f17c7907d072"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "b0a64306a1d6a2bdb67ba441a251685fc1353d69acaaa110ccbd820378b39144"
     },
     "section2_ar": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "AR compared with Japanese: Section 2: Windows 95 browser distribution and U.S./EU antitrust procedural chronology; partial fact-check.",
-      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
-      "translationHash": "b52289a458591664590595749dddc46c4e50047ba256f721b672ea3d0d334839"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "b0a64306a1d6a2bdb67ba441a251685fc1353d69acaaa110ccbd820378b39144"
     },
     "section3_ar": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "AR compared with Japanese: Section 3: Android announcement/source release, Nokia acquisition and 2015 impairment/staff figures, Vista and Windows 8 dates; partial fact-check.",
-      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
-      "translationHash": "b52289a458591664590595749dddc46c4e50047ba256f721b672ea3d0d334839"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "b0a64306a1d6a2bdb67ba441a251685fc1353d69acaaa110ccbd820378b39144"
     },
     "section4_ar": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "AR compared with Japanese: Section 4: Nadella appointment/strategy; Azure; competitor platforms/open source; GitHub; Microsoft 365; growth mindset.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "8e5f017a69d96f118b6249ea482c3b00295c224192e3dcf45d6a4e48725444d7"
+      "scope": "AR compared with Japanese: section 4 CEO appointment, cloud-service reporting, cross-platform Office/GitHub, subscription versus one-time-purchase licensing, and stated culture; targeted fact review.",
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "b0a64306a1d6a2bdb67ba441a251685fc1353d69acaaa110ccbd820378b39144"
     },
     "section5_ar": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "Section 5: 2019 Microsoft–OpenAI investment and Azure arrangement; April 2026 amended cloud and IP terms; dated ChatGPT, Bing/Copilot, Microsoft 365 Copilot, Security Copilot, GitHub Copilot, and Copilot+ PC/NPU events.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "8e5f017a69d96f118b6249ea482c3b00295c224192e3dcf45d6a4e48725444d7"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "b0a64306a1d6a2bdb67ba441a251685fc1353d69acaaa110ccbd820378b39144"
     },
     "section6_ar": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "AR compared with Japanese: Section 6: historical summary, mission statement, AI infrastructure, quantum computing, and AGI outlook.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "8e5f017a69d96f118b6249ea482c3b00295c224192e3dcf45d6a4e48725444d7"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "b0a64306a1d6a2bdb67ba441a251685fc1353d69acaaa110ccbd820378b39144"
     },
     "section0_ko": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "KO compared with Japanese: Introduction: products and services, company timeline, lost-decade framing, and cloud/AI coverage.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "64b99a73bd8291403f20d746501e2dda2940c4d09c91320cda0b58a8c9a06765"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "81fd2fec02def1cde5bdd20adc8dddb0a567070191ec5d4cfe8c2dac5a3ed129"
     },
     "section1_ko": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "KO compared with Japanese: section 1 founding/Altair wording and DOS chronology; specifically corrected the SCP 86-DOS license, 1981 rights acquisition, IBM PC DOS naming, and Microsoft licensing MS-DOS to other manufacturers. AI review; article remains incomplete.",
-      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
-      "translationHash": "5f0d9111b2acf0137e2ee120945512a0e57884cc5675378ebc1da00fe1c9de83"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "81fd2fec02def1cde5bdd20adc8dddb0a567070191ec5d4cfe8c2dac5a3ed129"
     },
     "section2_ko": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "KO compared with Japanese: Section 2: Windows 95 browser distribution and U.S./EU antitrust procedural chronology; partial fact-check.",
-      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
-      "translationHash": "526b40ed30ea052d23df323c078405fdaefed3b99319e98697811f909378ef88"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "81fd2fec02def1cde5bdd20adc8dddb0a567070191ec5d4cfe8c2dac5a3ed129"
     },
     "section3_ko": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "KO compared with Japanese: Section 3: Android announcement/source release, Nokia acquisition and 2015 impairment/staff figures, Vista and Windows 8 dates; partial fact-check.",
-      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
-      "translationHash": "526b40ed30ea052d23df323c078405fdaefed3b99319e98697811f909378ef88"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "81fd2fec02def1cde5bdd20adc8dddb0a567070191ec5d4cfe8c2dac5a3ed129"
     },
     "section4_ko": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "KO compared with Japanese: Section 4: Nadella appointment/strategy; Azure; competitor platforms/open source; GitHub; Microsoft 365; growth mindset.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "64b99a73bd8291403f20d746501e2dda2940c4d09c91320cda0b58a8c9a06765"
+      "scope": "KO compared with Japanese: section 4 CEO appointment, cloud-service reporting, cross-platform Office/GitHub, subscription versus one-time-purchase licensing, and stated culture; targeted fact review.",
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "81fd2fec02def1cde5bdd20adc8dddb0a567070191ec5d4cfe8c2dac5a3ed129"
     },
     "section5_ko": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "Section 5: 2019 Microsoft–OpenAI investment and Azure arrangement; April 2026 amended cloud and IP terms; dated ChatGPT, Bing/Copilot, Microsoft 365 Copilot, Security Copilot, GitHub Copilot, and Copilot+ PC/NPU events.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "64b99a73bd8291403f20d746501e2dda2940c4d09c91320cda0b58a8c9a06765"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "81fd2fec02def1cde5bdd20adc8dddb0a567070191ec5d4cfe8c2dac5a3ed129"
     },
     "section6_ko": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "KO compared with Japanese: Section 6: historical summary, mission statement, AI infrastructure, quantum computing, and AGI outlook.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "64b99a73bd8291403f20d746501e2dda2940c4d09c91320cda0b58a8c9a06765"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "81fd2fec02def1cde5bdd20adc8dddb0a567070191ec5d4cfe8c2dac5a3ed129"
     },
     "section0_zh-cn": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "ZH-CN compared with Japanese: Introduction: products and services, company timeline, lost-decade framing, and cloud/AI coverage.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "1be9d15eb394c4d1456c0d0419295ae05c1e1364aa95754a0c833338feb62b7c"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "3eed04b8b435c5eb94ab3cd4e0066e79c5dd30ac2005331ec047e04badbe6492"
     },
     "section1_zh-cn": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "ZH-CN compared with Japanese: section 1 founding/Altair wording and DOS chronology; specifically corrected the SCP 86-DOS license, 1981 rights acquisition, IBM PC DOS naming, and Microsoft licensing MS-DOS to other manufacturers. AI review; article remains incomplete.",
-      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
-      "translationHash": "1eaf2e79b8a4dc06a00ae1c67fccb7166b499ef5c47fb21086b0941a505e7af5"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "3eed04b8b435c5eb94ab3cd4e0066e79c5dd30ac2005331ec047e04badbe6492"
     },
     "section2_zh-cn": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "ZH-CN compared with Japanese: Section 2: Windows 95 browser distribution and U.S./EU antitrust procedural chronology; partial fact-check.",
-      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
-      "translationHash": "e8a639f4cab5240af1d8b9e63bf95152366a113b517ae095b16934be441eaf87"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "3eed04b8b435c5eb94ab3cd4e0066e79c5dd30ac2005331ec047e04badbe6492"
     },
     "section3_zh-cn": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "ZH-CN compared with Japanese: Section 3: Android announcement/source release, Nokia acquisition and 2015 impairment/staff figures, Vista and Windows 8 dates; partial fact-check.",
-      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
-      "translationHash": "e8a639f4cab5240af1d8b9e63bf95152366a113b517ae095b16934be441eaf87"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "3eed04b8b435c5eb94ab3cd4e0066e79c5dd30ac2005331ec047e04badbe6492"
     },
     "section4_zh-cn": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "ZH-CN compared with Japanese: Section 4: Nadella appointment/strategy; Azure; competitor platforms/open source; GitHub; Microsoft 365; growth mindset.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "1be9d15eb394c4d1456c0d0419295ae05c1e1364aa95754a0c833338feb62b7c"
+      "scope": "ZH-CN compared with Japanese: section 4 CEO appointment, cloud-service reporting, cross-platform Office/GitHub, subscription versus one-time-purchase licensing, and stated culture; targeted fact review.",
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "3eed04b8b435c5eb94ab3cd4e0066e79c5dd30ac2005331ec047e04badbe6492"
     },
     "section5_zh-cn": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "Section 5: 2019 Microsoft–OpenAI investment and Azure arrangement; April 2026 amended cloud and IP terms; dated ChatGPT, Bing/Copilot, Microsoft 365 Copilot, Security Copilot, GitHub Copilot, and Copilot+ PC/NPU events.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "1be9d15eb394c4d1456c0d0419295ae05c1e1364aa95754a0c833338feb62b7c"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "3eed04b8b435c5eb94ab3cd4e0066e79c5dd30ac2005331ec047e04badbe6492"
     },
     "section6_zh-cn": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "ZH-CN compared with Japanese: Section 6: historical summary, mission statement, AI infrastructure, quantum computing, and AGI outlook.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "1be9d15eb394c4d1456c0d0419295ae05c1e1364aa95754a0c833338feb62b7c"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "3eed04b8b435c5eb94ab3cd4e0066e79c5dd30ac2005331ec047e04badbe6492"
     },
     "section0_zh-tw": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "ZH-TW compared with Japanese: Introduction: products and services, company timeline, lost-decade framing, and cloud/AI coverage.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "356d50aaf32935b51cf12dbc6aee0131fd5808d0a0e6e93509cc2a27ba98f846"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "9328a0dce7174aa602e2e46eb5ef89afbd9804fbd7c291a828cb46823f803fb5"
     },
     "section1_zh-tw": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "ZH-TW compared with Japanese: section 1 founding/Altair wording and DOS chronology; specifically corrected the SCP 86-DOS license, 1981 rights acquisition, IBM PC DOS naming, and Microsoft licensing MS-DOS to other manufacturers. AI review; article remains incomplete.",
-      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
-      "translationHash": "d6d19979b3993fc914d4ba5d5b50563e260c2cba3c9699a39df4330f72c08efb"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "9328a0dce7174aa602e2e46eb5ef89afbd9804fbd7c291a828cb46823f803fb5"
     },
     "section2_zh-tw": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "ZH-TW compared with Japanese: Section 2: Windows 95 browser distribution and U.S./EU antitrust procedural chronology; partial fact-check.",
-      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
-      "translationHash": "63e88499dabea4f47beab3d2f7ac96550f77c0ba2470c35c434720e8de029369"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "9328a0dce7174aa602e2e46eb5ef89afbd9804fbd7c291a828cb46823f803fb5"
     },
     "section3_zh-tw": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "ZH-TW compared with Japanese: Section 3: Android announcement/source release, Nokia acquisition and 2015 impairment/staff figures, Vista and Windows 8 dates; partial fact-check.",
-      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
-      "translationHash": "63e88499dabea4f47beab3d2f7ac96550f77c0ba2470c35c434720e8de029369"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "9328a0dce7174aa602e2e46eb5ef89afbd9804fbd7c291a828cb46823f803fb5"
     },
     "section4_zh-tw": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "ZH-TW compared with Japanese: Section 4: Nadella appointment/strategy; Azure; competitor platforms/open source; GitHub; Microsoft 365; growth mindset.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "356d50aaf32935b51cf12dbc6aee0131fd5808d0a0e6e93509cc2a27ba98f846"
+      "scope": "ZH-TW compared with Japanese: section 4 CEO appointment, cloud-service reporting, cross-platform Office/GitHub, subscription versus one-time-purchase licensing, and stated culture; targeted fact review.",
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "9328a0dce7174aa602e2e46eb5ef89afbd9804fbd7c291a828cb46823f803fb5"
     },
     "section5_zh-tw": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "Section 5: 2019 Microsoft–OpenAI investment and Azure arrangement; April 2026 amended cloud and IP terms; dated ChatGPT, Bing/Copilot, Microsoft 365 Copilot, Security Copilot, GitHub Copilot, and Copilot+ PC/NPU events.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "356d50aaf32935b51cf12dbc6aee0131fd5808d0a0e6e93509cc2a27ba98f846"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "9328a0dce7174aa602e2e46eb5ef89afbd9804fbd7c291a828cb46823f803fb5"
     },
     "section6_zh-tw": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
       "scope": "ZH-TW compared with Japanese: Section 6: historical summary, mission statement, AI infrastructure, quantum computing, and AGI outlook.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "356d50aaf32935b51cf12dbc6aee0131fd5808d0a0e6e93509cc2a27ba98f846"
+      "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
+      "translationHash": "9328a0dce7174aa602e2e46eb5ef89afbd9804fbd7c291a828cb46823f803fb5"
     }
   },
   "remaining": [
@@ -736,7 +736,8 @@
       "No full-site, accessibility, visual, performance, or deployed-page check was performed.",
       "The article-only render predates the 2026-12-19 section 5 partnership and product chronology revisions; regenerate before publication verification.",
       "The recorded article-only render predates the 2026-12-19 section 1 DOS chronology revisions; regenerate before publication verification.",
-      "The recorded article-only render predates the 2026-12-19 sections 2–3 browser, antitrust, mobile-history, and Windows chronology revisions; regenerate before publication verification."
+      "The recorded article-only render predates the 2026-12-19 sections 2–3 browser, antitrust, mobile-history, and Windows chronology revisions; regenerate before publication verification.",
+      "The recorded article-only render predates the 2026-12-19 section 4 revisions; regenerate before publication verification."
     ],
     "status": "stale_after_prose_updates"
   },
@@ -817,6 +818,36 @@
           "Microsoft, Windows Vista consumer release (2007): https://news.microsoft.com/source/2007/01/29/microsoft-launches-windows-vista-and-microsoft-office-2007-to-consumers-worldwide/",
           "Microsoft, Windows 8 availability (2012): https://news.microsoft.com/source/2012/10/25/windows-8-arrives/"
         ]
+      },
+      {
+        "claim": "Microsoft named Nadella CEO in February 2014; he had led Cloud and Enterprise. Nadella described a mobile-first/cloud-first direction.",
+        "sources": [
+          "Microsoft appoints Satya Nadella CEO (2014): https://news.microsoft.com/source/asia/2014/02/04/20140205/",
+          "Satya Nadella, A cloud for everyone, on every device (2014): https://blogs.microsoft.com/blog/2014/03/27/a-cloud-for-everyone-on-every-device/"
+        ]
+      },
+      {
+        "claim": "Microsoft reported 30% year-over-year growth in revenue from Azure and other cloud services in FY2024; the article avoids claiming an overall market rank.",
+        "source": "Microsoft FY24 Q4 Intelligent Cloud results: https://www.microsoft.com/en-us/Investor/earnings/FY-2024-Q4/intelligent-cloud-performance"
+      },
+      {
+        "claim": "Microsoft announced Office apps for iPad and Office Mobile in 2014, agreed to buy GitHub for $7.5 billion in 2018, and completed the acquisition that October.",
+        "sources": [
+          "Microsoft Office for iPad and Office Mobile (2014): https://news.microsoft.com/source/2014/03/27/microsoft-expands-cloud-services-for-mobile-scenarios-2/",
+          "Microsoft agreement to acquire GitHub (2018): https://news.microsoft.com/source/2018/06/04/microsoft-to-acquire-github-for-7-5-billion",
+          "Microsoft completes GitHub acquisition (2018): https://blogs.microsoft.com/blog/2018/10/26/microsoft-completes-github-acquisition/"
+        ]
+      },
+      {
+        "claim": "Office 365 launched globally as a subscription in 2011; Office 2024 one-time-purchase editions remain available.",
+        "sources": [
+          "Microsoft launches Office 365 globally (2011): https://news.microsoft.com/source/2011/06/28/microsoft-launches-office-365-globally",
+          "Microsoft Support, Office 2024 FAQ: https://support.microsoft.com/en-us/office/lifecycle/office-2024-and-office-ltsc-2024-faq"
+        ]
+      },
+      {
+        "claim": "Microsoft lists growth mindset as a cultural attribute and promotes continuous learning in its published standards.",
+        "source": "Microsoft Standards of Business Conduct: https://www.microsoft.com/en-us/legal/compliance/sbc"
       }
     ]
   }

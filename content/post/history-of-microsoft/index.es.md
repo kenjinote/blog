@@ -41,27 +41,25 @@ En 2000, Bill Gates dejó el puesto de CEO a su estrecho colaborador Steve Ballm
 Sin embargo, desde finales de los años 2000 hasta comienzos de los 2010, buena parte del sector tecnológico consideraba que Microsoft atravesaba un período de estancamiento innovador, conocido como su «década perdida». La principal causa fue su lenta respuesta a un enorme cambio de paradigma: el centro de la tecnología pasaba del «PC sobre el escritorio» a los teléfonos inteligentes y tabletas en la palma de la mano.
 Apple presentó el iPhone en 2007. Google y la Open Handset Alliance anunciaron Android en noviembre de ese año, y el código fuente de la plataforma se publicó en octubre de 2008. Microsoft pasó de Windows Mobile a Windows Phone y completó en abril de 2014 la adquisición de la mayor parte del negocio Devices and Services de Nokia. En julio de 2015 anunció un deterioro de unos 7.600 millones de dólares relacionado con activos de esa adquisición y planes para reducir hasta 7.800 puestos, principalmente en el negocio de telefonía.
 Windows Vista estuvo disponible para clientes con licencias por volumen en noviembre de 2006 y para los consumidores en enero de 2007. Windows 8 llegó en octubre de 2012 con una interfaz rediseñada para PC y tabletas.
-## 4. El gran giro de Satya Nadella: «la nube y el móvil primero» y una nueva cultura
+## 4. Satya Nadella asume como CEO y Microsoft cambia de rumbo
 
-Satya Nadella, que se convirtió en el tercer CEO de Microsoft en 2014, rescató a la empresa cuando su reputación estaba en uno de sus puntos más bajos. Su nombramiento fue posiblemente el mayor punto de inflexión en el medio siglo de historia de Microsoft.
+Microsoft nombró a Satya Nadella CEO en febrero de 2014. Antes dirigía el grupo Cloud and Enterprise. Nadella describió una orientación de «móvil primero, nube primero», y Microsoft amplió sus servicios en la nube, aplicaciones para distintos dispositivos y herramientas para desarrolladores.
 
-Nada más asumir el cargo, Nadella impulsó con firmeza la nueva visión «mobile first, cloud first» («el móvil primero, la nube primero»). También buscó reducir la dependencia excesiva de Windows, que durante años había sido el centro indiscutible y casi intocable de la empresa. Sus transformaciones abarcaron varios ámbitos:
+### Azure y los servicios en la nube
 
-### Un enfoque decidido en el negocio de la nube (Azure)
+Microsoft amplió Azure. En el ejercicio fiscal 2024, informó de un crecimiento interanual del 30 % en los ingresos de Azure y otros servicios en la nube. Es una cifra de crecimiento para esa categoría, no una clasificación de todo el mercado.
 
-Nadella aprovechó su experiencia al frente de la división de nube para invertir de forma intensa y concentrada en Microsoft Azure. Amazon Web Services (AWS) era un líder consolidado, pero Microsoft lo persiguió aprovechando sus ventajas: la confianza de las grandes empresas y la nube híbrida, que integra sin interrupciones los sistemas locales con los servicios en la nube. Como resultado, consolidó el segundo puesto en el mercado de infraestructura en la nube y logró un crecimiento explosivo de ingresos.
+### Aplicaciones multiplataforma y código abierto
 
-### Una actitud más abierta hacia las plataformas rivales y el código abierto
+En 2014, Microsoft anunció Office para iPad y Office Mobile para teléfonos iPhone y Android. En 2018 anunció la adquisición de GitHub por 7.500 millones de dólares y completó la operación en octubre. GitHub seguiría operando de forma independiente y como plataforma abierta.
 
-La actitud de la empresa cambió radicalmente desde la época en que Steve Ballmer llamaba a Linux «un cáncer» y se oponía a él. Nadella declaró públicamente: «Microsoft Loves Linux». Microsoft cambió de rumbo y empezó a ofrecer activamente sus programas más importantes, incluido Office, en plataformas rivales como iOS de Apple y Android de Google. Además, en 2018 compró GitHub, la mayor plataforma mundial para desarrolladores de software, por 7.500 millones de dólares, y recuperó buena parte de la confianza perdida entre los desarrolladores.
+### Expansión de los servicios de suscripción
 
-### La transición completa a las suscripciones
+Microsoft lanzó Office 365 en todo el mundo en 2011 como servicio de suscripción en la nube. Las suscripciones pasaron a ser una de sus modalidades, pero siguieron disponibles ediciones de compra única, como Office 2024.
 
-Microsoft trasladó con decisión su principal paquete Office, que antes se vendía como software empaquetado con licencia perpetua y se sustituía cada pocos años, a Office 365 (hoy Microsoft 365), un servicio de suscripción en la nube. Así ofreció a los usuarios funciones que se actualizan continuamente y estableció una base de ingresos recurrentes muy estable y sostenible.
+### La mentalidad de crecimiento como valor declarado
 
-### Un cambio profundo en la cultura corporativa y una mentalidad de crecimiento
-
-Nadella implantó en toda la empresa el concepto de «mentalidad de crecimiento» (growth mindset), propuesto por Carol Dweck, profesora de Stanford. Impulsó con fuerza el cambio de una cultura arrogante de «saberlo todo» (know-it-all) a otra humilde de «estar dispuesto a aprenderlo todo» (learn-it-all). La revisión de las evaluaciones de los empleados, la reducción de los conflictos entre divisiones, el fomento de la colaboración y la creación de una organización basada en la empatía se convirtieron en una base fundamental para la renovación de la innovación en Microsoft.
+Microsoft incluye la mentalidad de crecimiento entre sus atributos culturales y afirma que valora el aprendizaje continuo. Sus normas animan a aprender de los errores y pedir ayuda cuando sea necesario.
 
 ## 5. Microsoft y OpenAI: la alianza y los productos Copilot
 

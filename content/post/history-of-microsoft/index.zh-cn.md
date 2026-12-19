@@ -41,27 +41,25 @@ Microsoft于1985年发布了首个Windows版本Windows 1.0。起初它运行缓�
 然而，从21世纪头十年的后期到2010年代初期，许多技术行业人士认为Microsoft进入了创新停滞期，这段时期常被称为它的“失落十年”。最主要的原因是，技术的主战场从“桌面上的PC”转向掌中的智能手机和平板电脑时，Microsoft未能及时应对这一重大范式转变。
 Apple于2007年发布iPhone。Google与Open Handset Alliance于同年11月宣布Android，并于2008年10月公开该平台的源代码。Microsoft在Windows Mobile之后推出Windows Phone，并于2014年4月完成对Nokia Devices and Services业务绝大部分的收购。2015年7月，Microsoft宣布对与该收购相关的资产计提约76亿美元减值，并计划裁减最多7,800个职位，主要涉及手机业务。
 Windows Vista于2006年11月向批量许可客户提供，并于2007年1月面向消费者上市。Windows 8于2012年10月推出，采用了面向PC和平板电脑的全新界面。
-## 4. 萨提亚·纳德拉的大转型：“云优先、移动优先”与文化革新
+## 4. 萨提亚·纳德拉出任CEO与Microsoft的业务转型
 
-2014年接任Microsoft第三任CEO的萨提亚·纳德拉，在公司声誉跌至低谷时成为其重要转机。他的任命可以说是Microsoft半个世纪历史中最大的转折之一。
+Microsoft于2014年2月任命萨提亚·纳德拉为CEO。此前，他负责Cloud and Enterprise部门。纳德拉提出“移动优先、云优先”的方向，Microsoft随后拓展了云服务、多设备应用和开发者服务。
 
-上任后不久，纳德拉便大力提出“移动优先、云优先”的新愿景。他还着手摆脱对Windows的过度依赖——Windows多年来一直是Microsoft绝对的中心，甚至几乎不可触碰。其推动的改革涉及多个方面：
+### Azure与云服务
 
-### 全力聚焦云业务（Azure）
+Microsoft拓展了Azure。在2024财年，公司报告Azure及其他云服务收入同比增长30%。这是该业务类别的公司报告数据，并不代表整个市场排名。
 
-纳德拉利用自己曾领导云部门的经验，对Microsoft Azure进行了大规模、集中式投资。Amazon Web Services（AWS）是强大的市场先行者，但Microsoft凭借大型企业的信任以及混合云优势展开追赶。混合云能够将本地系统与云服务无缝连接。最终，Microsoft稳固了云基础设施市场第二名的位置，并实现收入爆发式增长。
+### 跨平台应用与开源
 
-### 更开放地对待竞争平台和开源软件
+2014年，Microsoft宣布推出iPad版Office应用，以及面向iPhone和Android手机的Office Mobile。2018年，Microsoft宣布以75亿美元收购GitHub，并于同年10月完成交易。Microsoft表示GitHub将继续独立运营并保持开放平台。
 
-与史蒂夫·鲍尔默曾将Linux称作“癌症”并加以敌视的时代相比，Microsoft的态度发生了巨大变化。纳德拉公开表示：“Microsoft Loves Linux。”公司彻底转变方向，开始积极将Office等重要软件提供给Apple的iOS、Google的Android等竞争平台。2018年，Microsoft还以75亿美元收购了全球最大的开发者软件平台GitHub，重新赢得了开发者社区的许多信任。
+### 订阅服务的扩展
 
-### 全面转向订阅模式
+Microsoft于2011年在全球推出Office 365云订阅服务。订阅成为其提供方式之一，但Office 2024等一次性购买版本仍继续提供。
 
-Microsoft大胆将核心Office套件从永久授权、每隔几年才更换一次的盒装软件，转向基于云的订阅服务Office 365（现为Microsoft 365）。用户由此获得持续更新的功能，公司也建立了极其稳定、可持续的经常性收入基础。
+### 作为公开文化价值的成长型思维
 
-### 企业文化根本性变革与成长型思维
-
-纳德拉将斯坦福大学教授卡罗尔·德韦克提出的“成长型思维”（growth mindset）引入整个公司。他大力推动从傲慢的“无所不知”（know-it-all）文化转向谦逊的“持续学习”（learn-it-all）文化。公司调整了员工考核制度，减少部门冲突、促进协作，并建立以同理心为基础的组织。这些变革成为Microsoft重塑创新能力的重要根基。
+Microsoft将成长型思维列为企业文化特征之一，并表示重视持续学习。其公开行为准则鼓励员工从错误中学习，并在需要时寻求帮助。
 
 ## 5. Microsoft与OpenAI：合作关系与Copilot产品
 

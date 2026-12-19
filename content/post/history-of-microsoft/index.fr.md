@@ -41,27 +41,25 @@ En 2000, Bill Gates cède son poste de PDG à son proche collaborateur Steve Bal
 Pourtant, de la fin des années 2000 au début des années 2010, une grande partie de l’industrie technologique considère que Microsoft traverse une période de stagnation de l’innovation, surnommée sa « décennie perdue ». La principale raison est son retard face à un changement de paradigme majeur : le centre de gravité technologique passe du « PC posé sur le bureau » aux smartphones et tablettes que l’on tient dans la main.
 Apple a présenté l’iPhone en 2007. Google et l’Open Handset Alliance ont annoncé Android en novembre de la même année, puis le code source de la plateforme a été publié en octobre 2008. Microsoft a poursuivi avec Windows Phone après Windows Mobile et a finalisé en avril 2014 l’acquisition de la quasi-totalité des activités Devices and Services de Nokia. En juillet 2015, Microsoft a annoncé une dépréciation d’environ 7,6 milliards de dollars liée aux actifs de cette acquisition et la suppression prévue de jusqu’à 7 800 postes, principalement dans son activité téléphonique.
 Windows Vista a été proposé aux clients disposant de licences en volume en novembre 2006, puis au grand public en janvier 2007. Windows 8 est arrivé en octobre 2012 avec une interface repensée pour les PC et les tablettes.
-## 4. Le grand virage de Satya Nadella : « le cloud et le mobile d’abord » et un renouveau culturel
+## 4. Satya Nadella devient PDG et Microsoft change de cap
 
-Satya Nadella, devenu le troisième PDG de Microsoft en 2014, sauve l’entreprise alors que sa réputation est au plus bas. Sa nomination constitue sans doute le tournant le plus important du demi-siècle d’histoire de Microsoft.
+Microsoft a nommé Satya Nadella PDG en février 2014. Il dirigeait auparavant le groupe Cloud and Enterprise. Nadella a décrit une orientation « mobile d’abord, cloud d’abord » ; Microsoft a développé ses services cloud, ses applications pour plusieurs appareils et ses outils destinés aux développeurs.
 
-Dès sa prise de fonctions, Nadella défend avec force une nouvelle vision : « mobile first, cloud first » — priorité au mobile, priorité au cloud. Il cherche également à réduire la dépendance excessive à Windows, qui avait longtemps occupé une place centrale et presque intouchable chez Microsoft. Les transformations qu’il mène couvrent plusieurs domaines :
+### Azure et les services cloud
 
-### Une priorité forte accordée au cloud (Azure)
+Microsoft a développé Azure. Pour l’exercice 2024, l’entreprise a indiqué une croissance annuelle de 30 % du chiffre d’affaires d’Azure et des autres services cloud. Ce taux concerne cette catégorie publiée par Microsoft et ne classe pas l’ensemble du marché.
 
-Fort de son expérience à la tête de la division cloud, Nadella réalise des investissements importants et ciblés dans Microsoft Azure. Amazon Web Services (AWS) est déjà un puissant leader du marché, mais Microsoft le rattrape en s’appuyant sur ses atouts : la confiance des grandes entreprises et le cloud hybride, qui relie de manière fluide les systèmes sur site aux services cloud. L’entreprise consolide ainsi sa deuxième place sur le marché de l’infrastructure cloud et connaît une croissance spectaculaire de ses revenus.
+### Applications multiplateformes et logiciels libres
 
-### Une approche plus ouverte des plateformes concurrentes et de l’open source
+En 2014, Microsoft a annoncé Office pour iPad et Office Mobile pour iPhone et Android. En 2018, l’entreprise a annoncé le rachat de GitHub pour 7,5 milliards de dollars et l’a finalisé en octobre. GitHub devait rester indépendant et demeurer une plateforme ouverte.
 
-L’attitude de Microsoft change radicalement depuis l’époque où Steve Ballmer qualifiait Linux de « cancer » et s’y opposait. Nadella déclare publiquement : « Microsoft Loves Linux ». L’entreprise change de cap et propose activement ses logiciels les plus importants, dont Office, sur des plateformes concurrentes comme iOS d’Apple et Android de Google. En 2018, elle rachète également GitHub, la plus grande plateforme mondiale de développement logiciel, pour 7,5 milliards de dollars, et regagne une grande partie de la confiance perdue auprès des développeurs.
+### Développement des abonnements
 
-### Le passage complet aux abonnements
+Microsoft a lancé Office 365 dans le monde entier en 2011 comme service cloud par abonnement. L’abonnement est devenu l’un de ses modes de distribution, mais des éditions à achat unique, comme Office 2024, sont restées disponibles.
 
-Microsoft fait évoluer son principal produit, la suite Office, d’un logiciel vendu avec une licence perpétuelle et remplacé tous les quelques années vers Office 365 — aujourd’hui Microsoft 365 —, un service d’abonnement basé sur le cloud. Les utilisateurs bénéficient ainsi de fonctionnalités régulièrement mises à jour, tandis que l’entreprise établit une source de revenus récurrents très stable et durable.
+### La mentalité de croissance comme valeur affichée
 
-### Une transformation profonde de la culture d’entreprise et un état d’esprit de croissance
-
-Nadella introduit dans toute l’entreprise le concept d’« état d’esprit de croissance » (growth mindset), proposé par Carol Dweck, professeure à Stanford. Il encourage fortement le passage d’une culture arrogante du « je sais tout » (know-it-all) à une culture humble du « je veux tout apprendre » (learn-it-all). La révision de l’évaluation des employés, la réduction des conflits entre divisions, la promotion de la collaboration et la création d’une organisation fondée sur l’empathie deviennent les bases essentielles du renouveau de l’innovation chez Microsoft.
+Microsoft classe la mentalité de croissance parmi ses attributs culturels et dit valoriser l’apprentissage continu. Ses règles encouragent les employés à tirer des leçons de leurs erreurs et à demander de l’aide si nécessaire.
 
 ## 5. Microsoft et OpenAI : partenariat et produits Copilot
 

@@ -40,25 +40,25 @@ Microsoft 與 IBM 的協議允許 Microsoft 將 DOS 授權給其他製造商。�
 然而，從 2000 年代後期到 2010 年代初期，Microsoft 被視為經歷了創新停滯期，也就是所謂的「失落的十年」。主要原因之一是產業重心從桌上型 PC 轉向掌上型智慧型手機與平板電腦，Microsoft 未能及時因應這場典範轉移。
 Apple 於 2007 年發表 iPhone。Google 與 Open Handset Alliance 於同年 11 月宣布 Android，並在 2008 年 10 月公開該平台的原始碼。Microsoft 在 Windows Mobile 之後推出 Windows Phone，並於 2014 年 4 月完成收購 Nokia Devices and Services 業務的大部分。2015 年 7 月，Microsoft 宣布對與該收購相關的資產認列約 76 億美元減損，並計畫裁減最多 7,800 個職位，主要在手機業務。
 Windows Vista 於 2006 年 11 月提供給大量授權客戶，並於 2007 年 1 月推出消費者版本。Windows 8 於 2012 年 10 月推出，採用面向 PC 與平板電腦的新介面。
-## 4. 薩提亞・納德拉的大轉型：「雲端優先」與文化革新
+## 4. 薩提亞・納德拉出任執行長與 Microsoft 的業務轉型
 
-2014 年，薩提亞・納德拉成為 Microsoft 第三任執行長，並大幅改變公司的方向。他提出「行動優先、雲端優先」願景，試圖降低公司對 Windows 的過度依賴。
+Microsoft 於 2014 年 2 月任命薩提亞・納德拉為執行長。在此之前，他負責 Cloud and Enterprise 部門。納德拉提出「行動優先、雲端優先」方向，Microsoft 隨後擴展雲端服務、多裝置應用程式與開發者服務。
 
-### 大力投入雲端事業（Azure）
+### Azure 與雲端服務
 
-納德拉曾領導雲端部門，因而以相關經驗推動對 Microsoft Azure 的大規模投資。在 Amazon Web Services（AWS）領先的市場中，Microsoft 憑藉大型企業客戶的信任，以及結合內部部署與雲端的混合雲，逐步成為雲端基礎設施市場的重要業者。
+Microsoft 擴展了 Azure。在 2024 會計年度，公司報告 Azure 與其他雲端服務營收年增 30%。這是該業務類別的公司數據，並非整體市場排名。
 
-### 對競爭平台與開放原始碼採取開放態度
+### 跨平台應用程式與開放原始碼
 
-過去史蒂夫・鮑默曾以敵對態度看待 Linux；納德拉時代則公開強調「Microsoft Loves Linux」。Office 也開始積極支援 Apple 的 iOS 與 Google 的 Android。2018 年，Microsoft 以 75 億美元收購全球大型軟體開發平台 GitHub，改善了與開發者社群的關係。
+2014 年，Microsoft 宣布推出 iPad 版 Office 應用程式，以及適用於 iPhone 和 Android 手機的 Office Mobile。2018 年，Microsoft 宣布以 75 億美元收購 GitHub，並於同年 10 月完成交易。Microsoft 表示 GitHub 會繼續獨立營運並維持開放平台。
 
-### 轉向訂閱制
+### 訂閱服務的擴展
 
-Microsoft 將 Office 從每隔幾年購買一次的永久授權軟體，轉型為雲端訂閱服務 Office 365（現為 Microsoft 365）。使用者能持續取得功能更新，公司則建立穩定、持續的經常性收入來源。
+Microsoft 於 2011 年在全球推出 Office 365 雲端訂閱服務。訂閱成為其提供方式之一，但 Office 2024 等一次買斷版本仍持續供應。
 
-### 成長型思維與企業文化改革
+### 成長型思維作為公開的文化價值
 
-納德拉在公司推廣史丹佛大學教授卡蘿・杜維克提出的「成長型思維」。他鼓勵員工從「什麼都懂」轉向「持續學習」，並重視跨部門合作與同理心。這種文化轉變成為 Microsoft 重啟創新的重要基礎。
+Microsoft 將成長型思維列為企業文化特徵之一，並表示重視持續學習。其公開行為準則鼓勵員工從錯誤中學習，並在需要時尋求協助。
 
 ## 5. Microsoft 與 OpenAI：合作關係與 Copilot 產品
 
