@@ -18,12 +18,7 @@ tags:
 
 ## Introduction : Le parcours d’un empire logiciel qui a changé le monde
 
-Dans la société numérique actuelle, rares sont ceux qui n’ont jamais entendu parler de Microsoft. L’entreprise propose de nombreux services qui soutiennent notre quotidien et nos activités professionnelles : Microsoft Office, avec des logiciels comme Word et Excel ; Windows, le système d’exploitation (OS) dominant sur les ordinateurs personnels du monde entier ; Microsoft Azure, une vaste plateforme de cloud computing ; et, plus récemment, des technologies d’intelligence artificielle (IA) comme Microsoft Copilot, qui se sont rapidement diffusées à la suite du partenariat entre Microsoft et OpenAI et sont devenues un phénomène de société.
-
-Depuis sa fondation en 1975, Microsoft est restée pendant près d’un demi-siècle à l’avant-garde de l’informatique. Son parcours n’a pourtant pas été sans heurts. Son histoire reflète l’évolution de l’industrie technologique et ses changements de paradigme : le succès spectaculaire des débuts de l’ordinateur personnel (PC) ; l’âge d’or de la domination de Windows sur le marché des ordinateurs de bureau ; les difficultés de l’ère des smartphones, parfois appelée la « décennie perdue » de Microsoft ; puis le retour remarquable de l’entreprise sous la direction de son PDG Satya Nadella et sa nouvelle place de premier plan dans le cloud et l’IA.
-
-Cet article retrace l’histoire mouvementée de Microsoft et ses changements stratégiques, des débuts du PC à l’essor d’Internet, en passant par son retard dans le virage mobile et son retour grâce au cloud computing, jusqu’à l’époque actuelle de l’IA.
-
+Microsoft est une entreprise technologique qui propose des produits et services comme Windows, Office, Azure et Xbox. Depuis sa création, elle a étendu ses activités des logiciels pour PC aux services cloud, aux jeux vidéo et à l’IA. Cet article retrace quelques étapes importantes de cette évolution.
 
 ## 1. Fondation et débuts du PC : de l’interpréteur BASIC à MS-DOS
 L’histoire de Microsoft commence en 1975 avec deux jeunes programmeurs, Bill Gates et Paul Allen. Fascinés par l’arrivée de l’Altair 8800, un kit informatique conçu par MITS et l’un des premiers kits d’ordinateur personnel de son genre, ils créent un interpréteur BASIC pour cette machine. Ce logiciel traduit les programmes écrits par des personnes en instructions compréhensibles par l’ordinateur. Il devient le premier produit de Microsoft et marque une étape historique : il démontre que le logiciel peut constituer une activité indépendante du matériel.
@@ -68,12 +63,7 @@ Les deux entreprises ont ensuite modifié les conditions de leur accord. L’ame
 Après la sortie de ChatGPT par OpenAI en novembre 2022, Microsoft a intégré progressivement des fonctions d’IA générative à plusieurs produits. En février 2023, l’entreprise a proposé en aperçu Edge et le [moteur de recherche Bing](/fr/p/how-search-engines-work/) avec un chat IA ; en novembre, Bing Chat a pris le nom de Microsoft Copilot. Microsoft 365 Copilot a été mis à la disposition générale des clients professionnels en novembre 2023, et Microsoft Security Copilot a été annoncé en mars de la même année. GitHub Copilot est un produit de programmation distinct, dont l’aperçu technique a commencé en 2021.
 En mai 2024, Microsoft a annoncé Copilot+ PC, une catégorie d’ordinateurs Windows conçue pour les tâches d’IA et équipée d’une unité de traitement neuronal (NPU). Les premiers appareils annoncés avaient des NPU d’au moins 40 TOPS et ont été commercialisés en juin 2024.
 
-## 6. Conclusion : L’avenir d’un géant technologique en constante transformation
 
-L’histoire de Microsoft constitue une vaste étude de cas sur la manière dont une grande entreprise peut traverser les vagues d’évolution technologique rapide et d’innovation de rupture, puis se réinventer.
-
-Microsoft a été au cœur de la révolution du PC dans les années 1980, a surfé sur la vague d’Internet dans les années 1990 grâce à la puissance de son système d’exploitation, a souffert de la transition mobile dans les années 2000, puis a connu un retour spectaculaire en se lançant dans les nouvelles vagues du cloud et de l’IA à partir des années 2010. Près d’un demi-siècle après sa fondation, l’entreprise ne se contente pas de vivre sur ses acquis : elle reste à l’avant-garde des technologies de pointe.
-
-Sous la mission définie à l’époque de Nadella — « Donner à chaque personne et à chaque organisation de la planète les moyens d’accomplir davantage » —, Microsoft devrait continuer à créer des technologies qui transformeront profondément notre manière de travailler et de vivre, ainsi que la société dans son ensemble.
-
-Le développement des infrastructures d’IA qui nécessitent d’immenses ressources de calcul ; la recherche fondamentale en informatique quantique, censée apporter une puissance de calcul extraordinaire ; et la quête inlassable de l’intelligence artificielle générale (AGI), qui pourrait aider à résoudre les grands défis de l’humanité : l’avenir numérique que Microsoft ouvre n’en est peut-être qu’à ses premiers chapitres.
+## 6. Conclusion
+L’histoire de Microsoft montre l’évolution de ses produits et activités, des logiciels pour PC aux services cloud, aux jeux vidéo et à l’IA. Chaque domaine a connu des résultats et des défis différents ; cette histoire ne se résume donc pas à un récit simple de réussite.
+Aujourd’hui, Microsoft propose Windows, Microsoft 365, Azure, Xbox et des services liés à l’IA. Leur évolution dépendra des progrès technologiques, de la concurrence et des besoins des utilisateurs.

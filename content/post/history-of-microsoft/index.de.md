@@ -18,12 +18,7 @@ tags:
 
 ## Einleitung: Die Geschichte eines Softwareimperiums, das die Welt verändert hat
 
-In der heutigen digitalen Gesellschaft kennt wohl jeder den Namen Microsoft. Das Unternehmen bietet eine Vielzahl von Diensten, die unser Leben und Arbeiten prägen: Microsoft Office mit Programmen wie Word und Excel; Windows, das weltweit führende Betriebssystem (OS) für PCs; Microsoft Azure als riesige Cloud-Computing-Plattform; und seit einigen Jahren KI-Technologien wie Microsoft Copilot, die sich durch Microsofts Partnerschaft mit OpenAI rasant verbreitet haben und zu einem gesellschaftlichen Phänomen geworden sind.
-
-Seit der Gründung 1975 steht Microsoft seit fast einem halben Jahrhundert an der Spitze der IT-Branche. Der Weg dorthin war allerdings nicht einfach. Die Unternehmensgeschichte spiegelt die Entwicklung und die Paradigmenwechsel der Technologiebranche wider: den durchschlagenden Erfolg in der Frühzeit des Personal Computers (PC); das goldene Zeitalter der Windows-Dominanz auf dem Desktop; die schwierige Smartphone-Ära, die manchmal als Microsofts „verlorenes Jahrzehnt“ bezeichnet wird; und die bemerkenswerte Erholung unter CEO Satya Nadella mit einer erneuten starken Position in Cloud und KI.
-
-Dieser Artikel zeichnet Microsofts bewegte Geschichte und strategische Kurswechsel nach: von den Anfängen des PC über den Aufstieg des Internets und das Verpassen des mobilen Wandels bis zur Rückkehr durch Cloud Computing und zur heutigen KI-Ära.
-
+Microsoft ist ein Technologieunternehmen, das Produkte und Dienste wie Windows, Office, Azure und Xbox anbietet. Seit der Gründung hat das Unternehmen sein Angebot von PC-Software auf Cloud-Dienste, Spiele und KI ausgeweitet. Dieser Artikel zeichnet wichtige Veränderungen seiner Geschichte nach.
 
 ## 1. Gründung und Anfänge des PC: Vom BASIC-Interpreter zu MS-DOS
 Microsofts Geschichte begann 1975 mit den beiden jungen Programmierern Bill Gates und Paul Allen. Fasziniert von der Vorstellung des Altair 8800, eines von MITS entwickelten Computerbausatzes und eines der ersten Personal-Computer-Kits seiner Art, entwickelten sie dafür einen BASIC-Interpreter. Die Software übersetzte von Menschen geschriebene Programme in Maschinenbefehle, die der Computer verstehen konnte. Sie wurde Microsofts erstes Produkt und bewies als historischer Schritt, dass Software unabhängig von Hardware ein eigenes Geschäft sein konnte.
@@ -68,12 +63,7 @@ Später änderten die Unternehmen die Vertragsbedingungen. Laut der Änderung vo
 Nach der Veröffentlichung von ChatGPT im November 2022 führte Microsoft nach und nach generative KI-Funktionen in mehrere Produkte ein. Im Februar 2023 stellte das Unternehmen Edge und die [Suchmaschine Bing](/de/p/how-search-engines-work/) mit KI-Chat als Vorschau bereit; im November wurde Bing Chat in Microsoft Copilot umbenannt. Microsoft 365 Copilot war ab November 2023 allgemein für Geschäftskunden verfügbar, Microsoft Security Copilot wurde im März 2023 angekündigt. GitHub Copilot ist ein separates Programmierprodukt, dessen technische Vorschau 2021 begann.
 Im Mai 2024 kündigte Microsoft Copilot+ PCs an, eine Kategorie von Windows-PCs für KI-Aufgaben mit Neural Processing Unit (NPU). Die zuerst angekündigten Geräte hatten NPUs mit mindestens 40 TOPS und kamen im Juni 2024 auf den Markt.
 
-## 6. Schluss: Die Zukunft eines Technologieriesen im ständigen Wandel
 
-Microsofts Geschichte ist eine umfassende Fallstudie darüber, wie ein Großunternehmen die heftigen Wellen technologischer Entwicklung und disruptiver Innovation überstehen und sich selbst erneuern kann.
-
-In den 1980er-Jahren stand Microsoft im Zentrum der PC-Revolution, in den 1990ern nutzte es die Stärke seines Betriebssystems, um die Internetwelle zu meistern, in den 2000ern litt es unter dem mobilen Wandel, und ab den 2010er-Jahren erlebte es durch den Einstieg in die neuen Wellen Cloud und KI einen dramatischen Aufstieg. Fast ein halbes Jahrhundert nach der Gründung ist Microsoft kein Legacy-Unternehmen, das nur von vergangenen Erfolgen zehrt, sondern weiterhin ein echter Vorreiter der Spitzentechnologie.
-
-Unter der in der Nadella-Ära formulierten Mission – „Jede Person und jede Organisation auf der Welt dabei zu unterstützen, mehr zu erreichen“ – dürfte Microsoft weiterhin Technologien entwickeln, die unsere Arbeit und unser Leben sowie die Gesellschaft grundlegend verändern.
-
-Der weitere Ausbau der KI-Infrastruktur, die enorme Rechenressourcen benötigt; die Grundlagenforschung im Quantencomputing, das außergewöhnliche Rechenleistung verspricht; und die unermüdliche Suche nach künstlicher allgemeiner Intelligenz (AGI), die das Potenzial hat, viele Herausforderungen der Menschheit zu lösen: Die digitale Zukunft, die Microsoft erschließt, steht vielleicht erst am Anfang.
+## 6. Fazit
+Microsofts Geschichte zeigt, wie sich Produkte und Geschäftsfelder von PC-Software hin zu Cloud-Diensten, Spielen und KI veränderten. Die einzelnen Bereiche brachten unterschiedliche Ergebnisse und Herausforderungen mit sich; die Entwicklung lässt sich nicht auf eine einfache Erfolgsgeschichte reduzieren.
+Heute bietet Microsoft Windows, Microsoft 365, Azure, Xbox und KI-bezogene Dienste an. Ihre weitere Entwicklung hängt von technischem Fortschritt, Wettbewerb und den Bedürfnissen der Nutzer ab.

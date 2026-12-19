@@ -18,12 +18,7 @@ tags:
 
 ## Pendahuluan: Perjalanan imperium perangkat lunak yang mengubah dunia
 
-Di masyarakat digital masa kini, hampir semua orang mengenal nama Microsoft. Perusahaan ini menyediakan beragam layanan yang menopang kehidupan dan pekerjaan kita: Microsoft Office dengan aplikasi seperti Word dan Excel; Windows, sistem operasi (OS) yang dominan pada komputer pribadi di seluruh dunia; Microsoft Azure, platform komputasi awan berskala besar; dan, belakangan ini, teknologi kecerdasan buatan (AI) seperti Microsoft Copilot, yang menyebar cepat berkat kemitraan Microsoft dengan OpenAI dan menjadi fenomena sosial.
-
-Selama hampir setengah abad sejak didirikan pada 1975, Microsoft terus berada di garis depan industri TI. Namun, perjalanannya tidak selalu mulus. Sejarah perusahaan ini mencerminkan evolusi dan pergeseran paradigma industri teknologi: kesuksesan besar pada masa awal komputer pribadi (PC); masa keemasan dominasi Windows di pasar desktop; masa sulit pada era ponsel pintar yang kadang disebut “dekade yang hilang” Microsoft; lalu kebangkitan luar biasa di bawah CEO Satya Nadella dan kembalinya perusahaan ke posisi terdepan di bidang cloud dan AI.
-
-Artikel ini menelusuri sejarah Microsoft yang penuh gejolak dan perubahan strateginya: dari awal era PC dan kebangkitan internet, melalui keterlambatan menghadapi era perangkat seluler, hingga kebangkitan melalui komputasi awan dan era AI saat ini.
-
+Microsoft adalah perusahaan teknologi yang menawarkan produk dan layanan seperti Windows, Office, Azure, dan Xbox. Sejak didirikan, Microsoft memperluas kegiatannya dari perangkat lunak PC ke layanan cloud, gim, dan AI. Artikel ini menelusuri beberapa perubahan utama dalam sejarahnya.
 
 ## 1. Pendirian dan awal era PC: Dari interpreter BASIC hingga MS-DOS
 Kisah Microsoft dimulai pada 1975 dengan dua programmer muda, Bill Gates dan Paul Allen. Keduanya terkesan dengan hadirnya Altair 8800, kit komputer yang dikembangkan MITS dan termasuk salah satu kit komputer pribadi pertama. Mereka membuat interpreter BASIC untuk komputer tersebut. Perangkat lunak ini menerjemahkan program yang ditulis manusia menjadi instruksi mesin yang dapat dipahami komputer. Produk ini menjadi produk pertama Microsoft sekaligus langkah bersejarah yang membuktikan bahwa perangkat lunak dapat menjadi bisnis mandiri, terpisah dari perangkat keras.
@@ -68,12 +63,7 @@ Kedua perusahaan kemudian mengubah ketentuan perjanjian. Menurut amendemen April
 Setelah OpenAI merilis ChatGPT pada November 2022, Microsoft secara bertahap menghadirkan fitur AI generatif di beberapa produk. Pada Februari 2023, Microsoft merilis pratinjau Edge dan [mesin pencari Bing](/id/p/how-search-engines-work/) dengan obrolan AI; pada November, Bing Chat berganti nama menjadi Microsoft Copilot. Microsoft 365 Copilot tersedia secara umum bagi pelanggan perusahaan pada November 2023, sedangkan Microsoft Security Copilot diumumkan pada Maret tahun itu. GitHub Copilot adalah produk bantuan pemrograman yang terpisah dan pratinjau teknisnya dimulai pada 2021.
 Pada Mei 2024, Microsoft mengumumkan Copilot+ PC, kategori PC Windows untuk tugas AI yang dilengkapi unit pemrosesan neural (NPU). Perangkat pertama yang diumumkan memiliki NPU berkapasitas 40 TOPS atau lebih dan mulai tersedia pada Juni 2024.
 
-## 6. Penutup: Masa depan raksasa teknologi yang terus bertransformasi
 
-Sejarah Microsoft merupakan studi kasus besar tentang bagaimana perusahaan raksasa dapat melewati gelombang perubahan teknologi yang cepat dan inovasi disruptif, lalu mengubah dirinya sendiri.
-
-Microsoft berada di pusat revolusi PC pada 1980-an, memanfaatkan kekuatan OS-nya untuk mengarungi gelombang internet pada 1990-an, berjuang menghadapi peralihan ke seluler pada 2000-an, lalu bangkit secara dramatis dengan terjun ke gelombang baru cloud dan AI sejak 2010-an. Hampir setengah abad setelah didirikan, Microsoft bukan sekadar perusahaan lama yang bergantung pada kejayaan masa lalu; perusahaan ini tetap menjadi pemimpin sejati dalam teknologi mutakhir.
-
-Dengan misi yang ditetapkan pada era Nadella—“Memberdayakan setiap orang dan setiap organisasi di planet ini untuk mencapai lebih banyak”—Microsoft kemungkinan akan terus menciptakan teknologi yang mengubah secara mendasar cara kita bekerja dan hidup, serta masyarakat secara keseluruhan.
-
-Perluasan infrastruktur AI yang memerlukan sumber daya komputasi sangat besar; riset dasar komputasi kuantum yang menjanjikan kemampuan pemrosesan luar biasa; dan pencarian tanpa henti terhadap kecerdasan buatan umum (AGI), yang berpotensi membantu mengatasi berbagai tantangan umat manusia: masa depan digital yang dibuka Microsoft mungkin baru memasuki bab-bab awalnya.
+## 6. Kesimpulan
+Sejarah Microsoft menunjukkan perubahan produk dan bidang usahanya dari perangkat lunak PC ke layanan cloud, gim, dan AI. Tiap bidang memiliki hasil dan tantangannya sendiri, sehingga perjalanannya tidak dapat diringkas sebagai kisah sukses yang sederhana.
+Saat ini Microsoft menawarkan Windows, Microsoft 365, Azure, Xbox, dan layanan terkait AI. Perkembangannya akan dipengaruhi kemajuan teknologi, persaingan, dan kebutuhan pengguna.

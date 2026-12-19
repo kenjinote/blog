@@ -17,12 +17,7 @@ tags:
 
 ## 前言：改變世界的軟體帝國軌跡
 
-在現代數位社會中，Microsoft 是廣為人知的名字。從 Word、Excel 等 Microsoft Office 辦公軟體、在全球個人電腦作業系統（OS）市場占有重要地位的 Windows、支撐大型雲端運算基礎設施的 Microsoft Azure，到近年因與 OpenAI 合作而迅速普及的 Microsoft Copilot 等人工智慧（AI）技術，Microsoft 提供了支援生活與商務的各式服務。
-
-自 1975 年創立以來，近半世紀間 Microsoft 一直走在 IT 產業前端，但發展並非一路順遂。從個人電腦（PC）初期的成功、Windows 主導桌面市場的黃金時代，到智慧型手機時代步調落後、被稱為「失落的十年」的困境，再到薩提亞・納德拉擔任執行長後在雲端與 AI 領域重新振作，這段歷史呈現了科技產業的演進與典範轉移。
-
-本文將從 PC 的黎明、網際網路崛起、錯失行動裝置轉型、雲端事業復甦，一路梳理到當代 AI 時代的 Microsoft 歷史與策略變化。
-
+Microsoft 是一家提供 Windows、Office、Azure、Xbox 等產品與服務的科技公司。成立以來，業務從 PC 軟體擴展至雲端服務、遊戲與 AI。本文回顧其歷史中的一些主要變化。
 
 ## 1. 創業與 PC 的黎明：從 BASIC 解譯器到 MS-DOS
 Microsoft 的故事始於 1975 年，由比爾・蓋茲與保羅・艾倫共同開創。兩人受到 MITS 推出的早期個人電腦套件 Altair 8800 啟發，為它開發 BASIC 解譯器。這是 Microsoft 的第一項產品，也證明軟體本身可以成為獨立的事業，而不必依附於硬體。
@@ -67,12 +62,7 @@ Microsoft AI 業務的重要里程碑之一，是與 OpenAI 建立合作關係�
 OpenAI 於 2022 年 11 月推出 ChatGPT 後，Microsoft 陸續在多項產品加入生成式 AI 功能。2023 年 2 月，Microsoft 預覽整合 AI 對話功能的 Edge 與[Bing 搜尋引擎](/zh-tw/p/how-search-engines-work/)；同年 11 月，Bing Chat 更名為 Microsoft Copilot。Microsoft 365 Copilot 於 2023 年 11 月開始向企業客戶全面提供，Microsoft Security Copilot 則於同年 3 月發表。GitHub Copilot 是獨立的程式開發輔助產品，技術預覽於 2021 年開始。
 2024 年 5 月，Microsoft 宣布推出專為 AI 工作設計並配備神經網路處理器（NPU）的 Windows PC 類別 Copilot+ PC。首批公布的裝置 NPU 效能達 40 TOPS 以上，並於 2024 年 6 月上市。
 
-## 6. 結語：持續轉型的科技巨擘與未來
 
-Microsoft 的歷史是一部大型企業面對快速科技變化與破壞式創新，並藉由自我改革跨越挑戰的案例。
-
-1980 年代，Microsoft 成為 PC 革命的核心；1990 年代，它以 OS 的力量迎接網際網路時代；2000 年代，卻因行動裝置轉型而陷入困境；2010 年代以後，則投入雲端與 AI，重新成長。如今，Microsoft 不只是依靠過去資產的企業，也持續推動新技術。
-
-在納德拉時代確立的使命「賦能地球上的每一個人與每一個組織，成就更多」（Empower every person and every organization on the planet to achieve more.）之下，Microsoft 將繼續推出改變工作、生活及社會的技術。
-
-AI 基礎設施擴展、量子運算研究，以及探索通用人工智慧（AGI）的可能性，都是 Microsoft 正在開拓的方向。它所描繪的數位未來或許才剛揭開序幕。
+## 6. 結語
+Microsoft 的歷史呈現其產品與業務從 PC 軟體轉向雲端服務、遊戲和 AI 的過程。各領域的成果與挑戰不同，因此不能將這段歷程簡化為單一的成功故事。
+目前 Microsoft 提供 Windows、Microsoft 365、Azure、Xbox 和 AI 相關服務。這些服務未來如何發展，將受到技術進步、競爭與使用者需求影響。

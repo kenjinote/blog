@@ -18,12 +18,7 @@ tags:
 
 ## Introduction: The story of a software empire that changed the world
 
-Few people in today’s digital society have never heard of Microsoft. The company provides a wide range of services that underpin everyday life and business: Microsoft Office applications such as Word and Excel; Windows, the dominant operating system on personal computers around the world; Microsoft Azure, a vast cloud-computing platform; and, more recently, AI technologies such as Microsoft Copilot, which have spread rapidly following Microsoft’s partnership with OpenAI and become a social phenomenon.
-
-For nearly half a century since its founding in 1975, Microsoft has remained at the forefront of the IT industry. Its path, however, has not been smooth. The company’s history reflects the evolution of the technology industry and its paradigm shifts: dramatic success in the early days of personal computers; a golden age of Windows dominance in the desktop market; a difficult period in the smartphone era, sometimes called Microsoft’s “lost decade”; and a remarkable revival under CEO Satya Nadella, followed by renewed prominence in cloud computing and AI.
-
-This article traces Microsoft’s turbulent history and strategic shifts, from the dawn of the PC through the rise of the internet, the company’s failure to keep pace with mobile, its recovery through cloud computing, and the current era of AI.
-
+Microsoft is a technology company that offers products and services such as Windows, Office, Azure, and Xbox. Since its founding, it has expanded from PC software into cloud services, gaming, and AI. This article follows some of the main changes in its history.
 
 ## 1. Founding and the dawn of the PC: From a BASIC interpreter to MS-DOS
 Microsoft’s story began in 1975 with two young programmers, Bill Gates and Paul Allen. Fascinated by the arrival of the Altair 8800, a computer kit developed by MITS and one of the first personal computer kits of its kind, they created a BASIC interpreter for it. The software translated programs written by people into machine instructions a computer could understand. It became Microsoft’s first product and a historic first step in demonstrating that software itself could be an independent business, separate from hardware.
@@ -68,12 +63,7 @@ The companies later amended their agreement. Under the April 2026 amendment, Mic
 After OpenAI released ChatGPT in November 2022, Microsoft introduced generative-AI features in several products over time. In February 2023 it previewed Edge and the [Bing search engine](/en/p/how-search-engines-work/) with AI chat; in November, Bing Chat was renamed Microsoft Copilot. Microsoft 365 Copilot became generally available to enterprise customers in November 2023, and Microsoft Security Copilot was announced in March 2023. GitHub Copilot is a separate coding product whose technical preview began in 2021.
 In May 2024, Microsoft announced Copilot+ PCs, a category of Windows PCs designed for AI tasks and equipped with a neural processing unit (NPU). The first announced devices had NPUs rated at 40 or more TOPS and became available in June 2024.
 
-## 6. Conclusion: The future imagined by a technology giant that keeps changing
 
-Microsoft’s history is a sweeping case study in how a large company can weather rapid technological change and disruptive innovation, then reinvent itself.
-
-Microsoft was at the center of the PC revolution in the 1980s, used the power of its operating system to ride the internet wave in the 1990s, struggled as the mobile shift swept over it in the 2000s, and then made a dramatic comeback by embracing new waves in cloud computing and AI from the 2010s onward. Nearly half a century after its founding, it is not merely a legacy company relying on past achievements; it remains a genuine leader in cutting-edge technology.
-
-Under the mission set during the Nadella era—“Empower every person and every organization on the planet to achieve more”—Microsoft is likely to keep creating technologies that fundamentally change how we work and live, and how society as a whole functions.
-
-Expanding AI infrastructure that requires enormous computing resources, foundational research in quantum computing that promises extraordinary computing power, and the ongoing pursuit of artificial general intelligence (AGI), which could help solve many of humanity’s problems: the digital future Microsoft is opening up may only be in its early chapters.
+## 6. Conclusion
+Microsoft’s history shows how its products and business areas changed from PC software to cloud services, gaming, and AI. Each area brought different results and challenges, so its history cannot be reduced to a simple story of success.
+Today Microsoft offers Windows, Microsoft 365, Azure, Xbox, and AI-related services. How these develop will depend on technological change, competition, and users’ needs.

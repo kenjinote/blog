@@ -703,6 +703,102 @@
       "scope": "ZH-TW compared with Japanese: Section 6: historical summary, mission statement, AI infrastructure, quantum computing, and AGI outlook.",
       "sourceHash": "d371f31159cd9044491fd6c1a86bd7b5208fe466267702e99c739e45d2db8d21",
       "translationHash": "9328a0dce7174aa602e2e46eb5ef89afbd9804fbd7c291a828cb46823f803fb5"
+    },
+    "intro_conclusion_en": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "EN compared with Japanese: introduction and conclusion; rhetorical/meaning alignment only, not a full fact-check.",
+      "sourceHash": "6e0f772f9f5e5cd2b49cac0fbe74d72efdc451ec93615af3cf52691f572bd884",
+      "translationHash": "df9db2238fa424661a274891a07c246bbe7b303feb1789f878dc66b06a6a3f11"
+    },
+    "intro_conclusion_es": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ES compared with Japanese: introduction and conclusion; rhetorical/meaning alignment only, not a full fact-check.",
+      "sourceHash": "6e0f772f9f5e5cd2b49cac0fbe74d72efdc451ec93615af3cf52691f572bd884",
+      "translationHash": "8468b0ca6533639b0147cb90c60582e8b4c20bbf616ba6c5b70efdb4986e64c9"
+    },
+    "intro_conclusion_fr": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "FR compared with Japanese: introduction and conclusion; rhetorical/meaning alignment only, not a full fact-check.",
+      "sourceHash": "6e0f772f9f5e5cd2b49cac0fbe74d72efdc451ec93615af3cf52691f572bd884",
+      "translationHash": "8b3f56fdfdb8e83999b2c3ceecfde80fd60db3fb745c66579467ac9f60964838"
+    },
+    "intro_conclusion_de": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "DE compared with Japanese: introduction and conclusion; rhetorical/meaning alignment only, not a full fact-check.",
+      "sourceHash": "6e0f772f9f5e5cd2b49cac0fbe74d72efdc451ec93615af3cf52691f572bd884",
+      "translationHash": "f02feda8caf4c3c45cfbbef8e2b22ead1f18166448f76db79cc3afb1a33b77ff"
+    },
+    "intro_conclusion_pt": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "PT compared with Japanese: introduction and conclusion; rhetorical/meaning alignment only, not a full fact-check.",
+      "sourceHash": "6e0f772f9f5e5cd2b49cac0fbe74d72efdc451ec93615af3cf52691f572bd884",
+      "translationHash": "d5870a7bc4691f88d1c230060c445b4ce186e14eea6a6fe053a072a1416a6116"
+    },
+    "intro_conclusion_ru": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "RU compared with Japanese: introduction and conclusion; rhetorical/meaning alignment only, not a full fact-check.",
+      "sourceHash": "6e0f772f9f5e5cd2b49cac0fbe74d72efdc451ec93615af3cf52691f572bd884",
+      "translationHash": "0b8613e202fb6f811accf24a4be3e2cf99e5079c3976a011e7b69097bba9cf5e"
+    },
+    "intro_conclusion_id": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ID compared with Japanese: introduction and conclusion; rhetorical/meaning alignment only, not a full fact-check.",
+      "sourceHash": "6e0f772f9f5e5cd2b49cac0fbe74d72efdc451ec93615af3cf52691f572bd884",
+      "translationHash": "63e3431ef2303be489621687314cc514e2896c9bf2232c7c8f70693362753c72"
+    },
+    "intro_conclusion_hi": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "HI compared with Japanese: introduction and conclusion; rhetorical/meaning alignment only, not a full fact-check.",
+      "sourceHash": "6e0f772f9f5e5cd2b49cac0fbe74d72efdc451ec93615af3cf52691f572bd884",
+      "translationHash": "146496d7fe8b61c66c0a9652718e9f25358008706eb3d4212337e1926ecde838"
+    },
+    "intro_conclusion_ar": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "AR compared with Japanese: introduction and conclusion; rhetorical/meaning alignment only, not a full fact-check.",
+      "sourceHash": "6e0f772f9f5e5cd2b49cac0fbe74d72efdc451ec93615af3cf52691f572bd884",
+      "translationHash": "d10069040b980bde087decd7f6806c8d1daf259b5610f9107fb137c15b65b104"
+    },
+    "intro_conclusion_ko": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "KO compared with Japanese: introduction and conclusion; rhetorical/meaning alignment only, not a full fact-check.",
+      "sourceHash": "6e0f772f9f5e5cd2b49cac0fbe74d72efdc451ec93615af3cf52691f572bd884",
+      "translationHash": "4425a428115b31ca2393018c32311949887e9b4af4ae29805191b2a8c590220a"
+    },
+    "intro_conclusion_zh-cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ZH-CN compared with Japanese: introduction and conclusion; rhetorical/meaning alignment only, not a full fact-check.",
+      "sourceHash": "6e0f772f9f5e5cd2b49cac0fbe74d72efdc451ec93615af3cf52691f572bd884",
+      "translationHash": "29534b08f1b7439955c12db3b50e62b048b53e548bb332ee3cb8e51d0d01ab07"
+    },
+    "intro_conclusion_zh-tw": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed_article_scope_incomplete",
+      "scope": "ZH-TW compared with Japanese: introduction and conclusion; rhetorical/meaning alignment only, not a full fact-check.",
+      "sourceHash": "6e0f772f9f5e5cd2b49cac0fbe74d72efdc451ec93615af3cf52691f572bd884",
+      "translationHash": "80d4100d7746d6289ccf7b615803002495acc0a6cf266f3f5c94b8be3c098a82"
     }
   },
   "remaining": [
@@ -737,7 +833,8 @@
       "The article-only render predates the 2026-12-19 section 5 partnership and product chronology revisions; regenerate before publication verification.",
       "The recorded article-only render predates the 2026-12-19 section 1 DOS chronology revisions; regenerate before publication verification.",
       "The recorded article-only render predates the 2026-12-19 sections 2–3 browser, antitrust, mobile-history, and Windows chronology revisions; regenerate before publication verification.",
-      "The recorded article-only render predates the 2026-12-19 section 4 revisions; regenerate before publication verification."
+      "The recorded article-only render predates the 2026-12-19 section 4 revisions; regenerate before publication verification.",
+      "The recorded article-only render predates the 2026-12-19 introduction and conclusion revisions; regenerate before publication verification."
     ],
     "status": "stale_after_prose_updates"
   },
