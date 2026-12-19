@@ -2831,7 +2831,7 @@
     "article": "post/gettier-problem-epistemology-justified-true-belief-epistemic-luck",
     "progress": "docs/translation-review/post/gettier-problem-epistemology-justified-true-belief-epistemic-luck/progress.json",
     "status": "scope_incomplete",
-    "latestPushedCommit": "a016526748cc408e9fb6c6eb889727cc883b15d2",
-    "nextAction": "Continue comparing omitted or abbreviated sections against the Japanese source in all 12 existing translations; complete the article-wide semantic, terminology, math/code/diagram and citation checks before changing the status."
+    "nextAction": "Continue comparing omitted or abbreviated sections against the Japanese source in all 12 existing translations; complete the article-wide semantic, terminology, math/code/diagram and citation checks before changing the status.",
+    "lastContentChangeCommit": "a016526748cc408e9fb6c6eb889727cc883b15d2"
   }
 }
