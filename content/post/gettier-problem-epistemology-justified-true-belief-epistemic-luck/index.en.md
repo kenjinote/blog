@@ -43,7 +43,7 @@ For centuries, this tripartite definition was revered as an intellectual masterp
 
 The JTB analysis became a prominent target in mid-20th-century debates over the definition of knowledge. It was not an undisputed formula continuously accepted from Plato through Descartes, Kant, Locke, and Russell.
 
-Then, in <strong>June 1963</strong>, a minor academic journal titled *Analysis* published a paper that detonated like a conceptual atomic bomb beneath a prominent analysis of knowledge. It was an astonishingly brief manuscript—barely <strong>three pages long, containing fewer than a thousand words</strong>, written by an obscure, unpublished assistant professor at Wayne State University named <strong>Edmund L. Gettier (1927–2021)</strong>.
+In <strong>June 1963</strong>, the journal *Analysis* published Edmund L. Gettier’s three-page paper, which presented two counterexamples to the sufficiency of justified true belief as an analysis of knowledge.
 
 The paper's title was deceptively modest:
 > <strong>"Is Justified True Belief Knowledge?"</strong>
@@ -267,7 +267,7 @@ flowchart TD
 ```
 
 Let us apply Nozick's <strong>Sensitivity Condition</strong> to Fake Barn Country:
-- Suppose $P$ ("That is a barn") were false—meaning Henry was looking at one of the 999 papier-mâché facades instead. Would Henry have refrained from believing it was a barn?
+- Suppose $P$ ("That is a barn") were false—meaning Henry was looking at one of the nearby fake barn facades instead. Would Henry have refrained from believing it was a barn?
 - <strong>No!</strong> Henry would have looked at the facade and cheerfully believed "That is a barn!" anyway.
 
 Because Henry's belief fails the counterfactual sensitivity test, it fails to track the truth, and Nozick correctly diagnoses it as <strong>not knowledge</strong>.

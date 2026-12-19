@@ -34873,20 +34873,20 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "sourceHash": "98c971ea1b681977347b3e57f63e656660ec465c1d320d0beadb5bff172a5c2a",
-      "translationHash": "ac03a31478bdfa8c1d066991b3898aca96400bef2289a4cd80ab68b550b81ecb",
+      "translationHash": "76c78213067fd78caf14b25f34e19dc660d1332f06f744e68adb3ccd71a216b5",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/gettier-problem-epistemology-justified-true-belief-epistemic-luck/review.json",
-      "evidenceHash": "8201c38a0d0d7ad4b0731304d64bcd9ebdc3357055c4a9560e7db16eff034f1a"
+      "evidenceHash": "120fa1c734db7d3ff392c0c5034e0b0d3e5f74a05a101dea1d34ad25f2828f8c"
     },
     "post/gettier-problem-epistemology-justified-true-belief-epistemic-luck/index.es.md": {
       "source": "post/gettier-problem-epistemology-justified-true-belief-epistemic-luck/index.ja.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "sourceHash": "98c971ea1b681977347b3e57f63e656660ec465c1d320d0beadb5bff172a5c2a",
-      "translationHash": "8ab419dea9f09f4781b651f095d0fa5c298ee790caf92a930eee190b39522fa0",
+      "translationHash": "68812a465ca684b0e209efc3b720f57333fb928f050df48d1ca55b1497e5eabf",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/gettier-problem-epistemology-justified-true-belief-epistemic-luck/review.json",
-      "evidenceHash": "e15c93e15d61366d9f44b302fee2640778e3d91c9df638b7c3a239540ec6b4fa"
+      "evidenceHash": "d974c1d848a1c1b1ce48f0a5259258cb52b68d1b77a48c737089d6a6a6f179c6"
     },
     "post/gettier-problem-epistemology-justified-true-belief-epistemic-luck/index.fr.md": {
       "source": "post/gettier-problem-epistemology-justified-true-belief-epistemic-luck/index.ja.md",
