@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "article": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics",
+  "status": "scope_incomplete",
+  "reviewedAt": "2026-12-19",
+  "reviewer": "Codex (AI)",
+  "reviewedScope": "Opening Section 1 performance, dry-adhesion, and theoretical-load paragraphs plus framing only; Japanese source and 12 translations.",
+  "pending": [
+    "Review the remainder of Section 1, the full mechanics sections, calculations, diagrams, and references against the source.",
+    "Arrange human/native-speaker checks.",
+    "Run full-site, live deployment, and browser/editor checks."
+  ],
+  "translationHashes": {
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ar.md": "baf9767690aad3352535968b0723b67d3e17e7465dcdfdd62f572efe7e840cc6",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.de.md": "512cbe203444f5eeaad91fee5e91b85ed60bc02de318580e2c0e196b410e9206",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.en.md": "2d2ac9b2ec03396a23856924c431b32f164a3624449980d1c0c0a9c2e5c15b5a",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.es.md": "81779639bff68f643ed48097079129add0337e5133bfed8e74b9eedc662bde62",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.fr.md": "b91101d35b174bf764fa282b9064823f94c508ef8b19f9b12023a836c9465624",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.hi.md": "e831751bbd0865f8639cce701b643503c5a2209235384d8e02e24ffa6be05a02",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.id.md": "e4bd7b6b1924d5f8692f4bbce6520725bfc78c64c1f718e6c65681820026d571",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ko.md": "b8f5a69f98e2192a2c95f58684d6fe3a26bb4c18127d80f45280722a942271bc",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.pt.md": "b2bdd0d438c14a3ac4a02688f30526ec8fff632bd13fa34cdcbfc6075bcbc5bb",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ru.md": "d5f1a26696e53bd1bc82e71b4409dae513fef2af4805b47e55aee3eca841e05f",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.zh-cn.md": "42f3b4226246a67f5beecce2ff1eebc7a72fcd12b5e4378fdfa688182a2660d5",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.zh-tw.md": "d9e161c828d3ce59f3b52b3c2f51465df0f0049a1e71518a1428628bb1ca42a8"
+  },
+  "sourceHash": "97b52a6a0608ec5f21e0883fa6b011e19cb3e97d220e46743845f6eef6428a54",
+  "buildVerification": {
+    "tool": "Hugo 0.139.0 extended",
+    "result": "passed",
+    "scope": "Isolated article build; 12 translated routes rendered and each included all three cited sources as links."
+  }
+}

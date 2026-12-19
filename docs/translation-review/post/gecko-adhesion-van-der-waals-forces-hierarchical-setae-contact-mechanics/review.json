@@ -1,0 +1,538 @@
+{
+  "version": 1,
+  "article": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics",
+  "reviewedAt": "2026-12-19",
+  "reviewer": "Codex (AI)",
+  "sourceHash": "97b52a6a0608ec5f21e0883fa6b011e19cb3e97d220e46743845f6eef6428a54",
+  "scope": "Partial AI review of the opening Section 1 performance, adhesion, and theoretical-load paragraphs and their framing, across the Japanese source and 12 translations.",
+  "translations": [
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ar.md",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.de.md",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.en.md",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.es.md",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.fr.md",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.hi.md",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.id.md",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ko.md",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.pt.md",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ru.md",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.zh-cn.md",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.zh-tw.md"
+  ],
+  "reviews": {
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ar.md": {
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "97b52a6a0608ec5f21e0883fa6b011e19cb3e97d220e46743845f6eef6428a54",
+      "translationHash": "baf9767690aad3352535968b0723b67d3e17e7465dcdfdd62f572efe7e840cc6",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the first two explanatory paragraphs of Section 1 and the introductory framing paragraph with the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Tokay gecko versus the measured Hemidactylus garnotii specimen, stride frequency, dry adhesion, seta count, and the conditional theoretical load estimate."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the units and context for 0.77 m/s, 15 Hz, and approximately 130 kgf; the latter is labeled as a maximal simultaneous-contact extrapolation, not an observed carrying capacity."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code occurs in the reviewed introduction paragraphs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the vertical-climbing study, toe-adhesion study, and Autumn & Peattie theoretical estimate; all three rendered as links."
+        }
+      },
+      "summary": "Separated Tokay gecko traits from measurements on another gecko species and qualified the frequently repeated 130 kgf figure as a theoretical all-setae-at-maximum estimate rather than demonstrated carrying performance.",
+      "limitations": [
+        "Only the opening performance, adhesion, and theoretical-load paragraphs in Section 1 were reviewed; the rest of the very long article, equations, diagrams, and references remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the deployed site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated article build; 12 translated routes rendered and each included all three cited sources as links."
+      }
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.de.md": {
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "97b52a6a0608ec5f21e0883fa6b011e19cb3e97d220e46743845f6eef6428a54",
+      "translationHash": "512cbe203444f5eeaad91fee5e91b85ed60bc02de318580e2c0e196b410e9206",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the first two explanatory paragraphs of Section 1 and the introductory framing paragraph with the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Tokay gecko versus the measured Hemidactylus garnotii specimen, stride frequency, dry adhesion, seta count, and the conditional theoretical load estimate."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the units and context for 0.77 m/s, 15 Hz, and approximately 130 kgf; the latter is labeled as a maximal simultaneous-contact extrapolation, not an observed carrying capacity."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code occurs in the reviewed introduction paragraphs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the vertical-climbing study, toe-adhesion study, and Autumn & Peattie theoretical estimate; all three rendered as links."
+        }
+      },
+      "summary": "Separated Tokay gecko traits from measurements on another gecko species and qualified the frequently repeated 130 kgf figure as a theoretical all-setae-at-maximum estimate rather than demonstrated carrying performance.",
+      "limitations": [
+        "Only the opening performance, adhesion, and theoretical-load paragraphs in Section 1 were reviewed; the rest of the very long article, equations, diagrams, and references remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the deployed site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated article build; 12 translated routes rendered and each included all three cited sources as links."
+      }
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.en.md": {
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "97b52a6a0608ec5f21e0883fa6b011e19cb3e97d220e46743845f6eef6428a54",
+      "translationHash": "2d2ac9b2ec03396a23856924c431b32f164a3624449980d1c0c0a9c2e5c15b5a",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the first two explanatory paragraphs of Section 1 and the introductory framing paragraph with the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Tokay gecko versus the measured Hemidactylus garnotii specimen, stride frequency, dry adhesion, seta count, and the conditional theoretical load estimate."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the units and context for 0.77 m/s, 15 Hz, and approximately 130 kgf; the latter is labeled as a maximal simultaneous-contact extrapolation, not an observed carrying capacity."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code occurs in the reviewed introduction paragraphs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the vertical-climbing study, toe-adhesion study, and Autumn & Peattie theoretical estimate; all three rendered as links."
+        }
+      },
+      "summary": "Separated Tokay gecko traits from measurements on another gecko species and qualified the frequently repeated 130 kgf figure as a theoretical all-setae-at-maximum estimate rather than demonstrated carrying performance.",
+      "limitations": [
+        "Only the opening performance, adhesion, and theoretical-load paragraphs in Section 1 were reviewed; the rest of the very long article, equations, diagrams, and references remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the deployed site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated article build; 12 translated routes rendered and each included all three cited sources as links."
+      }
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.es.md": {
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "97b52a6a0608ec5f21e0883fa6b011e19cb3e97d220e46743845f6eef6428a54",
+      "translationHash": "81779639bff68f643ed48097079129add0337e5133bfed8e74b9eedc662bde62",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the first two explanatory paragraphs of Section 1 and the introductory framing paragraph with the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Tokay gecko versus the measured Hemidactylus garnotii specimen, stride frequency, dry adhesion, seta count, and the conditional theoretical load estimate."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the units and context for 0.77 m/s, 15 Hz, and approximately 130 kgf; the latter is labeled as a maximal simultaneous-contact extrapolation, not an observed carrying capacity."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code occurs in the reviewed introduction paragraphs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the vertical-climbing study, toe-adhesion study, and Autumn & Peattie theoretical estimate; all three rendered as links."
+        }
+      },
+      "summary": "Separated Tokay gecko traits from measurements on another gecko species and qualified the frequently repeated 130 kgf figure as a theoretical all-setae-at-maximum estimate rather than demonstrated carrying performance.",
+      "limitations": [
+        "Only the opening performance, adhesion, and theoretical-load paragraphs in Section 1 were reviewed; the rest of the very long article, equations, diagrams, and references remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the deployed site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated article build; 12 translated routes rendered and each included all three cited sources as links."
+      }
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.fr.md": {
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "97b52a6a0608ec5f21e0883fa6b011e19cb3e97d220e46743845f6eef6428a54",
+      "translationHash": "b91101d35b174bf764fa282b9064823f94c508ef8b19f9b12023a836c9465624",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the first two explanatory paragraphs of Section 1 and the introductory framing paragraph with the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Tokay gecko versus the measured Hemidactylus garnotii specimen, stride frequency, dry adhesion, seta count, and the conditional theoretical load estimate."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the units and context for 0.77 m/s, 15 Hz, and approximately 130 kgf; the latter is labeled as a maximal simultaneous-contact extrapolation, not an observed carrying capacity."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code occurs in the reviewed introduction paragraphs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the vertical-climbing study, toe-adhesion study, and Autumn & Peattie theoretical estimate; all three rendered as links."
+        }
+      },
+      "summary": "Separated Tokay gecko traits from measurements on another gecko species and qualified the frequently repeated 130 kgf figure as a theoretical all-setae-at-maximum estimate rather than demonstrated carrying performance.",
+      "limitations": [
+        "Only the opening performance, adhesion, and theoretical-load paragraphs in Section 1 were reviewed; the rest of the very long article, equations, diagrams, and references remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the deployed site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated article build; 12 translated routes rendered and each included all three cited sources as links."
+      }
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.hi.md": {
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "97b52a6a0608ec5f21e0883fa6b011e19cb3e97d220e46743845f6eef6428a54",
+      "translationHash": "e831751bbd0865f8639cce701b643503c5a2209235384d8e02e24ffa6be05a02",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the first two explanatory paragraphs of Section 1 and the introductory framing paragraph with the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Tokay gecko versus the measured Hemidactylus garnotii specimen, stride frequency, dry adhesion, seta count, and the conditional theoretical load estimate."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the units and context for 0.77 m/s, 15 Hz, and approximately 130 kgf; the latter is labeled as a maximal simultaneous-contact extrapolation, not an observed carrying capacity."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code occurs in the reviewed introduction paragraphs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the vertical-climbing study, toe-adhesion study, and Autumn & Peattie theoretical estimate; all three rendered as links."
+        }
+      },
+      "summary": "Separated Tokay gecko traits from measurements on another gecko species and qualified the frequently repeated 130 kgf figure as a theoretical all-setae-at-maximum estimate rather than demonstrated carrying performance.",
+      "limitations": [
+        "Only the opening performance, adhesion, and theoretical-load paragraphs in Section 1 were reviewed; the rest of the very long article, equations, diagrams, and references remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the deployed site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated article build; 12 translated routes rendered and each included all three cited sources as links."
+      }
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.id.md": {
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "97b52a6a0608ec5f21e0883fa6b011e19cb3e97d220e46743845f6eef6428a54",
+      "translationHash": "e4bd7b6b1924d5f8692f4bbce6520725bfc78c64c1f718e6c65681820026d571",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the first two explanatory paragraphs of Section 1 and the introductory framing paragraph with the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Tokay gecko versus the measured Hemidactylus garnotii specimen, stride frequency, dry adhesion, seta count, and the conditional theoretical load estimate."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the units and context for 0.77 m/s, 15 Hz, and approximately 130 kgf; the latter is labeled as a maximal simultaneous-contact extrapolation, not an observed carrying capacity."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code occurs in the reviewed introduction paragraphs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the vertical-climbing study, toe-adhesion study, and Autumn & Peattie theoretical estimate; all three rendered as links."
+        }
+      },
+      "summary": "Separated Tokay gecko traits from measurements on another gecko species and qualified the frequently repeated 130 kgf figure as a theoretical all-setae-at-maximum estimate rather than demonstrated carrying performance.",
+      "limitations": [
+        "Only the opening performance, adhesion, and theoretical-load paragraphs in Section 1 were reviewed; the rest of the very long article, equations, diagrams, and references remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the deployed site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated article build; 12 translated routes rendered and each included all three cited sources as links."
+      }
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ko.md": {
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "97b52a6a0608ec5f21e0883fa6b011e19cb3e97d220e46743845f6eef6428a54",
+      "translationHash": "b8f5a69f98e2192a2c95f58684d6fe3a26bb4c18127d80f45280722a942271bc",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the first two explanatory paragraphs of Section 1 and the introductory framing paragraph with the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Tokay gecko versus the measured Hemidactylus garnotii specimen, stride frequency, dry adhesion, seta count, and the conditional theoretical load estimate."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the units and context for 0.77 m/s, 15 Hz, and approximately 130 kgf; the latter is labeled as a maximal simultaneous-contact extrapolation, not an observed carrying capacity."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code occurs in the reviewed introduction paragraphs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the vertical-climbing study, toe-adhesion study, and Autumn & Peattie theoretical estimate; all three rendered as links."
+        }
+      },
+      "summary": "Separated Tokay gecko traits from measurements on another gecko species and qualified the frequently repeated 130 kgf figure as a theoretical all-setae-at-maximum estimate rather than demonstrated carrying performance.",
+      "limitations": [
+        "Only the opening performance, adhesion, and theoretical-load paragraphs in Section 1 were reviewed; the rest of the very long article, equations, diagrams, and references remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the deployed site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated article build; 12 translated routes rendered and each included all three cited sources as links."
+      }
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.pt.md": {
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "97b52a6a0608ec5f21e0883fa6b011e19cb3e97d220e46743845f6eef6428a54",
+      "translationHash": "b2bdd0d438c14a3ac4a02688f30526ec8fff632bd13fa34cdcbfc6075bcbc5bb",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the first two explanatory paragraphs of Section 1 and the introductory framing paragraph with the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Tokay gecko versus the measured Hemidactylus garnotii specimen, stride frequency, dry adhesion, seta count, and the conditional theoretical load estimate."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the units and context for 0.77 m/s, 15 Hz, and approximately 130 kgf; the latter is labeled as a maximal simultaneous-contact extrapolation, not an observed carrying capacity."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code occurs in the reviewed introduction paragraphs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the vertical-climbing study, toe-adhesion study, and Autumn & Peattie theoretical estimate; all three rendered as links."
+        }
+      },
+      "summary": "Separated Tokay gecko traits from measurements on another gecko species and qualified the frequently repeated 130 kgf figure as a theoretical all-setae-at-maximum estimate rather than demonstrated carrying performance.",
+      "limitations": [
+        "Only the opening performance, adhesion, and theoretical-load paragraphs in Section 1 were reviewed; the rest of the very long article, equations, diagrams, and references remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the deployed site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated article build; 12 translated routes rendered and each included all three cited sources as links."
+      }
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ru.md": {
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "97b52a6a0608ec5f21e0883fa6b011e19cb3e97d220e46743845f6eef6428a54",
+      "translationHash": "d5f1a26696e53bd1bc82e71b4409dae513fef2af4805b47e55aee3eca841e05f",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the first two explanatory paragraphs of Section 1 and the introductory framing paragraph with the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Tokay gecko versus the measured Hemidactylus garnotii specimen, stride frequency, dry adhesion, seta count, and the conditional theoretical load estimate."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the units and context for 0.77 m/s, 15 Hz, and approximately 130 kgf; the latter is labeled as a maximal simultaneous-contact extrapolation, not an observed carrying capacity."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code occurs in the reviewed introduction paragraphs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the vertical-climbing study, toe-adhesion study, and Autumn & Peattie theoretical estimate; all three rendered as links."
+        }
+      },
+      "summary": "Separated Tokay gecko traits from measurements on another gecko species and qualified the frequently repeated 130 kgf figure as a theoretical all-setae-at-maximum estimate rather than demonstrated carrying performance.",
+      "limitations": [
+        "Only the opening performance, adhesion, and theoretical-load paragraphs in Section 1 were reviewed; the rest of the very long article, equations, diagrams, and references remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the deployed site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated article build; 12 translated routes rendered and each included all three cited sources as links."
+      }
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.zh-cn.md": {
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "97b52a6a0608ec5f21e0883fa6b011e19cb3e97d220e46743845f6eef6428a54",
+      "translationHash": "42f3b4226246a67f5beecce2ff1eebc7a72fcd12b5e4378fdfa688182a2660d5",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the first two explanatory paragraphs of Section 1 and the introductory framing paragraph with the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Tokay gecko versus the measured Hemidactylus garnotii specimen, stride frequency, dry adhesion, seta count, and the conditional theoretical load estimate."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the units and context for 0.77 m/s, 15 Hz, and approximately 130 kgf; the latter is labeled as a maximal simultaneous-contact extrapolation, not an observed carrying capacity."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code occurs in the reviewed introduction paragraphs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the vertical-climbing study, toe-adhesion study, and Autumn & Peattie theoretical estimate; all three rendered as links."
+        }
+      },
+      "summary": "Separated Tokay gecko traits from measurements on another gecko species and qualified the frequently repeated 130 kgf figure as a theoretical all-setae-at-maximum estimate rather than demonstrated carrying performance.",
+      "limitations": [
+        "Only the opening performance, adhesion, and theoretical-load paragraphs in Section 1 were reviewed; the rest of the very long article, equations, diagrams, and references remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the deployed site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated article build; 12 translated routes rendered and each included all three cited sources as links."
+      }
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.zh-tw.md": {
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "97b52a6a0608ec5f21e0883fa6b011e19cb3e97d220e46743845f6eef6428a54",
+      "translationHash": "d9e161c828d3ce59f3b52b3c2f51465df0f0049a1e71518a1428628bb1ca42a8",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the first two explanatory paragraphs of Section 1 and the introductory framing paragraph with the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Tokay gecko versus the measured Hemidactylus garnotii specimen, stride frequency, dry adhesion, seta count, and the conditional theoretical load estimate."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the units and context for 0.77 m/s, 15 Hz, and approximately 130 kgf; the latter is labeled as a maximal simultaneous-contact extrapolation, not an observed carrying capacity."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code occurs in the reviewed introduction paragraphs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the vertical-climbing study, toe-adhesion study, and Autumn & Peattie theoretical estimate; all three rendered as links."
+        }
+      },
+      "summary": "Separated Tokay gecko traits from measurements on another gecko species and qualified the frequently repeated 130 kgf figure as a theoretical all-setae-at-maximum estimate rather than demonstrated carrying performance.",
+      "limitations": [
+        "Only the opening performance, adhesion, and theoretical-load paragraphs in Section 1 were reviewed; the rest of the very long article, equations, diagrams, and references remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the deployed site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated article build; 12 translated routes rendered and each included all three cited sources as links."
+      }
+    }
+  },
+  "remaining": [
+    "Review the remainder of Section 1, the full mechanics sections, calculations, diagrams, and references against the source.",
+    "Arrange human/native-speaker checks.",
+    "Run full-site, live deployment, and browser/editor checks."
+  ],
+  "references": [
+    "https://pubmed.ncbi.nlm.nih.gov/16391348/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1748224/",
+    "https://academic.oup.com/icb/article-abstract/42/6/1081/698253"
+  ]
+}

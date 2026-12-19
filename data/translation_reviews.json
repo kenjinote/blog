@@ -34319,6 +34319,138 @@
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/gautama-buddha-early-buddhism-dharma-four-noble-truths/review.json",
       "evidenceHash": "f865b98d649677471042a3a28a1eec57b987fe84fdbef71d9f739dd1e60335e8"
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ar.md": {
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "97b52a6a0608ec5f21e0883fa6b011e19cb3e97d220e46743845f6eef6428a54",
+      "translationHash": "baf9767690aad3352535968b0723b67d3e17e7465dcdfdd62f572efe7e840cc6",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/review.json",
+      "evidenceHash": "0b70ab3e6b1c5929ed84fca91dbe6a44d60f5495303f68ac59305ae228c8281a"
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.de.md": {
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "97b52a6a0608ec5f21e0883fa6b011e19cb3e97d220e46743845f6eef6428a54",
+      "translationHash": "512cbe203444f5eeaad91fee5e91b85ed60bc02de318580e2c0e196b410e9206",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/review.json",
+      "evidenceHash": "f57edea8d54d9ecf8ddb114923fdd75d2f18a47d11e669e50782742277c20e0f"
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.en.md": {
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "97b52a6a0608ec5f21e0883fa6b011e19cb3e97d220e46743845f6eef6428a54",
+      "translationHash": "2d2ac9b2ec03396a23856924c431b32f164a3624449980d1c0c0a9c2e5c15b5a",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/review.json",
+      "evidenceHash": "42c7c000b28d1a28884554be9ce524357507082135e163e75127a5d18f8a573d"
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.es.md": {
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "97b52a6a0608ec5f21e0883fa6b011e19cb3e97d220e46743845f6eef6428a54",
+      "translationHash": "81779639bff68f643ed48097079129add0337e5133bfed8e74b9eedc662bde62",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/review.json",
+      "evidenceHash": "1a7c34a0a8e2b975912d21de80bed538e10c4e84b7092142484a65bbfcfc4dff"
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.fr.md": {
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "97b52a6a0608ec5f21e0883fa6b011e19cb3e97d220e46743845f6eef6428a54",
+      "translationHash": "b91101d35b174bf764fa282b9064823f94c508ef8b19f9b12023a836c9465624",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/review.json",
+      "evidenceHash": "fd0a1ed9ca343497937d3290ef5a1a54fea79b94dca44c155dda85abfcc23e59"
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.hi.md": {
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "97b52a6a0608ec5f21e0883fa6b011e19cb3e97d220e46743845f6eef6428a54",
+      "translationHash": "e831751bbd0865f8639cce701b643503c5a2209235384d8e02e24ffa6be05a02",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/review.json",
+      "evidenceHash": "8b5b1b5af0d19afcaf546fb2a2b14aaf8033e389ab603bfd81a0c22966e95d1a"
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.id.md": {
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "97b52a6a0608ec5f21e0883fa6b011e19cb3e97d220e46743845f6eef6428a54",
+      "translationHash": "e4bd7b6b1924d5f8692f4bbce6520725bfc78c64c1f718e6c65681820026d571",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/review.json",
+      "evidenceHash": "d824929d1fa9f19284765ba250c143b216a3fe6e2d82ebf3a0c5dea574de4edb"
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ko.md": {
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "97b52a6a0608ec5f21e0883fa6b011e19cb3e97d220e46743845f6eef6428a54",
+      "translationHash": "b8f5a69f98e2192a2c95f58684d6fe3a26bb4c18127d80f45280722a942271bc",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/review.json",
+      "evidenceHash": "f1571d01df4e42288423f7a59dc56ed482df64279e38da5209e08068528cac06"
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.pt.md": {
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "97b52a6a0608ec5f21e0883fa6b011e19cb3e97d220e46743845f6eef6428a54",
+      "translationHash": "b2bdd0d438c14a3ac4a02688f30526ec8fff632bd13fa34cdcbfc6075bcbc5bb",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/review.json",
+      "evidenceHash": "048b9fe5315ff90990f2e2ded1077886724321de0a9ac09b57ba9fdd3a1eeac4"
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ru.md": {
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "97b52a6a0608ec5f21e0883fa6b011e19cb3e97d220e46743845f6eef6428a54",
+      "translationHash": "d5f1a26696e53bd1bc82e71b4409dae513fef2af4805b47e55aee3eca841e05f",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/review.json",
+      "evidenceHash": "f6a420cded8c51db02ca3c5fdc484da764ee7b9f9b23cc7306e825430d05a5da"
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.zh-cn.md": {
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "97b52a6a0608ec5f21e0883fa6b011e19cb3e97d220e46743845f6eef6428a54",
+      "translationHash": "42f3b4226246a67f5beecce2ff1eebc7a72fcd12b5e4378fdfa688182a2660d5",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/review.json",
+      "evidenceHash": "f1ec451dc06453bf51c486187f5c694f9f7c4490ea932cf00288b9bc88aa0038"
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.zh-tw.md": {
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "97b52a6a0608ec5f21e0883fa6b011e19cb3e97d220e46743845f6eef6428a54",
+      "translationHash": "d9e161c828d3ce59f3b52b3c2f51465df0f0049a1e71518a1428628bb1ca42a8",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/review.json",
+      "evidenceHash": "13f5a535728454498b9ac535ebf31fe0ecf69c38a2307edb49bea83badb4aed4"
     }
   }
 }
