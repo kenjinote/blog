@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "article": "post/zero-trust-architecture-beyondcorp",
+  "updatedAt": "2026-12-19",
+  "reviewer": "Codex (AI)",
+  "status": "targeted_claims_reviewed_full_article_scope_incomplete",
+  "source": {
+    "file": "post/zero-trust-architecture-beyondcorp/index.md",
+    "hash": "27bf6a3c6ea4cefd14052ccb6c578de473f86654588f47282d791b22a1ba9ebd",
+    "editions": 1
+  },
+  "structuralAudit": {
+    "method": "Compared corrected factual/performance passages in all 12 translations with Japanese and compared heading/diagram counts.",
+    "sourceHeadingLines": 14,
+    "sourceMermaidDiagrams": 1,
+    "translationHeadingLines": {
+      "en": 14,
+      "zh-cn": 14,
+      "es": 14,
+      "ko": 14,
+      "pt": 14,
+      "zh-tw": 14,
+      "hi": 14,
+      "fr": 14,
+      "de": 14,
+      "ar": 14,
+      "ru": 14,
+      "id": 14
+    },
+    "translationMermaidDiagrams": {
+      "en": 1,
+      "zh-cn": 1,
+      "es": 1,
+      "ko": 1,
+      "pt": 1,
+      "zh-tw": 1,
+      "hi": 1,
+      "fr": 1,
+      "de": 1,
+      "ar": 1,
+      "ru": 1,
+      "id": 1
+    },
+    "findings": [
+      "The heading count and one Mermaid diagram match across source and all translations.",
+      "Only three corrected passages per translation are recorded as semantically reviewed; the rest of each translation remains for full sentence-by-sentence review."
+    ]
+  },
+  "corrections": [
+    "NIST SP 800-207 is described as NIST zero-trust architecture guidance; the specific U.S. federal agency requirements and end-FY2024 deadline are attributed to OMB M-22-09.",
+    "Removed claims that every internet communication is encrypted and that BeyondCorp has no network latency.",
+    "Full sentence-by-sentence review, native-language sign-off, full production build, accessibility and deployed-page checks remain outstanding."
+  ],
+  "publicationGates": [
+    "Native-language review and sign-off remain pending for all 12 translations.",
+    "Full production build and accessibility review remain pending.",
+    "Live links and deployed pages remain unchecked."
+  ]
+}

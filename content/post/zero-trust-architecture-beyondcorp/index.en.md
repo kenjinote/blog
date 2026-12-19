@@ -97,7 +97,7 @@ graph TD
     Proxy -- "6. Application Access (If Allowed)" --> App
 ```
 
-Through this flow, the concept of an internal network vanishes, realizing an environment where all communications on the internet are encrypted, and authentication and authorization are executed for every single request.
+This flow does not treat network location as a basis for trust. It authenticates and authorizes access to a protected application before the proxy forwards the request, and encrypts the communication path.
 
 ---
 
@@ -105,7 +105,7 @@ Through this flow, the concept of an internal network vanishes, realizing an env
 
 The true value of Zero Trust and BeyondCorp lies not merely in strengthening security, but in **enhancing flexibility and productivity**.
 
-In the perimeter defense model, attempts to strengthen security led to stricter VPN constraints, reducing user convenience. However, in the BeyondCorp model, users can seamlessly and securely access internal applications from anywhere in the world as long as they have the internet. There is no hassle of launching a VPN client, nor is there network latency.
+In the perimeter defense model, attempts to strengthen security led to stricter VPN constraints, reducing user convenience. With BeyondCorp, users can securely access internal applications over the internet from different locations. A VPN client is not needed for these applications, though network and application latency still remain.
 
 Furthermore, "dynamic access control" enables the application of flexible security policies tailored to the situation.
 - **Scenario A:** If accessed from a company-issued PC (which fully meets security requirements), access to highly confidential source code repositories is permitted.
@@ -115,7 +115,7 @@ This ability to granularly control privileges based on context forms the foundat
 
 # The Future of Zero Trust: Toward the Standard for Next-Generation Security
 
-Google's BeyondCorp began as a proprietary system for a specific company, but its concepts rapidly became an industry standard. NIST (National Institute of Standards and Technology) published standard guidelines for Zero Trust Architecture as "SP 800-207," and it has even mandated its adoption by U.S. government agencies.
+Google's BeyondCorp began as an internal system for one company, and its ideas have since been widely adopted. In 2020, NIST published [SP 800-207](https://csrc.nist.gov/pubs/sp/800/207/final), which describes Zero Trust Architecture concepts, components, and deployment models. The specific implementation requirements and deadlines for U.S. federal agencies came from OMB's 2022 memorandum [M-22-09](https://www.whitehouse.gov/wp-content/uploads/2022/01/M-22-09.pdf), which required agencies to meet defined standards and objectives by the end of fiscal year 2024.
 
 In the cloud-native era, infrastructure is treated as code, and applications are decentralized as microservices. In this complex environment, it is impossible to fully protect systems with traditional perimeter defenses.
 

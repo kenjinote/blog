@@ -97,7 +97,7 @@ graph TD
     Proxy -- "6. Akses Aplikasi (Saat Allow)" --> App
 ```
 
-Melalui alur ini, konsep jaringan internal menghilang, lalu terwujudlah lingkungan di mana semua komunikasi di internet dienkripsi, dan otentikasi serta otorisasi dieksekusi pada setiap permintaan.
+Alur ini tidak menjadikan lokasi jaringan sebagai dasar kepercayaan. Permintaan akses ke aplikasi yang dilindungi diautentikasi dan diotorisasi sebelum diteruskan oleh proksi, dan jalur komunikasinya dienkripsi.
 
 ---
 
@@ -105,7 +105,7 @@ Melalui alur ini, konsep jaringan internal menghilang, lalu terwujudlah lingkung
 
 Nilai sebenarnya dari Zero Trust dan BeyondCorp tidak hanya memperkuat keamanan, tetapi juga **meningkatkan fleksibilitas dan produktivitas**.
 
-Dalam model pertahanan batas, jika kita mencoba memperkuat keamanan, batasan VPN akan menjadi lebih ketat, dan kenyamanan pengguna pun menurun. Namun, dalam model BeyondCorp, selama pengguna memiliki internet, mereka dapat mengakses aplikasi internal dari mana saja di seluruh dunia dengan mulus dan aman. Tidak perlu lagi repot-repot menyalakan klien VPN, dan tidak ada lagi penundaan (latensi) jaringan.
+Dalam model pertahanan batas, penguatan keamanan membuat pembatasan VPN lebih ketat dan mengurangi kenyamanan pengguna. Dengan BeyondCorp, pengguna dapat mengakses aplikasi internal dengan aman melalui internet dari berbagai lokasi. Mereka tidak perlu menjalankan klien VPN untuk aplikasi tersebut, tetapi latensi jaringan dan aplikasi tetap ada.
 
 Lebih jauh lagi, "kontrol akses dinamis" memungkinkan penerapan kebijakan keamanan yang fleksibel dan sesuai dengan situasi.
 - **Skenario A:** Jika akses berasal dari PC yang disediakan perusahaan (memenuhi persyaratan keamanan sepenuhnya), akses ke repositori kode sumber yang sangat rahasia diizinkan.
@@ -115,7 +115,7 @@ Dengan cara ini, kemampuan untuk mengontrol hak secara spesifik (Granular) berda
 
 # Masa Depan Zero Trust: Menuju Standar Keamanan Generasi Berikutnya
 
-BeyondCorp milik Google berawal dari sistem tertutup (proprietary) di perusahaan tertentu, tetapi konsep ini dengan cepat menjadi standar industri. NIST (National Institute of Standards and Technology AS) telah menerbitkan pedoman standar untuk Arsitektur Zero Trust melalui "SP 800-207", dan bahkan mewajibkan penerapannya di lembaga pemerintah AS.
+BeyondCorp Google bermula sebagai sistem internal satu perusahaan, dan gagasannya kemudian diadopsi secara luas. Pada 2020, NIST menerbitkan [SP 800-207](https://csrc.nist.gov/pubs/sp/800/207/final) yang menjelaskan konsep, komponen, dan model penerapan Zero Trust Architecture. Persyaratan pelaksanaan dan tenggat khusus bagi lembaga federal AS tercantum dalam memorandum OMB [M-22-09](https://www.whitehouse.gov/wp-content/uploads/2022/01/M-22-09.pdf) tahun 2022, yang mewajibkan lembaga memenuhi standar dan sasaran tertentu pada akhir tahun fiskal 2024.
 
 Di era cloud-native, infrastruktur diubah menjadi kode (infrastructure as code), dan aplikasi didesentralisasi sebagai layanan mikro (microservices). Dalam lingkungan yang kompleks ini, mustahil untuk melindungi sistem sepenuhnya dengan pertahanan batas konvensional.
 

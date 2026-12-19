@@ -33539,6 +33539,138 @@
       "evidence": "docs/translation-review/post/philosophy-c-language-pointers/review.json",
       "evidenceHash": "faf46bed8f8a791e8a85b9855e684041e6d0102e03c1f2e4e17ccde123d77910",
       "scopeIncomplete": true
+    },
+    "post/zero-trust-architecture-beyondcorp/index.en.md": {
+      "source": "post/zero-trust-architecture-beyondcorp/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "27bf6a3c6ea4cefd14052ccb6c578de473f86654588f47282d791b22a1ba9ebd",
+      "translationHash": "25b8cee557056a0d5d86d51730ecbaca5821ed4239f82ff9c426cecc9d00b47d",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/zero-trust-architecture-beyondcorp/review.json",
+      "evidenceHash": "5b1b3fb9327352c30fa41bb14ddd52dbe5eafb584b9b63a4ab19a6fb6116f113"
+    },
+    "post/zero-trust-architecture-beyondcorp/index.zh-cn.md": {
+      "source": "post/zero-trust-architecture-beyondcorp/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "27bf6a3c6ea4cefd14052ccb6c578de473f86654588f47282d791b22a1ba9ebd",
+      "translationHash": "cf9eb093ffc25c750201604b8b632a3683d5055f85f6aa937a75159ae7564fa5",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/zero-trust-architecture-beyondcorp/review.json",
+      "evidenceHash": "a9ffdac84b3d12eca3889e3d6dd209010e0b5de9176043ba97c6634d173fc5ae"
+    },
+    "post/zero-trust-architecture-beyondcorp/index.es.md": {
+      "source": "post/zero-trust-architecture-beyondcorp/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "27bf6a3c6ea4cefd14052ccb6c578de473f86654588f47282d791b22a1ba9ebd",
+      "translationHash": "04580e8146971cd6963b6ef2af5f5c6ea97132759363bc122562b3d061d0c47a",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/zero-trust-architecture-beyondcorp/review.json",
+      "evidenceHash": "022798a10624342c3dc00649839745c5909e8415186ac62352b485e03667e654"
+    },
+    "post/zero-trust-architecture-beyondcorp/index.ko.md": {
+      "source": "post/zero-trust-architecture-beyondcorp/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "27bf6a3c6ea4cefd14052ccb6c578de473f86654588f47282d791b22a1ba9ebd",
+      "translationHash": "dc60d570511b5d47ebd83431a9cd9a95a2e8acbe5bb25807025fc49577414a25",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/zero-trust-architecture-beyondcorp/review.json",
+      "evidenceHash": "eed7ea489945a8942a9f2b9e4f7f9cf6de2a5225b071c444846cc9b5f535b976"
+    },
+    "post/zero-trust-architecture-beyondcorp/index.pt.md": {
+      "source": "post/zero-trust-architecture-beyondcorp/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "27bf6a3c6ea4cefd14052ccb6c578de473f86654588f47282d791b22a1ba9ebd",
+      "translationHash": "e8159e2f69cf273099dd64bea477378dccaa7480ea73d9f6a8017bcab4913587",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/zero-trust-architecture-beyondcorp/review.json",
+      "evidenceHash": "e67ffe1aa9169fe3d9e6f58ecdc97dc308369da1b0972e8144b618c127aa1e95"
+    },
+    "post/zero-trust-architecture-beyondcorp/index.zh-tw.md": {
+      "source": "post/zero-trust-architecture-beyondcorp/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "27bf6a3c6ea4cefd14052ccb6c578de473f86654588f47282d791b22a1ba9ebd",
+      "translationHash": "bc3df83ea7f6402ce7bb5a35b174ff38cd5ddf94fed844d71cad1f09933159b0",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/zero-trust-architecture-beyondcorp/review.json",
+      "evidenceHash": "40eb1b0d0c17a230029063cd23c0ab9b78a5b4621de13752887be787807dc38f"
+    },
+    "post/zero-trust-architecture-beyondcorp/index.hi.md": {
+      "source": "post/zero-trust-architecture-beyondcorp/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "27bf6a3c6ea4cefd14052ccb6c578de473f86654588f47282d791b22a1ba9ebd",
+      "translationHash": "3ac11923b831acd53dc86a35adf7e22a4a02d99dc78868bb3e737929da2b8cbd",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/zero-trust-architecture-beyondcorp/review.json",
+      "evidenceHash": "06de1669447a96b27d9e48f09e3c9d2f155d37e970bfb051572fca24c45522d2"
+    },
+    "post/zero-trust-architecture-beyondcorp/index.fr.md": {
+      "source": "post/zero-trust-architecture-beyondcorp/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "27bf6a3c6ea4cefd14052ccb6c578de473f86654588f47282d791b22a1ba9ebd",
+      "translationHash": "b60dd87a827ada013894ca982c6fc0a95c31235ec81e29536dcbc2e87b3b7b0e",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/zero-trust-architecture-beyondcorp/review.json",
+      "evidenceHash": "dbc199f8ec8993429473c3bfecca7e64055bb20c248ec32ad18f0ad6b716fd05"
+    },
+    "post/zero-trust-architecture-beyondcorp/index.de.md": {
+      "source": "post/zero-trust-architecture-beyondcorp/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "27bf6a3c6ea4cefd14052ccb6c578de473f86654588f47282d791b22a1ba9ebd",
+      "translationHash": "f5f39eb2b47cbf97ddfd0fa59c731977a6be8b7983095bf97a367c808519f847",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/zero-trust-architecture-beyondcorp/review.json",
+      "evidenceHash": "fc20b65cd9ff2bbae6a46190668ee02a166197277529aa26a3b5557e894b1d87"
+    },
+    "post/zero-trust-architecture-beyondcorp/index.ar.md": {
+      "source": "post/zero-trust-architecture-beyondcorp/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "27bf6a3c6ea4cefd14052ccb6c578de473f86654588f47282d791b22a1ba9ebd",
+      "translationHash": "31db4ca2feb5f6fbf38d5b34aaa682ccb01794d88fa9b117dd05358350dd69a2",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/zero-trust-architecture-beyondcorp/review.json",
+      "evidenceHash": "991e048884cd802adbd63af5b5205f529890d9ba02fbdfc95b965ef2b49c8bbd"
+    },
+    "post/zero-trust-architecture-beyondcorp/index.ru.md": {
+      "source": "post/zero-trust-architecture-beyondcorp/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "27bf6a3c6ea4cefd14052ccb6c578de473f86654588f47282d791b22a1ba9ebd",
+      "translationHash": "ee3df43badcc85f4b148c042e3618e807b8b9a3bd95eec06ce6f5ec7b523040a",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/zero-trust-architecture-beyondcorp/review.json",
+      "evidenceHash": "ec4cdf5f1899f378a5e23e03b75daa107b3a46e22e6f56c09907948a66880cfd"
+    },
+    "post/zero-trust-architecture-beyondcorp/index.id.md": {
+      "source": "post/zero-trust-architecture-beyondcorp/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "27bf6a3c6ea4cefd14052ccb6c578de473f86654588f47282d791b22a1ba9ebd",
+      "translationHash": "9eb9c6106feb19b818bb7ab9ceb1560ded9aa07912ccfd1981adc136c07c382d",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/zero-trust-architecture-beyondcorp/review.json",
+      "evidenceHash": "83fd10c9ac99bea28c1e83aebf8e360499cb49b1d45982359572ccc3b9ad4057"
     }
   }
 }
