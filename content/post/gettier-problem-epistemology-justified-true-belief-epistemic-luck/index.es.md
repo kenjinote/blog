@@ -64,8 +64,8 @@ Según este diagnóstico, la verdad de la creencia depende de una coincidencia y
 
 ## 3. En busca de la cuarta condición
 
-- <strong>Sin premisas falsas (No False Lemmas)</strong>: Prohíbe basarse en premisas erróneas. Fracasa ante el dilema del <strong>reloj parado</strong> (mirar por casualidad a las 8:20 un reloj averiado hace 24 horas).
-- <strong>Teoría causal de Goldman</strong>: Exige un vínculo causal directo. Fue refutada por el experimento mental del <strong>país de las granjas falsas (Fake Barn Country)</strong> de Ginet y Goldman.
+- <strong>Sin premisas falsas (No False Lemmas)</strong>: Prohíbe basarse en premisas erróneas. Se enfrenta al caso del <strong>reloj parado</strong> (mirar por casualidad a las 8:20 un reloj averiado hace 24 horas).
+- <strong>Teoría causal de Goldman</strong>: Exige un vínculo causal adecuado entre el hecho y la creencia. El caso de <strong>Fake Barn Country</strong>, presentado por Goldman en 1976, muestra los límites de su análisis causal anterior.
 - <strong>Rastreo de la verdad de Nozick (Truth-Tracking)</strong>: Demanda que la creencia sea sensible a mundos posibles contrafácticos: «si $P$ no fuera verdad, $S$ no creería que $P$».
 
 ---

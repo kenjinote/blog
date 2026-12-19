@@ -63,8 +63,8 @@ Selon cette analyse, la vérité de la croyance dépend d’une coïncidence et 
 
 ## 3. La quête de la quatrième condition
 
-- <strong>L'exclusion des lemmes faux (No False Lemmas)</strong> : Exiger qu'aucune prémisse fausse n'intervienne. Invalidée par le cas de <strong>l'horloge arrêtée</strong> (une montre arrêtée depuis 24 heures à 8h20 que l'on consulte par hasard pile à 8h20).
-- <strong>La théorie causale de Goldman</strong> : Exiger une chaîne causale directe entre le fait et la croyance. Balayée par l'expérience de pensée du <strong>pays des fausses granges (Fake Barn Country)</strong>, où Henry observe par miracle la seule vraie grange au milieu de 999 décors en carton-pâte.
+- <strong>L'exclusion des lemmes faux (No False Lemmas)</strong> : Exiger qu'aucune prémisse fausse n'intervienne. Mise en difficulté par le cas de <strong>l'horloge arrêtée</strong> (une montre arrêtée depuis 24 heures à 8h20 que l'on consulte par hasard pile à 8h20).
+- <strong>La théorie causale de Goldman</strong> : Exiger une relation causale appropriée entre le fait et la croyance. Mise en difficulté par l'expérience de pensée du <strong>pays des fausses granges (Fake Barn Country)</strong>, où Henry observe par hasard une vraie grange au milieu de nombreuses façades en carton-pâte.
 - <strong>Le suivi de la vérité de Nozick (Truth-Tracking)</strong> : Exiger que la croyance soit sensible aux contrefactuels : « Si $P$ était fausse, $S$ ne croirait pas que $P$ ».
 
 ---

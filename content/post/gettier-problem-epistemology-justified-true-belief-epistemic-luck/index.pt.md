@@ -61,8 +61,8 @@ Segundo esse diagnóstico, a verdade da crença depende de uma coincidência e s
 
 ## 3. A batalha pela quarta condição
 
-- <strong>Eliminação de premissas falsas (No False Lemmas)</strong>: Ruptura diante do caso do <strong>relógio parado</strong> (olhar às 8h20 para um relógio quebrado há 24 horas exatamente às 8h20).
-- <strong>Teoria causal de Goldman</strong>: Exigência de cadeia causal direta, desfeita pelo paradoxo do <strong>país dos celeiros falsos (Fake Barn Country)</strong>.
+- <strong>Eliminação de premissas falsas (No False Lemmas)</strong>: É questionada pelo caso do <strong>relógio parado</strong> (olhar às 8h20 para um relógio quebrado há 24 horas exatamente às 8h20).
+- <strong>Teoria causal de Goldman</strong>: Exige uma conexão causal adequada entre fato e crença; seus limites aparecem no caso do <strong>país dos celeiros falsos (Fake Barn Country)</strong>.
 - <strong>Rastreamento da verdade de Nozick (Truth-Tracking)</strong>: Demanda sensibilidade contrafactual: «se $P$ não fosse verdade, $S$ não acreditaria que $P$».
 
 ---

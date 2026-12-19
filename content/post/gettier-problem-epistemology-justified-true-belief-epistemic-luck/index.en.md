@@ -185,9 +185,9 @@ The most immediate and obvious fix was proposed by Michael Clark (1963):
 In Gettier's cases, Smith relied on the false lemma "Jones will get the job" or "Jones owns a Ford." If we ban false premises from the chain of justification, does the problem vanish?
 
 #### The Collapse: Perceptual Gettier Cases
-Unfortunately, this proposal collapsed almost immediately. Philosophers discovered that Gettier situations can occur <strong>without any deductive inference or intermediate lemmas whatsoever</strong>.
+A difficulty for this proposal is that Gettier-style situations can occur <strong>without a deductive inference or an intermediate lemma</strong>.
 
-The classic counterexample is <strong>Bertrand Russell's Stopped Clock</strong> (originally conceived in 1948, but recognized as a pure perceptual Gettier case post-1963):
+A familiar perceptual counterexample is the <strong>stopped-clock case</strong>, which Russell discussed in 1948, before Gettier’s paper:
 > You walk into a room and glance at an antique grandfather clock. The hands read <strong>8:20</strong>. The clock has been impeccably reliable for decades. You immediately form the belief: *"It is 8:20."*
 > Unbeknownst to you, the clock stopped ticking <strong>exactly 24 hours ago</strong> at 8:20.
 > However, at the precise moment you look at it, <strong>the current time is genuinely 8:20 AM!</strong>
@@ -213,23 +213,23 @@ Appropriate causal connections include direct perception (light reflecting from 
 
 In Smith's coin case, the fact that *Smith had ten coins* was not the causal origin of Smith's belief; the belief was caused by looking at Jones. In the clock case, the fact that *it was 8:20* did not cause the hands to point to 8:20. The causal link was broken, explaining why neither case constitutes knowledge.
 
-#### The Nightmare of the "Fake Barn Country"
-Goldman's causal theory was hailed as a definitive triumph—until 1976, when Carl Ginet devised a thought experiment so devastating that Goldman himself conceded defeat. This scenario is known as <strong>Fake Barn Country</strong>:
+#### The Limits of the Causal Theory: Fake Barn Country
+In 1976, Goldman presented the <strong>Fake Barn Country</strong> case and acknowledged that his earlier causal analysis could not handle it. The case concerns Henry, who sees a real barn in an area containing many barn façades:
 
 > Henry is driving through a rural countryside. He looks out his car window, spots a large red barn standing in an open field, and forms the belief: *"There is a barn in that field."*
 > The weather is clear, his vision is 20/20, and there is indeed a real, physical barn standing right there. The real barn reflects photons into Henry's eyes, causing his belief. The causal chain is pristine and unbroken.
 >
-> However, Henry is unaware of a bizarre local fact: The local county, for the purposes of a film production, has erected <strong>999 fake, hollow papier-mâché barn facades</strong> throughout the countryside. From the road, these facades are visually indistinguishable from real barns.
-> Out of the 1,000 structures in the county, 999 are fakes. By sheer, miraculous chance, Henry happened to look at the <strong>one and only genuine barn</strong> in the entire region!
+> However, Henry is unaware of a bizarre local fact: The area contains <strong>many fake barn façades</strong>, which look like barns from the road.
+> By chance, Henry looks at a <strong>real barn</strong> rather than one of the façades.
 
 ```mermaid
 flowchart TD
-    subgraph Countryside ["Fake Barn Country (999 Fakes, 1 Real)"]
-        Fakes["999 Fake Barn Facades<br/>(Identical from the highway)"]
-        RealBarn["The ONLY Real Barn<br/>(Henry happens to gaze at it)"]
+    subgraph Countryside ["Fake Barn Country (Many Facades, Some Real Barns)"]
+        Fakes["Many Fake Barn Facades<br/>(They look like barns from the road)"]
+        RealBarn["A Real Barn<br/>(Henry happens to gaze at it)"]
     end
     RealBarn -->|Causal Photons reflect into eyes| Henry["Henry's Belief:<br/>'That is a barn!'<br/>(Causal chain is 100% unbroken)"]
-    Henry --> Analysis{"Causal Theory Verdict: KNOWLEDGE?<br/>Intuitive Verdict: ABSOLUTELY NOT!<br/>If Henry had looked at any other barn,<br/>he would have been completely fooled."}
+    Henry --> Analysis{"Causal Theory Verdict: KNOWLEDGE?<br/>Intuitive Verdict: ABSOLUTELY NOT!<br/>If Henry had looked at a nearby façade,<br/>he would have been fooled."}
 ```
 
 Henry's belief is:
@@ -239,7 +239,7 @@ Henry's belief is:
 - <strong>Causally caused</strong> by the real barn itself!
 
 Yet, does Henry <strong>know</strong> that he is looking at a barn? 
-No! Had he glanced at any of the other 999 fields, he would have formed the exact same belief and been completely deceived. His success was an accident of <strong>environmental luck</strong>. Unbroken causality does not guarantee knowledge when the surrounding modal environment is treacherous.
+No! Had he looked at one of the nearby façades, he could have formed the same belief and been deceived. His success was an accident of <strong>environmental luck</strong>. Unbroken causality does not guarantee knowledge when the surrounding modal environment is treacherous.
 
 ---
 

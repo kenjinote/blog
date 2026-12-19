@@ -61,8 +61,8 @@ Menurut diagnosis ini, kebenaran keyakinan bergantung pada kebetulan dan terlepa
 
 ## 3. Perburuan Syarat Keempat
 
-- <strong>Tanpa Premis Palsu (No False Lemmas)</strong>: Runtuh oleh kasus <strong>jam dinding mati</strong> (melihat jam rusak 24 jam lalu tepat pada pukul 8:20).
-- <strong>Teori Kausal Goldman</strong>: Tumbang oleh eksperimen pikiran <strong>negeri lumbung palsu (Fake Barn Country)</strong>.
+- <strong>Tanpa Premis Palsu (No False Lemmas)</strong>: Mendapat tantangan dari kasus <strong>jam yang berhenti</strong> (melihat jam rusak 24 jam lalu tepat pada pukul 8:20).
+- <strong>Teori Kausal Goldman</strong>: Batasnya tampak dalam eksperimen pikiran <strong>negeri lumbung palsu (Fake Barn Country)</strong>.
 - <strong>Pelacakan Kebenaran Nozick (Truth-Tracking)</strong>: Menuntut kepekaan kontrafaktual: "jika $P$ salah, $S$ tidak akan percaya $P$".
 
 ---

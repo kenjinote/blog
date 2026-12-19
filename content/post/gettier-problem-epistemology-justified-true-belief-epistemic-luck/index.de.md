@@ -61,8 +61,8 @@ Nach dieser Deutung beruht die Wahrheit der Überzeugung auf einem Zufall und is
 
 ## 3. Der Kampf um die vierte Bedingung
 
-- <strong>Keine falschen Prämissen (No False Lemmas)</strong>: Scheitert an direkten Wahrnehmungsfällen wie der <strong>stehen gebliebenen Uhr</strong> (eine seit 24 Stunden defekte Uhr, auf die man zufällig genau um 8:20 Uhr blickt).
-- <strong>Goldmans Kausaltheorie</strong>: Verlangt eine ununterbrochene Kausalkette zwischen Fakt und Glaube. Wurde durch das Gedankenexperiment der <strong>Scheunen-Attrappen (Fake Barn Country)</strong> widerlegt, bei dem Henry zufällig auf die einzige echte Scheune inmitten von 999 Kulissen blickt.
+- <strong>Keine falschen Prämissen (No False Lemmas)</strong>: Die Regel gerät durch direkte Wahrnehmungsfälle wie die <strong>stehen gebliebene Uhr</strong> unter Druck (man blickt zufällig genau um 8:20 Uhr auf eine Uhr, die seit 24 Stunden stillsteht).
+- <strong>Goldmans Kausaltheorie</strong>: Verlangt eine geeignete Kausalverbindung zwischen Tatsache und Überzeugung. Das Gedankenexperiment <strong>Scheunen-Attrappen (Fake Barn Country)</strong> zeigt die Grenzen seiner früheren Analyse: Henry blickt zufällig auf eine echte Scheune in einer Gegend mit vielen Attrappen.
 - <strong>Nozicks Wahrheitstracking (Truth-Tracking)</strong>: Verlangt kontrafaktische Sensitivität: „Wäre $P$ falsch, würde $S$ nicht glauben, dass $P$.“
 
 ---
