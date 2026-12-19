@@ -245,14 +245,14 @@ No! Had he looked at one of the nearby façades, he could have formed the same b
 
 ### 3.3 Robert Nozick's Truth-Tracking Theory (1981)
 
-In *Philosophical Explanations* (1981), Harvard philosopher <strong>Robert Nozick</strong> introduced modal logic and counterfactuals to formalize the intuition that knowledge must "track the truth."
+In *Philosophical Explanations* (1981), Harvard philosopher <strong>Robert Nozick</strong> used counterfactual conditionals and possible-worlds analysis to formalize the intuition that knowledge must "track the truth."
 
-Nozick argued that for a belief to count as knowledge, the agent's belief-forming mechanism must be sensitive to whether the proposition is true or false across <strong>close possible worlds</strong>. He formulated four conditions:
+Nozick argued that for a belief to count as knowledge, the agent's belief-forming mechanism must be sensitive to whether the proposition is true or false across <strong>close possible worlds</strong>. He formulated four conditions. Unlike a JTB-plus-fourth-condition proposal, his analysis replaces the traditional justification condition with two counterfactual conditions:
 
 $$\text{S knows that } P \iff$$
 1. $P$ is true.
 2. $S$ believes $P$.
-3. <strong>The Sensitivity Condition (Variation)</strong>: If $P$ were not true, $S$ would not believe that $P$ ($\neg P \mathbin{\Box\kern-1.5pt\rightarrow} \neg B_S(P)$).
+3. <strong>The Sensitivity Condition</strong>: If $P$ were not true, $S$ would not believe that $P$ ($\neg P \mathbin{\Box\kern-1.5pt\rightarrow} \neg B_S(P)$).
 4. <strong>The Adherence Condition</strong>: If $P$ were true (in slightly different circumstances), $S$ would still believe that $P$ ($P \mathbin{\Box\kern-1.5pt\rightarrow} B_S(P)$).
 
 ```mermaid
@@ -261,7 +261,7 @@ flowchart TD
         direction TB
         Test["Counterfactual Test:<br/>What happens in the nearest world where P is FALSE? (¬P)"]
         Test --> Check["Does the agent abandon belief? (¬B(P))"]
-        Check -->|YES| Sensitive["Sensitive to Truth:<br/>Belief tracks reality! (Knowledge)"]
+        Check -->|YES| Sensitive["Passes the sensitivity test:<br/>This condition is satisfied"]
         Check -->|NO| Insensitive["Insensitive to Truth:<br/>Agent would still believe the falsehood! (Gettier Fail)"]
     end
 ```
@@ -272,15 +272,15 @@ Let us apply Nozick's <strong>Sensitivity Condition</strong> to Fake Barn Countr
 
 Because Henry's belief fails the counterfactual sensitivity test, it fails to track the truth, and Nozick correctly diagnoses it as <strong>not knowledge</strong>.
 
-#### The Fatal Cost of Sensitivity: The Failure of Epistemic Closure
-While brilliant, Nozick's theory demanded an unbearable epistemological sacrifice: it forced the abandonment of the <strong>Principle of Epistemic Closure</strong>:
+#### A Major Objection: Epistemic Closure
+A major and controversial consequence of Nozick’s analysis is that it rejects the <strong>Principle of Epistemic Closure</strong>:
 $$\text{If } S \text{ knows that } P, \text{ and } S \text{ knows that } P \implies Q, \text{ then } S \text{ knows that } Q.$$
 
 Under Nozick's definition:
 - You know that you have two hands (because in the nearest world where you lost a hand, you would see it and not believe you have two hands $\implies$ Sensitive).
 - But you do NOT know that you are not a disembodied "Brain in a Vat" being stimulated by an evil scientist (because if you *were* a Brain in a Vat, you would still falsely believe you are not a Brain in a Vat $\implies$ Insensitive!).
 
-Thus, according to Nozick, you can know you have hands, know that having hands implies you are not a brain in a vat, yet fail to know you are not a brain in a vat! Most epistemologists found this violation of closure too absurd to swallow.
+Thus, on Nozick’s account, you can know that you have hands and know that having hands implies you are not a brain in a vat, yet fail to know that you are not a brain in a vat. This failure of closure is a well-known objection to the theory.
 
 ---
 

@@ -19,8 +19,8 @@
     "zh-cn",
     "zh-tw"
   ],
-  "completedScope": "Japanese opening and Sections 1–2 with all 12 existing translations; Section 3.1–3.2 with full Japanese and English cases and localized summaries; detailed coin and Ford/Barcelona examples in Japanese and English, and the ten-coin example where included in condensed editions.",
-  "remainingScope": "Sections 3.3 onward, Sections 4–5, and conclusion in every language; all omitted details in condensed editions; complete reference/link audit; native-language editorial sign-off; rendered-site and post-publication review.",
+  "completedScope": "Japanese opening and Sections 1–2 with all 12 existing translations; Sections 3.1–3.3 with full Japanese and English cases and localized summaries; detailed coin and Ford/Barcelona examples in Japanese and English, and the ten-coin example where included in condensed editions.",
+  "remainingScope": "Sections 3.4 onward, Sections 4–5, and conclusion in every language; all omitted details in condensed editions; complete reference/link audit; native-language editorial sign-off; rendered-site and post-publication review.",
   "corrections": [
     "Removed the unsupported claim that modern JTB was a Platonic formula accepted for 2,300 years.",
     "Corrected the Japanese name for the entailment from (d) to (e) and the English inference label.",
@@ -28,7 +28,8 @@
     "Qualified categorical or mathematical-sounding claims about the examples.",
     "Qualified the two-stage epistemic-luck account as one influential diagnosis of the classic cases, not a universal analysis of all Gettier cases.",
     "Corrected attribution and scope for the stopped-clock case and no-false-lemmas proposal.",
-    "Aligned Goldman’s causal condition with an appropriate causal connection and qualified the barn-façade case using his 1976 paper; removed unsupported exact counts and film-set claims."
+    "Aligned Goldman’s causal condition with an appropriate causal connection and qualified the barn-façade case using his 1976 paper; removed unsupported exact counts and film-set claims.",
+    "Corrected the presentation of Nozick’s sensitivity/adherence conditions: they replace the JTB justification condition; separated adherence from safety and treated the closure consequence as a debated objection."
   ],
   "evidence": "review.json"
 }
