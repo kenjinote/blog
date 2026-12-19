@@ -47,7 +47,7 @@ flowchart TD
     Q1 -->|"Ja (Kompatibilismus)"| COMP["Weicher Determinismus / Kompatibilismus<br/>Hobbes, Hume, Frankfurt, Strawson, Fischer, Dennett"]
 
     Q2 -->|"Ja, freier Wille existiert & Determinismus ist falsch"| LIB["Libertarismus (Libertarianism)<br/>Chisholm, Kane, O'Connor"]
-    Q2 -->|"Nein, freier Wille & letzte Verantwortung sind unmöglich"| HARD["Harter Inkompatibilismus (bei wahrem Determinismus: harter Determinismus)<br/>Spinoza, Pereboom, Galen Strawson"]
+    Q2 -->|"Nein, freier Wille & letzte Verantwortung sind unmöglich"| HARD["Harter Inkompatibilismus (bei wahrem Determinismus: harter Determinismus)<br/>Pereboom, Galen Strawson"]
 
     LIB --> LIB1["Ereigniskausaler Libertarismus<br/>(Robert Kane: Self-Forming Actions / SFAs)"]
     LIB --> LIB2["Akteurskausaler Libertarismus<br/>(Chisholm & O'Connor: Substanzkausalität durch das Selbst)"]
@@ -59,10 +59,12 @@ flowchart TD
 
 | Philosophische Position | Mit Determinismus vereinbar? | Existiert freier Wille? | Existiert letzte moralische Verantwortung? | Kernbedingung für Freiheit / Autonomie | Hauptvertreter |
 | :--- | :---: | :---: | :---: | :--- | :--- |
-| <strong>Inkompatibilistischer Skeptizismus</strong><br/>(Hard Incompatibilism) | Nein | Nein | Nein (Vergeltungsstrafe ist ungerechtfertigt) | Indeterminismus allein reicht demnach nicht für die nötige Kontrolle; Selbstursprünglichkeit ist ein Argumentationsstrang, nicht die Definition der Position. | Baruch de Spinoza, Derk Pereboom, Galen Strawson |
+| <strong>Inkompatibilistischer Skeptizismus</strong><br/>(Hard Incompatibilism) | Nein | Nein | Nein (Vergeltungsstrafe ist ungerechtfertigt) | Indeterminismus allein reicht demnach nicht für die nötige Kontrolle; Selbstursprünglichkeit ist ein Argumentationsstrang, nicht die Definition der Position. | Baruch de Derk Pereboom, Galen Strawson |
 | <strong>Libertarismus</strong><br/>(Libertarianism) | Nein | Ja | Ja | Indeterministisches Andershandelnkönnen & letzte Urheberschaft | Roderick Chisholm, Robert Kane, Timothy O'Connor |
 | <strong>Klassischer Kompatibilismus</strong><br/>(Classical Compatibilism) | Ja | Ja | Ja | Abwesenheit äußeren physischen Zwangs; Handeln gemäß eigenen Wünschen | Thomas Hobbes, John Locke, David Hume |
 | <strong>Zeitgenössischer Kompatibilismus</strong> | Ja | Ja | Ja (basiert auf der *aktualen Kausalsequenz*) | Einklang von Wünschen 1. Stufe und Volitionen 2. Stufe (Frankfurt); Gründe-Responsivität (Fischer) | Harry Frankfurt, P.F. Strawson, John Martin Fischer, Daniel Dennett |
+
+Spinoza gilt als historischer Skeptiker des freien Willens und starker Necessitarist; seine Position ist jedoch eine wichtige Abweichung von der modernen Debatte. Deshalb wird er hier nicht als unmittelbarer Vertreter des zeitgenössischen harten Inkompatibilismus aufgeführt ([Stanford Encyclopedia of Philosophy, „Free Will“](https://plato.stanford.edu/entries/freewill/)).
 
 Begrifflicher Hinweis: Fischers <strong>Semikompatibilismus</strong> ist die engere These, dass moralische Verantwortung mit Determinismus vereinbar sein kann. Sie setzt nicht voraus, dass auch die Fähigkeit, anders zu handeln – oder Willensfreiheit in diesem Sinn – mit Determinismus vereinbar ist. Daher entscheidet sie für sich genommen nicht die Tabellenfrage „Existiert freier Wille?“. Siehe den Eintrag der Stanford Encyclopedia of Philosophy zum <a href="https://plato.stanford.edu/entries/compatibilism/">Kompatibilismus</a>.
 

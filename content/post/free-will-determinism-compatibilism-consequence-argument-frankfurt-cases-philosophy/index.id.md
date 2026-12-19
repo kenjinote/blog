@@ -47,7 +47,7 @@ flowchart TD
     Q1 -->|"Ya (Kompatibilisme)"| COMP["Determinisme Lunak / Kompatibilisme<br/>Hobbes, Hume, Frankfurt, Strawson, Fischer, Dennett"]
 
     Q2 -->|"Ya, Kehendak Bebas Ada & Determinisme Salah"| LIB["Libertarianisme Metafisik<br/>Chisholm, Kane, O'Connor"]
-    Q2 -->|"Tidak, Kehendak Bebas & Tanggung Jawab Ultimat Mustahil"| HARD["Inkompatibilisme keras (jika determinisme benar: determinisme keras)<br/>Spinoza, Pereboom, Galen Strawson"]
+    Q2 -->|"Tidak, Kehendak Bebas & Tanggung Jawab Ultimat Mustahil"| HARD["Inkompatibilisme keras (jika determinisme benar: determinisme keras)<br/>Pereboom, Galen Strawson"]
 
     LIB --> LIB1["Libertarianisme Kausal-Peristiwa<br/>(Robert Kane: Self-Forming Actions / SFA)"]
     LIB --> LIB2["Libertarianisme Kausal-Agen<br/>(Chisholm & O'Connor: Kausalitas Substansi oleh Diri)"]
@@ -59,10 +59,12 @@ flowchart TD
 
 | Posisi Filosofis | Kompatibel dengan Determinisme? | Apakah Kehendak Bebas Ada? | Apakah Tanggung Jawab Moral Ultimat Ada? | Syarat Inti Kebebasan | Tokoh Utama |
 | :--- | :---: | :---: | :---: | :--- | :--- |
-| <strong>Skeptisisme inkompatibilis atas kehendak bebas</strong><br/>(Hard Incompatibilism) | Tidak | Tidak | Tidak (Hukuman retributif tidak dapat dibenarkan) | Menolak anggapan bahwa indeterminisme saja menyediakan kendali yang diperlukan bagi kehendak bebas atau tanggung jawab ultim; kausalitas-diri adalah salah satu argumen, bukan definisinya. | Baruch Spinoza, Derk Pereboom, Galen Strawson |
+| <strong>Skeptisisme inkompatibilis atas kehendak bebas</strong><br/>(Hard Incompatibilism) | Tidak | Tidak | Tidak (Hukuman retributif tidak dapat dibenarkan) | Menolak anggapan bahwa indeterminisme saja menyediakan kendali yang diperlukan bagi kehendak bebas atau tanggung jawab ultim; kausalitas-diri adalah salah satu argumen, bukan definisinya. | Baruch Derk Pereboom, Galen Strawson |
 | <strong>Libertarianisme</strong><br/>(Libertarianism) | Tidak | Ya | Ya | Kemampuan indeterministik untuk bertindak lain & sumber ultimat | Roderick Chisholm, Robert Kane, Timothy O'Connor |
 | <strong>Kompatibilisme Klasik</strong><br/>(Classical Compatibilism) | Ya | Ya | Ya | Tidak adanya paksaan fisik eksternal; bertindak sesuai keinginan sendiri | Thomas Hobbes, John Locke, David Hume |
 | <strong>Kompatibilisme Kontemporer</strong> | Ya | Ya | Ya (Bergantung pada *urutan kausal aktual*) | Keselarasan keinginan orde ke-1 dan volisi orde ke-2 (Frankfurt); responsivitas-alasan (Fischer) | Harry Frankfurt, P.F. Strawson, John Martin Fischer, Daniel Dennett |
+
+Spinoza adalah seorang skeptikus historis tentang kehendak bebas dan penganut niscayaisme yang kuat, tetapi pandangannya merupakan penyimpangan penting dari struktur perdebatan modern. Karena itu, ia tidak dicantumkan di sini sebagai wakil langsung inkompatibilisme keras kontemporer ([Stanford Encyclopedia of Philosophy, “Free Will”](https://plato.stanford.edu/entries/freewill/)).
 
 Catatan istilah: <strong>semikompatibilisme</strong> Fischer adalah tesis yang lebih terbatas, yaitu tanggung jawab moral dapat kompatibel dengan determinisme. Tesis ini tidak mensyaratkan bahwa kemampuan untuk bertindak lain—atau kehendak bebas dalam pengertian itu—juga kompatibel dengan determinisme. Karena itu, semikompatibilisme sendiri tidak menentukan jawaban pada kolom “Apakah kehendak bebas ada?” dalam tabel. Lihat entri Stanford Encyclopedia of Philosophy tentang <a href="https://plato.stanford.edu/entries/compatibilism/">kompatibilisme</a>.
 

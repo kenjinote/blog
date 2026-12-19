@@ -47,7 +47,7 @@ flowchart TD
     Q1 -->|"Oui (Compatibilisme)"| COMP["Déterminisme souple / Compatibilisme<br/>Hobbes, Hume, Frankfurt, Strawson, Fischer, Dennett"]
 
     Q2 -->|"Oui, le libre arbitre existe et le déterminisme est faux"| LIB["Libertarianisme métaphysique<br/>Chisholm, Kane, O'Connor"]
-    Q2 -->|"Non, libre arbitre et responsabilité ultime sont impossibles"| HARD["Incompatibilisme dur (si le déterminisme est vrai : déterminisme dur)<br/>Spinoza, Pereboom, Galen Strawson"]
+    Q2 -->|"Non, libre arbitre et responsabilité ultime sont impossibles"| HARD["Incompatibilisme dur (si le déterminisme est vrai : déterminisme dur)<br/>Pereboom, Galen Strawson"]
 
     LIB --> LIB1["Libertarianisme de la causalité événementielle<br/>(Robert Kane : Actions auto-formatrices / SFA)"]
     LIB --> LIB2["Libertarianisme de la causalité de l'agent<br/>(Chisholm & O'Connor : Causalité substantielle du Soi)"]
@@ -59,10 +59,12 @@ flowchart TD
 
 | Position philosophique | Compatible avec le déterminisme ? | Le libre arbitre existe-t-il ? | La responsabilité morale ultime existe-t-elle ? | Condition centrale de la liberté | Philosophes représentatifs |
 | :--- | :---: | :---: | :---: | :--- | :--- |
-| <strong>Scepticisme incompatibiliste</strong><br/>(Hard Incompatibilism) | Non | Non | Non (La punition rétributive est injustifiée) | Soutient que l’indéterminisme seul ne fournit pas le contrôle requis pour le libre arbitre ou la responsabilité ultime ; l’auto-origination est un argument, non la définition de cette position. | Baruch Spinoza, Derk Pereboom, Galen Strawson |
+| <strong>Scepticisme incompatibiliste</strong><br/>(Hard Incompatibilism) | Non | Non | Non (La punition rétributive est injustifiée) | Soutient que l’indéterminisme seul ne fournit pas le contrôle requis pour le libre arbitre ou la responsabilité ultime ; l’auto-origination est un argument, non la définition de cette position. | Baruch Derk Pereboom, Galen Strawson |
 | <strong>Libertarianisme</strong><br/>(Libertarianism) | Non | Oui | Oui | Possibilité indéterministe d'agir autrement & source ultime | Roderick Chisholm, Robert Kane, Timothy O'Connor |
 | <strong>Compatibilisme classique</strong><br/>(Classical Compatibilism) | Oui | Oui | Oui | Absence de contrainte physique externe ; agir selon ses désirs | Thomas Hobbes, John Locke, David Hume |
 | <strong>Compatibilisme contemporain</strong> | Oui | Oui | Oui (Fondée sur la *séquence causale actuelle*) | Harmonie entre désirs du 1er ordre et volitions du 2nd ordre (Frankfurt) ; réceptivité aux raisons (Fischer) | Harry Frankfurt, P.F. Strawson, John Martin Fischer, Daniel Dennett |
+
+Spinoza est un sceptique historique à l’égard du libre arbitre et un nécessitariste radical, mais sa pensée s’écarte de manière importante de la structure du débat moderne. Il n’est donc pas présenté ici comme un représentant direct de l’incompatibilisme dur contemporain ([Stanford Encyclopedia of Philosophy, « Free Will »](https://plato.stanford.edu/entries/freewill/)).
 
 Précision terminologique : le <strong>semi-compatibilisme</strong> de Fischer défend la thèse plus limitée selon laquelle la responsabilité morale peut être compatible avec le déterminisme. Il n’exige pas que la capacité d’agir autrement — ni le libre arbitre entendu en ce sens — soit compatible avec le déterminisme ; il ne tranche donc pas à lui seul la colonne « Le libre arbitre existe-t-il ? ». Voir l’article de la Stanford Encyclopedia of Philosophy sur le <a href="https://plato.stanford.edu/entries/compatibilism/">compatibilisme</a>.
 

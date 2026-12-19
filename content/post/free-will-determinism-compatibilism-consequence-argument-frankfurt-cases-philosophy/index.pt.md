@@ -47,7 +47,7 @@ flowchart TD
     Q1 -->|"Sim (Compatibilismo)"| COMP["Determinismo brando / Compatibilismo<br/>Hobbes, Hume, Frankfurt, Strawson, Fischer, Dennett"]
 
     Q2 -->|"Sim, o livre-arbítrio existe e o determinismo é falso"| LIB["Libertarianismo metafísico<br/>Chisholm, Kane, O'Connor"]
-    Q2 -->|"Não, livre-arbítrio e responsabilidade última são impossíveis"| HARD["Incompatibilismo rígido (se o determinismo for verdadeiro: determinismo rígido)<br/>Spinoza, Pereboom, Galen Strawson"]
+    Q2 -->|"Não, livre-arbítrio e responsabilidade última são impossíveis"| HARD["Incompatibilismo rígido (se o determinismo for verdadeiro: determinismo rígido)<br/>Pereboom, Galen Strawson"]
 
     LIB --> LIB1["Libertarianismo causal de eventos<br/>(Robert Kane: Ações Autoformadoras / SFA)"]
     LIB --> LIB2["Libertarianismo causal do agente<br/>(Chisholm e O'Connor: Causalidade substancial do Eu)"]
@@ -59,10 +59,12 @@ flowchart TD
 
 | Posição Filosófica | Compatível com o determinismo? | Existe livre-arbítrio? | Existe responsabilidade moral última? | Condição central da liberdade | Filósofos representativos |
 | :--- | :---: | :---: | :---: | :--- | :--- |
-| <strong>Ceticismo incompatibilista sobre o livre-arbítrio</strong><br/>(Hard Incompatibilism) | Não | Não | Não (A punição retributiva é injustificada) | Nega que o indeterminismo, por si só, forneça o controle necessário ao livre-arbítrio ou à responsabilidade última; a autocausação é um argumento, não a definição da posição. | Baruch Spinoza, Derk Pereboom, Galen Strawson |
+| <strong>Ceticismo incompatibilista sobre o livre-arbítrio</strong><br/>(Hard Incompatibilism) | Não | Não | Não (A punição retributiva é injustificada) | Nega que o indeterminismo, por si só, forneça o controle necessário ao livre-arbítrio ou à responsabilidade última; a autocausação é um argumento, não a definição da posição. | Baruch Derk Pereboom, Galen Strawson |
 | <strong>Libertarianismo</strong><br/>(Libertarianism) | Não | Sim | Sim | Possibilidade indeterminista de agir de outro modo e origem última | Roderick Chisholm, Robert Kane, Timothy O'Connor |
 | <strong>Compatibilismo clássico</strong><br/>(Classical Compatibilism) | Sim | Sim | Sim | Ausência de restrição ou coerção física externa; agir segundo os próprios desejos | Thomas Hobbes, John Locke, David Hume |
 | <strong>Compatibilismo contemporâneo</strong> | Sim | Sim | Sim (Baseada na *sequência causal atual*) | Harmonia entre desejos de 1.ª ordem e volições de 2.ª ordem (Frankfurt); responsividade a razões (Fischer) | Harry Frankfurt, P.F. Strawson, John Martin Fischer, Daniel Dennett |
+
+Spinoza é um cético histórico quanto ao livre-arbítrio e um forte necessitarista, mas sua visão representa um afastamento importante da estrutura do debate moderno. Por isso, ele não é apresentado aqui como representante direto do incompatibilismo duro contemporâneo ([Stanford Encyclopedia of Philosophy, “Free Will”](https://plato.stanford.edu/entries/freewill/)).
 
 Nota terminológica: o <strong>semicompatibilismo</strong> de Fischer é a tese mais restrita de que a responsabilidade moral pode ser compatível com o determinismo. Ela não exige que a capacidade de agir de outro modo — ou o livre-arbítrio nesse sentido — também seja compatível com o determinismo; por isso, não resolve por si só a coluna “Existe livre-arbítrio?” da tabela. Consulte o verbete da Stanford Encyclopedia of Philosophy sobre <a href="https://plato.stanford.edu/entries/compatibilism/">compatibilismo</a>.
 

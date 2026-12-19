@@ -52,7 +52,7 @@ flowchart TD
     Q1 -->|"Yes (Compatibilism)"| COMP["Compatibilism / Soft Determinism<br/>Hobbes, Hume, Frankfurt, Strawson, Fischer, Dennett"]
 
     Q2 -->|"Yes, Free Will Exists & Determinism Is False"| LIB["Libertarianism<br/>Chisholm, Kane, O'Connor, Taylor"]
-    Q2 -->|"No, Free Will & Ultimate Responsibility Are Impossible"| HARD["Hard incompatibilism (hard determinism when determinism is true)<br/>Spinoza, Holbach, Pereboom, Galen Strawson"]
+    Q2 -->|"No, Free Will & Ultimate Responsibility Are Impossible"| HARD["Hard incompatibilism (hard determinism when determinism is true)<br/>Holbach, Pereboom, Galen Strawson"]
 
     LIB --> LIB1["Event-Causal Libertarianism<br/>(Robert Kane: Self-Forming Actions / SFAs)"]
     LIB --> LIB2["Agent-Causal Libertarianism<br/>(Chisholm & O'Connor: Substance-Causation by the Self)"]
@@ -66,12 +66,14 @@ To orient our investigation, the following comparison table maps the architectur
 
 | Philosophical Position | Compatible with Determinism? | Do Humans Have Free Will? | Does Ultimate Moral Responsibility Exist? | Core Condition Required for Freedom / Agency | Key Proponents |
 | :--- | :---: | :---: | :---: | :--- | :--- |
-| <strong>Hard Incompatibilist Skepticism</strong><br/>(Hard Incompatibilism) | No (Incompatibilist) | No | No (Retributive desert is unjustified) | Denies that indeterminism alone supplies the control needed for free will or ultimate responsibility; self-origination is one argument, not the definition of the view. | Baruch Spinoza, Derk Pereboom, Galen Strawson, Gregg Caruso |
+| <strong>Hard Incompatibilist Skepticism</strong><br/>(Hard Incompatibilism) | No (Incompatibilist) | No | No (Retributive desert is unjustified) | Denies that indeterminism alone supplies the control needed for free will or ultimate responsibility; self-origination is one argument, not the definition of the view. | Baruch Derk Pereboom, Galen Strawson, Gregg Caruso |
 | <strong>Event-Causal Libertarianism</strong> | No (Incompatibilist) | Yes | Yes | Self-forming actions and Kane’s indeterminate-effort account (contested response to the luck objection) | Robert Kane, Laura Ekstrom, Randolph Clarke |
 | <strong>Agent-Causal Libertarianism</strong> | No (Incompatibilist) | Yes | Yes | Direct, uncaused substance-causation of intentions by the enduring rational self ($S \to A$) | Thomas Reid, Roderick Chisholm, Richard Taylor, Timothy O'Connor |
 | <strong>Classical Compatibilism (Soft Determinism)</strong> | Yes (Compatibilist) | Yes | Yes | Absence of external physical restraint or coercion; acting in accordance with one's own desires | Thomas Hobbes, John Locke, David Hume, G.E. Moore, A.J. Ayer |
 | <strong>Contemporary Compatibilism</strong> | Yes (Compatibilist) | Yes | Yes (Grounded in the *Actual Sequence*) | Harmony between 1st-order desires and 2nd-order volitions (Frankfurt); moderate reasons-responsiveness (Fischer) | Harry Frankfurt, Gary Watson, John Martin Fischer, Daniel Dennett |
 | <strong>Strawsonian Expressivist Compatibilism</strong> | Yes (Compatibilist) | Yes | Yes (Internal to interpersonal life) | Participation in mutual human reactive attitudes (resentment, gratitude, forgiveness) | P.F. Strawson, R. Jay Wallace, Gary Watson, Michael McKenna |
+
+Spinoza is a historical free-will skeptic and strong necessitarian, but his view is an important departure from the structure of the modern debate. He is therefore not listed here as a straightforward contemporary hard incompatibilist ([Stanford Encyclopedia of Philosophy, “Free Will”](https://plato.stanford.edu/entries/freewill/)).
 
 Terminology note: Fischer’s <strong>semicompatibilism</strong> is the narrower thesis that moral responsibility can be compatible with determinism. It does not require the ability to do otherwise—or free will in that sense—to be compatible with determinism, so it does not by itself settle the table’s “Do Humans Have Free Will?” column. See the Stanford Encyclopedia of Philosophy entry on <a href="https://plato.stanford.edu/entries/compatibilism/">compatibilism</a>.
 
