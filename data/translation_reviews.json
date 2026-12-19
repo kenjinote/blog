@@ -31690,7 +31690,7 @@
       "translationHash": "62afcfe0f12362d0917ff69a70b45591c1b3b3306877170ef9f357a8896e6845",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/review.json",
-      "evidenceHash": "311ea82d47170aac7e646abc0f8ea41e777c318c8d4f0dbdd12fb17fce6af530",
+      "evidenceHash": "15b4fb9b7a82e98f9168fff4545c303758ebd5ad8523759bf956ba17f71dcd07",
       "scopeIncomplete": true
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.de.md": {
@@ -31797,10 +31797,10 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "sourceHash": "3d2b547ae53d502cd64aa27e0098184a4cf4ab53ffb825b4f99a7f096656bdfc",
-      "translationHash": "dae306fcd7b50d1e54b8eafdadff948d4d3d3b85cf3bebc9cd5dd45c7b6a987e",
+      "translationHash": "414c5f318bd8f179f6357ef587645446703fa71596bf0db5e236df123bfc5050",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/review.json",
-      "evidenceHash": "40ded08b7dafa9c0864eb3c2e17fe1e241b37fe352bd9db3c27ab4c11312e00e",
+      "evidenceHash": "55de6fd1cea318413bfc833573db403cfe6d5ae333f2fb91254c4a290e9bb5f4",
       "scopeIncomplete": true
     },
     "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.zh-tw.md": {
@@ -31808,10 +31808,10 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "sourceHash": "3d2b547ae53d502cd64aa27e0098184a4cf4ab53ffb825b4f99a7f096656bdfc",
-      "translationHash": "bc3c2837ce420db273dd576ba12c0dd6d6cffdae999e2ce293de3a7f3d7c74e2",
+      "translationHash": "27b541f7e84f8fdd2b696fc72032e5893a0b2b954fb3da321a21dd8cc2c457f9",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/review.json",
-      "evidenceHash": "8a111ce021c23e4ff74af228ee7fadfa8e2567f73212ee31b6fef6ae278f902a",
+      "evidenceHash": "2c00bfd0e23180a209bc5efa4dbaaa7753950067fed7a2b7af40c4688ffaee46",
       "scopeIncomplete": true
     },
     "post/central-limit-theorem/index.th.md": {

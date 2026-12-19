@@ -23,10 +23,13 @@
     "Section 4 Black/Jones case framing in all 11 translations: added a localized caveat that the neural-chip/sign setup is a schematic thought-experiment variant, not a literal reconstruction of Frankfurt’s 1969 case. Compared T/¬T actual and counterfactual diagram branches; Hugo 0.139 slice build generated all localized article pages and confirmed each caveat in rendered HTML. The rest of each translation and full visual rendering remain unaudited.",
     "Second pass over section 4 Mermaid ACT nodes in all 11 translations found a false Mesh/first- and second-order desire attribution to the Black/Jones case. Replaced it with the source-aligned statement that Jones acts for his own reasons after deliberation; a Hugo slice build generated the localized articles and confirmed every corrected label in rendered HTML. Other section content and diagram visuals remain unaudited.",
     "ZH-CN and ZH-TW section 4 openings were checked against the Japanese framing and revised to present compatibilism as a perspective/question rather than a settled claim that freedom and responsibility never conflict with physical causality. Both rendered locale pages were checked in a Hugo 0.139 content-slice build. Other section 4 content remains unaudited.",
-    "Section 4 Arabic follow-up: compared the classical conditional analysis and coercion objections, PAP framing/history, Black/Jones actual and counterfactual branches and responsibility questions, Dilemma Defense horns, blockage/buffer replies, Pereboom Tax Evasion case, and Fischer semicompatibilism with the current Japanese source; added SEP Compatibilism link. Arabic-only follow-up; the other 11 locales and rest of article remain incomplete."
+    "Section 4 Arabic follow-up: compared the classical conditional analysis and coercion objections, PAP framing/history, Black/Jones actual and counterfactual branches and responsibility questions, Dilemma Defense horns, blockage/buffer replies, Pereboom Tax Evasion case, and Fischer semicompatibilism with the current Japanese source; added SEP Compatibilism link. Arabic-only follow-up; the other 9 locales and rest of article remain incomplete.",
+    "Section 4 Simplified Chinese follow-up: compared classical compatibilism and conditional-analysis objections, Locke/Hume framing, PAP context, Black/Jones responsibility questions, Dilemma Defense horns, blockage/buffer responses, Pereboom Tax Evasion, and Fischer semicompatibilism with Japanese; added SEP Compatibilism reference. Other 9 locales and remaining article sections are incomplete.",
+    "Section 4 zh-cn follow-up: aligned classical compatibilism, conditional analysis and coercion objections, Locke/Hume framing, PAP, Black/Jones responsibility questions, Dilemma Defense horns, blockage/buffer cases, Pereboom Tax Evasion, and Fischer semicompatibilism. Added SEP Compatibilism reference. Remaining article sections are incomplete.",
+    "Section 4 zh-tw follow-up: aligned classical compatibilism, conditional analysis and coercion objections, Locke/Hume framing, PAP, Black/Jones responsibility questions, Dilemma Defense horns, blockage/buffer cases, Pereboom Tax Evasion, and Fischer semicompatibilism. Added SEP Compatibilism reference. Remaining article sections are incomplete."
   ],
   "pending": [
-    "Continue detailed Section 4 alignment of the classical arguments, Locke example, and remaining Black/Jones/Dilemma Defense claims across the other 11 translations; audit remaining equations, diagrams, and links.",
+    "Continue detailed Section 4 alignment of the classical arguments, Locke example, and remaining Black/Jones/Dilemma Defense claims across the other 9 translations; audit remaining equations, diagrams, and links.",
     "Native-speaker and subject-matter expert review.",
     "Browser visual/accessibility review of math and Mermaid rendering.",
     "Full-site integration build, publication, and post-publication verification."
@@ -51,22 +54,32 @@
     "index.ko.md": "4246ae052e73176595ad0f61924c4a83a024c138e2c7cbcb8bd5cbac1ec02cac",
     "index.pt.md": "39ff3b8f6095cad6ab153f82753431e4df99b5b0a71988916d9d1b1b5217c3cf",
     "index.ru.md": "b36bd90032f1a1188917770d95a45ad7f757406d1a9f8ada786e0d72e7c3fa4d",
-    "index.zh-cn.md": "dae306fcd7b50d1e54b8eafdadff948d4d3d3b85cf3bebc9cd5dd45c7b6a987e",
-    "index.zh-tw.md": "bc3c2837ce420db273dd576ba12c0dd6d6cffdae999e2ce293de3a7f3d7c74e2"
+    "index.zh-cn.md": "414c5f318bd8f179f6357ef587645446703fa71596bf0db5e236df123bfc5050",
+    "index.zh-tw.md": "27b541f7e84f8fdd2b696fc72032e5893a0b2b954fb3da321a21dd8cc2c457f9"
   },
   "buildVerification": {
     "date": "2026-12-19",
-    "command": "hugo --contentDir .review-build-freewill-ar-section4-final-20261219/content --destination .review-build-freewill-ar-section4-final-20261219/public --cleanDestinationDir --minify",
+    "command": "hugo --contentDir .review-build-freewill-chinese-section4-20261219/content --destination .review-build-freewill-chinese-section4-20261219/public --cleanDestinationDir --minify",
     "exitCode": 0,
     "generatedLocalizedArticlePages": 13,
-    "renderedArabicChecks": [
-      "conditional analysis and coercion objection",
-      "PAP framing",
-      "Dilemma Defense and two horns",
-      "Pereboom Tax Evasion",
-      "regulative/guidance control",
-      "SEP Compatibilism URL"
-    ],
+    "renderedChineseChecks": {
+      "zh-cn": [
+        "classical compatibilism and conditional analysis",
+        "PAP context",
+        "Dilemma Defense and both horns",
+        "Pereboom Tax Evasion",
+        "regulative/guidance control",
+        "SEP Compatibilism URL"
+      ],
+      "zh-tw": [
+        "classical compatibilism and conditional analysis",
+        "PAP context",
+        "Dilemma Defense and both horns",
+        "Pereboom Tax Evasion",
+        "regulative/guidance control",
+        "SEP Compatibilism URL"
+      ]
+    },
     "warnings": [
       "Isolated content slice omits search/archive/JSON-home layouts; existing Portuguese theme translation warnings remain.",
       "No browser visual/accessibility, full-site integration, publication, or post-publication checks."
