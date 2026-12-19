@@ -76,7 +76,7 @@ Windows 98은 USB 지원을 넓히고 Active Desktop 등으로 인터넷 통합�
 
 1993년에 출시된 Windows NT(New Technology)는 9x 계열과 다른 설계를 따랐습니다. Microsoft는 DEC의 VMS 개발에 참여했던 David Cutler를 영입해 새로운 이식성 높은 운영체제 개발을 맡겼습니다. 이 작업에서 Windows NT가 탄생했습니다.
 
-NT는 32비트 아키텍처, 메모리 보호, 보안 기능, 멀티프로세서 지원을 갖춰 높은 신뢰성이 필요한 작업을 위해 설계되었습니다. 초기에는 하드웨어 요구 사항이 높아 가정용 PC에 적합하지 않았습니다. 이후 Windows NT 4.0은 Windows 95와 비슷한 인터페이스를 도입했고 Windows 2000은 안정성과 기능을 발전시켰습니다. NT는 기업용 클라이언트와 서버 운영체제로 높은 신뢰를 얻었습니다.
+NT는 메모리 보호, 보안 기능, 멀티프로세서 지원을 갖춘 32비트 운영체제로 설계됐으며 다양한 하드웨어 플랫폼에서 실행될 수 있도록 이식성도 고려했습니다. 초기 하드웨어 요구 사항이 높아 가정용 PC에서의 사용은 제한적이었습니다. Windows NT 4.0은 Windows 95와 비슷한 인터페이스를 채택했습니다. 2000년 2월 Microsoft는 Windows 2000 Professional, Server, Advanced Server를 전 세계에 출시해 기업용 PC와 서버를 지원했습니다.
 
 ## 4. 역사적 통합: Windows XP와 NT 커널
 

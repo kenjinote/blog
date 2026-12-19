@@ -76,7 +76,7 @@ Windows 98在Windows 95基础上扩大了USB支持，并通过Active Desktop等�
 
 1993年发布的Windows NT（New Technology）采用了不同于9x系列的设计。Microsoft聘请参与DEC VMS开发的David Cutler，负责领导一种新型、可移植操作系统的开发。这项工作最终形成了Windows NT。
 
-NT面向高要求的工作负载，具有32位架构、内存保护、安全功能和多处理器支持。早期的硬件要求较高，不太适合家用PC。后来Windows NT 4.0采用了类似Windows 95的界面，Windows 2000则进一步提升了平台的稳定性和功能。NT由此成为企业客户端和服务器操作系统中的可靠选择。
+NT被设计为32位操作系统，具备内存保护、安全功能和多处理器支持，同时考虑了在不同硬件平台上的可移植性。早期较高的硬件要求限制了它在家用PC上的使用。Windows NT 4.0采用了类似Windows 95的界面。2000年2月，Microsoft在全球推出Windows 2000 Professional、Server和Advanced Server，覆盖企业PC和服务器场景。
 
 ## 4. 历史性整合：Windows XP与NT内核
 

@@ -76,7 +76,7 @@ La branche 9x a conservé la compatibilité avec les logiciels existants, notamm
 
 Windows NT (New Technology), lancé en 1993, reposait sur une conception différente de celle de la branche 9x. Microsoft a recruté David Cutler, qui avait travaillé sur VMS chez DEC, pour diriger le développement d’un nouveau système d’exploitation portable. Ce travail a donné naissance à Windows NT.
 
-NT a été conçu pour des usages exigeants, avec une architecture 32 bits, la protection de la mémoire, des fonctions de sécurité et la prise en charge du multiprocesseur. Ses exigences matérielles le rendaient initialement moins adapté aux PC domestiques. Windows NT 4.0 a ensuite adopté une interface proche de Windows 95, puis Windows 2000 a renforcé la stabilité et les capacités de la plateforme. NT a acquis une solide réputation comme système client et serveur en entreprise.
+NT a été conçu comme un système 32 bits doté de protection mémoire, de fonctions de sécurité et de la prise en charge du multiprocesseur, avec une conception portable entre différentes plateformes matérielles. Ses exigences matérielles initiales limitaient son usage sur les PC domestiques. Windows NT 4.0 a adopté une interface proche de celle de Windows 95. En février 2000, Microsoft a rendu Windows 2000 Professional, Server et Advanced Server disponibles dans le monde entier pour les PC professionnels et les serveurs.
 
 ## 4. Une convergence historique : Windows XP et le noyau NT
 

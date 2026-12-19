@@ -76,7 +76,7 @@ La línea 9x mantuvo la compatibilidad con el software existente, incluido MS-DO
 
 Windows NT (New Technology), lanzado en 1993, seguía un diseño distinto al de la línea 9x. Microsoft contrató a David Cutler, que había trabajado en VMS de DEC, para dirigir el desarrollo de un nuevo sistema operativo portable. De ese trabajo surgió Windows NT.
 
-NT se diseñó para cargas de trabajo exigentes, con arquitectura de 32 bits, protección de memoria, funciones de seguridad y compatibilidad con multiprocesadores. Al principio sus requisitos de hardware lo hacían menos apropiado para PC domésticos. Windows NT 4.0 adoptó más tarde una interfaz parecida a la de Windows 95, y Windows 2000 amplió la estabilidad y las prestaciones de la plataforma. NT se ganó una sólida reputación como sistema para clientes y servidores empresariales.
+NT se diseñó como un sistema operativo de 32 bits con protección de memoria, funciones de seguridad y compatibilidad con multiprocesadores, y con capacidad para adaptarse a distintas plataformas de hardware. Sus requisitos iniciales limitaron su uso en PC domésticos. Windows NT 4.0 adoptó una interfaz similar a la de Windows 95. En febrero de 2000, Microsoft puso a disposición mundial Windows 2000 Professional, Server y Advanced Server, destinados a PC empresariales y servidores.
 
 ## 4. Una convergencia histórica: Windows XP y el kernel NT
 

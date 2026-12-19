@@ -76,7 +76,7 @@ Windows 98 延續 Windows 95，擴大 USB 支援並加強網際網路整合，�
 
 1993 年推出的 Windows NT（New Technology）採取不同於 9x 系列的設計。Microsoft 聘請參與 DEC VMS 開發的 David Cutler，領導新型、可移植作業系統的開發。Windows NT 便由這項工作發展而來。
 
-NT 為高負載工作而設計，具備 32 位元架構、記憶體保護、安全功能與多處理器支援。初期硬體需求對家用 PC 而言偏高。後來 Windows NT 4.0 採用近似 Windows 95 的介面，Windows 2000 則進一步提升穩定性與功能。NT 因此成為企業用戶端與伺服器作業系統中的可靠選擇。
+NT 被設計為 32 位元作業系統，具備記憶體保護、安全功能與多處理器支援，同時考量在不同硬體平台上的可攜性。初期較高的硬體需求限制了它在家用 PC 上的使用。Windows NT 4.0 採用近似 Windows 95 的介面。2000 年 2 月，Microsoft 在全球推出 Windows 2000 Professional、Server 與 Advanced Server，涵蓋企業 PC 與伺服器用途。
 
 ## 4. 歷史性的整合：Windows XP 與 NT 核心
 

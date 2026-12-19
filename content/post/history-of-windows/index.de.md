@@ -76,7 +76,7 @@ Die 9x-Reihe führte die Kompatibilität mit bestehender Software einschließlic
 
 Windows NT (New Technology), erstmals 1993 veröffentlicht, folgte einem anderen Entwurf als die 9x-Reihe. Microsoft stellte David Cutler ein, der an der Entwicklung von DEC VMS beteiligt gewesen war, damit er die Entwicklung eines neuen portablen Betriebssystems leitete. Aus dieser Arbeit entstand Windows NT.
 
-NT wurde für anspruchsvolle Einsatzbereiche ausgelegt und bot eine 32-Bit-Architektur, Speicherschutz, Sicherheitsfunktionen und Multiprozessor-Unterstützung. Die Hardware-Anforderungen waren zunächst für Heim-PCs hoch. Windows NT 4.0 erhielt später eine Oberfläche ähnlich der von Windows 95; Windows 2000 entwickelte Stabilität und Funktionen weiter. NT erwarb sich einen starken Ruf als Client- und Serverbetriebssystem für Unternehmen.
+NT wurde als 32-Bit-Betriebssystem mit Speicherschutz, Sicherheitsfunktionen und Multiprozessor-Unterstützung entworfen; zugleich war es auf Portabilität zwischen verschiedenen Hardwareplattformen ausgelegt. Die Hardware-Anforderungen waren anfangs hoch und begrenzten den Einsatz auf Heim-PCs. Windows NT 4.0 erhielt eine Oberfläche ähnlich der von Windows 95. Im Februar 2000 stellte Microsoft Windows 2000 Professional, Server und Advanced Server weltweit bereit und deckte damit geschäftliche PCs und Server ab.
 
 ## 4. Historische Zusammenführung: Windows XP und der NT-Kernel
 

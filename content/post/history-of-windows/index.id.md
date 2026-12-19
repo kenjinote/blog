@@ -76,7 +76,7 @@ Lini 9x mempertahankan kompatibilitas dengan perangkat lunak lama, termasuk MS-D
 
 Windows NT (New Technology), yang dirilis pada 1993, memiliki rancangan berbeda dari lini 9x. Microsoft merekrut David Cutler, yang pernah mengerjakan VMS milik DEC, untuk memimpin pengembangan sistem operasi baru yang portabel. Dari pekerjaan itu lahirlah Windows NT.
 
-NT dirancang untuk beban kerja berat, dengan arsitektur 32 bit, perlindungan memori, fitur keamanan, dan dukungan multiprosesor. Persyaratan perangkat kerasnya pada awalnya terlalu tinggi untuk banyak PC rumahan. Windows NT 4.0 kemudian mendapat antarmuka mirip Windows 95, sementara Windows 2000 menyempurnakan stabilitas dan kemampuannya. NT memperoleh reputasi kuat sebagai sistem klien dan server untuk perusahaan.
+NT dirancang sebagai sistem operasi 32-bit dengan perlindungan memori, fitur keamanan, dan dukungan multiprosesor, serta agar dapat dijalankan pada berbagai platform perangkat keras. Persyaratan awalnya membatasi penggunaan di PC rumahan. Windows NT 4.0 mengadopsi antarmuka yang mirip dengan Windows 95. Pada Februari 2000, Microsoft menyediakan Windows 2000 Professional, Server, dan Advanced Server secara global untuk PC bisnis dan server.
 
 ## 4. Penyatuan bersejarah: Windows XP dan kernel NT
 
