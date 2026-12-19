@@ -35097,6 +35097,16 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/biography-lewis-carroll/index.th.json",
       "evidenceHash": "d653238b66c685daefdb6a7ba2add41c0729763bb8bc44397db699ca27687db2"
+    },
+    "post/agatha-christie-detective-fiction-misdirection-narrative-art/index.en.md": {
+      "source": "post/agatha-christie-detective-fiction-misdirection-narrative-art/index.ja.md",
+      "sourceHash": "6ad630ea385548fb45abe2e4a9b4c9add6ecb9cfd723677ca08d84a585a9e05a",
+      "translationHash": "01bc745fb534b05fa3110254a4cfccfebbc4c737a1f5bee85fd66ea6d65b2873",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/agatha-christie-detective-fiction-misdirection-narrative-art/review.json",
+      "evidenceHash": "c16862250f2e613c53bcd1367f0138d894f49fe03eff41d5a905637b2d54be86"
     }
   }
 }

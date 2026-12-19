@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "article": "post/agatha-christie-detective-fiction-misdirection-narrative-art",
+  "status": "partial_ai_revalidation_after_source_revision",
+  "updatedAt": "2026-12-19",
+  "source": "index.ja.md",
+  "sourceHash": "6ad630ea385548fb45abe2e4a9b4c9add6ecb9cfd723677ca08d84a585a9e05a",
+  "reviewer": "Codex (AI)",
+  "reviewedLocales": [
+    "en"
+  ],
+  "pendingLocales": [
+    "ar",
+    "de",
+    "es",
+    "fr",
+    "hi",
+    "id",
+    "ko",
+    "pt",
+    "ru",
+    "zh-cn",
+    "zh-tw"
+  ],
+  "completedScope": "Revalidated the complete English edition against the current Japanese source, including meaning, terminology, plot summaries, six Mermaid diagrams, external links, and checked factual claims. Checked source-specific official references and added the primary 1977 case report and ATSDR source to the bibliography in all existing editions.",
+  "remainingScope": [
+    "Recheck the other 11 existing translations against the revised Japanese source before refreshing their hashes: ar, de, es, fr, hi, id, ko, pt, ru, zh-cn, zh-tw.",
+    "Independent native-speaker and Christie-studies editorial review is not recorded.",
+    "Rendered and public-page verification is pending; no publication was performed."
+  ]
+}
