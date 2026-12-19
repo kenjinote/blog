@@ -28,7 +28,7 @@ Microsoft brachte Windows 1.0 im Jahr 1985 heraus. Es war kein eigenständiges B
 
 ### Windows 2.0 (1987) und Windows 3.0 (1990)
 
-Mit Windows 2.0 ließen sich erstmals Fenster überlappen. Die Nutzung im Geschäftsbereich nahm allmählich zu, als leistungsfähige Anwendungen wie Excel und Word aufkamen.
+Windows 2.0 ermöglichte überlappende Fenster und verbesserte damit die Bedienung der grafischen Oberfläche. Excel für Windows erschien 1987, Word für Windows folgte 1989. Diese Anwendungen trugen dazu bei, Windows auch für geschäftliche Aufgaben nutzbar zu machen.
 
 Windows 3.0 unterstützte bei seiner Veröffentlichung 1990 VGA-Grafik und bot eine ausgefeiltere Benutzeroberfläche. Das Computer History Museum bezeichnet es als die erste kommerziell erfolgreiche Windows-Version. Seine Verbreitung trug dazu bei, Windows als grafische PC-Umgebung zu etablieren.
 

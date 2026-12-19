@@ -28,7 +28,7 @@ Microsoft merilis Windows 1.0 pada 1985. Ini bukan sistem operasi mandiri dalam 
 
 ### Windows 2.0 (1987) dan Windows 3.0 (1990)
 
-Windows 2.0 akhirnya mendukung jendela yang saling bertumpuk. Penggunaan untuk bisnis meningkat secara bertahap seiring hadirnya aplikasi andal seperti Excel dan Word.
+Windows 2.0 memungkinkan jendela saling bertumpuk sehingga antarmuka grafisnya lebih praktis. Excel untuk Windows hadir pada 1987, disusul Word untuk Windows pada 1989. Aplikasi-aplikasi ini turut mendukung penggunaan Windows untuk pekerjaan bisnis.
 
 Windows 3.0 yang dirilis pada 1990 mendukung grafis VGA dan memiliki antarmuka yang lebih matang. Computer History Museum menyebutnya sebagai versi Windows pertama yang berhasil secara komersial. Penyebarannya turut memperluas penggunaan Windows sebagai lingkungan grafis pada PC.
 

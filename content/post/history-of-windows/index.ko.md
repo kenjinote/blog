@@ -28,7 +28,7 @@ Microsoft는 1985년 Windows 1.0을 출시했습니다. 오늘날의 의미에�
 
 ### Windows 2.0 (1987)과 Windows 3.0 (1990)
 
-Windows 2.0에서는 창을 겹쳐 표시할 수 있게 되었습니다. Excel과 Word 같은 강력한 프로그램이 등장하면서 비즈니스 활용도 점차 늘었습니다.
+Windows 2.0에서는 창을 겹쳐 표시할 수 있어 그래픽 환경의 사용성이 나아졌습니다. Windows용 Excel은 1987년에, Windows용 Word는 1989년에 출시됐습니다. 이런 앱들은 업무에서 Windows를 활용하는 기반이 됐습니다.
 
 1990년 출시된 Windows 3.0은 VGA 그래픽을 지원하고 더 세련된 인터페이스를 제공했습니다. Computer History Museum은 이를 상업적으로 성공한 첫 Windows 버전으로 설명합니다. 이 버전의 보급은 PC에서 Windows 그래픽 환경의 확산에 기여했습니다.
 

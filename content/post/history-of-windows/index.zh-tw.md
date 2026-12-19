@@ -28,7 +28,7 @@ Microsoft 於 1985 年推出 Windows 1.0。它不是現代意義下的獨立作�
 
 ### Windows 2.0（1987 年）與 Windows 3.0（1990 年）
 
-Windows 2.0 終於支援視窗重疊。隨著 Excel 和 Word 等強大應用程式問世，商業用途也逐漸增加。
+Windows 2.0 允許視窗重疊顯示，改善了圖形介面的使用體驗。Windows 版 Excel 於 1987 年推出，Windows 版 Word 則於 1989 年問世。這些應用程式促進了 Windows 在商務工作中的使用。
 
 1990 年推出的 Windows 3.0 支援 VGA 繪圖，並提供更成熟的介面。Computer History Museum 將其稱為第一個取得商業成功的 Windows 版本。它的普及有助於 Windows 圖形環境在 PC 上擴展。
 

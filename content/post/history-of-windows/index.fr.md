@@ -28,7 +28,7 @@ Microsoft a lancé Windows 1.0 en 1985. Il ne s’agissait pas d’un système d
 
 ### Windows 2.0 (1987) et Windows 3.0 (1990)
 
-Windows 2.0 a enfin permis de superposer les fenêtres. L’usage professionnel s’est progressivement développé avec l’arrivée d’applications puissantes comme Excel et Word.
+Windows 2.0 a permis de superposer les fenêtres et a amélioré l’interface graphique. Excel pour Windows est apparu en 1987, puis Word pour Windows en 1989. Ces applications ont contribué à l’usage de Windows pour les tâches professionnelles.
 
 Sorti en 1990, Windows 3.0 prenait en charge les graphismes VGA et proposait une interface plus aboutie. Le Computer History Museum le décrit comme la première version de Windows à connaître un succès commercial. Sa diffusion a contribué à faire de Windows un environnement graphique répandu sur PC.
 

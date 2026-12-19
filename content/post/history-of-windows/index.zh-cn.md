@@ -28,7 +28,7 @@ Microsoft于1985年发布Windows 1.0。它并非现代意义上的独立操作�
 
 ### Windows 2.0（1987年）和Windows 3.0（1990年）
 
-Windows 2.0终于支持窗口重叠。随着Excel和Word等强大应用出现，Windows在商业领域的使用逐渐增加。
+Windows 2.0允许窗口重叠显示，改善了图形界面的使用体验。Windows版Excel于1987年推出，Windows版Word随后于1989年推出。这些应用促进了Windows在商业工作中的使用。
 
 1990年发布的Windows 3.0支持VGA图形，并提供了更成熟的界面。Computer History Museum将其称为首个取得商业成功的Windows版本。它的普及推动了Windows图形环境在PC上的应用。
 

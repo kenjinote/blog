@@ -28,7 +28,7 @@ Microsoft released Windows 1.0 in 1985. It was not a standalone operating system
 
 ### Windows 2.0 (1987) and Windows 3.0 (1990)
 
-Windows 2.0 added overlapping windows. Business use gradually grew as applications such as Excel and Word became available.
+Windows 2.0 allowed windows to overlap, improving the graphical environment. Excel for Windows appeared in 1987, followed by Word for Windows in 1989. These applications helped make Windows useful for business tasks.
 
 Windows 3.0, released in 1990, supported VGA graphics and offered a more polished interface. The Computer History Museum describes it as the first commercially successful version of Windows. Its adoption helped broaden the use of Windows as a graphical PC environment.
 

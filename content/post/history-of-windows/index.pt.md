@@ -28,7 +28,7 @@ A Microsoft lançou o Windows 1.0 em 1985. Ele não era um sistema operacional i
 
 ### Windows 2.0 (1987) e Windows 3.0 (1990)
 
-O Windows 2.0 finalmente permitiu sobrepor janelas. O uso profissional cresceu aos poucos com o surgimento de aplicativos fortes, como Excel e Word.
+O Windows 2.0 permitiu sobrepor janelas e melhorou a interface gráfica. O Excel para Windows surgiu em 1987, seguido pelo Word para Windows em 1989. Esses aplicativos ajudaram a ampliar o uso do Windows em tarefas empresariais.
 
 Lançado em 1990, o Windows 3.0 passou a oferecer suporte a gráficos VGA e uma interface mais refinada. O Computer History Museum o descreve como a primeira versão do Windows a obter sucesso comercial. Sua adoção ajudou a ampliar o uso do Windows como ambiente gráfico para PCs.
 
