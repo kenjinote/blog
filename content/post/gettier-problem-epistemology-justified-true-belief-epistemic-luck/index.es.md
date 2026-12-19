@@ -53,12 +53,12 @@ La proposición *(e)* es verdadera, creída y plenamente justificada. ¿Pero lo 
 
 ---
 
-## 2. La raíz patológica: La suerte epistémica (Epistemic Luck)
+## 2. Una interpretación influyente: la suerte epistémica (Epistemic Luck)
 
 El caso clásico de las diez monedas suele explicarse como una combinación de <strong>mala y buena suerte</strong>:
 1. <strong>Mala suerte inicial</strong>: la premisa de la que parte la justificación es falsa (Jones no es contratado);
 2. <strong>Buena suerte compensatoria</strong>: un hecho imprevisto e independiente rescata la proposición y la hace verdadera (Smith tiene diez monedas).
-Según este diagnóstico, la verdad de la creencia depende de una coincidencia y queda desconectada de su fundamento justificativo. Muchos epistemólogos consideran que esta suerte amenaza el conocimiento, aunque sigue debatiéndose qué tipos de suerte son incompatibles con él.
+Según este diagnóstico, la verdad de la creencia depende de una coincidencia y queda desconectada de su fundamento justificativo. Según algunos enfoques, esta suerte amenaza el conocimiento, aunque sigue debatiéndose qué tipos de suerte son incompatibles con él.
 
 ---
 

@@ -50,12 +50,12 @@ Pernyataan *(e)* bernilai benar, diyakini Smith, dan terjustifikasi penuh. Namun
 
 ---
 
-## 2. Akar Masalah: Keberuntungan Epistemik (Epistemic Luck)
+## 2. Salah Satu Tafsir Berpengaruh: Keberuntungan Epistemik (Epistemic Luck)
 
 Kasus klasik sepuluh koin sering dijelaskan sebagai perpaduan <strong>nasib buruk dan nasib baik</strong>:
 1. <strong>Nasib buruk</strong>: premis dasar justifikasi ternyata salah (Jones tidak diterima);
 2. <strong>Nasib baik penyeimbang</strong>: peristiwa kebetulan lain membuat kesimpulan menjadi benar (Smith punya sepuluh koin).
-Menurut diagnosis ini, kebenaran keyakinan bergantung pada kebetulan dan terlepas dari dasar pembenarannya. Banyak epistemolog menilai keberuntungan semacam ini mengancam pengetahuan, tetapi jenis keberuntungan yang tidak cocok dengan pengetahuan masih diperdebatkan.
+Menurut diagnosis ini, kebenaran keyakinan bergantung pada kebetulan dan terlepas dari dasar pembenarannya. Dalam beberapa pandangan, keberuntungan semacam ini mengancam pengetahuan, tetapi jenis keberuntungan yang tidak cocok dengan pengetahuan masih diperdebatkan.
 
 ---
 

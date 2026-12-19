@@ -50,12 +50,12 @@ A proposição *(e)* é verdadeira, acreditada por Smith e plenamente justificad
 
 ---
 
-## 2. A raiz do problema: Sorte epistêmica (Epistemic Luck)
+## 2. Uma interpretação influente: sorte epistêmica (Epistemic Luck)
 
 O caso clássico das dez moedas costuma ser explicado pela combinação de <strong>má sorte e boa sorte</strong>:
 1. <strong>Má sorte inicial</strong>: a justificação apoia-se num fato falso (Jones não é contratado);
 2. <strong>Boa sorte corretiva</strong>: uma coincidência cósmica independente torna a proposição verdadeira (Smith tem dez moedas).
-Segundo esse diagnóstico, a verdade da crença depende de uma coincidência e se desconecta de sua base justificativa. Muitos epistemólogos consideram que esse tipo de sorte ameaça o conhecimento, mas ainda se discute quais tipos de sorte são incompatíveis com ele.
+Segundo esse diagnóstico, a verdade da crença depende de uma coincidência e se desconecta de sua base justificativa. Segundo algumas abordagens, esse tipo de sorte ameaça o conhecimento, mas ainda se discute quais tipos de sorte são incompatíveis com ele.
 
 ---
 

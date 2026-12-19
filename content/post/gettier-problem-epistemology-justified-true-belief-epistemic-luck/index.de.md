@@ -50,12 +50,12 @@ Smiths Überzeugung *(e)* ist wahr, fest geglaubt und durch Zeugnis und Wahrnehm
 
 ---
 
-## 2. Der Kern des Problems: Epistemischer Zufall (Epistemic Luck)
+## 2. Eine einflussreiche Deutung: epistemischer Zufall (Epistemic Luck)
 
 Gettiers klassischer Münzfall lässt sich als Zusammenspiel von <strong>Pech und Glück</strong> erklären:
 1. <strong>Pech</strong>: Die Rechtfertigungsbasis schlägt heimlich fehl (Jones bekommt den Job nicht);
 2. <strong>Glück</strong>: Ein unabhängiger Umstand macht die Aussage dennoch wahr (Smith hat zehn Münzen).
-Nach dieser Deutung beruht die Wahrheit der Überzeugung auf einem Zufall und ist von ihrer Rechtfertigungsgrundlage entkoppelt. Viele Erkenntnistheoretiker sehen darin eine Bedrohung für Wissen; welche Arten von Zufall Wissen ausschließen, bleibt umstritten.
+Nach dieser Deutung beruht die Wahrheit der Überzeugung auf einem Zufall und ist von ihrer Rechtfertigungsgrundlage entkoppelt. In manchen Analysen gilt diese Art von Zufall als Bedrohung für Wissen; welche Arten von Zufall mit Wissen unvereinbar sind, bleibt umstritten.
 
 ---
 

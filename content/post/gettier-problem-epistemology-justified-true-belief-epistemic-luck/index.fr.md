@@ -52,12 +52,12 @@ La proposition *(e)* est vraie, crue par Smith, et pleinement justifiée par des
 
 ---
 
-## 2. Le cœur du problème : La chance épistémique (Epistemic Luck)
+## 2. Une interprétation influente : la chance épistémique (Epistemic Luck)
 
 Le cas classique des dix pièces s’interprète souvent comme une combinaison de <strong>malchance et de chance</strong> :
 1. <strong>Malchance initiale</strong> : la justification repose sur un fait erroné (Jones n'a pas le poste) ;
 2. <strong>Bonne chance corrective</strong> : un fait indépendant et imprévu rend la conclusion vraie malgré tout (Smith a dix pièces).
-Selon cette analyse, la vérité de la croyance dépend d’une coïncidence et se détache de son fondement justificatif. Beaucoup d’épistémologues estiment que cette chance menace le savoir, mais les formes de chance incompatibles avec le savoir restent discutées.
+Selon cette analyse, la vérité de la croyance dépend d’une coïncidence et se détache de son fondement justificatif. Selon certaines analyses, cette chance menace le savoir, mais les formes de chance incompatibles avec le savoir restent discutées.
 
 ---
 

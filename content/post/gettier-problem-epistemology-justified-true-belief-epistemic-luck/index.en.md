@@ -142,9 +142,9 @@ Yet, Smith obviously did not "know" that either Jones owns a Ford or Brown is in
 
 ---
 
-## 2. The Core Pathology: Epistemic Luck
+## 2. An Influential Lens: Epistemic Luck
 
-What is the fundamental mechanism that breaks the machinery of knowledge in Gettier cases? In contemporary epistemology, the culprit has been identified as <strong>Epistemic Luck</strong>.
+<strong>Epistemic luck</strong> is one influential way to explain why some Gettier cases fail to count as knowledge.
 
 These two classic cases are often explained through a <strong>two-stage luck structure</strong>: a false or misleading basis is followed by an independent fact that makes the conclusion true. This is an influential diagnosis, though Gettier cases need not all share one structure.
 
@@ -156,7 +156,7 @@ flowchart LR
     subgraph Stage2 ["Stage 2: Epistemic Good Luck"]
         L2["A completely independent, accidental fact<br/>makes the conclusion true anyway<br/>(Brown happens to be in Barcelona)"]
     end
-    Stage1 -->|Bad luck canceled by good luck| Disconnect["Illusion of Epistemic Success:<br/>Justification and Truth align purely by fluke.<br/>Cognitive achievement is decoupled from agency."]
+    Stage1 -->|Bad luck canceled by good luck| Disconnect["One interpretation of the case:<br/>The belief is true by coincidence.<br/>Its truth is disconnected from the agent’s evidence."]
 ```
 
 1. <strong>The Component of Bad Luck</strong>: The agent's rational justification is, through no fault of their own, disconnected from the actual state of the world (e.g., Jones does not own the car; the clock stopped running yesterday).
@@ -164,7 +164,7 @@ flowchart LR
 
 In these cases, the independent fact makes the conclusion true despite the false basis. On this diagnosis, the belief’s truth is disconnected from the agent’s evidence.
 
-Many epistemologists hold that this kind of epistemic luck undermines knowledge. Which kinds of luck are incompatible with knowledge, and how knowledge depends on cognitive ability, remain matters of debate.
+On some accounts, this kind of epistemic luck undermines knowledge. Which kinds of luck are incompatible with knowledge, and how knowledge depends on cognitive ability, remain matters of debate.
 
 ---
 
