@@ -22,31 +22,37 @@ Microsoft est une entreprise technologique qui propose des produits et services 
 
 ## 1. Fondation et débuts du PC : de l’interpréteur BASIC à MS-DOS
 
-L’histoire de Microsoft commence en 1975 avec deux jeunes programmeurs, Bill Gates et Paul Allen. Fascinés par l’arrivée de l’Altair 8800, un kit informatique conçu par MITS et l’un des premiers kits d’ordinateur personnel de son genre, ils créent un interpréteur BASIC pour cette machine. Ce logiciel traduit les programmes écrits par des personnes en instructions compréhensibles par l’ordinateur. Il devient le premier produit de Microsoft et marque une étape historique : il démontre que le logiciel peut constituer une activité indépendante du matériel.
+Microsoft a été fondée par Bill Gates et Paul Allen en 1975. Ils ont développé un interpréteur BASIC pour l’Altair 8800 de MITS, et Microsoft a commercialisé Altair BASIC parmi ses premiers produits.
 
 En 1980, IBM demande à Microsoft de fournir un système d’exploitation pour l’IBM PC. Microsoft n’en possédait pas encore et a d’abord obtenu une licence de 86-DOS auprès de Seattle Computer Products (SCP), puis travaillé avec IBM à son adaptation pour le PC. En 1981, Microsoft a acquis l’ensemble des droits sur 86-DOS. L’IBM PC était livré avec PC DOS, tandis que Microsoft concédait MS-DOS sous licence aux autres fabricants de PC.
 
 L’accord conclu avec IBM permettait à Microsoft de concéder DOS sous licence à d’autres fabricants. Des entreprises comme Compaq ont ainsi pu proposer des ordinateurs compatibles IBM PC utilisant MS-DOS. Ce modèle de licence a contribué à la diffusion de MS-DOS sur les PC.
 
-## 2. La domination de Windows et du bureau : âge d’or et épreuves antitrust
 
-Après le succès de MS-DOS, Microsoft devient un géant du secteur et se lance dans le développement de l’interface graphique (GUI), sa prochaine grande innovation. Le passage d’une interface en ligne de commande, où l’on saisit des commandes au clavier, à une GUI, qui permet de manipuler intuitivement des icônes à la souris, paraît inévitable.
 
-Microsoft lance le premier Windows, Windows 1.0, en 1985. Au départ, le système est lent et moins abouti que le Macintosh d’Apple. Mais les améliorations successives accélèrent son adoption avec Windows 3.0 en 1990, puis Windows 3.1.
+## 2. Windows et l’évolution de l’environnement de bureau
+
+Microsoft a lancé Windows 1.0 en 1985. Il s’agissait d’un environnement graphique fonctionnant sous MS-DOS.
+
+Windows 3.0 est sorti en 1990 et Windows 3.1 en 1992 ; les versions suivantes ont ajouté des fonctionnalités.
 
 Lancé en 1995, Windows 95 intégrait le menu Démarrer et la barre des tâches. Par la suite, Microsoft a distribué Internet Explorer (IE) avec Windows ; l’inclusion et l’intégration du navigateur sont devenues des questions de concurrence.
 
 Aux États-Unis, le ministère de la Justice et d’autres plaignants ont poursuivi Microsoft en 1998. Le jugement de première instance de 2000 prévoyait notamment le démantèlement de l’entreprise, mais en 2001 la cour d’appel a confirmé certains constats de responsabilité, en a renvoyé d’autres et annulé la mesure de démantèlement. Après le renvoi, le ministère a indiqué qu’il ne demanderait pas ce démantèlement ; le jugement définitif de 2002 portait surtout sur des obligations de conduite. La procédure de la Commission européenne était distincte : en 2009, elle a accepté les engagements de Microsoft visant à offrir aux utilisateurs de Windows un choix de navigateur.
 
-## 3. La « décennie perdue » et le retard dans l’ère mobile : le dilemme de l’innovateur
 
-En 2000, Bill Gates cède son poste de PDG à son proche collaborateur Steve Ballmer. Sous la direction commerciale énergique de Ballmer, Windows XP, lancé en 2001, devient un immense succès grâce à sa stabilité et à sa simplicité d’utilisation. Le chiffre d’affaires et les bénéfices continuent également de croître grâce aux serveurs d’entreprise, notamment Windows Server et SQL Server, ainsi qu’au lancement de la console Xbox.
 
-Pourtant, de la fin des années 2000 au début des années 2010, une grande partie de l’industrie technologique considère que Microsoft traverse une période de stagnation de l’innovation, surnommée sa « décennie perdue ». La principale raison est son retard face à un changement de paradigme majeur : le centre de gravité technologique passe du « PC posé sur le bureau » aux smartphones et tablettes que l’on tient dans la main.
+## 3. La diffusion des appareils mobiles et la réponse de Microsoft
+
+Steve Ballmer est devenu PDG de Microsoft en janvier 2000, succédant à Bill Gates. Windows XP est sorti en octobre 2001 et la première Xbox a été lancée en Amérique du Nord en novembre de la même année.
+
+De la fin des années 2000 au début des années 2010, l’usage des smartphones et des tablettes s’est développé. Microsoft proposait Windows Mobile et Windows Phone alors que l’informatique s’étendait au-delà des PC.
 
 Apple a présenté l’iPhone en 2007. Google et l’Open Handset Alliance ont annoncé Android en novembre de la même année, puis le code source de la plateforme a été publié en octobre 2008. Microsoft a poursuivi avec Windows Phone après Windows Mobile et a finalisé en avril 2014 l’acquisition de la quasi-totalité des activités Devices and Services de Nokia. En juillet 2015, Microsoft a annoncé une dépréciation d’environ 7,6 milliards de dollars liée aux actifs de cette acquisition et la suppression prévue de jusqu’à 7 800 postes, principalement dans son activité téléphonique.
 
 Windows Vista a été proposé aux clients disposant de licences en volume en novembre 2006, puis au grand public en janvier 2007. Windows 8 est arrivé en octobre 2012 avec une interface repensée pour les PC et les tablettes.
+
+
 
 ## 4. Satya Nadella devient PDG et Microsoft change de cap
 

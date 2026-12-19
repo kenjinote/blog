@@ -22,31 +22,37 @@ Microsoft adalah perusahaan teknologi yang menawarkan produk dan layanan seperti
 
 ## 1. Pendirian dan awal era PC: Dari interpreter BASIC hingga MS-DOS
 
-Kisah Microsoft dimulai pada 1975 dengan dua programmer muda, Bill Gates dan Paul Allen. Keduanya terkesan dengan hadirnya Altair 8800, kit komputer yang dikembangkan MITS dan termasuk salah satu kit komputer pribadi pertama. Mereka membuat interpreter BASIC untuk komputer tersebut. Perangkat lunak ini menerjemahkan program yang ditulis manusia menjadi instruksi mesin yang dapat dipahami komputer. Produk ini menjadi produk pertama Microsoft sekaligus langkah bersejarah yang membuktikan bahwa perangkat lunak dapat menjadi bisnis mandiri, terpisah dari perangkat keras.
+Microsoft didirikan oleh Bill Gates dan Paul Allen pada 1975. Mereka mengembangkan interpreter BASIC untuk MITS Altair 8800, dan Microsoft menjual Altair BASIC sebagai salah satu produk awalnya.
 
 Pada 1980, IBM meminta Microsoft menyediakan sistem operasi untuk IBM PC. Microsoft belum memiliki OS sendiri, sehingga mula-mula melisensikan 86-DOS dari Seattle Computer Products (SCP) dan bekerja sama dengan IBM untuk menyesuaikannya bagi PC tersebut. Pada 1981, Microsoft memperoleh seluruh hak atas 86-DOS. IBM PC dikirim dengan PC DOS, sedangkan Microsoft melisensikan MS-DOS kepada produsen PC lain.
 
 Perjanjian Microsoft dengan IBM mengizinkannya melisensikan DOS kepada produsen lain. Karena itu, perusahaan seperti Compaq dapat menawarkan komputer yang kompatibel dengan IBM PC dan menggunakan MS-DOS. Model lisensi ini turut membuat MS-DOS digunakan secara luas pada PC.
 
-## 2. Dominasi Windows dan kendali atas desktop: Masa keemasan dan ujian antimonopoli
 
-Setelah sukses dengan MS-DOS, Microsoft menjadi raksasa industri dan mulai mengembangkan antarmuka pengguna grafis (GUI) sebagai inovasi besar berikutnya. Peralihan dari antarmuka berbasis karakter, yang mengharuskan pengguna mengetik perintah dengan papan ketik, ke GUI yang memungkinkan ikon di layar dioperasikan secara intuitif dengan tetikus, tampak tak terelakkan.
 
-Microsoft merilis versi pertama Windows, Windows 1.0, pada 1985. Pada awalnya, sistem ini berjalan lambat dan terlihat kurang halus dibandingkan Macintosh dari Apple. Namun, setelah terus disempurnakan, adopsinya meningkat pesat berkat Windows 3.0 pada 1990 dan Windows 3.1 setelahnya.
+## 2. Windows dan perubahan lingkungan desktop
+
+Microsoft merilis Windows 1.0 pada 1985. Sistem ini merupakan lingkungan grafis yang berjalan di atas MS-DOS.
+
+Windows 3.0 dirilis pada 1990 dan Windows 3.1 pada 1992; versi berikutnya menambahkan fitur lain.
 
 Windows 95, yang dirilis pada 1995, menghadirkan menu Start dan taskbar. Pada tahun-tahun berikutnya, Microsoft menyertakan Internet Explorer (IE) bersama Windows; penyertaan dan integrasi peramban ini menjadi isu dalam perkara persaingan usaha.
 
 Di Amerika Serikat, Departemen Kehakiman dan pihak lain menggugat Microsoft pada 1998. Putusan pengadilan tingkat pertama pada 2000 memerintahkan upaya pemulihan yang mencakup pemisahan perusahaan. Namun, pada 2001 pengadilan banding menguatkan sebagian temuan tanggung jawab, mengembalikan sebagian lainnya untuk diperiksa lagi, dan membatalkan upaya pemulihan tersebut. Setelah perkara dikembalikan, DOJ menyatakan tidak akan meminta pemisahan; putusan akhir 2002 berfokus pada kewajiban perilaku. Proses Komisi Eropa berlangsung terpisah: pada 2009, komisi menerima komitmen Microsoft untuk memberi pengguna Windows pilihan peramban.
 
-## 3. “Dekade yang hilang” dan tertinggal di era seluler: Dilema inovator
 
-Pada 2000, Bill Gates menyerahkan jabatan CEO kepada kolega dekatnya, Steve Ballmer. Di bawah kepemimpinan Ballmer yang kuat dalam penjualan dan bisnis, Windows XP yang dirilis pada 2001 menjadi sukses besar berkat kestabilan dan kemudahan penggunaannya. Pendapatan dan laba perusahaan juga terus tumbuh melalui bisnis server perusahaan, seperti Windows Server dan SQL Server, serta peluncuran konsol game Xbox.
 
-Namun, dari akhir 2000-an hingga awal 2010-an, banyak pihak di industri teknologi menilai Microsoft sedang mengalami stagnasi inovasi, masa yang sering disebut “dekade yang hilang”. Penyebab utamanya adalah lambatnya perusahaan menghadapi pergeseran paradigma besar: pusat teknologi berpindah dari “PC di atas meja” ke ponsel pintar dan tablet yang digenggam.
+## 3. Meluasnya perangkat seluler dan respons Microsoft
+
+Steve Ballmer menjadi CEO Microsoft pada Januari 2000, menggantikan Bill Gates. Windows XP dirilis pada Oktober 2001, dan Xbox pertama diluncurkan di Amerika Utara pada November tahun itu.
+
+Dari akhir 2000-an hingga awal 2010-an, penggunaan ponsel pintar dan tablet meningkat. Microsoft menawarkan Windows Mobile dan Windows Phone ketika komputasi meluas melampaui PC.
 
 Apple mengumumkan iPhone pada 2007. Google dan Open Handset Alliance mengumumkan Android pada November tahun itu, lalu kode sumber platformnya dirilis pada Oktober 2008. Microsoft melanjutkan dari Windows Mobile ke Windows Phone dan menyelesaikan akuisisi atas hampir seluruh bisnis Devices and Services Nokia pada April 2014. Pada Juli 2015, Microsoft mengumumkan penurunan nilai sekitar US$7,6 miliar atas aset yang terkait dengan akuisisi itu serta rencana pengurangan hingga 7.800 posisi, terutama di bisnis telepon.
 
 Windows Vista tersedia bagi pelanggan lisensi volume pada November 2006 dan bagi konsumen pada Januari 2007. Windows 8 tersedia pada Oktober 2012 dengan antarmuka baru untuk PC dan tablet.
+
+
 
 ## 4. Satya Nadella menjadi CEO dan Microsoft mengubah arah
 

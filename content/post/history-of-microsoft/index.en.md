@@ -22,31 +22,37 @@ Microsoft is a technology company that offers products and services such as Wind
 
 ## 1. Founding and the dawn of the PC: From a BASIC interpreter to MS-DOS
 
-Microsoft’s story began in 1975 with two young programmers, Bill Gates and Paul Allen. Fascinated by the arrival of the Altair 8800, a computer kit developed by MITS and one of the first personal computer kits of its kind, they created a BASIC interpreter for it. The software translated programs written by people into machine instructions a computer could understand. It became Microsoft’s first product and a historic first step in demonstrating that software itself could be an independent business, separate from hardware.
+Microsoft was founded by Bill Gates and Paul Allen in 1975. They developed a BASIC interpreter for the MITS Altair 8800, and Microsoft sold Altair BASIC as an early product.
 
 In 1980, IBM asked Microsoft to supply an operating system for the IBM PC. Microsoft had no OS of its own, so it first licensed 86-DOS from Seattle Computer Products (SCP) and worked with IBM to adapt it for the PC. Microsoft acquired all rights to 86-DOS in 1981. The IBM PC shipped with PC DOS, while Microsoft licensed MS-DOS to other PC manufacturers.
 
 Microsoft’s agreement with IBM allowed it to license DOS to other manufacturers. As a result, companies such as Compaq could offer IBM PC-compatible machines using MS-DOS. This licensing model helped MS-DOS become widely used on PCs.
 
-## 2. Windows dominance and control of the desktop: A golden age and antitrust challenges
 
-After MS-DOS made it an industry giant, Microsoft began developing the graphical user interface (GUI) as its next major innovation. The shift from a character-based interface, where users typed commands on a keyboard, to a GUI, where they could intuitively use a mouse to interact with icons on the screen, was seen as inevitable.
 
-Microsoft released the first version of Windows, Windows 1.0, in 1985. It initially ran slowly and looked less polished than Apple’s Macintosh. But after repeated improvements, adoption accelerated with Windows 3.0 in 1990 and the subsequent release of Windows 3.1.
+## 2. Windows and changes in the desktop environment
+
+Microsoft released Windows 1.0 in 1985. It was a graphical operating environment that ran on MS-DOS.
+
+Windows 3.0 was released in 1990 and Windows 3.1 in 1992; later versions added further features.
 
 Windows 95, released in 1995, featured the Start menu and taskbar. Microsoft later distributed Internet Explorer (IE) with Windows, and the bundling and integration of the browser became a competition-policy issue.
 
 In the United States, the Department of Justice and other plaintiffs sued Microsoft in 1998. A 2000 district-court judgment ordered remedies that included breaking up the company, but in 2001 the Court of Appeals upheld some liability findings, remanded others, and vacated the remedy. After remand, the DOJ said it would not seek a breakup; a 2002 final judgment centered on conduct requirements. The European Commission proceedings were separate: in 2009 it accepted Microsoft commitments that gave Windows users a browser choice.
 
-## 3. The “lost decade” and missing the mobile era: The innovator’s dilemma
 
-In 2000, Bill Gates handed the CEO role to his close associate Steve Ballmer. Under Ballmer’s strong sales and business leadership, Windows XP, released in 2001, became a major hit for its stability and ease of use. The company’s revenue and profit also continued to grow through its enterprise server business, including Windows Server and SQL Server, and the launch of the Xbox game console.
 
-Yet from the late 2000s into the early 2010s, much of the technology industry viewed Microsoft as having entered a period of stalled innovation, often called its “lost decade.” The biggest reason was its slow response to a major paradigm shift: technology’s main battleground was moving from the “PC on the desk” to smartphones and tablets in the palm of the hand.
+## 3. The spread of mobile devices and Microsoft’s response
+
+Steve Ballmer became Microsoft CEO in January 2000, succeeding Bill Gates. Windows XP was released in October 2001, and the first Xbox launched in North America in November that year.
+
+From the late 2000s into the early 2010s, smartphones and tablets became more widely used. Microsoft offered Windows Mobile and Windows Phone as computing expanded beyond PCs.
 
 Apple announced the iPhone in 2007. Google and the Open Handset Alliance announced Android in November of that year, and the platform’s source code was released in October 2008. Microsoft continued from Windows Mobile to Windows Phone and completed its acquisition of substantially all of Nokia’s Devices and Services business in April 2014. In July 2015, Microsoft announced an impairment charge of about $7.6 billion related to assets associated with that acquisition and plans to reduce up to 7,800 positions, primarily in its phone business.
 
 Windows Vista became available to volume-licensing customers in November 2006 and to consumers in January 2007. Windows 8 became available in October 2012 and introduced a redesigned interface for PCs and tablets.
+
+
 
 ## 4. Satya Nadella becomes CEO and Microsoft changes direction
 
