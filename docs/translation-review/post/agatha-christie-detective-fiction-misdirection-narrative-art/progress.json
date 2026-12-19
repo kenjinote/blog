@@ -7,25 +7,23 @@
   "sourceHash": "6ad630ea385548fb45abe2e4a9b4c9add6ecb9cfd723677ca08d84a585a9e05a",
   "reviewer": "Codex (AI)",
   "reviewedLocales": [
-    "en",
+    "ar",
     "de",
+    "en",
     "es",
     "fr",
     "hi",
     "id",
+    "ko",
     "pt",
+    "ru",
     "zh-cn",
     "zh-tw"
   ],
-  "pendingLocales": [
-    "ar",
-    "ko",
-    "ru"
-  ],
-  "completedScope": "Revalidated the complete English, German, Spanish, French, Hindi, Indonesian, Portuguese, Simplified Chinese, and Traditional Chinese editions against the current Japanese source, including all sections, diagrams, terminology, plot summaries, shared external links, and referenced historical/medical claims. Corrected the 1971 poisoning-investigation wording across reviewed translations.",
+  "pendingLocales": [],
+  "completedScope": "Revalidated all twelve existing translated editions (Arabic, German, English, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese) against the current Japanese source. Compared all sections, six diagrams, terminology, plot summaries, shared external links, and historical/medical claims; clarified the 1971 poisoning-investigation wording across translations.",
   "remainingScope": [
-    "Recheck the other three existing translations against the revised Japanese source before refreshing their hashes: ar, ko, ru.",
     "Independent native-speaker and Christie-studies editorial review is not recorded.",
-    "Rendered and public-page verification is pending; no publication was performed."
+    "The local rendered article and public page have not been reviewed; publication remains pending."
   ]
 }

@@ -35187,6 +35187,36 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/agatha-christie-detective-fiction-misdirection-narrative-art/review.json",
       "evidenceHash": "c1e1c15ce4ff0818a186df3e964cf593e5abdf5343990594bf83c68c4fe5a2ce"
+    },
+    "post/agatha-christie-detective-fiction-misdirection-narrative-art/index.ko.md": {
+      "source": "post/agatha-christie-detective-fiction-misdirection-narrative-art/index.ja.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "6ad630ea385548fb45abe2e4a9b4c9add6ecb9cfd723677ca08d84a585a9e05a",
+      "translationHash": "4230fef8093e908bafcdfbade6f1523f1014c1e3a101a36cfcdbc0677387b0f4",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/agatha-christie-detective-fiction-misdirection-narrative-art/review.json",
+      "evidenceHash": "ec11aeac1fd9f617869cdb9dce6fa9456477a46dd28840e82f1b1d5015e34239"
+    },
+    "post/agatha-christie-detective-fiction-misdirection-narrative-art/index.ru.md": {
+      "source": "post/agatha-christie-detective-fiction-misdirection-narrative-art/index.ja.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "6ad630ea385548fb45abe2e4a9b4c9add6ecb9cfd723677ca08d84a585a9e05a",
+      "translationHash": "8e4a0fe71b1514ecf2e6e62d78b8dbbdb5eb2d20769dafb6c3fe6518dd769ba9",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/agatha-christie-detective-fiction-misdirection-narrative-art/review.json",
+      "evidenceHash": "b4fc7ca7b22d5f3f046d64ddc29005f02a22ac737c93a92697492e6c967b2445"
+    },
+    "post/agatha-christie-detective-fiction-misdirection-narrative-art/index.ar.md": {
+      "source": "post/agatha-christie-detective-fiction-misdirection-narrative-art/index.ja.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "6ad630ea385548fb45abe2e4a9b4c9add6ecb9cfd723677ca08d84a585a9e05a",
+      "translationHash": "b08e6ced4616442c3b248699378bb7d6ea4885253ff1e337b0e049cbddd44a75",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/agatha-christie-detective-fiction-misdirection-narrative-art/review.json",
+      "evidenceHash": "d0a1f311175c562746cbf2f3bc6d0cbcc560a679a244a2acc460f924c425a61e"
     }
   }
 }
