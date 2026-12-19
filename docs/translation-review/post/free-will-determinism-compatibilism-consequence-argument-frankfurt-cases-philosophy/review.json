@@ -1033,7 +1033,8 @@
     "Review the remaining unexamined source and translation text in sections 1–3 and 5; sections 4 and 6 have completed targeted all-edition comparisons.",
     "Audit all remaining equations, terminology, code/diagrams, and links in every edition.",
     "Native-speaker review.",
-    "Browser visual review, publication, and post-publication confirmation."
+    "Browser visual review, publication, and post-publication confirmation.",
+    "Rerun rendered-page verification after the 2026-12-19 section 1 translation correction; the saved build predates this edit."
   ],
   "references": [
     "https://plato.stanford.edu/entries/bell-theorem/",

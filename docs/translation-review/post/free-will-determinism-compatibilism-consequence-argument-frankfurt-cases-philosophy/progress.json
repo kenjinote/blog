@@ -48,7 +48,8 @@
     "Complete line-by-line meaning and terminology review of the remaining portions of sections 1–3 and 5 across all editions; audit all remaining equations, diagrams, and links. Sections 4 and 6 have completed targeted all-edition comparisons, while other review gates remain open.",
     "Native-speaker and subject-matter expert review.",
     "Browser visual/accessibility review of math and Mermaid rendering.",
-    "Full-site integration build, publication, and post-publication verification."
+    "Full-site integration build, publication, and post-publication verification.",
+    "Rerun the isolated article build and verify the corrected section 1 output in all 13 editions; the recorded render predates these translation edits."
   ],
   "limitations": [
     "Partial AI review only: selected passages in sections 1–3 and 5–6, plus a detailed cross-language comparison of the Section 4 topics listed in reviewedScope. The article remains incomplete and all ledger entries remain scope-incomplete.",
@@ -141,7 +142,9 @@
     "warnings": [
       "Isolated article-slice build omits search/archive/JSON-home layouts; existing Portuguese theme translation warnings remain.",
       "No browser visual/accessibility, full-site integration, publication, or post-publication checks."
-    ]
+    ],
+    "staleAfterContentEdits": true,
+    "staleReason": "The recorded Hugo content-slice build predates the 2026-12-19 section 1 correction that restored the three-proposition trilemma passage in 11 translations."
   },
   "buildVerificationHistory": [
     {
