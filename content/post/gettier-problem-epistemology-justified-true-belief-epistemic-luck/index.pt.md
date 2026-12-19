@@ -70,7 +70,7 @@ Segundo esse diagnóstico, a verdade da crença depende de uma coincidência e s
 ## 4. Epistemologia das virtudes e IA
 
 - <strong>O modelo AAA de Ernest Sosa</strong>: O conhecimento assemelha-se ao tiro com arco: deve ser preciso (Accurate), hábil (Adroit) e, sobretudo, apropriado (Apt) — a vitória deve provir da virtude do agente, não do acaso.
-- <strong>Modelos de linguagem (LLM)</strong>: IAs que deduzem conclusões corretas a partir de premissas alucinadas comportam-se como autênticas máquinas de Gettier, desafiando a engenharia de alinhamento e explicabilidade.
+- <strong>Modelos de linguagem (LLM)</strong>: A comparação com Gettier é uma analogia, não um diagnóstico geral dos modelos de linguagem: uma resposta correta, por si só, não prova que o sistema tenha conhecimento nem que sua base seja confiável.
 
 ## Conclusão
 

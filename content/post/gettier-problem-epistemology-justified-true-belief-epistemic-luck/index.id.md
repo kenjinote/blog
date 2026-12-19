@@ -74,7 +74,7 @@ Setelah perdebatan tanpa henti selama puluhan tahun, filsuf Oxford Timothy Willi
 ## 4. Epistemologi Kebajikan dan AI
 
 - <strong>Model AAA Ernest Sosa</strong>: Pengetahuan ibarat memanah: harus tepat (Accurate), terampil (Adroit), dan pas (Apt) — keberhasilan harus berasal dari kebajikan intelektual sang agen, bukan dorongan angin kebetulan.
-- <strong>Model Bahasa Besar (LLM)</strong>: AI modern yang menghasilkan kesimpulan medis akurat dari premis-premis halusinasi adalah mesin Gettier raksasa yang menuntut pengujian verifikasi mendalam.
+- <strong>Model Bahasa Besar (LLM)</strong>: Perbandingan dengan Gettier adalah analogi, bukan diagnosis umum atas semua model bahasa: jawaban yang benar saja tidak membuktikan bahwa sistem memiliki pengetahuan atau dasar jawabannya dapat diandalkan.
 
 ## Kesimpulan
 

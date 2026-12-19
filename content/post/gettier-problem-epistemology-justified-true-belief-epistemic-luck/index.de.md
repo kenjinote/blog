@@ -70,7 +70,7 @@ Nach dieser Deutung beruht die Wahrheit der Überzeugung auf einem Zufall und is
 ## 4. Tugenderkenntnistheorie und KI-Erkenntnis
 
 - <strong>Ernest Sosas AAA-Modell</strong>: Wahres Wissen ist wie ein meisterhafter Bogenschuss: nicht nur *treffend* (Accurate) und *gekonnt* (Adroit), sondern *adäquat* (Apt) – der Treffer muss dem eigenen Können geschuldet sein, nicht einer Windböe oder einer plötzlichen Änderung der Windrichtung. Das ist eine Antwort innerhalb der Tugenderkenntnistheorie, kein allgemein akzeptierter Abschluss der Debatte.
-- <strong>Große Sprachmodelle (LLMs)</strong>: Moderne KIs generieren oft sachlich korrekte Antworten auf der Basis halluzinierter Zwischenschritte. Sie sind monumentale Gettier-Maschinen, deren statistisches Gelingen noch lange kein Verständnis der Wirklichkeit bedeutet.
+- <strong>Große Sprachmodelle (LLMs)</strong>: Der Gettier-Vergleich ist eine Analogie, keine Diagnose aller Sprachmodelle: Eine richtige Antwort allein zeigt weder, ob das System Wissen besitzt, noch ob die Grundlage zuverlässig ist.
 
 ## Fazit
 
