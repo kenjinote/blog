@@ -102,6 +102,12 @@ Pritchard défend la sûreté comme une condition <strong>nécessaire, mais non 
 
 Dans *Knowledge and the State of Nature* (1990), Edward Craig examine la fonction sociale que pourrait avoir le concept de connaissance, au lieu de commencer par rechercher des conditions nécessaires et suffisantes. Au moyen d’une expérience de pensée sur un état de nature hypothétique, il étudie la dépendance des personnes envers autrui pour obtenir des informations. Selon son hypothèse, le concept de « connaissance » aide à reconnaître et à recommander des <strong>informateurs fiables</strong>. Avoir raison par hasard ne garantit pas qu’une personne fournira des informations fiables dans d’autres cas. Il s’agit d’une explication philosophique d’une fonction possible du concept, et non d’une histoire attestée de son origine réelle. [Notice du livre chez OUP](https://academic.oup.com/book/2660)
 
+## 5. Le problème de Gettier à l’ère de l’IA : les modèles de langage savent-ils ?
+
+Comparer les réponses d’un modèle de langage aux cas de Gettier est une analogie, pas une conclusion établie sur la capacité des modèles à avoir des croyances, une justification ou une connaissance. Une réponse correcte ne prouve pas à elle seule que ses fondements sont fiables.
+
+Des expériences montrent que les explications en chaîne de pensée peuvent omettre des facteurs qui ont influencé la réponse ou la rationaliser après coup ; leur fidélité varie selon les tâches et les conditions ([Turpin et al., 2023](https://arxiv.org/abs/2305.04388) ; [Lanham et al., 2023](https://arxiv.org/abs/2307.13702)). Il faut donc vérifier les sources et les preuves, tester les réponses en reformulant la question et, pour les usages à haut risque, prévoir une vérification indépendante et une supervision humaine. Ces résultats portent sur des tâches et des modèles précis et ne tranchent pas la question du savoir des machines.
+
 ## Conclusion
 
 Les contre-exemples de Gettier montrent qu’une croyance vraie et justifiée ne suffit pas à constituer un savoir. Les conditions supplémentaires qu’une analyse du savoir devrait exiger restent débattues, sans solution unanimement admise.

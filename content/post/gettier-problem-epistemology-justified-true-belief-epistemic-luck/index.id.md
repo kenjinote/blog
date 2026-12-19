@@ -98,6 +98,12 @@ Pritchard membela keamanan sebagai syarat yang <strong>perlu, tetapi tidak cukup
 
 Dalam *Knowledge and the State of Nature* (1990), Edward Craig menelaah kemungkinan fungsi sosial konsep pengetahuan, alih-alih langsung mencari syarat perlu dan cukup. Melalui eksperimen pikiran tentang keadaan alamiah yang hipotetis, ia mengkaji bagaimana orang mungkin bergantung pada orang lain untuk memperoleh informasi. Menurut hipotesisnya, konsep “mengetahui” membantu mengenali dan merekomendasikan <strong>pemberi informasi yang dapat diandalkan</strong>. Jawaban yang kebetulan benar tidak menjamin seseorang akan dapat diandalkan dalam kasus lain. Ini adalah penjelasan filosofis tentang kemungkinan fungsi konsep tersebut, bukan catatan sejarah yang terbukti tentang asal-usulnya. [Deskripsi buku dari OUP](https://academic.oup.com/book/2660)
 
+## 5. Masalah Gettier di Era AI: Apakah Model Bahasa Bisa Mengetahui?
+
+Membandingkan keluaran model bahasa dengan kasus Gettier adalah analogi, bukan kesimpulan tentang apakah model memiliki keyakinan, justifikasi, atau pengetahuan. Jawaban yang benar saja tidak membuktikan bahwa dasarnya dapat diandalkan.
+
+Sejumlah eksperimen menunjukkan bahwa penjelasan rantai pemikiran dapat mengabaikan faktor yang memengaruhi jawaban atau merasionalisasikannya setelah itu; tingkat kesetiaannya berbeda menurut tugas dan kondisi ([Turpin dkk., 2023](https://arxiv.org/abs/2305.04388); [Lanham dkk., 2023](https://arxiv.org/abs/2307.13702)). Karena itu, sumber dan bukti perlu diperiksa, jawaban diuji saat pertanyaan diubah, dan penggunaan berisiko tinggi dilengkapi verifikasi independen serta pengawasan manusia. Temuan ini terbatas pada tugas dan model tertentu, dan tidak memutuskan apakah mesin dapat memiliki pengetahuan.
+
 ## Kesimpulan
 
 Contoh tandingan Gettier menunjukkan bahwa keyakinan benar yang dibenarkan belum cukup untuk menjadi pengetahuan. Para filsuf masih memperdebatkan syarat tambahan apa yang diperlukan; belum ada satu jawaban yang diterima secara umum.

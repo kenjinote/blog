@@ -98,6 +98,12 @@ Pritchard defende a segurança como condição <strong>necessária, mas não suf
 
 Em *Knowledge and the State of Nature* (1990), Edward Craig investiga a possível função social do conceito de conhecimento, em vez de começar pela busca de condições necessárias e suficientes. Por meio de um experimento mental sobre um estado de natureza hipotético, examina como as pessoas poderiam depender umas das outras para obter informações. Segundo sua hipótese, o conceito de “conhecer” ajuda a identificar e recomendar <strong>informantes confiáveis</strong>. Acertar por acaso não garante que alguém forneça informações confiáveis em outros casos. Trata-se de uma explicação filosófica de uma possível função do conceito, não de uma história comprovada de sua origem real. [Descrição do livro pela OUP](https://academic.oup.com/book/2660)
 
+## 5. O problema de Gettier na era da IA: modelos de linguagem podem saber?
+
+Comparar as respostas de modelos de linguagem com os casos de Gettier é uma analogia, não uma conclusão sobre se os modelos têm crenças, justificação ou conhecimento. Uma resposta correta, por si só, não comprova que seus fundamentos sejam confiáveis.
+
+Experimentos mostram que explicações passo a passo podem omitir fatores que influenciaram a resposta ou justificá-la depois; a fidelidade varia conforme a tarefa e as condições ([Turpin et al., 2023](https://arxiv.org/abs/2305.04388); [Lanham et al., 2023](https://arxiv.org/abs/2307.13702)). Por isso, é importante verificar fontes e evidências, testar respostas quando a formulação da pergunta muda e, em usos de alto risco, adotar validação independente e supervisão humana. Esses resultados se limitam a tarefas e modelos específicos e não decidem se máquinas podem ter conhecimento.
+
 ## Conclusão
 
 Os contraexemplos de Gettier mostram que a crença verdadeira justificada não basta para constituir conhecimento. Quais condições adicionais uma análise do conhecimento deve exigir continua em debate; não há uma solução universalmente aceita.

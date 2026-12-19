@@ -100,6 +100,12 @@ Pritchard verteidigt Sicherheit als <strong>notwendige, aber nicht hinreichende 
 
 In *Knowledge and the State of Nature* (1990) fragt Edward Craig nach der möglichen sozialen Funktion des Wissensbegriffs, statt zunächst nach notwendigen und hinreichenden Bedingungen zu suchen. In einem Gedankenexperiment über einen hypothetischen Naturzustand untersucht er, wie Menschen für Informationen auf andere angewiesen sein könnten. Craigs Hypothese zufolge hilft der Begriff „Wissen“, <strong>zuverlässige Informanten</strong> zu erkennen und weiterzuempfehlen. Wer zufällig richtig rät, bietet damit noch keine Gewähr für zuverlässige Auskünfte in anderen Fällen. Das ist eine philosophische Erklärung einer möglichen Funktion des Begriffs, keine belegte Geschichte seiner tatsächlichen Entstehung. [OUP-Buchbeschreibung](https://academic.oup.com/book/2660)
 
+## 5. Das Gettier-Problem im Zeitalter der KI: Können Sprachmodelle wissen?
+
+Sprachmodell-Ausgaben mit Gettier-Fällen zu vergleichen, ist eine Analogie und kein abschließendes Urteil darüber, ob Modelle Überzeugungen, Rechtfertigung oder Wissen haben. Eine richtige Antwort allein belegt nicht, dass ihre Grundlage zuverlässig ist.
+
+Experimente zeigen, dass Erklärungen in Form einer „Gedankenkette“ einflussreiche Faktoren für eine Antwort auslassen oder sie nachträglich plausibel begründen können. Wie zuverlässig solche Erklärungen sind, variiert je nach Aufgabe und Bedingungen ([Turpin et al., 2023](https://arxiv.org/abs/2305.04388); [Lanham et al., 2023](https://arxiv.org/abs/2307.13702)). Deshalb sollten Quellen und Belege geprüft, Antworten bei veränderter Fragestellung getestet und bei risikoreichen Anwendungen unabhängig kontrolliert und menschlich überwacht werden. Die Befunde sind auf bestimmte Aufgaben und Modelle begrenzt und entscheiden nicht, ob Maschinen wissen können.
+
 ## Fazit
 
 Gettiers Gegenbeispiele zeigen, dass gerechtfertigte wahre Überzeugung nicht für Wissen ausreicht. Welche zusätzlichen Bedingungen eine Wissensanalyse erfüllen muss, ist weiterhin umstritten; eine allgemein anerkannte Lösung gibt es nicht.
