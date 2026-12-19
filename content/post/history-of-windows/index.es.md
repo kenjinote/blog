@@ -46,7 +46,7 @@ Windows 95 sustituyó Program Manager y File Manager por conceptos que siguen vi
 
 ### Plug and Play y el paso a los 32 bits
 
-Plug and Play (PnP) permitió que el sistema detectara y configurara automáticamente el hardware conectado, simplificando mucho la instalación de periféricos. Al principio todavía surgían problemas, de ahí la broma «Plug and Pray». Windows 95 amplió la compatibilidad con 32 bits y ofreció multitarea preventiva para aplicaciones de 32 bits. También mantuvo la compatibilidad con aplicaciones de 16 bits, por lo que no todos los programas funcionaban con el mismo modelo de multitarea.
+Windows 95 amplió la compatibilidad con Plug and Play (PnP), cuyo objetivo era identificar los dispositivos compatibles, configurar sus recursos y cargar automáticamente los controladores disponibles. Esto facilitaba añadir periféricos compatibles, pero dependía de que hubiera hardware compatible y controladores adecuados. Windows 95 también amplió el soporte de 32 bits y ofreció multitarea preventiva a las aplicaciones de 32 bits. Mantuvo la compatibilidad con las de 16 bits, por lo que no todos los programas funcionaban del mismo modo.
 
 ### Conexión a Internet
 

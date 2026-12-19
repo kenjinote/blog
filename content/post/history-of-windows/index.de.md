@@ -46,7 +46,7 @@ Windows 95 ersetzte Programm- und Dateimanager durch Konzepte, die bis heute ver
 
 ### Plug and Play und der Wechsel zu 32 Bit
 
-Plug and Play (PnP) ließ das Betriebssystem angeschlossene Hardware automatisch erkennen und konfigurieren. Peripheriegeräte ließen sich dadurch viel einfacher hinzufügen. Da die Einrichtung anfangs trotzdem Probleme verursachte, entstand der Spottname „Plug and Pray“. Windows 95 baute außerdem die 32-Bit-Unterstützung aus und bot präemptives Multitasking für 32-Bit-Anwendungen. Die Kompatibilität mit 16-Bit-Anwendungen blieb jedoch erhalten, sodass nicht alle Programme nach demselben Multitasking-Modell liefen.
+Windows 95 erweiterte die Unterstützung für Plug and Play (PnP). Die Technik sollte kompatible Geräte erkennen, Ressourcen konfigurieren und verfügbare Treiber automatisch laden. Das erleichterte das Hinzufügen unterstützter Peripheriegeräte, setzte aber kompatible Hardware und passende Treiber voraus. Außerdem baute Windows 95 die 32-Bit-Unterstützung aus und bot 32-Bit-Anwendungen präemptives Multitasking. Die Kompatibilität mit 16-Bit-Anwendungen blieb erhalten, sodass nicht alle Programme nach demselben Modell liefen.
 
 ### Verbindung mit dem Internet
 

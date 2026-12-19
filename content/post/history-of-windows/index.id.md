@@ -46,7 +46,7 @@ Windows 95 menggantikan Program Manager dan File Manager dengan konsep yang masi
 
 ### Plug and Play dan peralihan ke 32 bit
 
-Plug and Play (PnP) memungkinkan sistem mendeteksi dan mengonfigurasi perangkat keras saat disambungkan, sehingga penambahan periferal jauh lebih mudah. Pada masa awal masih sering muncul masalah, sehingga muncul lelucon “Plug and Pray”. Windows 95 juga memperluas dukungan 32 bit dan menyediakan multitugas preemptif untuk aplikasi 32 bit. Kompatibilitas dengan aplikasi 16 bit tetap dipertahankan, jadi tidak semua program menggunakan model multitugas yang sama.
+Windows 95 memperluas dukungan Plug and Play (PnP), yang dirancang untuk mengenali perangkat yang kompatibel, mengatur sumber dayanya, dan memuat driver yang tersedia secara otomatis. Ini memudahkan pemasangan periferal yang didukung, tetapi memerlukan perangkat keras yang kompatibel dan driver yang sesuai. Windows 95 juga memperluas dukungan 32-bit dan menyediakan multitasking preemptif bagi aplikasi 32-bit. Kompatibilitas dengan aplikasi 16-bit tetap dipertahankan, sehingga tidak semua program berjalan dengan model yang sama.
 
 ### Koneksi ke internet
 

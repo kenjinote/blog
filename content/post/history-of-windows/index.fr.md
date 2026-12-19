@@ -46,7 +46,7 @@ Windows 95 a remplacé Program Manager et File Manager par des éléments encore
 
 ### Plug and Play et transition vers le 32 bits
 
-Plug and Play (PnP) permettait au système de détecter et de configurer automatiquement les périphériques connectés. Leur ajout est devenu beaucoup plus simple, même si les premiers réglages pouvaient être problématiques — d’où la plaisanterie « Plug and Pray ». Windows 95 a également élargi la prise en charge du 32 bits et proposé le multitâche préemptif pour les applications 32 bits. La compatibilité avec les applications 16 bits étant maintenue, tous les programmes ne suivaient pas le même modèle de multitâche.
+Windows 95 a étendu la prise en charge de Plug and Play (PnP), qui visait à détecter les appareils compatibles, à configurer leurs ressources et à charger automatiquement les pilotes disponibles. L’ajout de périphériques pris en charge s’en trouvait simplifié, mais dépendait de matériel compatible et de pilotes adaptés. Windows 95 a également renforcé la prise en charge du 32 bits et fourni le multitâche préemptif aux applications 32 bits. La compatibilité avec les applications 16 bits a été conservée : tous les programmes ne fonctionnaient donc pas selon le même modèle.
 
 ### Connexion à Internet
 
