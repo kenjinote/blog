@@ -53,9 +53,9 @@ With new financial resources, Google moved into areas beyond search. Its mission
 
 From the late 2000s into the 2010s, technology’s center of gravity moved rapidly from PCs to mobile devices. Apple’s 2007 announcement of the iPhone helped usher in the mobile internet era.
 
-Google had been preparing for this shift. In 2005, it quietly acquired Android, a startup developing a mobile operating system. In 2008, Google released Android as an open-source mobile operating system.
+From the late 2000s into the 2010s, smartphones became more common and internet services were increasingly used on mobile devices. Apple introduced the iPhone in January 2007; it was one prominent product in this shift.
 
-Apple built a closed ecosystem around its own hardware, while Google made Android available to device makers without a license fee. Manufacturers such as Samsung adopted it, and Android gained a leading share of the global smartphone market. Its reach also gave Google a strong way to bring Search, Maps, YouTube, and other services to mobile users.
+Google acquired Android Inc. in 2005. In 2007, Google and the Open Handset Alliance announced Android as an open mobile platform. Android’s source code was released in October 2008, and the first Android phone, the T-Mobile G1, went on sale.
 
 Google also announced its own web browser, Google Chrome, in 2008. Designed to be fast and lightweight and equipped with the V8 JavaScript engine, Chrome quickly gained share from Internet Explorer and became the world’s most widely used browser. Through the browser, search and services, and a mobile operating system, Google assembled a powerful platform spanning several layers of the internet.
 

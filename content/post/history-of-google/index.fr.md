@@ -53,9 +53,9 @@ Fort de ses nouvelles ressources, Google se lance dans des domaines autres que l
 
 De la fin des années 2000 aux années 2010, le centre de gravité des technologies passe rapidement des PC aux appareils mobiles. La présentation de l’iPhone par Apple en 2007 contribue à inaugurer l’ère de l’Internet mobile.
 
-Google avait anticipé ce changement. En 2005, l’entreprise rachète discrètement Android, une jeune société qui développe un système d’exploitation mobile. En 2008, elle lance Android en tant que système d’exploitation mobile open source.
+De la fin des années 2000 aux années 2010, les smartphones se sont répandus et les services Internet ont été de plus en plus utilisés sur des appareils mobiles. Apple a présenté l’iPhone en janvier 2007 ; il a été l’un des produits marquants de cette évolution.
 
-Apple bâtit un écosystème fermé autour de son propre matériel ; Google propose Android gratuitement aux fabricants. Samsung et d’autres constructeurs l’adoptent, et Android obtient une part importante du marché mondial des smartphones. Cette diffusion offre aussi à Google un canal puissant pour proposer Search, Maps, YouTube et ses autres services sur mobile.
+Google a acquis Android Inc. en 2005. En 2007, Google et l’Open Handset Alliance ont annoncé Android comme une plateforme mobile ouverte. Le code source d’Android a été publié en octobre 2008 et le premier téléphone Android, le T-Mobile G1, a été commercialisé ce même mois.
 
 La même année, Google présente son navigateur Web, Google Chrome. Rapide et léger, doté du moteur JavaScript V8, Chrome gagne rapidement du terrain sur Internet Explorer et devient le navigateur le plus utilisé au monde. Avec le navigateur, la recherche et les services, ainsi qu’un système d’exploitation mobile, Google construit une plateforme présente à plusieurs niveaux d’Internet.
 

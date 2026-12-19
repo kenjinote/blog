@@ -53,9 +53,9 @@ Google的故事始于1995年夏天的斯坦福大学校园。密歇根大学毕�
 
 从2000年代后期到2010年代，科技产业的重心迅速从PC转向移动设备。Apple于2007年发布iPhone，推动移动互联网时代到来。
 
-Google早已为这一转变做准备。2005年，公司悄然收购了开发移动操作系统的初创公司Android；2008年，Google将Android作为开源移动操作系统发布。
+从2000年代后期到2010年代，智能手机逐渐普及，互联网服务也越来越多地在移动设备上使用。Apple于2007年1月推出iPhone；它是这一转变中的代表性产品之一。
 
-Apple围绕自家硬件打造封闭生态，而Google则向设备制造商免费提供Android。三星等厂商采用了这一系统，使Android在全球智能手机市场占据重要份额。Android的普及也让Google能够持续在移动端提供搜索、Maps、YouTube等服务。
+Google于2005年收购了Android Inc.。2007年，Google与开放手机联盟（Open Handset Alliance）宣布推出Android开放移动平台。Android源代码于2008年10月公开，同月首款Android手机T-Mobile G1开始销售。
 
 同样在2008年，Google推出自有浏览器Chrome。它采用V8 JavaScript引擎，强调速度和轻量，迅速从Internet Explorer手中夺取份额，后来成为全球使用最广泛的浏览器。通过浏览器、搜索与服务以及移动操作系统，Google构建了覆盖互联网多个层面的强大平台。
 

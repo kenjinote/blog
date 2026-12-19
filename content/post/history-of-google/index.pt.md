@@ -53,9 +53,9 @@ Com mais recursos, o Google avançou para além das buscas. Sua missão era orga
 
 Do fim dos anos 2000 à década seguinte, o centro da tecnologia migrou rapidamente dos PCs para os dispositivos móveis. O anúncio do iPhone pela Apple, em 2007, ajudou a inaugurar a era da internet móvel.
 
-O Google se preparava para essa mudança. Em 2005, comprou discretamente a Android, uma startup que desenvolvia um sistema operacional móvel. Em 2008, lançou o Android como sistema móvel de código aberto.
+Do fim dos anos 2000 à década de 2010, os smartphones se popularizaram e os serviços de internet passaram a ser usados cada vez mais em dispositivos móveis. A Apple apresentou o iPhone em janeiro de 2007; ele foi um dos produtos marcantes dessa mudança.
 
-A Apple criou um ecossistema fechado em torno de seu próprio hardware; o Google ofereceu o Android sem cobrança de licença aos fabricantes. Empresas como a Samsung o adotaram e o sistema conquistou uma parcela expressiva do mercado mundial de smartphones. Sua ampla presença também permitiu ao Google oferecer Busca, Maps, YouTube e outros serviços em dispositivos móveis.
+O Google adquiriu a Android Inc. em 2005. Em 2007, o Google e a Open Handset Alliance anunciaram o Android como uma plataforma móvel aberta. O código-fonte do Android foi publicado em outubro de 2008, e o primeiro telefone Android, o T-Mobile G1, começou a ser vendido no mesmo mês.
 
 No mesmo ano, a empresa apresentou o navegador Google Chrome. Rápido, leve e equipado com o motor JavaScript V8, ele ganhou espaço sobre o Internet Explorer e se tornou o navegador mais usado no mundo. Com navegador, busca, serviços e um sistema operacional móvel, o Google construiu uma plataforma presente em várias camadas da internet.
 

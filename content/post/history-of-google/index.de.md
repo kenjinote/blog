@@ -53,9 +53,9 @@ Mit den neuen finanziellen Mitteln expandierte Google über die Suche hinaus. Di
 
 Vom Ende der 2000er-Jahre bis in die 2010er verlagerte sich der Schwerpunkt der Technologie rasch von PCs auf Mobilgeräte. Apples Vorstellung des iPhone im Jahr 2007 leitete das Zeitalter des mobilen Internets mit ein.
 
-Google hatte sich auf diesen Wandel vorbereitet. 2005 übernahm das Unternehmen unauffällig Android, ein Start-up, das ein mobiles Betriebssystem entwickelte. 2008 veröffentlichte Google Android als Open-Source-Betriebssystem für Mobilgeräte.
+Vom Ende der 2000er- bis in die 2010er-Jahre verbreiteten sich Smartphones, und Internetdienste wurden zunehmend auch mobil genutzt. Apple stellte das iPhone im Januar 2007 vor; es war eines der prägenden Produkte dieses Wandels.
 
-Apple baute ein geschlossenes Ökosystem rund um eigene Hardware; Google stellte Android den Geräteherstellern ohne Lizenzgebühr zur Verfügung. Hersteller wie Samsung setzten darauf, und Android erreichte einen großen Anteil am weltweiten Smartphone-Markt. Zugleich konnte Google so Suche, Maps, YouTube und weitere Dienste auf Mobilgeräten anbieten.
+Google übernahm Android Inc. im Jahr 2005. 2007 kündigten Google und die Open Handset Alliance Android als offene mobile Plattform an. Im Oktober 2008 wurde der Android-Quellcode veröffentlicht, und das erste Android-Smartphone, das T-Mobile G1, kam auf den Markt.
 
 Ebenfalls 2008 stellte Google den Webbrowser Google Chrome vor. Der schnelle, schlanke Browser mit der JavaScript-Engine V8 gewann rasch Marktanteile von Internet Explorer und wurde zum weltweit meistgenutzten Browser. Mit Browser, Suche und Diensten sowie einem mobilen Betriebssystem schuf Google eine leistungsstarke Plattform über mehrere Ebenen des Internets hinweg.
 

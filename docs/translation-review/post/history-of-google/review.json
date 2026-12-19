@@ -3,8 +3,8 @@
   "reviews": {
     "post/history-of-google/index.en.md": {
       "source": "post/history-of-google/index.md",
-      "sourceHash": "addc0afb34a1a1c49acf1274d9c59c5466a8240a2a94f79fe96608636587fb5d",
-      "translationHash": "e714691081aecdd3e23ad25c956b0302adf6f8923d0262990c7106f115743bc0",
+      "sourceHash": "bd4c1b0bc67bc54dfbadc2aabdaef227cf063fc72df16ddc27c64d6c4816ff0f",
+      "translationHash": "e653524ed1abfafe3791ab9a07fde48eac806fa61097887ae2189b38a11dc95e",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -12,7 +12,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the en edition against the Japanese source across the introduction, all seven numbered sections, and the conclusion. The former four-section summary was expanded to cover all nine source sections; checked the people, events, chronology, causal relationships, product descriptions, and takeaways. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification."
+          "note": "Compared the en edition against the Japanese source across the introduction, all seven numbered sections, and the conclusion. The former four-section summary was expanded to cover all nine source sections; checked the people, events, chronology, causal relationships, product descriptions, and takeaways. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification. On 2026-12-19, corrected the mobile-platform chronology: Apple introduced iPhone in January 2007; Google acquired Android Inc. in 2005; Google and the Open Handset Alliance announced Android in 2007; Android source code became public and the first T-Mobile G1 went on sale in October 2008. Replaced the claim that Google provided all Android software without a license fee with the distinction between modifiable AOSP code and separately licensable Google Play/GMS on compatible devices. Removed the unqualified global market-share claim and described service availability only for appropriately licensed devices. Checked these statements against Apple, Google, and Android Open Source Project primary sources."
         },
         "terminology": {
           "status": "checked",
@@ -31,7 +31,7 @@
           "note": "All six internal search-engine article links use the en route. The localized href appears in the article-only Hugo render, and the live destination returned HTTP 200."
         }
       },
-      "summary": "Completed an AI full-section comparison of the en edition with the Japanese source. Replaced the former four-section abbreviated summary with a translation covering all nine source sections, checked terminology and numeric details, and localized all six internal links. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification.",
+      "summary": "Completed an AI full-section comparison of the en edition with the Japanese source. Replaced the former four-section abbreviated summary with a translation covering all nine source sections, checked terminology and numeric details, and localized all six internal links. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification. On 2026-12-19, corrected the mobile-platform chronology: Apple introduced iPhone in January 2007; Google acquired Android Inc. in 2005; Google and the Open Handset Alliance announced Android in 2007; Android source code became public and the first T-Mobile G1 went on sale in October 2008. Replaced the claim that Google provided all Android software without a license fee with the distinction between modifiable AOSP code and separately licensable Google Play/GMS on compatible devices. Removed the unqualified global market-share claim and described service availability only for appropriately licensed devices. Checked these statements against Apple, Google, and Android Open Source Project primary sources.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "This review checks translation fidelity against the Japanese source; it does not comprehensively fact-check the source history claims, including market-share superlatives, advertising chronology, the YouTube acquisition characterization, or present-day competitive claims.",
@@ -55,13 +55,19 @@
         "Google, Try Bard and share your feedback (2023-03-21): https://blog.google/innovation-and-ai/products/try-bard/",
         "Google, Bard becomes Gemini (2024-02-08): https://blog.google/products-and-platforms/products/gemini/bard-gemini-advanced-app/",
         "Google, Generative AI in Search: Let Google do the searching for you (2024-05-14): https://blog.google/products-and-platforms/products/search/generative-ai-google-search-may-2024/",
-        "Google, Expanding AI Overviews and introducing AI Mode (2025-03-05): https://blog.google/products-and-platforms/products/search/ai-mode-search/"
+        "Google, Expanding AI Overviews and introducing AI Mode (2025-03-05): https://blog.google/products-and-platforms/products/search/ai-mode-search/",
+        "Apple Newsroom, Apple Reinvents the Phone with iPhone (2007-01-09): https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/",
+        "Google filing, Android platform history: https://services.google.com/fh/files/blogs/googlepetition.pdf#page=50",
+        "Google Developers Blog, Weekly Google Code Roundup: The Androids are openly social (2007-11-16): https://developers.googleblog.com/en/weekly-google-code-roundup-the-androids-are-openly-social/",
+        "Android Developers Blog, Android is now Open Source (2008-10-21): https://android-developers.googleblog.com/2008/10/android-is-now-open-source.html",
+        "Android Open Source Project, AOSP overview: https://source.android.com/docs/setup/about",
+        "Android Open Source Project, Architecture overview: https://source.android.com/docs/core/architecture"
       ]
     },
     "post/history-of-google/index.es.md": {
       "source": "post/history-of-google/index.md",
-      "sourceHash": "addc0afb34a1a1c49acf1274d9c59c5466a8240a2a94f79fe96608636587fb5d",
-      "translationHash": "b363150a48a44ae85fb901b93c3938cf921e9b257e5908028a67061cf2f1680e",
+      "sourceHash": "bd4c1b0bc67bc54dfbadc2aabdaef227cf063fc72df16ddc27c64d6c4816ff0f",
+      "translationHash": "033ceb5f33610ce5d15fbde836aec78fd3e6881e601aa633d21b30da080e31f3",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -69,7 +75,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the es edition against the Japanese source across the introduction, all seven numbered sections, and the conclusion. The former four-section summary was expanded to cover all nine source sections; checked the people, events, chronology, causal relationships, product descriptions, and takeaways. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification."
+          "note": "Compared the es edition against the Japanese source across the introduction, all seven numbered sections, and the conclusion. The former four-section summary was expanded to cover all nine source sections; checked the people, events, chronology, causal relationships, product descriptions, and takeaways. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification. On 2026-12-19, corrected the mobile-platform chronology: Apple introduced iPhone in January 2007; Google acquired Android Inc. in 2005; Google and the Open Handset Alliance announced Android in 2007; Android source code became public and the first T-Mobile G1 went on sale in October 2008. Replaced the claim that Google provided all Android software without a license fee with the distinction between modifiable AOSP code and separately licensable Google Play/GMS on compatible devices. Removed the unqualified global market-share claim and described service availability only for appropriately licensed devices. Checked these statements against Apple, Google, and Android Open Source Project primary sources."
         },
         "terminology": {
           "status": "checked",
@@ -88,7 +94,7 @@
           "note": "All six internal search-engine article links use the es route. The localized href appears in the article-only Hugo render, and the live destination returned HTTP 200."
         }
       },
-      "summary": "Completed an AI full-section comparison of the es edition with the Japanese source. Replaced the former four-section abbreviated summary with a translation covering all nine source sections, checked terminology and numeric details, and localized all six internal links. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification.",
+      "summary": "Completed an AI full-section comparison of the es edition with the Japanese source. Replaced the former four-section abbreviated summary with a translation covering all nine source sections, checked terminology and numeric details, and localized all six internal links. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification. On 2026-12-19, corrected the mobile-platform chronology: Apple introduced iPhone in January 2007; Google acquired Android Inc. in 2005; Google and the Open Handset Alliance announced Android in 2007; Android source code became public and the first T-Mobile G1 went on sale in October 2008. Replaced the claim that Google provided all Android software without a license fee with the distinction between modifiable AOSP code and separately licensable Google Play/GMS on compatible devices. Removed the unqualified global market-share claim and described service availability only for appropriately licensed devices. Checked these statements against Apple, Google, and Android Open Source Project primary sources.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "This review checks translation fidelity against the Japanese source; it does not comprehensively fact-check the source history claims, including market-share superlatives, advertising chronology, the YouTube acquisition characterization, or present-day competitive claims.",
@@ -112,13 +118,19 @@
         "Google, Try Bard and share your feedback (2023-03-21): https://blog.google/innovation-and-ai/products/try-bard/",
         "Google, Bard becomes Gemini (2024-02-08): https://blog.google/products-and-platforms/products/gemini/bard-gemini-advanced-app/",
         "Google, Generative AI in Search: Let Google do the searching for you (2024-05-14): https://blog.google/products-and-platforms/products/search/generative-ai-google-search-may-2024/",
-        "Google, Expanding AI Overviews and introducing AI Mode (2025-03-05): https://blog.google/products-and-platforms/products/search/ai-mode-search/"
+        "Google, Expanding AI Overviews and introducing AI Mode (2025-03-05): https://blog.google/products-and-platforms/products/search/ai-mode-search/",
+        "Apple Newsroom, Apple Reinvents the Phone with iPhone (2007-01-09): https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/",
+        "Google filing, Android platform history: https://services.google.com/fh/files/blogs/googlepetition.pdf#page=50",
+        "Google Developers Blog, Weekly Google Code Roundup: The Androids are openly social (2007-11-16): https://developers.googleblog.com/en/weekly-google-code-roundup-the-androids-are-openly-social/",
+        "Android Developers Blog, Android is now Open Source (2008-10-21): https://android-developers.googleblog.com/2008/10/android-is-now-open-source.html",
+        "Android Open Source Project, AOSP overview: https://source.android.com/docs/setup/about",
+        "Android Open Source Project, Architecture overview: https://source.android.com/docs/core/architecture"
       ]
     },
     "post/history-of-google/index.fr.md": {
       "source": "post/history-of-google/index.md",
-      "sourceHash": "addc0afb34a1a1c49acf1274d9c59c5466a8240a2a94f79fe96608636587fb5d",
-      "translationHash": "7f0c07f188b34092d36a8ea35ff2cdba0fa11870dbeddc96b43785cf219ff29b",
+      "sourceHash": "bd4c1b0bc67bc54dfbadc2aabdaef227cf063fc72df16ddc27c64d6c4816ff0f",
+      "translationHash": "c11dcc09c78c6bd83281f3940ffed831f05892d38511e3833bab1b0ff05276d5",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -126,7 +138,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the fr edition against the Japanese source across the introduction, all seven numbered sections, and the conclusion. The former four-section summary was expanded to cover all nine source sections; checked the people, events, chronology, causal relationships, product descriptions, and takeaways. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification."
+          "note": "Compared the fr edition against the Japanese source across the introduction, all seven numbered sections, and the conclusion. The former four-section summary was expanded to cover all nine source sections; checked the people, events, chronology, causal relationships, product descriptions, and takeaways. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification. On 2026-12-19, corrected the mobile-platform chronology: Apple introduced iPhone in January 2007; Google acquired Android Inc. in 2005; Google and the Open Handset Alliance announced Android in 2007; Android source code became public and the first T-Mobile G1 went on sale in October 2008. Replaced the claim that Google provided all Android software without a license fee with the distinction between modifiable AOSP code and separately licensable Google Play/GMS on compatible devices. Removed the unqualified global market-share claim and described service availability only for appropriately licensed devices. Checked these statements against Apple, Google, and Android Open Source Project primary sources."
         },
         "terminology": {
           "status": "checked",
@@ -145,7 +157,7 @@
           "note": "All six internal search-engine article links use the fr route. The localized href appears in the article-only Hugo render, and the live destination returned HTTP 200."
         }
       },
-      "summary": "Completed an AI full-section comparison of the fr edition with the Japanese source. Replaced the former four-section abbreviated summary with a translation covering all nine source sections, checked terminology and numeric details, and localized all six internal links. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification.",
+      "summary": "Completed an AI full-section comparison of the fr edition with the Japanese source. Replaced the former four-section abbreviated summary with a translation covering all nine source sections, checked terminology and numeric details, and localized all six internal links. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification. On 2026-12-19, corrected the mobile-platform chronology: Apple introduced iPhone in January 2007; Google acquired Android Inc. in 2005; Google and the Open Handset Alliance announced Android in 2007; Android source code became public and the first T-Mobile G1 went on sale in October 2008. Replaced the claim that Google provided all Android software without a license fee with the distinction between modifiable AOSP code and separately licensable Google Play/GMS on compatible devices. Removed the unqualified global market-share claim and described service availability only for appropriately licensed devices. Checked these statements against Apple, Google, and Android Open Source Project primary sources.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "This review checks translation fidelity against the Japanese source; it does not comprehensively fact-check the source history claims, including market-share superlatives, advertising chronology, the YouTube acquisition characterization, or present-day competitive claims.",
@@ -169,13 +181,19 @@
         "Google, Try Bard and share your feedback (2023-03-21): https://blog.google/innovation-and-ai/products/try-bard/",
         "Google, Bard becomes Gemini (2024-02-08): https://blog.google/products-and-platforms/products/gemini/bard-gemini-advanced-app/",
         "Google, Generative AI in Search: Let Google do the searching for you (2024-05-14): https://blog.google/products-and-platforms/products/search/generative-ai-google-search-may-2024/",
-        "Google, Expanding AI Overviews and introducing AI Mode (2025-03-05): https://blog.google/products-and-platforms/products/search/ai-mode-search/"
+        "Google, Expanding AI Overviews and introducing AI Mode (2025-03-05): https://blog.google/products-and-platforms/products/search/ai-mode-search/",
+        "Apple Newsroom, Apple Reinvents the Phone with iPhone (2007-01-09): https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/",
+        "Google filing, Android platform history: https://services.google.com/fh/files/blogs/googlepetition.pdf#page=50",
+        "Google Developers Blog, Weekly Google Code Roundup: The Androids are openly social (2007-11-16): https://developers.googleblog.com/en/weekly-google-code-roundup-the-androids-are-openly-social/",
+        "Android Developers Blog, Android is now Open Source (2008-10-21): https://android-developers.googleblog.com/2008/10/android-is-now-open-source.html",
+        "Android Open Source Project, AOSP overview: https://source.android.com/docs/setup/about",
+        "Android Open Source Project, Architecture overview: https://source.android.com/docs/core/architecture"
       ]
     },
     "post/history-of-google/index.de.md": {
       "source": "post/history-of-google/index.md",
-      "sourceHash": "addc0afb34a1a1c49acf1274d9c59c5466a8240a2a94f79fe96608636587fb5d",
-      "translationHash": "820e1b767d9225e3cd3011481410795159cc3367e916f4fbd90bf473ef994b29",
+      "sourceHash": "bd4c1b0bc67bc54dfbadc2aabdaef227cf063fc72df16ddc27c64d6c4816ff0f",
+      "translationHash": "7263dc765994a2730c83316d6a90d5cdc86417e69b35c3457a9861684742caf8",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -183,7 +201,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the de edition against the Japanese source across the introduction, all seven numbered sections, and the conclusion. The former four-section summary was expanded to cover all nine source sections; checked the people, events, chronology, causal relationships, product descriptions, and takeaways. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification."
+          "note": "Compared the de edition against the Japanese source across the introduction, all seven numbered sections, and the conclusion. The former four-section summary was expanded to cover all nine source sections; checked the people, events, chronology, causal relationships, product descriptions, and takeaways. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification. On 2026-12-19, corrected the mobile-platform chronology: Apple introduced iPhone in January 2007; Google acquired Android Inc. in 2005; Google and the Open Handset Alliance announced Android in 2007; Android source code became public and the first T-Mobile G1 went on sale in October 2008. Replaced the claim that Google provided all Android software without a license fee with the distinction between modifiable AOSP code and separately licensable Google Play/GMS on compatible devices. Removed the unqualified global market-share claim and described service availability only for appropriately licensed devices. Checked these statements against Apple, Google, and Android Open Source Project primary sources."
         },
         "terminology": {
           "status": "checked",
@@ -202,7 +220,7 @@
           "note": "All six internal search-engine article links use the de route. The localized href appears in the article-only Hugo render, and the live destination returned HTTP 200."
         }
       },
-      "summary": "Completed an AI full-section comparison of the de edition with the Japanese source. Replaced the former four-section abbreviated summary with a translation covering all nine source sections, checked terminology and numeric details, and localized all six internal links. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification.",
+      "summary": "Completed an AI full-section comparison of the de edition with the Japanese source. Replaced the former four-section abbreviated summary with a translation covering all nine source sections, checked terminology and numeric details, and localized all six internal links. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification. On 2026-12-19, corrected the mobile-platform chronology: Apple introduced iPhone in January 2007; Google acquired Android Inc. in 2005; Google and the Open Handset Alliance announced Android in 2007; Android source code became public and the first T-Mobile G1 went on sale in October 2008. Replaced the claim that Google provided all Android software without a license fee with the distinction between modifiable AOSP code and separately licensable Google Play/GMS on compatible devices. Removed the unqualified global market-share claim and described service availability only for appropriately licensed devices. Checked these statements against Apple, Google, and Android Open Source Project primary sources.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "This review checks translation fidelity against the Japanese source; it does not comprehensively fact-check the source history claims, including market-share superlatives, advertising chronology, the YouTube acquisition characterization, or present-day competitive claims.",
@@ -226,13 +244,19 @@
         "Google, Try Bard and share your feedback (2023-03-21): https://blog.google/innovation-and-ai/products/try-bard/",
         "Google, Bard becomes Gemini (2024-02-08): https://blog.google/products-and-platforms/products/gemini/bard-gemini-advanced-app/",
         "Google, Generative AI in Search: Let Google do the searching for you (2024-05-14): https://blog.google/products-and-platforms/products/search/generative-ai-google-search-may-2024/",
-        "Google, Expanding AI Overviews and introducing AI Mode (2025-03-05): https://blog.google/products-and-platforms/products/search/ai-mode-search/"
+        "Google, Expanding AI Overviews and introducing AI Mode (2025-03-05): https://blog.google/products-and-platforms/products/search/ai-mode-search/",
+        "Apple Newsroom, Apple Reinvents the Phone with iPhone (2007-01-09): https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/",
+        "Google filing, Android platform history: https://services.google.com/fh/files/blogs/googlepetition.pdf#page=50",
+        "Google Developers Blog, Weekly Google Code Roundup: The Androids are openly social (2007-11-16): https://developers.googleblog.com/en/weekly-google-code-roundup-the-androids-are-openly-social/",
+        "Android Developers Blog, Android is now Open Source (2008-10-21): https://android-developers.googleblog.com/2008/10/android-is-now-open-source.html",
+        "Android Open Source Project, AOSP overview: https://source.android.com/docs/setup/about",
+        "Android Open Source Project, Architecture overview: https://source.android.com/docs/core/architecture"
       ]
     },
     "post/history-of-google/index.pt.md": {
       "source": "post/history-of-google/index.md",
-      "sourceHash": "addc0afb34a1a1c49acf1274d9c59c5466a8240a2a94f79fe96608636587fb5d",
-      "translationHash": "6083c093651f1e101c5afdbd2bbfbe48fe6942527f15100773d2f5d5e6eb0ba7",
+      "sourceHash": "bd4c1b0bc67bc54dfbadc2aabdaef227cf063fc72df16ddc27c64d6c4816ff0f",
+      "translationHash": "37233188fba4d2f64b7efae783addd8fc407421c5f78109f945d6970b465d916",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -240,7 +264,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the pt edition against the Japanese source across the introduction, all seven numbered sections, and the conclusion. The former four-section summary was expanded to cover all nine source sections; checked the people, events, chronology, causal relationships, product descriptions, and takeaways. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification."
+          "note": "Compared the pt edition against the Japanese source across the introduction, all seven numbered sections, and the conclusion. The former four-section summary was expanded to cover all nine source sections; checked the people, events, chronology, causal relationships, product descriptions, and takeaways. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification. On 2026-12-19, corrected the mobile-platform chronology: Apple introduced iPhone in January 2007; Google acquired Android Inc. in 2005; Google and the Open Handset Alliance announced Android in 2007; Android source code became public and the first T-Mobile G1 went on sale in October 2008. Replaced the claim that Google provided all Android software without a license fee with the distinction between modifiable AOSP code and separately licensable Google Play/GMS on compatible devices. Removed the unqualified global market-share claim and described service availability only for appropriately licensed devices. Checked these statements against Apple, Google, and Android Open Source Project primary sources."
         },
         "terminology": {
           "status": "checked",
@@ -259,7 +283,7 @@
           "note": "All six internal search-engine article links use the pt route. The localized href appears in the article-only Hugo render, and the live destination returned HTTP 200."
         }
       },
-      "summary": "Completed an AI full-section comparison of the pt edition with the Japanese source. Replaced the former four-section abbreviated summary with a translation covering all nine source sections, checked terminology and numeric details, and localized all six internal links. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification.",
+      "summary": "Completed an AI full-section comparison of the pt edition with the Japanese source. Replaced the former four-section abbreviated summary with a translation covering all nine source sections, checked terminology and numeric details, and localized all six internal links. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification. On 2026-12-19, corrected the mobile-platform chronology: Apple introduced iPhone in January 2007; Google acquired Android Inc. in 2005; Google and the Open Handset Alliance announced Android in 2007; Android source code became public and the first T-Mobile G1 went on sale in October 2008. Replaced the claim that Google provided all Android software without a license fee with the distinction between modifiable AOSP code and separately licensable Google Play/GMS on compatible devices. Removed the unqualified global market-share claim and described service availability only for appropriately licensed devices. Checked these statements against Apple, Google, and Android Open Source Project primary sources.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "This review checks translation fidelity against the Japanese source; it does not comprehensively fact-check the source history claims, including market-share superlatives, advertising chronology, the YouTube acquisition characterization, or present-day competitive claims.",
@@ -283,13 +307,19 @@
         "Google, Try Bard and share your feedback (2023-03-21): https://blog.google/innovation-and-ai/products/try-bard/",
         "Google, Bard becomes Gemini (2024-02-08): https://blog.google/products-and-platforms/products/gemini/bard-gemini-advanced-app/",
         "Google, Generative AI in Search: Let Google do the searching for you (2024-05-14): https://blog.google/products-and-platforms/products/search/generative-ai-google-search-may-2024/",
-        "Google, Expanding AI Overviews and introducing AI Mode (2025-03-05): https://blog.google/products-and-platforms/products/search/ai-mode-search/"
+        "Google, Expanding AI Overviews and introducing AI Mode (2025-03-05): https://blog.google/products-and-platforms/products/search/ai-mode-search/",
+        "Apple Newsroom, Apple Reinvents the Phone with iPhone (2007-01-09): https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/",
+        "Google filing, Android platform history: https://services.google.com/fh/files/blogs/googlepetition.pdf#page=50",
+        "Google Developers Blog, Weekly Google Code Roundup: The Androids are openly social (2007-11-16): https://developers.googleblog.com/en/weekly-google-code-roundup-the-androids-are-openly-social/",
+        "Android Developers Blog, Android is now Open Source (2008-10-21): https://android-developers.googleblog.com/2008/10/android-is-now-open-source.html",
+        "Android Open Source Project, AOSP overview: https://source.android.com/docs/setup/about",
+        "Android Open Source Project, Architecture overview: https://source.android.com/docs/core/architecture"
       ]
     },
     "post/history-of-google/index.ru.md": {
       "source": "post/history-of-google/index.md",
-      "sourceHash": "addc0afb34a1a1c49acf1274d9c59c5466a8240a2a94f79fe96608636587fb5d",
-      "translationHash": "c2a66fa4751313871a970cc2a14fdb3ace63976f62873c89a59482d4ca3e73ce",
+      "sourceHash": "bd4c1b0bc67bc54dfbadc2aabdaef227cf063fc72df16ddc27c64d6c4816ff0f",
+      "translationHash": "cda99c0cee7e2409a7d251f2188203f655fb7b2087de85d6db1c237ab95c548c",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -297,7 +327,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the ru edition against the Japanese source across the introduction, all seven numbered sections, and the conclusion. The former four-section summary was expanded to cover all nine source sections; checked the people, events, chronology, causal relationships, product descriptions, and takeaways. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification."
+          "note": "Compared the ru edition against the Japanese source across the introduction, all seven numbered sections, and the conclusion. The former four-section summary was expanded to cover all nine source sections; checked the people, events, chronology, causal relationships, product descriptions, and takeaways. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification. On 2026-12-19, corrected the mobile-platform chronology: Apple introduced iPhone in January 2007; Google acquired Android Inc. in 2005; Google and the Open Handset Alliance announced Android in 2007; Android source code became public and the first T-Mobile G1 went on sale in October 2008. Replaced the claim that Google provided all Android software without a license fee with the distinction between modifiable AOSP code and separately licensable Google Play/GMS on compatible devices. Removed the unqualified global market-share claim and described service availability only for appropriately licensed devices. Checked these statements against Apple, Google, and Android Open Source Project primary sources."
         },
         "terminology": {
           "status": "checked",
@@ -316,7 +346,7 @@
           "note": "All six internal search-engine article links use the ru route. The localized href appears in the article-only Hugo render, and the live destination returned HTTP 200."
         }
       },
-      "summary": "Completed an AI full-section comparison of the ru edition with the Japanese source. Replaced the former four-section abbreviated summary with a translation covering all nine source sections, checked terminology and numeric details, and localized all six internal links. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification.",
+      "summary": "Completed an AI full-section comparison of the ru edition with the Japanese source. Replaced the former four-section abbreviated summary with a translation covering all nine source sections, checked terminology and numeric details, and localized all six internal links. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification. On 2026-12-19, corrected the mobile-platform chronology: Apple introduced iPhone in January 2007; Google acquired Android Inc. in 2005; Google and the Open Handset Alliance announced Android in 2007; Android source code became public and the first T-Mobile G1 went on sale in October 2008. Replaced the claim that Google provided all Android software without a license fee with the distinction between modifiable AOSP code and separately licensable Google Play/GMS on compatible devices. Removed the unqualified global market-share claim and described service availability only for appropriately licensed devices. Checked these statements against Apple, Google, and Android Open Source Project primary sources.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "This review checks translation fidelity against the Japanese source; it does not comprehensively fact-check the source history claims, including market-share superlatives, advertising chronology, the YouTube acquisition characterization, or present-day competitive claims.",
@@ -340,13 +370,19 @@
         "Google, Try Bard and share your feedback (2023-03-21): https://blog.google/innovation-and-ai/products/try-bard/",
         "Google, Bard becomes Gemini (2024-02-08): https://blog.google/products-and-platforms/products/gemini/bard-gemini-advanced-app/",
         "Google, Generative AI in Search: Let Google do the searching for you (2024-05-14): https://blog.google/products-and-platforms/products/search/generative-ai-google-search-may-2024/",
-        "Google, Expanding AI Overviews and introducing AI Mode (2025-03-05): https://blog.google/products-and-platforms/products/search/ai-mode-search/"
+        "Google, Expanding AI Overviews and introducing AI Mode (2025-03-05): https://blog.google/products-and-platforms/products/search/ai-mode-search/",
+        "Apple Newsroom, Apple Reinvents the Phone with iPhone (2007-01-09): https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/",
+        "Google filing, Android platform history: https://services.google.com/fh/files/blogs/googlepetition.pdf#page=50",
+        "Google Developers Blog, Weekly Google Code Roundup: The Androids are openly social (2007-11-16): https://developers.googleblog.com/en/weekly-google-code-roundup-the-androids-are-openly-social/",
+        "Android Developers Blog, Android is now Open Source (2008-10-21): https://android-developers.googleblog.com/2008/10/android-is-now-open-source.html",
+        "Android Open Source Project, AOSP overview: https://source.android.com/docs/setup/about",
+        "Android Open Source Project, Architecture overview: https://source.android.com/docs/core/architecture"
       ]
     },
     "post/history-of-google/index.id.md": {
       "source": "post/history-of-google/index.md",
-      "sourceHash": "addc0afb34a1a1c49acf1274d9c59c5466a8240a2a94f79fe96608636587fb5d",
-      "translationHash": "9e204e64035dd24b2f240c93c82a598df393e708881909e7e6c1806d971ef0f5",
+      "sourceHash": "bd4c1b0bc67bc54dfbadc2aabdaef227cf063fc72df16ddc27c64d6c4816ff0f",
+      "translationHash": "1e32fc2da86d724fb10371eaf60967ec6db8dfd86334ad76afdf2d2ec44528fd",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -354,7 +390,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the id edition against the Japanese source across the introduction, all seven numbered sections, and the conclusion. The former four-section summary was expanded to cover all nine source sections; checked the people, events, chronology, causal relationships, product descriptions, and takeaways. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification."
+          "note": "Compared the id edition against the Japanese source across the introduction, all seven numbered sections, and the conclusion. The former four-section summary was expanded to cover all nine source sections; checked the people, events, chronology, causal relationships, product descriptions, and takeaways. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification. On 2026-12-19, corrected the mobile-platform chronology: Apple introduced iPhone in January 2007; Google acquired Android Inc. in 2005; Google and the Open Handset Alliance announced Android in 2007; Android source code became public and the first T-Mobile G1 went on sale in October 2008. Replaced the claim that Google provided all Android software without a license fee with the distinction between modifiable AOSP code and separately licensable Google Play/GMS on compatible devices. Removed the unqualified global market-share claim and described service availability only for appropriately licensed devices. Checked these statements against Apple, Google, and Android Open Source Project primary sources."
         },
         "terminology": {
           "status": "checked",
@@ -373,7 +409,7 @@
           "note": "All six internal search-engine article links use the id route. The localized href appears in the article-only Hugo render, and the live destination returned HTTP 200."
         }
       },
-      "summary": "Completed an AI full-section comparison of the id edition with the Japanese source. Replaced the former four-section abbreviated summary with a translation covering all nine source sections, checked terminology and numeric details, and localized all six internal links. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification.",
+      "summary": "Completed an AI full-section comparison of the id edition with the Japanese source. Replaced the former four-section abbreviated summary with a translation covering all nine source sections, checked terminology and numeric details, and localized all six internal links. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification. On 2026-12-19, corrected the mobile-platform chronology: Apple introduced iPhone in January 2007; Google acquired Android Inc. in 2005; Google and the Open Handset Alliance announced Android in 2007; Android source code became public and the first T-Mobile G1 went on sale in October 2008. Replaced the claim that Google provided all Android software without a license fee with the distinction between modifiable AOSP code and separately licensable Google Play/GMS on compatible devices. Removed the unqualified global market-share claim and described service availability only for appropriately licensed devices. Checked these statements against Apple, Google, and Android Open Source Project primary sources.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "This review checks translation fidelity against the Japanese source; it does not comprehensively fact-check the source history claims, including market-share superlatives, advertising chronology, the YouTube acquisition characterization, or present-day competitive claims.",
@@ -397,13 +433,19 @@
         "Google, Try Bard and share your feedback (2023-03-21): https://blog.google/innovation-and-ai/products/try-bard/",
         "Google, Bard becomes Gemini (2024-02-08): https://blog.google/products-and-platforms/products/gemini/bard-gemini-advanced-app/",
         "Google, Generative AI in Search: Let Google do the searching for you (2024-05-14): https://blog.google/products-and-platforms/products/search/generative-ai-google-search-may-2024/",
-        "Google, Expanding AI Overviews and introducing AI Mode (2025-03-05): https://blog.google/products-and-platforms/products/search/ai-mode-search/"
+        "Google, Expanding AI Overviews and introducing AI Mode (2025-03-05): https://blog.google/products-and-platforms/products/search/ai-mode-search/",
+        "Apple Newsroom, Apple Reinvents the Phone with iPhone (2007-01-09): https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/",
+        "Google filing, Android platform history: https://services.google.com/fh/files/blogs/googlepetition.pdf#page=50",
+        "Google Developers Blog, Weekly Google Code Roundup: The Androids are openly social (2007-11-16): https://developers.googleblog.com/en/weekly-google-code-roundup-the-androids-are-openly-social/",
+        "Android Developers Blog, Android is now Open Source (2008-10-21): https://android-developers.googleblog.com/2008/10/android-is-now-open-source.html",
+        "Android Open Source Project, AOSP overview: https://source.android.com/docs/setup/about",
+        "Android Open Source Project, Architecture overview: https://source.android.com/docs/core/architecture"
       ]
     },
     "post/history-of-google/index.hi.md": {
       "source": "post/history-of-google/index.md",
-      "sourceHash": "addc0afb34a1a1c49acf1274d9c59c5466a8240a2a94f79fe96608636587fb5d",
-      "translationHash": "46b83166f9a929b3b8d250410f8dc627b02a75aba0eda6af4da212871badbde0",
+      "sourceHash": "bd4c1b0bc67bc54dfbadc2aabdaef227cf063fc72df16ddc27c64d6c4816ff0f",
+      "translationHash": "6e46d9e6d4cfba9815da18258401fefd1dec1c330b67feb5bbaa61716e051b60",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -411,7 +453,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the hi edition against the Japanese source across the introduction, all seven numbered sections, and the conclusion. The former four-section summary was expanded to cover all nine source sections; checked the people, events, chronology, causal relationships, product descriptions, and takeaways. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification."
+          "note": "Compared the hi edition against the Japanese source across the introduction, all seven numbered sections, and the conclusion. The former four-section summary was expanded to cover all nine source sections; checked the people, events, chronology, causal relationships, product descriptions, and takeaways. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification. On 2026-12-19, corrected the mobile-platform chronology: Apple introduced iPhone in January 2007; Google acquired Android Inc. in 2005; Google and the Open Handset Alliance announced Android in 2007; Android source code became public and the first T-Mobile G1 went on sale in October 2008. Replaced the claim that Google provided all Android software without a license fee with the distinction between modifiable AOSP code and separately licensable Google Play/GMS on compatible devices. Removed the unqualified global market-share claim and described service availability only for appropriately licensed devices. Checked these statements against Apple, Google, and Android Open Source Project primary sources."
         },
         "terminology": {
           "status": "checked",
@@ -430,7 +472,7 @@
           "note": "All six internal search-engine article links use the hi route. The localized href appears in the article-only Hugo render, and the live destination returned HTTP 200."
         }
       },
-      "summary": "Completed an AI full-section comparison of the hi edition with the Japanese source. Replaced the former four-section abbreviated summary with a translation covering all nine source sections, checked terminology and numeric details, and localized all six internal links. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification.",
+      "summary": "Completed an AI full-section comparison of the hi edition with the Japanese source. Replaced the former four-section abbreviated summary with a translation covering all nine source sections, checked terminology and numeric details, and localized all six internal links. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification. On 2026-12-19, corrected the mobile-platform chronology: Apple introduced iPhone in January 2007; Google acquired Android Inc. in 2005; Google and the Open Handset Alliance announced Android in 2007; Android source code became public and the first T-Mobile G1 went on sale in October 2008. Replaced the claim that Google provided all Android software without a license fee with the distinction between modifiable AOSP code and separately licensable Google Play/GMS on compatible devices. Removed the unqualified global market-share claim and described service availability only for appropriately licensed devices. Checked these statements against Apple, Google, and Android Open Source Project primary sources.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "This review checks translation fidelity against the Japanese source; it does not comprehensively fact-check the source history claims, including market-share superlatives, advertising chronology, the YouTube acquisition characterization, or present-day competitive claims.",
@@ -454,13 +496,19 @@
         "Google, Try Bard and share your feedback (2023-03-21): https://blog.google/innovation-and-ai/products/try-bard/",
         "Google, Bard becomes Gemini (2024-02-08): https://blog.google/products-and-platforms/products/gemini/bard-gemini-advanced-app/",
         "Google, Generative AI in Search: Let Google do the searching for you (2024-05-14): https://blog.google/products-and-platforms/products/search/generative-ai-google-search-may-2024/",
-        "Google, Expanding AI Overviews and introducing AI Mode (2025-03-05): https://blog.google/products-and-platforms/products/search/ai-mode-search/"
+        "Google, Expanding AI Overviews and introducing AI Mode (2025-03-05): https://blog.google/products-and-platforms/products/search/ai-mode-search/",
+        "Apple Newsroom, Apple Reinvents the Phone with iPhone (2007-01-09): https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/",
+        "Google filing, Android platform history: https://services.google.com/fh/files/blogs/googlepetition.pdf#page=50",
+        "Google Developers Blog, Weekly Google Code Roundup: The Androids are openly social (2007-11-16): https://developers.googleblog.com/en/weekly-google-code-roundup-the-androids-are-openly-social/",
+        "Android Developers Blog, Android is now Open Source (2008-10-21): https://android-developers.googleblog.com/2008/10/android-is-now-open-source.html",
+        "Android Open Source Project, AOSP overview: https://source.android.com/docs/setup/about",
+        "Android Open Source Project, Architecture overview: https://source.android.com/docs/core/architecture"
       ]
     },
     "post/history-of-google/index.ar.md": {
       "source": "post/history-of-google/index.md",
-      "sourceHash": "addc0afb34a1a1c49acf1274d9c59c5466a8240a2a94f79fe96608636587fb5d",
-      "translationHash": "7f3044bebe396ee724cf26aaa0b9a9919dfdc4f12d88c6e5fd09c9e95151cb81",
+      "sourceHash": "bd4c1b0bc67bc54dfbadc2aabdaef227cf063fc72df16ddc27c64d6c4816ff0f",
+      "translationHash": "c21b1675f52bebd4f1b557b79a25d268cd3d88cd3485688808f20b1696ef2259",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -468,7 +516,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the ar edition against the Japanese source across the introduction, all seven numbered sections, and the conclusion. The former four-section summary was expanded to cover all nine source sections; checked the people, events, chronology, causal relationships, product descriptions, and takeaways. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification."
+          "note": "Compared the ar edition against the Japanese source across the introduction, all seven numbered sections, and the conclusion. The former four-section summary was expanded to cover all nine source sections; checked the people, events, chronology, causal relationships, product descriptions, and takeaways. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification. On 2026-12-19, corrected the mobile-platform chronology: Apple introduced iPhone in January 2007; Google acquired Android Inc. in 2005; Google and the Open Handset Alliance announced Android in 2007; Android source code became public and the first T-Mobile G1 went on sale in October 2008. Replaced the claim that Google provided all Android software without a license fee with the distinction between modifiable AOSP code and separately licensable Google Play/GMS on compatible devices. Removed the unqualified global market-share claim and described service availability only for appropriately licensed devices. Checked these statements against Apple, Google, and Android Open Source Project primary sources."
         },
         "terminology": {
           "status": "checked",
@@ -487,7 +535,7 @@
           "note": "All six internal search-engine article links use the ar route. The localized href appears in the article-only Hugo render, and the live destination returned HTTP 200."
         }
       },
-      "summary": "Completed an AI full-section comparison of the ar edition with the Japanese source. Replaced the former four-section abbreviated summary with a translation covering all nine source sections, checked terminology and numeric details, and localized all six internal links. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification.",
+      "summary": "Completed an AI full-section comparison of the ar edition with the Japanese source. Replaced the former four-section abbreviated summary with a translation covering all nine source sections, checked terminology and numeric details, and localized all six internal links. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification. On 2026-12-19, corrected the mobile-platform chronology: Apple introduced iPhone in January 2007; Google acquired Android Inc. in 2005; Google and the Open Handset Alliance announced Android in 2007; Android source code became public and the first T-Mobile G1 went on sale in October 2008. Replaced the claim that Google provided all Android software without a license fee with the distinction between modifiable AOSP code and separately licensable Google Play/GMS on compatible devices. Removed the unqualified global market-share claim and described service availability only for appropriately licensed devices. Checked these statements against Apple, Google, and Android Open Source Project primary sources.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "This review checks translation fidelity against the Japanese source; it does not comprehensively fact-check the source history claims, including market-share superlatives, advertising chronology, the YouTube acquisition characterization, or present-day competitive claims.",
@@ -511,13 +559,19 @@
         "Google, Try Bard and share your feedback (2023-03-21): https://blog.google/innovation-and-ai/products/try-bard/",
         "Google, Bard becomes Gemini (2024-02-08): https://blog.google/products-and-platforms/products/gemini/bard-gemini-advanced-app/",
         "Google, Generative AI in Search: Let Google do the searching for you (2024-05-14): https://blog.google/products-and-platforms/products/search/generative-ai-google-search-may-2024/",
-        "Google, Expanding AI Overviews and introducing AI Mode (2025-03-05): https://blog.google/products-and-platforms/products/search/ai-mode-search/"
+        "Google, Expanding AI Overviews and introducing AI Mode (2025-03-05): https://blog.google/products-and-platforms/products/search/ai-mode-search/",
+        "Apple Newsroom, Apple Reinvents the Phone with iPhone (2007-01-09): https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/",
+        "Google filing, Android platform history: https://services.google.com/fh/files/blogs/googlepetition.pdf#page=50",
+        "Google Developers Blog, Weekly Google Code Roundup: The Androids are openly social (2007-11-16): https://developers.googleblog.com/en/weekly-google-code-roundup-the-androids-are-openly-social/",
+        "Android Developers Blog, Android is now Open Source (2008-10-21): https://android-developers.googleblog.com/2008/10/android-is-now-open-source.html",
+        "Android Open Source Project, AOSP overview: https://source.android.com/docs/setup/about",
+        "Android Open Source Project, Architecture overview: https://source.android.com/docs/core/architecture"
       ]
     },
     "post/history-of-google/index.ko.md": {
       "source": "post/history-of-google/index.md",
-      "sourceHash": "addc0afb34a1a1c49acf1274d9c59c5466a8240a2a94f79fe96608636587fb5d",
-      "translationHash": "b653f2b686cebd6eb204cdb1b81232f3f8a20de051fd66e0df7aa9f37d078ec5",
+      "sourceHash": "bd4c1b0bc67bc54dfbadc2aabdaef227cf063fc72df16ddc27c64d6c4816ff0f",
+      "translationHash": "de7738ae57dc1602a9918abd52dfe733d023a9ca61841d3cb687c40e219cb932",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -525,7 +579,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the ko edition against the Japanese source across the introduction, all seven numbered sections, and the conclusion. The former four-section summary was expanded to cover all nine source sections; checked the people, events, chronology, causal relationships, product descriptions, and takeaways. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification."
+          "note": "Compared the ko edition against the Japanese source across the introduction, all seven numbered sections, and the conclusion. The former four-section summary was expanded to cover all nine source sections; checked the people, events, chronology, causal relationships, product descriptions, and takeaways. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification. On 2026-12-19, corrected the mobile-platform chronology: Apple introduced iPhone in January 2007; Google acquired Android Inc. in 2005; Google and the Open Handset Alliance announced Android in 2007; Android source code became public and the first T-Mobile G1 went on sale in October 2008. Replaced the claim that Google provided all Android software without a license fee with the distinction between modifiable AOSP code and separately licensable Google Play/GMS on compatible devices. Removed the unqualified global market-share claim and described service availability only for appropriately licensed devices. Checked these statements against Apple, Google, and Android Open Source Project primary sources."
         },
         "terminology": {
           "status": "checked",
@@ -544,7 +598,7 @@
           "note": "All six internal search-engine article links use the ko route. The localized href appears in the article-only Hugo render, and the live destination returned HTTP 200."
         }
       },
-      "summary": "Completed an AI full-section comparison of the ko edition with the Japanese source. Replaced the former four-section abbreviated summary with a translation covering all nine source sections, checked terminology and numeric details, and localized all six internal links. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification.",
+      "summary": "Completed an AI full-section comparison of the ko edition with the Japanese source. Replaced the former four-section abbreviated summary with a translation covering all nine source sections, checked terminology and numeric details, and localized all six internal links. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification. On 2026-12-19, corrected the mobile-platform chronology: Apple introduced iPhone in January 2007; Google acquired Android Inc. in 2005; Google and the Open Handset Alliance announced Android in 2007; Android source code became public and the first T-Mobile G1 went on sale in October 2008. Replaced the claim that Google provided all Android software without a license fee with the distinction between modifiable AOSP code and separately licensable Google Play/GMS on compatible devices. Removed the unqualified global market-share claim and described service availability only for appropriately licensed devices. Checked these statements against Apple, Google, and Android Open Source Project primary sources.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "This review checks translation fidelity against the Japanese source; it does not comprehensively fact-check the source history claims, including market-share superlatives, advertising chronology, the YouTube acquisition characterization, or present-day competitive claims.",
@@ -568,13 +622,19 @@
         "Google, Try Bard and share your feedback (2023-03-21): https://blog.google/innovation-and-ai/products/try-bard/",
         "Google, Bard becomes Gemini (2024-02-08): https://blog.google/products-and-platforms/products/gemini/bard-gemini-advanced-app/",
         "Google, Generative AI in Search: Let Google do the searching for you (2024-05-14): https://blog.google/products-and-platforms/products/search/generative-ai-google-search-may-2024/",
-        "Google, Expanding AI Overviews and introducing AI Mode (2025-03-05): https://blog.google/products-and-platforms/products/search/ai-mode-search/"
+        "Google, Expanding AI Overviews and introducing AI Mode (2025-03-05): https://blog.google/products-and-platforms/products/search/ai-mode-search/",
+        "Apple Newsroom, Apple Reinvents the Phone with iPhone (2007-01-09): https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/",
+        "Google filing, Android platform history: https://services.google.com/fh/files/blogs/googlepetition.pdf#page=50",
+        "Google Developers Blog, Weekly Google Code Roundup: The Androids are openly social (2007-11-16): https://developers.googleblog.com/en/weekly-google-code-roundup-the-androids-are-openly-social/",
+        "Android Developers Blog, Android is now Open Source (2008-10-21): https://android-developers.googleblog.com/2008/10/android-is-now-open-source.html",
+        "Android Open Source Project, AOSP overview: https://source.android.com/docs/setup/about",
+        "Android Open Source Project, Architecture overview: https://source.android.com/docs/core/architecture"
       ]
     },
     "post/history-of-google/index.zh-cn.md": {
       "source": "post/history-of-google/index.md",
-      "sourceHash": "addc0afb34a1a1c49acf1274d9c59c5466a8240a2a94f79fe96608636587fb5d",
-      "translationHash": "378bfdb1015307df47509055aa518143802e843b9ea0524a7c0d8c5706ba33a8",
+      "sourceHash": "bd4c1b0bc67bc54dfbadc2aabdaef227cf063fc72df16ddc27c64d6c4816ff0f",
+      "translationHash": "d42adecac4b654aa33da2ecef4c7194abe41a27b1eb808969c96fe8eaaedbad4",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -582,7 +642,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the zh-cn edition against the Japanese source across the introduction, all seven numbered sections, and the conclusion. The former four-section summary was expanded to cover all nine source sections; checked the people, events, chronology, causal relationships, product descriptions, and takeaways. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification."
+          "note": "Compared the zh-cn edition against the Japanese source across the introduction, all seven numbered sections, and the conclusion. The former four-section summary was expanded to cover all nine source sections; checked the people, events, chronology, causal relationships, product descriptions, and takeaways. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification. On 2026-12-19, corrected the mobile-platform chronology: Apple introduced iPhone in January 2007; Google acquired Android Inc. in 2005; Google and the Open Handset Alliance announced Android in 2007; Android source code became public and the first T-Mobile G1 went on sale in October 2008. Replaced the claim that Google provided all Android software without a license fee with the distinction between modifiable AOSP code and separately licensable Google Play/GMS on compatible devices. Removed the unqualified global market-share claim and described service availability only for appropriately licensed devices. Checked these statements against Apple, Google, and Android Open Source Project primary sources."
         },
         "terminology": {
           "status": "checked",
@@ -601,7 +661,7 @@
           "note": "All six internal search-engine article links use the zh-cn route. The localized href appears in the article-only Hugo render, and the live destination returned HTTP 200."
         }
       },
-      "summary": "Completed an AI full-section comparison of the zh-cn edition with the Japanese source. Replaced the former four-section abbreviated summary with a translation covering all nine source sections, checked terminology and numeric details, and localized all six internal links. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification.",
+      "summary": "Completed an AI full-section comparison of the zh-cn edition with the Japanese source. Replaced the former four-section abbreviated summary with a translation covering all nine source sections, checked terminology and numeric details, and localized all six internal links. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification. On 2026-12-19, corrected the mobile-platform chronology: Apple introduced iPhone in January 2007; Google acquired Android Inc. in 2005; Google and the Open Handset Alliance announced Android in 2007; Android source code became public and the first T-Mobile G1 went on sale in October 2008. Replaced the claim that Google provided all Android software without a license fee with the distinction between modifiable AOSP code and separately licensable Google Play/GMS on compatible devices. Removed the unqualified global market-share claim and described service availability only for appropriately licensed devices. Checked these statements against Apple, Google, and Android Open Source Project primary sources.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "This review checks translation fidelity against the Japanese source; it does not comprehensively fact-check the source history claims, including market-share superlatives, advertising chronology, the YouTube acquisition characterization, or present-day competitive claims.",
@@ -625,13 +685,19 @@
         "Google, Try Bard and share your feedback (2023-03-21): https://blog.google/innovation-and-ai/products/try-bard/",
         "Google, Bard becomes Gemini (2024-02-08): https://blog.google/products-and-platforms/products/gemini/bard-gemini-advanced-app/",
         "Google, Generative AI in Search: Let Google do the searching for you (2024-05-14): https://blog.google/products-and-platforms/products/search/generative-ai-google-search-may-2024/",
-        "Google, Expanding AI Overviews and introducing AI Mode (2025-03-05): https://blog.google/products-and-platforms/products/search/ai-mode-search/"
+        "Google, Expanding AI Overviews and introducing AI Mode (2025-03-05): https://blog.google/products-and-platforms/products/search/ai-mode-search/",
+        "Apple Newsroom, Apple Reinvents the Phone with iPhone (2007-01-09): https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/",
+        "Google filing, Android platform history: https://services.google.com/fh/files/blogs/googlepetition.pdf#page=50",
+        "Google Developers Blog, Weekly Google Code Roundup: The Androids are openly social (2007-11-16): https://developers.googleblog.com/en/weekly-google-code-roundup-the-androids-are-openly-social/",
+        "Android Developers Blog, Android is now Open Source (2008-10-21): https://android-developers.googleblog.com/2008/10/android-is-now-open-source.html",
+        "Android Open Source Project, AOSP overview: https://source.android.com/docs/setup/about",
+        "Android Open Source Project, Architecture overview: https://source.android.com/docs/core/architecture"
       ]
     },
     "post/history-of-google/index.zh-tw.md": {
       "source": "post/history-of-google/index.md",
-      "sourceHash": "addc0afb34a1a1c49acf1274d9c59c5466a8240a2a94f79fe96608636587fb5d",
-      "translationHash": "0a6dc60aef618634c7736c0c0c7bd8fc50efadcd7fa4d4803cfc4f32b2093b5a",
+      "sourceHash": "bd4c1b0bc67bc54dfbadc2aabdaef227cf063fc72df16ddc27c64d6c4816ff0f",
+      "translationHash": "a38467e2523d149d0718986c0561a9fba667e60b613883a531af326bea9208c4",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -639,7 +705,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the zh-tw edition against the Japanese source across the introduction, all seven numbered sections, and the conclusion. The former four-section summary was expanded to cover all nine source sections; checked the people, events, chronology, causal relationships, product descriptions, and takeaways. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification."
+          "note": "Compared the zh-tw edition against the Japanese source across the introduction, all seven numbered sections, and the conclusion. The former four-section summary was expanded to cover all nine source sections; checked the people, events, chronology, causal relationships, product descriptions, and takeaways. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification. On 2026-12-19, corrected the mobile-platform chronology: Apple introduced iPhone in January 2007; Google acquired Android Inc. in 2005; Google and the Open Handset Alliance announced Android in 2007; Android source code became public and the first T-Mobile G1 went on sale in October 2008. Replaced the claim that Google provided all Android software without a license fee with the distinction between modifiable AOSP code and separately licensable Google Play/GMS on compatible devices. Removed the unqualified global market-share claim and described service availability only for appropriately licensed devices. Checked these statements against Apple, Google, and Android Open Source Project primary sources."
         },
         "terminology": {
           "status": "checked",
@@ -658,7 +724,7 @@
           "note": "All six internal search-engine article links use the zh-tw route. The localized href appears in the article-only Hugo render, and the live destination returned HTTP 200."
         }
       },
-      "summary": "Completed an AI full-section comparison of the zh-tw edition with the Japanese source. Replaced the former four-section abbreviated summary with a translation covering all nine source sections, checked terminology and numeric details, and localized all six internal links. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification.",
+      "summary": "Completed an AI full-section comparison of the zh-tw edition with the Japanese source. Replaced the former four-section abbreviated summary with a translation covering all nine source sections, checked terminology and numeric details, and localized all six internal links. On 2026-12-19, revised section 7 to distinguish the 2017 Transformer paper and its machine-translation evaluation from later model development; removed the unsupported claim that OpenAI was first to commercialize Google’s invention and the unsubstantiated “code red” narrative. Checked ChatGPT’s 2022 research-preview release and GPT-3.5 basis against OpenAI, Bard’s 2023 announcement and U.S./U.K. rollout and its 2024 renaming against Google, and Google’s 2024 AI Overviews and 2025 AI Mode announcements. Replaced claims of universal, completed product integration with dated rollout wording and regional qualification. On 2026-12-19, corrected the mobile-platform chronology: Apple introduced iPhone in January 2007; Google acquired Android Inc. in 2005; Google and the Open Handset Alliance announced Android in 2007; Android source code became public and the first T-Mobile G1 went on sale in October 2008. Replaced the claim that Google provided all Android software without a license fee with the distinction between modifiable AOSP code and separately licensable Google Play/GMS on compatible devices. Removed the unqualified global market-share claim and described service availability only for appropriately licensed devices. Checked these statements against Apple, Google, and Android Open Source Project primary sources.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "This review checks translation fidelity against the Japanese source; it does not comprehensively fact-check the source history claims, including market-share superlatives, advertising chronology, the YouTube acquisition characterization, or present-day competitive claims.",
@@ -682,7 +748,13 @@
         "Google, Try Bard and share your feedback (2023-03-21): https://blog.google/innovation-and-ai/products/try-bard/",
         "Google, Bard becomes Gemini (2024-02-08): https://blog.google/products-and-platforms/products/gemini/bard-gemini-advanced-app/",
         "Google, Generative AI in Search: Let Google do the searching for you (2024-05-14): https://blog.google/products-and-platforms/products/search/generative-ai-google-search-may-2024/",
-        "Google, Expanding AI Overviews and introducing AI Mode (2025-03-05): https://blog.google/products-and-platforms/products/search/ai-mode-search/"
+        "Google, Expanding AI Overviews and introducing AI Mode (2025-03-05): https://blog.google/products-and-platforms/products/search/ai-mode-search/",
+        "Apple Newsroom, Apple Reinvents the Phone with iPhone (2007-01-09): https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/",
+        "Google filing, Android platform history: https://services.google.com/fh/files/blogs/googlepetition.pdf#page=50",
+        "Google Developers Blog, Weekly Google Code Roundup: The Androids are openly social (2007-11-16): https://developers.googleblog.com/en/weekly-google-code-roundup-the-androids-are-openly-social/",
+        "Android Developers Blog, Android is now Open Source (2008-10-21): https://android-developers.googleblog.com/2008/10/android-is-now-open-source.html",
+        "Android Open Source Project, AOSP overview: https://source.android.com/docs/setup/about",
+        "Android Open Source Project, Architecture overview: https://source.android.com/docs/core/architecture"
       ]
     }
   }

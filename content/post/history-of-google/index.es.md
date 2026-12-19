@@ -53,9 +53,9 @@ Con nuevos recursos, Google se expandió más allá de las búsquedas. Su misió
 
 Desde finales de los años 2000 hasta la década siguiente, el centro de la tecnología pasó rápidamente de los PC a los dispositivos móviles. La presentación del iPhone por Apple en 2007 contribuyó a inaugurar la era del Internet móvil.
 
-Google se había preparado para ese cambio. En 2005 compró discretamente Android, una startup que desarrollaba un sistema operativo móvil. En 2008 lanzó Android como sistema operativo móvil de código abierto.
+Desde finales de los años 2000 hasta la década de 2010 se extendieron los teléfonos inteligentes y el uso de servicios de Internet en dispositivos móviles. Apple presentó el iPhone en enero de 2007; fue uno de los productos destacados de este cambio.
 
-Apple construyó un ecosistema cerrado alrededor de su propio hardware, mientras que Google ofreció Android sin coste de licencia a los fabricantes. Empresas como Samsung lo adoptaron y Android obtuvo una cuota destacada en el mercado mundial de teléfonos inteligentes. Su alcance también permitió a Google ofrecer Search, Maps, YouTube y otros servicios a los usuarios móviles.
+Google adquirió Android Inc. en 2005. En 2007, Google y la Open Handset Alliance anunciaron Android como una plataforma móvil abierta. El código fuente de Android se publicó en octubre de 2008 y ese mismo mes salió a la venta el primer teléfono Android, el T-Mobile G1.
 
 Ese mismo año Google presentó su navegador web, Google Chrome. Diseñado para ser rápido y ligero y equipado con el motor JavaScript V8, Chrome ganó cuota rápidamente frente a Internet Explorer y se convirtió en el navegador más usado del mundo. Con el navegador, las búsquedas y los servicios, y un sistema operativo móvil, Google construyó una plataforma que abarcaba varias capas de Internet.
 

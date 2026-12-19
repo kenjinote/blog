@@ -53,9 +53,9 @@ Dengan sumber daya baru, Google merambah bidang selain pencarian. Misinya adalah
 
 Sejak akhir 2000-an hingga 2010-an, pusat perkembangan teknologi bergeser cepat dari PC ke perangkat seluler. Pengumuman iPhone oleh Apple pada 2007 turut membuka era internet seluler.
 
-Google telah bersiap menghadapi perubahan ini. Pada 2005, perusahaan diam-diam mengakuisisi Android, startup yang mengembangkan sistem operasi seluler. Pada 2008, Google merilis Android sebagai sistem operasi seluler sumber terbuka.
+Sejak akhir 2000-an hingga 2010-an, ponsel pintar semakin umum dan layanan internet makin banyak digunakan melalui perangkat seluler. Apple memperkenalkan iPhone pada Januari 2007; produk itu menjadi salah satu penanda perubahan tersebut.
 
-Apple membangun ekosistem tertutup di sekitar perangkat kerasnya sendiri, sedangkan Google menawarkan Android tanpa biaya lisensi kepada produsen. Samsung dan berbagai produsen lain mengadopsinya, sehingga Android meraih pangsa besar di pasar ponsel cerdas dunia. Penyebarannya juga memberi Google jalur untuk menghadirkan Penelusuran, Maps, YouTube, dan layanan lain di perangkat seluler.
+Google mengakuisisi Android Inc. pada 2005. Pada 2007, Google dan Open Handset Alliance mengumumkan Android sebagai platform seluler terbuka. Kode sumber Android dirilis pada Oktober 2008, dan ponsel Android pertama, T-Mobile G1, mulai dijual pada bulan yang sama.
 
 Pada tahun yang sama Google memperkenalkan peramban Google Chrome. Dirancang ringan dan cepat serta dilengkapi mesin JavaScript V8, Chrome segera merebut pangsa dari Internet Explorer dan menjadi peramban paling banyak digunakan di dunia. Dengan peramban, pencarian dan layanan, serta sistem operasi seluler, Google membangun platform kuat di berbagai lapisan internet.
 

@@ -53,9 +53,9 @@ Google 的故事始於 1995 年夏天的史丹佛大學校園。密西根大學�
 
 從 2000 年代後期到 2010 年代，科技產業重心迅速從 PC 轉向行動裝置。Apple 於 2007 年發表 iPhone，推動行動網際網路時代到來。
 
-Google 已為這項轉變做準備。2005 年，公司低調收購開發行動作業系統的新創公司 Android；2008 年，Google 以開放原始碼行動作業系統的形式推出 Android。
+從 2000 年代後期到 2010 年代，智慧型手機逐漸普及，網際網路服務也愈來愈常在行動裝置上使用。Apple 於 2007 年 1 月推出 iPhone；它是這項轉變中的代表性產品之一。
 
-Apple 圍繞自家硬體打造封閉生態系，Google 則不收授權費，將 Android 提供給裝置製造商。Samsung 等廠商採用後，Android 在全球智慧型手機市場取得重要市占。其廣泛普及也讓 Google 能在行動裝置上提供搜尋、Maps、YouTube 等服務。
+Google 於 2005 年收購 Android Inc.。2007 年，Google 與開放手持裝置聯盟（Open Handset Alliance）宣布推出 Android 開放行動平台。Android 原始碼於 2008 年 10 月公開，同月首款 Android 手機 T-Mobile G1 開始販售。
 
 同年，Google 發表自有網頁瀏覽器 Chrome。Chrome 採用 V8 JavaScript 引擎，強調速度與輕量，迅速從 Internet Explorer 手中搶下市占，並成為全球最常使用的瀏覽器。透過瀏覽器、搜尋與服務，以及行動作業系統，Google 建立了橫跨網際網路多個層面的強大平台。
 
