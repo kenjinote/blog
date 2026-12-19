@@ -40,7 +40,8 @@
     "Section 1 Korean follow-up: removed the stray Japanese “における” from the modal-definition sentence and checked the corrected P₀ description in the rendered page.",
     "Section 1 source-citation follow-up across all 13 editions: checked the Spinoza Letter 58 stone analogy and causal-determinism modal definition against the Japanese source; linked a full English translation of Letter 58 and the SEP Causal Determinism entry. A Hugo 0.139 isolated slice generated all 13 article pages, and both localized anchors were verified in each page.",
     "Section 6 link parity across English and the other 11 editions: added the missing SEP overview of moral responsibility alongside Caruso’s chapter citation; checked the revised localized anchor text and destination.",
-    "Section 6 heading alignment: removed the unsupported Laplace-demon and criminal-justice-reform wording from the 11 localized headings; corrected Chinese Markdown link punctuation and verified all 12 translations link to the same four references as Japanese."
+    "Section 6 heading alignment: removed the unsupported Laplace-demon and criminal-justice-reform wording from the 11 localized headings; corrected Chinese Markdown link punctuation and verified all 12 translations link to the same four references as Japanese.",
+    "Section 6 full conclusion pass across Japanese and all 12 translations: restored the closing distinction between causal explanation of human action and the normative question of social response; checked meaning, terminology, and the four shared references."
   ],
   "pending": [
     "Complete line-by-line meaning and terminology review of the remaining portions of sections 1–3 and 5–6 across all editions; audit all remaining equations, diagrams, and links.",
@@ -69,17 +70,17 @@
     "index.zh-cn.md": "4f0669ce9e75a36a4ccd0cbc3911aa66b73cc715777544e7a3658eab95b4c347",
     "index.zh-tw.md": "739adc17f7b61626af8b5385dc6bd7f5ab6bc59d038e071560ac19ca2cdedb43",
     "en": "311579f20340cd04fabb96a1c229b6993866abb25a851ae9f6ec3f0c41c2b7f7",
-    "ar": "30e3d613b257fcafbcafe5ecac97e2a8959fb3f396e2577ab3b3191e21b3da4e",
-    "de": "bff729f7d3de84e258a327ca3db6097d839bc1f81709577797a04918aaf3409b",
-    "es": "ba23fec70c97f5181b30c93859356e68088f97f80e087a95491b92d387088fab",
-    "fr": "c7b7bd65709cd42189d4058601d4ad926587d6912da20ba9f30608028d715a66",
-    "hi": "67aa8fef589803332e3e92fce4f1e1d55735e1375c1d52940a8c7f763b9cd8f2",
-    "id": "615f11f29f8141589c1ee0b8d1c1899b5123eea59d16403cb5102b993438fb13",
-    "ko": "1f67d37b51d89118101d871f16e2aa2bdf300599a659cc2ec870102a507bd049",
-    "pt": "edb726764b72e29ce0cbab3274c55dc4c79646b84a2072439a4654c4da497d2b",
-    "ru": "a7c0204dbd6ac68a639d6eea85502e8c0b20c61571ad8a89f794c6542a647e54",
-    "zh-cn": "ceccb1c24e556a48c786cf099eea98036144c0d6669482b875135a99896a0fb6",
-    "zh-tw": "e19087b6399e73052c5cccea57a8cd0ae36cab862a82d62b0af52f73bb93c7cc"
+    "ar": "3e603da98318d55493978b60d90e046eb4a9afa124c2e09f088b08ce751ecd95",
+    "de": "42b2e8d761127db8c271445af76c410f2488bb464590612d2ece0440ca8889dc",
+    "es": "e10e6d20e8c5d2e70c812cee88c2261e1b252626f981adfc861e51e7af0b742f",
+    "fr": "8d11229badc805e5d185b50e1f38b381e12f4444e23b3070fa47d31a04f35a5a",
+    "hi": "94f95bb1ba3e7a23c0bea41dd51e5e6e9e932cf0564d5f2d912a2e4f156c529b",
+    "id": "cb87f2331f5a61c833b6be344d86b53ea793e012cee8b5423765cd9c02da6c2b",
+    "ko": "73636d15657cddaa04f3a4990ebcde5dee81aebda8f0a0d79e3e2f609d7255df",
+    "pt": "1c33be489a9f4e2d96178bd674af9f01240e122fae72a0e19b86ceba5bcdb137",
+    "ru": "260374eb40006b382c8c45916a0dfa47f5e8e04c792657d0d9c5ed904943c74c",
+    "zh-cn": "b0baa5eead35f51cf5adf78d6994e96aa8f4f51e042429c329d263ac40012bfd",
+    "zh-tw": "a12e01e8ea19d8ba67d946da94923cc306f6ea987d81733ba1ac93d1d6e252b3"
   },
   "buildVerification": {
     "date": "2026-12-19",
