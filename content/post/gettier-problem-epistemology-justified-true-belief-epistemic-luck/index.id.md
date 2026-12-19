@@ -94,6 +94,10 @@ Pritchard membela keamanan sebagai syarat yang <strong>perlu, tetapi tidak cukup
 - <strong>Model AAA Ernest Sosa</strong>: Pengetahuan ibarat memanah: harus tepat (Accurate), terampil (Adroit), dan pas (Apt) — keberhasilan harus berasal dari kebajikan intelektual sang agen, bukan dorongan angin kebetulan.
 - <strong>Model Bahasa Besar (LLM)</strong>: Perbandingan dengan Gettier adalah analogi, bukan diagnosis umum atas semua model bahasa: jawaban yang benar saja tidak membuktikan bahwa sistem memiliki pengetahuan atau dasar jawabannya dapat diandalkan.
 
+### Penjelasan Genealogis Edward Craig tentang Konsep Pengetahuan
+
+Dalam *Knowledge and the State of Nature* (1990), Edward Craig menelaah kemungkinan fungsi sosial konsep pengetahuan, alih-alih langsung mencari syarat perlu dan cukup. Melalui eksperimen pikiran tentang keadaan alamiah yang hipotetis, ia mengkaji bagaimana orang mungkin bergantung pada orang lain untuk memperoleh informasi. Menurut hipotesisnya, konsep “mengetahui” membantu mengenali dan merekomendasikan <strong>pemberi informasi yang dapat diandalkan</strong>. Jawaban yang kebetulan benar tidak menjamin seseorang akan dapat diandalkan dalam kasus lain. Ini adalah penjelasan filosofis tentang kemungkinan fungsi konsep tersebut, bukan catatan sejarah yang terbukti tentang asal-usulnya. [Deskripsi buku dari OUP](https://academic.oup.com/book/2660)
+
 ## Kesimpulan
 
 Contoh tandingan Gettier menunjukkan bahwa keyakinan benar yang dibenarkan belum cukup untuk menjadi pengetahuan. Para filsuf masih memperdebatkan syarat tambahan apa yang diperlukan; belum ada satu jawaban yang diterima secara umum.

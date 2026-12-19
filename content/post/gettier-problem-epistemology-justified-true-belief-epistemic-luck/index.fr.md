@@ -98,6 +98,10 @@ Pritchard défend la sûreté comme une condition <strong>nécessaire, mais non 
 - <strong>Le modèle AAA d'Ernest Sosa</strong> : Dans le modèle de Sosa, le savoir est illustré par un tir à l’arc : *précis* (Accurate), *compétent* (Adroit), et surtout *approprié* (Apt) – le succès doit découler du talent du tireur et non d'une bourrasque de vent bienveillante. C’est une réponse de l’épistémologie des vertus, pas une solution universellement admise.
 - <strong>Les grands modèles de langage (LLM)</strong> : La comparaison avec Gettier est une analogie, et non un diagnostic général des modèles de langage : une réponse correcte ne prouve à elle seule ni que le système possède un savoir ni que son fondement est fiable.
 
+### L’explication généalogique d’Edward Craig
+
+Dans *Knowledge and the State of Nature* (1990), Edward Craig examine la fonction sociale que pourrait avoir le concept de connaissance, au lieu de commencer par rechercher des conditions nécessaires et suffisantes. Au moyen d’une expérience de pensée sur un état de nature hypothétique, il étudie la dépendance des personnes envers autrui pour obtenir des informations. Selon son hypothèse, le concept de « connaissance » aide à reconnaître et à recommander des <strong>informateurs fiables</strong>. Avoir raison par hasard ne garantit pas qu’une personne fournira des informations fiables dans d’autres cas. Il s’agit d’une explication philosophique d’une fonction possible du concept, et non d’une histoire attestée de son origine réelle. [Notice du livre chez OUP](https://academic.oup.com/book/2660)
+
 ## Conclusion
 
 Les contre-exemples de Gettier montrent qu’une croyance vraie et justifiée ne suffit pas à constituer un savoir. Les conditions supplémentaires qu’une analyse du savoir devrait exiger restent débattues, sans solution unanimement admise.

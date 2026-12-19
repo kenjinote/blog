@@ -96,6 +96,10 @@ Pritchard verteidigt Sicherheit als <strong>notwendige, aber nicht hinreichende 
 - <strong>Ernest Sosas AAA-Modell</strong>: Wahres Wissen ist wie ein meisterhafter Bogenschuss: nicht nur *treffend* (Accurate) und *gekonnt* (Adroit), sondern *adäquat* (Apt) – der Treffer muss dem eigenen Können geschuldet sein, nicht einer Windböe oder einer plötzlichen Änderung der Windrichtung. Das ist eine Antwort innerhalb der Tugenderkenntnistheorie, kein allgemein akzeptierter Abschluss der Debatte.
 - <strong>Große Sprachmodelle (LLMs)</strong>: Der Gettier-Vergleich ist eine Analogie, keine Diagnose aller Sprachmodelle: Eine richtige Antwort allein zeigt weder, ob das System Wissen besitzt, noch ob die Grundlage zuverlässig ist.
 
+### Edward Craigs genealogischer Ansatz zum Wissensbegriff
+
+In *Knowledge and the State of Nature* (1990) fragt Edward Craig nach der möglichen sozialen Funktion des Wissensbegriffs, statt zunächst nach notwendigen und hinreichenden Bedingungen zu suchen. In einem Gedankenexperiment über einen hypothetischen Naturzustand untersucht er, wie Menschen für Informationen auf andere angewiesen sein könnten. Craigs Hypothese zufolge hilft der Begriff „Wissen“, <strong>zuverlässige Informanten</strong> zu erkennen und weiterzuempfehlen. Wer zufällig richtig rät, bietet damit noch keine Gewähr für zuverlässige Auskünfte in anderen Fällen. Das ist eine philosophische Erklärung einer möglichen Funktion des Begriffs, keine belegte Geschichte seiner tatsächlichen Entstehung. [OUP-Buchbeschreibung](https://academic.oup.com/book/2660)
+
 ## Fazit
 
 Gettiers Gegenbeispiele zeigen, dass gerechtfertigte wahre Überzeugung nicht für Wissen ausreicht. Welche zusätzlichen Bedingungen eine Wissensanalyse erfüllen muss, ist weiterhin umstritten; eine allgemein anerkannte Lösung gibt es nicht.

@@ -99,6 +99,10 @@ Pritchard defiende la seguridad como condición <strong>necesaria, pero no sufic
 - <strong>El modelo AAA de Ernest Sosa</strong>: En el modelo de Sosa, el conocimiento se representa mediante un disparo de arco: certero (Accurate), diestro (Adroit) y oportuno (Apt), donde el éxito se atribuye a la competencia y virtud del agente, no a una ráfaga de viento favorable. Es una respuesta desde la epistemología de las virtudes, no una solución universalmente aceptada.
 - <strong>Modelos masivos de lenguaje (LLM)</strong>: La comparación con Gettier es una analogía, no un diagnóstico general de los modelos de lenguaje: una respuesta correcta por sí sola no demuestra que el sistema tenga conocimiento ni que su fundamento sea fiable.
 
+### La explicación genealógica de Edward Craig
+
+En *Knowledge and the State of Nature* (1990), Edward Craig pregunta qué función social podría cumplir el concepto de conocimiento, en lugar de partir de la búsqueda de condiciones necesarias y suficientes. Mediante un experimento mental sobre un estado de naturaleza hipotético, examina cómo las personas podrían depender de otras para obtener información. Según su hipótesis, el concepto de «conocimiento» ayuda a identificar y recomendar <strong>informantes fiables</strong>. Acertar por casualidad no garantiza que alguien ofrezca información fiable en otros casos. Es una explicación filosófica de una posible función del concepto, no una historia demostrada de su origen real. [Descripción del libro por OUP](https://academic.oup.com/book/2660)
+
 ## Conclusión
 
 Los contraejemplos de Gettier muestran que la creencia verdadera justificada no basta para el conocimiento. Qué condiciones adicionales requiere una explicación del conocimiento sigue siendo objeto de debate; no existe una solución universalmente aceptada.

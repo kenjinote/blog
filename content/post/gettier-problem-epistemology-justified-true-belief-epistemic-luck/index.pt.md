@@ -94,6 +94,10 @@ Pritchard defende a segurança como condição <strong>necessária, mas não suf
 - <strong>O modelo AAA de Ernest Sosa</strong>: O conhecimento assemelha-se ao tiro com arco: deve ser preciso (Accurate), hábil (Adroit) e, sobretudo, apropriado (Apt) — a vitória deve provir da virtude do agente, não do acaso.
 - <strong>Modelos de linguagem (LLM)</strong>: A comparação com Gettier é uma analogia, não um diagnóstico geral dos modelos de linguagem: uma resposta correta, por si só, não prova que o sistema tenha conhecimento nem que sua base seja confiável.
 
+### A explicação genealógica de Edward Craig
+
+Em *Knowledge and the State of Nature* (1990), Edward Craig investiga a possível função social do conceito de conhecimento, em vez de começar pela busca de condições necessárias e suficientes. Por meio de um experimento mental sobre um estado de natureza hipotético, examina como as pessoas poderiam depender umas das outras para obter informações. Segundo sua hipótese, o conceito de “conhecer” ajuda a identificar e recomendar <strong>informantes confiáveis</strong>. Acertar por acaso não garante que alguém forneça informações confiáveis em outros casos. Trata-se de uma explicação filosófica de uma possível função do conceito, não de uma história comprovada de sua origem real. [Descrição do livro pela OUP](https://academic.oup.com/book/2660)
+
 ## Conclusão
 
 Os contraexemplos de Gettier mostram que a crença verdadeira justificada não basta para constituir conhecimento. Quais condições adicionais uma análise do conhecimento deve exigir continua em debate; não há uma solução universalmente aceita.

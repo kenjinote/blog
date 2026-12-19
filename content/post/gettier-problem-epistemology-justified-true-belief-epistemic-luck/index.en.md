@@ -330,8 +330,7 @@ On Sosa’s account, knowledge is <strong>apt belief</strong>: true belief whose
 
 ### 4.2 Edward Craig’s Genealogical Account of the Concept of Knowledge
 
-In 1990, British philosopher <strong>Edward Craig</strong> published a revolutionary book titled *Knowledge and the State of Nature*. Craig proposed abandoning the traditional search for necessary and sufficient conditions:
-Craig’s project is genealogical: rather than begin with necessary and sufficient conditions, he asks what social needs the concept of knowledge might serve.
+In 1990, British philosopher <strong>Edward Craig</strong> published *Knowledge and the State of Nature*. His project is genealogical: rather than begin with necessary and sufficient conditions, he asks what social needs the concept of knowledge might serve.
 
 Craig uses a hypothetical state of nature to explore how people might depend on others for information—for example, about water or predators. This is a philosophical account of the concept’s possible social function, not an established history of how the word “knowledge” arose.
 
@@ -339,7 +338,7 @@ In Craig’s hypothetical state of nature, the concept of knowledge is examined 
 - A person who guesses, or happens to be right by accident, does not thereby provide grounds for trusting them in similar cases.
 - Craig’s hypothesis links the concept to identifying people who are likely to answer correctly and can be recognized as such.
 
-On Craig’s account, the concept of <strong>knowing</strong> helps identify and recommend <strong>reliable informants</strong>. This may help explain why a Gettier subject’s accidentally true belief does not provide the same assurance as a reliable source.
+On Craig’s account, the concept of <strong>knowing</strong> helps identify and recommend <strong>reliable informants</strong>. This may help explain why a Gettier subject’s accidentally true belief does not provide the same assurance as a reliable source. [OUP book description](https://academic.oup.com/book/2660)
 
 ---
 
