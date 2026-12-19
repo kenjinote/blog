@@ -219,6 +219,6 @@ flowchart TD
 
 자유의지 논쟁의 결론은 자유와 책임을 어떤 의미로 쓰는지에 달려 있다. 결과 논증은 결정론이 참일 때 달리 행위할 수 있는지를 묻고, 운 논증은 비결정론적 선택 이론에 문제를 제기하며, 갈렌 스트로슨의 기본 논증은 궁극적 도덕 책임을 다룬다. 이들은 서로 다른 논증이고 각각 논쟁 중이며, 모든 의미의 자유나 책임이 불가능하다는 결론을 확정하지 않는다 ([SEP: Free Will](https://plato.stanford.edu/entries/freewill/); [SEP: Skepticism About Moral Responsibility](https://plato.stanford.edu/entries/skepticism-moral-responsibility/)).
 
-더크 페레붐과 그레그 카루소 같은 책임 회의론자는 범죄자가 고통받을 만하다는 이유만으로 응보적 형벌을 정당화할 수 없다고 주장한다. 카루소의 공중보건·격리 모델은 사회 보호, 재활, 관련 사회적 조건의 개선을 함께 다루는 규범적 대안이다. 격리 비유는 보호적 개입을 정당화하는 방식을 논의하기 위한 것이며 사람을 병원체와 동일시하지 않는다. 이 모델의 적용 범위와 보호 장치는 계속 논쟁 중이다 ([Caruso, *Rejecting Retributivism*, 6장](https://www.cambridge.org/core/books/rejecting-retributivism/public-healthquarantine-model-i/0A8BD1B267B9B5A8616D21ED33418600)).
+더크 페레붐과 그레그 카루소 같은 책임 회의론자는 범죄자가 고통받을 만하다는 이유만으로 응보적 형벌을 정당화할 수 없다고 주장한다. 카루소의 공중보건·격리 모델은 사회 보호, 재활, 관련 사회적 조건의 개선을 함께 다루는 규범적 대안이다. 격리 비유는 보호적 개입을 정당화하는 방식을 논의하기 위한 것이며 사람을 병원체와 동일시하지 않는다. 이 모델의 적용 범위와 보호 장치는 계속 논쟁 중이다 ([Caruso, *Rejecting Retributivism*, 6장](https://www.cambridge.org/core/books/rejecting-retributivism/public-healthquarantine-model-i/0A8BD1B267B9B5A8616D21ED33418600); [SEP: 도덕적 책임](https://plato.stanford.edu/entries/moral-responsibility/)).
 
 양립론자들은 결정론이 참이어도 자유와 책임이 가능할 수 있는 여러 설명을 제안한다. 프랑크푸르트, 피셔와 라비자, 스트로슨의 이론은 서로 다른 제안이며 어느 하나도 논쟁을 끝내지 않았다. 숙고는 행위의 인과 과정 일부일 수 있지만, 그것이 자유나 책임의 필요조건을 충족하는지는 여전히 열린 문제다.

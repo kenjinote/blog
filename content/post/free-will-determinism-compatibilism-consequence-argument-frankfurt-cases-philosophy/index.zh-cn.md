@@ -230,6 +230,6 @@ flowchart TD
 
 自由意志争论的结论取决于我们如何理解“自由”和“责任”。后承论证追问：如果决定论为真，我们还能否另行行动；运气论证则对某些非决定论的选择理论提出难题；盖伦·斯特劳森的基本论证针对的是终极道德责任。这些论证彼此不同，也都受到争辩；它们并未证明所有自由或责任概念都不可能（[SEP：自由意志](https://plato.stanford.edu/entries/freewill/)，[SEP：道德责任怀疑论](https://plato.stanford.edu/entries/skepticism-moral-responsibility/)）。
 
-德克·佩雷布姆和格雷格·卡鲁索等责任怀疑论者认为，不能仅凭“违法者应得痛苦”来证明报应性惩罚正当。卡鲁索的公共卫生—隔离模型是一项规范性替代方案，讨论社会保护、康复以及改善相关社会条件。隔离类比用于讨论保护性干预，并非把人等同于病原体。该模型适用的范围与保障措施仍有争议（[Caruso, *Rejecting Retributivism*, 第6章](https://www.cambridge.org/core/books/rejecting-retributivism/public-healthquarantine-model-i/0A8BD1B267B9B5A8616D21ED33418600)）。
+德克·佩雷布姆和格雷格·卡鲁索等责任怀疑论者认为，不能仅凭“违法者应得痛苦”来证明报应性惩罚正当。卡鲁索的公共卫生—隔离模型是一项规范性替代方案，讨论社会保护、康复以及改善相关社会条件。隔离类比用于讨论保护性干预，并非把人等同于病原体。该模型适用的范围与保障措施仍有争议（[Caruso, *Rejecting Retributivism*, 第6章](https://www.cambridge.org/core/books/rejecting-retributivism/public-healthquarantine-model-i/0A8BD1B267B9B5A8616D21ED33418600； [SEP：道德责任](https://plato.stanford.edu/entries/moral-responsibility/)）。
 
 相容论者提出了不同解释，说明即使决定论为真，自由与责任仍可能成立。法兰克福、费舍尔与拉维扎、斯特劳森的理论各不相同，也没有任何一种终结了争论。审慎思考可以是行动因果过程的一部分；这是否满足自由或责任所需的条件，仍是开放问题。
