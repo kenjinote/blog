@@ -192,7 +192,7 @@ Kasus Frankfurt mengarahkan perhatian pada bagaimana tindakan benar-benar terjad
    Dalam sampel kecil Maoz et al. (2019), amplitudo RP pada kondisi memilih badan amal secara deliberatif tidak berbeda secara statistik dari nol, sedangkan RP tampak pada kondisi arbitrer. Ini menunjukkan perbedaan tugas, bukan bahwa RP tidak ada pada semua keputusan bermakna ([studi](https://elifesciences.org/articles/39787)). Schurger et al. mengusulkan model akumulator stokastik: perataan percobaan yang diselaraskan pada gerakan dapat menghasilkan pola sebelum gerakan. Ini penjelasan alternatif yang berpengaruh, bukan bukti bahwa RP hanyalah derau atau niat sadar selalu bertepatan dengan lintasan ambang ([Schurger et al.](https://pubmed.ncbi.nlm.nih.gov/22869750/)).
 ---
 
-## 6. Kesimpulan: Reformasi Peradilan Pidana dan Otonomi Manusia Setelah Iblis Laplace
+## 6. Kesimpulan: Peradilan Pidana dan Otonomi Manusia
 
 Kesimpulan dari perdebatan kehendak bebas bergantung pada arti kebebasan dan tanggung jawab yang digunakan. Argumen konsekuensi menanyakan apakah kita dapat bertindak lain jika determinisme benar; argumen keberuntungan mengajukan masalah bagi beberapa teori pilihan indeterministik; dan Argumen Dasar Galen Strawson menargetkan tanggung jawab moral ultimat. Argumen-argumen ini berbeda dan diperdebatkan; semuanya tidak membuktikan bahwa setiap konsep kebebasan atau tanggung jawab mustahil ([SEP: Free Will](https://plato.stanford.edu/entries/freewill/); [SEP: Skepticism About Moral Responsibility](https://plato.stanford.edu/entries/skepticism-moral-responsibility/)).
 

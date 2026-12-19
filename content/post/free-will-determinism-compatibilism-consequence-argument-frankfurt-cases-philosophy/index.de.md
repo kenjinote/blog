@@ -195,7 +195,7 @@ Fischers <strong>Semikompatibilismus</strong> betrifft die Vereinbarkeit moralis
    Bei Maoz et al. (2019) war die RP-Amplitude in der kleinen Stichprobe bei überlegten Spendenentscheidungen statistisch nicht von null zu unterscheiden, während sie bei willkürlichen Entscheidungen auftrat. Das zeigt einen Aufgabenunterschied, nicht das Fehlen eines RP bei allen bedeutsamen Entscheidungen ([Studie](https://elifesciences.org/articles/39787)). Schurger et al. schlugen ein stochastisches Akkumulatormodell vor, nach dem bewegungssynchronisiertes Mitteln eine vorausgehende Welle sichtbar machen kann. Es ist eine einflussreiche Alternative, aber kein Beweis, dass das RP bloß Rauschen ist oder bewusste Absicht stets mit dem Schwellenübertritt zusammenfällt ([Schurger et al.](https://pubmed.ncbi.nlm.nih.gov/22869750/)).
 ---
 
-## 6. Fazit: Strafrechtsreform und menschliche Autonomie nach dem Laplaceschen Dämon
+## 6. Fazit: Strafjustiz und menschliche Autonomie
 
 Was aus der Debatte über Willensfreiheit folgt, hängt davon ab, was mit Freiheit und Verantwortung gemeint ist. Das Konsequenzargument fragt, ob man bei wahrem Determinismus anders handeln kann; Glücksargumente problematisieren indeterministische Entscheidungsmodelle; Galen Strawsons Basic Argument richtet sich auf ultimative moralische Verantwortung. Es handelt sich um verschiedene, jeweils umstrittene Argumente. Sie entscheiden nicht die Unmöglichkeit jeder Auffassung von Freiheit oder Verantwortung ([SEP: Free Will](https://plato.stanford.edu/entries/freewill/); [SEP: Skepticism About Moral Responsibility](https://plato.stanford.edu/entries/skepticism-moral-responsibility/)).
 

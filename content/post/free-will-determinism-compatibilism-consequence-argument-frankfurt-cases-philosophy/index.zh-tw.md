@@ -226,10 +226,10 @@ flowchart TD
    Maoz 等人 2019 年的小樣本研究中，審慎選擇捐贈對象時的 RP 振幅在統計上無法與零區分，而任意選擇條件下觀察到 RP。這表示任務類型有差異，但不能證明所有有意義的決定都沒有 RP（[研究](https://elifesciences.org/articles/39787)）。舒爾格等人提出隨機累積器模型：將多次試驗依動作時刻對齊並平均，可能產生動作前的波形。這是一種有影響力的替代解釋，並未證明 RP 只是雜訊，也未證明意識意圖總與跨越閾值同時發生（[Schurger 等](https://pubmed.ncbi.nlm.nih.gov/22869750/)）。
 ---
 
-## 6. 結論：刑事司法改革與拉普拉斯妖之後的人類自主性
+## 6. 結論：刑事司法與人類自主性
 
 自由意志爭論的結論取決於我們如何理解「自由」和「責任」。後承論證追問：如果決定論為真，我們還能否另行行動；運氣論證則對某些非決定論的選擇理論提出難題；蓋倫・史特勞森的基本論證針對的是終極道德責任。這些論證彼此不同，也都受到爭辯；它們並未證明所有自由或責任概念都不可能（[SEP：自由意志](https://plato.stanford.edu/entries/freewill/)，[SEP：道德責任懷疑論](https://plato.stanford.edu/entries/skepticism-moral-responsibility/)）。
 
-德克・佩雷布姆和格雷格・卡魯索等責任懷疑論者認為，不能僅憑「違法者應得痛苦」來證明報應性懲罰正當。卡魯索的公共衛生—隔離模型是一項規範性替代方案，討論社會保護、復健以及改善相關社會條件。隔離類比用於討論保護性介入，並非把人等同於病原體。該模型適用的範圍與保障措施仍有爭議（[Caruso, *Rejecting Retributivism*, 第6章](https://www.cambridge.org/core/books/rejecting-retributivism/public-healthquarantine-model-i/0A8BD1B267B9B5A8616D21ED33418600； [SEP：道德責任](https://plato.stanford.edu/entries/moral-responsibility/)）。
+德克・佩雷布姆和格雷格・卡魯索等責任懷疑論者認為，不能僅憑「違法者應得痛苦」來證明報應性懲罰正當。卡魯索的公共衛生—隔離模型是一項規範性替代方案，討論社會保護、復健以及改善相關社會條件。隔離類比用於討論保護性介入，並非把人等同於病原體。該模型適用的範圍與保障措施仍有爭議（[Caruso, *Rejecting Retributivism*, 第6章](https://www.cambridge.org/core/books/rejecting-retributivism/public-healthquarantine-model-i/0A8BD1B267B9B5A8616D21ED33418600)； [SEP：道德責任](https://plato.stanford.edu/entries/moral-responsibility/)）。
 
 相容論者提出了不同解釋，說明即使決定論為真，自由與責任仍可能成立。法蘭克福、費雪與拉維扎、史特勞森的理論各不相同，也沒有任何一種終結了爭論。審慎思考可以是行動因果過程的一部分；這是否滿足自由或責任所需的條件，仍是開放問題。

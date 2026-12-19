@@ -215,7 +215,7 @@ flowchart TD
    Maoz et al. (2019)의 소규모 표본에서는 기부처를 숙고해 선택하는 조건의 RP 진폭이 통계적으로 0과 구분되지 않았고, 임의 선택 조건에서는 RP가 관찰되었다. 이는 과제 간 차이를 보여 주지만, 모든 의미 있는 결정에 RP가 없다는 뜻은 아니다 ([연구](https://elifesciences.org/articles/39787)). Schurger 등은 움직임 시점에 맞춰 시행을 정렬해 평균하면 움직임 전 파형이 나타날 수 있다고 설명하는 확률적 누적기 모델을 제안했다. 영향력 있는 대안적 설명이지만 RP가 단순한 잡음임을 증명하거나 의식적 의도가 언제나 역치 통과와 동시에 일어난다는 뜻은 아니다 ([Schurger et al.](https://pubmed.ncbi.nlm.nih.gov/22869750/)).
 ---
 
-## 6. 결론: 형사사법 개혁과 라플라스의 악마 이후의 인간관
+## 6. 결론: 형사사법과 인간의 자율성
 
 자유의지 논쟁의 결론은 자유와 책임을 어떤 의미로 쓰는지에 달려 있다. 결과 논증은 결정론이 참일 때 달리 행위할 수 있는지를 묻고, 운 논증은 비결정론적 선택 이론에 문제를 제기하며, 갈렌 스트로슨의 기본 논증은 궁극적 도덕 책임을 다룬다. 이들은 서로 다른 논증이고 각각 논쟁 중이며, 모든 의미의 자유나 책임이 불가능하다는 결론을 확정하지 않는다 ([SEP: Free Will](https://plato.stanford.edu/entries/freewill/); [SEP: Skepticism About Moral Responsibility](https://plato.stanford.edu/entries/skepticism-moral-responsibility/)).
 

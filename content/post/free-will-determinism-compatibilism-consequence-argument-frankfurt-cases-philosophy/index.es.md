@@ -192,7 +192,7 @@ El <strong>semicompatibilismo de John Martin Fischer</strong> trata de la compat
    En el pequeño estudio de Maoz et al. (2019), la amplitud del RP en la condición de elegir deliberadamente una organización benéfica no se distinguió estadísticamente de cero, mientras que sí apareció en la condición arbitraria. Esto muestra una diferencia entre tareas; no prueba que el RP falte en todas las decisiones significativas ([estudio](https://elifesciences.org/articles/39787)). Schurger et al. propusieron un modelo de acumulador estocástico en el que promediar ensayos alineados con el movimiento puede producir una señal previa. Es una explicación alternativa influyente, pero no demuestra que el RP sea solo ruido ni que la intención consciente coincida siempre con el cruce del umbral ([Schurger et al.](https://pubmed.ncbi.nlm.nih.gov/22869750/)).
 ---
 
-## 6. Conclusión: Reforma de la justicia penal y autonomía humana tras el demonio de Laplace
+## 6. Conclusión: Justicia penal y autonomía humana
 
 Lo que se concluye del debate sobre el libre albedrío depende de qué entendamos por libertad y responsabilidad. El argumento de la consecuencia pregunta si, siendo verdadero el determinismo, podemos actuar de otro modo; los argumentos de la suerte plantean dificultades para ciertas teorías indeterministas de la elección; y el argumento básico de Galen Strawson se dirige a la responsabilidad moral última. Son argumentos distintos y discutidos; no establecen que toda noción de libertad o responsabilidad sea imposible ([SEP: Free Will](https://plato.stanford.edu/entries/freewill/); [SEP: Skepticism About Moral Responsibility](https://plato.stanford.edu/entries/skepticism-moral-responsibility/)).
 

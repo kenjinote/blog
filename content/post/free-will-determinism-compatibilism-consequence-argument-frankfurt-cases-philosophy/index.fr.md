@@ -192,7 +192,7 @@ Le <strong>semi-compatibilisme de John Martin Fischer</strong> porte sur la comp
    Dans le petit échantillon de Maoz et al. (2019), l'amplitude du RP n'était pas statistiquement différente de zéro lors du choix délibéré d'une association bénéficiaire, alors qu'un RP apparaissait dans la condition arbitraire. Cela indique une différence entre tâches, sans prouver l'absence de RP dans toute décision importante ([étude](https://elifesciences.org/articles/39787)). Schurger et al. ont proposé un modèle d'accumulateur stochastique où la moyenne d'essais alignés sur le mouvement peut faire apparaître un signal antérieur. C'est une explication alternative influente, pas la preuve que le RP n'est que du bruit ni que l'intention consciente coïncide toujours avec le franchissement du seuil ([Schurger et al.](https://pubmed.ncbi.nlm.nih.gov/22869750/)).
 ---
 
-## 6. Conclusion : Justice pénale et autonomie humaine après le démon de Laplace
+## 6. Conclusion : Justice pénale et autonomie humaine
 
 Les conclusions du débat sur le libre arbitre dépendent du sens donné à la liberté et à la responsabilité. L’argument de la conséquence demande si l’on peut agir autrement lorsque le déterminisme est vrai ; les arguments de la chance mettent en difficulté certaines théories indéterministes du choix ; l’argument de base de Galen Strawson porte sur la responsabilité morale ultime. Ce sont des arguments distincts et contestés ; ils n’établissent pas l’impossibilité de toute conception de la liberté ou de la responsabilité ([SEP : Free Will](https://plato.stanford.edu/entries/freewill/) ; [SEP : Skepticism About Moral Responsibility](https://plato.stanford.edu/entries/skepticism-moral-responsibility/)).
 
