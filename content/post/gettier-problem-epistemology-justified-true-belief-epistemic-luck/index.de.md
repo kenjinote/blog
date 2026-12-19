@@ -74,4 +74,4 @@ Nach dieser Deutung beruht die Wahrheit der Überzeugung auf einem Zufall und is
 
 ## Fazit
 
-Gettiers drei Seiten beweisen die Zerbrechlichkeit menschlicher Gewissheit. Echtes Wissen verlangt mehr als bloßes Zutreffen; es erfordert eine robuste, vom Zufall befreite Bindung an die Realität.
+Gettiers Gegenbeispiele zeigen, dass gerechtfertigte wahre Überzeugung nicht für Wissen ausreicht. Welche zusätzlichen Bedingungen eine Wissensanalyse erfüllen muss, ist weiterhin umstritten; eine allgemein anerkannte Lösung gibt es nicht.

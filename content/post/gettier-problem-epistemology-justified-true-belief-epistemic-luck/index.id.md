@@ -78,4 +78,4 @@ Setelah perdebatan tanpa henti selama puluhan tahun, filsuf Oxford Timothy Willi
 
 ## Kesimpulan
 
-Masalah Gettier membuktikan betapa rapuhnya kepastian manusia. Mengetahui bukan sekadar menebak benar secara kebetulan, melainkan menambatkan akal budi secara kokoh pada kebenaran sejati.
+Contoh tandingan Gettier menunjukkan bahwa keyakinan benar yang dibenarkan belum cukup untuk menjadi pengetahuan. Para filsuf masih memperdebatkan syarat tambahan apa yang diperlukan; belum ada satu jawaban yang diterima secara umum.

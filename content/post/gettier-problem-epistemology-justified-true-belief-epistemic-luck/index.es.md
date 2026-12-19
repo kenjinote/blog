@@ -77,4 +77,4 @@ Según este diagnóstico, la verdad de la creencia depende de una coincidencia y
 
 ## Conclusión
 
-El problema de Gettier evidencia la fragilidad de la razón humana: creer con justificación y acertar no basta para conocer. El auténtico conocimiento exige desterrar la suerte y forjar un vínculo irrompible con la verdad.
+Los contraejemplos de Gettier muestran que la creencia verdadera justificada no basta para el conocimiento. Qué condiciones adicionales requiere una explicación del conocimiento sigue siendo objeto de debate; no existe una solución universalmente aceptada.

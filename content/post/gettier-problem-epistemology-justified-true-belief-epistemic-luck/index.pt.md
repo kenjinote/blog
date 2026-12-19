@@ -74,4 +74,4 @@ Segundo esse diagnóstico, a verdade da crença depende de uma coincidência e s
 
 ## Conclusão
 
-O problema de Gettier demonstra a vulnerabilidade da razão: acertar por acaso não é saber. O conhecimento autêntico é uma conquista árdua, que exige erradicar a sorte e ancorar o espírito na verdade ontológica da realidade.
+Os contraexemplos de Gettier mostram que a crença verdadeira justificada não basta para constituir conhecimento. Quais condições adicionais uma análise do conhecimento deve exigir continua em debate; não há uma solução universalmente aceita.

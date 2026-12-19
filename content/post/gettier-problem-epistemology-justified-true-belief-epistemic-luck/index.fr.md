@@ -76,4 +76,4 @@ Selon cette analyse, la vérité de la croyance dépend d’une coïncidence et 
 
 ## Conclusion
 
-Le problème de Gettier nous rappelle la fragilité de nos certitudes. Savoir ne consiste pas simplement à énoncer le vrai par accident, mais à ancrer notre esprit dans la réalité par un acte de rigueur intellectuelle libéré de l'illusion du hasard.
+Les contre-exemples de Gettier montrent qu’une croyance vraie et justifiée ne suffit pas à constituer un savoir. Les conditions supplémentaires qu’une analyse du savoir devrait exiger restent débattues, sans solution unanimement admise.

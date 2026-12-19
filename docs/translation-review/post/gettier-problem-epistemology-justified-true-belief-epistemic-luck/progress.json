@@ -4,7 +4,7 @@
   "status": "scope_incomplete",
   "updatedAt": "2026-12-19",
   "source": "index.ja.md",
-  "sourceHash": "6fb98efcd88fea45ec9a49a472a06b8b17a4deb9b60329bf4f288b27583689b2",
+  "sourceHash": "4ee8c535a63038c2a052cf72acaf51334e11e35ebd0635a718db6ad19b5787d7",
   "reviewedLocales": [
     "ar",
     "de",
@@ -19,8 +19,8 @@
     "zh-cn",
     "zh-tw"
   ],
-  "completedScope": "Japanese opening and Sections 1–2 with all 12 existing translations; Sections 3.1–3.3 with full Japanese and English cases and localized summaries; detailed coin and Ford/Barcelona examples in Japanese and English, and the ten-coin example where included in condensed editions.; Knowledge First section in Japanese, Arabic, Indonesian, Korean, and both Chinese editions (omitted in other localized editions). Section 4.1 Sosa AAA in Japanese and English (full archery example) and compact summaries in all 12 locales; Section 4.2 Craig genealogical account in Japanese/English and summaries in Simplified/Traditional Chinese. Corrected the wind-shift example, separated adroitness from JTB justification, and framed Craig’s account as a philosophical hypothesis. Section 5 AI/Gettier comparison reviewed in Japanese and English full text and Simplified/Traditional Chinese summaries; removed unsupported categorical claims and reframed as analogy, with two primary research links on chain-of-thought faithfulness. The other ten translations omit this section.",
-  "remainingScope": "Section 3.4/3.5 numbering and omitted concepts across editions; Section 6 and conclusion in every language; complete reference/link audit; native-language editorial sign-off; rendered-site and post-publication review.",
+  "completedScope": "Japanese opening and Sections 1–2 with all 12 existing translations; Sections 3.1–3.3 with full Japanese and English cases and localized summaries; detailed coin and Ford/Barcelona examples in Japanese and English, and the ten-coin example where included in condensed editions.; Knowledge First section in Japanese, Arabic, Indonesian, Korean, and both Chinese editions (omitted in other localized editions). Section 4.1 Sosa AAA in Japanese and English (full archery example) and compact summaries in all 12 locales; Section 4.2 Craig genealogical account in Japanese/English and summaries in Simplified/Traditional Chinese. Corrected the wind-shift example, separated adroitness from JTB justification, and framed Craig’s account as a philosophical hypothesis. Section 5 AI/Gettier comparison reviewed in Japanese and English full text and Simplified/Traditional Chinese summaries; removed unsupported categorical claims and reframed as analogy, with two primary research links on chain-of-thought faithfulness. The other ten translations omit this section. Conclusion checked in Japanese and English and all 11 localized editions where conclusion text exists; Arabic edition has no conclusion section. Narrowed claims to Gettier’s result that JTB is insufficient and noted that further conditions remain disputed.",
+  "remainingScope": "Section 3.4/3.5 numbering and omitted concepts across editions; Sections 3.4–5 not yet fully checked in all locales and any missing sections; complete reference/link audit; native-language editorial sign-off; rendered-site and post-publication review.",
   "corrections": [
     "Removed the unsupported claim that modern JTB was a Platonic formula accepted for 2,300 years.",
     "Corrected the Japanese name for the entailment from (d) to (e) and the English inference label.",
@@ -37,7 +37,9 @@
     "Recast Craig’s state-of-nature method as a philosophical genealogy hypothesizing a social function, not documented human prehistory; removed unsupported attribution to a historical tribe.",
     "Reframed the application of Gettier cases to LLMs as an analogy, not a settled diagnosis of machine belief, justification, or knowledge.",
     "Removed unsupported claims that LLMs routinely produce perfect answers from hallucinated internal reasoning, categorically lack semantic understanding or justification, or definitively fail Nozickian tracking.",
-    "Qualified chain-of-thought faithfulness findings as experimental and task-specific, with citations; distinguished generated explanations from independently verified evidence."
+    "Qualified chain-of-thought faithfulness findings as experimental and task-specific, with citations; distinguished generated explanations from independently verified evidence.",
+    "Rewrote the conclusion to avoid claiming Gettier established that human reason is generally fragile or that all epistemic luck must be eliminated.",
+    "Stated the narrower result: the counterexamples challenge the sufficiency of justified true belief, while further conditions for knowledge remain debated."
   ],
   "evidence": "review.json",
   "hashConvention": "SHA-256 over UTF-8 text after normalizing line endings to LF."
