@@ -29,26 +29,18 @@ tags:
 Microsoft的故事始于1975年，当时比尔·盖茨和保罗·艾伦这两位年轻的程序员深受Altair 8800问世的启发。Altair 8800是MITS开发的计算机套件，也是早期个人电脑套件之一。两人为它开发了BASIC解释器，将人编写的程序转换成计算机能够理解的机器指令。这成为Microsoft的第一款产品，也是证明软件可以脱离硬件、独立成为一种商业模式的历史性开端。
 1980年，IBM请Microsoft为IBM PC提供操作系统。当时Microsoft还没有自己的OS，因此先从Seattle Computer Products（SCP）获得了86-DOS的许可，并与IBM合作为PC进行适配。1981年，Microsoft取得了86-DOS的全部权利。IBM PC搭载的是PC DOS，而Microsoft则向其他PC厂商授权MS-DOS。
 Microsoft与IBM的协议允许Microsoft向其他厂商授权DOS。因此，Compaq等公司可以推出使用MS-DOS的IBM PC兼容机。这种授权模式推动了MS-DOS在PC上的普及。
+
 ## 2. Windows的主导地位与桌面控制：黄金时代和反垄断考验
-
 凭借MS-DOS的成功，Microsoft成为行业巨头，并开始开发图形用户界面（GUI），作为下一项重大创新。从需要用键盘输入字符命令的界面，转向可以用鼠标直观操作屏幕图标的GUI，被视为大势所趋。
-
 Microsoft于1985年发布了首个Windows版本Windows 1.0。起初它运行缓慢，与Apple Macintosh相比也不够精致。但经过不断改进，1990年的Windows 3.0以及随后发布的Windows 3.1推动其普及明显加速。
-
-1995年Windows 95的发布是IT历史上最重要的转折点之一。它引入了全新的开始按钮和任务栏，这些元素至今仍为Windows用户熟悉；“即插即用”（Plug and Play）也简化了外设连接。Windows 95的发布成为全球性事件，极大加速了PC进入普通家庭。Microsoft还将Internet Explorer（IE）整合进操作系统，让更多人能够访问迅速发展的互联网，并最终在与Netscape Communications的激烈“浏览器大战”中胜出。
-
-从20世纪90年代末到21世纪初，凭借Word、Excel、PowerPoint等Office套件的强势地位，Microsoft迎来了全盛时期。与此同时，该公司因将浏览器与OS捆绑，以及巨大的市场支配力，遭到美国司法部（DOJ）和欧盟委员会提起重要反垄断诉讼。一度甚至面临被拆分的风险。旷日持久的法律纠纷耗费了管理层大量时间和资源，有时也被认为是Microsoft错过下一波重大技术浪潮的原因之一。
+1995年发布的Windows 95采用了“开始”菜单和任务栏。此后，Microsoft开始随Windows提供Internet Explorer（IE）；浏览器的捆绑和集成成为竞争政策争议的一部分。
+在美国，司法部等原告于1998年起诉Microsoft。2000年的地区法院判决要求采取包括拆分公司在内的救济措施；但上诉法院在2001年维持了部分责任认定，将其他部分发回重审，并撤销了救济命令。案件发回后，司法部表示不会再寻求拆分公司；2002年的最终判决主要规定了行为限制。欧盟委员会的程序则是另一项独立案件：2009年，它接受了Microsoft作出的承诺，为Windows用户提供浏览器选择。
 
 ## 3. “失落十年”与错过移动时代：创新者的困境
-
 2000年，比尔·盖茨将CEO职位交给了亲密伙伴史蒂夫·鲍尔默。在鲍尔默强有力的销售和业务领导下，2001年发布的Windows XP凭借稳定性和易用性大获成功。Windows Server、SQL Server等企业服务器业务的扩张，以及Xbox游戏主机的推出，也带动了公司收入和利润持续增长。
-
 然而，从21世纪头十年的后期到2010年代初期，许多技术行业人士认为Microsoft进入了创新停滞期，这段时期常被称为它的“失落十年”。最主要的原因是，技术的主战场从“桌面上的PC”转向掌中的智能手机和平板电脑时，Microsoft未能及时应对这一重大范式转变。
-
-2007年，Apple推出iPhone，令世界震惊。随后Google开始以开源平台的形式提供Android，[移动革命](/zh-cn/p/history-of-iphone/)由此加速。Microsoft试图通过Windows Mobile以及后来拥有现代界面的Windows Phone应对，但始终无法撼动iOS和Android建立的强大应用生态。为了扭转局势，Microsoft付出高昂代价收购了Nokia手机业务部门。这笔交易未能带来市场份额，最终公司不得不计提数千亿日元规模的资产减值并进行大规模裁员。
-
-Microsoft在核心PC市场也屡屡受挫。Windows Vista（2006）试图大幅加强安全性，却遇到了兼容性和性能问题。Windows 8（2012）强行统一PC和平板电脑的界面，移除了开始按钮，使许多老用户感到困惑。当时外界也批评Microsoft内部部门各自为政、争权严重且官僚主义盛行，认为公司已经失去往日的效率和创新文化。
-
+Apple于2007年发布iPhone。Google与Open Handset Alliance于同年11月宣布Android，并于2008年10月公开该平台的源代码。Microsoft在Windows Mobile之后推出Windows Phone，并于2014年4月完成对Nokia Devices and Services业务绝大部分的收购。2015年7月，Microsoft宣布对与该收购相关的资产计提约76亿美元减值，并计划裁减最多7,800个职位，主要涉及手机业务。
+Windows Vista于2006年11月向批量许可客户提供，并于2007年1月面向消费者上市。Windows 8于2012年10月推出，采用了面向PC和平板电脑的全新界面。
 ## 4. 萨提亚·纳德拉的大转型：“云优先、移动优先”与文化革新
 
 2014年接任Microsoft第三任CEO的萨提亚·纳德拉，在公司声誉跌至低谷时成为其重要转机。他的任命可以说是Microsoft半个世纪历史中最大的转折之一。

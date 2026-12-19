@@ -52,17 +52,17 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "EN compared with Japanese: Section 2: GUI, Windows releases, IE/browser competition, Office, and antitrust proceedings.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "999376b3001a3babae0d052ee491fa30e7dfe4e3afba2c29a7a75e8bf90a5e33"
+      "scope": "EN compared with Japanese: Section 2: Windows 95 browser distribution and U.S./EU antitrust procedural chronology; partial fact-check.",
+      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
+      "translationHash": "70b03b9f901bc6eccc7bc2b7528e39aca898d73045686b56be12a5715d219259"
     },
     "section3_en": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "EN compared with Japanese: Section 3: Ballmer period, XP/server/Xbox, smartphone shift, Windows Mobile/Phone, Nokia, Vista/Windows 8, and organizational silos.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "999376b3001a3babae0d052ee491fa30e7dfe4e3afba2c29a7a75e8bf90a5e33"
+      "scope": "EN compared with Japanese: Section 3: Android announcement/source release, Nokia acquisition and 2015 impairment/staff figures, Vista and Windows 8 dates; partial fact-check.",
+      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
+      "translationHash": "70b03b9f901bc6eccc7bc2b7528e39aca898d73045686b56be12a5715d219259"
     },
     "section4_en": {
       "reviewedAt": "2026-12-19",
@@ -108,17 +108,17 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "ES compared with Japanese: Section 2: GUI, Windows releases, IE/browser competition, Office, and antitrust proceedings.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "b040b38334a7a8d1e10822169d418e25761452444128e1ed2d37cd10cb3d1cf0"
+      "scope": "ES compared with Japanese: Section 2: Windows 95 browser distribution and U.S./EU antitrust procedural chronology; partial fact-check.",
+      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
+      "translationHash": "216f3ef35d0174e2eaad2a76f41592b146ed49acc6a44580ae569a4f3254c491"
     },
     "section3_es": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "ES compared with Japanese: Section 3: Ballmer period, XP/server/Xbox, smartphone shift, Windows Mobile/Phone, Nokia, Vista/Windows 8, and organizational silos.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "b040b38334a7a8d1e10822169d418e25761452444128e1ed2d37cd10cb3d1cf0"
+      "scope": "ES compared with Japanese: Section 3: Android announcement/source release, Nokia acquisition and 2015 impairment/staff figures, Vista and Windows 8 dates; partial fact-check.",
+      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
+      "translationHash": "216f3ef35d0174e2eaad2a76f41592b146ed49acc6a44580ae569a4f3254c491"
     },
     "section4_es": {
       "reviewedAt": "2026-12-19",
@@ -164,17 +164,17 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "FR compared with Japanese: Section 2: GUI, Windows releases, IE/browser competition, Office, and antitrust proceedings.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "baafca57045166c22261698edc19485fbf279ce33f1804d21a78bfb1f2b84c3e"
+      "scope": "FR compared with Japanese: Section 2: Windows 95 browser distribution and U.S./EU antitrust procedural chronology; partial fact-check.",
+      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
+      "translationHash": "57d4cd2d7b17eb7f38e24e4ad54dabaec25f0132e8fe4906a1087d29befcf759"
     },
     "section3_fr": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "FR compared with Japanese: Section 3: Ballmer period, XP/server/Xbox, smartphone shift, Windows Mobile/Phone, Nokia, Vista/Windows 8, and organizational silos.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "baafca57045166c22261698edc19485fbf279ce33f1804d21a78bfb1f2b84c3e"
+      "scope": "FR compared with Japanese: Section 3: Android announcement/source release, Nokia acquisition and 2015 impairment/staff figures, Vista and Windows 8 dates; partial fact-check.",
+      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
+      "translationHash": "57d4cd2d7b17eb7f38e24e4ad54dabaec25f0132e8fe4906a1087d29befcf759"
     },
     "section4_fr": {
       "reviewedAt": "2026-12-19",
@@ -220,17 +220,17 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "DE compared with Japanese: Section 2: GUI, Windows releases, IE/browser competition, Office, and antitrust proceedings.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "228d940c0de50c3a27a2078a3a8ccbdf19e80947fc6f510ae24543120a73805a"
+      "scope": "DE compared with Japanese: Section 2: Windows 95 browser distribution and U.S./EU antitrust procedural chronology; partial fact-check.",
+      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
+      "translationHash": "f6f242354ad7e10bd1ba26dea22d0d04d75c497604b5f197c29ce754f192c127"
     },
     "section3_de": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "DE compared with Japanese: Section 3: Ballmer period, XP/server/Xbox, smartphone shift, Windows Mobile/Phone, Nokia, Vista/Windows 8, and organizational silos.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "228d940c0de50c3a27a2078a3a8ccbdf19e80947fc6f510ae24543120a73805a"
+      "scope": "DE compared with Japanese: Section 3: Android announcement/source release, Nokia acquisition and 2015 impairment/staff figures, Vista and Windows 8 dates; partial fact-check.",
+      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
+      "translationHash": "f6f242354ad7e10bd1ba26dea22d0d04d75c497604b5f197c29ce754f192c127"
     },
     "section4_de": {
       "reviewedAt": "2026-12-19",
@@ -276,17 +276,17 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "PT compared with Japanese: Section 2: GUI, Windows releases, IE/browser competition, Office, and antitrust proceedings.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "c2e6653e5278f6b07945c875b24bd8056d08f14fb190ca23561bc0d7a4e888c5"
+      "scope": "PT compared with Japanese: Section 2: Windows 95 browser distribution and U.S./EU antitrust procedural chronology; partial fact-check.",
+      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
+      "translationHash": "60f90c6a7e405ef281eb8b943afbb823f3f3eda121e411e6121da12fd2c689da"
     },
     "section3_pt": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "PT compared with Japanese: Section 3: Ballmer period, XP/server/Xbox, smartphone shift, Windows Mobile/Phone, Nokia, Vista/Windows 8, and organizational silos.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "c2e6653e5278f6b07945c875b24bd8056d08f14fb190ca23561bc0d7a4e888c5"
+      "scope": "PT compared with Japanese: Section 3: Android announcement/source release, Nokia acquisition and 2015 impairment/staff figures, Vista and Windows 8 dates; partial fact-check.",
+      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
+      "translationHash": "60f90c6a7e405ef281eb8b943afbb823f3f3eda121e411e6121da12fd2c689da"
     },
     "section4_pt": {
       "reviewedAt": "2026-12-19",
@@ -332,17 +332,17 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "RU compared with Japanese: Section 2: GUI, Windows releases, IE/browser competition, Office, and antitrust proceedings.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "4faa24fe9fad8d6418d586094b085602d14630d54e32f446a943de91955e4d23"
+      "scope": "RU compared with Japanese: Section 2: Windows 95 browser distribution and U.S./EU antitrust procedural chronology; partial fact-check.",
+      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
+      "translationHash": "9fa9c6a958d8f05b5a92413c1bbaafc915e14aa0850abd2474d18dceaa317e14"
     },
     "section3_ru": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "RU compared with Japanese: Section 3: Ballmer period, XP/server/Xbox, smartphone shift, Windows Mobile/Phone, Nokia, Vista/Windows 8, and organizational silos.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "4faa24fe9fad8d6418d586094b085602d14630d54e32f446a943de91955e4d23"
+      "scope": "RU compared with Japanese: Section 3: Android announcement/source release, Nokia acquisition and 2015 impairment/staff figures, Vista and Windows 8 dates; partial fact-check.",
+      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
+      "translationHash": "9fa9c6a958d8f05b5a92413c1bbaafc915e14aa0850abd2474d18dceaa317e14"
     },
     "section4_ru": {
       "reviewedAt": "2026-12-19",
@@ -388,17 +388,17 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "ID compared with Japanese: Section 2: GUI, Windows releases, IE/browser competition, Office, and antitrust proceedings.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "6385098e5c6956c7c80ef918d43d6508d6944f967a115986ca960b36bc692d7a"
+      "scope": "ID compared with Japanese: Section 2: Windows 95 browser distribution and U.S./EU antitrust procedural chronology; partial fact-check.",
+      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
+      "translationHash": "6fa464561c0781b9866aaec251579adb38022ae5432a94d47e4e6da0b03f42b1"
     },
     "section3_id": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "ID compared with Japanese: Section 3: Ballmer period, XP/server/Xbox, smartphone shift, Windows Mobile/Phone, Nokia, Vista/Windows 8, and organizational silos.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "6385098e5c6956c7c80ef918d43d6508d6944f967a115986ca960b36bc692d7a"
+      "scope": "ID compared with Japanese: Section 3: Android announcement/source release, Nokia acquisition and 2015 impairment/staff figures, Vista and Windows 8 dates; partial fact-check.",
+      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
+      "translationHash": "6fa464561c0781b9866aaec251579adb38022ae5432a94d47e4e6da0b03f42b1"
     },
     "section4_id": {
       "reviewedAt": "2026-12-19",
@@ -444,17 +444,17 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "HI compared with Japanese: Section 2: GUI, Windows releases, IE/browser competition, Office, and antitrust proceedings.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "774532c3d83a96a4233d860a821bf83485571f640c7f82a8d3ad8f900e54bd6d"
+      "scope": "HI compared with Japanese: Section 2: Windows 95 browser distribution and U.S./EU antitrust procedural chronology; partial fact-check.",
+      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
+      "translationHash": "f9eacb2cfa2c0baf8ab17e2c99cfd730a16d39161ad45a716c4460fed8312061"
     },
     "section3_hi": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "HI compared with Japanese: Section 3: Ballmer period, XP/server/Xbox, smartphone shift, Windows Mobile/Phone, Nokia, Vista/Windows 8, and organizational silos.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "774532c3d83a96a4233d860a821bf83485571f640c7f82a8d3ad8f900e54bd6d"
+      "scope": "HI compared with Japanese: Section 3: Android announcement/source release, Nokia acquisition and 2015 impairment/staff figures, Vista and Windows 8 dates; partial fact-check.",
+      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
+      "translationHash": "f9eacb2cfa2c0baf8ab17e2c99cfd730a16d39161ad45a716c4460fed8312061"
     },
     "section4_hi": {
       "reviewedAt": "2026-12-19",
@@ -500,17 +500,17 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "AR compared with Japanese: Section 2: GUI, Windows releases, IE/browser competition, Office, and antitrust proceedings.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "8e5f017a69d96f118b6249ea482c3b00295c224192e3dcf45d6a4e48725444d7"
+      "scope": "AR compared with Japanese: Section 2: Windows 95 browser distribution and U.S./EU antitrust procedural chronology; partial fact-check.",
+      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
+      "translationHash": "b52289a458591664590595749dddc46c4e50047ba256f721b672ea3d0d334839"
     },
     "section3_ar": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "AR compared with Japanese: Section 3: Ballmer period, XP/server/Xbox, smartphone shift, Windows Mobile/Phone, Nokia, Vista/Windows 8, and organizational silos.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "8e5f017a69d96f118b6249ea482c3b00295c224192e3dcf45d6a4e48725444d7"
+      "scope": "AR compared with Japanese: Section 3: Android announcement/source release, Nokia acquisition and 2015 impairment/staff figures, Vista and Windows 8 dates; partial fact-check.",
+      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
+      "translationHash": "b52289a458591664590595749dddc46c4e50047ba256f721b672ea3d0d334839"
     },
     "section4_ar": {
       "reviewedAt": "2026-12-19",
@@ -556,17 +556,17 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "KO compared with Japanese: Section 2: GUI, Windows releases, IE/browser competition, Office, and antitrust proceedings.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "64b99a73bd8291403f20d746501e2dda2940c4d09c91320cda0b58a8c9a06765"
+      "scope": "KO compared with Japanese: Section 2: Windows 95 browser distribution and U.S./EU antitrust procedural chronology; partial fact-check.",
+      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
+      "translationHash": "526b40ed30ea052d23df323c078405fdaefed3b99319e98697811f909378ef88"
     },
     "section3_ko": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "KO compared with Japanese: Section 3: Ballmer period, XP/server/Xbox, smartphone shift, Windows Mobile/Phone, Nokia, Vista/Windows 8, and organizational silos.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "64b99a73bd8291403f20d746501e2dda2940c4d09c91320cda0b58a8c9a06765"
+      "scope": "KO compared with Japanese: Section 3: Android announcement/source release, Nokia acquisition and 2015 impairment/staff figures, Vista and Windows 8 dates; partial fact-check.",
+      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
+      "translationHash": "526b40ed30ea052d23df323c078405fdaefed3b99319e98697811f909378ef88"
     },
     "section4_ko": {
       "reviewedAt": "2026-12-19",
@@ -612,17 +612,17 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "ZH-CN compared with Japanese: Section 2: GUI, Windows releases, IE/browser competition, Office, and antitrust proceedings.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "1be9d15eb394c4d1456c0d0419295ae05c1e1364aa95754a0c833338feb62b7c"
+      "scope": "ZH-CN compared with Japanese: Section 2: Windows 95 browser distribution and U.S./EU antitrust procedural chronology; partial fact-check.",
+      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
+      "translationHash": "e8a639f4cab5240af1d8b9e63bf95152366a113b517ae095b16934be441eaf87"
     },
     "section3_zh-cn": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "ZH-CN compared with Japanese: Section 3: Ballmer period, XP/server/Xbox, smartphone shift, Windows Mobile/Phone, Nokia, Vista/Windows 8, and organizational silos.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "1be9d15eb394c4d1456c0d0419295ae05c1e1364aa95754a0c833338feb62b7c"
+      "scope": "ZH-CN compared with Japanese: Section 3: Android announcement/source release, Nokia acquisition and 2015 impairment/staff figures, Vista and Windows 8 dates; partial fact-check.",
+      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
+      "translationHash": "e8a639f4cab5240af1d8b9e63bf95152366a113b517ae095b16934be441eaf87"
     },
     "section4_zh-cn": {
       "reviewedAt": "2026-12-19",
@@ -668,17 +668,17 @@
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "ZH-TW compared with Japanese: Section 2: GUI, Windows releases, IE/browser competition, Office, and antitrust proceedings.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "356d50aaf32935b51cf12dbc6aee0131fd5808d0a0e6e93509cc2a27ba98f846"
+      "scope": "ZH-TW compared with Japanese: Section 2: Windows 95 browser distribution and U.S./EU antitrust procedural chronology; partial fact-check.",
+      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
+      "translationHash": "63e88499dabea4f47beab3d2f7ac96550f77c0ba2470c35c434720e8de029369"
     },
     "section3_zh-tw": {
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "status": "section_reviewed_article_scope_incomplete",
-      "scope": "ZH-TW compared with Japanese: Section 3: Ballmer period, XP/server/Xbox, smartphone shift, Windows Mobile/Phone, Nokia, Vista/Windows 8, and organizational silos.",
-      "sourceHash": "47baadb9cbbb4de50b5ab91dbb2021923c123dd61f27d08360098c3745ab6e1f",
-      "translationHash": "356d50aaf32935b51cf12dbc6aee0131fd5808d0a0e6e93509cc2a27ba98f846"
+      "scope": "ZH-TW compared with Japanese: Section 3: Android announcement/source release, Nokia acquisition and 2015 impairment/staff figures, Vista and Windows 8 dates; partial fact-check.",
+      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
+      "translationHash": "63e88499dabea4f47beab3d2f7ac96550f77c0ba2470c35c434720e8de029369"
     },
     "section4_zh-tw": {
       "reviewedAt": "2026-12-19",
@@ -735,7 +735,8 @@
       "Article-only content build reports absent search/archive/JSON home layouts and missing Portuguese theme strings.",
       "No full-site, accessibility, visual, performance, or deployed-page check was performed.",
       "The article-only render predates the 2026-12-19 section 5 partnership and product chronology revisions; regenerate before publication verification.",
-      "The recorded article-only render predates the 2026-12-19 section 1 DOS chronology revisions; regenerate before publication verification."
+      "The recorded article-only render predates the 2026-12-19 section 1 DOS chronology revisions; regenerate before publication verification.",
+      "The recorded article-only render predates the 2026-12-19 sections 2–3 browser, antitrust, mobile-history, and Windows chronology revisions; regenerate before publication verification."
     ],
     "status": "stale_after_prose_updates"
   },
@@ -785,6 +786,36 @@
         "sources": [
           "Computer History Museum, Microsoft MS-DOS early source code and 86-DOS licensing history: https://computerhistory.org/blog/microsoft-ms-dos-early-source-code/",
           "Microsoft Learn, The History of Microsoft - 1981 (IBM PC launch and Microsoft entry into OS business): https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981"
+        ]
+      },
+      {
+        "claim": "In the U.S. Microsoft case, the 2000 district-court remedy included breakup; the 2001 appeals decision vacated the remedy while affirming, reversing, and remanding parts of the liability judgment; DOJ later declined to seek breakup and final judgments were entered in 2002. European Commission proceedings were separate; in 2009 it accepted browser-choice commitments.",
+        "sources": [
+          "U.S. Department of Justice, Microsoft case procedural history and final judgments: https://www.justice.gov/atr/exhibit-b",
+          "U.S. Department of Justice, September 6, 2001 Microsoft remedy update: https://www.justice.gov/archive/atr/public/press_releases/2001/8981.htm",
+          "European Commission, Microsoft browser-choice commitments (2009): https://ec.europa.eu/commission/presscorner/detail/en/ip_09_1941"
+        ]
+      },
+      {
+        "claim": "Android was announced in November 2007; Android platform source code became available in October 2008 under the Android Open Source Project.",
+        "sources": [
+          "Open Handset Alliance, Android announcement (2007): https://www.openhandsetalliance.com/press_110507.html",
+          "Open Handset Alliance, Android source-code availability (2008): https://www.openhandsetalliance.com/press_102108.html"
+        ]
+      },
+      {
+        "claim": "Microsoft completed the acquisition of substantially all Nokia Devices and Services business in April 2014. In July 2015 it announced a roughly $7.6 billion impairment related to assets associated with the acquisition and reductions of up to 7,800 positions, primarily in the phone business.",
+        "sources": [
+          "Microsoft, completion of Nokia Devices and Services acquisition (2014): https://news.microsoft.com/en-hk/2014/04/25/20140425/",
+          "Microsoft filing with the U.S. SEC, phone-business impairment and position reductions (2015): https://www.sec.gov/Archives/edgar/data/789019/000119312515247530/d54167dex991.htm"
+        ]
+      },
+      {
+        "claim": "Windows Vista was made available to volume-licensing customers in November 2006 and consumers in January 2007. Windows 8 became available in October 2012.",
+        "sources": [
+          "Microsoft, Windows Vista volume-license availability (2006): https://news.microsoft.com/source/2006/11/30/steve-ballmer-kicks-off-most-significant-product-launch-in-microsofts-history/",
+          "Microsoft, Windows Vista consumer release (2007): https://news.microsoft.com/source/2007/01/29/microsoft-launches-windows-vista-and-microsoft-office-2007-to-consumers-worldwide/",
+          "Microsoft, Windows 8 availability (2012): https://news.microsoft.com/source/2012/10/25/windows-8-arrives/"
         ]
       }
     ]

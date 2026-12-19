@@ -3,8 +3,8 @@
   "reviews": {
     "post/history-of-microsoft/index.en.md": {
       "source": "post/history-of-microsoft/index.md",
-      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
-      "translationHash": "e61a1589b005e40931b30c12f6866cad5b941be2c3ae10abe08ac385c350f4c5",
+      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
+      "translationHash": "70b03b9f901bc6eccc7bc2b7528e39aca898d73045686b56be12a5715d219259",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -12,7 +12,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the EN edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources. On 2026-12-19, rechecked section 1 DOS chronology in Japanese and all 12 existing editions: Microsoft first licensed SCP's 86-DOS, acquired all rights in 1981, IBM shipped PC DOS, and Microsoft licensed MS-DOS to other manufacturers. Corrected the source and translations to distinguish these steps; checked against the Computer History Museum historical account and Microsoft Learn's 1981 chronology. Other founding/Altair claims remain outside this fact-check."
+          "note": "Compared the EN edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources. On 2026-12-19, rechecked section 1 DOS chronology in Japanese and all 12 existing editions: Microsoft first licensed SCP's 86-DOS, acquired all rights in 1981, IBM shipped PC DOS, and Microsoft licensed MS-DOS to other manufacturers. Corrected the source and translations to distinguish these steps; checked against the Computer History Museum historical account and Microsoft Learn's 1981 chronology. Other founding/Altair claims remain outside this fact-check. On 2026-12-19, corrected section 2 browser and antitrust chronology and section 3 Android, Nokia, Vista, and Windows 8 claims in Japanese and all 12 editions using official records. The U.S. breakup remedy was vacated on appeal and the 2002 judgment focused on conduct remedies; EU browser-choice commitments were separate. Android announcement/source-release dates, Nokia acquisition and 2015 impairment/staff figures, and Vista release dates were checked."
         },
         "terminology": {
           "status": "checked",
@@ -20,7 +20,7 @@
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources. Section 1 DOS dates and product names were checked for meaning and factual chronology; no exact contract wording or transaction amounts are claimed."
+          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources. Section 1 DOS dates and product names were checked for meaning and factual chronology; no exact contract wording or transaction amounts are claimed. Section 3 financial amount, staff count, and release dates were checked against Microsoft/SEC and platform-announcement records."
         },
         "code": {
           "status": "not_applicable",
@@ -31,11 +31,11 @@
           "note": "The two localized internal hrefs are present in the en source and still target the localized routes; the recorded live-route check predates the latest prose edits, so regenerate the article-only render before publication verification."
         }
       },
-      "summary": "AI comparison of the en edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage. On 2026-12-19, corrected the section 1 86-DOS/MS-DOS chronology across the Japanese source and all 12 existing translations, distinguishing the initial SCP license, 1981 rights acquisition, IBM PC DOS, and MS-DOS licensing to other manufacturers.",
+      "summary": "AI comparison of the en edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage. On 2026-12-19, corrected the section 1 86-DOS/MS-DOS chronology across the Japanese source and all 12 existing translations, distinguishing the initial SCP license, 1981 rights acquisition, IBM PC DOS, and MS-DOS licensing to other manufacturers. On 2026-12-19, corrected the section 2 U.S./EU antitrust chronology and section 3 Android, Nokia, Windows Vista, and Windows 8 dates/details across Japanese and all 12 editions.",
       "limitations": [
         "AI reviewer; no native-language editor sign-off.",
         "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here.",
-        "This remains a targeted, incomplete historical fact-check. Section 1 DOS chronology and section 5 partnership/product chronology were checked; other claims still need verification, including antitrust remedy chronology, Nokia impairment details, Azure market ranking, and remaining evolving product claims."
+        "This remains a targeted, incomplete historical fact-check. Sections 1–3 chronology corrections and section 5 partnership/product chronology were checked; section 4 market/culture claims and other remaining source assertions still need verification."
       ],
       "referencesChecked": [
         "Microsoft, The History of Microsoft - 1975: https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1975",
@@ -55,13 +55,23 @@
         "GitHub, Introducing GitHub Copilot (2021 technical preview): https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/",
         "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/",
         "Computer History Museum, Microsoft MS-DOS early source code and 86-DOS licensing history: https://computerhistory.org/blog/microsoft-ms-dos-early-source-code/",
-        "Microsoft Learn, The History of Microsoft - 1981 (IBM PC launch and Microsoft entry into OS business): https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981"
+        "Microsoft Learn, The History of Microsoft - 1981 (IBM PC launch and Microsoft entry into OS business): https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981",
+        "U.S. Department of Justice, Microsoft case procedural history and final judgments: https://www.justice.gov/atr/exhibit-b",
+        "U.S. Department of Justice, September 6, 2001 Microsoft remedy update: https://www.justice.gov/archive/atr/public/press_releases/2001/8981.htm",
+        "European Commission, Microsoft browser-choice commitments (2009): https://ec.europa.eu/commission/presscorner/detail/en/ip_09_1941",
+        "Open Handset Alliance, Android announcement (2007): https://www.openhandsetalliance.com/press_110507.html",
+        "Open Handset Alliance, Android source-code availability (2008): https://www.openhandsetalliance.com/press_102108.html",
+        "Microsoft, completion of Nokia Devices and Services acquisition (2014): https://news.microsoft.com/en-hk/2014/04/25/20140425/",
+        "Microsoft filing with the U.S. SEC, phone-business impairment and position reductions (2015): https://www.sec.gov/Archives/edgar/data/789019/000119312515247530/d54167dex991.htm",
+        "Microsoft, Windows Vista volume-license availability (2006): https://news.microsoft.com/source/2006/11/30/steve-ballmer-kicks-off-most-significant-product-launch-in-microsofts-history/",
+        "Microsoft, Windows Vista consumer release (2007): https://news.microsoft.com/source/2007/01/29/microsoft-launches-windows-vista-and-microsoft-office-2007-to-consumers-worldwide/",
+        "Microsoft, Windows 8 availability (2012): https://news.microsoft.com/source/2012/10/25/windows-8-arrives/"
       ]
     },
     "post/history-of-microsoft/index.es.md": {
       "source": "post/history-of-microsoft/index.md",
-      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
-      "translationHash": "f2cbcb68b7dd87500e9f344a68652e3a0654f98fd051832c085a10b73812d314",
+      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
+      "translationHash": "216f3ef35d0174e2eaad2a76f41592b146ed49acc6a44580ae569a4f3254c491",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -69,7 +79,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the ES edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources. On 2026-12-19, rechecked section 1 DOS chronology in Japanese and all 12 existing editions: Microsoft first licensed SCP's 86-DOS, acquired all rights in 1981, IBM shipped PC DOS, and Microsoft licensed MS-DOS to other manufacturers. Corrected the source and translations to distinguish these steps; checked against the Computer History Museum historical account and Microsoft Learn's 1981 chronology. Other founding/Altair claims remain outside this fact-check."
+          "note": "Compared the ES edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources. On 2026-12-19, rechecked section 1 DOS chronology in Japanese and all 12 existing editions: Microsoft first licensed SCP's 86-DOS, acquired all rights in 1981, IBM shipped PC DOS, and Microsoft licensed MS-DOS to other manufacturers. Corrected the source and translations to distinguish these steps; checked against the Computer History Museum historical account and Microsoft Learn's 1981 chronology. Other founding/Altair claims remain outside this fact-check. On 2026-12-19, corrected section 2 browser and antitrust chronology and section 3 Android, Nokia, Vista, and Windows 8 claims in Japanese and all 12 editions using official records. The U.S. breakup remedy was vacated on appeal and the 2002 judgment focused on conduct remedies; EU browser-choice commitments were separate. Android announcement/source-release dates, Nokia acquisition and 2015 impairment/staff figures, and Vista release dates were checked."
         },
         "terminology": {
           "status": "checked",
@@ -77,7 +87,7 @@
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources. Section 1 DOS dates and product names were checked for meaning and factual chronology; no exact contract wording or transaction amounts are claimed."
+          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources. Section 1 DOS dates and product names were checked for meaning and factual chronology; no exact contract wording or transaction amounts are claimed. Section 3 financial amount, staff count, and release dates were checked against Microsoft/SEC and platform-announcement records."
         },
         "code": {
           "status": "not_applicable",
@@ -88,11 +98,11 @@
           "note": "The two localized internal hrefs are present in the es source and still target the localized routes; the recorded live-route check predates the latest prose edits, so regenerate the article-only render before publication verification."
         }
       },
-      "summary": "AI comparison of the es edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage. On 2026-12-19, corrected the section 1 86-DOS/MS-DOS chronology across the Japanese source and all 12 existing translations, distinguishing the initial SCP license, 1981 rights acquisition, IBM PC DOS, and MS-DOS licensing to other manufacturers.",
+      "summary": "AI comparison of the es edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage. On 2026-12-19, corrected the section 1 86-DOS/MS-DOS chronology across the Japanese source and all 12 existing translations, distinguishing the initial SCP license, 1981 rights acquisition, IBM PC DOS, and MS-DOS licensing to other manufacturers. On 2026-12-19, corrected the section 2 U.S./EU antitrust chronology and section 3 Android, Nokia, Windows Vista, and Windows 8 dates/details across Japanese and all 12 editions.",
       "limitations": [
         "AI reviewer; no native-language editor sign-off.",
         "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here.",
-        "This remains a targeted, incomplete historical fact-check. Section 1 DOS chronology and section 5 partnership/product chronology were checked; other claims still need verification, including antitrust remedy chronology, Nokia impairment details, Azure market ranking, and remaining evolving product claims."
+        "This remains a targeted, incomplete historical fact-check. Sections 1–3 chronology corrections and section 5 partnership/product chronology were checked; section 4 market/culture claims and other remaining source assertions still need verification."
       ],
       "referencesChecked": [
         "Microsoft, The History of Microsoft - 1975: https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1975",
@@ -112,13 +122,23 @@
         "GitHub, Introducing GitHub Copilot (2021 technical preview): https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/",
         "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/",
         "Computer History Museum, Microsoft MS-DOS early source code and 86-DOS licensing history: https://computerhistory.org/blog/microsoft-ms-dos-early-source-code/",
-        "Microsoft Learn, The History of Microsoft - 1981 (IBM PC launch and Microsoft entry into OS business): https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981"
+        "Microsoft Learn, The History of Microsoft - 1981 (IBM PC launch and Microsoft entry into OS business): https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981",
+        "U.S. Department of Justice, Microsoft case procedural history and final judgments: https://www.justice.gov/atr/exhibit-b",
+        "U.S. Department of Justice, September 6, 2001 Microsoft remedy update: https://www.justice.gov/archive/atr/public/press_releases/2001/8981.htm",
+        "European Commission, Microsoft browser-choice commitments (2009): https://ec.europa.eu/commission/presscorner/detail/en/ip_09_1941",
+        "Open Handset Alliance, Android announcement (2007): https://www.openhandsetalliance.com/press_110507.html",
+        "Open Handset Alliance, Android source-code availability (2008): https://www.openhandsetalliance.com/press_102108.html",
+        "Microsoft, completion of Nokia Devices and Services acquisition (2014): https://news.microsoft.com/en-hk/2014/04/25/20140425/",
+        "Microsoft filing with the U.S. SEC, phone-business impairment and position reductions (2015): https://www.sec.gov/Archives/edgar/data/789019/000119312515247530/d54167dex991.htm",
+        "Microsoft, Windows Vista volume-license availability (2006): https://news.microsoft.com/source/2006/11/30/steve-ballmer-kicks-off-most-significant-product-launch-in-microsofts-history/",
+        "Microsoft, Windows Vista consumer release (2007): https://news.microsoft.com/source/2007/01/29/microsoft-launches-windows-vista-and-microsoft-office-2007-to-consumers-worldwide/",
+        "Microsoft, Windows 8 availability (2012): https://news.microsoft.com/source/2012/10/25/windows-8-arrives/"
       ]
     },
     "post/history-of-microsoft/index.fr.md": {
       "source": "post/history-of-microsoft/index.md",
-      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
-      "translationHash": "c5db8ceaf6351aee14a6897cccc2d37bbab88c229831270d62f62891ae3650fd",
+      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
+      "translationHash": "57d4cd2d7b17eb7f38e24e4ad54dabaec25f0132e8fe4906a1087d29befcf759",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -126,7 +146,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the FR edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources. On 2026-12-19, rechecked section 1 DOS chronology in Japanese and all 12 existing editions: Microsoft first licensed SCP's 86-DOS, acquired all rights in 1981, IBM shipped PC DOS, and Microsoft licensed MS-DOS to other manufacturers. Corrected the source and translations to distinguish these steps; checked against the Computer History Museum historical account and Microsoft Learn's 1981 chronology. Other founding/Altair claims remain outside this fact-check."
+          "note": "Compared the FR edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources. On 2026-12-19, rechecked section 1 DOS chronology in Japanese and all 12 existing editions: Microsoft first licensed SCP's 86-DOS, acquired all rights in 1981, IBM shipped PC DOS, and Microsoft licensed MS-DOS to other manufacturers. Corrected the source and translations to distinguish these steps; checked against the Computer History Museum historical account and Microsoft Learn's 1981 chronology. Other founding/Altair claims remain outside this fact-check. On 2026-12-19, corrected section 2 browser and antitrust chronology and section 3 Android, Nokia, Vista, and Windows 8 claims in Japanese and all 12 editions using official records. The U.S. breakup remedy was vacated on appeal and the 2002 judgment focused on conduct remedies; EU browser-choice commitments were separate. Android announcement/source-release dates, Nokia acquisition and 2015 impairment/staff figures, and Vista release dates were checked."
         },
         "terminology": {
           "status": "checked",
@@ -134,7 +154,7 @@
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources. Section 1 DOS dates and product names were checked for meaning and factual chronology; no exact contract wording or transaction amounts are claimed."
+          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources. Section 1 DOS dates and product names were checked for meaning and factual chronology; no exact contract wording or transaction amounts are claimed. Section 3 financial amount, staff count, and release dates were checked against Microsoft/SEC and platform-announcement records."
         },
         "code": {
           "status": "not_applicable",
@@ -145,11 +165,11 @@
           "note": "The two localized internal hrefs are present in the fr source and still target the localized routes; the recorded live-route check predates the latest prose edits, so regenerate the article-only render before publication verification."
         }
       },
-      "summary": "AI comparison of the fr edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage. On 2026-12-19, corrected the section 1 86-DOS/MS-DOS chronology across the Japanese source and all 12 existing translations, distinguishing the initial SCP license, 1981 rights acquisition, IBM PC DOS, and MS-DOS licensing to other manufacturers.",
+      "summary": "AI comparison of the fr edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage. On 2026-12-19, corrected the section 1 86-DOS/MS-DOS chronology across the Japanese source and all 12 existing translations, distinguishing the initial SCP license, 1981 rights acquisition, IBM PC DOS, and MS-DOS licensing to other manufacturers. On 2026-12-19, corrected the section 2 U.S./EU antitrust chronology and section 3 Android, Nokia, Windows Vista, and Windows 8 dates/details across Japanese and all 12 editions.",
       "limitations": [
         "AI reviewer; no native-language editor sign-off.",
         "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here.",
-        "This remains a targeted, incomplete historical fact-check. Section 1 DOS chronology and section 5 partnership/product chronology were checked; other claims still need verification, including antitrust remedy chronology, Nokia impairment details, Azure market ranking, and remaining evolving product claims."
+        "This remains a targeted, incomplete historical fact-check. Sections 1–3 chronology corrections and section 5 partnership/product chronology were checked; section 4 market/culture claims and other remaining source assertions still need verification."
       ],
       "referencesChecked": [
         "Microsoft, The History of Microsoft - 1975: https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1975",
@@ -169,13 +189,23 @@
         "GitHub, Introducing GitHub Copilot (2021 technical preview): https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/",
         "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/",
         "Computer History Museum, Microsoft MS-DOS early source code and 86-DOS licensing history: https://computerhistory.org/blog/microsoft-ms-dos-early-source-code/",
-        "Microsoft Learn, The History of Microsoft - 1981 (IBM PC launch and Microsoft entry into OS business): https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981"
+        "Microsoft Learn, The History of Microsoft - 1981 (IBM PC launch and Microsoft entry into OS business): https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981",
+        "U.S. Department of Justice, Microsoft case procedural history and final judgments: https://www.justice.gov/atr/exhibit-b",
+        "U.S. Department of Justice, September 6, 2001 Microsoft remedy update: https://www.justice.gov/archive/atr/public/press_releases/2001/8981.htm",
+        "European Commission, Microsoft browser-choice commitments (2009): https://ec.europa.eu/commission/presscorner/detail/en/ip_09_1941",
+        "Open Handset Alliance, Android announcement (2007): https://www.openhandsetalliance.com/press_110507.html",
+        "Open Handset Alliance, Android source-code availability (2008): https://www.openhandsetalliance.com/press_102108.html",
+        "Microsoft, completion of Nokia Devices and Services acquisition (2014): https://news.microsoft.com/en-hk/2014/04/25/20140425/",
+        "Microsoft filing with the U.S. SEC, phone-business impairment and position reductions (2015): https://www.sec.gov/Archives/edgar/data/789019/000119312515247530/d54167dex991.htm",
+        "Microsoft, Windows Vista volume-license availability (2006): https://news.microsoft.com/source/2006/11/30/steve-ballmer-kicks-off-most-significant-product-launch-in-microsofts-history/",
+        "Microsoft, Windows Vista consumer release (2007): https://news.microsoft.com/source/2007/01/29/microsoft-launches-windows-vista-and-microsoft-office-2007-to-consumers-worldwide/",
+        "Microsoft, Windows 8 availability (2012): https://news.microsoft.com/source/2012/10/25/windows-8-arrives/"
       ]
     },
     "post/history-of-microsoft/index.de.md": {
       "source": "post/history-of-microsoft/index.md",
-      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
-      "translationHash": "5f87a8aba8c2b1ec652e7dda4eee43138205a1be26b7cccdec53c23bb858905e",
+      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
+      "translationHash": "f6f242354ad7e10bd1ba26dea22d0d04d75c497604b5f197c29ce754f192c127",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -183,7 +213,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the DE edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources. On 2026-12-19, rechecked section 1 DOS chronology in Japanese and all 12 existing editions: Microsoft first licensed SCP's 86-DOS, acquired all rights in 1981, IBM shipped PC DOS, and Microsoft licensed MS-DOS to other manufacturers. Corrected the source and translations to distinguish these steps; checked against the Computer History Museum historical account and Microsoft Learn's 1981 chronology. Other founding/Altair claims remain outside this fact-check."
+          "note": "Compared the DE edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources. On 2026-12-19, rechecked section 1 DOS chronology in Japanese and all 12 existing editions: Microsoft first licensed SCP's 86-DOS, acquired all rights in 1981, IBM shipped PC DOS, and Microsoft licensed MS-DOS to other manufacturers. Corrected the source and translations to distinguish these steps; checked against the Computer History Museum historical account and Microsoft Learn's 1981 chronology. Other founding/Altair claims remain outside this fact-check. On 2026-12-19, corrected section 2 browser and antitrust chronology and section 3 Android, Nokia, Vista, and Windows 8 claims in Japanese and all 12 editions using official records. The U.S. breakup remedy was vacated on appeal and the 2002 judgment focused on conduct remedies; EU browser-choice commitments were separate. Android announcement/source-release dates, Nokia acquisition and 2015 impairment/staff figures, and Vista release dates were checked."
         },
         "terminology": {
           "status": "checked",
@@ -191,7 +221,7 @@
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources. Section 1 DOS dates and product names were checked for meaning and factual chronology; no exact contract wording or transaction amounts are claimed."
+          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources. Section 1 DOS dates and product names were checked for meaning and factual chronology; no exact contract wording or transaction amounts are claimed. Section 3 financial amount, staff count, and release dates were checked against Microsoft/SEC and platform-announcement records."
         },
         "code": {
           "status": "not_applicable",
@@ -202,11 +232,11 @@
           "note": "The two localized internal hrefs are present in the de source and still target the localized routes; the recorded live-route check predates the latest prose edits, so regenerate the article-only render before publication verification."
         }
       },
-      "summary": "AI comparison of the de edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage. On 2026-12-19, corrected the section 1 86-DOS/MS-DOS chronology across the Japanese source and all 12 existing translations, distinguishing the initial SCP license, 1981 rights acquisition, IBM PC DOS, and MS-DOS licensing to other manufacturers.",
+      "summary": "AI comparison of the de edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage. On 2026-12-19, corrected the section 1 86-DOS/MS-DOS chronology across the Japanese source and all 12 existing translations, distinguishing the initial SCP license, 1981 rights acquisition, IBM PC DOS, and MS-DOS licensing to other manufacturers. On 2026-12-19, corrected the section 2 U.S./EU antitrust chronology and section 3 Android, Nokia, Windows Vista, and Windows 8 dates/details across Japanese and all 12 editions.",
       "limitations": [
         "AI reviewer; no native-language editor sign-off.",
         "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here.",
-        "This remains a targeted, incomplete historical fact-check. Section 1 DOS chronology and section 5 partnership/product chronology were checked; other claims still need verification, including antitrust remedy chronology, Nokia impairment details, Azure market ranking, and remaining evolving product claims."
+        "This remains a targeted, incomplete historical fact-check. Sections 1–3 chronology corrections and section 5 partnership/product chronology were checked; section 4 market/culture claims and other remaining source assertions still need verification."
       ],
       "referencesChecked": [
         "Microsoft, The History of Microsoft - 1975: https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1975",
@@ -226,13 +256,23 @@
         "GitHub, Introducing GitHub Copilot (2021 technical preview): https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/",
         "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/",
         "Computer History Museum, Microsoft MS-DOS early source code and 86-DOS licensing history: https://computerhistory.org/blog/microsoft-ms-dos-early-source-code/",
-        "Microsoft Learn, The History of Microsoft - 1981 (IBM PC launch and Microsoft entry into OS business): https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981"
+        "Microsoft Learn, The History of Microsoft - 1981 (IBM PC launch and Microsoft entry into OS business): https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981",
+        "U.S. Department of Justice, Microsoft case procedural history and final judgments: https://www.justice.gov/atr/exhibit-b",
+        "U.S. Department of Justice, September 6, 2001 Microsoft remedy update: https://www.justice.gov/archive/atr/public/press_releases/2001/8981.htm",
+        "European Commission, Microsoft browser-choice commitments (2009): https://ec.europa.eu/commission/presscorner/detail/en/ip_09_1941",
+        "Open Handset Alliance, Android announcement (2007): https://www.openhandsetalliance.com/press_110507.html",
+        "Open Handset Alliance, Android source-code availability (2008): https://www.openhandsetalliance.com/press_102108.html",
+        "Microsoft, completion of Nokia Devices and Services acquisition (2014): https://news.microsoft.com/en-hk/2014/04/25/20140425/",
+        "Microsoft filing with the U.S. SEC, phone-business impairment and position reductions (2015): https://www.sec.gov/Archives/edgar/data/789019/000119312515247530/d54167dex991.htm",
+        "Microsoft, Windows Vista volume-license availability (2006): https://news.microsoft.com/source/2006/11/30/steve-ballmer-kicks-off-most-significant-product-launch-in-microsofts-history/",
+        "Microsoft, Windows Vista consumer release (2007): https://news.microsoft.com/source/2007/01/29/microsoft-launches-windows-vista-and-microsoft-office-2007-to-consumers-worldwide/",
+        "Microsoft, Windows 8 availability (2012): https://news.microsoft.com/source/2012/10/25/windows-8-arrives/"
       ]
     },
     "post/history-of-microsoft/index.pt.md": {
       "source": "post/history-of-microsoft/index.md",
-      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
-      "translationHash": "b128943f1277442afd3316b3ed5060347377bbefce48f0107c5275c4939e899b",
+      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
+      "translationHash": "60f90c6a7e405ef281eb8b943afbb823f3f3eda121e411e6121da12fd2c689da",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -240,7 +280,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the PT edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources. On 2026-12-19, rechecked section 1 DOS chronology in Japanese and all 12 existing editions: Microsoft first licensed SCP's 86-DOS, acquired all rights in 1981, IBM shipped PC DOS, and Microsoft licensed MS-DOS to other manufacturers. Corrected the source and translations to distinguish these steps; checked against the Computer History Museum historical account and Microsoft Learn's 1981 chronology. Other founding/Altair claims remain outside this fact-check."
+          "note": "Compared the PT edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources. On 2026-12-19, rechecked section 1 DOS chronology in Japanese and all 12 existing editions: Microsoft first licensed SCP's 86-DOS, acquired all rights in 1981, IBM shipped PC DOS, and Microsoft licensed MS-DOS to other manufacturers. Corrected the source and translations to distinguish these steps; checked against the Computer History Museum historical account and Microsoft Learn's 1981 chronology. Other founding/Altair claims remain outside this fact-check. On 2026-12-19, corrected section 2 browser and antitrust chronology and section 3 Android, Nokia, Vista, and Windows 8 claims in Japanese and all 12 editions using official records. The U.S. breakup remedy was vacated on appeal and the 2002 judgment focused on conduct remedies; EU browser-choice commitments were separate. Android announcement/source-release dates, Nokia acquisition and 2015 impairment/staff figures, and Vista release dates were checked."
         },
         "terminology": {
           "status": "checked",
@@ -248,7 +288,7 @@
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources. Section 1 DOS dates and product names were checked for meaning and factual chronology; no exact contract wording or transaction amounts are claimed."
+          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources. Section 1 DOS dates and product names were checked for meaning and factual chronology; no exact contract wording or transaction amounts are claimed. Section 3 financial amount, staff count, and release dates were checked against Microsoft/SEC and platform-announcement records."
         },
         "code": {
           "status": "not_applicable",
@@ -259,11 +299,11 @@
           "note": "The two localized internal hrefs are present in the pt source and still target the localized routes; the recorded live-route check predates the latest prose edits, so regenerate the article-only render before publication verification."
         }
       },
-      "summary": "AI comparison of the pt edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage. On 2026-12-19, corrected the section 1 86-DOS/MS-DOS chronology across the Japanese source and all 12 existing translations, distinguishing the initial SCP license, 1981 rights acquisition, IBM PC DOS, and MS-DOS licensing to other manufacturers.",
+      "summary": "AI comparison of the pt edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage. On 2026-12-19, corrected the section 1 86-DOS/MS-DOS chronology across the Japanese source and all 12 existing translations, distinguishing the initial SCP license, 1981 rights acquisition, IBM PC DOS, and MS-DOS licensing to other manufacturers. On 2026-12-19, corrected the section 2 U.S./EU antitrust chronology and section 3 Android, Nokia, Windows Vista, and Windows 8 dates/details across Japanese and all 12 editions.",
       "limitations": [
         "AI reviewer; no native-language editor sign-off.",
         "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here.",
-        "This remains a targeted, incomplete historical fact-check. Section 1 DOS chronology and section 5 partnership/product chronology were checked; other claims still need verification, including antitrust remedy chronology, Nokia impairment details, Azure market ranking, and remaining evolving product claims."
+        "This remains a targeted, incomplete historical fact-check. Sections 1–3 chronology corrections and section 5 partnership/product chronology were checked; section 4 market/culture claims and other remaining source assertions still need verification."
       ],
       "referencesChecked": [
         "Microsoft, The History of Microsoft - 1975: https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1975",
@@ -283,13 +323,23 @@
         "GitHub, Introducing GitHub Copilot (2021 technical preview): https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/",
         "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/",
         "Computer History Museum, Microsoft MS-DOS early source code and 86-DOS licensing history: https://computerhistory.org/blog/microsoft-ms-dos-early-source-code/",
-        "Microsoft Learn, The History of Microsoft - 1981 (IBM PC launch and Microsoft entry into OS business): https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981"
+        "Microsoft Learn, The History of Microsoft - 1981 (IBM PC launch and Microsoft entry into OS business): https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981",
+        "U.S. Department of Justice, Microsoft case procedural history and final judgments: https://www.justice.gov/atr/exhibit-b",
+        "U.S. Department of Justice, September 6, 2001 Microsoft remedy update: https://www.justice.gov/archive/atr/public/press_releases/2001/8981.htm",
+        "European Commission, Microsoft browser-choice commitments (2009): https://ec.europa.eu/commission/presscorner/detail/en/ip_09_1941",
+        "Open Handset Alliance, Android announcement (2007): https://www.openhandsetalliance.com/press_110507.html",
+        "Open Handset Alliance, Android source-code availability (2008): https://www.openhandsetalliance.com/press_102108.html",
+        "Microsoft, completion of Nokia Devices and Services acquisition (2014): https://news.microsoft.com/en-hk/2014/04/25/20140425/",
+        "Microsoft filing with the U.S. SEC, phone-business impairment and position reductions (2015): https://www.sec.gov/Archives/edgar/data/789019/000119312515247530/d54167dex991.htm",
+        "Microsoft, Windows Vista volume-license availability (2006): https://news.microsoft.com/source/2006/11/30/steve-ballmer-kicks-off-most-significant-product-launch-in-microsofts-history/",
+        "Microsoft, Windows Vista consumer release (2007): https://news.microsoft.com/source/2007/01/29/microsoft-launches-windows-vista-and-microsoft-office-2007-to-consumers-worldwide/",
+        "Microsoft, Windows 8 availability (2012): https://news.microsoft.com/source/2012/10/25/windows-8-arrives/"
       ]
     },
     "post/history-of-microsoft/index.ru.md": {
       "source": "post/history-of-microsoft/index.md",
-      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
-      "translationHash": "51dd0432a8086dd3ebdd5b346bf466851b8e7902b8b8dd81d8da0194e808baf2",
+      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
+      "translationHash": "9fa9c6a958d8f05b5a92413c1bbaafc915e14aa0850abd2474d18dceaa317e14",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -297,7 +347,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the RU edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources. On 2026-12-19, rechecked section 1 DOS chronology in Japanese and all 12 existing editions: Microsoft first licensed SCP's 86-DOS, acquired all rights in 1981, IBM shipped PC DOS, and Microsoft licensed MS-DOS to other manufacturers. Corrected the source and translations to distinguish these steps; checked against the Computer History Museum historical account and Microsoft Learn's 1981 chronology. Other founding/Altair claims remain outside this fact-check."
+          "note": "Compared the RU edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources. On 2026-12-19, rechecked section 1 DOS chronology in Japanese and all 12 existing editions: Microsoft first licensed SCP's 86-DOS, acquired all rights in 1981, IBM shipped PC DOS, and Microsoft licensed MS-DOS to other manufacturers. Corrected the source and translations to distinguish these steps; checked against the Computer History Museum historical account and Microsoft Learn's 1981 chronology. Other founding/Altair claims remain outside this fact-check. On 2026-12-19, corrected section 2 browser and antitrust chronology and section 3 Android, Nokia, Vista, and Windows 8 claims in Japanese and all 12 editions using official records. The U.S. breakup remedy was vacated on appeal and the 2002 judgment focused on conduct remedies; EU browser-choice commitments were separate. Android announcement/source-release dates, Nokia acquisition and 2015 impairment/staff figures, and Vista release dates were checked."
         },
         "terminology": {
           "status": "checked",
@@ -305,7 +355,7 @@
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources. Section 1 DOS dates and product names were checked for meaning and factual chronology; no exact contract wording or transaction amounts are claimed."
+          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources. Section 1 DOS dates and product names were checked for meaning and factual chronology; no exact contract wording or transaction amounts are claimed. Section 3 financial amount, staff count, and release dates were checked against Microsoft/SEC and platform-announcement records."
         },
         "code": {
           "status": "not_applicable",
@@ -316,11 +366,11 @@
           "note": "The two localized internal hrefs are present in the ru source and still target the localized routes; the recorded live-route check predates the latest prose edits, so regenerate the article-only render before publication verification."
         }
       },
-      "summary": "AI comparison of the ru edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage. On 2026-12-19, corrected the section 1 86-DOS/MS-DOS chronology across the Japanese source and all 12 existing translations, distinguishing the initial SCP license, 1981 rights acquisition, IBM PC DOS, and MS-DOS licensing to other manufacturers.",
+      "summary": "AI comparison of the ru edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage. On 2026-12-19, corrected the section 1 86-DOS/MS-DOS chronology across the Japanese source and all 12 existing translations, distinguishing the initial SCP license, 1981 rights acquisition, IBM PC DOS, and MS-DOS licensing to other manufacturers. On 2026-12-19, corrected the section 2 U.S./EU antitrust chronology and section 3 Android, Nokia, Windows Vista, and Windows 8 dates/details across Japanese and all 12 editions.",
       "limitations": [
         "AI reviewer; no native-language editor sign-off.",
         "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here.",
-        "This remains a targeted, incomplete historical fact-check. Section 1 DOS chronology and section 5 partnership/product chronology were checked; other claims still need verification, including antitrust remedy chronology, Nokia impairment details, Azure market ranking, and remaining evolving product claims."
+        "This remains a targeted, incomplete historical fact-check. Sections 1–3 chronology corrections and section 5 partnership/product chronology were checked; section 4 market/culture claims and other remaining source assertions still need verification."
       ],
       "referencesChecked": [
         "Microsoft, The History of Microsoft - 1975: https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1975",
@@ -340,13 +390,23 @@
         "GitHub, Introducing GitHub Copilot (2021 technical preview): https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/",
         "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/",
         "Computer History Museum, Microsoft MS-DOS early source code and 86-DOS licensing history: https://computerhistory.org/blog/microsoft-ms-dos-early-source-code/",
-        "Microsoft Learn, The History of Microsoft - 1981 (IBM PC launch and Microsoft entry into OS business): https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981"
+        "Microsoft Learn, The History of Microsoft - 1981 (IBM PC launch and Microsoft entry into OS business): https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981",
+        "U.S. Department of Justice, Microsoft case procedural history and final judgments: https://www.justice.gov/atr/exhibit-b",
+        "U.S. Department of Justice, September 6, 2001 Microsoft remedy update: https://www.justice.gov/archive/atr/public/press_releases/2001/8981.htm",
+        "European Commission, Microsoft browser-choice commitments (2009): https://ec.europa.eu/commission/presscorner/detail/en/ip_09_1941",
+        "Open Handset Alliance, Android announcement (2007): https://www.openhandsetalliance.com/press_110507.html",
+        "Open Handset Alliance, Android source-code availability (2008): https://www.openhandsetalliance.com/press_102108.html",
+        "Microsoft, completion of Nokia Devices and Services acquisition (2014): https://news.microsoft.com/en-hk/2014/04/25/20140425/",
+        "Microsoft filing with the U.S. SEC, phone-business impairment and position reductions (2015): https://www.sec.gov/Archives/edgar/data/789019/000119312515247530/d54167dex991.htm",
+        "Microsoft, Windows Vista volume-license availability (2006): https://news.microsoft.com/source/2006/11/30/steve-ballmer-kicks-off-most-significant-product-launch-in-microsofts-history/",
+        "Microsoft, Windows Vista consumer release (2007): https://news.microsoft.com/source/2007/01/29/microsoft-launches-windows-vista-and-microsoft-office-2007-to-consumers-worldwide/",
+        "Microsoft, Windows 8 availability (2012): https://news.microsoft.com/source/2012/10/25/windows-8-arrives/"
       ]
     },
     "post/history-of-microsoft/index.id.md": {
       "source": "post/history-of-microsoft/index.md",
-      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
-      "translationHash": "9a19c9f658943d2f06c02a415dda1b7162fde6783f06e14e8853f1047f31ce09",
+      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
+      "translationHash": "6fa464561c0781b9866aaec251579adb38022ae5432a94d47e4e6da0b03f42b1",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -354,7 +414,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the ID edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources. On 2026-12-19, rechecked section 1 DOS chronology in Japanese and all 12 existing editions: Microsoft first licensed SCP's 86-DOS, acquired all rights in 1981, IBM shipped PC DOS, and Microsoft licensed MS-DOS to other manufacturers. Corrected the source and translations to distinguish these steps; checked against the Computer History Museum historical account and Microsoft Learn's 1981 chronology. Other founding/Altair claims remain outside this fact-check."
+          "note": "Compared the ID edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources. On 2026-12-19, rechecked section 1 DOS chronology in Japanese and all 12 existing editions: Microsoft first licensed SCP's 86-DOS, acquired all rights in 1981, IBM shipped PC DOS, and Microsoft licensed MS-DOS to other manufacturers. Corrected the source and translations to distinguish these steps; checked against the Computer History Museum historical account and Microsoft Learn's 1981 chronology. Other founding/Altair claims remain outside this fact-check. On 2026-12-19, corrected section 2 browser and antitrust chronology and section 3 Android, Nokia, Vista, and Windows 8 claims in Japanese and all 12 editions using official records. The U.S. breakup remedy was vacated on appeal and the 2002 judgment focused on conduct remedies; EU browser-choice commitments were separate. Android announcement/source-release dates, Nokia acquisition and 2015 impairment/staff figures, and Vista release dates were checked."
         },
         "terminology": {
           "status": "checked",
@@ -362,7 +422,7 @@
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources. Section 1 DOS dates and product names were checked for meaning and factual chronology; no exact contract wording or transaction amounts are claimed."
+          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources. Section 1 DOS dates and product names were checked for meaning and factual chronology; no exact contract wording or transaction amounts are claimed. Section 3 financial amount, staff count, and release dates were checked against Microsoft/SEC and platform-announcement records."
         },
         "code": {
           "status": "not_applicable",
@@ -373,11 +433,11 @@
           "note": "The two localized internal hrefs are present in the id source and still target the localized routes; the recorded live-route check predates the latest prose edits, so regenerate the article-only render before publication verification."
         }
       },
-      "summary": "AI comparison of the id edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage. On 2026-12-19, corrected the section 1 86-DOS/MS-DOS chronology across the Japanese source and all 12 existing translations, distinguishing the initial SCP license, 1981 rights acquisition, IBM PC DOS, and MS-DOS licensing to other manufacturers.",
+      "summary": "AI comparison of the id edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage. On 2026-12-19, corrected the section 1 86-DOS/MS-DOS chronology across the Japanese source and all 12 existing translations, distinguishing the initial SCP license, 1981 rights acquisition, IBM PC DOS, and MS-DOS licensing to other manufacturers. On 2026-12-19, corrected the section 2 U.S./EU antitrust chronology and section 3 Android, Nokia, Windows Vista, and Windows 8 dates/details across Japanese and all 12 editions.",
       "limitations": [
         "AI reviewer; no native-language editor sign-off.",
         "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here.",
-        "This remains a targeted, incomplete historical fact-check. Section 1 DOS chronology and section 5 partnership/product chronology were checked; other claims still need verification, including antitrust remedy chronology, Nokia impairment details, Azure market ranking, and remaining evolving product claims."
+        "This remains a targeted, incomplete historical fact-check. Sections 1–3 chronology corrections and section 5 partnership/product chronology were checked; section 4 market/culture claims and other remaining source assertions still need verification."
       ],
       "referencesChecked": [
         "Microsoft, The History of Microsoft - 1975: https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1975",
@@ -397,13 +457,23 @@
         "GitHub, Introducing GitHub Copilot (2021 technical preview): https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/",
         "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/",
         "Computer History Museum, Microsoft MS-DOS early source code and 86-DOS licensing history: https://computerhistory.org/blog/microsoft-ms-dos-early-source-code/",
-        "Microsoft Learn, The History of Microsoft - 1981 (IBM PC launch and Microsoft entry into OS business): https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981"
+        "Microsoft Learn, The History of Microsoft - 1981 (IBM PC launch and Microsoft entry into OS business): https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981",
+        "U.S. Department of Justice, Microsoft case procedural history and final judgments: https://www.justice.gov/atr/exhibit-b",
+        "U.S. Department of Justice, September 6, 2001 Microsoft remedy update: https://www.justice.gov/archive/atr/public/press_releases/2001/8981.htm",
+        "European Commission, Microsoft browser-choice commitments (2009): https://ec.europa.eu/commission/presscorner/detail/en/ip_09_1941",
+        "Open Handset Alliance, Android announcement (2007): https://www.openhandsetalliance.com/press_110507.html",
+        "Open Handset Alliance, Android source-code availability (2008): https://www.openhandsetalliance.com/press_102108.html",
+        "Microsoft, completion of Nokia Devices and Services acquisition (2014): https://news.microsoft.com/en-hk/2014/04/25/20140425/",
+        "Microsoft filing with the U.S. SEC, phone-business impairment and position reductions (2015): https://www.sec.gov/Archives/edgar/data/789019/000119312515247530/d54167dex991.htm",
+        "Microsoft, Windows Vista volume-license availability (2006): https://news.microsoft.com/source/2006/11/30/steve-ballmer-kicks-off-most-significant-product-launch-in-microsofts-history/",
+        "Microsoft, Windows Vista consumer release (2007): https://news.microsoft.com/source/2007/01/29/microsoft-launches-windows-vista-and-microsoft-office-2007-to-consumers-worldwide/",
+        "Microsoft, Windows 8 availability (2012): https://news.microsoft.com/source/2012/10/25/windows-8-arrives/"
       ]
     },
     "post/history-of-microsoft/index.hi.md": {
       "source": "post/history-of-microsoft/index.md",
-      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
-      "translationHash": "9bdaad8924905ed5bab11ed40ebf6c3c20342cc5190c93a070c70890325b5f5a",
+      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
+      "translationHash": "f9eacb2cfa2c0baf8ab17e2c99cfd730a16d39161ad45a716c4460fed8312061",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -411,7 +481,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the HI edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources. On 2026-12-19, rechecked section 1 DOS chronology in Japanese and all 12 existing editions: Microsoft first licensed SCP's 86-DOS, acquired all rights in 1981, IBM shipped PC DOS, and Microsoft licensed MS-DOS to other manufacturers. Corrected the source and translations to distinguish these steps; checked against the Computer History Museum historical account and Microsoft Learn's 1981 chronology. Other founding/Altair claims remain outside this fact-check."
+          "note": "Compared the HI edition with the Japanese introduction and all six numbered sections, including the four subsections under section 4. Replaced the former two-section summary with complete coverage of the source; no additional omission or meaning change was found. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources. On 2026-12-19, rechecked section 1 DOS chronology in Japanese and all 12 existing editions: Microsoft first licensed SCP's 86-DOS, acquired all rights in 1981, IBM shipped PC DOS, and Microsoft licensed MS-DOS to other manufacturers. Corrected the source and translations to distinguish these steps; checked against the Computer History Museum historical account and Microsoft Learn's 1981 chronology. Other founding/Altair claims remain outside this fact-check. On 2026-12-19, corrected section 2 browser and antitrust chronology and section 3 Android, Nokia, Vista, and Windows 8 claims in Japanese and all 12 editions using official records. The U.S. breakup remedy was vacated on appeal and the 2002 judgment focused on conduct remedies; EU browser-choice commitments were separate. Android announcement/source-release dates, Nokia acquisition and 2015 impairment/staff figures, and Vista release dates were checked."
         },
         "terminology": {
           "status": "checked",
@@ -419,7 +489,7 @@
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources. Section 1 DOS dates and product names were checked for meaning and factual chronology; no exact contract wording or transaction amounts are claimed."
+          "note": "No mathematical derivations or formulas. Dates, valuations, and quantities were checked for faithful transfer from the Japanese source, but not every underlying historical claim was independently verified. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources. Section 1 DOS dates and product names were checked for meaning and factual chronology; no exact contract wording or transaction amounts are claimed. Section 3 financial amount, staff count, and release dates were checked against Microsoft/SEC and platform-announcement records."
         },
         "code": {
           "status": "not_applicable",
@@ -430,11 +500,11 @@
           "note": "The two localized internal hrefs are present in the hi source and still target the localized routes; the recorded live-route check predates the latest prose edits, so regenerate the article-only render before publication verification."
         }
       },
-      "summary": "AI comparison of the hi edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage. On 2026-12-19, corrected the section 1 86-DOS/MS-DOS chronology across the Japanese source and all 12 existing translations, distinguishing the initial SCP license, 1981 rights acquisition, IBM PC DOS, and MS-DOS licensing to other manufacturers.",
+      "summary": "AI comparison of the hi edition against the Japanese source. The translation now covers the introduction and all six sections, with all four section 4 subsections and both localized internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage. On 2026-12-19, corrected the section 1 86-DOS/MS-DOS chronology across the Japanese source and all 12 existing translations, distinguishing the initial SCP license, 1981 rights acquisition, IBM PC DOS, and MS-DOS licensing to other manufacturers. On 2026-12-19, corrected the section 2 U.S./EU antitrust chronology and section 3 Android, Nokia, Windows Vista, and Windows 8 dates/details across Japanese and all 12 editions.",
       "limitations": [
         "AI reviewer; no native-language editor sign-off.",
         "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here.",
-        "This remains a targeted, incomplete historical fact-check. Section 1 DOS chronology and section 5 partnership/product chronology were checked; other claims still need verification, including antitrust remedy chronology, Nokia impairment details, Azure market ranking, and remaining evolving product claims."
+        "This remains a targeted, incomplete historical fact-check. Sections 1–3 chronology corrections and section 5 partnership/product chronology were checked; section 4 market/culture claims and other remaining source assertions still need verification."
       ],
       "referencesChecked": [
         "Microsoft, The History of Microsoft - 1975: https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1975",
@@ -454,13 +524,23 @@
         "GitHub, Introducing GitHub Copilot (2021 technical preview): https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/",
         "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/",
         "Computer History Museum, Microsoft MS-DOS early source code and 86-DOS licensing history: https://computerhistory.org/blog/microsoft-ms-dos-early-source-code/",
-        "Microsoft Learn, The History of Microsoft - 1981 (IBM PC launch and Microsoft entry into OS business): https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981"
+        "Microsoft Learn, The History of Microsoft - 1981 (IBM PC launch and Microsoft entry into OS business): https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981",
+        "U.S. Department of Justice, Microsoft case procedural history and final judgments: https://www.justice.gov/atr/exhibit-b",
+        "U.S. Department of Justice, September 6, 2001 Microsoft remedy update: https://www.justice.gov/archive/atr/public/press_releases/2001/8981.htm",
+        "European Commission, Microsoft browser-choice commitments (2009): https://ec.europa.eu/commission/presscorner/detail/en/ip_09_1941",
+        "Open Handset Alliance, Android announcement (2007): https://www.openhandsetalliance.com/press_110507.html",
+        "Open Handset Alliance, Android source-code availability (2008): https://www.openhandsetalliance.com/press_102108.html",
+        "Microsoft, completion of Nokia Devices and Services acquisition (2014): https://news.microsoft.com/en-hk/2014/04/25/20140425/",
+        "Microsoft filing with the U.S. SEC, phone-business impairment and position reductions (2015): https://www.sec.gov/Archives/edgar/data/789019/000119312515247530/d54167dex991.htm",
+        "Microsoft, Windows Vista volume-license availability (2006): https://news.microsoft.com/source/2006/11/30/steve-ballmer-kicks-off-most-significant-product-launch-in-microsofts-history/",
+        "Microsoft, Windows Vista consumer release (2007): https://news.microsoft.com/source/2007/01/29/microsoft-launches-windows-vista-and-microsoft-office-2007-to-consumers-worldwide/",
+        "Microsoft, Windows 8 availability (2012): https://news.microsoft.com/source/2012/10/25/windows-8-arrives/"
       ]
     },
     "post/history-of-microsoft/index.ar.md": {
       "source": "post/history-of-microsoft/index.md",
-      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
-      "translationHash": "dfa973b63f1c9a09059ae3b862a2d6f7e8fcd5d9ae4222dfaf98f17c7907d072",
+      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
+      "translationHash": "b52289a458591664590595749dddc46c4e50047ba256f721b672ea3d0d334839",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -468,7 +548,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the ar edition with the Japanese introduction and all six numbered sections, including the four section 4 subsections. Expanded the former two-section summary to full source coverage; checked for omissions and material meaning changes. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources. On 2026-12-19, rechecked section 1 DOS chronology in Japanese and all 12 existing editions: Microsoft first licensed SCP's 86-DOS, acquired all rights in 1981, IBM shipped PC DOS, and Microsoft licensed MS-DOS to other manufacturers. Corrected the source and translations to distinguish these steps; checked against the Computer History Museum historical account and Microsoft Learn's 1981 chronology. Other founding/Altair claims remain outside this fact-check."
+          "note": "Compared the ar edition with the Japanese introduction and all six numbered sections, including the four section 4 subsections. Expanded the former two-section summary to full source coverage; checked for omissions and material meaning changes. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources. On 2026-12-19, rechecked section 1 DOS chronology in Japanese and all 12 existing editions: Microsoft first licensed SCP's 86-DOS, acquired all rights in 1981, IBM shipped PC DOS, and Microsoft licensed MS-DOS to other manufacturers. Corrected the source and translations to distinguish these steps; checked against the Computer History Museum historical account and Microsoft Learn's 1981 chronology. Other founding/Altair claims remain outside this fact-check. On 2026-12-19, corrected section 2 browser and antitrust chronology and section 3 Android, Nokia, Vista, and Windows 8 claims in Japanese and all 12 editions using official records. The U.S. breakup remedy was vacated on appeal and the 2002 judgment focused on conduct remedies; EU browser-choice commitments were separate. Android announcement/source-release dates, Nokia acquisition and 2015 impairment/staff figures, and Vista release dates were checked."
         },
         "terminology": {
           "status": "checked",
@@ -476,7 +556,7 @@
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical derivations or formulas. Dates, amounts, and quantities were compared with the Japanese source; underlying historical assertions were not comprehensively fact-checked. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources. Section 1 DOS dates and product names were checked for meaning and factual chronology; no exact contract wording or transaction amounts are claimed."
+          "note": "No mathematical derivations or formulas. Dates, amounts, and quantities were compared with the Japanese source; underlying historical assertions were not comprehensively fact-checked. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources. Section 1 DOS dates and product names were checked for meaning and factual chronology; no exact contract wording or transaction amounts are claimed. Section 3 financial amount, staff count, and release dates were checked against Microsoft/SEC and platform-announcement records."
         },
         "code": {
           "status": "not_applicable",
@@ -487,11 +567,11 @@
           "note": "The two localized internal hrefs are present in the ar source and still target the localized routes; the recorded live-route check predates the latest prose edits, so regenerate the article-only render before publication verification."
         }
       },
-      "summary": "AI comparison of the ar edition against the Japanese source. Replaced the former two-section summary with a full translation of the introduction and all six sections, including the four section 4 subsections, and localized both internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage. On 2026-12-19, corrected the section 1 86-DOS/MS-DOS chronology across the Japanese source and all 12 existing translations, distinguishing the initial SCP license, 1981 rights acquisition, IBM PC DOS, and MS-DOS licensing to other manufacturers.",
+      "summary": "AI comparison of the ar edition against the Japanese source. Replaced the former two-section summary with a full translation of the introduction and all six sections, including the four section 4 subsections, and localized both internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage. On 2026-12-19, corrected the section 1 86-DOS/MS-DOS chronology across the Japanese source and all 12 existing translations, distinguishing the initial SCP license, 1981 rights acquisition, IBM PC DOS, and MS-DOS licensing to other manufacturers. On 2026-12-19, corrected the section 2 U.S./EU antitrust chronology and section 3 Android, Nokia, Windows Vista, and Windows 8 dates/details across Japanese and all 12 editions.",
       "limitations": [
         "AI reviewer; no native-language editor sign-off.",
         "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here.",
-        "This remains a targeted, incomplete historical fact-check. Section 1 DOS chronology and section 5 partnership/product chronology were checked; other claims still need verification, including antitrust remedy chronology, Nokia impairment details, Azure market ranking, and remaining evolving product claims."
+        "This remains a targeted, incomplete historical fact-check. Sections 1–3 chronology corrections and section 5 partnership/product chronology were checked; section 4 market/culture claims and other remaining source assertions still need verification."
       ],
       "referencesChecked": [
         "Microsoft Learn, The History of Microsoft - 1975: https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1975",
@@ -511,13 +591,23 @@
         "GitHub, Introducing GitHub Copilot (2021 technical preview): https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/",
         "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/",
         "Computer History Museum, Microsoft MS-DOS early source code and 86-DOS licensing history: https://computerhistory.org/blog/microsoft-ms-dos-early-source-code/",
-        "Microsoft Learn, The History of Microsoft - 1981 (IBM PC launch and Microsoft entry into OS business): https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981"
+        "Microsoft Learn, The History of Microsoft - 1981 (IBM PC launch and Microsoft entry into OS business): https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981",
+        "U.S. Department of Justice, Microsoft case procedural history and final judgments: https://www.justice.gov/atr/exhibit-b",
+        "U.S. Department of Justice, September 6, 2001 Microsoft remedy update: https://www.justice.gov/archive/atr/public/press_releases/2001/8981.htm",
+        "European Commission, Microsoft browser-choice commitments (2009): https://ec.europa.eu/commission/presscorner/detail/en/ip_09_1941",
+        "Open Handset Alliance, Android announcement (2007): https://www.openhandsetalliance.com/press_110507.html",
+        "Open Handset Alliance, Android source-code availability (2008): https://www.openhandsetalliance.com/press_102108.html",
+        "Microsoft, completion of Nokia Devices and Services acquisition (2014): https://news.microsoft.com/en-hk/2014/04/25/20140425/",
+        "Microsoft filing with the U.S. SEC, phone-business impairment and position reductions (2015): https://www.sec.gov/Archives/edgar/data/789019/000119312515247530/d54167dex991.htm",
+        "Microsoft, Windows Vista volume-license availability (2006): https://news.microsoft.com/source/2006/11/30/steve-ballmer-kicks-off-most-significant-product-launch-in-microsofts-history/",
+        "Microsoft, Windows Vista consumer release (2007): https://news.microsoft.com/source/2007/01/29/microsoft-launches-windows-vista-and-microsoft-office-2007-to-consumers-worldwide/",
+        "Microsoft, Windows 8 availability (2012): https://news.microsoft.com/source/2012/10/25/windows-8-arrives/"
       ]
     },
     "post/history-of-microsoft/index.ko.md": {
       "source": "post/history-of-microsoft/index.md",
-      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
-      "translationHash": "5f0d9111b2acf0137e2ee120945512a0e57884cc5675378ebc1da00fe1c9de83",
+      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
+      "translationHash": "526b40ed30ea052d23df323c078405fdaefed3b99319e98697811f909378ef88",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -525,7 +615,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the ko edition with the Japanese introduction and all six numbered sections, including the four section 4 subsections. Expanded the former two-section summary to full source coverage; checked for omissions and material meaning changes. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources. On 2026-12-19, rechecked section 1 DOS chronology in Japanese and all 12 existing editions: Microsoft first licensed SCP's 86-DOS, acquired all rights in 1981, IBM shipped PC DOS, and Microsoft licensed MS-DOS to other manufacturers. Corrected the source and translations to distinguish these steps; checked against the Computer History Museum historical account and Microsoft Learn's 1981 chronology. Other founding/Altair claims remain outside this fact-check."
+          "note": "Compared the ko edition with the Japanese introduction and all six numbered sections, including the four section 4 subsections. Expanded the former two-section summary to full source coverage; checked for omissions and material meaning changes. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources. On 2026-12-19, rechecked section 1 DOS chronology in Japanese and all 12 existing editions: Microsoft first licensed SCP's 86-DOS, acquired all rights in 1981, IBM shipped PC DOS, and Microsoft licensed MS-DOS to other manufacturers. Corrected the source and translations to distinguish these steps; checked against the Computer History Museum historical account and Microsoft Learn's 1981 chronology. Other founding/Altair claims remain outside this fact-check. On 2026-12-19, corrected section 2 browser and antitrust chronology and section 3 Android, Nokia, Vista, and Windows 8 claims in Japanese and all 12 editions using official records. The U.S. breakup remedy was vacated on appeal and the 2002 judgment focused on conduct remedies; EU browser-choice commitments were separate. Android announcement/source-release dates, Nokia acquisition and 2015 impairment/staff figures, and Vista release dates were checked."
         },
         "terminology": {
           "status": "checked",
@@ -533,7 +623,7 @@
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical derivations or formulas. Dates, amounts, and quantities were compared with the Japanese source; underlying historical assertions were not comprehensively fact-checked. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources. Section 1 DOS dates and product names were checked for meaning and factual chronology; no exact contract wording or transaction amounts are claimed."
+          "note": "No mathematical derivations or formulas. Dates, amounts, and quantities were compared with the Japanese source; underlying historical assertions were not comprehensively fact-checked. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources. Section 1 DOS dates and product names were checked for meaning and factual chronology; no exact contract wording or transaction amounts are claimed. Section 3 financial amount, staff count, and release dates were checked against Microsoft/SEC and platform-announcement records."
         },
         "code": {
           "status": "not_applicable",
@@ -544,11 +634,11 @@
           "note": "The two localized internal hrefs are present in the ko source and still target the localized routes; the recorded live-route check predates the latest prose edits, so regenerate the article-only render before publication verification."
         }
       },
-      "summary": "AI comparison of the ko edition against the Japanese source. Replaced the former two-section summary with a full translation of the introduction and all six sections, including the four section 4 subsections, and localized both internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage. On 2026-12-19, corrected the section 1 86-DOS/MS-DOS chronology across the Japanese source and all 12 existing translations, distinguishing the initial SCP license, 1981 rights acquisition, IBM PC DOS, and MS-DOS licensing to other manufacturers.",
+      "summary": "AI comparison of the ko edition against the Japanese source. Replaced the former two-section summary with a full translation of the introduction and all six sections, including the four section 4 subsections, and localized both internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage. On 2026-12-19, corrected the section 1 86-DOS/MS-DOS chronology across the Japanese source and all 12 existing translations, distinguishing the initial SCP license, 1981 rights acquisition, IBM PC DOS, and MS-DOS licensing to other manufacturers. On 2026-12-19, corrected the section 2 U.S./EU antitrust chronology and section 3 Android, Nokia, Windows Vista, and Windows 8 dates/details across Japanese and all 12 editions.",
       "limitations": [
         "AI reviewer; no native-language editor sign-off.",
         "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here.",
-        "This remains a targeted, incomplete historical fact-check. Section 1 DOS chronology and section 5 partnership/product chronology were checked; other claims still need verification, including antitrust remedy chronology, Nokia impairment details, Azure market ranking, and remaining evolving product claims."
+        "This remains a targeted, incomplete historical fact-check. Sections 1–3 chronology corrections and section 5 partnership/product chronology were checked; section 4 market/culture claims and other remaining source assertions still need verification."
       ],
       "referencesChecked": [
         "Microsoft Learn, The History of Microsoft - 1975: https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1975",
@@ -568,13 +658,23 @@
         "GitHub, Introducing GitHub Copilot (2021 technical preview): https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/",
         "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/",
         "Computer History Museum, Microsoft MS-DOS early source code and 86-DOS licensing history: https://computerhistory.org/blog/microsoft-ms-dos-early-source-code/",
-        "Microsoft Learn, The History of Microsoft - 1981 (IBM PC launch and Microsoft entry into OS business): https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981"
+        "Microsoft Learn, The History of Microsoft - 1981 (IBM PC launch and Microsoft entry into OS business): https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981",
+        "U.S. Department of Justice, Microsoft case procedural history and final judgments: https://www.justice.gov/atr/exhibit-b",
+        "U.S. Department of Justice, September 6, 2001 Microsoft remedy update: https://www.justice.gov/archive/atr/public/press_releases/2001/8981.htm",
+        "European Commission, Microsoft browser-choice commitments (2009): https://ec.europa.eu/commission/presscorner/detail/en/ip_09_1941",
+        "Open Handset Alliance, Android announcement (2007): https://www.openhandsetalliance.com/press_110507.html",
+        "Open Handset Alliance, Android source-code availability (2008): https://www.openhandsetalliance.com/press_102108.html",
+        "Microsoft, completion of Nokia Devices and Services acquisition (2014): https://news.microsoft.com/en-hk/2014/04/25/20140425/",
+        "Microsoft filing with the U.S. SEC, phone-business impairment and position reductions (2015): https://www.sec.gov/Archives/edgar/data/789019/000119312515247530/d54167dex991.htm",
+        "Microsoft, Windows Vista volume-license availability (2006): https://news.microsoft.com/source/2006/11/30/steve-ballmer-kicks-off-most-significant-product-launch-in-microsofts-history/",
+        "Microsoft, Windows Vista consumer release (2007): https://news.microsoft.com/source/2007/01/29/microsoft-launches-windows-vista-and-microsoft-office-2007-to-consumers-worldwide/",
+        "Microsoft, Windows 8 availability (2012): https://news.microsoft.com/source/2012/10/25/windows-8-arrives/"
       ]
     },
     "post/history-of-microsoft/index.zh-cn.md": {
       "source": "post/history-of-microsoft/index.md",
-      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
-      "translationHash": "1eaf2e79b8a4dc06a00ae1c67fccb7166b499ef5c47fb21086b0941a505e7af5",
+      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
+      "translationHash": "e8a639f4cab5240af1d8b9e63bf95152366a113b517ae095b16934be441eaf87",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -582,7 +682,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the zh-cn edition with the Japanese introduction and all six numbered sections, including the four section 4 subsections. Expanded the former two-section summary to full source coverage; checked for omissions and material meaning changes. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources. On 2026-12-19, rechecked section 1 DOS chronology in Japanese and all 12 existing editions: Microsoft first licensed SCP's 86-DOS, acquired all rights in 1981, IBM shipped PC DOS, and Microsoft licensed MS-DOS to other manufacturers. Corrected the source and translations to distinguish these steps; checked against the Computer History Museum historical account and Microsoft Learn's 1981 chronology. Other founding/Altair claims remain outside this fact-check."
+          "note": "Compared the zh-cn edition with the Japanese introduction and all six numbered sections, including the four section 4 subsections. Expanded the former two-section summary to full source coverage; checked for omissions and material meaning changes. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources. On 2026-12-19, rechecked section 1 DOS chronology in Japanese and all 12 existing editions: Microsoft first licensed SCP's 86-DOS, acquired all rights in 1981, IBM shipped PC DOS, and Microsoft licensed MS-DOS to other manufacturers. Corrected the source and translations to distinguish these steps; checked against the Computer History Museum historical account and Microsoft Learn's 1981 chronology. Other founding/Altair claims remain outside this fact-check. On 2026-12-19, corrected section 2 browser and antitrust chronology and section 3 Android, Nokia, Vista, and Windows 8 claims in Japanese and all 12 editions using official records. The U.S. breakup remedy was vacated on appeal and the 2002 judgment focused on conduct remedies; EU browser-choice commitments were separate. Android announcement/source-release dates, Nokia acquisition and 2015 impairment/staff figures, and Vista release dates were checked."
         },
         "terminology": {
           "status": "checked",
@@ -590,7 +690,7 @@
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical derivations or formulas. Dates, amounts, and quantities were compared with the Japanese source; underlying historical assertions were not comprehensively fact-checked. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources. Section 1 DOS dates and product names were checked for meaning and factual chronology; no exact contract wording or transaction amounts are claimed."
+          "note": "No mathematical derivations or formulas. Dates, amounts, and quantities were compared with the Japanese source; underlying historical assertions were not comprehensively fact-checked. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources. Section 1 DOS dates and product names were checked for meaning and factual chronology; no exact contract wording or transaction amounts are claimed. Section 3 financial amount, staff count, and release dates were checked against Microsoft/SEC and platform-announcement records."
         },
         "code": {
           "status": "not_applicable",
@@ -601,11 +701,11 @@
           "note": "The two localized internal hrefs are present in the zh-cn source and still target the localized routes; the recorded live-route check predates the latest prose edits, so regenerate the article-only render before publication verification."
         }
       },
-      "summary": "AI comparison of the zh-cn edition against the Japanese source. Replaced the former two-section summary with a full translation of the introduction and all six sections, including the four section 4 subsections, and localized both internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage. On 2026-12-19, corrected the section 1 86-DOS/MS-DOS chronology across the Japanese source and all 12 existing translations, distinguishing the initial SCP license, 1981 rights acquisition, IBM PC DOS, and MS-DOS licensing to other manufacturers.",
+      "summary": "AI comparison of the zh-cn edition against the Japanese source. Replaced the former two-section summary with a full translation of the introduction and all six sections, including the four section 4 subsections, and localized both internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage. On 2026-12-19, corrected the section 1 86-DOS/MS-DOS chronology across the Japanese source and all 12 existing translations, distinguishing the initial SCP license, 1981 rights acquisition, IBM PC DOS, and MS-DOS licensing to other manufacturers. On 2026-12-19, corrected the section 2 U.S./EU antitrust chronology and section 3 Android, Nokia, Windows Vista, and Windows 8 dates/details across Japanese and all 12 editions.",
       "limitations": [
         "AI reviewer; no native-language editor sign-off.",
         "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here.",
-        "This remains a targeted, incomplete historical fact-check. Section 1 DOS chronology and section 5 partnership/product chronology were checked; other claims still need verification, including antitrust remedy chronology, Nokia impairment details, Azure market ranking, and remaining evolving product claims."
+        "This remains a targeted, incomplete historical fact-check. Sections 1–3 chronology corrections and section 5 partnership/product chronology were checked; section 4 market/culture claims and other remaining source assertions still need verification."
       ],
       "referencesChecked": [
         "Microsoft Learn, The History of Microsoft - 1975: https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1975",
@@ -625,13 +725,23 @@
         "GitHub, Introducing GitHub Copilot (2021 technical preview): https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/",
         "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/",
         "Computer History Museum, Microsoft MS-DOS early source code and 86-DOS licensing history: https://computerhistory.org/blog/microsoft-ms-dos-early-source-code/",
-        "Microsoft Learn, The History of Microsoft - 1981 (IBM PC launch and Microsoft entry into OS business): https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981"
+        "Microsoft Learn, The History of Microsoft - 1981 (IBM PC launch and Microsoft entry into OS business): https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981",
+        "U.S. Department of Justice, Microsoft case procedural history and final judgments: https://www.justice.gov/atr/exhibit-b",
+        "U.S. Department of Justice, September 6, 2001 Microsoft remedy update: https://www.justice.gov/archive/atr/public/press_releases/2001/8981.htm",
+        "European Commission, Microsoft browser-choice commitments (2009): https://ec.europa.eu/commission/presscorner/detail/en/ip_09_1941",
+        "Open Handset Alliance, Android announcement (2007): https://www.openhandsetalliance.com/press_110507.html",
+        "Open Handset Alliance, Android source-code availability (2008): https://www.openhandsetalliance.com/press_102108.html",
+        "Microsoft, completion of Nokia Devices and Services acquisition (2014): https://news.microsoft.com/en-hk/2014/04/25/20140425/",
+        "Microsoft filing with the U.S. SEC, phone-business impairment and position reductions (2015): https://www.sec.gov/Archives/edgar/data/789019/000119312515247530/d54167dex991.htm",
+        "Microsoft, Windows Vista volume-license availability (2006): https://news.microsoft.com/source/2006/11/30/steve-ballmer-kicks-off-most-significant-product-launch-in-microsofts-history/",
+        "Microsoft, Windows Vista consumer release (2007): https://news.microsoft.com/source/2007/01/29/microsoft-launches-windows-vista-and-microsoft-office-2007-to-consumers-worldwide/",
+        "Microsoft, Windows 8 availability (2012): https://news.microsoft.com/source/2012/10/25/windows-8-arrives/"
       ]
     },
     "post/history-of-microsoft/index.zh-tw.md": {
       "source": "post/history-of-microsoft/index.md",
-      "sourceHash": "436b220c12448f78393e77b3bb02128a5b1de68a979455a89708432b4ed84a10",
-      "translationHash": "d6d19979b3993fc914d4ba5d5b50563e260c2cba3c9699a39df4330f72c08efb",
+      "sourceHash": "1a8d37ca630071d705f1a5f7ab3b0bc30c7bd0aa8a0d1a102974a9c84f35e353",
+      "translationHash": "63e88499dabea4f47beab3d2f7ac96550f77c0ba2470c35c434720e8de029369",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -639,7 +749,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the zh-tw edition with the Japanese introduction and all six numbered sections, including the four section 4 subsections. Expanded the former two-section summary to full source coverage; checked for omissions and material meaning changes. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources. On 2026-12-19, rechecked section 1 DOS chronology in Japanese and all 12 existing editions: Microsoft first licensed SCP's 86-DOS, acquired all rights in 1981, IBM shipped PC DOS, and Microsoft licensed MS-DOS to other manufacturers. Corrected the source and translations to distinguish these steps; checked against the Computer History Museum historical account and Microsoft Learn's 1981 chronology. Other founding/Altair claims remain outside this fact-check."
+          "note": "Compared the zh-tw edition with the Japanese introduction and all six numbered sections, including the four section 4 subsections. Expanded the former two-section summary to full source coverage; checked for omissions and material meaning changes. On 2026-12-19, revised section 5 in all 12 editions to distinguish the 2019 Azure-exclusive partnership terms from the April 2026 amendment. The current amendment keeps Microsoft as primary cloud partner, permits OpenAI products on other clouds, and makes Microsoft’s model/product IP license non-exclusive through 2032. Also replaced sweeping integration and market-dominance claims with dated product announcements: ChatGPT release, Bing/Edge preview, Bing Chat rename, Microsoft 365 Copilot availability, Security Copilot announcement, GitHub Copilot’s earlier technical preview, and Copilot+ PC/NPU launch details. Checked against Microsoft, OpenAI, and GitHub primary sources. On 2026-12-19, rechecked section 1 DOS chronology in Japanese and all 12 existing editions: Microsoft first licensed SCP's 86-DOS, acquired all rights in 1981, IBM shipped PC DOS, and Microsoft licensed MS-DOS to other manufacturers. Corrected the source and translations to distinguish these steps; checked against the Computer History Museum historical account and Microsoft Learn's 1981 chronology. Other founding/Altair claims remain outside this fact-check. On 2026-12-19, corrected section 2 browser and antitrust chronology and section 3 Android, Nokia, Vista, and Windows 8 claims in Japanese and all 12 editions using official records. The U.S. breakup remedy was vacated on appeal and the 2002 judgment focused on conduct remedies; EU browser-choice commitments were separate. Android announcement/source-release dates, Nokia acquisition and 2015 impairment/staff figures, and Vista release dates were checked."
         },
         "terminology": {
           "status": "checked",
@@ -647,7 +757,7 @@
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No mathematical derivations or formulas. Dates, amounts, and quantities were compared with the Japanese source; underlying historical assertions were not comprehensively fact-checked. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources. Section 1 DOS dates and product names were checked for meaning and factual chronology; no exact contract wording or transaction amounts are claimed."
+          "note": "No mathematical derivations or formulas. Dates, amounts, and quantities were compared with the Japanese source; underlying historical assertions were not comprehensively fact-checked. Section 5 investment amount, dates, agreement term, and Copilot+ NPU figure were checked against first-party sources. Section 1 DOS dates and product names were checked for meaning and factual chronology; no exact contract wording or transaction amounts are claimed. Section 3 financial amount, staff count, and release dates were checked against Microsoft/SEC and platform-announcement records."
         },
         "code": {
           "status": "not_applicable",
@@ -658,11 +768,11 @@
           "note": "The two localized internal hrefs are present in the zh-tw source and still target the localized routes; the recorded live-route check predates the latest prose edits, so regenerate the article-only render before publication verification."
         }
       },
-      "summary": "AI comparison of the zh-tw edition against the Japanese source. Replaced the former two-section summary with a full translation of the introduction and all six sections, including the four section 4 subsections, and localized both internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage. On 2026-12-19, corrected the section 1 86-DOS/MS-DOS chronology across the Japanese source and all 12 existing translations, distinguishing the initial SCP license, 1981 rights acquisition, IBM PC DOS, and MS-DOS licensing to other manufacturers.",
+      "summary": "AI comparison of the zh-tw edition against the Japanese source. Replaced the former two-section summary with a full translation of the introduction and all six sections, including the four section 4 subsections, and localized both internal links. On 2026-12-19, revised section 5 across all 12 existing translations to reflect the original 2019 Microsoft–OpenAI investment and Azure partnership, the current April 2026 amended cloud and IP terms, the dated 2021–24 Copilot product history, and Copilot+ PC NPU launch details. Removed unsourced market-rank, productivity, leadership, and hardware-standard claims. The Japanese source and translations now have matching four-paragraph coverage. On 2026-12-19, corrected the section 1 86-DOS/MS-DOS chronology across the Japanese source and all 12 existing translations, distinguishing the initial SCP license, 1981 rights acquisition, IBM PC DOS, and MS-DOS licensing to other manufacturers. On 2026-12-19, corrected the section 2 U.S./EU antitrust chronology and section 3 Android, Nokia, Windows Vista, and Windows 8 dates/details across Japanese and all 12 editions.",
       "limitations": [
         "AI reviewer; no native-language editor sign-off.",
         "Review is article and translation-scope only; no full-site accessibility, visual, performance, or deployed-page review is recorded here.",
-        "This remains a targeted, incomplete historical fact-check. Section 1 DOS chronology and section 5 partnership/product chronology were checked; other claims still need verification, including antitrust remedy chronology, Nokia impairment details, Azure market ranking, and remaining evolving product claims."
+        "This remains a targeted, incomplete historical fact-check. Sections 1–3 chronology corrections and section 5 partnership/product chronology were checked; section 4 market/culture claims and other remaining source assertions still need verification."
       ],
       "referencesChecked": [
         "Microsoft Learn, The History of Microsoft - 1975: https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1975",
@@ -682,7 +792,17 @@
         "GitHub, Introducing GitHub Copilot (2021 technical preview): https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/",
         "Microsoft, Introducing Copilot+ PCs (2024): https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/",
         "Computer History Museum, Microsoft MS-DOS early source code and 86-DOS licensing history: https://computerhistory.org/blog/microsoft-ms-dos-early-source-code/",
-        "Microsoft Learn, The History of Microsoft - 1981 (IBM PC launch and Microsoft entry into OS business): https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981"
+        "Microsoft Learn, The History of Microsoft - 1981 (IBM PC launch and Microsoft entry into OS business): https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981",
+        "U.S. Department of Justice, Microsoft case procedural history and final judgments: https://www.justice.gov/atr/exhibit-b",
+        "U.S. Department of Justice, September 6, 2001 Microsoft remedy update: https://www.justice.gov/archive/atr/public/press_releases/2001/8981.htm",
+        "European Commission, Microsoft browser-choice commitments (2009): https://ec.europa.eu/commission/presscorner/detail/en/ip_09_1941",
+        "Open Handset Alliance, Android announcement (2007): https://www.openhandsetalliance.com/press_110507.html",
+        "Open Handset Alliance, Android source-code availability (2008): https://www.openhandsetalliance.com/press_102108.html",
+        "Microsoft, completion of Nokia Devices and Services acquisition (2014): https://news.microsoft.com/en-hk/2014/04/25/20140425/",
+        "Microsoft filing with the U.S. SEC, phone-business impairment and position reductions (2015): https://www.sec.gov/Archives/edgar/data/789019/000119312515247530/d54167dex991.htm",
+        "Microsoft, Windows Vista volume-license availability (2006): https://news.microsoft.com/source/2006/11/30/steve-ballmer-kicks-off-most-significant-product-launch-in-microsofts-history/",
+        "Microsoft, Windows Vista consumer release (2007): https://news.microsoft.com/source/2007/01/29/microsoft-launches-windows-vista-and-microsoft-office-2007-to-consumers-worldwide/",
+        "Microsoft, Windows 8 availability (2012): https://news.microsoft.com/source/2012/10/25/windows-8-arrives/"
       ]
     }
   },

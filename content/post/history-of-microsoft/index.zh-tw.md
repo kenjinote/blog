@@ -28,26 +28,18 @@ tags:
 Microsoft 的故事始於 1975 年，由比爾・蓋茲與保羅・艾倫共同開創。兩人受到 MITS 推出的早期個人電腦套件 Altair 8800 啟發，為它開發 BASIC 解譯器。這是 Microsoft 的第一項產品，也證明軟體本身可以成為獨立的事業，而不必依附於硬體。
 1980 年，IBM 請 Microsoft 為 IBM PC 提供作業系統。當時 Microsoft 尚無自有 OS，因此先向 Seattle Computer Products（SCP）取得 86-DOS 授權，再與 IBM 合作調整成適用於該 PC 的版本。1981 年，Microsoft 取得 86-DOS 的全部權利。IBM PC 搭載的是 PC DOS；Microsoft 則將 MS-DOS 授權給其他 PC 製造商。
 Microsoft 與 IBM 的協議允許 Microsoft 將 DOS 授權給其他製造商。因此，Compaq 等公司得以推出使用 MS-DOS 的 IBM PC 相容機。這種授權模式促成 MS-DOS 在 PC 上廣泛使用。
+
 ## 2. Windows 主導桌面市場：黃金時代與反托拉斯法考驗
-
 憑藉 MS-DOS 的成功，Microsoft 開始發展圖形化使用者介面（GUI）。使用者從輸入文字指令，逐步轉向以滑鼠直覺地操作畫面上的圖示。
-
 1985 年推出的 Windows 1.0 速度較慢，精緻度也不及 Macintosh；不過持續改良後，Windows 3.0（1990 年）及其後的 3.1 帶動了普及。
-
-1995 年的 Windows 95 是重要轉折。它導入沿用至今的「開始」按鈕與工作列，並以隨插即用簡化周邊設備的連接。Windows 95 的上市成為全球話題，加速家用 PC 普及。Microsoft 也把 Internet Explorer（IE）整合進 OS，讓更多人使用網際網路，並與 Netscape Communications 展開激烈的瀏覽器競爭。
-
-從 1990 年代後期到 2000 年代，Microsoft 憑藉 Word、Excel、PowerPoint 等 Office 套裝軟體迎來全盛期。同時，將瀏覽器整合至 OS 的做法與市場支配力，也使公司面臨美國司法部（DOJ）及歐洲執委會的反托拉斯訴訟。當時甚至一度面臨拆分公司的命令，長期訴訟耗費了管理層的資源。有人認為這也是公司未能及時跟上下一波變革的原因之一。
+1995 年推出的 Windows 95 採用了「開始」功能表和工作列。之後，Microsoft 開始隨 Windows 提供 Internet Explorer（IE）；瀏覽器的搭售與整合成為競爭政策爭議的一部分。
+在美國，司法部等原告於 1998 年對 Microsoft 提起訴訟。2000 年地方法院判決要求採取包括拆分公司在內的救濟措施；但上訴法院於 2001 年維持部分責任認定、將其他部分發回重審，並撤銷救濟命令。案件發回後，司法部表示不再尋求拆分公司；2002 年的最終判決主要規範商業行為。歐盟執委會的程序則是另一件獨立案件：2009 年接受 Microsoft 的承諾，讓 Windows 使用者能選擇瀏覽器。
 
 ## 3.「失落的十年」與錯過行動裝置時代：創新者的困境
-
 2000 年，比爾・蓋茲將執行長職位交給史蒂夫・鮑默。在鮑默的銷售與業務推動下，Windows XP 於 2001 年大獲成功；Windows Server、SQL Server 等企業伺服器業務，以及 Xbox 也持續成長。
-
 然而，從 2000 年代後期到 2010 年代初期，Microsoft 被視為經歷了創新停滯期，也就是所謂的「失落的十年」。主要原因之一是產業重心從桌上型 PC 轉向掌上型智慧型手機與平板電腦，Microsoft 未能及時因應這場典範轉移。
-
-2007 年 Apple 發表 iPhone，Google 隨後以開放原始碼方式提供 Android，[行動革命](/zh-tw/p/history-of-iphone/)就此加速。Microsoft 試圖以 Windows Mobile 及後來的 Windows Phone 迎戰，卻無法撼動 iOS 與 Android 建立的應用程式生態系。收購 Nokia 手機部門的重大投資也未能挽回市占率，最後造成數千億日圓規模的資產減損與大規模裁員。
-
-PC 主力產品也屢遭批評。Windows Vista（2006 年）雖加強安全性，卻有相容性及效能問題；Windows 8（2012 年）試圖整合 PC 與平板介面，移除開始按鈕，造成既有使用者困惑。當時公司內部的部門壁壘與官僚作風，也被認為阻礙了創新。
-
+Apple 於 2007 年發表 iPhone。Google 與 Open Handset Alliance 於同年 11 月宣布 Android，並在 2008 年 10 月公開該平台的原始碼。Microsoft 在 Windows Mobile 之後推出 Windows Phone，並於 2014 年 4 月完成收購 Nokia Devices and Services 業務的大部分。2015 年 7 月，Microsoft 宣布對與該收購相關的資產認列約 76 億美元減損，並計畫裁減最多 7,800 個職位，主要在手機業務。
+Windows Vista 於 2006 年 11 月提供給大量授權客戶，並於 2007 年 1 月推出消費者版本。Windows 8 於 2012 年 10 月推出，採用面向 PC 與平板電腦的新介面。
 ## 4. 薩提亞・納德拉的大轉型：「雲端優先」與文化革新
 
 2014 年，薩提亞・納德拉成為 Microsoft 第三任執行長，並大幅改變公司的方向。他提出「行動優先、雲端優先」願景，試圖降低公司對 Windows 的過度依賴。
