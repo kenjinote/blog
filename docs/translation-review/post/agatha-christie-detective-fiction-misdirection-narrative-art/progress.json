@@ -9,22 +9,22 @@
   "reviewedLocales": [
     "en",
     "de",
-    "es"
+    "es",
+    "fr",
+    "pt"
   ],
   "pendingLocales": [
     "ar",
-    "fr",
     "hi",
     "id",
     "ko",
-    "pt",
     "ru",
     "zh-cn",
     "zh-tw"
   ],
-  "completedScope": "Revalidated the complete English, German, and Spanish editions against the current Japanese source, including all sections, translated diagrams, terminology, plot summaries, shared external links, and referenced historical/medical claims. Added and checked the primary 1977 case report and ATSDR source.",
+  "completedScope": "Revalidated the complete English, German, Spanish, French, and Portuguese editions against the current Japanese source, including all sections, diagrams, terminology, plot summaries, shared external links, and referenced historical/medical claims. Added and checked the primary 1977 case report and ATSDR source.",
   "remainingScope": [
-    "Recheck the other nine existing translations against the revised Japanese source before refreshing their hashes: ar, fr, hi, id, ko, pt, ru, zh-cn, zh-tw.",
+    "Recheck the other seven existing translations against the revised Japanese source before refreshing their hashes: ar, hi, id, ko, ru, zh-cn, zh-tw.",
     "Independent native-speaker and Christie-studies editorial review is not recorded.",
     "Rendered and public-page verification is pending; no publication was performed."
   ]
