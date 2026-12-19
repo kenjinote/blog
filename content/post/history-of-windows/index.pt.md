@@ -124,6 +124,6 @@ A Microsoft também está adicionando IA ao Windows. O aplicativo Copilot está 
 
 O Windows começou como um ambiente gráfico executado sobre o MS-DOS e, em mais de três décadas, tornou-se uma ampla plataforma usada no mundo inteiro.
 
-A instabilidade associada à linha 9x deu lugar à base NT, que unificou as edições para consumidores e empresas. O Windows continua evoluindo junto com a nuvem, a IA e a integração com Linux.
+A transição para a base NT melhorou muitos dos problemas de instabilidade associados à linha 9x e unificou as edições para consumidores e empresas. O Windows continua evoluindo junto com a nuvem, a IA e a integração com Linux.
 
 Poucas plataformas de software permaneceram relevantes por tanto tempo enquanto se adaptavam às mudanças tecnológicas e ao cotidiano da computação. Por trás do botão Iniciar que clicamos sem pensar há uma longa história de desafios de engenharia e reinvenção.

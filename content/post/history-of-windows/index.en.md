@@ -124,6 +124,6 @@ Microsoft has also been adding AI to Windows. The Copilot app is available on Wi
 
 Windows began as a graphical environment running on MS-DOS and, over more than three decades, became a broad platform used by people around the world.
 
-The instability associated with the 9x line gave way to the NT-based foundation that unified consumer and business editions. Windows continues to change alongside cloud services, AI, and its integration with Linux.
+The move to an NT-based architecture substantially improved many of the instability issues associated with the 9x line and unified the consumer and business product lines. Windows continues to change alongside cloud services, AI, and its integration with Linux.
 
 Few software platforms have remained so prominent for so long while adapting to changes in technology and everyday computing. Behind the Start button people click without a second thought lies a long history of engineering challenges and product reinvention.

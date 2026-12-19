@@ -124,6 +124,6 @@ Microsoft ajoute également des fonctions d’IA à Windows. L’application Cop
 
 Windows a commencé comme un environnement graphique fonctionnant sur MS-DOS et est devenu, en plus de trente ans, une vaste plateforme utilisée dans le monde entier.
 
-L’instabilité associée à la branche 9x a laissé place à la base NT, qui a unifié les éditions grand public et professionnelles. Windows continue d’évoluer avec le cloud, l’IA et son intégration avec Linux.
+Le passage à la base NT a largement amélioré les problèmes d’instabilité associés à la branche 9x et unifié les éditions grand public et professionnelles. Windows continue d’évoluer avec le cloud, l’IA et son intégration avec Linux.
 
 Peu de plateformes logicielles sont restées aussi longtemps au premier plan tout en s’adaptant aux changements technologiques et aux usages quotidiens. Derrière le bouton Démarrer que l’on clique machinalement se cachent des décennies de défis d’ingénierie et de transformations.

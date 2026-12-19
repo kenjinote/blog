@@ -124,6 +124,6 @@ Microsoft juga menambahkan AI ke Windows. Aplikasi Copilot tersedia di Windows 1
 
 Windows bermula sebagai lingkungan grafis yang berjalan di atas MS-DOS dan selama lebih dari tiga dekade berkembang menjadi platform luas yang digunakan di seluruh dunia.
 
-Ketidakstabilan lini 9x digantikan fondasi NT yang menyatukan edisi konsumen dan bisnis. Windows terus berkembang bersama layanan cloud, AI, dan integrasinya dengan Linux.
+Peralihan ke fondasi NT memperbaiki banyak masalah ketidakstabilan yang terkait dengan lini 9x sekaligus menyatukan lini produk konsumen dan bisnis. Windows terus berkembang bersama layanan cloud, AI, dan integrasinya dengan Linux.
 
 Hanya sedikit platform perangkat lunak yang bertahan begitu lama di garis depan sambil menyesuaikan diri dengan perubahan teknologi dan komputasi sehari-hari. Di balik tombol Start yang kita klik begitu saja terdapat sejarah panjang tantangan rekayasa dan pembaruan produk.

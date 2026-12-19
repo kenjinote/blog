@@ -124,6 +124,6 @@ Microsoft baut auch KI-Funktionen in Windows ein. Die Copilot-App ist für Windo
 
 Windows begann als grafische Umgebung auf MS-DOS und entwickelte sich in mehr als drei Jahrzehnten zu einer umfangreichen Plattform, die weltweit eingesetzt wird.
 
-Die mit der 9x-Reihe verbundene Instabilität wich der NT-Basis, auf der die Verbraucher- und Business-Editionen zusammengeführt wurden. Windows entwickelt sich mit Cloud-Diensten, KI und der Integration von Linux weiter.
+Der Wechsel zur NT-Basis verbesserte viele der mit der 9x-Reihe verbundenen Stabilitätsprobleme und führte die Verbraucher- und Business-Editionen zusammen. Windows entwickelt sich mit Cloud-Diensten, KI und der Integration von Linux weiter.
 
 Nur wenige Softwareplattformen sind so lange bedeutend geblieben und haben sich zugleich an technische Veränderungen und den Computeralltag angepasst. Hinter der Start-Schaltfläche, auf die wir beiläufig klicken, steht eine lange Geschichte technischer Herausforderungen und grundlegender Neuentwicklungen.
