@@ -77,17 +77,13 @@ En 2016, AlphaGo, le programme de jeu de go créé par DeepMind, bat Lee Sedol, 
 
 Google intègre aussi l’IA à ses produits existants. Google Traduction adopte la traduction automatique neuronale (GNMT), ce qui améliore sensiblement sa qualité. L’entreprise lance Google Assistant et l’enceinte connectée Google Home comme nouvelles interfaces avec ses services, accélérant l’intégration de l’IA dans la vie quotidienne.
 
-## 7. Transformer et la course à l’IA générative (2017–aujourd’hui)
+## 7. Transformers et concurrence autour de l’IA générative (2017–2025)
 
-En 2017, des chercheurs de Google publient l’un des articles les plus influents de l’IA moderne : « Attention Is All You Need ». Il présente Transformer, une architecture d’apprentissage profond qui va bouleverser le domaine.
+En 2017, des chercheurs de Google ont proposé l’architecture Transformer dans l’article « Attention Is All You Need ». Elle repose sur des mécanismes d’attention plutôt que sur des couches récurrentes ou convolutives ; l’article l’a évaluée sur des tâches de traduction automatique. Par la suite, des équipes de recherche et des entreprises ont développé de nombreux modèles fondés sur les Transformers.
 
-Les Transformers peuvent traiter en parallèle des séquences de données, comme du texte, et apprendre efficacement les relations entre les mots dans leur contexte grâce à des mécanismes d’attention. D’abord conçus pour la traduction automatique, leur polyvalence et leur capacité à monter en échelle en font une technologie fondamentale dans de nombreux domaines : traitement du langage, image, audio et prédiction de structures protéiques, notamment avec AlphaFold.
+OpenAI a présenté ChatGPT comme aperçu de recherche en novembre 2022 ; le système conversationnel était ajusté à partir d’un modèle de la série GPT-3.5. Google a annoncé Bard comme expérience conversationnelle en février 2023, puis a commencé à en ouvrir l’accès aux États-Unis et au Royaume-Uni en mars. En février 2024, Bard a été renommé Gemini.
 
-Ironie de l’histoire, c’est la concurrente OpenAI qui commercialise la première, de manière spectaculaire, une technologie fondée sur les Transformers inventés chez Google. Lancé fin 2022, ChatGPT déclenche un engouement mondial et pousse Google à considérer l’IA générative comme une menace urgente pour l’avenir des [moteurs de recherche](/fr/p/how-search-engines-work/).
-
-Google réagit rapidement. En 2023, l’entreprise présente Bard, ensuite renommé Gemini, et s’engage pleinement dans la course à l’IA générative. Elle lance ensuite des modèles Gemini conçus pour traiter plusieurs modalités, dont le texte, les images, l’audio et la vidéo.
-
-Google cherche désormais à intégrer Gemini dans l’ensemble de ses produits et services : de [Search](/fr/p/how-search-engines-work/) et AI Overviews aux applications Workspace comme Docs et Sheets, ainsi qu’aux appareils Android.
+Google a commencé à déployer AI Overviews dans la recherche aux États-Unis en 2024. En 2025, l’entreprise a annoncé son extension avec Gemini 2.0 ainsi que le mode expérimental AI Mode. Ces fonctions ont été déployées progressivement et leur disponibilité varie selon les régions et les périodes. L’intégration de l’IA générative à la recherche et la concurrence entre fournisseurs continuent d’évoluer.
 
 ## Conclusion : Google face à la prochaine ère technologique
 

@@ -77,17 +77,13 @@ Google 的業務從搜尋與廣告擴展到許多「登月計畫」：自動駕�
 
 Google 也將 AI 整合至既有產品。Google 翻譯採用神經機器翻譯（GNMT），翻譯品質大幅提升。公司也推出 Google 助理與智慧音箱 Google Home，作為使用者與服務互動的新介面，加快將 AI 融入日常生活。
 
-## 7. Transformer 革命與生成式 AI 競賽（2017 年至今）
+## 7. Transformer 與生成式 AI 競爭（2017–2025）
 
-2017 年，Google 研究人員發表了現代 AI 領域最具影響力的論文之一《Attention Is All You Need》，提出 Transformer 深度學習架構，徹底改變了後續 AI 發展。
+2017 年，Google 研究人員在論文〈Attention Is All You Need〉中提出 Transformer 架構。它以注意力機制為基礎，不使用循環層或卷積層；論文以機器翻譯任務評估此架構。此後，不同研究團隊與企業開發了許多以 Transformer 為基礎的模型。
 
-Transformer 能平行處理文字等序列資料，並透過注意力機制有效學習詞語在上下文中的關聯。它最初為機器翻譯而設計，但通用性與擴展能力使其成為自然語言處理、影像、音訊，以及蛋白質結構預測（如 AlphaFold）等領域的基礎技術。
+OpenAI 於 2022 年 11 月將 ChatGPT 作為研究預覽版推出；這套對話系統以 GPT-3.5 系列模型微調而成。Google 於 2023 年 2 月宣布推出實驗性對話服務 Bard，並於 3 月開始在美國與英國開放使用。2024 年 2 月，Bard 更名為 Gemini。
 
-頗具諷刺意味的是，最先將 Google 發明的 Transformer 技術以震撼方式推出大眾產品的，是競爭對手 OpenAI。ChatGPT 於 2022 年底問世，迅速引發全球熱潮，也讓 Google 將生成式 AI 視為[搜尋引擎](/zh-tw/p/how-search-engines-work/)未來的一項迫切挑戰。
-
-Google 隨即反擊。2023 年，公司推出 Bard，之後更名為 Gemini，正式加入生成式 AI 競賽。接著推出的 Gemini 模型能處理文字、圖片、音訊與影片等多種模態。
-
-目前 Google 正推動 Gemini 整合至所有產品與服務：從[搜尋](/zh-tw/p/how-search-engines-work/)與 AI Overviews，到 Docs、Sheets 等 Workspace 應用程式，以及 Android 裝置。
+Google 於 2024 年開始在美國的搜尋服務中推出 AI Overviews。2025 年，Google 宣布以 Gemini 2.0 擴展這項功能，並推出實驗性的 AI Mode。這些功能分階段推出，提供地區與條件會隨時間改變。生成式 AI 與搜尋的整合方式，以及服務供應商之間的競爭仍持續變化。
 
 ## 結語：Google 與下一個科技時代
 

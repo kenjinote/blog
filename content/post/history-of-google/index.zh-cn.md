@@ -77,17 +77,13 @@ Google的业务从搜索和广告扩展到许多“登月计划”：自动驾�
 
 Google也迅速将AI融入现有产品。Google翻译采用神经机器翻译（GNMT），翻译质量显著提升。公司还推出Google Assistant和智能音箱Google Home，作为用户与服务交互的新入口，加快让AI融入日常生活。
 
-## 7. Transformer革命与生成式AI竞争（2017年至今）
+## 7. Transformer与生成式AI竞争（2017—2025）
 
-2017年，Google研究人员发表了现代AI领域最具影响力的论文之一《Attention Is All You Need》，提出了Transformer深度学习架构，彻底改变了此后的AI发展。
+2017年，Google研究人员在论文《Attention Is All You Need》中提出了Transformer架构。它依靠注意力机制，而不使用循环层或卷积层；论文在机器翻译任务上对其进行了评估。此后，不同研究团队和企业开发了许多基于Transformer的模型。
 
-Transformer能够并行处理文本等序列数据，并通过注意力机制高效学习词语之间的上下文关系。它最初为机器翻译而开发，但凭借通用性与扩展能力，成为自然语言处理、图像、音频乃至蛋白质结构预测（如AlphaFold）等领域的基础技术。
+OpenAI于2022年11月将ChatGPT作为研究预览版推出；这一对话系统基于GPT-3.5系列模型进行微调。Google于2023年2月宣布推出实验性对话服务Bard，并于3月开始在美国和英国开放访问。2024年2月，Bard更名为Gemini。
 
-颇具讽刺意味的是，最先将Google发明的Transformer技术以震撼方式推向大众产品的，是竞争对手OpenAI。ChatGPT于2022年底发布，迅速引发全球热潮，也让Google意识到生成式AI对[搜索引擎](/zh-cn/p/how-search-engines-work/)未来构成紧迫挑战。
-
-Google随即回应。2023年，公司发布Bard（后来更名为Gemini），正式加入生成式AI竞赛。之后推出的Gemini模型能够处理文本、图像、音频和视频等多种模态。
-
-目前，Google正推动Gemini融入全部产品和服务：从[搜索](/zh-cn/p/how-search-engines-work/)与AI Overviews，到Docs、Sheets等Workspace应用，再到Android设备。
+Google于2024年开始在美国的搜索中推出AI Overviews。2025年，Google宣布使用Gemini 2.0扩展该功能，并推出实验性的AI Mode。这些功能分阶段推出，具体地区和使用条件会随时间变化。生成式AI与搜索的结合方式以及服务商之间的竞争仍在变化。
 
 ## 结语：Google与下一代技术社会
 

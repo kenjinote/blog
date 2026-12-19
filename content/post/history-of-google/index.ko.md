@@ -77,17 +77,13 @@ CEO 취임 직후인 2016년 Google I/O에서 피차이는 ‘모바일 우선�
 
 Google은 기존 제품에도 AI를 빠르게 통합했습니다. Google 번역은 신경망 기계 번역(GNMT)을 도입해 번역 품질을 크게 높였습니다. 또한 Google Assistant와 스마트 스피커 Google Home을 서비스와 상호작용하는 새로운 방식으로 선보여 일상에 AI를 녹이려는 전략을 강화했습니다.
 
-## 7. Transformer 혁명과 생성형 AI 경쟁(2017년~현재)
+## 7. Transformer와 생성형 AI 경쟁 (2017~2025)
 
-2017년 Google 연구진은 현대 AI에서 가장 영향력 있는 논문 중 하나인 “Attention Is All You Need”를 발표했습니다. 논문에서 제안한 Transformer라는 딥러닝 구조는 이후 AI의 흐름을 바꾸었습니다.
+2017년 Google 연구진은 논문 “Attention Is All You Need”에서 Transformer 구조를 제안했습니다. 이 구조는 순환층이나 합성곱층 대신 attention 메커니즘을 사용하며, 논문에서는 기계 번역 과제로 성능을 평가했습니다. 이후 여러 연구기관과 기업이 Transformer 기반 모델을 개발했습니다.
 
-Transformer는 텍스트와 같은 데이터 시퀀스를 병렬 처리하고 어텐션 메커니즘으로 문맥 속 단어 관계를 효율적으로 학습합니다. 처음에는 기계 번역을 위해 만들어졌지만, 범용성과 확장성 덕분에 자연어 처리, 이미지, 오디오, AlphaFold와 같은 단백질 구조 예측 등 다양한 AI 분야의 기반 기술이 되었습니다.
+OpenAI는 2022년 11월 ChatGPT를 연구 프리뷰로 공개했습니다. 이 대화형 시스템은 GPT-3.5 계열 모델을 미세 조정한 것입니다. Google은 2023년 2월 실험적 대화 서비스 Bard를 발표했고, 3월 미국과 영국에서 이용을 열기 시작했습니다. 2024년 2월 Bard는 Gemini로 이름이 바뀌었습니다.
 
-아이러니하게도 Google이 만든 Transformer 기술을 먼저 대중에게 강렬한 제품으로 선보인 곳은 경쟁사 OpenAI였습니다. 2022년 말 공개된 ChatGPT는 전 세계적인 열풍을 일으켰고, 생성형 AI가 [검색 엔진](/ko/p/how-search-engines-work/)의 미래를 위협할 수 있다는 위기감을 Google에 안겼습니다.
-
-Google도 곧바로 대응했습니다. 2023년 Bard를 발표했고, 이후 Gemini로 이름을 바꾸며 생성형 AI 경쟁에 본격적으로 뛰어들었습니다. 이어 텍스트, 이미지, 오디오, 동영상 등 여러 모달리티를 처리하도록 설계된 Gemini 모델을 내놓았습니다.
-
-현재 Google은 [검색](/ko/p/how-search-engines-work/)의 AI Overviews부터 Docs와 Sheets 같은 Workspace 앱, Android 기기까지 모든 제품과 서비스에 Gemini를 통합하려고 합니다.
+Google은 2024년 미국에서 검색의 AI Overviews를 제공하기 시작했습니다. 2025년에는 Gemini 2.0을 활용한 확대와 실험적 AI Mode를 발표했습니다. 이 기능들은 단계적으로 제공됐으며, 지역과 시기에 따라 이용 가능 여부와 조건이 다릅니다. 검색에 생성형 AI를 통합하는 방식과 사업자 간 경쟁은 계속 변하고 있습니다.
 
 ## 맺음말: 다음 기술 시대를 향하는 Google
 

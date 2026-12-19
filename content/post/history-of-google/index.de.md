@@ -77,17 +77,13 @@ Hintergrund waren die rasanten Fortschritte beim Deep Learning. Google beschäft
 
 Google integrierte KI außerdem in bestehende Produkte. Google Translate wechselte zu einem neuronalen maschinellen Übersetzungssystem (GNMT), wodurch sich die Übersetzungsqualität deutlich verbesserte. Mit Google Assistant und dem intelligenten Lautsprecher Google Home führte das Unternehmen neue Schnittstellen zu seinen Diensten ein und trieb die Integration von KI in den Alltag voran.
 
-## 7. Transformer und der Wettlauf um generative KI (2017 bis heute)
+## 7. Transformer und der Wettbewerb um generative KI (2017–2025)
 
-2017 veröffentlichten Google-Forscher eine der einflussreichsten Arbeiten der modernen KI: „Attention Is All You Need“. Darin stellten sie Transformer vor, eine Deep-Learning-Architektur, die das Fach grundlegend verändern sollte.
+2017 schlugen Google-Forschende in der Arbeit „Attention Is All You Need“ die Transformer-Architektur vor. Sie beruht auf Attention-Mechanismen statt auf rekurrenten oder faltenden Schichten; die Arbeit untersuchte sie anhand von Aufgaben der maschinellen Übersetzung. Später entwickelten verschiedene Forschungseinrichtungen und Unternehmen Modelle auf Transformer-Basis.
 
-Transformer verarbeiten Datenfolgen wie Texte parallel und lernen mithilfe von Attention-Mechanismen effizient, wie Wörter im Kontext zusammenhängen. Ursprünglich für maschinelle Übersetzung entwickelt, wurden sie wegen ihrer Vielseitigkeit und Skalierbarkeit zu einer Basistechnologie vieler KI-Bereiche: Sprachverarbeitung, Bild- und Audiosysteme sowie die Vorhersage von Proteinstrukturen, etwa mit AlphaFold.
+OpenAI stellte ChatGPT im November 2022 als Forschungsvorschau vor; das Dialogsystem wurde auf einem Modell der GPT-3.5-Reihe feinabgestimmt. Google kündigte Bard im Februar 2023 als experimentellen Dialogdienst an und begann im März, den Zugang in den USA und im Vereinigten Königreich bereitzustellen. Im Februar 2024 wurde Bard in Gemini umbenannt.
 
-Ironischerweise brachte Googles Konkurrent OpenAI die Transformer-Technologie zuerst auf besonders eindrucksvolle Weise in ein Produkt für die breite Öffentlichkeit. ChatGPT erschien Ende 2022 und löste weltweit einen Boom aus. Für Google wurde generative KI damit zu einer dringenden Herausforderung für die Zukunft der [Suchmaschinen](/de/p/how-search-engines-work/).
-
-Google reagierte schnell. 2023 stellte das Unternehmen Bard vor, später in Gemini umbenannt, und stieg in den Wettbewerb um generative KI ein. Anschließend brachte Google Gemini-Modelle auf den Markt, die verschiedene Modalitäten wie Text, Bilder, Audio und Video verarbeiten können.
-
-Google arbeitet inzwischen daran, Gemini in alle Produkte und Dienste zu integrieren: von [Search](/de/p/how-search-engines-work/) und AI Overviews über Workspace-Anwendungen wie Docs und Sheets bis hin zu Android-Geräten.
+Google führte AI Overviews in der Suche 2024 in den USA ein. 2025 kündigte das Unternehmen eine Erweiterung mit Gemini 2.0 sowie den experimentellen AI Mode an. Die Funktionen wurden schrittweise ausgerollt; Verfügbarkeit und Teilnahmebedingungen unterscheiden sich je nach Region und Zeitpunkt. Die Einbindung generativer KI in die Suche und der Wettbewerb entwickeln sich weiter.
 
 ## Fazit: Google und die nächste Technologieära
 

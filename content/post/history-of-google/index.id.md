@@ -77,17 +77,13 @@ Pada 2016, AlphaGo, program permainan Go buatan DeepMind, mengalahkan Lee Sedol,
 
 Google juga mengintegrasikan AI ke produk yang sudah ada. Google Translate beralih ke sistem penerjemahan mesin neural (GNMT), sehingga mutu terjemahan meningkat tajam. Google Assistant dan speaker pintar Google Home diperkenalkan sebagai cara baru berinteraksi dengan layanan perusahaan, sekaligus mempercepat integrasi AI ke kehidupan sehari-hari.
 
-## 7. Transformer dan persaingan AI generatif (2017–sekarang)
+## 7. Transformer dan persaingan AI generatif (2017–2025)
 
-Pada 2017, peneliti Google menerbitkan salah satu makalah paling berpengaruh dalam AI modern, “Attention Is All You Need”. Makalah itu memperkenalkan Transformer, arsitektur deep learning yang kemudian mengubah bidang ini.
+Pada 2017, para peneliti Google mengusulkan arsitektur Transformer dalam makalah “Attention Is All You Need.” Arsitektur ini mengandalkan mekanisme attention, bukan lapisan rekuren atau konvolusional; makalah tersebut mengevaluasinya pada tugas penerjemahan mesin. Setelah itu, berbagai kelompok riset dan perusahaan mengembangkan model berbasis Transformer.
 
-Transformer dapat memproses rangkaian data seperti teks secara paralel dan mempelajari hubungan antarkata dalam konteks secara efisien melalui mekanisme attention. Awalnya dikembangkan untuk penerjemahan mesin, fleksibilitas dan kemampuannya untuk diskalakan menjadikannya teknologi dasar di banyak bidang AI: pemrosesan bahasa, sistem gambar dan audio, serta prediksi struktur protein seperti AlphaFold.
+OpenAI memperkenalkan ChatGPT sebagai pratinjau riset pada November 2022; sistem percakapan ini disetel dari model seri GPT-3.5. Google mengumumkan Bard sebagai layanan percakapan eksperimental pada Februari 2023 dan mulai membuka akses di Amerika Serikat serta Britania Raya pada Maret. Pada Februari 2024, Bard berganti nama menjadi Gemini.
 
-Secara ironis, pesaing Google, OpenAI, yang pertama kali membawa teknologi berbasis Transformer ke publik dengan dampak besar. ChatGPT diluncurkan pada akhir 2022 dan memicu lonjakan perhatian global. Bagi Google, AI generatif juga menjadi tantangan mendesak bagi masa depan [mesin pencari](/id/p/how-search-engines-work/).
-
-Google segera menanggapi. Pada 2023 perusahaan memperkenalkan Bard, yang kemudian berganti nama menjadi Gemini, dan terjun serius ke persaingan AI generatif. Setelah itu, Google meluncurkan model Gemini yang dirancang untuk menangani beragam modalitas, termasuk teks, gambar, audio, dan video.
-
-Kini Google berupaya mengintegrasikan Gemini ke seluruh produk dan layanannya: dari [Penelusuran](/id/p/how-search-engines-work/) dan AI Overviews hingga aplikasi Workspace seperti Docs dan Sheets, serta perangkat Android.
+Google mulai meluncurkan AI Overviews di Search di Amerika Serikat pada 2024. Pada 2025, Google mengumumkan perluasannya dengan Gemini 2.0 dan AI Mode yang masih eksperimental. Fitur-fitur ini diluncurkan bertahap; ketersediaan dan persyaratannya berbeda menurut wilayah dan waktu. Integrasi AI generatif ke penelusuran dan persaingan antarpenyedia terus berubah.
 
 ## Kesimpulan: Google menghadapi era teknologi berikutnya
 
