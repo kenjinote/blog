@@ -347,6 +347,22 @@ env:
   BUILD_TYPE: Release
 
 jobs:
+  static-analysis:
+    name: "Static Analysis (Clang-Tidy)"
+    runs-on: ubuntu-latest
+    steps:
+    - name: "Checkout Repository"
+      uses: actions/checkout@v7
+
+    - name: "Install clang-tidy"
+      run: sudo apt-get update && sudo apt-get install -y clang-tidy
+
+    - name: "Configure CMake for clang-tidy"
+      run: cmake -B build -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DCMAKE_CXX_COMPILER=clang++
+
+    - name: "Run clang-tidy"
+      run: find src tests -name '*.cpp' -print0 | xargs -0 clang-tidy -p build
+
   build-and-test:
     name: "Build [${{ matrix.os }} | ${{ matrix.compiler }}]"
     runs-on: ${{ matrix.os }}
@@ -413,7 +429,7 @@ jobs:
   release:
     name: "Create GitHub Release"
     runs-on: ubuntu-latest
-    needs: build-and-test
+    needs: [build-and-test, static-analysis]
     if: startsWith(github.ref, 'refs/tags/v')
     permissions:
       actions: read
@@ -465,8 +481,7 @@ jobs:
       uses: codecov/codecov-action@v7
       with:
         files: build/coverage.info
-        fail_ci_if_error: false
-```
+        fail_ci_if_error: false```
 
 ## 10. さらに高度な[CI/CD](https://kenji.blog/p/cicd-pipeline-github-actions-best-practices/)に向けて（静的解析とフォーマット）
 

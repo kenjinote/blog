@@ -3,8 +3,8 @@
   "reviews": {
     "post/github-actions-cpp/index.ar.md": {
       "source": "post/github-actions-cpp/index.md",
-      "sourceHash": "c125aa04a976efecb8c9541ce302f7dad50087378204fdef353b027746d37c8a",
-      "translationHash": "2ee6f8701761794d81598030a3f792bf58b5ad5f999657d57bb0a06ec247ed6b",
+      "sourceHash": "9ff3e868f8d16726da680df1efe79396f6fbbdec2330a148074304ee6dfe4a35",
+      "translationHash": "568f575ed08283a307170b0a4ed65e29d66433b0beca5716fecb5968fb7aff4f",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -23,14 +23,14 @@
         },
         "code": {
           "status": "checked",
-          "note": "Statically reviewed the revised integrated workflow structure, matrix artifact naming, separate tag-only release job and least-privilege permissions. Fenced-block counts align across editions. The workflow and other examples were not executed; code outside the revised workflow was not comprehensively audited."
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited."
         },
         "links": {
           "status": "checked",
           "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited."
         }
       },
-      "summary": "Partial AI review of selected CI runner, Amdahl-model, release workflow, action-version, permission, and link claims against the Japanese source. The front matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete.",
+      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "Only the identified technical passages, metadata correction, and noted Arabic links were reviewed; the remainder of the article is not certified.",
@@ -40,8 +40,8 @@
     },
     "post/github-actions-cpp/index.de.md": {
       "source": "post/github-actions-cpp/index.md",
-      "sourceHash": "c125aa04a976efecb8c9541ce302f7dad50087378204fdef353b027746d37c8a",
-      "translationHash": "78d28cad706df56cf65f57ea52e1cc4ec4eb6f3e0f9618919aa1f4da68f4691c",
+      "sourceHash": "9ff3e868f8d16726da680df1efe79396f6fbbdec2330a148074304ee6dfe4a35",
+      "translationHash": "2f394b6b31e3199b1f9c3f2857d619e5e4a2d9a5d400239daef736aed7d44115",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -60,14 +60,14 @@
         },
         "code": {
           "status": "checked",
-          "note": "Statically reviewed the revised integrated workflow structure, matrix artifact naming, separate tag-only release job and least-privilege permissions. Fenced-block counts align across editions. The workflow and other examples were not executed; code outside the revised workflow was not comprehensively audited."
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited."
         },
         "links": {
           "status": "checked",
           "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited."
         }
       },
-      "summary": "Partial AI review of selected CI runner, Amdahl-model, release workflow, action-version, permission, and link claims against the Japanese source. The front matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete.",
+      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "Only the identified technical passages, metadata correction, and noted Arabic links were reviewed; the remainder of the article is not certified.",
@@ -77,8 +77,8 @@
     },
     "post/github-actions-cpp/index.en.md": {
       "source": "post/github-actions-cpp/index.md",
-      "sourceHash": "c125aa04a976efecb8c9541ce302f7dad50087378204fdef353b027746d37c8a",
-      "translationHash": "1ab74aa703397bc7412d2c6037dd91b663f9a8a122eb670fd9341be6aa608540",
+      "sourceHash": "9ff3e868f8d16726da680df1efe79396f6fbbdec2330a148074304ee6dfe4a35",
+      "translationHash": "241f2730acef765b77fba03ebd58563ca8576cce4da1bee7e84bac5789a65a89",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -97,14 +97,14 @@
         },
         "code": {
           "status": "checked",
-          "note": "Statically reviewed the revised integrated workflow structure, matrix artifact naming, separate tag-only release job and least-privilege permissions. Fenced-block counts align across editions. The workflow and other examples were not executed; code outside the revised workflow was not comprehensively audited."
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited."
         },
         "links": {
           "status": "checked",
           "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited."
         }
       },
-      "summary": "Partial AI review of selected CI runner, Amdahl-model, release workflow, action-version, permission, and link claims against the Japanese source. The front matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete.",
+      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "Only the identified technical passages, metadata correction, and noted Arabic links were reviewed; the remainder of the article is not certified.",
@@ -114,8 +114,8 @@
     },
     "post/github-actions-cpp/index.es.md": {
       "source": "post/github-actions-cpp/index.md",
-      "sourceHash": "c125aa04a976efecb8c9541ce302f7dad50087378204fdef353b027746d37c8a",
-      "translationHash": "3f9b03de41d75ce3ff23245a637e871f37da81f21f27ac96cd505629b6a829ef",
+      "sourceHash": "9ff3e868f8d16726da680df1efe79396f6fbbdec2330a148074304ee6dfe4a35",
+      "translationHash": "61351e8a202744a1bee5f084466b4ddfc9df6faaacc66a1c9ea6ec314e3d48b1",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -134,14 +134,14 @@
         },
         "code": {
           "status": "checked",
-          "note": "Statically reviewed the revised integrated workflow structure, matrix artifact naming, separate tag-only release job and least-privilege permissions. Fenced-block counts align across editions. The workflow and other examples were not executed; code outside the revised workflow was not comprehensively audited."
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited."
         },
         "links": {
           "status": "checked",
           "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited."
         }
       },
-      "summary": "Partial AI review of selected CI runner, Amdahl-model, release workflow, action-version, permission, and link claims against the Japanese source. The front matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete.",
+      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "Only the identified technical passages, metadata correction, and noted Arabic links were reviewed; the remainder of the article is not certified.",
@@ -151,8 +151,8 @@
     },
     "post/github-actions-cpp/index.fr.md": {
       "source": "post/github-actions-cpp/index.md",
-      "sourceHash": "c125aa04a976efecb8c9541ce302f7dad50087378204fdef353b027746d37c8a",
-      "translationHash": "d307b642895713bcc5eb94ea4428349ccb0fdc599747eda5f442d215629e9fef",
+      "sourceHash": "9ff3e868f8d16726da680df1efe79396f6fbbdec2330a148074304ee6dfe4a35",
+      "translationHash": "0761ba6ff7d6a5a7652c4d269ac751021257cd73fd6f0715e0e0942bb89da048",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -171,14 +171,14 @@
         },
         "code": {
           "status": "checked",
-          "note": "Statically reviewed the revised integrated workflow structure, matrix artifact naming, separate tag-only release job and least-privilege permissions. Fenced-block counts align across editions. The workflow and other examples were not executed; code outside the revised workflow was not comprehensively audited."
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited."
         },
         "links": {
           "status": "checked",
           "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited."
         }
       },
-      "summary": "Partial AI review of selected CI runner, Amdahl-model, release workflow, action-version, permission, and link claims against the Japanese source. The front matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete.",
+      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "Only the identified technical passages, metadata correction, and noted Arabic links were reviewed; the remainder of the article is not certified.",
@@ -188,8 +188,8 @@
     },
     "post/github-actions-cpp/index.hi.md": {
       "source": "post/github-actions-cpp/index.md",
-      "sourceHash": "c125aa04a976efecb8c9541ce302f7dad50087378204fdef353b027746d37c8a",
-      "translationHash": "e2a1c6fbfdf285a4c11524a3784f0c08321697f90edf4b3022f837a4c8e93ae5",
+      "sourceHash": "9ff3e868f8d16726da680df1efe79396f6fbbdec2330a148074304ee6dfe4a35",
+      "translationHash": "fdccb8786e4da62ce9792a707771869ef651bec18808f104cb24f5cf7fcd2f2c",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -208,14 +208,14 @@
         },
         "code": {
           "status": "checked",
-          "note": "Statically reviewed the revised integrated workflow structure, matrix artifact naming, separate tag-only release job and least-privilege permissions. Fenced-block counts align across editions. The workflow and other examples were not executed; code outside the revised workflow was not comprehensively audited."
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited."
         },
         "links": {
           "status": "checked",
           "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited."
         }
       },
-      "summary": "Partial AI review of selected CI runner, Amdahl-model, release workflow, action-version, permission, and link claims against the Japanese source. The front matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete.",
+      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "Only the identified technical passages, metadata correction, and noted Arabic links were reviewed; the remainder of the article is not certified.",
@@ -225,8 +225,8 @@
     },
     "post/github-actions-cpp/index.id.md": {
       "source": "post/github-actions-cpp/index.md",
-      "sourceHash": "c125aa04a976efecb8c9541ce302f7dad50087378204fdef353b027746d37c8a",
-      "translationHash": "e1ac439d5599a8be7e0bccabdc61c6025b2ab41f03559b9883e6b22ad44fd50d",
+      "sourceHash": "9ff3e868f8d16726da680df1efe79396f6fbbdec2330a148074304ee6dfe4a35",
+      "translationHash": "a8d12308c5abc51b1d0e52ba8c90cd72191fc8de0de04b2f2bc4d7c1e05672e5",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -245,14 +245,14 @@
         },
         "code": {
           "status": "checked",
-          "note": "Statically reviewed the revised integrated workflow structure, matrix artifact naming, separate tag-only release job and least-privilege permissions. Fenced-block counts align across editions. The workflow and other examples were not executed; code outside the revised workflow was not comprehensively audited."
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited."
         },
         "links": {
           "status": "checked",
           "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited."
         }
       },
-      "summary": "Partial AI review of selected CI runner, Amdahl-model, release workflow, action-version, permission, and link claims against the Japanese source. The front matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete.",
+      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "Only the identified technical passages, metadata correction, and noted Arabic links were reviewed; the remainder of the article is not certified.",
@@ -262,8 +262,8 @@
     },
     "post/github-actions-cpp/index.ko.md": {
       "source": "post/github-actions-cpp/index.md",
-      "sourceHash": "c125aa04a976efecb8c9541ce302f7dad50087378204fdef353b027746d37c8a",
-      "translationHash": "ed1437c9c1dbce95647a5af507b00aa07a793ca6ed52c7dc383fd1e0212ab3cc",
+      "sourceHash": "9ff3e868f8d16726da680df1efe79396f6fbbdec2330a148074304ee6dfe4a35",
+      "translationHash": "07b8f04783df71233c77ada626df5c1f4456a7160559a7eb3f8d873db1471f32",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -282,14 +282,14 @@
         },
         "code": {
           "status": "checked",
-          "note": "Statically reviewed the revised integrated workflow structure, matrix artifact naming, separate tag-only release job and least-privilege permissions. Fenced-block counts align across editions. The workflow and other examples were not executed; code outside the revised workflow was not comprehensively audited."
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited."
         },
         "links": {
           "status": "checked",
           "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited."
         }
       },
-      "summary": "Partial AI review of selected CI runner, Amdahl-model, release workflow, action-version, permission, and link claims against the Japanese source. The front matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete.",
+      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "Only the identified technical passages, metadata correction, and noted Arabic links were reviewed; the remainder of the article is not certified.",
@@ -299,8 +299,8 @@
     },
     "post/github-actions-cpp/index.pt.md": {
       "source": "post/github-actions-cpp/index.md",
-      "sourceHash": "c125aa04a976efecb8c9541ce302f7dad50087378204fdef353b027746d37c8a",
-      "translationHash": "04f8c449705bc6279bfd321bec6e735d3adf826fdf75bafef14342c0e7092c8c",
+      "sourceHash": "9ff3e868f8d16726da680df1efe79396f6fbbdec2330a148074304ee6dfe4a35",
+      "translationHash": "bd4b5daeccb801bbafd036841d871d189e2f3ccd200cdb74911fd7d2e434c513",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -319,14 +319,14 @@
         },
         "code": {
           "status": "checked",
-          "note": "Statically reviewed the revised integrated workflow structure, matrix artifact naming, separate tag-only release job and least-privilege permissions. Fenced-block counts align across editions. The workflow and other examples were not executed; code outside the revised workflow was not comprehensively audited."
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited."
         },
         "links": {
           "status": "checked",
           "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited."
         }
       },
-      "summary": "Partial AI review of selected CI runner, Amdahl-model, release workflow, action-version, permission, and link claims against the Japanese source. The front matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete.",
+      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "Only the identified technical passages, metadata correction, and noted Arabic links were reviewed; the remainder of the article is not certified.",
@@ -336,8 +336,8 @@
     },
     "post/github-actions-cpp/index.ru.md": {
       "source": "post/github-actions-cpp/index.md",
-      "sourceHash": "c125aa04a976efecb8c9541ce302f7dad50087378204fdef353b027746d37c8a",
-      "translationHash": "6c9b5dda59d772e0bfd17416ad0c731cbcb1b0298e15f79ca9f5c464b94a2603",
+      "sourceHash": "9ff3e868f8d16726da680df1efe79396f6fbbdec2330a148074304ee6dfe4a35",
+      "translationHash": "dfc385684ee260f1ac3a24103cf4925dec536822e4ae9485399657c10360253c",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -356,14 +356,14 @@
         },
         "code": {
           "status": "checked",
-          "note": "Statically reviewed the revised integrated workflow structure, matrix artifact naming, separate tag-only release job and least-privilege permissions. Fenced-block counts align across editions. The workflow and other examples were not executed; code outside the revised workflow was not comprehensively audited."
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited."
         },
         "links": {
           "status": "checked",
           "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited."
         }
       },
-      "summary": "Partial AI review of selected CI runner, Amdahl-model, release workflow, action-version, permission, and link claims against the Japanese source. The front matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete.",
+      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "Only the identified technical passages, metadata correction, and noted Arabic links were reviewed; the remainder of the article is not certified.",
@@ -373,8 +373,8 @@
     },
     "post/github-actions-cpp/index.zh-cn.md": {
       "source": "post/github-actions-cpp/index.md",
-      "sourceHash": "c125aa04a976efecb8c9541ce302f7dad50087378204fdef353b027746d37c8a",
-      "translationHash": "860c35621d012890559bd0be49b2454530403ee512da7660c75cc50c9c9876cf",
+      "sourceHash": "9ff3e868f8d16726da680df1efe79396f6fbbdec2330a148074304ee6dfe4a35",
+      "translationHash": "2ecce7c566fc05a0dc4e6aad48121ba20cdd8bf5567aa1616c1b729d5a893b07",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -393,14 +393,14 @@
         },
         "code": {
           "status": "checked",
-          "note": "Statically reviewed the revised integrated workflow structure, matrix artifact naming, separate tag-only release job and least-privilege permissions. Fenced-block counts align across editions. The workflow and other examples were not executed; code outside the revised workflow was not comprehensively audited."
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited."
         },
         "links": {
           "status": "checked",
           "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited."
         }
       },
-      "summary": "Partial AI review of selected CI runner, Amdahl-model, release workflow, action-version, permission, and link claims against the Japanese source. The front matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete.",
+      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "Only the identified technical passages, metadata correction, and noted Arabic links were reviewed; the remainder of the article is not certified.",
@@ -410,8 +410,8 @@
     },
     "post/github-actions-cpp/index.zh-tw.md": {
       "source": "post/github-actions-cpp/index.md",
-      "sourceHash": "c125aa04a976efecb8c9541ce302f7dad50087378204fdef353b027746d37c8a",
-      "translationHash": "cf506f7480b730246651f733370ed2fa0c9a39d457db5ca1ab0dcf8fd54b9a5d",
+      "sourceHash": "9ff3e868f8d16726da680df1efe79396f6fbbdec2330a148074304ee6dfe4a35",
+      "translationHash": "74258bb10f371b8e90a730a1d263490af78bc36241498013a0887e7c37105195",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -430,14 +430,14 @@
         },
         "code": {
           "status": "checked",
-          "note": "Statically reviewed the revised integrated workflow structure, matrix artifact naming, separate tag-only release job and least-privilege permissions. Fenced-block counts align across editions. The workflow and other examples were not executed; code outside the revised workflow was not comprehensively audited."
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited."
         },
         "links": {
           "status": "checked",
           "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited."
         }
       },
-      "summary": "Partial AI review of selected CI runner, Amdahl-model, release workflow, action-version, permission, and link claims against the Japanese source. The front matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete.",
+      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "Only the identified technical passages, metadata correction, and noted Arabic links were reviewed; the remainder of the article is not certified.",
