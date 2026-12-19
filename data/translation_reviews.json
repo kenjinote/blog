@@ -34055,6 +34055,138 @@
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-japan-comprehensive-guide/review.json",
       "evidenceHash": "3dda10290fe0102ae9a4ada495df9872cd91f150e30ceb667f2925f3e6c7113c"
+    },
+    "post/gauss/index.ar.md": {
+      "source": "post/gauss/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "84fad8b321c2b51d03c140a1c94391806851b759c99281663f73d86b277a4a3f",
+      "translationHash": "3a8efe16155f5d1e399b56f3f74e9a3c1961a1b916b049a121de4798f6b4ef13",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/gauss/review.json",
+      "evidenceHash": "6a626ffa06a3c0c0834c135bd1e5bd0ac58a763aa4a44600ac84c7d528b3b6a2"
+    },
+    "post/gauss/index.de.md": {
+      "source": "post/gauss/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "84fad8b321c2b51d03c140a1c94391806851b759c99281663f73d86b277a4a3f",
+      "translationHash": "cc08b2d5d6399e2155f6a91f006d9b545d2b7e838bda7e6b642ce550944163e7",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/gauss/review.json",
+      "evidenceHash": "94920cd09a638dabf4b90148c62fa41632443fe7df63486b57dcada5fa5ff5f8"
+    },
+    "post/gauss/index.en.md": {
+      "source": "post/gauss/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "84fad8b321c2b51d03c140a1c94391806851b759c99281663f73d86b277a4a3f",
+      "translationHash": "057f246e0f96aad0af3d649ab41c4cde492678c9c7fcf2572c076b77b6145b56",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/gauss/review.json",
+      "evidenceHash": "351a2489916083dbbe2152193ef787f0a6e98fd310b7fd1e8014d86cede5eaa3"
+    },
+    "post/gauss/index.es.md": {
+      "source": "post/gauss/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "84fad8b321c2b51d03c140a1c94391806851b759c99281663f73d86b277a4a3f",
+      "translationHash": "c98383aa17ded1fc45249eb5d58098749641e33abec5a6c675c0c667c0dd28c4",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/gauss/review.json",
+      "evidenceHash": "d14aba871c9c8d0b3721e75c254bc638b14a77b6381053a683c297433dce8767"
+    },
+    "post/gauss/index.fr.md": {
+      "source": "post/gauss/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "84fad8b321c2b51d03c140a1c94391806851b759c99281663f73d86b277a4a3f",
+      "translationHash": "8dbf663ed1603eaeae7db14ab183559e934e4ece4018cc5bfadc0803ccaa1bf6",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/gauss/review.json",
+      "evidenceHash": "0f631e6a639fca57a50da49e5808bbc1c92ff7e454348ca8d5bcb470bf951651"
+    },
+    "post/gauss/index.hi.md": {
+      "source": "post/gauss/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "84fad8b321c2b51d03c140a1c94391806851b759c99281663f73d86b277a4a3f",
+      "translationHash": "65d57f5d5b5084cabaa55f6ec027a013f07d6fa7c8aabf68ba26e1d0bb349aac",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/gauss/review.json",
+      "evidenceHash": "156e7a6bd1c1d32b531bc5902fc758f40ca9a76989aeba60de4fceee9943ad1e"
+    },
+    "post/gauss/index.id.md": {
+      "source": "post/gauss/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "84fad8b321c2b51d03c140a1c94391806851b759c99281663f73d86b277a4a3f",
+      "translationHash": "d27f7cc11a72da229939f8eb93e0f7099d6f0c9f84497de01a26ccaf39d67e4a",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/gauss/review.json",
+      "evidenceHash": "5461ba9d0de49275afbf1e069a238e2a2e8ded3d7f7563ffa949de786e09ef48"
+    },
+    "post/gauss/index.ko.md": {
+      "source": "post/gauss/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "84fad8b321c2b51d03c140a1c94391806851b759c99281663f73d86b277a4a3f",
+      "translationHash": "b5eae6e9dac6a92dfc5c64aff5b42d950a6608f6bd69cab89fe5c2fdea423723",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/gauss/review.json",
+      "evidenceHash": "5757df6fb1c131e6c48d49c01f2b0e43e2a7f20a5ffb76b142aefd52ed4517de"
+    },
+    "post/gauss/index.pt.md": {
+      "source": "post/gauss/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "84fad8b321c2b51d03c140a1c94391806851b759c99281663f73d86b277a4a3f",
+      "translationHash": "f191d547b72e1e296fe08c0922f7c85b9d5e838bec20036edaa65800aceb76ce",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/gauss/review.json",
+      "evidenceHash": "e9550455cb367e17ecdc195d14c704489901b276363d640412a9f318b2046dfb"
+    },
+    "post/gauss/index.ru.md": {
+      "source": "post/gauss/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "84fad8b321c2b51d03c140a1c94391806851b759c99281663f73d86b277a4a3f",
+      "translationHash": "d9ac4bddaf2350f5d9da10ef2adf2204379b979f93b37412d0d82cc0605f3437",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/gauss/review.json",
+      "evidenceHash": "a418f5d53437158fd25e4132ee9745d78ec54b25fc649305c538a532f327bafb"
+    },
+    "post/gauss/index.zh-cn.md": {
+      "source": "post/gauss/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "84fad8b321c2b51d03c140a1c94391806851b759c99281663f73d86b277a4a3f",
+      "translationHash": "81785adeb08eefc3bb5f24abeb8391b7be4ba2878e4e9d1c77890085e3e4a23a",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/gauss/review.json",
+      "evidenceHash": "8f098c66efaffd650bea5d4f447f69c86b9d44f3177486a3069429f05af352bf"
+    },
+    "post/gauss/index.zh-tw.md": {
+      "source": "post/gauss/index.md",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "84fad8b321c2b51d03c140a1c94391806851b759c99281663f73d86b277a4a3f",
+      "translationHash": "a8ac680a915bef82982487e6ff97c87ce023d56b92e043fc5aa06528e9b52d3f",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/gauss/review.json",
+      "evidenceHash": "0c9c17844bfd68af3a27910804d2067bab4e54a15db07ed2344b9ee22b419870"
     }
   }
 }

@@ -1,6 +1,5 @@
 ---
 title: "Carl Friedrich Gauss : Vie et réalisations du Prince des Mathématiciens"
-date: "2026-09-24T19:44:38+09:00"
 description: "Une explication détaillée de la vie, des épisodes étonnants et des immenses contributions à la science moderne de Carl Friedrich Gauss, connu sous le nom de 'Prince des Mathématiciens'."
 slug: "gauss"
 date: 2026-09-20T19:10:00+09:00
@@ -92,7 +91,7 @@ Les talents de Gauss ne se limitaient pas aux mathématiques pures ; il a égale
 
 Le 1er janvier 1801, l'astronome italien Giuseppe Piazzi découvre un nouveau corps céleste (appelé plus tard la planète naine Cérès). Cependant, après quelques jours d'observation, le corps céleste s'est caché derrière le soleil et a été perdu de vue. Les astronomes de l'époque ont tenté de prédire son orbite ultérieure à partir de quelques jours seulement de données d'observation, mais tous ont échoué.
 
-C'est là qu'intervient Gauss. Il calcula l'orbite de Cérès en utilisant une nouvelle technique mathématique qu'il avait secrètement mise au point pendant un certain temps, la **"[Méthode des moindres carrés](https://kenji.blog/fr/p/method-of-least-squares/)"**. La [méthode des moindres carrés](/fr/p/method-of-least-squares/) est une technique permettant d'estimer les paramètres les plus probables pour minimiser les erreurs contenues dans les données d'observation.
+Gauss calcula l’orbite de Cérès à partir d’un petit nombre d’observations, et sa prédiction contribua à sa redécouverte à la fin de 1801. La méthode des moindres carrés participa aussi à l’amélioration de l’orbite, mais la procédure précise du premier calcul n’était pas identique à celle que Gauss publia plus tard. Gauss écrivit lui-même qu’il avait profondément remanié la méthode après sa première application. Il est donc trop simplificateur d’affirmer qu’il calcula l’orbite en utilisant uniquement la forme pleinement développée des moindres carrés connue aujourd’hui ([récit de Gauss sur sa méthode orbitale](https://mathshistory.st-andrews.ac.uk/Extras/Gauss_preface/), [histoire de la recherche sur les petits corps par la NASA](https://www.nasa.gov/wp-content/uploads/2025/07/a-history-of-near-earth-object-research-sp-4235.pdf#page=29)).
 
 En supposant que la valeur observée est $y_i$ et la valeur théorique est $f(x_i, \boldsymbol{\theta})$, nous trouvons le paramètre $\boldsymbol{\theta}$ qui minimise la somme des erreurs au carré $S$.
 
@@ -105,7 +104,7 @@ La position prévue calculée par Gauss différait grandement des prédictions d
 ```mermaid
 flowchart TD
     A["Janvier 1801 : Découverte de Cérès par Piazzi"] --> B["Cérès se cache derrière le soleil et se perd"]
-    B --> C["Calcul d'orbite à l'aide de la 'Méthode des moindres carrés' par Gauss"]
+    B --> C["Calcul et amélioration de l’orbite"]
     C --> D["Ré-observation réussie à la position spécifiée par Gauss"]
     D --> E["1807 : Nommé directeur de l'observatoire de Göttingen"]
 ```

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "article": "post/gauss",
+  "status": "scope_incomplete",
+  "reviewedAt": "2026-12-19",
+  "reviewer": "Codex (AI)",
+  "reviewedScope": "Section 4 Ceres orbit-calculation paragraph and corresponding diagram node only; Japanese source plus 12 translations.",
+  "pending": [
+    "Review every other section, equation, code sample, diagram, and link against the source.",
+    "Arrange human/native-speaker checks.",
+    "Run full-site, live deployment, and browser/editor checks."
+  ],
+  "translationHashes": {
+    "post/gauss/index.ar.md": "3a8efe16155f5d1e399b56f3f74e9a3c1961a1b916b049a121de4798f6b4ef13",
+    "post/gauss/index.de.md": "cc08b2d5d6399e2155f6a91f006d9b545d2b7e838bda7e6b642ce550944163e7",
+    "post/gauss/index.en.md": "057f246e0f96aad0af3d649ab41c4cde492678c9c7fcf2572c076b77b6145b56",
+    "post/gauss/index.es.md": "c98383aa17ded1fc45249eb5d58098749641e33abec5a6c675c0c667c0dd28c4",
+    "post/gauss/index.fr.md": "8dbf663ed1603eaeae7db14ab183559e934e4ece4018cc5bfadc0803ccaa1bf6",
+    "post/gauss/index.hi.md": "65d57f5d5b5084cabaa55f6ec027a013f07d6fa7c8aabf68ba26e1d0bb349aac",
+    "post/gauss/index.id.md": "d27f7cc11a72da229939f8eb93e0f7099d6f0c9f84497de01a26ccaf39d67e4a",
+    "post/gauss/index.ko.md": "b5eae6e9dac6a92dfc5c64aff5b42d950a6608f6bd69cab89fe5c2fdea423723",
+    "post/gauss/index.pt.md": "f191d547b72e1e296fe08c0922f7c85b9d5e838bec20036edaa65800aceb76ce",
+    "post/gauss/index.ru.md": "d9ac4bddaf2350f5d9da10ef2adf2204379b979f93b37412d0d82cc0605f3437",
+    "post/gauss/index.zh-cn.md": "81785adeb08eefc3bb5f24abeb8391b7be4ba2878e4e9d1c77890085e3e4a23a",
+    "post/gauss/index.zh-tw.md": "a8ac680a915bef82982487e6ff97c87ce023d56b92e043fc5aa06528e9b52d3f"
+  },
+  "sourceHash": "84fad8b321c2b51d03c140a1c94391806851b759c99281663f73d86b277a4a3f",
+  "buildVerification": {
+    "tool": "Hugo 0.139.0 extended",
+    "result": "passed",
+    "scope": "Isolated article build; 12 translated routes rendered and all had both citations plus the related least-squares link."
+  }
+}
