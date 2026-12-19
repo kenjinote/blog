@@ -112,7 +112,7 @@ graph TD;
 
 Фундаментально решила проблему циклических ссылок и реализовала действительно автоматическое управление памятью «трассирующая сборка мусора», 대표ным алгоритмом которой является «Маркировка и очистка» (Mark and Sweep).
 
-Этот революционный алгоритм, придуманный Джоном Маккарти для языка LISP, лежит в основе почти всех продвинутых сборщиков мусора современности, включая Java (JVM), Go и движок V8 (JavaScript).
+В статье Джона Маккарти о LISP, опубликованной в 1960 году, описана одна из ранних систем автоматического управления памятью. Mark & Sweep — один из алгоритмов трассирующей сборки мусора: он помечает достижимые объекты и освобождает непомеченную память. В современных сборщиках используются разные алгоритмы: например, Go применяет Mark & Sweep, а Major GC в V8 — Mark-Compact.
 
 ### Концепция достижимости (Reachability)
 
@@ -291,4 +291,4 @@ Shenandoah размещает перед областью заголовка к�
 Как насчет того, чтобы иногда вспоминать алгоритмы GC, которые тихо, но с невероятным мастерством продолжают управлять памятью на заднем плане?
 
 ---
-*References: [Oracle JDK 24 ZGC guide](https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html), [OpenJDK Shenandoah performance guidelines](https://wiki.openjdk.org/display/shenandoah/Main), [JEP 333](https://openjdk.org/jeps/333), [JEP 189](https://openjdk.org/jeps/189), [JEP 439](https://openjdk.org/jeps/439), and [JEP 490](https://openjdk.org/jeps/490).*
+*References: [McCarthy's 1960 Lisp paper](https://www-formal.stanford.edu/jmc/recursive/), [Go GC guide](https://go.dev/doc/gc-guide), [V8 GC article](https://v8.dev/blog/trash-talk), [Oracle JDK 24 ZGC guide](https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html), [OpenJDK Shenandoah performance guidelines](https://wiki.openjdk.org/display/shenandoah/Main), [JEP 333](https://openjdk.org/jeps/333), [JEP 189](https://openjdk.org/jeps/189), [JEP 439](https://openjdk.org/jeps/439), and [JEP 490](https://openjdk.org/jeps/490).*

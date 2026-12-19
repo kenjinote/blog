@@ -33,7 +33,8 @@
       "external reference URL parity",
       "GC performance claims cross-checked to primary documentation",
       "section 6 pause claims and concurrent relocation compared with official Oracle/OpenJDK guidance",
-      "Section 3 STW paragraph: checked meaning against Japanese source and corrected unsupported exact duration claims and universal wording in all 12 translations."
+      "Section 3 STW paragraph: checked meaning against Japanese source and corrected unsupported exact duration claims and universal wording in all 12 translations.",
+      "Section 3 Mark & Sweep historical claim and distinction between Go mark-sweep and V8 Major GC mark-compact, checked against primary sources."
     ]
   },
   "completeArticleReview": false,

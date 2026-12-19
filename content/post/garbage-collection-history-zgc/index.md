@@ -114,7 +114,7 @@ graph TD;
 
 循環参照の問題を根本的に解決し、真の自動メモリ管理を実現したのが「トレーシング・ガベージコレクション」であり、その代表的なアルゴリズムが「マーク＆スイープ (Mark and Sweep)」です。
 
-ジョン・マッカーシーがLISP言語のために考案したこの画期的なアルゴリズムは、現代のJava（JVM）やGo、V8エンジン（JavaScript）など、ほぼすべての高度なGCの基礎となっています。
+John McCarthyの1960年のLISP論文には、初期の自動メモリ管理方式が記されています。Mark & Sweepは、到達可能なオブジェクトをマークし、未マークのメモリを回収するトレーシングGCの一方式です。現代のGCはアルゴリズムが多様で、たとえばGoはMark & Sweep、V8のMajor GCはMark-Compactを採用しています。
 
 ### 到達可能性 (Reachability) の概念
 
@@ -294,4 +294,4 @@ Rustのような「コンパイル時の所有権モデル」による静的な�
 背後で静かに、しかし超絶な技巧でメモリを管理し続けるGCのアルゴリズムに、時々は思いを馳せてみてはいかがでしょうか。
 
 ---
-*References: [Oracle JDK 24 ZGC guide](https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html), [OpenJDK Shenandoah performance guidelines](https://wiki.openjdk.org/display/shenandoah/Main), [JEP 333](https://openjdk.org/jeps/333), [JEP 189](https://openjdk.org/jeps/189), [JEP 439](https://openjdk.org/jeps/439), and [JEP 490](https://openjdk.org/jeps/490).*
+*References: [McCarthy's 1960 Lisp paper](https://www-formal.stanford.edu/jmc/recursive/), [Go GC guide](https://go.dev/doc/gc-guide), [V8 GC article](https://v8.dev/blog/trash-talk), [Oracle JDK 24 ZGC guide](https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html), [OpenJDK Shenandoah performance guidelines](https://wiki.openjdk.org/display/shenandoah/Main), [JEP 333](https://openjdk.org/jeps/333), [JEP 189](https://openjdk.org/jeps/189), [JEP 439](https://openjdk.org/jeps/439), and [JEP 490](https://openjdk.org/jeps/490).*

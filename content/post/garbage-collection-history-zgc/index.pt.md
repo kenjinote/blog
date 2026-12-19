@@ -114,7 +114,7 @@ Para resolver a referência circular, os desenvolvedores precisam usar explicita
 
 O que resolveu fundamentalmente o problema de referências circulares e realizou o verdadeiro gerenciamento automático de memória foi a "Coleta de Lixo de Rastreamento (Tracing GC)", e seu algoritmo representativo é "Marcação e Varredura (Mark and Sweep)".
 
-Este algoritmo revolucionário, criado por John McCarthy para a linguagem LISP, forma a base de quase todos os GCs avançados hoje em dia, como Java (JVM), Go e o motor V8 (JavaScript).
+O artigo de John McCarthy sobre LISP, publicado em 1960, descreve um sistema inicial de gerenciamento automático de memória. Mark & Sweep é um dos algoritmos de GC por rastreamento: ele marca os objetos alcançáveis e recupera a memória não marcada. Os coletores modernos usam algoritmos variados; por exemplo, Go usa Mark & Sweep, enquanto o Major GC do V8 usa Mark-Compact.
 
 ### O Conceito de Alcançabilidade (Reachability)
 
@@ -293,4 +293,4 @@ Outras abordagens, como o gerenciamento estático de memória baseado em um "mod
 Ocasionalmente, você pode querer reservar um momento para refletir sobre os algoritmos GC, trabalhando silenciosamente nos bastidores com extrema técnica e habilidade, continuando a gerenciar perfeitamente a memória.
 
 ---
-*References: [Oracle JDK 24 ZGC guide](https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html), [OpenJDK Shenandoah performance guidelines](https://wiki.openjdk.org/display/shenandoah/Main), [JEP 333](https://openjdk.org/jeps/333), [JEP 189](https://openjdk.org/jeps/189), [JEP 439](https://openjdk.org/jeps/439), and [JEP 490](https://openjdk.org/jeps/490).*
+*References: [McCarthy's 1960 Lisp paper](https://www-formal.stanford.edu/jmc/recursive/), [Go GC guide](https://go.dev/doc/gc-guide), [V8 GC article](https://v8.dev/blog/trash-talk), [Oracle JDK 24 ZGC guide](https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html), [OpenJDK Shenandoah performance guidelines](https://wiki.openjdk.org/display/shenandoah/Main), [JEP 333](https://openjdk.org/jeps/333), [JEP 189](https://openjdk.org/jeps/189), [JEP 439](https://openjdk.org/jeps/439), and [JEP 490](https://openjdk.org/jeps/490).*

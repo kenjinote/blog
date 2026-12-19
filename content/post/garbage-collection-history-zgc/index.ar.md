@@ -112,7 +112,7 @@ graph TD;
 
 إن "جمع القمامة التتبعي (Tracing Garbage Collection)" هو الذي حل بشكل أساسي مشكلة المراجع الدائرية وحقق إدارة تلقائية حقيقية للذاكرة، وخوارزميته التمثيلية هي "العلامة والمسح (Mark and Sweep)".
 
-هذه الخوارزمية الرائدة، التي ابتكرها جون مكارثي للغة LISP، هي أساس جميع أنظمة جمع القمامة المتقدمة تقريبًا اليوم، بما في ذلك Java (JVM)، Go، ومحرك V8 (JavaScript).
+تصف ورقة جون مكارثي عن LISP الصادرة عام 1960 نظامًا مبكرًا لإدارة الذاكرة تلقائيًا. وتُعد Mark & Sweep إحدى خوارزميات جمع القمامة بالتتبّع: فهي تضع علامات على الكائنات التي يمكن الوصول إليها وتستعيد الذاكرة غير المعلّمة. تستخدم أنظمة GC الحديثة خوارزميات مختلفة؛ فمثلًا يستخدم Go خوارزمية Mark & Sweep، بينما يستخدم جامع القمامة الرئيسي في V8 خوارزمية Mark-Compact.
 
 ### مفهوم إمكانية الوصول (Reachability)
 
@@ -291,4 +291,4 @@ graph TD;
 ما رأيك في التوقف لحظة للتفكير في خوارزمية GC التي تستمر بهدوء ولكن بمهارة فائقة في إدارة الذاكرة في الخلفية؟
 
 ---
-*References: [Oracle JDK 24 ZGC guide](https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html), [OpenJDK Shenandoah performance guidelines](https://wiki.openjdk.org/display/shenandoah/Main), [JEP 333](https://openjdk.org/jeps/333), [JEP 189](https://openjdk.org/jeps/189), [JEP 439](https://openjdk.org/jeps/439), and [JEP 490](https://openjdk.org/jeps/490).*
+*References: [McCarthy's 1960 Lisp paper](https://www-formal.stanford.edu/jmc/recursive/), [Go GC guide](https://go.dev/doc/gc-guide), [V8 GC article](https://v8.dev/blog/trash-talk), [Oracle JDK 24 ZGC guide](https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html), [OpenJDK Shenandoah performance guidelines](https://wiki.openjdk.org/display/shenandoah/Main), [JEP 333](https://openjdk.org/jeps/333), [JEP 189](https://openjdk.org/jeps/189), [JEP 439](https://openjdk.org/jeps/439), and [JEP 490](https://openjdk.org/jeps/490).*

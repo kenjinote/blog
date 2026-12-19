@@ -109,7 +109,7 @@ Pour résoudre les références circulaires, les développeurs doivent utiliser 
 
 Le "Garbage Collection traçant (Tracing GC)" a fondamentalement résolu le problème des références circulaires et réalisé une véritable gestion automatique de la mémoire, et son algorithme représentatif est le "Mark & Sweep" (Marquer et Balayer).
 
-Cet algorithme révolutionnaire, inventé par John McCarthy pour le langage LISP, constitue la base de presque tous les GC avancés modernes, tels que Java (JVM), Go, ou le moteur V8 (JavaScript).
+L’article de John McCarthy sur LISP, publié en 1960, décrit un système précurseur de gestion automatique de la mémoire. Mark & Sweep est l’un des algorithmes de GC par traçage : il marque les objets accessibles et récupère la mémoire non marquée. Les GC modernes utilisent des algorithmes variés ; Go utilise par exemple Mark & Sweep, tandis que le GC majeur de V8 utilise Mark-Compact.
 
 ### Le concept d'accessibilité (Reachability)
 
@@ -287,4 +287,4 @@ D'autres approches telles que la gestion statique de la mémoire par un "modèle
 Pourquoi ne pas prendre de temps en temps un moment pour penser aux algorithmes GC, qui gèrent silencieusement mais avec une incroyable virtuosité la mémoire en arrière-plan ?
 
 ---
-*References: [Oracle JDK 24 ZGC guide](https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html), [OpenJDK Shenandoah performance guidelines](https://wiki.openjdk.org/display/shenandoah/Main), [JEP 333](https://openjdk.org/jeps/333), [JEP 189](https://openjdk.org/jeps/189), [JEP 439](https://openjdk.org/jeps/439), and [JEP 490](https://openjdk.org/jeps/490).*
+*References: [McCarthy's 1960 Lisp paper](https://www-formal.stanford.edu/jmc/recursive/), [Go GC guide](https://go.dev/doc/gc-guide), [V8 GC article](https://v8.dev/blog/trash-talk), [Oracle JDK 24 ZGC guide](https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html), [OpenJDK Shenandoah performance guidelines](https://wiki.openjdk.org/display/shenandoah/Main), [JEP 333](https://openjdk.org/jeps/333), [JEP 189](https://openjdk.org/jeps/189), [JEP 439](https://openjdk.org/jeps/439), and [JEP 490](https://openjdk.org/jeps/490).*

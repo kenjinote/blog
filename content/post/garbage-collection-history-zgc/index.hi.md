@@ -112,7 +112,7 @@ graph TD;
 
 "ट्रेसिंग गार्बेज कलेक्शन" ने सर्कुलर रेफरेंस की समस्या को मौलिक रूप से हल किया और सच्चे स्वचालित मेमोरी प्रबंधन को साकार किया, और इसका सबसे प्रतिनिधि एल्गोरिदम "मार्क एंड स्वीप" है।
 
-LISP भाषा के लिए जॉन मैकार्थी द्वारा आविष्कार किया गया यह अभूतपूर्व एल्गोरिदम आज लगभग सभी उन्नत GC का आधार है, जिसमें आधुनिक Java (JVM), Go, और V8 इंजन (JavaScript) शामिल हैं।
+John McCarthy का 1960 का LISP पर शोधपत्र स्वचालित मेमोरी प्रबंधन की एक शुरुआती प्रणाली का वर्णन करता है। Mark & Sweep ट्रेसिंग GC के एल्गोरिदम में से एक है: यह पहुँच योग्य ऑब्जेक्ट्स को चिह्नित करता है और बिना चिह्न वाली मेमोरी को पुनः प्राप्त करता है। आधुनिक GC अलग-अलग एल्गोरिदम अपनाते हैं; उदाहरण के लिए, Go Mark & Sweep का उपयोग करता है, जबकि V8 का Major GC Mark-Compact का उपयोग करता है।
 
 ### रीचेबिलिटी (Reachability) की अवधारणा
 
@@ -293,4 +293,4 @@ C भाषा के `malloc/free` के साथ अराजकता क�
 उन GC एल्गोरिदम्स के बारे में सोचना उचित हो सकता है जो पृष्ठभूमि में चुपचाप लेकिन उत्कृष्ट कौशल के साथ मेमोरी का प्रबंधन करना जारी रखते हैं।
 
 ---
-*References: [Oracle JDK 24 ZGC guide](https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html), [OpenJDK Shenandoah performance guidelines](https://wiki.openjdk.org/display/shenandoah/Main), [JEP 333](https://openjdk.org/jeps/333), [JEP 189](https://openjdk.org/jeps/189), [JEP 439](https://openjdk.org/jeps/439), and [JEP 490](https://openjdk.org/jeps/490).*
+*References: [McCarthy's 1960 Lisp paper](https://www-formal.stanford.edu/jmc/recursive/), [Go GC guide](https://go.dev/doc/gc-guide), [V8 GC article](https://v8.dev/blog/trash-talk), [Oracle JDK 24 ZGC guide](https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html), [OpenJDK Shenandoah performance guidelines](https://wiki.openjdk.org/display/shenandoah/Main), [JEP 333](https://openjdk.org/jeps/333), [JEP 189](https://openjdk.org/jeps/189), [JEP 439](https://openjdk.org/jeps/439), and [JEP 490](https://openjdk.org/jeps/490).*

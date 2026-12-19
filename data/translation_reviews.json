@@ -33796,133 +33796,133 @@
       "source": "post/garbage-collection-history-zgc/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "3028355e2c9bbb80e8668354d2119092544196d9853235c3a977d9397ce63c24",
-      "translationHash": "61b1b93b697c39f84028407ce8a3297f72250573fdbced4f3d0edca5fe6e7935",
+      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
+      "translationHash": "ce52564e037d69e879f6cbb47de4608fd8e6f87e617c4673bba34f6f74d31f18",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/garbage-collection-history-zgc/review.json",
-      "evidenceHash": "c9fb981435c3f0262cb0de9582f2f538c7044c822fe8d9a0d4533799d23b7250"
+      "evidenceHash": "9677c84a7d43431f04f8c8eb96383415b9a0314fd365316b7d42183eb70bdd67"
     },
     "post/garbage-collection-history-zgc/index.de.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "3028355e2c9bbb80e8668354d2119092544196d9853235c3a977d9397ce63c24",
-      "translationHash": "3c7b8ae7422f6c07ed2ae3568fcedff92d9650d30adbc3a00ef784c6e93ed66b",
+      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
+      "translationHash": "7aa2296a1fab27295be2a581462e6bb493ceefd93346b1bc2f92c7cd19f434a4",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/garbage-collection-history-zgc/review.json",
-      "evidenceHash": "fe655b0ee1987885d47b321a5c47c4fbf9e63e6c6e1546e9d12e4409928f7496"
+      "evidenceHash": "741df151ad54a6ff8b99179f1c03e9c3048eb408125c562017ab218fc12197c0"
     },
     "post/garbage-collection-history-zgc/index.en.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "3028355e2c9bbb80e8668354d2119092544196d9853235c3a977d9397ce63c24",
-      "translationHash": "977e0156847028ee791a110711d516e153db053c596311da6e83c4bf6e2eea93",
+      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
+      "translationHash": "7927f00a4232908c373314052a5fa7285cabd347b3b822a37e9ef1e12ac19e0b",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/garbage-collection-history-zgc/review.json",
-      "evidenceHash": "3beccdf5a13a88d0cb8f52e399be5984eb237e8eef3c67e08143cc8f79d0eca3"
+      "evidenceHash": "d528335a5c4b57e4ca0b890d1be73f145d96834415bb580acfaa3c34aeae6790"
     },
     "post/garbage-collection-history-zgc/index.es.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "3028355e2c9bbb80e8668354d2119092544196d9853235c3a977d9397ce63c24",
-      "translationHash": "69b2e97c25b91cd366d832caadf58060ab6cbbed0350313ca68eb7dd05187a17",
+      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
+      "translationHash": "cc9fafc04ce2bf8c0d5be094ea4eb4900e88ce8f6866bea2f6bedcd994c09613",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/garbage-collection-history-zgc/review.json",
-      "evidenceHash": "861adf76b034574f02f4ec445662740047984ce883ffd27a97345121442981f3"
+      "evidenceHash": "680ce1953ee694bd9db03caba715af3d15e8493e0cea4932ee27b41ad01dc493"
     },
     "post/garbage-collection-history-zgc/index.fr.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "3028355e2c9bbb80e8668354d2119092544196d9853235c3a977d9397ce63c24",
-      "translationHash": "4d60629f109e359f838499a3aab5b4e9fddd8fdff1c4bd1eceb22cd26a538b86",
+      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
+      "translationHash": "e768b5f263a871dea63a976a180bf7877371d2809e1fb1055295091a4ff789d8",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/garbage-collection-history-zgc/review.json",
-      "evidenceHash": "e76a52bdf4d859d1de692870457d7254d85556efd6a98c88a412318ce99d3f6e"
+      "evidenceHash": "2cde61c275d152c2c3bc219104bf03ab205cf7bfca8968983a62decff5639ea7"
     },
     "post/garbage-collection-history-zgc/index.hi.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "3028355e2c9bbb80e8668354d2119092544196d9853235c3a977d9397ce63c24",
-      "translationHash": "6a8d9291bf8f4baecb3fd9529e705e5ea5cbb8096f3433aba4668bfd147519ad",
+      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
+      "translationHash": "686ac23207622b182b26a0500fa08648fef6cbeaef6c59a5afeb9b75ce303723",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/garbage-collection-history-zgc/review.json",
-      "evidenceHash": "dedd9c9517b0a95a727dc02aa13a42ab74376ef458354fbc45d805f344dd18b8"
+      "evidenceHash": "94136d2cc41d0af2a1accbfa5747e815f95f8fc2d0cab2bbed5232fcc2b03ebd"
     },
     "post/garbage-collection-history-zgc/index.id.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "3028355e2c9bbb80e8668354d2119092544196d9853235c3a977d9397ce63c24",
-      "translationHash": "7d1056ffd27f65b9367f7934976f48f133aa082c7ddce4f5de83a9669d7ffebd",
+      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
+      "translationHash": "a22d6aa8104989aaa9de14750bc64f25142a18722f8bc50bdef185c8c83586ab",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/garbage-collection-history-zgc/review.json",
-      "evidenceHash": "82fa2192f30003d169433d07a7c83041ae8fa879e9455c44932143e5ac981e4d"
+      "evidenceHash": "64ff46dc567fdc245e5a94589547a48268166cf011f76dc897ef0e5388231322"
     },
     "post/garbage-collection-history-zgc/index.ko.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "3028355e2c9bbb80e8668354d2119092544196d9853235c3a977d9397ce63c24",
-      "translationHash": "5186749ed7a24a38816733759342556e676aadde6af4272a49b42aa4d9b1e181",
+      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
+      "translationHash": "088d1d30636a8c150945c082b21b657e74a3613f1b434c1b673bc14b5b2a453e",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/garbage-collection-history-zgc/review.json",
-      "evidenceHash": "619c976b3d07a9aa7ca93a6bc8795e31dea92623f293c67151e0917ca16f678b"
+      "evidenceHash": "ebb0fc237148024a5f15a21956712f5aa8d33ad3911f7f69e23790f3b5420997"
     },
     "post/garbage-collection-history-zgc/index.pt.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "3028355e2c9bbb80e8668354d2119092544196d9853235c3a977d9397ce63c24",
-      "translationHash": "b63e85a621be701367a3778301811344a89090918d3c414319a6af3c64774fe5",
+      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
+      "translationHash": "38b1c76b73e2259cf32460a51a9c8944d427b934e36e43e7e78b115d31a7ecb7",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/garbage-collection-history-zgc/review.json",
-      "evidenceHash": "597c8ca788a199f3eedf0c83d926484d26fba9190dc60c64bb8044b1810058c8"
+      "evidenceHash": "8bfbd60ae431374d9012c5cf0828e72cdeea0d4f969d69e2e507183999b118f3"
     },
     "post/garbage-collection-history-zgc/index.ru.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "3028355e2c9bbb80e8668354d2119092544196d9853235c3a977d9397ce63c24",
-      "translationHash": "ea36edccc2727fe02186bb58cbd17ce14a4514f6998f29e6b2b73a64c590f56e",
+      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
+      "translationHash": "e4b1a407693f2c869a7097f88b61c2109498f17f1e35aaba6ceee61aee83e02e",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/garbage-collection-history-zgc/review.json",
-      "evidenceHash": "7662aae5ff80f8d6ddd75bd1e20aa85505c4c6128a456cb5f8caf74abd9df2b7"
+      "evidenceHash": "ab0aa66104b403b6a2d82d43f62ac5862039efdee6cc56b587824147a7feeacd"
     },
     "post/garbage-collection-history-zgc/index.zh-cn.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "3028355e2c9bbb80e8668354d2119092544196d9853235c3a977d9397ce63c24",
-      "translationHash": "79bc12c2fe0508dbd52f40a1702017d1e61c925531746e04a9a7fbfeba8b5e82",
+      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
+      "translationHash": "0f58be5f93f5babf13f521f25388d20830c3d1699086c0ef4f5a5c65926d1d70",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/garbage-collection-history-zgc/review.json",
-      "evidenceHash": "e48804578d56919c5cd84b259cdcef65e693be17377bfd98fc0b8bf1ad1742b3"
+      "evidenceHash": "010a6b6a3211cfae9adf5c522e05e3be981c310310f5627366a23aa850daa5d5"
     },
     "post/garbage-collection-history-zgc/index.zh-tw.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
       "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "3028355e2c9bbb80e8668354d2119092544196d9853235c3a977d9397ce63c24",
-      "translationHash": "0abad934e56d90d962a3fc509f6e2e52114b6cd5df8feaca9cff0acac121ca9d",
+      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
+      "translationHash": "f96a9ae79cb2b3651aa0375e4a0f7ff6e91d6051443a7de7479f30c1277b91d5",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/garbage-collection-history-zgc/review.json",
-      "evidenceHash": "15aa209a47ff013cfb5a7bc7f7f4f5c113b5055ddb5b6f319bee806a746acd0b"
+      "evidenceHash": "d6d055013411a724fc23daf3b68828722125e3bd328fc92df02cc737fb6f3764"
     },
     "post/history-of-japan-comprehensive-guide/index.ar.md": {
       "source": "post/history-of-japan-comprehensive-guide/index.md",

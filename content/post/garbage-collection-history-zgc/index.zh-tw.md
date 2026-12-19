@@ -112,7 +112,7 @@ graph TD;
 
 根本解決循環參考問題並實現真正自動記憶體管理的，是「追蹤式垃圾回收 (Tracing Garbage Collection)」，其具代表性的演算法為「標記與清除 (Mark and Sweep)」。
 
-約翰·麥卡錫 (John McCarthy) 為 LISP 語言發明的這項劃時代演算法，成為了現代 Java (JVM)、Go、V8 引擎 (JavaScript) 等幾乎所有進階 GC 的基礎。
+John McCarthy 於 1960 年發表的 LISP 論文，描述了一種早期的自動記憶體管理系統。Mark & Sweep 是追蹤式 GC 演算法之一：它會標記可抵達的物件，並回收未標記的記憶體。現代 GC 採用多種不同演算法；例如，Go 使用 Mark & Sweep，而 V8 的 Major GC 使用 Mark-Compact。
 
 ### 可達性 (Reachability) 的概念
 
@@ -293,4 +293,4 @@ Shenandoah 會在所有物件的標頭區域前方，配置一個稱為 **布魯
 偶爾，不妨也對那些在背後默默地、卻以超凡技巧持續管理著記憶體的 GC 演算法，寄予一些敬意吧。
 
 ---
-*References: [Oracle JDK 24 ZGC guide](https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html), [OpenJDK Shenandoah performance guidelines](https://wiki.openjdk.org/display/shenandoah/Main), [JEP 333](https://openjdk.org/jeps/333), [JEP 189](https://openjdk.org/jeps/189), [JEP 439](https://openjdk.org/jeps/439), and [JEP 490](https://openjdk.org/jeps/490).*
+*References: [McCarthy's 1960 Lisp paper](https://www-formal.stanford.edu/jmc/recursive/), [Go GC guide](https://go.dev/doc/gc-guide), [V8 GC article](https://v8.dev/blog/trash-talk), [Oracle JDK 24 ZGC guide](https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html), [OpenJDK Shenandoah performance guidelines](https://wiki.openjdk.org/display/shenandoah/Main), [JEP 333](https://openjdk.org/jeps/333), [JEP 189](https://openjdk.org/jeps/189), [JEP 439](https://openjdk.org/jeps/439), and [JEP 490](https://openjdk.org/jeps/490).*

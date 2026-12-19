@@ -112,7 +112,7 @@ Para resolver las referencias circulares, los desarrolladores deben utilizar exp
 
 El "Tracing Garbage Collection" (Recolección de basura por rastreo) es lo que resolvió fundamentalmente el problema de las referencias circulares y logró una verdadera gestión automática de la memoria, y su algoritmo representativo es "Mark and Sweep".
 
-Este revolucionario algoritmo ideado por John McCarthy para el lenguaje LISP se ha convertido en la base de casi todos los GC avanzados actuales, como el de Java (JVM), Go y el motor V8 (JavaScript).
+El artículo de John McCarthy sobre LISP, publicado en 1960, describe un sistema temprano de gestión automática de memoria. Mark & Sweep es uno de los algoritmos de recolección por trazado: marca los objetos alcanzables y recupera la memoria no marcada. Los recolectores modernos emplean algoritmos distintos; por ejemplo, Go usa Mark & Sweep, mientras que el GC principal de V8 usa Mark-Compact.
 
 ### El concepto de alcanzabilidad (Reachability)
 
@@ -290,4 +290,4 @@ Aunque están surgiendo otros enfoques como la gestión estática de la memoria 
 ¿Por qué no dedicar un momento a reflexionar sobre los algoritmos de GC, que continúan gestionando la memoria de forma silenciosa pero con una técnica exquisita detrás de escena?
 
 ---
-*References: [Oracle JDK 24 ZGC guide](https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html), [OpenJDK Shenandoah performance guidelines](https://wiki.openjdk.org/display/shenandoah/Main), [JEP 333](https://openjdk.org/jeps/333), [JEP 189](https://openjdk.org/jeps/189), [JEP 439](https://openjdk.org/jeps/439), and [JEP 490](https://openjdk.org/jeps/490).*
+*References: [McCarthy's 1960 Lisp paper](https://www-formal.stanford.edu/jmc/recursive/), [Go GC guide](https://go.dev/doc/gc-guide), [V8 GC article](https://v8.dev/blog/trash-talk), [Oracle JDK 24 ZGC guide](https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html), [OpenJDK Shenandoah performance guidelines](https://wiki.openjdk.org/display/shenandoah/Main), [JEP 333](https://openjdk.org/jeps/333), [JEP 189](https://openjdk.org/jeps/189), [JEP 439](https://openjdk.org/jeps/439), and [JEP 490](https://openjdk.org/jeps/490).*

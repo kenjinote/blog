@@ -114,7 +114,7 @@ To resolve circular references, developers had to explicitly use "Weak Reference
 
 "Tracing Garbage Collection" was what fundamentally solved the circular reference problem and achieved true automated memory management, with its representative algorithm being "Mark and Sweep."
 
-This revolutionary algorithm, invented by John McCarthy for the LISP language, serves as the foundation for almost all advanced GCs today, including modern Java (JVM), Go, and the V8 engine (JavaScript).
+John McCarthy's 1960 paper on LISP describes an early system for automatic memory management. Mark & Sweep is one tracing GC algorithm: it marks reachable objects and reclaims unmarked memory. Modern collectors use different algorithms; for example, Go uses mark-sweep, while V8's major GC uses mark-compact.
 
 ### The Concept of Reachability
 
@@ -294,4 +294,4 @@ While other approaches like static memory management via "compile-time ownership
 Perhaps it is worth taking a moment occasionally to reflect on the algorithms of GC, quietly but with transcendent skill, continuing to manage memory in the background.
 
 ---
-*References: [Oracle JDK 24 ZGC guide](https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html), [OpenJDK Shenandoah performance guidelines](https://wiki.openjdk.org/display/shenandoah/Main), [JEP 333](https://openjdk.org/jeps/333), [JEP 189](https://openjdk.org/jeps/189), [JEP 439](https://openjdk.org/jeps/439), and [JEP 490](https://openjdk.org/jeps/490).*
+*References: [McCarthy's 1960 Lisp paper](https://www-formal.stanford.edu/jmc/recursive/), [Go GC guide](https://go.dev/doc/gc-guide), [V8 GC article](https://v8.dev/blog/trash-talk), [Oracle JDK 24 ZGC guide](https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html), [OpenJDK Shenandoah performance guidelines](https://wiki.openjdk.org/display/shenandoah/Main), [JEP 333](https://openjdk.org/jeps/333), [JEP 189](https://openjdk.org/jeps/189), [JEP 439](https://openjdk.org/jeps/439), and [JEP 490](https://openjdk.org/jeps/490).*

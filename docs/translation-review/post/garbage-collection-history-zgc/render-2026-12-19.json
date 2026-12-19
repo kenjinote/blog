@@ -37,5 +37,5 @@
     "Deployed production pages"
   ],
   "staleAfterContentEdits": true,
-  "staleReason": "Content changed after the recorded render: section 3 STW paragraph in 11 translations and section 6/conclusion in all 13 editions. Rebuild and rerender before using this as current rendered evidence."
+  "staleReason": "Content changed after this render: section 3 STW paragraph in 11 translations; section 3 algorithm claim and reference list in all 13 editions; and section 6/conclusion in all editions. Rebuild and rerender before using this as current rendered evidence."
 }
