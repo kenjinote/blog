@@ -237,7 +237,7 @@ Content-Security-Policy: default-src 'self'; script-src 'self' https://trusted.c
 - `script-src 'self' https://trusted.cdn.com`: 僅允許從自身來源與指定的CDN載入JavaScript。
 - `img-src *`: 圖片可以從任何地方載入。
 
-### 2.2.2 藉由禁止內聯腳本來根絕[XSS](https://kenji.blog/zh-tw/p/web-application-vulnerability-owasp-top-10/)
+### 2.2.2 藉由限制內嵌指令碼降低[XSS](https://kenji.blog/zh-tw/p/web-application-vulnerability-owasp-top-10/)的影響
 
 設定 `script-src`（若未設定則使用 `default-src`）可以限制內嵌腳本與事件處理器屬性。nonce與hash可用來允許特定的`<script>`元素；一般建議移除事件屬性並改用`addEventListener`。範例政策不允許內嵌執行。設定錯誤或獲准腳本遭入侵仍有可能，因此CSP不能保證根除XSS。
 
