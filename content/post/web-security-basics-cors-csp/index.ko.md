@@ -58,6 +58,7 @@ sequenceDiagram
     Server-->>Victim: "악의적인 스크립트를 포함한 HTML을 응답"
     Note over Victim: "브라우저가 스크립트를 실행"
     Note over Victim: "코드가 HttpOnly Cookie를 직접 읽을 수 없을 수 있음<br>하지만 인증된 요청은 보낼 수 있음"
+    Victim->>Attacker: "읽을 수 있는 페이지 정보나 작업 결과가 전송될 수 있음"
 ```
 
 ### 1.1.3 [XSS](https://kenji.blog/ko/p/web-application-vulnerability-owasp-top-10/)의 구체적인 코드 예제와 방어책
@@ -154,11 +155,11 @@ CSRF를 방지하기 위해서는 요청이 정말로 사용자가 의도한 조
 
 ## 2.1 교차 출처 리소스 공유 (CORS)
 
-웹에는 오래전부터 **동일 출처 정책 (Same-Origin Policy: SOP)** 이라는 강력한 보안 모델이 존재합니다. SOP는 '특정 출처(스킴, 호스트, 포트의 조합)에서 불러온 문서나 스크립트가 다른 출처의 리소스에 접근하는 것을 제한하는' 것입니다. 이를 통해 악의적인 사이트로부터의 데이터 읽기를 방지합니다.
+웹에는 오래전부터 **동일 출처 정책(Same-Origin Policy: SOP)**이라는 강력한 보안 모델이 존재합니다. SOP는 한 출처의 문서나 스크립트가 다른 출처의 응답을 읽는 것을 제한합니다. 하지만 폼 제출과 같은 교차 출처 요청을 일괄적으로 막지는 않습니다.
 
 하지만 현대 웹에서는 프런트엔드(예: `https://frontend.example.com`)와 백엔드 API(예: `https://api.example.com`)의 출처가 다른 구성이 흔합니다. SOP에 따라 API가 허용하지 않으면 프런트엔드 스크립트는 API 응답을 읽을 수 없습니다. 요청 자체는 전송될 수 있습니다.
 
-이러한 제한을 안전하게 완화하고, 허용된 출처 간의 리소스 공유를 실현하는 메커니즘이 **CORS(Cross-Origin Resource Sharing)** 입니다.
+**CORS(Cross-Origin Resource Sharing)**는 서버가 선택한 출처의 브라우저 코드에 응답 읽기를 허용하게 합니다. 서버 측 인가 기능이 아니며, 단순 요청의 전송을 일반적으로 막지도 않습니다.
 
 ### 2.1.1 사전 요청 (Preflight Request)의 메커니즘
 

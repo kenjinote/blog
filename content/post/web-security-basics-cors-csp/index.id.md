@@ -58,6 +58,7 @@ sequenceDiagram
     Server-->>Victim: "Respons HTML dengan skrip berbahaya"
     Note over Victim: "Browser mengeksekusi skrip"
     Note over Victim: "Kode belum tentu dapat membaca Cookie HttpOnly langsung<br>tetapi dapat mengirim permintaan terautentikasi"
+    Victim->>Attacker: "Informasi halaman yang dapat dibaca atau hasil tindakan dapat dikirim"
 ```
 
 ### 1.1.3 Contoh Kode dan Langkah Pencegahan [XSS](https://kenji.blog/id/p/web-application-vulnerability-owasp-top-10/)
@@ -154,11 +155,11 @@ Seiring dengan semakin kompleksnya aplikasi web dan semakin populernya SPA (Sing
 
 ## 2.1 Cross-Origin Resource Sharing (CORS)
 
-Sejak lama, web telah memiliki model keamanan yang kuat yaitu **Same-Origin Policy (SOP)** . SOP berarti, "membatasi dokumen atau skrip yang dimuat dari satu origin (kombinasi dari skema, host, dan port) untuk berinteraksi dengan sumber daya dari origin lain." Hal ini mencegah situs berbahaya membaca data.
+Web telah lama memiliki model keamanan yang kuat bernama **Same-Origin Policy (SOP)**. Antara lain, SOP membatasi dokumen atau skrip dari suatu origin untuk membaca respons dari origin lain. SOP tidak secara umum mencegah permintaan lintas origin seperti pengiriman formulir.
 
 Namun, di web modern frontend (misalnya `https://frontend.example.com`) dan API backend (misalnya `https://api.example.com`) sering memiliki origin berbeda. Menurut SOP, skrip frontend tidak dapat membaca respons API kecuali API mengizinkannya. Permintaannya sendiri masih dapat dikirim.
 
-Mekanisme untuk melonggarkan pembatasan ini secara aman dan memungkinkan berbagi sumber daya antara origin yang diizinkan adalah **CORS (Cross-Origin Resource Sharing)** .
+**CORS (Cross-Origin Resource Sharing)** memungkinkan server mengizinkan kode browser dari origin tertentu untuk membaca respons. CORS bukan otorisasi di sisi server dan tidak secara umum mencegah pengiriman permintaan sederhana.
 
 ### 2.1.1 Mekanisme Permintaan Preflight (Preflight Request)
 

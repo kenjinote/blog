@@ -58,6 +58,7 @@ sequenceDiagram
     Server-->>Victim: "Responde HTML con el script malicioso"
     Note over Victim: "El navegador ejecuta el script"
     Note over Victim: "El código no necesariamente puede leer una Cookie HttpOnly<br>pero sí puede enviar solicitudes autenticadas"
+    Victim->>Attacker: "Puede enviar datos legibles de la página o resultados de acciones"
 ```
 
 ### 1.1.3 Ejemplos de Código Específicos y Medidas Defensivas para [XSS](https://kenji.blog/es/p/web-application-vulnerability-owasp-top-10/)
@@ -154,11 +155,11 @@ A medida que las aplicaciones web se volvieron más complejas y las SPA (Single 
 
 ## 2.1 Intercambio de Recursos de Origen Cruzado (CORS)
 
-La web ha tenido un modelo de seguridad poderoso desde sus inicios llamado **Política del Mismo Origen (Same-Origin Policy: SOP)**. SOP dicta que "restringe que los documentos o scripts cargados desde un origen (combinación de esquema, host y puerto) accedan a recursos de otros orígenes". Esto evita la lectura de datos de sitios maliciosos.
+La web cuenta desde hace tiempo con un modelo de seguridad sólido llamado **Política del Mismo Origen (Same-Origin Policy: SOP)**. Entre otras cosas, SOP limita que un documento o script de un origen lea respuestas de otro origen. No bloquea de forma general las solicitudes entre orígenes, como los envíos de formularios.
 
 Sin embargo, en la web moderna es habitual que el frontend (por ejemplo, `https://frontend.example.com`) y la API backend (por ejemplo, `https://api.example.com`) tengan orígenes distintos. Según SOP, el script del frontend no puede leer la respuesta de la API salvo que esta lo permita. La solicitud en sí todavía puede enviarse.
 
-El mecanismo que relaja esta restricción de forma segura y permite compartir recursos entre orígenes permitidos es **CORS (Cross-Origin Resource Sharing)**.
+**CORS (Cross-Origin Resource Sharing)** permite que un servidor autorice a código del navegador de determinados orígenes a leer una respuesta. No es autorización del lado del servidor ni impide de forma general que se envíen solicitudes simples.
 
 ### 2.1.1 Mecanismo de Solicitud de Comprobación Previa (Preflight Request)
 

@@ -58,6 +58,7 @@ sequenceDiagram
     Server-->>Victim: "HTML mit bösartigem Skript als Antwort senden"
     Note over Victim: "Browser führt Skript aus"
     Note over Victim: "Der Code kann ein HttpOnly-Cookie nicht unbedingt direkt lesen<br>aber authentifizierte Anfragen auslösen"
+    Victim->>Attacker: "Lesbare Seiteninformationen oder Aktionsergebnisse können gesendet werden"
 ```
 
 ### 1.1.3 Konkrete Codebeispiele und Schutzmaßnahmen gegen [XSS](https://kenji.blog/de/p/web-application-vulnerability-owasp-top-10/)
@@ -154,11 +155,11 @@ Da Webanwendungen immer komplexer werden und API-basierte SPAs (Single Page Appl
 
 ## 2.1 Cross-Origin Resource Sharing (CORS)
 
-Im Web existiert seit langem ein starkes Sicherheitsmodell namens **Same-Origin Policy (SOP)**. Die SOP besagt, dass "Dokumente oder Skripte, die von einem Origin (Kombination aus Schema, Host und Port) geladen werden, nur auf Ressourcen desselben Origins zugreifen dürfen". Dies verhindert das Lesen von Daten durch bösartige Websites.
+Das Web verfügt seit Langem über ein starkes Sicherheitsmodell namens **Same-Origin Policy (SOP)**. Die SOP beschränkt unter anderem, dass ein Dokument oder Skript eines Origins Antworten eines anderen Origins liest. Sie verhindert jedoch nicht einheitlich ursprungsübergreifende Anfragen, etwa Formularübermittlungen.
 
 In der modernen Webentwicklung haben Frontend (z. B. `https://frontend.example.com`) und Backend-API (z. B. `https://api.example.com`) häufig unterschiedliche Origins. Nach der SOP darf das Frontend-Skript die API-Antwort nicht lesen, sofern die API sie nicht freigibt. Die Anfrage selbst kann trotzdem gesendet werden.
 
-Der Mechanismus, der diese Einschränkung sicher lockert und die gemeinsame Nutzung von Ressourcen zwischen autorisierten Origins ermöglicht, ist **CORS (Cross-Origin Resource Sharing)**.
+**CORS (Cross-Origin Resource Sharing)** ermöglicht es einem Server, Browsercode ausgewählter Origins das Lesen einer Antwort zu erlauben. CORS ist keine serverseitige Autorisierung und verhindert nicht allgemein das Senden einfacher Anfragen.
 
 ### 2.1.1 Die Funktionsweise von Preflight-Anfragen
 

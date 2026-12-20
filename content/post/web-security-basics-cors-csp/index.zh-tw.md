@@ -57,7 +57,7 @@ sequenceDiagram
     Victim->>Server: "請求評論列表頁面"
     Server-->>Victim: "回傳包含惡意腳本的HTML"
     Note over Victim: "瀏覽器執行腳本"
-    Note over Victim: "注入程式碼以該網站權限執行<br>不一定能直接讀取HttpOnly Cookie"
+    Note over Victim: "注入程式碼以該來源的權限執行<br>不一定能直接讀取HttpOnly Cookie"
     Victim->>Attacker: "可讀取的頁面資料或操作結果可能被傳送"
 ```
 
@@ -155,7 +155,7 @@ sequenceDiagram
 
 ## 2.1 跨來源資源共用 (CORS)
 
-Web自古以來就存在一個強大的安全模型，稱為 **同源政策 (Same-Origin Policy: SOP)** 。SOP的意思是「限制從某個來源（通訊協定、主機和通訊埠的組合）載入的文件或腳本，去存取其他來源的資源」。這可以防止惡意網站讀取資料。
+Web長期以來採用一種強大的安全模型，稱為 **同源政策 (Same-Origin Policy: SOP)**。SOP等機制會限制某個來源中的文件或指令碼讀取另一來源的回應，但不會一概阻止跨來源請求，例如表單提交。
 
 然而，現代Web常見前端（例如 `https://frontend.example.com`）與後端API（例如 `https://api.example.com`）使用不同來源。依SOP，除非API允許，否則前端程式無法讀取API回應；但請求本身仍可能送出。
 

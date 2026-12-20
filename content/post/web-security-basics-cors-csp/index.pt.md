@@ -58,6 +58,7 @@ sequenceDiagram
     Server-->>Victim: "Responde HTML contendo script malicioso"
     Note over Victim: "Navegador executa o script"
     Note over Victim: "O código pode não conseguir ler diretamente um Cookie HttpOnly<br>mas pode enviar solicitações autenticadas"
+    Victim->>Attacker: "Dados legíveis da página ou resultados de ações podem ser enviados"
 ```
 
 ### 1.1.3 Exemplo Prático de Código e Medidas de Defesa contra [XSS](https://kenji.blog/pt/p/web-application-vulnerability-owasp-top-10/)
@@ -154,11 +155,11 @@ O atributo **SameSite** limita o envio de cookies em algumas solicitações entr
 
 ## 2.1 Compartilhamento de Recursos de Origem Cruzada (CORS)
 
-A Web tem um poderoso modelo de segurança conhecido como **Same-Origin Policy (SOP - Política de Mesma Origem)** desde muito tempo. A SOP "restringe como um documento ou script carregado de uma origem (combinação de esquema, host e porta) pode interagir com um recurso de outra origem". Isso impede a leitura de dados por sites maliciosos.
+A Web conta há muito tempo com um modelo de segurança robusto chamado **Same-Origin Policy (SOP - Política de Mesma Origem)**. Entre outras coisas, a SOP limita a leitura de respostas de outra origem por um documento ou script. Ela não bloqueia de forma geral solicitações entre origens, como envios de formulários.
 
 No entanto, é comum que o front-end (por exemplo, `https://frontend.example.com`) e a API de back-end (por exemplo, `https://api.example.com`) tenham origens diferentes. Pela SOP, o script do front-end não pode ler a resposta da API se ela não permitir. A solicitação em si ainda pode ser enviada.
 
-O mecanismo que relaxa essa restrição com segurança e permite o compartilhamento de recursos entre origens permitidas é o **CORS (Cross-Origin Resource Sharing)**.
+O **CORS (Cross-Origin Resource Sharing)** permite que um servidor autorize código do navegador de origens selecionadas a ler uma resposta. Não é autorização no servidor e não impede de forma geral o envio de solicitações simples.
 
 ### 2.1.1 O Mecanismo de Solicitação Preflight (Preflight Request)
 

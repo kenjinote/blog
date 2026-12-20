@@ -57,7 +57,7 @@ sequenceDiagram
     Victim->>Server: "请求评论列表页面"
     Server-->>Victim: "响应包含恶意脚本的HTML"
     Note over Victim: "浏览器执行脚本"
-    Note over Victim: "注入代码以该站点权限运行<br>它不一定能直接读取HttpOnly Cookie"
+    Note over Victim: "注入代码以该源的权限运行<br>它不一定能直接读取HttpOnly Cookie"
     Victim->>Attacker: "可读取的页面数据或操作结果可能被发送"
 ```
 
@@ -155,7 +155,7 @@ sequenceDiagram
 
 ## 2.1 跨源资源共享 (CORS)
 
-Web自古以来就存在一种强大的安全模型，即 **同源策略（Same-Origin Policy: SOP）** 。SOP规定“限制从一个源（协议、主机、端口的组合）加载的文档或脚本访问其他源的资源”。这可以防止来自恶意网站的数据读取。
+Web长期以来都采用一种强大的安全模型，即 **同源策略（Same-Origin Policy: SOP）**。SOP等机制会限制一个源中的文档或脚本读取另一个源的响应，但不会一概阻止跨源请求，例如表单提交。
 
 然而，现代Web中前端（如 `https://frontend.example.com`）与后端API（如 `https://api.example.com`）使用不同源很常见。根据SOP，除非API允许，否则前端脚本不能读取API响应；但请求本身仍可能发出。
 

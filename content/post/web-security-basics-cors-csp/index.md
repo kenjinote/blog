@@ -56,7 +56,7 @@ sequenceDiagram
     Victim->>Server: コメント一覧ページをリクエスト
     Server-->>Victim: 悪意のあるスクリプトを含むHTMLをレスポンス
     Note over Victim: ブラウザがスクリプトを実行
-    Note over Victim: 注入されたコードが同一サイトの権限で動作<br>HttpOnly Cookieの値を直接読めるとは限らない
+    Note over Victim: 注入されたコードが同一オリジンの権限で動作<br>HttpOnly Cookieの値を直接読めるとは限らない
     Victim->>Attacker: 読み取り可能なページ情報や操作結果を送信する場合がある
 ```
 

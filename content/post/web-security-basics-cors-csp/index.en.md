@@ -57,7 +57,7 @@ sequenceDiagram
     Victim->>Server: "Request comment list page"
     Server-->>Victim: "Response HTML containing malicious script"
     Note over Victim: "Browser executes script"
-    Note over Victim: "Injected code runs with the site’s authority<br>It cannot necessarily read an HttpOnly Cookie"
+    Note over Victim: "Injected code runs with the origin’s authority<br>It cannot necessarily read an HttpOnly Cookie"
     Victim->>Attacker: "Readable page data or action results may be sent"
 ```
 

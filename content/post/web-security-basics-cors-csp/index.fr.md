@@ -58,6 +58,7 @@ sequenceDiagram
     Server-->>Victim: "Répond avec du HTML contenant le script malveillant"
     Note over Victim: "Le navigateur exécute le script"
     Note over Victim: "Le code ne peut pas forcément lire directement un cookie HttpOnly<br>mais peut envoyer des requêtes authentifiées"
+    Victim->>Attacker: "Des données lisibles de la page ou des résultats d'action peuvent être envoyés"
 ```
 
 ### 1.1.3 Exemples de code spécifiques et mesures de défense contre [XSS](https://kenji.blog/fr/p/web-application-vulnerability-owasp-top-10/)
@@ -154,11 +155,11 @@ L'attribut **SameSite** limite l'envoi de cookies pour certaines requêtes inter
 
 ## 2.1 Cross-Origin Resource Sharing (CORS)
 
-Le Web possède depuis longtemps un modèle de sécurité puissant appelé **Politique de même origine (Same-Origin Policy : SOP)**. La SOP limite un document ou un script chargé depuis une origine (une combinaison de schéma, hôte et port) à interagir avec des ressources provenant d'une autre origine. Cela empêche les sites malveillants de lire des données.
+Le Web dispose depuis longtemps d'un modèle de sécurité robuste appelé **politique de même origine (Same-Origin Policy : SOP)**. La SOP limite notamment la lecture, par un document ou un script d'une origine, des réponses d'une autre origine. Elle ne bloque pas uniformément les requêtes inter-origines, comme les soumissions de formulaires.
 
 Cependant, il est courant que le front-end (par exemple `https://frontend.example.com`) et l'API back-end (par exemple `https://api.example.com`) aient des origines différentes. Selon la SOP, le script du front-end ne peut pas lire la réponse de l'API si celle-ci ne l'autorise pas. La requête elle-même peut néanmoins être envoyée.
 
-Le mécanisme qui permet d'assouplir cette restriction en toute sécurité et de partager des ressources entre des origines autorisées s'appelle **CORS (Cross-Origin Resource Sharing)**.
+**CORS (Cross-Origin Resource Sharing)** permet à un serveur d'autoriser le code du navigateur provenant de certaines origines à lire une réponse. CORS n'est pas une autorisation côté serveur et n'empêche pas de manière générale l'envoi de requêtes simples.
 
 ### 2.1.1 Le fonctionnement des requêtes Preflight (Preflight Request)
 
