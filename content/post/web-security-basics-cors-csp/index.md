@@ -119,7 +119,8 @@ sequenceDiagram
     Victim->>AttackerSite: 罠サイトを訪問
     Note over AttackerSite: 不正な送金リクエストを自動送信する<br>スクリプトやフォームが埋め込まれている
     AttackerSite->>BankServer: 送金リクエスト (VictimのCookieが自動で付与される)
-    BankServer-->>AttackerSite: 送金完了 (正当なリクエストと誤認)
+    BankServer-->>Victim: 送金処理の応答
+    Note over AttackerSite: SOPにより罠サイトはクロスオリジン応答を読み取れない
 ```
 
 Cookieを使う認証では、ブラウザーが対象サイト向けのCookieをリクエストへ自動で付けることがあります。[CSRF](https://kenji.blog/p/web-application-vulnerability-owasp-top-10/)はこの性質を悪用します。状態変更操作では、フレームワークの保護機能や予測困難なCSRFトークンを使い、サーバー側で検証してください。
@@ -143,7 +144,7 @@ CSRFを防ぐためには、リクエストが本当にユーザーの意図し�
 
 **2. SameSite Cookie属性の活用**
 
-後述する **SameSite** 属性をCookieに設定することで、クロスサイトからのリクエストにCookieを付与しないように制御でき、[CSRF](https://kenji.blog/p/web-application-vulnerability-owasp-top-10/)対策として非常に有効です。
+**SameSite** 属性は一部のクロスサイト要求におけるCookie送信を制限する補助策です。CSRFトークンやサーバー側の検証を置き換えるものではありません。
 
 ---
 
@@ -174,8 +175,8 @@ sequenceDiagram
     participant API as APIサーバー (api.example.com)
 
     Note over Browser: POSTリクエストを準備<br>(Content-Type: application/json)
-    Browser->>API: [Preflight] OPTIONS /data<br>Origin: https://frontend.example.com<br>Access-Control-Request-Method: POST
-    API-->>Browser: 200 OK<br>Access-Control-Allow-Origin: https://frontend.example.com<br>Access-Control-Allow-Methods: POST, GET, OPTIONS
+    Browser->>API: [Preflight] OPTIONS /data<br>Origin: https://frontend.example.com<br>Access-Control-Request-Method: POST<br>Access-Control-Request-Headers: Content-Type
+    API-->>Browser: 200 OK<br>Access-Control-Allow-Origin: https://frontend.example.com<br>Access-Control-Allow-Methods: POST, GET, OPTIONS<br>Access-Control-Allow-Headers: Content-Type
     Note over Browser: Preflight検証成功
     Browser->>API: [Actual Request] POST /data
     API-->>Browser: 200 OK (データ)
@@ -185,7 +186,7 @@ sequenceDiagram
 
 **適切な `Access-Control-Allow-Origin` の設定**
 
-`Access-Control-Allow-Origin: *` と設定すれば、すべてのオリジンからのアクセスを許可できますが、[認証](https://kenji.blog/p/oauth2-oidc-authentication-authorization-difference/)情報（Cookieなど）を伴うリクエスト（ `withCredentials: true` ）では `*` は使用できません。セキュリティ上も、許可するオリジンを明示的に指定することが推奨されます。
+`Access-Control-Allow-Origin: *` は、資格情報を伴わないリクエストについて、すべてのオリジンへの応答共有を許可します。Cookieなどを伴うリクエスト（XHRの `withCredentials: true` など）ではワイルドカードを使えず、サーバーは許可した正確なオリジンを返し、`Access-Control-Allow-Credentials: true` も指定する必要があります。許可するオリジンは適切に制限してください。
 
 **プリフライトのキャッシュによるパフォーマンス向上**
 
@@ -237,7 +238,7 @@ Content-Security-Policy: default-src 'self'; script-src 'self' https://trusted.c
 
 ### 2.2.2 インラインスクリプト制限による[XSS](https://kenji.blog/p/web-application-vulnerability-owasp-top-10/)の影響低減
 
-CSPの `script-src`（または `default-src` が代替として適用される場合）を設定すると、nonce、hash、または明示的な許可がないインラインスクリプトやイベントハンドラーを制限できます。例のポリシーでは `script-src 'self' ...` がインライン実行を許可していません。ただし、CSPは設定ミスや許可済みスクリプト経由の攻撃まで一律に排除するものではなく、XSSを根絶する保証にはなりません。
+`script-src`（未設定なら `default-src`）でインラインスクリプトやイベントハンドラーを制限できます。nonceやhashは個別の `<script>` 要素の許可に使い、イベント属性は削除して `addEventListener` へ移すのが基本です。例のポリシーはインライン実行を許可しません。設定ミスや許可済みスクリプトの侵害は残り得るため、CSPはXSSを根絶する保証にはなりません。
 
 ```mermaid
 flowchart TD

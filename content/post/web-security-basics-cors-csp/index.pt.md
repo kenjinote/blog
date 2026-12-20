@@ -119,7 +119,8 @@ sequenceDiagram
     Victim->>AttackerSite: "Visita site armadilha"
     Note over AttackerSite: "Contém script ou formulário embutido<br>que envia automaticamente uma solicitação de transferência fraudulenta"
     AttackerSite->>BankServer: "Solicitação de transferência (Cookie da Vítima é anexado automaticamente)"
-    BankServer-->>AttackerSite: "Transferência concluída (identificada incorretamente como solicitação legítima)"
+    BankServer-->>Victim: "Resposta da transferência"
+    Note over AttackerSite: "A SOP impede o site armadilha de ler a resposta entre origens"
 ```
 
 Devido à especificação do navegador, solicitações para um domínio específico enviarão automaticamente os Cookies associados a esse domínio. O [CSRF](https://kenji.blog/pt/p/web-application-vulnerability-owasp-top-10/) explora esse mecanismo.
@@ -143,7 +144,7 @@ A medida mais comum é gerar uma string aleatória e difícil de adivinhar (toke
 
 **2. Utilização do Atributo SameSite Cookie**
 
-Configurar o atributo **SameSite** no Cookie, discutido mais adiante, permite controlar os Cookies para que não sejam enviados em solicitações de sites de terceiros (cross-site), sendo muito eficaz como medida contra [CSRF](https://kenji.blog/pt/p/web-application-vulnerability-owasp-top-10/).
+O atributo **SameSite** limita o envio de cookies em algumas solicitações entre sites como defesa complementar. Ele não substitui tokens CSRF nem a validação no servidor.
 
 ---
 
@@ -174,8 +175,8 @@ sequenceDiagram
     participant API as "Servidor API (api.example.com)"
 
     Note over Browser: "Prepara solicitação POST<br>(Content-Type: application/json)"
-    Browser->>API: "[Preflight] OPTIONS /data<br>Origin: https://frontend.example.com<br>Access-Control-Request-Method: POST"
-    API-->>Browser: "200 OK<br>Access-Control-Allow-Origin: https://frontend.example.com<br>Access-Control-Allow-Methods: POST, GET, OPTIONS"
+    Browser->>API: "[Preflight] OPTIONS /data<br>Origin: https://frontend.example.com<br>Access-Control-Request-Method: POST<br>Access-Control-Request-Headers: Content-Type"
+    API-->>Browser: "200 OK<br>Access-Control-Allow-Origin: https://frontend.example.com<br>Access-Control-Allow-Methods: POST, GET, OPTIONS<br>Access-Control-Allow-Headers: Content-Type"
     Note over Browser: "Verificação Preflight bem-sucedida"
     Browser->>API: "[Actual Request] POST /data"
     API-->>Browser: "200 OK (Dados)"
@@ -185,20 +186,20 @@ sequenceDiagram
 
 **Configuração Adequada de `Access-Control-Allow-Origin`**
 
-Definir `Access-Control-Allow-Origin: *` permite o acesso de todas as origens, mas `*` não pode ser usado para solicitações que acompanham credenciais, como Cookies (`withCredentials: true`). Do ponto de vista da segurança, recomenda-se especificar explicitamente as origens permitidas.
+`Access-Control-Allow-Origin: *` permite compartilhar a resposta com qualquer origem em solicitações sem credenciais. Em solicitações com credenciais, como XHR com `withCredentials: true`, o curinga não é aceito: o servidor deve retornar a origem permitida exata e definir `Access-Control-Allow-Credentials: true`. Limite adequadamente as origens permitidas.
 
 **Melhoria de Desempenho através de Cache Preflight**
 
-Solicitações preflight aumentam a sobrecarga de comunicação e podem causar a degradação do desempenho do aplicativo. Para evitar isso, é importante usar o cabeçalho `Access-Control-Max-Age` para permitir que o navegador faça o cache dos resultados do preflight.
+Solicitações preflight acrescentam tráfego. `Access-Control-Max-Age` indica por quanto tempo o navegador pode reutilizar o resultado, sujeito ao limite aplicado por cada navegador.
 
 ```http
 Access-Control-Max-Age: 86400
 ```
-(A unidade é segundos. Neste exemplo, o cache é de 24 horas)
+(A unidade é segundos. O navegador pode limitar a duração efetiva do cache.)
 
 **Comparação de Desempenho (Modelo Matemático)**
 
-Seja $T$ o tempo gasto na solicitação, $L$ a latência da rede e $S$ o tempo de processamento do servidor.
+Neste modelo simplificado, $L$ é a latência de ida, $2L$ o tempo de ida e volta e $S$ o processamento do servidor. A estimativa não inclui estabelecimento da conexão, limites de cache do navegador nem paralelismo.
 
 Solicitação normal da mesma origem:
 $ T_{normal} = 2L + S $
@@ -215,7 +216,7 @@ T_{cors\_cached} &= 2L + S_{actual} \\
 \end{aligned}
 $$
 
-Desta forma, ao armazenar em cache o preflight, é possível reduzir a latência $2L$ e o tempo de processamento do OPTIONS $S_{options}$, o que deve proporcionar uma melhoria drástica de velocidade.
+Neste modelo, armazenar o preflight evita a ida e volta de OPTIONS e seu tempo de processamento. A economia real depende da conexão, dos limites do navegador e das condições da rede.
 
 ---
 
@@ -231,13 +232,13 @@ A CSP é transmitida ao navegador através do cabeçalho de resposta HTTP `Conte
 Content-Security-Policy: default-src 'self'; script-src 'self' https://trusted.cdn.com; img-src *;
 ```
 
-- `default-src 'self'`: Restringe a fonte de carregamento padrão para todos os recursos à sua própria origem.
+- `default-src 'self'`: Define a própria origem como fonte alternativa para tipos de recursos sem uma diretiva de busca mais específica.
 - `script-src 'self' https://trusted.cdn.com`: Permite o carregamento de JavaScript apenas da própria origem e do CDN especificado.
 - `img-src *`: Imagens podem ser carregadas de qualquer lugar.
 
 ### 2.2.2 Reduzir o impacto do [XSS](https://kenji.blog/pt/p/web-application-vulnerability-owasp-top-10/) ao restringir scripts inline
 
-Com `script-src` (ou `default-src` como fallback), a CSP pode restringir scripts inline e manipuladores de eventos sem nonce, hash permitido ou autorização explícita. A CSP não garante a eliminação de XSS: uma política mal configurada ou scripts permitidos comprometidos ainda podem executar código malicioso.
+`script-src` (ou `default-src` se `script-src` estiver ausente) pode restringir scripts inline e atributos de manipuladores de eventos. Nonces e hashes podem autorizar elementos `<script>` específicos; em geral, remova atributos de eventos e use `addEventListener`. A política de exemplo não permite execução inline. Erros de configuração e comprometimento de scripts autorizados continuam possíveis, portanto a CSP não garante eliminar XSS.
 
 ```mermaid
 flowchart TD
@@ -295,7 +296,7 @@ A diretiva `report-uri` está obsoleta na especificação atual, mas pode ser ma
 
 ## 2.3 Defesa contra [CSRF](https://kenji.blog/pt/p/web-application-vulnerability-owasp-top-10/) através de SameSite Cookie
 
-Os Cookies são essenciais para o gerenciamento de sessões de usuários em aplicações Web, mas o fato de serem enviados automaticamente durante solicitações cross-site tem sido um terreno fértil para o CSRF. O atributo **SameSite** do Cookie resolve este problema.
+Na autenticação baseada em Cookies, o envio automático de Cookies em algumas solicitações cross-site pode contribuir para o CSRF. O atributo **SameSite** limita parte desses envios como medida complementar, mas não substitui tokens CSRF nem outras proteções adequadas.
 
 ### 2.3.1 Os Três Modos do Atributo SameSite
 

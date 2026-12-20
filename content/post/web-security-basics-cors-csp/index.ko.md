@@ -119,7 +119,8 @@ sequenceDiagram
     Victim->>AttackerSite: "함정 사이트를 방문"
     Note over AttackerSite: "부정한 송금 요청을 자동 전송하는<br>스크립트나 폼이 삽입되어 있음"
     AttackerSite->>BankServer: "송금 요청 (Victim의 Cookie가 자동으로 부여됨)"
-    BankServer-->>AttackerSite: "송금 완료 (정당한 요청으로 오인)"
+    BankServer-->>Victim: "송금 응답"
+    Note over AttackerSite: "SOP는 함정 사이트가 교차 출처 응답을 읽지 못하게 함"
 ```
 
 브라우저의 사양상, 특정 도메인에 대한 요청에는 해당 도메인과 연결된 Cookie가 자동으로 전송됩니다. [CSRF](https://kenji.blog/ko/p/web-application-vulnerability-owasp-top-10/)는 이 메커니즘을 악용한 것입니다.
@@ -143,7 +144,7 @@ CSRF를 방지하기 위해서는 요청이 정말로 사용자가 의도한 조
 
 **2. SameSite Cookie 속성의 활용**
 
-후술할 **SameSite** 속성을 Cookie에 설정함으로써 크로스 사이트로부터의 요청에 Cookie를 부여하지 않도록 제어할 수 있어 [CSRF](https://kenji.blog/ko/p/web-application-vulnerability-owasp-top-10/) 대책으로 매우 유효합니다.
+**SameSite** 속성은 일부 사이트 간 요청에서 쿠키 전송을 제한하는 보조 방어입니다. CSRF 토큰이나 서버 측 검증을 대체하지 않습니다.
 
 ---
 
@@ -174,8 +175,8 @@ sequenceDiagram
     participant API as "API 서버 (api.example.com)"
 
     Note over Browser: "POST 요청을 준비<br>(Content-Type: application/json)"
-    Browser->>API: "[Preflight] OPTIONS /data<br>Origin: https://frontend.example.com<br>Access-Control-Request-Method: POST"
-    API-->>Browser: "200 OK<br>Access-Control-Allow-Origin: https://frontend.example.com<br>Access-Control-Allow-Methods: POST, GET, OPTIONS"
+    Browser->>API: "[Preflight] OPTIONS /data<br>Origin: https://frontend.example.com<br>Access-Control-Request-Method: POST<br>Access-Control-Request-Headers: Content-Type"
+    API-->>Browser: "200 OK<br>Access-Control-Allow-Origin: https://frontend.example.com<br>Access-Control-Allow-Methods: POST, GET, OPTIONS<br>Access-Control-Allow-Headers: Content-Type"
     Note over Browser: "Preflight 검증 성공"
     Browser->>API: "[Actual Request] POST /data"
     API-->>Browser: "200 OK (데이터)"
@@ -185,26 +186,26 @@ sequenceDiagram
 
 **적절한 `Access-Control-Allow-Origin` 의 설정**
 
-`Access-Control-Allow-Origin: *` 로 설정하면 모든 출처에서의 접근을 허용할 수 있지만, 인증 정보(Cookie 등)를 동반하는 요청( `withCredentials: true` )에서는 `*` 를 사용할 수 없습니다. 보안상으로도 허용할 출처를 명시적으로 지정하는 것이 권장됩니다.
+`Access-Control-Allow-Origin: *`는 자격 증명 없는 요청의 응답을 모든 오리진과 공유하도록 허용합니다. XHR의 `withCredentials: true`처럼 자격 증명을 포함하는 요청에서는 와일드카드를 사용할 수 없습니다. 서버는 정확히 허용된 오리진을 반환하고 `Access-Control-Allow-Credentials: true`를 설정해야 합니다. 허용 오리진은 적절히 제한하세요.
 
 **사전 요청 캐시를 통한 성능 향상**
 
-사전 요청은 통신의 오버헤드가 되어 애플리케이션의 성능을 저하시키는 원인이 됩니다. 이를 방지하기 위해 `Access-Control-Max-Age` 헤더를 사용하여 사전 요청의 결과를 브라우저에 캐시시키는 것이 중요합니다.
+사전 요청은 통신량을 추가합니다. `Access-Control-Max-Age`는 브라우저가 결과를 재사용할 수 있는 시간을 지정하지만, 브라우저별 상한이 적용될 수 있습니다.
 
 ```http
 Access-Control-Max-Age: 86400
 ```
-(단위는 초. 이 예제에서는 24시간 캐시)
+(단위는 초이며 브라우저가 실제 캐시 시간을 제한할 수 있습니다.)
 
 **성능 비교 (수식 모델)**
 
-요청에 걸리는 시간을 $T$ , 네트워크의 레이턴시를 $L$ , 서버의 처리 시간을 $S$ 라고 합니다.
+단순화한 모델에서 $L$은 편도 네트워크 지연, $2L$은 왕복 지연, $S$는 서버 처리 시간입니다. 연결 설정, 브라우저 캐시 상한, 병렬 처리는 포함하지 않습니다.
 
 일반적인 동일 출처 요청:
 $ T_{normal} = 2L + S $
 
 캐시되지 않은 CORS 요청 (사전 요청 포함):
-$ T_{cors\_unached} = 4L + S_{options} + S_{actual} $
+$ T_{cors\_uncached} = 4L + S_{options} + S_{actual} $
 
 캐시된 CORS 요청의 소요 시간은 대폭 단축되어 거의 일반적인 접근과 동등해집니다.
 
@@ -215,7 +216,7 @@ T_{cors\_cached} &= 2L + S_{actual} \\
 \end{aligned}
 $$
 
-이처럼 사전 요청을 캐시함으로써 레이턴시 $2L$ 과 OPTIONS 처리 시간 $S_{options}$ 를 줄일 수 있어 극적인 속도 개선을 기대할 수 있습니다.
+이 모델에서는 사전 요청 캐시로 OPTIONS 왕복과 처리 시간을 절약합니다. 실제 절감 폭은 연결 상태, 브라우저 상한, 네트워크 조건에 따라 달라집니다.
 
 ---
 
@@ -231,13 +232,13 @@ CSP는 HTTP 응답 헤더 `Content-Security-Policy` 를 통해 브라우저에 �
 Content-Security-Policy: default-src 'self'; script-src 'self' https://trusted.cdn.com; img-src *;
 ```
 
-- `default-src 'self'`: 모든 리소스의 기본 로드 출처를 자신의 출처로만 제한.
+- `default-src 'self'`: 더 구체적인 가져오기 지시자가 없는 리소스 유형에 자신의 출처를 대체 출처로 지정.
 - `script-src 'self' https://trusted.cdn.com`: JavaScript 로드를 자신의 출처와 지정한 CDN에서만 허용.
 - `img-src *`: 이미지는 어디에서나 로드 가능.
 
 ### 2.2.2 인라인 스크립트 제한으로 [XSS](https://kenji.blog/ko/p/web-application-vulnerability-owasp-top-10/) 영향 줄이기
 
-`script-src`(또는 대체 지시자인 `default-src`)를 설정하면 CSP는 허용된 nonce, hash 또는 명시적 허가가 없는 인라인 스크립트와 이벤트 핸들러를 제한할 수 있습니다. CSP가 XSS를 완전히 없애는 것은 아닙니다. 잘못된 정책이나 허용된 스크립트의 침해로 악성 코드가 실행될 수 있습니다.
+`script-src`(없으면 `default-src`)는 인라인 스크립트와 이벤트 핸들러 속성을 제한할 수 있습니다. nonce와 hash는 특정 `<script>` 요소를 허용하는 데 사용할 수 있고, 이벤트 속성은 제거한 뒤 `addEventListener`로 옮기는 편이 일반적으로 낫습니다. 예시 정책은 인라인 실행을 허용하지 않습니다. 잘못된 설정이나 허용된 스크립트의 침해 가능성이 있으므로 CSP가 XSS 제거를 보장하지는 않습니다.
 
 ```mermaid
 flowchart TD
@@ -295,7 +296,7 @@ Content-Security-Policy: default-src 'self'; report-to csp-endpoint
 
 ## 2.3 SameSite Cookie에 의한 [CSRF](https://kenji.blog/ko/p/web-application-vulnerability-owasp-top-10/) 방어
 
-Cookie는 웹 애플리케이션에서 사용자의 세션 관리에 필수적이지만, 크로스 사이트 요청 시 자동으로 전송되는 사양이 CSRF의 온상이 되었습니다. 이 문제를 해결하는 것이 Cookie의 **SameSite 속성** 입니다.
+Cookie 기반 인증에서는 크로스 사이트 요청에 Cookie가 자동으로 전송되는 것이 CSRF의 한 원인이 될 수 있습니다. Cookie의 **SameSite 속성**은 일부 크로스 사이트 전송을 보조적으로 제한하지만, CSRF 토큰이나 다른 적절한 방어를 대체하지는 않습니다.
 
 ### 2.3.1 SameSite 속성의 3가지 모드
 

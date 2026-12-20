@@ -119,7 +119,8 @@ sequenceDiagram
     Victim->>AttackerSite: "Kunjungi situs jebakan"
     Note over AttackerSite: "Skrip atau formulir tersemat<br>mengirim permintaan transfer otomatis"
     AttackerSite->>BankServer: "Permintaan transfer (Cookie Victim otomatis terlampir)"
-    BankServer-->>AttackerSite: "Transfer selesai (dianggap permintaan sah)"
+    BankServer-->>Victim: "Respons transfer"
+    Note over AttackerSite: "SOP mencegah situs jebakan membaca respons lintas origin"
 ```
 
 Menurut spesifikasi browser, permintaan ke domain tertentu secara otomatis menyertakan Cookie yang terkait dengan domain tersebut. [CSRF](https://kenji.blog/id/p/web-application-vulnerability-owasp-top-10/) menyalahgunakan mekanisme ini.
@@ -143,7 +144,7 @@ Langkah paling umum adalah menghasilkan string acak yang sulit ditebak (token CS
 
 **2. Pemanfaatan Atribut Cookie SameSite**
 
-Dengan mengatur atribut **SameSite** yang akan dibahas nanti pada Cookie, Anda dapat mengontrol agar Cookie tidak disertakan dalam permintaan dari lintas situs, yang sangat efektif sebagai perlindungan [CSRF](https://kenji.blog/id/p/web-application-vulnerability-owasp-top-10/).
+Atribut **SameSite** membatasi pengiriman cookie pada beberapa permintaan lintas situs sebagai perlindungan tambahan. Atribut ini tidak menggantikan token CSRF atau validasi di server.
 
 ---
 
@@ -174,8 +175,8 @@ sequenceDiagram
     participant API as "Server API (api.example.com)"
 
     Note over Browser: "Siapkan permintaan POST<br>(Content-Type: application/json)"
-    Browser->>API: "[Preflight] OPTIONS /data<br>Origin: https://frontend.example.com<br>Access-Control-Request-Method: POST"
-    API-->>Browser: "200 OK<br>Access-Control-Allow-Origin: https://frontend.example.com<br>Access-Control-Allow-Methods: POST, GET, OPTIONS"
+    Browser->>API: "[Preflight] OPTIONS /data<br>Origin: https://frontend.example.com<br>Access-Control-Request-Method: POST<br>Access-Control-Request-Headers: Content-Type"
+    API-->>Browser: "200 OK<br>Access-Control-Allow-Origin: https://frontend.example.com<br>Access-Control-Allow-Methods: POST, GET, OPTIONS<br>Access-Control-Allow-Headers: Content-Type"
     Note over Browser: "Validasi Preflight berhasil"
     Browser->>API: "[Actual Request] POST /data"
     API-->>Browser: "200 OK (Data)"
@@ -185,26 +186,26 @@ sequenceDiagram
 
 **Pengaturan `Access-Control-Allow-Origin` yang Tepat**
 
-Jika Anda mengatur `Access-Control-Allow-Origin: *`, Anda dapat mengizinkan akses dari semua origin, tetapi untuk permintaan dengan kredensial (seperti Cookie) (`withCredentials: true`), tanda `*` tidak dapat digunakan. Dari sisi keamanan juga disarankan untuk menentukan origin yang diizinkan secara eksplisit.
+`Access-Control-Allow-Origin: *` mengizinkan berbagi respons dengan semua origin untuk permintaan tanpa kredensial. Pada permintaan berkredensial seperti XHR dengan `withCredentials: true`, wildcard tidak diterima: server harus mengembalikan origin yang diizinkan secara tepat dan menetapkan `Access-Control-Allow-Credentials: true`. Batasi origin yang diizinkan dengan tepat.
 
 **Peningkatan Performa Melalui Caching Preflight**
 
-Permintaan preflight menambah overhead komunikasi dan dapat menurunkan performa aplikasi. Untuk mencegah hal ini, penting menggunakan header `Access-Control-Max-Age` agar browser menyimpan sementara (cache) hasil preflight.
+Permintaan preflight menambah lalu lintas. `Access-Control-Max-Age` menentukan berapa lama browser dapat menggunakan kembali hasilnya, dengan batas yang dapat berbeda antar browser.
 
 ```http
 Access-Control-Max-Age: 86400
 ```
-(Satuannya adalah detik. Dalam contoh ini, cache berlaku selama 24 jam)
+(Satuannya detik. Browser dapat membatasi durasi cache yang sebenarnya.)
 
 **Perbandingan Performa (Model Matematis)**
 
-Misalkan waktu permintaan adalah $T$ , latensi jaringan adalah $L$ , dan waktu pemrosesan server adalah $S$ .
+Untuk model sederhana ini, $L$ adalah latensi satu arah, $2L$ adalah waktu pulang-pergi, dan $S$ adalah waktu pemrosesan server. Estimasi ini tidak mencakup pembentukan koneksi, batas cache browser, atau paralelisasi.
 
 Permintaan origin yang sama pada umumnya:
 $ T_{normal} = 2L + S $
 
 Permintaan CORS yang tidak dicache (dengan preflight):
-$ T_{cors\_unached} = 4L + S_{options} + S_{actual} $
+$ T_{cors\_uncached} = 4L + S_{options} + S_{actual} $
 
 Waktu yang diperlukan untuk permintaan CORS yang dicache berkurang secara signifikan, sehingga hampir sama dengan akses normal.
 
@@ -215,7 +216,7 @@ T_{cors\_cached} &= 2L + S_{actual} \\\\
 \end{aligned}
 $$
 
-Dengan menyimpan cache preflight dengan cara ini, latensi $2L$ dan waktu proses OPTIONS $S_{options}$ dapat dikurangi, sehingga menghasilkan peningkatan kecepatan yang dramatis.
+Dalam model ini, cache preflight menghindari waktu pulang-pergi OPTIONS dan waktu pemrosesannya. Penghematan sebenarnya bergantung pada koneksi, batas browser, dan kondisi jaringan.
 
 ---
 
@@ -231,13 +232,13 @@ CSP disampaikan ke browser melalui header respons HTTP `Content-Security-Policy`
 Content-Security-Policy: default-src 'self'; script-src 'self' https://trusted.cdn.com; img-src *;
 ```
 
-- `default-src 'self'`: Membatasi sumber default pemuatan semua sumber daya hanya ke origin sendiri.
+- `default-src 'self'`: Menetapkan origin sendiri sebagai sumber fallback untuk jenis sumber daya tanpa direktif pemuatan yang lebih spesifik.
 - `script-src 'self' https://trusted.cdn.com`: Mengizinkan skrip JavaScript dimuat hanya dari origin sendiri dan CDN yang ditentukan.
 - `img-src *`: Gambar dapat dimuat dari mana saja.
 
 ### 2.2.2 Mengurangi dampak [XSS](https://kenji.blog/id/p/web-application-vulnerability-owasp-top-10/) dengan membatasi skrip inline
 
-Dengan `script-src` (atau `default-src` sebagai fallback), CSP dapat membatasi skrip inline dan event handler tanpa nonce, hash yang diizinkan, atau izin eksplisit. CSP tidak menjamin XSS hilang: konfigurasi yang keliru atau skrip tepercaya yang disusupi tetap dapat menjalankan kode berbahaya.
+`script-src` (atau `default-src` bila `script-src` tidak ada) dapat membatasi skrip inline dan atribut event handler. Nonce dan hash dapat mengizinkan elemen `<script>` tertentu; atribut event sebaiknya dihapus dan diganti dengan `addEventListener`. Kebijakan contoh tidak mengizinkan eksekusi inline. Kesalahan konfigurasi dan skrip tepercaya yang disusupi tetap mungkin, jadi CSP tidak menjamin XSS hilang.
 
 ```mermaid
 flowchart TD
@@ -295,7 +296,7 @@ Direktif `report-uri` sudah usang dalam spesifikasi saat ini, tetapi dapat diper
 
 ## 2.3 Perlindungan [CSRF](https://kenji.blog/id/p/web-application-vulnerability-owasp-top-10/) dengan Cookie SameSite
 
-Meskipun Cookie sangat penting untuk manajemen sesi pengguna dalam aplikasi web, spesifikasi pengiriman otomatis selama permintaan lintas situs menjadi sarang serangan CSRF. **Atribut SameSite** pada Cookie menyelesaikan masalah ini.
+Pada autentikasi berbasis Cookie, pengiriman Cookie secara otomatis pada permintaan lintas situs dapat berkontribusi terhadap CSRF. **Atribut SameSite** membatasi sebagian pengiriman tersebut sebagai perlindungan tambahan, tetapi tidak menggantikan token CSRF atau perlindungan lain yang sesuai.
 
 ### 2.3.1 Tiga Mode Atribut SameSite
 

@@ -119,7 +119,8 @@ sequenceDiagram
     Victim->>AttackerSite: "Visite le site piège"
     Note over AttackerSite: "Script ou formulaire intégré<br>qui envoie automatiquement une fausse requête de transfert"
     AttackerSite->>BankServer: "Requête de transfert (Le Cookie de la victime est joint automatiquement)"
-    BankServer-->>AttackerSite: "Transfert terminé (Confondue avec une requête valide)"
+    BankServer-->>Victim: "Réponse du transfert"
+    Note over AttackerSite: "La SOP empêche le site piège de lire la réponse inter-origines"
 ```
 
 Selon les spécifications du navigateur, les requêtes adressées à un domaine spécifique sont automatiquement accompagnées des Cookies associés à ce domaine. Le [CSRF](https://kenji.blog/fr/p/web-application-vulnerability-owasp-top-10/) exploite ce mécanisme.
@@ -143,7 +144,7 @@ La méthode la plus courante consiste à générer côté serveur une chaîne al
 
 **2. Utilisation de l'attribut SameSite Cookie**
 
-En configurant l'attribut **SameSite**, détaillé plus loin, sur les Cookies, vous pouvez empêcher qu'ils soient joints aux requêtes provenant d'autres sites, ce qui est extrêmement efficace comme mesure anti-[CSRF](https://kenji.blog/fr/p/web-application-vulnerability-owasp-top-10/).
+L'attribut **SameSite** limite l'envoi de cookies pour certaines requêtes intersites comme défense complémentaire. Il ne remplace ni les jetons CSRF ni la validation côté serveur.
 
 ---
 
@@ -174,8 +175,8 @@ sequenceDiagram
     participant API as "Serveur API (api.example.com)"
 
     Note over Browser: "Prépare la requête POST<br>(Content-Type: application/json)"
-    Browser->>API: "[Preflight] OPTIONS /data<br>Origin: https://frontend.example.com<br>Access-Control-Request-Method: POST"
-    API-->>Browser: "200 OK<br>Access-Control-Allow-Origin: https://frontend.example.com<br>Access-Control-Allow-Methods: POST, GET, OPTIONS"
+    Browser->>API: "[Preflight] OPTIONS /data<br>Origin: https://frontend.example.com<br>Access-Control-Request-Method: POST<br>Access-Control-Request-Headers: Content-Type"
+    API-->>Browser: "200 OK<br>Access-Control-Allow-Origin: https://frontend.example.com<br>Access-Control-Allow-Methods: POST, GET, OPTIONS<br>Access-Control-Allow-Headers: Content-Type"
     Note over Browser: "Validation Preflight réussie"
     Browser->>API: "[Requête réelle] POST /data"
     API-->>Browser: "200 OK (Données)"
@@ -185,26 +186,26 @@ sequenceDiagram
 
 **Configuration appropriée de `Access-Control-Allow-Origin`**
 
-Si vous définissez `Access-Control-Allow-Origin: *`, vous pouvez autoriser l'accès depuis n'importe quelle origine, mais `*` ne peut pas être utilisé pour les requêtes accompagnées d'informations d'authentification comme les Cookies (`withCredentials: true`). Pour des raisons de sécurité, il est fortement recommandé de spécifier explicitement les origines autorisées.
+`Access-Control-Allow-Origin: *` autorise le partage de la réponse avec toute origine si la requête n'inclut pas d'identifiants. Pour une requête avec identifiants, par exemple XHR avec `withCredentials: true`, le joker n'est pas accepté : le serveur doit renvoyer l'origine autorisée exacte et définir `Access-Control-Allow-Credentials: true`. Limitez convenablement les origines autorisées.
 
 **Amélioration des performances par la mise en cache de Preflight**
 
-Les requêtes Preflight engendrent un surcoût de communication et peuvent entraîner une dégradation des performances de l'application. Pour éviter cela, il est important d'utiliser l'en-tête `Access-Control-Max-Age` pour demander au navigateur de mettre en cache les résultats de Preflight.
+Les requêtes Preflight ajoutent du trafic. `Access-Control-Max-Age` indique pendant combien de temps le navigateur peut réutiliser le résultat, sous réserve de sa limite propre.
 
 ```http
 Access-Control-Max-Age: 86400
 ```
-(L'unité est en secondes. Dans cet exemple, mis en cache pendant 24 heures)
+(L'unité est la seconde. Le navigateur peut limiter la durée effective du cache.)
 
 **Comparaison des performances (Modèle mathématique)**
 
-Soit $T$ le temps nécessaire pour une requête, $L$ la latence du réseau, et $S$ le temps de traitement du serveur.
+Pour simplifier, $L$ représente la latence dans un sens, $2L$ l'aller-retour et $S$ le temps de traitement du serveur. Cette estimation exclut l'établissement de la connexion, les limites de cache du navigateur et le parallélisme.
 
 Requête classique de même origine :
 $ T_{normal} = 2L + S $
 
 Requête CORS non mise en cache (avec Preflight) :
-$ T_{cors\_unached} = 4L + S_{options} + S_{actual} $
+$ T_{cors\_uncached} = 4L + S_{options} + S_{actual} $
 
 Le temps nécessaire pour une requête CORS mise en cache est considérablement réduit et devient presque équivalent à un accès normal.
 
@@ -215,7 +216,7 @@ T_{cors\_cached} &= 2L + S_{actual} \\\\
 \end{aligned}
 $$
 
-Ainsi, en mettant en cache le Preflight, la latence $2L$ et le temps de traitement des OPTIONS $S_{options}$ peuvent être éliminés, permettant d'espérer une amélioration spectaculaire de la vitesse.
+Dans ce modèle, la mise en cache du Preflight évite l'aller-retour OPTIONS et son temps de traitement. Le gain réel dépend de la connexion, des limites du navigateur et des conditions réseau.
 
 ---
 
@@ -231,13 +232,13 @@ La CSP est transmise au navigateur via l'en-tête de réponse HTTP `Content-Secu
 Content-Security-Policy: default-src 'self'; script-src 'self' https://trusted.cdn.com; img-src *;
 ```
 
-- `default-src 'self'` : Restreint la source par défaut pour toutes les ressources uniquement à sa propre origine.
+- `default-src 'self'` : Définit sa propre origine comme source de repli pour les types de ressources sans directive de chargement plus précise.
 - `script-src 'self' https://trusted.cdn.com` : Autorise le chargement de JavaScript uniquement à partir de sa propre origine et du CDN spécifié.
 - `img-src *` : Les images peuvent être chargées de n'importe où.
 
 ### 2.2.2 Réduire l'impact du [XSS](https://kenji.blog/fr/p/web-application-vulnerability-owasp-top-10/) en limitant les scripts en ligne
 
-Avec `script-src` (ou `default-src` en remplacement), la CSP peut limiter les scripts en ligne et les gestionnaires d'événements dépourvus de nonce, de hash autorisé ou d'autorisation explicite. Elle ne garantit pas l'élimination du XSS : une mauvaise configuration ou un script autorisé compromis peut encore exécuter du code malveillant.
+`script-src` (ou `default-src` si `script-src` est absent) peut limiter les scripts en ligne et les attributs de gestionnaires d'événements. Les nonces et les hashes peuvent autoriser des éléments `<script>` précis ; il vaut généralement mieux supprimer les attributs d'événements et utiliser `addEventListener`. La politique de l'exemple n'autorise pas l'exécution en ligne. Des erreurs de configuration ou la compromission de scripts autorisés restent possibles : la CSP ne garantit donc pas l'élimination du XSS.
 
 ```mermaid
 flowchart TD
@@ -295,7 +296,7 @@ La directive `report-uri` est obsolète dans la spécification actuelle, mais pe
 
 ## 2.3 SameSite Cookie pour la défense contre le [CSRF](https://kenji.blog/fr/p/web-application-vulnerability-owasp-top-10/)
 
-Les Cookies sont essentiels à la gestion des sessions utilisateurs dans les applications Web, mais le fait qu'ils soient envoyés automatiquement lors des requêtes intersites était un terrain propice au CSRF. Ce problème est résolu par l'attribut **SameSite** des Cookies.
+Avec une authentification par cookie, l'envoi automatique des cookies avec certaines requêtes intersites peut contribuer au CSRF. L'attribut **SameSite** limite une partie de ces envois comme mesure complémentaire, sans remplacer les jetons CSRF ni les autres protections appropriées.
 
 ### 2.3.1 Les 3 modes de l'attribut SameSite
 
@@ -322,9 +323,9 @@ Le tableau suivant montre le comportement du Cookie (lorsque `SameSite=Lax` est 
 | :--- | :--- | :--- | :--- | :--- |
 | Clic sur un lien (`<a>`) | GET | Navigation de premier niveau | **Envoyé** | GET ne doit pas modifier l'état |
 | Soumission de formulaire (`<form>`) | GET | Navigation de premier niveau | **Envoyé** | GET ne doit pas modifier l'état |
-| Soumission de formulaire (`<form>`) | POST | Navigation de premier niveau | **Bloqué** | **Empêche l'attaque [CSRF](https://kenji.blog/fr/p/web-application-vulnerability-owasp-top-10/)** |
-| Communication asynchrone (fetch, XHR) | GET/POST | Sous-requête | **Bloqué** | **Empêche l'attaque CSRF** |
-| Chargement d'image (`<img>`) | GET | Sous-requête | **Bloqué** | Sécurisé |
+| Soumission de formulaire (`<form>`) | POST | Navigation de premier niveau | **Généralement omis** | Réduit le risque CSRF, sans constituer une protection complète |
+| Communication asynchrone (fetch, XHR) | GET/POST | Sous-requête intersite | **Généralement omis** | Tenir compte séparément des autres origines du même site |
+| Chargement d'image (`<img>`) | GET | Sous-requête intersite | **Généralement omis** | Ne pas modifier l'état avec GET |
 
 `SameSite=Lax` omet généralement le cookie dans les POST intersites, mais n'élimine pas le CSRF en général. N'utilisez pas GET pour modifier l'état ; appliquez des jetons CSRF ou les protections du framework et prenez aussi en compte les menaces provenant d'autres origines du même site. Le comportement par défaut en l'absence de SameSite dépend du navigateur.
 

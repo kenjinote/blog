@@ -120,7 +120,8 @@ sequenceDiagram
     Victim->>AttackerSite: "访问陷阱网站"
     Note over AttackerSite: "嵌入了自动发送恶意转账请求的<br>脚本或表单"
     AttackerSite->>BankServer: "转账请求 (自动附带Victim的Cookie)"
-    BankServer-->>AttackerSite: "转账完成 (误认为是合法请求)"
+    BankServer-->>Victim: "转账响应"
+    Note over AttackerSite: "SOP阻止陷阱网站读取跨源响应"
 ```
 
 根据浏览器的规范，向特定域名发送请求时，会自动发送与该域名关联的Cookie。[CSRF](https://kenji.blog/zh-cn/p/web-application-vulnerability-owasp-top-10/)正是滥用了这一机制。
@@ -144,7 +145,7 @@ sequenceDiagram
 
 **2. 活用SameSite Cookie属性**
 
-通过在Cookie中设置后文提到的 **SameSite** 属性，可以控制不向跨站请求附加Cookie，这作为[CSRF](https://kenji.blog/zh-cn/p/web-application-vulnerability-owasp-top-10/)对策非常有效。
+**SameSite** 属性会限制部分跨站请求中的Cookie发送，是一种辅助防护措施。它不能替代CSRF令牌或服务器端验证。
 
 ---
 
@@ -175,8 +176,8 @@ sequenceDiagram
     participant API as "API服务器 (api.example.com)"
 
     Note over Browser: "准备POST请求<br>(Content-Type: application/json)"
-    Browser->>API: "[Preflight] OPTIONS /data<br>Origin: https://frontend.example.com<br>Access-Control-Request-Method: POST"
-    API-->>Browser: "200 OK<br>Access-Control-Allow-Origin: https://frontend.example.com<br>Access-Control-Allow-Methods: POST, GET, OPTIONS"
+    Browser->>API: "[Preflight] OPTIONS /data<br>Origin: https://frontend.example.com<br>Access-Control-Request-Method: POST<br>Access-Control-Request-Headers: Content-Type"
+    API-->>Browser: "200 OK<br>Access-Control-Allow-Origin: https://frontend.example.com<br>Access-Control-Allow-Methods: POST, GET, OPTIONS<br>Access-Control-Allow-Headers: Content-Type"
     Note over Browser: "Preflight验证成功"
     Browser->>API: "[Actual Request] POST /data"
     API-->>Browser: "200 OK (数据)"
@@ -186,7 +187,7 @@ sequenceDiagram
 
 **正确设置 `Access-Control-Allow-Origin`**
 
-如果设置为 `Access-Control-Allow-Origin: *` ，则可以允许来自所有源的访问，但是在伴随凭据（如Cookie）的请求（ `withCredentials: true` ）中不能使用 `*` 。从安全角度来看，也建议明确指定允许的源。
+`Access-Control-Allow-Origin: *`允许在请求不带凭据时与任意源共享响应。对于带凭据的请求（如设置`withCredentials: true`的XHR），不能使用通配符：服务器必须返回精确的允许源，并设置`Access-Control-Allow-Credentials: true`。应适当限制允许的源。
 
 **通过缓存预检请求提升性能**
 
@@ -195,17 +196,17 @@ sequenceDiagram
 ```http
 Access-Control-Max-Age: 86400
 ```
-（单位为秒。此例为缓存24小时）
+（单位为秒。浏览器可能限制实际缓存时长。）
 
 **性能比较（数学模型）**
 
-假设请求所需时间为 $T$ ，网络延迟为 $L$ ，服务器处理时间为 $S$ 。
+在这个简化模型中，$L$ 表示单向网络延迟，$2L$ 表示往返延迟，$S$ 表示服务器处理时间。估算不包含连接建立、浏览器缓存上限或并行处理。
 
 正常的同源请求：
 $ T_{normal} = 2L + S $
 
 未缓存的CORS请求（带有预检请求）：
-$ T_{cors\_unached} = 4L + S_{options} + S_{actual} $
+$ T_{cors\_uncached} = 4L + S_{options} + S_{actual} $
 
 缓存后的CORS请求所需时间将大幅缩短，几乎与正常访问相同。
 
@@ -216,7 +217,7 @@ T_{cors\_cached} &= 2L + S_{actual} \\\\
 \end{aligned}
 $$
 
-这样，通过缓存预检请求，可以减少延迟 $2L$ 和OPTIONS处理时间 $S_{options}$ ，有望带来显著的速度提升。
+在此模型中，缓存预检可以省去OPTIONS往返及其处理时间。实际节省取决于连接状态、浏览器上限和网络条件。
 
 ---
 
@@ -232,13 +233,13 @@ CSP通过HTTP响应标头 `Content-Security-Policy` 传递给浏览器。
 Content-Security-Policy: default-src 'self'; script-src 'self' https://trusted.cdn.com; img-src *;
 ```
 
-- `default-src 'self'`: 将所有资源的默认加载源限制为其自身源。
+- `default-src 'self'`: 为没有更具体获取指令的资源类型指定自身源作为备用来源。
 - `script-src 'self' https://trusted.cdn.com`: 仅允许从自身源和指定的CDN加载JavaScript。
 - `img-src *`: 可以从任何地方加载图片。
 
 ### 2.2.2 通过禁止内联脚本根除[XSS](https://kenji.blog/zh-cn/p/web-application-vulnerability-owasp-top-10/)
 
-配置 `script-src`（或在未设置时由 `default-src` 作为回退）后，CSP可以限制没有获准nonce、hash或明确许可的内联脚本和事件处理器。示例策略中的 `script-src 'self' ...` 不允许内联执行。但配置错误或已获准脚本被攻破时，CSP仍可能被绕过，不能保证根除XSS。
+设置 `script-src`（若未设置则使用 `default-src`）可以限制内联脚本和事件处理器属性。nonce和hash可用于允许特定的`<script>`元素；通常应移除事件属性并改用`addEventListener`。示例策略不允许内联执行。配置错误或获准脚本遭入侵仍有可能，因此CSP不能保证根除XSS。
 
 ```mermaid
 flowchart TD

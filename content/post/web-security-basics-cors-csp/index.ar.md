@@ -119,7 +119,8 @@ sequenceDiagram
     Victim->>AttackerSite: "زيارة موقع الفخ"
     Note over AttackerSite: "تم تضمين نص برمجي أو نموذج<br>يرسل طلب تحويل أموال احتيالي تلقائيًا"
     AttackerSite->>BankServer: "طلب تحويل أموال (يتم إرفاق ملف تعريف ارتباط الضحية تلقائيًا)"
-    BankServer-->>AttackerSite: "اكتمل التحويل (يعتبر طلبًا شرعيًا)"
+    BankServer-->>Victim: "استجابة التحويل"
+    Note over AttackerSite: "تمنع SOP الموقع المخادع من قراءة الاستجابة العابرة للأصول"
 ```
 
 بناءً على مواصفات المتصفح، يتم تلقائيًا إرسال ملفات تعريف الارتباط المرتبطة بنطاق معين مع الطلبات الموجهة إلى ذلك النطاق. يستغل هجوم [CSRF](https://kenji.blog/ar/p/web-application-vulnerability-owasp-top-10/) هذه الآلية.
@@ -143,7 +144,7 @@ sequenceDiagram
 
 **2. الاستفادة من سمة SameSite في ملفات تعريف الارتباط**
 
-يعد إعداد سمة **SameSite** الموضحة لاحقًا في ملفات تعريف الارتباط طريقة فعالة للغاية لمنع إرسال ملفات تعريف الارتباط في الطلبات عبر المواقع، مما يجعله إجراءً مضادًا قويًا ضد [CSRF](https://kenji.blog/ar/p/web-application-vulnerability-owasp-top-10/).
+تحد سمة **SameSite** من إرسال ملفات تعريف الارتباط مع بعض الطلبات العابرة للمواقع كإجراء مساعد. ولا تحل محل رموز CSRF أو التحقق من جهة الخادم.
 
 ---
 
@@ -174,8 +175,8 @@ sequenceDiagram
     participant API as "خادم API (api.example.com)"
 
     Note over Browser: "تجهيز طلب POST<br>(Content-Type: application/json)"
-    Browser->>API: "[Preflight] OPTIONS /data<br>Origin: https://frontend.example.com<br>Access-Control-Request-Method: POST"
-    API-->>Browser: "200 OK<br>Access-Control-Allow-Origin: https://frontend.example.com<br>Access-Control-Allow-Methods: POST, GET, OPTIONS"
+    Browser->>API: "[Preflight] OPTIONS /data<br>Origin: https://frontend.example.com<br>Access-Control-Request-Method: POST<br>Access-Control-Request-Headers: Content-Type"
+    API-->>Browser: "200 OK<br>Access-Control-Allow-Origin: https://frontend.example.com<br>Access-Control-Allow-Methods: POST, GET, OPTIONS<br>Access-Control-Allow-Headers: Content-Type"
     Note over Browser: "نجاح التحقق المسبق"
     Browser->>API: "[Actual Request] POST /data"
     API-->>Browser: "200 OK (البيانات)"
@@ -185,26 +186,26 @@ sequenceDiagram
 
 **الإعداد المناسب لـ `Access-Control-Allow-Origin`**
 
-إذا قمت بتعيين `Access-Control-Allow-Origin: *`، فيمكنك السماح بالوصول من جميع الأصول، ولكن لا يمكن استخدام `*` للطلبات التي تتضمن بيانات الاعتماد (مثل ملفات تعريف الارتباط) (`withCredentials: true`). لأسباب أمنية، يوصى بتحديد الأصول المسموح بها بوضوح.
+يسمح `Access-Control-Allow-Origin: *` بمشاركة الاستجابة مع جميع الأصول عند عدم إرسال بيانات اعتماد. وفي الطلبات المصحوبة ببيانات اعتماد مثل XHR مع `withCredentials: true` لا يُقبل الرمز البديل؛ يجب أن يعيد الخادم الأصل المسموح به تحديدًا وأن يرسل `Access-Control-Allow-Credentials: true`. حدّد الأصول المسموح بها بعناية.
 
 **تحسين الأداء عن طريق تخزين التحقق المسبق مؤقتًا (Caching)**
 
-تمثل طلبات التحقق المسبق عبئًا على الاتصال ويمكن أن تتسبب في تدهور أداء التطبيق. لمنع ذلك، من المهم استخدام رأس `Access-Control-Max-Age` للسماح للمتصفح بتخزين نتائج التحقق المسبق مؤقتًا.
+تضيف طلبات التحقق المسبق حركة مرور. يحدد رأس `Access-Control-Max-Age` مدة إعادة استخدام النتيجة، مع مراعاة الحد الذي يفرضه كل متصفح.
 
 ```http
 Access-Control-Max-Age: 86400
 ```
-(الوحدة بالثواني. في هذا المثال، التخزين المؤقت لمدة 24 ساعة)
+(الوحدة بالثواني. قد يقيد المتصفح مدة التخزين الفعلية.)
 
 **مقارنة الأداء (نموذج رياضي)**
 
-لنفترض أن الوقت المستغرق للطلب هو $T$، وزمن انتقال الشبكة هو $L$، ووقت معالجة الخادم هو $S$.
+للتبسيط، ليكن $L$ زمن انتقال باتجاه واحد و$2L$ زمن الذهاب والإياب، وليكن $S$ وقت معالجة الخادم. لا يشمل هذا التقدير إنشاء الاتصال أو حدود ذاكرة المتصفح المؤقتة أو التوازي.
 
 طلب المصدر نفسه العادي:
 $ T_{normal} = 2L + S $
 
 طلب CORS غير المخزن مؤقتًا (مع التحقق المسبق):
-$ T_{cors\_unached} = 4L + S_{options} + S_{actual} $
+$ T_{cors\_uncached} = 4L + S_{options} + S_{actual} $
 
 يتم تقليل الوقت المستغرق لطلب CORS المخزن مؤقتًا بشكل كبير، ويصبح تقريبًا مكافئًا للوصول العادي.
 
@@ -215,7 +216,7 @@ T_{cors\_cached} &= 2L + S_{actual} \\\\
 \end{aligned}
 $$
 
-بهذه الطريقة، من خلال التخزين المؤقت للتحقق المسبق، يمكنك تقليل زمن الانتقال $2L$ ووقت معالجة OPTIONS $S_{options}$، ويمكن توقع تحسن كبير في السرعة.
+في هذا النموذج، يؤدي تخزين التحقق المسبق مؤقتًا إلى تجنب رحلة OPTIONS ذهابًا وإيابًا ووقت معالجتها. يعتمد التوفير الفعلي على الاتصال وحدود المتصفح وظروف الشبكة.
 
 ---
 
@@ -231,13 +232,13 @@ $$
 Content-Security-Policy: default-src 'self'; script-src 'self' https://trusted.cdn.com; img-src *;
 ```
 
-- `default-src 'self'`: يقيد المصدر الافتراضي لتحميل جميع الموارد بأصل الموقع نفسه.
+- `default-src 'self'`: يحدد أصل الموقع نفسه مصدرًا احتياطيًا لأنواع الموارد التي لا تملك توجيه تحميل أكثر تحديدًا.
 - `script-src 'self' https://trusted.cdn.com`: يسمح بتحميل JavaScript فقط من أصل الموقع وشبكة توصيل المحتوى (CDN) المحددة.
 - `img-src *`: يمكن تحميل الصور من أي مكان.
 
 ### 2.2.2 الحد من أثر [XSS](https://kenji.blog/ar/p/web-application-vulnerability-owasp-top-10/) عبر تقييد البرامج النصية المضمنة
 
-عند إعداد `script-src` (أو `default-src` بوصفه توجيهًا احتياطيًا)، يمكن لـCSP تقييد البرامج النصية المضمنة ومعالجات الأحداث التي لا تحمل nonce أو hash مسموحًا بهما أو إذنًا صريحًا. لا تضمن CSP إزالة XSS، فقد تسمح سياسة سيئة الإعداد أو نصوص موثوقة مخترقة بتنفيذ شيفرة ضارة.
+يمكن لـ`script-src` (أو `default-src` عند غياب الأول) تقييد البرامج النصية المضمنة وسمات معالجات الأحداث. تسمح قيم nonce وhash بعناصر `<script>` محددة؛ والأفضل حذف سمات الأحداث واستخدام `addEventListener`. لا تسمح السياسة في المثال بالتنفيذ المضمن. تظل أخطاء الإعداد أو اختراق النصوص المسموح بها ممكنة، لذا لا تضمن CSP القضاء على XSS.
 
 ```mermaid
 flowchart TD

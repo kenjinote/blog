@@ -119,7 +119,8 @@ sequenceDiagram
     Victim->>AttackerSite: "Visita el sitio trampa"
     Note over AttackerSite: "Contiene scripts o formularios<br>que envían automáticamente<br>solicitudes de transferencia fraudulentas"
     AttackerSite->>BankServer: "Solicitud de transferencia (La Cookie de la Víctima se añade automáticamente)"
-    BankServer-->>AttackerSite: "Transferencia completada (Confundida como una solicitud legítima)"
+    BankServer-->>Victim: "Respuesta de la transferencia"
+    Note over AttackerSite: "SOP impide que el sitio trampa lea la respuesta entre orígenes"
 ```
 
 Debido a las especificaciones del navegador, las Cookies asociadas a un dominio específico se envían automáticamente a las solicitudes a ese dominio. [CSRF](https://kenji.blog/es/p/web-application-vulnerability-owasp-top-10/) abusa de este mecanismo.
@@ -143,7 +144,7 @@ La medida más común es generar una cadena aleatoria y difícil de adivinar (to
 
 **2. Utilización del Atributo SameSite Cookie**
 
-Al configurar el atributo **SameSite**, que se describirá más adelante, en la Cookie, puede controlar que no se adjunte la Cookie a las solicitudes desde sitios cruzados, siendo extremadamente efectivo como medida contra [CSRF](https://kenji.blog/es/p/web-application-vulnerability-owasp-top-10/).
+El atributo **SameSite** limita el envío de cookies en algunas solicitudes entre sitios como defensa complementaria. No sustituye los tokens CSRF ni la validación del servidor.
 
 ---
 
@@ -174,8 +175,8 @@ sequenceDiagram
     participant API as "Servidor API (api.example.com)"
 
     Note over Browser: "Prepara solicitud POST<br>(Content-Type: application/json)"
-    Browser->>API: "[Preflight] OPTIONS /data<br>Origin: https://frontend.example.com<br>Access-Control-Request-Method: POST"
-    API-->>Browser: "200 OK<br>Access-Control-Allow-Origin: https://frontend.example.com<br>Access-Control-Allow-Methods: POST, GET, OPTIONS"
+    Browser->>API: "[Preflight] OPTIONS /data<br>Origin: https://frontend.example.com<br>Access-Control-Request-Method: POST<br>Access-Control-Request-Headers: Content-Type"
+    API-->>Browser: "200 OK<br>Access-Control-Allow-Origin: https://frontend.example.com<br>Access-Control-Allow-Methods: POST, GET, OPTIONS<br>Access-Control-Allow-Headers: Content-Type"
     Note over Browser: "Verificación Preflight exitosa"
     Browser->>API: "[Solicitud Real] POST /data"
     API-->>Browser: "200 OK (Datos)"
@@ -185,20 +186,20 @@ sequenceDiagram
 
 **Configuración Adecuada de `Access-Control-Allow-Origin`**
 
-Si se establece `Access-Control-Allow-Origin: *`, se puede permitir el acceso desde todos los orígenes, pero `*` no se puede utilizar en solicitudes ( `withCredentials: true` ) que incluyan credenciales (como Cookies). Por razones de seguridad, se recomienda especificar explícitamente los orígenes permitidos.
+`Access-Control-Allow-Origin: *` permite compartir la respuesta con cualquier origen si la solicitud no incluye credenciales. En solicitudes con credenciales, como XHR con `withCredentials: true`, no se acepta el comodín: el servidor debe devolver el origen permitido exacto e incluir `Access-Control-Allow-Credentials: true`. Limita adecuadamente los orígenes permitidos.
 
 **Mejora del Rendimiento a través del Caché del Preflight**
 
-Las solicitudes preflight suponen una sobrecarga en la comunicación, lo que provoca una disminución del rendimiento de la aplicación. Para evitar esto, es fundamental utilizar el encabezado `Access-Control-Max-Age` para que el navegador almacene en caché los resultados del preflight.
+Las solicitudes preflight añaden tráfico. `Access-Control-Max-Age` indica cuánto tiempo puede reutilizar el navegador el resultado, sujeto al límite que aplique cada navegador.
 
 ```http
 Access-Control-Max-Age: 86400
 ```
-(La unidad son segundos. En este ejemplo se almacena en caché durante 24 horas)
+(La unidad son segundos. El navegador puede limitar la duración efectiva de la caché.)
 
 **Comparación de Rendimiento (Modelo Matemático)**
 
-Supongamos que el tiempo que tarda una solicitud es $T$, la latencia de la red es $L$, y el tiempo de procesamiento del servidor es $S$.
+Para simplificar, sea $L$ la latencia de ida, $2L$ la latencia de ida y vuelta y $S$ el tiempo de procesamiento del servidor. La estimación no incluye el establecimiento de conexión, los límites de caché del navegador ni la paralelización.
 
 Solicitud normal del mismo origen:
 $ T_{normal} = 2L + S $
@@ -215,7 +216,7 @@ T_{cors\_cached} &= 2L + S_{actual} \\
 \end{aligned}
 $$
 
-Como se muestra, almacenar en caché el preflight reduce la latencia $2L$ y el tiempo de procesamiento de OPTIONS $S_{options}$, logrando una mejora drástica en la velocidad.
+En este modelo, almacenar el preflight evita el viaje de ida y vuelta de OPTIONS y su tiempo de procesamiento. El ahorro real depende de la conexión, los límites del navegador y las condiciones de red.
 
 ---
 
@@ -231,13 +232,13 @@ El CSP se transmite al navegador a través del encabezado de respuesta HTTP `Con
 Content-Security-Policy: default-src 'self'; script-src 'self' https://trusted.cdn.com; img-src *;
 ```
 
-- `default-src 'self'`: Restringe la fuente de carga predeterminada de todos los recursos solo al origen propio.
+- `default-src 'self'`: Define el origen propio como fuente alternativa para tipos de recursos sin una directiva de carga más específica.
 - `script-src 'self' https://trusted.cdn.com`: Permite la carga de JavaScript solo desde el origen propio y el CDN especificado.
 - `img-src *`: Las imágenes se pueden cargar desde cualquier lugar.
 
 ### 2.2.2 Reducir el impacto de [XSS](https://kenji.blog/es/p/web-application-vulnerability-owasp-top-10/) al restringir scripts en línea
 
-Al configurar `script-src` (o `default-src` como alternativa), CSP puede restringir scripts en línea y manejadores de eventos que no tengan un nonce, hash o permiso explícito. CSP no garantiza la eliminación de XSS: una política mal configurada o scripts permitidos comprometidos pueden ejecutar código malicioso.
+`script-src` (o `default-src` si falta `script-src`) puede restringir los scripts en línea y los atributos de manejadores de eventos. Los nonce y hash pueden autorizar elementos `<script>` concretos; normalmente conviene quitar los atributos de eventos y usar `addEventListener`. La política del ejemplo no permite ejecución en línea. Siguen siendo posibles los errores de configuración y la intrusión de scripts permitidos, así que CSP no garantiza eliminar XSS.
 
 ```mermaid
 flowchart TD

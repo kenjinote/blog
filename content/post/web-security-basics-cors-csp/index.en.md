@@ -120,7 +120,8 @@ sequenceDiagram
     Victim->>AttackerSite: "Visit trap site"
     Note over AttackerSite: "Embedded scripts or forms automatically<br>send fraudulent transfer requests"
     AttackerSite->>BankServer: "Transfer request (Victim's Cookie is automatically attached)"
-    BankServer-->>AttackerSite: "Transfer completed (Mistaken for legitimate request)"
+    BankServer-->>Victim: "Transfer response"
+    Note over AttackerSite: "SOP prevents the trap site from reading the cross-origin response"
 ```
 
 With cookie-based authentication, browsers may automatically attach cookies for the target site to a request. [CSRF](https://kenji.blog/en/p/web-application-vulnerability-owasp-top-10/) exploits this behavior. For state-changing actions, use framework protections or unpredictable CSRF tokens and validate them on the server.
@@ -144,7 +145,7 @@ The most common countermeasure is to generate a random, hard-to-guess string (CS
 
 **2. Utilizing the SameSite Cookie Attribute**
 
-By setting the **SameSite** attribute (described later) on Cookies, you can control them so that they are not attached to cross-site requests, which is highly effective as a [CSRF](https://kenji.blog/en/p/web-application-vulnerability-owasp-top-10/) countermeasure.
+The **SameSite** attribute limits cookie sending for some cross-site requests as a supplementary defense. It does not replace CSRF tokens or server-side validation.
 
 ---
 
@@ -175,8 +176,8 @@ sequenceDiagram
     participant API as "API Server (api.example.com)"
 
     Note over Browser: "Prepare POST request<br>(Content-Type: application/json)"
-    Browser->>API: "[Preflight] OPTIONS /data<br>Origin: https://frontend.example.com<br>Access-Control-Request-Method: POST"
-    API-->>Browser: "200 OK<br>Access-Control-Allow-Origin: https://frontend.example.com<br>Access-Control-Allow-Methods: POST, GET, OPTIONS"
+    Browser->>API: "[Preflight] OPTIONS /data<br>Origin: https://frontend.example.com<br>Access-Control-Request-Method: POST<br>Access-Control-Request-Headers: Content-Type"
+    API-->>Browser: "200 OK<br>Access-Control-Allow-Origin: https://frontend.example.com<br>Access-Control-Allow-Methods: POST, GET, OPTIONS<br>Access-Control-Allow-Headers: Content-Type"
     Note over Browser: "Preflight verification successful"
     Browser->>API: "[Actual Request] POST /data"
     API-->>Browser: "200 OK (Data)"
@@ -186,7 +187,7 @@ sequenceDiagram
 
 **Appropriate Configuration of `Access-Control-Allow-Origin`**
 
-While setting `Access-Control-Allow-Origin: *` permits access from all origins, `*` cannot be used for requests that include credentials like Cookies (`withCredentials: true`). For security reasons, it is also recommended to explicitly specify the allowed origins.
+`Access-Control-Allow-Origin: *` allows response sharing with any origin for requests without credentials. For a credentialed request such as XHR with `withCredentials: true`, the wildcard is not accepted: the server must return the exact allowed origin and set `Access-Control-Allow-Credentials: true`. Limit the allowed origins appropriately.
 
 **Improving Performance by Caching Preflights**
 
@@ -238,7 +239,7 @@ Content-Security-Policy: default-src 'self'; script-src 'self' https://trusted.c
 
 ### 2.2.2 Reducing [XSS](https://kenji.blog/en/p/web-application-vulnerability-owasp-top-10/) Impact by Restricting Inline Scripts
 
-When `script-src` (or a fallback `default-src`) is configured, CSP can restrict inline scripts and event handlers that lack an allowed nonce, hash, or explicit permission. In the example policy, `script-src 'self' ...` does not allow inline execution. CSP does not eliminate attacks caused by configuration mistakes or compromised allowed scripts, and it cannot guarantee that XSS is eradicated.
+`script-src` (or `default-src` when `script-src` is absent) can restrict inline scripts and event handler attributes. Nonces and hashes can allow specific `<script>` elements; event handler attributes should generally be removed and replaced with `addEventListener`. The example policy does not allow inline execution. Misconfiguration and compromised allowed scripts remain possible, so CSP cannot guarantee that XSS is eradicated.
 
 ```mermaid
 flowchart TD

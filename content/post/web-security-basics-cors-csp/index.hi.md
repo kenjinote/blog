@@ -119,7 +119,8 @@ sequenceDiagram
     Victim->>AttackerSite: "जालसाज साइट पर जाएँ"
     Note over AttackerSite: "एक स्क्रिप्ट या फॉर्म एम्बेडेड है<br>जो स्वचालित रूप से एक अनधिकृत धन हस्तांतरण अनुरोध भेजता है"
     AttackerSite->>BankServer: "धन हस्तांतरण अनुरोध (Victim का Cookie स्वचालित रूप से संलग्न होता है)"
-    BankServer-->>AttackerSite: "धन हस्तांतरण पूरा हुआ (वैध अनुरोध के रूप में गलत पहचान)"
+    BankServer-->>Victim: "हस्तांतरण की प्रतिक्रिया"
+    Note over AttackerSite: "SOP जालसाज साइट को क्रॉस-ऑरिजिन प्रतिक्रिया पढ़ने से रोकता है"
 ```
 
 ब्राउज़र के विनिर्देशों के कारण, किसी विशिष्ट डोमेन के लिए अनुरोधों में स्वचालित रूप से उस डोमेन से जुड़ी Cookie शामिल होती है। [CSRF](https://kenji.blog/hi/p/web-application-vulnerability-owasp-top-10/) इसी तंत्र का दुरुपयोग करता है।
@@ -143,7 +144,7 @@ CSRF को रोकने के लिए, यह जाँचना आव�
 
 **2. SameSite Cookie विशेषता का उपयोग**
 
-बाद में वर्णित **SameSite** विशेषता को Cookie में सेट करके, आप क्रॉस-साइट से अनुरोधों में Cookie को संलग्न होने से रोक सकते हैं, जो [CSRF](https://kenji.blog/hi/p/web-application-vulnerability-owasp-top-10/) के खिलाफ बहुत प्रभावी है।
+**SameSite** विशेषता कुछ क्रॉस-साइट अनुरोधों में कुकी भेजने को सीमित करने वाली अतिरिक्त सुरक्षा है। यह CSRF टोकन या सर्वर-पक्ष जाँच का विकल्प नहीं है।
 
 ---
 
@@ -174,8 +175,8 @@ sequenceDiagram
     participant API as "API सर्वर (api.example.com)"
 
     Note over Browser: "POST अनुरोध तैयार करें<br>(Content-Type: application/json)"
-    Browser->>API: "[Preflight] OPTIONS /data<br>Origin: https://frontend.example.com<br>Access-Control-Request-Method: POST"
-    API-->>Browser: "200 OK<br>Access-Control-Allow-Origin: https://frontend.example.com<br>Access-Control-Allow-Methods: POST, GET, OPTIONS"
+    Browser->>API: "[Preflight] OPTIONS /data<br>Origin: https://frontend.example.com<br>Access-Control-Request-Method: POST<br>Access-Control-Request-Headers: Content-Type"
+    API-->>Browser: "200 OK<br>Access-Control-Allow-Origin: https://frontend.example.com<br>Access-Control-Allow-Methods: POST, GET, OPTIONS<br>Access-Control-Allow-Headers: Content-Type"
     Note over Browser: "Preflight सत्यापन सफल"
     Browser->>API: "[Actual Request] POST /data"
     API-->>Browser: "200 OK (डेटा)"
@@ -185,26 +186,26 @@ sequenceDiagram
 
 **उचित `Access-Control-Allow-Origin` सेट करना**
 
-यदि आप `Access-Control-Allow-Origin: *` सेट करते हैं, तो आप सभी ऑरिजिन से पहुंच की अनुमति दे सकते हैं, लेकिन `*` का उपयोग प्रमाणीकरण जानकारी (जैसे कुकीज़) वाले अनुरोधों (`withCredentials: true`) के साथ नहीं किया जा सकता है। सुरक्षा कारणों से स्पष्ट रूप से अनुमत ऑरिजिन निर्दिष्ट करने की भी अनुशंसा की जाती है।
+`Access-Control-Allow-Origin: *` बिना क्रेडेंशियल वाले अनुरोधों के लिए किसी भी ऑरिजिन के साथ प्रतिक्रिया साझा करने देता है। XHR के `withCredentials: true` जैसे क्रेडेंशियल वाले अनुरोध में वाइल्डकार्ड स्वीकार नहीं होता: सर्वर को सटीक अनुमत ऑरिजिन लौटाना और `Access-Control-Allow-Credentials: true` सेट करना होगा। अनुमत ऑरिजिन सीमित रखें।
 
 **प्रीफ़्लाइट कैशिंग के माध्यम से प्रदर्शन में सुधार**
 
-प्रीफ़्लाइट अनुरोध संचार ओवरहेड का कारण बनते हैं और एप्लिकेशन के प्रदर्शन को कम कर सकते हैं। इसे रोकने के लिए, `Access-Control-Max-Age` हेडर का उपयोग करके ब्राउज़र को प्रीफ़्लाइट परिणामों को कैश करने का निर्देश देना महत्वपूर्ण है।
+प्रीफ़्लाइट अनुरोध अतिरिक्त ट्रैफ़िक जोड़ते हैं। `Access-Control-Max-Age` बताता है कि ब्राउज़र परिणाम को कितनी देर तक दोबारा उपयोग कर सकता है; ब्राउज़र अपनी सीमा लागू कर सकते हैं।
 
 ```http
 Access-Control-Max-Age: 86400
 ```
-(इकाई सेकंड में है। इस उदाहरण में, 24 घंटे की कैशिंग)
+(इकाई सेकंड है। ब्राउज़र वास्तविक कैश अवधि सीमित कर सकता है।)
 
 **प्रदर्शन की तुलना (गणितीय मॉडल)**
 
-मान लीजिए कि अनुरोध में लगने वाला समय $T$ है, नेटवर्क विलंबता $L$ है, और सर्वर प्रसंस्करण समय $S$ है।
+सरल मॉडल में $L$ एक-तरफ़ा नेटवर्क विलंब है, $2L$ राउंड ट्रिप और $S$ सर्वर प्रसंस्करण समय है। इसमें कनेक्शन स्थापना, ब्राउज़र की कैश सीमा और समानांतरता शामिल नहीं हैं।
 
 सामान्य सेम-ऑरिजिन अनुरोध:
 $ T_{normal} = 2L + S $
 
 बिना कैश किए गए CORS अनुरोध (प्रीफ़्लाइट के साथ):
-$ T_{cors\_unached} = 4L + S_{options} + S_{actual} $
+$ T_{cors\_uncached} = 4L + S_{options} + S_{actual} $
 
 कैश किए गए CORS अनुरोधों में लगने वाला समय काफी कम हो जाता है और लगभग सामान्य पहुंच के बराबर हो जाता है।
 
@@ -215,7 +216,7 @@ T_{cors\_cached} &= 2L + S_{actual} \\\\
 \end{aligned}
 $$
 
-इस प्रकार, प्रीफ़्लाइट को कैश करके, विलंबता $2L$ और OPTIONS प्रसंस्करण समय $S_{options}$ को कम किया जा सकता है, जिससे गति में उल्लेखनीय सुधार होता है।
+इस मॉडल में, प्रीफ़्लाइट कैश करने से OPTIONS राउंड ट्रिप और उसका प्रसंस्करण समय बचता है। वास्तविक बचत कनेक्शन, ब्राउज़र सीमा और नेटवर्क स्थितियों पर निर्भर करती है।
 
 ---
 
@@ -231,13 +232,13 @@ CSP ब्राउज़र को HTTP प्रतिक्रिया ह�
 Content-Security-Policy: default-src 'self'; script-src 'self' https://trusted.cdn.com; img-src *;
 ```
 
-- `default-src 'self'`: सभी संसाधनों के लिए डिफ़ॉल्ट लोडिंग स्रोत को केवल अपने स्वयं के ऑरिजिन तक सीमित करता है।
+- `default-src 'self'`: उन संसाधन प्रकारों के लिए अपने ऑरिजिन को fallback स्रोत बनाता है जिनके लिए अधिक विशिष्ट fetch निर्देश नहीं है।
 - `script-src 'self' https://trusted.cdn.com`: JavaScript को केवल अपने स्वयं के ऑरिजिन और निर्दिष्ट CDN से लोड करने की अनुमति देता है।
 - `img-src *`: छवियों को कहीं से भी लोड किया जा सकता है।
 
 ### 2.2.2 इनलाइन स्क्रिप्ट सीमित करके [XSS](https://kenji.blog/hi/p/web-application-vulnerability-owasp-top-10/) का प्रभाव कम करना
 
-`script-src` (या वैकल्पिक रूप से `default-src`) सेट करने पर CSP उन इनलाइन स्क्रिप्टों और इवेंट हैंडलरों को सीमित कर सकता है जिनके पास अनुमत nonce, hash या स्पष्ट अनुमति नहीं है। CSP XSS को समाप्त करने की गारंटी नहीं देता; गलत नीति या समझौता किए गए अनुमत स्क्रिप्ट से दुर्भावनापूर्ण कोड चल सकता है।
+`script-src` (या उसके न होने पर `default-src`) इनलाइन स्क्रिप्ट और इवेंट हैंडलर एट्रिब्यूट सीमित कर सकता है। Nonce और hash विशिष्ट `<script>` तत्वों को अनुमति दे सकते हैं; इवेंट एट्रिब्यूट हटाकर `addEventListener` उपयोग करना सामान्यतः बेहतर है। उदाहरण की नीति इनलाइन निष्पादन की अनुमति नहीं देती। गलत कॉन्फ़िगरेशन या अनुमत स्क्रिप्ट का समझौता संभव है, इसलिए CSP XSS हटने की गारंटी नहीं देता।
 
 ```mermaid
 flowchart TD
@@ -295,7 +296,7 @@ Content-Security-Policy: default-src 'self'; report-to csp-endpoint
 
 ## 2.3 SameSite Cookie द्वारा [CSRF](https://kenji.blog/hi/p/web-application-vulnerability-owasp-top-10/) रक्षा
 
-वेब अनुप्रयोगों में उपयोगकर्ता सत्र प्रबंधन के लिए कुकीज़ आवश्यक हैं, लेकिन क्रॉस-साइट अनुरोधों के दौरान उनके स्वचालित रूप से भेजे जाने का विनिर्देश CSRF के लिए एक प्रजनन मैदान बन गया था। Cookie की **SameSite विशेषता** इस समस्या का समाधान करती है।
+Cookie-आधारित प्रमाणीकरण में क्रॉस-साइट अनुरोधों के साथ Cookie का अपने-आप भेजा जाना CSRF का एक कारण हो सकता है। Cookie की **SameSite विशेषता** ऐसे कुछ प्रेषणों को पूरक उपाय के रूप में सीमित करती है, लेकिन CSRF टोकन या अन्य उचित सुरक्षा उपायों का स्थान नहीं लेती।
 
 ### 2.3.1 SameSite विशेषता के 3 मोड
 

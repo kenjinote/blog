@@ -120,7 +120,8 @@ sequenceDiagram
     Victim->>AttackerSite: "造訪陷阱網站"
     Note over AttackerSite: "嵌入了會自動傳送<br>不正當匯款請求的腳本或表單"
     AttackerSite->>BankServer: "匯款請求 (會自動附加受害者的Cookie)"
-    BankServer-->>AttackerSite: "匯款完成 (誤認為合法請求)"
+    BankServer-->>Victim: "匯款回應"
+    Note over AttackerSite: "SOP會阻止陷阱網站讀取跨來源回應"
 ```
 
 在以Cookie驗證的系統中，瀏覽器可能會自動將目標網站的Cookie附加到請求。[CSRF](https://kenji.blog/zh-tw/p/web-application-vulnerability-owasp-top-10/)會利用這項行為。狀態變更操作應使用框架防護或難以預測的CSRF權杖，並在伺服器端驗證。
@@ -144,7 +145,7 @@ sequenceDiagram
 
 **2. 活用SameSite Cookie屬性**
 
-後文將提到的 **SameSite** 屬性設定在Cookie上，可以控制跨網站請求時不附加Cookie，這作為[CSRF](https://kenji.blog/zh-tw/p/web-application-vulnerability-owasp-top-10/)的對策非常有效。
+**SameSite** 屬性會限制部分跨網站請求中的Cookie傳送，是一種輔助防護措施。它不能取代CSRF權杖或伺服器端驗證。
 
 ---
 
@@ -175,8 +176,8 @@ sequenceDiagram
     participant API as "API伺服器 (api.example.com)"
 
     Note over Browser: "準備POST請求<br>(Content-Type: application/json)"
-    Browser->>API: "[Preflight] OPTIONS /data<br>Origin: https://frontend.example.com<br>Access-Control-Request-Method: POST"
-    API-->>Browser: "200 OK<br>Access-Control-Allow-Origin: https://frontend.example.com<br>Access-Control-Allow-Methods: POST, GET, OPTIONS"
+    Browser->>API: "[Preflight] OPTIONS /data<br>Origin: https://frontend.example.com<br>Access-Control-Request-Method: POST<br>Access-Control-Request-Headers: Content-Type"
+    API-->>Browser: "200 OK<br>Access-Control-Allow-Origin: https://frontend.example.com<br>Access-Control-Allow-Methods: POST, GET, OPTIONS<br>Access-Control-Allow-Headers: Content-Type"
     Note over Browser: "Preflight驗證成功"
     Browser->>API: "[Actual Request] POST /data"
     API-->>Browser: "200 OK (資料)"
@@ -186,7 +187,7 @@ sequenceDiagram
 
 **正確設定 `Access-Control-Allow-Origin` **
 
-如果設定為 `Access-Control-Allow-Origin: *` ，雖然可以允許來自所有來源的存取，但在伴隨驗證資訊（如Cookie等）的請求（ `withCredentials: true` ）中無法使用 `*` 。基於安全考量，強烈建議明確指定允許的來源。
+`Access-Control-Allow-Origin: *`允許在請求不帶憑證時與任何來源共用回應。對於帶憑證的請求（例如設定`withCredentials: true`的XHR），不能使用萬用字元：伺服器必須回傳精確允許的來源，並設定`Access-Control-Allow-Credentials: true`。應適當限制允許的來源。
 
 **透過快取預檢請求提升效能**
 
@@ -195,17 +196,17 @@ sequenceDiagram
 ```http
 Access-Control-Max-Age: 86400
 ```
-（單位為秒。此範例為快取24小時）
+（單位為秒。瀏覽器可能會限制實際快取時間。）
 
 **效能比較（數學模型）**
 
-假設請求花費的時間為 $T$ ，網路延遲為 $L$ ，伺服器處理時間為 $S$ 。
+在這個簡化模型中，$L$ 表示單向網路延遲，$2L$ 表示往返延遲，$S$ 表示伺服器處理時間。估算不包含連線建立、瀏覽器快取上限或平行處理。
 
 一般的同源請求：
 $ T_{normal} = 2L + S $
 
 未快取的CORS請求（有預檢請求）：
-$ T_{cors\_unached} = 4L + S_{options} + S_{actual} $
+$ T_{cors\_uncached} = 4L + S_{options} + S_{actual} $
 
 快取後的CORS請求所需時間將會大幅縮短，幾乎等同於一般存取。
 
@@ -216,7 +217,7 @@ T_{cors\_cached} &= 2L + S_{actual} \\\\
 \end{aligned}
 $$
 
-如上所述，透過快取預檢請求，可以減少 $2L$ 的延遲與 $S_{options}$ 的處理時間，可預期能帶來戲劇性的速度改善。
+在此模型中，快取預檢可以省去OPTIONS往返及其處理時間。實際節省取決於連線狀態、瀏覽器上限與網路條件。
 
 ---
 
@@ -232,13 +233,13 @@ CSP是透過HTTP回應標頭 `Content-Security-Policy` 傳達給瀏覽器的。
 Content-Security-Policy: default-src 'self'; script-src 'self' https://trusted.cdn.com; img-src *;
 ```
 
-- `default-src 'self'`: 將所有資源的預設載入來源限制為僅限自身來源。
+- `default-src 'self'`: 為沒有更具體擷取指令的資源類型指定自身來源作為備援來源。
 - `script-src 'self' https://trusted.cdn.com`: 僅允許從自身來源與指定的CDN載入JavaScript。
 - `img-src *`: 圖片可以從任何地方載入。
 
 ### 2.2.2 藉由禁止內聯腳本來根絕[XSS](https://kenji.blog/zh-tw/p/web-application-vulnerability-owasp-top-10/)
 
-設定 `script-src`（或在未設定時由 `default-src` 作為後備）後，CSP可限制沒有獲准nonce、hash或明確許可的內嵌腳本與事件處理器。範例政策中的 `script-src 'self' ...` 不允許內嵌執行。但CSP無法一律排除設定錯誤或已獲准腳本遭入侵的攻擊，也不能保證根除XSS。
+設定 `script-src`（若未設定則使用 `default-src`）可以限制內嵌腳本與事件處理器屬性。nonce與hash可用來允許特定的`<script>`元素；一般建議移除事件屬性並改用`addEventListener`。範例政策不允許內嵌執行。設定錯誤或獲准腳本遭入侵仍有可能，因此CSP不能保證根除XSS。
 
 ```mermaid
 flowchart TD
