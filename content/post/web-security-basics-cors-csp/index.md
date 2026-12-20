@@ -352,7 +352,7 @@ CORSでは、適切な `Access-Control-Max-Age` を指定すると、ブラウ�
 本記事では、Webアプリケーションを脅威から守るための基礎知識から最新技術までを解説しました。
 
 *   **[XSS](https://kenji.blog/p/web-application-vulnerability-owasp-top-10/)とCSRF**: 古典的でありながら、現在も致命的な被害をもたらす[脆弱性](https://kenji.blog/p/web-application-vulnerability-owasp-top-10/)。適切なエスケープとトークンによる防御が基本。
-*   **CORS**: 複雑化する現代のWebアーキテクチャにおいて、安全なオリジン間通信を実現するための仕組み。
+*   **CORS**: ブラウザーがスクリプトに共有できるオリジン間レスポンスを制御する仕組み。認可機構ではなく、単純リクエストの送信自体を防ぐものでもありません。
 *   **CSP**: XSSの影響を抑える多層防御。文脈に応じた出力エンコードや安全なDOM APIと併用する。
 *   **SameSite Cookie**: クロスサイトでのCookie送信を制限する補助策。CSRFトークンやサーバー側検証の代わりにはならない。
 

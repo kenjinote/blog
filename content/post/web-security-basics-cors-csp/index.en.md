@@ -353,7 +353,7 @@ For CORS, an appropriate `Access-Control-Max-Age` lets browsers reuse preflight 
 In this article, we explained everything from basic knowledge to the latest technologies for protecting Web applications from threats.
 
 *   **[XSS](https://kenji.blog/en/p/web-application-vulnerability-owasp-top-10/) and [CSRF](https://kenji.blog/en/p/web-application-vulnerability-owasp-top-10/)**: Classic vulnerabilities that still cause fatal damage today. The basics are defending with appropriate escaping and tokens.
-*   **CORS**: A mechanism for achieving safe cross-origin communication in modern, increasingly complex Web architectures.
+*   **CORS**: Controls which cross-origin responses a browser shares with scripts. It is not authorization and does not, by itself, prevent simple requests from being sent.
 *   **CSP**: Defense in depth that can reduce XSS impact; use it alongside context-aware output encoding and safe DOM APIs.
 *   **SameSite Cookie**: A supplemental restriction on cross-site cookie sending, not a substitute for CSRF tokens or server-side checks.
 

@@ -352,7 +352,7 @@ No CORS, um valor adequado de `Access-Control-Max-Age` permite que o navegador r
 Neste artigo, explicamos desde o conhecimento básico até as tecnologias mais recentes para proteger aplicações Web contra ameaças.
 
 *   **[XSS](https://kenji.blog/pt/p/web-application-vulnerability-owasp-top-10/) e [CSRF](https://kenji.blog/pt/p/web-application-vulnerability-owasp-top-10/)**: Vulnerabilidades clássicas que ainda causam danos fatais hoje. A defesa por meio de escape adequado e tokens é fundamental.
-*   **CORS**: Um mecanismo para realizar comunicações seguras entre origens na arquitetura Web moderna e cada vez mais complexa.
+*   **CORS**: Controla quais respostas entre origens o navegador compartilha com scripts. Não é um mecanismo de autorização e, por si só, não impede o envio de solicitações simples.
 *   **CSP**: Uma camada adicional de defesa que pode reduzir o impacto do XSS; combine-a com codificação de saída conforme o contexto e APIs DOM seguras.
 *   **SameSite Cookie**: Limita o envio de cookies entre sites, mas não substitui tokens CSRF nem verificações no servidor.
 

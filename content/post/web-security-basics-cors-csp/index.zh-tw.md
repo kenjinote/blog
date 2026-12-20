@@ -353,7 +353,7 @@ Set-Cookie: session_id=abc123xyz; SameSite=Strict; Secure; HttpOnly
 本文解說了為了保護Web應用程式免受威脅的基礎知識與最新技術。
 
 *   **[XSS](https://kenji.blog/zh-tw/p/web-application-vulnerability-owasp-top-10/)與[CSRF](https://kenji.blog/zh-tw/p/web-application-vulnerability-owasp-top-10/)**: 雖然古老，但至今仍會帶來致命損害的漏洞。適當的跳脫處理與權杖防禦是基礎。
-*   **CORS**: 在日益複雜的現代Web架構中，實現安全跨來源通訊的機制。
+*   **CORS**：控制瀏覽器與指令碼共用哪些跨來源回應的機制。它不是授權機制，也不會單獨阻止簡單請求的傳送。
 *   **CSP**：可降低XSS影響的多層防禦，應與依脈絡編碼輸出及安全DOM API併用。
 *   **SameSite Cookie**：限制跨網站Cookie傳送的輔助措施，不能取代CSRF權杖或伺服器端檢查。
 

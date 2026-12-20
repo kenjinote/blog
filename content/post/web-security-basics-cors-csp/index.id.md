@@ -352,7 +352,7 @@ Dalam CORS, nilai `Access-Control-Max-Age` yang sesuai memungkinkan browser meng
 Dalam artikel ini, kami telah menjelaskan mulai dari pengetahuan dasar hingga teknologi terkini untuk melindungi aplikasi web dari berbagai ancaman.
 
 *   **[XSS](https://kenji.blog/id/p/web-application-vulnerability-owasp-top-10/) dan [CSRF](https://kenji.blog/id/p/web-application-vulnerability-owasp-top-10/)**: Kerentanan klasik yang hingga saat ini masih menimbulkan kerusakan fatal. Pencegahan dasar meliputi penggunaan token dan escape yang tepat.
-*   **CORS**: Sebuah mekanisme untuk memungkinkan komunikasi lintas asal secara aman dalam arsitektur web modern yang semakin kompleks.
+*   **CORS**: Mengatur respons lintas origin mana yang dibagikan browser kepada skrip. CORS bukan otorisasi dan tidak dengan sendirinya mencegah pengiriman permintaan sederhana.
 *   **CSP**: Lapisan pertahanan tambahan yang dapat mengurangi dampak XSS; gunakan bersama encoding output sesuai konteks dan API DOM yang aman.
 *   **Cookie SameSite**: Membatasi pengiriman cookie lintas situs, tetapi tidak menggantikan token CSRF atau pemeriksaan server.
 
