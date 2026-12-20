@@ -151,7 +151,7 @@ sequenceDiagram
 
 # 2. 支撐現代Web安全性的防禦機制
 
-隨著Web應用程式變得越來越複雜，以API為基礎的SPA（Single Page Application）成為主流，傳統對策的極限也逐漸顯現。因此，為了在瀏覽器層級確保安全性，新的標準接連問世。在此，我們將詳細解說作為現代Web安全性核心的 **CORS** 、 **CSP** 以及 **SameSite Cookie** 。
+隨著Web應用程式日益複雜，以API為基礎的SPA（Single Page Application）廣泛普及，瀏覽器對回應共用與資源載入的控制也變得重要。本文說明 **CORS**、**CSP** 和 **SameSite Cookie** 的作用，以及這些機制單獨無法阻止的攻擊。
 
 ## 2.1 跨來源資源共用 (CORS)
 

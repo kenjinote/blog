@@ -151,7 +151,7 @@ O atributo **SameSite** limita o envio de cookies em algumas solicitações entr
 
 # 2. Mecanismos de Defesa que Sustentam a Segurança Web Moderna
 
-À medida que as aplicações Web se tornam mais complexas e as APIs baseadas em SPA (Single Page Application) tornam-se predominantes, as medidas clássicas atingiram seus limites. Como resultado, novos padrões surgiram um após o outro para garantir a segurança no nível do navegador. Aqui, explicaremos em detalhes os pilares da segurança Web moderna: **CORS**, **CSP** e **SameSite Cookie**.
+À medida que as aplicações Web ficam mais complexas e as SPAs (Single Page Applications) baseadas em API se difundem, também ganham importância os controles do navegador sobre o compartilhamento de respostas e o carregamento de recursos. Aqui explicamos as funções de **CORS**, **CSP** e dos Cookies **SameSite**, além dos ataques que esses mecanismos não impedem por si sós.
 
 ## 2.1 Compartilhamento de Recursos de Origem Cruzada (CORS)
 
@@ -246,7 +246,7 @@ flowchart TD
     A["Usuário acessa a página"] --> B["Servidor responde com cabeçalho CSP"]
     B --> C{"Existe script<br>inline no HTML?"}
     C -->|"Sim"| D{"Permitido pelo CSP<br>(nonce/hash)?"}
-    D -->|"Não"| E["Navegador bloqueia a execução do script<br>(Defende contra ataque XSS)"]
+    D -->|"Não"| E["O navegador bloqueia a execução do script não autorizado<br>(pode reduzir o impacto do XSS)"]
     D -->|"Sim"| F["Executa o script"]
     C -->|"Não"| G["Vai para a verificação de carregamento de script externo"]
 ```

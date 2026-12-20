@@ -41,7 +41,7 @@ Le XSS est principalement classé en trois catégories :
 3.  **DOM-based XSS**
     Elle apparaît lorsque le JavaScript côté client transmet une entrée, telle qu'une URL, à une destination DOM dangereuse sans traitement sûr. Une réponse du serveur n'est pas toujours nécessaire.
 
-### 1.1.2 [Flux](https://kenji.blog/fr/p/state-management-history-redux-context-recoil-zustand/) d'attaque XSS (Exemple de Stored XSS)
+### 1.1.2 Flux d'attaque XSS (Exemple de Stored XSS)
 
 Le diagramme suivant montre le flux d'attaque du Stored XSS.
 
@@ -107,7 +107,7 @@ Cet exemple ne concerne que l'affichage de texte dans le corps HTML ; les attrib
 
 Le Cross-Site Request Forgery (CSRF) exploite l'envoi automatique d'identifiants comme les cookies pour inciter le navigateur à envoyer une requête non désirée qui modifie l'état d'un site de confiance. La réussite dépend du mode d'authentification et de la conception de l'application.
 
-### 1.2.1 [Flux](https://kenji.blog/fr/p/state-management-history-redux-context-recoil-zustand/) d'attaque CSRF
+### 1.2.1 Flux d'attaque CSRF
 
 ```mermaid
 sequenceDiagram
@@ -124,7 +124,7 @@ sequenceDiagram
     Note over AttackerSite: "La SOP empêche le site piège de lire la réponse inter-origines"
 ```
 
-Selon les spécifications du navigateur, les requêtes adressées à un domaine spécifique sont automatiquement accompagnées des Cookies associés à ce domaine. Le [CSRF](https://kenji.blog/fr/p/web-application-vulnerability-owasp-top-10/) exploite ce mécanisme.
+Selon la portée et les attributs du cookie (domaine, chemin, SameSite, etc.), le navigateur peut le joindre automatiquement à une requête. Le [CSRF](https://kenji.blog/fr/p/web-application-vulnerability-owasp-top-10/) peut exploiter ce comportement lorsque l'authentification repose sur un cookie.
 
 ### 1.2.2 Mesures de défense contre le CSRF
 
@@ -151,7 +151,7 @@ L'attribut **SameSite** limite l'envoi de cookies pour certaines requêtes inter
 
 # 2. Mécanismes de défense soutenant la sécurité Web moderne
 
-À mesure que les applications Web se sont complexifiées et que les SPA (Single Page Applications) basées sur des API sont devenues la norme, les limites des mesures classiques sont apparues. De nouvelles normes sont alors apparues successivement pour garantir la sécurité au niveau du navigateur. Nous expliquerons ici en détail **CORS**, **CSP** et le **SameSite Cookie**, qui sont les piliers de la sécurité Web moderne.
+À mesure que les applications Web se complexifient et que les SPA (Single Page Applications) basées sur des API se répandent, les mécanismes du navigateur qui contrôlent le partage des réponses et le chargement des ressources deviennent également importants. Nous expliquons ici les rôles de **CORS**, **CSP** et des cookies **SameSite**, ainsi que les attaques que ces mécanismes ne bloquent pas à eux seuls.
 
 ## 2.1 Cross-Origin Resource Sharing (CORS)
 
@@ -246,7 +246,7 @@ flowchart TD
     A["L'utilisateur accède à la page"] --> B["Le serveur répond avec l'en-tête CSP"]
     B --> C{"Y a-t-il un script<br>en ligne dans le HTML ?"}
     C -- "Oui" --> D{"Est-ce autorisé<br>par la CSP (nonce/hash) ?"}
-    D -- "Non" --> E["Le navigateur bloque l'exécution du script<br>(défend contre l'attaque XSS)"]
+    D -- "Non" --> E["Le navigateur bloque l'exécution du script non autorisé<br>(peut réduire l'impact du XSS)"]
     D -- "Oui" --> F["Exécution du script"]
     C -- "Non" --> G["Passe à l'évaluation du chargement des scripts externes"]
 ```

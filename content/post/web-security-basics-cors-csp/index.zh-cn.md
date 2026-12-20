@@ -151,7 +151,7 @@ sequenceDiagram
 
 # 2. 支撑现代Web安全的防御机制
 
-随着Web应用程序的复杂化以及基于API的SPA（Single Page Application）成为主流，仅靠传统的对策已经捉襟见肘。因此，在浏览器层面上确保安全的新标准不断涌现。在这里，我们将详细解析现代Web安全的核心： **CORS** 、 **CSP** 以及 **SameSite Cookie** 。
+随着Web应用程序日益复杂，基于API的SPA（Single Page Application）广泛普及，浏览器对响应共享和资源加载的控制也变得重要。本文说明 **CORS**、**CSP** 和 **SameSite Cookie** 的作用，以及这些机制单独无法阻止的攻击。
 
 ## 2.1 跨源资源共享 (CORS)
 
@@ -246,7 +246,7 @@ flowchart TD
     A["用户访问页面"] --> B["服务器返回带有CSP标头的响应"]
     B --> C{"HTML中是否存在内联<br>脚本?"}
     C -- "Yes" --> D{"是否在CSP中允许<br>(nonce/hash)?"}
-    D -- "No" --> E["浏览器阻止执行脚本<br>(防御XSS攻击)"]
+    D -- "No" --> E["浏览器阻止执行未获授权的脚本<br>(可能减轻XSS的影响)"]
     D -- "Yes" --> F["执行脚本"]
     C -- "No" --> G["进入外部脚本的加载判定"]
 ```

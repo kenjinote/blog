@@ -151,7 +151,7 @@ Das **SameSite**-Attribut begrenzt das Senden von Cookies bei bestimmten siteüb
 
 # 2. Verteidigungsmechanismen der modernen Web-Sicherheit
 
-Da Webanwendungen immer komplexer werden und API-basierte SPAs (Single Page Applications) zum Mainstream geworden sind, zeigen klassische Maßnahmen ihre Grenzen auf. Daher wurden nach und nach neue Standards eingeführt, um die Sicherheit auf Browser-Ebene zu gewährleisten. In diesem Abschnitt werden **CORS**, **CSP** und **SameSite-Cookies** detailliert erläutert, die heutzutage die Grundpfeiler der modernen Websicherheit bilden.
+Da Webanwendungen komplexer werden und API-basierte SPAs (Single Page Applications) weit verbreitet sind, gewinnen auch Browsermechanismen zur Steuerung der Antwortfreigabe und des Ressourcenladens an Bedeutung. Hier erläutern wir die Aufgaben von **CORS**, **CSP** und **SameSite-Cookies** sowie Angriffe, die diese Mechanismen allein nicht verhindern.
 
 ## 2.1 Cross-Origin Resource Sharing (CORS)
 

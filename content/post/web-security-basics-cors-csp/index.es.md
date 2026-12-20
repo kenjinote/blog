@@ -124,7 +124,7 @@ sequenceDiagram
     Note over AttackerSite: "SOP impide que el sitio trampa lea la respuesta entre orígenes"
 ```
 
-Debido a las especificaciones del navegador, las Cookies asociadas a un dominio específico se envían automáticamente a las solicitudes a ese dominio. [CSRF](https://kenji.blog/es/p/web-application-vulnerability-owasp-top-10/) abusa de este mecanismo.
+Cuando una solicitud coincide con el dominio y las demás reglas de una Cookie, el navegador puede adjuntarla automáticamente. [CSRF](https://kenji.blog/es/p/web-application-vulnerability-owasp-top-10/) puede aprovechar este comportamiento.
 
 ### 1.2.2 Medidas Defensivas para CSRF
 
@@ -151,7 +151,7 @@ El atributo **SameSite** limita el envío de cookies en algunas solicitudes entr
 
 # 2. Mecanismos Defensivos que Sustentan la Seguridad Web Moderna
 
-A medida que las aplicaciones web se volvieron más complejas y las SPA (Single Page Applications) basadas en API se convirtieron en la norma, los enfoques clásicos mostraron sus límites. Por ello, surgieron nuevos estándares de manera sucesiva para garantizar la seguridad a nivel de navegador. Aquí explicaremos en detalle **CORS**, **CSP** y **SameSite Cookie**, que son los pilares de la seguridad web moderna.
+A medida que las aplicaciones web se vuelven más complejas y se extienden las SPA (Single Page Applications) basadas en API, también cobran importancia los controles del navegador sobre el uso compartido de respuestas y la carga de recursos. Aquí explicamos la función de **CORS**, **CSP** y las cookies **SameSite**, además de los ataques que estos mecanismos no impiden por sí solos.
 
 ## 2.1 Intercambio de Recursos de Origen Cruzado (CORS)
 
@@ -246,7 +246,7 @@ flowchart TD
     A["El usuario accede a la página"] --> B["El servidor responde con el encabezado CSP"]
     B --> C{"¿Existe un script<br>en línea en el HTML?"}
     C -- "Sí" --> D{"¿Está permitido por CSP<br>(nonce/hash)?"}
-    D -- "No" --> E["El navegador bloquea la ejecución del script<br>(Defensa contra ataque XSS)"]
+    D -- "No" --> E["El navegador bloquea esta ejecución<br>(Puede reducir el impacto de XSS)"]
     D -- "Sí" --> F["Ejecución del script"]
     C -- "No" --> G["Proceder a evaluar la carga de scripts externos"]
 ```

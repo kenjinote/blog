@@ -151,7 +151,7 @@ Atribut **SameSite** membatasi pengiriman cookie pada beberapa permintaan lintas
 
 # 2. Mekanisme Pertahanan yang Mendukung Keamanan Web Modern
 
-Seiring dengan semakin kompleksnya aplikasi web dan semakin populernya SPA (Single Page Application) berbasis API, pertahanan klasik saja sudah mencapai batasnya. Oleh karena itu, standar baru terus bermunculan untuk menjamin keamanan di tingkat browser. Di sini, kita akan membahas lebih detail mengenai **CORS** , **CSP** , dan **Cookie SameSite** , yang menjadi pilar keamanan web modern.
+Seiring aplikasi web semakin kompleks dan SPA (Single Page Application) berbasis API semakin luas digunakan, kontrol browser atas berbagi respons dan pemuatan sumber daya juga menjadi penting. Di sini dibahas fungsi **CORS**, **CSP**, dan Cookie **SameSite**, serta serangan yang tidak dapat dicegah oleh mekanisme tersebut jika berdiri sendiri.
 
 ## 2.1 Cross-Origin Resource Sharing (CORS)
 
