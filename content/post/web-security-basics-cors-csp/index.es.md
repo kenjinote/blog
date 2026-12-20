@@ -337,13 +337,13 @@ Al implementar medidas de seguridad sólidas, siempre es necesario considerar la
 
 ## 3.1 Seguridad vs Conveniencia
 
-Por ejemplo, establecer el atributo SameSite de las Cookies a `Strict` hace que sea muy resistente al [CSRF](https://kenji.blog/es/p/web-application-vulnerability-owasp-top-10/), pero si un usuario hace clic en un enlace de un correo electrónico promocional para acceder al sitio web de su empresa, será tratado como no logueado, pudiendo arruinar la experiencia del usuario (UX). Es necesario encontrar un equilibrio, por ejemplo, eligiendo `Lax` según las características de la aplicación y requiriendo contraseñas de un solo uso o reautenticación para operaciones críticas.
+Por ejemplo, configurar SameSite como `Strict` limita el envío de algunas cookies desde otros sitios y puede reducir el riesgo de [CSRF](https://kenji.blog/es/p/web-application-vulnerability-owasp-top-10/). No cubre todas las amenazas, incluidas las solicitudes desde otro origen del mismo sitio. También puede afectar a la usabilidad: un usuario que acceda desde un enlace de un correo promocional podría aparecer como no autenticado. Elige `Lax` según las características de la aplicación y considera contraseñas de un solo uso o reautenticación para operaciones críticas.
 
 ## 3.2 Seguridad vs Rendimiento
 
-La adopción de CSP mejora la seguridad drásticamente, pero conlleva gastos operativos para crear y mantener políticas estrictas. Además, la generación de un Nonce en cada solicitud y las solicitudes preflight de CORS consumen, aunque poco, recursos computacionales en los servidores y ancho de banda en la red.
+Una CSP configurada adecuadamente añade una capa de defensa, aunque su eficacia depende de la política y del ámbito en que se aplica. Crear y mantener políticas estrictas tiene costes operativos. Además, generar un nonce por solicitud y enviar preflight de CORS puede consumir algunos recursos del servidor y ancho de banda.
 
-Como se mencionó, es fundamental minimizar la degradación del rendimiento estableciendo tiempos de almacenamiento en caché apropiados (`Access-Control-Max-Age`) para las solicitudes en CORS.
+En CORS, un valor adecuado de `Access-Control-Max-Age` permite al navegador reutilizar los resultados del preflight y reducir solicitudes de red repetidas. Los navegadores aplican límites propios al tiempo de caché, y el beneficio real depende también del navegador y de las condiciones de red.
 
 ---
 

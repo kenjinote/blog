@@ -337,13 +337,13 @@ Lors de l'introduction de mesures de sécurité solides, il faut toujours prendr
 
 ## 3.1 Sécurité vs Confort d'utilisation
 
-Par exemple, si l'attribut SameSite d'un Cookie est réglé sur `Strict`, il est extrêmement efficace contre le [CSRF](https://kenji.blog/fr/p/web-application-vulnerability-owasp-top-10/), mais si un utilisateur accède à votre site en cliquant sur un lien dans un email promotionnel, il sera traité comme n'étant pas connecté, ce qui peut nuire à l'UX (Expérience Utilisateur). Il est nécessaire d'équilibrer cela en sélectionnant `Lax` en fonction des caractéristiques de l'application, et de demander un mot de passe à usage unique ou une ré-authentification pour les opérations importantes.
+Par exemple, régler SameSite sur `Strict` limite l'envoi de certains cookies depuis d'autres sites et peut réduire le risque de [CSRF](https://kenji.blog/fr/p/web-application-vulnerability-owasp-top-10/). Cela ne couvre pas toutes les menaces, notamment les requêtes provenant d'une autre origine du même site. Ce réglage peut aussi nuire à l'ergonomie : un utilisateur arrivant depuis un lien promotionnel peut être considéré comme non connecté. Choisissez `Lax` selon les caractéristiques de l'application et envisagez des mots de passe à usage unique ou une réauthentification pour les opérations importantes.
 
 ## 3.2 Sécurité vs Performances
 
-L'introduction de la CSP améliore considérablement la sécurité, mais sa conception et son maintien coûtent en termes d'exploitation. De plus, la génération de Nonce pour chaque requête, ou les requêtes Preflight pour le CORS, consomment, même légèrement, les ressources de calcul du serveur et la bande passante du réseau.
+Une CSP correctement configurée ajoute une couche de défense, mais son efficacité dépend de la politique et de son périmètre d'application. La création et la maintenance de politiques strictes ont un coût opérationnel. De plus, générer un nonce pour chaque requête et envoyer des preflight CORS peut consommer une partie des ressources du serveur et de la bande passante.
 
-Comme mentionné précédemment, il est essentiel pour le CORS de configurer une durée de cache appropriée (`Access-Control-Max-Age`) afin de minimiser la dégradation des performances.
+Pour CORS, une valeur appropriée de `Access-Control-Max-Age` permet au navigateur de réutiliser les résultats des preflight et de réduire les requêtes réseau répétées. Les navigateurs appliquent leurs propres limites de durée, et le bénéfice réel dépend aussi du navigateur et des conditions réseau.
 
 ---
 

@@ -338,13 +338,13 @@ Set-Cookie: session_id=abc123xyz; SameSite=Strict; Secure; HttpOnly
 
 ## 3.1 安全性 vs 便利性
 
-例如，如果将Cookie的 SameSite 属性设置为 `Strict` ，虽然对[CSRF](https://kenji.blog/zh-cn/p/web-application-vulnerability-owasp-top-10/)具有很强的防御力，但当用户点击促销邮件中的链接访问自家网站时，会被当作未登录状态处理，这可能会损害UX（用户体验）。需要根据应用程序的特性选择 `Lax` ，并在重要操作时要求输入一次性密码或重新认证等平衡手段。
+例如，将SameSite设为 `Strict` 可限制从其他站点发送部分Cookie，并可能降低[CSRF](https://kenji.blog/zh-cn/p/web-application-vulnerability-owasp-top-10/)风险。但它不能覆盖所有威胁，包括来自同一站点另一个源的请求。此外，这也可能影响使用体验：用户通过促销邮件中的链接访问时，可能会被视为未登录。应根据应用特性选择 `Lax`，并考虑在重要操作中要求一次性密码或重新认证。
 
 ## 3.2 安全性 vs 性能
 
-引入CSP能显著提高安全性，但构建和维护严格策略需要相应的运营成本。此外，每次请求时生成Nonce，以及CORS中的预检请求，都会轻微消耗服务器的计算资源和网络带宽。
+配置得当的CSP可增加一道防护层，但其效果取决于策略内容和适用范围。构建并维护严格策略需要运营成本。每次请求生成nonce以及发送CORS预检请求，也可能占用少量服务器资源和网络带宽。
 
-如前所述，在CORS中，通过设置适当的缓存期限（ `Access-Control-Max-Age` ），将性能下降降至最低是不可或缺的。
+在CORS中，设置合适的 `Access-Control-Max-Age` 可让浏览器复用预检结果，减少重复的网络请求。不过，浏览器会设置各自的缓存时长上限，实际收益也取决于浏览器和网络状况。
 
 ---
 

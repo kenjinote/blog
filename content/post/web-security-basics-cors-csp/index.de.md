@@ -333,17 +333,17 @@ Die folgende Tabelle zeigt das Verhalten des Cookies (bei der Einstellung SameSi
 
 # 3. Kompromisse bei Sicherheitsmaßnahmen
 
-Bei der Implementierung robuster Sicherheitsmaßnahmen müssen stets die Kompromisse zwischen **Sicherheit**, **Benutzerfreundlichkeit** und **Leistung** berücksichtigt werden.
+Bei der Implementierung robuster Sicherheitsmaßnahmen müssen stets die Kompromisse zwischen **Benutzerfreundlichkeit** und **Leistung** berücksichtigt werden.
 
 ## 3.1 Sicherheit vs. Benutzerfreundlichkeit
 
-Wenn Sie beispielsweise das SameSite-Attribut eines Cookies auf `Strict` setzen, bietet dies einen extrem starken Schutz gegen [CSRF](https://kenji.blog/de/p/web-application-vulnerability-owasp-top-10/). Wenn ein Benutzer jedoch auf einen Link in einer Werbe-E-Mail klickt, um auf Ihre Website zuzugreifen, wird er möglicherweise als nicht angemeldet behandelt, was die UX (User Experience) beeinträchtigen kann. Es ist wichtig, die Balance zu finden, indem Sie `Lax` entsprechend den Eigenschaften der Anwendung wählen und für wichtige Aktionen Einmalpasswörter oder eine erneute Authentifizierung verlangen.
+Wenn Sie beispielsweise das SameSite-Attribut eines Cookies auf `Strict` setzen, wird das Senden einiger Cookies von anderen Sites unterdrückt und das CSRF-Risiko kann sinken. Nicht alle Bedrohungen sind damit abgedeckt, etwa Anfragen von einem anderen Origin derselben Site. Außerdem kann dies die Benutzerfreundlichkeit beeinträchtigen: Folgt ein Nutzer einem Link aus einer Werbe-E-Mail zu Ihrer Website, wird er möglicherweise als nicht angemeldet behandelt. Wählen Sie `Lax` passend zu den Eigenschaften der Anwendung und erwägen Sie für wichtige Aktionen Einmalpasswörter oder eine erneute Authentifizierung.
 
 ## 3.2 Sicherheit vs. Leistung
 
-Die Einführung von CSP verbessert die Sicherheit drastisch, verursacht aber betriebliche Kosten für den Aufbau und die Pflege einer strengen Richtlinie. Darüber hinaus verbrauchen die Generierung von Nonces für jede Anfrage und Preflight-Anfragen bei CORS geringfügig Server-Rechenressourcen und Netzwerkbandbreite.
+Eine passend konfigurierte CSP bildet eine zusätzliche Schutzschicht; ihre Wirksamkeit hängt jedoch von der Richtlinie und ihrem Geltungsbereich ab. Aufbau und Pflege strenger Richtlinien verursachen Betriebskosten. Außerdem können Nonces pro Anfrage und CORS-Preflight-Anfragen etwas Server-Rechenleistung und Netzwerkbandbreite beanspruchen.
 
-Wie bereits erwähnt, ist es bei CORS unerlässlich, die Leistungseinbußen durch Festlegen einer angemessenen Cache-Dauer (`Access-Control-Max-Age`) so gering wie möglich zu halten.
+Bei CORS ermöglicht ein angemessener Wert für `Access-Control-Max-Age` dem Browser, Preflight-Ergebnisse wiederzuverwenden und wiederholte Netzwerkanfragen zu verringern. Es gelten browserspezifische Obergrenzen; der tatsächliche Nutzen hängt auch vom Browser und den Netzwerkbedingungen ab.
 
 ---
 

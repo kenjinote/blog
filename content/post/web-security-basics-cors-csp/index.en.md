@@ -338,13 +338,13 @@ When introducing robust security measures, you must always consider the trade-of
 
 ## 3.1 Security vs. Convenience
 
-For example, setting a Cookie's SameSite attribute to `Strict` is extremely effective against [CSRF](https://kenji.blog/en/p/web-application-vulnerability-owasp-top-10/), but if a user clicks a link in a promotional email and accesses your site, they might be treated as unlogged in, which could harm the UX (User Experience). A balance is needed, such as selecting `Lax` based on the application's characteristics and requiring one-time passwords or re-authentication for critical operations.
+For example, setting a Cookie's SameSite attribute to `Strict` suppresses some cookie sending from other sites and can reduce CSRF risk. It does not cover every threat, including requests from another origin on the same site. It can also affect usability: a user who follows a promotional email link to your site may be treated as unlogged in. Choose `Lax` based on the application's characteristics, and consider one-time passwords or re-authentication for critical operations.
 
 ## 3.2 Security vs. Performance
 
-Introducing CSP drastically improves security, but there are operational costs to building and maintaining strict policies. In addition, generating Nonces per request or sending preflight requests in CORS consumes a small amount of server computing resources and network bandwidth.
+When configured appropriately, CSP adds a layer of defense, though its effectiveness depends on the policy and where it is enforced. Building and maintaining strict policies has operational costs. Generating a nonce per request and sending CORS preflight requests can also consume some server resources and network bandwidth.
 
-As mentioned earlier, for CORS, it is essential to minimize performance degradation by setting an appropriate cache period (`Access-Control-Max-Age`).
+For CORS, an appropriate `Access-Control-Max-Age` lets browsers reuse preflight results and reduce repeated network requests. Browser-specific caps apply, and the actual benefit depends on the browser and network conditions.
 
 ---
 

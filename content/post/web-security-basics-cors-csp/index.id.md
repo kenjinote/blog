@@ -337,13 +337,13 @@ Saat menerapkan tindakan keamanan yang kuat, Anda harus selalu mempertimbangkan 
 
 ## 3.1 Keamanan vs Kenyamanan
 
-Sebagai contoh, jika mengatur atribut SameSite dari Cookie ke `Strict`, perlindungan terhadap [CSRF](https://kenji.blog/id/p/web-application-vulnerability-owasp-top-10/) sangat kuat, namun jika pengguna mengklik tautan dari email promosi untuk mengakses situs Anda, mereka mungkin dianggap belum login, yang bisa merugikan pengalaman pengguna (UX). Penting untuk menyesuaikan dengan karakteristik aplikasi, seperti memilih `Lax` dan memerlukan kata sandi sekali pakai (OTP) atau otentikasi ulang untuk operasi penting.
+Sebagai contoh, mengatur SameSite ke `Strict` membatasi pengiriman beberapa Cookie dari situs lain dan dapat mengurangi risiko [CSRF](https://kenji.blog/id/p/web-application-vulnerability-owasp-top-10/). Pengaturan ini tidak mencakup semua ancaman, termasuk permintaan dari origin lain di situs yang sama. Pengaturan ini juga dapat memengaruhi kemudahan penggunaan: pengguna yang datang melalui tautan email promosi mungkin dianggap belum login. Pilih `Lax` sesuai karakteristik aplikasi, serta pertimbangkan OTP atau autentikasi ulang untuk operasi penting.
 
 ## 3.2 Keamanan vs Performa
 
-Penerapan CSP secara dramatis meningkatkan keamanan, tetapi ada biaya operasional untuk membangun dan memelihara kebijakan yang ketat. Selain itu, membuat Nonce setiap permintaan dan permintaan preflight di CORS sedikit menghabiskan sumber daya komputasi server dan bandwidth jaringan.
+Jika dikonfigurasi dengan tepat, CSP menambahkan lapisan perlindungan, tetapi efektivitasnya bergantung pada kebijakan dan cakupan penerapannya. Membangun dan memelihara kebijakan yang ketat memerlukan biaya operasional. Pembuatan nonce untuk setiap permintaan dan preflight CORS juga dapat menggunakan sebagian sumber daya server dan bandwidth jaringan.
 
-Seperti yang disebutkan sebelumnya, dalam CORS, penting untuk meminimalkan penurunan performa dengan menetapkan durasi cache yang tepat (`Access-Control-Max-Age`).
+Dalam CORS, nilai `Access-Control-Max-Age` yang sesuai memungkinkan browser menggunakan kembali hasil preflight dan mengurangi permintaan jaringan berulang. Browser menerapkan batas durasi cache masing-masing, dan manfaat sebenarnya juga bergantung pada browser serta kondisi jaringan.
 
 ---
 

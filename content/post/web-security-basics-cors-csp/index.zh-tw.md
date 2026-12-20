@@ -344,7 +344,7 @@ Set-Cookie: session_id=abc123xyz; SameSite=Strict; Secure; HttpOnly
 
 導入CSP可以大幅提升安全性，但建構與維持嚴格策略需要耗費營運成本。此外，每次請求時產生Nonce，或是CORS中的預檢請求，都會微幅消耗伺服器的運算資源與網路頻寬。
 
-如前所述，在CORS中，設定適當的快取時間（ `Access-Control-Max-Age` ）以將效能的衰退降至最低是不可抹滅的。
+在CORS中，設定適當的 `Access-Control-Max-Age` 可讓瀏覽器重用預檢結果，減少重複的網路請求。不過，瀏覽器會套用各自的快取上限，實際效益也會受到瀏覽器與網路狀況影響。
 
 ---
 
