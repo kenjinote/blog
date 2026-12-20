@@ -77,7 +77,7 @@ app.get('/search', (req, res) => {
 
 **تدبير الحماية: المعالجة بالهروب (Escaping)**
 
-الأساس في منع [XSS](https://kenji.blog/ar/p/web-application-vulnerability-owasp-top-10/) هو جعل المدخلات آمنة (Escaping) بحيث لا يتم تفسيرها كـ HTML. على وجه الخصوص، يتم تحويل الأحرف الخاصة الخمسة `<`, `>`, `&`, `"`, `'` إلى كيانات HTML.
+للوقاية من [XSS](https://kenji.blog/ar/p/web-application-vulnerability-owasp-top-10/)، عالج البيانات التي يتحكم بها المستخدم وفق سياق إخراجها. عند إدراج نص في متن HTML، حوّل `<` و`>` و`&` و`"` و`'` إلى كيانات HTML كي لا تُفسر كوسوم.
 
 ```javascript
 function escapeHTML(str) {
@@ -208,7 +208,7 @@ $ T_{normal} = 2L + S $
 طلب CORS غير المخزن مؤقتًا (مع التحقق المسبق):
 $ T_{cors\_uncached} = 4L + S_{options} + S_{actual} $
 
-يتم تقليل الوقت المستغرق لطلب CORS المخزن مؤقتًا بشكل كبير، ويصبح تقريبًا مكافئًا للوصول العادي.
+في حالة تخزين التحقق المسبق مؤقتًا، يكون تقدير زمن الطلب المبسط كما يلي:
 
 $$
 \begin{aligned}

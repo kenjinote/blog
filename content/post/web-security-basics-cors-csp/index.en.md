@@ -24,7 +24,7 @@ This article explains XSS and CSRF, CORS-based sharing of cross-origin responses
 
 # 1. Classic Yet Modern Vulnerabilities
 
-Vulnerabilities related to **Injection** and **Broken Access Control** have existed since the early history of Web applications and remain regulars in the [OWASP](https://kenji.blog/en/p/web-application-vulnerability-owasp-top-10/) Top 10. Here, we delve deeply into their most representative types: Cross-Site Scripting (XSS) and Cross-Site Request Forgery (CSRF).
+Vulnerabilities related to **Injection** and **Broken Access Control** have existed since the early history of Web applications and remain regulars in the [OWASP](https://kenji.blog/en/p/web-application-vulnerability-owasp-top-10/) Top 10. Here, we examine two representative types: Cross-Site Scripting (XSS) and Cross-Site Request Forgery (CSRF).
 
 ## 1.1 Cross-Site Scripting (XSS)
 
@@ -77,7 +77,7 @@ Sending this value alone does not execute a script. XSS occurs if the applicatio
 
 **Defense Measure: Escaping**
 
-The fundamental way to prevent [XSS](https://kenji.blog/en/p/web-application-vulnerability-owasp-top-10/) is to sanitize (escape) user input so that it is not interpreted as HTML. Specifically, the five special characters `<`, `>`, `&`, `"`, and `'` are converted into HTML entities.
+To prevent [XSS](https://kenji.blog/en/p/web-application-vulnerability-owasp-top-10/), encode user-controlled data for its output context. When inserting text into an HTML body, convert `<`, `>`, `&`, `"`, and `'` to HTML entities so they are not interpreted as markup.
 
 ```javascript
 function escapeHTML(str) {
@@ -208,7 +208,7 @@ $ T_{\text{normal}} = 2L + S $
 Uncached CORS request (with preflight):
 $ T_{\text{cors\_uncached}} = 4L + S_{\text{options}} + S_{\text{actual}} $
 
-The time required for a cached CORS request is significantly reduced and becomes almost equivalent to normal access.
+For a request with a cached preflight, the simplified time estimate is:
 
 $$
 \begin{aligned}

@@ -76,7 +76,7 @@ app.get('/search', (req, res) => {
 
 **防御策：エスケープ処理**
 
-[XSS](https://kenji.blog/p/web-application-vulnerability-owasp-top-10/)を防ぐための基本は、ユーザー入力をHTMLとして解釈されないように無害化（エスケープ）することです。特に `<`, `>`, `&`, `"`, `'` の5つの特殊文字をHTMLエンティティに変換します。
+[XSS](https://kenji.blog/p/web-application-vulnerability-owasp-top-10/)対策では、ユーザー入力を出力先の文脈に合わせてエンコードします。HTML本文のテキストとして出力する場合は、`<`, `>`, `&`, `"`, `'` をHTMLエンティティへ変換し、HTMLとして解釈されないようにします。
 
 ```javascript
 function escapeHTML(str) {
@@ -207,7 +207,7 @@ $$ T_{normal} = 2L + S $$
 キャッシュされていないCORSリクエスト（プリフライトあり）：
 $$ T_{cors\_uncached} = 4L + S_{options} + S_{actual} $$
 
-キャッシュされたCORSリクエストの所要時間は大幅に短縮され、ほぼ通常のアクセスと同等になります。
+プリフライトがキャッシュされている場合の単純化した所要時間の見積もりは、次のとおりです。
 
 $$
 \begin{aligned}

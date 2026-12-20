@@ -77,7 +77,7 @@ Enviar esse valor, por si só, não executa o script. Há uma vulnerabilidade XS
 
 **Medida de Defesa: Escapamento (Escaping)**
 
-A base da prevenção do [XSS](https://kenji.blog/pt/p/web-application-vulnerability-owasp-top-10/) é neutralizar (escapar) as entradas do usuário para que não sejam interpretadas como HTML. Especificamente, os 5 caracteres especiais `<`, `>`, `&`, `"` e `'` são convertidos em entidades HTML.
+Para prevenir [XSS](https://kenji.blog/pt/p/web-application-vulnerability-owasp-top-10/), codifique os dados controlados pelo usuário conforme o contexto de saída. Ao inserir texto no corpo HTML, converta `<`, `>`, `&`, `"` e `'` em entidades HTML para que não sejam interpretados como marcação.
 
 ```javascript
 function escapeHTML(str) {
@@ -208,7 +208,7 @@ $ T_{normal} = 2L + S $
 Solicitação CORS sem cache (com preflight):
 $ T_{cors\_uncached} = 4L + S_{options} + S_{actual} $
 
-O tempo necessário para solicitações CORS armazenadas em cache é significativamente reduzido, tornando-se quase igual a um acesso normal:
+Para uma solicitação com preflight em cache, a estimativa simplificada de tempo é:
 
 $$
 \begin{aligned}

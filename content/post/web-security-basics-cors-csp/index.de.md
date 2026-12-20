@@ -77,7 +77,7 @@ Die Übertragung dieser Eingabe allein führt nicht zur Ausführung. Eine XSS-Sc
 
 **Schutzmaßnahme: Escaping (Maskierung)**
 
-Die grundlegende Maßnahme zur Vermeidung von [XSS](https://kenji.blog/de/p/web-application-vulnerability-owasp-top-10/) besteht darin, Benutzereingaben unschädlich zu machen (Escaping), damit sie nicht als HTML interpretiert werden. Insbesondere die fünf Sonderzeichen `<`, `>`, `&`, `"` und `'` müssen in HTML-Entitäten umgewandelt werden.
+Zum Schutz vor [XSS](https://kenji.blog/de/p/web-application-vulnerability-owasp-top-10/) müssen benutzergesteuerte Daten passend zum Ausgabekontext kodiert werden. Bei Text im HTML-Body werden `<`, `>`, `&`, `"` und `'` in HTML-Entitäten umgewandelt, damit sie nicht als Markup interpretiert werden.
 
 ```javascript
 function escapeHTML(str) {
@@ -208,7 +208,7 @@ $ T_{normal} = 2L + S $
 Nicht gecachte CORS-Anfrage (mit Preflight):
 $ T_{cors\_uncached} = 4L + S_{options} + S_{actual} $
 
-Die benötigte Zeit für eine gecachte CORS-Anfrage wird erheblich verkürzt und ist fast identisch mit der eines normalen Zugriffs.
+Für eine Anfrage mit gecachtem Preflight lautet die vereinfachte Zeitschätzung:
 
 $$
 \begin{aligned}

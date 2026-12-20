@@ -77,7 +77,7 @@ app.get('/search', (req, res) => {
 
 **방어책: 이스케이프 처리**
 
-[XSS](https://kenji.blog/ko/p/web-application-vulnerability-owasp-top-10/)를 방지하기 위한 기본은 사용자 입력이 HTML로 해석되지 않도록 무해화(이스케이프)하는 것입니다. 특히 `<`, `>`, `&`, `"`, `'` 의 5가지 특수문자를 HTML 엔티티로 변환합니다.
+[XSS](https://kenji.blog/ko/p/web-application-vulnerability-owasp-top-10/)를 방지하려면 사용자 제어 데이터를 출력 문맥에 맞게 인코딩해야 합니다. HTML 본문에 텍스트로 삽입할 때는 `<`, `>`, `&`, `"`, `'`를 HTML 엔티티로 바꿔 마크업으로 해석되지 않게 합니다.
 
 ```javascript
 function escapeHTML(str) {
@@ -208,7 +208,7 @@ $ T_{normal} = 2L + S $
 캐시되지 않은 CORS 요청 (사전 요청 포함):
 $ T_{cors\_uncached} = 4L + S_{options} + S_{actual} $
 
-캐시된 CORS 요청의 소요 시간은 대폭 단축되어 거의 일반적인 접근과 동등해집니다.
+프리플라이트가 캐시된 요청의 단순화된 시간 추정치는 다음과 같습니다.
 
 $$
 \begin{aligned}

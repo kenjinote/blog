@@ -77,7 +77,7 @@ app.get('/search', (req, res) => {
 
 **防御对策：转义处理**
 
-防止[XSS](https://kenji.blog/zh-cn/p/web-application-vulnerability-owasp-top-10/)的基本方法是对用户输入进行无害化（转义）处理，使其不被解析为HTML。尤其是将 `<`, `>`, `&`, `"`, `'` 这5个特殊字符转换为HTML实体。
+防范[XSS](https://kenji.blog/zh-cn/p/web-application-vulnerability-owasp-top-10/)时，应根据输出上下文编码用户可控数据。将文本插入HTML正文时，把 `<`、`>`、`&`、`"` 和 `'` 转换为HTML实体，使其不会被解析为标记。
 
 ```javascript
 function escapeHTML(str) {
@@ -208,7 +208,7 @@ $ T_{normal} = 2L + S $
 未缓存的CORS请求（带有预检请求）：
 $ T_{cors\_uncached} = 4L + S_{options} + S_{actual} $
 
-缓存后的CORS请求所需时间将大幅缩短，几乎与正常访问相同。
+预检结果已缓存时，简化的请求耗时估算如下：
 
 $$
 \begin{aligned}

@@ -77,7 +77,7 @@ Enviar este valor no lo ejecuta por sí solo. Hay una vulnerabilidad XSS si la a
 
 **Medida Defensiva: Proceso de Escape**
 
-La base para prevenir el [XSS](https://kenji.blog/es/p/web-application-vulnerability-owasp-top-10/) es desinfectar (escapar) la entrada del usuario para que no sea interpretada como HTML. En particular, los 5 caracteres especiales `<`, `>`, `&`, `"`, `'` se convierten en entidades HTML.
+Para prevenir el [XSS](https://kenji.blog/es/p/web-application-vulnerability-owasp-top-10/), codifica los datos controlados por el usuario según el contexto de salida. Al insertar texto en el cuerpo HTML, convierte `<`, `>`, `&`, `"` y `'` en entidades HTML para que no se interpreten como marcado.
 
 ```javascript
 function escapeHTML(str) {
@@ -208,7 +208,7 @@ $ T_{normal} = 2L + S $
 Solicitud CORS no almacenada en caché (con preflight):
 $ T_{cors\_uncached} = 4L + S_{options} + S_{actual} $
 
-El tiempo requerido para una solicitud CORS almacenada en caché se reduce significativamente, haciéndolo casi equivalente al de un acceso normal.
+Para una solicitud con el preflight almacenado en caché, la estimación de tiempo simplificada es:
 
 $$
 \begin{aligned}

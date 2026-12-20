@@ -77,7 +77,7 @@ Mengirim nilai ini saja tidak mengeksekusi skrip. Kerentanan XSS terjadi jika ap
 
 **Pencegahan: Proses Escaping**
 
-Dasar untuk mencegah [XSS](https://kenji.blog/id/p/web-application-vulnerability-owasp-top-10/) adalah mensterilkan (melakukan escape) input pengguna agar tidak dievaluasi sebagai HTML. Khususnya, ubah 5 karakter khusus `<`, `>`, `&`, `"`, `'` menjadi entitas HTML.
+Untuk mencegah [XSS](https://kenji.blog/id/p/web-application-vulnerability-owasp-top-10/), enkode data yang dikendalikan pengguna sesuai konteks keluaran. Saat menyisipkan teks ke dalam body HTML, ubah `<`, `>`, `&`, `"`, dan `'` menjadi entitas HTML agar tidak ditafsirkan sebagai markup.
 
 ```javascript
 function escapeHTML(str) {
@@ -208,7 +208,7 @@ $ T_{normal} = 2L + S $
 Permintaan CORS yang tidak dicache (dengan preflight):
 $ T_{cors\_uncached} = 4L + S_{options} + S_{actual} $
 
-Waktu yang diperlukan untuk permintaan CORS yang dicache berkurang secara signifikan, sehingga hampir sama dengan akses normal.
+Untuk permintaan dengan preflight yang dicache, perkiraan waktu yang disederhanakan adalah:
 
 $$
 \begin{aligned}

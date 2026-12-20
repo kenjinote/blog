@@ -77,7 +77,7 @@ La simple transmission de cette valeur ne l'exécute pas. Il y a une vulnérabil
 
 **Mesure de défense : Échappement**
 
-La base pour prévenir le [XSS](https://kenji.blog/fr/p/web-application-vulnerability-owasp-top-10/) est de neutraliser (échapper) les entrées de l'utilisateur afin qu'elles ne soient pas interprétées comme du HTML. En particulier, les 5 caractères spéciaux `<`, `>`, `&`, `"`, `'` sont convertis en entités HTML.
+Pour prévenir le [XSS](https://kenji.blog/fr/p/web-application-vulnerability-owasp-top-10/), encodez les données contrôlées par l'utilisateur selon le contexte de sortie. Pour du texte inséré dans le corps HTML, convertissez `<`, `>`, `&`, `"` et `'` en entités HTML afin qu'ils ne soient pas interprétés comme du balisage.
 
 ```javascript
 function escapeHTML(str) {
@@ -208,7 +208,7 @@ $ T_{normal} = 2L + S $
 Requête CORS non mise en cache (avec Preflight) :
 $ T_{cors\_uncached} = 4L + S_{options} + S_{actual} $
 
-Le temps nécessaire pour une requête CORS mise en cache est considérablement réduit et devient presque équivalent à un accès normal.
+Pour une requête dont le preflight est en cache, l'estimation simplifiée du temps est la suivante :
 
 $$
 \begin{aligned}

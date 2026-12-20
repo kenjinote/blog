@@ -77,7 +77,7 @@ app.get('/search', (req, res) => {
 
 **防禦策略：跳脫處理 (Escape)**
 
-防禦[XSS](https://kenji.blog/zh-tw/p/web-application-vulnerability-owasp-top-10/)的基礎在於將使用者輸入無害化（跳脫），使其不被當作HTML來解析。特別是將 `<`, `>`, `&`, `"`, `'` 這五個特殊字元轉換為HTML實體。
+防禦[XSS](https://kenji.blog/zh-tw/p/web-application-vulnerability-owasp-top-10/)時，應依照輸出脈絡編碼使用者可控制的資料。將文字插入HTML本文時，把 `<`、`>`、`&`、`"` 與 `'` 轉換為HTML實體，使其不會被解析成標記。
 
 ```javascript
 function escapeHTML(str) {
@@ -208,7 +208,7 @@ $ T_{normal} = 2L + S $
 未快取的CORS請求（有預檢請求）：
 $ T_{cors\_uncached} = 4L + S_{options} + S_{actual} $
 
-快取後的CORS請求所需時間將會大幅縮短，幾乎等同於一般存取。
+預檢結果已快取時，簡化的請求耗時估算如下：
 
 $$
 \begin{aligned}
