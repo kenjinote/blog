@@ -1,6 +1,5 @@
 ---
 title: "Principes de base et tendances de la sécurité Web : De XSS et CSRF à CORS et CSP"
-date: "2026-09-24T19:44:38+09:00"
 description: "Mesures de sécurité pour protéger les applications Web contre les menaces. De XSS et CSRF classiques aux technologies modernes essentielles comme CORS, CSP et SameSite Cookie, expliquées en détail."
 slug: "web-security-basics-cors-csp"
 date: 2026-09-20T17:10:00+09:00
@@ -29,18 +28,18 @@ Dans l'histoire des applications Web, les vulnérabilités liées aux **injectio
 
 ## 1.1 Cross-Site Scripting (XSS)
 
-Le Cross-Site Scripting (XSS) est une méthode d'attaque où un attaquant injecte un script malveillant dans un site Web vulnérable et l'exécute sur le navigateur de l'utilisateur qui le consulte. Cela peut causer des dommages considérables, tels que le vol de jetons de session, l'usurpation des actions de l'utilisateur ou même la distribution de logiciels malveillants.
+Une vulnérabilité XSS permet à une entrée non fiable d'exécuter du code dans le navigateur avec les droits du site. Ce code peut lire les données accessibles à la page ou agir au nom de l'utilisateur. Il ne peut pas lire directement la valeur d'un cookie HttpOnly, mais peut envoyer des requêtes authentifiées.
 
 ### 1.1.1 Types de XSS
 
 Le XSS est principalement classé en trois catégories :
 
 1.  **Reflected XSS (XSS réfléchi)**
-    En incitant l'utilisateur à cliquer sur un lien malveillant préparé par l'attaquant, le script inclus dans la requête est « réfléchi » tel quel dans la réponse du serveur et exécuté sur le navigateur.
+    L'attaquant incite l'utilisateur à ouvrir un lien contenant une entrée. L'application reflète cette entrée dans du HTML sans encodage adapté au contexte, ce qui permet l'exécution de code dans le navigateur.
 2.  **Stored XSS (XSS stocké)**
-    Dans les fonctionnalités où les données saisies par l'utilisateur sont sauvegardées dans la base de données, comme les forums ou les sections de commentaires, l'attaquant publie un script malveillant. Celui-ci est alors exécuté pour tous les utilisateurs qui visitent cette page. L'ampleur des dégâts a tendance à être très importante.
+    Une entrée utilisateur est enregistrée puis rendue sous forme de HTML non sûr ; du code peut alors s'exécuter dans le navigateur des visiteurs. La portée dépend de la fonctionnalité et de la méthode de sortie.
 3.  **DOM-based XSS**
-    C'est une vulnérabilité qui se produit sans passer par le traitement côté serveur, lorsque le JavaScript côté client traite de manière non sécurisée des URL ou des valeurs d'entrée et les écrit dans le DOM.
+    Elle apparaît lorsque le JavaScript côté client transmet une entrée, telle qu'une URL, à une destination DOM dangereuse sans traitement sûr. Une réponse du serveur n'est pas toujours nécessaire.
 
 ### 1.1.2 [Flux](https://kenji.blog/fr/p/state-management-history-redux-context-recoil-zustand/) d'attaque XSS (Exemple de Stored XSS)
 
@@ -58,7 +57,7 @@ sequenceDiagram
     Victim->>Server: "Demande la page de la liste des commentaires"
     Server-->>Victim: "Répond avec du HTML contenant le script malveillant"
     Note over Victim: "Le navigateur exécute le script"
-    Victim->>Attacker: "Envoie le Cookie de session (vol)"
+    Note over Victim: "Le code ne peut pas forcément lire directement un cookie HttpOnly<br>mais peut envoyer des requêtes authentifiées"
 ```
 
 ### 1.1.3 Exemples de code spécifiques et mesures de défense contre [XSS](https://kenji.blog/fr/p/web-application-vulnerability-owasp-top-10/)
@@ -73,7 +72,7 @@ app.get('/search', (req, res) => {
 });
 ```
 
-Si un attaquant accède à l'URL `?q=<script>alert('XSS')</script>`, le script sera exécuté.
+La simple transmission de cette valeur ne l'exécute pas. Il y a une vulnérabilité XSS si l'application insère la valeur de l'utilisateur dans le HTML sans encodage adapté au contexte de sortie.
 
 **Mesure de défense : Échappement**
 
@@ -99,13 +98,13 @@ app.get('/search', (req, res) => {
 });
 ```
 
-De nos jours, les frameworks front-end modernes comme React et Vue.js effectuent l'échappement par défaut, de sorte qu'une certaine protection contre le [XSS](https://kenji.blog/fr/p/web-application-vulnerability-owasp-top-10/) est appliquée même sans que le développeur en soit conscient. Cependant, il faut toujours être prudent lors de l'utilisation de `dangerouslySetInnerHTML` (React) ou `v-html` (Vue.js).
+Cet exemple ne concerne que l'affichage de texte dans le corps HTML ; les attributs, JavaScript, CSS et URL exigent un traitement adapté à leur contexte. React et Vue.js encodent les sorties ordinaires des modèles, mais cela ne sécurise pas automatiquement `dangerouslySetInnerHTML`, `v-html`, les opérations DOM dangereuses ni les dépendances vulnérables. L'échappement diffère aussi de la validation des entrées et de l'assainissement HTML.
 
 ---
 
 ## 1.2 Cross-Site Request Forgery ([CSRF](https://kenji.blog/fr/p/web-application-vulnerability-owasp-top-10/))
 
-Le Cross-Site Request Forgery (CSRF) est une attaque dans laquelle un utilisateur est forcé d'envoyer des requêtes non désirées (transferts d'argent, changements de mot de passe, désinscriptions, etc.) à un site Web authentifié via un site piège préparé par l'attaquant.
+Le Cross-Site Request Forgery (CSRF) exploite l'envoi automatique d'identifiants comme les cookies pour inciter le navigateur à envoyer une requête non désirée qui modifie l'état d'un site de confiance. La réussite dépend du mode d'authentification et de la conception de l'application.
 
 ### 1.2.1 [Flux](https://kenji.blog/fr/p/state-management-history-redux-context-recoil-zustand/) d'attaque CSRF
 
@@ -156,13 +155,13 @@ En configurant l'attribut **SameSite**, détaillé plus loin, sur les Cookies, v
 
 Le Web possède depuis longtemps un modèle de sécurité puissant appelé **Politique de même origine (Same-Origin Policy : SOP)**. La SOP limite un document ou un script chargé depuis une origine (une combinaison de schéma, hôte et port) à interagir avec des ressources provenant d'une autre origine. Cela empêche les sites malveillants de lire des données.
 
-Cependant, dans le Web moderne, il est courant que le front-end (ex : `https://frontend.example.com`) et l'API back-end (ex : `https://api.example.com`) aient des origines différentes. Sous la SOP, les requêtes Ajax du front-end vers l'API seraient bloquées.
+Cependant, il est courant que le front-end (par exemple `https://frontend.example.com`) et l'API back-end (par exemple `https://api.example.com`) aient des origines différentes. Selon la SOP, le script du front-end ne peut pas lire la réponse de l'API si celle-ci ne l'autorise pas. La requête elle-même peut néanmoins être envoyée.
 
 Le mécanisme qui permet d'assouplir cette restriction en toute sécurité et de partager des ressources entre des origines autorisées s'appelle **CORS (Cross-Origin Resource Sharing)**.
 
 ### 2.1.1 Le fonctionnement des requêtes Preflight (Preflight Request)
 
-Dans le mécanisme CORS, avant d'envoyer des requêtes qui pourraient affecter les données du serveur (ex : `POST`, `PUT`, `DELETE` ou des requêtes contenant des en-têtes personnalisés), le navigateur envoie automatiquement une **requête Preflight** pour vérifier si le serveur est prêt à accepter la requête réelle.
+Pour certaines requêtes inter-origines qui ne respectent pas les conditions de la liste d'autorisation, le navigateur envoie une **requête Preflight** avant la requête réelle. C'est le cas, par exemple, de `PUT`, `DELETE`, d'en-têtes non autorisés ou d'un type de contenu comme `application/json`. Un `POST` conforme aux conditions d'une requête simple, par exemple avec un type de contenu de formulaire, peut être envoyé sans Preflight. CORS ne doit donc pas être considéré comme une protection contre le CSRF.
 
 La requête Preflight utilise la méthode `OPTIONS` et inclut les en-têtes suivants :
 - `Origin` : L'origine de la requête
@@ -222,7 +221,7 @@ Ainsi, en mettant en cache le Preflight, la latence $2L$ et le temps de traiteme
 
 ## 2.2 Content Security Policy (CSP)
 
-La **Content Security Policy (CSP)** est un mécanisme de défense en profondeur puissant pour prévenir fondamentalement les attaques [XSS](https://kenji.blog/fr/p/web-application-vulnerability-owasp-top-10/) et les injections de données. Elle définit strictement sous forme de liste blanche côté serveur les origines des ressources (scripts, images, feuilles de style, etc.) qu'une page Web peut charger.
+La **Content Security Policy (CSP)** est une couche de défense supplémentaire qui limite les ressources que le navigateur peut charger ou exécuter. Elle peut réduire l'impact du XSS, mais ne remplace pas l'encodage de sortie adapté au contexte, les API DOM sûres ni l'assainissement HTML si nécessaire.
 
 ### 2.2.1 Syntaxe de base de la CSP
 
@@ -236,9 +235,9 @@ Content-Security-Policy: default-src 'self'; script-src 'self' https://trusted.c
 - `script-src 'self' https://trusted.cdn.com` : Autorise le chargement de JavaScript uniquement à partir de sa propre origine et du CDN spécifié.
 - `img-src *` : Les images peuvent être chargées de n'importe où.
 
-### 2.2.2 Éradication du [XSS](https://kenji.blog/fr/p/web-application-vulnerability-owasp-top-10/) par l'interdiction des scripts en ligne
+### 2.2.2 Réduire l'impact du [XSS](https://kenji.blog/fr/p/web-application-vulnerability-owasp-top-10/) en limitant les scripts en ligne
 
-La principale caractéristique de la CSP est l'interdiction par défaut de **l'exécution de scripts en ligne (`<script>...</script>`) et l'utilisation de `eval()`**. Grâce à cela, même si un attaquant injecte un script malveillant dans le HTML (Stored [XSS](https://kenji.blog/fr/p/web-application-vulnerability-owasp-top-10/) ou Reflected XSS), le navigateur bloquera l'exécution en tant que violation de la CSP.
+Avec `script-src` (ou `default-src` en remplacement), la CSP peut limiter les scripts en ligne et les gestionnaires d'événements dépourvus de nonce, de hash autorisé ou d'autorisation explicite. Elle ne garantit pas l'élimination du XSS : une mauvaise configuration ou un script autorisé compromis peut encore exécuter du code malveillant.
 
 ```mermaid
 flowchart TD
@@ -260,12 +259,12 @@ Le serveur génère une chaîne de caractères aléatoire unique (nonce) pour ch
 
 En-tête HTTP :
 ```http
-Content-Security-Policy: script-src 'nonce-r4nd0mStr1ng';
+Content-Security-Policy: script-src 'nonce-{fresh-random-value}';
 ```
 
 HTML :
 ```html
-<script nonce="r4nd0mStr1ng">
+<script nonce="{fresh-random-value}">
     console.log("Ce script sera exécuté");
 </script>
 <script>
@@ -279,17 +278,18 @@ La valeur de hachage (SHA-256, etc.) du contenu du script est calculée et spéc
 
 En-tête HTTP :
 ```http
-Content-Security-Policy: script-src 'sha256-B2yPHKaXnvFWtRChIbabYmUBFZdVfKKXHbWtWidDVF8=';
+Content-Security-Policy: script-src 'sha256-{base64-hash-of-exact-script-bytes}';
 ```
 
 ### 2.2.4 Fonction de rapport des violations CSP
 
-La CSP dispose d'une fonctionnalité permettant d'envoyer un rapport depuis le navigateur vers un point de terminaison spécifié lorsqu'une violation de la politique se produit. Cela permet aux administrateurs d'être informés des tentatives de [XSS](https://kenji.blog/fr/p/web-application-vulnerability-owasp-top-10/) inconnues ou des erreurs de configuration.
+Lorsqu'une violation de politique se produit, le navigateur peut envoyer un rapport au point de terminaison configuré. Ces rapports aident à repérer les violations et les erreurs de configuration possibles, mais ne prouvent pas à eux seuls une tentative de XSS.
 
 ```http
-Content-Security-Policy: default-src 'self'; report-uri /csp-violation-report-endpoint/
+Reporting-Endpoints: csp-endpoint="https://example.com/csp-reports"
+Content-Security-Policy: default-src 'self'; report-to csp-endpoint
 ```
-※Ces dernières années, `report-uri` a été déprécié et l'utilisation de l'en-tête `Report-To` plus puissant est recommandée.
+La directive `report-uri` est obsolète dans la spécification actuelle, mais peut être conservée pour la compatibilité. Pour une nouvelle configuration, déclarez la destination avec l'en-tête `Reporting-Endpoints` et sélectionnez son nom avec la directive CSP `report-to`. Ne présentez pas l'ancien en-tête `Report-To` comme recommandation actuelle.
 
 ---
 
@@ -302,13 +302,13 @@ Les Cookies sont essentiels à la gestion des sessions utilisateurs dans les app
 L'attribut SameSite peut être configuré avec les trois valeurs suivantes :
 
 1.  **Strict**
-    C'est la configuration la plus stricte. Le Cookie n'est envoyé que si la requête provient du même site (le domaine de premier niveau et celui immédiatement inférieur correspondent). Même lors d'une transition en cliquant sur un lien depuis un site externe, le Cookie ne sera pas envoyé. Cela offre un haut niveau de sécurité, mais peut nuire à l'ergonomie, par exemple en ne préservant pas l'état de connexion lors de l'accès depuis un lien externe.
+    Le cookie n'est généralement pas envoyé avec les requêtes intersites. « Site » ne signifie pas « origine » : l'évaluation tient compte du schéma et du domaine enregistrable. Cela peut affecter l'expérience après l'arrivée depuis un lien externe.
 
 2.  **Lax**
-    C'est la valeur par défaut actuelle des navigateurs. En principe, le Cookie n'est pas envoyé dans les requêtes intersites, mais il le sera uniquement dans le cas de navigations de premier niveau (transitions d'écran par des clics sur des liens) utilisant une méthode HTTP sécurisée (comme GET). C'est un paramètre qui équilibre la commodité et la sécurité.
+    Le cookie est généralement omis pour les sous-requêtes intersites et les méthodes non sûres, mais envoyé pour les navigations de premier niveau utilisant une méthode sûre comme GET. Le comportement en l'absence d'attribut varie selon le navigateur et certaines implémentations appliquent une exception temporaire ; configurez SameSite explicitement.
 
 3.  **None**
-    Tout comme le comportement traditionnel, il envoie toujours le Cookie même pour les requêtes intersites. Lors de l'utilisation de ce paramètre, il est obligatoire d'ajouter l'attribut `Secure` (le Cookie est envoyé uniquement en HTTPS).
+    Autorise l'envoi du cookie dans les contextes intersites. Les navigateurs actuels exigent `Secure` avec `SameSite=None`.
 
 ```http
 Set-Cookie: session_id=abc123xyz; SameSite=Strict; Secure; HttpOnly
@@ -320,13 +320,13 @@ Le tableau suivant montre le comportement du Cookie (lorsque `SameSite=Lax` est 
 
 | Opération de l'utilisateur (sur le site piège) | Méthode HTTP | Type de requête | Envoi du Cookie | Impact sur le [CSRF](https://kenji.blog/fr/p/web-application-vulnerability-owasp-top-10/) |
 | :--- | :--- | :--- | :--- | :--- |
-| Clic sur un lien (`<a>`) | GET | Navigation de premier niveau | **Envoyé** | Sécurisé car GET ne modifie pas l'état |
-| Soumission de formulaire (`<form>`) | GET | Navigation de premier niveau | **Envoyé** | Sécurisé car GET ne modifie pas l'état |
+| Clic sur un lien (`<a>`) | GET | Navigation de premier niveau | **Envoyé** | GET ne doit pas modifier l'état |
+| Soumission de formulaire (`<form>`) | GET | Navigation de premier niveau | **Envoyé** | GET ne doit pas modifier l'état |
 | Soumission de formulaire (`<form>`) | POST | Navigation de premier niveau | **Bloqué** | **Empêche l'attaque [CSRF](https://kenji.blog/fr/p/web-application-vulnerability-owasp-top-10/)** |
 | Communication asynchrone (fetch, XHR) | GET/POST | Sous-requête | **Bloqué** | **Empêche l'attaque CSRF** |
 | Chargement d'image (`<img>`) | GET | Sous-requête | **Bloqué** | Sécurisé |
 
-Ainsi, le simple fait de définir `SameSite=Lax` (ou qu'il fonctionne comme configuration par défaut du navigateur) désactive les attaques [CSRF](https://kenji.blog/fr/p/web-application-vulnerability-owasp-top-10/) classiques utilisant la méthode POST. Cependant, pour une défense totale, son utilisation conjointe avec les traditionnels jetons CSRF est recommandée.
+`SameSite=Lax` omet généralement le cookie dans les POST intersites, mais n'élimine pas le CSRF en général. N'utilisez pas GET pour modifier l'état ; appliquez des jetons CSRF ou les protections du framework et prenez aussi en compte les menaces provenant d'autres origines du même site. Le comportement par défaut en l'absence de SameSite dépend du navigateur.
 
 ---
 
@@ -351,12 +351,14 @@ Comme mentionné précédemment, il est essentiel pour le CORS de configurer une
 Dans cet article, nous avons expliqué les connaissances de base et les technologies récentes pour protéger les applications Web contre les menaces.
 
 *   **[XSS](https://kenji.blog/fr/p/web-application-vulnerability-owasp-top-10/) et [CSRF](https://kenji.blog/fr/p/web-application-vulnerability-owasp-top-10/)** : Bien qu'anciennes, ce sont des vulnérabilités qui causent encore des dommages fatals aujourd'hui. L'échappement approprié et la défense par jetons sont fondamentaux.
-*   **CORS** : Un mécanisme pour réaliser une communication inter-origines sécurisée dans les architectures Web modernes complexes.
-*   **CSP** : Une politique puissante pour bloquer les attaques par injection telles que le XSS au niveau du navigateur, en excluant les scripts en ligne, entre autres.
-*   **SameSite Cookie** : Un pare-feu standard du navigateur contre le CSRF. Son importance grandit dans le mouvement vers l'abolition des Cookies tiers.
+*   **CORS** : Contrôle les réponses inter-origines que le navigateur peut partager ; ce n'est ni une autorisation ni un blocage des requêtes simples.
+*   **CSP** : Une défense en profondeur qui peut réduire l'impact du XSS ; elle doit compléter l'encodage de sortie selon le contexte, les API DOM sûres et l'assainissement si nécessaire.
+*   **SameSite Cookie** : Limite l'envoi de cookies intersites, mais reste une défense complémentaire et ne remplace pas les jetons CSRF ni la validation côté serveur.
 
-Le monde de la sécurité Web est un jeu permanent du chat et de la souris. Même si les fournisseurs de navigateurs offrent des mécanismes de défense puissants (CSP, SameSite), les attaquants inventent sans cesse de nouvelles techniques de contournement (DOM Clobbering, CSS Injection, etc.).
+La sécurité Web évolue continuellement. CSP et SameSite réduisent certains risques, mais ne garantissent pas à eux seuls la sécurité d'une application.
 
 Les développeurs doivent reconnaître qu'il n'y a pas de « remède miracle », et appliquer scrupuleusement une approche de **Défense en profondeur (Defense in Depth)** combinant la validation des entrées, l'échappement des sorties, la configuration adéquate des en-têtes HTTP (CSP, CORS, HSTS, etc.), et des évaluations de vulnérabilité continues.
 
 Continuons à suivre les dernières tendances pour construire des applications Web plus sûres et plus fiables.
+
+Références : [OWASP XSS Prevention](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html), [OWASP CSRF Prevention](https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html), [WHATWG Fetch Standard](https://fetch.spec.whatwg.org/), [W3C Content Security Policy Level 3](https://www.w3.org/TR/CSP3/), [MDN CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS) et [MDN Cookies](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies).

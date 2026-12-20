@@ -1,6 +1,5 @@
 ---
 title: "Dasar-Dasar Keamanan Web dan Tren Terbaru: Dari XSS, CSRF hingga CORS, CSP"
-date: "2026-09-24T19:44:38+09:00"
 description: "Langkah-langkah keamanan untuk melindungi aplikasi web dari ancaman. Membahas secara komprehensif mulai dari XSS dan CSRF klasik hingga teknologi esensial modern seperti CORS, CSP, dan Cookie SameSite."
 slug: "web-security-basics-cors-csp"
 date: 2026-09-20T17:10:00+09:00
@@ -29,18 +28,18 @@ Kerentanan yang telah ada sejak lama dalam sejarah aplikasi web dan masih sering
 
 ## 1.1 Cross-Site Scripting (XSS)
 
-Cross-Site Scripting (XSS) adalah metode serangan di mana penyerang menyuntikkan skrip berbahaya ke dalam situs web yang rentan dan mengeksekusinya di browser pengguna yang mengunjungi situs tersebut. Hal ini dapat menyebabkan kerusakan besar, seperti pencurian token sesi, pemalsuan operasi pengguna, dan bahkan distribusi malware.
+Kerentanan XSS memungkinkan input yang tidak tepercaya menjalankan kode di browser dengan hak situs tersebut. Kode dapat membaca data yang tersedia bagi halaman atau bertindak atas nama pengguna. Kode tidak dapat membaca langsung nilai cookie HttpOnly, tetapi dapat mengirim permintaan terautentikasi.
 
 ### 1.1.1 Jenis-Jenis XSS
 
 XSS secara umum diklasifikasikan menjadi tiga jenis berikut:
 
 1.  **Reflected XSS (XSS Terpantul)**
-    Metode di mana penyerang mengelabui pengguna agar mengklik tautan berbahaya, sehingga skrip yang ada dalam permintaan tersebut langsung "dipantulkan" kembali dari server sebagai respons dan dieksekusi di browser.
+    Penyerang mendorong pengguna membuka tautan berisi input. Aplikasi memantulkan input itu ke HTML tanpa encoding sesuai konteks, sehingga kode dapat berjalan di browser.
 2.  **Stored XSS (XSS Tersimpan)**
-    Dalam fitur di mana data yang dimasukkan pengguna disimpan dalam database, seperti papan buletin atau kolom komentar, penyerang mengirimkan skrip berbahaya yang kemudian dieksekusi oleh setiap pengguna yang mengunjungi halaman tersebut. Kerusakan biasanya berskala jauh lebih besar.
+    Input pengguna disimpan lalu ditampilkan sebagai HTML yang tidak aman; kode dapat berjalan di browser pengunjung. Jangkauannya bergantung pada fitur dan cara output dibuat.
 3.  **DOM-based XSS**
-    Kerentanan yang tidak melalui pemrosesan server, melainkan terjadi ketika JavaScript di sisi klien menuliskan URL atau nilai input ke DOM tanpa memprosesnya secara aman.
+    Terjadi ketika JavaScript sisi klien meneruskan input seperti URL ke tujuan DOM berbahaya tanpa pemrosesan aman. Respons server tidak selalu diperlukan.
 
 ### 1.1.2 Alur Serangan XSS (Contoh Stored XSS)
 
@@ -58,7 +57,7 @@ sequenceDiagram
     Victim->>Server: "Minta halaman daftar komentar"
     Server-->>Victim: "Respons HTML dengan skrip berbahaya"
     Note over Victim: "Browser mengeksekusi skrip"
-    Victim->>Attacker: "Kirim Cookie sesi (dicuri)"
+    Note over Victim: "Kode belum tentu dapat membaca Cookie HttpOnly langsung<br>tetapi dapat mengirim permintaan terautentikasi"
 ```
 
 ### 1.1.3 Contoh Kode dan Langkah Pencegahan [XSS](https://kenji.blog/id/p/web-application-vulnerability-owasp-top-10/)
@@ -73,7 +72,7 @@ app.get('/search', (req, res) => {
 });
 ```
 
-Jika penyerang mengakses dengan URL `?q=<script>alert('XSS')</script>`, skrip tersebut akan dieksekusi.
+Mengirim nilai ini saja tidak mengeksekusi skrip. Kerentanan XSS terjadi jika aplikasi memasukkan nilai pengguna ke HTML tanpa encoding yang sesuai dengan konteks output.
 
 **Pencegahan: Proses Escaping**
 
@@ -99,13 +98,13 @@ app.get('/search', (req, res) => {
 });
 ```
 
-Saat ini, framework frontend modern seperti React dan Vue.js secara default melakukan escape, sehingga pengembang mendapatkan tingkat pencegahan [XSS](https://kenji.blog/id/p/web-application-vulnerability-owasp-top-10/) tertentu tanpa perlu menyadarinya. Namun, tetap perlu berhati-hati saat menggunakan `dangerouslySetInnerHTML` (React) atau `v-html` (Vue.js).
+Contoh ini hanya berlaku untuk output teks di dalam body HTML; atribut, JavaScript, CSS, dan URL memerlukan penanganan yang sesuai konteks. React dan Vue.js meng-encode output template biasa, tetapi itu tidak otomatis mengamankan `dangerouslySetInnerHTML`, `v-html`, operasi DOM yang tidak aman, atau dependensi rentan. Escaping juga berbeda dari validasi input dan sanitasi HTML.
 
 ---
 
 ## 1.2 Cross-Site Request Forgery ([CSRF](https://kenji.blog/id/p/web-application-vulnerability-owasp-top-10/))
 
-Cross-Site Request Forgery (CSRF) adalah serangan di mana pengguna secara paksa mengirimkan permintaan yang tidak disengaja (seperti transfer uang, perubahan kata sandi, atau pembatalan akun) ke situs web terautentikasi melalui situs jebakan yang disiapkan oleh penyerang.
+Cross-Site Request Forgery (CSRF) memanfaatkan browser yang otomatis mengirim kredensial seperti cookie untuk memicu permintaan perubahan status yang tidak diinginkan ke situs tepercaya. Keberhasilan serangan bergantung pada metode autentikasi dan desain aplikasi.
 
 ### 1.2.1 Alur Serangan CSRF
 
@@ -156,13 +155,13 @@ Seiring dengan semakin kompleksnya aplikasi web dan semakin populernya SPA (Sing
 
 Sejak lama, web telah memiliki model keamanan yang kuat yaitu **Same-Origin Policy (SOP)** . SOP berarti, "membatasi dokumen atau skrip yang dimuat dari satu origin (kombinasi dari skema, host, dan port) untuk berinteraksi dengan sumber daya dari origin lain." Hal ini mencegah situs berbahaya membaca data.
 
-Namun, di web modern, sudah menjadi hal umum jika frontend (misalnya: `https://frontend.example.com` ) dan API backend (misalnya: `https://api.example.com` ) memiliki origin yang berbeda. Di bawah SOP, permintaan Ajax dari frontend ke API akan diblokir.
+Namun, di web modern frontend (misalnya `https://frontend.example.com`) dan API backend (misalnya `https://api.example.com`) sering memiliki origin berbeda. Menurut SOP, skrip frontend tidak dapat membaca respons API kecuali API mengizinkannya. Permintaannya sendiri masih dapat dikirim.
 
 Mekanisme untuk melonggarkan pembatasan ini secara aman dan memungkinkan berbagi sumber daya antara origin yang diizinkan adalah **CORS (Cross-Origin Resource Sharing)** .
 
 ### 2.1.1 Mekanisme Permintaan Preflight (Preflight Request)
 
-Dalam CORS, sebelum mengirim permintaan yang berpotensi memengaruhi data server (misalnya: `POST`, `PUT`, `DELETE` atau permintaan dengan header kustom), browser secara otomatis mengirimkan **permintaan preflight** untuk memeriksa apakah server siap menerima permintaan sebenarnya.
+Untuk beberapa permintaan lintas origin yang tidak memenuhi syarat daftar aman, browser mengirim **permintaan preflight** sebelum permintaan sebenarnya. Contohnya `PUT`, `DELETE`, header yang tidak termasuk daftar aman, atau tipe konten seperti `application/json`. `POST` yang memenuhi syarat permintaan sederhana, misalnya dengan tipe konten formulir, dapat dikirim tanpa preflight. Karena itu, CORS tidak boleh dianggap sebagai perlindungan CSRF.
 
 Permintaan preflight menggunakan metode `OPTIONS` dan menyertakan header berikut:
 - `Origin`: Origin dari peminta
@@ -222,7 +221,7 @@ Dengan menyimpan cache preflight dengan cara ini, latensi $2L$ dan waktu proses 
 
 ## 2.2 Content Security Policy (CSP)
 
-**Content Security Policy (CSP)** adalah mekanisme pertahanan berlapis yang kuat untuk mencegah [XSS](https://kenji.blog/id/p/web-application-vulnerability-owasp-top-10/) dan serangan injeksi data dari akar masalahnya. Mekanisme ini menentukan secara ketat sumber (origin) sumber daya yang dapat dimuat halaman web (skrip, gambar, stylesheet, dll.) sebagai whitelist dari sisi server.
+**Content Security Policy (CSP)** adalah lapisan pertahanan tambahan yang membatasi sumber daya yang dapat dimuat atau dijalankan browser. CSP dapat mengurangi dampak XSS, tetapi bukan pengganti encoding output sesuai konteks, API DOM yang aman, atau sanitasi HTML bila diperlukan.
 
 ### 2.2.1 Sintaks Dasar CSP
 
@@ -236,9 +235,9 @@ Content-Security-Policy: default-src 'self'; script-src 'self' https://trusted.c
 - `script-src 'self' https://trusted.cdn.com`: Mengizinkan skrip JavaScript dimuat hanya dari origin sendiri dan CDN yang ditentukan.
 - `img-src *`: Gambar dapat dimuat dari mana saja.
 
-### 2.2.2 Pemberantasan [XSS](https://kenji.blog/id/p/web-application-vulnerability-owasp-top-10/) Melalui Pelarangan Skrip Inline
+### 2.2.2 Mengurangi dampak [XSS](https://kenji.blog/id/p/web-application-vulnerability-owasp-top-10/) dengan membatasi skrip inline
 
-Fitur utama dari CSP adalah bahwa secara default CSP **melarang eksekusi skrip inline ( `<script>...</script>` ) dan penggunaan `eval()`**. Dengan demikian, meskipun penyerang menyuntikkan skrip berbahaya ke dalam HTML (Stored [XSS](https://kenji.blog/id/p/web-application-vulnerability-owasp-top-10/) atau Reflected XSS), browser akan memblokir eksekusi tersebut sebagai pelanggaran CSP.
+Dengan `script-src` (atau `default-src` sebagai fallback), CSP dapat membatasi skrip inline dan event handler tanpa nonce, hash yang diizinkan, atau izin eksplisit. CSP tidak menjamin XSS hilang: konfigurasi yang keliru atau skrip tepercaya yang disusupi tetap dapat menjalankan kode berbahaya.
 
 ```mermaid
 flowchart TD
@@ -260,12 +259,12 @@ Server menghasilkan string acak dan unik (nonce) untuk setiap permintaan, kemudi
 
 Header HTTP:
 ```http
-Content-Security-Policy: script-src 'nonce-r4nd0mStr1ng';
+Content-Security-Policy: script-src 'nonce-{fresh-random-value}';
 ```
 
 HTML:
 ```html
-<script nonce="r4nd0mStr1ng">
+<script nonce="{fresh-random-value}">
     console.log("Skrip ini akan dieksekusi");
 </script>
 <script>
@@ -279,17 +278,18 @@ Hitung nilai hash dari konten skrip (misalnya SHA-256) dan tetapkan di header CS
 
 Header HTTP:
 ```http
-Content-Security-Policy: script-src 'sha256-B2yPHKaXnvFWtRChIbabYmUBFZdVfKKXHbWtWidDVF8=';
+Content-Security-Policy: script-src 'sha256-{base64-hash-of-exact-script-bytes}';
 ```
 
 ### 2.2.4 Fitur Laporan Pelanggaran CSP
 
-CSP memiliki fitur untuk membuat browser mengirimkan laporan ke titik akhir yang ditentukan ketika pelanggaran kebijakan terjadi. Hal ini memungkinkan administrator mendeteksi upaya [XSS](https://kenji.blog/id/p/web-application-vulnerability-owasp-top-10/) yang tidak diketahui atau kesalahan konfigurasi.
+Saat terjadi pelanggaran kebijakan, browser dapat mengirim laporan ke endpoint yang dikonfigurasi. Laporan ini membantu menemukan pelanggaran dan kemungkinan kesalahan konfigurasi, tetapi tidak dengan sendirinya membuktikan adanya upaya XSS.
 
 ```http
-Content-Security-Policy: default-src 'self'; report-uri /csp-violation-report-endpoint/
+Reporting-Endpoints: csp-endpoint="https://example.com/csp-reports"
+Content-Security-Policy: default-src 'self'; report-to csp-endpoint
 ```
-※Dalam beberapa tahun terakhir, `report-uri` sudah usang (deprecated), dan penggunaan header `Report-To` yang lebih kuat lebih direkomendasikan.
+Direktif `report-uri` sudah usang dalam spesifikasi saat ini, tetapi dapat dipertahankan demi kompatibilitas. Untuk konfigurasi baru, nyatakan tujuan dengan header `Reporting-Endpoints` dan pilih namanya melalui direktif CSP `report-to`. Jangan menyajikan header lama `Report-To` sebagai rekomendasi terkini.
 
 ---
 
@@ -302,13 +302,13 @@ Meskipun Cookie sangat penting untuk manajemen sesi pengguna dalam aplikasi web,
 Atribut SameSite memiliki tiga nilai pengaturan berikut:
 
 1.  **Strict**
-    Pengaturan paling ketat. Cookie dikirim hanya jika permintaan berasal dari situs yang sama (Domain tingkat atas (TLD) dan satu domain di bawahnya cocok). Meskipun pengguna mengeklik tautan dari situs eksternal dan dialihkan, Cookie tidak akan dikirim. Ini memberikan keamanan yang tinggi, tetapi dapat merugikan kenyamanan, seperti tidak mempertahankan status login ketika diakses dari tautan eksternal.
+    Cookie biasanya tidak dikirim pada permintaan lintas situs. “Situs” tidak sama dengan “origin”; penilaiannya mempertimbangkan skema dan domain yang dapat didaftarkan. Hal ini dapat memengaruhi pengalaman saat pengguna datang melalui tautan eksternal.
 
 2.  **Lax**
-    Nilai default di browser saat ini. Pada dasarnya, Cookie tidak dikirim pada permintaan lintas situs, tetapi dikirim hanya untuk navigasi tingkat atas (peralihan layar karena mengeklik tautan) dan menggunakan metode HTTP yang aman (seperti GET). Ini adalah pengaturan seimbang antara kenyamanan dan keamanan.
+    Cookie biasanya tidak dikirim pada subpermintaan lintas situs atau metode yang tidak aman, tetapi dikirim pada navigasi tingkat atas dengan metode aman seperti GET. Perilaku saat atribut dihilangkan berbeda antar browser; beberapa implementasi memiliki pengecualian sementara. Atur SameSite secara eksplisit.
 
 3.  **None**
-    Sama seperti perilaku lama, ini selalu mengirim Cookie meskipun pada permintaan lintas situs. Jika Anda menggunakan pengaturan ini, Anda harus menambahkan atribut `Secure` (mengirim Cookie hanya melalui HTTPS).
+    Mengizinkan pengiriman cookie dalam konteks lintas situs. Browser modern mensyaratkan `Secure` bersama `SameSite=None`.
 
 ```http
 Set-Cookie: session_id=abc123xyz; SameSite=Strict; Secure; HttpOnly
@@ -322,11 +322,11 @@ Tabel berikut menunjukkan perilaku Cookie (dengan pengaturan SameSite=Lax) ketik
 | :--- | :--- | :--- | :--- | :--- |
 | Klik Tautan (`<a>`) | GET | Navigasi Tingkat Atas | **Dikirim** | GET aman karena tidak mengubah keadaan |
 | Kirim Formulir (`<form>`) | GET | Navigasi Tingkat Atas | **Dikirim** | GET aman karena tidak mengubah keadaan |
-| Kirim Formulir (`<form>`) | POST | Navigasi Tingkat Atas | **Diblokir** | **Mencegah serangan [CSRF](https://kenji.blog/id/p/web-application-vulnerability-owasp-top-10/)** |
-| Komunikasi Asinkron (fetch, XHR) | GET/POST | Sub-permintaan | **Diblokir** | **Mencegah serangan CSRF** |
-| Pemuatan Gambar (`<img>`) | GET | Sub-permintaan | **Diblokir** | Aman |
+| Kirim Formulir (`<form>`) | POST | Navigasi tingkat atas | **Biasanya tidak dikirim** | Mengurangi risiko CSRF, tetapi bukan perlindungan lengkap |
+| Komunikasi asinkron (fetch, XHR) | GET/POST | Sub-permintaan lintas situs | **Biasanya tidak dikirim** | Pertimbangkan origin lain dalam situs yang sama secara terpisah |
+| Pemuatan gambar (`<img>`) | GET | Sub-permintaan lintas situs | **Biasanya tidak dikirim** | Jangan mengubah status dengan GET |
 
-Dengan mengatur `SameSite=Lax` (atau dibiarkan sebagai fungsi default browser), serangan [CSRF](https://kenji.blog/id/p/web-application-vulnerability-owasp-top-10/) klasik yang menggunakan metode POST akan ditangkal. Namun, untuk perlindungan penuh, masih disarankan penggunaannya dikombinasikan dengan token CSRF tradisional.
+`SameSite=Lax` biasanya tidak mengirim cookie pada POST lintas situs, tetapi tidak menghilangkan CSRF secara umum. Jangan mengubah status dengan GET; gunakan token CSRF atau perlindungan framework dan pertimbangkan ancaman dari origin lain yang masih berada dalam situs yang sama. Perilaku saat atribut dihilangkan bergantung pada browser.
 
 ---
 
@@ -352,11 +352,13 @@ Dalam artikel ini, kami telah menjelaskan mulai dari pengetahuan dasar hingga te
 
 *   **[XSS](https://kenji.blog/id/p/web-application-vulnerability-owasp-top-10/) dan [CSRF](https://kenji.blog/id/p/web-application-vulnerability-owasp-top-10/)**: Kerentanan klasik yang hingga saat ini masih menimbulkan kerusakan fatal. Pencegahan dasar meliputi penggunaan token dan escape yang tepat.
 *   **CORS**: Sebuah mekanisme untuk memungkinkan komunikasi lintas asal secara aman dalam arsitektur web modern yang semakin kompleks.
-*   **CSP**: Kebijakan kuat yang menahan serangan injeksi seperti XSS pada tingkat browser melalui penghapusan skrip inline dan metode lainnya.
-*   **Cookie SameSite**: Benteng perlindungan bawaan browser terhadap CSRF. Semakin penting seiring pergerakan menuju penghentian Cookie pihak ketiga.
+*   **CSP**: Lapisan pertahanan tambahan yang dapat mengurangi dampak XSS; gunakan bersama encoding output sesuai konteks dan API DOM yang aman.
+*   **Cookie SameSite**: Membatasi pengiriman cookie lintas situs, tetapi tidak menggantikan token CSRF atau pemeriksaan server.
 
 Dunia keamanan web adalah permainan kucing-kucingan yang konstan. Meskipun vendor browser menyediakan mekanisme pertahanan yang kuat (seperti CSP dan SameSite), penyerang akan menciptakan metode bypass yang baru (seperti DOM Clobbering atau CSS Injection).
 
 Pengembang harus menyadari bahwa "tidak ada solusi ajaib", dan penting untuk menerapkan pendekatan **Pertahanan Berlapis (Defense in Depth)** yang menggabungkan validasi nilai input, escaping saat output, pengaturan header HTTP yang sesuai (CSP, CORS, HSTS, dll.), dan diagnostik kerentanan berkelanjutan.
 
 Teruslah ikuti tren terbaru dan bangun aplikasi web yang lebih aman dan terpercaya.
+
+Referensi: [OWASP XSS Prevention](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html), [OWASP CSRF Prevention](https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html), [WHATWG Fetch Standard](https://fetch.spec.whatwg.org/), [W3C Content Security Policy Level 3](https://www.w3.org/TR/CSP3/), [MDN CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS), dan [MDN Cookies](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies).

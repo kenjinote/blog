@@ -1,6 +1,5 @@
 ---
 title: "Web安全性的基礎與最新動向：從XSS、CSRF到CORS、CSP"
-date: "2026-09-24T19:44:38+09:00"
 description: "保護Web應用程式免受威脅的安全對策。從經典的XSS與CSRF，到現代必備技術的CORS、CSP及SameSite Cookie，進行全面的解說。"
 slug: "web-security-basics-cors-csp"
 date: 2026-09-20T17:10:00+09:00
@@ -19,7 +18,7 @@ tags:
 # 前言
 Web應用程式持續演進，從單純的文件檢視器，蛻變為高度的業務系統與娛樂平台。伴隨而來的是，Web應用程式處理的資料變得越來越機密，也更容易成為網路攻擊的目標。
 
-本文將針對Web安全性的基礎，從[XSS](https://kenji.blog/zh-tw/p/web-application-vulnerability-owasp-top-10/)與[CSRF](https://kenji.blog/zh-tw/p/web-application-vulnerability-owasp-top-10/)等經典且至今仍具強大威脅的漏洞，到現代Web開發中不可或缺的CORS、CSP，以及SameSite Cookie等最新防禦機制，進行全面且詳細的解說。此外，我們也將透過具體的程式碼範例與Mermaid圖表，淺顯易懂地說明這些技術如何協同運作，以建構出堅固的Web應用程式。
+本文說明XSS與CSRF的機制及防護、CORS在瀏覽器中分享跨來源回應的用途、CSP對資源載入與執行的限制，以及SameSite Cookie的角色。這些機制目的不同：CORS不是授權機制，也不能取代CSRF防護。文中並說明各機制的適用範圍與限制。
 
 ---
 
@@ -29,18 +28,18 @@ Web應用程式持續演進，從單純的文件檢視器，蛻變為高度的�
 
 ## 1.1 跨站指令碼 (XSS)
 
-跨站指令碼（XSS）是一種攻擊手法，攻擊者將惡意的腳本注入到有漏洞的網站中，並讓瀏覽該網站的受害者在瀏覽器上執行該腳本。這可能導致工作階段權杖遭竊取、偽造使用者操作，甚至散佈惡意軟體等，帶來極大的損害。
+跨站指令碼（XSS）是一種攻擊手法，攻擊者將惡意的腳本注入到有漏洞的網站中，並讓瀏覽該網站的受害者在瀏覽器上執行該腳本。這可能讓攻擊者讀取頁面腳本可存取的資料、代替使用者執行操作，或散佈惡意軟體。若工作階段Cookie設有HttpOnly，腳本無法直接讀取其值，但仍可能借用使用者權限發出請求。
 
 ### 1.1.1 XSS的種類
 
 XSS主要可分為以下三種：
 
 1.  **反射型XSS (Reflected XSS)**
-    攻擊者誘使使用者點擊準備好的惡意連結，使請求中包含的腳本直接從伺服器作為回應「反射」回來，並在瀏覽器上執行的手法。
+    攻擊者誘使使用者提交輸入，而應用程式未將輸出到HTML的輸入適當編碼時，瀏覽器便可能執行程式碼。僅在請求中包含腳本並不足以構成反射型XSS。
 2.  **儲存型XSS (Stored XSS)**
-    在留言板或評論區等會將使用者輸入的資料儲存到資料庫的功能中，攻擊者發布惡意腳本，讓所有瀏覽該頁面的使用者都執行該腳本的手法。這類攻擊的受害規模通常非常大。
+    攻擊者把輸入提交到留言板或評論區等功能；如果該輸入之後被當成不安全HTML輸出，瀏覽者的瀏覽器便可能執行程式碼。影響範圍取決於受影響功能、瀏覽者與輸出方式。
 3.  **基於DOM的XSS (DOM-based XSS)**
-    不經過伺服器端的處理，而是因為用戶端的JavaScript在沒有安全處理URL或輸入值的情況下，直接將其寫入DOM所產生的漏洞。
+    用戶端JavaScript把URL等輸入未經安全處理就傳入危險的DOM操作介面時，便可能產生此漏洞；某些情況不需伺服器回應參與。
 
 ### 1.1.2 XSS的攻擊流程（以儲存型XSS為例）
 
@@ -58,7 +57,8 @@ sequenceDiagram
     Victim->>Server: "請求評論列表頁面"
     Server-->>Victim: "回傳包含惡意腳本的HTML"
     Note over Victim: "瀏覽器執行腳本"
-    Victim->>Attacker: "傳送工作階段Cookie（竊取）"
+    Note over Victim: "注入程式碼以該網站權限執行<br>不一定能直接讀取HttpOnly Cookie"
+    Victim->>Attacker: "可讀取的頁面資料或操作結果可能被傳送"
 ```
 
 ### 1.1.3 [XSS](https://kenji.blog/zh-tw/p/web-application-vulnerability-owasp-top-10/)的具體程式碼範例與防禦策略
@@ -73,7 +73,7 @@ app.get('/search', (req, res) => {
 });
 ```
 
-當攻擊者透過 `?q=<script>alert('XSS')</script>` 這樣的URL進行存取時，腳本就會被執行。
+僅送出這個值並不會執行腳本。只有應用程式未依輸出情境正確編碼，便將使用者輸入插入HTML時，才會形成XSS漏洞。
 
 **防禦策略：跳脫處理 (Escape)**
 
@@ -99,13 +99,13 @@ app.get('/search', (req, res) => {
 });
 ```
 
-現在，像React或Vue.js等現代前端框架預設就會進行跳脫處理，因此即使開發者沒有特別注意，也能獲得一定程度的[XSS](https://kenji.blog/zh-tw/p/web-application-vulnerability-owasp-top-10/)防護。然而，在使用 `dangerouslySetInnerHTML` （React）或 `v-html` （Vue.js）時，仍需要特別小心。
+此函式僅適用於像本例這樣將值作為HTML本文文字輸出的情況。HTML屬性、JavaScript、CSS與URL各需要符合脈絡的處理；輸入驗證與HTML淨化也不是同一操作。React與Vue.js會跳脫一般範本輸出，但不會自動解決 `dangerouslySetInnerHTML`、`v-html`、不安全DOM操作或有漏洞的相依套件。
 
 ---
 
 ## 1.2 跨站請求偽造 ([CSRF](https://kenji.blog/zh-tw/p/web-application-vulnerability-owasp-top-10/))
 
-跨站請求偽造（CSRF）是一種攻擊方式，攻擊者利用使用者已驗證的網站，讓使用者經由攻擊者準備的陷阱網站，強制傳送使用者無意願的請求（如匯款、更改密碼、退會等）。
+跨站請求偽造（CSRF）利用瀏覽器自動附加Cookie等憑證的行為，誘使瀏覽器向可信網站送出使用者未預期的狀態變更請求。攻擊能否成立取決於認證方式與應用程式設計。
 
 ### 1.2.1 CSRF的攻擊流程
 
@@ -123,7 +123,7 @@ sequenceDiagram
     BankServer-->>AttackerSite: "匯款完成 (誤認為合法請求)"
 ```
 
-基於瀏覽器的規格，對特定網域發送請求時，會自動傳送與該網域相關聯的Cookie。[CSRF](https://kenji.blog/zh-tw/p/web-application-vulnerability-owasp-top-10/)就是濫用了這個機制。
+在以Cookie驗證的系統中，瀏覽器可能會自動將目標網站的Cookie附加到請求。[CSRF](https://kenji.blog/zh-tw/p/web-application-vulnerability-owasp-top-10/)會利用這項行為。狀態變更操作應使用框架防護或難以預測的CSRF權杖，並在伺服器端驗證。
 
 ### 1.2.2 CSRF的防禦策略
 
@@ -156,13 +156,13 @@ sequenceDiagram
 
 Web自古以來就存在一個強大的安全模型，稱為 **同源政策 (Same-Origin Policy: SOP)** 。SOP的意思是「限制從某個來源（通訊協定、主機和通訊埠的組合）載入的文件或腳本，去存取其他來源的資源」。這可以防止惡意網站讀取資料。
 
-然而，在現代的Web開發中，前端（例如： `https://frontend.example.com` ）與後端API（例如： `https://api.example.com` ）來源不同的架構已經非常普遍。在SOP的限制下，從前端發往API的Ajax請求將會被阻擋。
+然而，現代Web常見前端（例如 `https://frontend.example.com`）與後端API（例如 `https://api.example.com`）使用不同來源。依SOP，除非API允許，否則前端程式無法讀取API回應；但請求本身仍可能送出。
 
-能夠安全地放寬此限制，並實現允許的來源之間進行資源共用的機制，就是 **CORS (Cross-Origin Resource Sharing)** 。
+**CORS（Cross-Origin Resource Sharing）**讓伺服器可允許指定來源的瀏覽器程式碼讀取回應。它不是伺服器端授權機制，也不會一律阻止簡單請求送出。
 
 ### 2.1.1 預檢請求 (Preflight Request) 的機制
 
-在CORS中，若要發送可能影響伺服器資料的請求（例如： `POST`, `PUT`, `DELETE` 或包含自訂標頭的請求），瀏覽器會自動在事前發送 **預檢請求** ，以確認伺服器是否已準備好接受實際的請求。
+對於不符合安全清單條件的部分跨來源請求，瀏覽器會在實際請求前先送出 **預檢請求**。例如PUT、DELETE、非安全清單中的標頭，或 `application/json` 等內容類型。符合簡單請求條件的POST（如表單內容類型）可能不觸發預檢。簡單請求可能直接送出，因此不可將CORS視為CSRF防護。
 
 預檢請求使用 `OPTIONS` 方法，並包含以下標頭：
 - `Origin`: 請求來源的網域
@@ -190,7 +190,7 @@ sequenceDiagram
 
 **透過快取預檢請求提升效能**
 
-預檢請求會造成通訊的額外負擔，並成為應用程式效能低下的原因。為了防止這種情況，使用 `Access-Control-Max-Age` 標頭讓瀏覽器快取預檢結果是非常重要的。
+預檢會增加通訊成本。`Access-Control-Max-Age` 可指定結果的快取時間，但瀏覽器各自設有上限，實際時間未必等於指定值。
 
 ```http
 Access-Control-Max-Age: 86400
@@ -222,7 +222,7 @@ $$
 
 ## 2.2 內容安全策略 (CSP)
 
-**內容安全策略 (Content Security Policy: CSP)** 是一種從根本上防禦[XSS](https://kenji.blog/zh-tw/p/web-application-vulnerability-owasp-top-10/)及資料注入攻擊的強大多層次防禦機制。它嚴格定義了伺服器端的白名單，以限制網頁可以載入的資源（腳本、圖片、樣式表等）來源。
+**內容安全策略 (Content Security Policy: CSP)**是限制瀏覽器可載入或執行哪些資源的多層防禦之一。CSP有時能減輕XSS的影響，但不能取代依輸出脈絡編碼、安全DOM API或HTML淨化。
 
 ### 2.2.1 CSP的基本語法
 
@@ -238,7 +238,7 @@ Content-Security-Policy: default-src 'self'; script-src 'self' https://trusted.c
 
 ### 2.2.2 藉由禁止內聯腳本來根絕[XSS](https://kenji.blog/zh-tw/p/web-application-vulnerability-owasp-top-10/)
 
-CSP最大的特徵是，預設會 **禁止內聯腳本 ( `<script>...</script>` ) 的執行以及 `eval()` 的使用** 。因此，即使攻擊者在HTML中注入了惡意腳本（如儲存型[XSS](https://kenji.blog/zh-tw/p/web-application-vulnerability-owasp-top-10/)或反射型XSS），瀏覽器也會因為違反CSP而阻擋其執行。
+設定 `script-src`（或在未設定時由 `default-src` 作為後備）後，CSP可限制沒有獲准nonce、hash或明確許可的內嵌腳本與事件處理器。範例政策中的 `script-src 'self' ...` 不允許內嵌執行。但CSP無法一律排除設定錯誤或已獲准腳本遭入侵的攻擊，也不能保證根除XSS。
 
 ```mermaid
 flowchart TD
@@ -260,12 +260,12 @@ flowchart TD
 
 HTTP標頭:
 ```http
-Content-Security-Policy: script-src 'nonce-r4nd0mStr1ng';
+Content-Security-Policy: script-src 'nonce-{fresh-random-value}';
 ```
 
 HTML:
 ```html
-<script nonce="r4nd0mStr1ng">
+<script nonce="{fresh-random-value}">
     console.log("此腳本將會被執行");
 </script>
 <script>
@@ -279,36 +279,37 @@ HTML:
 
 HTTP標頭:
 ```http
-Content-Security-Policy: script-src 'sha256-B2yPHKaXnvFWtRChIbabYmUBFZdVfKKXHbWtWidDVF8=';
+Content-Security-Policy: script-src 'sha256-{base64-hash-of-exact-script-bytes}';
 ```
 
 ### 2.2.4 CSP違規的報告功能
 
-CSP提供了一種功能，當發生違反策略的情況時，可以讓瀏覽器將報告發送到指定的端點。如此一來，管理員就能察覺未知的[XSS](https://kenji.blog/zh-tw/p/web-application-vulnerability-owasp-top-10/)嘗試或設定錯誤。
+發生政策違規時，瀏覽器可以向設定的端點發送報告。這有助於發現違規和可能的設定錯誤，但報告本身不能證明發生了XSS攻擊嘗試。
 
 ```http
-Content-Security-Policy: default-src 'self'; report-uri /csp-violation-report-endpoint/
+Reporting-Endpoints: csp-endpoint="https://example.com/csp-reports"
+Content-Security-Policy: default-src 'self'; report-to csp-endpoint
 ```
-※近年來 `report-uri` 已被棄用，建議使用更為強大的 `Report-To` 標頭。
+目前規範已棄用 `report-uri`，但為了相容性仍可能保留。新設定使用 `Reporting-Endpoints` 標頭宣告回報端點，再由CSP的 `report-to` 指令指定端點名稱。不要將舊版 `Report-To` 標頭視為新設定的建議方案。
 
 ---
 
 ## 2.3 藉由 SameSite Cookie 防禦[CSRF](https://kenji.blog/zh-tw/p/web-application-vulnerability-owasp-top-10/)
 
-Cookie在Web應用程式中對於使用者的工作階段管理是不可或缺的，但跨網站請求時會自動傳送的規格，卻成為了CSRF的溫床。解決這個問題的就是Cookie的 **SameSite屬性** 。
+在以Cookie驗證的系統中，Cookie自動附加至跨網站請求是CSRF成因之一。Cookie的 **SameSite屬性**可限制部分跨網站傳送，但不能取代CSRF權杖等防護。
 
 ### 2.3.1 SameSite屬性的三種模式
 
 SameSite屬性可以設定為以下三種值：
 
 1.  **Strict**
-    最嚴格的設定。只有當請求來自同一個網站（頂層網域和下一層網域一致）時，才會傳送Cookie。即使是點擊外部網站的連結跳轉過來，也不會傳送Cookie。雖然擁有極高的安全性，但可能會損害便利性，例如從外部連結存取時無法繼承登入狀態。
+    跨網站請求不會帶上Cookie。這裡的「網站」不同於「來源」，判定依據包含scheme與可註冊網域，因此同一網站的另一個來源發出請求時仍可能帶上Cookie。使用者從外部連結進入時，也可能無法延續登入狀態。
 
 2.  **Lax**
-    這是目前瀏覽器的預設值。基本上在跨網站請求時不會傳送Cookie，但唯獨在頂層導覽（點擊連結導致畫面跳轉），且使用安全的HTTP方法（如GET）時，才會傳送Cookie。這是在便利性與安全性之間取得平衡的設定。
+    跨網站子請求與不安全方法通常不會帶上Cookie；使用安全方法的頂層導覽（如點擊連結）則會帶上。瀏覽器對未明確設定SameSite的Cookie處理方式不同，部分實作還有短時間例外。請明確設定SameSite。
 
 3.  **None**
-    與傳統的行為相同，即使是跨網站請求也始終會傳送Cookie。如果要使用此設定，必須同時加上 `Secure` 屬性（僅在HTTPS下傳送Cookie）。
+    此設定允許Cookie出現在跨網站情境中。現行瀏覽器要求同時設定 `Secure` 屬性。
 
 ```http
 Set-Cookie: session_id=abc123xyz; SameSite=Strict; Secure; HttpOnly
@@ -316,17 +317,17 @@ Set-Cookie: session_id=abc123xyz; SameSite=Strict; Secure; HttpOnly
 
 ### 2.3.2 SameSite = Lax 的保護機制
 
-下表顯示了從不同網域的網站（陷阱網站）向銀行網站傳送請求時，Cookie的行為（設定為SameSite=Lax時）。
+下表列出明確設定 `SameSite=Lax` 時，來自不同網站的請求通常適用的行為。瀏覽器實作以及來自同一網站其他來源的請求可能不同。
 
 | 使用者的操作（在陷阱網站上） | HTTP方法 | 請求類型 | Cookie的傳送 | 對[CSRF](https://kenji.blog/zh-tw/p/web-application-vulnerability-owasp-top-10/)的影響 |
 | :--- | :--- | :--- | :--- | :--- |
-| 點擊連結 (`<a>`) | GET | 頂層導覽 | **傳送** | GET不會改變狀態，因此安全 |
-| 傳送表單 (`<form>`) | GET | 頂層導覽 | **傳送** | GET不會改變狀態，因此安全 |
-| 傳送表單 (`<form>`) | POST | 頂層導覽 | **阻擋** | **防止[CSRF](https://kenji.blog/zh-tw/p/web-application-vulnerability-owasp-top-10/)攻擊** |
-| 非同步通訊 (fetch, XHR) | GET/POST | 子請求 | **阻擋** | **防止CSRF攻擊** |
-| 載入圖片 (`<img>`) | GET | 子請求 | **阻擋** | 安全 |
+| 點擊連結 (`<a>`) | GET | 頂層導覽 | **傳送** | 不要設計會改變狀態的GET請求 |
+| 傳送表單 (`<form>`) | GET | 頂層導覽 | **傳送** | 不要設計會改變狀態的GET請求 |
+| 傳送表單 (`<form>`) | POST | 頂層導覽 | **通常不傳送** | 可降低CSRF風險，但不是完整防護 |
+| 非同步通訊（fetch、XHR） | GET/POST | 跨網站子請求 | **通常不傳送** | 仍須考慮來自同一網站其他來源的請求 |
+| 載入圖片 (`<img>`) | GET | 跨網站子請求 | **通常不傳送** | 不要以GET執行狀態變更 |
 
-如上所示，只要設定了 `SameSite=Lax` （或發揮其作為瀏覽器預設值的作用），使用POST方法的傳統[CSRF](https://kenji.blog/zh-tw/p/web-application-vulnerability-owasp-top-10/)攻擊就會失效。然而，為了達到完整的防禦，建議仍要與傳統的CSRF權杖搭配使用。
+`SameSite=Lax`可抑制部分跨網站POST請求，但不能使所有CSRF攻擊失效。不要以GET改變狀態；應使用CSRF權杖或框架防護，並考慮不可信子網域發出的同網站請求。
 
 ---
 
@@ -352,11 +353,11 @@ Set-Cookie: session_id=abc123xyz; SameSite=Strict; Secure; HttpOnly
 
 *   **[XSS](https://kenji.blog/zh-tw/p/web-application-vulnerability-owasp-top-10/)與[CSRF](https://kenji.blog/zh-tw/p/web-application-vulnerability-owasp-top-10/)**: 雖然古老，但至今仍會帶來致命損害的漏洞。適當的跳脫處理與權杖防禦是基礎。
 *   **CORS**: 在日益複雜的現代Web架構中，實現安全跨來源通訊的機制。
-*   **CSP**: 透過排除內聯腳本等方式，在瀏覽器層級封殺XSS等注入攻擊的強大策略。
-*   **SameSite Cookie**: 對抗CSRF的瀏覽器標準防禦壁壘。在廢除第三方Cookie的趨勢中，其重要性正與日俱增。
+*   **CSP**：可降低XSS影響的多層防禦，應與依脈絡編碼輸出及安全DOM API併用。
+*   **SameSite Cookie**：限制跨網站Cookie傳送的輔助措施，不能取代CSRF權杖或伺服器端檢查。
 
 Web安全性的世界是一場永無止盡的貓鼠遊戲。即使瀏覽器廠商提供了強大的防禦機制（CSP或SameSite），攻擊者也會想出新的繞過手法（如DOM Clobbering或CSS Injection等）。
 
 開發者必須認知到「銀彈」並不存在，並徹底貫徹結合輸入值驗證（Validation）、輸出時跳脫、正確的HTTP標頭設定（CSP、CORS、HSTS等），以及持續進行弱點掃描的 **多層次防禦 (Defense in Depth)** 策略。
 
-持續關注最新動向，建構出更安全、更值得信賴的Web應用程式吧。
+請持續核對最新規範與瀏覽器實作，並結合安全輸出處理、CSRF防護、CSP與存取控制。參考：[OWASP XSS Prevention](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html)、[OWASP CSRF Prevention](https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html)、[WHATWG Fetch Standard](https://fetch.spec.whatwg.org/)、[W3C Content Security Policy Level 3](https://www.w3.org/TR/CSP3/)、[MDN CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS)與[MDN Cookies](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies)。
