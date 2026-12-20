@@ -246,7 +246,7 @@ flowchart TD
     A["Benutzer greift auf die Seite zu"] --> B["Server antwortet mit CSP-Header"]
     B --> C{"Gibt es ein Inline-<br>Skript im HTML?"}
     C -- "Ja" --> D{"Ist es durch CSP<br>(nonce/hash) erlaubt?"}
-    D -- "Nein" --> E["Browser blockiert die Ausführung des Skripts<br>(Verhindert XSS-Angriff)"]
+    D -- "Nein" --> E["Browser blockiert diese Ausführung<br>(kann die XSS-Auswirkungen verringern)"]
     D -- "Ja" --> F["Skript ausführen"]
     C -- "Nein" --> G["Weiter zur Überprüfung externer Skripte"]
 ```
@@ -257,7 +257,7 @@ Wenn die Verwendung von Inline-Skripten unumgänglich ist (z. B. Google Analytic
 
 **1. Verwendung von Nonces**
 
-Der Server generiert bei jeder Anfrage eine eindeutige, zufällige Zeichenfolge (Nonce) und gibt sie im CSP-Header sowie im Attribut des `<script>`-Tags an. Die Ausführung wird nur erlaubt, wenn beide übereinstimmen.
+Der Server erzeugt für jede Richtlinienantwort einen frischen, kryptografisch sicheren und schwer vorhersagbaren Nonce-Wert. Er wird im CSP-Header und im Attribut des freizugebenden `<script>`-Tags angegeben. Wiederverwendete oder vorhersagbare Werte sind keine sicheren Nonces.
 
 HTTP-Header:
 ```http
@@ -276,7 +276,7 @@ HTML:
 
 **2. Verwendung von Hashes**
 
-Der Hash-Wert (z.B. SHA-256) des Skriptinhalts wird berechnet und im CSP-Header angegeben.
+Der Hash-Wert (z. B. SHA-256) wird aus den exakten Bytes des Skriptinhalts berechnet und im CSP-Header angegeben. Der gezeigte Wert ist ein Platzhalter für das Format und kein direkt verwendbarer Hash.
 
 HTTP-Header:
 ```http

@@ -257,7 +257,7 @@ Jika skrip inline benar-benar harus digunakan (misalnya: tag Google Analytics), 
 
 **1. Penggunaan Nonce**
 
-Server menghasilkan string acak dan unik (nonce) untuk setiap permintaan, kemudian menambahkannya ke header CSP dan atribut tag `<script>`. Eksekusi hanya diizinkan jika keduanya cocok.
+Untuk setiap respons dengan kebijakan CSP, server membuat nonce baru yang tidak dapat diprediksi menggunakan generator acak yang aman secara kriptografis. Nonce dicantumkan pada header CSP dan atribut setiap elemen `<script>` yang diizinkan. Nilai yang digunakan ulang atau dapat diprediksi bukan nonce yang aman.
 
 Header HTTP:
 ```http
@@ -276,7 +276,7 @@ HTML:
 
 **2. Penggunaan Hash**
 
-Hitung nilai hash dari konten skrip (misalnya SHA-256) dan tetapkan di header CSP.
+Hitung hash (misalnya SHA-256) dari byte persis konten skrip dan cantumkan pada header CSP. Nilai yang ditampilkan adalah placeholder format, bukan hash yang dapat langsung digunakan.
 
 Header HTTP:
 ```http

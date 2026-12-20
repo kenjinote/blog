@@ -257,7 +257,7 @@ Se o uso de scripts inline for absolutamente necessário (ex: tag do Google Anal
 
 **1. Uso de Nonce**
 
-O servidor gera uma string aleatória exclusiva (nonce) para cada solicitação e a especifica no cabeçalho CSP e no atributo da tag `<script>`. A execução só é permitida se ambos corresponderem.
+Para cada resposta com uma política CSP, o servidor gera um nonce novo, imprevisível e criptograficamente seguro. Ele é incluído no cabeçalho CSP e no atributo de cada elemento `<script>` permitido. Valores reutilizados ou previsíveis não são nonces seguros.
 
 Cabeçalho HTTP:
 ```http
@@ -276,7 +276,7 @@ HTML:
 
 **2. Uso de Hash**
 
-O valor de hash (SHA-256, etc.) do conteúdo do script é calculado e especificado no cabeçalho CSP.
+O hash (por exemplo, SHA-256) é calculado a partir dos bytes exatos do conteúdo do script e incluído no cabeçalho CSP. O valor mostrado é um marcador de formato, não um hash utilizável diretamente.
 
 Cabeçalho HTTP:
 ```http

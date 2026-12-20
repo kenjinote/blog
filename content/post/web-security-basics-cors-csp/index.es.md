@@ -257,7 +257,7 @@ En los casos en que deba usar scripts en línea a toda costa (por ejemplo, las e
 
 **1. Uso de Nonce (Número Usado Una Vez)**
 
-El servidor genera una cadena aleatoria y única (nonce) para cada solicitud y la especifica en el encabezado CSP y en el atributo de la etiqueta `<script>`. Solo se permitirá la ejecución si ambos coinciden.
+Para cada respuesta con una política CSP, el servidor genera un nonce nuevo, impredecible y criptográficamente seguro mediante un generador seguro. Lo incluye en el encabezado CSP y en el atributo de cada elemento `<script>` autorizado. Los valores reutilizados o predecibles no son nonces seguros.
 
 Encabezado HTTP:
 ```http
@@ -276,7 +276,7 @@ HTML:
 
 **2. Uso de Hash**
 
-Calcula el valor hash (SHA-256, etc.) del contenido del script y lo especifica en el encabezado CSP.
+Calcula el hash (por ejemplo, SHA-256) a partir de los bytes exactos del contenido del script y especifícalo en el encabezado CSP. El valor mostrado es un marcador de formato, no un hash utilizable.
 
 Encabezado HTTP:
 ```http

@@ -257,7 +257,7 @@ S'il est absolument nécessaire d'utiliser des scripts en ligne (ex : tags Googl
 
 **1. Utilisation d'un Nonce (Nombre utilisé une seule fois)**
 
-Le serveur génère une chaîne de caractères aléatoire unique (nonce) pour chaque requête et la spécifie dans l'en-tête CSP et l'attribut de la balise `<script>`. L'exécution n'est autorisée que si les deux correspondent.
+Pour chaque réponse contenant une politique CSP, le serveur génère un nonce neuf, imprévisible et cryptographiquement sûr. Il l'indique dans l'en-tête CSP et dans l'attribut de chaque élément `<script>` autorisé. Les valeurs réutilisées ou prévisibles ne sont pas des nonces sûrs.
 
 En-tête HTTP :
 ```http
@@ -276,7 +276,7 @@ HTML :
 
 **2. Utilisation d'un Hash (Hachage)**
 
-La valeur de hachage (SHA-256, etc.) du contenu du script est calculée et spécifiée dans l'en-tête CSP.
+Le hash (par exemple SHA-256) est calculé à partir des octets exacts du contenu du script et indiqué dans l'en-tête CSP. La valeur affichée est un marqueur de format, pas un hash utilisable tel quel.
 
 En-tête HTTP :
 ```http
