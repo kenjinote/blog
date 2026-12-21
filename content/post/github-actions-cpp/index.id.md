@@ -480,7 +480,8 @@ jobs:
       uses: codecov/codecov-action@v7
       with:
         files: build/coverage.info
-        fail_ci_if_error: false```
+        fail_ci_if_error: false
+```
 
 ## 10. Menuju [CI/CD](https://kenji.blog/id/p/cicd-pipeline-github-actions-best-practices/) yang Lebih Lanjut (Analisis Statis dan Pemformatan)
 

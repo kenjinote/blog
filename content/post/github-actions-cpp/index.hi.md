@@ -480,7 +480,8 @@ jobs:
       uses: codecov/codecov-action@v7
       with:
         files: build/coverage.info
-        fail_ci_if_error: false```
+        fail_ci_if_error: false
+```
 
 ## 10. अधिक उन्नत [CI/CD](https://kenji.blog/hi/p/cicd-pipeline-github-actions-best-practices/) की ओर (स्थिर विश्लेषण और स्वरूपण)
 

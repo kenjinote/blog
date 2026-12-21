@@ -481,7 +481,8 @@ jobs:
       uses: codecov/codecov-action@v7
       with:
         files: build/coverage.info
-        fail_ci_if_error: false```
+        fail_ci_if_error: false
+```
 
 ## 10. 더 높은 수준의 [CI/CD](https://kenji.blog/ko/p/cicd-pipeline-github-actions-best-practices/)를 향하여 (정적 분석과 포맷팅)
 

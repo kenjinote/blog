@@ -6,7 +6,7 @@
   "status": "partial_review_scope_incomplete",
   "source": {
     "file": "post/github-actions-cpp/index.md",
-    "hash": "01f4fc9580abe9af4088b71776fd9cb3213ee8f368e9f0580cef0253af6947b9",
+    "hash": "d03eac1b1268a2d6954c440c0e0304e9733ea02f55ea6b423747195cf9d39292",
     "editions": 1
   },
   "structureAudit": {
@@ -16,66 +16,66 @@
     "translationFiles": 12,
     "finding": "All 12 existing translations have matching counts of 19 headings, 12 fenced blocks, and 3 display-math blocks; display equations match the Japanese source."
   },
-  "reviewedScope": "Corrected and compared the runner-CPU and Amdahl passages, action versions, release workflow and permissions, relevant metadata, and selected links in the Japanese source and all 12 translations. Rechecked the complete workflow YAML in Section 9 and compared the prose in Sections 10 and Conclusion across all 12 translations; the release job no longer requests actions:read for same-run artifact download.",
+  "reviewedScope": "Corrected and compared the runner-CPU and Amdahl passages, action versions, release workflow and permissions, relevant metadata, and selected links in the Japanese source and all 12 translations. Rechecked the complete workflow YAML in Section 9 and compared the prose in Sections 10 and Conclusion across all 12 translations; the release job no longer requests actions:read for same-run artifact download. Corrected the malformed closing Markdown fence after the Section 9 YAML block in all editions, restoring Sections 10 and Conclusion to normal prose rendering; parsed the corrected workflow YAML.",
   "translations": {
     "ar": {
       "file": "post/github-actions-cpp/index.ar.md",
-      "hash": "d955ea92b371daa581247da94d67cfcb5b78c3f194b0336b5c8c0c20f1424274",
+      "hash": "f138aa1ba4161a48871ed60f0a4fe569f7e91db9fbaa958b1263abed245e9849",
       "status": "partial_scope_reviewed"
     },
     "de": {
       "file": "post/github-actions-cpp/index.de.md",
-      "hash": "012b7621185a3e485420296693c53139d79e848450c0b487e7ffeb28f3ccd3df",
+      "hash": "54a93ac46bafcf8c96c69443df6c17ac674a101eacc0450edf98b84be661af3b",
       "status": "partial_scope_reviewed"
     },
     "en": {
       "file": "post/github-actions-cpp/index.en.md",
-      "hash": "38a5252d39cf0dc81371f8352f9d744083f3e71414b24c5320929295e7747d5f",
+      "hash": "e3c97220bceed825f5e698359b9a9480249bc38e205be68af1f7291b884fab83",
       "status": "partial_scope_reviewed"
     },
     "es": {
       "file": "post/github-actions-cpp/index.es.md",
-      "hash": "d62346eb282a21c4886e42c6970efe358472e8ebd9447daea7fb7dd5af061b27",
+      "hash": "2862925dc613a39bab58d89ee135bb387957c3e06f0a1d1fd322e411f00b26eb",
       "status": "partial_scope_reviewed"
     },
     "fr": {
       "file": "post/github-actions-cpp/index.fr.md",
-      "hash": "ffe4b6097bd1ca2852ae2291c1ae3295f5a1b92d15b94d569ef727278e7fe46a",
+      "hash": "c131116ededcef2bdcfee03adc5a82cbc982793aca5e8fc576e0316bd34db428",
       "status": "partial_scope_reviewed"
     },
     "hi": {
       "file": "post/github-actions-cpp/index.hi.md",
-      "hash": "153da1eac03b897196a7102e325ca9059d30e1333e4d594772a77d398a4eed1d",
+      "hash": "505b09af566680315fd357487a9a5775c28b47c30e9f42c1a8ed11bf18585c69",
       "status": "partial_scope_reviewed"
     },
     "id": {
       "file": "post/github-actions-cpp/index.id.md",
-      "hash": "0e9d6b88de1cb84a7faa226c9a61d9c80a25ef3d844c385c4e13a146eb93d879",
+      "hash": "0c449786e2fc31c09855f9417862fae9168a0d648a83c2b30b1afa1cfd6b875e",
       "status": "partial_scope_reviewed"
     },
     "ko": {
       "file": "post/github-actions-cpp/index.ko.md",
-      "hash": "89bed5eddb2b126def02b1f89f3965d13b31d15b3640c571215e3300e204df16",
+      "hash": "550175b92313b15143e69584ec19c9a12ba1ce726ea42284655fef54ccbb1741",
       "status": "partial_scope_reviewed"
     },
     "pt": {
       "file": "post/github-actions-cpp/index.pt.md",
-      "hash": "ca3c8cb8db01a726bfe2015b3d52ef2bbe5c5f3ac9095788d8e9e0b3b02ba7b4",
+      "hash": "ae5be7e68e347cf30062b410248819f934b0e040c7e73de1c64a10cb8f9c7658",
       "status": "partial_scope_reviewed"
     },
     "ru": {
       "file": "post/github-actions-cpp/index.ru.md",
-      "hash": "7da174be5878b21bf88cd704af08ae645a685d8301e6012328937e75ec868649",
+      "hash": "58d240e4d6eb3e011f3b1e1b8542c9adffea9e2bebebd66502fd437258df39e9",
       "status": "partial_scope_reviewed"
     },
     "zh-cn": {
       "file": "post/github-actions-cpp/index.zh-cn.md",
-      "hash": "b974c583b56205a20c62e1786024e4ad5ef65d0ab357a1d5f3c7cc6db70828b8",
+      "hash": "2c98e4d0a535ff1f55614c98992c15187480a1e382998a40be66f663be01985e",
       "status": "partial_scope_reviewed"
     },
     "zh-tw": {
       "file": "post/github-actions-cpp/index.zh-tw.md",
-      "hash": "8ecacef00e981ded7589fe08ad5cf0f5508192a381a4221c958f3d8862345985",
+      "hash": "7b4d40a25fa7dfaa0fb3a6eef3bd7accb16ec1f69b8cb558e4b228f2c6b4c5f5",
       "status": "partial_scope_reviewed"
     }
   },
@@ -87,7 +87,8 @@
     "Split release publishing into a tag-only job with contents:write, kept build jobs read-only, transferred uniquely named OS/compiler artifacts, and made package names unique.",
     "Removed two Arabic links that led generic CI/CMake terms to an unrelated Windows-path article.",
     "Added the promised Clang-Tidy job to the integrated workflow and made release publishing depend on both matrix build/test and static-analysis success.",
-    "Removed redundant actions:read from the release job in the Japanese source and all 12 translations. The official download-artifact README states a token is needed for a different repository or workflow run; this example downloads artifacts from its current run. contents:write remains scoped to the release job."
+    "Removed redundant actions:read from the release job in the Japanese source and all 12 translations. The official download-artifact README states a token is needed for a different repository or workflow run; this example downloads artifacts from its current run. contents:write remains scoped to the release job.",
+    "Fixed the Section 9 closing fence in all 13 editions. Before this fix, the closing backticks were attached to the final YAML line, so Markdown did not close the fenced block and following sections could render as code."
   ],
   "remainingWork": [
     "Full semantic and terminology comparison of all remaining article sections (Sections 1–8) in every locale.",

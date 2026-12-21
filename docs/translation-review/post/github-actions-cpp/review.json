@@ -3,8 +3,8 @@
   "reviews": {
     "post/github-actions-cpp/index.ar.md": {
       "source": "post/github-actions-cpp/index.md",
-      "sourceHash": "01f4fc9580abe9af4088b71776fd9cb3213ee8f368e9f0580cef0253af6947b9",
-      "translationHash": "d955ea92b371daa581247da94d67cfcb5b78c3f194b0336b5c8c0c20f1424274",
+      "sourceHash": "d03eac1b1268a2d6954c440c0e0304e9733ea02f55ea6b423747195cf9d39292",
+      "translationHash": "f138aa1ba4161a48871ed60f0a4fe569f7e91db9fbaa958b1263abed245e9849",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -23,14 +23,14 @@
         },
         "code": {
           "status": "checked",
-          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing."
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing. Also corrected the closing Markdown fence after the workflow so subsequent sections are not swallowed by the code block; the extracted YAML parses successfully."
         },
         "links": {
           "status": "checked",
           "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited. Verified the download-artifact same-run token requirement against its official README."
         }
       },
-      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete. Removed the unnecessary actions:read permission from the release job; its download-artifact step reads artifacts from the same workflow run, while contents:write stays limited to publishing.",
+      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete. Removed the unnecessary actions:read permission from the release job; its download-artifact step reads artifacts from the same workflow run, while contents:write stays limited to publishing. Fixed the Section 9 closing Markdown fence in the Japanese source and all translations so Sections 10 and Conclusion render as prose outside the YAML block.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "Only the identified technical passages, metadata correction, and noted Arabic links were reviewed; the remainder of the article is not certified.",
@@ -40,8 +40,8 @@
     },
     "post/github-actions-cpp/index.de.md": {
       "source": "post/github-actions-cpp/index.md",
-      "sourceHash": "01f4fc9580abe9af4088b71776fd9cb3213ee8f368e9f0580cef0253af6947b9",
-      "translationHash": "012b7621185a3e485420296693c53139d79e848450c0b487e7ffeb28f3ccd3df",
+      "sourceHash": "d03eac1b1268a2d6954c440c0e0304e9733ea02f55ea6b423747195cf9d39292",
+      "translationHash": "54a93ac46bafcf8c96c69443df6c17ac674a101eacc0450edf98b84be661af3b",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -60,14 +60,14 @@
         },
         "code": {
           "status": "checked",
-          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing."
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing. Also corrected the closing Markdown fence after the workflow so subsequent sections are not swallowed by the code block; the extracted YAML parses successfully."
         },
         "links": {
           "status": "checked",
           "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited. Verified the download-artifact same-run token requirement against its official README."
         }
       },
-      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete. Removed the unnecessary actions:read permission from the release job; its download-artifact step reads artifacts from the same workflow run, while contents:write stays limited to publishing.",
+      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete. Removed the unnecessary actions:read permission from the release job; its download-artifact step reads artifacts from the same workflow run, while contents:write stays limited to publishing. Fixed the Section 9 closing Markdown fence in the Japanese source and all translations so Sections 10 and Conclusion render as prose outside the YAML block.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "Only the identified technical passages, metadata correction, and noted Arabic links were reviewed; the remainder of the article is not certified.",
@@ -77,8 +77,8 @@
     },
     "post/github-actions-cpp/index.en.md": {
       "source": "post/github-actions-cpp/index.md",
-      "sourceHash": "01f4fc9580abe9af4088b71776fd9cb3213ee8f368e9f0580cef0253af6947b9",
-      "translationHash": "38a5252d39cf0dc81371f8352f9d744083f3e71414b24c5320929295e7747d5f",
+      "sourceHash": "d03eac1b1268a2d6954c440c0e0304e9733ea02f55ea6b423747195cf9d39292",
+      "translationHash": "e3c97220bceed825f5e698359b9a9480249bc38e205be68af1f7291b884fab83",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -97,14 +97,14 @@
         },
         "code": {
           "status": "checked",
-          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing."
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing. Also corrected the closing Markdown fence after the workflow so subsequent sections are not swallowed by the code block; the extracted YAML parses successfully."
         },
         "links": {
           "status": "checked",
           "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited. Verified the download-artifact same-run token requirement against its official README."
         }
       },
-      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete. Removed the unnecessary actions:read permission from the release job; its download-artifact step reads artifacts from the same workflow run, while contents:write stays limited to publishing.",
+      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete. Removed the unnecessary actions:read permission from the release job; its download-artifact step reads artifacts from the same workflow run, while contents:write stays limited to publishing. Fixed the Section 9 closing Markdown fence in the Japanese source and all translations so Sections 10 and Conclusion render as prose outside the YAML block.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "Only the identified technical passages, metadata correction, and noted Arabic links were reviewed; the remainder of the article is not certified.",
@@ -114,8 +114,8 @@
     },
     "post/github-actions-cpp/index.es.md": {
       "source": "post/github-actions-cpp/index.md",
-      "sourceHash": "01f4fc9580abe9af4088b71776fd9cb3213ee8f368e9f0580cef0253af6947b9",
-      "translationHash": "d62346eb282a21c4886e42c6970efe358472e8ebd9447daea7fb7dd5af061b27",
+      "sourceHash": "d03eac1b1268a2d6954c440c0e0304e9733ea02f55ea6b423747195cf9d39292",
+      "translationHash": "2862925dc613a39bab58d89ee135bb387957c3e06f0a1d1fd322e411f00b26eb",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -134,14 +134,14 @@
         },
         "code": {
           "status": "checked",
-          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing."
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing. Also corrected the closing Markdown fence after the workflow so subsequent sections are not swallowed by the code block; the extracted YAML parses successfully."
         },
         "links": {
           "status": "checked",
           "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited. Verified the download-artifact same-run token requirement against its official README."
         }
       },
-      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete. Removed the unnecessary actions:read permission from the release job; its download-artifact step reads artifacts from the same workflow run, while contents:write stays limited to publishing.",
+      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete. Removed the unnecessary actions:read permission from the release job; its download-artifact step reads artifacts from the same workflow run, while contents:write stays limited to publishing. Fixed the Section 9 closing Markdown fence in the Japanese source and all translations so Sections 10 and Conclusion render as prose outside the YAML block.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "Only the identified technical passages, metadata correction, and noted Arabic links were reviewed; the remainder of the article is not certified.",
@@ -151,8 +151,8 @@
     },
     "post/github-actions-cpp/index.fr.md": {
       "source": "post/github-actions-cpp/index.md",
-      "sourceHash": "01f4fc9580abe9af4088b71776fd9cb3213ee8f368e9f0580cef0253af6947b9",
-      "translationHash": "ffe4b6097bd1ca2852ae2291c1ae3295f5a1b92d15b94d569ef727278e7fe46a",
+      "sourceHash": "d03eac1b1268a2d6954c440c0e0304e9733ea02f55ea6b423747195cf9d39292",
+      "translationHash": "c131116ededcef2bdcfee03adc5a82cbc982793aca5e8fc576e0316bd34db428",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -171,14 +171,14 @@
         },
         "code": {
           "status": "checked",
-          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing."
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing. Also corrected the closing Markdown fence after the workflow so subsequent sections are not swallowed by the code block; the extracted YAML parses successfully."
         },
         "links": {
           "status": "checked",
           "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited. Verified the download-artifact same-run token requirement against its official README."
         }
       },
-      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete. Removed the unnecessary actions:read permission from the release job; its download-artifact step reads artifacts from the same workflow run, while contents:write stays limited to publishing.",
+      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete. Removed the unnecessary actions:read permission from the release job; its download-artifact step reads artifacts from the same workflow run, while contents:write stays limited to publishing. Fixed the Section 9 closing Markdown fence in the Japanese source and all translations so Sections 10 and Conclusion render as prose outside the YAML block.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "Only the identified technical passages, metadata correction, and noted Arabic links were reviewed; the remainder of the article is not certified.",
@@ -188,8 +188,8 @@
     },
     "post/github-actions-cpp/index.hi.md": {
       "source": "post/github-actions-cpp/index.md",
-      "sourceHash": "01f4fc9580abe9af4088b71776fd9cb3213ee8f368e9f0580cef0253af6947b9",
-      "translationHash": "153da1eac03b897196a7102e325ca9059d30e1333e4d594772a77d398a4eed1d",
+      "sourceHash": "d03eac1b1268a2d6954c440c0e0304e9733ea02f55ea6b423747195cf9d39292",
+      "translationHash": "505b09af566680315fd357487a9a5775c28b47c30e9f42c1a8ed11bf18585c69",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -208,14 +208,14 @@
         },
         "code": {
           "status": "checked",
-          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing."
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing. Also corrected the closing Markdown fence after the workflow so subsequent sections are not swallowed by the code block; the extracted YAML parses successfully."
         },
         "links": {
           "status": "checked",
           "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited. Verified the download-artifact same-run token requirement against its official README."
         }
       },
-      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete. Removed the unnecessary actions:read permission from the release job; its download-artifact step reads artifacts from the same workflow run, while contents:write stays limited to publishing.",
+      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete. Removed the unnecessary actions:read permission from the release job; its download-artifact step reads artifacts from the same workflow run, while contents:write stays limited to publishing. Fixed the Section 9 closing Markdown fence in the Japanese source and all translations so Sections 10 and Conclusion render as prose outside the YAML block.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "Only the identified technical passages, metadata correction, and noted Arabic links were reviewed; the remainder of the article is not certified.",
@@ -225,8 +225,8 @@
     },
     "post/github-actions-cpp/index.id.md": {
       "source": "post/github-actions-cpp/index.md",
-      "sourceHash": "01f4fc9580abe9af4088b71776fd9cb3213ee8f368e9f0580cef0253af6947b9",
-      "translationHash": "0e9d6b88de1cb84a7faa226c9a61d9c80a25ef3d844c385c4e13a146eb93d879",
+      "sourceHash": "d03eac1b1268a2d6954c440c0e0304e9733ea02f55ea6b423747195cf9d39292",
+      "translationHash": "0c449786e2fc31c09855f9417862fae9168a0d648a83c2b30b1afa1cfd6b875e",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -245,14 +245,14 @@
         },
         "code": {
           "status": "checked",
-          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing."
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing. Also corrected the closing Markdown fence after the workflow so subsequent sections are not swallowed by the code block; the extracted YAML parses successfully."
         },
         "links": {
           "status": "checked",
           "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited. Verified the download-artifact same-run token requirement against its official README."
         }
       },
-      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete. Removed the unnecessary actions:read permission from the release job; its download-artifact step reads artifacts from the same workflow run, while contents:write stays limited to publishing.",
+      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete. Removed the unnecessary actions:read permission from the release job; its download-artifact step reads artifacts from the same workflow run, while contents:write stays limited to publishing. Fixed the Section 9 closing Markdown fence in the Japanese source and all translations so Sections 10 and Conclusion render as prose outside the YAML block.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "Only the identified technical passages, metadata correction, and noted Arabic links were reviewed; the remainder of the article is not certified.",
@@ -262,8 +262,8 @@
     },
     "post/github-actions-cpp/index.ko.md": {
       "source": "post/github-actions-cpp/index.md",
-      "sourceHash": "01f4fc9580abe9af4088b71776fd9cb3213ee8f368e9f0580cef0253af6947b9",
-      "translationHash": "89bed5eddb2b126def02b1f89f3965d13b31d15b3640c571215e3300e204df16",
+      "sourceHash": "d03eac1b1268a2d6954c440c0e0304e9733ea02f55ea6b423747195cf9d39292",
+      "translationHash": "550175b92313b15143e69584ec19c9a12ba1ce726ea42284655fef54ccbb1741",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -282,14 +282,14 @@
         },
         "code": {
           "status": "checked",
-          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing."
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing. Also corrected the closing Markdown fence after the workflow so subsequent sections are not swallowed by the code block; the extracted YAML parses successfully."
         },
         "links": {
           "status": "checked",
           "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited. Verified the download-artifact same-run token requirement against its official README."
         }
       },
-      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete. Removed the unnecessary actions:read permission from the release job; its download-artifact step reads artifacts from the same workflow run, while contents:write stays limited to publishing.",
+      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete. Removed the unnecessary actions:read permission from the release job; its download-artifact step reads artifacts from the same workflow run, while contents:write stays limited to publishing. Fixed the Section 9 closing Markdown fence in the Japanese source and all translations so Sections 10 and Conclusion render as prose outside the YAML block.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "Only the identified technical passages, metadata correction, and noted Arabic links were reviewed; the remainder of the article is not certified.",
@@ -299,8 +299,8 @@
     },
     "post/github-actions-cpp/index.pt.md": {
       "source": "post/github-actions-cpp/index.md",
-      "sourceHash": "01f4fc9580abe9af4088b71776fd9cb3213ee8f368e9f0580cef0253af6947b9",
-      "translationHash": "ca3c8cb8db01a726bfe2015b3d52ef2bbe5c5f3ac9095788d8e9e0b3b02ba7b4",
+      "sourceHash": "d03eac1b1268a2d6954c440c0e0304e9733ea02f55ea6b423747195cf9d39292",
+      "translationHash": "ae5be7e68e347cf30062b410248819f934b0e040c7e73de1c64a10cb8f9c7658",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -319,14 +319,14 @@
         },
         "code": {
           "status": "checked",
-          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing."
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing. Also corrected the closing Markdown fence after the workflow so subsequent sections are not swallowed by the code block; the extracted YAML parses successfully."
         },
         "links": {
           "status": "checked",
           "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited. Verified the download-artifact same-run token requirement against its official README."
         }
       },
-      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete. Removed the unnecessary actions:read permission from the release job; its download-artifact step reads artifacts from the same workflow run, while contents:write stays limited to publishing.",
+      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete. Removed the unnecessary actions:read permission from the release job; its download-artifact step reads artifacts from the same workflow run, while contents:write stays limited to publishing. Fixed the Section 9 closing Markdown fence in the Japanese source and all translations so Sections 10 and Conclusion render as prose outside the YAML block.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "Only the identified technical passages, metadata correction, and noted Arabic links were reviewed; the remainder of the article is not certified.",
@@ -336,8 +336,8 @@
     },
     "post/github-actions-cpp/index.ru.md": {
       "source": "post/github-actions-cpp/index.md",
-      "sourceHash": "01f4fc9580abe9af4088b71776fd9cb3213ee8f368e9f0580cef0253af6947b9",
-      "translationHash": "7da174be5878b21bf88cd704af08ae645a685d8301e6012328937e75ec868649",
+      "sourceHash": "d03eac1b1268a2d6954c440c0e0304e9733ea02f55ea6b423747195cf9d39292",
+      "translationHash": "58d240e4d6eb3e011f3b1e1b8542c9adffea9e2bebebd66502fd437258df39e9",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -356,14 +356,14 @@
         },
         "code": {
           "status": "checked",
-          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing."
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing. Also corrected the closing Markdown fence after the workflow so subsequent sections are not swallowed by the code block; the extracted YAML parses successfully."
         },
         "links": {
           "status": "checked",
           "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited. Verified the download-artifact same-run token requirement against its official README."
         }
       },
-      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete. Removed the unnecessary actions:read permission from the release job; its download-artifact step reads artifacts from the same workflow run, while contents:write stays limited to publishing.",
+      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete. Removed the unnecessary actions:read permission from the release job; its download-artifact step reads artifacts from the same workflow run, while contents:write stays limited to publishing. Fixed the Section 9 closing Markdown fence in the Japanese source and all translations so Sections 10 and Conclusion render as prose outside the YAML block.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "Only the identified technical passages, metadata correction, and noted Arabic links were reviewed; the remainder of the article is not certified.",
@@ -373,8 +373,8 @@
     },
     "post/github-actions-cpp/index.zh-cn.md": {
       "source": "post/github-actions-cpp/index.md",
-      "sourceHash": "01f4fc9580abe9af4088b71776fd9cb3213ee8f368e9f0580cef0253af6947b9",
-      "translationHash": "b974c583b56205a20c62e1786024e4ad5ef65d0ab357a1d5f3c7cc6db70828b8",
+      "sourceHash": "d03eac1b1268a2d6954c440c0e0304e9733ea02f55ea6b423747195cf9d39292",
+      "translationHash": "2c98e4d0a535ff1f55614c98992c15187480a1e382998a40be66f663be01985e",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -393,14 +393,14 @@
         },
         "code": {
           "status": "checked",
-          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing."
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing. Also corrected the closing Markdown fence after the workflow so subsequent sections are not swallowed by the code block; the extracted YAML parses successfully."
         },
         "links": {
           "status": "checked",
           "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited. Verified the download-artifact same-run token requirement against its official README."
         }
       },
-      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete. Removed the unnecessary actions:read permission from the release job; its download-artifact step reads artifacts from the same workflow run, while contents:write stays limited to publishing.",
+      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete. Removed the unnecessary actions:read permission from the release job; its download-artifact step reads artifacts from the same workflow run, while contents:write stays limited to publishing. Fixed the Section 9 closing Markdown fence in the Japanese source and all translations so Sections 10 and Conclusion render as prose outside the YAML block.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "Only the identified technical passages, metadata correction, and noted Arabic links were reviewed; the remainder of the article is not certified.",
@@ -410,8 +410,8 @@
     },
     "post/github-actions-cpp/index.zh-tw.md": {
       "source": "post/github-actions-cpp/index.md",
-      "sourceHash": "01f4fc9580abe9af4088b71776fd9cb3213ee8f368e9f0580cef0253af6947b9",
-      "translationHash": "8ecacef00e981ded7589fe08ad5cf0f5508192a381a4221c958f3d8862345985",
+      "sourceHash": "d03eac1b1268a2d6954c440c0e0304e9733ea02f55ea6b423747195cf9d39292",
+      "translationHash": "7b4d40a25fa7dfaa0fb3a6eef3bd7accb16ec1f69b8cb558e4b228f2c6b4c5f5",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -430,14 +430,14 @@
         },
         "code": {
           "status": "checked",
-          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing."
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing. Also corrected the closing Markdown fence after the workflow so subsequent sections are not swallowed by the code block; the extracted YAML parses successfully."
         },
         "links": {
           "status": "checked",
           "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited. Verified the download-artifact same-run token requirement against its official README."
         }
       },
-      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete. Removed the unnecessary actions:read permission from the release job; its download-artifact step reads artifacts from the same workflow run, while contents:write stays limited to publishing.",
+      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete. Removed the unnecessary actions:read permission from the release job; its download-artifact step reads artifacts from the same workflow run, while contents:write stays limited to publishing. Fixed the Section 9 closing Markdown fence in the Japanese source and all translations so Sections 10 and Conclusion render as prose outside the YAML block.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "Only the identified technical passages, metadata correction, and noted Arabic links were reviewed; the remainder of the article is not certified.",

@@ -480,7 +480,8 @@ jobs:
       uses: codecov/codecov-action@v7
       with:
         files: build/coverage.info
-        fail_ci_if_error: false```
+        fail_ci_if_error: false
+```
 
 ## 10. さらに高度な[CI/CD](https://kenji.blog/p/cicd-pipeline-github-actions-best-practices/)に向けて（静的解析とフォーマット）
 
