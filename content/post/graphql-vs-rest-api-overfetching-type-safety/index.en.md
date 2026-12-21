@@ -43,7 +43,7 @@ Overfetching and underfetching are not inherent requirements of REST; their like
 
 Overfetching is a phenomenon where the server sends more data than the client needs.
 
-For example, suppose there is a screen that only lists the user's "name" and "icon image". When you hit the `/users` endpoint with a REST API, in many cases, a JSON containing a large amount of data not used on that screen at all, such as [email addresses](https://kenji.blog/en/p/c-language-pointers-memory-management-stack-heap/), creation dates, and detailed profile information, is returned. In environments with limited bandwidth like mobile networks, this unnecessary data transfer is a direct cause of performance degradation.
+For example, suppose there is a screen that only lists the user's "name" and "icon image". When you hit the `/users` endpoint with a REST API, in many cases, a JSON containing a large amount of data not used on that screen at all, such as email addresses, creation dates, and detailed profile information, is returned. In environments with limited bandwidth like mobile networks, this unnecessary data transfer is a direct cause of performance degradation.
 
 ### Underfetching and Multiple Requests
 

@@ -7,187 +7,187 @@
   "status": "partial_scope_ai_review_in_progress",
   "source": {
     "file": "post/graphql-vs-rest-api-overfetching-type-safety/index.md",
-    "hash": "7e2e950f166f3c0fc555a4b92f84e9f377335f280e29b5d1f490b19b283ddc5b",
+    "hash": "e083b52630e4bd9434213e44267d1df0cdd5d4b5070f845a3db005010f533e4e",
     "editions": 1
   },
   "translations": {
     "post/graphql-vs-rest-api-overfetching-type-safety/index.ar.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "7e2e950f166f3c0fc555a4b92f84e9f377335f280e29b5d1f490b19b283ddc5b",
-      "translationHash": "486bd87b77fee8dfec6171b3f5938448c0319d2cbba0c1d337e41692037155ea",
-      "scope": "Partial AI review: sections 1 and 5–10 compared in full; in sections 2–4, only documented passages were checked.",
+      "sourceHash": "e083b52630e4bd9434213e44267d1df0cdd5d4b5070f845a3db005010f533e4e",
+      "translationHash": "3f0c3fadc70237638c701d26990ed9d8b8b2b0dd6c6d229d3800fe78d96df8f3",
+      "scope": "Partial AI review: sections 1, 2 and 5–10 compared in full; in sections 3–4, only documented passages were checked.",
       "checks": {
-        "meaning": "sections 1 and 5–10 compared in full; only documented corrective passages in sections 2–4 checked",
-        "terminology": "sections 1 and 5–10 terminology compared across all editions; other sections checked only in documented corrective passages",
+        "meaning": "sections 1, 2 and 5–10 compared in full; only documented corrective passages in sections 3–4 checked",
+        "terminology": "sections 1, 2 and 5–10 terminology compared across all editions; sections 3–4 checked only in documented corrective passages",
         "code": "sections 5–8 snippets checked statically across editions; TypeScript examples not compiled; section 9 prose and links compared",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
-        "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
+        "links": "2 relevant internal destinations represented across all editions; 26 localized target URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
       }
     },
     "post/graphql-vs-rest-api-overfetching-type-safety/index.de.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "7e2e950f166f3c0fc555a4b92f84e9f377335f280e29b5d1f490b19b283ddc5b",
-      "translationHash": "1140287473580c404f77f83dcbecef8eb49e8e4ee5416878364ba3f57c5b0314",
-      "scope": "Partial AI review: sections 1 and 5–10 compared in full; in sections 2–4, only documented passages were checked.",
+      "sourceHash": "e083b52630e4bd9434213e44267d1df0cdd5d4b5070f845a3db005010f533e4e",
+      "translationHash": "632575a1ce6cca28b34952e90770ce41665d906020a8c53b59b0248eed06d66c",
+      "scope": "Partial AI review: sections 1, 2 and 5–10 compared in full; in sections 3–4, only documented passages were checked.",
       "checks": {
-        "meaning": "sections 1 and 5–10 compared in full; only documented corrective passages in sections 2–4 checked",
-        "terminology": "sections 1 and 5–10 terminology compared across all editions; other sections checked only in documented corrective passages",
+        "meaning": "sections 1, 2 and 5–10 compared in full; only documented corrective passages in sections 3–4 checked",
+        "terminology": "sections 1, 2 and 5–10 terminology compared across all editions; sections 3–4 checked only in documented corrective passages",
         "code": "sections 5–8 snippets checked statically across editions; TypeScript examples not compiled; section 9 prose and links compared",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
-        "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
+        "links": "2 relevant internal destinations represented across all editions; 26 localized target URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
       }
     },
     "post/graphql-vs-rest-api-overfetching-type-safety/index.en.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "7e2e950f166f3c0fc555a4b92f84e9f377335f280e29b5d1f490b19b283ddc5b",
-      "translationHash": "6f89909f2afd7c51aa5dfc12c1f0f9fbed369e401b102a17f4562e545e5a08b7",
-      "scope": "Partial AI review: sections 1 and 5–10 compared in full; in sections 2–4, only documented passages were checked.",
+      "sourceHash": "e083b52630e4bd9434213e44267d1df0cdd5d4b5070f845a3db005010f533e4e",
+      "translationHash": "e737f0f1189404ee0adc4ac4a104c5f99114ef475f62f8b9427102ca2ae799bb",
+      "scope": "Partial AI review: sections 1, 2 and 5–10 compared in full; in sections 3–4, only documented passages were checked.",
       "checks": {
-        "meaning": "sections 1 and 5–10 compared in full; only documented corrective passages in sections 2–4 checked",
-        "terminology": "sections 1 and 5–10 terminology compared across all editions; other sections checked only in documented corrective passages",
+        "meaning": "sections 1, 2 and 5–10 compared in full; only documented corrective passages in sections 3–4 checked",
+        "terminology": "sections 1, 2 and 5–10 terminology compared across all editions; sections 3–4 checked only in documented corrective passages",
         "code": "sections 5–8 snippets checked statically across editions; TypeScript examples not compiled; section 9 prose and links compared",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
-        "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
+        "links": "2 relevant internal destinations represented across all editions; 26 localized target URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
       }
     },
     "post/graphql-vs-rest-api-overfetching-type-safety/index.es.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "7e2e950f166f3c0fc555a4b92f84e9f377335f280e29b5d1f490b19b283ddc5b",
-      "translationHash": "0e937a654ef0ad3d2af7f642cfeea0ed6407cdc3e620de3ffbc8e3dd0ec4b075",
-      "scope": "Partial AI review: sections 1 and 5–10 compared in full; in sections 2–4, only documented passages were checked.",
+      "sourceHash": "e083b52630e4bd9434213e44267d1df0cdd5d4b5070f845a3db005010f533e4e",
+      "translationHash": "b9c7e7f11494f7164964ce176f36a7a23189e9fbd4c9b64e5dbcae7b15b7e8a6",
+      "scope": "Partial AI review: sections 1, 2 and 5–10 compared in full; in sections 3–4, only documented passages were checked.",
       "checks": {
-        "meaning": "sections 1 and 5–10 compared in full; only documented corrective passages in sections 2–4 checked",
-        "terminology": "sections 1 and 5–10 terminology compared across all editions; other sections checked only in documented corrective passages",
+        "meaning": "sections 1, 2 and 5–10 compared in full; only documented corrective passages in sections 3–4 checked",
+        "terminology": "sections 1, 2 and 5–10 terminology compared across all editions; sections 3–4 checked only in documented corrective passages",
         "code": "sections 5–8 snippets checked statically across editions; TypeScript examples not compiled; section 9 prose and links compared",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
-        "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
+        "links": "2 relevant internal destinations represented across all editions; 26 localized target URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
       }
     },
     "post/graphql-vs-rest-api-overfetching-type-safety/index.fr.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "7e2e950f166f3c0fc555a4b92f84e9f377335f280e29b5d1f490b19b283ddc5b",
-      "translationHash": "0b6a6e9478a5f8ec5cb4a9078af181529d2d7d77575e62798cfedb68a941fea4",
-      "scope": "Partial AI review: sections 1 and 5–10 compared in full; in sections 2–4, only documented passages were checked.",
+      "sourceHash": "e083b52630e4bd9434213e44267d1df0cdd5d4b5070f845a3db005010f533e4e",
+      "translationHash": "3c3bf519124029c306a1b977c5fee8f5956279922f9aaad3f6a285dadbd5175f",
+      "scope": "Partial AI review: sections 1, 2 and 5–10 compared in full; in sections 3–4, only documented passages were checked.",
       "checks": {
-        "meaning": "sections 1 and 5–10 compared in full; only documented corrective passages in sections 2–4 checked",
-        "terminology": "sections 1 and 5–10 terminology compared across all editions; other sections checked only in documented corrective passages",
+        "meaning": "sections 1, 2 and 5–10 compared in full; only documented corrective passages in sections 3–4 checked",
+        "terminology": "sections 1, 2 and 5–10 terminology compared across all editions; sections 3–4 checked only in documented corrective passages",
         "code": "sections 5–8 snippets checked statically across editions; TypeScript examples not compiled; section 9 prose and links compared",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
-        "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
+        "links": "2 relevant internal destinations represented across all editions; 26 localized target URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
       }
     },
     "post/graphql-vs-rest-api-overfetching-type-safety/index.hi.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "7e2e950f166f3c0fc555a4b92f84e9f377335f280e29b5d1f490b19b283ddc5b",
-      "translationHash": "ad992c6c7288b5f760d465e43b73491ed4c0e9e4b61ac73acc8d30cb83b83fcb",
-      "scope": "Partial AI review: sections 1 and 5–10 compared in full; in sections 2–4, only documented passages were checked.",
+      "sourceHash": "e083b52630e4bd9434213e44267d1df0cdd5d4b5070f845a3db005010f533e4e",
+      "translationHash": "426154c53015a483a9fc2441f45289eb22be171624505bcac5f34b81edcd2a78",
+      "scope": "Partial AI review: sections 1, 2 and 5–10 compared in full; in sections 3–4, only documented passages were checked.",
       "checks": {
-        "meaning": "sections 1 and 5–10 compared in full; only documented corrective passages in sections 2–4 checked",
-        "terminology": "sections 1 and 5–10 terminology compared across all editions; other sections checked only in documented corrective passages",
+        "meaning": "sections 1, 2 and 5–10 compared in full; only documented corrective passages in sections 3–4 checked",
+        "terminology": "sections 1, 2 and 5–10 terminology compared across all editions; sections 3–4 checked only in documented corrective passages",
         "code": "sections 5–8 snippets checked statically across editions; TypeScript examples not compiled; section 9 prose and links compared",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
-        "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
+        "links": "2 relevant internal destinations represented across all editions; 26 localized target URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
       }
     },
     "post/graphql-vs-rest-api-overfetching-type-safety/index.id.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "7e2e950f166f3c0fc555a4b92f84e9f377335f280e29b5d1f490b19b283ddc5b",
-      "translationHash": "5d6e9968f3860ee835c7564aa37f4564b2cd0b782c2803b0f4ec521e39267a78",
-      "scope": "Partial AI review: sections 1 and 5–10 compared in full; in sections 2–4, only documented passages were checked.",
+      "sourceHash": "e083b52630e4bd9434213e44267d1df0cdd5d4b5070f845a3db005010f533e4e",
+      "translationHash": "70234a6855211caa0c9ef82611ef502d993a0acc408a7ff538af5c1b9097e728",
+      "scope": "Partial AI review: sections 1, 2 and 5–10 compared in full; in sections 3–4, only documented passages were checked.",
       "checks": {
-        "meaning": "sections 1 and 5–10 compared in full; only documented corrective passages in sections 2–4 checked",
-        "terminology": "sections 1 and 5–10 terminology compared across all editions; other sections checked only in documented corrective passages",
+        "meaning": "sections 1, 2 and 5–10 compared in full; only documented corrective passages in sections 3–4 checked",
+        "terminology": "sections 1, 2 and 5–10 terminology compared across all editions; sections 3–4 checked only in documented corrective passages",
         "code": "sections 5–8 snippets checked statically across editions; TypeScript examples not compiled; section 9 prose and links compared",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
-        "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
+        "links": "2 relevant internal destinations represented across all editions; 26 localized target URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
       }
     },
     "post/graphql-vs-rest-api-overfetching-type-safety/index.ko.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "7e2e950f166f3c0fc555a4b92f84e9f377335f280e29b5d1f490b19b283ddc5b",
-      "translationHash": "8ee9a9d8b0692be3237dcd923bacefcc33c9593fbf6202229d6c45e6ccbda62f",
-      "scope": "Partial AI review: sections 1 and 5–10 compared in full; in sections 2–4, only documented passages were checked.",
+      "sourceHash": "e083b52630e4bd9434213e44267d1df0cdd5d4b5070f845a3db005010f533e4e",
+      "translationHash": "da065686ff085a53ca1bb97b09fb181d369905d68df6953cc69f47c5ad389102",
+      "scope": "Partial AI review: sections 1, 2 and 5–10 compared in full; in sections 3–4, only documented passages were checked.",
       "checks": {
-        "meaning": "sections 1 and 5–10 compared in full; only documented corrective passages in sections 2–4 checked",
-        "terminology": "sections 1 and 5–10 terminology compared across all editions; other sections checked only in documented corrective passages",
+        "meaning": "sections 1, 2 and 5–10 compared in full; only documented corrective passages in sections 3–4 checked",
+        "terminology": "sections 1, 2 and 5–10 terminology compared across all editions; sections 3–4 checked only in documented corrective passages",
         "code": "sections 5–8 snippets checked statically across editions; TypeScript examples not compiled; section 9 prose and links compared",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
-        "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
+        "links": "2 relevant internal destinations represented across all editions; 26 localized target URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
       }
     },
     "post/graphql-vs-rest-api-overfetching-type-safety/index.pt.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "7e2e950f166f3c0fc555a4b92f84e9f377335f280e29b5d1f490b19b283ddc5b",
-      "translationHash": "902b59e1f95f2c42f516f0f84bdc942f4f3bee1155903c38f248a6ade6f89dbe",
-      "scope": "Partial AI review: sections 1 and 5–10 compared in full; in sections 2–4, only documented passages were checked.",
+      "sourceHash": "e083b52630e4bd9434213e44267d1df0cdd5d4b5070f845a3db005010f533e4e",
+      "translationHash": "6915d95c7961199470f4435435d9e318b9e79e4acc5f1f020f8bbf894980de31",
+      "scope": "Partial AI review: sections 1, 2 and 5–10 compared in full; in sections 3–4, only documented passages were checked.",
       "checks": {
-        "meaning": "sections 1 and 5–10 compared in full; only documented corrective passages in sections 2–4 checked",
-        "terminology": "sections 1 and 5–10 terminology compared across all editions; other sections checked only in documented corrective passages",
+        "meaning": "sections 1, 2 and 5–10 compared in full; only documented corrective passages in sections 3–4 checked",
+        "terminology": "sections 1, 2 and 5–10 terminology compared across all editions; sections 3–4 checked only in documented corrective passages",
         "code": "sections 5–8 snippets checked statically across editions; TypeScript examples not compiled; section 9 prose and links compared",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
-        "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
+        "links": "2 relevant internal destinations represented across all editions; 26 localized target URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
       }
     },
     "post/graphql-vs-rest-api-overfetching-type-safety/index.ru.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "7e2e950f166f3c0fc555a4b92f84e9f377335f280e29b5d1f490b19b283ddc5b",
-      "translationHash": "32b55a8b9a450523a2fd14095581366083330262a3ce53d17ed3cbfc6c7bdf1b",
-      "scope": "Partial AI review: sections 1 and 5–10 compared in full; in sections 2–4, only documented passages were checked.",
+      "sourceHash": "e083b52630e4bd9434213e44267d1df0cdd5d4b5070f845a3db005010f533e4e",
+      "translationHash": "b3726ac7ce65b30d4159918f4f6a41fc8548192c0d23c39f383b77337494d2de",
+      "scope": "Partial AI review: sections 1, 2 and 5–10 compared in full; in sections 3–4, only documented passages were checked.",
       "checks": {
-        "meaning": "sections 1 and 5–10 compared in full; only documented corrective passages in sections 2–4 checked",
-        "terminology": "sections 1 and 5–10 terminology compared across all editions; other sections checked only in documented corrective passages",
+        "meaning": "sections 1, 2 and 5–10 compared in full; only documented corrective passages in sections 3–4 checked",
+        "terminology": "sections 1, 2 and 5–10 terminology compared across all editions; sections 3–4 checked only in documented corrective passages",
         "code": "sections 5–8 snippets checked statically across editions; TypeScript examples not compiled; section 9 prose and links compared",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
-        "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
+        "links": "2 relevant internal destinations represented across all editions; 26 localized target URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
       }
     },
     "post/graphql-vs-rest-api-overfetching-type-safety/index.zh-cn.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "7e2e950f166f3c0fc555a4b92f84e9f377335f280e29b5d1f490b19b283ddc5b",
-      "translationHash": "ee14680140cac22be7b3308d3b890c708e359641f6f5dd736f1951ae53cbd214",
-      "scope": "Partial AI review: sections 1 and 5–10 compared in full; in sections 2–4, only documented passages were checked.",
+      "sourceHash": "e083b52630e4bd9434213e44267d1df0cdd5d4b5070f845a3db005010f533e4e",
+      "translationHash": "e835e75a4d38e5713fd16206d6d49f664821938d85880b20b3fd730972e7eef4",
+      "scope": "Partial AI review: sections 1, 2 and 5–10 compared in full; in sections 3–4, only documented passages were checked.",
       "checks": {
-        "meaning": "sections 1 and 5–10 compared in full; only documented corrective passages in sections 2–4 checked",
-        "terminology": "sections 1 and 5–10 terminology compared across all editions; other sections checked only in documented corrective passages",
+        "meaning": "sections 1, 2 and 5–10 compared in full; only documented corrective passages in sections 3–4 checked",
+        "terminology": "sections 1, 2 and 5–10 terminology compared across all editions; sections 3–4 checked only in documented corrective passages",
         "code": "sections 5–8 snippets checked statically across editions; TypeScript examples not compiled; section 9 prose and links compared",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
-        "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
+        "links": "2 relevant internal destinations represented across all editions; 26 localized target URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
       }
     },
     "post/graphql-vs-rest-api-overfetching-type-safety/index.zh-tw.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "7e2e950f166f3c0fc555a4b92f84e9f377335f280e29b5d1f490b19b283ddc5b",
-      "translationHash": "bdc27610467fd498cf35e42282733b1d5cf4a0cdd261752b0aaa3ca5eb808bfe",
-      "scope": "Partial AI review: sections 1 and 5–10 compared in full; in sections 2–4, only documented passages were checked.",
+      "sourceHash": "e083b52630e4bd9434213e44267d1df0cdd5d4b5070f845a3db005010f533e4e",
+      "translationHash": "f65c0414af4b6580798577b9e7bda69de61b67dc18dc7c66818fdf8ef8126dd6",
+      "scope": "Partial AI review: sections 1, 2 and 5–10 compared in full; in sections 3–4, only documented passages were checked.",
       "checks": {
-        "meaning": "sections 1 and 5–10 compared in full; only documented corrective passages in sections 2–4 checked",
-        "terminology": "sections 1 and 5–10 terminology compared across all editions; other sections checked only in documented corrective passages",
+        "meaning": "sections 1, 2 and 5–10 compared in full; only documented corrective passages in sections 3–4 checked",
+        "terminology": "sections 1, 2 and 5–10 terminology compared across all editions; sections 3–4 checked only in documented corrective passages",
         "code": "sections 5–8 snippets checked statically across editions; TypeScript examples not compiled; section 9 prose and links compared",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
-        "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
+        "links": "2 relevant internal destinations represented across all editions; 26 localized target URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
       }
     }
@@ -197,19 +197,19 @@
     "translations": 12,
     "reviewedSections": [
       "1 (full: five REST constraints and optional Code-on-Demand)",
-      "2–4 (REST/GraphQL claims, N+1 terminology, request-count scope)",
+      "2 (full: REST over/underfetching, example request sequence, N+1 distinction and relevant-link correction)",
       "5 (full: schema, REST example, GraphQL operation and response caveat)",
       "6 (full: resolver role, field mappings, query/mutation execution order)",
       "7 (full: N+1 example, batching, batch-function limits, per-request cache scope)",
       "8 (full: Codegen plugin/preset, OpenAPI comparison, nullability, runtime limitations and Hook example)",
       "9 (full: HTTP transport qualification, Apollo cache identity/update limits, Relay fragments and links)",
       "10 (full: trade-offs, conclusion, conditional server-defense guidance and link)",
-      "3 (selected response shape and nullable/partial-error behavior)"
+      "3 (selected-response shape and nullable/partial-error claims only)"
     ],
     "checks": [
       "AI comparison of changed passages across Japanese source and 12 translations",
       "static GraphQL query/Hook variable consistency",
-      "internal URL parity and 39 HTTP reachability responses",
+      "26 localized internal target URLs checked by ranged GET; 2 relevant source destinations remain in all editions",
       "sections 1–10 sequential numbering; 14 code-fence markers and 1 Mermaid block per edition",
       "article-slice Hugo rendering",
       "official GraphQL, Code Generator, Apollo and DataLoader documentation checked for added qualifications",
@@ -219,10 +219,11 @@
       "section 7 prose compared across all editions; DataLoader code matches; per-request cache guidance checked against official README",
       "section 8 prose and TypeScript Hook example compared across all editions; query, variable and field access align; runtime type-validation limits retained",
       "section 9 compared across all editions; Apollo default identity and keyFields customization checked against official docs; localized tree links and Relay claims checked",
-      "section 10 compared across all editions; server-side defenses qualified by API exposure and permitted query shapes; DataLoader described as one batching option"
+      "section 10 compared across all editions; server-side defenses qualified by API exposure and permitted query shapes; DataLoader described as one batching option",
+      "section 2 compared in full across all editions; the unrelated C-pointers link on “email address” was removed"
     ],
     "notChecked": [
-      "complete line-by-line semantic and terminology review of every unchanged paragraph in sections 2–4",
+      "complete line-by-line semantic and terminology review of every unchanged paragraph in sections 3–4",
       "execution/compilation of TypeScript and resolver snippets",
       "browser, accessibility and visual inspection",
       "full-site integration and production deployment",
@@ -248,7 +249,8 @@
     "Compared section 7 in all 13 editions; the N+1 example, batch-function qualification and per-request cache guidance are aligned. Static DataLoader code is identical apart from comments; no prose edits were needed.",
     "Compared section 8 in all 13 editions; plugin/preset requirements, OpenAPI comparison, nullability and compile-time-only limits align. Hook code is structurally consistent; no edits were needed.",
     "Qualified Apollo cache identity in all editions: the default uses __typename plus id or _id and type-specific keyFields can change it. Removed an Indonesian-only unsupported claim that Relay is stricter and more performance-focused than Apollo.",
-    "Qualified section 10 server-side defenses across all editions: need depends on API exposure and allowed query shapes; DataLoader is an example batching option, not a universal requirement."
+    "Qualified section 10 server-side defenses across all editions: need depends on API exposure and allowed query shapes; DataLoader is an example batching option, not a universal requirement.",
+    "Compared section 2 across all editions and removed the unrelated C-pointers article link from the email-address example. Verified the 2 remaining internal targets in 26 localized routes; all returned HTTP 206."
   ],
   "sources": [
     "Roy Fielding, Architectural Styles and the Design of Network-based Software Architectures: https://ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm",
@@ -273,14 +275,14 @@
     "hugoVersion": "v0.139.0 extended",
     "exitCode": 0,
     "generatedArticlePages": 13,
-    "renderedChecks": "Hugo article-slice build rendered 13 localized routes after section 10 edits; all contain the corrected server-defense paragraph and localized internal links.",
+    "renderedChecks": "Hugo article-slice build rendered 13 localized routes; each contains the 2 relevant localized internal destinations, and the removed C-pointers link is absent.",
     "warnings": [
       "Hugo reported missing Portuguese and Thai theme translation keys unrelated to this article.",
       "Isolated content-slice build does not verify full-site integration or deployed output."
     ]
   },
   "remainingScope": [
-    "Complete line-by-line comparison of all unchanged prose in all 13 editions, especially sections 2–4.",
+    "Complete line-by-line comparison of all unchanged prose in all 13 editions, especially sections 3–4.",
     "Compile or execute code snippets where a faithful harness is available; otherwise record exact limits and static findings.",
     "Check all source links and translated destinations after publication; the 39 live checks cover only the 3 internal links in this article.",
     "Run full-site integration checks, visual/accessibility review, deployment, and post-publication verification.",
@@ -291,9 +293,9 @@
     "postPublicationChecks": "Pending integration, deployment and verification of deployed localized pages."
   },
   "linkCheck": {
-    "localizedInternalTargets": 3,
-    "localizedRoutesChecked": 39,
+    "localizedInternalTargets": 2,
+    "localizedRoutesChecked": 26,
     "method": "GET with Range: bytes=0-0",
-    "status": "39 returned HTTP 206; each localized target responded successfully"
+    "status": "26 returned HTTP 206; each localized target responded successfully"
   }
 }

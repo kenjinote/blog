@@ -43,7 +43,7 @@ Overfetching dan underfetching bukan konsekuensi yang pasti dari REST; kemungkin
 
 Overfetching adalah fenomena di mana lebih banyak data yang dikirim dari server daripada yang sebenarnya dibutuhkan oleh klien.
 
-Misalnya, ada layar yang hanya menampilkan daftar "nama" dan "gambar ikon" pengguna. Ketika mengakses endpoint `/users` dengan REST API, dalam banyak kasus, JSON yang dikembalikan akan berisi sejumlah besar data yang sama sekali tidak digunakan pada layar tersebut, seperti [alamat email](https://kenji.blog/id/p/c-language-pointers-memory-management-stack-heap/), waktu pembuatan, dan informasi profil terperinci. Di lingkungan dengan bandwidth terbatas seperti jaringan seluler, transfer data yang sia-sia ini menjadi penyebab langsung dari penurunan performa.
+Misalnya, ada layar yang hanya menampilkan daftar "nama" dan "gambar ikon" pengguna. Ketika mengakses endpoint `/users` dengan REST API, dalam banyak kasus, JSON yang dikembalikan akan berisi sejumlah besar data yang sama sekali tidak digunakan pada layar tersebut, seperti alamat email, waktu pembuatan, dan informasi profil terperinci. Di lingkungan dengan bandwidth terbatas seperti jaringan seluler, transfer data yang sia-sia ini menjadi penyebab langsung dari penurunan performa.
 
 ### Underfetching dan Beberapa Permintaan
 
