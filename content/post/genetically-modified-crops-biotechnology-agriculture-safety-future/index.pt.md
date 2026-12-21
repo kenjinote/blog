@@ -64,6 +64,13 @@ Um cassete pode conter promotor, sequência codificadora, região terminadora/de
 - **Mamão Rainbow e SunUp**: expressam um gene da proteína do capsídeo do PRSV e mostraram resistência a vários isolados havaianos. O silenciamento gênico pós-transcricional dependente de sequência contribui para isso; não significa imunidade completa a todas as estirpes.
 - **Arroz Dourado**: foi desenvolvido para produzir β-caroteno, precursor da vitamina A, no endosperma. A variante de *psy* difere entre as primeiras linhagens e o Golden Rice 2; *crtI* é de origem bacteriana. Uma avaliação de segurança não prova, por si só, redução da deficiência numa população; o efeito também depende do consumo e da biodisponibilidade.
 
+### 2.5 Tolerância à seca: milho MON 87460
+O milho comercial MON 87460 (DroughtGard) expressa o gene *cspB* da bactéria do solo *Bacillus subtilis*. A proteína CSPB, que se liga ao RNA, deve ajudar a estabilizá-lo e a apoiar a função celular sob estresse; porém, o mecanismo detalhado de tolerância à seca nessa cultura ainda não está completamente estabelecido. ([avaliação da Agência Canadense de Inspeção de Alimentos](https://inspection.canada.ca/en/plant-varieties/plants-novel-traits/approved-under-review/decision-documents/dd2010-82))
+
+Em ensaios de campo realizados de 2009 a 2011, o rendimento médio de grãos foi 6% maior que o do controle convencional sob disponibilidade limitada de água. Isso se associou a menor crescimento foliar e uso de água perto da emissão dos estilos-estigmas, além de mudanças no crescimento da espiga e no número de grãos. Não houve diferença consistente com irrigação suficiente. O MON 87460 também pode perder rendimento quando falta água, sobretudo em fases sensíveis como florescimento e enchimento dos grãos. Os dados não demonstram manutenção permanente da fotossíntese nem prevenção total dos danos da seca. ([estudo de campo](https://pubmed.ncbi.nlm.nih.gov/25210866/))
+
+---
+
 ## Capítulo 3: Diferenciação: Transgênicos vs Edição Genômica CRISPR
 
 ## Capítulo 3: Edição direcionada do genoma

@@ -64,6 +64,13 @@ Un casete puede contener promotor, secuencia codificante, región terminadora/pr
 - **Papayas Rainbow y SunUp**: expresan un gen de la proteína de la cápside del PRSV y mostraron resistencia a varios aislados de Hawái. Participa el silenciamiento génico postranscripcional dependiente de secuencia; no implica inmunidad completa frente a todas las cepas.
 - **Arroz dorado**: se desarrolló para producir β-caroteno, precursor de vitamina A, en el endospermo. La variante de *psy* cambia entre las primeras líneas y Golden Rice 2; *crtI* es bacteriano. Una evaluación de inocuidad no demuestra por sí sola que reduzca la deficiencia en una población; el efecto depende también del consumo y la biodisponibilidad.
 
+### 2.5 Tolerancia a la sequía: maíz MON 87460
+El maíz comercial MON 87460 (DroughtGard) expresa el gen *cspB* de la bacteria del suelo *Bacillus subtilis*. Se espera que la proteína CSPB, que se une al ARN, ayude a estabilizarlo y a mantener la función celular durante el estrés; el mecanismo detallado de tolerancia a la sequía en el cultivo no se conoce por completo. ([evaluación de la Agencia Canadiense de Inspección Alimentaria](https://inspection.canada.ca/en/plant-varieties/plants-novel-traits/approved-under-review/decision-documents/dd2010-82))
+
+En ensayos de campo de 2009 a 2011, el rendimiento medio de grano fue un 6 % mayor que el del control convencional en condiciones de agua limitada. Se asoció con menor crecimiento foliar y uso de agua cerca de la emisión de estigmas, además de cambios en el crecimiento de la mazorca y el número de granos. No hubo una diferencia constante con riego suficiente; MON 87460 también puede perder rendimiento cuando falta agua, sobre todo en etapas sensibles como la floración y el llenado del grano. Los datos no demuestran que siempre mantenga la fotosíntesis ni que evite el daño por sequía. ([estudio de campo](https://pubmed.ncbi.nlm.nih.gov/25210866/))
+
+---
+
 ## Capítulo 3: Diferenciación: OGM convencionales frente a Edición Genómica
 
 ## Capítulo 3: Edición dirigida del genoma

@@ -64,6 +64,13 @@ Une cassette peut comprendre un promoteur, une séquence codante, une région de
 - **Papayes Rainbow et SunUp** : elles expriment un gène de protéine de capside du PRSV et ont montré une résistance à plusieurs isolats hawaïens. Le silençage post-transcriptionnel dépendant de la séquence y contribue ; cela ne signifie pas une immunité complète contre toutes les souches.
 - **Riz doré** : il a été conçu pour produire du β-carotène, précurseur de la vitamine A, dans l’endosperme. La version de *psy* varie entre les premières lignées et Golden Rice 2 ; *crtI* est d’origine bactérienne. Une évaluation de sécurité ne démontre pas à elle seule une réduction des carences dans une population ; l’effet dépend aussi de la consommation et de la biodisponibilité.
 
+### 2.5 Tolérance à la sécheresse : maïs MON 87460
+Le maïs commercial MON 87460 (DroughtGard) exprime le gène *cspB* de la bactérie du sol *Bacillus subtilis*. La protéine CSPB, qui se lie à l’ARN, est censée contribuer à sa stabilisation et au maintien de la fonction cellulaire sous stress ; le mécanisme détaillé de tolérance à la sécheresse dans la culture n’est toutefois pas entièrement établi. ([évaluation de l’Agence canadienne d’inspection des aliments](https://inspection.canada.ca/en/plant-varieties/plants-novel-traits/approved-under-review/decision-documents/dd2010-82))
+
+Lors d’essais au champ menés de 2009 à 2011, le rendement moyen en grain était supérieur de 6 % à celui du témoin conventionnel en conditions de disponibilité en eau limitée. Ce résultat était associé à une croissance foliaire et une consommation d’eau moindres autour de l’apparition des soies, ainsi qu’à des changements de croissance de l’épi et du nombre de grains. Aucune différence constante n’a été observée avec une irrigation suffisante. MON 87460 peut aussi subir des pertes de rendement en cas de manque d’eau, notamment pendant la floraison et le remplissage des grains ; les données ne démontrent pas le maintien systématique de la photosynthèse ni une prévention complète des dommages dus à la sécheresse. ([étude au champ](https://pubmed.ncbi.nlm.nih.gov/25210866/))
+
+---
+
 ## Chapitre 3 : Différenciation fondamentale : OGM vs Édition génomique CRISPR
 
 ## Chapitre 3 : Édition ciblée du génome

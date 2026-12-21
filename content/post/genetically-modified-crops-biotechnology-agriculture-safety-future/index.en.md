@@ -153,10 +153,10 @@ flowchart LR
     BETA --> VITA["Converted to vitamin A; availability depends on diet"]
 ```
 
-### 2.5 Abiotic Stress Tolerance: Cold Shock Protein B and Osmoprotection
-Climate change amplifies water scarcity. Commercial drought-tolerant maize (DroughtGard / MON87460) expresses **Cold Shock Protein B (CSPB)** from *Bacillus subtilis*.
+### 2.5 Abiotic Stress Tolerance: Drought-Tolerant Maize
+Commercial MON 87460 (DroughtGard) maize expresses the *cspB* gene from the soil bacterium *Bacillus subtilis*. CSPB is an RNA-binding cold-shock protein that is expected to help stabilize RNA and support cellular function during stress, but the detailed drought-tolerance mechanism in the crop is not fully established. ([Canadian Food Inspection Agency assessment](https://inspection.canada.ca/en/plant-varieties/plants-novel-traits/approved-under-review/decision-documents/dd2010-82))
 
-Under severe moisture deficit, cellular water potential plummets, causing cellular mRNAs to misfold into stable secondary hairpin structures that stall ribosomes and halt translation. CSPB functions as an RNA chaperone: it binds non-specifically to single-stranded RNA, destabilizing aberrant secondary structures and preserving translation elongation. This enables corn plants to maintain stomatal conductance, photosynthetic efficiency, and kernel development under drought stress.
+In field trials conducted from 2009 to 2011, grain yield averaged 6% higher than a conventional control under water-limited conditions. This was associated with reduced leaf growth and water use around silking, along with changes in ear growth and kernel number. No consistent difference was observed under well-watered conditions, and MON 87460 can still lose yield when water is limited, especially at sensitive stages such as flowering and grain fill. The evidence does not support a general claim that the trait always maintains stomatal conductance or photosynthesis, or prevents drought damage. ([field physiology and yield study](https://pubmed.ncbi.nlm.nih.gov/25210866/); [regulatory assessment](https://inspection.canada.ca/en/plant-varieties/plants-novel-traits/approved-under-review/decision-documents/dd2010-82))
 
 ## Chapter 3: Differentiating GMOs from CRISPR Genome Editing
 

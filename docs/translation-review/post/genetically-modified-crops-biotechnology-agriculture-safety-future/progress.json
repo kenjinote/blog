@@ -3,94 +3,94 @@
   "article": "post/genetically-modified-crops-biotechnology-agriculture-safety-future",
   "updatedAt": "2026-12-22",
   "reviewer": "Codex (AI)",
-  "status": "partial_sections_1_1_to_1_4_2_1_to_2_4_3_1_to_3_5_4_1_to_4_4_5_1_to_5_4_and_6_1_to_6_4_reviewed_article_scope_incomplete_publication_checks_pending",
-  "scope": "Compared Japanese Sections 1.1–1.4, 2.1–2.4, 3.1–3.5, 4.1–4.4, 5.1–5.4, and 6.1–6.4 with English and all 11 other translations. Chapter 1 corrections qualified maize domestication genetics, cross-breeding barriers/linkage drag, induced mutation breeding, the 1973 recombinant-plasmid experiment, restriction enzymes/ligase, Agrobacterium transfer and integration, monocot transformation, biolistic protocols, and expression cassette claims. Chapter 4 corrections updated dated adoption data and qualified economic/environmental estimates, no-till/carbon claims, market concentration, and seed-saving rules. Other documented corrections cover herbicide mechanisms/tolerance, PRSV resistance, Golden Rice nutrition, genome-editing claims, food-safety assessment, Cartagena AIA scope, monarch-butterfly risk, gene flow, weed resistance, and Bt refuge assumptions. Chapters 2.5, 7–10, the introduction/conclusion, remaining content, native-speaker review, and publication checks remain incomplete.",
+  "status": "partial_sections_1_1_to_1_4_2_1_to_2_5_3_1_to_3_5_4_1_to_4_4_5_1_to_5_4_and_6_1_to_6_4_reviewed_article_scope_incomplete_publication_checks_pending",
+  "scope": "Compared Japanese Sections 1.1–1.4, 2.1–2.4, 3.1–3.5, 4.1–4.4, 5.1–5.4, and 6.1–6.4 with English and all 11 other translations. Chapter 1 corrections qualified maize domestication genetics, cross-breeding barriers/linkage drag, induced mutation breeding, the 1973 recombinant-plasmid experiment, restriction enzymes/ligase, Agrobacterium transfer and integration, monocot transformation, biolistic protocols, and expression cassette claims. Chapter 4 corrections updated dated adoption data and qualified economic/environmental estimates, no-till/carbon claims, market concentration, and seed-saving rules. Other documented corrections cover herbicide mechanisms/tolerance, PRSV resistance, Golden Rice nutrition, genome-editing claims, food-safety assessment, Cartagena AIA scope, monarch-butterfly risk, gene flow, weed resistance, and Bt refuge assumptions. Chapters 2.5, 7–10, the introduction/conclusion, remaining content, native-speaker review, and publication checks remain incomplete. Section 2.5 was also checked: MON 87460’s RNA-chaperone mechanism is presented as expected rather than fully resolved, field-yield evidence is limited to water-stress conditions and trial contexts, and persistent stomatal/photosynthetic protection is not claimed.",
   "source": {
     "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ja.md",
-    "hash": "cf8d39271cd5450a6cb4759e9478fd1927e9e226664b57cb52a0c3c44cfd1ab8",
+    "hash": "26a52f70aeaada1487628f50f16fad6eddf7219c5a9a3000029f2886f7b761ee",
     "editions": 1
   },
   "translations": {
     "ar": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ar.md",
-      "hash": "4078800158d16db41c3bf6b160b25fddac89523d06c340399b8960981eda3e3f",
+      "hash": "249facebf9be7bf73e542887f4de221b1fce8051a3729d33d17b24ca94de621b",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "de": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.de.md",
-      "hash": "a9dcad8e49ea2df436abe062347c29dd6863f076da0522a01d4ce36994373776",
+      "hash": "50cc735af62a21da615cd9d1b06ab72ff6e0a0c630201488fe5c9d1a4014be88",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "en": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.en.md",
-      "hash": "e13a51e1ca92f185a07a6e016f6ee0619c32ceeff2b058b09593f9ebd88101cb",
+      "hash": "4840dfdf9299782b4bedd9c7520f5a85cb9dc48710276d361e730120238b6e5a",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "es": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.es.md",
-      "hash": "21485f1cd8e0d1a74a5ef070562321badd8d227cffeaa28e49481d72413fe6aa",
+      "hash": "e0b5e990dc5f6f201d11acf90b725c107f04b810f30f1352deda40124e991c10",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "fr": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.fr.md",
-      "hash": "773737e771e6076b099c29202670a76327e8fea7737b58ee7078a60e47ae237e",
+      "hash": "8c7d1faab4f3a85b9ba351a38d726a17dc7e597b31b8ef6c3d5269aaeb1c65ca",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "hi": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.hi.md",
-      "hash": "586c5c145c60af04ddfe404f95f873b0664872f27535c6edd7309e43efcca660",
+      "hash": "b88afa249d8f859f0138c216482a25a720951c3c632a6f93a286a32fec5034a6",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "id": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.id.md",
-      "hash": "6da287cf98d5902a770993aed92f635e84d46ed6137b1ae71b7bc8daac4f5b00",
+      "hash": "49a3356d0ea4e24085e605e278446a2b4a4dda52fda1a3190c0b9be0acd4a542",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "ko": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ko.md",
-      "hash": "e5009230d6cc7d549617d01ce8f1c7b3edde954b9475f770ca63eebe1a7238b4",
+      "hash": "52b20b47e3b7e5c4b7afe119e748836f5dff544e7c2c11ad148945002aa324d3",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "pt": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.pt.md",
-      "hash": "13c698af97d308f62e6e2614eb3e2a121468d2500ac1ad64b2b9007ef033d1d7",
+      "hash": "9e16ad5af16706c28b9df53ccdb6ed4fc566d240a3a7f05650cb5cd72b576bf8",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "ru": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ru.md",
-      "hash": "abbfd3127c6333b214efd957900e3ad014b94c155ca3e2db0a24a819c084597d",
+      "hash": "05c19f1ddadc73285bc10b257ab92b2ed4b807d34809944b2480a1ba0292e791",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "zh-cn": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.zh-cn.md",
-      "hash": "af4ed52c8202bbd07d0e31460409691555e912679db45e176eb64990f86687e0",
+      "hash": "e3e5f8b88fb38013ca8c3d367de11138571a4a86fac9955db17c4fc4dcc45eaf",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "zh-tw": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.zh-tw.md",
-      "hash": "d61ac61758586039d9246e66d0c4ee095a6de065615da0e131edf7e58f514062",
+      "hash": "3b3d6406bd257ef3bb8c5f998d8f34f97b2f8a6ba612b9be8ba8d55ab8cd2b8a",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"

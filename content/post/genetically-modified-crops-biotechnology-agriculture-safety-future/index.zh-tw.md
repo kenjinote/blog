@@ -72,6 +72,13 @@ flowchart TD
 - **Rainbow與SunUp木瓜**表現PRSV外殼蛋白基因，對夏威夷的多個PRSV分離株呈現抗性；序列相依的轉錄後基因沉默參與其中，但不代表對所有病毒株完全免疫。
 - **黃金米**旨在讓胚乳產生β-胡蘿蔔素（維生素A原）。早期品系與Golden Rice 2使用的*psy*來源不同，*crtI*來自細菌。食品安全評估本身不能證明它會降低某一族群的維生素A缺乏；效果也取決於攝取量與生物利用率。
 
+### 2.5 抗旱玉米 MON 87460
+商業化的 MON 87460（DroughtGard）玉米會表現土壤細菌 *Bacillus subtilis* 來源的 *cspB* 基因。CSPB 是可結合 RNA 的冷休克蛋白，預期能在逆境下協助穩定 RNA、維持細胞功能；但此作物抗旱的詳細機制尚未完全確立。([加拿大食品檢驗局評估](https://inspection.canada.ca/en/plant-varieties/plants-novel-traits/approved-under-review/decision-documents/dd2010-82))
+
+2009至2011年的田間試驗中，水分受限時平均籽粒產量比一般對照高6%。此差異與吐絲期附近葉片生長和耗水較少，以及果穗生長、籽粒數的變化有關。水分充足時沒有一致差異。開花、灌漿等敏感階段缺水時，MON 87460仍可能減產；現有結果不能證明它總能維持光合作用或完全避免乾旱損害。([田間生理與產量研究](https://pubmed.ncbi.nlm.nih.gov/25210866/))
+
+---
+
 ## 第3章：傳統基改（GMO）與CRISPR基因編輯的本質差異
 
 ## 第3章：標的基因組編輯

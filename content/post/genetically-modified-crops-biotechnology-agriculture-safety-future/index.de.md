@@ -65,6 +65,13 @@ Kristalline Endotoxine von *Bacillus thuringiensis* (Cry-Proteine) besitzen eine
 - **Rainbow- und SunUp-Papaya**: Sie exprimieren ein PRSV-Hüllproteingen und zeigten Resistenz gegen mehrere hawaiianische PRSV-Isolate. Sequenzabhängiges posttranskriptionelles Gene Silencing trägt dazu bei; eine vollständige Resistenz gegen alle Virusvarianten ist damit nicht gemeint.
 - **Golden Rice**: Er wurde so entwickelt, dass das Endosperm β-Carotin, eine Provitamin-A-Quelle, bildet. Die verwendete *psy*-Variante unterscheidet sich zwischen frühen Linien und Golden Rice 2; *crtI* stammt aus Bakterien. Eine Sicherheitsbewertung belegt noch keine Wirkung auf Vitamin-A-Mangel in einer Bevölkerung; diese hängt auch von Verzehr und Bioverfügbarkeit ab.
 
+### 2.5 Trockenheitstoleranz: Mais MON 87460
+Der kommerzielle Mais MON 87460 (DroughtGard) exprimiert das *cspB*-Gen aus dem Bodenbakterium *Bacillus subtilis*. Das RNA-bindende CSPB-Protein soll RNA stabilisieren und die Zellfunktion unter Stress unterstützen; der genaue Mechanismus der Trockenheitstoleranz in der Kulturpflanze ist jedoch nicht vollständig geklärt. ([Bewertung der Canadian Food Inspection Agency](https://inspection.canada.ca/en/plant-varieties/plants-novel-traits/approved-under-review/decision-documents/dd2010-82))
+
+In Feldversuchen von 2009 bis 2011 lag der Kornertrag unter Wassermangel im Mittel 6 % über der konventionellen Kontrolle. Dies war mit geringerem Blattwachstum und Wasserverbrauch um den Fadenschiebezeitpunkt sowie Veränderungen bei Kolbenwachstum und Kornzahl verbunden. Bei ausreichender Bewässerung zeigte sich kein konsistenter Unterschied. Auch MON 87460 kann bei Wassermangel Ertragsverluste erleiden, besonders während empfindlicher Phasen wie Blüte und Kornfüllung; eine stets erhaltene Photosynthese oder ein vollständiger Schutz vor Dürreschäden ist nicht belegt. ([Feldstudie](https://pubmed.ncbi.nlm.nih.gov/25210866/))
+
+---
+
 ## Kapitel 3: Differenzierung: Klassische GVO vs. CRISPR-Genom-Editierung
 
 ## Kapitel 3: Zielgerichtete Genomeditierung

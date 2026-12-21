@@ -64,6 +64,13 @@ Kaset dapat memuat promotor, urutan pengkode, wilayah terminator/pemrosesan RNA,
 - **Pepaya Rainbow dan SunUp** mengekspresikan gen protein selubung PRSV dan menunjukkan ketahanan terhadap beberapa isolat Hawaii. Pembungkaman gen pascatranskripsi yang bergantung pada kemiripan sekuens berperan; ini bukan kekebalan penuh terhadap semua galur.
 - **Beras Emas** dikembangkan agar endosperma menghasilkan β-karoten, provitamin A. Varian *psy* berbeda antara galur awal dan Golden Rice 2; *crtI* berasal dari bakteri. Penilaian keamanan pangan tidak dengan sendirinya membuktikan penurunan defisiensi pada populasi; dampaknya juga bergantung pada konsumsi dan bioavailabilitas.
 
+### 2.5 Toleransi kekeringan: jagung MON 87460
+Jagung komersial MON 87460 (DroughtGard) mengekspresikan gen *cspB* dari bakteri tanah *Bacillus subtilis*. Protein CSPB pengikat RNA diperkirakan membantu menstabilkan RNA dan mendukung fungsi sel saat stres, tetapi mekanisme rinci toleransi kekeringan pada tanaman ini belum sepenuhnya dipastikan. ([penilaian Badan Inspeksi Pangan Kanada](https://inspection.canada.ca/en/plant-varieties/plants-novel-traits/approved-under-review/decision-documents/dd2010-82))
+
+Dalam uji lapangan 2009–2011, hasil biji rata-rata 6% lebih tinggi daripada kontrol konvensional pada kondisi air terbatas. Hal ini berkaitan dengan pertumbuhan daun dan penggunaan air yang lebih rendah sekitar fase keluarnya rambut tongkol, serta perubahan pertumbuhan tongkol dan jumlah biji. Tidak ada perbedaan yang konsisten pada kondisi cukup air. MON 87460 tetap dapat mengalami kehilangan hasil saat kekurangan air, khususnya pada tahap peka seperti pembungaan dan pengisian biji. Bukti tersebut tidak menunjukkan bahwa fotosintesis selalu dipertahankan atau kerusakan akibat kekeringan selalu dicegah. ([studi lapangan](https://pubmed.ncbi.nlm.nih.gov/25210866/))
+
+---
+
 ## Bab 3: Perbedaan Mendasar: GMO Tradisional vs CRISPR
 
 ## Bab 3: Penyuntingan Genom Terarah
