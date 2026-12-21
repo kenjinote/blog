@@ -48,7 +48,7 @@ void process_data() {
 }
 ```
 
-Der größte Vorteil dieses Ansatzes ist die „Kontrolle“ und die „Leistung“. Programmierer wussten auf die Millisekunde genau, wann und wo Speicher allokiert und wieder freigegeben wurde. In frühen Computersystemen mit strengen Hardwarebeschränkungen war diese absolute Kontrolle unerlässlich.
+Der größte Vorteil dieses Ansatzes ist die „Kontrolle“ und die „Leistung“. Programmierer legen explizit fest, wann Speicher angefordert und freigegeben wird. In frühen Computersystemen mit strengen Hardwarebeschränkungen war diese explizite Kontrolle besonders wichtig.
 
 ### Die 3 großen Sünden der manuellen Verwaltung
 
@@ -80,14 +80,16 @@ Um diesen Problemen zu begegnen, wurden in C++ Konzepte wie RAII (Resource Acqui
 
 Der erste große Ansatz zur Überwindung der Grenzen manueller Speicherverwaltung war die "Referenzzählung". Auch heute noch wird es weithin in Python, PHP, Objective-C/Swift (ARC: Automatic Reference Counting) und im `std::shared_ptr` von C++ eingesetzt.
 
+Die Implementierungsdetails unterscheiden sich. CPython und PHP verwenden zusätzlich zur Referenzzählung einen Zyklensammler. Swift-/Objective-C-ARC und C++-`std::shared_ptr` funktionieren anders; auch ihre Eigentumsmodelle sind nicht identisch.
+
 ### Grundprinzip der Referenzzählung
 
-Der Mechanismus der Referenzzählung ist sehr einfach. Im Headerbereich jedes Objekts wird ein Zähler (Referenzzähler) gehalten, der angibt, "von wie vielen Variablen (Zeigern) derzeit auf mich selbst referenziert wird".
+Das Folgende ist ein vereinfachtes Modell. Gezählt werden starke Referenzen, nicht die Anzahl der Variablen. Speicherort und Aktualisierung des Zählers hängen von der Implementierung ab; er kann etwa im Objekt-Header oder in einem Kontrollblock für gemeinsames Eigentum liegen.
 
 - Wenn ein Objekt neu erstellt und einer Variablen zugewiesen wird, wird der Zähler auf `1` gesetzt.
 - Wenn eine andere Variable anfängt, dieses Objekt zu referenzieren, wird der Zähler um `+1` erhöht.
 - Wenn eine Variable ihren Gültigkeitsbereich verlässt (Scope) oder die Referenz entfernt wird, wird der Zähler um `-1` verringert.
-- In dem Moment, in dem der Zähler `0` wird, ist sichergestellt, dass das Objekt "von nirgendwo mehr referenziert wird", und der Speicher wird sofort freigegeben.
+- Erreicht die Zahl der starken Referenzen `0`, gibt es keine besitzende Referenz mehr; normalerweise beginnt dann die Zerstörung des Objekts. Wann und wie Speicher an das Betriebssystem zurückgegeben wird, hängt vom Allocator ab.
 
 ```mermaid
 graph TD;
@@ -100,11 +102,13 @@ graph TD;
 
 **Vorteile:**
 1. **Deterministische Freigabe:** Da der Speicher in dem Moment freigegeben wird, in dem die Referenz null erreicht, ist der Lebenszyklus von Ressourcen leicht vorhersehbar.
-2. **Verteilung der Pausenzeit (Pause Time):** Da die Last der Speicherfreigabe über die gesamte Ausführung des Programms verteilt ist, treten massive Pausenzeiten wie das später beschriebene "Stop-The-World" (STW) seltener auf.
+2. **Auswirkung auf Pausen (Pause Time):** Referenzzählung benötigt normalerweise keine STW-Phase, die den gesamten Heap durchsucht. Zähleraktualisierungen und die Zerstörung bei null laufen jedoch im jeweiligen Verarbeitungsschritt; kaskadierende Freigaben können eine längere Pause verursachen.
 
+**Nachteile:**
 1. **Overhead der Zähleraktualisierung:** Das Hinzufügen oder Entfernen einer Referenz erfordert Zählerverwaltung. Wenn ein Objekt von mehreren Threads gemeinsam genutzt wird, können atomare Operationen oder andere Synchronisierung nötig sein; dieser Aufwand kann die Leistung beeinflussen.
+2. **Zyklische Referenzen (Circular Reference):** Referenzzählung allein kann einen von außen unerreichbaren Zyklus nicht einsammeln. Dafür braucht es einen Zyklensammler oder ein Eigentumsdesign, das den Zyklus starker Referenzen unterbricht.
 
-Um zirkuläre Referenzen zu lösen, müssen Entwickler explizit "Schwache Referenzen (Weak References)" verwenden. Da dies letztendlich bedeutet, dass "Entwickler sich der Speicherabhängigkeiten bewusst sein müssen", kann man nicht von einer vollständigen Automatisierung sprechen.
+CPython und PHP verwenden zusätzlich einen Zyklensammler. Bei Swift-/Objective-C-ARC und C++-`std::shared_ptr` muss man bei Bedarf schwache Referenzen wie `std::weak_ptr` verwenden, um Zyklen starker Referenzen zu unterbrechen.
 
 ---
 
@@ -179,7 +183,9 @@ Basierend auf dieser Hypothese teilt die Generationen-GC den Heap-Speicher logis
    Der Minor GC führt Mark & Copy nur innerhalb der Young-Region durch. Überlebende Objekte werden in den Survivor-Bereich verschoben, und nur Objekte, die mehrere Minor GCs überlebt haben (ein bestimmtes Alter erreicht haben), werden als "langlebige Objekte" in die Old-Region "befördert" (Promotion).
    Da es so viele kurzlebige Objekte gibt, ist die Anzahl der überlebenden Objekte im Young-Bereich sehr gering. Der Kopiervorgang ist sehr schnell abgeschlossen, und die STW-Zeit kann extrem kurz gehalten werden.
 
-Der Bereich für langlebige Objekte. In klassischen Generations-GCs hängt es von Belegung, freiem Speicher und dem jeweiligen Collector ab, ob die Old Generation oder der gesamte Heap gesammelt wird. Die Regel „Old ist voll, dann Full GC“ ist eine Vereinfachung; Bedeutung und Auslöser von Major GC und Full GC unterscheiden sich je nach Collector.
+2. **Alte Generation (Old Generation / Tenured):**
+   Hier liegen langlebige Objekte. In klassischen Generations-GCs hängt es von Belegung, freiem Speicher und den Bedingungen des jeweiligen Collectors ab, ob die Old Generation oder der gesamte Heap gesammelt wird. Die Regel „Old ist voll, dann Full GC“ ist eine Vereinfachung; Bedeutung und Auslöser von Major GC und Full GC unterscheiden sich je nach Collector.
+   Ein Full GC kann lange dauern. Generations-GC sammelt kurzlebige Objekte in Young ein und soll so die Häufigkeit von Sammlungen in Old verringern. Die tatsächliche Häufigkeit hängt jedoch von der Anwendung und dem Collector ab.
 
 ```mermaid
 graph TD;

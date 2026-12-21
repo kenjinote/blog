@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "article": "post/garbage-collection-history-zgc",
+  "builtAt": "2026-12-21",
+  "reviewer": "Codex (AI)",
+  "command": "hugo --contentDir .review-build-gc-zgc-20261219-milestone/content --destination .tmp/zgc-review-20261221/public --cleanDestinationDir --minify",
+  "hugo": "v0.139.0 extended windows/amd64",
+  "exitCode": 0,
+  "articleHtmlPageCount": 13,
+  "articleHtmlPages": [
+    "./.tmp/zgc-review-20261221/public/ar/p/garbage-collection-history-zgc/index.html",
+    "./.tmp/zgc-review-20261221/public/de/p/garbage-collection-history-zgc/index.html",
+    "./.tmp/zgc-review-20261221/public/en/p/garbage-collection-history-zgc/index.html",
+    "./.tmp/zgc-review-20261221/public/es/p/garbage-collection-history-zgc/index.html",
+    "./.tmp/zgc-review-20261221/public/fr/p/garbage-collection-history-zgc/index.html",
+    "./.tmp/zgc-review-20261221/public/hi/p/garbage-collection-history-zgc/index.html",
+    "./.tmp/zgc-review-20261221/public/id/p/garbage-collection-history-zgc/index.html",
+    "./.tmp/zgc-review-20261221/public/ko/p/garbage-collection-history-zgc/index.html",
+    "./.tmp/zgc-review-20261221/public/p/garbage-collection-history-zgc/index.html",
+    "./.tmp/zgc-review-20261221/public/pt/p/garbage-collection-history-zgc/index.html",
+    "./.tmp/zgc-review-20261221/public/ru/p/garbage-collection-history-zgc/index.html",
+    "./.tmp/zgc-review-20261221/public/zh-cn/p/garbage-collection-history-zgc/index.html",
+    "./.tmp/zgc-review-20261221/public/zh-tw/p/garbage-collection-history-zgc/index.html"
+  ],
+  "checks": [
+    "All 13 editions rendered, including Japanese, 12 translations, and the Japanese alias.",
+    "All rendered article pages contain the revised section 2 cycle-collection explanation."
+  ],
+  "warnings": [
+    "The isolated slice omits unrelated search/archive and JSON-home layouts.",
+    "Existing Portuguese theme translation-key warnings remain."
+  ],
+  "notChecked": [
+    "Browser visual/accessibility review",
+    "Native-speaker editorial review",
+    "Deployed-page verification"
+  ]
+}
