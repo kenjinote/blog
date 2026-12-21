@@ -1,6 +1,6 @@
 ---
 title: "为什么壁虎能在玻璃天花板上倒立行走：范德华力与分级纳米刚毛（Setae）的黏附科学"
-description: "深入解析大壁虎（Gekko gecko）不依赖胶水与吸盘的干式生物黏附机制：从亚里士多德记载与Kellar Autumn团队推翻七大经典假说的决定性实验，到伦敦色散力与卡西米尔-栗弗席兹理论的量子电动力学推导、刚毛与匙突（Spatulae）的多级分层力学、JKR接触力学的“接触分裂原理”以及15毫秒零阻力剥离的Kendall剥离方程。"
+description: "解析大壁虎（Gekko gecko）的干式生物黏附机制：从伦敦色散力、刚毛与匙突的层级结构和JKR接触力学，到实验测得的方向性摩擦黏附与趾部释放动作。"
 slug: "gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics"
 date: "2026-10-18T08:00:00+09:00"
 image: "eyecatch.jpg"
@@ -15,14 +15,11 @@ tags:
 math: true
 draft: false
 ---
-## 1. 引言：亚里士多德的惊叹与困扰科学界2300年的生物力学之谜
+## 1. 从古代比较到现代黏附力学
 
-公元前4世纪，古希腊哲学家亚里士多德（Aristotle, 384–322 BCE）在其巨著《动物志》（*Historia Animalium*，第9卷第9章）中记载了地中海沿岸常见的一种小型爬行动物——壁虎（古希腊语 *Askalaros* 或 *Ascalabotes*）不可思议的攀爬能力：
+亚里士多德（公元前384—322年）在《动物志》第九卷第九章中描述了一只啄木鸟沿树上下攀行，甚至头朝下，并将其与“壁虎”作比较。该段的主语是啄木鸟，并非直接描述壁虎倒挂奔跑。本文将其作为古代的比较说法介绍（[《动物志》第九卷第九章英译](https://penelope.uchicago.edu/aristotle/histanimals9.html)）。
 
-> “壁虎可以沿着树干向任何方向奔跑，<strong>甚至头朝下倒立着也能自如地上下疾驰</strong>。”
-> ——亚里士多德《动物志》（约公元前350年）
-
-原产于东南亚和印度尼西亚的<strong>蛤蚧（*Gekko gecko*）</strong>体长可达约 $25\text{–}35\,\text{cm}$，体重约 $50\text{–}100\,\text{g}$。攀爬速度和步频会因物种及实验条件而异。例如，一项针对另一种壁虎 *Hemidactylus garnotii* 的研究测得其在垂直面上的速度最高为 $0.77\,\text{m/s}$，步频为 $15\,\text{Hz}$。壁虎趾垫的贴附和脱离也发生在毫秒尺度，但这些测量值不能视为适用于所有物种和情境的固定常数（[垂直攀爬研究](https://pubmed.ncbi.nlm.nih.gov/16391348/)、[壁虎趾部黏附研究](https://pmc.ncbi.nlm.nih.gov/articles/PMC1748224/)）。
+蛤蚧（*Gekko gecko*）是一种体型较大的壁虎，个体大小会因性别和个体而异。针对另一物种 *Hemidactylus garnotii* 的垂直攀爬研究报告，其最高速度为 $0.77\,	ext{m/s}$，步频为 $15\,	ext{Hz}$。另一项研究报告壁虎典型步间隔约为 $20\,	ext{ms}$。速度和步态会随物种与实验条件变化，因此这些数值不是普遍固定值（[垂直攀爬](https://pubmed.ncbi.nlm.nih.gov/16391348/)、[趾部黏附与脱离](https://pmc.ncbi.nlm.nih.gov/articles/PMC1748224/)）。
 
 壁虎趾垫通过角蛋白刚毛实现干式黏附，而非依靠液体胶水。常被引用的约 $130\,\text{kgf}$ 估算，假设一只蛤蚧约650万根刚毛同时以最大力量黏附。这是理论外推，并非证明壁虎实际能承载这一重量；实际力量取决于有多少刚毛接触表面及其朝向（[Autumn与Peattie，2002](https://academic.oup.com/icb/article-abstract/42/6/1081/698253)）。
 
@@ -30,43 +27,23 @@ draft: false
 
 ---
 
-## 2. 被决定性实验推翻的七大历史假说（Autumn et al., 2000 & 2002）
+## 2. 根据实验结果评估黏附假说
 
-从19世纪到21世纪初，科学家们曾先后提出过<strong>七种物理学与解剖学假说</strong>。经过德国学者德利特（Wolf-Dietrich Dellit, 1934）的早期实验、鲁伊巴尔与恩斯特（Ruibal & Ernst, 1965）的电子显微镜观察，以及由<strong>凯勒·奥텀（Kellar Autumn）</strong>、<strong>罗伯特·富尔（Robert J. Full）</strong>、<strong>托马斯·肯尼（Thomas W. Kenny）</strong>、<strong>罗纳德·费어링（Ronald Fearing）</strong>和<strong>雅各布·伊斯拉埃拉什维利（Jacob N. Israelachvili）</strong>等人在2000年《Nature》与2002年《美国国家科学院院刊（PNAS）》上发表的决定性实验，前六种经典假说被彻底证伪：
+关于壁虎黏附，曾提出吸附、分泌物、单纯摩擦、机械嵌合、静电力和毛细力等解释。2000年和2002年的研究检验了具体预测，但并未证明在所有表面、湿度或运动条件下，其他力都毫无作用。
 
-1. <strong>真空吸盘假说（Suction）</strong>：Simmermacher（1884）认为壁虎趾下瓣膜（Lamellae）像微型吸盘一样靠大气压压紧。
-   - <strong>实验证伪</strong>：Dellit（1934）将壁虎放入高真空腔室（$P_{\text{atm}} \to 0$），发现壁虎在真空中依然能牢牢吸附在玻璃上。此外，1个标准大气压的理论吸附极限仅为 $101.3\,\text{kPa}$，而Autumn等人（2000）实测单根刚毛的黏附应力高达 <strong>$1,000\,\text{kPa}$（$1\,\text{MPa}$，即 $10$ 个大气压！）</strong>，达到真空吸盘理论上限的10倍。
-2. <strong>化学胶水或黏液分泌假说（Glue / Secretions）</strong>：Wagler（1830）假设壁虎足底分泌黏液。
-   - <strong>实验证伪</strong>：组织学证实壁虎足底完全由角质化的 $\beta$-角蛋白构成，<strong>没有任何腺体组织</strong>，且具有干式自清洁能力（Hansen & Autumn, 2005）。
-3. <strong>单纯库仑摩擦假说（Pure Friction）</strong>：
-   - <strong>实验证伪</strong>：经典库仑摩擦 $F_f = \mu N$ 需要正的法向压力 $N > 0$，在垂直墙壁（$N = 0$）或倒挂天花板（$N = -mg < 0$）上，若无内禀法向黏附力，摩擦力必为零。
-4. <strong>微观机械互锁／微钩假说（Micro-Interlocking）</strong>：Hora（1923）与Mahendra（1941）认为刚毛像微型冰爪一样钩住表面粗糙微凸体。
-   - <strong>实验证伪</strong>：壁虎在原子级平整的解理白云母表面（粗糙度 $\text{RMS} < 0.1\,\text{nm}$）和超精密抛光硅晶圆上反而表现出<strong>最强的黏附力</strong>（Autumn et al., 2000）。
-5. <strong>静电吸引假说（Electrostatic Attraction）</strong>：Schmidt（1904）认为是接触摩擦起电产生的库仑静电力。
-   - <strong>实验证伪</strong>：Dellit（1934）用X射线和镭放射源电离空气以彻底中和表面静电荷，壁虎依然稳固吸附；在接地金属导体表面同样有效。
-6. <strong>毛细管湿润水膜假说（Capillary Wet Adhesion） vs. 范德华力假说（Van der Waals Forces）</strong>：
-   Stork（1980）等人认为空气湿度在刚毛尖端与基底之间形成纳米水弯月面（Meniscus），依靠拉普拉斯毛细管力 $F_{\text{cap}} = 4\pi R\gamma_L \cos\theta_c$ 产生吸附。
-   - <strong>2002年《PNAS》决定性实验（Autumn et al., 2002）</strong>：为了彻底区分毛细管力与范德华力，Autumn团队对比测试了壁虎活体脚掌与单根刚毛在<strong>强疏水性半导体砷化镓（$\text{GaAs}$，水接触角 $\theta_c \approx 110^\circ$，$\cos\theta_c < 0$，无法形成吸水弯月面）</strong>与<strong>强亲水性二氧化硅玻璃（$\text{SiO}_2$，$\theta_c < 5^\circ$）</strong>上的黏附力。结果发现，由于 $\text{GaAs}$ 与 $\text{SiO}_2$ 均具有高介电极化率（高折射率 $n$），壁虎在强疏水 $\text{GaAs}$ 与强亲水 $\text{SiO}_2$ 表面产生了<strong>完全相同的最大剪切黏附应力（约 $200\,\text{kPa}$）</strong>！这无可辩驳地证明：壁虎黏附的主导机制是不依赖亲疏水性的<strong>量子力学范德华色散力（London Dispersion Force）</strong>。
+2000年的研究中，一根方向正确、先受到垂直预载的刚毛，在沿表面滑动约5 μm后，平均最大黏附力为194 ± 25 μN（n=28）。研究也在光滑传感器表面测得黏附力，结果与分子间黏附相符。假设所有刚毛同时达到最大接触而推算出的整只动物力量属于外推，并非壁虎实际展示的力量。这些结果没有排除其他表面上所有可能的机械作用（[Autumn 等，2000](https://pubmed.ncbi.nlm.nih.gov/10864324/)）。
 
-| 编号 | 历史假说 | 代表学者 | 物理机制 | 决定性反证实验 |
-| :--- | :--- | :--- | :--- | :--- |
-| <strong>1</strong> | <strong>真空吸盘说</strong> | Simmermacher (1884) | 大气压差 $P_{\text{atm}} \approx 101\,\text{kPa}$ | <strong>高真空中（$P \to 0$）黏附力丝毫不减</strong>（Dellit 1934）；实测应力（$1\,\text{MPa}$）超大气压极限10倍。 |
-| <strong>2</strong> | <strong>黏液／胶水说</strong> | Wagler (1830) | 足底分泌黏性液体 | 壁虎足底为纯 $\beta$-角蛋白，<strong>无任何分泌腺</strong>，不留残胶且具自清洁性。 |
-| <strong>3</strong> | <strong>单纯摩擦说</strong> | 经典摩擦学 | 表面微毛提供高摩擦系数 $\mu$ | 库仑摩擦 $F_f = \mu N$ 在倒挂天花板（$N < 0$）时无法提供法向拉力。 |
-| <strong>4</strong> | <strong>微钩机械互锁说</strong> | Hora (1923) | 微毛钩住表面微观凹凸坑 | 在<strong>原子级平滑的解理云母片（$\text{RMS} < 0.1\,\text{nm}$）</strong>上黏附力反而最强。 |
-| <strong>5</strong> | <strong>接触静电引力说</strong> | Schmidt (1904) | 摩擦起电产生静电场 $\sigma_q^2/(2\varepsilon_0)$ | <strong>用X射线电离空气消除一切静电荷后壁虎仍不掉落</strong>（Dellit 1934）。 |
-| <strong>6</strong> | <strong>毛细管水膜桥说</strong> | Stork (1980) | 水膜表面张力 $4\pi R\gamma_L\cos\theta_c$ | 在<strong>强疏水 $\text{GaAs}$（$\theta_c = 110^\circ$）与强亲水 $\text{SiO}_2$（$\theta_c < 5^\circ$）上黏附力完全相同（$\sim 200\,\text{kPa}$）</strong>（Autumn 2002）。 |
-| <strong>7</strong> | <strong>范德华色散力说</strong> | Hiller (1968), Autumn (2000, 2002) | 量子零点瞬时偶极子涨落（伦敦色散力） | <strong>全部实验证实</strong>：正比于基底哈梅克常数 $A_H$，在真空、水下及极低温下均有效。 |
+2002年的研究比较了活体蛤蚧趾部和分离刚毛在高极化率基板上的表现。强疏水GaAs上的趾部剪切应力为0.213 ± 0.007 N/mm²，Si上为0.218 ± 0.008 N/mm²，差异不显著（P > 0.5）。这不支持毛细水桥为必要条件，并支持范德华黏附在所测条件下发挥作用；但不能排除湿度的一切次要影响（[Autumn 等，2002](https://pmc.ncbi.nlm.nih.gov/articles/PMC129431/)）。
 
----
+这些证据表明，单靠吸附或摩擦不足以解释观察到的黏附，分泌物也没有得到主要机制的支持。静电吸引和毛细水桥同样不是必要解释。摩擦仍可与黏附共同作用；实验并未证明粗糙表面上的机械嵌合或湿度影响在所有情况下都为零。研究支持范德华相互作用在所测条件下对干式黏附有重要贡献。
 
 ## 3. 大壁虎足底的7级多尺度分层结构与达尔奎斯特准则（Dahlquist Criterion）
 
-既然范德华力普遍存在于一切原子之间，为什么人类用手掌按压玻璃却无法吸住？因为范德华力的作用距离极短（仅 $D_0 \approx 0.3\text{–}0.4\,\text{nm}$），宏观表面哪怕微米级的粗糙度也会使实际分子接触面积不足表观面积的 $0.01\%$。为此，大壁虎演化出了跨越7个数量级的分级纳米结构：
+范德华黏附在表面接近原子尺度时才会显著。皮肤和橡胶看起来平滑，但微观粗糙度会限制接触。实际接触面积取决于表面形貌、载荷和材料的可变形性，因此不能把某个固定百分比套用于所有皮肤或橡胶表面。
 
 ```mermaid
 flowchart TD
-    L1["第1级：大壁虎个体 (Gekko gecko)<br/>体长 ~ 0.25–0.35 m | 体重 50–100 g (重力 0.5–1.0 N)"] --> L2["第2级：四肢与20根脚趾（Digits）<br/>可独立进行远端向近端反向卷曲（Digital Hyperextension）"]
+    L1["第1级：大壁虎个体 (Gekko gecko)"] --> L2["第2级：四肢与20根脚趾（Digits）<br/>可独立进行远端向近端反向卷曲（Digital Hyperextension）"]
     L2 --> L3["第3级：趾下皮瓣／薄板（Scansors / Lamellae）<br/>每趾 15–20 片叠瓦状皮瓣 | 四足总表观面积 A₀ ≈ 220 mm²"]
     L3 --> L4["第4级：微米刚毛阵列（Setae）<br/>长 L ≈ 100 μm, 直径 d ≈ 4.2–5 μm | 密度 ~ 14,000 根/mm²（四足共约 200万–300万根）"]
     L4 --> L5["第5级：多级次生分枝（Branches）<br/>每根刚毛末端分叉为数级直径 1–2 μm 的柔性细枝"]
@@ -74,49 +51,62 @@ flowchart TD
     L6 --> L7["第7级：β-角蛋白分子链与量子偶极子<br/>在间距 D₀ ≈ 0.35 nm 处与基底产生伦敦色散引力"]
 ```
 
-### 3.1 欧拉-伯努利斜悬臂梁力学与达尔奎斯特粘性准则（Dahlquist Criterion）
+### 3.1 从趾下皮瓣到刚毛和匙突
 
-壁虎刚毛的材料是坚硬的疏水性 <strong>$\beta$-角蛋白</strong>，其本体杨氏模量高达 $E_{\text{bulk}} \approx 2.0\,\text{GPa}$（与硬塑料相当）。然而根据高分子粘合剂领域的<strong>达尔奎斯特准则（Dahlquist Criterion for Tack, 1966）</strong>，材料要想在极小预压力下自发贴合粗糙表面，其<strong>有效弹性模量必须低于 $E_{\text{eff}} \le 100\text{–}300\,\text{kPa}$</strong>。
+每根脚趾下约有15–20片相互重叠的皮瓣；四足趾垫的可见总面积约为$220\,\text{mm}^2$。充血的血管窦和侧向肌腱网络有助于趾垫贴合毫米尺度的表面起伏。
 
-壁虎通过将 $2\,\text{GPa}$ 的硬角蛋白加工成倾角 $\alpha_0 \approx 45^\circ$、长径比高达 $L/d \approx 100\,\mu\text{m} / 4.2\,\mu\text{m}$ 的倾斜微悬臂梁阵列（间距 $s \approx 8.5\,\mu\text{m}$，截面惯性矩 $I = \frac{\pi r^4}{4}$），使其法向弯曲刚度 $k_\perp = \frac{3 E_{\text{bulk}} I}{L^3 \sin^2\alpha_0}$ 转化为连续介质有效模量：
+皮瓣上密布β-角蛋白刚毛，长度约$30$–$130\,\mu\text{m}$、直径约$4.2$–$5\,\mu\text{m}$，估计密度约为每平方毫米14,000根。Autumn等人（2000）估计每只脚约有500,000根，四足约$2\times10^6$根。按面积乘以密度粗算约为$3.08\times10^6$根；总数会随计数方法而变。
 
-$$E_{\text{eff}} = \frac{k_\perp L \sin\alpha_0}{s^2} = \frac{3\pi}{4 \sin\alpha_0} E_{\text{bulk}} \left(\frac{r}{L}\right)^2 \left(\frac{r}{s}\right)^2 \approx 80\text{–}100\,\text{kPa}$$
+每根刚毛多次分枝，末端约有100–1,000个匙突。末端匙突宽约$200\,\text{nm}$、厚约$5$–$10\,\text{nm}$，柄长约$0.5\,\mu\text{m}$。四足匙突总数估计为$2\times10^8$至$2\times10^9$。这些是研究估值，并非每只动物固定不变的数量。
 
-这一精妙的几何设计将 $2\,\text{GPa}$ 的刚性材料软化了<strong>两万倍（4个数量级）</strong>，既完美满足了 $E_{\text{eff}} \le 100\,\text{kPa}$ 的达尔奎斯特粘性准则，又避免了软凝胶材料常见的自身粘连结块（Self-matting）与灰尘污染！
+### 3.2 有效弹性模量与达尔奎斯特准则：模型和测量
 
-### 3.2 定量力学预算：从单个匙突（$10\,\text{nN}$）到全身千倍安全系数
+达尔奎斯特准则是压敏胶领域的经验参考：室温、1 Hz下约100 kPa或更低的杨氏模量与黏性相关。它不是普遍物理定律，也不是对壁虎黏附力的直接测试。
+
+简化模型把倾斜的圆柱形刚毛视作悬臂梁，把阵列视作连续层：
+
+$$E_{\mathrm{eff}} = \frac{3\pi}{4\sin\alpha_0} E_{\mathrm{bulk}} \left(\frac{r}{L}\right)^2 \left(\frac{r}{s}\right)^2$$
+
+取 E_bulk=2 GPa、r=2.1 μm、L=100 μm、s=8.5 μm、α₀=45°，模型得到约179 kPa。这是模型估算，不是实测值。Autumn 等人（2006）测得分离刚毛阵列在垂直压缩时为83 ± 4.0 kPa，沿自然拖曳方向+45°压缩时为86 ± 4.4 kPa，反向−45°压缩时为110 ± 4.7 kPa。阵列表现为刚度具有方向性的弹性固体，而非黏弹性压敏胶。研究没有证明阵列在所有方向都完全符合该准则（[Autumn 等，2006](https://pubmed.ncbi.nlm.nih.gov/16943496/)）。
+
+### 3.3 定量力学预算：从单个匙突到全身理论上限
 
 - <strong>单个纳米匙突（Spatula）脱附力</strong>：$F_{\text{spatula}} \approx 10\,\text{nN}$（Huber et al., 2005 AFM实测）。
-- <strong>单根刚毛（Seta，含 $100\text{–}1,000$ 个匙突）</strong>：常规拉力 $F_{\text{seta}} \approx 40\,\mu\text{N}$；在施加微小法向预压并平行拖曳 $5\,\mu\text{m}$ 后，单根刚毛最大剪切黏附力高达 <strong>$F_{\parallel,\text{seta, max}} = 194 \pm 25\,\mu\text{N} \approx 200\,\mu\text{N}$</strong>（Autumn et al., 2000 *Nature*）。
-- <strong>四足整体理论最大负载</strong>：$2 \times 10^6\text{ 根} \times 40\,\mu\text{N} = 80\,\text{N}$（约 $8.2\,\text{kg}$）；若按全部约 $3 \times 10^6$ 根刚毛达到峰值 $200\,\mu\text{N}$ 计算，总支撑力可达 <strong>$400\text{–}1,280\,\text{N}$（约 $40\text{–}130\,\text{kg}$，超过壁虎体重的 $1,000$ 倍！）</strong>。因此，壁虎只需不到 $0.1\%\text{–}2\%$ 的刚毛接触表面即可稳稳悬挂在天花板上。
+- <strong>单根刚毛（Seta，含 $100\text{–}1,000$ 个匙突）</strong>：常规拉力 $F_{\text{seta}} \approx 40\,\mu\text{N}$；在约 $15\,\mu\text{N}$ 的最大法向预载后平行拖曳 $5\,\mu\text{m}$，测得单根刚毛最大剪切黏附力为 <strong>$F_{\parallel,\text{seta, max}} = 194 \pm 25\,\mu\text{N} \approx 200\,\mu\text{N}$</strong>（Autumn et al., 2000 *Nature*）。
+- <strong>四足整体的理论力估算</strong>：保守地按 $2\times10^6$ 根刚毛、每根 $40\,\mu\text{N}$ 计算，合力为 $80\,\text{N}$（约 $8.2\,\text{kgf}$）。Autumn 等人（2000）报告的每足约 $5\times10^5$ 根估算对应四足约 $2\times10^6$ 根；按最大单根剪切力 $194\pm25\,\mu\text{N}$ 取约 $200\,\mu\text{N}$，理论上限约为 $400\,\text{N}$（约 $41\,\text{kgf}$）。按面积和密度粗算（$220\,\text{mm}^2\times14{,}000\,\text{根/mm}^2$）约有 $3.08\times10^6$ 根，对应约 $616\,\text{N}$。Autumn 与 Peattie（2002）另引述一只蛤蚧约 $6.5\times10^6$ 根的估算，对应 $1{,}300\,\text{N}$。这些都是假设所有刚毛同时以理想方向接触的理论上限，并非实测承载力。
+
+作为独立的活体测量，Irschick 等人（1996）报告 *Gekko gecko* 在近乎垂直的表面上平均附着力为 $20.04\pm1.33\,\text{N}$。实验时两只前足放在测力板上，并向下拉动蜥蜴，因此这不是四足同时工作的测量。样本中蛤蚧的平均体重为 $43.4\pm1.48\,\text{g}$。该测量应与上述理论上限区分，不能证明动物可以承载这些计算值。
 
 ---
 
-## 4. 范德华力、伦敦色散力与哈梅克-栗弗席兹（Hamaker-Lifshitz）理论
+## 4. 范德华力：从分子作用到宏观接触
 
-### 4.1 分子间范德华势的三大分量与伦敦色散力（Fritz London, 1930）
+壁虎匙突与玻璃或半导体表面之间的干式黏附可能包含分子间范德华作用。需要区分分子对作用与真实表面几何；以下公式属于理想化模型。
 
-相距 $r$ 的两个中性分子间的总范德华势 $U_{\text{vdW}}(r)$ 包含取向力（Keesom）、诱导力（Debye）和色散力（London）三项：
+### 4.1 范德华作用的三种成分
 
-$$U_{\text{vdW}}(r) = -\frac{C_{\text{Keesom}} + C_{\text{Debye}} + C_{\text{London}}}{r^6}, \quad C_{\text{Keesom}} = \frac{2 p_1^2 p_2^2}{3(4\pi\varepsilon_0)^2 k_B T}, \quad C_{\text{Debye}} = \frac{p_1^2\alpha_2 + p_2^2\alpha_1}{(4\pi\varepsilon_0)^2}$$
+相距 $r$ 的两个中性分子之间，范德华势通常写成基索姆（永久偶极取向）、德拜（诱导偶极）和伦敦（色散）三项之和：
+$$U_{\mathrm{vdW}}(r)=-\frac{C_{\mathrm{Keesom}}+C_{\mathrm{Debye}}+C_{\mathrm{London}}}{r^6}$$
+基索姆项取决于永久偶极的热取向，德拜项来自诱导偶极。伦敦色散也能通过相关的瞬时偶极作用于非极性分子，因此对非极性的 β-角蛋白同样重要。
 
-对于非极性的 $\beta$-角蛋白（永久偶极矩 $p_1 \approx 0$），前两项为零。1930年，弗里茨·伦敦（Fritz London）利用三维各向同性量子谐振子（特征电离频率 $\omega_0$，极化率 $\alpha_1, \alpha_2$）的二阶微扰理论证明：由于海森堡不确定性原理导致的<strong>基态量子零点涨落（Zero-point dipole fluctuations）</strong>，瞬时偶极子与诱导偶极子之间会产生恒为负值的吸引势：
+### 4.2 伦敦色散力的量子起源
 
-$$U_{\text{London}}(r) = -\frac{3}{4} \frac{\hbar \omega_0 \alpha_1 \alpha_2}{(4\pi\varepsilon_0)^2 r^6}$$
+在伦敦的简化模型中，电子云被视为频率为 $\omega_i$、极化率为 $\alpha_i$ 的耦合谐振子。基态的平均偶极矩为零，但量子涨落不为零。二阶微扰理论给出吸引势：
+$$U_{\mathrm{London}}(r)=-\frac{3}{2}\frac{\hbar\omega_1\omega_2}{\omega_1+\omega_2}\frac{\alpha_1\alpha_2}{(4\pi\varepsilon_0)^2r^6}$$
+Для близких характерных частот $\omega_1\approx\omega_2=\omega_0$ это упрощается до
+$$U_{\mathrm{London}}(r)=-\frac{3}{4}\frac{\hbar\omega_0\alpha_1\alpha_2}{(4\pi\varepsilon_0)^2r^6}.$$
 
-### 4.2 哈梅克（Hamaker 1937）宏观体积积分与栗弗席兹（Lifshitz 1956）量子场论
+### 4.3 哈梅克近似与球-平面模型
 
-将分子对势 $-C/r^6$ 对曲率半径为 $R \approx 100\,\text{nm}$ 的球形匙突尖端（数密度 $\rho_1$）与相距 $D_0 \approx 0.35\,\text{nm}$ 的半无限平面基底（数密度 $\rho_2$）进行体积积分（Hugo C. Hamaker, 1937），引入<strong>哈梅克常数 $A_H = \pi^2 C \rho_1 \rho_2 \approx 10^{-19}\,\text{J}$</strong>，可得宏观范德华引力公式：
+1937年，哈梅克将分子对势对两个宏观物体的体积进行积分。对于半径 $R$、距平面 $D_0\ll R$ 的球形尖端，可得：
+$$A_H=\pi^2C\rho_1\rho_2,\quad U_{\mathrm{sphere-plane}}=-\frac{A_HR}{6D_0},\quad |F_{\mathrm{vdW}}|=\frac{A_HR}{6D_0^2},\quad P_{\mathrm{vdW}}=\frac{A_H}{6\pi D_0^3}.$$
+取 $A_H=10^{-19}\,\mathrm{J}$、$R=100\,\mathrm{nm}$、$D_0=0.35\,\mathrm{nm}$ 时，模型估算约为 $13.6\,\mathrm{nN}$。Huber 等测得单个匙突的黏附力约为 $10\,\mathrm{nN}$。两者数量级相近，但计算依赖假设的材料参数和理想化接触几何，并非直接测量或普适预测（[Huber 等（2005）](https://doi.org/10.1098/rsbl.2004.0254)）。
 
-$$F_{\text{vdW}}(D_0) = \frac{A_H R}{6 D_0^2}, \qquad P_{\text{vdW}}(D_0) = \frac{A_H}{6\pi D_0^3}$$
+### 4.4 里夫希茨理论与真实表面
 
-代入 $A_H = 10^{-19}\,\text{J}$、$R = 100\,\text{nm}$、$D_0 = 0.35\,\text{nm}$，立即算出单个匙突引力 $F_{\text{vdW}} \approx 13.6\,\text{nN}$，与AFM实验值（$10\,\text{nN}$）完美吻合！
-
-进一步根据栗弗席兹（Evgeny Lifshitz, 1956）的宏观涨落电动力学，哈梅克常数主要由紫外特征频率 $\omega_e$ 处的介质光学折射率 $n_1, n_2$ 决定：
-
-$$A_{132} \approx \frac{3}{4} k_B T \left(\frac{\varepsilon_1 - \varepsilon_3}{\varepsilon_1 + \varepsilon_3}\right)\left(\frac{\varepsilon_2 - \varepsilon_3}{\varepsilon_2 + \varepsilon_3}\right) + \frac{3\hbar \omega_e}{8\sqrt{2}} \frac{(n_1^2 - n_3^2)(n_2^2 - n_3^2)}{\sqrt{n_1^2 + n_3^2}\sqrt{n_2^2 + n_3^2}\left(\sqrt{n_1^2 + n_3^2} + \sqrt{n_2^2 + n_3^2}\right)}$$
-
-这直接解释了<strong>为什么大壁虎唯独在干燥的聚四氟乙烯（PTFE / 特氟龙）表面会打滑</strong>：氟原子极强的电负性将 $\text{C–F}$ 键电子死死束缚在原子核周围，导致特氟龙具有极低的折射率（$n_2 \approx 1.35$）与极化率，使 $A_{132}$ 骤减一半以上！
+哈梅克的分子对求和只能近似描述致密材料中的多体电磁效应。卡西米尔–里夫希茨理论利用材料的介电响应，描述材料1和材料2隔着介质3时的相互作用。常用的一种光学近似为：
+$$A_{132} \approx \frac{3}{4}k_BT\left(\frac{\varepsilon_1-\varepsilon_3}{\varepsilon_1+\varepsilon_3}\right)\left(\frac{\varepsilon_2-\varepsilon_3}{\varepsilon_2+\varepsilon_3}\right)+\frac{3\hbar\omega_e}{8\sqrt{2}}\frac{(n_1^2-n_3^2)(n_2^2-n_3^2)}{\sqrt{n_1^2+n_3^2}\sqrt{n_2^2+n_3^2}(\sqrt{n_1^2+n_3^2}+\sqrt{n_2^2+n_3^2})}.$$
+其中 $\varepsilon_i$ 和 $n_i$ 分别表示材料的介电响应和折射率；该近似简化了频率依赖性。一项干燥实验发现，壁虎趾部在可极化的 GaAs 与亲水 SiO$_2$ 上具有相近的剪切黏附力。干燥 PTFE 上的黏附较弱，但仅凭折射率不能确定原因；湿润 PTFE 上还观察到不同表现。因此，不能把这些结果推广到所有表面和湿度条件。
 
 ---
 
@@ -134,37 +124,112 @@ $$F_{\text{JKR}}^{(1)} = \frac{3}{2}\pi W_{\text{ad}} R$$
 
 $$\boxed{F_{\text{total}}(N) = N \cdot \frac{3}{2}\pi W_{\text{ad}} \left(\frac{R_0}{\sqrt{N}}\right) = \sqrt{N} \, F_{\text{JKR}}^{(1)}}$$
 
-<strong>将足底接触分裂为 $N = 10^9$ 个纳米匙突，总黏附力将惊人地放大 $\sqrt{10^9} \approx 31,623$ 倍（超过3万倍）！</strong> 同时，由于动物体重 $m \propto L^3$ 而足底面积 $A_0 \propto L^2$，为维持 $F_{\text{total}} \propto m$，刚毛终端面积密度必须满足标度律 $\rho_A = N/A_0 \propto m^{2/3}$。因此从苍蝇（$1\,\text{mg}$）$\to$ 甲虫 $\to$ 跳蛛 $\to$ 安乐蜥 $\to$ 大壁虎（$100\,\text{g}$），体重越大的动物演化出了越精细、越密集的纳米毛端，且尺寸恰好低于高华健（Gao & Yao, 2004）推导的<strong>缺陷不敏感临界半径 $r_{\text{crit}} = \frac{8 E^* W_{\text{ad}}}{\pi \sigma_{\text{th}}^2} \approx 170\,\text{nm}$</strong>，从而达到理论分子内聚强度极限！
+### 5.1 JKR 拉脱力的推导（Johnson、Kendall 和 Roberts，1971）
+
+经典 Hertz 接触力学忽略表面黏附：半径为 $R$ 的弹性球在压缩载荷 $P$ 下形成半径 $a_{\text{Hertz}}=(3RP/4E^*)^{1/3}$ 的接触，但不能承受拉伸载荷。1971年，Johnson、Kendall 和 Roberts 将热力学黏附功 $W_{\text{ad}}=\gamma_1+\gamma_2-\gamma_{12}$ 纳入弹性接触理论。有效模量为 $E^*=\left((1-\nu_1^2)/E_1+(1-\nu_2^2)/E_2\right)^{-1}$。
+
+总能量包括弹性应变能、外加载荷的势能，以及形成 $\pi a^2$ 接触面积所获得的表面能 $U_S=-\pi a^2W_{\text{ad}}$。对接触半径最小化总能量，得到 JKR 平衡方程：
+
+$$a^3 = \frac{3 R}{4 E^*} \left( P + 3\pi W_{\text{ad}} R + \sqrt{6\pi W_{\text{ad}} R P + (3\pi W_{\text{ad}} R)^2} \right)$$
+
+即使外载荷为零（$P=0$），表面能也会形成有限接触半径 $a_0=(9\pi W_{\text{ad}}R^2/2E^*)^{1/3}$。随着拉伸载荷增大（$P<0$），根号内判别式达到零时解变得不稳定：
+
+$$6\pi W_{\text{ad}}RP_{\text{crit}}+(3\pi W_{\text{ad}}R)^2=0 \implies P_{\text{crit}}=-\frac{3}{2}\pi W_{\text{ad}}R$$
+
+因此，半球形接触的最大拉脱力为 $F_{\text{JKR}}^{(1)}=\frac{3}{2}\pi W_{\text{ad}}R$。对于半径更小、刚度更高的接触，DMT 极限的系数为 $2\pi W_{\text{ad}}R$。JKR 和 DMT 都预测拉脱力与半径成正比；在中间的 Maugis–Dugdale 区域，系数会变化。因此，只有确认接触保持在同一力学区域时，才可沿用相同的缩放关系。
+
+### 5.2 接触分割产生 $\sqrt{N}$ 放大的推导
+
+先考虑一个表观半径为 $R_0$、投影面积 $A_0=\pi R_0^2$ 的半球形接触垫，其 JKR 拉脱力为 $F_{\text{JKR}}^{(1)}=\frac{3}{2}\pi W_{\text{ad}}R_0$。若将相同面积分为 $N$ 个相似的半球形子接触，半径为 $r_N$，并保持面积占有率不变，则：
+
+$$N\pi r_N^2=\pi R_0^2 \implies r_N=\frac{R_0}{\sqrt{N}}$$
+
+单个子接触的拉脱力降为 $f_i=\frac{3}{2}\pi W_{\text{ad}}r_N=F_{\text{JKR}}^{(1)}/\sqrt{N}$。若 $N$ 个子接触并联并共同承载，理想总拉脱力为：
+
+$$F_{\text{total}}(N)=Nf_i=\sqrt{N}\,F_{\text{JKR}}^{(1)}$$
+
+因此，在理想模型中，将接触分为 $10^9$ 个元素会使力放大约 $\sqrt{10^9}\approx31,623$ 倍。从几何上看，总接触周长由 $2\pi R_0$ 增至 $N\,2\pi r_N=\sqrt{N}\,2\pi R_0$。该推导假定表观面积和表面条件相近；它不保证所有真实接触点同时承载，也不保证接触跨越不同力学区域时仍适用同一放大倍数。
+
+### 5.3 比较性黏附结构的异速生长缩放
+
+在等比例几何缩放下，体重 $m$ 随特征长度 $L$ 的三次方增长（$m\propto L^3$），趾垫面积则按 $A_0\propto L^2\propto m^{2/3}$ 增长。若理想 JKR 力（$F_{\text{total}}\propto\sqrt{N}R_0$）要随体重增长，就需要 $N\propto m^{4/3}$。因此，末端接触点的面密度 $\rho_A=N/A_0$ 满足：
+
+$$\rho_A\propto m^{2/3},\qquad d_{\text{tip}}\propto\rho_A^{-1/2}\propto m^{-1/3}$$
+
+Arzt、Gorb 和 Spolenak（2003）比较了多个动物类群毛状黏附结构中末端元素的密度。论文报告的拟合为 $\log N_A=13.8+0.699\log m$（$m$ 以 kg 计，$N_A$ 以 $\text{m}^{-2}$ 计，$R=0.919$），接近模型预测的 $2/3$ 斜率。论文没有报告对300个物种的测量；这是比较样本中的趋势，不是普遍定律。研究动物的末端元素直径范围为 $0.2$–$5.0\,\mu\text{m}$。该模型在其假设下联系体重与接触密度，本身并未证明特定的进化路径。
+
+### 5.4 缺陷不敏感性与对分形粗糙表面的适应
+
+纳米尺度的接触细分除理想化的 $\sqrt{N}$ 规律外，还涉及断裂力学问题。
+
+1. **Tabor 参数与 JKR–DMT 转变。** 无量纲 Tabor 参数可用于区分黏附接触的不同力学区域：
+
+   $$\mu_T = \left(\frac{R W_{\text{ad}}^2}{E^{*2} D_0^3}\right)^{1/3}$$
+
+   当 $\mu_T \gg 5$ 时，接触接近 JKR 极限，$F_{\text{pull}} = \frac{3}{2}\pi W_{\text{ad}}R$；当 $\mu_T \ll 0.1$ 时，接近 DMT 极限，$F_{\text{pull}} = 2\pi W_{\text{ad}}R$。在中间的 Maugis–Dugdale 区域，系数取决于过渡参数，而该参数也随接触尺度变化。因此，跨越不同区域的接触不能直接套用同一系数或普适的 $\sqrt{N}$ 规律。
+
+2. **接触形状敏感性与临界半径（Gao 和 Yao，2004）。** 缺陷和裂纹会集中应力，使黏附强度低于理论强度 $\sigma_{\text{th}} \approx W_{\text{ad}}/D_0$。Gao 和 Yao 的圆柱纤维模型给出的临界半径关系为：
+
+   $$r \le r_{\text{crit}} = \frac{8}{\pi}\frac{E^*W_{\text{ad}}}{\sigma_{\text{th}}^2}$$
+
+   采用示例参数 $E^* \approx 2\,\text{GPa}$、$W_{\text{ad}} \approx 30\,\text{mJ/m}^2$ 和 $\sigma_{\text{th}} \approx 30\,\text{MPa}$：
+
+   $$r_{\text{crit}} \approx \frac{8}{\pi}\frac{(2\times10^9\,\text{Pa})(0.03\,\text{J/m}^2)}{(3\times10^7\,\text{Pa})^2} \approx 1.7\times10^{-7}\,\text{m}=170\,\text{nm},\qquad d_{\text{crit}}\approx340\,\text{nm}$$
+
+   此临界半径取决于模型及参数，不是匙突的宽度；已报告的匙突宽度 100–200 nm 是另一种量。该结果也不能证明所有真实匙突都不会形成裂纹，或进化曾将匙突宽度调整到这个半径。
+
+3. **分形粗糙度与层级结构。** 一些自仿射表面可用功率谱 $C(q)\propto q^{-2(1+H)}$ 近似；指数 $H$ 取决于材料和测量尺度范围。Yao 和 Gao（2006）的层级纤维理论模型在其假设下预测，多尺度结构可能提高缺陷容限。纤维本身的断裂会限制这种容限，因此该模型不保证裂纹永不扩展，也不保证真实黏附系统不会失效。
 
 ---
 
-## 6. 15毫秒零阻力剥离悖论：Kendall弹性剥离方程与脚趾过伸展（Digital Hyperextension）
+## 6. 方向性黏附与趾垫释放
 
-为什么壁虎不会被自己高达 $100\,\text{kg}$ 的黏附力粘死在墙上？1971年，<strong>凯文·肯德尔（Kevin Kendall）</strong>推导了宽 $b$、厚 $d$、杨氏模量 $E$ 的弹性薄膜以剥离角 $\theta$ 从基底剥离时的能量平衡方程：
+Kendall（1975）方程描述一般弹性薄膜从刚性基底剥离时的受力，并计入薄膜伸长：
 
-$$\left(\frac{F_{\text{peel}}}{b}\right)^2 \frac{1}{2 d E} + \frac{F_{\text{peel}}}{b}(1 - \cos\theta) = W_{\text{ad}} \implies F_{\text{peel}}(\theta) \approx \frac{b W_{\text{ad}}}{1 - \cos\theta}$$
+$$\left(\frac{F_{\text{peel}}}{b}\right)^2\frac{1}{2dE}+\frac{F_{\text{peel}}}{b}(1-\cos\theta)=R(\dot{c})$$
 
-```mermaid
-flowchart TD
-    subgraph Attach["1. 黏附锁定阶段（Attachment: ~5 ms）"]
-        A1["脚掌接触表面并施加轻微法向预压"] --> A2["向身体内侧平行微拖曳约 5 μm（Shear Drag）"]
-        A2 --> A3["刚毛轴角 α 降至临界角 30° 以下（α ≈ 10°–15°）"]
-        A3 --> A4["10亿个匙突以低剥离角 θ ≈ 10° 贴合，产生 65× 以上巨大保持力！"]
-    end
-    subgraph Detach["2. 瞬时剥离阶段（Detachment: ~15 ms）"]
-        D1["从脚趾尖端向上反向卷曲脚趾（Digital Hyperextension）"] --> D2["剥离前缘刚毛轴角突破临界角 α_c ≈ 30°"]
-        D2 --> D3["刚毛杆充当杠杆将匙突剥离角撬高至 θ → 90°"]
-        D3 --> D4["Kendall剥离力骤降近百倍，如拉开拉链般零阻力瞬间脱附！"]
-    end
-    Attach --> Detach
-```
+在此方程中，$R(\dot{c})$表示裂纹速度$\dot{c}$下单位面积的界面断裂能；它不等同于热力学黏附功，并且可能随裂纹速度变化。
 
-- <strong>黏附时（$\theta \approx 10^\circ$，轴角 $\alpha < \alpha_c \approx 30^\circ$）</strong>：$1 - \cos 10^\circ \approx 0.0152$，剥离阻力高达 $F_{\text{peel}}(10^\circ) \approx 65.8 \, b W_{\text{ad}}$，配合摩擦黏附定律 $F_{\perp,\text{pull}} \le F_\parallel \tan 30^\circ$（Autumn et al., 2006）实现强力自锁。
-- <strong>脱附时（脚趾远端向近端反向卷曲，Digital Hyperextension）</strong>：脚趾向上翘起使剥离前缘的刚毛轴角突破临界角 $\alpha_c \approx 30^\circ$，匙突倾角跃升至 $\theta \approx 90^\circ$（$1 - \cos 90^\circ = 1$），剥离力瞬间暴跌近两个数量级（$F_{\text{peel}}(90^\circ) = b W_{\text{ad}}$），在 $15\,\text{ms}$ 内如撕开胶带般逐排轻松脱离！
 
----
+这是通用薄膜模型，本身并非经过验证的壁虎趾部脱离模型。
+
+Autumn等（2006）测量了孤立刚毛阵列和活体壁虎的趾部。平均脱离角分别为：活体趾部$25.5\pm0.2^\circ$（$N=181$）、孤立阵列$24.6\pm0.9^\circ$、孤立刚毛$30.0\pm0.27^\circ$。在测试的力范围内，黏附力随剪切力增加，而脱离角基本保持不变。因此作者否定了用宏观胶带剥离模型解释壁虎趾部脱离的假设，并提出摩擦黏附模型。趾部过伸展是释放时观察到的运动，但这并不能证明Kendall方程可预测壁虎的脱离力或脱离时间。
 
 ## 7. 干式接触自清洁与NASA太空碎片抓捕器应用
 
-1. <strong>干式自清洁（Hansen & Autumn, 2005 *PNAS*）</strong>：半径 $R_p \approx 2.5\,\mu\text{m}$ 的灰尘颗粒远大于单个匙突半径 $R_s \approx 100\,\text{nm}$。根据 $F_{\text{vdW}} = \frac{A_H R}{6 D_0^2}$，灰尘与平坦墙面之间的范德华引力 $F_{\text{particle-wall}} \propto R_p$ 远大于灰尘与少数几个接触匙突之间的总引力 $F_{\text{particle-setae}} \propto n R_s$。因此壁虎在脏污后仅需在干净表面走 $4\text{–}8$ 步，灰尘就会被墙面“抢走”，恢复 $80\%$ 以上的黏附力。
-2. <strong>仿生工程与NASA JPL太空抓手（Parness, Jiang et al., 2017 *Science Robotics*）</strong>：从Andre Geim（2003）的微柱阵列、斯坦福大学让 $70\,\text{kg}$ 成年人攀爬玻璃幕墙的PDMS单向微楔块（Hawkes et al., 2014），到戴黎明团队（Qu et al., 2008 *Science*）强度达壁虎10倍（$100\,\text{N/cm}^2$）的碳纳米管分级阵列，再到NASA喷气推进实验室（JPL）研发的<strong>太空碎片抓捕器与国际空间站（ISS）Astrobee机器人驻留足垫</strong>——范德华干式黏附无需大气压、不释气、耐受 $-190^\circ\text{C}$ 极低温且无需法向预推力，正在开启人类太空机器人操作的新纪元。
+1. <strong>干式接触自清洁（Hansen & Autumn，2005）</strong>：研究使用平均半径为 $2.5\,\mu\text{m}$ 的硅铝酸盐微球。经过8次模拟接触，活体壁虎趾部平均恢复了污染所致力损失的 $35.65\%$（标准差 $34.09\%$），足以由一趾支撑体重。分离的刚毛阵列经过4次接触后，平均恢复了损失力的 $51.00\%$。关于颗粒转移到洁净基底的能量解释依赖Hamaker常数和间隙相近的假设；间隙并未测量。
+2. <strong>NASA JPL仿壁虎抓手与国际空间站Astrobee测试</strong>：JPL项目页介绍了该材料在30多种航天器表面及低温真空舱中的测试。JPL于2014年的报告给出热真空测试温度为−60 °C，但未提供性能保持率。NASA于2021年另行报告了在国际空间站上使用Astrobee测试仿壁虎黏附材料的情况（[JPL项目](https://www-robotics.jpl.nasa.gov/what-we-do/research-tasks/gecko-like-adhesives-for-orbital-debris-applications/)；[JPL 2014年报告](https://www.jpl.nasa.gov/news/gecko-grippers-get-a-microgravity-test-flight/)；[NASA的Astrobee测试报告](https://www.nasa.gov/image-article/sticking-around-astrobee-tests-gecko-inspired-adhesives-space/)）。
+
+## 8. 结论：跨尺度的壁虎黏附
+
+壁虎黏附结合了分子间作用、层级结构、接触力学和行走时的动作。干燥条件下的实验支持范德华相互作用对黏附有重要贡献，但并未证明表面粗糙度、湿度或其他环境因素在所有情况下都可忽略。
+
+采用假设参数时，球-平面 Hamaker 模型给出单个匙突约 13.6 nN 的示例估值。Huber 等用 AFM 测得单个匙突约 10 nN 的附着力；二者数量级相符，但不表示模型复现了真实接触。刚毛阵列的有效模量随加载方向而变；约 100 kPa 的 Dahlquist 值是压敏胶的经验参考，不是普遍保证。在总面积固定的理想化 JKR 模型中，将接触分为 N 个较小接触，拉脱力按 √N 缩放；这不能证明所有真实匙突会同时承载，也不能给出动物最大承载力。实验观察到随剪切力变化的摩擦黏附、释放时趾部过伸展，以及特定条件下的接触自清洁。Kendall 薄膜剥离方程是一般模型，并非壁虎脱离力或脱离时间的实测定律。
+## References
+
+1. Aristotle (c. 350 BCE). *Historia Animalium* (*History of Animals*), Book IX, Part 9.
+2. Dellit, W.-D. (1934). "Zur Anatomie und Physiologie der Geckozehe." *Jenaische Zeitschrift für Naturwissenschaft*, 68, 613–656.
+3. Ruibal, R., & Ernst, V. (1965). "The structure of the digital setae of lizards." *Journal of Morphology*, 117(3), 271–293.
+4. London, F. (1930). "Zur Theorie und Systematik der Molekularkräfte." *Zeitschrift für Physik*, 63(3–4), 245–279.
+5. Hamaker, H. C. (1937). "The London–van der Waals attraction between spherical particles." *Physica*, 4(10), 1058–1072.
+6. Lifshitz, E. M. (1956). "The theory of molecular attractive forces between solids." *Soviet Physics JETP*, 2(1), 73–83.
+7. Dahlquist, C. A. (1966). "Tack." In *Adhesion: Fundamentals and Practice* (pp. 143–151). McLaren and Sons, London.
+8. Johnson, K. L., Kendall, K., & Roberts, A. D. (1971). "Surface energy and the contact of elastic solids." *Proceedings of the Royal Society of London. A. Mathematical and Physical Sciences*, 324(1558), 301–313.
+9. Kendall, K. (1971). "The adhesion and surface energy of elastic solids." *Journal of Physics D: Applied Physics*, 4(8), 1186–1195. https://doi.org/10.1088/0022-3727/4/8/320.
+10. Autumn, K., Liang, Y. A., Hsieh, S. T., Zesch, W., Chan, W. P., Kenny, T. W., Fearing, R., & Full, R. J. (2000). "Adhesive force of a single gecko foot-hair." *Nature*, 405(6787), 681–685.
+11. Autumn, K., Sitti, M., Liang, Y. A., Peattie, A. M., Hansen, W. R., Sponberg, S., Kenny, T. W., Fearing, R., Israelachvili, J. N., & Full, R. J. (2002). "Evidence for van der Waals adhesion in gecko setae." *Proceedings of the National Academy of Sciences (PNAS)*, 99(19), 12252–12256.
+12. Arzt, E., Gorb, S., & Spolenak, R. (2003). "From micro to nano contacts in biological attachment devices." *Proceedings of the National Academy of Sciences (PNAS)*, 100(19), 10603–10606.
+13. Geim, A. K., Dubonos, S. V., Grigorieva, I. V., Novoselov, K. S., Zhukov, A. A., & Shapoval, S. Y. (2003). "Microfabricated adhesive mimicking gecko foot-hair." *Nature Materials*, 2(7), 461–463.
+14. Gao, H., & Yao, H. (2004). "Shape insensitive optimal adhesion of nanoscale fibrillar structures." *Proceedings of the National Academy of Sciences (PNAS)*, 101(21), 7851–7856.
+15. Hansen, W. R., & Autumn, K. (2005). "Evidence for self-cleaning in gecko setae." *Proceedings of the National Academy of Sciences (PNAS)*, 102(2), 385–389.
+16. Huber, G., Mantz, H., Spolenak, R., Mecke, K., Jacobs, K., Gorb, S. N., & Arzt, E. (2005). "Evidence for capillarity contributions to gecko adhesion from single spatula nanomechanical measurements." *Proceedings of the National Academy of Sciences (PNAS)*, 102(45), 16293–16296.
+17. Autumn, K., Dittmore, A., Santos, D., Spenko, M., & Cutkosky, M. (2006). "Frictional adhesion: a new angle on gecko attachment." *Journal of Experimental Biology*, 209(18), 3569–3579.
+18. Qu, L., Dai, L., Stone, M., Xia, Z., & Wang, Z. L. (2008). "Carbon nanotube arrays with strong shear binding-on and easy normal lifting-off." *Science*, 322(5899), 238–242.
+19. Hawkes, E. W., Eason, E. V., Christensen, D. L., & Cutkosky, M. R. (2015). "Human climbing with efficiently scaled gecko-inspired dry adhesives." *Journal of the Royal Society Interface*, 12(102), 20140675. https://doi.org/10.1098/rsif.2014.0675.
+20. Jiang, H., Hawkes, E. W., Fuller, C., Estrada, M. A., Suresh, S. A., Abcouwer, N., Han, A. K., Wang, S., Ploch, C. J., Parness, A., & Cutkosky, M. R. (2017). "Actuation-controlled gecko adhesive grippers for robotic manipulation on orbital debris." *Science Robotics*, 2(7), eaan4545.
+21. Irschick, D. J., Austin, C. C., Petren, K., Fisher, R. N., Losos, J. B., & Ellers, O. (1996). "A comparative analysis of clinging ability among pad-bearing lizards." *Biological Journal of the Linnean Society*, 59(1), 21–35. https://doi.org/10.1111/j.1095-8312.1996.tb01451.x.
+22. Yao, H., & Gao, H. (2006). "Mechanics of robust and releasable adhesion in biology: Bottom–up designed hierarchical structures of gecko." *Journal of the Mechanics and Physics of Solids*, 54(6), 1120–1146. https://doi.org/10.1016/j.jmps.2006.01.002.
+23. Maugis, D. (1992). "Adhesion of spheres: The JKR-DMT transition using a Dugdale model." *Journal of Colloid and Interface Science*, 150(1), 243–269. https://doi.org/10.1016/0021-9797(92)90285-T.
+24. Kendall, K. (1975). "Thin-film peeling—the elastic term." *Journal of Physics D: Applied Physics*, 8(13), 1449–1452. https://doi.org/10.1088/0022-3727/8/13/005.
+25. Huber, G., Gorb, S. N., Spolenak, R., & Arzt, E. (2005). “Resolving the nanoscale adhesion of individual gecko spatulae by atomic force microscopy.” *Biology Letters*, 1(1), 2–4. https://doi.org/10.1098/rsbl.2004.0254.
+26. Stark, A. Y., Dryden, D. M., Olderman, J., Peterson, K. A., Niewiarowski, P. H., French, R. H., & Dhinojwala, A. (2015). “Adhesive interactions of geckos with wet and dry fluoropolymer substrates.” *Journal of the Royal Society Interface*, 12(108), 20150464. https://doi.org/10.1098/rsif.2015.0464.
