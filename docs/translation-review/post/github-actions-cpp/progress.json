@@ -6,7 +6,7 @@
   "status": "partial_review_scope_incomplete",
   "source": {
     "file": "post/github-actions-cpp/index.md",
-    "hash": "d03eac1b1268a2d6954c440c0e0304e9733ea02f55ea6b423747195cf9d39292",
+    "hash": "c1e1631de762a20e362e00b6a199fa5c1c9019eb1fa6742831dc637fd4cb9a5a",
     "editions": 1
   },
   "structureAudit": {
@@ -16,66 +16,66 @@
     "translationFiles": 12,
     "finding": "All 12 existing translations have matching counts of 19 headings, 12 fenced blocks, and 3 display-math blocks; display equations match the Japanese source."
   },
-  "reviewedScope": "Corrected and compared the runner-CPU and Amdahl passages, action versions, release workflow and permissions, relevant metadata, and selected links in the Japanese source and all 12 translations. Rechecked the complete workflow YAML in Section 9 and compared the prose in Sections 10 and Conclusion across all 12 translations; the release job no longer requests actions:read for same-run artifact download. Corrected the malformed closing Markdown fence after the Section 9 YAML block in all editions, restoring Sections 10 and Conclusion to normal prose rendering; parsed the corrected workflow YAML. Reviewed Section 8 release prose and heading links across all 12 locales; removed the unrelated automata link from the English heading. Compared Section 7 coverage prose, CMake flags, lcov exclusions, and Codecov report path across all 12 translations; parsed the coverage YAML blocks and found no discrepancy in this scope.",
+  "reviewedScope": "Corrected and compared the runner-CPU and Amdahl passages, action versions, release workflow and permissions, relevant metadata, and selected links in the Japanese source and all 12 translations. Rechecked the complete workflow YAML in Section 9 and compared the prose in Sections 10 and Conclusion across all 12 translations; the release job no longer requests actions:read for same-run artifact download. Corrected the malformed closing Markdown fence after the Section 9 YAML block in all editions, restoring Sections 10 and Conclusion to normal prose rendering; parsed the corrected workflow YAML. Reviewed Section 8 release prose and heading links across all 12 locales; removed the unrelated automata link from the English heading. Compared Section 7 coverage prose, CMake flags, lcov exclusions, and Codecov report path across all 12 translations; parsed the coverage YAML blocks and found no discrepancy in this scope. Rechecked Section 6 sanitizer attribution, Russian CTest failure-log wording, English heading link, CMake flags, and Ubuntu CTest environment across all 12 translations.",
   "translations": {
     "ar": {
       "file": "post/github-actions-cpp/index.ar.md",
-      "hash": "f138aa1ba4161a48871ed60f0a4fe569f7e91db9fbaa958b1263abed245e9849",
+      "hash": "c2f38e9f9ac2a378e230e1e8612a3ec2b07691d382b47c55afd6c53b59c3344b",
       "status": "partial_scope_reviewed"
     },
     "de": {
       "file": "post/github-actions-cpp/index.de.md",
-      "hash": "54a93ac46bafcf8c96c69443df6c17ac674a101eacc0450edf98b84be661af3b",
+      "hash": "9af52e82cd79ef597530df0dbf81fb66c8216958b09c1c8ec0629f5d7ac6af0f",
       "status": "partial_scope_reviewed"
     },
     "en": {
       "file": "post/github-actions-cpp/index.en.md",
-      "hash": "e0167edb4413e25daaebcf7ae6f021892d95249dbc20c8709fa3eeec3977b3f0",
+      "hash": "1b70b1647a44f5c1e22a3e72b5b05d193e31bded463ce8f50f55d86cdaadc0c8",
       "status": "partial_scope_reviewed"
     },
     "es": {
       "file": "post/github-actions-cpp/index.es.md",
-      "hash": "2862925dc613a39bab58d89ee135bb387957c3e06f0a1d1fd322e411f00b26eb",
+      "hash": "8e2980eb768aa14c060d9f58cd799193938de04bc42bbf1dce6aebf18f6efc3f",
       "status": "partial_scope_reviewed"
     },
     "fr": {
       "file": "post/github-actions-cpp/index.fr.md",
-      "hash": "c131116ededcef2bdcfee03adc5a82cbc982793aca5e8fc576e0316bd34db428",
+      "hash": "c52fedc916304b3943f5910d39302775d98d22171a1156075476d88bccbc49a6",
       "status": "partial_scope_reviewed"
     },
     "hi": {
       "file": "post/github-actions-cpp/index.hi.md",
-      "hash": "505b09af566680315fd357487a9a5775c28b47c30e9f42c1a8ed11bf18585c69",
+      "hash": "0b625347e8dee5f943ccb5d4170992274da34e4830d4cda6f7cd77d6db7e8342",
       "status": "partial_scope_reviewed"
     },
     "id": {
       "file": "post/github-actions-cpp/index.id.md",
-      "hash": "0c449786e2fc31c09855f9417862fae9168a0d648a83c2b30b1afa1cfd6b875e",
+      "hash": "717b96c0a07cd9aff530304f2d6eb70ae924e18539646923b810a37469e1fd0f",
       "status": "partial_scope_reviewed"
     },
     "ko": {
       "file": "post/github-actions-cpp/index.ko.md",
-      "hash": "550175b92313b15143e69584ec19c9a12ba1ce726ea42284655fef54ccbb1741",
+      "hash": "d5c171e65bb5b53577cbc54284a2ac546eedb202bd430e9139cf684a9a380372",
       "status": "partial_scope_reviewed"
     },
     "pt": {
       "file": "post/github-actions-cpp/index.pt.md",
-      "hash": "ae5be7e68e347cf30062b410248819f934b0e040c7e73de1c64a10cb8f9c7658",
+      "hash": "9a6a2627cb98be67af866e9c3479c2ed30d62e527f79e5c9b6186bbc43c9a5a5",
       "status": "partial_scope_reviewed"
     },
     "ru": {
       "file": "post/github-actions-cpp/index.ru.md",
-      "hash": "58d240e4d6eb3e011f3b1e1b8542c9adffea9e2bebebd66502fd437258df39e9",
+      "hash": "d90e17a88a9670c39597ee5cc5d76c0414d68a22776a59a09ad1000581476196",
       "status": "partial_scope_reviewed"
     },
     "zh-cn": {
       "file": "post/github-actions-cpp/index.zh-cn.md",
-      "hash": "2c98e4d0a535ff1f55614c98992c15187480a1e382998a40be66f663be01985e",
+      "hash": "82470116f674eee2992cdc506778fdef6d89311abe6d93477c8e72b8844dd898",
       "status": "partial_scope_reviewed"
     },
     "zh-tw": {
       "file": "post/github-actions-cpp/index.zh-tw.md",
-      "hash": "7b4d40a25fa7dfaa0fb3a6eef3bd7accb16ec1f69b8cb558e4b228f2c6b4c5f5",
+      "hash": "4ed679bbfc2fb432f3d8396bf0159ad43cea9e872020ac528328158d8b5b5102",
       "status": "partial_scope_reviewed"
     }
   },
@@ -90,10 +90,13 @@
     "Removed redundant actions:read from the release job in the Japanese source and all 12 translations. The official download-artifact README states a token is needed for a different repository or workflow run; this example downloads artifacts from its current run. contents:write remains scoped to the release job.",
     "Fixed the Section 9 closing fence in all 13 editions. Before this fix, the closing backticks were attached to the final YAML line, so Markdown did not close the fenced block and following sections could render as code.",
     "Removed a malformed English heading link in Section 8: “Automated Binary Delivery” had “Automate” linked to an unrelated automata/formal-language article.",
-    "Section 7 coverage claims and both code examples were compared across all editions. The GNU compiler guard, coverage flags, lcov filters, and build/coverage.info upload path align; YAML parsed successfully."
+    "Section 7 coverage claims and both code examples were compared across all editions. The GNU compiler guard, coverage flags, lcov filters, and build/coverage.info upload path align; YAML parsed successfully.",
+    "Corrected the inaccurate claim that Google developed both ASan and UBSan; the text now says compiler toolchains such as Clang and GCC support them.",
+    "Removed an unrelated automata/formal-language link from the English Section 6 heading.",
+    "Corrected the Russian translation of ctest --output-on-failure, which had said detailed logs were shown for tests that did not fail."
   ],
   "remainingWork": [
-    "Full semantic and terminology comparison of the remaining article sections (Sections 1–6) in every locale.",
+    "Full semantic and terminology comparison of the remaining article sections (Sections 1–5) in every locale.",
     "Check all remaining external/internal links and their deployed destinations.",
     "Rendered-page, accessibility, and native-language review.",
     "Workflow examples were statically inspected but not executed; verify behavior on the intended GitHub runner/plan before adoption."

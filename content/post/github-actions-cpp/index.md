@@ -218,7 +218,7 @@ $$ C_{total} = \sum_{i=1}^{M} \left( T_i \times R_i \right) $$
 
 ## 6. 自動テストとサニタイザー（Sanitizers）の統合
 
-C++においてバグを未然に防ぐためには、単体テストに加えて、メモリリークや未定義動作を実行時に検出する「サニタイザー」の導入が強く推奨されます。Googleが開発した AddressSanitizer (ASAN) や UndefinedBehaviorSanitizer (UBSAN) を使用します。
+C++においてバグを未然に防ぐためには、単体テストに加えて、メモリリークや未定義動作を実行時に検出する「サニタイザー」の導入が強く推奨されます。AddressSanitizer (ASan) と UndefinedBehaviorSanitizer (UBSan) を使います。これらの検査機能はClangやGCCなどのコンパイラツールチェーンから利用できます。
 
 CMakeでサニタイザーを有効にするオプションを追加します。
 

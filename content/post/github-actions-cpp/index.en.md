@@ -216,9 +216,9 @@ $$ C_{total} = \sum_{i=1}^{M} \left( T_i \times R_i \right) $$
 
 Reducing build times not only speeds up the feedback loop but also directly leads to reduced operating costs for the project (especially for private repositories). For further speedups, introducing `ccache` to cache compilation results is an effective technique.
 
-## 6. Integrating [Automate](https://kenji.blog/en/p/automata-formal-language-theory/)d Testing and Sanitizers
+## 6. Integrating Automated Testing and Sanitizers
 
-To prevent bugs in C++ proactively, it is strongly recommended to introduce "sanitizers" that detect memory leaks and undefined behaviors at runtime, in addition to unit tests. We will use AddressSanitizer (ASAN) and UndefinedBehaviorSanitizer (UBSAN) developed by Google.
+To prevent bugs in C++ proactively, it is strongly recommended to introduce "sanitizers" that detect memory leaks and undefined behaviors at runtime, in addition to unit tests. We will use AddressSanitizer (ASAN) and UndefinedBehaviorSanitizer (UBSAN), which are supported by compiler toolchains such as Clang and GCC.
 
 Add an option to enable sanitizers in CMake.
 

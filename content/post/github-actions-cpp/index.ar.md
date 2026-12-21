@@ -218,7 +218,7 @@ $$ C_{total} = \sum_{i=1}^{M} \left( T_i \times R_i \right) $$
 
 ## 6. الاختبار الآلي ودمج المطهرات (Sanitizers)
 
-لمنع الأخطاء بشكل استباقي في C++، يوصى بشدة بتقديم "المطهرات" (Sanitizers) التي تكتشف تسرب الذاكرة والسلوكيات غير المحددة أثناء وقت التشغيل (Runtime)، بالإضافة إلى اختبار الوحدة (Unit Testing). سنستخدم AddressSanitizer (ASAN) و UndefinedBehaviorSanitizer (UBSAN) التي طورتها جوجل.
+لمنع الأخطاء بشكل استباقي في C++، يوصى بشدة بتقديم "المطهرات" (Sanitizers) التي تكتشف تسرب الذاكرة والسلوكيات غير المحددة أثناء وقت التشغيل (Runtime)، بالإضافة إلى اختبار الوحدة (Unit Testing). سنستخدم AddressSanitizer (ASAN) و UndefinedBehaviorSanitizer (UBSAN)، وهما مدعومان ضمن سلاسل أدوات المترجم مثل Clang وGCC.
 
 نضيف خيارًا في CMake لتفعيل المطهرات.
 

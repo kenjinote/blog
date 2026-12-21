@@ -218,7 +218,7 @@ Mengurangi waktu build tidak hanya mempercepat putaran umpan balik (feedback loo
 
 ## 6. Integrasi Pengujian Otomatis dan Pembersih (Sanitizers)
 
-Untuk mencegah bug pada C++ sebelum terjadi, sangat disarankan untuk menggunakan "Sanitizers" (Pembersih) yang dapat mendeteksi kebocoran memori dan perilaku tak terdefinisi pada saat eksekusi (runtime), selain pengujian unit (unit test). Kita akan menggunakan AddressSanitizer (ASAN) dan UndefinedBehaviorSanitizer (UBSAN) yang dikembangkan oleh Google.
+Untuk mencegah bug pada C++ sebelum terjadi, sangat disarankan untuk menggunakan "Sanitizers" (Pembersih) yang dapat mendeteksi kebocoran memori dan perilaku tak terdefinisi pada saat eksekusi (runtime), selain pengujian unit (unit test). Kita akan menggunakan AddressSanitizer (ASAN) dan UndefinedBehaviorSanitizer (UBSAN), yang didukung oleh toolchain compiler seperti Clang dan GCC.
 
 Tambahkan opsi untuk mengaktifkan sanitizers di CMake.
 

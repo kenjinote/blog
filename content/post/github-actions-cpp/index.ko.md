@@ -218,7 +218,7 @@ $$ C_{total} = \sum_{i=1}^{M} \left( T_i \times R_i \right) $$
 
 ## 6. 자동 테스트와 새니타이저(Sanitizers)의 통합
 
-C++에서 버그를 미연에 방지하기 위해서는 단위 테스트 외에 메모리 누수나 미정의 동작을 실행 시에 감지하는 "새니타이저"의 도입을 강력히 권장합니다. Google이 개발한 AddressSanitizer (ASAN) 및 UndefinedBehaviorSanitizer (UBSAN)를 사용합니다.
+C++에서 버그를 미연에 방지하기 위해서는 단위 테스트 외에 메모리 누수나 미정의 동작을 실행 시에 감지하는 "새니타이저"의 도입을 강력히 권장합니다. Clang 및 GCC와 같은 컴파일러 도구 체인에서 지원하는 AddressSanitizer (ASAN)와 UndefinedBehaviorSanitizer (UBSAN)를 사용합니다.
 
 CMake에서 새니타이저를 활성화하는 옵션을 추가합니다.
 

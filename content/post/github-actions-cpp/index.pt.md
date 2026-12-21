@@ -218,7 +218,7 @@ Reduzir o tempo de build não apenas acelera o ciclo de feedback, mas também le
 
 ## 6. Testes Automatizados e Integração de Sanitizers
 
-Para evitar bugs precocemente em C++, é altamente recomendado introduzir "sanitizers", além de testes de unidade, para detectar vazamentos de memória e comportamentos indefinidos durante a execução. Usaremos o AddressSanitizer (ASAN) e o UndefinedBehaviorSanitizer (UBSAN) desenvolvidos pelo Google.
+Para evitar bugs precocemente em C++, é altamente recomendado introduzir "sanitizers", além de testes de unidade, para detectar vazamentos de memória e comportamentos indefinidos durante a execução. Usaremos AddressSanitizer (ASAN) e UndefinedBehaviorSanitizer (UBSAN), compatíveis com toolchains de compiladores como Clang e GCC.
 
 Adicionamos uma opção no CMake para habilitar os sanitizers.
 

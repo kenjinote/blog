@@ -3,19 +3,19 @@
   "reviews": {
     "post/github-actions-cpp/index.ar.md": {
       "source": "post/github-actions-cpp/index.md",
-      "sourceHash": "d03eac1b1268a2d6954c440c0e0304e9733ea02f55ea6b423747195cf9d39292",
-      "translationHash": "f138aa1ba4161a48871ed60f0a4fe569f7e91db9fbaa958b1263abed245e9849",
+      "sourceHash": "c1e1631de762a20e362e00b6a199fa5c1c9019eb1fa6742831dc637fd4cb9a5a",
+      "translationHash": "c2f38e9f9ac2a378e230e1e8612a3ec2b07691d382b47c55afd6c53b59c3344b",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Partial comparison of the runner CPU assumptions, Amdahl speedup qualification, release-permission explanation, and revised workflow behavior with the Japanese source. Other article sections remain unreviewed. Rechecked the Section 9 workflow behavior and Sections 10 and Conclusion for this edition; no additional semantic discrepancy was found in the reviewed passages. Compared Section 7 coverage scope and explanatory claims with the Japanese source; no semantic omission or contradiction was found in the reviewed text."
+          "note": "Partial comparison of the runner CPU assumptions, Amdahl speedup qualification, release-permission explanation, and revised workflow behavior with the Japanese source. Other article sections remain unreviewed. Rechecked the Section 9 workflow behavior and Sections 10 and Conclusion for this edition; no additional semantic discrepancy was found in the reviewed passages. Compared Section 7 coverage scope and explanatory claims with the Japanese source; no semantic omission or contradiction was found in the reviewed text. Compared Section 6 claims with the source; corrected the sanitizer attribution in every edition and corrected the Russian description of --output-on-failure."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked localized terms for hosted runners, CPU count, parallel build jobs, build artifacts, release jobs, workflow permissions, and action names in the reviewed passages. Rechecked the localized coverage, compiler-flag, system-header, third-party-library, and test-code terminology in Section 7."
+          "note": "Checked localized terms for hosted runners, CPU count, parallel build jobs, build artifacts, release jobs, workflow permissions, and action names in the reviewed passages. Rechecked the localized coverage, compiler-flag, system-header, third-party-library, and test-code terminology in Section 7. Rechecked Section 6 AddressSanitizer and UndefinedBehaviorSanitizer names and their compiler-toolchain support wording."
         },
         "mathematics": {
           "status": "checked",
@@ -23,11 +23,11 @@
         },
         "code": {
           "status": "checked",
-          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing. Also corrected the closing Markdown fence after the workflow so subsequent sections are not swallowed by the code block; the extracted YAML parses successfully. Parsed and inspected both Section 7 examples: GNU-only CMake coverage flags and the Ubuntu lcov/Codecov job, including the capture, removal patterns, and build/coverage.info path. The same configuration is present in each edition."
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing. Also corrected the closing Markdown fence after the workflow so subsequent sections are not swallowed by the code block; the extracted YAML parses successfully. Parsed and inspected both Section 7 examples: GNU-only CMake coverage flags and the Ubuntu lcov/Codecov job, including the capture, removal patterns, and build/coverage.info path. The same configuration is present in each edition. Statically rechecked the Section 6 CMake sanitizer guard and Ubuntu CTest environment; options align with GCC/Clang and the example enables them only on Ubuntu."
         },
         "links": {
           "status": "checked",
-          "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited. Verified the download-artifact same-run token requirement against its official README. Checked the Section 7 GitHub Actions link against the matching localized CI/CD article."
+          "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited. Verified the download-artifact same-run token requirement against its official README. Checked the Section 7 GitHub Actions link against the matching localized CI/CD article. Checked the Section 6 heading and CI/CD links; removed the unrelated automata/formal-language link from the English heading."
         }
       },
       "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete. Removed the unnecessary actions:read permission from the release job; its download-artifact step reads artifacts from the same workflow run, while contents:write stays limited to publishing. Fixed the Section 9 closing Markdown fence in the Japanese source and all translations so Sections 10 and Conclusion render as prose outside the YAML block.",
@@ -40,19 +40,19 @@
     },
     "post/github-actions-cpp/index.de.md": {
       "source": "post/github-actions-cpp/index.md",
-      "sourceHash": "d03eac1b1268a2d6954c440c0e0304e9733ea02f55ea6b423747195cf9d39292",
-      "translationHash": "54a93ac46bafcf8c96c69443df6c17ac674a101eacc0450edf98b84be661af3b",
+      "sourceHash": "c1e1631de762a20e362e00b6a199fa5c1c9019eb1fa6742831dc637fd4cb9a5a",
+      "translationHash": "9af52e82cd79ef597530df0dbf81fb66c8216958b09c1c8ec0629f5d7ac6af0f",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Partial comparison of the runner CPU assumptions, Amdahl speedup qualification, release-permission explanation, and revised workflow behavior with the Japanese source. Other article sections remain unreviewed. Rechecked the Section 9 workflow behavior and Sections 10 and Conclusion for this edition; no additional semantic discrepancy was found in the reviewed passages. Compared Section 7 coverage scope and explanatory claims with the Japanese source; no semantic omission or contradiction was found in the reviewed text."
+          "note": "Partial comparison of the runner CPU assumptions, Amdahl speedup qualification, release-permission explanation, and revised workflow behavior with the Japanese source. Other article sections remain unreviewed. Rechecked the Section 9 workflow behavior and Sections 10 and Conclusion for this edition; no additional semantic discrepancy was found in the reviewed passages. Compared Section 7 coverage scope and explanatory claims with the Japanese source; no semantic omission or contradiction was found in the reviewed text. Compared Section 6 claims with the source; corrected the sanitizer attribution in every edition and corrected the Russian description of --output-on-failure."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked localized terms for hosted runners, CPU count, parallel build jobs, build artifacts, release jobs, workflow permissions, and action names in the reviewed passages. Rechecked the localized coverage, compiler-flag, system-header, third-party-library, and test-code terminology in Section 7."
+          "note": "Checked localized terms for hosted runners, CPU count, parallel build jobs, build artifacts, release jobs, workflow permissions, and action names in the reviewed passages. Rechecked the localized coverage, compiler-flag, system-header, third-party-library, and test-code terminology in Section 7. Rechecked Section 6 AddressSanitizer and UndefinedBehaviorSanitizer names and their compiler-toolchain support wording."
         },
         "mathematics": {
           "status": "checked",
@@ -60,11 +60,11 @@
         },
         "code": {
           "status": "checked",
-          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing. Also corrected the closing Markdown fence after the workflow so subsequent sections are not swallowed by the code block; the extracted YAML parses successfully. Parsed and inspected both Section 7 examples: GNU-only CMake coverage flags and the Ubuntu lcov/Codecov job, including the capture, removal patterns, and build/coverage.info path. The same configuration is present in each edition."
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing. Also corrected the closing Markdown fence after the workflow so subsequent sections are not swallowed by the code block; the extracted YAML parses successfully. Parsed and inspected both Section 7 examples: GNU-only CMake coverage flags and the Ubuntu lcov/Codecov job, including the capture, removal patterns, and build/coverage.info path. The same configuration is present in each edition. Statically rechecked the Section 6 CMake sanitizer guard and Ubuntu CTest environment; options align with GCC/Clang and the example enables them only on Ubuntu."
         },
         "links": {
           "status": "checked",
-          "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited. Verified the download-artifact same-run token requirement against its official README. Checked the Section 7 GitHub Actions link against the matching localized CI/CD article."
+          "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited. Verified the download-artifact same-run token requirement against its official README. Checked the Section 7 GitHub Actions link against the matching localized CI/CD article. Checked the Section 6 heading and CI/CD links; removed the unrelated automata/formal-language link from the English heading."
         }
       },
       "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete. Removed the unnecessary actions:read permission from the release job; its download-artifact step reads artifacts from the same workflow run, while contents:write stays limited to publishing. Fixed the Section 9 closing Markdown fence in the Japanese source and all translations so Sections 10 and Conclusion render as prose outside the YAML block.",
@@ -77,19 +77,19 @@
     },
     "post/github-actions-cpp/index.en.md": {
       "source": "post/github-actions-cpp/index.md",
-      "sourceHash": "d03eac1b1268a2d6954c440c0e0304e9733ea02f55ea6b423747195cf9d39292",
-      "translationHash": "e0167edb4413e25daaebcf7ae6f021892d95249dbc20c8709fa3eeec3977b3f0",
+      "sourceHash": "c1e1631de762a20e362e00b6a199fa5c1c9019eb1fa6742831dc637fd4cb9a5a",
+      "translationHash": "1b70b1647a44f5c1e22a3e72b5b05d193e31bded463ce8f50f55d86cdaadc0c8",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Partial comparison of the runner CPU assumptions, Amdahl speedup qualification, release-permission explanation, and revised workflow behavior with the Japanese source. Other article sections remain unreviewed. Rechecked the Section 9 workflow behavior and Sections 10 and Conclusion for this edition; no additional semantic discrepancy was found in the reviewed passages. Compared Section 7 coverage scope and explanatory claims with the Japanese source; no semantic omission or contradiction was found in the reviewed text."
+          "note": "Partial comparison of the runner CPU assumptions, Amdahl speedup qualification, release-permission explanation, and revised workflow behavior with the Japanese source. Other article sections remain unreviewed. Rechecked the Section 9 workflow behavior and Sections 10 and Conclusion for this edition; no additional semantic discrepancy was found in the reviewed passages. Compared Section 7 coverage scope and explanatory claims with the Japanese source; no semantic omission or contradiction was found in the reviewed text. Compared Section 6 claims with the source; corrected the sanitizer attribution in every edition and corrected the Russian description of --output-on-failure."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked localized terms for hosted runners, CPU count, parallel build jobs, build artifacts, release jobs, workflow permissions, and action names in the reviewed passages. Rechecked the localized coverage, compiler-flag, system-header, third-party-library, and test-code terminology in Section 7."
+          "note": "Checked localized terms for hosted runners, CPU count, parallel build jobs, build artifacts, release jobs, workflow permissions, and action names in the reviewed passages. Rechecked the localized coverage, compiler-flag, system-header, third-party-library, and test-code terminology in Section 7. Rechecked Section 6 AddressSanitizer and UndefinedBehaviorSanitizer names and their compiler-toolchain support wording."
         },
         "mathematics": {
           "status": "checked",
@@ -97,14 +97,14 @@
         },
         "code": {
           "status": "checked",
-          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing. Also corrected the closing Markdown fence after the workflow so subsequent sections are not swallowed by the code block; the extracted YAML parses successfully. Parsed and inspected both Section 7 examples: GNU-only CMake coverage flags and the Ubuntu lcov/Codecov job, including the capture, removal patterns, and build/coverage.info path. The same configuration is present in each edition."
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing. Also corrected the closing Markdown fence after the workflow so subsequent sections are not swallowed by the code block; the extracted YAML parses successfully. Parsed and inspected both Section 7 examples: GNU-only CMake coverage flags and the Ubuntu lcov/Codecov job, including the capture, removal patterns, and build/coverage.info path. The same configuration is present in each edition. Statically rechecked the Section 6 CMake sanitizer guard and Ubuntu CTest environment; options align with GCC/Clang and the example enables them only on Ubuntu."
         },
         "links": {
           "status": "checked",
-          "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited. Verified the download-artifact same-run token requirement against its official README. Section 8 heading links were checked; removed the English heading link that incorrectly sent readers to an automata/formal-language article instead of naming automated binary delivery. Checked the Section 7 GitHub Actions link against the matching localized CI/CD article."
+          "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited. Verified the download-artifact same-run token requirement against its official README. Section 8 heading links were checked; removed the English heading link that incorrectly sent readers to an automata/formal-language article instead of naming automated binary delivery. Checked the Section 7 GitHub Actions link against the matching localized CI/CD article. Checked the Section 6 heading and CI/CD links; removed the unrelated automata/formal-language link from the English heading."
         }
       },
-      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete. Removed the unnecessary actions:read permission from the release job; its download-artifact step reads artifacts from the same workflow run, while contents:write stays limited to publishing. Fixed the Section 9 closing Markdown fence in the Japanese source and all translations so Sections 10 and Conclusion render as prose outside the YAML block. Fixed an unrelated English heading link in Section 8 that pointed to an automata article.",
+      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete. Removed the unnecessary actions:read permission from the release job; its download-artifact step reads artifacts from the same workflow run, while contents:write stays limited to publishing. Fixed the Section 9 closing Markdown fence in the Japanese source and all translations so Sections 10 and Conclusion render as prose outside the YAML block. Fixed an unrelated English heading link in Section 8 that pointed to an automata article. Fixed an unrelated automata link in the Section 6 heading.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "Only the identified technical passages, metadata correction, and noted Arabic links were reviewed; the remainder of the article is not certified.",
@@ -114,19 +114,19 @@
     },
     "post/github-actions-cpp/index.es.md": {
       "source": "post/github-actions-cpp/index.md",
-      "sourceHash": "d03eac1b1268a2d6954c440c0e0304e9733ea02f55ea6b423747195cf9d39292",
-      "translationHash": "2862925dc613a39bab58d89ee135bb387957c3e06f0a1d1fd322e411f00b26eb",
+      "sourceHash": "c1e1631de762a20e362e00b6a199fa5c1c9019eb1fa6742831dc637fd4cb9a5a",
+      "translationHash": "8e2980eb768aa14c060d9f58cd799193938de04bc42bbf1dce6aebf18f6efc3f",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Partial comparison of the runner CPU assumptions, Amdahl speedup qualification, release-permission explanation, and revised workflow behavior with the Japanese source. Other article sections remain unreviewed. Rechecked the Section 9 workflow behavior and Sections 10 and Conclusion for this edition; no additional semantic discrepancy was found in the reviewed passages. Compared Section 7 coverage scope and explanatory claims with the Japanese source; no semantic omission or contradiction was found in the reviewed text."
+          "note": "Partial comparison of the runner CPU assumptions, Amdahl speedup qualification, release-permission explanation, and revised workflow behavior with the Japanese source. Other article sections remain unreviewed. Rechecked the Section 9 workflow behavior and Sections 10 and Conclusion for this edition; no additional semantic discrepancy was found in the reviewed passages. Compared Section 7 coverage scope and explanatory claims with the Japanese source; no semantic omission or contradiction was found in the reviewed text. Compared Section 6 claims with the source; corrected the sanitizer attribution in every edition and corrected the Russian description of --output-on-failure."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked localized terms for hosted runners, CPU count, parallel build jobs, build artifacts, release jobs, workflow permissions, and action names in the reviewed passages. Rechecked the localized coverage, compiler-flag, system-header, third-party-library, and test-code terminology in Section 7."
+          "note": "Checked localized terms for hosted runners, CPU count, parallel build jobs, build artifacts, release jobs, workflow permissions, and action names in the reviewed passages. Rechecked the localized coverage, compiler-flag, system-header, third-party-library, and test-code terminology in Section 7. Rechecked Section 6 AddressSanitizer and UndefinedBehaviorSanitizer names and their compiler-toolchain support wording."
         },
         "mathematics": {
           "status": "checked",
@@ -134,11 +134,11 @@
         },
         "code": {
           "status": "checked",
-          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing. Also corrected the closing Markdown fence after the workflow so subsequent sections are not swallowed by the code block; the extracted YAML parses successfully. Parsed and inspected both Section 7 examples: GNU-only CMake coverage flags and the Ubuntu lcov/Codecov job, including the capture, removal patterns, and build/coverage.info path. The same configuration is present in each edition."
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing. Also corrected the closing Markdown fence after the workflow so subsequent sections are not swallowed by the code block; the extracted YAML parses successfully. Parsed and inspected both Section 7 examples: GNU-only CMake coverage flags and the Ubuntu lcov/Codecov job, including the capture, removal patterns, and build/coverage.info path. The same configuration is present in each edition. Statically rechecked the Section 6 CMake sanitizer guard and Ubuntu CTest environment; options align with GCC/Clang and the example enables them only on Ubuntu."
         },
         "links": {
           "status": "checked",
-          "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited. Verified the download-artifact same-run token requirement against its official README. Checked the Section 7 GitHub Actions link against the matching localized CI/CD article."
+          "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited. Verified the download-artifact same-run token requirement against its official README. Checked the Section 7 GitHub Actions link against the matching localized CI/CD article. Checked the Section 6 heading and CI/CD links; removed the unrelated automata/formal-language link from the English heading."
         }
       },
       "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete. Removed the unnecessary actions:read permission from the release job; its download-artifact step reads artifacts from the same workflow run, while contents:write stays limited to publishing. Fixed the Section 9 closing Markdown fence in the Japanese source and all translations so Sections 10 and Conclusion render as prose outside the YAML block.",
@@ -151,19 +151,19 @@
     },
     "post/github-actions-cpp/index.fr.md": {
       "source": "post/github-actions-cpp/index.md",
-      "sourceHash": "d03eac1b1268a2d6954c440c0e0304e9733ea02f55ea6b423747195cf9d39292",
-      "translationHash": "c131116ededcef2bdcfee03adc5a82cbc982793aca5e8fc576e0316bd34db428",
+      "sourceHash": "c1e1631de762a20e362e00b6a199fa5c1c9019eb1fa6742831dc637fd4cb9a5a",
+      "translationHash": "c52fedc916304b3943f5910d39302775d98d22171a1156075476d88bccbc49a6",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Partial comparison of the runner CPU assumptions, Amdahl speedup qualification, release-permission explanation, and revised workflow behavior with the Japanese source. Other article sections remain unreviewed. Rechecked the Section 9 workflow behavior and Sections 10 and Conclusion for this edition; no additional semantic discrepancy was found in the reviewed passages. Compared Section 7 coverage scope and explanatory claims with the Japanese source; no semantic omission or contradiction was found in the reviewed text."
+          "note": "Partial comparison of the runner CPU assumptions, Amdahl speedup qualification, release-permission explanation, and revised workflow behavior with the Japanese source. Other article sections remain unreviewed. Rechecked the Section 9 workflow behavior and Sections 10 and Conclusion for this edition; no additional semantic discrepancy was found in the reviewed passages. Compared Section 7 coverage scope and explanatory claims with the Japanese source; no semantic omission or contradiction was found in the reviewed text. Compared Section 6 claims with the source; corrected the sanitizer attribution in every edition and corrected the Russian description of --output-on-failure."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked localized terms for hosted runners, CPU count, parallel build jobs, build artifacts, release jobs, workflow permissions, and action names in the reviewed passages. Rechecked the localized coverage, compiler-flag, system-header, third-party-library, and test-code terminology in Section 7."
+          "note": "Checked localized terms for hosted runners, CPU count, parallel build jobs, build artifacts, release jobs, workflow permissions, and action names in the reviewed passages. Rechecked the localized coverage, compiler-flag, system-header, third-party-library, and test-code terminology in Section 7. Rechecked Section 6 AddressSanitizer and UndefinedBehaviorSanitizer names and their compiler-toolchain support wording."
         },
         "mathematics": {
           "status": "checked",
@@ -171,11 +171,11 @@
         },
         "code": {
           "status": "checked",
-          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing. Also corrected the closing Markdown fence after the workflow so subsequent sections are not swallowed by the code block; the extracted YAML parses successfully. Parsed and inspected both Section 7 examples: GNU-only CMake coverage flags and the Ubuntu lcov/Codecov job, including the capture, removal patterns, and build/coverage.info path. The same configuration is present in each edition."
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing. Also corrected the closing Markdown fence after the workflow so subsequent sections are not swallowed by the code block; the extracted YAML parses successfully. Parsed and inspected both Section 7 examples: GNU-only CMake coverage flags and the Ubuntu lcov/Codecov job, including the capture, removal patterns, and build/coverage.info path. The same configuration is present in each edition. Statically rechecked the Section 6 CMake sanitizer guard and Ubuntu CTest environment; options align with GCC/Clang and the example enables them only on Ubuntu."
         },
         "links": {
           "status": "checked",
-          "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited. Verified the download-artifact same-run token requirement against its official README. Checked the Section 7 GitHub Actions link against the matching localized CI/CD article."
+          "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited. Verified the download-artifact same-run token requirement against its official README. Checked the Section 7 GitHub Actions link against the matching localized CI/CD article. Checked the Section 6 heading and CI/CD links; removed the unrelated automata/formal-language link from the English heading."
         }
       },
       "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete. Removed the unnecessary actions:read permission from the release job; its download-artifact step reads artifacts from the same workflow run, while contents:write stays limited to publishing. Fixed the Section 9 closing Markdown fence in the Japanese source and all translations so Sections 10 and Conclusion render as prose outside the YAML block.",
@@ -188,19 +188,19 @@
     },
     "post/github-actions-cpp/index.hi.md": {
       "source": "post/github-actions-cpp/index.md",
-      "sourceHash": "d03eac1b1268a2d6954c440c0e0304e9733ea02f55ea6b423747195cf9d39292",
-      "translationHash": "505b09af566680315fd357487a9a5775c28b47c30e9f42c1a8ed11bf18585c69",
+      "sourceHash": "c1e1631de762a20e362e00b6a199fa5c1c9019eb1fa6742831dc637fd4cb9a5a",
+      "translationHash": "0b625347e8dee5f943ccb5d4170992274da34e4830d4cda6f7cd77d6db7e8342",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Partial comparison of the runner CPU assumptions, Amdahl speedup qualification, release-permission explanation, and revised workflow behavior with the Japanese source. Other article sections remain unreviewed. Rechecked the Section 9 workflow behavior and Sections 10 and Conclusion for this edition; no additional semantic discrepancy was found in the reviewed passages. Compared Section 7 coverage scope and explanatory claims with the Japanese source; no semantic omission or contradiction was found in the reviewed text."
+          "note": "Partial comparison of the runner CPU assumptions, Amdahl speedup qualification, release-permission explanation, and revised workflow behavior with the Japanese source. Other article sections remain unreviewed. Rechecked the Section 9 workflow behavior and Sections 10 and Conclusion for this edition; no additional semantic discrepancy was found in the reviewed passages. Compared Section 7 coverage scope and explanatory claims with the Japanese source; no semantic omission or contradiction was found in the reviewed text. Compared Section 6 claims with the source; corrected the sanitizer attribution in every edition and corrected the Russian description of --output-on-failure."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked localized terms for hosted runners, CPU count, parallel build jobs, build artifacts, release jobs, workflow permissions, and action names in the reviewed passages. Rechecked the localized coverage, compiler-flag, system-header, third-party-library, and test-code terminology in Section 7."
+          "note": "Checked localized terms for hosted runners, CPU count, parallel build jobs, build artifacts, release jobs, workflow permissions, and action names in the reviewed passages. Rechecked the localized coverage, compiler-flag, system-header, third-party-library, and test-code terminology in Section 7. Rechecked Section 6 AddressSanitizer and UndefinedBehaviorSanitizer names and their compiler-toolchain support wording."
         },
         "mathematics": {
           "status": "checked",
@@ -208,11 +208,11 @@
         },
         "code": {
           "status": "checked",
-          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing. Also corrected the closing Markdown fence after the workflow so subsequent sections are not swallowed by the code block; the extracted YAML parses successfully. Parsed and inspected both Section 7 examples: GNU-only CMake coverage flags and the Ubuntu lcov/Codecov job, including the capture, removal patterns, and build/coverage.info path. The same configuration is present in each edition."
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing. Also corrected the closing Markdown fence after the workflow so subsequent sections are not swallowed by the code block; the extracted YAML parses successfully. Parsed and inspected both Section 7 examples: GNU-only CMake coverage flags and the Ubuntu lcov/Codecov job, including the capture, removal patterns, and build/coverage.info path. The same configuration is present in each edition. Statically rechecked the Section 6 CMake sanitizer guard and Ubuntu CTest environment; options align with GCC/Clang and the example enables them only on Ubuntu."
         },
         "links": {
           "status": "checked",
-          "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited. Verified the download-artifact same-run token requirement against its official README. Checked the Section 7 GitHub Actions link against the matching localized CI/CD article."
+          "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited. Verified the download-artifact same-run token requirement against its official README. Checked the Section 7 GitHub Actions link against the matching localized CI/CD article. Checked the Section 6 heading and CI/CD links; removed the unrelated automata/formal-language link from the English heading."
         }
       },
       "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete. Removed the unnecessary actions:read permission from the release job; its download-artifact step reads artifacts from the same workflow run, while contents:write stays limited to publishing. Fixed the Section 9 closing Markdown fence in the Japanese source and all translations so Sections 10 and Conclusion render as prose outside the YAML block.",
@@ -225,19 +225,19 @@
     },
     "post/github-actions-cpp/index.id.md": {
       "source": "post/github-actions-cpp/index.md",
-      "sourceHash": "d03eac1b1268a2d6954c440c0e0304e9733ea02f55ea6b423747195cf9d39292",
-      "translationHash": "0c449786e2fc31c09855f9417862fae9168a0d648a83c2b30b1afa1cfd6b875e",
+      "sourceHash": "c1e1631de762a20e362e00b6a199fa5c1c9019eb1fa6742831dc637fd4cb9a5a",
+      "translationHash": "717b96c0a07cd9aff530304f2d6eb70ae924e18539646923b810a37469e1fd0f",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Partial comparison of the runner CPU assumptions, Amdahl speedup qualification, release-permission explanation, and revised workflow behavior with the Japanese source. Other article sections remain unreviewed. Rechecked the Section 9 workflow behavior and Sections 10 and Conclusion for this edition; no additional semantic discrepancy was found in the reviewed passages. Compared Section 7 coverage scope and explanatory claims with the Japanese source; no semantic omission or contradiction was found in the reviewed text."
+          "note": "Partial comparison of the runner CPU assumptions, Amdahl speedup qualification, release-permission explanation, and revised workflow behavior with the Japanese source. Other article sections remain unreviewed. Rechecked the Section 9 workflow behavior and Sections 10 and Conclusion for this edition; no additional semantic discrepancy was found in the reviewed passages. Compared Section 7 coverage scope and explanatory claims with the Japanese source; no semantic omission or contradiction was found in the reviewed text. Compared Section 6 claims with the source; corrected the sanitizer attribution in every edition and corrected the Russian description of --output-on-failure."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked localized terms for hosted runners, CPU count, parallel build jobs, build artifacts, release jobs, workflow permissions, and action names in the reviewed passages. Rechecked the localized coverage, compiler-flag, system-header, third-party-library, and test-code terminology in Section 7."
+          "note": "Checked localized terms for hosted runners, CPU count, parallel build jobs, build artifacts, release jobs, workflow permissions, and action names in the reviewed passages. Rechecked the localized coverage, compiler-flag, system-header, third-party-library, and test-code terminology in Section 7. Rechecked Section 6 AddressSanitizer and UndefinedBehaviorSanitizer names and their compiler-toolchain support wording."
         },
         "mathematics": {
           "status": "checked",
@@ -245,11 +245,11 @@
         },
         "code": {
           "status": "checked",
-          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing. Also corrected the closing Markdown fence after the workflow so subsequent sections are not swallowed by the code block; the extracted YAML parses successfully. Parsed and inspected both Section 7 examples: GNU-only CMake coverage flags and the Ubuntu lcov/Codecov job, including the capture, removal patterns, and build/coverage.info path. The same configuration is present in each edition."
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing. Also corrected the closing Markdown fence after the workflow so subsequent sections are not swallowed by the code block; the extracted YAML parses successfully. Parsed and inspected both Section 7 examples: GNU-only CMake coverage flags and the Ubuntu lcov/Codecov job, including the capture, removal patterns, and build/coverage.info path. The same configuration is present in each edition. Statically rechecked the Section 6 CMake sanitizer guard and Ubuntu CTest environment; options align with GCC/Clang and the example enables them only on Ubuntu."
         },
         "links": {
           "status": "checked",
-          "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited. Verified the download-artifact same-run token requirement against its official README. Checked the Section 7 GitHub Actions link against the matching localized CI/CD article."
+          "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited. Verified the download-artifact same-run token requirement against its official README. Checked the Section 7 GitHub Actions link against the matching localized CI/CD article. Checked the Section 6 heading and CI/CD links; removed the unrelated automata/formal-language link from the English heading."
         }
       },
       "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete. Removed the unnecessary actions:read permission from the release job; its download-artifact step reads artifacts from the same workflow run, while contents:write stays limited to publishing. Fixed the Section 9 closing Markdown fence in the Japanese source and all translations so Sections 10 and Conclusion render as prose outside the YAML block.",
@@ -262,19 +262,19 @@
     },
     "post/github-actions-cpp/index.ko.md": {
       "source": "post/github-actions-cpp/index.md",
-      "sourceHash": "d03eac1b1268a2d6954c440c0e0304e9733ea02f55ea6b423747195cf9d39292",
-      "translationHash": "550175b92313b15143e69584ec19c9a12ba1ce726ea42284655fef54ccbb1741",
+      "sourceHash": "c1e1631de762a20e362e00b6a199fa5c1c9019eb1fa6742831dc637fd4cb9a5a",
+      "translationHash": "d5c171e65bb5b53577cbc54284a2ac546eedb202bd430e9139cf684a9a380372",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Partial comparison of the runner CPU assumptions, Amdahl speedup qualification, release-permission explanation, and revised workflow behavior with the Japanese source. Other article sections remain unreviewed. Rechecked the Section 9 workflow behavior and Sections 10 and Conclusion for this edition; no additional semantic discrepancy was found in the reviewed passages. Compared Section 7 coverage scope and explanatory claims with the Japanese source; no semantic omission or contradiction was found in the reviewed text."
+          "note": "Partial comparison of the runner CPU assumptions, Amdahl speedup qualification, release-permission explanation, and revised workflow behavior with the Japanese source. Other article sections remain unreviewed. Rechecked the Section 9 workflow behavior and Sections 10 and Conclusion for this edition; no additional semantic discrepancy was found in the reviewed passages. Compared Section 7 coverage scope and explanatory claims with the Japanese source; no semantic omission or contradiction was found in the reviewed text. Compared Section 6 claims with the source; corrected the sanitizer attribution in every edition and corrected the Russian description of --output-on-failure."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked localized terms for hosted runners, CPU count, parallel build jobs, build artifacts, release jobs, workflow permissions, and action names in the reviewed passages. Rechecked the localized coverage, compiler-flag, system-header, third-party-library, and test-code terminology in Section 7."
+          "note": "Checked localized terms for hosted runners, CPU count, parallel build jobs, build artifacts, release jobs, workflow permissions, and action names in the reviewed passages. Rechecked the localized coverage, compiler-flag, system-header, third-party-library, and test-code terminology in Section 7. Rechecked Section 6 AddressSanitizer and UndefinedBehaviorSanitizer names and their compiler-toolchain support wording."
         },
         "mathematics": {
           "status": "checked",
@@ -282,11 +282,11 @@
         },
         "code": {
           "status": "checked",
-          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing. Also corrected the closing Markdown fence after the workflow so subsequent sections are not swallowed by the code block; the extracted YAML parses successfully. Parsed and inspected both Section 7 examples: GNU-only CMake coverage flags and the Ubuntu lcov/Codecov job, including the capture, removal patterns, and build/coverage.info path. The same configuration is present in each edition."
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing. Also corrected the closing Markdown fence after the workflow so subsequent sections are not swallowed by the code block; the extracted YAML parses successfully. Parsed and inspected both Section 7 examples: GNU-only CMake coverage flags and the Ubuntu lcov/Codecov job, including the capture, removal patterns, and build/coverage.info path. The same configuration is present in each edition. Statically rechecked the Section 6 CMake sanitizer guard and Ubuntu CTest environment; options align with GCC/Clang and the example enables them only on Ubuntu."
         },
         "links": {
           "status": "checked",
-          "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited. Verified the download-artifact same-run token requirement against its official README. Checked the Section 7 GitHub Actions link against the matching localized CI/CD article."
+          "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited. Verified the download-artifact same-run token requirement against its official README. Checked the Section 7 GitHub Actions link against the matching localized CI/CD article. Checked the Section 6 heading and CI/CD links; removed the unrelated automata/formal-language link from the English heading."
         }
       },
       "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete. Removed the unnecessary actions:read permission from the release job; its download-artifact step reads artifacts from the same workflow run, while contents:write stays limited to publishing. Fixed the Section 9 closing Markdown fence in the Japanese source and all translations so Sections 10 and Conclusion render as prose outside the YAML block.",
@@ -299,19 +299,19 @@
     },
     "post/github-actions-cpp/index.pt.md": {
       "source": "post/github-actions-cpp/index.md",
-      "sourceHash": "d03eac1b1268a2d6954c440c0e0304e9733ea02f55ea6b423747195cf9d39292",
-      "translationHash": "ae5be7e68e347cf30062b410248819f934b0e040c7e73de1c64a10cb8f9c7658",
+      "sourceHash": "c1e1631de762a20e362e00b6a199fa5c1c9019eb1fa6742831dc637fd4cb9a5a",
+      "translationHash": "9a6a2627cb98be67af866e9c3479c2ed30d62e527f79e5c9b6186bbc43c9a5a5",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Partial comparison of the runner CPU assumptions, Amdahl speedup qualification, release-permission explanation, and revised workflow behavior with the Japanese source. Other article sections remain unreviewed. Rechecked the Section 9 workflow behavior and Sections 10 and Conclusion for this edition; no additional semantic discrepancy was found in the reviewed passages. Compared Section 7 coverage scope and explanatory claims with the Japanese source; no semantic omission or contradiction was found in the reviewed text."
+          "note": "Partial comparison of the runner CPU assumptions, Amdahl speedup qualification, release-permission explanation, and revised workflow behavior with the Japanese source. Other article sections remain unreviewed. Rechecked the Section 9 workflow behavior and Sections 10 and Conclusion for this edition; no additional semantic discrepancy was found in the reviewed passages. Compared Section 7 coverage scope and explanatory claims with the Japanese source; no semantic omission or contradiction was found in the reviewed text. Compared Section 6 claims with the source; corrected the sanitizer attribution in every edition and corrected the Russian description of --output-on-failure."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked localized terms for hosted runners, CPU count, parallel build jobs, build artifacts, release jobs, workflow permissions, and action names in the reviewed passages. Rechecked the localized coverage, compiler-flag, system-header, third-party-library, and test-code terminology in Section 7."
+          "note": "Checked localized terms for hosted runners, CPU count, parallel build jobs, build artifacts, release jobs, workflow permissions, and action names in the reviewed passages. Rechecked the localized coverage, compiler-flag, system-header, third-party-library, and test-code terminology in Section 7. Rechecked Section 6 AddressSanitizer and UndefinedBehaviorSanitizer names and their compiler-toolchain support wording."
         },
         "mathematics": {
           "status": "checked",
@@ -319,11 +319,11 @@
         },
         "code": {
           "status": "checked",
-          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing. Also corrected the closing Markdown fence after the workflow so subsequent sections are not swallowed by the code block; the extracted YAML parses successfully. Parsed and inspected both Section 7 examples: GNU-only CMake coverage flags and the Ubuntu lcov/Codecov job, including the capture, removal patterns, and build/coverage.info path. The same configuration is present in each edition."
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing. Also corrected the closing Markdown fence after the workflow so subsequent sections are not swallowed by the code block; the extracted YAML parses successfully. Parsed and inspected both Section 7 examples: GNU-only CMake coverage flags and the Ubuntu lcov/Codecov job, including the capture, removal patterns, and build/coverage.info path. The same configuration is present in each edition. Statically rechecked the Section 6 CMake sanitizer guard and Ubuntu CTest environment; options align with GCC/Clang and the example enables them only on Ubuntu."
         },
         "links": {
           "status": "checked",
-          "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited. Verified the download-artifact same-run token requirement against its official README. Checked the Section 7 GitHub Actions link against the matching localized CI/CD article."
+          "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited. Verified the download-artifact same-run token requirement against its official README. Checked the Section 7 GitHub Actions link against the matching localized CI/CD article. Checked the Section 6 heading and CI/CD links; removed the unrelated automata/formal-language link from the English heading."
         }
       },
       "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete. Removed the unnecessary actions:read permission from the release job; its download-artifact step reads artifacts from the same workflow run, while contents:write stays limited to publishing. Fixed the Section 9 closing Markdown fence in the Japanese source and all translations so Sections 10 and Conclusion render as prose outside the YAML block.",
@@ -336,19 +336,19 @@
     },
     "post/github-actions-cpp/index.ru.md": {
       "source": "post/github-actions-cpp/index.md",
-      "sourceHash": "d03eac1b1268a2d6954c440c0e0304e9733ea02f55ea6b423747195cf9d39292",
-      "translationHash": "58d240e4d6eb3e011f3b1e1b8542c9adffea9e2bebebd66502fd437258df39e9",
+      "sourceHash": "c1e1631de762a20e362e00b6a199fa5c1c9019eb1fa6742831dc637fd4cb9a5a",
+      "translationHash": "d90e17a88a9670c39597ee5cc5d76c0414d68a22776a59a09ad1000581476196",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Partial comparison of the runner CPU assumptions, Amdahl speedup qualification, release-permission explanation, and revised workflow behavior with the Japanese source. Other article sections remain unreviewed. Rechecked the Section 9 workflow behavior and Sections 10 and Conclusion for this edition; no additional semantic discrepancy was found in the reviewed passages. Compared Section 7 coverage scope and explanatory claims with the Japanese source; no semantic omission or contradiction was found in the reviewed text."
+          "note": "Partial comparison of the runner CPU assumptions, Amdahl speedup qualification, release-permission explanation, and revised workflow behavior with the Japanese source. Other article sections remain unreviewed. Rechecked the Section 9 workflow behavior and Sections 10 and Conclusion for this edition; no additional semantic discrepancy was found in the reviewed passages. Compared Section 7 coverage scope and explanatory claims with the Japanese source; no semantic omission or contradiction was found in the reviewed text. Compared Section 6 claims with the source; corrected the sanitizer attribution in every edition and corrected the Russian description of --output-on-failure."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked localized terms for hosted runners, CPU count, parallel build jobs, build artifacts, release jobs, workflow permissions, and action names in the reviewed passages. Rechecked the localized coverage, compiler-flag, system-header, third-party-library, and test-code terminology in Section 7."
+          "note": "Checked localized terms for hosted runners, CPU count, parallel build jobs, build artifacts, release jobs, workflow permissions, and action names in the reviewed passages. Rechecked the localized coverage, compiler-flag, system-header, third-party-library, and test-code terminology in Section 7. Rechecked Section 6 AddressSanitizer and UndefinedBehaviorSanitizer names and their compiler-toolchain support wording."
         },
         "mathematics": {
           "status": "checked",
@@ -356,14 +356,14 @@
         },
         "code": {
           "status": "checked",
-          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing. Also corrected the closing Markdown fence after the workflow so subsequent sections are not swallowed by the code block; the extracted YAML parses successfully. Parsed and inspected both Section 7 examples: GNU-only CMake coverage flags and the Ubuntu lcov/Codecov job, including the capture, removal patterns, and build/coverage.info path. The same configuration is present in each edition."
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing. Also corrected the closing Markdown fence after the workflow so subsequent sections are not swallowed by the code block; the extracted YAML parses successfully. Parsed and inspected both Section 7 examples: GNU-only CMake coverage flags and the Ubuntu lcov/Codecov job, including the capture, removal patterns, and build/coverage.info path. The same configuration is present in each edition. Statically rechecked the Section 6 CMake sanitizer guard and Ubuntu CTest environment; options align with GCC/Clang and the example enables them only on Ubuntu."
         },
         "links": {
           "status": "checked",
-          "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited. Verified the download-artifact same-run token requirement against its official README. Checked the Section 7 GitHub Actions link against the matching localized CI/CD article."
+          "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited. Verified the download-artifact same-run token requirement against its official README. Checked the Section 7 GitHub Actions link against the matching localized CI/CD article. Checked the Section 6 heading and CI/CD links; removed the unrelated automata/formal-language link from the English heading."
         }
       },
-      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete. Removed the unnecessary actions:read permission from the release job; its download-artifact step reads artifacts from the same workflow run, while contents:write stays limited to publishing. Fixed the Section 9 closing Markdown fence in the Japanese source and all translations so Sections 10 and Conclusion render as prose outside the YAML block.",
+      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete. Removed the unnecessary actions:read permission from the release job; its download-artifact step reads artifacts from the same workflow run, while contents:write stays limited to publishing. Fixed the Section 9 closing Markdown fence in the Japanese source and all translations so Sections 10 and Conclusion render as prose outside the YAML block. Corrected the meaning of the CTest failure-only logging description.",
       "limitations": [
         "Reviewer was Codex (AI); no native-language editor has signed off.",
         "Only the identified technical passages, metadata correction, and noted Arabic links were reviewed; the remainder of the article is not certified.",
@@ -373,19 +373,19 @@
     },
     "post/github-actions-cpp/index.zh-cn.md": {
       "source": "post/github-actions-cpp/index.md",
-      "sourceHash": "d03eac1b1268a2d6954c440c0e0304e9733ea02f55ea6b423747195cf9d39292",
-      "translationHash": "2c98e4d0a535ff1f55614c98992c15187480a1e382998a40be66f663be01985e",
+      "sourceHash": "c1e1631de762a20e362e00b6a199fa5c1c9019eb1fa6742831dc637fd4cb9a5a",
+      "translationHash": "82470116f674eee2992cdc506778fdef6d89311abe6d93477c8e72b8844dd898",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Partial comparison of the runner CPU assumptions, Amdahl speedup qualification, release-permission explanation, and revised workflow behavior with the Japanese source. Other article sections remain unreviewed. Rechecked the Section 9 workflow behavior and Sections 10 and Conclusion for this edition; no additional semantic discrepancy was found in the reviewed passages. Compared Section 7 coverage scope and explanatory claims with the Japanese source; no semantic omission or contradiction was found in the reviewed text."
+          "note": "Partial comparison of the runner CPU assumptions, Amdahl speedup qualification, release-permission explanation, and revised workflow behavior with the Japanese source. Other article sections remain unreviewed. Rechecked the Section 9 workflow behavior and Sections 10 and Conclusion for this edition; no additional semantic discrepancy was found in the reviewed passages. Compared Section 7 coverage scope and explanatory claims with the Japanese source; no semantic omission or contradiction was found in the reviewed text. Compared Section 6 claims with the source; corrected the sanitizer attribution in every edition and corrected the Russian description of --output-on-failure."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked localized terms for hosted runners, CPU count, parallel build jobs, build artifacts, release jobs, workflow permissions, and action names in the reviewed passages. Rechecked the localized coverage, compiler-flag, system-header, third-party-library, and test-code terminology in Section 7."
+          "note": "Checked localized terms for hosted runners, CPU count, parallel build jobs, build artifacts, release jobs, workflow permissions, and action names in the reviewed passages. Rechecked the localized coverage, compiler-flag, system-header, third-party-library, and test-code terminology in Section 7. Rechecked Section 6 AddressSanitizer and UndefinedBehaviorSanitizer names and their compiler-toolchain support wording."
         },
         "mathematics": {
           "status": "checked",
@@ -393,11 +393,11 @@
         },
         "code": {
           "status": "checked",
-          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing. Also corrected the closing Markdown fence after the workflow so subsequent sections are not swallowed by the code block; the extracted YAML parses successfully. Parsed and inspected both Section 7 examples: GNU-only CMake coverage flags and the Ubuntu lcov/Codecov job, including the capture, removal patterns, and build/coverage.info path. The same configuration is present in each edition."
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing. Also corrected the closing Markdown fence after the workflow so subsequent sections are not swallowed by the code block; the extracted YAML parses successfully. Parsed and inspected both Section 7 examples: GNU-only CMake coverage flags and the Ubuntu lcov/Codecov job, including the capture, removal patterns, and build/coverage.info path. The same configuration is present in each edition. Statically rechecked the Section 6 CMake sanitizer guard and Ubuntu CTest environment; options align with GCC/Clang and the example enables them only on Ubuntu."
         },
         "links": {
           "status": "checked",
-          "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited. Verified the download-artifact same-run token requirement against its official README. Checked the Section 7 GitHub Actions link against the matching localized CI/CD article."
+          "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited. Verified the download-artifact same-run token requirement against its official README. Checked the Section 7 GitHub Actions link against the matching localized CI/CD article. Checked the Section 6 heading and CI/CD links; removed the unrelated automata/formal-language link from the English heading."
         }
       },
       "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete. Removed the unnecessary actions:read permission from the release job; its download-artifact step reads artifacts from the same workflow run, while contents:write stays limited to publishing. Fixed the Section 9 closing Markdown fence in the Japanese source and all translations so Sections 10 and Conclusion render as prose outside the YAML block.",
@@ -410,19 +410,19 @@
     },
     "post/github-actions-cpp/index.zh-tw.md": {
       "source": "post/github-actions-cpp/index.md",
-      "sourceHash": "d03eac1b1268a2d6954c440c0e0304e9733ea02f55ea6b423747195cf9d39292",
-      "translationHash": "7b4d40a25fa7dfaa0fb3a6eef3bd7accb16ec1f69b8cb558e4b228f2c6b4c5f5",
+      "sourceHash": "c1e1631de762a20e362e00b6a199fa5c1c9019eb1fa6742831dc637fd4cb9a5a",
+      "translationHash": "4ed679bbfc2fb432f3d8396bf0159ad43cea9e872020ac528328158d8b5b5102",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Partial comparison of the runner CPU assumptions, Amdahl speedup qualification, release-permission explanation, and revised workflow behavior with the Japanese source. Other article sections remain unreviewed. Rechecked the Section 9 workflow behavior and Sections 10 and Conclusion for this edition; no additional semantic discrepancy was found in the reviewed passages. Compared Section 7 coverage scope and explanatory claims with the Japanese source; no semantic omission or contradiction was found in the reviewed text."
+          "note": "Partial comparison of the runner CPU assumptions, Amdahl speedup qualification, release-permission explanation, and revised workflow behavior with the Japanese source. Other article sections remain unreviewed. Rechecked the Section 9 workflow behavior and Sections 10 and Conclusion for this edition; no additional semantic discrepancy was found in the reviewed passages. Compared Section 7 coverage scope and explanatory claims with the Japanese source; no semantic omission or contradiction was found in the reviewed text. Compared Section 6 claims with the source; corrected the sanitizer attribution in every edition and corrected the Russian description of --output-on-failure."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked localized terms for hosted runners, CPU count, parallel build jobs, build artifacts, release jobs, workflow permissions, and action names in the reviewed passages. Rechecked the localized coverage, compiler-flag, system-header, third-party-library, and test-code terminology in Section 7."
+          "note": "Checked localized terms for hosted runners, CPU count, parallel build jobs, build artifacts, release jobs, workflow permissions, and action names in the reviewed passages. Rechecked the localized coverage, compiler-flag, system-header, third-party-library, and test-code terminology in Section 7. Rechecked Section 6 AddressSanitizer and UndefinedBehaviorSanitizer names and their compiler-toolchain support wording."
         },
         "mathematics": {
           "status": "checked",
@@ -430,11 +430,11 @@
         },
         "code": {
           "status": "checked",
-          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing. Also corrected the closing Markdown fence after the workflow so subsequent sections are not swallowed by the code block; the extracted YAML parses successfully. Parsed and inspected both Section 7 examples: GNU-only CMake coverage flags and the Ubuntu lcov/Codecov job, including the capture, removal patterns, and build/coverage.info path. The same configuration is present in each edition."
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited. In the complete workflow, removed the unnecessary actions:read permission from the release job; download-artifact uses artifacts from this same workflow run, and contents:write remains confined to release publishing. Also corrected the closing Markdown fence after the workflow so subsequent sections are not swallowed by the code block; the extracted YAML parses successfully. Parsed and inspected both Section 7 examples: GNU-only CMake coverage flags and the Ubuntu lcov/Codecov job, including the capture, removal patterns, and build/coverage.info path. The same configuration is present in each edition. Statically rechecked the Section 6 CMake sanitizer guard and Ubuntu CTest environment; options align with GCC/Clang and the example enables them only on Ubuntu."
         },
         "links": {
           "status": "checked",
-          "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited. Verified the download-artifact same-run token requirement against its official README. Checked the Section 7 GitHub Actions link against the matching localized CI/CD article."
+          "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited. Verified the download-artifact same-run token requirement against its official README. Checked the Section 7 GitHub Actions link against the matching localized CI/CD article. Checked the Section 6 heading and CI/CD links; removed the unrelated automata/formal-language link from the English heading."
         }
       },
       "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete. Removed the unnecessary actions:read permission from the release job; its download-artifact step reads artifacts from the same workflow run, while contents:write stays limited to publishing. Fixed the Section 9 closing Markdown fence in the Japanese source and all translations so Sections 10 and Conclusion render as prose outside the YAML block.",

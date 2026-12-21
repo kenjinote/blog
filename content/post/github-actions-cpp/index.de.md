@@ -218,7 +218,7 @@ Die Reduzierung der Build-Zeit beschleunigt nicht nur die Feedback-Schleife, son
 
 ## 6. Automatisierte Tests und Integration von Sanitizers
 
-Um Fehler in C++ präventiv zu vermeiden, wird dringend empfohlen, neben Unit-Tests sogenannte "Sanitizer" einzuführen, die Speicherlecks und undefiniertes Verhalten zur Laufzeit erkennen. Wir verwenden den von Google entwickelten AddressSanitizer (ASAN) und den UndefinedBehaviorSanitizer (UBSAN).
+Um Fehler in C++ präventiv zu vermeiden, wird dringend empfohlen, neben Unit-Tests sogenannte "Sanitizer" einzuführen, die Speicherlecks und undefiniertes Verhalten zur Laufzeit erkennen. Wir verwenden AddressSanitizer (ASAN) und UndefinedBehaviorSanitizer (UBSAN), die von Compiler-Toolchains wie Clang und GCC unterstützt werden.
 
 Fügen Sie eine Option in CMake hinzu, um die Sanitizer zu aktivieren.
 

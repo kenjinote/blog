@@ -218,7 +218,7 @@ $$ C_{total} = \sum_{i=1}^{M} \left( T_i \times R_i \right) $$
 
 ## 6. 自动化测试与Sanitizers集成
 
-在C++中，为了防患于未然，强烈建议在单元测试之外，引入能在运行时检测内存泄漏和未定义行为的“Sanitizer”。我们可以使用Google开发的AddressSanitizer (ASAN) 和 UndefinedBehaviorSanitizer (UBSAN)。
+在C++中，为了防患于未然，强烈建议在单元测试之外，引入能在运行时检测内存泄漏和未定义行为的“Sanitizer”。我们将使用AddressSanitizer (ASAN) 和 UndefinedBehaviorSanitizer (UBSAN)；Clang和GCC等编译器工具链均支持这些检测器。
 
 在CMake中添加启用Sanitizer的选项：
 
