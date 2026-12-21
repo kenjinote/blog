@@ -164,6 +164,10 @@ Codex指南将重组DNA植物来源食品与适当的传统对照食品比较，
 
 新表达蛋白的潜在致敏性要综合多方面证据评估，包括来源生物、与已知过敏原的相似性，以及消化性和热稳定性等。序列检索和胃蛋白酶消化试验只是线索，不能单独决定是否致敏。也没有要求所有蛋白都必须在pH 1.2下两分钟内完全降解的通用标准。必要时还会比较营养成分及作物特有的有毒或抗营养化合物。([Codex指南](https://www.who.int/docs/default-source/food-safety/food-genetically-modified/cxg-045e.pdf))
 
+### 5.3 如何解读科学证据
+
+美国国家科学院等机构的2016年报告没有发现可靠证据表明，当时上市的转基因作物与传统育种作物在人类健康风险上存在差异；报告同时承认，微小或长期影响可能难以检出。世界卫生组织指出，目前上市的GM食品经过了安全评估，但每种食品仍应逐案评估。这些结论不能被解读为对所有作物和性状的无条件安全保证。([美国国家科学院2016年报告](https://www.nationalacademies.org/news/genetically-engineered-crops-experiences-and-prospects-new-report)，[世界卫生组织](https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods))
+
 ### 7.1 美国：各机构按法定职责监管
 1986年建立的联邦协调框架按照产品用途和各机构的法定权限分配监管职责。USDA-APHIS依据植物保护法管理可能危害植物健康的部分基因改造生物。FDA主要负责食品和饲料安全；其新品种咨询是自愿的，并不存在适用于所有新品种的一般性FDA上市前审批。EPA依据农药法规监管植物内生保护物质（PIP），例如某些Bt蛋白。因此，把美国整个制度简单概括为“产品导向”并不准确。
 

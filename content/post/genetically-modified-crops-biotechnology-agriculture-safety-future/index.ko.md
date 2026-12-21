@@ -164,6 +164,10 @@ Codex 지침은 재조합 DNA 식물 유래 식품을 적절한 기존 식품과
 
 새로 발현된 단백질의 알레르기 유발 가능성은 공여 생물, 알려진 알레르겐과의 유사성, 소화 및 열 안정성 등 여러 근거를 종합해 평가한다. 서열 검색과 펩신 소화 시험은 참고 증거이지 단독으로 알레르기를 판정하는 결정적 검사는 아니다. 모든 단백질이 pH 1.2에서 2분 안에 완전히 분해되어야 한다는 보편 규칙도 없다. 필요한 경우 영양 성분과 작물 고유의 독성·항영양 성분도 비교한다. ([Codex 지침](https://www.who.int/docs/default-source/food-safety/food-genetically-modified/cxg-045e.pdf))
 
+### 5.3 과학적 근거 읽기
+
+미국 National Academies의 2016년 보고서는 당시 상업적으로 판매되던 유전자변형 작물과 관행 육종 작물 사이에 인체 건강 위험 차이가 있다는 근거를 찾지 못했다. 동시에 미묘하거나 장기적인 영향을 감지하는 데 한계가 있음을 밝혔다. WHO는 현재 시장에 유통되는 GM 식품이 안전성 평가를 통과했다고 설명하면서도 식품별 평가를 강조한다. 이를 모든 작물과 형질에 대한 무조건적 안전 보증으로 해석해서는 안 된다. ([National Academies 2016](https://www.nationalacademies.org/news/genetically-engineered-crops-experiences-and-prospects-new-report), [WHO](https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods))
+
 ### 7.1 미국: 기관별 법적 관할
 1986년 연방 협력 체계는 용도와 각 기관의 법적 권한에 따라 감독을 나눈다. USDA-APHIS는 식물 건강에 위험을 줄 수 있는 일부 유전자변형 생물을 식물보호법에 따라 다룬다. FDA는 식품·사료 안전을 주로 담당하며, 신규 식물 품종 상담은 자발적이고 모든 신규 품종에 일률적인 FDA 사전승인 제도가 있는 것은 아니다. EPA는 Bt 단백질 등 식물이 만들어 내는 식물 내재성 보호물질(PIP)을 농약 법령에 따라 규제한다. 따라서 미국 체계 전체를 단순히 ‘산물 중심’이라고 부르는 것은 부정확하다.
 

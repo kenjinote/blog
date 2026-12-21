@@ -164,6 +164,10 @@ Codex指引將重組DNA植物來源食品與適當的傳統對照食品比較，
 
 新表現蛋白的潛在致敏性須綜合多項證據評估，包括來源生物、與已知過敏原的相似性，以及消化性和耐熱性等。序列比對與胃蛋白酶消化試驗只是線索，不能單獨判定是否致敏。也沒有要求所有蛋白都須在pH 1.2下兩分鐘內完全分解的通用標準。必要時也會比較營養成分及作物特有的毒性或抗營養化合物。([Codex指引](https://www.who.int/docs/default-source/food-safety/food-genetically-modified/cxg-045e.pdf))
 
+### 5.3 如何解讀科學證據
+
+美國國家科學院等機構的2016年報告未找到可靠證據，顯示當時上市的基改作物與傳統育種作物在人類健康風險上有所不同；報告也承認，細微或長期影響可能難以偵測。世界衛生組織指出，目前上市的GM食品已接受安全評估，但仍應逐一評估各種食品。這些結論不能解讀為對所有作物和性狀的無條件安全保證。([美國國家科學院2016年報告](https://www.nationalacademies.org/news/genetically-engineered-crops-experiences-and-prospects-new-report)、[世界衛生組織](https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods))
+
 ### 7.1 美國：各機關依法律權限監管
 1986年建立的聯邦協調架構，依產品用途及各機關的法定權限分配監管職責。USDA-APHIS依植物保護法管理可能危害植物健康的部分基因改造生物。FDA主要負責食品與飼料安全；其新品種諮詢屬自願性質，並沒有適用所有新品種的一般性FDA上市前核准。EPA依農藥法規監管植物內生保護物質（PIP），例如某些Bt蛋白。因此，將美國整套制度簡單稱為「產物導向」並不精確。
 

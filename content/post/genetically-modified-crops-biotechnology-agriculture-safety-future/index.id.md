@@ -156,6 +156,10 @@ Bukti dan pengujian tambahan bergantung pada sifat yang dimasukkan, tujuan pengg
 
 Potensi alergi dari protein baru dinilai dengan beberapa bukti: organisme sumber, kemiripan dengan alergen yang diketahui, serta sifat seperti daya cerna dan kestabilan terhadap panas. Pencarian kemiripan urutan dan uji pencernaan pepsin merupakan petunjuk, bukan prediktor alergi yang berdiri sendiri. Tidak ada aturan universal bahwa semua protein harus terurai sempurna dalam dua menit pada pH 1,2. Jika relevan, nutrien dan senyawa toksik atau antinutrisi khas tanaman juga dibandingkan. ([Pedoman Codex](https://www.who.int/docs/default-source/food-safety/food-genetically-modified/cxg-045e.pdf))
 
+### 5.3 Membaca bukti ilmiah
+
+Laporan National Academies AS tahun 2016 tidak menemukan bukti kuat tentang perbedaan risiko kesehatan manusia antara tanaman hasil rekayasa genetika yang saat itu dipasarkan dan tanaman hasil pemuliaan konvensional. Laporan tersebut juga mengakui keterbatasan dalam mendeteksi dampak halus atau jangka panjang. WHO menyatakan pangan GM yang kini dipasarkan telah melalui penilaian keamanan, tetapi setiap pangan tetap perlu dinilai secara kasus per kasus. Temuan itu bukan jaminan tanpa syarat untuk semua tanaman dan sifat. ([National Academies 2016](https://www.nationalacademies.org/news/genetically-engineered-crops-experiences-and-prospects-new-report), [WHO](https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods))
+
 ### 7.1 Amerika Serikat: kewenangan tiap lembaga
 Kerangka Koordinasi federal tahun 1986 membagi pengawasan menurut tujuan penggunaan dan undang-undang yang berlaku. USDA-APHIS menangani organisme hasil rekayasa tertentu yang dapat berisiko bagi kesehatan tanaman. FDA terutama bertanggung jawab atas keamanan pangan dan pakan; konsultasi varietas tanaman baru bersifat sukarela dan tidak ada persetujuan awal FDA yang berlaku umum untuk semua varietas baru. EPA mengatur pelindung yang diproduksi tanaman (PIP), seperti protein Bt tertentu, berdasarkan hukum pestisida. Karena itu, menyebut seluruh sistem AS sekadar “berbasis produk” kurang tepat.
 
