@@ -169,9 +169,18 @@ Essas nucleases cortam locais escolhidos do DNA, e o reparo celular produz as al
 Fontes: [Jinek et al. (2012)](https://pubmed.ncbi.nlm.nih.gov/22745249/).
 
 ### 3.3 Categorias SDN e regulação
-SDN-1 não usa molde de reparo, SDN-2 usa um molde curto e SDN-3 direciona a inserção de um fragmento de DNA maior. DNA exógeno e regulação dependem da entrega, do produto final e da jurisdição. O Japão publica notificações de tomate com mais GABA e peixes com maior porção comestível; alterar um componente não comprova por si só benefício à saúde.
 
-Fontes: [Japan MHLW notification list](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/bio/genomed/newpage_00010.html).
+As categorias SDN descrevem o projeto de edições com nucleases direcionadas, mas não correspondem necessariamente, uma a uma, às categorias jurídicas de cada jurisdição.
+
+| Categoria | Molde de reparo | Resultado típico | Ressalva |
+| :--- | :--- | :--- | :--- |
+| **SDN-1** | Nenhum | O reparo no corte pode gerar pequenas inserções ou deleções. | O tamanho varia; verifique se o DNA de entrega permanece na linhagem final. |
+| **SDN-2** | Molde curto | Pequena alteração orientada pelo molde. | Verifique o tipo de molde e a sequência final. |
+| **SDN-3** | Fragmento maior de DNA | Inserção de DNA em um local escolhido. | Conforme origem e projeto, o resultado pode ser cisgênico ou transgênico. |
+
+A regulamentação varia conforme jurisdição, produto final, DNA residual e uso. A UE adotou regras para plantas de mutagênese direcionada e cisgênese em 17 de junho de 2026; elas entraram em vigor em 16 de julho de 2026 e serão aplicadas a partir de 17 de julho de 2028. Até lá, valem as regras atuais para OGM; atos de implementação estão sendo preparados. ([Comissão Europeia: legislação](https://food.ec.europa.eu/plants/new-genomic-techniques/legislation-plants_en))
+
+O Japão publica notificações de alimentos editados, como tomate com mais GABA e pargo-vermelho com maior parte comestível. Notificação ou mudança de composição não comprova, por si só, benefício à saúde. ([Lista do Ministério da Saúde do Japão](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/bio/genomed/newpage_00010.html))
 
 ### 3.4 Edição de bases e prime editing
 Editores de bases geralmente visam mudanças C→T ou A→G sem provocar intencionalmente uma quebra de dupla fita; nick de fita simples, alterações acompanhantes na janela e efeitos fora do alvo ainda podem ocorrer. Prime editing combina Cas9 nickase, transcriptase reversa e pegRNA para inserir substituições, inserções ou deleções, com eficiência e subprodutos variáveis conforme organismo e alvo.

@@ -169,9 +169,18 @@ Estas nucleasas cortan sitios seleccionados del ADN y la reparación celular gen
 Fuentes: [Jinek et al. (2012)](https://pubmed.ncbi.nlm.nih.gov/22745249/).
 
 ### 3.3 Categorías SDN y regulación
-SDN-1 no usa molde de reparación, SDN-2 usa uno corto y SDN-3 dirige la inserción de un fragmento de ADN mayor. El ADN exógeno y la regulación dependen de la entrega, el producto final y la jurisdicción. Japón publica notificaciones de tomate con más GABA y pescado con mayor porción comestible; cambiar un componente no demuestra por sí solo un beneficio clínico.
 
-Fuentes: [Japan MHLW notification list](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/bio/genomed/newpage_00010.html).
+Las categorías SDN describen formas de diseñar ediciones con nucleasas dirigidas; no se corresponden necesariamente, una por una, con las categorías jurídicas.
+
+| Categoría | Plantilla de reparación | Resultado típico | Matiz |
+| :--- | :--- | :--- | :--- |
+| **SDN-1** | Ninguna | La reparación en el corte puede producir inserciones o deleciones pequeñas. | El tamaño varía; hay que comprobar si queda ADN de entrega en la línea final. |
+| **SDN-2** | Plantilla corta | Cambio pequeño guiado por la plantilla. | Comprobar tipo de plantilla y secuencia final. |
+| **SDN-3** | Fragmento de ADN mayor | Inserción de ADN en un sitio elegido. | Según el origen y el diseño, puede ser cisgénico o transgénico. |
+
+La regulación depende de la jurisdicción, el producto final, el ADN residual y el uso. La UE adoptó normas para plantas obtenidas por mutagénesis dirigida y cisgénesis el 17 de junio de 2026; entraron en vigor el 16 de julio de 2026 y se aplicarán desde el 17 de julio de 2028. Hasta entonces siguen vigentes las normas actuales sobre OMG; se preparan actos de ejecución. ([Comisión Europea: legislación](https://food.ec.europa.eu/plants/new-genomic-techniques/legislation-plants_en))
+
+Japón publica notificaciones de alimentos editados, como tomate con más GABA y dorada con mayor porción comestible. Una notificación o un cambio de composición no demuestra por sí solo un beneficio para la salud. ([Lista del Ministerio de Salud de Japón](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/bio/genomed/newpage_00010.html))
 
 ### 3.4 Edición de bases y edición prime
 Los editores de bases suelen buscar cambios C→T o A→G sin provocar intencionadamente una rotura de doble cadena; aún pueden aparecer cortes de una sola hebra, cambios acompañantes en la ventana de edición y efectos fuera del objetivo. La edición prime combina Cas9 nickasa, transcriptasa inversa y pegRNA para introducir sustituciones, inserciones o deleciones, con eficiencia y subproductos variables según el organismo y el sitio.

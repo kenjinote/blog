@@ -169,9 +169,18 @@ Nuklease ini memotong lokasi DNA terpilih, lalu perbaikan sel menghasilkan perub
 Sumber: [Jinek et al. (2012)](https://pubmed.ncbi.nlm.nih.gov/22745249/).
 
 ### 3.3 Kategori SDN dan regulasi
-SDN-1 tidak memakai cetakan perbaikan, SDN-2 memakai cetakan pendek, dan SDN-3 mengarahkan penyisipan fragmen DNA lebih besar. DNA asing dan status regulasi bergantung pada metode pengiriman, produk akhir, dan yurisdiksi. Jepang menerbitkan notifikasi tomat tinggi GABA dan ikan dengan bagian dapat dimakan lebih banyak; perubahan komposisi saja tidak membuktikan manfaat kesehatan.
 
-Sumber: [Japan MHLW notification list](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/bio/genomed/newpage_00010.html).
+Kategori SDN menjelaskan rancangan penyuntingan dengan nuklease terarah, tetapi tidak selalu berpadanan satu per satu dengan kategori hukum tiap yurisdiksi.
+
+| Kategori | Templat perbaikan | Hasil umum | Catatan |
+| :--- | :--- | :--- | :--- |
+| **SDN-1** | Tidak ada | Perbaikan pada lokasi potong dapat menghasilkan sisipan atau delesi kecil. | Ukurannya bervariasi; periksa apakah DNA pengantaran masih ada pada galur akhir. |
+| **SDN-2** | Templat pendek | Perubahan kecil yang dipandu templat. | Periksa jenis templat dan urutan akhir. |
+| **SDN-3** | Fragmen DNA lebih besar | Penyisipan urutan DNA pada lokasi terpilih. | Hasil dapat cisgenik atau transgenik menurut asal dan rancangan urutannya. |
+
+Aturan berbeda menurut yurisdiksi, produk akhir, DNA tersisa, dan tujuan penggunaan. UE mengadopsi aturan tanaman hasil mutagenesis terarah dan cisgenesis pada 17 Juni 2026; aturan berlaku sejak 16 Juli 2026 dan diterapkan mulai 17 Juli 2028. Sampai saat itu, aturan GMO yang ada tetap berlaku; aturan pelaksanaan masih disiapkan. ([Komisi Eropa: peraturan](https://food.ec.europa.eu/plants/new-genomic-techniques/legislation-plants_en))
+
+Jepang menerbitkan notifikasi pangan hasil penyuntingan genom, termasuk tomat dengan GABA lebih tinggi dan ikan kakap merah dengan bagian yang dapat dimakan lebih banyak. Notifikasi atau perubahan komposisi tidak dengan sendirinya membuktikan manfaat kesehatan. ([Daftar Kementerian Kesehatan Jepang](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/bio/genomed/newpage_00010.html))
 
 ### 3.4 Penyuntingan Basa dan Prime Editing
 Penyunting basa umumnya menargetkan perubahan C→T atau A→G tanpa sengaja membuat patahan untai ganda; nick satu untai, perubahan tetangga dalam jendela edit, dan efek di luar target tetap mungkin. Prime editing menggabungkan Cas9 nickase, transkriptase balik, dan pegRNA untuk membuat substitusi, insersi, atau delesi; efisiensi serta produk samping berbeda menurut organisme dan target.

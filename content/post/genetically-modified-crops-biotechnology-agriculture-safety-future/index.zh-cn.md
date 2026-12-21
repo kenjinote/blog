@@ -169,9 +169,18 @@ ZFN和TALEN用蛋白质识别靶点，CRISPR-Cas使用引导RNA。常用SpCas9�
 参考资料: [Jinek et al. (2012)](https://pubmed.ncbi.nlm.nih.gov/22745249/).
 
 ### 3.3 SDN类别与监管
-SDN-1不提供修复模板，SDN-2使用短模板，SDN-3则定向插入较长DNA片段。外源DNA残留和监管状态取决于递送方法、最终产品及司法辖区。日本公布了高GABA番茄和可食部分增加的鱼类申报信息；成分变化本身不等于健康获益已获证明。
 
-参考资料: [Japan MHLW notification list](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/bio/genomed/newpage_00010.html).
+SDN分类用于说明靶向核酸酶编辑的设计方式，但不一定与各司法辖区的法律分类一一对应。
+
+| 类别 | 修复模板 | 典型结果 | 说明 |
+| :--- | :--- | :--- | :--- |
+| **SDN-1** | 无 | 切口修复可能产生小片段插入或缺失。 | 变化大小不一；应确认递送用DNA是否留在最终品系中。 |
+| **SDN-2** | 短模板 | 按模板引导的小幅序列改变。 | 应检查模板类型和最终序列。 |
+| **SDN-3** | 较大的DNA片段 | 在选定位点插入DNA序列。 | 根据序列来源和设计，结果可能属于顺式基因或转基因。 |
+
+监管因司法辖区、最终产品、残留DNA和预期用途而异。欧盟于2026年6月17日通过针对靶向诱变和顺式基因转移植物的规则；该规则于2026年7月16日生效，并将从2028年7月17日起适用。在此之前，现行GMO规则继续有效，实施细则仍在准备中。([欧盟委员会：法规](https://food.ec.europa.eu/plants/new-genomic-techniques/legislation-plants_en))
+
+日本公布基因组编辑食品的申报信息，包括高GABA番茄和可食部分增加的真鲷。申报或测得的成分变化本身并不能证明健康益处。([日本厚生劳动省清单](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/bio/genomed/newpage_00010.html))
 
 ### 3.4 碱基编辑与先导编辑
 碱基编辑通常在不刻意造成双链断裂的情况下实现C→T或A→G变化；单链切口、编辑窗口内的邻近碱基变化及脱靶效应仍可能发生。先导编辑结合Cas9切口酶、逆转录酶和pegRNA，可尝试引入替换、插入或缺失，但效率和副产物会随生物种类与靶点而变。

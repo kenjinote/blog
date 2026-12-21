@@ -169,9 +169,18 @@ Ces nucléases coupent des sites choisis de l’ADN, puis la réparation cellula
 Sources: [Jinek et al. (2012)](https://pubmed.ncbi.nlm.nih.gov/22745249/).
 
 ### 3.3 Catégories SDN et réglementation
-SDN-1 n’utilise pas de matrice de réparation, SDN-2 en utilise une courte et SDN-3 dirige l’insertion d’un fragment d’ADN plus long. ADN étranger et statut réglementaire dépendent de la délivrance, du produit final et du pays. Le Japon publie des notifications de tomate riche en GABA et de poissons à part comestible augmentée ; une modification de composition ne prouve pas à elle seule un bénéfice clinique.
 
-Sources: [Japan MHLW notification list](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/bio/genomed/newpage_00010.html).
+Les catégories SDN décrivent des façons de concevoir des éditions par nucléase ciblée, sans correspondre partout terme à terme aux catégories juridiques.
+
+| Catégorie | Modèle de réparation | Résultat typique | Précision |
+| :--- | :--- | :--- | :--- |
+| **SDN-1** | Aucun | La réparation au site de coupure peut produire de petites insertions ou délétions. | Leur taille varie ; vérifier si l’ADN de délivrance subsiste dans la lignée finale. |
+| **SDN-2** | Modèle court | Petite modification guidée par le modèle. | Vérifier le type de modèle et la séquence finale. |
+| **SDN-3** | Fragment d’ADN plus grand | Insertion d’ADN à un site choisi. | Selon l’origine et la conception, le résultat peut être cisgénique ou transgénique. |
+
+La réglementation varie selon la juridiction, le produit final, l’ADN résiduel et l’usage. L’UE a adopté le 17 juin 2026 des règles pour les plantes issues de mutagenèse ciblée et de cisgenèse ; elles sont entrées en vigueur le 16 juillet 2026 et s’appliqueront le 17 juillet 2028. D’ici là, les règles actuelles sur les OGM restent applicables ; des actes d’exécution sont en préparation. ([Commission européenne : législation](https://food.ec.europa.eu/plants/new-genomic-techniques/legislation-plants_en))
+
+Le Japon publie des notifications d’aliments édités, notamment une tomate à teneur accrue en GABA et une daurade à partie comestible augmentée. Une notification ou une variation de composition ne prouve pas à elle seule un bénéfice pour la santé. ([Liste du ministère japonais de la Santé](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/bio/genomed/newpage_00010.html))
 
 ### 3.4 Édition de bases et prime editing
 Les éditeurs de bases visent souvent C→T ou A→G sans provoquer volontairement de cassure double brin ; un nick, des changements voisins dans la fenêtre d’édition et des effets hors cible restent possibles. Le prime editing associe Cas9 nickase, transcriptase inverse et pegRNA pour introduire substitutions, insertions ou délétions, avec une efficacité et des sous-produits variables selon l’organisme et la cible.

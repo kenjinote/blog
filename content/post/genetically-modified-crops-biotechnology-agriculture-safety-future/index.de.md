@@ -170,9 +170,18 @@ Diese Nukleasen schneiden ausgewählte DNA-Stellen; die zelluläre DNA-Reparatur
 Quellen: [Jinek et al. (2012)](https://pubmed.ncbi.nlm.nih.gov/22745249/).
 
 ### 3.3 SDN-Kategorien und Regulierung
-SDN-1 verwendet keine Reparaturvorlage, SDN-2 eine kurze Vorlage und SDN-3 ein größeres DNA-Fragment. Fremd-DNA und Rechtsstatus hängen von Zustellung, Endprodukt und Rechtsraum ab. Japan veröffentlicht Meldungen etwa zu GABA-Tomaten und Fischen mit verändertem essbarem Anteil; ein geänderter Inhaltsstoff belegt nicht automatisch einen gesundheitlichen Nutzen.
 
-Quellen: [Japan MHLW notification list](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/bio/genomed/newpage_00010.html).
+Die SDN-Kategorien beschreiben Entwurfsweisen gezielter Nuklease-Edits, entsprechen aber nicht überall eins zu eins den Rechtskategorien.
+
+| Kategorie | Reparaturvorlage | Typisches Ergebnis | Einordnung |
+| :--- | :--- | :--- | :--- |
+| **SDN-1** | Keine | Reparatur an der Schnittstelle kann kleine Insertionen oder Deletionen erzeugen. | Die Größe variiert; es ist zu prüfen, ob Einbringungs-DNA in der Endlinie verbleibt. |
+| **SDN-2** | Kurze Vorlage | Kleine, an der Vorlage ausgerichtete Sequenzänderung. | Vorlagentyp und Endsequenz prüfen. |
+| **SDN-3** | Größeres DNA-Fragment | Einfügung einer DNA-Sequenz an einer gewählten Stelle. | Je nach Herkunft und Entwurf kann das Ergebnis cisgen oder transgen sein. |
+
+Die Regulierung hängt von Rechtsraum, Endprodukt, verbleibender DNA und Verwendung ab. Die EU nahm Regeln für Pflanzen aus gezielter Mutagenese und Cisgenese am 17. Juni 2026 an; sie traten am 16. Juli 2026 in Kraft und gelten ab dem 17. Juli 2028. Bis dahin gelten die bisherigen GVO-Regeln; Umsetzungsakte werden noch vorbereitet. ([EU-Kommission: Gesetzgebung](https://food.ec.europa.eu/plants/new-genomic-techniques/legislation-plants_en))
+
+Japan veröffentlicht Meldungen zu genomeditierten Lebensmitteln, darunter Tomaten mit erhöhtem GABA-Gehalt und Rotbrassen mit größerem essbarem Anteil. Eine Meldung oder Inhaltsstoffänderung belegt für sich keinen gesundheitlichen Nutzen. ([Meldeliste des japanischen Gesundheitsministeriums](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/bio/genomed/newpage_00010.html))
 
 ### 3.4 Basen- und Prime-Editing
 Basen-Editoren zielen meist auf C→T- oder A→G-Änderungen ohne beabsichtigten Doppelstrangbruch; Nicking, Begleitänderungen im Editierfenster und Off-Target-Effekte bleiben möglich. Prime-Editing kombiniert Cas9-Nickase, Reverse Transkriptase und pegRNA und kann verschiedene Austausche, Insertionen oder Deletionen erzeugen. Effizienz und Nebenprodukte variieren je nach Organismus und Ziel.
