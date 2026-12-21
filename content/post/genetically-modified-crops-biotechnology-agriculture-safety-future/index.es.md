@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Ciencia de los cultivos transgénicos y edición genómica: Principios moleculares, bioseguridad, legislación y seguridad alimentaria"
 slug: "genetically-modified-crops-biotechnology-agriculture-safety-future"
 date: "2026-10-04T00:00:00+09:00"
@@ -62,6 +62,22 @@ Un casete puede contener promotor, secuencia codificante, región terminadora/pr
 ### 2.3 Resistencia viral y biofortificación
 - **Papayas Rainbow y SunUp**: expresan un gen de la proteína de la cápside del PRSV y mostraron resistencia a varios aislados de Hawái. Participa el silenciamiento génico postranscripcional dependiente de secuencia; no implica inmunidad completa frente a todas las cepas.
 - **Arroz dorado**: se desarrolló para producir β-caroteno, precursor de vitamina A, en el endospermo. La variante de *psy* cambia entre las primeras líneas y Golden Rice 2; *crtI* es bacteriano. Una evaluación de inocuidad no demuestra por sí sola que reduzca la deficiencia en una población; el efecto depende también del consumo y la biodisponibilidad.
+
+### 2.4 Biofortificación: arroz dorado
+
+La deficiencia de vitamina A es un problema de salud pública en partes de África y el Sudeste Asiático. El endospermo del arroz pulido contiene muy poco β-caroteno, una provitamina A. La OMS estima que cada año quedan ciegos entre 250.000 y 500.000 niños con esta deficiencia. ([OMS](https://www.who.int/data/nutrition/nlis/info/vitamin-a-deficiency))
+
+El arroz dorado se diseñó para producir β-caroteno en el endospermo. Las primeras líneas usaron *psy* del narciso y *crtI* de *Pantoea ananatis* (antes *Erwinia uredovora*). Golden Rice 2 usó *psy* del maíz para elevar los carotenoides. CrtI transforma compuestos desde fitoeno hacia licopeno; enzimas propias del arroz pueden convertir después el licopeno en β-caroteno. ([Estudio original](https://pubmed.ncbi.nlm.nih.gov/11880581/), [estudio de Golden Rice 2](https://www.nature.com/articles/nbt1082))
+
+El organismo convierte β-caroteno en vitamina A, pero la cantidad disponible depende también de la preparación y la dieta. Health Canada no evaluó si GR2E reduce la deficiencia en una población. Es una fuente potencial de provitamina A, no un remedio demostrado ni una garantía de cantidad fija por ración. ([Evaluación de GR2E](https://www.canada.ca/en/health-canada/services/food-nutrition/genetically-modified-foods-other-novel-foods/approved-products/golden-rice-gr2e.html))
+
+```mermaid
+flowchart LR
+GGPP["GGPP"] -- "psy" --> PHY["Fitoeno"]
+PHY -- "crtI" --> LYCO["Licopeno"]
+LYCO -- "enzimas del arroz" --> BETA["β-caroteno"]
+BETA --> VITA["Vitamina A; disponibilidad ligada a la dieta"]
+```
 
 ### 2.5 Tolerancia a la sequía: maíz MON 87460
 El maíz comercial MON 87460 (DroughtGard) expresa el gen *cspB* de la bacteria del suelo *Bacillus subtilis*. Se espera que la proteína CSPB, que se une al ARN, ayude a estabilizarlo y a mantener la función celular durante el estrés; el mecanismo detallado de tolerancia a la sequía en el cultivo no se conoce por completo. ([evaluación de la Agencia Canadiense de Inspección Alimentaria](https://inspection.canada.ca/en/plant-varieties/plants-novel-traits/approved-under-review/decision-documents/dd2010-82))

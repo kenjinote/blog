@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Sains Tanaman Transgenik dan Penyuntingan Genom: Prinsip Molekuler, Biosafety, Regulasi Internasional, dan Ketahanan Pangan Masa Depan"
 slug: "genetically-modified-crops-biotechnology-agriculture-safety-future"
 date: "2026-10-04T00:00:00+09:00"
@@ -62,6 +62,22 @@ Kaset dapat memuat promotor, urutan pengkode, wilayah terminator/pemrosesan RNA,
 ### 2.3 Ketahanan Virus dan Biofortifikasi
 - **Pepaya Rainbow dan SunUp** mengekspresikan gen protein selubung PRSV dan menunjukkan ketahanan terhadap beberapa isolat Hawaii. Pembungkaman gen pascatranskripsi yang bergantung pada kemiripan sekuens berperan; ini bukan kekebalan penuh terhadap semua galur.
 - **Beras Emas** dikembangkan agar endosperma menghasilkan β-karoten, provitamin A. Varian *psy* berbeda antara galur awal dan Golden Rice 2; *crtI* berasal dari bakteri. Penilaian keamanan pangan tidak dengan sendirinya membuktikan penurunan defisiensi pada populasi; dampaknya juga bergantung pada konsumsi dan bioavailabilitas.
+
+### 2.4 Biofortifikasi: Beras Emas
+
+Kekurangan vitamin A merupakan masalah kesehatan masyarakat di sebagian Afrika dan Asia Tenggara. Endosperma beras poles mengandung sangat sedikit β-karoten, suatu provitamin A. WHO memperkirakan 250.000–500.000 anak dengan kekurangan ini menjadi buta setiap tahun. ([WHO](https://www.who.int/data/nutrition/nlis/info/vitamin-a-deficiency))
+
+Beras Emas dikembangkan agar endosperma padi menghasilkan β-karoten. Galur awal memakai *psy* dari bakung dan *crtI* dari *Pantoea ananatis* (dahulu *Erwinia uredovora*). Beras Emas 2 memakai *psy* jagung untuk meningkatkan karotenoid. CrtI menjalankan reaksi dari fitoena menuju likopena; enzim bawaan padi kemudian dapat mengubah likopena menjadi β-karoten. ([Studi awal](https://pubmed.ncbi.nlm.nih.gov/11880581/), [studi Beras Emas 2](https://www.nature.com/articles/nbt1082))
+
+Tubuh mengubah β-karoten menjadi vitamin A, tetapi jumlah yang tersedia dipengaruhi pengolahan dan pola makan. Health Canada tidak menilai apakah GR2E mengurangi kekurangan pada populasi sasaran. Beras Emas adalah sumber potensial, bukan pengobatan terbukti atau jaminan jumlah tetap per porsi. ([Penilaian GR2E](https://www.canada.ca/en/health-canada/services/food-nutrition/genetically-modified-foods-other-novel-foods/approved-products/golden-rice-gr2e.html))
+
+```mermaid
+flowchart LR
+GGPP["GGPP"] -- "psy" --> PHY["Fitoena"]
+PHY -- "crtI" --> LYCO["Likopena"]
+LYCO -- "enzim padi" --> BETA["β-karoten"]
+BETA --> VITA["Vitamin A; ketersediaan dipengaruhi pola makan"]
+```
 
 ### 2.5 Toleransi kekeringan: jagung MON 87460
 Jagung komersial MON 87460 (DroughtGard) mengekspresikan gen *cspB* dari bakteri tanah *Bacillus subtilis*. Protein CSPB pengikat RNA diperkirakan membantu menstabilkan RNA dan mendukung fungsi sel saat stres, tetapi mekanisme rinci toleransi kekeringan pada tanaman ini belum sepenuhnya dipastikan. ([penilaian Badan Inspeksi Pangan Kanada](https://inspection.canada.ca/en/plant-varieties/plants-novel-traits/approved-under-review/decision-documents/dd2010-82))

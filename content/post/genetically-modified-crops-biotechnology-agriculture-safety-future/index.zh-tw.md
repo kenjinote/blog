@@ -1,4 +1,4 @@
-﻿---
+---
 title: "基改作物與基因編輯科學全書：分子生物學原理、安全性評估、生態影響、國際法規與未來糧食安全"
 slug: "genetically-modified-crops-biotechnology-agriculture-safety-future"
 date: "2026-10-04T00:00:00+09:00"
@@ -70,6 +70,22 @@ flowchart TD
 ### 2.3 抗病毒病與生物強化
 - **Rainbow與SunUp木瓜**表現PRSV外殼蛋白基因，對夏威夷的多個PRSV分離株呈現抗性；序列相依的轉錄後基因沉默參與其中，但不代表對所有病毒株完全免疫。
 - **黃金米**旨在讓胚乳產生β-胡蘿蔔素（維生素A原）。早期品系與Golden Rice 2使用的*psy*來源不同，*crtI*來自細菌。食品安全評估本身不能證明它會降低某一族群的維生素A缺乏；效果也取決於攝取量與生物利用率。
+
+### 2.4 營養強化：黃金米
+
+維生素A缺乏是非洲和東南亞部分地區的公共衛生問題。精米胚乳幾乎不含β-胡蘿蔔素；這種類胡蘿蔔素可作為維生素A原。世界衛生組織估計，每年有25萬至50萬名缺乏維生素A的兒童失明。([世界衛生組織](https://www.who.int/data/nutrition/nlis/info/vitamin-a-deficiency))
+
+黃金米旨在讓稻米胚乳產生β-胡蘿蔔素。早期品系使用水仙的 *psy* 與細菌 *Pantoea ananatis*（舊稱 *Erwinia uredovora*）的 *crtI*。黃金米2使用玉米來源的 *psy* 以增加類胡蘿蔔素。CrtI推動八氫番茄紅素朝番茄紅素轉化；稻米本身的酵素接著可將番茄紅素轉成β-胡蘿蔔素。([早期研究](https://pubmed.ncbi.nlm.nih.gov/11880581/)、[黃金米2研究](https://www.nature.com/articles/nbt1082))
+
+人體會將β-胡蘿蔔素轉成維生素A，但可利用量受加工和飲食影響。加拿大衛生部未評估GR2E能否降低目標族群的缺乏。因此它是潛在營養來源，不是已證實的治療方式，也不保證每份提供固定數量。([GR2E評估](https://www.canada.ca/en/health-canada/services/food-nutrition/genetically-modified-foods-other-novel-foods/approved-products/golden-rice-gr2e.html))
+
+```mermaid
+flowchart LR
+GGPP["GGPP"] -- "psy" --> PHY["八氫番茄紅素"]
+PHY -- "crtI" --> LYCO["番茄紅素"]
+LYCO -- "稻米酵素" --> BETA["β-胡蘿蔔素"]
+BETA --> VITA["維生素A；可利用量受飲食影響"]
+```
 
 ### 2.5 抗旱玉米 MON 87460
 商業化的 MON 87460（DroughtGard）玉米會表現土壤細菌 *Bacillus subtilis* 來源的 *cspB* 基因。CSPB 是可結合 RNA 的冷休克蛋白，預期能在逆境下協助穩定 RNA、維持細胞功能；但此作物抗旱的詳細機制尚未完全確立。([加拿大食品檢驗局評估](https://inspection.canada.ca/en/plant-varieties/plants-novel-traits/approved-under-review/decision-documents/dd2010-82))

@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Ciência dos Cultivos Transgênicos e Edição Genômica: Princípios Moleculares, Biossegurança, Legislação e Segurança Alimentar"
 slug: "genetically-modified-crops-biotechnology-agriculture-safety-future"
 date: "2026-10-04T00:00:00+09:00"
@@ -62,6 +62,22 @@ Um cassete pode conter promotor, sequência codificadora, região terminadora/de
 ### 2.3 Resistência viral e biofortificação
 - **Mamão Rainbow e SunUp**: expressam um gene da proteína do capsídeo do PRSV e mostraram resistência a vários isolados havaianos. O silenciamento gênico pós-transcricional dependente de sequência contribui para isso; não significa imunidade completa a todas as estirpes.
 - **Arroz Dourado**: foi desenvolvido para produzir β-caroteno, precursor da vitamina A, no endosperma. A variante de *psy* difere entre as primeiras linhagens e o Golden Rice 2; *crtI* é de origem bacteriana. Uma avaliação de segurança não prova, por si só, redução da deficiência numa população; o efeito também depende do consumo e da biodisponibilidade.
+
+### 2.4 Biofortificação: Arroz Dourado
+
+A deficiência de vitamina A é um problema de saúde pública em partes da África e do Sudeste Asiático. O endosperma do arroz polido contém pouquíssimo β-caroteno, uma provitamina A. A OMS estima que 250 mil a 500 mil crianças com deficiência ficam cegas a cada ano. ([OMS](https://www.who.int/data/nutrition/nlis/info/vitamin-a-deficiency))
+
+O Arroz Dourado foi desenvolvido para produzir β-caroteno no endosperma. As primeiras linhagens usaram *psy* do narciso e *crtI* de *Pantoea ananatis* (antes *Erwinia uredovora*). O Arroz Dourado 2 usou *psy* do milho para elevar os carotenoides. CrtI conduz reações do fitoeno em direção ao licopeno; enzimas próprias do arroz podem depois converter o licopeno em β-caroteno. ([Estudo inicial](https://pubmed.ncbi.nlm.nih.gov/11880581/), [estudo do Arroz Dourado 2](https://www.nature.com/articles/nbt1082))
+
+O organismo converte β-caroteno em vitamina A, mas a quantidade disponível depende também do preparo e da dieta. A Health Canada não avaliou se o GR2E reduz a deficiência em uma população. É uma fonte potencial, não um tratamento comprovado nem uma quantidade fixa garantida por porção. ([Avaliação do GR2E](https://www.canada.ca/en/health-canada/services/food-nutrition/genetically-modified-foods-other-novel-foods/approved-products/golden-rice-gr2e.html))
+
+```mermaid
+flowchart LR
+GGPP["GGPP"] -- "psy" --> PHY["Fitoeno"]
+PHY -- "crtI" --> LYCO["Licopeno"]
+LYCO -- "enzimas do arroz" --> BETA["β-caroteno"]
+BETA --> VITA["Vitamina A; disponibilidade depende da dieta"]
+```
 
 ### 2.5 Tolerância à seca: milho MON 87460
 O milho comercial MON 87460 (DroughtGard) expressa o gene *cspB* da bactéria do solo *Bacillus subtilis*. A proteína CSPB, que se liga ao RNA, deve ajudar a estabilizá-lo e a apoiar a função celular sob estresse; porém, o mecanismo detalhado de tolerância à seca nessa cultura ainda não está completamente estabelecido. ([avaliação da Agência Canadense de Inspeção de Alimentos](https://inspection.canada.ca/en/plant-varieties/plants-novel-traits/approved-under-review/decision-documents/dd2010-82))

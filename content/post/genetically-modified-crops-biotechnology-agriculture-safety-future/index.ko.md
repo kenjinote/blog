@@ -1,4 +1,4 @@
-﻿---
+---
 title: "유전자재조합 작물과 유전자가위 게놈편집의 과학 대전: 분자생물학 원리, 안전성 평가, 생태계 영향, 국제 규제 및 미래 식량안보"
 slug: "genetically-modified-crops-biotechnology-agriculture-safety-future"
 date: "2026-10-04T00:00:00+09:00"
@@ -70,6 +70,22 @@ flowchart TD
 ### 2.3 바이러스 저항성과 영양 강화
 - **레인보우·선업 파파야**는 PRSV 외피 단백질 유전자를 발현하며 하와이의 여러 PRSV 분리주에 저항성을 보였습니다. 서열 유사성에 의존하는 전사 후 유전자 침묵이 관여하며, 모든 바이러스 계통에 대한 완전한 면역을 뜻하지는 않습니다.
 - **골든라이스**는 배유에서 비타민 A 전구체인 β-카로틴을 만들도록 개발됐습니다. 초기 계통과 Golden Rice 2는 *psy* 유래가 다르고 *crtI*는 세균 유래입니다. 식품 안전성 평가는 인구집단의 결핍 감소 효과를 입증하는 것과 다르며, 실제 효과는 섭취량과 생체이용률에도 달려 있습니다.
+
+### 2.4 영양 강화: 골든라이스
+
+비타민 A 결핍은 아프리카와 동남아시아 일부 지역의 공중보건 문제다. 도정한 쌀 배유에는 프로비타민 A인 β-카로틴이 거의 없다. WHO는 매년 결핍 아동 25만~50만 명이 실명한다고 추정한다. ([WHO](https://www.who.int/data/nutrition/nlis/info/vitamin-a-deficiency))
+
+골든라이스는 쌀 배유에서 β-카로틴을 만들도록 개발되었다. 초기 계통에는 수선화의 *psy*와 *Pantoea ananatis*(옛 이름 *Erwinia uredovora*)의 *crtI*가 사용되었다. Golden Rice 2는 카로티노이드를 늘리기 위해 옥수수의 *psy*를 사용했다. CrtI는 파이토엔에서 라이코펜으로 이어지는 반응을 수행하며, 벼 고유 효소가 라이코펜을 β-카로틴으로 바꿀 수 있다. ([초기 연구](https://pubmed.ncbi.nlm.nih.gov/11880581/), [Golden Rice 2 연구](https://www.nature.com/articles/nbt1082))
+
+몸은 β-카로틴을 비타민 A로 전환하지만 이용량은 조리와 식단에 좌우된다. Health Canada는 GR2E의 집단 수준 결핍 감소 효과를 평가하지 않았다. 따라서 잠재적 영양원이지, 입증된 치료나 1회분의 고정량을 보장하는 식품은 아니다. ([GR2E 평가](https://www.canada.ca/en/health-canada/services/food-nutrition/genetically-modified-foods-other-novel-foods/approved-products/golden-rice-gr2e.html))
+
+```mermaid
+flowchart LR
+GGPP["GGPP"] -- "psy" --> PHY["파이토엔"]
+PHY -- "crtI" --> LYCO["라이코펜"]
+LYCO -- "벼 효소" --> BETA["β-카로틴"]
+BETA --> VITA["비타민 A; 이용량은 식단에 좌우됨"]
+```
 
 ### 2.5 가뭄 내성: MON 87460 옥수수
 상업용 MON 87460(DroughtGard) 옥수수는 토양 세균 *Bacillus subtilis* 유래 *cspB* 유전자를 발현합니다. RNA 결합 단백질인 CSPB는 스트레스 상황에서 RNA 안정성과 세포 기능을 돕는 것으로 예상되지만, 작물에서 가뭄 내성이 나타나는 상세 기전은 완전히 규명되지 않았습니다. ([캐나다 식품검사청 평가](https://inspection.canada.ca/en/plant-varieties/plants-novel-traits/approved-under-review/decision-documents/dd2010-82))

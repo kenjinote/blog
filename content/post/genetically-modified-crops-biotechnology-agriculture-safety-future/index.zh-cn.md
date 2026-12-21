@@ -1,4 +1,4 @@
-﻿---
+---
 title: "转基因作物与基因编辑科学全书：分子生物学原理、安全性评估、生态影响、国际法规与未来粮食安全"
 slug: "genetically-modified-crops-biotechnology-agriculture-safety-future"
 date: "2026-10-04T00:00:00+09:00"
@@ -70,6 +70,22 @@ flowchart TD
 ### 2.3 抗病毒病与生物强化
 - **Rainbow和SunUp番木瓜**表达PRSV外壳蛋白基因，对夏威夷的多个PRSV分离株表现出抗性；序列依赖的转录后基因沉默参与其中，但这不代表对所有毒株完全免疫。
 - **黄金大米**旨在让胚乳产生β-胡萝卜素（维生素A原）。早期品系与Golden Rice 2使用的*psy*来源不同，*crtI*来自细菌。食品安全评估并不能单独证明它会降低某一人群的维生素A缺乏；效果还取决于摄入量和生物利用度。
+
+### 2.4 营养强化：黄金大米
+
+维生素A缺乏是非洲和东南亚部分地区的公共卫生问题。精米胚乳几乎不含β-胡萝卜素，这种类胡萝卜素可作为维生素A原。世界卫生组织估计，每年有25万至50万名缺乏维生素A的儿童失明。([世界卫生组织](https://www.who.int/data/nutrition/nlis/info/vitamin-a-deficiency))
+
+黄金大米旨在使水稻胚乳产生β-胡萝卜素。早期品系使用水仙的 *psy* 和细菌 *Pantoea ananatis*（旧称 *Erwinia uredovora*）的 *crtI*。黄金大米2使用玉米来源的 *psy* 增加类胡萝卜素。CrtI推动从八氢番茄红素向番茄红素转化；水稻自身的酶随后可将番茄红素转成β-胡萝卜素。([早期研究](https://pubmed.ncbi.nlm.nih.gov/11880581/)，[黄金大米2研究](https://www.nature.com/articles/nbt1082))
+
+人体会将β-胡萝卜素转化为维生素A，但可利用量受加工和饮食影响。加拿大卫生部没有评价GR2E能否降低目标人群的缺乏。因此它是潜在营养来源，并非已证实的治疗方法，也不保证每份提供固定数量。([GR2E评估](https://www.canada.ca/en/health-canada/services/food-nutrition/genetically-modified-foods-other-novel-foods/approved-products/golden-rice-gr2e.html))
+
+```mermaid
+flowchart LR
+GGPP["GGPP"] -- "psy" --> PHY["八氢番茄红素"]
+PHY -- "crtI" --> LYCO["番茄红素"]
+LYCO -- "水稻酶" --> BETA["β-胡萝卜素"]
+BETA --> VITA["维生素A；可利用量受饮食影响"]
+```
 
 ### 2.5 抗旱玉米 MON 87460
 商业化的 MON 87460（DroughtGard）玉米表达土壤细菌 *Bacillus subtilis* 来源的 *cspB* 基因。CSPB 是一种可结合 RNA 的冷休克蛋白，预计能在胁迫下帮助稳定 RNA、维持细胞功能；但该作物抗旱的详细机制尚未完全确定。([加拿大食品检验局评估](https://inspection.canada.ca/en/plant-varieties/plants-novel-traits/approved-under-review/decision-documents/dd2010-82))

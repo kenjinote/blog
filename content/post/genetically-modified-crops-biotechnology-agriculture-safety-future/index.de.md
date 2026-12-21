@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Wissenschaft gentechnisch veränderter Pflanzen und Genom-Editierung: Molekulare Grundlagen, Sicherheitsbewertung, Ökologie, Gesetzgebung und globale Ernährungssicherheit"
 slug: "genetically-modified-crops-biotechnology-agriculture-safety-future"
 date: "2026-10-04T00:00:00+09:00"
@@ -63,6 +63,22 @@ Kristalline Endotoxine von *Bacillus thuringiensis* (Cry-Proteine) besitzen eine
 ### 2.3 Virusresistenz und Biofortifikation
 - **Rainbow- und SunUp-Papaya**: Sie exprimieren ein PRSV-Hüllproteingen und zeigten Resistenz gegen mehrere hawaiianische PRSV-Isolate. Sequenzabhängiges posttranskriptionelles Gene Silencing trägt dazu bei; eine vollständige Resistenz gegen alle Virusvarianten ist damit nicht gemeint.
 - **Golden Rice**: Er wurde so entwickelt, dass das Endosperm β-Carotin, eine Provitamin-A-Quelle, bildet. Die verwendete *psy*-Variante unterscheidet sich zwischen frühen Linien und Golden Rice 2; *crtI* stammt aus Bakterien. Eine Sicherheitsbewertung belegt noch keine Wirkung auf Vitamin-A-Mangel in einer Bevölkerung; diese hängt auch von Verzehr und Bioverfügbarkeit ab.
+
+### 2.4 Biofortifizierung: Golden Rice
+
+Vitamin-A-Mangel ist in Teilen Afrikas und Südostasiens ein Problem der öffentlichen Gesundheit. Im Endosperm von poliertem Reis ist kaum β-Carotin enthalten, ein Provitamin A. Die WHO schätzt, dass jährlich 250.000 bis 500.000 Kinder mit Vitamin-A-Mangel erblinden. ([WHO](https://www.who.int/data/nutrition/nlis/info/vitamin-a-deficiency))
+
+Golden Rice soll β-Carotin im Reisendosperm bilden. Frühe Linien nutzten *psy* aus der Narzisse und *crtI* aus *Pantoea ananatis* (früher *Erwinia uredovora*). Golden Rice 2 verwendete *psy* aus Mais, um mehr Carotinoide zu bilden. CrtI katalysiert Schritte von Phytoen in Richtung Lycopin; körpereigene Reis-Enzyme können Lycopin anschließend in β-Carotin umwandeln. ([Originalstudie](https://pubmed.ncbi.nlm.nih.gov/11880581/), [Studie zu Golden Rice 2](https://www.nature.com/articles/nbt1082))
+
+Der Körper wandelt β-Carotin in Vitamin A um; die verfügbare Menge hängt auch von Zubereitung und Ernährung ab. Health Canada bewertete für GR2E nicht, ob es Vitamin-A-Mangel in einer Zielbevölkerung verringert. Golden Rice ist daher eine mögliche Provitamin-A-Quelle, kein bewiesenes Mittel gegen den Mangel und keine Garantie für eine feste Menge pro Portion. ([GR2E-Bewertung](https://www.canada.ca/en/health-canada/services/food-nutrition/genetically-modified-foods-other-novel-foods/approved-products/golden-rice-gr2e.html))
+
+```mermaid
+flowchart LR
+GGPP["GGPP"] -- "psy" --> PHY["Phytoen"]
+PHY -- "crtI" --> LYCO["Lycopin"]
+LYCO -- "Reis-Enzyme" --> BETA["β-Carotin"]
+BETA --> VITA["Vitamin A; Verfügbarkeit hängt von der Ernährung ab"]
+```
 
 ### 2.5 Trockenheitstoleranz: Mais MON 87460
 Der kommerzielle Mais MON 87460 (DroughtGard) exprimiert das *cspB*-Gen aus dem Bodenbakterium *Bacillus subtilis*. Das RNA-bindende CSPB-Protein soll RNA stabilisieren und die Zellfunktion unter Stress unterstützen; der genaue Mechanismus der Trockenheitstoleranz in der Kulturpflanze ist jedoch nicht vollständig geklärt. ([Bewertung der Canadian Food Inspection Agency](https://inspection.canada.ca/en/plant-varieties/plants-novel-traits/approved-under-review/decision-documents/dd2010-82))

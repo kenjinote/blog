@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Science des cultures génétiquement modifiées et édition génomique : Principes moléculaires, biosécurité, cadres juridiques et sécurité alimentaire future"
 slug: "genetically-modified-crops-biotechnology-agriculture-safety-future"
 date: "2026-10-04T00:00:00+09:00"
@@ -62,6 +62,22 @@ Une cassette peut comprendre un promoteur, une séquence codante, une région de
 ### 2.3 Résistance virale et biofortification
 - **Papayes Rainbow et SunUp** : elles expriment un gène de protéine de capside du PRSV et ont montré une résistance à plusieurs isolats hawaïens. Le silençage post-transcriptionnel dépendant de la séquence y contribue ; cela ne signifie pas une immunité complète contre toutes les souches.
 - **Riz doré** : il a été conçu pour produire du β-carotène, précurseur de la vitamine A, dans l’endosperme. La version de *psy* varie entre les premières lignées et Golden Rice 2 ; *crtI* est d’origine bactérienne. Une évaluation de sécurité ne démontre pas à elle seule une réduction des carences dans une population ; l’effet dépend aussi de la consommation et de la biodisponibilité.
+
+### 2.4 Biofortification : riz doré
+
+La carence en vitamine A est un problème de santé publique dans certaines régions d’Afrique et d’Asie du Sud-Est. L’endosperme du riz blanchi contient très peu de β-carotène, une provitamine A. L’OMS estime que 250 000 à 500 000 enfants carencés deviennent aveugles chaque année. ([OMS](https://www.who.int/data/nutrition/nlis/info/vitamin-a-deficiency))
+
+Le riz doré vise à produire du β-carotène dans l’endosperme. Les premières lignées utilisaient *psy* de la jonquille et *crtI* de *Pantoea ananatis* (anciennement *Erwinia uredovora*). Golden Rice 2 a utilisé *psy* du maïs pour accroître les caroténoïdes. CrtI catalyse des étapes du phytoène vers le lycopène ; les enzymes propres au riz peuvent ensuite transformer le lycopène en β-carotène. ([Étude initiale](https://pubmed.ncbi.nlm.nih.gov/11880581/), [étude Golden Rice 2](https://www.nature.com/articles/nbt1082))
+
+L’organisme convertit le β-carotène en vitamine A, mais la quantité disponible dépend aussi de la préparation et du régime alimentaire. Santé Canada n’a pas évalué si GR2E réduit la carence dans une population. C’est une source potentielle de provitamine A, pas un remède démontré ni une quantité garantie par portion. ([Évaluation de GR2E](https://www.canada.ca/en/health-canada/services/food-nutrition/genetically-modified-foods-other-novel-foods/approved-products/golden-rice-gr2e.html))
+
+```mermaid
+flowchart LR
+GGPP["GGPP"] -- "psy" --> PHY["Phytoène"]
+PHY -- "crtI" --> LYCO["Lycopène"]
+LYCO -- "enzymes du riz" --> BETA["β-carotène"]
+BETA --> VITA["Vitamine A ; disponibilité liée à l’alimentation"]
+```
 
 ### 2.5 Tolérance à la sécheresse : maïs MON 87460
 Le maïs commercial MON 87460 (DroughtGard) exprime le gène *cspB* de la bactérie du sol *Bacillus subtilis*. La protéine CSPB, qui se lie à l’ARN, est censée contribuer à sa stabilisation et au maintien de la fonction cellulaire sous stress ; le mécanisme détaillé de tolérance à la sécheresse dans la culture n’est toutefois pas entièrement établi. ([évaluation de l’Agence canadienne d’inspection des aliments](https://inspection.canada.ca/en/plant-varieties/plants-novel-traits/approved-under-review/decision-documents/dd2010-82))
