@@ -74,28 +74,13 @@ Elementos esenciales:
 
 ## Capítulo 3: Diferenciación: OGM convencionales frente a Edición Genómica
 
-### 3.1 Precisión quirúrgica frente a inserción aleatoria
-CRISPR-Cas9 induce roturas de doble cadena (DSB) dirigidas por un ARN guía (sgRNA) en sitios PAM definidos (NGG), editando genes nativos sin insertar ADN foráneo permanente.
-
-```mermaid
-flowchart LR
-    SGRNA["ARN guía (sgRNA: 20 nt diana)"] --> TARGET["Locus diana en ADN vegetal"]
-    CAS9["Nucleasa Cas9 (Reconocimiento PAM)"] --> TARGET
-    TARGET --> DSB["Rotura de doble cadena (DSB)"]
-    DSB --> NHEJ["SDN-1: Unión de extremos no homólogos<br/>Inactivación génica (Sin ADN foráneo)"]
-    DSB --> HDR["SDN-2 / SDN-3: Reparación por homología<br/>Corrección precisa de bases / Inserción"]
-```
-
-### 3.2 Clasificación SDN
-- **SDN-1**: Reparación imprecisa por NHEJ que provoca inserciones/deleciones cortas. **Sin ADN exógeno**, indistinguible de mutaciones naturales espontáneas.
-- **SDN-2**: Corrección nucleotídica precisa mediante molde de reparación homólogo.
-- **SDN-3**: Inserción dirigida de casetes génicos completos (sujeto a regulación tradicional de OGM).
-
-### 3.3 Desarrollos comerciales
-- **Tomate High-GABA (Sanatech Seed)**: Supresión del dominio autoinhibidor de la glutamato descarboxilasa, multiplicando por cinco el contenido de GABA hipotensor.
-- **Champiñones sin pardeamiento y trigo hipoalergénico**: Inactivación de polifenol oxidasas (*PPO*) y gliadinas causantes de celiaquía.
-
----
+## Capítulo 3: Edición dirigida del genoma
+### 3.1 Cambio dirigido
+La edición genómica apunta a regiones seleccionadas, pero no garantiza resultados de reparación totalmente previsibles. A veces, la secuencia de una variante pequeña no permite determinar por sí sola cómo se produjo; eso no implica que siempre sea imposible analizarla o conocer su origen.
+### 3.2 ZFN, TALEN y CRISPR-Cas
+ZFN y TALEN reconocen el objetivo mediante proteínas; CRISPR-Cas utiliza ARN guía. SpCas9 suele requerir un PAM como NGG; otros Cas tienen requisitos distintos.
+### 3.3 Categorías SDN y regulación
+SDN-1 no usa molde de reparación, SDN-2 usa uno corto y SDN-3 dirige la inserción de un fragmento de ADN mayor. El ADN exógeno y la regulación dependen de la entrega, el producto final y la jurisdicción. Japón publica notificaciones de tomate con más GABA y pescado con mayor porción comestible; cambiar un componente no demuestra por sí solo un beneficio clínico.
 
 ## Capítulo 4: Estadísticas globales y repercusiones socioeconómicas
 - **Superficie cultivada**: Más de 190 millones de hectáreas en 29 países (EE. UU. 71,5 Mha, Brasil 52,8 Mha, Argentina 24 Mha, India 11,9 Mha).

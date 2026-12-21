@@ -73,28 +73,13 @@ A engenharia genética clássica apoia-se em:
 
 ## Capítulo 3: Diferenciação: Transgênicos vs Edição Genômica CRISPR
 
-### 3.1 Precisão cirúrgica versus inserção aleatória
-A tecnologia CRISPR-Cas9 introduz quebras de fita dupla (DSBs) direcionadas por um RNA guia (sgRNA) em sítios PAM específicos, permitindo mutações sítio-dirigidas sem a presença obrigatória de DNA exógeno.
-
-```mermaid
-flowchart LR
-    SGRNA["RNA guia (sgRNA: alvo de 20 nt)"] --> TARGET["Lócus alvo no DNA vegetal"]
-    CAS9["Nuclease Cas9 (Reconhecimento PAM)"] --> TARGET
-    TARGET --> DSB["Quebra de fita dupla dirigida (DSB)"]
-    DSB --> NHEJ["SDN-1: Junção de extremidades não-homólogas<br/>Nocaute gênico (Sem DNA exógeno)"]
-    DSB --> HDR["SDN-2 / SDN-3: Reparo direcionado por homologia<br/>Substituição precisa de bases / Inserção"]
-```
-
-### 3.2 A classificação SDN
-- **SDN-1**: Reparo por NHEJ que gera pequenas inserções ou deleções (*indels*). **Não contém DNA exógeno**, sendo equivalente às mutações naturais.
-- **SDN-2**: Edição precisa de nucleotídeos guiada por molde homólogo de reparo.
-- **SDN-3**: Inserção de cassetes gênicos completos (regulamentada como transgênico tradicional).
-
-### 3.3 Aplicações comerciais
-- **Tomate High-GABA (Sanatech Seed)**: Nocaute do domínio autoinibidor da enzima GAD, aumentando em cinco vezes o teor do aminoácido calmante e hipotensor GABA.
-- **Cogumelos sem escurecimento enzimático e trigo hipoalergênico**: Supressão de polifenol oxidases (*PPO*) e gliadinas alergênicas.
-
----
+## Capítulo 3: Edição direcionada do genoma
+### 3.1 Alteração dirigida
+A edição genômica visa regiões escolhidas, mas não garante resultados de reparo totalmente previsíveis. Às vezes, a sequência de uma variante pequena não revela por si só como foi produzida; isso não torna sempre impossível analisá-la ou rastrear sua origem.
+### 3.2 ZFN, TALEN e CRISPR-Cas
+ZFN e TALEN reconhecem alvos por proteínas; CRISPR-Cas usa RNA guia. SpCas9 costuma exigir um PAM como NGG; outros Cas têm requisitos diferentes.
+### 3.3 Categorias SDN e regulação
+SDN-1 não usa molde de reparo, SDN-2 usa um molde curto e SDN-3 direciona a inserção de um fragmento de DNA maior. DNA exógeno e regulação dependem da entrega, do produto final e da jurisdição. O Japão publica notificações de tomate com mais GABA e peixes com maior porção comestível; alterar um componente não comprova por si só benefício à saúde.
 
 ## Capítulo 4: Panorama global e impactos socioeconômicos
 - **Adoção global**: 190 milhões de hectares cultivados (EUA 71,5 Mha, Brasil 52,8 Mha, Argentina 24 Mha, Índia 11,9 Mha). 78% da soja e 76% do algodão mundiais são transgênicos.

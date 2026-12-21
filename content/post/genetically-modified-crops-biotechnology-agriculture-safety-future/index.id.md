@@ -73,28 +73,13 @@ Rekayasa genetika bertumpu pada:
 
 ## Bab 3: Perbedaan Mendasar: GMO Tradisional vs CRISPR
 
-### 3.1 Presisi Lokus Terarah vs Penyisipan Acak
-CRISPR-Cas9 menggunakan RNA pemandu (sgRNA) untuk memotong DNA pada lokus spesifik di samping motif PAM (NGG), memungkinkan mutasi terarah tanpa menyisipkan DNA asing permanen.
-
-```mermaid
-flowchart LR
-    SGRNA["RNA pemandu (sgRNA: 20 nt target)"] --> TARGET["Lokus target DNA genomik"]
-    CAS9["Nuklease Cas9 (Mengenali PAM)"] --> TARGET
-    TARGET --> DSB["Pemutusan untai ganda (DSB)"]
-    DSB --> NHEJ["SDN-1: Non-Homologous End Joining<br/>Knockout gen (Bebas DNA asing)"]
-    DSB --> HDR["SDN-2 / SDN-3: Perbaikan terarah homologi<br/>Penggantian presisi / Penyisipan gen"]
-```
-
-### 3.2 Klasifikasi SDN
-- **SDN-1**: Perbaikan NHEJ menghasilkan delesi kecil. **Tidak mengandung DNA asing**, setara secara biologis dengan mutasi alami spontan.
-- **SDN-2**: Penggantian beberapa nukleotida terarah menggunakan templat donor pendek.
-- **SDN-3**: Penyisipan kaset gen asing lengkap (diatur sebagai GMO konvensional).
-
-### 3.3 Contoh Komersial
-- **Tomat High-GABA (Sanatech Seed)**: Inaktivasi domain autoinhibisi enzim glutamat dekarboksilase meningkatkan kadar GABA hingga lima kali lipat.
-- **Jamur Anti-Pencokelatan dan Gandum Hipoalergenik**: Penghilangan gen polifenol oksidase (*PPO*) dan protein gliadin penyebab alergi.
-
----
+## Bab 3: Penyuntingan Genom Terarah
+### 3.1 Perubahan terarah
+Penyuntingan genom menargetkan wilayah tertentu, tetapi hasil perbaikannya tidak selalu dapat diprediksi sepenuhnya. Urutan varian kecil kadang tidak cukup untuk memastikan cara pembuatannya; hal itu tidak berarti analisis atau penelusuran asal selalu mustahil.
+### 3.2 ZFN, TALEN, dan CRISPR-Cas
+ZFN dan TALEN mengenali target dengan protein, sedangkan CRISPR-Cas memakai RNA pemandu. SpCas9 umumnya memerlukan PAM seperti NGG; Cas lain memiliki persyaratan berbeda.
+### 3.3 Kategori SDN dan regulasi
+SDN-1 tidak memakai cetakan perbaikan, SDN-2 memakai cetakan pendek, dan SDN-3 mengarahkan penyisipan fragmen DNA lebih besar. DNA asing dan status regulasi bergantung pada metode pengiriman, produk akhir, dan yurisdiksi. Jepang menerbitkan notifikasi tomat tinggi GABA dan ikan dengan bagian dapat dimakan lebih banyak; perubahan komposisi saja tidak membuktikan manfaat kesehatan.
 
 ## Bab 4: Tren Budidaya Global dan Dampak Sosial-Ekonomi
 - **Luas Lahan**: Lebih dari 190 juta hektar di 29 negara (AS 71,5 juta ha, Brasil 52,8 juta ha, Argentina 24 juta ha, India 11,9 juta ha). Sebanyak 78% kedelai dan 76% kapas dunia adalah tanaman bioteknologi.

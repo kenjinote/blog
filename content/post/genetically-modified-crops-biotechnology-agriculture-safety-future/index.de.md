@@ -77,28 +77,13 @@ Kristalline Endotoxine von *Bacillus thuringiensis* (Cry-Proteine) besitzen eine
 
 ## Kapitel 3: Differenzierung: Klassische GVO vs. CRISPR-Genom-Editierung
 
-### 3.1 Gezielter Eingriff statt Zufallsinsertion
-Klassische GVO enthalten dauerhaft fremde DNA, die zufällig ins Genom integriert wird. Die Genom-Editierung mittels CRISPR-Cas9 setzt gezielte Doppelstrangbrüche (DSBs) an exakt definierten Stellen, wodurch zielgerichtete Knockouts ohne Fremd-DNA realisiert werden.
-
-```mermaid
-flowchart LR
-    SGRNA["Single Guide RNA (sgRNA: 20 nt Zielsequenz)"] --> TARGET["Ziel-DNA im Pflanzengenom"]
-    CAS9["Cas9-Nuklease (PAM-Erkennung)"] --> TARGET
-    TARGET --> DSB["Gezielter Doppelstrangbruch (DSB)"]
-    DSB --> NHEJ["SDN-1: Nicht-homologes End-Joining<br/>Gen-Knockout (Frei von Fremd-DNA)"]
-    DSB --> HDR["SDN-2 / SDN-3: Homologie-gerichtete Reparatur<br/>Präzise Sequenzkorrektur / Gen-Insertion"]
-```
-
-### 3.2 Die SDN-Klassifikation
-- **SDN-1**: Reparatur durch nicht-homologes End-Joining (NHEJ). Kleine Deletionen/Insertionen führen zum Funktionsverlust. **Keine Fremd-DNA enthalten**, biologisch identisch mit natürlichen Mutationen.
-- **SDN-2**: Präzise Sequenzänderung durch homologe Reparaturmatrize.
-- **SDN-3**: Gezielte Insertion größerer Fremdgen-Kassetten (unterliegt der klassischen GVO-Regulierung).
-
-### 3.3 Kommerzielle Innovationen
-- **High-GABA-Tomate (Sanatech Seed)**: Knockout der Autoinhibitionsdomäne der Glutamat-Decarboxylase steigert den blutdrucksenkenden GABA-Gehalt um das Vier- bis Fünffache.
-- **Nicht-bräunende Pilze & hypoallergener Weizen**: Inaktivierung von Polyphenoloxidasen (*PPO*) und Zöliakie-auslösenden Gliadinen.
-
----
+## Kapitel 3: Zielgerichtete Genomeditierung
+### 3.1 Zielgerichtete Veränderung
+Genomeditierung zielt auf ausgewählte DNA-Abschnitte, garantiert aber keine vollständig vorhersehbaren Reparaturergebnisse. Kleine Varianten lassen ihre Entstehungsmethode nicht immer aus der Sequenz allein erkennen; daraus folgt keine allgemeine Unmöglichkeit der Analyse.
+### 3.2 ZFN, TALEN und CRISPR-Cas
+ZFN und TALEN erkennen Zielsequenzen mit Proteinen, CRISPR-Cas mit Guide-RNA. SpCas9 benötigt meist ein PAM wie NGG; andere Cas-Enzyme haben andere Anforderungen.
+### 3.3 SDN-Kategorien und Regulierung
+SDN-1 verwendet keine Reparaturvorlage, SDN-2 eine kurze Vorlage und SDN-3 ein größeres DNA-Fragment. Fremd-DNA und Rechtsstatus hängen von Zustellung, Endprodukt und Rechtsraum ab. Japan veröffentlicht Meldungen etwa zu GABA-Tomaten und Fischen mit verändertem essbarem Anteil; ein geänderter Inhaltsstoff belegt nicht automatisch einen gesundheitlichen Nutzen.
 
 ## Kapitel 4: Globale Anbautrends und sozioökonomische Faktoren
 - **Globale Verbreitung**: Über 190 Millionen Hektar weltweit (USA 71,5 Mio. ha, Brasilien 52,8 Mio. ha, Argentinien 24,0 Mio. ha, Indien 11,9 Mio. ha). 78 % aller Sojabohnen und 76 % aller Baumwolle weltweit sind gentechnisch verändert.

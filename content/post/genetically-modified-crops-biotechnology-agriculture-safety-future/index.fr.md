@@ -74,28 +74,13 @@ Composants essentiels :
 
 ## Chapitre 3 : Différenciation fondamentale : OGM vs Édition génomique CRISPR
 
-### 3.1 Précision chirurgicale vs insertion aléatoire
-L'édition par CRISPR-Cas9 induit des cassures double-brin (DSB) ciblées par un ARN guide (sgRNA) au niveau d'un motif PAM (NGG), sans nécessiter d'ADN étranger permanent.
-
-```mermaid
-flowchart LR
-    SGRNA["ARN guide (sgRNA: cible de 20 nt)"] --> TARGET["Locus cible de l'ADN génomique"]
-    CAS9["Nucléase Cas9 (Reconnaissance PAM)"] --> TARGET
-    TARGET --> DSB["Cassure double-brin ciblée (DSB)"]
-    DSB --> NHEJ["SDN-1: Jonction d'extrémités non homologues<br/>Inactivation de gène (Zéro ADN étranger)"]
-    DSB --> HDR["SDN-2 / SDN-3: Réparation dirigée par homologie<br/>Correction précise de séquence / Insertion"]
-```
-
-### 3.2 Classification SDN
-- **SDN-1** : Réparation par NHEJ créant de courtes insertions/délétions. **Aucun ADN étranger résiduel**, mutations équivalentes aux variations naturelles spontanées.
-- **SDN-2** : Remplacement précis de quelques nucléotides par matrice donneuse homologue.
-- **SDN-3** : Insertion d'un transgène complet (réglementé comme un OGM classique).
-
-### 3.3 Innovations de rupture
-- **Tomate High-GABA (Sanatech Seed)** : Inactivation du domaine autoinhibiteur de la glutamate décarboxylase, multipliant par cinq la teneur en GABA antihypertenseur.
-- **Champignons non brunissants et blé hypoallergénique** : Knockout des polyphénol oxydases et des gliadines réactives.
-
----
+## Chapitre 3 : Édition ciblée du génome
+### 3.1 Modification ciblée
+L’édition vise des régions choisies, sans garantir des réparations entièrement prévisibles. La séquence seule ne permet pas toujours de connaître l’origine d’une petite variante ; cela ne signifie pas que son analyse ou sa traçabilité soit toujours impossible.
+### 3.2 ZFN, TALEN et CRISPR-Cas
+ZFN et TALEN reconnaissent la cible par des protéines ; CRISPR-Cas utilise un ARN guide. SpCas9 requiert généralement un PAM tel que NGG, tandis que d’autres Cas ont d’autres exigences.
+### 3.3 Catégories SDN et réglementation
+SDN-1 n’utilise pas de matrice de réparation, SDN-2 en utilise une courte et SDN-3 dirige l’insertion d’un fragment d’ADN plus long. ADN étranger et statut réglementaire dépendent de la délivrance, du produit final et du pays. Le Japon publie des notifications de tomate riche en GABA et de poissons à part comestible augmentée ; une modification de composition ne prouve pas à elle seule un bénéfice clinique.
 
 ## Chapitre 4 : Tendances mondiales et impacts socio-économiques
 - **Adoption internationale** : 190 millions d'hectares cultivés dans 29 pays (États-Unis 71,5 Mha, Brésil 52,8 Mha, Argentine 24 Mha, Inde 11,9 Mha).

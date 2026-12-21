@@ -171,51 +171,38 @@ Under severe moisture deficit, cellular water potential plummets, causing cellul
 
 ## Chapter 3: Differentiating GMOs from CRISPR Genome Editing
 
-### 3.1 The Paradigm Shift: Random Insertion vs. Site-Directed Editing
-Public discourse frequently conflates traditional genetic modification (transgenesis) with modern genome editing. In reality, they represent fundamentally distinct technological and biological paradigms:
+### 3.1 Conventional DNA Insertion and Targeted Genome Editing
 
-| Criterion | Conventional GMO (Transgenesis) | Genome Editing (CRISPR SDN-1) |
+“Conventional GMO” and “genome editing” are not two uniform, mutually exclusive categories. This section distinguishes typical transformation that introduces DNA from methods that alter a selected sequence with a targeted nuclease. In transformation, insertion position and copy number may not be fully controlled, so resulting lines are selected and characterized. Genome editing directs a change to a chosen region, but repair outcomes vary; off-target changes and larger on-target alterations may also need assessment. ([EFSA assessment of genome-edited plants](https://www.efsa.europa.eu/en/news/existing-guidance-appropriate-assessment-genome-editing-plants))
+
+| Criterion | Typical transformation with introduced DNA | Examples of targeted genome editing |
 | :--- | :--- | :--- |
-| **Origin of DNA Sequence** | **Heterologous foreign DNA** from bacteria, viruses, or distant species. | **Endogenous plant genome sequence** modified in situ. |
-| **Locus Specificity** | **Random integration** across the host genome; position cannot be controlled. | **Site-directed precision** targeting exact nucleotide coordinates. |
-| **Presence of Foreign DNA** | Expression cassettes (promoters, antibiotic markers) **permanently integrated**. | Transient nuclease delivery or segregated out; **zero foreign DNA** remains. |
-| **Biological Nature of Mutation** | Novel combinations not found in sexual breeding pools. | **Indistinguishable from spontaneous natural mutations**. |
-| **Analytical Detectability** | Readily detected via PCR targeting transgenic junction fragments. | Cannot be distinguished from natural point mutations or chemical mutagenesis. |
+| **Design of change** | Adds a sequence or trait using introduced DNA; insertion position may be difficult to control, depending on the method. | Alters a selected region with a nuclease or other tool. SDN-1/2/3 differ in template use and DNA insertion. |
+| **Foreign DNA** | Introduced DNA often remains in the final line; cisgenesis from a sexually compatible donor is also possible. | Some methods use no foreign DNA, but delivery and breeding affect what remains. The final line must be checked. |
+| **Nature of mutation** | Insertion site, copy number, and expression can vary by line and are characterized. | Some edits are of types that can also arise through natural variation or conventional breeding, but the exact mutation and biological effect are not automatically identical. |
+| **Detection and origin** | Introduced sequences or insertion junctions can often be detected when known. | Sequence alone may not identify how a small variant was made. Detectability and determining origin are different questions; records and validation also matter. |
 
-Conventional GMO generation was inherently stochastic: transgenes inserted unpredictably, potentially causing insertional mutagenesis (disrupting vital host genes) or landing within transcriptionally inactive heterochromatin. Generating an elite commercial line required screening tens of thousands of transformants over years.
+A targeted edit does not mean that every outcome is perfectly predictable or that safety is guaranteed by the method. Assessment should consider the final product and its intended use.
 
-Genome editing, conversely, acts as a precision molecular scalpel, introducing targeted modifications at designated genomic coordinates without disturbing the remainder of the genome.
+### 3.2 Targeted Nucleases: ZFNs, TALENs, and CRISPR-Cas
 
-### 3.2 Evolution of Engineered Nucleases: ZFNs, TALENs, and CRISPR-Cas9
-The development of targeted double-strand break (DSB) technologies evolved through three distinct generations:
-1. **Zinc Finger Nucleases (ZFNs)**: Custom protein arrays recognizing 3-bp DNA triplets fused to the non-specific cleavage domain of *FokI* endonuclease. ZFN design was cumbersome, plagued by context-dependent binding failures and high off-target cleavage.
-2. **Transcription Activator-Like Effector Nucleases (TALENs)**: Bacterial effector repeat domains from *Xanthomonas*, where individual 34-amino-acid modules recognize specific single nucleotides dictated by repeat-variable di-residues (RVDs). While more modular than ZFNs, cloning large repeat arrays remained technically challenging.
-3. **CRISPR-Cas9**: Discovered as an adaptive immune mechanism in bacteria (*Streptococcus pyogenes*), CRISPR-Cas9 revolutionized biotechnology through RNA-guided targeting.
+Targeted nucleases recognize and cut selected DNA regions, after which cellular repair is used to create a change. ZFNs use zinc-finger proteins, TALENs use repeated TALE protein domains, and CRISPR-Cas systems use guide RNA to specify a target. Each method requires appropriate design, delivery, and evaluation of efficiency and unintended changes; specificity is not guaranteed in every application.
 
-The CRISPR-Cas9 architecture requires only two components:
-- **Cas9 Endonuclease**: A multi-domain enzyme possessing RuvC and HNH nuclease domains that cleave opposite DNA strands.
-- **Single Guide RNA (sgRNA)**: A synthetic fusion of crRNA and tracrRNA. The 5' 20 nucleotides base-pair with the target genomic protospacer sequence adjacent to a 5'-NGG-3' **Protospacer Adjacent Motif (PAM)**.
+A 2012 study demonstrated Cas9 from a bacterial CRISPR immune system as an RNA-programmable DNA-cleaving enzyme. With commonly used *Streptococcus pyogenes* Cas9, the guide RNA pairs with the target and a neighboring PAM, often NGG, is required. Other Cas proteins have different PAM and targeting requirements. ([Jinek et al. 2012](https://pubmed.ncbi.nlm.nih.gov/22745249/))
 
-Researchers can retarget Cas9 to virtually any genomic locus simply by altering the 20-nucleotide sgRNA sequence, reducing engineering timelines from months to days.
+### 3.3 SDN-1, SDN-2, SDN-3, and Regulation
 
-```mermaid
-flowchart LR
-    SGRNA["Single Guide RNA (sgRNA: 20-nt Target Spacer)"] -- "Watson-Crick Base Pairing" --> TARGET["Genomic Protospacer Locus"]
-    CAS9["Cas9 Nuclease"] -- "Binds 5'-NGG-3' PAM Sequence" --> TARGET
-    TARGET --> DSB["Double-Strand Break (DSB) Cleavage"]
-    
-    DSB --> NHEJ["SDN-1: Non-Homologous End Joining (NHEJ)<br/>Error-Prone Repair -> Indels & Targeted Gene Knockout"]
-    DSB --> HDR["SDN-2 / SDN-3: Homology-Directed Repair (HDR)<br/>Template-Directed Precision Replacement or Gene Insertion"]
-```
+The SDN categories describe ways of designing targeted nuclease edits; they do not map one-to-one onto the legal categories of every jurisdiction.
 
-### 3.3 The SDN Classification Framework
-Regulatory bodies globally classify site-directed nuclease applications into three distinct tiers:
+| Category | Repair template | Typical outcome | Qualification |
+| :--- | :--- | :--- | :--- |
+| **SDN-1** | None | Repair at the cut site can create small insertions or deletions. | Outcomes are not always the same size. Confirm whether delivery DNA remains in the final line. |
+| **SDN-2** | Short template | A small sequence change guided by the template. | Check the template and final sequence. |
+| **SDN-3** | Larger DNA fragment | DNA sequence inserted at a selected site. | Depending on sequence origin and design, the result may be cisgenic or transgenic. |
 
-| Category | Repair Mechanism | Donor Template | Resulting Genomic Alteration | Global Regulatory Status |
-| :--- | :--- | :--- | :--- | :--- |
-| **SDN-1** | **Non-Homologous End Joining (NHEJ)** | None | Imprecise repair creates 1–10 bp insertions or deletions (indels), causing frameshift mutations that **knock out gene function**. | **Zero foreign DNA**. Exempt from GMO regulations in USA, Japan, Brazil, Argentina, India, etc. |
-| **SDN-2** | **Homology-Directed Repair (HDR)** | Short homologous oligonucleotide | Precision nucleotide substitutions or minor sequence corrections templated by a donor repair fragment. | Exempt in many jurisdictions if no foreign sequence is introduced. |
-| **SDN-3** | **Homology-Directed Repair (HDR)** | Full-length donor plasmid | Targeted site-specific integration of an entire functional gene expression cassette. | **Regulated as a GMO** due to the presence of large exogenous gene inserts. |
+Regulatory treatment varies by jurisdiction, final product, residual DNA, and intended use. The EU adopted new plant NGT rules in 2026, but they apply from July 2028; until then, the existing GMO rules remain in force. ([European Commission current legislation page](https://food.ec.europa.eu/plants/new-genomic-techniques/legislation-plants_en))
+
+Japan publishes notifications for genome-edited foods, including high-GABA tomato and red sea bream with increased edible portions. Notification or a measured change in composition does not by itself establish a health benefit. ([Japan MHLW notification list](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/bio/genomed/newpage_00010.html))
 
 ### 3.4 Beyond Double-Strand Breaks: Base Editing and Prime Editing
 Standard Cas9 cleaves both DNA strands, which can occasionally provoke large chromosomal deletions or translocations. Cutting-edge synthetic biology has engineered nuclease-free editing:
