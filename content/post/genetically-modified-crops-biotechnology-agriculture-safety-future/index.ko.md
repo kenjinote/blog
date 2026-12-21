@@ -164,6 +164,8 @@ BETA --> VITA["비타민 A; 이용량은 식단에 좌우됨"]
 ### 3.2 ZFN, TALEN, CRISPR-Cas
 ZFN과 TALEN은 단백질로 표적을 인식하고 CRISPR-Cas는 가이드 RNA를 사용합니다. SpCas9은 대개 NGG 같은 PAM이 필요하며 다른 Cas 효소는 요구 조건이 다릅니다.
 
+
+이 뉴클레아제는 선택한 DNA 부위를 자르고 세포의 복구 기작이 결과 변화를 만듭니다. 적용마다 설계, 전달, 효율과 의도하지 않은 변화를 평가해야 하며 특이성이 항상 보장되지는 않습니다. 2012년 연구는 세균 CRISPR 시스템의 Cas9이 RNA로 프로그래밍할 수 있는 DNA 절단 효소임을 보였습니다.
 참고 자료: [Jinek et al. (2012)](https://pubmed.ncbi.nlm.nih.gov/22745249/).
 
 ### 3.3 SDN 분류와 규제

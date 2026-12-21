@@ -164,6 +164,8 @@ Suntingan terarah tidak berarti semua hasil dapat diprediksi sempurna atau metod
 ### 3.2 ZFN, TALEN, dan CRISPR-Cas
 ZFN dan TALEN mengenali target dengan protein, sedangkan CRISPR-Cas memakai RNA pemandu. SpCas9 umumnya memerlukan PAM seperti NGG; Cas lain memiliki persyaratan berbeda.
 
+
+Nuklease ini memotong lokasi DNA terpilih, lalu perbaikan sel menghasilkan perubahan. Setiap penerapan perlu menilai rancangan, pengantaran, efisiensi, dan perubahan yang tidak diinginkan; spesifisitas tidak selalu terjamin. Studi tahun 2012 menunjukkan Cas9 dari sistem CRISPR bakteri sebagai enzim pemotong DNA yang dapat diprogram dengan RNA.
 Sumber: [Jinek et al. (2012)](https://pubmed.ncbi.nlm.nih.gov/22745249/).
 
 ### 3.3 Kategori SDN dan regulasi

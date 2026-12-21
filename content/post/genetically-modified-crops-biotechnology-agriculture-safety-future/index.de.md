@@ -165,6 +165,8 @@ Ein gezielter Eingriff bedeutet weder, dass jedes Ergebnis vollständig vorherse
 ### 3.2 ZFN, TALEN und CRISPR-Cas
 ZFN und TALEN erkennen Zielsequenzen mit Proteinen, CRISPR-Cas mit Guide-RNA. SpCas9 benötigt meist ein PAM wie NGG; andere Cas-Enzyme haben andere Anforderungen.
 
+
+Diese Nukleasen schneiden ausgewählte DNA-Stellen; die zelluläre DNA-Reparatur erzeugt anschließend die Veränderung. Design, Einbringung, Effizienz und unbeabsichtigte Änderungen müssen je Anwendung bewertet werden; Spezifität ist nicht immer garantiert. Die Studie von 2012 zeigte Cas9 aus einem bakteriellen CRISPR-System als RNA-programmierbares DNA-Schneideenzym.
 Quellen: [Jinek et al. (2012)](https://pubmed.ncbi.nlm.nih.gov/22745249/).
 
 ### 3.3 SDN-Kategorien und Regulierung

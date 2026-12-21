@@ -164,6 +164,8 @@ BETA --> VITA["維生素A；可利用量受飲食影響"]
 ### 3.2 ZFN、TALEN與CRISPR-Cas
 ZFN和TALEN以蛋白質辨識標的，CRISPR-Cas使用導引RNA。常用SpCas9通常需要NGG等PAM；其他Cas的要求不同。
 
+
+這些核酸酶會切割選定的DNA位置，接著由細胞修復機制產生改變。每種應用都應評估設計、遞送、效率和非預期變化；專一性並非總能保證。2012年的研究將細菌CRISPR系統中的Cas9展示為可由RNA編程的DNA切割酶。
 參考資料: [Jinek et al. (2012)](https://pubmed.ncbi.nlm.nih.gov/22745249/).
 
 ### 3.3 SDN類別與監管

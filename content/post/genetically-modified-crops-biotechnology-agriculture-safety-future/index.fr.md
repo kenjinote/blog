@@ -164,6 +164,8 @@ Cibler un site ne signifie pas que chaque résultat soit parfaitement prévisibl
 ### 3.2 ZFN, TALEN et CRISPR-Cas
 ZFN et TALEN reconnaissent la cible par des protéines ; CRISPR-Cas utilise un ARN guide. SpCas9 requiert généralement un PAM tel que NGG, tandis que d’autres Cas ont d’autres exigences.
 
+
+Ces nucléases coupent des sites choisis de l’ADN, puis la réparation cellulaire produit les modifications. La conception, la délivrance, l’efficacité et les changements involontaires doivent être évalués pour chaque application ; la spécificité n’est pas toujours garantie. L’étude de 2012 a montré Cas9, issu d’un système CRISPR bactérien, comme une enzyme de coupure de l’ADN programmable par ARN.
 Sources: [Jinek et al. (2012)](https://pubmed.ncbi.nlm.nih.gov/22745249/).
 
 ### 3.3 Catégories SDN et réglementation

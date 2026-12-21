@@ -164,6 +164,8 @@ Uma edição direcionada não significa que todos os resultados sejam perfeitame
 ### 3.2 ZFN, TALEN e CRISPR-Cas
 ZFN e TALEN reconhecem alvos por proteínas; CRISPR-Cas usa RNA guia. SpCas9 costuma exigir um PAM como NGG; outros Cas têm requisitos diferentes.
 
+
+Essas nucleases cortam locais escolhidos do DNA, e o reparo celular produz as alterações resultantes. Cada aplicação exige avaliar desenho, entrega, eficiência e alterações não intencionais; a especificidade nem sempre é garantida. O estudo de 2012 mostrou Cas9, de um sistema CRISPR bacteriano, como enzima de corte de DNA programável por RNA.
 Fontes: [Jinek et al. (2012)](https://pubmed.ncbi.nlm.nih.gov/22745249/).
 
 ### 3.3 Categorias SDN e regulação
