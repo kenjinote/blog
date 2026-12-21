@@ -27,16 +27,32 @@ Artikel ini mengupas mekanika tak lazim dari materi butiran: efek Janssen dan sa
 
 ---
 
-## 1. Karakter Atermal dan Disipasi Ireversibel
+## 1. Keadaan materi keempat: sifat atermal dan disipasi energi
 
-Pada fluida molekuler, energi termal $k_B T$ menggerakkan gerak Brown. Untuk sebutir pasir kuarsa berukuran $1\,\text{mm}$ ($m \approx 1.3\,\text{mg}$), energi untuk mengangkatnya setinggi diameternya adalah:
-$$\Delta E_g = m g h \approx 1.28 \times 10^{-8}\,\text{J}$$
-Perbandingannya dengan energi termal kamar ($k_B T \approx 4.14 \times 10^{-21}\,\text{J}$) mencapai lebih dari <strong>$3 \times 10^{12}$</strong>.
+### 1.1 Fluktuasi termal dapat diabaikan pada skala butiran
 
-Perbandingan ini menunjukkan bahwa pada skala ukuran butir, fluktuasi termal biasanya dapat diabaikan untuk menyusun ulang butiran berukuran sekitar 1 mm. Namun, hal ini tidak berarti suhu termodinamika atau setiap besaran yang disebut “suhu efektif” sama dengan nol mutlak. Dalam sistem granular yang digerakkan, suhu granular dapat menggambarkan fluktuasi kecepatan; makna dan nilainya bergantung pada keadaan sistem serta definisi yang digunakan.（[Baldassarri et al. (2005)](https://arxiv.org/abs/cond-mat/0501488); [Bi et al. (2015)](https://arxiv.org/abs/1404.1854)）
+Dalam termodinamika fluida molekuler dan medium kontinu seperti air dan udara, energi termal $k_B T$ sebanding dengan suhu absolut $T$. Pada suhu ruang ($300\,\text{K}$), $k_B T$ bernilai sekitar $4.14 \times 10^{-21}\,\text{J}$; $k_B$ adalah konstanta Boltzmann. Energi ini menggerakkan gerak Brown molekul dan berperan dalam difusi.
 
----
+Ambil contoh sebutir pasir kuarsa biasa dengan diameter $d = 1\,\text{mm}$ dan massa jenis $\rho = 2.5 \times 10^3\,\text{kg/m}^3$. Massanya $m$ adalah:
+$$m = \frac{\pi}{6} \rho d^3 \approx \frac{3.1416}{6} \times (2500) \times (10^{-3})^3 \approx 1.31 \times 10^{-6}\,\text{kg} = 1.31\,\text{mg}$$
 
+Energi potensial gravitasi $\Delta E_g$ yang diperlukan untuk mengangkat butiran setinggi diameternya ($h = 1\,\text{mm}$) adalah:
+$$\Delta E_g = m g h = (1.31 \times 10^{-6}\,\text{kg}) \times (9.8\,\text{m/s}^2) \times (10^{-3}\,\text{m}) \approx 1.28 \times 10^{-8}\,\text{J}$$
+
+Perbandingan energi tersebut dengan energi termal adalah:
+$$\frac{\Delta E_g}{k_B T} \approx \frac{1.28 \times 10^{-8}}{4.14 \times 10^{-21}} \approx 3.1 \times 10^{12}$$
+
+Perbandingan ini menunjukkan bahwa pada butiran berukuran sekitar 1 mm, fluktuasi termal biasanya dapat diabaikan untuk penyusunan ulang pada skala butiran. Hal ini tidak berarti suhu termodinamika atau setiap besaran yang disebut “suhu efektif” sama dengan nol mutlak. Dalam sistem granular yang digerakkan dari luar, suhu granular dapat menggambarkan fluktuasi kecepatan; makna dan nilainya bergantung pada keadaan sistem dan definisi yang digunakan ([Baldassarri et al. (2005)](https://arxiv.org/abs/cond-mat/0501488); [Bi et al. (2015)](https://arxiv.org/abs/1404.1854)).
+
+```mermaid
+flowchart TD
+    subgraph PerbandinganTermodinamika["Sistem molekuler dan materi granular"]
+        Molekuler["Sistem molekuler (air dan gas)<br>Energi termal k_B T ≫ gravitasi<br>Gerak Brown spontan dan entropi"]
+        Granular["Materi granular (pasir dan butiran)<br>Gravitasi mgh ≫ k_B T (rasio 10^12)<br>Penyusunan ulang termal dapat diabaikan pada skala butiran"]
+    end
+    Molekuler --> Kesetimbangan["Termodinamika kesetimbangan"]
+    Granular --> TakSetimbang["Tak setimbang, disipasi oleh gesekan, dan penyumbatan metastabil"]
+```
 
 ### 1.2 Disipasi energi dalam tumbukan tidak elastis
 
@@ -106,7 +122,7 @@ Skala $D^{5/2}$ selaras dengan luas efektif berorde $D^2$ dikalikan kecepatan ka
 Saat bukaan menjadi kecil dibandingkan ukuran partikel, lengkungan sementara atau persisten dapat menyumbatnya dan menghentikan aliran. Kemungkinan tersumbat tidak hanya ditentukan oleh rasio ukuran; bentuk dan gesekan partikel, geometri bukaan, kemampuan berubah bentuk, serta getaran juga berpengaruh. Karena itu, tidak ada satu nilai kritis universal untuk $D/d$ ([Wang et al. (2021)](https://arxiv.org/abs/2102.00958)).
 
 ---
-## 6. Jamming: model dan batas penerapan
+## 6. Transisi jamming: model dan batas cakupan
 
 Jamming menggambarkan kumpulan partikel tak teratur yang mulai mampu menahan tegangan dan melawan aliran tanpa mengkristal. Liu dan Nagel mengusulkan diagram fase konseptual dengan sumbu kerapatan, tegangan, dan suhu untuk membandingkan jamming pada bahan granular, koloid, busa, dan emulsi. Diagram ini merupakan kerangka perbandingan; diagram tersebut tidak membuktikan bahwa semua sistem memiliki mekanisme yang sama atau mengalami transisi fase termodinamika yang identik. Menganggap pasir bersuhu ruang sebagai $T=0$ adalah batas pemodelan atermal yang mengabaikan fluktuasi termal ([Liu and Nagel (1998)](https://www.nature.com/articles/23819)).
 

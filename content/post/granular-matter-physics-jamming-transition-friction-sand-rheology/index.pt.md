@@ -27,16 +27,32 @@ Neste artigo examinamos detalhadamente essa fascinante mecânica: do efeito Jans
 
 ---
 
-## 1. Natureza atérmica e dissipação inelástica
+## 1. O quarto estado da matéria: natureza atérmica e dissipação
 
-Para um grão de areia de quartzo de $1\,\text{mm}$ ($m \approx 1.3\,\text{mg}$), a energia necessária para elevá-lo em sua própria altura é:
-$$\Delta E_g = m g h \approx 1.28 \times 10^{-8}\,\text{J}$$
-A proporção em relação à flutuação térmica ($k_B T \approx 4.14 \times 10^{-21}\,\text{J}$) ultrapassa <strong>$3 \times 10^{12}$</strong>.
+### 1.1 Flutuações térmicas desprezáveis à escala do grão
 
-Esta comparação mostra que, na escala do tamanho do grão, as flutuações térmicas geralmente são desprezíveis para reorganizar grãos com cerca de 1 mm. Isso não significa, porém, que a temperatura termodinâmica ou toda grandeza chamada “temperatura efetiva” seja o zero absoluto. Em sistemas granulares submetidos a forças externas, a temperatura granular pode descrever flutuações de velocidade; seu significado e valor dependem do estado e da definição adotada.（[Baldassarri et al. (2005)](https://arxiv.org/abs/cond-mat/0501488); [Bi et al. (2015)](https://arxiv.org/abs/1404.1854)）
+Na termodinâmica dos fluidos moleculares e meios contínuos, como água e ar, a energia térmica $k_B T$ é proporcional à temperatura absoluta $T$. À temperatura ambiente ($300\,\text{K}$), $k_B T$ vale aproximadamente $4.14 \times 10^{-21}\,\text{J}$; $k_B$ é a constante de Boltzmann. Essa energia impulsiona o movimento browniano das moléculas e contribui para a difusão.
 
----
+Considere um grão comum de areia de quartzo com diâmetro $d = 1\,\text{mm}$ e densidade $\rho = 2.5 \times 10^3\,\text{kg/m}^3$. A sua massa $m$ é:
+$$m = \frac{\pi}{6} \rho d^3 \approx \frac{3.1416}{6} \times (2500) \times (10^{-3})^3 \approx 1.31 \times 10^{-6}\,\text{kg} = 1.31\,\text{mg}$$
 
+A energia potencial gravítica $\Delta E_g$ necessária para elevar o grão a uma altura igual ao seu diâmetro ($h = 1\,\text{mm}$) é:
+$$\Delta E_g = m g h = (1.31 \times 10^{-6}\,\text{kg}) \times (9.8\,\text{m/s}^2) \times (10^{-3}\,\text{m}) \approx 1.28 \times 10^{-8}\,\text{J}$$
+
+A razão entre essa energia e a energia térmica é:
+$$\frac{\Delta E_g}{k_B T} \approx \frac{1.28 \times 10^{-8}}{4.14 \times 10^{-21}} \approx 3.1 \times 10^{12}$$
+
+Esta comparação mostra que, para grãos com cerca de 1 mm, as flutuações térmicas são normalmente desprezáveis para provocar rearranjos à escala do grão. Isso não significa que a temperatura termodinâmica, nem toda a grandeza chamada «temperatura efetiva», seja o zero absoluto. Em sistemas granulares sujeitos a estímulos externos, a temperatura granular pode descrever flutuações de velocidade; o seu significado e valor dependem do estado e da definição adotada ([Baldassarri et al. (2005)](https://arxiv.org/abs/cond-mat/0501488); [Bi et al. (2015)](https://arxiv.org/abs/1404.1854)).
+
+```mermaid
+flowchart TD
+    subgraph ComparacaoTermodinamica["Sistemas moleculares e matéria granular"]
+        Molecular["Sistemas moleculares (água e gases)<br>Energia térmica k_B T ≫ gravidade<br>Movimento browniano espontâneo e entropia"]
+        Granular["Matéria granular (areia e grãos)<br>Gravidade mgh ≫ k_B T (razão de 10^12)<br>Rearranjo térmico desprezável à escala do grão"]
+    end
+    Molecular --> Equilibrio["Domínio da termodinâmica de equilíbrio"]
+    Granular --> NaoEquilibrio["Fora do equilíbrio, dissipação por atrito e bloqueio metaestável"]
+```
 
 ### 1.2 Dissipação de energia em colisões inelásticas
 
@@ -106,7 +122,7 @@ A escala $D^{5/2}$ é compatível com uma área efetiva da ordem de $D^2$ multip
 Quando a abertura fica pequena em relação às partículas, arcos temporários ou persistentes podem obstruí-la e interromper o escoamento. A probabilidade de obstrução depende de mais fatores que a razão entre tamanhos: forma e atrito das partículas, geometria da abertura, deformabilidade e vibrações também contam. Portanto, não existe um único valor crítico universal de $D/d$ ([Wang et al. (2021)](https://arxiv.org/abs/2102.00958)).
 
 ---
-## 6. Jamming: modelos e limites
+## 6. Transição de jamming: modelos e âmbito
 
 Jamming descreve um conjunto desordenado de partículas que passa a sustentar tensões e resistir ao fluxo sem cristalizar. Liu e Nagel propuseram um diagrama de fases conceitual com densidade, tensão e temperatura nos eixos para comparar o jamming em materiais granulares, coloides, espumas e emulsões. O diagrama é uma estrutura de comparação; não demonstra que todos os sistemas compartilhem um mecanismo nem que passem pela mesma transição termodinâmica. Tratar areia à temperatura ambiente como $T=0$ é um limite de modelagem atérmica que despreza flutuações térmicas ([Liu e Nagel (1998)](https://www.nature.com/articles/23819)).
 

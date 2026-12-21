@@ -90213,10 +90213,10 @@
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "sourceHash": "658ec6db39ea8eb9d6496e9f0f4ce56672dcb3602ab0e9cf0320f0b8fe02d5c1",
-      "translationHash": "5d7ea2e3baf0d5e94a826cbc8d96ececffb2fd43d63825f7f0b0971b890f9be5",
+      "translationHash": "c03dc85aa8f7aaee06750e982019988b10d71452e521b9cef980f1909b414876",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/granular-matter-physics-jamming-transition-friction-sand-rheology/review.json",
-      "evidenceHash": "e0b129cdb4c5867d1268d55d636e4cf0eed25cfb81cdb7391fea91f222dcffd2",
+      "evidenceHash": "96e340190841732e41b8dcc3fa0f2d16069e2a963a722b0ab6a48e6e91b36812",
       "scopeIncomplete": true
     },
     "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.zh-tw.md": {
@@ -90235,10 +90235,10 @@
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "sourceHash": "658ec6db39ea8eb9d6496e9f0f4ce56672dcb3602ab0e9cf0320f0b8fe02d5c1",
-      "translationHash": "bd78c6a801a30e3ef9aceda3b3ffa03f53ab20399dcc8b9f82dbf9473cd4d4c2",
+      "translationHash": "05bdd18ebd063cf3f4bdb70b6fc5a22d2e9eaf127a28dfc0a4714652e5452b2b",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/granular-matter-physics-jamming-transition-friction-sand-rheology/review.json",
-      "evidenceHash": "577dd609157211a9d42bb02846e5cb18a1aa3fdf1d3bc99e3e7294f9fc0b2922",
+      "evidenceHash": "17fdc43a3b62b27a3870b1c51f9327db25e3477b1d9aec7bc0e49ed74d78b9c7",
       "scopeIncomplete": true
     },
     "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.fr.md": {
@@ -90290,10 +90290,10 @@
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "sourceHash": "658ec6db39ea8eb9d6496e9f0f4ce56672dcb3602ab0e9cf0320f0b8fe02d5c1",
-      "translationHash": "b5f342f7fde357760195249cd7014735853ebfca3395123dec6133f238046999",
+      "translationHash": "40db58790acace0dec25ccd80cce24caf7743b0bde0c9f3a9ea8d2ae7b7feb58",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/granular-matter-physics-jamming-transition-friction-sand-rheology/review.json",
-      "evidenceHash": "d9ffd26f51b097b92481c932e8719e2e326967b679ce2245dc9132076bb421bc",
+      "evidenceHash": "79f68e0f1b96168cb0cdedcd39c7d10ee525f44f8b17c42d913a56637957dc21",
       "scopeIncomplete": true
     }
   },
