@@ -1,12 +1,12 @@
 {
   "version": 1,
   "article": "post/github-actions-cpp",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-21",
   "reviewer": "Codex (AI)",
   "status": "partial_review_scope_incomplete",
   "source": {
     "file": "post/github-actions-cpp/index.md",
-    "hash": "9ff3e868f8d16726da680df1efe79396f6fbbdec2330a148074304ee6dfe4a35",
+    "hash": "01f4fc9580abe9af4088b71776fd9cb3213ee8f368e9f0580cef0253af6947b9",
     "editions": 1
   },
   "structureAudit": {
@@ -16,66 +16,66 @@
     "translationFiles": 12,
     "finding": "All 12 existing translations have matching counts of 19 headings, 12 fenced blocks, and 3 display-math blocks; display equations match the Japanese source."
   },
-  "reviewedScope": "Corrected and compared the runner-CPU and Amdahl passages, action versions, release workflow and permissions, relevant metadata, and selected links in the Japanese source and all 12 translations.",
+  "reviewedScope": "Corrected and compared the runner-CPU and Amdahl passages, action versions, release workflow and permissions, relevant metadata, and selected links in the Japanese source and all 12 translations. Rechecked the complete workflow YAML in Section 9 and compared the prose in Sections 10 and Conclusion across all 12 translations; the release job no longer requests actions:read for same-run artifact download.",
   "translations": {
     "ar": {
       "file": "post/github-actions-cpp/index.ar.md",
-      "hash": "568f575ed08283a307170b0a4ed65e29d66433b0beca5716fecb5968fb7aff4f",
+      "hash": "d955ea92b371daa581247da94d67cfcb5b78c3f194b0336b5c8c0c20f1424274",
       "status": "partial_scope_reviewed"
     },
     "de": {
       "file": "post/github-actions-cpp/index.de.md",
-      "hash": "2f394b6b31e3199b1f9c3f2857d619e5e4a2d9a5d400239daef736aed7d44115",
+      "hash": "012b7621185a3e485420296693c53139d79e848450c0b487e7ffeb28f3ccd3df",
       "status": "partial_scope_reviewed"
     },
     "en": {
       "file": "post/github-actions-cpp/index.en.md",
-      "hash": "241f2730acef765b77fba03ebd58563ca8576cce4da1bee7e84bac5789a65a89",
+      "hash": "38a5252d39cf0dc81371f8352f9d744083f3e71414b24c5320929295e7747d5f",
       "status": "partial_scope_reviewed"
     },
     "es": {
       "file": "post/github-actions-cpp/index.es.md",
-      "hash": "61351e8a202744a1bee5f084466b4ddfc9df6faaacc66a1c9ea6ec314e3d48b1",
+      "hash": "d62346eb282a21c4886e42c6970efe358472e8ebd9447daea7fb7dd5af061b27",
       "status": "partial_scope_reviewed"
     },
     "fr": {
       "file": "post/github-actions-cpp/index.fr.md",
-      "hash": "0761ba6ff7d6a5a7652c4d269ac751021257cd73fd6f0715e0e0942bb89da048",
+      "hash": "ffe4b6097bd1ca2852ae2291c1ae3295f5a1b92d15b94d569ef727278e7fe46a",
       "status": "partial_scope_reviewed"
     },
     "hi": {
       "file": "post/github-actions-cpp/index.hi.md",
-      "hash": "fdccb8786e4da62ce9792a707771869ef651bec18808f104cb24f5cf7fcd2f2c",
+      "hash": "153da1eac03b897196a7102e325ca9059d30e1333e4d594772a77d398a4eed1d",
       "status": "partial_scope_reviewed"
     },
     "id": {
       "file": "post/github-actions-cpp/index.id.md",
-      "hash": "a8d12308c5abc51b1d0e52ba8c90cd72191fc8de0de04b2f2bc4d7c1e05672e5",
+      "hash": "0e9d6b88de1cb84a7faa226c9a61d9c80a25ef3d844c385c4e13a146eb93d879",
       "status": "partial_scope_reviewed"
     },
     "ko": {
       "file": "post/github-actions-cpp/index.ko.md",
-      "hash": "07b8f04783df71233c77ada626df5c1f4456a7160559a7eb3f8d873db1471f32",
+      "hash": "89bed5eddb2b126def02b1f89f3965d13b31d15b3640c571215e3300e204df16",
       "status": "partial_scope_reviewed"
     },
     "pt": {
       "file": "post/github-actions-cpp/index.pt.md",
-      "hash": "bd4b5daeccb801bbafd036841d871d189e2f3ccd200cdb74911fd7d2e434c513",
+      "hash": "ca3c8cb8db01a726bfe2015b3d52ef2bbe5c5f3ac9095788d8e9e0b3b02ba7b4",
       "status": "partial_scope_reviewed"
     },
     "ru": {
       "file": "post/github-actions-cpp/index.ru.md",
-      "hash": "dfc385684ee260f1ac3a24103cf4925dec536822e4ae9485399657c10360253c",
+      "hash": "7da174be5878b21bf88cd704af08ae645a685d8301e6012328937e75ec868649",
       "status": "partial_scope_reviewed"
     },
     "zh-cn": {
       "file": "post/github-actions-cpp/index.zh-cn.md",
-      "hash": "2ecce7c566fc05a0dc4e6aad48121ba20cdd8bf5567aa1616c1b729d5a893b07",
+      "hash": "b974c583b56205a20c62e1786024e4ad5ef65d0ab357a1d5f3c7cc6db70828b8",
       "status": "partial_scope_reviewed"
     },
     "zh-tw": {
       "file": "post/github-actions-cpp/index.zh-tw.md",
-      "hash": "74258bb10f371b8e90a730a1d263490af78bc36241498013a0887e7c37105195",
+      "hash": "8ecacef00e981ded7589fe08ad5cf0f5508192a381a4221c958f3d8862345985",
       "status": "partial_scope_reviewed"
     }
   },
@@ -86,16 +86,20 @@
     "Updated action references to actions/checkout@v7, codecov/codecov-action@v7, softprops/action-gh-release@v3, actions/upload-artifact@v7, and actions/download-artifact@v8.",
     "Split release publishing into a tag-only job with contents:write, kept build jobs read-only, transferred uniquely named OS/compiler artifacts, and made package names unique.",
     "Removed two Arabic links that led generic CI/CMake terms to an unrelated Windows-path article.",
-    "Added the promised Clang-Tidy job to the integrated workflow and made release publishing depend on both matrix build/test and static-analysis success."
+    "Added the promised Clang-Tidy job to the integrated workflow and made release publishing depend on both matrix build/test and static-analysis success.",
+    "Removed redundant actions:read from the release job in the Japanese source and all 12 translations. The official download-artifact README states a token is needed for a different repository or workflow run; this example downloads artifacts from its current run. contents:write remains scoped to the release job."
   ],
   "remainingWork": [
-    "Full semantic and terminology comparison of all remaining article sections in every locale.",
+    "Full semantic and terminology comparison of all remaining article sections (Sections 1–8) in every locale.",
     "Check all remaining external/internal links and their deployed destinations.",
     "Rendered-page, accessibility, and native-language review.",
     "The workflow was statically inspected but has not been executed; verify its YAML and behavior on the intended GitHub runner/plan before adopting it."
   ],
   "limitations": [
     "This record is deliberately partial and does not mark any translation fully current.",
-    "Examples were not executed and generated pages were not inspected."
+    "Reviewer was Codex (AI); no native-language editor has signed off.",
+    "Only Sections 9–10 and the Conclusion, the complete workflow permission block, and the previously recorded passages/links have been rechecked; Sections 1–8 remain outside this pass.",
+    "Workflow examples were inspected statically but not executed; no cross-platform build or release was run.",
+    "No rendered or deployed-page review was performed, and links outside the recorded scope remain unchecked."
   ]
 }
