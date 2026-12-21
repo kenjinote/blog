@@ -149,9 +149,17 @@ Dalam uji lapangan 2009–2011, hasil biji rata-rata 6% lebih tinggi daripada ko
 
 ## Bab 3: Penyuntingan Genom Terarah
 ### 3.1 Perubahan terarah
-Penyuntingan genom menargetkan wilayah tertentu, tetapi hasil perbaikannya tidak selalu dapat diprediksi sepenuhnya. Urutan varian kecil kadang tidak cukup untuk memastikan cara pembuatannya; hal itu tidak berarti analisis atau penelusuran asal selalu mustahil.
 
-Sumber: [EFSA plant genome-editing assessment](https://www.efsa.europa.eu/en/news/existing-guidance-appropriate-assessment-genome-editing-plants).
+“GMO konvensional” dan “penyuntingan genom” bukan dua kategori seragam yang saling meniadakan. Di sini dibedakan transformasi umum yang memasukkan DNA dari metode yang mengubah urutan terpilih dengan nuklease terarah. Pada transformasi, lokasi penyisipan dan jumlah salinan mungkin tidak sepenuhnya terkendali; karena itu galur hasilnya diseleksi dan dikarakterisasi. Penyuntingan genom menargetkan wilayah tertentu, tetapi hasil perbaikan bervariasi; perubahan di luar target dan perubahan besar di lokasi target juga mungkin perlu dinilai. ([Penilaian EFSA atas tanaman hasil penyuntingan genom](https://www.efsa.europa.eu/en/news/existing-guidance-appropriate-assessment-genome-editing-plants))
+
+| Kriteria | Transformasi umum dengan DNA yang dimasukkan | Contoh penyuntingan genom terarah |
+| :--- | :--- | :--- |
+| **Rancangan perubahan** | Menambahkan urutan atau sifat melalui DNA yang dimasukkan; lokasi penyisipan mungkin sulit dikendalikan, bergantung pada metodenya. | Mengubah wilayah terpilih dengan nuklease atau alat lain. SDN-1/2/3 berbeda dalam penggunaan templat dan penyisipan DNA. |
+| **DNA asing** | DNA yang dimasukkan sering tetap ada pada galur akhir; cisgenesis dari donor yang kompatibel secara seksual juga mungkin. | Beberapa metode tidak menggunakan DNA asing, tetapi cara pengantaran dan pemuliaan memengaruhi apa yang tersisa. Galur akhir perlu diperiksa. |
+| **Sifat perubahan** | Lokasi penyisipan, jumlah salinan, dan ekspresi dapat berbeda antargalur dan dikarakterisasi untuk tiap galur. | Beberapa suntingan bertipe perubahan yang juga dapat muncul secara alami atau melalui pemuliaan konvensional, tetapi mutasi tertentu dan dampak biologisnya tidak otomatis sama. |
+| **Deteksi dan asal** | Urutan yang dimasukkan atau sambungan penyisipannya sering dapat dideteksi jika diketahui. | Urutan saja mungkin tidak mengungkap cara varian kecil dibuat. Kemampuan mendeteksi dan menentukan asal adalah dua hal berbeda; catatan dan validasi juga penting. |
+
+Suntingan terarah tidak berarti semua hasil dapat diprediksi sempurna atau metodenya menjamin keamanan. Penilaian perlu mempertimbangkan produk akhir dan tujuan penggunaannya.
 
 ### 3.2 ZFN, TALEN, dan CRISPR-Cas
 ZFN dan TALEN mengenali target dengan protein, sedangkan CRISPR-Cas memakai RNA pemandu. SpCas9 umumnya memerlukan PAM seperti NGG; Cas lain memiliki persyaratan berbeda.

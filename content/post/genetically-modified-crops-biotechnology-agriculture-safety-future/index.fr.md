@@ -149,9 +149,17 @@ Lors d’essais au champ menés de 2009 à 2011, le rendement moyen en grain ét
 
 ## Chapitre 3 : Édition ciblée du génome
 ### 3.1 Modification ciblée
-L’édition vise des régions choisies, sans garantir des réparations entièrement prévisibles. La séquence seule ne permet pas toujours de connaître l’origine d’une petite variante ; cela ne signifie pas que son analyse ou sa traçabilité soit toujours impossible.
 
-Sources: [EFSA plant genome-editing assessment](https://www.efsa.europa.eu/en/news/existing-guidance-appropriate-assessment-genome-editing-plants).
+« OGM classique » et « édition du génome » ne sont pas deux catégories uniformes et mutuellement exclusives. On distingue ici la transformation courante qui introduit de l’ADN des méthodes qui modifient une séquence choisie avec une nucléase ciblée. Lors d’une transformation, la position d’insertion et le nombre de copies peuvent ne pas être entièrement maîtrisés ; les lignées obtenues sont donc sélectionnées et caractérisées. L’édition vise une région choisie, mais les réparations varient ; les changements hors cible et les altérations importantes au site ciblé peuvent aussi nécessiter une évaluation. ([Évaluation par l’EFSA des plantes éditées](https://www.efsa.europa.eu/en/news/existing-guidance-appropriate-assessment-genome-editing-plants))
+
+| Critère | Transformation courante avec ADN introduit | Exemples d’édition ciblée du génome |
+| :--- | :--- | :--- |
+| **Conception de la modification** | Ajoute une séquence ou un caractère avec de l’ADN introduit ; la position d’insertion peut être difficile à maîtriser selon la méthode. | Modifie une région choisie avec une nucléase ou un autre outil. SDN-1/2/3 diffèrent par l’emploi d’un modèle et l’insertion d’ADN. |
+| **ADN étranger** | L’ADN introduit reste souvent dans la lignée finale ; une cisgenèse provenant d’un donneur sexuellement compatible est aussi possible. | Certaines méthodes n’utilisent pas d’ADN étranger, mais le mode d’apport et les croisements influent sur ce qui subsiste. Il faut vérifier la lignée finale. |
+| **Nature de la modification** | Le site d’insertion, le nombre de copies et l’expression peuvent varier selon la lignée et sont caractérisés pour chacune. | Certaines modifications sont d’un type pouvant aussi apparaître naturellement ou par sélection conventionnelle, mais la mutation précise et son effet biologique ne sont pas automatiquement identiques. |
+| **Détection et origine** | Les séquences introduites ou leurs jonctions peuvent souvent être détectées lorsqu’elles sont connues. | La séquence seule ne révèle pas toujours comment une petite variante a été créée. Détection et détermination de l’origine sont deux questions distinctes ; les dossiers et la validation comptent aussi. |
+
+Cibler un site ne signifie pas que chaque résultat soit parfaitement prévisible ni que la méthode garantisse la sécurité. L’évaluation doit porter sur le produit final et son usage prévu.
 
 ### 3.2 ZFN, TALEN et CRISPR-Cas
 ZFN et TALEN reconnaissent la cible par des protéines ; CRISPR-Cas utilise un ARN guide. SpCas9 requiert généralement un PAM tel que NGG, tandis que d’autres Cas ont d’autres exigences.

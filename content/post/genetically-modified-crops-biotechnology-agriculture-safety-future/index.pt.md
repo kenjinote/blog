@@ -149,9 +149,17 @@ Em ensaios de campo realizados de 2009 a 2011, o rendimento médio de grãos foi
 
 ## Capítulo 3: Edição direcionada do genoma
 ### 3.1 Alteração dirigida
-A edição genômica visa regiões escolhidas, mas não garante resultados de reparo totalmente previsíveis. Às vezes, a sequência de uma variante pequena não revela por si só como foi produzida; isso não torna sempre impossível analisá-la ou rastrear sua origem.
 
-Fontes: [EFSA plant genome-editing assessment](https://www.efsa.europa.eu/en/news/existing-guidance-appropriate-assessment-genome-editing-plants).
+“OGM convencional” e “edição genômica” não são categorias uniformes e mutuamente exclusivas. Aqui distinguimos a transformação típica que introduz DNA dos métodos que alteram uma sequência escolhida com uma nuclease direcionada. Na transformação, a posição de inserção e o número de cópias podem não ser totalmente controlados; por isso, as linhagens resultantes são selecionadas e caracterizadas. A edição genômica direciona a mudança a uma região escolhida, mas os resultados de reparo variam; alterações fora do alvo e mudanças grandes no próprio alvo também podem precisar de avaliação. ([Avaliação da EFSA sobre plantas editadas](https://www.efsa.europa.eu/en/news/existing-guidance-appropriate-assessment-genome-editing-plants))
+
+| Critério | Transformação típica com DNA introduzido | Exemplos de edição genômica direcionada |
+| :--- | :--- | :--- |
+| **Projeto da mudança** | Acrescenta uma sequência ou característica com DNA introduzido; dependendo do método, a posição de inserção pode ser difícil de controlar. | Altera uma região escolhida com nuclease ou outra ferramenta. SDN-1/2/3 diferem no uso de molde e na inserção de DNA. |
+| **DNA externo** | O DNA introduzido costuma permanecer na linhagem final; também pode ocorrer cisgênese de um doador sexualmente compatível. | Alguns métodos não usam DNA externo, mas a entrega e o cruzamento afetam o que permanece. É preciso verificar a linhagem final. |
+| **Natureza da mudança** | O local de inserção, o número de cópias e a expressão podem variar por linhagem e são caracterizados em cada uma. | Algumas edições são de tipos que também podem surgir por variação natural ou melhoramento convencional, mas a mutação específica e o efeito biológico não são automaticamente iguais. |
+| **Detecção e origem** | Sequências introduzidas ou suas junções podem muitas vezes ser detectadas quando são conhecidas. | A sequência isolada pode não revelar como uma pequena variante foi produzida. Detectabilidade e determinação da origem são questões distintas; registros e validação também importam. |
+
+Uma edição direcionada não significa que todos os resultados sejam perfeitamente previsíveis nem que o método garanta segurança. A avaliação deve considerar o produto final e o uso pretendido.
 
 ### 3.2 ZFN, TALEN e CRISPR-Cas
 ZFN e TALEN reconhecem alvos por proteínas; CRISPR-Cas usa RNA guia. SpCas9 costuma exigir um PAM como NGG; outros Cas têm requisitos diferentes.

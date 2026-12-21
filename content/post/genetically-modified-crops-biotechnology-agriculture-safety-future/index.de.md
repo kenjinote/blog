@@ -150,9 +150,17 @@ In Feldversuchen von 2009 bis 2011 lag der Kornertrag unter Wassermangel im Mitt
 
 ## Kapitel 3: Zielgerichtete Genomeditierung
 ### 3.1 Zielgerichtete Veränderung
-Genomeditierung zielt auf ausgewählte DNA-Abschnitte, garantiert aber keine vollständig vorhersehbaren Reparaturergebnisse. Kleine Varianten lassen ihre Entstehungsmethode nicht immer aus der Sequenz allein erkennen; daraus folgt keine allgemeine Unmöglichkeit der Analyse.
 
-Quellen: [EFSA plant genome-editing assessment](https://www.efsa.europa.eu/en/news/existing-guidance-appropriate-assessment-genome-editing-plants).
+„Klassische GVO“ und „Genomeditierung“ sind keine einheitlichen, sich gegenseitig ausschließenden Kategorien. Hier wird eine typische Transformation mit eingeführter DNA von Verfahren unterschieden, die eine ausgewählte Sequenz mit einer zielgerichteten Nuklease verändern. Bei der Transformation lassen sich Insertionsort und Kopienzahl möglicherweise nicht vollständig steuern; die entstandenen Linien werden daher selektiert und charakterisiert. Die Genomeditierung zielt auf einen bestimmten Bereich, doch Reparaturergebnisse variieren; Veränderungen außerhalb des Ziels und größere Veränderungen am Zielort können ebenfalls bewertet werden müssen. ([EFSA-Bewertung genomeditierten Pflanzen](https://www.efsa.europa.eu/en/news/existing-guidance-appropriate-assessment-genome-editing-plants))
+
+| Kriterium | Typische Transformation mit eingeführter DNA | Beispiele gezielter Genomeditierung |
+| :--- | :--- | :--- |
+| **Entwurf der Veränderung** | Fügt mit eingeführter DNA eine Sequenz oder Eigenschaft hinzu; je nach Methode ist der Insertionsort schwer zu steuern. | Verändert mit einer Nuklease oder einem anderen Werkzeug einen ausgewählten Bereich. SDN-1/2/3 unterscheiden sich bei Vorlage und DNA-Einfügung. |
+| **Fremde DNA** | Eingeführte DNA bleibt häufig in der Endlinie; auch Cisgenese mit einem sexuell kompatiblen Spender ist möglich. | Manche Verfahren benötigen keine fremde DNA; Einbringung und Züchtung beeinflussen jedoch, was verbleibt. Die Endlinie ist zu prüfen. |
+| **Art der Veränderung** | Insertionsort, Kopienzahl und Expression können zwischen Linien variieren und werden je Linie charakterisiert. | Manche Änderungen sind von einem Typ, der auch natürlich oder durch klassische Züchtung entstehen kann; konkrete Mutation und biologische Wirkung sind dadurch nicht automatisch identisch. |
+| **Nachweis und Herkunft** | Bekannte eingeführte Sequenzen oder Insertionsübergänge lassen sich häufig nachweisen. | Die Sequenz allein zeigt bei kleinen Varianten möglicherweise nicht, wie sie entstanden sind. Nachweisbarkeit und Herkunftsbestimmung sind verschieden; Aufzeichnungen und Validierung sind ebenfalls wichtig. |
+
+Ein gezielter Eingriff bedeutet weder, dass jedes Ergebnis vollständig vorhersehbar ist, noch dass das Verfahren Sicherheit garantiert. Bewertet werden sollten Endprodukt und vorgesehene Verwendung.
 
 ### 3.2 ZFN, TALEN und CRISPR-Cas
 ZFN und TALEN erkennen Zielsequenzen mit Proteinen, CRISPR-Cas mit Guide-RNA. SpCas9 benötigt meist ein PAM wie NGG; andere Cas-Enzyme haben andere Anforderungen.

@@ -109,7 +109,7 @@
     },
     "ar": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ar.md",
-      "sha256": "d175e5ea7cb72f3e0c7221b218c249dac50df4b37b23dc555497d753b1232f03",
+      "sha256": "50954c5d06271372dd8961b68afe9d2b676ba57ab7ed9ac3ce03fce1c3170993",
       "sectionIds": [
         "1.1",
         "1.2",
@@ -160,7 +160,7 @@
     },
     "de": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.de.md",
-      "sha256": "00cc120c7e7b9a92f0c1c805ff178d0fa4dde3cdad032c18b7c350cbe9afe87a",
+      "sha256": "950093bebc6f8d66db356c4d82c1de5dcb798d6e46e682a962efc5bc297dfb31",
       "sectionIds": [
         "1.1",
         "1.2",
@@ -211,7 +211,7 @@
     },
     "es": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.es.md",
-      "sha256": "062820874447366d861eb16db4687b95921de51df3baf3ea6d7d1a9f7954dde4",
+      "sha256": "c25169e594944d265924685241852e0ee72c95800bcb84ef3bb685615e7c5db8",
       "sectionIds": [
         "1.1",
         "1.2",
@@ -262,7 +262,7 @@
     },
     "fr": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.fr.md",
-      "sha256": "8a03084099d71d15419e99e55c4613787366c6fabd2dd9828b542ebf387fcfd1",
+      "sha256": "338469fa457cc7a443b007be41bc1b91f8e86fa6d7f7d39d72326d8fe16c7f23",
       "sectionIds": [
         "1.1",
         "1.2",
@@ -313,7 +313,7 @@
     },
     "hi": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.hi.md",
-      "sha256": "d0e73b89e3eb8f8b41094c72418c8cb6475b9a7bceaa7a91cd208b22aa42b63f",
+      "sha256": "4018122efd5e28b1898f2531a96d8f80d0c0ed614f21e5f29ed98f5ca56a1206",
       "sectionIds": [
         "1.1",
         "1.2",
@@ -364,7 +364,7 @@
     },
     "id": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.id.md",
-      "sha256": "cf4919186bfbd496138def7099b63da949617479f20bb71ad8049b2892406a19",
+      "sha256": "27bd51f5a068b59f0f5423ae85cd24b27a6ecf40480c09ad406f246c24de08a4",
       "sectionIds": [
         "1.1",
         "1.2",
@@ -415,7 +415,7 @@
     },
     "ko": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ko.md",
-      "sha256": "4287792eee9a17d0a78780ca21d7792601a41bccfeec7b59cdc076652d59a3e5",
+      "sha256": "c8cd2d4eb2489a6825d78d9f6110353b60668f6cb2a9097c797541aaf1b3efd2",
       "sectionIds": [
         "1.1",
         "1.2",
@@ -466,7 +466,7 @@
     },
     "pt": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.pt.md",
-      "sha256": "b8fd59c89a0c69fbd8e8bf29784d90d80f51666d84f3cbd7b22aac0f66ffa3a9",
+      "sha256": "52ce7165f40cf16d32630388974560a22012199ebefb9fc2c09ac989852117c2",
       "sectionIds": [
         "1.1",
         "1.2",
@@ -517,7 +517,7 @@
     },
     "ru": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ru.md",
-      "sha256": "a898564e392099a1e1238b73d97e5f0871838734f5f0aee00e568d662d24f9a7",
+      "sha256": "c39007f8271bacb3850322facdfd9e4d5d7283a938c21a991192afb85957ef10",
       "sectionIds": [
         "1.1",
         "1.2",
@@ -568,7 +568,7 @@
     },
     "zh-cn": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.zh-cn.md",
-      "sha256": "f80301c81ce28e7fbfa73aca01d27ecffa9c17efba0c5e877b73b36d538de7ab",
+      "sha256": "a21f867f03fd6b033833cae49b724a72a13c98c6589660104b29c71433be6d6e",
       "sectionIds": [
         "1.1",
         "1.2",
@@ -619,7 +619,7 @@
     },
     "zh-tw": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.zh-tw.md",
-      "sha256": "d5c5911f3f7cebbcff338c0b4d2402c14914f44cc3db99cfede19cf43d60cc45",
+      "sha256": "8eb5aa7d32908beeb334e440f419a35df316e365b24b6bbcf20bd9daeb470c9b",
       "sectionIds": [
         "1.1",
         "1.2",
