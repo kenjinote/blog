@@ -46,7 +46,7 @@ sequenceDiagram
     activate Action
     Action->>Action: "فحص الكود والتحليل الثابت (Clang-Tidy)"
     
-    rect rgb("200, 220, 240")
+    rect rgb(200, 220, 240)
     note right of Action: "بناء مصفوفي متعدد المنصات"
     Action->>Action: "البناء على Ubuntu (GCC/Clang)"
     Action->>Action: "البناء على Windows (MSVC)"
@@ -54,7 +54,7 @@ sequenceDiagram
     end
     
     Action->>Action: "تشغيل CTest (مع ASAN/UBSAN)"
-    Action->>Action: "إنشاء تقرير التغطية"
+    Action->>Action: "إنشاء تقرير التغطية (PR/main only)"
     
     alt "إذا تم دفع علامة (مثال، v1.0.0)"
         Action->>Action: "تغليف الثنائيات مع CPack"

@@ -46,7 +46,7 @@ sequenceDiagram
     activate Action
     Action->>Action: "Линтинг и статический анализ (Clang-Tidy)"
     
-    rect rgb("200, 220, 240")
+    rect rgb(200, 220, 240)
     note right of Action: "Кроссплатформенная матричная сборка"
     Action->>Action: "Сборка на Ubuntu (GCC/Clang)"
     Action->>Action: "Сборка на Windows (MSVC)"
@@ -54,7 +54,7 @@ sequenceDiagram
     end
     
     Action->>Action: "Запуск CTest (с ASAN/UBSAN)"
-    Action->>Action: "Генерация отчета о покрытии"
+    Action->>Action: "Генерация отчета о покрытии (PR/main only)"
     
     alt "Если отправлен тег (например, v1.0.0)"
         Action->>Action: "Упаковка бинарных файлов с CPack"

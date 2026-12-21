@@ -46,7 +46,7 @@ sequenceDiagram
     activate Action
     Action->>Action: "Lint et analyse statique (Clang-Tidy)"
     
-    rect rgb("200, 220, 240")
+    rect rgb(200, 220, 240)
     note right of Action: "Build matriciel multiplateforme"
     Action->>Action: "Build sur Ubuntu (GCC/Clang)"
     Action->>Action: "Build sur Windows (MSVC)"
@@ -54,7 +54,7 @@ sequenceDiagram
     end
     
     Action->>Action: "Exécution de CTest (avec ASAN/UBSAN)"
-    Action->>Action: "Génération du rapport de couverture"
+    Action->>Action: "Génération du rapport de couverture (PR/main only)"
     
     alt "Si un Tag est poussé (ex: v1.0.0)"
         Action->>Action: "Empaquetage des binaires avec CPack"

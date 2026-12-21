@@ -46,7 +46,7 @@ sequenceDiagram
     activate Action
     Action->>Action: "Lint & Analisis Statis (Clang-Tidy)"
     
-    rect rgb("200, 220, 240")
+    rect rgb(200, 220, 240)
     note right of Action: "Matrix Build Lintas Platform"
     Action->>Action: "Build di Ubuntu (GCC/Clang)"
     Action->>Action: "Build di Windows (MSVC)"
@@ -54,7 +54,7 @@ sequenceDiagram
     end
     
     Action->>Action: "Jalankan CTest (dengan ASAN/UBSAN)"
-    Action->>Action: "Buat Laporan Cakupan"
+    Action->>Action: "Buat Laporan Cakupan (PR/main only)"
     
     alt "Jika Tag di-push (mis., v1.0.0)"
         Action->>Action: "Paketkan Binary dengan CPack"

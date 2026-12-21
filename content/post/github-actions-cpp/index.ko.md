@@ -46,7 +46,7 @@ sequenceDiagram
     activate Action
     Action->>Action: "린트 및 정적 분석 (Clang-Tidy)"
     
-    rect rgb("200, 220, 240")
+    rect rgb(200, 220, 240)
     note right of Action: "크로스 플랫폼 매트릭스 빌드"
     Action->>Action: "Ubuntu 빌드 (GCC/Clang)"
     Action->>Action: "Windows 빌드 (MSVC)"
@@ -54,7 +54,7 @@ sequenceDiagram
     end
     
     Action->>Action: "CTest 실행 (ASAN/UBSAN 포함)"
-    Action->>Action: "커버리지 리포트 생성"
+    Action->>Action: "커버리지 리포트 생성 (PR/main only)"
     
     alt "태그가 Push된 경우 (예: v1.0.0)"
         Action->>Action: "CPack으로 바이너리 패키징"

@@ -6,7 +6,7 @@
   "status": "partial_review_scope_incomplete",
   "source": {
     "file": "post/github-actions-cpp/index.md",
-    "hash": "9700cbfaf6f3e0385960636524fd65b85baa1e5abcc8436e35ee62d11bdb7ba2",
+    "hash": "db2f748b1e684cb82ea1d231765b47fbe309f3fe6474619c1fbafe082e893728",
     "editions": 1
   },
   "structureAudit": {
@@ -16,66 +16,66 @@
     "translationFiles": 12,
     "finding": "All 12 existing translations have matching counts of 19 headings, 12 fenced blocks, and 3 display-math blocks; display equations match the Japanese source."
   },
-  "reviewedScope": "Corrected and compared the runner-CPU and Amdahl passages, action versions, release workflow and permissions, relevant metadata, and selected links in the Japanese source and all 12 translations. Rechecked the complete workflow YAML in Section 9 and compared the prose in Sections 10 and Conclusion across all 12 translations; the release job no longer requests actions:read for same-run artifact download. Corrected the malformed closing Markdown fence after the Section 9 YAML block in all editions, restoring Sections 10 and Conclusion to normal prose rendering; parsed the corrected workflow YAML. Reviewed Section 8 release prose and heading links across all 12 locales; removed the unrelated automata link from the English heading. Compared Section 7 coverage prose, CMake flags, lcov exclusions, and Codecov report path across all 12 translations; parsed the coverage YAML blocks and found no discrepancy in this scope. Rechecked Section 6 sanitizer attribution, Russian CTest failure-log wording, English heading link, CMake flags, and Ubuntu CTest environment across all 12 translations. Compared the Section 4 matrix-strategy prose and job definitions across all 12 translations; aligned the diagram OS labels with windows-latest/macos-latest and removed an unrelated Arabic API link. Compared Section 3 CMake project setup, install-directory explanation, CPack settings, and prose across all 12 translations; replaced ineffective CPACK_PROJECT_* variables with documented CPACK_PACKAGE_* variables.",
+  "reviewedScope": "Corrected and compared the runner-CPU and Amdahl passages, action versions, release workflow and permissions, relevant metadata, and selected links in the Japanese source and all 12 translations. Rechecked the complete workflow YAML in Section 9 and compared the prose in Sections 10 and Conclusion across all 12 translations; the release job no longer requests actions:read for same-run artifact download. Corrected the malformed closing Markdown fence after the Section 9 YAML block in all editions, restoring Sections 10 and Conclusion to normal prose rendering; parsed the corrected workflow YAML. Reviewed Section 8 release prose and heading links across all 12 locales; removed the unrelated automata link from the English heading. Compared Section 7 coverage prose, CMake flags, lcov exclusions, and Codecov report path across all 12 translations; parsed the coverage YAML blocks and found no discrepancy in this scope. Rechecked Section 6 sanitizer attribution, Russian CTest failure-log wording, English heading link, CMake flags, and Ubuntu CTest environment across all 12 translations. Compared the Section 4 matrix-strategy prose and job definitions across all 12 translations; aligned the diagram OS labels with windows-latest/macos-latest and removed an unrelated Arabic API link. Compared Section 3 CMake project setup, install-directory explanation, CPack settings, and prose across all 12 translations; replaced ineffective CPACK_PROJECT_* variables with documented CPACK_PACKAGE_* variables. Compared Section 2 architecture prose and the sequence diagram across all 12 translations; corrected Mermaid rect color syntax and indicated coverage reports run only for pull requests or pushes to main.",
   "translations": {
     "ar": {
       "file": "post/github-actions-cpp/index.ar.md",
-      "hash": "d0a804a9c434885ae88182b45d2c3b2ed6b074bc5b6fe16f06b912a84163d2e8",
+      "hash": "434b427dec3ea04f6a6126fb576fcd0c8be5de734bf466ab3629592d56d3bc01",
       "status": "partial_scope_reviewed"
     },
     "de": {
       "file": "post/github-actions-cpp/index.de.md",
-      "hash": "7ab44634edd0656badb9f546bf925a967dd16bc3845e1cdfd849241e7289d63b",
+      "hash": "9b228bcbc5b6d1a7340f0345a240935938c3ffd4887319b8b99ba134fd9c1f7e",
       "status": "partial_scope_reviewed"
     },
     "en": {
       "file": "post/github-actions-cpp/index.en.md",
-      "hash": "d1890564e78c33c94fbb93716507d736c8241cf751579dc3de15735c19777353",
+      "hash": "1f66b1b446a40eb3c324d46cf5f8e41bcb7fe4560c2e0868f17b5d7100ce5518",
       "status": "partial_scope_reviewed"
     },
     "es": {
       "file": "post/github-actions-cpp/index.es.md",
-      "hash": "732d1530ca368c57a2fb042383dd4bf485bd1d11a8b66890d5d6af1264e9b91b",
+      "hash": "8675b7d8b1c3928c38b2423f50e63fa92812f4c2aa05df072421d47bd5bf0b04",
       "status": "partial_scope_reviewed"
     },
     "fr": {
       "file": "post/github-actions-cpp/index.fr.md",
-      "hash": "bf472b01246b0b8e8c3154ba1c534e90768cdee6c32588f8489aa55cc226a52a",
+      "hash": "f75b9139c31f00057bbf33fe80d36b80ec364aab66141de28303a5f792ea38d0",
       "status": "partial_scope_reviewed"
     },
     "hi": {
       "file": "post/github-actions-cpp/index.hi.md",
-      "hash": "44c207a7aa6449b7db607b6b11fdff8ac0b9d36e15dfce46e8fac269c80d26a6",
+      "hash": "3125eaf7e06226ad2c23404b1ca5b82e49b76e9ce8614f26ba53e9d474ffc537",
       "status": "partial_scope_reviewed"
     },
     "id": {
       "file": "post/github-actions-cpp/index.id.md",
-      "hash": "7cdcef7f8d5964f4e99a7ec4878a65b97be740d67ada1e86d078a288ec05014b",
+      "hash": "ca9e89605b90a65dacf5b2e99c3eed8de64060b5db3f28a0648e7e216f10a786",
       "status": "partial_scope_reviewed"
     },
     "ko": {
       "file": "post/github-actions-cpp/index.ko.md",
-      "hash": "632cf6fe3a3e00c065d6f3e57fa9913b71771b2d880b31afaf922d4949f09b51",
+      "hash": "26f16de32da96a7755e61824eebc221d19e41908650af9bc023a690f3fe61c0c",
       "status": "partial_scope_reviewed"
     },
     "pt": {
       "file": "post/github-actions-cpp/index.pt.md",
-      "hash": "db1444f7465b56ef9ff40a52f15d8eb70433ee66d5ba5ead7c2f7de01fc831a0",
+      "hash": "f1a5577140e86cbcc668f2818fca78ed5313c2d058855126082eb0d09f665041",
       "status": "partial_scope_reviewed"
     },
     "ru": {
       "file": "post/github-actions-cpp/index.ru.md",
-      "hash": "aa71f16689be141cc54aba79560d0cdf42d499415c4857317f5099a3a12050aa",
+      "hash": "e689e4556ac696703c9d44c653e6da80fc020655959ef2de13f1dc07a0caa21f",
       "status": "partial_scope_reviewed"
     },
     "zh-cn": {
       "file": "post/github-actions-cpp/index.zh-cn.md",
-      "hash": "9e2790e9b67ab0b38b812e63d1b462ac060af3d0da791dbfd69dca4bd48c2075",
+      "hash": "40150c47544dbbd595867e4746e30dd906ceb50580894a58b715057dbfcff0c3",
       "status": "partial_scope_reviewed"
     },
     "zh-tw": {
       "file": "post/github-actions-cpp/index.zh-tw.md",
-      "hash": "220b80601b1b2737c9844250db9edccef815b61d47f1606825bf84c2b208ea5c",
+      "hash": "0c7c153146457d51ad9e11edbd477a35560210c060c723c971dcbd7b3eb2198f",
       "status": "partial_scope_reviewed"
     }
   },
@@ -97,10 +97,12 @@
     "Changed fixed Windows Server 2022 and macOS 14 labels in the matrix diagram to generic Windows/macOS labels, matching the windows-latest and macos-latest matrix entries.",
     "Removed an unrelated Arabic link from the generic phrase Linux-specific API. The fail-fast: false explanation agrees with GitHub Actions documentation: it prevents failing matrix jobs from cancelling the other queued or running jobs.",
     "Corrected the CPack example in all editions to set CPACK_PACKAGE_NAME and CPACK_PACKAGE_VERSION; CPack documents these as the package name and full version inputs.",
-    "Clarified that GNUInstallDirs defines relative install subdirectories (such as bin/lib), while CMAKE_INSTALL_PREFIX separately supplies the default prefix."
+    "Clarified that GNUInstallDirs defines relative install subdirectories (such as bin/lib), while CMAKE_INSTALL_PREFIX separately supplies the default prefix.",
+    "Corrected the Mermaid background rectangle from quoted rgb arguments to documented rect rgb(200, 220, 240) syntax.",
+    "Marked the coverage-report step as PR/main-only in the diagram, matching the Section 9 coverage job condition; tag pushes still run build/test and release jobs without the coverage job."
   ],
   "remainingWork": [
-    "Full semantic and terminology comparison of the remaining article sections (Sections 1–2) in every locale.",
+    "Full semantic and terminology comparison of the remaining article section (Section 1) in every locale.",
     "Check all remaining external/internal links and their deployed destinations.",
     "Rendered-page, accessibility, and native-language review.",
     "Workflow examples were statically inspected but not executed; verify behavior on the intended GitHub runner/plan before adoption."

@@ -46,7 +46,7 @@ sequenceDiagram
     activate Action
     Action->>Action: "Lint & Static Analysis (Clang-Tidy)"
     
-    rect rgb("200, 220, 240")
+    rect rgb(200, 220, 240)
     note right of Action: "Cross-Platform Matrix Build"
     Action->>Action: "Build on Ubuntu (GCC/Clang)"
     Action->>Action: "Build on Windows (MSVC)"
@@ -54,7 +54,7 @@ sequenceDiagram
     end
     
     Action->>Action: "Run CTest (with ASAN/UBSAN)"
-    Action->>Action: "Generate Coverage Report"
+    Action->>Action: "Generate Coverage Report (PR/main only)"
     
     alt "If Tag pushed (e.g., v1.0.0)"
         Action->>Action: "Package Binaries with CPack"
