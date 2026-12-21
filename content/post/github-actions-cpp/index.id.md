@@ -128,8 +128,8 @@ install(TARGETS MyApplication CalculatorLib
 )
 
 # Pengaturan Pemaketan dengan CPack
-set(CPACK_PROJECT_NAME ${PROJECT_NAME})
-set(CPACK_PROJECT_VERSION ${PROJECT_VERSION})
+set(CPACK_PACKAGE_NAME ${PROJECT_NAME})
+set(CPACK_PACKAGE_VERSION ${PROJECT_VERSION})
 set(CPACK_GENERATOR "ZIP;TGZ")
 if(WIN32)
     set(CPACK_GENERATOR "ZIP")
@@ -140,7 +140,7 @@ include(CPack)
 **Poin Penting:**
 - `CMAKE_CXX_EXTENSIONS OFF`: Mencegah ketergantungan pada fitur non-standar seperti ekstensi GNU dan memastikan kemampuan lintas platform (cross-platform).
 - **Memperketat Peringatan (`-Werror` / `/WX`)**: Secara paksa menjaga kualitas kode agar tetap tinggi dengan memperlakukan peringatan kompiler sebagai kesalahan (error) di lingkungan CI.
-- **GNUInstallDirs**: Secara otomatis menyelesaikan jalur instalasi standar untuk setiap OS (misalnya, `/usr/local/bin` atau `C:\Program Files`).
+- **GNUInstallDirs**: Mendefinisikan subdirektori instalasi relatif standar seperti `bin` dan `lib`. Prefix instalasi diatur terpisah; nilai default CMake adalah `/usr/local` di Unix dan `C:/Program Files/${PROJECT_NAME}` di Windows.
 
 ## 4. Dasar-dasar [GitHub Actions](https://kenji.blog/id/p/cicd-pipeline-github-actions-best-practices/) dan Strategi Matriks
 

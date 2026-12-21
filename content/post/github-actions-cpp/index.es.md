@@ -128,8 +128,8 @@ install(TARGETS MyApplication CalculatorLib
 )
 
 # Configuración de empaquetado mediante CPack
-set(CPACK_PROJECT_NAME ${PROJECT_NAME})
-set(CPACK_PROJECT_VERSION ${PROJECT_VERSION})
+set(CPACK_PACKAGE_NAME ${PROJECT_NAME})
+set(CPACK_PACKAGE_VERSION ${PROJECT_VERSION})
 set(CPACK_GENERATOR "ZIP;TGZ")
 if(WIN32)
     set(CPACK_GENERATOR "ZIP")
@@ -140,7 +140,7 @@ include(CPack)
 **Puntos importantes:**
 - `CMAKE_CXX_EXTENSIONS OFF`: Previene la dependencia de características no estándar como las extensiones GNU y garantiza la portabilidad multiplataforma.
 - **Rigor en las advertencias (`-Werror` / `/WX`)**: Al tratar las advertencias del compilador como errores en el entorno de CI, se mantiene obligatoriamente alta la calidad del código.
-- **GNUInstallDirs**: Resuelve automáticamente las rutas de instalación estándar para cada sistema operativo (como `/usr/local/bin` o `C:\Program Files`).
+- **GNUInstallDirs**: Define subdirectorios de instalación relativos estándar, como `bin` y `lib`. El prefijo de instalación se configura por separado; CMake usa `/usr/local` en Unix y `C:/Program Files/${PROJECT_NAME}` en Windows de forma predeterminada.
 
 ## 4. Fundamentos de [GitHub Actions](https://kenji.blog/es/p/cicd-pipeline-github-actions-best-practices/) y estrategia matricial
 

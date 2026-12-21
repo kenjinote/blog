@@ -128,8 +128,8 @@ install(TARGETS MyApplication CalculatorLib
 )
 
 # CPack을 통한 패키징 설정
-set(CPACK_PROJECT_NAME ${PROJECT_NAME})
-set(CPACK_PROJECT_VERSION ${PROJECT_VERSION})
+set(CPACK_PACKAGE_NAME ${PROJECT_NAME})
+set(CPACK_PACKAGE_VERSION ${PROJECT_VERSION})
 set(CPACK_GENERATOR "ZIP;TGZ")
 if(WIN32)
     set(CPACK_GENERATOR "ZIP")
@@ -140,7 +140,7 @@ include(CPack)
 **중요한 포인트:**
 - `CMAKE_CXX_EXTENSIONS OFF`: GNU 확장 등 비표준 기능에 대한 의존성을 방지하고 크로스 플랫폼성을 보장합니다.
 - **경고 엄격화 (`-Werror` / `/WX`)**: CI 환경에서 컴파일러 경고를 에러로 취급하여 코드 품질을 강제로 높게 유지합니다.
-- **GNUInstallDirs**: OS별 표준 설치 경로(`/usr/local/bin`이나 `C:\Program Files` 등)를 자동으로 해결합니다.
+- **GNUInstallDirs**: `bin`, `lib` 같은 표준 상대 설치 하위 디렉터리를 정의합니다. 설치 prefix는 별도 설정이며, CMake의 기본값은 Unix에서 `/usr/local`, Windows에서 `C:/Program Files/${PROJECT_NAME}`입니다.
 
 ## 4. [GitHub Actions](https://kenji.blog/ko/p/cicd-pipeline-github-actions-best-practices/)의 기초와 매트릭스 전략
 

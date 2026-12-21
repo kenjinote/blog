@@ -128,8 +128,8 @@ install(TARGETS MyApplication CalculatorLib
 )
 
 # Packaging settings with CPack
-set(CPACK_PROJECT_NAME ${PROJECT_NAME})
-set(CPACK_PROJECT_VERSION ${PROJECT_VERSION})
+set(CPACK_PACKAGE_NAME ${PROJECT_NAME})
+set(CPACK_PACKAGE_VERSION ${PROJECT_VERSION})
 set(CPACK_GENERATOR "ZIP;TGZ")
 if(WIN32)
     set(CPACK_GENERATOR "ZIP")
@@ -140,7 +140,7 @@ include(CPack)
 **Key Points:**
 - `CMAKE_CXX_EXTENSIONS OFF`: Prevents dependence on non-standard features like GNU extensions, ensuring cross-platform compatibility.
 - **Stricter warnings (`-Werror` / `/WX`)**: Treating compiler warnings as errors in the CI environment forces a high level of code quality.
-- **GNUInstallDirs**: Automatically resolves standard installation paths for each OS (such as `/usr/local/bin` and `C:\Program Files`).
+- **GNUInstallDirs**: Defines standard relative install subdirectories such as `bin` and `lib`. The install prefix is separate; CMake defaults to `/usr/local` on Unix and `C:/Program Files/${PROJECT_NAME}` on Windows.
 
 ## 4. [GitHub Actions](https://kenji.blog/en/p/cicd-pipeline-github-actions-best-practices/) Basics and Matrix Strategy
 

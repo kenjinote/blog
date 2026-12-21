@@ -128,8 +128,8 @@ install(TARGETS MyApplication CalculatorLib
 )
 
 # CPack द्वारा पैकेजिंग सेटिंग
-set(CPACK_PROJECT_NAME ${PROJECT_NAME})
-set(CPACK_PROJECT_VERSION ${PROJECT_VERSION})
+set(CPACK_PACKAGE_NAME ${PROJECT_NAME})
+set(CPACK_PACKAGE_VERSION ${PROJECT_VERSION})
 set(CPACK_GENERATOR "ZIP;TGZ")
 if(WIN32)
     set(CPACK_GENERATOR "ZIP")
@@ -140,7 +140,7 @@ include(CPack)
 **महत्वपूर्ण बिंदु:**
 - `CMAKE_CXX_EXTENSIONS OFF`: GNU एक्सटेंशन जैसी गैर-मानक विशेषताओं पर निर्भरता को रोकता है, जिससे क्रॉस-प्लेटफॉर्म संगतता (cross-platform compatibility) सुनिश्चित होती है।
 - **चेतावनी को सख्त करना (`-Werror` / `/WX`)**: CI वातावरण में कंपाइलर चेतावनियों को त्रुटियों के रूप में मानकर, उच्च कोड गुणवत्ता को सख्ती से बनाए रखा जाता है।
-- **GNUInstallDirs**: OS के अनुसार मानक इंस्टॉलेशन पथ (जैसे `/usr/local/bin` या `C:\Program Files`) को स्वचालित रूप से हल करता है।
+- **GNUInstallDirs**: `bin` और `lib` जैसे मानक सापेक्ष इंस्टॉलेशन उपनिर्देशिका तय करता है। इंस्टॉलेशन prefix अलग सेटिंग है; CMake का डिफ़ॉल्ट Unix पर `/usr/local` और Windows पर `C:/Program Files/${PROJECT_NAME}` है।
 
 ## 4. [GitHub Actions](https://kenji.blog/hi/p/cicd-pipeline-github-actions-best-practices/) की मूल बातें और मैट्रिक्स रणनीति
 

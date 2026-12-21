@@ -128,8 +128,8 @@ install(TARGETS MyApplication CalculatorLib
 )
 
 # إعدادات التغليف باستخدام CPack
-set(CPACK_PROJECT_NAME ${PROJECT_NAME})
-set(CPACK_PROJECT_VERSION ${PROJECT_VERSION})
+set(CPACK_PACKAGE_NAME ${PROJECT_NAME})
+set(CPACK_PACKAGE_VERSION ${PROJECT_VERSION})
 set(CPACK_GENERATOR "ZIP;TGZ")
 if(WIN32)
     set(CPACK_GENERATOR "ZIP")
@@ -140,7 +140,7 @@ include(CPack)
 **النقاط المهمة:**
 - `CMAKE_CXX_EXTENSIONS OFF`: يمنع الاعتماد على ميزات غير قياسية مثل امتدادات GNU، مما يضمن التوافق عبر المنصات.
 - **صرامة التحذيرات (`-Werror` / `/WX`)**: من خلال التعامل مع تحذيرات المترجم كأخطاء في بيئة CI، فإننا نفرض جودة كود عالية بشكل صارم.
-- **GNUInstallDirs**: يحل مسارات التثبيت القياسية لكل نظام تشغيل (مثل `/usr/local/bin` أو `C:\Program Files`) تلقائيًا.
+- **GNUInstallDirs**: يعرّف أدلة تثبيت فرعية قياسية نسبية مثل `bin` و`lib`. بادئة التثبيت إعداد منفصل؛ والقيمة الافتراضية في CMake هي `/usr/local` على Unix و`C:/Program Files/${PROJECT_NAME}` على Windows.
 
 ## 4. أساسيات [GitHub Actions](https://kenji.blog/ar/p/cicd-pipeline-github-actions-best-practices/) واستراتيجية المصفوفة
 

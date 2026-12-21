@@ -128,8 +128,8 @@ install(TARGETS MyApplication CalculatorLib
 )
 
 # 透過 CPack 的打包設定
-set(CPACK_PROJECT_NAME ${PROJECT_NAME})
-set(CPACK_PROJECT_VERSION ${PROJECT_VERSION})
+set(CPACK_PACKAGE_NAME ${PROJECT_NAME})
+set(CPACK_PACKAGE_VERSION ${PROJECT_VERSION})
 set(CPACK_GENERATOR "ZIP;TGZ")
 if(WIN32)
     set(CPACK_GENERATOR "ZIP")
@@ -140,7 +140,7 @@ include(CPack)
 **重點：**
 - `CMAKE_CXX_EXTENSIONS OFF`: 防止依賴 GNU 擴充等非標準功能，確保跨平台相容性。
 - **嚴格化警告 (`-Werror` / `/WX`)**: 在 CI 環境中將編譯器警告視為錯誤，強制保持較高的程式碼品質。
-- **GNUInstallDirs**: 自動解析各 OS 專屬的標準安裝路徑（如 `/usr/local/bin` 或 `C:\Program Files`）。
+- **GNUInstallDirs**：定義 `bin`、`lib` 等標準相對安裝子目錄。安裝前綴是另一項設定；CMake 在 Unix 的預設值為 `/usr/local`，在 Windows 為 `C:/Program Files/${PROJECT_NAME}`。
 
 ## 4. [GitHub Actions](https://kenji.blog/zh-tw/p/cicd-pipeline-github-actions-best-practices/) 基礎與矩陣策略
 
