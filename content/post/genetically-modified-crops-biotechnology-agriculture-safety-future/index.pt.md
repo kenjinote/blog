@@ -11,23 +11,22 @@ draft: false
 eyecatch: "eyecatch.jpg"
 image: eyecatch.jpg
 ---
-## Introdução: O horizonte da biotecnologia agrícola
+## Introdução: A biotecnologia vegetal em contexto
 
-A civilização humana depende da evolução genética das plantas. Há 10.000 anos, os primeiros agricultores iniciaram a seleção artificial de gramíneas silvestres, suprimindo a dispersão espontânea de sementes, aumentando o tamanho das partes comestíveis e eliminando compostos amargos tóxicos.
+As culturas agrícolas mudaram ao longo de milênios por seleção, cruzamentos e práticas agrícolas. A domesticação alterou características das plantas e a frequência de variantes genéticas, mas não foi uma reescrita deliberada do genoma no sentido atual; seus resultados também variaram entre culturas e ambientes.
 
-Na década de 1970, a tecnologia do DNA recombinante (rDNA) permitiu a transferência de genes específicos além das barreiras biológicas de espécies. No século XXI, as ferramentas de edição de genoma com nucleases sítio-dirigidas (CRISPR-Cas9, edição de bases e prime editing) inauguraram a capacidade de reescrever o código genético nativo com precisão cirúrgica de nucleotídeo único.
+As técnicas de DNA recombinante e, mais tarde, a edição genômica ofereceram maneiras diferentes de estudar e desenvolver características. O resultado de uma edição depende do alvo, da ferramenta, do reparo celular e da seleção das plantas. Um método direcionado não significa que toda alteração seja perfeitamente precisa ou livre de efeitos não intencionais.
 
-Contudo, a biotecnologia agrícola tem sido alvo de intensas controvérsias sociais. O receio popular em relação a "Frankenfoods", debates sobre a concentração de patentes de sementes e preocupações sobre o fluxo gênico criaram um abismo entre o consenso científico e a percepção de risco pelo público.
+Essas tecnologias levantam questões sobre mecanismos biológicos, segurança de cada produto, efeitos ambientais, economia e regulação. As opiniões públicas não são explicadas apenas pelo conhecimento. Este artigo examina evidências, contexto e limites sem generalizar benefícios ou riscos para todos os produtos.
 
 ```mermaid
 flowchart TD
-    BIO["Panorama da Biotecnologia Vegetal"]
-    BIO --> M1["Biologia Molecular & Bioquímica: Agrobacterium, EPSPS, Cry, CRISPR"]
-    BIO --> M2["Biossegurança & Meio Ambiente: Equivalência substancial, Fluxo gênico"]
-    BIO --> M3["Sociedade & Direito: Produto vs Processo, Propriedade Intelectual"]
-    BIO --> M4["Segurança Alimentar 2050: 9,7 bilhões de habitantes, Arroz C4"]
-    
-    M1 & M2 & M3 & M4 --> TOTAL["Agricultura Sustentável Baseada na Ciência"]
+    BIO["Visão geral"]
+    BIO --> M1["Mecanismos moleculares"]
+    BIO --> M2["Segurança do produto e ambiente"]
+    BIO --> M3["Economia e regulação"]
+    BIO --> M4["Agricultura e clima"]
+    M1 & M2 & M3 & M4 --> S["Evidências, contexto e limites"]
 ```
 
 ---
@@ -169,11 +168,19 @@ Fontes: [projeções da ONU](https://www.un.org/en/desa/world-population-reach-8
 
 ---
 
-## Capítulo 10: Biologia sintética e domesticação de novo
-- **Domesticação de novo**: Edição CRISPR simultânea de 6 a 10 genes em parentes silvestres (*Solanum pimpinellifolium*), criando plantas produtivas e ultrarresistentes em uma única geração.
-- **Agricultura molecular**: Síntese de vacinas, anticorpos terapêuticos e proteínas animais a partir de biofábricas vegetais.
+## Capítulo 10: Edição do genoma e agricultura molecular
 
+### 10.1 Domesticação de novo de plantas silvestres
+Pesquisadores usaram CRISPR para editar vários loci ligados à domesticação em tomates silvestres, buscando acrescentar características de cultivo e conservar algumas características úteis das plantas silvestres. Dois estudos de 2018 relataram mudanças em aspectos como tamanho e número dos frutos e arquitetura da planta. Em alguns acessos testados, a descendência editada também manteve resistência a doenças ou tolerância ao sal. São provas de conceito, não evidência de que uma variedade comercial equivalente aos tomates modernos tenha sido concluída em uma geração. Produtividade, qualidade e estabilidade ainda exigem melhoramento e avaliações de campo.
+
+### 10.2 Agricultura molecular: produção de proteínas em plantas
+A agricultura molecular usa plantas ou células vegetais para produzir proteínas farmacêuticas ou alimentícias. É uma plataforma possível, mas não é automaticamente mais rápida ou barata que os métodos existentes. Purificação, consistência de fabricação, avaliação de segurança e eficácia, aprovação regulatória e ampliação da escala continuam sendo desafios.
+
+O Canadá autorizou em 2022 a Covifenz, vacina contra COVID-19 feita com partículas semelhantes a vírus produzidas em plantas; a autorização foi cancelada a pedido do patrocinador em março de 2023. Demonstrar que a produção em plantas é possível e manter um produto disponível são questões distintas. Anticorpos e proteínas alimentícias produzidos em plantas também precisam de avaliação específica para cada produto.
+
+Fontes: [domesticação de novo do tomate silvestre (Zsögön et al., 2018)](https://www.nature.com/articles/nbt.4272), [edição de tomates silvestres (Li et al., 2018)](https://www.nature.com/articles/nbt.4273) e [Health Canada: situação da autorização da Covifenz](https://covid-vaccine.canada.ca/covifenz/product-details).
 ---
 
 ## Conclusão: Razão científica e sustentabilidade planetária
-A biotecnologia agrícola é o aprimoramento refinado da domesticação histórica de plantas. Perante o desafio climático do século XXI, ela constitui o instrumento mais seguro e decisivo para erradicar a fome e regenerar os ecossistemas globais.
+
+A biotecnologia vegetal oferece métodos para estudar e desenvolver características que podem ser difíceis de obter por outras abordagens de melhoramento. As características e os benefícios resultantes, porém, dependem da cultura, do traço, do ambiente e das condições de cultivo. Por isso, a segurança e os efeitos ambientais devem ser avaliados para cada produto e uso previsto, com acompanhamento após a introdução. Os desafios de segurança alimentar, clima e sustentabilidade exigem combinar melhoramento vegetal, práticas agrícolas, acesso equitativo e proteção dos ecossistemas.

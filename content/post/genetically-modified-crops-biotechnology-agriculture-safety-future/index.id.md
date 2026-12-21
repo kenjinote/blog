@@ -11,23 +11,22 @@ draft: false
 eyecatch: "eyecatch.jpg"
 image: eyecatch.jpg
 ---
-## Pendahuluan: Cakrawala Bioteknologi Pertanian
+## Pendahuluan: Bioteknologi tanaman dalam konteks
 
-Peradaban manusia dibangun di atas modifikasi genetik tanaman. Sejak revolusi pertanian neolitikum 10.000 tahun lalu, manusia telah melakukan seleksi buatan terhadap rumput liar: menghilangkan sifat perontokan biji spontan, memperbesar biomassa yang dapat dimakan, dan menekan kadar racun alami. Jagung modern berevolusi dari teosinte liar yang hanya memiliki 5–12 biji keras melalui seleksi berkelanjutan pada gen pengatur morfologi (*tb1*, *tga1*).
+Tanaman budidaya telah berubah selama ribuan tahun melalui seleksi, persilangan, dan praktik pertanian. Domestikasi mengubah sifat tanaman dan frekuensi varian genetik, tetapi bukan penulisan ulang genom secara sengaja dalam pengertian modern; hasilnya juga berbeda menurut tanaman dan lingkungan.
 
-Pada akhir abad ke-20, teknologi DNA rekombinan (rDNA) mendobrak batasan reproduksi antarspesies untuk mentransfer gen fungsional. Memasuki abad ke-21, kemunculan teknologi nuclease terarah—seperti CRISPR-Cas9, penyuntingan basa, dan prime editing—memberikan kemampuan presisi tingkat nukleotida tunggal untuk menulis ulang kode genetik tanaman secara langsung.
+Teknik DNA rekombinan dan kemudian penyuntingan genom memberi cara yang berbeda untuk meneliti dan mengembangkan sifat. Hasil penyuntingan bergantung pada target, alat, perbaikan sel, dan seleksi tanaman. Metode yang terarah tidak berarti setiap perubahan sepenuhnya presisi atau bebas dari efek yang tidak disengaja.
 
-Namun, bioteknologi pertanian kerap menghadapi kontroversi publik. Isu "Frankenfood", monopoli paten benih korporasi multinasional, kekhawatiran aliran gen, dan evolusi gulma resisten telah menciptakan jurang pemisah antara konsensus ilmiah dan persepsi risiko masyarakat.
+Teknologi ini menimbulkan pertanyaan tentang mekanisme biologis, keamanan tiap produk, dampak lingkungan, ekonomi, dan regulasi. Pandangan publik tidak dapat dijelaskan oleh pengetahuan saja. Artikel ini membahas bukti, konteks, dan keterbatasan tanpa menggeneralisasi manfaat atau risiko untuk semua produk.
 
 ```mermaid
 flowchart TD
-    BIO["Bioteknologi Tanaman Pertanian"]
-    BIO --> M1["Biologi Molekuler & Biokimia: Agrobacterium, EPSPS, Cry, CRISPR"]
-    BIO --> M2["Evaluasi Keamanan & Ekologi: Kesetaraan Substansial, Aliran Gen"]
-    BIO --> M3["Hukum, Masyarakat & Ekonomi: Regulasi Produk vs Proses, Hak Paten"]
-    BIO --> M4["Ketahanan Pangan 2050: 9,7 Miliar Jiwa, Padi C4, Adaptasi Iklim"]
-    
-    M1 & M2 & M3 & M4 --> TOTAL["Pertanian Berkelanjutan Berbasis Sains"]
+    BIO["Ikhtisar"]
+    BIO --> M1["Mekanisme molekuler"]
+    BIO --> M2["Keamanan produk dan lingkungan"]
+    BIO --> M3["Ekonomi dan regulasi"]
+    BIO --> M4["Pertanian dan iklim"]
+    M1 & M2 & M3 & M4 --> S["Bukti, konteks, dan batasan"]
 ```
 
 ---
@@ -169,11 +168,19 @@ Sumber: [proyeksi populasi PBB](https://www.un.org/en/desa/world-population-reac
 
 ---
 
-## Bab 10: Biologi Sintetik dan Domestikasi De Novo
-- **Domestikasi De Novo**: Penyuntingan CRISPR secara simultan pada 6–10 gen spesies liar (*Solanum pimpinellifolium*) menghasilkan tanaman komersial tangguh hanya dalam satu generasi.
-- **Molecular Farming**: Pemanfaatan tanaman sebagai bioreaktor untuk memproduksi vaksin, antibodi, dan protein susu bebas ternak.
+## Bab 10: Penyuntingan Genom dan Molecular Farming
 
+### 10.1 Domestikasi de novo tanaman liar
+Peneliti menggunakan CRISPR untuk menyunting beberapa lokus terkait domestikasi pada tomat liar, dengan tujuan menambahkan sifat budidaya sambil mempertahankan sebagian ciri liar yang berguna. Dua studi pada 2018 melaporkan perubahan pada sifat seperti ukuran dan jumlah buah serta arsitektur tanaman. Pada aksesi yang diuji, sebagian keturunan hasil penyuntingan juga mempertahankan ketahanan terhadap penyakit atau toleransi garam. Ini merupakan bukti konsep, bukan bukti bahwa varietas komersial yang setara dengan tomat modern selesai dibuat dalam satu generasi. Hasil, mutu, dan kestabilan masih perlu diuji melalui pemuliaan dan uji lapangan lanjutan.
+
+### 10.2 Molecular farming: produksi protein dalam tanaman
+Molecular farming menggunakan tanaman atau sel tanaman untuk menghasilkan protein farmasi atau pangan. Ini salah satu platform produksi yang mungkin, tetapi tidak otomatis lebih cepat atau lebih murah daripada metode yang ada. Pemurnian, konsistensi manufaktur, penilaian keamanan dan efektivitas, persetujuan regulasi, serta peningkatan skala tetap menjadi tantangan.
+
+Kanada mengizinkan Covifenz, vaksin COVID-19 yang dibuat dengan partikel mirip virus dari tanaman, pada 2022; izin tersebut dibatalkan atas permintaan sponsor pada Maret 2023. Kemampuan memproduksi sesuatu di tanaman dan ketersediaan produk secara berkelanjutan adalah dua hal berbeda. Antibodi dan protein pangan yang diproduksi di tanaman juga memerlukan penilaian khusus untuk setiap produk.
+
+Sumber: [domestikasi de novo tomat liar (Zsögön et al., 2018)](https://www.nature.com/articles/nbt.4272), [penyuntingan tomat liar (Li et al., 2018)](https://www.nature.com/articles/nbt.4273), dan [Health Canada: status izin Covifenz](https://covid-vaccine.canada.ca/covifenz/product-details).
 ---
 
 ## Kesimpulan: Akal Sehat Ilmiah dan Keberlanjutan Bumi
-Bioteknologi tanaman merupakan kelanjutan yang disempurnakan secara molekuler dari pemuliaan tanaman tradisional. Dalam menghadapi krisis iklim abad ke-21, ia adalah instrumen paling ampuh untuk menjamin ketahanan pangan global sekaligus melestarikan ekosistem bumi.
+
+Bioteknologi tanaman menyediakan metode untuk meneliti dan mengembangkan sifat yang mungkin sulit dicapai melalui pendekatan pemuliaan lain. Namun, karakteristik dan manfaat yang dihasilkan bergantung pada tanaman, sifat, lingkungan, dan kondisi budidaya. Karena itu, keamanan dan dampak lingkungan perlu dinilai untuk setiap produk dan tujuan penggunaannya, lalu dipantau setelah diperkenalkan. Tantangan ketahanan pangan, iklim, dan keberlanjutan memerlukan gabungan pemuliaan tanaman, praktik pertanian, akses yang adil, dan perlindungan ekosistem.

@@ -11,23 +11,22 @@ draft: false
 eyecatch: "eyecatch.jpg"
 image: eyecatch.jpg
 ---
-## Einleitung: Die Evolution der Pflanzenbiotechnologie
+## Einleitung: Pflanzenbiotechnologie im Überblick
 
-Die Geschichte der menschlichen Zivilisation ist untrennbar mit der gezielten genetischen Veränderung von Kulturpflanzen verbunden. Vor rund 10.000 Jahren begann der Mensch im Zuge der neolithischen Revolution mit der Selektion wilder Gräser, verhinderte das spontane Ausfallen der Samen (Verlust der Samenausbreitung), vergrößerte die essbaren Speicherorgane und reduzierte natürliche Bitterstoffe.
+Pflanzen wurden über Jahrtausende durch Auswahl, Kreuzung und landwirtschaftliche Praxis verändert. Die Domestikation veränderte Merkmale und die Häufigkeit genetischer Varianten; sie war jedoch keine gezielte Umschreibung des Genoms im heutigen Sinn, und ihre Ergebnisse unterschieden sich je nach Kultur und Umwelt.
 
-Mit dem Aufkommen der rekombinanten DNA-Technologie (rDNA) in den 1970er Jahren gelang es erstmals, funktionelle Gene gezielt über Artgrenzen hinweg zu übertragen. Im 21. Jahrhundert eröffnet die Entdeckung ortsspezifischer Nukleasen – allen voran CRISPR-Cas9, Basen- und Prime-Editierung – die Möglichkeit, das pflanzliche Genom mit Einzelnukleotid-Präzision direkt umzuschreiben.
+Rekombinante DNA-Techniken und später die Genomeditierung eröffneten unterschiedliche Wege, Merkmale zu untersuchen und zu entwickeln. Das Ergebnis einer Editierung hängt vom Ziel, Werkzeug, der zellulären Reparatur und der Auswahl der Pflanzen ab. Ein gezieltes Verfahren bedeutet nicht, dass jede Veränderung vollkommen präzise oder frei von unbeabsichtigten Effekten ist.
 
-Gleichzeitig stand die Agrarbiotechnologie stets im Zentrum intensiver gesellschaftlicher Kontroversen. Ängste vor „Frankenfoods“, Kritik an Saatgutmonopolen multinationaler Konzerne sowie Debatten über Genfluss und die Entstehung resistenter Unkräuter haben eine tiefe Kluft zwischen wissenschaftlichem Konsens und öffentlicher Risikowahrnehmung geschaffen.
+Diese Technologien werfen Fragen zu biologischen Mechanismen, produktspezifischer Sicherheit, Umweltwirkungen, Wirtschaft und Regulierung auf. Wissen allein erklärt öffentliche Einstellungen nicht. Dieser Beitrag behandelt Evidenz, Kontext und Grenzen, ohne Nutzen oder Risiken für alle Produkte zu verallgemeinern.
 
 ```mermaid
 flowchart TD
-    BIO["Überblick Pflanzenbiotechnologie"]
-    BIO --> M1["Molekularbiologie & Biochemie: Agrobacterium, EPSPS, Cry-Toxine, CRISPR"]
-    BIO --> M2["Sicherheitsbewertung & Ökologie: Substantielle Äquivalenz, Genfluss"]
-    BIO --> M3["Recht & Gesellschaft: Produkt- vs. Prozessregulierung, Saatgutmonopole"]
-    BIO --> M4["Globale Ernährungssicherheit 2050: 9,7 Mrd. Menschen, C4-Photosynthese"]
-    
-    M1 & M2 & M3 & M4 --> TOTAL["Nachhaltige Agrarbiotechnologie der Zukunft"]
+    BIO["Überblick"]
+    BIO --> M1["Molekulare Mechanismen"]
+    BIO --> M2["Produktsicherheit und Umwelt"]
+    BIO --> M3["Wirtschaft und Regeln"]
+    BIO --> M4["Landwirtschaft und Klima"]
+    M1 & M2 & M3 & M4 --> S["Evidenz, Kontext und Grenzen"]
 ```
 
 ---
@@ -170,11 +169,20 @@ Quellen: [UN-Bevölkerungsprognose](https://www.un.org/en/desa/world-population-
 
 ---
 
-## Kapitel 10: Zukunftsperspektiven: Synthetische Biologie und De-Novo-Domestikation
-- **De-Novo-Domestikation**: Gleichzeitige CRISPR-Editierung von 6–10 Domestikationsgenen verwandelt widerstandsfähige Wildpflanzen (*Solanum pimpinellifolium*) in nur einer Generation in ertragreiche Kulturpflanzen.
-- **Molekulare Landwirtschaft (Molecular Farming)**: Pflanzen als Bioreaktoren zur kostengünstigen Herstellung von Impfstoffen, Antikörpern und tierfreien Milchproteinen.
+## Kapitel 10: Forschung zu Genomeditierung und Molecular Farming
+
+### 10.1 De-novo-Domestikation von Wildpflanzen
+Forschende haben mit CRISPR mehrere domestikationsbezogene Genorte in Wildtomaten bearbeitet, um Kulturmerkmale hinzuzufügen und nützliche Wildmerkmale teilweise zu erhalten. Zwei Studien von 2018 berichteten veränderte Frucht- und Pflanzenmerkmale; in getesteten Linien blieben auch Krankheitsresistenz oder Salztoleranz erhalten. Das sind Machbarkeitsnachweise an editierten Generationen, keine in einer Generation fertiggestellten Handelssorten, die modernen Tomaten entsprechen. Ertrag, Qualität und Stabilität müssen weiter in Züchtung und Feldversuchen geprüft werden.
+
+### 10.2 Molecular Farming: Proteine aus Pflanzen
+Molecular Farming nutzt Pflanzen oder Pflanzenzellen zur Herstellung von Arznei- und Lebensmittelproteinen. Das ist eine mögliche Plattform, aber nicht automatisch schneller oder billiger. Reinigung, gleichbleibende Herstellung, Sicherheits- und Wirksamkeitsprüfung, Zulassung und Skalierung bleiben Herausforderungen.
+
+Kanada ließ 2022 den mit pflanzenbasierten virusähnlichen Partikeln hergestellten COVID-19-Impfstoff Covifenz zu; auf Antrag des Herstellers wurde die Zulassung im März 2023 aufgehoben. Eine Herstellung in Pflanzen bedeutet nicht automatisch dauerhafte Versorgung oder Nutzung. Auch pflanzenproduzierte Antikörper und alternative Lebensmittelproteine müssen produktspezifisch bewertet werden.
+
+Quellen: [De-novo-Domestikation von Tomaten (2018)](https://www.nature.com/articles/nbt.4272), [Genomeditierung von Wildtomaten (2018)](https://www.nature.com/articles/nbt.4273) und [Health Canada: Covifenz-Status](https://covid-vaccine.canada.ca/covifenz/product-details).
 
 ---
 
 ## Fazit: Synthese aus wissenschaftlicher Vernunft und ökologischer Resilienz
-Die Pflanzenbiotechnologie ist kein unnatürlicher Eingriff, sondern die logische, molekular präzisierte Fortsetzung der Jahrtausende alten Domestikation. Angesichts von Klimawandel und Bevölkerungswachstum ist sie ein unverzichtbares Werkzeug für globale Nachhaltigkeit und Ernährungssicherheit.
+
+Die Pflanzenbiotechnologie bietet Verfahren, um Merkmale zu untersuchen und zu entwickeln, die mit anderen Züchtungsmethoden schwerer erreichbar sein können. Welche Eigenschaften und Vorteile entstehen, hängt jedoch von Kulturart, Merkmal, Umwelt und Anbaubedingungen ab. Sicherheit und Umweltwirkungen sollten daher für jedes Produkt und seine vorgesehene Verwendung bewertet und nach der Einführung weiter beobachtet werden. Herausforderungen bei Ernährung, Klima und Nachhaltigkeit erfordern eine Kombination aus Pflanzenzüchtung, landwirtschaftlicher Praxis, fairem Zugang und dem Schutz von Ökosystemen.

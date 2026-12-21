@@ -11,23 +11,22 @@ draft: false
 eyecatch: "eyecatch.jpg"
 image: eyecatch.jpg
 ---
-## Introduction : L'horizon scientifique des biotechnologies végétales
+## Introduction : Les biotechnologies végétales en contexte
 
-L'histoire de la civilisation humaine est intimement liée à la modification délibérée du génome des plantes. Depuis la révolution néolithique il y a 10 000 ans, l'homme a sélectionné des graminées sauvages pour éliminer l'égrenage spontané des graines, accroître la biomasse comestible et supprimer les toxines naturelles.
+Les cultures ont évolué au fil des millénaires sous l’effet de la sélection, des croisements et des pratiques agricoles. La domestication a modifié des caractères et la fréquence de variantes génétiques, mais elle ne consistait pas à réécrire délibérément le génome au sens moderne ; ses résultats variaient aussi selon les cultures et les milieux.
 
-L'avènement de l'ADN recombinant (ADNr) dans les années 1970 a permis de franchir les barrières d'espèces pour insérer des gènes précis. Au XXIe siècle, l'essor des nucléases programmables – mené par CRISPR-Cas9, l'édition de bases et le prime editing – offre la capacité inédite de réécrire le code génétique endogène à l'échelle du nucléotide unique.
+Les techniques d’ADN recombinant puis l’édition du génome ont offert des moyens différents d’étudier et de développer des caractères. Le résultat d’une édition dépend de la cible, de l’outil, de la réparation cellulaire et de la sélection des plantes. Une méthode ciblée ne garantit pas que chaque changement soit parfaitement précis ou exempt d’effets imprévus.
 
-Pourtant, les biotechnologies agricoles demeurent au cœur de vifs débats sociétaux. Les angoisses liées aux « Frankenfoods », la contestation des monopoles semenciers et les craintes de dissémination génique ont créé un fossé profond entre consensus scientifique et perception publique du risque.
+Ces technologies soulèvent des questions sur les mécanismes biologiques, la sécurité propre à chaque produit, les effets environnementaux, l’économie et la réglementation. Les opinions du public ne s’expliquent pas par les connaissances seules. Cet article examine les données, leur contexte et leurs limites, sans généraliser les bénéfices ou les risques à tous les produits.
 
 ```mermaid
 flowchart TD
-    BIO["Biotechnologie agricole végétale"]
-    BIO --> M1["Biologie moléculaire & Biochimie: Agrobacterium, EPSPS, Cry, CRISPR"]
-    BIO --> M2["Évaluation de sécurité & Environnement: Équivalence, Flux génique"]
-    BIO --> M3["Société, Droit & Économie: Régulation produit vs processus"]
-    BIO --> M4["Sécurité alimentaire 2050: 9,7 milliards d'humains, Riz C4"]
-    
-    M1 & M2 & M3 & M4 --> TOTAL["Un modèle agricole rationnel et durable"]
+    BIO["Vue d’ensemble"]
+    BIO --> M1["Mécanismes moléculaires"]
+    BIO --> M2["Sécurité des produits et environnement"]
+    BIO --> M3["Économie et réglementation"]
+    BIO --> M4["Agriculture et climat"]
+    M1 & M2 & M3 & M4 --> S["Données, contexte et limites"]
 ```
 
 ---
@@ -170,11 +169,19 @@ Sources : [projections de l’ONU](https://www.un.org/en/desa/world-population-r
 
 ---
 
-## Chapitre 10 : Biologie synthétique et domestication de novo
-- **Domestication de novo** : Édition CRISPR simultanée de 6 à 10 gènes chez des espèces sauvages (*Solanum pimpinellifolium*) pour obtenir en une seule génération des cultures hautement productives et ultra-résistantes.
-- **Agriculture moléculaire** : Production végétale d'anticorps thérapeutiques, de vaccins et de protéines laitières sans élevage.
+## Chapitre 10 : Édition du génome et agriculture moléculaire
 
+### 10.1 Domestication de novo de plantes sauvages
+Des chercheurs ont utilisé CRISPR pour modifier plusieurs loci liés à la domestication chez des tomates sauvages, afin d’ajouter des caractères cultivés tout en conservant certaines caractéristiques utiles. Deux études de 2018 ont rapporté des changements touchant notamment la taille et le nombre des fruits ainsi que l’architecture de la plante. Dans les accessions testées, certains descendants édités conservaient aussi une résistance aux maladies ou une tolérance au sel. Il s’agit de preuves de concept, pas de variétés commerciales équivalentes aux tomates modernes obtenues en une génération. Le rendement, la qualité et la stabilité nécessitent davantage de sélection et d’essais au champ.
+
+### 10.2 Agriculture moléculaire : produire des protéines dans les plantes
+L’agriculture moléculaire utilise des plantes ou leurs cellules pour produire des protéines pharmaceutiques ou alimentaires. C’est une plateforme possible, mais elle n’est pas automatiquement plus rapide ou moins coûteuse que les méthodes existantes. La purification, la constance de fabrication, l’évaluation de la sécurité et de l’efficacité, l’autorisation réglementaire et le passage à grande échelle restent des défis.
+
+Le Canada a autorisé en 2022 Covifenz, un vaccin contre la COVID-19 fabriqué à partir de particules pseudo-virales produites dans des plantes ; l’autorisation a été annulée à la demande du promoteur en mars 2023. La faisabilité de la production végétale et la disponibilité durable d’un produit sont deux questions distinctes. Les anticorps et les protéines alimentaires produits dans des plantes nécessitent eux aussi une évaluation propre à chaque produit.
+
+Sources : [domestication de novo de la tomate sauvage (Zsögön et al., 2018)](https://www.nature.com/articles/nbt.4272), [édition de tomates sauvages (Li et al., 2018)](https://www.nature.com/articles/nbt.4273) et [Santé Canada : statut de Covifenz](https://covid-vaccine.canada.ca/covifenz/product-details).
 ---
 
 ## Conclusion : Réconcilier raison scientifique et résilience planétaire
-Les biotechnologies végétales représentent le prolongement direct et raffiné de l'amélioration génétique séculaire. Face au dérèglement climatique, elles constituent notre outil le plus précieux pour concilier sécurité alimentaire et préservation des écosystèmes.
+
+Les biotechnologies végétales offrent des méthodes pour étudier et développer des caractères qui peuvent être difficiles à obtenir par d’autres approches de sélection. Les caractéristiques et les bénéfices obtenus dépendent toutefois de la culture, du caractère, de l’environnement et des conditions de production. La sécurité et les effets environnementaux doivent donc être évalués pour chaque produit et son usage prévu, puis suivis après son introduction. Les enjeux alimentaires, climatiques et de durabilité appellent une combinaison de sélection végétale, de pratiques agricoles, d’accès équitable et de protection des écosystèmes.
