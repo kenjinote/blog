@@ -152,8 +152,8 @@ graph TD
     A["워크플로우 트리거"] --> B["매트릭스 작업 평가"]
     B --> C["Ubuntu (GCC)"]
     B --> D["Ubuntu (Clang)"]
-    B --> E["Windows Server 2022 (MSVC)"]
-    B --> F["macOS 14 (Apple Clang)"]
+    B --> E["Windows (MSVC)"]
+    B --> F["macOS (Apple Clang)"]
 ```
 
 아래에 매트릭스 빌드의 기본이 되는 YAML의 작업 정의를 보여줍니다.

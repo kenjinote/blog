@@ -152,8 +152,8 @@ graph TD
     A["Запуск Workflow"] --> B["Оценка матричных заданий"]
     B --> C["Ubuntu (GCC)"]
     B --> D["Ubuntu (Clang)"]
-    B --> E["Windows Server 2022 (MSVC)"]
-    B --> F["macOS 14 (Apple Clang)"]
+    B --> E["Windows (MSVC)"]
+    B --> F["macOS (Apple Clang)"]
 ```
 
 Ниже приведено базовое определение задания YAML для матричной сборки:

@@ -152,8 +152,8 @@ graph TD
     A["觸發工作流程"] --> B["矩陣作業評估"]
     B --> C["Ubuntu (GCC)"]
     B --> D["Ubuntu (Clang)"]
-    B --> E["Windows Server 2022 (MSVC)"]
-    B --> F["macOS 14 (Apple Clang)"]
+    B --> E["Windows (MSVC)"]
+    B --> F["macOS (Apple Clang)"]
 ```
 
 以下展示作為矩陣建置基礎的 YAML 作業定義。

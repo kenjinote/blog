@@ -152,8 +152,8 @@ graph TD
     A["触发工作流"] --> B["评估矩阵作业"]
     B --> C["Ubuntu (GCC)"]
     B --> D["Ubuntu (Clang)"]
-    B --> E["Windows Server 2022 (MSVC)"]
-    B --> F["macOS 14 (Apple Clang)"]
+    B --> E["Windows (MSVC)"]
+    B --> F["macOS (Apple Clang)"]
 ```
 
 下面展示了作为矩阵构建基础的YAML作业（Job）定义：

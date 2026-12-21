@@ -152,8 +152,8 @@ graph TD
     A["वर्कफ़्लो ट्रिगर करें"] --> B["मैट्रिक्स जॉब मूल्यांकन"]
     B --> C["Ubuntu (GCC)"]
     B --> D["Ubuntu (Clang)"]
-    B --> E["Windows Server 2022 (MSVC)"]
-    B --> F["macOS 14 (Apple Clang)"]
+    B --> E["Windows (MSVC)"]
+    B --> F["macOS (Apple Clang)"]
 ```
 
 नीचे YAML जॉब परिभाषा दी गई है जो मैट्रिक्स बिल्ड के लिए आधार के रूप में कार्य करती है।

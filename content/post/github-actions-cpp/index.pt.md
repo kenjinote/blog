@@ -152,8 +152,8 @@ graph TD
     A["Acionar Workflow"] --> B["Avaliação de Job em Matriz"]
     B --> C["Ubuntu (GCC)"]
     B --> D["Ubuntu (Clang)"]
-    B --> E["Windows Server 2022 (MSVC)"]
-    B --> F["macOS 14 (Apple Clang)"]
+    B --> E["Windows (MSVC)"]
+    B --> F["macOS (Apple Clang)"]
 ```
 
 Abaixo mostramos a definição de job em YAML, que é a base para o build em matriz.
