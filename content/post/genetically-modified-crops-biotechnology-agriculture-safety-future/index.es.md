@@ -187,6 +187,12 @@ Un estudio de laboratorio de 1999 observó efectos en larvas de monarca que comi
 
 Los cultivos Bt pueden reducir insecticidas de amplio espectro en algunos sistemas. Los efectos sobre organismos no objetivo y biodiversidad dependen del cultivo, la plaga, la región, el hábitat y las alternativas; no demuestran una mejora uniforme en todas las explotaciones.
 
+### 6.3 Flujo génico y cruzamiento
+
+Que haya flujo génico por polen o semillas y que sea relevante depende de la biología del cultivo, la existencia de parientes silvestres compatibles, la ecología local y las prácticas de cultivo y transporte. Si no existen parientes silvestres compatibles, no hay flujo hacia ellos; siguen siendo posibilidades distintas el cruce con variedades no GM del mismo cultivo y la mezcla de semillas. La soja requiere contexto regional porque su pariente silvestre *Glycine soja* crece en partes de Asia oriental, incluido Japón.
+
+La colza (*Brassica napus*) puede cruzarse con otras colzas cultivadas y algunos parientes silvestres; semillas derramadas pueden originar plantas espontáneas. La frecuencia del flujo y el impacto ecológico de una tolerancia a herbicidas establecida son cuestiones distintas. El aislamiento y la coexistencia varían por cultivo, región, uso y normas nacionales; no hay una distancia legal única para todas las plantaciones. ([Evaluación de colza de USDA-APHIS](https://www.aphis.usda.gov/sites/default/files/17_32101p_dea.pdf#page=74))
+
 ### 7.1 Estados Unidos: competencias de las agencias
 El marco coordinado federal de 1986 distribuye la supervisión según el uso previsto y las leyes aplicables. USDA-APHIS regula ciertos organismos modificados que pueden implicar riesgos para la salud vegetal. FDA tiene la responsabilidad principal sobre la inocuidad de alimentos y piensos; su consulta sobre nuevas variedades es voluntaria y no existe una aprobación previa general de FDA para toda variedad nueva. EPA regula los protectores incorporados a las plantas (PIP), como algunas proteínas Bt, conforme a las leyes sobre plaguicidas. Por ello, describir todo el sistema estadounidense simplemente como «basado en el producto» resulta impreciso.
 

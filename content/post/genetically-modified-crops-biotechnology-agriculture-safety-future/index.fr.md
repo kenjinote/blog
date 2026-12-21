@@ -187,6 +187,12 @@ Une étude de laboratoire de 1999 a signalé des effets sur des chenilles de mon
 
 Les cultures Bt peuvent réduire les insecticides à large spectre dans certains systèmes. Les effets sur les organismes non ciblés et la biodiversité dépendent de la culture, du ravageur, de la région, de l’habitat et des solutions de remplacement ; ils ne prouvent pas une amélioration uniforme dans toutes les exploitations.
 
+### 6.3 Flux de gènes et croisements
+
+L’existence et l’importance d’un flux de gènes par le pollen ou les graines dépendent de la biologie de la culture, de parents sauvages compatibles, de l’écologie locale et des pratiques de culture et de transport. Sans parent sauvage compatible, il n’y a pas de flux vers ces espèces ; le pollen vers des variétés non GM de la même culture et le mélange de graines restent des possibilités distinctes. Le soja exige un contexte régional, car son parent sauvage *Glycine soja* existe notamment au Japon.
+
+Le colza (*Brassica napus*) peut se croiser avec d’autres colzas cultivés et certains parents sauvages ; des graines perdues pendant le transport peuvent donner des repousses férales. La fréquence du flux et les effets écologiques d’une tolérance aux herbicides établie sont deux questions distinctes. Distances d’isolement et mesures de coexistence varient selon culture, région, usage et droit national ; aucune distance légale unique ne vaut partout. ([Évaluation du colza par l’USDA-APHIS](https://www.aphis.usda.gov/sites/default/files/17_32101p_dea.pdf#page=74))
+
 ### 7.1 États-Unis : compétences des agences
 Le cadre fédéral coordonné de 1986 répartit la surveillance selon l’usage prévu et les lois applicables. USDA-APHIS traite certains organismes modifiés susceptibles de présenter un risque pour la santé des plantes. La FDA assume la responsabilité principale de la sécurité des aliments et des aliments pour animaux ; sa consultation sur les nouvelles variétés est volontaire et il n’existe pas d’autorisation préalable générale de la FDA pour toute nouvelle variété. L’EPA réglemente les protecteurs incorporés aux plantes (PIP), comme certaines protéines Bt, selon les lois sur les pesticides. Résumer l’ensemble du système américain comme « fondé sur le produit » est donc inexact.
 

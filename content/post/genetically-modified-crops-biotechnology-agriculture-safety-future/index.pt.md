@@ -187,6 +187,12 @@ Um estudo de laboratório de 1999 relatou efeitos em larvas de monarca que comer
 
 Culturas Bt podem reduzir inseticidas de amplo espectro em alguns sistemas. Os efeitos sobre organismos não alvo e biodiversidade dependem da cultura, praga, região, habitat e alternativas de controle; não demonstram aumento uniforme da biodiversidade em todas as propriedades.
 
+### 6.3 Fluxo gênico e cruzamento
+
+A ocorrência e a relevância do fluxo gênico por pólen ou sementes dependem da biologia da cultura, de parentes silvestres compatíveis, da ecologia local e das práticas de cultivo e transporte. Onde não há parentes silvestres compatíveis, não ocorre fluxo para essas espécies; cruzamento com variedades não GM da mesma cultura e mistura de sementes são possibilidades distintas. A soja exige contexto regional porque sua parente silvestre *Glycine soja* ocorre em partes do leste asiático, inclusive no Japão.
+
+A canola (*Brassica napus*) pode cruzar com outras canolas cultivadas e alguns parentes silvestres; sementes derramadas no transporte podem originar plantas ferais. A frequência do fluxo e os efeitos ecológicos de uma tolerância a herbicidas estabelecida são questões separadas. Distâncias de isolamento e medidas de coexistência variam com cultura, região, uso e regras nacionais; não há uma distância legal única para todos os plantios. ([Avaliação de canola da USDA-APHIS](https://www.aphis.usda.gov/sites/default/files/17_32101p_dea.pdf#page=74))
+
 ### 7.1 Estados Unidos: competências das agências
 A estrutura federal coordenada de 1986 distribui a supervisão conforme o uso e as leis aplicáveis. O USDA-APHIS trata de certos organismos modificados que podem representar riscos à saúde vegetal. A FDA tem responsabilidade principal pela segurança de alimentos e rações; sua consulta sobre novas variedades é voluntária, e não há aprovação prévia geral da FDA para toda nova variedade. A EPA regula protetores incorporados às plantas (PIP), como certas proteínas Bt, sob leis de pesticidas. Portanto, descrever todo o sistema dos EUA simplesmente como “baseado no produto” é impreciso.
 

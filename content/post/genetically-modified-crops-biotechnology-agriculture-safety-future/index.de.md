@@ -188,6 +188,12 @@ Eine Laborstudie von 1999 berichtete Wirkungen auf Monarchfalterlarven, die mit 
 
 Bt-Kulturen können in manchen Anbausystemen den Einsatz breit wirkender Insektizide senken. Die Folgen für Nichtzielorganismen und Biodiversität hängen jedoch von Kultur, Zielschädling, Region, Lebensraum und Alternativen ab; ein allgemeiner Zuwachs der Biodiversität auf allen Betrieben ist damit nicht belegt.
 
+### 6.3 Genfluss und Auskreuzung
+
+Ob Genfluss über Pollen oder Saatgut stattfindet und ob er relevant ist, hängt von der Biologie der Kultur, kreuzbaren Wildverwandten, lokaler Ökologie sowie Anbau und Transport ab. Fehlen kreuzbare Wildverwandte, gibt es keinen Genfluss zu solchen Arten; Pollenfluss zu nicht-GM-Sorten derselben Kultur und Saatgutbeimischung bleiben getrennte Möglichkeiten. Bei Soja ist der regionale Kontext wichtig, da die wilde Verwandte *Glycine soja* auch in Japan vorkommt.
+
+Raps (*Brassica napus*) kann sich mit anderem Kulturraps und einigen Wildverwandten kreuzen; verschüttete Samen können verwilderte Pflanzen begründen. Häufigkeit des Genflusses und ökologische Folgen einer etablierten Herbizidtoleranz sind getrennt zu bewerten. Abstände und Koexistenzmaßnahmen richten sich nach Kultur, Region, Nutzung und Landesrecht; ein allgemeiner gesetzlicher Mindestabstand gilt nicht überall. ([USDA-APHIS-Rapsbewertung](https://www.aphis.usda.gov/sites/default/files/17_32101p_dea.pdf#page=74))
+
 ### 7.1 USA: Zuständigkeiten der Behörden
 Der 1986 geschaffene Coordinated Framework verteilt die Aufsicht nach Verwendungszweck und gesetzlicher Zuständigkeit. USDA-APHIS erfasst bestimmte veränderte Organismen mit möglichen Risiken für die Pflanzengesundheit. Die FDA ist hauptsächlich für die Sicherheit von Lebens- und Futtermitteln zuständig; ihre Beratung zu neuen Pflanzensorten ist freiwillig, und es gibt keine allgemeine FDA-Vorabzulassung für jede neue Sorte. Die EPA reguliert pflanzeneigene Schutzstoffe (PIPs), etwa bestimmte Bt-Proteine, nach dem Pestizidrecht. Das US-System pauschal als rein „produktbasiert“ zu bezeichnen, greift daher zu kurz.
 

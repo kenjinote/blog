@@ -187,6 +187,12 @@ Studi laboratorium tahun 1999 melaporkan dampak pada larva monarch yang memakan 
 
 Tanaman Bt dapat mengurangi insektisida spektrum luas pada sebagian sistem produksi. Dampak pada organisme non-target dan keanekaragaman hayati bergantung pada tanaman, hama sasaran, wilayah, habitat, dan cara pengendalian alternatif; tidak ada bukti peningkatan yang seragam di semua lahan.
 
+### 6.3 Aliran gen dan persilangan
+
+Terjadinya aliran gen melalui serbuk sari atau benih, serta arti dampaknya, bergantung pada biologi tanaman, kerabat liar yang kompatibel, ekologi setempat, dan praktik budidaya maupun transportasi. Jika tidak ada kerabat liar yang kompatibel, aliran gen ke kerabat tersebut tidak terjadi; penyerbukan silang dengan varietas non-GM dari tanaman yang sama dan pencampuran benih merupakan kemungkinan terpisah. Kedelai perlu konteks wilayah karena kerabat liarnya, *Glycine soja*, terdapat di Asia Timur termasuk Jepang.
+
+Kanola (*Brassica napus*) dapat bersilang dengan kanola budidaya lain dan beberapa kerabat liar; benih yang tumpah saat diangkut dapat tumbuh menjadi tanaman feral. Frekuensi aliran gen dan dampak ekologis jika sifat toleransi herbisida menetap adalah dua hal berbeda. Jarak isolasi dan langkah koeksistensi bervariasi menurut tanaman, wilayah, tujuan, dan aturan nasional; tidak ada satu jarak wajib secara hukum untuk semua penanaman. ([Penilaian kanola USDA-APHIS](https://www.aphis.usda.gov/sites/default/files/17_32101p_dea.pdf#page=74))
+
 ### 7.1 Amerika Serikat: kewenangan tiap lembaga
 Kerangka Koordinasi federal tahun 1986 membagi pengawasan menurut tujuan penggunaan dan undang-undang yang berlaku. USDA-APHIS menangani organisme hasil rekayasa tertentu yang dapat berisiko bagi kesehatan tanaman. FDA terutama bertanggung jawab atas keamanan pangan dan pakan; konsultasi varietas tanaman baru bersifat sukarela dan tidak ada persetujuan awal FDA yang berlaku umum untuk semua varietas baru. EPA mengatur pelindung yang diproduksi tanaman (PIP), seperti protein Bt tertentu, berdasarkan hukum pestisida. Karena itu, menyebut seluruh sistem AS sekadar “berbasis produk” kurang tepat.
 
