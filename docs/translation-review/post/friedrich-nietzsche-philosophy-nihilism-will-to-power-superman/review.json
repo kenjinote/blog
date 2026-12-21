@@ -717,7 +717,8 @@
         "renderedChecks": "The isolated Hugo slice build generated Japanese and all 12 translated article pages. In each HTML file, the introduction Mermaid diagram is present with six nodes and five undirected links, and all three introduction reference targets are present.",
         "warnings": "The isolated-content build warned about missing search/archive/home JSON templates and missing Portuguese UI strings. No full-site, browser-visual, or deployed-page check was performed."
       },
-      "scopeIncomplete": true
+      "scopeIncomplete": false,
+      "updatedAt": "2026-12-21"
     },
     "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ar.md": {
       "source": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ja.md",
@@ -859,7 +860,8 @@
         "renderedChecks": "The isolated Hugo slice build generated Japanese and all 12 translated article pages. In each HTML file, the introduction Mermaid diagram is present with six nodes and five undirected links, and all three introduction reference targets are present.",
         "warnings": "The isolated-content build warned about missing search/archive/home JSON templates and missing Portuguese UI strings. No full-site, browser-visual, or deployed-page check was performed."
       },
-      "scopeIncomplete": true
+      "scopeIncomplete": false,
+      "updatedAt": "2026-12-21"
     },
     "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.hi.md": {
       "source": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ja.md",
@@ -1001,7 +1003,8 @@
         "renderedChecks": "The isolated Hugo slice build generated Japanese and all 12 translated article pages. In each HTML file, the introduction Mermaid diagram is present with six nodes and five undirected links, and all three introduction reference targets are present.",
         "warnings": "The isolated-content build warned about missing search/archive/home JSON templates and missing Portuguese UI strings. No full-site, browser-visual, or deployed-page check was performed."
       },
-      "scopeIncomplete": true
+      "scopeIncomplete": false,
+      "updatedAt": "2026-12-21"
     },
     "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.id.md": {
       "source": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ja.md",
@@ -1143,7 +1146,8 @@
         "renderedChecks": "The isolated Hugo slice build generated Japanese and all 12 translated article pages. In each HTML file, the introduction Mermaid diagram is present with six nodes and five undirected links, and all three introduction reference targets are present.",
         "warnings": "The isolated-content build warned about missing search/archive/home JSON templates and missing Portuguese UI strings. No full-site, browser-visual, or deployed-page check was performed."
       },
-      "scopeIncomplete": true
+      "scopeIncomplete": false,
+      "updatedAt": "2026-12-21"
     },
     "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ko.md": {
       "source": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ja.md",
@@ -1285,7 +1289,8 @@
         "renderedChecks": "The isolated Hugo slice build generated Japanese and all 12 translated article pages. In each HTML file, the introduction Mermaid diagram is present with six nodes and five undirected links, and all three introduction reference targets are present.",
         "warnings": "The isolated-content build warned about missing search/archive/home JSON templates and missing Portuguese UI strings. No full-site, browser-visual, or deployed-page check was performed."
       },
-      "scopeIncomplete": true
+      "scopeIncomplete": false,
+      "updatedAt": "2026-12-21"
     },
     "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.pt.md": {
       "source": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ja.md",
@@ -1427,7 +1432,8 @@
         "renderedChecks": "The isolated Hugo slice build generated Japanese and all 12 translated article pages. In each HTML file, the introduction Mermaid diagram is present with six nodes and five undirected links, and all three introduction reference targets are present.",
         "warnings": "The isolated-content build warned about missing search/archive/home JSON templates and missing Portuguese UI strings. No full-site, browser-visual, or deployed-page check was performed."
       },
-      "scopeIncomplete": true
+      "scopeIncomplete": false,
+      "updatedAt": "2026-12-21"
     },
     "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.zh-cn.md": {
       "source": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ja.md",
@@ -1569,7 +1575,8 @@
         "renderedChecks": "The isolated Hugo slice build generated Japanese and all 12 translated article pages. In each HTML file, the introduction Mermaid diagram is present with six nodes and five undirected links, and all three introduction reference targets are present.",
         "warnings": "The isolated-content build warned about missing search/archive/home JSON templates and missing Portuguese UI strings. No full-site, browser-visual, or deployed-page check was performed."
       },
-      "scopeIncomplete": true
+      "scopeIncomplete": false,
+      "updatedAt": "2026-12-21"
     },
     "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.zh-tw.md": {
       "source": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ja.md",
@@ -1711,7 +1718,7 @@
         "renderedChecks": "The isolated Hugo slice build generated Japanese and all 12 translated article pages. In each HTML file, the introduction Mermaid diagram is present with six nodes and five undirected links, and all three introduction reference targets are present.",
         "warnings": "The isolated-content build warned about missing search/archive/home JSON templates and missing Portuguese UI strings. No full-site, browser-visual, or deployed-page check was performed."
       },
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "updatedAt": "2026-12-21"
     }
   },

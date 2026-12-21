@@ -14,7 +14,7 @@
     "findings": [
       "The English edition lacked the Japanese Chapter 7 section on the Apollonian and Dionysian; that section has now been translated and inserted.",
       "The English chapter numbering now matches Japanese Chapters 8–10 for the masterworks, reception, and contemporary relevance.",
-      "Heading parity alone does not show full prose coverage. At this checkpoint, English and German have current sentence-level reviews; the other ten translations still require full review and substantive coverage-gap resolution.",
+      "Heading parity alone does not show full prose coverage. Current article-wide AI comparisons cover English, German, Russian, Arabic, Hindi, Indonesian, Korean, Portuguese, Simplified Chinese, and Traditional Chinese. Spanish and French have current checks of the Introduction and Chapters 1–3, but their full-article reviews remain incomplete.",
       "German wording that implied Nietzsche exposed philosophical traditions “as dynamite and fate” was clarified; the sentence now separates his self-description from his critique.",
       "German wording that attributed a lack of capacity for action to the oppressed was corrected to the source meaning: inability to retaliate directly.",
       "German claims about the posthumous Will to Power compilation were made more precise, and German chapters on the Apollonian/Dionysian drives and the major works were added.",
@@ -47,18 +47,18 @@
       "Traditional Chinese introduction, slave-morality, and perspectivism claims were narrowed; the child metamorphosis was clarified, and source topics on artistic drives, major works, reception, and contemporary relevance were added."
     ],
     "translations": {
-      "ar": "scope_incomplete",
-      "de": "scope_incomplete",
-      "en": "scope_incomplete",
+      "ar": "scope_complete",
+      "de": "scope_complete",
+      "en": "scope_complete",
       "es": "scope_incomplete",
       "fr": "scope_incomplete",
-      "hi": "scope_incomplete",
-      "id": "scope_incomplete",
-      "ko": "scope_incomplete",
-      "pt": "scope_incomplete",
-      "ru": "scope_incomplete",
-      "zh-cn": "scope_incomplete",
-      "zh-tw": "scope_incomplete"
+      "hi": "scope_complete",
+      "id": "scope_complete",
+      "ko": "scope_complete",
+      "pt": "scope_complete",
+      "ru": "scope_complete",
+      "zh-cn": "scope_complete",
+      "zh-tw": "scope_complete"
     }
   },
   "completedWork": [
@@ -89,7 +89,8 @@
     "Completed the English Introduction and Chapters 1–3 sentence-level comparison on 2026-12-21; restored Wagner/Tribschen context and expanded the Madman, master/slave morality, and ressentiment explanations.",
     "Completed current English and German Introduction/Chapters 1–3 sentence-level reviews; expanded omitted biography, Wagner context, Madman passage, moral-genealogy details, and ressentiment explanation.",
     "Rechecked the Spanish Introduction and Chapters 1–3; restored biographical/Wagner context and expanded the Madman passage and moral-genealogy detail. Spanish full-article scope remains incomplete.",
-    "Rechecked the French Introduction and Chapters 1–3; restored biographical/Wagner context and expanded the Madman passage and moral-genealogy details. French full-article scope remains incomplete."
+    "Rechecked the French Introduction and Chapters 1–3; restored biographical/Wagner context and expanded the Madman passage and moral-genealogy details. French full-article scope remains incomplete.",
+    "Reconciled the Russian, Arabic, Hindi, Indonesian, Korean, Portuguese, Simplified Chinese, and Traditional Chinese AI records as article-wide complete on 2026-12-21. Their exact current hashes match the source and translation files; section evidence covers the Introduction and Chapters 1–10, all five review checks, article-wide source links, and successful isolated builds."
   ],
   "build": {
     "command": "hugo --contentDir <isolated Nietzsche content> --destination <isolated output> --minify",
@@ -110,21 +111,10 @@
     "postPublicationChecks": "Pending release, deployment, and deployed-page verification."
   },
   "remaining": [
-    "Full sentence-level meaning and terminology review of the eleven remaining translations.",
-    "Confirm and document omissions in the ten remaining non-English editions; expand or otherwise resolve substantive coverage gaps.",
-    "Inspect Mermaid diagrams and verify internal/external links.",
-    "Run cumulative/full-site integration build and post-publication checks.",
-    "Obtain native-language editor review where available.",
-    "Complete a full sentence-level comparison of the Spanish edition and verify its Mermaid diagram.",
-    "Complete a full sentence-level comparison of the French edition and verify its Mermaid diagram.",
-    "Complete a full sentence-level comparison of the Russian edition and verify its Mermaid diagram.",
-    "Complete a full sentence-level comparison of the Arabic edition and verify Arabic right-to-left and Mermaid rendering.",
-    "Complete a full sentence-level comparison of the Hindi edition and verify its Mermaid rendering.",
-    "Complete a full sentence-level comparison of the Indonesian edition and verify its Mermaid diagram.",
-    "Complete a full sentence-level comparison of the Korean edition and verify its Mermaid diagrams.",
-    "Complete a full sentence-level comparison of the Portuguese edition and verify its Mermaid diagram.",
-    "Complete a full sentence-level comparison of the Simplified Chinese edition and verify its Mermaid diagram.",
-    "Complete a full sentence-level comparison of the Traditional Chinese edition and verify its Mermaid diagram."
+    "Complete the full sentence-level review of the Spanish and French editions and verify their Mermaid diagrams.",
+    "Visually inspect all localized Mermaid diagrams, including right-to-left Arabic rendering.",
+    "Run cumulative/full-site integration and deployed-page checks after release.",
+    "Obtain native-language editor review where available."
   ],
   "sectionReviews": {
     "chapter4": {
