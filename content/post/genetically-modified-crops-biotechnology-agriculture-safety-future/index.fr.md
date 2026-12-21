@@ -102,18 +102,20 @@ Le glufosinate est apparenté à la phosphinothricine (PPT) microbienne et inhib
 Les gènes introduits *pat* et *bar* codent la PAT. Avec l’acétyl-CoA, elle N-acétyle le PPT et le transforme en produit qui n’inhibe pas la GS. *pat* est associé à *Streptomyces viridochromogenes* et *bar* à *S. hygroscopicus*. ([Évaluation FAO](https://www.fao.org/fileadmin/user_upload/gmfp/docs/A1081-GM-AppR-SD1.pdf#page=10))
 
 ### 2.2 Résistance aux insectes : Toxines Cry de Bacillus thuringiensis
-1. **Solubilisation** : Les cristaux de protoxine (130 kDa) se dissolvent uniquement dans le tube digestif alcalin (pH 9,0–11,0) des insectes cibles.
-2. **Activation protéolytique** : Des protéases d'insectes clivent le protoxine en toxine active de 65 kDa.
-3. **Liaison aux récepteurs & Pores lytiques** : La toxine se lie aux récepteurs cadhérines des microvillosités, formant des pores oligomériques de 1–2 nm provoquant la lyse osmotique et la mort de la larve.
-4. **Évaluation de la sécurité** : L’effet des protéines Cry dépend de la protéine et de l’espèce cible. Chaque plante Bt est évaluée au cas par cas, notamment pour la toxicité et l’allergénicité de la protéine introduite, la composition, l’exposition et les effets environnementaux pertinents. La sélectivité pour certains ravageurs ne signifie pas un risque nul pour tous les organismes.
+
+Les cultures Bt expriment des protéines Cry insecticides dérivées de la bactérie du sol *Bacillus thuringiensis* et peuvent lutter contre des ravageurs cibles sensibles. Selon la culture, la pression des ravageurs et la gestion locale, elles peuvent réduire certaines applications d’insecticides chimiques. La lutte intégrée, la gestion de la résistance et l’évaluation des effets sur les organismes non ciblés restent nécessaires. ([EPA : cultures Bt et gestion de la résistance](https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated))
+
+Pour certaines protéines Cry, le précurseur cristallin ingéré est solubilisé ou transformé dans l’intestin moyen de l’insecte cible ; la protéine active interagit ensuite avec des composants de surface cellulaire. Dans une étude sur Cry1Ab, la liaison à un récepteur de type cadhérine a favorisé le clivage protéolytique et la formation d’un prépore oligomérique. La formation de pores est un modèle représentatif ; récepteurs et mécanismes varient selon les protéines Cry et les espèces cibles. Une atteinte de l’intestin peut influer sur l’alimentation et la survie, mais la réponse et sa chronologie ne se généralisent pas à tous les Cry et insectes. ([Étude primaire sur Cry1Ab](https://pubmed.ncbi.nlm.nih.gov/11904158/))
+
+La sécurité ne peut être établie par une seule affirmation, par exemple que toutes les protéines sont immédiatement détruites par l’acide gastrique ou que les organismes non ciblés n’ont aucun récepteur pertinent. Chaque culture et caractère sont évalués pour la toxicité et l’allergénicité de la protéine introduite, la composition alimentaire, l’expression, l’exposition alimentaire et environnementale ainsi que les effets pertinents sur les organismes non ciblés. ([Guide de l’EPA sur l’évaluation des risques pour les arthropodes non ciblés](https://www.epa.gov/sites/default/files/2015-09/documents/tier-based-testing.pdf))
 
 ```mermaid
 flowchart TD
- INGEST["Des larves sensibles de lépidoptères consomment du tissu Bt"] --> PROCESS["L’activation de Cry varie selon la toxine, l’insecte et l’intestin"]
- PROCESS --> BIND["Cry activée peut se lier aux récepteurs intestinaux d’insectes sensibles"]
+ INGEST["Des larves sensibles consomment du tissu Bt"] --> PROCESS["L’activation de Cry varie selon toxine, insecte et intestin"]
+ PROCESS --> BIND["Cry actif peut se lier aux récepteurs d’insectes sensibles"]
  BIND --> MODE["Voie représentative : oligomérisation et pores membranaires"]
- MODE --> EFFECT["Un trouble intestinal peut arrêter l’alimentation et tuer des larves sensibles"]
- MAMMAL["Exposition alimentaire des mammifères : évaluer au cas par cas protéine, composition et exposition"]
+ MODE --> EFFECT["Une atteinte intestinale peut influer sur alimentation et survie"]
+ MAMMAL["Exposition des mammifères : évaluer au cas par cas"]
 ```
 
 ### 2.3 Résistance virale et biofortification

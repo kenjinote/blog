@@ -102,18 +102,20 @@ O glufosinato relaciona-se à fosfinotricina (PPT) microbiana e inibe a glutamin
 Os genes introduzidos *pat* e *bar* codificam PAT. Com acetil-CoA, a PAT N-acetila o PPT e o transforma em produto que não inibe a GS. *pat* está associado a *Streptomyces viridochromogenes* e *bar* a *S. hygroscopicus*. ([Avaliação da FAO](https://www.fao.org/fileadmin/user_upload/gmfp/docs/A1081-GM-AppR-SD1.pdf#page=10))
 
 ### 2.2 Resistência a insetos: Proteínas Cry de Bacillus thuringiensis
-1. **Solubilização alcalina**: Cristais de protoxina dissolvem-se unicamente no intestino alcalino (pH 9,0–11,0) de lagartas-alvo.
-2. **Ativação proteolítica**: Proteases intestinais clivam a protoxina liberando a toxina ativa de 65 kDa.
-3. **Ligação a receptores e poros**: A toxina liga-se a receptores de caderina nas microvilosidades, formando poros oligoméricos de 1–2 nm que causam lise celular coloidosmótica e morte larval.
-4. **Avaliação de segurança**: O efeito das proteínas Cry depende da proteína e da espécie-alvo. Cada planta Bt é avaliada caso a caso, incluindo a toxicidade e alergenicidade da proteína introduzida, a composição, a exposição e os efeitos ambientais relevantes. A seletividade para certas pragas não significa risco nulo para todos os organismos.
+
+Culturas Bt expressam proteínas Cry inseticidas derivadas da bactéria do solo *Bacillus thuringiensis* e podem controlar pragas-alvo suscetíveis. Conforme a cultura, a pressão da praga e o manejo local, podem reduzir algumas aplicações de inseticidas químicos. O manejo integrado de pragas, o manejo da resistência e a avaliação de efeitos em organismos não alvo continuam necessários. ([EPA sobre culturas Bt e manejo da resistência](https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated))
+
+Para algumas proteínas Cry, o precursor cristalino ingerido é solubilizado ou processado no intestino médio do inseto-alvo; depois, a proteína ativa interage com componentes da superfície celular. Em um estudo de Cry1Ab, a ligação a um receptor semelhante à caderina favoreceu a clivagem proteolítica e a formação de um pré-poro oligomérico. A formação de poros é um modelo representativo; receptores e detalhes variam entre proteínas Cry e espécies-alvo. A disfunção intestinal pode afetar a alimentação e a sobrevivência, mas a resposta e o tempo não se generalizam para toda proteína Cry e inseto. ([Estudo primário sobre Cry1Ab](https://pubmed.ncbi.nlm.nih.gov/11904158/))
+
+A segurança não pode ser comprovada por uma única afirmação, como a de que toda proteína é destruída imediatamente pelo ácido gástrico ou de que organismos não alvo não possuem receptores relevantes. Cada cultura e característica são avaliadas quanto à toxicidade e alergenicidade da proteína introduzida, composição do alimento, expressão, exposição alimentar e ambiental e efeitos pertinentes em organismos não alvo. ([Orientação da EPA para avaliar riscos a artrópodes não alvo](https://www.epa.gov/sites/default/files/2015-09/documents/tier-based-testing.pdf))
 
 ```mermaid
 flowchart TD
- INGEST["Larvas sensíveis de lepidópteros ingerem tecido de plantas Bt"] --> PROCESS["A ativação de Cry varia conforme toxina, inseto e condições intestinais"]
- PROCESS --> BIND["Cry ativo pode ligar-se a receptores intestinais de insetos sensíveis"]
- BIND --> MODE["Via representativa: oligomerização e poros na membrana"]
- MODE --> EFFECT["A disfunção intestinal pode interromper a alimentação e matar larvas sensíveis"]
- MAMMAL["Exposição alimentar de mamíferos: avaliar proteína, composição e exposição caso a caso"]
+ INGEST["Larvas suscetíveis ingerem tecido de plantas Bt"] --> PROCESS["A ativação de Cry varia conforme toxina, inseto e intestino"]
+ PROCESS --> BIND["Cry ativo pode ligar-se a receptores de insetos suscetíveis"]
+ BIND --> MODE["Via representativa: oligomerização e poros de membrana"]
+ MODE --> EFFECT["Disfunção intestinal pode afetar alimentação e sobrevivência"]
+ MAMMAL["Exposição de mamíferos: avaliar caso a caso"]
 ```
 
 ### 2.3 Resistência viral e biofortificação

@@ -102,18 +102,20 @@ Glufosinat berkaitan dengan fosfinotrisin (PPT) mikroba dan menghambat glutamin 
 Gen *pat* dan *bar* yang dimasukkan mengode PAT. Dengan asetil-KoA, PAT mengasetilasi PPT menjadi produk yang tidak menghambat GS. *pat* berasal dari *Streptomyces viridochromogenes* dan *bar* dari *S. hygroscopicus*. ([Penilaian FAO](https://www.fao.org/fileadmin/user_upload/gmfp/docs/A1081-GM-AppR-SD1.pdf#page=10))
 
 ### 2.2 Ketahanan Hama: Protein Cry dari Bacillus thuringiensis
-1. **Pelarutan Basa**: Kristal protoksin (130 kDa) hanya larut dalam usus tengah larva lepidoptera yang bersifat basa kuat (pH 9,0–11,0).
-2. **Aktivasi Proteolitik**: Protease serangga memotong protoksin menjadi toksin aktif 65 kDa.
-3. **Pengikatan Reseptor & Pembentukan Pori**: Toksin berikatan dengan reseptor cadherin pada mikrovili, membentuk pori 1–2 nm yang menyebabkan lisis sel osmotik dan kematian ulat.
-4. **Penilaian keamanan**: Dampak protein Cry bergantung pada jenis protein dan spesies sasaran. Setiap tanaman Bt dinilai secara kasus per kasus, termasuk toksisitas dan alergenisitas protein yang dimasukkan, komposisi pangan, paparan, serta dampak lingkungan yang relevan. Selektivitas terhadap hama tertentu tidak berarti risikonya nol bagi semua organisme.
+
+Tanaman Bt menghasilkan protein Cry insektisida yang berasal dari bakteri tanah *Bacillus thuringiensis* dan dapat mengendalikan hama sasaran yang rentan. Bergantung pada tanaman, tekanan hama, dan pengelolaan setempat, tanaman ini dapat mengurangi sebagian penggunaan insektisida kimia. Pengelolaan hama terpadu, pengelolaan resistensi, dan penilaian dampak pada organisme non-target tetap diperlukan. ([EPA tentang tanaman Bt dan pengelolaan resistensi](https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated))
+
+Pada beberapa protein Cry, prekursor kristalin yang tertelan dilarutkan atau diproses di usus tengah serangga sasaran; protein aktif kemudian berinteraksi dengan komponen permukaan sel. Dalam satu studi Cry1Ab, ikatan pada reseptor mirip kadherin membantu pemotongan proteolitik dan pembentukan pra-pori oligomer. Pembentukan pori adalah salah satu model representatif; reseptor dan rinciannya berbeda menurut protein Cry dan spesies sasaran. Gangguan fungsi usus dapat memengaruhi makan dan kelangsungan hidup, tetapi respons serta waktunya tidak berlaku umum bagi semua protein Cry dan serangga. ([Studi primer Cry1Ab](https://pubmed.ncbi.nlm.nih.gov/11904158/))
+
+Keamanan tidak dapat dibuktikan hanya dengan klaim bahwa semua protein langsung dihancurkan asam lambung atau bahwa organisme non-target sama sekali tidak memiliki reseptor terkait. Setiap tanaman dan sifat dinilai berdasarkan toksisitas dan potensi alergen protein yang dimasukkan, komposisi pangan, ekspresi, paparan pangan dan lingkungan, serta dampak relevan pada organisme non-target. ([Panduan EPA untuk penilaian risiko artropoda non-target](https://www.epa.gov/sites/default/files/2015-09/documents/tier-based-testing.pdf))
 
 ```mermaid
 flowchart TD
- INGEST["Larva Lepidoptera yang rentan memakan jaringan tanaman Bt"] --> PROCESS["Aktivasi Cry bergantung pada toksin, serangga, dan kondisi usus"]
- PROCESS --> BIND["Cry aktif dapat mengikat reseptor usus serangga yang rentan"]
+ INGEST["Larva rentan memakan jaringan tanaman Bt"] --> PROCESS["Aktivasi Cry bergantung pada toksin, serangga, dan kondisi usus"]
+ PROCESS --> BIND["Cry aktif dapat mengikat reseptor serangga rentan"]
  BIND --> MODE["Jalur representatif: oligomerisasi dan pori membran"]
- MODE --> EFFECT["Gangguan usus dapat menghentikan makan dan membunuh larva rentan"]
- MAMMAL["Paparan pangan mamalia: nilai protein, komposisi, dan paparan per kasus"]
+ MODE --> EFFECT["Gangguan usus dapat memengaruhi makan dan kelangsungan hidup"]
+ MAMMAL["Paparan mamalia: penilaian per kasus"]
 ```
 
 ### 2.3 Ketahanan Virus dan Biofortifikasi

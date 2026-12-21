@@ -102,18 +102,20 @@ CP4["导入的CP4-EPSPS"] -- "对草甘膦较不敏感" --> BYPASS["作物耐受
 导入的*pat*和*bar*基因编码PAT。PAT利用乙酰辅酶A对PPT进行N-乙酰化，将其转化为不抑制GS的产物。*pat*与*Streptomyces viridochromogenes*有关，*bar*与*S. hygroscopicus*有关。([FAO评估](https://www.fao.org/fileadmin/user_upload/gmfp/docs/A1081-GM-AppR-SD1.pdf#page=10))
 
 ### 2.2 抗虫性状：苏云金芽孢杆菌（Bt）Cry晶体蛋白
-1. **碱性肠道溶解**：无活性的晶体原毒素（约130 kDa）仅在鳞翅目昆虫特有的强碱性中肠（pH 9.0–11.0）中溶解。
-2. **蛋白酶切激活**：昆虫肠道蛋白酶将其特异性剪切为约65 kDa的活性核心毒素。
-3. **特异结合与穿孔**：核心毒素特异结合中肠微绒毛膜上的钙粘蛋白受体，寡聚化形成直径1–2 nm的阳离子孔道，破坏细胞渗透压，导致中肠穿孔、败血症与昆虫死亡。
-4. **安全性评估**：Cry蛋白的作用取决于蛋白类型和目标物种。每种Bt作物都应单独评估，包括导入蛋白的毒性与致敏性、食品成分、暴露情况及相关环境影响。对某些害虫具有选择性，并不意味着对所有生物都绝对无风险。
+
+Bt作物表达源自土壤细菌苏云金芽孢杆菌（*Bacillus thuringiensis*）的杀虫Cry蛋白，可控制敏感的目标害虫。效果取决于作物、害虫压力和当地管理方式，可能减少部分化学杀虫剂的使用；综合害虫管理、抗性管理和非靶标生物影响评估仍不可少。([EPA关于Bt作物与抗性管理](https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated))
+
+对某些Cry蛋白，昆虫摄入的晶体前体会在目标昆虫中肠溶解或加工，活化蛋白随后与细胞表面成分相互作用。一项Cry1Ab研究发现，与类钙黏蛋白受体结合可促进蛋白水解切割和寡聚体前孔形成。成孔只是代表性作用模型之一；不同Cry蛋白和目标物种的受体及具体机制会有差异。中肠功能受损可能影响取食和存活，但不能把反应及发生时间推广到所有Cry蛋白和昆虫。([Cry1Ab原始研究](https://pubmed.ncbi.nlm.nih.gov/11904158/))
+
+不能仅凭“所有蛋白都会被胃酸立即分解”或“非靶标生物完全没有相关受体”等单一说法证明安全。应针对每种作物和性状评估导入蛋白的毒性与致敏性、食品组成、表达量、膳食与环境暴露，以及相关的非靶标影响。([EPA非靶标节肢动物风险评估指南](https://www.epa.gov/sites/default/files/2015-09/documents/tier-based-testing.pdf))
 
 ```mermaid
 flowchart TD
- INGEST["敏感鳞翅目幼虫取食Bt作物组织"] --> PROCESS["Cry活化因毒素、昆虫和肠道条件而异"]
- PROCESS --> BIND["活化Cry可能与敏感昆虫肠道受体结合"]
+ INGEST["敏感幼虫取食Bt作物组织"] --> PROCESS["Cry活化因毒素、昆虫和肠道条件而异"]
+ PROCESS --> BIND["活化Cry可能与敏感昆虫受体结合"]
  BIND --> MODE["代表性途径：寡聚化并形成膜孔"]
- MODE --> EFFECT["肠道功能受损可能导致停止取食并使敏感幼虫死亡"]
- MAMMAL["哺乳动物膳食暴露：按个案评估蛋白质、组成和暴露"]
+ MODE --> EFFECT["肠道受损可能影响取食和存活"]
+ MAMMAL["哺乳动物暴露：按个案评估"]
 ```
 
 ### 2.3 抗病毒病与生物强化

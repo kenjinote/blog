@@ -102,19 +102,20 @@ Glufosinat ist mit dem mikrobiellen Phosphinothricin (PPT) verwandt und hemmt di
 Die eingeführten Gene *pat* und *bar* codieren PAT. Das Enzym nutzt Acetyl-CoA, um PPT zu N-acetylieren und in ein GS nicht hemmendes Produkt umzuwandeln. *pat* stammt von *Streptomyces viridochromogenes*, *bar* von *S. hygroscopicus*. ([FAO-Bewertung](https://www.fao.org/fileadmin/user_upload/gmfp/docs/A1081-GM-AppR-SD1.pdf#page=10))
 
 ### 2.2 Insektenresistenz: Bt-Cry-Proteine
-Kristalline Endotoxine von *Bacillus thuringiensis* (Cry-Proteine) besitzen eine strikte Wirtsspezifität:
-1. **Auflösung im alkalischen Darm**: Das inaktive Protoxin löst sich nur im stark alkalischen Mitteldarm (pH 9,0–11,0) von Schadinsekten.
-2. **Proteolytische Spaltung**: Insektendarm-Proteasen spalten das Protoxin in das aktive 65-kDa-Toxin.
-3. **Rezeptorbindung & Porenbildung**: Das Toxin bindet an Cadherin-Rezeptoren auf den Mikrovilli-Membranen, bildet oligomere Poren (1–2 nm) und führt zur osmotischen Lyse der Darmzellen und zum Tod der Larve.
-4. **Sicherheitsbewertung**: Die Wirkung von Cry-Proteinen hängt von Protein und Zielart ab. Jede Bt-Pflanze wird einzeln auf Toxizität und Allergenität des eingeführten Proteins, Zusammensetzung, Exposition und relevante Umwelteffekte geprüft. Selektivität für Zielschädlinge bedeutet keine absolute Risikofreiheit für alle Organismen.
+
+Bt-Pflanzen bilden insektizide Cry-Proteine aus dem Bodenbakterium *Bacillus thuringiensis* und können empfindliche Zielschädlinge bekämpfen. Je nach Kultur, Schädlingsdruck und örtlicher Bewirtschaftung können sie manche Anwendungen chemischer Insektizide verringern. Integrierter Pflanzenschutz, Resistenzmanagement und die Bewertung möglicher Nichtzielwirkungen bleiben erforderlich. ([EPA zu Bt-Pflanzen und Resistenzmanagement](https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated))
+
+Bei einigen Cry-Proteinen wird ein aufgenommenes kristallines Vorläuferprotein im Mitteldarm des Zielinsekts gelöst oder verarbeitet; das aktive Protein wechselwirkt anschließend mit Zelloberflächenbestandteilen. In einer Cry1Ab-Studie förderte die Bindung an einen cadherinähnlichen Rezeptor die proteolytische Spaltung und die Bildung eines oligomeren Vorporus. Porenbildung ist ein repräsentatives Modell; Rezeptoren und Einzelheiten unterscheiden sich nach Cry-Protein und Zielart. Eine Störung der Darmfunktion kann Fressen und Überleben beeinflussen, doch Reaktion und Zeitverlauf gelten nicht für jedes Cry-Protein und Insekt gleichermaßen. ([Primärstudie zu Cry1Ab](https://pubmed.ncbi.nlm.nih.gov/11904158/))
+
+Sicherheit lässt sich nicht mit einer einzelnen Behauptung belegen, etwa dass jedes Protein sofort durch Magensäure abgebaut werde oder Nichtzielorganismen keinerlei relevante Rezeptoren hätten. Jede Kultur und jedes Merkmal werden unter anderem hinsichtlich Toxizität und Allergenität des eingeführten Proteins, Lebensmittelzusammensetzung, Expression, Aufnahme und Umweltexposition sowie relevanter Nichtzielwirkungen bewertet. ([EPA-Leitlinie zur Risikobewertung für Nichtzielarthropoden](https://www.epa.gov/sites/default/files/2015-09/documents/tier-based-testing.pdf))
 
 ```mermaid
 flowchart TD
- INGEST["Empfindliche Schmetterlingslarven fressen Bt-Pflanzengewebe"] --> PROCESS["Cry-Aktivierung variiert je nach Toxin, Insekt und Darmbedingungen"]
- PROCESS --> BIND["Aktives Cry kann an Rezeptoren im Darm empfindlicher Insekten binden"]
+ INGEST["Empfindliche Larven fressen Bt-Pflanzengewebe"] --> PROCESS["Cry-Aktivierung variiert je nach Toxin, Insekt und Darmbedingungen"]
+ PROCESS --> BIND["Aktives Cry kann an Rezeptoren empfindlicher Insekten binden"]
  BIND --> MODE["Beispielweg: Oligomerbildung und Membranporen"]
- MODE --> EFFECT["Darmstörungen können Fressen stoppen und empfindliche Larven töten"]
- MAMMAL["Aufnahme durch Säugetiere: Protein, Zusammensetzung und Exposition einzeln bewerten"]
+ MODE --> EFFECT["Darmstörungen können Fressen und Überleben beeinflussen"]
+ MAMMAL["Aufnahme durch Säugetiere: Einzelfallbewertung"]
 ```
 
 ### 2.3 Virusresistenz und Biofortifikation

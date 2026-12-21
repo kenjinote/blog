@@ -102,18 +102,20 @@ El glufosinato se relaciona con la fosfinotricina (PPT) microbiana e inhibe la g
 Los genes introducidos *pat* y *bar* codifican PAT. Con acetil-CoA, PAT N-acetila PPT y lo convierte en un producto que no inhibe GS. *pat* se asocia con *Streptomyces viridochromogenes* y *bar* con *S. hygroscopicus*. ([Evaluación de FAO](https://www.fao.org/fileadmin/user_upload/gmfp/docs/A1081-GM-AppR-SD1.pdf#page=10))
 
 ### 2.2 Resistencia a insectos: Proteínas Cry de Bacillus thuringiensis
-1. **Solubilización alcalina**: Las protoxinas cristalinas (130 kDa) se solubilizan únicamente en el intestino alcalino (pH 9,0–11,0) de las orugas diana.
-2. **Activación proteolítica**: Proteasas del insecto cortan la protoxina rindiendo la toxina activa de 65 kDa.
-3. **Unión a receptores y poros líticos**: La toxina se une a receptores cadherina y forma poros oligoméricos de 1–2 nm que causan lisis coloidosmótica, perforación intestinal y muerte del insecto.
-4. **Evaluación de seguridad**: El efecto de las proteínas Cry depende de la proteína y de la especie objetivo. Cada planta Bt se evalúa por separado, incluida la toxicidad y alergenicidad de la proteína introducida, la composición, la exposición y los posibles efectos ambientales. La selectividad frente a ciertas plagas no significa riesgo cero para todos los organismos.
+
+Los cultivos Bt expresan proteínas Cry insecticidas derivadas de la bacteria del suelo *Bacillus thuringiensis* y pueden controlar plagas objetivo sensibles. Según el cultivo, la presión de la plaga y la gestión local, pueden reducir algunas aplicaciones de insecticidas químicos. Siguen siendo necesarios el manejo integrado de plagas, la gestión de la resistencia y la evaluación de efectos en organismos no objetivo. ([EPA sobre cultivos Bt y gestión de resistencia](https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated))
+
+En algunas proteínas Cry, el precursor cristalino ingerido se solubiliza o procesa en el intestino medio del insecto objetivo; después, la proteína activa interactúa con componentes de la superficie celular. En un estudio de Cry1Ab, la unión a un receptor similar a cadherina favoreció el corte proteolítico y la formación de un prepóro oligomérico. La formación de poros es un modelo representativo; los receptores y detalles varían entre proteínas Cry y especies objetivo. La alteración intestinal puede afectar la alimentación y la supervivencia, pero la respuesta y el tiempo no deben generalizarse a todas las proteínas Cry e insectos. ([Estudio primario de Cry1Ab](https://pubmed.ncbi.nlm.nih.gov/11904158/))
+
+La seguridad no se demuestra con una sola afirmación, como que todas las proteínas se destruyen de inmediato con el ácido gástrico o que los organismos no objetivo carecen de receptores pertinentes. Cada cultivo y rasgo se evalúa considerando toxicidad y alergenicidad de la proteína introducida, composición del alimento, expresión, exposición dietaria y ambiental, y efectos pertinentes en organismos no objetivo. ([Guía de EPA para evaluar riesgos en artrópodos no objetivo](https://www.epa.gov/sites/default/files/2015-09/documents/tier-based-testing.pdf))
 
 ```mermaid
 flowchart TD
- INGEST["Larvas sensibles de lepidópteros consumen tejido Bt"] --> PROCESS["La activación de Cry varía según toxina, insecto y condiciones intestinales"]
- PROCESS --> BIND["Cry activo puede unirse a receptores intestinales de insectos sensibles"]
+ INGEST["Larvas sensibles consumen tejido de plantas Bt"] --> PROCESS["La activación de Cry varía según toxina, insecto e intestino"]
+ PROCESS --> BIND["Cry activo puede unirse a receptores de insectos sensibles"]
  BIND --> MODE["Vía representativa: oligomerización y poros de membrana"]
- MODE --> EFFECT["El daño intestinal puede detener la alimentación y matar larvas sensibles"]
- MAMMAL["Exposición dietaria de mamíferos: evaluar proteína, composición y exposición caso por caso"]
+ MODE --> EFFECT["El daño intestinal puede afectar alimentación y supervivencia"]
+ MAMMAL["Exposición en mamíferos: evaluación caso por caso"]
 ```
 
 ### 2.3 Resistencia viral y biofortificación

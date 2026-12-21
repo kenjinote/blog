@@ -3,94 +3,94 @@
   "article": "post/genetically-modified-crops-biotechnology-agriculture-safety-future",
   "updatedAt": "2026-12-22",
   "reviewer": "Codex (AI)",
-  "status": "partial_full_article_scope_incomplete_sections_3_1_to_3_3_expanded_all_editions",
-  "scope": "Compared the Japanese introduction, documented sections of Chapters 1–10, and conclusion with the English edition and all 11 other translations. Chapter 10.1–10.2 now distinguish proof-of-concept tomato editing from commercial varieties and describe molecular farming and Covifenz status without unsupported performance claims. The introduction and conclusion now use context-specific language and avoid universal claims about safety, food security, and environmental outcomes. Independent native-language review, full-site integration, visual/accessibility, deployment, and post-publication checks remain pending. A 2026-12-22 heading inventory found that each of the eleven non-English editions omits Section 2.4 and all subsections 4.1–6.4 (13 source sections); detailed evidence is in section-coverage-audit-2026-12-22.json. The audit verifies heading presence only, not semantic coverage. On 2026-12-22, restored and reviewed Section 2.4 in all eleven non-English editions. It distinguishes food-safety assessment from population-level efficacy and preserves the psy/crtI lineage. Chapters 4–6 remain absent; article review is incomplete. The Section 2.4 pathway diagram now expands GGPP in each translation. On 2026-12-22, added and reviewed Section 4.1 in all eleven non-English editions. The 2024 ISAAA count and US area are dated and scoped; 2019 values are explicitly historical. On 2026-12-22, added and reviewed Section 4.2 in all eleven non-English editions. The country list is attributed to ISAAA 2024, with limits on interpreting rankings and grouped regional patterns. On 2026-12-22, added and reviewed Section 4.3 in all eleven non-English editions. Economic and pesticide-use values are attributed to PG Economics’ model and its counterfactual; no-till and environmental outcomes are described as context-dependent. On 2026-12-22, added and reviewed Section 4.4 in all eleven non-English editions. Market concentration findings are tied to the OECD study period, and seed-saving rights are qualified by jurisdiction and contract. On 2026-12-22, added and reviewed Section 5.1 in all eleven non-English editions. Codex comparison is described as a starting point for product-specific food-safety assessment, not as a zero-risk proof. On 2026-12-22, added and reviewed Section 5.2 in all eleven non-English editions. Allergenicity is described as a weight-of-evidence assessment, not a single decisive assay or universal digestion threshold. On 2026-12-22, added and reviewed Section 5.3 in all eleven non-English editions. NASEM’s 2016 finding and limits are scoped to the report; WHO’s case-by-case qualification is retained. On 2026-12-22, added and reviewed Section 5.4 in all eleven non-English editions. The Pusztai and Séralini studies are presented with their separate methods, published findings, review/retraction conclusions, and limits. On 2026-12-22, added and reviewed Section 6.1 in all eleven non-English editions. The Cartagena Protocol’s AIA scope and exceptions are retained; environmental risk questions are presented as context-specific. On 2026-12-22, added and reviewed Section 6.2 in all eleven non-English editions. Monarch-butterfly findings are limited to assessed Bt events and conditions, and biodiversity effects remain context-dependent. On 2026-12-22, added and reviewed Section 6.3 in all eleven non-English editions. Wild-relative compatibility, crop-to-crop gene flow, feral canola, and jurisdiction-specific coexistence measures are distinguished. On 2026-12-22, added and reviewed Section 6.4 in all eleven non-English editions. Herbicide resistance and Bt refuge management retain their assumptions and context-specific limits. On 2026-12-22, expanded Section 1.3 in all eleven non-English editions to restore the Agrobacterium mechanism, 1994 rice report, particle bombardment, its variable outcomes, all five citations, and the T-DNA diagram. On 2026-12-22, expanded Section 2.1 in all eleven non-English editions. Glyphosate mechanism and CP4 tolerance are distinguished from complete immunity; glufosinate/GS inhibition and PAT detoxification, all four references, and the pathway diagram are included. On 2026-12-22, updated the structural inventory against the current committed article: all 40 numbered sections are present in Japanese, English, and each of the 11 other editions. Restored the 10 missing Japanese-source external reference destinations in all 11 non-English editions. The inventory records that translations still contain fewer fenced code blocks and Mermaid diagrams than the Japanese/English editions; structural presence is not semantic parity. URL reachability, all-section meaning/terminology/math/code comparison, visual review, native-speaker review, deployment, and post-publication checks remain incomplete. Added the missing domestication-to-genome-editing and representative Bt Cry mechanism diagrams to all eleven non-English editions. Cry diagram text identifies the mechanism as representative and species/toxin-dependent and separates mammalian food exposure. On 2026-12-22, expanded Section 3.1 in all eleven non-English editions with the full localized comparison table and uncertainty/safety qualifications. Other sections still need full semantic, terminology, math/code, and citation-support review. On 2026-12-22, expanded Section 3.2 in all eleven non-English editions with nuclease cutting/cellular repair, application-specific evaluation, and the 2012 Cas9 finding. Other sections still require full semantic, terminology, math/code, and citation-support review. On 2026-12-22, expanded Section 3.3 in all eleven non-English editions with the full SDN table and jurisdiction/product-specific qualifications. Verified EU NGT regulation scope and dates against the European Commission and the Japanese food-notification examples against MHLW. Other sections remain under review.",
+  "status": "partial_full_article_scope_incomplete_sections_2_2_3_1_to_3_3_reviewed_or_expanded",
+  "scope": "Compared the Japanese introduction, documented sections of Chapters 1–10, and conclusion with the English edition and all 11 other translations. Chapter 10.1–10.2 now distinguish proof-of-concept tomato editing from commercial varieties and describe molecular farming and Covifenz status without unsupported performance claims. The introduction and conclusion now use context-specific language and avoid universal claims about safety, food security, and environmental outcomes. Independent native-language review, full-site integration, visual/accessibility, deployment, and post-publication checks remain pending. A 2026-12-22 heading inventory found that each of the eleven non-English editions omits Section 2.4 and all subsections 4.1–6.4 (13 source sections); detailed evidence is in section-coverage-audit-2026-12-22.json. The audit verifies heading presence only, not semantic coverage. On 2026-12-22, restored and reviewed Section 2.4 in all eleven non-English editions. It distinguishes food-safety assessment from population-level efficacy and preserves the psy/crtI lineage. Chapters 4–6 remain absent; article review is incomplete. The Section 2.4 pathway diagram now expands GGPP in each translation. On 2026-12-22, added and reviewed Section 4.1 in all eleven non-English editions. The 2024 ISAAA count and US area are dated and scoped; 2019 values are explicitly historical. On 2026-12-22, added and reviewed Section 4.2 in all eleven non-English editions. The country list is attributed to ISAAA 2024, with limits on interpreting rankings and grouped regional patterns. On 2026-12-22, added and reviewed Section 4.3 in all eleven non-English editions. Economic and pesticide-use values are attributed to PG Economics’ model and its counterfactual; no-till and environmental outcomes are described as context-dependent. On 2026-12-22, added and reviewed Section 4.4 in all eleven non-English editions. Market concentration findings are tied to the OECD study period, and seed-saving rights are qualified by jurisdiction and contract. On 2026-12-22, added and reviewed Section 5.1 in all eleven non-English editions. Codex comparison is described as a starting point for product-specific food-safety assessment, not as a zero-risk proof. On 2026-12-22, added and reviewed Section 5.2 in all eleven non-English editions. Allergenicity is described as a weight-of-evidence assessment, not a single decisive assay or universal digestion threshold. On 2026-12-22, added and reviewed Section 5.3 in all eleven non-English editions. NASEM’s 2016 finding and limits are scoped to the report; WHO’s case-by-case qualification is retained. On 2026-12-22, added and reviewed Section 5.4 in all eleven non-English editions. The Pusztai and Séralini studies are presented with their separate methods, published findings, review/retraction conclusions, and limits. On 2026-12-22, added and reviewed Section 6.1 in all eleven non-English editions. The Cartagena Protocol’s AIA scope and exceptions are retained; environmental risk questions are presented as context-specific. On 2026-12-22, added and reviewed Section 6.2 in all eleven non-English editions. Monarch-butterfly findings are limited to assessed Bt events and conditions, and biodiversity effects remain context-dependent. On 2026-12-22, added and reviewed Section 6.3 in all eleven non-English editions. Wild-relative compatibility, crop-to-crop gene flow, feral canola, and jurisdiction-specific coexistence measures are distinguished. On 2026-12-22, added and reviewed Section 6.4 in all eleven non-English editions. Herbicide resistance and Bt refuge management retain their assumptions and context-specific limits. On 2026-12-22, expanded Section 1.3 in all eleven non-English editions to restore the Agrobacterium mechanism, 1994 rice report, particle bombardment, its variable outcomes, all five citations, and the T-DNA diagram. On 2026-12-22, expanded Section 2.1 in all eleven non-English editions. Glyphosate mechanism and CP4 tolerance are distinguished from complete immunity; glufosinate/GS inhibition and PAT detoxification, all four references, and the pathway diagram are included. On 2026-12-22, updated the structural inventory against the current committed article: all 40 numbered sections are present in Japanese, English, and each of the 11 other editions. Restored the 10 missing Japanese-source external reference destinations in all 11 non-English editions. The inventory records that translations still contain fewer fenced code blocks and Mermaid diagrams than the Japanese/English editions; structural presence is not semantic parity. URL reachability, all-section meaning/terminology/math/code comparison, visual review, native-speaker review, deployment, and post-publication checks remain incomplete. Added the missing domestication-to-genome-editing and representative Bt Cry mechanism diagrams to all eleven non-English editions. Cry diagram text identifies the mechanism as representative and species/toxin-dependent and separates mammalian food exposure. On 2026-12-22, expanded Section 3.1 in all eleven non-English editions with the full localized comparison table and uncertainty/safety qualifications. Other sections still need full semantic, terminology, math/code, and citation-support review. On 2026-12-22, expanded Section 3.2 in all eleven non-English editions with nuclease cutting/cellular repair, application-specific evaluation, and the 2012 Cas9 finding. Other sections still require full semantic, terminology, math/code, and citation-support review. On 2026-12-22, expanded Section 3.3 in all eleven non-English editions with the full SDN table and jurisdiction/product-specific qualifications. Verified EU NGT regulation scope and dates against the European Commission and the Japanese food-notification examples against MHLW. Other sections remain under review. On 2026-12-22, revised Section 2.2 in all 13 editions: replaced overgeneralized Cry pH/receptor/timing claims with a representative, species-dependent mechanism; added a primary Cry1Ab study and EPA assessment references; aligned the diagram and prose. Sections 3.1–3.3 were also expanded in this batch; the remainder of this article is still incomplete.",
   "source": {
     "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ja.md",
-    "hash": "d8f9728731ece6964f19a8f1550529868f243c311f0ba6e475bc3da82f622d84",
+    "hash": "fe4072792568a32ef27c810c6b6786624b58f21930ec7f5b46142355da597c92",
     "editions": 1
   },
   "translations": {
     "ar": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ar.md",
-      "hash": "d6df0a8bb1faa3612d665d5ae590d4e1e43e2d8aaad55758d14553ed23331bd1",
+      "hash": "2013f3d9870ec3dc9e32ea0d602b39f958b363fe6e362971a9317916744a7fad",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "de": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.de.md",
-      "hash": "bd003be85a89ae1560d5b0af78c6a81df0e38d55b553d83f406580a556354da2",
+      "hash": "923f619ff84fed20a501cae184103b87a4b8073bbc82e4c2ece734d0d9546caa",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "en": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.en.md",
-      "hash": "14c8b96d0256f1105e79ea9c526973da2e33673856db20bf910a56fd2d2fe254",
+      "hash": "a3a41661c46deec2860d2ef4922aff13b0996b7c37df87cdb9443dbc58942bb5",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "es": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.es.md",
-      "hash": "bbcfe03abce08c8552eaca88feac99f5e918484113cfddb88f867b13aa61496d",
+      "hash": "4f0366df0f06f59d80f31f6eda0868ce24d7efa742ec517e4bcb622071bd2bf9",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "fr": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.fr.md",
-      "hash": "3479b02e439fd0742fa1f9c05343c1491da5b1e3c559a504b3a55993081acc67",
+      "hash": "6a41b28a1e9cbc9197ea169b6fc2f5bc044d08fae2c18daf43c76d1e22f82caf",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "hi": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.hi.md",
-      "hash": "1c787334bec6e83a3c59902559854536209c8d717a6e2f61755ffa8cf08794da",
+      "hash": "cbc8bd03270a48463bed3247002825bb9b5e5f3484fa3e4b95077d031c0fe48f",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "id": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.id.md",
-      "hash": "89f71db0563a69e41dfde3e62b324821d4f70f006ffe7a3a007367ed3e478080",
+      "hash": "e4a0435ffc1a9b487b0c7b6249189dec16949f7c5967e6585d9e9efc80c25ff9",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "ko": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ko.md",
-      "hash": "ac3b2b54233ca98b0cf2b51ad5e036ab79d95884b4a6c988c3ee2cb6f2ec6e70",
+      "hash": "e7d883298634d2df27c60364212e3df53feedcb8335dfb6c58675e1d05bb9049",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "pt": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.pt.md",
-      "hash": "016b8d195295aa102f97aa5ada31bd5a43b73996a2824eddd92167920139cb4f",
+      "hash": "e6be6d6f207fe5f52aa533e21c73663ba9cadd7b6d0b7cb41ae5e3bac7608e49",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "ru": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ru.md",
-      "hash": "33a0ad02dff0e316cbe4b04b629c074e2c40ecaf99dd5b5982fb286c6856cacc",
+      "hash": "edff43ac774ab678aad249ee3354404f657eb22bdaaffde0d0c02bb3c2e9b9d9",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "zh-cn": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.zh-cn.md",
-      "hash": "bae6a63bdab712f669819f042a4b85466d9c4f2c85221f7f8663eb9528070555",
+      "hash": "4f61369023c603abad5392c6e14f1cb911fc4f7f3616655d8993dc1526ea20dc",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "zh-tw": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.zh-tw.md",
-      "hash": "a66031b8bea4c0323b9d886c1ef75708ea327f17412c9e1c3c798a583bd7bc29",
+      "hash": "a0b0e5213201caf03cf369046ccfa3d0986478c26bb8b64a483e88b5a6db4d93",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
@@ -166,8 +166,8 @@
     "postPublicationChecks": "Pending publication and verification of deployed localized pages."
   },
   "remaining": [
-    "Review and restore full content where needed across all remaining sections and editions; abbreviated sections 1.1, 1.2, 2.2, 2.3 and later chapters remain.",
-    "Compare scientific terminology, claims, quantitative details, code, equations, and citation support throughout.",
+    "Review and restore full content where needed across all remaining sections and editions; abbreviated sections 1.1, 1.2, 2.3, 3.4 and later chapters remain.",
+    "Compare scientific terminology, claims, quantities, code, equations, and citation support throughout.",
     "Verify links and rendered output; complete independent native-language/domain-expert review.",
     "Run full-site integration, publish revisions, and verify deployed pages."
   ],
