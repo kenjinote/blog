@@ -155,7 +155,7 @@ Resposta de `/posts/1`:
   "author_id": "123"
 }
 ```
-Neste ponto, embora você queira saber apenas o nome do `author`, o REST fornece apenas o `author_id`. Isso exige que você busque os detalhes do usuário separadamente ou que o lado do servidor forneça um endpoint dedicado forçado (por exemplo, `/posts/1?include=author`).
+Neste exemplo, a resposta de `/posts/1` contém apenas `author_id`. Se o cliente precisar somente do nome do `author`, será necessário buscar os detalhes do usuário separadamente ou usar um endpoint dedicado que reúna os dados relacionados no backend (por exemplo, `/posts/1?include=author`).
 
 **No caso de GraphQL**
 

@@ -155,7 +155,7 @@ Réponse de `/posts/1` :
   "author_id": "123"
 }
 ```
-À ce moment-là, même si on ne veut connaître que le nom de `author`, REST ne fournit que `author_id`. Il faut alors effectuer une requête séparée pour les détails de l'utilisateur, ou le back-end doit fournir un point de terminaison dédié (ex: `/posts/1?include=author`) joignant les données de force.
+Dans cet exemple, la réponse de `/posts/1` ne contient que `author_id`. Si le client a seulement besoin du nom de `author`, il doit récupérer les détails de l’utilisateur séparément ou utiliser un point de terminaison dédié qui regroupe les données associées côté serveur (par exemple : `/posts/1?include=author`).
 
 **Dans le cas de GraphQL**
 

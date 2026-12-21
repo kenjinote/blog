@@ -7,20 +7,20 @@
   "status": "partial_scope_ai_review_in_progress",
   "source": {
     "file": "post/graphql-vs-rest-api-overfetching-type-safety/index.md",
-    "hash": "b2eedfc27e4b1e2bc0b23afbeaf0da6fb9b0b25936dde90726cf3adf6215fe3d",
+    "hash": "d11138289e5ada61afa7c47f5324b5325e786287b47220e81f0520afa3f6d7e1",
     "editions": 1
   },
   "translations": {
     "post/graphql-vs-rest-api-overfetching-type-safety/index.ar.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "b2eedfc27e4b1e2bc0b23afbeaf0da6fb9b0b25936dde90726cf3adf6215fe3d",
-      "translationHash": "a414fce8023b98d85201213876d0fd5260d7635895c9ff5b227b5096cf190ced",
-      "scope": "Partial AI review: section 1 compared in full; only documented passages in sections 2–10 compared. The rest of each edition has not received line-by-line review.",
+      "sourceHash": "d11138289e5ada61afa7c47f5324b5325e786287b47220e81f0520afa3f6d7e1",
+      "translationHash": "eeaad6b003f9dd1062b0ca07ca675bbc38674833e2fa6e9b0eeac54cca3796f2",
+      "scope": "Partial AI review: sections 1 and 5 compared in full; in sections 2–4 and 6–10, only the documented passages were checked. The entire edition has not been reviewed.",
       "checks": {
-        "meaning": "section 1 compared in full; in sections 2–10, checked only previously corrected technical claims and passages",
-        "terminology": "section 1 REST terms checked across the edition; in sections 2–10, checked corrected passages only",
-        "code": "statically checked section 5 operation/response ID against section 8 Hook variables; Codegen hook plugin assumption documented; snippets not executed",
+        "meaning": "sections 1 and 5 compared in full; only documented corrective passages in sections 2–4 and 6–10 checked",
+        "terminology": "section 1 and 5 terminology checked in all editions; other sections checked only in documented corrective passages",
+        "code": "statically compared section 5 GraphQL schema/query and REST JSON shape; section 5 snippet not executed",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
@@ -29,13 +29,13 @@
     "post/graphql-vs-rest-api-overfetching-type-safety/index.de.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "b2eedfc27e4b1e2bc0b23afbeaf0da6fb9b0b25936dde90726cf3adf6215fe3d",
-      "translationHash": "adb5812931119fc4e857080ce231c2d378c875ef33039c8a2b8e4c4bca31c35b",
-      "scope": "Partial AI review: section 1 compared in full; only documented passages in sections 2–10 compared. The rest of each edition has not received line-by-line review.",
+      "sourceHash": "d11138289e5ada61afa7c47f5324b5325e786287b47220e81f0520afa3f6d7e1",
+      "translationHash": "fe33d0a8fc5a8efb2826a4b5b61c887809a0802f4c7a183c207526671cc909e0",
+      "scope": "Partial AI review: sections 1 and 5 compared in full; in sections 2–4 and 6–10, only the documented passages were checked. The entire edition has not been reviewed.",
       "checks": {
-        "meaning": "section 1 compared in full; in sections 2–10, checked only previously corrected technical claims and passages",
-        "terminology": "section 1 REST terms checked across the edition; in sections 2–10, checked corrected passages only",
-        "code": "statically checked section 5 operation/response ID against section 8 Hook variables; Codegen hook plugin assumption documented; snippets not executed",
+        "meaning": "sections 1 and 5 compared in full; only documented corrective passages in sections 2–4 and 6–10 checked",
+        "terminology": "section 1 and 5 terminology checked in all editions; other sections checked only in documented corrective passages",
+        "code": "statically compared section 5 GraphQL schema/query and REST JSON shape; section 5 snippet not executed",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
@@ -44,13 +44,13 @@
     "post/graphql-vs-rest-api-overfetching-type-safety/index.en.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "b2eedfc27e4b1e2bc0b23afbeaf0da6fb9b0b25936dde90726cf3adf6215fe3d",
-      "translationHash": "089d8c427f260d81ed2db63933c16b45e7b8855b372df46750a2420e7f372157",
-      "scope": "Partial AI review: section 1 compared in full; only documented passages in sections 2–10 compared. The rest of each edition has not received line-by-line review.",
+      "sourceHash": "d11138289e5ada61afa7c47f5324b5325e786287b47220e81f0520afa3f6d7e1",
+      "translationHash": "67081622ff7f55896520fb1f39cb88de5eaf7630a4eaa84e032f11a75999cb43",
+      "scope": "Partial AI review: sections 1 and 5 compared in full; in sections 2–4 and 6–10, only the documented passages were checked. The entire edition has not been reviewed.",
       "checks": {
-        "meaning": "section 1 compared in full; in sections 2–10, checked only previously corrected technical claims and passages",
-        "terminology": "section 1 REST terms checked across the edition; in sections 2–10, checked corrected passages only",
-        "code": "statically checked section 5 operation/response ID against section 8 Hook variables; Codegen hook plugin assumption documented; snippets not executed",
+        "meaning": "sections 1 and 5 compared in full; only documented corrective passages in sections 2–4 and 6–10 checked",
+        "terminology": "section 1 and 5 terminology checked in all editions; other sections checked only in documented corrective passages",
+        "code": "statically compared section 5 GraphQL schema/query and REST JSON shape; section 5 snippet not executed",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
@@ -59,13 +59,13 @@
     "post/graphql-vs-rest-api-overfetching-type-safety/index.es.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "b2eedfc27e4b1e2bc0b23afbeaf0da6fb9b0b25936dde90726cf3adf6215fe3d",
-      "translationHash": "50196f2429523037a744621e9dbe85846891d8854c3a6e6ca6251e85ad505186",
-      "scope": "Partial AI review: section 1 compared in full; only documented passages in sections 2–10 compared. The rest of each edition has not received line-by-line review.",
+      "sourceHash": "d11138289e5ada61afa7c47f5324b5325e786287b47220e81f0520afa3f6d7e1",
+      "translationHash": "98b3752e75d51345edcc2f4fc1f4ec244f28375a2f5567646416ca454a40ae42",
+      "scope": "Partial AI review: sections 1 and 5 compared in full; in sections 2–4 and 6–10, only the documented passages were checked. The entire edition has not been reviewed.",
       "checks": {
-        "meaning": "section 1 compared in full; in sections 2–10, checked only previously corrected technical claims and passages",
-        "terminology": "section 1 REST terms checked across the edition; in sections 2–10, checked corrected passages only",
-        "code": "statically checked section 5 operation/response ID against section 8 Hook variables; Codegen hook plugin assumption documented; snippets not executed",
+        "meaning": "sections 1 and 5 compared in full; only documented corrective passages in sections 2–4 and 6–10 checked",
+        "terminology": "section 1 and 5 terminology checked in all editions; other sections checked only in documented corrective passages",
+        "code": "statically compared section 5 GraphQL schema/query and REST JSON shape; section 5 snippet not executed",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
@@ -74,13 +74,13 @@
     "post/graphql-vs-rest-api-overfetching-type-safety/index.fr.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "b2eedfc27e4b1e2bc0b23afbeaf0da6fb9b0b25936dde90726cf3adf6215fe3d",
-      "translationHash": "75c07ea93e2958e23b32814157246ce89e8a96259be383fa63279ed9dcc21f0c",
-      "scope": "Partial AI review: section 1 compared in full; only documented passages in sections 2–10 compared. The rest of each edition has not received line-by-line review.",
+      "sourceHash": "d11138289e5ada61afa7c47f5324b5325e786287b47220e81f0520afa3f6d7e1",
+      "translationHash": "2cc60e12d51198697ec2a8768bfa767d0236dac1f4eed4c4637cf4ff9fa2ee3b",
+      "scope": "Partial AI review: sections 1 and 5 compared in full; in sections 2–4 and 6–10, only the documented passages were checked. The entire edition has not been reviewed.",
       "checks": {
-        "meaning": "section 1 compared in full; in sections 2–10, checked only previously corrected technical claims and passages",
-        "terminology": "section 1 REST terms checked across the edition; in sections 2–10, checked corrected passages only",
-        "code": "statically checked section 5 operation/response ID against section 8 Hook variables; Codegen hook plugin assumption documented; snippets not executed",
+        "meaning": "sections 1 and 5 compared in full; only documented corrective passages in sections 2–4 and 6–10 checked",
+        "terminology": "section 1 and 5 terminology checked in all editions; other sections checked only in documented corrective passages",
+        "code": "statically compared section 5 GraphQL schema/query and REST JSON shape; section 5 snippet not executed",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
@@ -89,13 +89,13 @@
     "post/graphql-vs-rest-api-overfetching-type-safety/index.hi.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "b2eedfc27e4b1e2bc0b23afbeaf0da6fb9b0b25936dde90726cf3adf6215fe3d",
-      "translationHash": "a27418e7aa8b45a7b069f2871ce4bbc082e2c0483a2617b52aa03675f46e1ba7",
-      "scope": "Partial AI review: section 1 compared in full; only documented passages in sections 2–10 compared. The rest of each edition has not received line-by-line review.",
+      "sourceHash": "d11138289e5ada61afa7c47f5324b5325e786287b47220e81f0520afa3f6d7e1",
+      "translationHash": "d91e89923ddceb79e07e60f9bb56bf58a9c81653d5b4dad3d09f0540f01b5883",
+      "scope": "Partial AI review: sections 1 and 5 compared in full; in sections 2–4 and 6–10, only the documented passages were checked. The entire edition has not been reviewed.",
       "checks": {
-        "meaning": "section 1 compared in full; in sections 2–10, checked only previously corrected technical claims and passages",
-        "terminology": "section 1 REST terms checked across the edition; in sections 2–10, checked corrected passages only",
-        "code": "statically checked section 5 operation/response ID against section 8 Hook variables; Codegen hook plugin assumption documented; snippets not executed",
+        "meaning": "sections 1 and 5 compared in full; only documented corrective passages in sections 2–4 and 6–10 checked",
+        "terminology": "section 1 and 5 terminology checked in all editions; other sections checked only in documented corrective passages",
+        "code": "statically compared section 5 GraphQL schema/query and REST JSON shape; section 5 snippet not executed",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
@@ -104,13 +104,13 @@
     "post/graphql-vs-rest-api-overfetching-type-safety/index.id.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "b2eedfc27e4b1e2bc0b23afbeaf0da6fb9b0b25936dde90726cf3adf6215fe3d",
-      "translationHash": "1240f1d4dfeea3e1e4c390d700b353e760d5090d29bc050a521840fbc9f9df68",
-      "scope": "Partial AI review: section 1 compared in full; only documented passages in sections 2–10 compared. The rest of each edition has not received line-by-line review.",
+      "sourceHash": "d11138289e5ada61afa7c47f5324b5325e786287b47220e81f0520afa3f6d7e1",
+      "translationHash": "2edda4fd57c686fef63c8735730a6b86768dd361645b14d27b5923f5f93e7365",
+      "scope": "Partial AI review: sections 1 and 5 compared in full; in sections 2–4 and 6–10, only the documented passages were checked. The entire edition has not been reviewed.",
       "checks": {
-        "meaning": "section 1 compared in full; in sections 2–10, checked only previously corrected technical claims and passages",
-        "terminology": "section 1 REST terms checked across the edition; in sections 2–10, checked corrected passages only",
-        "code": "statically checked section 5 operation/response ID against section 8 Hook variables; Codegen hook plugin assumption documented; snippets not executed",
+        "meaning": "sections 1 and 5 compared in full; only documented corrective passages in sections 2–4 and 6–10 checked",
+        "terminology": "section 1 and 5 terminology checked in all editions; other sections checked only in documented corrective passages",
+        "code": "statically compared section 5 GraphQL schema/query and REST JSON shape; section 5 snippet not executed",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
@@ -119,13 +119,13 @@
     "post/graphql-vs-rest-api-overfetching-type-safety/index.ko.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "b2eedfc27e4b1e2bc0b23afbeaf0da6fb9b0b25936dde90726cf3adf6215fe3d",
-      "translationHash": "be9b22868cff58fe36c295907cc71d20038ba8d3d2145b2ed8a3e781461e0a35",
-      "scope": "Partial AI review: section 1 compared in full; only documented passages in sections 2–10 compared. The rest of each edition has not received line-by-line review.",
+      "sourceHash": "d11138289e5ada61afa7c47f5324b5325e786287b47220e81f0520afa3f6d7e1",
+      "translationHash": "a00e0b82e53ad55c6193f5d859b238cbda6ffa67fbce1ff7a2dbe677c6dfe159",
+      "scope": "Partial AI review: sections 1 and 5 compared in full; in sections 2–4 and 6–10, only the documented passages were checked. The entire edition has not been reviewed.",
       "checks": {
-        "meaning": "section 1 compared in full; in sections 2–10, checked only previously corrected technical claims and passages",
-        "terminology": "section 1 REST terms checked across the edition; in sections 2–10, checked corrected passages only",
-        "code": "statically checked section 5 operation/response ID against section 8 Hook variables; Codegen hook plugin assumption documented; snippets not executed",
+        "meaning": "sections 1 and 5 compared in full; only documented corrective passages in sections 2–4 and 6–10 checked",
+        "terminology": "section 1 and 5 terminology checked in all editions; other sections checked only in documented corrective passages",
+        "code": "statically compared section 5 GraphQL schema/query and REST JSON shape; section 5 snippet not executed",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
@@ -134,13 +134,13 @@
     "post/graphql-vs-rest-api-overfetching-type-safety/index.pt.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "b2eedfc27e4b1e2bc0b23afbeaf0da6fb9b0b25936dde90726cf3adf6215fe3d",
-      "translationHash": "4e80fb48ba6837c0389a4a97dfaedc0047a8f1533d5f1adb255828c0a76289b5",
-      "scope": "Partial AI review: section 1 compared in full; only documented passages in sections 2–10 compared. The rest of each edition has not received line-by-line review.",
+      "sourceHash": "d11138289e5ada61afa7c47f5324b5325e786287b47220e81f0520afa3f6d7e1",
+      "translationHash": "09efd5fad3317dc70e4e05179d2f0fae1d08b7a4c96556f89ae6e23655991e85",
+      "scope": "Partial AI review: sections 1 and 5 compared in full; in sections 2–4 and 6–10, only the documented passages were checked. The entire edition has not been reviewed.",
       "checks": {
-        "meaning": "section 1 compared in full; in sections 2–10, checked only previously corrected technical claims and passages",
-        "terminology": "section 1 REST terms checked across the edition; in sections 2–10, checked corrected passages only",
-        "code": "statically checked section 5 operation/response ID against section 8 Hook variables; Codegen hook plugin assumption documented; snippets not executed",
+        "meaning": "sections 1 and 5 compared in full; only documented corrective passages in sections 2–4 and 6–10 checked",
+        "terminology": "section 1 and 5 terminology checked in all editions; other sections checked only in documented corrective passages",
+        "code": "statically compared section 5 GraphQL schema/query and REST JSON shape; section 5 snippet not executed",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
@@ -149,13 +149,13 @@
     "post/graphql-vs-rest-api-overfetching-type-safety/index.ru.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "b2eedfc27e4b1e2bc0b23afbeaf0da6fb9b0b25936dde90726cf3adf6215fe3d",
-      "translationHash": "dae932f29e06301f2943cf08b1213858865c0d1510fc1fbc4ab4604dc9918be6",
-      "scope": "Partial AI review: section 1 compared in full; only documented passages in sections 2–10 compared. The rest of each edition has not received line-by-line review.",
+      "sourceHash": "d11138289e5ada61afa7c47f5324b5325e786287b47220e81f0520afa3f6d7e1",
+      "translationHash": "fab51e6f9825370569040d1ea356bbe75a78b855df9332feae0fa9c27025e8b8",
+      "scope": "Partial AI review: sections 1 and 5 compared in full; in sections 2–4 and 6–10, only the documented passages were checked. The entire edition has not been reviewed.",
       "checks": {
-        "meaning": "section 1 compared in full; in sections 2–10, checked only previously corrected technical claims and passages",
-        "terminology": "section 1 REST terms checked across the edition; in sections 2–10, checked corrected passages only",
-        "code": "statically checked section 5 operation/response ID against section 8 Hook variables; Codegen hook plugin assumption documented; snippets not executed",
+        "meaning": "sections 1 and 5 compared in full; only documented corrective passages in sections 2–4 and 6–10 checked",
+        "terminology": "section 1 and 5 terminology checked in all editions; other sections checked only in documented corrective passages",
+        "code": "statically compared section 5 GraphQL schema/query and REST JSON shape; section 5 snippet not executed",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
@@ -164,13 +164,13 @@
     "post/graphql-vs-rest-api-overfetching-type-safety/index.zh-cn.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "b2eedfc27e4b1e2bc0b23afbeaf0da6fb9b0b25936dde90726cf3adf6215fe3d",
-      "translationHash": "050fccea18a03c82e4d4561b7a595539d4c7f595123979c54dec3403c5cdd027",
-      "scope": "Partial AI review: section 1 compared in full; only documented passages in sections 2–10 compared. The rest of each edition has not received line-by-line review.",
+      "sourceHash": "d11138289e5ada61afa7c47f5324b5325e786287b47220e81f0520afa3f6d7e1",
+      "translationHash": "518d51dc2fb3dfe321cbda773693ec9669b42827cf7e64cf759e89af8085c7d9",
+      "scope": "Partial AI review: sections 1 and 5 compared in full; in sections 2–4 and 6–10, only the documented passages were checked. The entire edition has not been reviewed.",
       "checks": {
-        "meaning": "section 1 compared in full; in sections 2–10, checked only previously corrected technical claims and passages",
-        "terminology": "section 1 REST terms checked across the edition; in sections 2–10, checked corrected passages only",
-        "code": "statically checked section 5 operation/response ID against section 8 Hook variables; Codegen hook plugin assumption documented; snippets not executed",
+        "meaning": "sections 1 and 5 compared in full; only documented corrective passages in sections 2–4 and 6–10 checked",
+        "terminology": "section 1 and 5 terminology checked in all editions; other sections checked only in documented corrective passages",
+        "code": "statically compared section 5 GraphQL schema/query and REST JSON shape; section 5 snippet not executed",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
@@ -179,13 +179,13 @@
     "post/graphql-vs-rest-api-overfetching-type-safety/index.zh-tw.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "b2eedfc27e4b1e2bc0b23afbeaf0da6fb9b0b25936dde90726cf3adf6215fe3d",
-      "translationHash": "7af0519f35bdbe8d549df4d4c9fd044f032d6e95bda5cf02878382f1b24c3e41",
-      "scope": "Partial AI review: section 1 compared in full; only documented passages in sections 2–10 compared. The rest of each edition has not received line-by-line review.",
+      "sourceHash": "d11138289e5ada61afa7c47f5324b5325e786287b47220e81f0520afa3f6d7e1",
+      "translationHash": "580c85790b450ed26b5d618c1b1e087593e311c680fdc437a50da60e514d90d5",
+      "scope": "Partial AI review: sections 1 and 5 compared in full; in sections 2–4 and 6–10, only the documented passages were checked. The entire edition has not been reviewed.",
       "checks": {
-        "meaning": "section 1 compared in full; in sections 2–10, checked only previously corrected technical claims and passages",
-        "terminology": "section 1 REST terms checked across the edition; in sections 2–10, checked corrected passages only",
-        "code": "statically checked section 5 operation/response ID against section 8 Hook variables; Codegen hook plugin assumption documented; snippets not executed",
+        "meaning": "sections 1 and 5 compared in full; only documented corrective passages in sections 2–4 and 6–10 checked",
+        "terminology": "section 1 and 5 terminology checked in all editions; other sections checked only in documented corrective passages",
+        "code": "statically compared section 5 GraphQL schema/query and REST JSON shape; section 5 snippet not executed",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
@@ -196,9 +196,9 @@
     "editions": 13,
     "translations": 12,
     "reviewedSections": [
-      "1 (full section: five REST constraints and the optional Code-on-Demand constraint)",
+      "1 (full: five REST constraints and optional Code-on-Demand)",
       "2–4 (REST/GraphQL claims, N+1 terminology, request-count scope)",
-      "5 (GraphQL query variable, selected ID and response example alignment)",
+      "5 (full: schema, REST example, GraphQL operation and response caveat)",
       "6 (resolver execution order)",
       "7 (DataLoader batching and necessity claims; per-request cache scope)",
       "8 (compile-time type-generation limits, plugin/preset dependence and query-variable consistency)",
@@ -213,10 +213,11 @@
       "sections 1–10 sequential numbering; 14 code-fence markers and 1 Mermaid block per edition",
       "article-slice Hugo rendering",
       "official GraphQL, Code Generator, Apollo and DataLoader documentation checked for added qualifications",
-      "full section 1 meaning and terminology compared across Japanese source and all 12 translations; no edits required"
+      "full section 1 meaning and terminology compared across Japanese source and all 12 translations; no edits required",
+      "section 5 body compared across all editions; GraphQL schema and operation match the Japanese source; REST response keys structurally checked"
     ],
     "notChecked": [
-      "complete line-by-line semantic and terminology review of every unchanged paragraph",
+      "complete line-by-line semantic and terminology review of every unchanged paragraph in sections 2–4 and 6–10",
       "execution/compilation of TypeScript and resolver snippets",
       "browser, accessibility and visual inspection",
       "full-site integration and production deployment",
@@ -236,7 +237,8 @@
     "Qualified Codegen output by plugin/preset configuration, documented the assumed React Apollo plugin for the Hook example, and noted that OpenAPI can also generate REST client types.",
     "Documented DataLoader instance memoization and the usual per-request instance scope to avoid cross-user cache sharing.",
     "Restored sequential section numbering 1–10 and detached the architecture-comparison heading that had been joined to the preceding paragraph in all 13 editions.",
-    "Compared section 1 across the Japanese source and all 12 translations, including the five REST constraints and optional Code-on-Demand; no changes were needed."
+    "Compared section 1 across the Japanese source and all 12 translations, including the five REST constraints and optional Code-on-Demand; no changes were needed.",
+    "Reworded section 5 in all 13 editions to identify author_id as a property of the shown /posts/1 response, not a general REST limitation; replaced the unnatural forced-join phrasing with ordinary backend-side data composition."
   ],
   "sources": [
     "Roy Fielding, Architectural Styles and the Design of Network-based Software Architectures: https://ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm",
@@ -259,14 +261,14 @@
     "hugoVersion": "v0.139.0 extended",
     "exitCode": 0,
     "generatedArticlePages": 13,
-    "renderedChecks": "Current source slice rendered 13 localized routes. Each route contains 10 article sections and the GraphQL operation and generated Hook code; structural checks confirm sequential section numbering.",
+    "renderedChecks": "Hugo article-slice build rendered 13 localized routes; all 13 generated pages contain the updated section 5 /posts/1 example. Static checks confirm the GraphQL schema and operation match across locales.",
     "warnings": [
       "Hugo reported missing Portuguese and Thai theme translation keys unrelated to this article.",
       "Isolated content-slice build does not verify full-site integration or deployed output."
     ]
   },
   "remainingScope": [
-    "Complete line-by-line comparison of all unchanged prose in all 13 editions, especially sections 1 and 5–10.",
+    "Complete line-by-line comparison of all unchanged prose in all 13 editions, especially sections 2–4 and 6–10.",
     "Compile or execute code snippets where a faithful harness is available; otherwise record exact limits and static findings.",
     "Check all source links and translated destinations after publication; the 39 live checks cover only the 3 internal links in this article.",
     "Run full-site integration checks, visual/accessibility review, deployment, and post-publication verification.",

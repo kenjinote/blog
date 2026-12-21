@@ -155,7 +155,7 @@ Respons dari `/posts/1`:
   "author_id": "123"
 }
 ```
-Pada titik ini, meskipun Anda sebenarnya hanya ingin mengetahui nama dari `author`, dengan REST Anda hanya mendapatkan `author_id`. Anda perlu mengambil detail pengguna secara terpisah, atau meminta backend untuk menyediakan endpoint khusus yang menggabungkan data secara paksa (contoh: `/posts/1?include=author`).
+Dalam contoh ini, respons `/posts/1` hanya berisi `author_id`. Jika klien hanya memerlukan nama `author`, klien perlu mengambil detail pengguna secara terpisah atau menggunakan endpoint khusus yang menggabungkan data terkait di backend (misalnya, `/posts/1?include=author`).
 
 **Dalam Kasus GraphQL**
 

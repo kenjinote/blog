@@ -155,7 +155,7 @@ type Query {
   "author_id": "123"
 }
 ```
-此时，明明只想知道 `author` 的名字，但在 REST 中只能得到 `author_id` ，需要另外获取用户详情，或者要求后端勉强拼接出专用的端点（例如: `/posts/1?include=author`）来应对。
+在这个示例中，`/posts/1` 的响应只包含 `author_id`。如果客户端只需要 `author` 的名字，就必须另外获取用户详情，或使用一个在后端合并相关数据的专用端点（例如：`/posts/1?include=author`）。
 
 **在使用 GraphQL 的情况下**
 
