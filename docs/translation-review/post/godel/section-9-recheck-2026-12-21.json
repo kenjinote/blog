@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "article": "post/godel",
+  "reviewedAt": "2026-12-21",
+  "reviewer": "Codex (AI)",
+  "scope": "Section 9 only: compared the Japanese source and all twelve current translations for the 1949 Gödel solution, global rotation, cosmological constant, closed timelike curves, philosophical interpretation, and diagram scope. The article remains partially reviewed.",
+  "sectionHashMethod": "SHA-256 over the exact UTF-8 substring beginning at the # 9. heading and ending immediately before the # 10. heading.",
+  "source": {
+    "path": "content/post/godel/index.md",
+    "fullFileSha256": "5bf0df0ad638661af7e1f2342121f8f02ad0ec0aae251eb7f6ac38e54fc5f50c",
+    "sectionSha256": "0ba8ffa0392dd29b922445d1caec66e474d0426962642c9e219ecf188ef8a407"
+  },
+  "translations": {
+    "index.ar.md": {
+      "fullFileSha256": "475085455893f8c38d2d0c89b01f8ca091163ace498ff412fbe2ff892cf6468f",
+      "sectionSha256": "f1494c84581a67fd46691d0dbf091e72c8850daff3c9e2263dec301951c93afa"
+    },
+    "index.de.md": {
+      "fullFileSha256": "c974c9ffd6412785eded8b6eda3bd7c616878191c142fa538994fb16a22f0eec",
+      "sectionSha256": "1f1c05a356e051f052a0bfe1acb0ba2f89315cdd6e729fa8ed8c2299e56c8a7b"
+    },
+    "index.en.md": {
+      "fullFileSha256": "ee9a2810fb554d4d5f347450781dcb6ed5d304e3cd04ee5a8a8be6718818c249",
+      "sectionSha256": "fe50ebf895980e63dddcc4f8f01ff77f58e919169c3754b0c28071624d5ba03b"
+    },
+    "index.es.md": {
+      "fullFileSha256": "54a7c413cc8c1159428f551a61e675b7c03a92ecb49e3405b39659d90c33d374",
+      "sectionSha256": "6b8d36678cf399e3b3d49be85d763a44003ab3529c9235121dc877ca9e6c97ff"
+    },
+    "index.fr.md": {
+      "fullFileSha256": "d898909986c5785df153ac24f63b19ea7ed13f9a00b44a0fcc967ee8d45f9c3a",
+      "sectionSha256": "9940eec72d5f8f5b69066ef6b80c2552b10cc44665a57dc274bccaeec0dbfbc4"
+    },
+    "index.hi.md": {
+      "fullFileSha256": "ade9a7f5df2294b3e368caa44d5d68708eee878e01f76809f54d6a40114e8b26",
+      "sectionSha256": "1b8b538d40659a0b63aa83eff845b8cd631485989f571f7752dd024c94250a5b"
+    },
+    "index.id.md": {
+      "fullFileSha256": "84bfe6ad4a5017d499f6c0840d8c0ce68af64a9eb0f27c6886c97f07476cd7eb",
+      "sectionSha256": "43c556d6ef2f746f57a2a567538ce053ecd5d388fd801cf48fbd37d517adfe47"
+    },
+    "index.ko.md": {
+      "fullFileSha256": "7cb16d8ebf9277e1455c4c119cd68b4c475aa2fefc9b6595c8d7e6455aa24e8b",
+      "sectionSha256": "06b2d96fe6bc5b22324706912c28de78cd25d6d9d85aa4a2369e848eaa5e513e"
+    },
+    "index.pt.md": {
+      "fullFileSha256": "08f8cb30bc094c5eb59a704713d70e613c95863918c13304f08894b42e3af54f",
+      "sectionSha256": "084c8dc53b4c19d9ac86fab337fbb2107e31afc31eac2ddbf73229b740eae5aa"
+    },
+    "index.ru.md": {
+      "fullFileSha256": "4a650b78aee4267bb9c23b97e8a0f3ecee3afca9bccce0fcc2b88bd0d05f9ef9",
+      "sectionSha256": "7fd56e5dfdf695c76ff57c9e414abed17042583f244b6165bda004aa002dd708"
+    },
+    "index.zh-cn.md": {
+      "fullFileSha256": "e6649ed6799982112404a86b4f508a31a4b44074d70f78a8700329cf173d57d2",
+      "sectionSha256": "72a230960b6246c38662751b517a0c33841cf48be67d19d26423d635030abb3f"
+    },
+    "index.zh-tw.md": {
+      "fullFileSha256": "eb76fd87f5785bbf312b7f3a7d631bca7a3b7dfa52c2ea5fe30b7e8ab43ec526",
+      "sectionSha256": "ab4e644d0c019e39daabff88a55c01a77c29567621dad30fc3402c05d568813b"
+    }
+  },
+  "findings": [
+    "Changed sensational time-travel headings to name the rotating universe and closed timelike curves directly.",
+    "Reframed the Einstein birthday detail as publication in the special issue commemorating his 70th birthday; removed the unsupported “birthday gift” framing.",
+    "Cited Gödel’s 1949 primary paper and a scholarly account of its presentation context in all thirteen editions.",
+    "Kept the body and Mermaid diagram scoped to the exact mathematical solution and did not imply that the observed universe permits practical time travel."
+  ],
+  "references": [
+    {
+      "url": "https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.21.447",
+      "checked": "Official APS record: Gödel’s paper title, journal, volume, page, DOI, and July 1, 1949 publication."
+    },
+    {
+      "url": "https://swx.sinp.msu.ru/panov/Lib/Papers/GR/Goedel-1949.pdf",
+      "checked": "Primary paper text: rotational solution, closed timelike lines, and field-equation parameters including the negative cosmological constant."
+    },
+    {
+      "url": "https://doi.org/10.1017/9781316716939.004",
+      "checked": "Ellis and Hájek’s scholarly chapter: Gödel’s solution appeared in the special Reviews of Modern Physics issue dedicated to Einstein’s 70th birthday."
+    }
+  ],
+  "checks": {
+    "meaning": "Compared the exact-solution description and limits on its interpretation in all thirteen editions.",
+    "terminology": "Checked rotating cosmological solution, negative cosmological constant, closed timelike curves, and objective passage of time.",
+    "mathematics": "No displayed equations; checked the diagram’s causal scope against the text and source paper.",
+    "code": "No code in section 9; Mermaid diagram text is consistent across all thirteen editions.",
+    "links": "APS and Cambridge references are present in all thirteen generated article pages."
+  },
+  "buildVerification": {
+    "command": "hugo --contentDir .tmp/godel-review-sections1-3-20261221/content --destination .tmp/godel-review-sections1-3-20261221/public --cleanDestinationDir --minify --logLevel warn",
+    "hugo": "v0.139.0 extended",
+    "exitCode": 0,
+    "articleRoutes": 13,
+    "linkFailures": 0,
+    "warnings": [
+      "The isolated content slice omits search, archives, and JSON-home layouts.",
+      "Existing Portuguese theme translation-key warnings."
+    ],
+    "notChecked": [
+      "Browser-rendered Mermaid diagram layout and overflow",
+      "Full-site integration",
+      "Screen-reader accessibility",
+      "Deployed pages"
+    ]
+  },
+  "scopeIncomplete": true,
+  "remaining": [
+    "Rereview sections 10–13 in all twelve translations.",
+    "Inspect rendered Mermaid diagrams and complete article-wide citation/link checks.",
+    "Obtain native-language review and verify deployed pages after publication."
+  ],
+  "currentVersionHashMethod": "SHA-256 over canonical UTF-8 text (leading BOM removed; CRLF normalized to LF)."
+}

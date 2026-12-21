@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "article": "post/godel",
+  "reviewedAt": "2026-12-21",
+  "reviewer": "Codex (AI)",
+  "scope": "Section 1 current-version rereview: compared the Japanese source and all twelve translations for the incompleteness-theorem summary, scope and tone of the introduction, terminology and localized links. The article remains partially reviewed.",
+  "hashMethod": "SHA-256 over canonical UTF-8 text: remove a leading BOM and normalize CRLF to LF. Section substring starts at its numbered heading and ends before the next numbered heading.",
+  "source": {
+    "fullFileSha256": "5bf0df0ad638661af7e1f2342121f8f02ad0ec0aae251eb7f6ac38e54fc5f50c",
+    "sectionSha256": "653194488b28a135223bc6b04c970855b0d461935c509e708b3383ef462ec0a8",
+    "path": "content/post/godel/index.md"
+  },
+  "translations": {
+    "index.fr.md": {
+      "sectionSha256": "ccdd38353915d7df86fd1b550c18e4698d0d822b52b976a702a976675d174cbe",
+      "fullFileSha256": "d898909986c5785df153ac24f63b19ea7ed13f9a00b44a0fcc967ee8d45f9c3a"
+    },
+    "index.de.md": {
+      "sectionSha256": "0fa9a6201708aa72e0ddd465dfda71ef9a5d4b212874c065b2a59814482449c0",
+      "fullFileSha256": "c974c9ffd6412785eded8b6eda3bd7c616878191c142fa538994fb16a22f0eec"
+    },
+    "index.zh-tw.md": {
+      "sectionSha256": "7a2db494ad7021e7f0bd6f29bcba171e85f5178d1e9c79c769e0a6f3ff73ec48",
+      "fullFileSha256": "eb76fd87f5785bbf312b7f3a7d631bca7a3b7dfa52c2ea5fe30b7e8ab43ec526"
+    },
+    "index.pt.md": {
+      "sectionSha256": "3f9ec34cc2b3b39dc6d25e948960755e3a5c31cd21d3633ef38e7782c7bc6f3e",
+      "fullFileSha256": "08f8cb30bc094c5eb59a704713d70e613c95863918c13304f08894b42e3af54f"
+    },
+    "index.hi.md": {
+      "sectionSha256": "1965a989e35222ac6af277f152b6b0ccebcc5f2d5a5d75ed99105071eb50ec89",
+      "fullFileSha256": "ade9a7f5df2294b3e368caa44d5d68708eee878e01f76809f54d6a40114e8b26"
+    },
+    "index.es.md": {
+      "sectionSha256": "e3413232d99d2634f1f8eecdafc2e0bc1c6a191f522c6297666d9bc3d38fabbc",
+      "fullFileSha256": "54a7c413cc8c1159428f551a61e675b7c03a92ecb49e3405b39659d90c33d374"
+    },
+    "index.ru.md": {
+      "sectionSha256": "232e73968673ddc06fd9a6bc1c6d38885d001b57e950f15a15cd96d25fc4f7b8",
+      "fullFileSha256": "4a650b78aee4267bb9c23b97e8a0f3ecee3afca9bccce0fcc2b88bd0d05f9ef9"
+    },
+    "index.ko.md": {
+      "sectionSha256": "111c7ddafb76849e5348bf3ac4317f987a2fbbd15ddaa4060f2409b04df3253d",
+      "fullFileSha256": "7cb16d8ebf9277e1455c4c119cd68b4c475aa2fefc9b6595c8d7e6455aa24e8b"
+    },
+    "index.en.md": {
+      "sectionSha256": "94ce87ca17b11a17fa0c849a41d5f75c74f0dd3bf13d15bd0b3ded3d8a6cf4d6",
+      "fullFileSha256": "ee9a2810fb554d4d5f347450781dcb6ed5d304e3cd04ee5a8a8be6718818c249"
+    },
+    "index.zh-cn.md": {
+      "sectionSha256": "713f2291b96d561745e3529a96dd4d492308bd431211f547100614946c18ebea",
+      "fullFileSha256": "e6649ed6799982112404a86b4f508a31a4b44074d70f78a8700329cf173d57d2"
+    },
+    "index.id.md": {
+      "sectionSha256": "eae0c17b4647e9d78a24b375c76676de41c2862ee8e66193bf39854c958c7b0c",
+      "fullFileSha256": "84bfe6ad4a5017d499f6c0840d8c0ce68af64a9eb0f27c6886c97f07476cd7eb"
+    },
+    "index.ar.md": {
+      "sectionSha256": "f99913ad75332ee4b785a789852a6580a9e46f9fb36cf986d495cec022c7dcc6",
+      "fullFileSha256": "475085455893f8c38d2d0c89b01f8ca091163ace498ff412fbe2ff892cf6468f"
+    }
+  },
+  "findings": [
+    "Replaced sensational introductory headings and promotional descriptions in all editions with a factual summary of the article coverage.",
+    "Aligned each edition to say the theorem applies to formal systems capable of expressing enough arithmetic.",
+    "Preserved the qualification that incompleteness does not imply that truth disappeared from mathematics or science."
+  ],
+  "references": [
+    {
+      "url": "https://plato.stanford.edu/entries/goedel-incompleteness/",
+      "checked": "SEP statement and scope of the incompleteness theorems; discussion distinguishes formal results from philosophical interpretations."
+    }
+  ],
+  "checks": {
+    "links": "Localized Gödel and incompleteness-article links are present in the 13 editions; full site target validation remains pending.",
+    "code": "No code or diagrams.",
+    "mathematics": "Checked the scope qualification; no formulas.",
+    "meaning": "Compared the core theorem summary and article overview across 13 editions.",
+    "terminology": "Aligned incompleteness theorems and sufficient arithmetic."
+  },
+  "buildVerification": {
+    "articleRoutes": 13,
+    "hugo": "v0.139.0 extended",
+    "command": "hugo --contentDir .tmp/godel-review-sections1-3-20261221/content --destination .tmp/godel-review-sections1-3-20261221/public --cleanDestinationDir --minify --logLevel warn",
+    "warnings": [
+      "Isolated content slice omits search/archive/JSON-home layouts.",
+      "Existing Portuguese theme translation-key warnings."
+    ],
+    "notChecked": [
+      "Browser rendering",
+      "Full-site integration",
+      "Native-language review",
+      "Deployed pages"
+    ],
+    "exitCode": 0
+  },
+  "scopeIncomplete": true,
+  "remaining": [
+    "Rereview current sections 2-4 and regenerate their evidence.",
+    "Complete article-wide link/citation review and inspect rendered output.",
+    "Verify publication and deployed pages after all review."
+  ],
+  "currentVersionHashMethod": "SHA-256 over canonical UTF-8 text (leading BOM removed; CRLF normalized to LF)."
+}

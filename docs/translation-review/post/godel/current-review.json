@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "article": "post/godel",
+  "status": "scope_incomplete",
+  "reviewedAt": "2026-12-21",
+  "reviewer": "Codex (AI)",
+  "reviewScope": "All thirteen current editions were reread section by section. The article-wide internal and external link sets were compared; localized target routes were built and checked. Native-language, visual/accessibility and post-deployment review remain outstanding.",
+  "hashMethod": "SHA-256 over canonical UTF-8 text (leading BOM removed; CRLF normalized to LF).",
+  "source": {
+    "path": "content/post/godel/index.md",
+    "sha256": "5bf0df0ad638661af7e1f2342121f8f02ad0ec0aae251eb7f6ac38e54fc5f50c"
+  },
+  "translations": {
+    "index.id.md": "84bfe6ad4a5017d499f6c0840d8c0ce68af64a9eb0f27c6886c97f07476cd7eb",
+    "index.en.md": "ee9a2810fb554d4d5f347450781dcb6ed5d304e3cd04ee5a8a8be6718818c249",
+    "index.ru.md": "4a650b78aee4267bb9c23b97e8a0f3ecee3afca9bccce0fcc2b88bd0d05f9ef9",
+    "index.zh-cn.md": "e6649ed6799982112404a86b4f508a31a4b44074d70f78a8700329cf173d57d2",
+    "index.zh-tw.md": "eb76fd87f5785bbf312b7f3a7d631bca7a3b7dfa52c2ea5fe30b7e8ab43ec526",
+    "index.ko.md": "7cb16d8ebf9277e1455c4c119cd68b4c475aa2fefc9b6595c8d7e6455aa24e8b",
+    "index.de.md": "c974c9ffd6412785eded8b6eda3bd7c616878191c142fa538994fb16a22f0eec",
+    "index.pt.md": "08f8cb30bc094c5eb59a704713d70e613c95863918c13304f08894b42e3af54f",
+    "index.hi.md": "ade9a7f5df2294b3e368caa44d5d68708eee878e01f76809f54d6a40114e8b26",
+    "index.fr.md": "d898909986c5785df153ac24f63b19ea7ed13f9a00b44a0fcc967ee8d45f9c3a",
+    "index.es.md": "54a7c413cc8c1159428f551a61e675b7c03a92ecb49e3405b39659d90c33d374",
+    "index.ar.md": "475085455893f8c38d2d0c89b01f8ca091163ace498ff412fbe2ff892cf6468f"
+  },
+  "sectionEvidence": [
+    "docs/translation-review/post/godel/section-1-recheck-2026-12-21.json",
+    "docs/translation-review/post/godel/section-2-recheck-2026-12-21.json",
+    "docs/translation-review/post/godel/section-3-recheck-2026-12-21.json",
+    "docs/translation-review/post/godel/section-4-recheck-2026-12-21.json",
+    "docs/translation-review/post/godel/section-5-recheck-2026-12-21.json",
+    "docs/translation-review/post/godel/section-6-recheck-2026-12-21.json",
+    "docs/translation-review/post/godel/section-7-recheck-2026-12-21.json",
+    "docs/translation-review/post/godel/section-8-recheck-2026-12-21.json",
+    "docs/translation-review/post/godel/section-9-recheck-2026-12-21.json",
+    "docs/translation-review/post/godel/section-10-recheck-2026-12-21.json",
+    "docs/translation-review/post/godel/section-11-recheck-2026-12-21.json",
+    "docs/translation-review/post/godel/section-12-recheck-2026-12-21.json",
+    "docs/translation-review/post/godel/section-13-recheck-2026-12-21.json"
+  ],
+  "articleWideEvidence": "docs/translation-review/post/godel/articlewide-recheck-2026-12-21.json",
+  "articleWideEvidenceHash": "51f5dd8c196194dac266521188ae0d1f6af431ba043d147a9ec2906b1c124ecd",
+  "outstanding": [
+    "Browser rendering and accessibility review.",
+    "Native-language editor review.",
+    "Production deployment and deployed-page verification."
+  ]
+}

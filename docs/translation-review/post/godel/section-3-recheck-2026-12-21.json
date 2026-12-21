@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "article": "post/godel",
+  "reviewedAt": "2026-12-21",
+  "reviewer": "Codex (AI)",
+  "scope": "Section 3 current-version rereview: compared the Japanese source and all twelve translations for Gödel biography, Vienna Circle, mathematical Platonism, enrollment-year discrepancy and source attribution.",
+  "hashMethod": "SHA-256 over canonical UTF-8 text: remove a leading BOM and normalize CRLF to LF. Section substring starts at its numbered heading and ends before the next numbered heading.",
+  "source": {
+    "path": "content/post/godel/index.md",
+    "fullFileSha256": "5bf0df0ad638661af7e1f2342121f8f02ad0ec0aae251eb7f6ac38e54fc5f50c",
+    "sectionSha256": "c932c01eada88920c863eaaf9cba9f34afcb019bd1ce525d7467c0047c3dc9ed"
+  },
+  "translations": {
+    "index.de.md": {
+      "sectionSha256": "47463e3d9568de887af7472117530b5a96ac84b618692768685cc1464417488e",
+      "fullFileSha256": "c974c9ffd6412785eded8b6eda3bd7c616878191c142fa538994fb16a22f0eec"
+    },
+    "index.es.md": {
+      "sectionSha256": "945708fc82382fdd70977bcda53dd281cfa4c0b9416d0742e04d0b11de180314",
+      "fullFileSha256": "54a7c413cc8c1159428f551a61e675b7c03a92ecb49e3405b39659d90c33d374"
+    },
+    "index.en.md": {
+      "sectionSha256": "9fc90b1d108f7a6e27e79fd03561a469e94d71bb06db102c2808b10a091a12ba",
+      "fullFileSha256": "ee9a2810fb554d4d5f347450781dcb6ed5d304e3cd04ee5a8a8be6718818c249"
+    },
+    "index.ru.md": {
+      "sectionSha256": "95dba83b638b99bcd035c89b7a2e20767e1d315aceacbd1e305f7f54e087cf3e",
+      "fullFileSha256": "4a650b78aee4267bb9c23b97e8a0f3ecee3afca9bccce0fcc2b88bd0d05f9ef9"
+    },
+    "index.fr.md": {
+      "sectionSha256": "1ce6e28ed41911a02962232c19e126f763663475e1904d824f027b1f7c3e15c1",
+      "fullFileSha256": "d898909986c5785df153ac24f63b19ea7ed13f9a00b44a0fcc967ee8d45f9c3a"
+    },
+    "index.zh-tw.md": {
+      "sectionSha256": "6fe350bc77a5a6f711a61d3f566ed0615e64b36f6d4c9874b582a3fce25ef2b6",
+      "fullFileSha256": "eb76fd87f5785bbf312b7f3a7d631bca7a3b7dfa52c2ea5fe30b7e8ab43ec526"
+    },
+    "index.ko.md": {
+      "sectionSha256": "d289d3970b9a1734dfae50db8f30513b6e3a1ec05959dcdbd3089a048b7a4123",
+      "fullFileSha256": "7cb16d8ebf9277e1455c4c119cd68b4c475aa2fefc9b6595c8d7e6455aa24e8b"
+    },
+    "index.hi.md": {
+      "sectionSha256": "72943a767649b2c06b6a7e96785958b518849a6a69849743d54bd5415cfaa092",
+      "fullFileSha256": "ade9a7f5df2294b3e368caa44d5d68708eee878e01f76809f54d6a40114e8b26"
+    },
+    "index.ar.md": {
+      "sectionSha256": "efdb7d1f1e8266de6a8840075ea0bc710b33a2a358147b91d52ad540986d847a",
+      "fullFileSha256": "475085455893f8c38d2d0c89b01f8ca091163ace498ff412fbe2ff892cf6468f"
+    },
+    "index.pt.md": {
+      "sectionSha256": "3e310d7e2d1b4ee059d7bae06b127b5288f721d5db39768b78367885ecf03295",
+      "fullFileSha256": "08f8cb30bc094c5eb59a704713d70e613c95863918c13304f08894b42e3af54f"
+    },
+    "index.id.md": {
+      "sectionSha256": "1f158fd5b256e3877633f5faf13effdb7a7f62c1643ea3bf34c38ed1efe42e54",
+      "fullFileSha256": "84bfe6ad4a5017d499f6c0840d8c0ce68af64a9eb0f27c6886c97f07476cd7eb"
+    },
+    "index.zh-cn.md": {
+      "sectionSha256": "e53123f47a9610c01a3d476cf13d5c38a6f2ec470832a7350e766c2d4736e56e",
+      "fullFileSha256": "e6649ed6799982112404a86b4f508a31a4b44074d70f78a8700329cf173d57d2"
+    }
+  },
+  "findings": [
+    "Confirmed the University of Vienna and SEP support 1924 enrollment; IAS says 1923. All editions disclose the discrepancy and identify which sources the article follows.",
+    "Confirmed the Vienna Circle attendance/member year 1926, relevant lecture history and mathematical-Platonism summary against the cited institutional and SEP sources.",
+    "Kept the childhood health and nickname details attributed to the IAS biography."
+  ],
+  "references": [
+    {
+      "checked": "IAS biography: childhood nickname, rheumatic fever and weak-heart concern; enrollment year 1923.",
+      "url": "https://www.ias.edu/kurt-g%C3%B6del-life-work-and-legacy"
+    },
+    {
+      "checked": "University of Vienna profile: enrollment in 1924 and joining Vienna Circle around 1926.",
+      "url": "https://geschichte.univie.ac.at/en/persons/kurt-godel"
+    },
+    {
+      "checked": "Wienbibliothek exhibition: studies and admission to Vienna Circle in 1926.",
+      "url": "https://online-ausstellungen.wienbibliothek.at/wiener-kreis/en/biografien/kurt-goedel-2/"
+    },
+    {
+      "checked": "SEP: 1924 enrollment, Vienna Circle meetings, and mathematical Platonism.",
+      "url": "https://plato.stanford.edu/entries/goedel/"
+    }
+  ],
+  "checks": {
+    "code": "No code or diagrams.",
+    "mathematics": "No formulas.",
+    "meaning": "Compared biography and philosophical claims across 13 editions.",
+    "links": "Four source references appear in all 13 editions.",
+    "terminology": "Checked Vienna Circle, logical positivism and mathematical Platonism."
+  },
+  "linkFailures": [],
+  "buildVerification": {
+    "exitCode": 0,
+    "hugo": "v0.139.0 extended",
+    "warnings": [
+      "Isolated content slice omits search/archive/JSON-home layouts.",
+      "Existing Portuguese theme translation-key warnings."
+    ],
+    "articleRoutes": 13,
+    "command": "hugo --contentDir .tmp/godel-review-sections1-3-20261221/content --destination .tmp/godel-review-sections1-3-20261221/public --cleanDestinationDir --minify --logLevel warn",
+    "notChecked": [
+      "Browser rendering",
+      "Full-site integration",
+      "Native-language review",
+      "Deployed pages"
+    ]
+  },
+  "scopeIncomplete": true,
+  "remaining": [
+    "Rereview current section 4.",
+    "Complete article-wide link/citation review and inspect rendered output.",
+    "Verify publication and deployed pages after review."
+  ],
+  "currentVersionHashMethod": "SHA-256 over canonical UTF-8 text (leading BOM removed; CRLF normalized to LF)."
+}

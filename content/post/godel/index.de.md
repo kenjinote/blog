@@ -8,129 +8,139 @@ categories: ["mathematics", "biography"]
 tags: ["Kurt Gödel", "Unvollständigkeitssätze", "Mathematik", "Logik", "Geschichte"]
 ---
 
-# 1. Einleitung: Ein Gigant des Intellekts und der Paradigmenwechsel in der Mathematik
+# 1. Einleitung: Gödels Leben und Werk
+[Kurt Gödel](https://kenji.blog/de/p/godel/) war einer der bedeutenden Logiker des 20. Jahrhunderts. Die **[Unvollständigkeitssätze](/de/p/godels-incompleteness-theorems/)** von 1931 zeigten wichtige Grenzen dessen, was in formalen Systemen bewiesen werden kann, die hinreichend viel Arithmetik ausdrücken. Sie beeinflussten die mathematische Logik und die Grundlagen der Mathematik stark, bedeuten aber nicht, dass Wahrheit in Mathematik oder Wissenschaft hinfällig geworden wäre.
 
-[Kurt Gödel](https://kenji.blog/de/p/godel/) ist einer der größten Logiker der Geschichte und wird oft in einem Atemzug mit Aristoteles und [Gottfried Leibniz](https://kenji.blog/de/p/leibniz/) genannt. Die **Unvollständigkeitssätze**, die er 1931 veröffentlichte, offenbarten die inhärenten Grenzen in den absoluten Grundlagen der Mathematik und versetzten der gesamten Wissenschaft einen unermesslichen Schock. Dieser Satz zeigte eine unvermeidbare Kluft zwischen "dem, was wir beweisen können" und "dem, was wahr ist", und zerstörte den Traum von absoluter Gewissheit, den die damaligen Mathematiker hegten.
+Gödels Arbeit umfasste neben der Mathematik auch Philosophie, Informatik und Kosmologie. Dieser Artikel stellt sein Leben und sein mathematisches Werk, seine Beziehung zu Albert Einstein und Ereignisse in seinen späteren Jahren vor.
 
-Gödels Errungenschaften gehen weit über bloße mathematische Beweise hinaus und reichen bis in die Philosophie, die Informatik und sogar die Kosmologie. In diesem Artikel tauchen wir tief in den Lebensweg dieses Genies ein, das die Geschichte der Mathematik für immer veränderte. Wir betrachten die Details seiner mathematischen Meisterleistungen, seine tiefe Freundschaft mit Albert Einstein und das tragische Ende seiner späten Jahre aus verschiedenen Perspektiven.
 
 # 2. Die Grundlagenkrise der Mathematik und das [Hilbert](https://kenji.blog/de/p/hilbert/)-Programm
 
-Um den wahren Wert von Gödels Arbeit zu schätzen, muss man die "Grundlagenkrise", mit der die mathematische Welt damals konfrontiert war, im Detail verstehen. Ende des 19. Jahrhunderts brachte die von [Georg Cantor](https://kenji.blog/de/p/cantor/) begründete Theorie der unendlichen Mengen völlig neue Perspektiven und mächtige Werkzeuge in die Mathematik. Doch bald zeigte sich, dass sie schwerwiegende Paradoxien der Selbstreferenz barg, wie etwa die "Russellsche Antinomie".
+Zum Hintergrund von Gödels Arbeit gehören die damaligen Debatten über die Grundlagen der Mathematik. Die im späten 19. Jahrhundert von [Georg Cantor](https://kenji.blog/de/p/cantor/) begründete Mengenlehre brachte neue Perspektiven und leistungsfähige Werkzeuge. Zugleich führten manche uneingeschränkten Mengenbildungen zu Widersprüchen wie dem [Russellschen Paradoxon](/de/p/russells-paradox/).
 
-Das Russellsche Paradoxon betrachtet "die Menge aller Mengen, die sich nicht selbst als Element enthalten". Wenn diese Menge sich selbst enthält, widerspricht dies ihrer eigenen Definition; wenn sie sich nicht selbst enthält, muss sie nach Definition ein Element von sich selbst sein, was wiederum zu einem Widerspruch führt. Diese Entdeckung offenbarte die extreme Zerbrechlichkeit der damaligen mathematischen Grundlagen, die stark auf intuitivem Denken beruhten.
+Das veranschaulicht das Problem uneingeschränkter Mengenbildung; es bedeutet nicht, dass die Grundlagen der Mathematik insgesamt nur auf Intuition beruhten. Russell behandelte dieses Paradoxon später unter den Widersprüchen, die seine Typentheorie lösen sollte, in seinem Aufsatz von 1908, [Mathematical Logic as Based on the Theory of Types](https://www.jstor.org/stable/2369948).
 
-Um diesem Problem zu begegnen, schlug der große deutsche Mathematiker [David Hilbert](https://kenji.blog/de/p/hilbert/) das sogenannte "[Hilbert](https://kenji.blog/de/p/hilbert/)-Programm" vor. Es strebte einen formalistischen Ansatz an, um alle mathematischen Theoreme aus einer kleinen Menge von Axiomen und mechanischen Schlussregeln abzuleiten. Das ultimative Ziel war es, in endlich vielen Schritten mathematisch zu beweisen, dass das Axiomensystem absolut keinen Widerspruch erzeugen würde (Widerspruchsfreiheit) und dass jede wahre Aussage innerhalb dieses Systems bewiesen werden könnte (Vollständigkeit). Wäre dies erfolgreich, stünde die Mathematik auf einem absolut festen Fundament. Die damaligen Mathematiker glaubten fest an den Erfolg dieses Programms und hielten die vollständige Formalisierung der Mathematik nur für eine Frage der Zeit.
+David Hilbert entwickelte ein Programm zur Formalisierung der Mathematik und zum finitistischen Nachweis der Widerspruchsfreiheit formaler Systeme. Entscheidbarkeit und Vollständigkeit waren ebenfalls zentrale Fragen in den Grundlagen der Mathematik. Es wäre jedoch ungenau, Hilberts Programm schlicht als den Versuch zu beschreiben, jede wahre Aussage aus den Axiomen eines einzigen Systems zu beweisen.
 
 # 3. Frühes Leben und die Philosophie des Wiener Kreises
 
-[Kurt Gödel](https://kenji.blog/de/p/godel/) wurde am 28. April 1906 in Brünn, Mähren (heute Brno, Tschechische Republik), in der Österreichisch-Ungarischen Monarchie geboren. Als Kind war er extrem neugierig und fragte ununterbrochen nach den Gründen für alles, was ihm in seiner Familie den Spitznamen "Herr Warum" einbrachte. Obwohl er kränklich war und an rheumatischem Fieber litt, zeigte er eine außergewöhnliche Begabung in der Schule und erzielte stets Bestnoten.
+[Kurt Gödel](https://kenji.blog/de/p/godel/) wurde am 28. April 1906 in Brünn (heute Brno, Tschechien) geboren, damals Teil Mährens in Österreich-Ungarn. Wegen seiner Neugier war er als Kind als „Herr Warum“ bekannt. Mit sechs Jahren erholte er sich von rheumatischem Fieber; nachdem er mit acht ein medizinisches Buch gelesen hatte, war er überzeugt, ein schwaches Herz zu haben. Die Sorge um seine Gesundheit begleitete ihn sein Leben lang.
 
-1924 trat Gödel in die Universität Wien ein. Zunächst studierte er theoretische Physik, war aber von Philipp Furtwänglers Vorlesungen über Zahlentheorie so tief beeindruckt, dass er zur Mathematik wechselte. Er begann auch, die Treffen des "Wiener Kreises" zu besuchen, der von dem Philosophen Moritz Schlick geleitet wurde und dem auch Rudolf Carnap angehörte.
+1924 schrieb sich Gödel an der Universität Wien ein, um Physik zu studieren. Nach Vorlesungen des Zahlentheoretikers Philipp Furtwängler wechselte er zur Mathematik. Als Student besuchte er Treffen der Gruppe, aus der später der Wiener Kreis wurde; 1926 wurde er offiziell in den Kreis aufgenommen. Geleitet wurde er vom Philosophen Moritz Schlick; zu den Mitgliedern gehörte Rudolf Carnap.
 
-Der Wiener Kreis vertrat den Logischen Empirismus und versuchte, metaphysische Aussagen als sinnlos abzutun und alles wissenschaftliche Wissen auf Erfahrung und Logik zu reduzieren. Der Austausch in diesem Umfeld vermittelte Gödel ein tiefes Verständnis für die Strenge und Bedeutung der Logik. Gödel selbst stimmte jedoch nie mit ihrer antimetaphysischen Haltung überein und entwickelte später einen starken "mathematischen Platonismus". Er glaubte, dass mathematische Objekte nicht durch menschliche geistige Aktivität erschaffen werden, sondern objektiv und unabhängig von der physischen Welt existieren, und dass Mathematiker sie lediglich "entdecken".
+Der Kreis diskutierte Sprache, Bedeutung, logische Beziehungen und Grundlagenfragen und trug zur Entstehung des logischen Positivismus bei. Gödel teilte seine antimetaphysische Haltung nicht und vertrat später den mathematischen Platonismus: mathematische Gegenstände existieren demnach objektiv und werden entdeckt, nicht von Mathematikern geschaffen.
+
+Die Quellen nennen unterschiedliche Jahre für den Studienbeginn: Ein IAS-Porträt von 2006 nennt 1923, die Universität Wien und die Stanford Encyclopedia of Philosophy nennen 1924. Der Text folgt den beiden letztgenannten Quellen.
+
+Quellen: [IAS-Biografie](https://www.ias.edu/kurt-g%C3%B6del-life-work-and-legacy), [Profil der Universität Wien](https://geschichte.univie.ac.at/en/persons/kurt-godel), [Ausstellung zum Wiener Kreis](https://online-ausstellungen.wienbibliothek.at/wiener-kreis/en/biografien/kurt-goedel-2/), [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/goedel/).
 
 # 4. Der Vollständigkeitssatz der Prädikatenlogik erster Stufe
 
-Im Jahr 1930 bewies Gödel in seiner an der Universität Wien eingereichten Dissertation brillant den "Vollständigkeitssatz der Prädikatenlogik erster Stufe". Die Prädikatenlogik erster Stufe ist ein logisches System, in dem Quantoren (für alle, es existiert) nur auf Variablen und nicht auf Prädikate angewendet werden können.
+Gödel bewies den Vollständigkeitssatz der Prädikatenlogik erster Stufe in seiner 1929 abgeschlossenen Dissertation. 1930 veröffentlichte er das Ergebnis unter dem Titel Die Vollständigkeit der Axiome des logischen Funktionenkalküls. In der Prädikatenlogik erster Stufe binden Quantoren Variablen über Individuen und nicht über Prädikate.
 
-In dieser Arbeit zeigte Gödel, dass in der Prädikatenlogik erster Stufe "eine Aussage, die logisch immer wahr ist (eine allgemeingültige logische Formel), notwendigerweise in einer endlichen Anzahl von Schritten aus den Axiomen bewiesen werden kann". Dies bedeutete einen Teilerfolg für das [Hilbert](https://kenji.blog/de/p/hilbert/)-Programm und garantierte, dass die Schlussregeln des logischen Systems ausreichend mächtig waren. Viele Mathematiker hegten die große Hoffnung, dass dies als Sprungbrett dienen könnte, um auch die Vollständigkeit der Zahlentheorie (Arithmetik) zu beweisen. Das Papier, das Gödel jedoch im folgenden Jahr veröffentlichte, sollte diese Erwartungen völlig zerstören.
+Gödel zeigte, dass jede logisch gültige Formel der Prädikatenlogik erster Stufe einen endlichen formalen Beweis besitzt. Das ist die semantische Vollständigkeit der Logik selbst und nicht die Vollständigkeit einer arithmetischen Theorie. Die Unvollständigkeitssätze von 1931 betreffen formale Theorien, die genügend Arithmetik ausdrücken können und die jeweils erforderlichen Konsistenz- und Effektivitätsbedingungen erfüllen. Ihre Unvollständigkeit widerspricht nicht der semantischen Vollständigkeit der Prädikatenlogik erster Stufe.
 
-# 5. Der Schock des Ersten Unvollständigkeitssatzes und die Gödelnummerierung
+Quellen: Gödel, [Die Vollständigkeit der Axiome des logischen Funktionenkalküls (1930)](https://link.springer.com/article/10.1007/BF01696781); Gödel, [Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I (1931)](https://link.springer.com/article/10.1007/BF01700692); [SEP: Gödel, The Completeness Theorem](https://plato.stanford.edu/entries/goedel/#2.1); [SEP: Gödel Incompleteness Theorems](https://plato.stanford.edu/entries/goedel-incompleteness/).
 
-1931 veröffentlichte Gödel die Arbeit "Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I". Diese Arbeit präsentierte den **Ersten Unvollständigkeitssatz**, der in der Wissenschaftsgeschichte strahlend hervorsticht.
+# 5. Der Schock des [Ersten Unvollständigkeitssatzes](https://kenji.blog/de/p/godels-incompleteness-theorems/) und die Gödelnummerierung
 
-Der Erste Unvollständigkeitssatz lässt sich wie folgt formulieren: "In jedem widerspruchsfreien formalen Axiomensystem, das stark genug ist, um die elementare Arithmetik auszudrücken, gibt es immer Aussagen, die wahr sind, aber innerhalb des Systems weder bewiesen noch widerlegt werden können."
+1931 veröffentlichte Gödel die Arbeit „Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme“. Darin bewies er den ersten Unvollständigkeitssatz.
 
-Mathematisch ausgedrückt gilt für eine bestimmte Aussage $G$ folgendes:
+In einer modernen Form, die Rossers Verbesserung einbezieht, besagt der erste Satz: Jede konsistente, effektiv axiomatisierte formale Theorie mit hinreichend viel Arithmetik enthält einen Satz, den sie weder beweisen noch widerlegen kann. Gödel setzte in seinem Beweis von 1931 ω-Konsistenz voraus, um die Unabhängigkeit des von ihm konstruierten Gödel-Satzes zu zeigen. 1936 zeigte Rosser, wie sich die Unabhängigkeit durch einen anderen Satz allein aus der Konsistenz herleiten lässt. Einzelheiten bietet die [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/goedel-incompleteness/).
 
-$$ G \iff \neg \text{Prov}( \lceil G \rceil ) $$
+Die formalisierte Beziehung, mit der ein Gödel-Satz $G_T$ konstruiert wird, wird oft so zusammengefasst:
 
-Hier steht $\text{Prov}$ für das Prädikat "ist innerhalb des Systems beweisbar", und $\lceil G \rceil$ bezeichnet die Gödelnummer der Aussage $G$. Mit anderen Worten, die Aussage $G$ behauptet selbstreferenziell: "Ich selbst kann in diesem System nicht bewiesen werden." Wäre $G$ beweisbar, hätte das System eine falsche Aussage bewiesen (die behauptet, sie sei nicht beweisbar), was zu einem Widerspruch führen würde. Solange das System widerspruchsfrei ist, ist $G$ daher unbeweisbar, und da es genau das ist, was es behauptet, ist es "wahr".
+$$ G_T \iff \neg \text{Prov}_T( \lceil G_T \rceil ) $$
+
+Hier ist $\text{Prov}_T$ ein arithmetisiertes Prädikat für die Beweisbarkeit in der Theorie $T$; $\lceil G_T \rceil$ ist die Gödelnummer von $G_T$. Die Darstellung ist eine Kurzschreibweise für eine arithmetisierte Konstruktion. Genauer liefert das Diagonalisierungslemma einen Satz, dessen Beziehung zum Beweisbarkeitsprädikat innerhalb der Theorie formalisiert werden kann.
 
 ```mermaid
 flowchart TD
-    A["Formales Axiomensystem"] -->|"Logische Deduktion"| B["Beweisbare Wahrheiten"]
-    A -->|"Unabhängige Beziehung"| C["Unentscheidbare Wahrheit (Gödel-Satz)"]
-    A -->|"Metamathematische Analyse"| D["Verneinung der Vollständigkeit"]
-    C -->|"Selbstreferenzielle Struktur"| E["Aussage: 'Ich bin nicht beweisbar'"]
-    E -->|"Gödelnummerierung"| F["Umwandlung in arithmetische Darstellung"]
+    A["Theorie T mit hinreichender Arithmetik (ω-konsistent)"] -->|"Durch Diagonalisierung konstruiert"| B["Gödel-Satz G_T"]
+    B -->|"Unter den Annahmen des Beweises von 1931"| C["Weder G_T noch seine Negation ist in T beweisbar"]
+    C -->|"Rossers Verbesserung von 1936"| D["Für einen anderen unabhängigen Satz genügt Konsistenz"]
 ```
 
-Um dieses erstaunliche Theorem zu beweisen, erfand Gödel eine bahnbrechende Technik, die "Gödelnummerierung". Dies ist eine Methode, um Symbole, logische Formeln und gesamte schrittweise Beweise mithilfe der Eindeutigkeit der Primfaktorzerlegung in eine einzige riesige natürliche Zahl umzuwandeln. Dadurch konnten metamathematische Aussagen (wie "eine bestimmte logische Formel ist beweisbar") als rein arithmetische Eigenschaften natürlicher Zahlen behandelt werden. Dieses "Diagonalisierungslemma", das es einem logischen System ermöglichte, über seine eigenen Grenzen zu sprechen (Selbstreferenz), gilt als eine der schönsten Beweistechniken in der Geschichte der Mathematik.
+Bei der Gödelnummerierung werden Symbole, Formeln und Beweise durch natürliche Zahlen codiert. Gödel verwendete dafür die Primfaktorzerlegung, sodass sich metamathematische Beziehungen wie Beweisbarkeit als arithmetische Eigenschaften von Zahlen behandeln lassen.
 
-# 6. Der Zweite Unvollständigkeitssatz und das Ende von [Hilbert](https://kenji.blog/de/p/hilbert/)s Traum
+Quellen: Gödel, [Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I (1931)](https://link.springer.com/article/10.1007/BF01700692); Rosser, [Extensions of Some Theorems of Gödel and Church (1936)](https://doi.org/10.2307/2269028); [Stanford Encyclopedia of Philosophy: Gödel’s Incompleteness Theorems](https://plato.stanford.edu/entries/goedel-incompleteness/).
 
-Als direkte Konsequenz des Ersten Unvollständigkeitssatzes leitete Gödel den noch mächtigeren **Zweiten Unvollständigkeitssatz** ab. Dieser besagt: "Ein widerspruchsfreies formales Axiomensystem, das die Arithmetik ausdrücken kann, kann seine eigene Widerspruchsfreiheit nicht innerhalb des Systems selbst beweisen."
+# 6. Der [Zweite Unvollständigkeitssatz](https://kenji.blog/de/p/godels-incompleteness-theorems/) und das Ende von [Hilbert](https://kenji.blog/de/p/hilbert/)s Traum
 
-Mathematisch ausgedrückt lautet er wie folgt:
+Der Zweite Unvollständigkeitssatz besagt: Eine konsistente formalisierte Theorie $F$ mit hinreichend viel Arithmetik kann den Standardsatz $\mathrm{Con}(F)$, der ihre eigene Widerspruchsfreiheit ausdrückt, nicht beweisen, sofern das arithmetisierte Beweisbarkeitsprädikat die für den Satz erforderlichen Ableitbarkeitsbedingungen erfüllt.
 
-$$ \text{Con}(F) \implies \neg \text{Prov}( \lceil \text{Con}(F) \rceil ) $$
+$$ F \nvdash \mathrm{Con}(F) $$
 
-Hier ist $\text{Con}(F)$ eine logische Formel, die darstellt, dass das Axiomensystem $F$ widerspruchsfrei ist. Könnte das System $F$ seine eigene Widerspruchsfreiheit beweisen, wäre das System tatsächlich widersprüchlich.
+Dies ist eine metatheoretische Aussage: „$F$ beweist $\mathrm{Con}(F)$ nicht.“ Das Ergebnis hängt davon ab, wie Beweisbarkeit und der Konsistenzsatz formalisiert werden; die erforderlichen Ableitbarkeitsbedingungen sind daher wichtig. Die verkürzte Behauptung, eine Theorie sei widersprüchlich, falls sie ihre eigene Widerspruchsfreiheit beweist, lässt diese Bedingungen aus.
 
-Der Zweite Unvollständigkeitssatz war das absolute Todesurteil für das [Hilbert](https://kenji.blog/de/p/hilbert/)-Programm. [Hilbert](https://kenji.blog/de/p/hilbert/)s großer Traum, die Widerspruchsfreiheit der Mathematik vollständig von innerhalb der Mathematik selbst zu beweisen, erwies sich als prinzipiell unmöglich. Hier wurde eine tiefe Wahrheit etabliert: Die Mathematik kann die Sicherheit ihrer eigenen Grundlagen nicht aus eigener Kraft garantieren.
+Das schränkt Hilberts Konsistenzprogramm für die Arithmetik erheblich ein. Es schließt einen Beweis der Widerspruchsfreiheit von $F$ in einer stärkeren äußeren Theorie nicht aus.
 
-# 7. Beiträge zur Kontinuumshypothese und das konstruktible Universum (L)
+Quelle: [Stanford Encyclopedia of Philosophy: Gödel’s Incompleteness Theorems, §3.2](https://plato.stanford.edu/entries/goedel-incompleteness/#3.2).
 
-Auch nach den Unvollständigkeitssätzen kam Gödels intellektuelle Suche nicht zum Stillstand. Er nahm sich der "[Kontinuumshypothese](/de/p/continuum-hypothesis/)" an, einem lange ungelösten Problem in der Mengenlehre und dem ersten von [Hilbert](https://kenji.blog/de/p/hilbert/)s 23 Problemen. Diese von Cantor vorgeschlagene Hypothese besagt, dass "es keine Menge gibt, deren Mächtigkeit strikt zwischen der der natürlichen Zahlen (abzählbare Unendlichkeit) und der der reellen Zahlen (Kontinuum) liegt".
+# 7. Beiträge zur [Kontinuumshypothese](https://kenji.blog/de/p/continuum-hypothesis/) und das konstruktible Universum (L)
 
-$$ 2^{\aleph_0} = \aleph_1 $$
+Gödel setzte seine Forschungen zur Mengenlehre nach den **Unvollständigkeitssätzen** fort. Die Kontinuumshypothese (CH), Hilberts erstes Problem, besagt, dass es keine Kardinalität strikt zwischen der abzählbaren Unendlichkeit $\aleph_0$ und der Mächtigkeit der reellen Zahlen $2^{\aleph_0}$ gibt. Gleichbedeutend ist $2^{\aleph_0}=\aleph_1$.
 
-Im Jahr 1940 führte Gödel das revolutionäre Konzept des "konstruktiblen Universums (L)" ein. Dies ist ein Modell, das konstruiert wird, indem systematisch nur jene Elemente gesammelt werden, die logisch aus bestehenden Mengen definiert werden können. Gödel bewies, dass, wenn die Zermelo-Fraenkel-Mengenlehre (ZF) widerspruchsfrei ist, das System, das durch Hinzufügen des Auswahlaxioms (AC) und der Verallgemeinerten [Kontinuumshypothese](/de/p/continuum-hypothesis/) (GCH) entsteht, ebenfalls widerspruchsfrei ist. Dies zeigte, dass die [Kontinuumshypothese](/de/p/continuum-hypothesis/) nicht den aktuellen Axiomen der Mathematik widerspricht. Später, im Jahr 1963, bewies Paul Cohen mit einer Methode namens "Forcing", dass die "Negation der [Kontinuumshypothese](/de/p/continuum-hypothesis/)" ebenfalls widerspruchsfrei ist, womit endgültig festgestellt wurde, dass die [Kontinuumshypothese](/de/p/continuum-hypothesis/) eine von ZFC unabhängige Aussage ist.
+Das konstruierbare Universum $L$ wird in Ordinalstufen aufgebaut: Auf Nachfolgerstufen werden Teilmengen gesammelt, die über der vorherigen Stufe definierbar sind; auf Limesstufen wird die Vereinigung der früheren Stufen gebildet.
+
+Mit dem konstruierbaren Universum $L$ zeigte Gödel: Wenn ZF widerspruchsfrei ist, bleibt auch das System aus ZF zusammen mit dem Auswahlaxiom (AC) und der verallgemeinerten Kontinuumshypothese (GCH) widerspruchsfrei. Das ist ein relativer Konsistenzbeweis und kein Beweis der CH selbst.
+
+1963 zeigte Paul Cohen mithilfe der Forcing-Methode, dass bei Widerspruchsfreiheit von ZFC auch ZFC zusammen mit der Verneinung der CH widerspruchsfrei ist. Zusammen zeigen Gödels und Cohens Resultate, dass die CH – die Widerspruchsfreiheit von ZFC vorausgesetzt – von ZFC unabhängig ist.
+
+Primärquellen: Gödel (1938), [The Consistency of the Axiom of Choice and of the Generalized Continuum-Hypothesis](https://pmc.ncbi.nlm.nih.gov/articles/PMC1077160/); Gödel (1940), [The Consistency of the Continuum Hypothesis](https://press.princeton.edu/books/paperback/9780691079271/consistency-of-the-continuum-hypothesis); Cohen (1963), [The Independence of the Continuum Hypothesis](https://pmc.ncbi.nlm.nih.gov/articles/PMC221287/).
 
 # 8. Exil in Amerika und Freundschaft mit Einstein
 
-Als Adolf Hitler 1933 in Deutschland die Macht ergriff, verschlechterte sich die politische Situation in Europa rapide. Nach der Annexion Österreichs (Anschluss) durch das nationalsozialistische Deutschland 1938 wandelte sich die Situation an der Universität Wien völlig, und Gödel drohte die Einberufung. Zusammen mit seiner Frau Adele unternahm er eine zermürbende Flucht, durchquerte die Sowjetunion mit der Transsibirischen Eisenbahn und reiste über den Pazifik in die Vereinigten Staaten.
+Nach dem „Anschluss“ von 1938, der Eingliederung Österreichs in das nationalsozialistische Deutschland, befürchtete Gödel die Einberufung und beantragte ein Visum für die USA. Er und seine Frau Adele reisten Ende 1939 ab, fuhren mit der Transsibirischen Eisenbahn und per Schiff und kamen am 4. März 1940 in San Francisco an. Sie ließen sich in Princeton nieder, wo Gödel seine Arbeit am Institute for Advanced Study (IAS) fortsetzte.
 
-Er ließ sich am Institute for Advanced Study (IAS) in Princeton, New Jersey, nieder. Hier entwickelte Gödel eine tiefe, intellektuelle Bindung zu Albert Einstein, dem größten Physiker des 20. Jahrhunderts. Ein Logiker und ein Physiker, der introvertierte und neurotische Gödel und der heitere und extrovertierte Einstein. Obwohl ihre Persönlichkeiten und Forschungsfelder sehr unterschiedlich waren, wurden sie in Princeton zu einem legendären Anblick, wenn sie fast jeden Tag zusammen zum Institut gingen und sich tiefgründig auf Deutsch unterhielten.
+In Princeton freundete sich Gödel mit Albert Einstein an. Die beiden gingen oft gemeinsam zum Institut und zurück und sprachen auf Deutsch über Relativitätstheorie und Philosophie. Die bekannte Zuschreibung, Einstein habe gesagt, der einzige Grund für seinen Weg zum Institut sei der gemeinsame Heimweg mit Gödel, ist hier nicht durch eine verlässliche Primärquelle belegt und wird daher nicht zitiert.
 
-In seinen späteren Jahren soll Einstein bemerkt haben: "Ich gehe eigentlich nur noch ans Institut, um das Privileg zu haben, mit Gödel zu Fuß nach Hause gehen zu dürfen." Die beiden führten tiefgehende Diskussionen über die Unvollständigkeit der Quantenmechanik, die grundlegende Natur der Zeit sowie über Politik und Philosophie.
+Quellen: [Biografie des Institute for Advanced Study](https://www.ias.edu/kurt-g%C3%B6del-life-work-and-legacy) und [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/goedel/).
 
-# 9. Die Gödel-Metrik: Die Entdeckung eines Universums mit rückläufiger Zeit
+# 9. Die Gödel-Metrik: Ein rotierendes Universum mit geschlossenen zeitartigen Kurven
 
-Inspiriert durch seinen Austausch mit Einstein vertiefte sich Gödel in das Studium der allgemeinen Relativitätstheorie. Im Jahr 1949, zu Einsteins 70. Geburtstag, präsentierte Gödel ihm eine exakte Lösung der einsteinschen Feldgleichungen, die als "Gödel-Metrik" oder Gödel-Universum bekannt wurde.
+Gödel beschäftigte sich mit allgemeiner Relativitätstheorie, während er gemeinsam mit Einstein am Institute for Advanced Study tätig war. 1949 erschien seine Arbeit „An Example of a New Type of Cosmological Solutions of Einstein’s Field Equations of Gravitation“ in einer Einstein zum 70. Geburtstag gewidmeten Sonderausgabe von Reviews of Modern Physics. Darin stellte er eine exakte Lösung für ein rotierendes Universum vor.
 
-Dieses kosmologische Modell beschreibt ein Universum, das als Ganzes rotiert und eine negative kosmologische Konstante aufweist. Die erstaunlichste Eigenschaft ist, dass in diesem Universum "geschlossene zeitartige Kurven" existieren. Das heißt, er bewies mathematisch, dass Zeitreisen in die Vergangenheit theoretisch möglich sind, ohne dass Materie jemals die Lichtgeschwindigkeit überschreiten muss.
+Dieses kosmologische Modell weist globale Rotation und eine negative kosmologische Konstante auf und enthält geschlossene zeitartige Kurven. In dieser speziellen Lösung der allgemeinen Relativitätstheorie können zeitartige Wege in ihre eigene Vergangenheit zurückführen. Das belegt nicht, dass Zeitreisen in unserem Universum physikalisch möglich sind.
 
-Einstein selbst konnte seine Verwirrung und seinen Schock darüber nicht verbergen, dass seine eigene Theorie Zeitreisen in die Vergangenheit zuließ, aber Gödels mathematische Schlussfolgerung war fehlerfrei. Aus diesem Ergebnis zog Gödel die philosophische Schlussfolgerung, dass "das Konzept der Zeit keine objektive physische Realität, sondern lediglich eine subjektive menschliche Illusion ist", und lieferte damit eine physikalisch fundierte Verteidigung des Kantschen Idealismus.
+Gödel verknüpfte diese Lösung mit philosophischen Fragen nach dem objektiven Vergehen der Zeit. Geschlossene zeitartige Kurven beweisen für sich genommen nicht, dass Zeit eine subjektive Illusion ist; dies ist eine philosophische Deutung und keine physikalische Folgerung aus der Lösung allein.
 
 ```mermaid
 flowchart LR
-    A["Feldgleichungen der allgemeinen Relativitätstheorie"] -->|"Anwendung des rotierenden Universummodells"| B["Ableitung der Gödel-Metrik"]
-    B -->|"Extreme Verzerrung der Raumzeit"| C["Existenz geschlossener zeitartiger Kurven"]
-    C -->|"Bildung von Kausalitätsschleifen"| D["Möglichkeit von Zeitreisen in die Vergangenheit"]
-    D -->|"Philosophische Interpretation"| E["Verneinung der objektiven Realität der Zeit"]
+    A["Einsteins Feldgleichungen"] -->|"Konstruktion einer rotierenden Lösung"| B["Gödels rotierende Universumslösung"]
+    B -->|"Die von der Lösung bestimmte Raumzeit"| C["Geschlossene zeitartige Kurven existieren"]
+    C -->|"Innerhalb dieser Lösung"| D["Zeitartige Wege können zu früheren Ereignissen zurückführen"]
+    D -->|"Geltungsbereich"| E["Die Lösung allein belegt weder solche Wege in unserem Universum noch praktikable Zeitreisen"]
 ```
+
+Quellen: Gödel, [An Example of a New Type of Cosmological Solutions of Einstein’s Field Equations of Gravitation (1949)](https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.21.447); Ellis and Hájek, [Contributions of K. Gödel to Relativity and Cosmology](https://doi.org/10.1017/9781316716939.004).
 
 # 10. Philosophie und der ontologische Beweis für die Existenz Gottes
 
-Gödel war nicht nur ein reiner Mathematiker, sondern auch ein tiefgründiger philosophischer Denker. Er unterstützte den Platonismus stark, wie bereits erwähnt, und war der Philosophie von [Gottfried Leibniz](https://kenji.blog/de/p/leibniz/) tief verbunden. Er glaubte, dass die Welt völlig logisch und rational aufgebaut ist und dass es keine Zufälle gibt.
+Gödel verteidigte den mathematischen Platonismus: Mathematische Wahrheit war für ihn objektiv und unabhängig von unseren Definitionen oder Konstruktionen.
 
-Einer der Höhepunkte seiner philosophischen Erforschung war seine Formalisierung des "Ontologischen Gottesbeweises" in logischen Begriffen. Mit Hilfe der Modallogik (einer Logik, die sich mit Notwendigkeit und Möglichkeit befasst) rekonstruierte Gödel streng die von Anselm und Leibniz versuchten Gottesbeweise in einem mathematischen Format. Er axiomatisierte den Begriff der "positiven Eigenschaften" und versuchte mathematisch zu beweisen, dass ein Wesen, das alle positiven Eigenschaften besitzt (Gott), wenn es in einer möglichen Welt existiert, notwendigerweise in allen notwendigen Welten existieren muss.
+Anknüpfend an Argumente, die mit Anselm, Leibniz und anderen verbunden sind, formalisierte er ein ontologisches Argument in höherstufiger Modallogik mit Axiomen über „positive Eigenschaften“. Sein formales Ergebnis lautet unter den angesetzten Prämissen und Modalprinzipien, dass ein gottähnliches Wesen notwendig existiert.
 
-Der Beweis enthält Formeln in der Modallogik wie:
+Dieses Ergebnis hängt von den verwendeten Axiomen und modalen Annahmen ab. Ob die Möglichkeitsprämisse und die Definition einer „positiven Eigenschaft“ überzeugend sind, ist eine davon getrennte Frage. Gödel veröffentlichte den Beweis nicht selbst; ein Manuskript aus der Zeit um 1970 und eine abweichende, von Dana Scott ausgearbeitete Fassung wurden später untersucht und publiziert.
 
-$$ P( \text{God} ) \implies \Box \exists x \; \text{God}(x) $$
+Eine formale Studie von 2025 berichtet, dass Gödels Axiome und Definitionen im Manuskript von 1970 in der vorliegenden Form inkonsistent sind; sie untersucht modifizierte Systeme und Scotts abweichende Fassung getrennt.
 
-Hier bedeutet $\Box$ "es ist notwendigerweise wahr, dass". Zu seinen Lebzeiten hielt er diesen Beweis in seinen persönlichen Notizbüchern fest und veröffentlichte ihn nie. Er wurde jedoch nach seinem Tod entdeckt und entfachte an der Schnittstelle von Logik und Theologie eine massive Debatte.
+Quellen: [Studie zu Gödels und Scotts Varianten (2025)](https://link.springer.com/article/10.1007/s00605-025-02078-x) und die [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/ontological-arguments/#Gode).
 
-# 11. Gödels Erbe für Turing und die Informatik
+# 11. Gödels Erbe für [Turing](/de/p/turing/) und die Informatik
 
-[Gödels Unvollständigkeitssätze](https://kenji.blog/de/p/godels-incompleteness-theorems/) und die Idee der Gödelnummerierung hatten einen direkten und tiefgreifenden Einfluss auf die Entstehung der Berechenbarkeitstheorie. Der britische Mathematiker Alan Turing wandte Gödels Logik an, um ein abstraktes Berechnungsmodell zu entwerfen, das als "Turingmaschine" bekannt ist, und bewies, dass es Probleme gibt, die durch keinen Algorithmus gelöst werden können ([das Halteproblem](/de/p/halting-problem/)). Etwa zur gleichen Zeit gelangte Alonzo Church mit Hilfe des [Lambda](https://kenji.blog/de/p/serverless-architecture-aws-lambda-cold-start/)-Kalküls zu einem ähnlichen Schluss.
+Gödels Unvollständigkeitssätze gehören zum historischen Hintergrund der Berechenbarkeitstheorie. Turing wandte Gödels Logik jedoch nicht einfach an, um die Turingmaschine zu erfinden. Er formulierte ein eigenes Berechnungsmodell und zeigte 1936, dass es keine allgemeine Lösung des Entscheidungsproblems gibt. In seiner Arbeit unterschied Turing dieses Ergebnis ausdrücklich von Gödels Resultat über Aussagen, die in einem formalen System unabhängig sind. Etwa zur gleichen Zeit bewies Alonzo Church mit dem Lambda-Kalkül ein verwandtes Unentscheidbarkeitsergebnis. Siehe auch das [Halteproblem](/de/p/halting-problem/) und den [Lambda-Kalkül](https://kenji.blog/de/p/lambda-calculus-functional-programming/).
 
-Heute werden Gödels Sätze auch häufig in Debatten über die Grenzen der künstlichen Intelligenz (KI) angeführt. Der Physiker Roger Penrose schlug das "Penrose-Gödel-Argument" vor und argumentierte: "Während Maschinen (KI) Algorithmen folgen und somit durch die Unvollständigkeitssätze gebunden sind, kann die menschliche Intuition die Wahrheit erkennen, was bedeutet, dass das menschliche Bewusstsein auf nicht-berechenbaren Prozessen beruht." Diese Debatte darüber, ob KI die menschliche Intelligenz wirklich übertreffen kann, löst auch heute noch intensive Diskussionen aus.
+Roger Penrose entwickelte später ein Argument, das Unvollständigkeit mit der Frage verbindet, ob menschliches Denken berechenbar ist. Seine Prämissen sind umstritten; dazu gehören Annahmen über die Widerspruchsfreiheit des modellierten formalen Systems und darüber, ob Menschen die Wahrheit seines Gödel-Satzes erkennen können. Aus den Unvollständigkeitssätzen allein folgt weder, dass menschliches Denken nicht berechenbar ist, noch eine bestimmte Grenze für KI.
 
-# 12. Paranoia in späten Jahren und ein tragisches Ende
+Quellen: [Turing (1936), *On Computable Numbers*](https://www.cs.virginia.edu/~robins/Turing_Paper_1936.pdf), [Church (1936), *An Unsolvable Problem of Elementary Number Theory*](https://ics.uci.edu/~lopes/teaching/inf212W12/readings/church.pdf) und die [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/goedel-incompleteness/).
 
-Obwohl er über einen außergewöhnlichen logischen Intellekt verfügte, war Gödels Geist unglaublich zart und zerbrechlich. Zeit seines Lebens litt er an schwerer Hypochondrie und Paranoia. Besonders in seinen späteren Jahren wurde er von der obsessiven Angst geplagt, dass "jemand versucht, mich zu vergiften".
+# 12. Die letzten Jahre und sein Tod
 
-Er aß nur Essen, das von seiner Frau Adele, der er absolut vertraute, zubereitet und persönlich vorgekostet wurde. Ende 1977 erkrankte Adele jedoch schwer und musste für längere Zeit ins Krankenhaus eingeliefert werden, so dass Gödel niemanden hatte, der sich um seine Mahlzeiten kümmerte. Gelähmt von der Angst, vergiftet zu werden, verweigerte er das Essen vollständig. Am 14. Januar 1978 starb er in einem Bett des Princeton Hospitals.
-
-Die offizielle Todesursache war "Unterernährung und Entkräftung aufgrund einer Persönlichkeitsstörung". Es heißt, er habe zum Zeitpunkt seines Todes nur noch 29 kg gewogen. Der größte logische Intellekt der Menschheitsgeschichte fand ein zutiefst tragisches Ende, sein Leben wurde ihm durch die unlogischsten aller Ängste genommen.
+Nach einer schweren Blutung infolge eines Zwölffingerdarmgeschwürs hielt Gödel eine äußerst strenge Diät ein und verlor stark an Gewicht. In seinen letzten Jahren war er überzeugt, vergiftet zu werden; seine Frau Adele kostete deshalb sein Essen. Nachdem Adele ins Krankenhaus gekommen war, verweigerte Gödel die Nahrung, wie die [MacTutor-Biografie](https://mathshistory.st-andrews.ac.uk/Biographies/Godel/) berichtet. Die [Biografie des Institute for Advanced Study](https://www.ias.edu/kurt-g%C3%B6del-life-work-and-legacy) berichtet, dass seine Verdauungsbeschwerden und besonders seine Nahrungsverweigerung zu seinem Tod führten, und nennt den 14. Januar 1978 in Princeton als Todesdatum. Die [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/goedel/) berichtet getrennt davon, dass auf der Sterbeurkunde „starvation and inanition, due to personality disorder“ vermerkt war. Dies ist eine Wiedergabe des Urkundeneintrags und wird vom biografischen Bericht über die Ereignisse unterschieden.
 
 # 13. Fazit: Ein ewiger Sucher nach Wahrheit
 
-[Kurt Gödel](https://kenji.blog/de/p/godel/) war ein exzentrisches Genie, dem das ultimative Paradoxon gelang: die Grenzen des Intellekts selbst mathematisch zu beweisen. Indem er die tiefe Wahrheit aufzeigte, dass "wir nicht alles logisch erschöpfend beweisen können", verlieh er dem Reich des menschlichen Wissens paradoxerweise eine unendliche Ausdehnung.
+Gödels Arbeiten verdeutlichten Grenzen dessen, was sich in formalen Systemen beweisen lässt, die hinreichend viel Arithmetik ausdrücken können. Sie beeinflussten die Logik und die Grundlagen der Mathematik nachhaltig. Sein Vollständigkeitssatz, seine relativ-konsistenztheoretischen Ergebnisse zur Mengenlehre, seine Arbeiten zur allgemeinen Relativitätstheorie und seine Beiträge zur Mathematikphilosophie werden in unterschiedlichen Fachgebieten weiterhin diskutiert.
 
-Seine Errungenschaften, die sich über Mathematik, Logik, Philosophie, Physik und Informatik erstrecken, haben disziplinäre Grenzen überschritten und sind zum Fundament der modernen Wissenschaft geworden. Solange die Menschheit ihre Suche nach Wissen fortsetzt, wird das strahlende Licht, das Gödel hinterlassen hat – ein Mann, der unerbittlich in den Abgrund der Logik und die Wahrheiten des Universums blickte – niemals verblassen.
+Um diese Leistungen zu verstehen, müssen die Voraussetzungen der jeweiligen Sätze von den darauf aufbauenden philosophischen Deutungen getrennt werden. Gödels Werk bleibt ein wichtiger Ausgangspunkt für die Frage nach der Stärke und den Grenzen mathematischer Beweise.

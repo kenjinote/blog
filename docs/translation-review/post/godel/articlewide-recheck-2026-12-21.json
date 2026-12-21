@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "article": "post/godel",
+  "reviewedAt": "2026-12-21",
+  "reviewer": "Codex (AI)",
+  "scope": "Article-wide current-version link inventory and localized route check across all 13 editions.",
+  "editionCount": 13,
+  "externalTargetCount": 21,
+  "externalTargets": [
+    "https://doi.org/10.1017/9781316716939.004",
+    "https://doi.org/10.2307/2269028",
+    "https://geschichte.univie.ac.at/en/persons/kurt-godel",
+    "https://ics.uci.edu/~lopes/teaching/inf212W12/readings/church.pdf",
+    "https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.21.447",
+    "https://link.springer.com/article/10.1007/BF01696781",
+    "https://link.springer.com/article/10.1007/BF01700692",
+    "https://link.springer.com/article/10.1007/s00605-025-02078-x",
+    "https://mathshistory.st-andrews.ac.uk/Biographies/Godel/",
+    "https://online-ausstellungen.wienbibliothek.at/wiener-kreis/en/biografien/kurt-goedel-2/",
+    "https://plato.stanford.edu/entries/goedel-incompleteness/",
+    "https://plato.stanford.edu/entries/goedel-incompleteness/#3.2",
+    "https://plato.stanford.edu/entries/goedel/",
+    "https://plato.stanford.edu/entries/goedel/#2.1",
+    "https://plato.stanford.edu/entries/ontological-arguments/#Gode",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1077160/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC221287/",
+    "https://press.princeton.edu/books/paperback/9780691079271/consistency-of-the-continuum-hypothesis",
+    "https://www.cs.virginia.edu/~robins/Turing_Paper_1936.pdf",
+    "https://www.ias.edu/kurt-g%C3%B6del-life-work-and-legacy",
+    "https://www.jstor.org/stable/2369948"
+  ],
+  "internalTargetCount": 9,
+  "internalTargetSlugs": [
+    "cantor",
+    "continuum-hypothesis",
+    "godel",
+    "godels-incompleteness-theorems",
+    "halting-problem",
+    "hilbert",
+    "lambda-calculus-functional-programming",
+    "russells-paradox",
+    "turing"
+  ],
+  "externalTargetSetIdentical": true,
+  "internalTargetSetIdentical": true,
+  "localizedPrefixesValid": true,
+  "renderedArticleRoutes": 13,
+  "renderedInternalLinkFailures": 0,
+  "buildCommand": "hugo --contentDir .tmp/godel-review-sections1-3-20261221/content --destination .tmp/godel-review-sections1-3-20261221/public --cleanDestinationDir --minify --logLevel warn",
+  "buildExitCode": 0,
+  "findings": [
+    "The same 21 external HTTPS target URLs appear in all 13 editions.",
+    "The same 9 internal article targets appear in all 13 editions; every link uses the language prefix for its edition.",
+    "All 13 translated target pages for each linked article were included in the isolated content build. The 13 Gödel routes rendered and all 117 locale-specific content-link routes resolved.",
+    "Russell 1908 now links to the verified JSTOR stable record."
+  ],
+  "notChecked": [
+    "Direct HTTP availability of every external destination.",
+    "Browser rendering, screen-reader behavior and page layout.",
+    "Production deployment and post-publication checks."
+  ]
+}

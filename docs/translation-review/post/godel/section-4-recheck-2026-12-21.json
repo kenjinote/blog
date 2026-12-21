@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "article": "post/godel",
+  "reviewedAt": "2026-12-21",
+  "reviewer": "Codex (AI)",
+  "scope": "Section 4 current-version rereview: compared the Japanese source and all twelve translations for chronology, first-order quantifier scope, semantic completeness, distinction from arithmetic-theory completeness, incompleteness assumptions and citations.",
+  "hashMethod": "SHA-256 over canonical UTF-8 text: remove a leading BOM and normalize CRLF to LF. Section substring starts at its numbered heading and ends before the next numbered heading.",
+  "source": {
+    "sectionSha256": "105ff93a22b30f0b10d0eadd0f795b3cb505b92a878b46e33430105c1202aff7",
+    "fullFileSha256": "5bf0df0ad638661af7e1f2342121f8f02ad0ec0aae251eb7f6ac38e54fc5f50c",
+    "path": "content/post/godel/index.md"
+  },
+  "translations": {
+    "index.en.md": {
+      "fullFileSha256": "ee9a2810fb554d4d5f347450781dcb6ed5d304e3cd04ee5a8a8be6718818c249",
+      "sectionSha256": "b8a7a9faea916dacbc43f6f16686dd2119d515984b1f612144db78145ade657f"
+    },
+    "index.ar.md": {
+      "fullFileSha256": "475085455893f8c38d2d0c89b01f8ca091163ace498ff412fbe2ff892cf6468f",
+      "sectionSha256": "4ea9071bbc209044db47b8e5158126a8ebedbc51504f6de156ff5eac92e411b4"
+    },
+    "index.fr.md": {
+      "fullFileSha256": "d898909986c5785df153ac24f63b19ea7ed13f9a00b44a0fcc967ee8d45f9c3a",
+      "sectionSha256": "353abd9aa7a87636ea329f2f2ff4710497e0dd1d882558b16048bf197412ea62"
+    },
+    "index.hi.md": {
+      "fullFileSha256": "ade9a7f5df2294b3e368caa44d5d68708eee878e01f76809f54d6a40114e8b26",
+      "sectionSha256": "759e93e7f142852f797084df7b0f8f05bd2ad25e48062cb7815f7b936e05a5ef"
+    },
+    "index.zh-cn.md": {
+      "fullFileSha256": "e6649ed6799982112404a86b4f508a31a4b44074d70f78a8700329cf173d57d2",
+      "sectionSha256": "76f60fda03415fb0374768a071bdf8e435190375cfe3a11b3079ea02d5ab9ade"
+    },
+    "index.pt.md": {
+      "fullFileSha256": "08f8cb30bc094c5eb59a704713d70e613c95863918c13304f08894b42e3af54f",
+      "sectionSha256": "1ac1467b653ad44e634ee5369449d9af50c1794267e0e5123b1772e56b69edd2"
+    },
+    "index.de.md": {
+      "fullFileSha256": "c974c9ffd6412785eded8b6eda3bd7c616878191c142fa538994fb16a22f0eec",
+      "sectionSha256": "eecf9962f1d8ba872850ce0cdf00ff5d595d7b09f9be7a8b646b587b81f1b758"
+    },
+    "index.ru.md": {
+      "fullFileSha256": "4a650b78aee4267bb9c23b97e8a0f3ecee3afca9bccce0fcc2b88bd0d05f9ef9",
+      "sectionSha256": "2e8843b82c5645051ef2c127411fa0e94159bc13b80b8a0fbb2b72da292ca35d"
+    },
+    "index.zh-tw.md": {
+      "fullFileSha256": "eb76fd87f5785bbf312b7f3a7d631bca7a3b7dfa52c2ea5fe30b7e8ab43ec526",
+      "sectionSha256": "e9337cc4da4a681237634d34c98f7afdb3ea190f49d27ce43f3418afecabf5cf"
+    },
+    "index.es.md": {
+      "fullFileSha256": "54a7c413cc8c1159428f551a61e675b7c03a92ecb49e3405b39659d90c33d374",
+      "sectionSha256": "45500095ac27a3150c0d79c913877a79ba3ec9de65bfd9d65ae201a1ad3286aa"
+    },
+    "index.ko.md": {
+      "fullFileSha256": "7cb16d8ebf9277e1455c4c119cd68b4c475aa2fefc9b6595c8d7e6455aa24e8b",
+      "sectionSha256": "6ca01b0952d3f69c0cfdfcd8aa925944754013c6aecfa318c5330bc8b0d9b6b8"
+    },
+    "index.id.md": {
+      "fullFileSha256": "84bfe6ad4a5017d499f6c0840d8c0ce68af64a9eb0f27c6886c97f07476cd7eb",
+      "sectionSha256": "08417f6ba20e9ea1f0d6a9d747cbfbe91f9e8860928f8c864e8bfc67b1962bac"
+    }
+  },
+  "findings": [
+    "Confirmed the 1929 dissertation and 1930 publication distinction.",
+    "Kept first-order quantification over individual variables distinct from second-order predicate quantification.",
+    "Kept semantic completeness of first-order logic distinct from incompleteness of sufficiently strong arithmetic theories and stated relevant assumptions.",
+    "Confirmed the four cited references in each edition."
+  ],
+  "references": [
+    {
+      "url": "https://link.springer.com/article/10.1007/BF01696781",
+      "checked": "Gödel 1930 completeness paper."
+    },
+    {
+      "url": "https://link.springer.com/article/10.1007/BF01700692",
+      "checked": "Gödel 1931 incompleteness paper."
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/goedel/#2.1",
+      "checked": "SEP account of the completeness theorem."
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/goedel-incompleteness/",
+      "checked": "SEP account of incompleteness theorems and assumptions."
+    }
+  ],
+  "checks": {
+    "code": "No code or diagrams.",
+    "mathematics": "No displayed formulas; verified the theorem statements and qualifications.",
+    "terminology": "Checked first-order logic, quantifiers, semantic completeness, arithmetic theory and effective axiomatization.",
+    "links": "Four references present in all 13 editions.",
+    "meaning": "Compared chronology, logic/completeness distinctions and theorem conditions across all 13 editions."
+  },
+  "linkFailures": [],
+  "buildVerification": {
+    "hugo": "v0.139.0 extended",
+    "articleRoutes": 13,
+    "exitCode": 0,
+    "command": "hugo --contentDir .tmp/godel-review-sections1-3-20261221/content --destination .tmp/godel-review-sections1-3-20261221/public --cleanDestinationDir --minify --logLevel warn",
+    "warnings": [
+      "Isolated content slice omits search/archive/JSON-home layouts.",
+      "Existing Portuguese theme translation-key warnings."
+    ],
+    "notChecked": [
+      "Browser rendering",
+      "Full-site integration",
+      "Native-language review",
+      "Deployed pages"
+    ]
+  },
+  "scopeIncomplete": true,
+  "remaining": [
+    "Complete article-wide link/citation review and inspect rendered output.",
+    "Verify publication and deployed pages after review."
+  ],
+  "currentVersionHashMethod": "SHA-256 over canonical UTF-8 text (leading BOM removed; CRLF normalized to LF)."
+}
