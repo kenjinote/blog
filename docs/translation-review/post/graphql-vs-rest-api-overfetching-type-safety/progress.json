@@ -256,7 +256,8 @@
     "Qualified section 10 server-side defenses across all editions: need depends on API exposure and allowed query shapes; DataLoader is an example batching option, not a universal requirement.",
     "Compared section 2 across all editions and removed the unrelated C-pointers article link from the email-address example. Verified the 2 remaining internal targets in 26 localized routes; all returned HTTP 206.",
     "Compared sections 3–4 in full across the Japanese source and all 12 translations. The section 4 diagram caption overstated response exactness; revised all 13 captions to allow errors and partial data. Added the missing Traditional Chinese section 3 concept label.",
-    "On 2026-12-21, compared four non-localized GraphQL/TypeScript code blocks across all 13 editions (48 comparisons) and executed the source resolver and DataLoader batch logic in a Node.js mock harness; the TSX component remains statically reviewed only."
+    "On 2026-12-21, compared four non-localized GraphQL/TypeScript code blocks across all 13 editions (48 comparisons) and executed the source resolver and DataLoader batch logic in a Node.js mock harness; the TSX component remains statically reviewed only.",
+    "Rebuilt the current article slice on 2026-12-21 after code execution checks; all 13 generated routes passed static language-attribute, article-text, and GraphQL/query presence checks."
   ],
   "sources": [
     "Roy Fielding, Architectural Styles and the Design of Network-based Software Architectures: https://ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm",
@@ -281,7 +282,7 @@
     "hugoVersion": "v0.139.0 extended",
     "exitCode": 0,
     "generatedArticlePages": 13,
-    "renderedChecks": "Rebuilt the isolated article slice after the section 3–4 updates. All 13 localized article routes were generated and each rendered Mermaid response caption was present in HTML. This does not verify full-site integration or deployment.",
+    "renderedChecks": "Rebuilt from the current source and all 12 translations after code-harness review. All 13 localized article routes were generated; each page contains an html lang attribute, article text, and GraphQL/query code. The build emitted unrelated Portuguese and Thai theme translation-key warnings. No browser visual/accessibility or deployment check was performed.",
     "warnings": [
       "Hugo reported missing Portuguese and Thai theme translation keys unrelated to this article.",
       "Isolated content-slice build does not verify full-site integration or deployed output."
@@ -325,6 +326,28 @@
     "notExecuted": [
       "React/TypeScript JSX sample was not compiled because TypeScript, React and generated GraphQL packages are absent.",
       "GraphQL server runtime was not started."
+    ]
+  },
+  "renderVerification": {
+    "date": "2026-12-21",
+    "hugo": "v0.139.0 extended windows/amd64",
+    "command": "hugo --contentDir .tmp/graphql-review-20261221/content --destination .tmp/graphql-review-20261221/public --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT --printPathWarnings --printI18nWarnings",
+    "exitCode": 0,
+    "generatedArticlePages": 13,
+    "checks": [
+      "13 locale article routes generated",
+      "all pages have an html lang attribute",
+      "all pages contain the article text and GraphQL/query code"
+    ],
+    "warnings": [
+      "Missing Portuguese theme translation keys",
+      "Missing Thai privacy-policy theme translation key"
+    ],
+    "notChecked": [
+      "Visual browser review",
+      "Assistive-technology review",
+      "Full-site integration",
+      "Deployed-page verification"
     ]
   }
 }
