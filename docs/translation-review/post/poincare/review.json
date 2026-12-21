@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/poincare/index.ar.md": {
+      "source": "post/poincare/index.md",
+      "sourceHash": "e6ef30b8598d3df7d79d5af07d0671819c0a991d1f0937cccce63c0f2599262c",
+      "translationHash": "8ccc5ac931f84608fdddd804e582c9387a62773fb1288bf0e21730685d42a8fe",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で生涯、三体問題の懸賞、位相幾何学、相対論、創造性の逸話を照合。伝記的推測と史実を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ポアンカレ写像、基本群、同相、ローレンツ変換、ポアンカレ群の用語を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "閉単連結3次元多様体という仮定、同相の式、ローレンツ因子の条件を確認。一般解の不存在という過大な主張を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の数式とMermaid 1図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ミッタク＝レフラー研究所、Clay、Stanfordの資料を参照。26件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "三体問題の懸賞論文の訂正、証明の年代、相対論への貢献と時空の帰属を修正。創造性の逸話と規約主義の説明を限定。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/poincare/index.de.md": {
+      "source": "post/poincare/index.md",
+      "sourceHash": "e6ef30b8598d3df7d79d5af07d0671819c0a991d1f0937cccce63c0f2599262c",
+      "translationHash": "529bf3b0faf91c855efd92c5b8ecd54a1d4ba7e47bad0e5b69a332a499d970d5",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で生涯、三体問題の懸賞、位相幾何学、相対論、創造性の逸話を照合。伝記的推測と史実を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ポアンカレ写像、基本群、同相、ローレンツ変換、ポアンカレ群の用語を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "閉単連結3次元多様体という仮定、同相の式、ローレンツ因子の条件を確認。一般解の不存在という過大な主張を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の数式とMermaid 1図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ミッタク＝レフラー研究所、Clay、Stanfordの資料を参照。26件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "三体問題の懸賞論文の訂正、証明の年代、相対論への貢献と時空の帰属を修正。創造性の逸話と規約主義の説明を限定。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/poincare/index.en.md": {
+      "source": "post/poincare/index.md",
+      "sourceHash": "e6ef30b8598d3df7d79d5af07d0671819c0a991d1f0937cccce63c0f2599262c",
+      "translationHash": "6dd7733d774b4cc9926e20091fb91eb405739cbdfb3560ef2ac93fb1f6187cb4",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で生涯、三体問題の懸賞、位相幾何学、相対論、創造性の逸話を照合。伝記的推測と史実を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ポアンカレ写像、基本群、同相、ローレンツ変換、ポアンカレ群の用語を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "閉単連結3次元多様体という仮定、同相の式、ローレンツ因子の条件を確認。一般解の不存在という過大な主張を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の数式とMermaid 1図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ミッタク＝レフラー研究所、Clay、Stanfordの資料を参照。26件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "三体問題の懸賞論文の訂正、証明の年代、相対論への貢献と時空の帰属を修正。創造性の逸話と規約主義の説明を限定。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/poincare/index.es.md": {
+      "source": "post/poincare/index.md",
+      "sourceHash": "e6ef30b8598d3df7d79d5af07d0671819c0a991d1f0937cccce63c0f2599262c",
+      "translationHash": "b6cf5b1263fa59e3509c9bf13d5daaed2b736ff84aef248c148c3fc67429d63b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で生涯、三体問題の懸賞、位相幾何学、相対論、創造性の逸話を照合。伝記的推測と史実を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ポアンカレ写像、基本群、同相、ローレンツ変換、ポアンカレ群の用語を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "閉単連結3次元多様体という仮定、同相の式、ローレンツ因子の条件を確認。一般解の不存在という過大な主張を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の数式とMermaid 1図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ミッタク＝レフラー研究所、Clay、Stanfordの資料を参照。26件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "三体問題の懸賞論文の訂正、証明の年代、相対論への貢献と時空の帰属を修正。創造性の逸話と規約主義の説明を限定。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/poincare/index.fr.md": {
+      "source": "post/poincare/index.md",
+      "sourceHash": "e6ef30b8598d3df7d79d5af07d0671819c0a991d1f0937cccce63c0f2599262c",
+      "translationHash": "c89bbbf1f1082d020a8035072dfa63f3baa7250e2aed4440329ebae13593c571",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で生涯、三体問題の懸賞、位相幾何学、相対論、創造性の逸話を照合。伝記的推測と史実を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ポアンカレ写像、基本群、同相、ローレンツ変換、ポアンカレ群の用語を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "閉単連結3次元多様体という仮定、同相の式、ローレンツ因子の条件を確認。一般解の不存在という過大な主張を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の数式とMermaid 1図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ミッタク＝レフラー研究所、Clay、Stanfordの資料を参照。26件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "三体問題の懸賞論文の訂正、証明の年代、相対論への貢献と時空の帰属を修正。創造性の逸話と規約主義の説明を限定。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/poincare/index.hi.md": {
+      "source": "post/poincare/index.md",
+      "sourceHash": "e6ef30b8598d3df7d79d5af07d0671819c0a991d1f0937cccce63c0f2599262c",
+      "translationHash": "75f43d0548be42f4679b12a87abddefdd4cf570e0f47ef79a4aaf395ca28fb43",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で生涯、三体問題の懸賞、位相幾何学、相対論、創造性の逸話を照合。伝記的推測と史実を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ポアンカレ写像、基本群、同相、ローレンツ変換、ポアンカレ群の用語を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "閉単連結3次元多様体という仮定、同相の式、ローレンツ因子の条件を確認。一般解の不存在という過大な主張を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の数式とMermaid 1図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ミッタク＝レフラー研究所、Clay、Stanfordの資料を参照。26件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "三体問題の懸賞論文の訂正、証明の年代、相対論への貢献と時空の帰属を修正。創造性の逸話と規約主義の説明を限定。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/poincare/index.id.md": {
+      "source": "post/poincare/index.md",
+      "sourceHash": "e6ef30b8598d3df7d79d5af07d0671819c0a991d1f0937cccce63c0f2599262c",
+      "translationHash": "e3e4c1d00f20e87c2032556e4a68d3e9ac0889d5903a37d5ae6d92389beec464",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で生涯、三体問題の懸賞、位相幾何学、相対論、創造性の逸話を照合。伝記的推測と史実を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ポアンカレ写像、基本群、同相、ローレンツ変換、ポアンカレ群の用語を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "閉単連結3次元多様体という仮定、同相の式、ローレンツ因子の条件を確認。一般解の不存在という過大な主張を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の数式とMermaid 1図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ミッタク＝レフラー研究所、Clay、Stanfordの資料を参照。26件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "三体問題の懸賞論文の訂正、証明の年代、相対論への貢献と時空の帰属を修正。創造性の逸話と規約主義の説明を限定。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/poincare/index.ko.md": {
+      "source": "post/poincare/index.md",
+      "sourceHash": "e6ef30b8598d3df7d79d5af07d0671819c0a991d1f0937cccce63c0f2599262c",
+      "translationHash": "40310fec456a58654018b9eddcda29c0b1ae0476b6ebfeda956b188eceaf4fb4",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で生涯、三体問題の懸賞、位相幾何学、相対論、創造性の逸話を照合。伝記的推測と史実を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ポアンカレ写像、基本群、同相、ローレンツ変換、ポアンカレ群の用語を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "閉単連結3次元多様体という仮定、同相の式、ローレンツ因子の条件を確認。一般解の不存在という過大な主張を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の数式とMermaid 1図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ミッタク＝レフラー研究所、Clay、Stanfordの資料を参照。26件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "三体問題の懸賞論文の訂正、証明の年代、相対論への貢献と時空の帰属を修正。創造性の逸話と規約主義の説明を限定。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/poincare/index.pt.md": {
+      "source": "post/poincare/index.md",
+      "sourceHash": "e6ef30b8598d3df7d79d5af07d0671819c0a991d1f0937cccce63c0f2599262c",
+      "translationHash": "f239fc4e6e81c80d0471e64e976e2c130016561621abae0fc206f2acb696af96",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で生涯、三体問題の懸賞、位相幾何学、相対論、創造性の逸話を照合。伝記的推測と史実を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ポアンカレ写像、基本群、同相、ローレンツ変換、ポアンカレ群の用語を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "閉単連結3次元多様体という仮定、同相の式、ローレンツ因子の条件を確認。一般解の不存在という過大な主張を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の数式とMermaid 1図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ミッタク＝レフラー研究所、Clay、Stanfordの資料を参照。26件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "三体問題の懸賞論文の訂正、証明の年代、相対論への貢献と時空の帰属を修正。創造性の逸話と規約主義の説明を限定。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/poincare/index.ru.md": {
+      "source": "post/poincare/index.md",
+      "sourceHash": "e6ef30b8598d3df7d79d5af07d0671819c0a991d1f0937cccce63c0f2599262c",
+      "translationHash": "e0ff9c9590b6efe0de767b83c4ff65124422233e07c536822cbf3e3b87319478",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で生涯、三体問題の懸賞、位相幾何学、相対論、創造性の逸話を照合。伝記的推測と史実を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ポアンカレ写像、基本群、同相、ローレンツ変換、ポアンカレ群の用語を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "閉単連結3次元多様体という仮定、同相の式、ローレンツ因子の条件を確認。一般解の不存在という過大な主張を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の数式とMermaid 1図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ミッタク＝レフラー研究所、Clay、Stanfordの資料を参照。26件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "三体問題の懸賞論文の訂正、証明の年代、相対論への貢献と時空の帰属を修正。創造性の逸話と規約主義の説明を限定。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/poincare/index.zh-cn.md": {
+      "source": "post/poincare/index.md",
+      "sourceHash": "e6ef30b8598d3df7d79d5af07d0671819c0a991d1f0937cccce63c0f2599262c",
+      "translationHash": "470dfa11f79a2e51599249ef30d37a11280d12aceef45e06cce76507e173fdb7",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で生涯、三体問題の懸賞、位相幾何学、相対論、創造性の逸話を照合。伝記的推測と史実を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ポアンカレ写像、基本群、同相、ローレンツ変換、ポアンカレ群の用語を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "閉単連結3次元多様体という仮定、同相の式、ローレンツ因子の条件を確認。一般解の不存在という過大な主張を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の数式とMermaid 1図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ミッタク＝レフラー研究所、Clay、Stanfordの資料を参照。26件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "三体問題の懸賞論文の訂正、証明の年代、相対論への貢献と時空の帰属を修正。創造性の逸話と規約主義の説明を限定。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/poincare/index.zh-tw.md": {
+      "source": "post/poincare/index.md",
+      "sourceHash": "e6ef30b8598d3df7d79d5af07d0671819c0a991d1f0937cccce63c0f2599262c",
+      "translationHash": "a8b15709e3cfe6ad1398e9f0bcc336796a5dbe8036f019221cf6740530ac7e91",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で生涯、三体問題の懸賞、位相幾何学、相対論、創造性の逸話を照合。伝記的推測と史実を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ポアンカレ写像、基本群、同相、ローレンツ変換、ポアンカレ群の用語を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "閉単連結3次元多様体という仮定、同相の式、ローレンツ因子の条件を確認。一般解の不存在という過大な主張を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の数式とMermaid 1図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ミッタク＝レフラー研究所、Clay、Stanfordの資料を参照。26件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "三体問題の懸賞論文の訂正、証明の年代、相対論への貢献と時空の帰属を修正。創造性の逸話と規約主義の説明を限定。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    }
+  }
+}

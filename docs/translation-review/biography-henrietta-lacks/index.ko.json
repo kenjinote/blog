@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-henrietta-lacks/index.ko.md": {
+      "source": "post/biography-henrietta-lacks/index.md",
+      "sourceHash": "5989f2180423d02e45c4772849c71df2b6ebb05b6f396f0f880574e6ea705c5b",
+      "translationHash": "8a4764b2aa503ccb7c4dd4964d466181b17ddee3e0effd833283be3caab91daa",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every translation with the Japanese source. Corrected the account of unconsented tumor-biopsy collection; bounded the historical consent context; described HeLa as a continuously cultured tumor-derived line rather than literally immortal; separated its polio research contribution from broader vaccine outcomes; clarified that rapid growth contaminated cultures; and accurately bounded the 2013 NIH-family agreement to controlled access to specified genomic data."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked cervical cancer, tumor biopsy, tissue culture, cell line, HeLa, poliovirus, genomic sequence, informed consent, controlled access and research ethics across all editions."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, numerical derivations or quantitative estimates. Checked dates, ages and chronology as factual claims."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code, code sample or diagram in the revised article; removed the previous Mermaid diagrams."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the same five bibliography URLs in all thirteen editions. Presence and parity were checked; persistent availability was not."
+        }
+      },
+      "summary": "Revised and compared the full edition with the fact-checked Japanese source, including HeLa’s tumor origin and laboratory culture, its role in polio research, the family’s experience and the limited scope of the 2013 NIH genome-data access agreement; synchronized the five references.",
+      "limitations": [
+        "AI proofreading only; independent human or native-speaker review is not claimed.",
+        "Historical and scientific claims were checked against institutional sources and NIH research materials; this is not exhaustive archival or biomedical review.",
+        "Hugo staging verifies rendering, not visual review of every locale, persistent URL availability, live publication or public-page correctness.",
+        "The Traditional Chinese edition was converted from Simplified Chinese with OpenCC and then checked against the Japanese source and its references."
+      ]
+    }
+  }
+}

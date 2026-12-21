@@ -108,7 +108,7 @@ flowchart LR
 ## Bab 5: Penilaian Keamanan Pangan dan Konsensus Ilmiah
 - **Prinsip Kesetaraan Substansial**: Membandingkan varietas bioteknologi dengan galur konvensional yang memiliki rekam jejak aman (Codex, WHO, FAO).
 - **Uji Toksisitas**: Uji toksisitas oral akut, penelusuran homologi alergen, dan uji pencernaan pepsin cairan lambung (<2 menit).
-- **Konsensus Ilmiah Dunia**: Ditegaskan oleh National Academy of Sciences (NAS), EFSA, dan WHO bahwa pangan transgenik yang disetujui sama amannya dengan pangan konvensional. Penolakan atas publikasi cacat ilmiah (kasus Pusztai dan Séralini).
+- **Cara menafsirkan dua studi yang sering dikutip**: Royal Society menilai studi kentang Pusztai memiliki kelemahan metodologis dan tidak mendukung kesimpulan; artikel Séralini ditarik pada 2013 karena datanya dinilai tidak konklusif dan kesimpulannya tidak andal. Hal ini bukan bukti penipuan dan tidak dapat digeneralisasi untuk semua pangan transgenik.
 
 ---
 

@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/kakeya-conjecture-explained/index.ar.md": {
+      "source": "post/kakeya-conjecture-explained/index.md",
+      "sourceHash": "b24b0eddf8ad5b9962aded24a8fec3a7368312b6fb84e5023d315054517cdea1",
+      "translationHash": "1417ebc321381e451d445714acba76a36473d9a9e21ad33f248c66a7884cebcd",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で連続回転、各方向の線分を含む集合、測度と次元を照合。面積ゼロの集合内で連続回転できるという混同を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ハウスドルフ・ミンコフスキー次元、有限体、フーリエ制限、局所平滑化を資料と照合。3次元の結果と2026年の高次元プレプリントを区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "円板π/4、高さ1の正三角形1/√3、デルトイドπ/8を照合。三角形の辺長と面積を再計算し、有限体の下界と次元の記号を13版で検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。回転から各方向の線分への概念図を照合。13版で数式3件とMermaid図1件のEdge描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Taoの解説、Wang–Zahl、Guth–Wang–Zahl、2026年のプレプリント、Dvirの論文の外部参照7件をHTTP 200で確認。"
+        }
+      },
+      "summary": "針の連続運動とカケヤ集合の定義を区別し、正三角形の寸法、次元の主張、3次元の証明と高次元のプレプリントの扱いを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および数学の専門家による独立校閲は未実施。",
+        "論文の主張と概説を照合。高次元プレプリントの証明を独立に検証していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/kakeya-conjecture-explained/index.de.md": {
+      "source": "post/kakeya-conjecture-explained/index.md",
+      "sourceHash": "b24b0eddf8ad5b9962aded24a8fec3a7368312b6fb84e5023d315054517cdea1",
+      "translationHash": "893cb5e180ad7374c360eaf7331131a99b6f942e860805a64329790954eb76a9",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で連続回転、各方向の線分を含む集合、測度と次元を照合。面積ゼロの集合内で連続回転できるという混同を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ハウスドルフ・ミンコフスキー次元、有限体、フーリエ制限、局所平滑化を資料と照合。3次元の結果と2026年の高次元プレプリントを区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "円板π/4、高さ1の正三角形1/√3、デルトイドπ/8を照合。三角形の辺長と面積を再計算し、有限体の下界と次元の記号を13版で検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。回転から各方向の線分への概念図を照合。13版で数式3件とMermaid図1件のEdge描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Taoの解説、Wang–Zahl、Guth–Wang–Zahl、2026年のプレプリント、Dvirの論文の外部参照7件をHTTP 200で確認。"
+        }
+      },
+      "summary": "針の連続運動とカケヤ集合の定義を区別し、正三角形の寸法、次元の主張、3次元の証明と高次元のプレプリントの扱いを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および数学の専門家による独立校閲は未実施。",
+        "論文の主張と概説を照合。高次元プレプリントの証明を独立に検証していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/kakeya-conjecture-explained/index.en.md": {
+      "source": "post/kakeya-conjecture-explained/index.md",
+      "sourceHash": "b24b0eddf8ad5b9962aded24a8fec3a7368312b6fb84e5023d315054517cdea1",
+      "translationHash": "0ab5afc284a79af9692c9615ade2e132870962efcbfd36146465b3289eecb547",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で連続回転、各方向の線分を含む集合、測度と次元を照合。面積ゼロの集合内で連続回転できるという混同を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ハウスドルフ・ミンコフスキー次元、有限体、フーリエ制限、局所平滑化を資料と照合。3次元の結果と2026年の高次元プレプリントを区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "円板π/4、高さ1の正三角形1/√3、デルトイドπ/8を照合。三角形の辺長と面積を再計算し、有限体の下界と次元の記号を13版で検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。回転から各方向の線分への概念図を照合。13版で数式3件とMermaid図1件のEdge描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Taoの解説、Wang–Zahl、Guth–Wang–Zahl、2026年のプレプリント、Dvirの論文の外部参照7件をHTTP 200で確認。"
+        }
+      },
+      "summary": "針の連続運動とカケヤ集合の定義を区別し、正三角形の寸法、次元の主張、3次元の証明と高次元のプレプリントの扱いを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および数学の専門家による独立校閲は未実施。",
+        "論文の主張と概説を照合。高次元プレプリントの証明を独立に検証していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/kakeya-conjecture-explained/index.es.md": {
+      "source": "post/kakeya-conjecture-explained/index.md",
+      "sourceHash": "b24b0eddf8ad5b9962aded24a8fec3a7368312b6fb84e5023d315054517cdea1",
+      "translationHash": "781a2017bd5637040491ddc3aac8434bc1a425d4c948e04fd1758eb4df6f1381",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で連続回転、各方向の線分を含む集合、測度と次元を照合。面積ゼロの集合内で連続回転できるという混同を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ハウスドルフ・ミンコフスキー次元、有限体、フーリエ制限、局所平滑化を資料と照合。3次元の結果と2026年の高次元プレプリントを区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "円板π/4、高さ1の正三角形1/√3、デルトイドπ/8を照合。三角形の辺長と面積を再計算し、有限体の下界と次元の記号を13版で検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。回転から各方向の線分への概念図を照合。13版で数式3件とMermaid図1件のEdge描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Taoの解説、Wang–Zahl、Guth–Wang–Zahl、2026年のプレプリント、Dvirの論文の外部参照7件をHTTP 200で確認。"
+        }
+      },
+      "summary": "針の連続運動とカケヤ集合の定義を区別し、正三角形の寸法、次元の主張、3次元の証明と高次元のプレプリントの扱いを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および数学の専門家による独立校閲は未実施。",
+        "論文の主張と概説を照合。高次元プレプリントの証明を独立に検証していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/kakeya-conjecture-explained/index.fr.md": {
+      "source": "post/kakeya-conjecture-explained/index.md",
+      "sourceHash": "b24b0eddf8ad5b9962aded24a8fec3a7368312b6fb84e5023d315054517cdea1",
+      "translationHash": "6709f0169b74c31681a5d2fea22481b8cf493c06c51b5dd6ee34f113574e2b48",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で連続回転、各方向の線分を含む集合、測度と次元を照合。面積ゼロの集合内で連続回転できるという混同を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ハウスドルフ・ミンコフスキー次元、有限体、フーリエ制限、局所平滑化を資料と照合。3次元の結果と2026年の高次元プレプリントを区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "円板π/4、高さ1の正三角形1/√3、デルトイドπ/8を照合。三角形の辺長と面積を再計算し、有限体の下界と次元の記号を13版で検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。回転から各方向の線分への概念図を照合。13版で数式3件とMermaid図1件のEdge描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Taoの解説、Wang–Zahl、Guth–Wang–Zahl、2026年のプレプリント、Dvirの論文の外部参照7件をHTTP 200で確認。"
+        }
+      },
+      "summary": "針の連続運動とカケヤ集合の定義を区別し、正三角形の寸法、次元の主張、3次元の証明と高次元のプレプリントの扱いを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および数学の専門家による独立校閲は未実施。",
+        "論文の主張と概説を照合。高次元プレプリントの証明を独立に検証していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/kakeya-conjecture-explained/index.hi.md": {
+      "source": "post/kakeya-conjecture-explained/index.md",
+      "sourceHash": "b24b0eddf8ad5b9962aded24a8fec3a7368312b6fb84e5023d315054517cdea1",
+      "translationHash": "6d7234f040c48bc6f1731ba84ec1a8ae867234ded86c743ff43f597b42ff5617",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で連続回転、各方向の線分を含む集合、測度と次元を照合。面積ゼロの集合内で連続回転できるという混同を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ハウスドルフ・ミンコフスキー次元、有限体、フーリエ制限、局所平滑化を資料と照合。3次元の結果と2026年の高次元プレプリントを区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "円板π/4、高さ1の正三角形1/√3、デルトイドπ/8を照合。三角形の辺長と面積を再計算し、有限体の下界と次元の記号を13版で検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。回転から各方向の線分への概念図を照合。13版で数式3件とMermaid図1件のEdge描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Taoの解説、Wang–Zahl、Guth–Wang–Zahl、2026年のプレプリント、Dvirの論文の外部参照7件をHTTP 200で確認。"
+        }
+      },
+      "summary": "針の連続運動とカケヤ集合の定義を区別し、正三角形の寸法、次元の主張、3次元の証明と高次元のプレプリントの扱いを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および数学の専門家による独立校閲は未実施。",
+        "論文の主張と概説を照合。高次元プレプリントの証明を独立に検証していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/kakeya-conjecture-explained/index.id.md": {
+      "source": "post/kakeya-conjecture-explained/index.md",
+      "sourceHash": "b24b0eddf8ad5b9962aded24a8fec3a7368312b6fb84e5023d315054517cdea1",
+      "translationHash": "3ece6d542b601287aa9ecc2934cc62920e3ef70d8029a7de0b7a3d87afa03061",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で連続回転、各方向の線分を含む集合、測度と次元を照合。面積ゼロの集合内で連続回転できるという混同を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ハウスドルフ・ミンコフスキー次元、有限体、フーリエ制限、局所平滑化を資料と照合。3次元の結果と2026年の高次元プレプリントを区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "円板π/4、高さ1の正三角形1/√3、デルトイドπ/8を照合。三角形の辺長と面積を再計算し、有限体の下界と次元の記号を13版で検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。回転から各方向の線分への概念図を照合。13版で数式3件とMermaid図1件のEdge描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Taoの解説、Wang–Zahl、Guth–Wang–Zahl、2026年のプレプリント、Dvirの論文の外部参照7件をHTTP 200で確認。"
+        }
+      },
+      "summary": "針の連続運動とカケヤ集合の定義を区別し、正三角形の寸法、次元の主張、3次元の証明と高次元のプレプリントの扱いを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および数学の専門家による独立校閲は未実施。",
+        "論文の主張と概説を照合。高次元プレプリントの証明を独立に検証していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/kakeya-conjecture-explained/index.ko.md": {
+      "source": "post/kakeya-conjecture-explained/index.md",
+      "sourceHash": "b24b0eddf8ad5b9962aded24a8fec3a7368312b6fb84e5023d315054517cdea1",
+      "translationHash": "504588d8cb3d04009be61bede7d798e0889a330ed22d6a29f74207deae4c2821",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で連続回転、各方向の線分を含む集合、測度と次元を照合。面積ゼロの集合内で連続回転できるという混同を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ハウスドルフ・ミンコフスキー次元、有限体、フーリエ制限、局所平滑化を資料と照合。3次元の結果と2026年の高次元プレプリントを区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "円板π/4、高さ1の正三角形1/√3、デルトイドπ/8を照合。三角形の辺長と面積を再計算し、有限体の下界と次元の記号を13版で検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。回転から各方向の線分への概念図を照合。13版で数式3件とMermaid図1件のEdge描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Taoの解説、Wang–Zahl、Guth–Wang–Zahl、2026年のプレプリント、Dvirの論文の外部参照7件をHTTP 200で確認。"
+        }
+      },
+      "summary": "針の連続運動とカケヤ集合の定義を区別し、正三角形の寸法、次元の主張、3次元の証明と高次元のプレプリントの扱いを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および数学の専門家による独立校閲は未実施。",
+        "論文の主張と概説を照合。高次元プレプリントの証明を独立に検証していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/kakeya-conjecture-explained/index.pt.md": {
+      "source": "post/kakeya-conjecture-explained/index.md",
+      "sourceHash": "b24b0eddf8ad5b9962aded24a8fec3a7368312b6fb84e5023d315054517cdea1",
+      "translationHash": "6a99a8171305230268d53b7a74e515248ae09951405dc000f5f1440b2eaf0297",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で連続回転、各方向の線分を含む集合、測度と次元を照合。面積ゼロの集合内で連続回転できるという混同を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ハウスドルフ・ミンコフスキー次元、有限体、フーリエ制限、局所平滑化を資料と照合。3次元の結果と2026年の高次元プレプリントを区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "円板π/4、高さ1の正三角形1/√3、デルトイドπ/8を照合。三角形の辺長と面積を再計算し、有限体の下界と次元の記号を13版で検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。回転から各方向の線分への概念図を照合。13版で数式3件とMermaid図1件のEdge描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Taoの解説、Wang–Zahl、Guth–Wang–Zahl、2026年のプレプリント、Dvirの論文の外部参照7件をHTTP 200で確認。"
+        }
+      },
+      "summary": "針の連続運動とカケヤ集合の定義を区別し、正三角形の寸法、次元の主張、3次元の証明と高次元のプレプリントの扱いを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および数学の専門家による独立校閲は未実施。",
+        "論文の主張と概説を照合。高次元プレプリントの証明を独立に検証していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/kakeya-conjecture-explained/index.ru.md": {
+      "source": "post/kakeya-conjecture-explained/index.md",
+      "sourceHash": "b24b0eddf8ad5b9962aded24a8fec3a7368312b6fb84e5023d315054517cdea1",
+      "translationHash": "ea949d3e92aedba4f00168f607d43a08bbb0b695c94f13e75524675298e08f5d",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で連続回転、各方向の線分を含む集合、測度と次元を照合。面積ゼロの集合内で連続回転できるという混同を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ハウスドルフ・ミンコフスキー次元、有限体、フーリエ制限、局所平滑化を資料と照合。3次元の結果と2026年の高次元プレプリントを区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "円板π/4、高さ1の正三角形1/√3、デルトイドπ/8を照合。三角形の辺長と面積を再計算し、有限体の下界と次元の記号を13版で検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。回転から各方向の線分への概念図を照合。13版で数式3件とMermaid図1件のEdge描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Taoの解説、Wang–Zahl、Guth–Wang–Zahl、2026年のプレプリント、Dvirの論文の外部参照7件をHTTP 200で確認。"
+        }
+      },
+      "summary": "針の連続運動とカケヤ集合の定義を区別し、正三角形の寸法、次元の主張、3次元の証明と高次元のプレプリントの扱いを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および数学の専門家による独立校閲は未実施。",
+        "論文の主張と概説を照合。高次元プレプリントの証明を独立に検証していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/kakeya-conjecture-explained/index.zh-cn.md": {
+      "source": "post/kakeya-conjecture-explained/index.md",
+      "sourceHash": "b24b0eddf8ad5b9962aded24a8fec3a7368312b6fb84e5023d315054517cdea1",
+      "translationHash": "133db0c4b14a9070493798f3c9c85ecc50f861606780f00493322361f64ae70c",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で連続回転、各方向の線分を含む集合、測度と次元を照合。面積ゼロの集合内で連続回転できるという混同を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ハウスドルフ・ミンコフスキー次元、有限体、フーリエ制限、局所平滑化を資料と照合。3次元の結果と2026年の高次元プレプリントを区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "円板π/4、高さ1の正三角形1/√3、デルトイドπ/8を照合。三角形の辺長と面積を再計算し、有限体の下界と次元の記号を13版で検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。回転から各方向の線分への概念図を照合。13版で数式3件とMermaid図1件のEdge描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Taoの解説、Wang–Zahl、Guth–Wang–Zahl、2026年のプレプリント、Dvirの論文の外部参照7件をHTTP 200で確認。"
+        }
+      },
+      "summary": "針の連続運動とカケヤ集合の定義を区別し、正三角形の寸法、次元の主張、3次元の証明と高次元のプレプリントの扱いを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および数学の専門家による独立校閲は未実施。",
+        "論文の主張と概説を照合。高次元プレプリントの証明を独立に検証していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/kakeya-conjecture-explained/index.zh-tw.md": {
+      "source": "post/kakeya-conjecture-explained/index.md",
+      "sourceHash": "b24b0eddf8ad5b9962aded24a8fec3a7368312b6fb84e5023d315054517cdea1",
+      "translationHash": "7ed7e763c047b923ae06abdc677a1099cd678a6dbf4705e3c5c7aaf472a14fdd",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で連続回転、各方向の線分を含む集合、測度と次元を照合。面積ゼロの集合内で連続回転できるという混同を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ハウスドルフ・ミンコフスキー次元、有限体、フーリエ制限、局所平滑化を資料と照合。3次元の結果と2026年の高次元プレプリントを区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "円板π/4、高さ1の正三角形1/√3、デルトイドπ/8を照合。三角形の辺長と面積を再計算し、有限体の下界と次元の記号を13版で検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。回転から各方向の線分への概念図を照合。13版で数式3件とMermaid図1件のEdge描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Taoの解説、Wang–Zahl、Guth–Wang–Zahl、2026年のプレプリント、Dvirの論文の外部参照7件をHTTP 200で確認。"
+        }
+      },
+      "summary": "針の連続運動とカケヤ集合の定義を区別し、正三角形の寸法、次元の主張、3次元の証明と高次元のプレプリントの扱いを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および数学の専門家による独立校閲は未実施。",
+        "論文の主張と概説を照合。高次元プレプリントの証明を独立に検証していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    }
+  }
+}

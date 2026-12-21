@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/android-os-architecture-history/index.fr.md": {
+      "source": "post/android-os-architecture-history/index.md",
+      "sourceHash": "ae186b600ff53f7662f6919829f2d65521f784310a81e1cc03b63c8ef4c8bdf4",
+      "translationHash": "c4abc3372fb38be7dd2b4ebb317a4e9913b47fc97a405dea166831e67ef74bbe",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "La traduction française a été comparée à l’original japonais ; deux formulations fautives ont été corrigées.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Les onze titres et les sections sur les couches Android, la gestion des processus Linux et le sandbox, HAL, Dalvik/JIT, ART/AOT/PGO, AOSP et la conclusion ont été comparés. Le contenu et la chronologie sont conservés."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Terminologie vérifiée : noyau Linux, LMK, UID, Application Sandbox, HAL, API, Dalvik, DEX, JIT, ART, AOT, PGO, AOSP, Apache License et GPL. La répétition sur le Runtime et la phrase fragmentaire de conclusion ont été reformulées."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "La source et la traduction ne contiennent aucune équation. Les nombres et versions (cinq couches, Android 2.2/4.4/5.0/7.0, .dex et licence 2.0) ont été comparés."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Le diagramme Mermaid unique a été comparé ; composants et sept relations orientées correspondent. Aucun code exécutable."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Les deux liens internes sont localisés sous /fr/ : histoire du noyau Linux et garbage collection."
+        }
+      },
+      "limitations": [
+        "Correction par Codex comme IA, sans relecture humaine ni validation d’un spécialiste Android.",
+        "Les affirmations techniques et historiques ont été comparées à la source japonaise, sans vérification indépendante.",
+        "La compilation Hugo et la validation multilingue ont réussi sur 156 pages ; hreflang uniques et réciproques, URL de barre latérale cohérentes. Aucune publication ni vérification après publication ; les autres langues et articles restent à traiter."
+      ]
+    }
+  }
+}

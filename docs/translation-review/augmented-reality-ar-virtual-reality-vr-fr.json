@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/augmented-reality-ar-virtual-reality-vr/index.fr.md": {
+      "source": "post/augmented-reality-ar-virtual-reality-vr/index.md",
+      "sourceHash": "3f631f2ad3e44059a72cf26855e767056368b4c8b79e8560cbe44aa4d3f93108",
+      "translationHash": "0ff558391424841998cd70abb2cdfa2b3efa83cf5769b97520345228ea5d77f1",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the French translation against Japanese and corrected overstatements in stereo-rendering cost, latency thresholds, ATW/ASW, LiDAR-assisted SLAM, foveal vision, GPU scaling, eye-tracking timing, VRS, and guaranteed visual gains. Section structure and diagrams match.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction, four technical sections, diagrams and conclusion. Preserved binocular disparity, stereo rendering, latency and sickness, ATW/ASW, SLAM sensor fusion and foveated rendering while qualifying effects that depend on hardware, scene or user."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked French terms for disparité binoculaire, rendu stéréoscopique, latence Motion-to-Photon, système vestibulaire, ATW, ASW, SLAM visuo-inertiel, IMU, LiDAR, rendu fovéal, suivi oculaire and Variable Rate Shading."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Neither source nor French article contains displayed equations or mathematical derivations; numeric and performance claims were reviewed and qualified."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Neither source nor French article contains executable code. The two Mermaid diagrams were reviewed under links."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the stereo-rendering and SLAM Mermaid diagrams; both preserve the source flow. Neither article body contains Markdown hyperlinks."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native French editor proofread the prose.",
+        "Hardware behavior and vendor examples were compared with the Japanese source but not independently verified against current primary documentation.",
+        "No deployment or post-publication verification was performed."
+      ]
+    }
+  }
+}

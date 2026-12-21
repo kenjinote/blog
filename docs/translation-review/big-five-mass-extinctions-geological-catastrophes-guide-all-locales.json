@@ -1,0 +1,452 @@
+{
+  "version": 1,
+  "article": "post/big-five-mass-extinctions-geological-catastrophes-guide",
+  "sourceLocale": "ja",
+  "reviewedAt": "2026-11-26",
+  "reviewer": "Codex (AI)",
+  "reviews": {
+    "post/big-five-mass-extinctions-geological-catastrophes-guide/index.pt.md": {
+      "source": "post/big-five-mass-extinctions-geological-catastrophes-guide/index.ja.md",
+      "sourceHash": "1dadc8f23688fad50425f147bd1ad18b04f68c603fdcb8ebeb7d6cdd3d2ff92a",
+      "translationHash": "c5cc31d56473578d0e687bee9b63bbae1b165354dc7bae37c779fcabcb531313",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Portuguese edition against the complete Japanese source. Corrected the Ordovician location/sea-level/anoxia overclaims, the over-causal Late Devonian diagram, uniform Permian shell-dissolution language, and overconfident conclusion; added the missing comparison and present-day biodiversity sections, source-matched impact evidence, and Deccan caveat. The edition remains a concise localization: several standalone source diagrams and some explanatory detail are omitted, while their core claims are represented in prose or compact diagrams. Also rechecked after source edits to the Ordovician description, iridium discovery, recovery diagram, and comparison-table framing; the Portuguese wording remains aligned."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Portuguese geological/event names and consistent usage of Fanerozoico, O-S/F-F/P-T/T-J/K-Pg, Gondwana, Trapps Siberianos, Trapps do Decão, CAMP, desoxigenação/anoxia, acidificação, esferículas, quartzo chocado, and espécies marinhas."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the displayed delta-13C definition and Chicxulub kinetic-energy calculation. For a 12 km spherical body at 2,500 kg/m³, mass is approximately 2.26×10^15 kg; at 20 km/s, energy is approximately 4.5×10^23 J or 10^8 megatons TNT. Units and decimal-comma localization are consistent."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There are no executable programming examples. Inspected all six Mermaid diagrams for correspondence and balanced fenced blocks; the scoped Hugo build completed and rendered all locales. Some diagrams in the longer Japanese source are deliberately not repeated in this concise edition; the corresponding core statements appear in prose."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Inventoried all 20 citation occurrences / 19 unique HTTPS destinations and matched the citations to the associated claims, including Raup–Sepkoski, Finnegan, Hammarlund, Qie, Stanley, Benton–Twitchett, Lindström, Chiarenza, Alvarez, Hildebrand, Tabor, Lyons, Schoene, Sprain, Schulte, Twitchett, IPBES, and Alvarez recovery sources. Indexed bibliographic records/search excerpts were checked. Direct DOI opening was blocked or unavailable for several publisher pages in this environment, so browser accessibility was not asserted."
+        }
+      },
+      "summary": "AI review completed for the Portuguese edition of the Big Five mass-extinctions article. Corrected high-impact translation/source mismatches, expanded missing article sections, checked terminology, equations, six Mermaid diagrams, and citation mapping. The edition is a concise localization, not a paragraph-for-paragraph reproduction of the longer Japanese source.",
+      "limitations": [
+        "Reviewer is an AI system; no native-speaker or independent human review is claimed.",
+        "This edition remains shorter than the Japanese source and omits some standalone diagrams and selected explanatory detail. The review checked the complete Portuguese text and documented that scope; it does not claim word-for-word or one-paragraph-to-one-paragraph parity.",
+        "Several DOI publisher pages could not be opened directly by the browser tool; citation targets and bibliographic records were checked through indexed scholarly records, but end-to-end browser availability was not established for every external destination.",
+        "This record applies only to the exact current Japanese and Portuguese revisions identified by the refreshed hashes; later edits invalidate it."
+      ]
+    },
+    "post/big-five-mass-extinctions-geological-catastrophes-guide/index.en.md": {
+      "source": "post/big-five-mass-extinctions-geological-catastrophes-guide/index.ja.md",
+      "sourceHash": "1dadc8f23688fad50425f147bd1ad18b04f68c603fdcb8ebeb7d6cdd3d2ff92a",
+      "translationHash": "9b48377c89dd68f4ad4bd8bbdc34692ff8e3e8cef59ad42dfacf18530a42d3bb",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete English edition against the current Japanese source, including the event timeline, all five crises, recovery, comparison, current biodiversity, and conclusion. Corrected the Ordovician sea-level figure, impact-evidence overstatement and citation, unsupported causal recovery diagram, and added the missing five-crisis comparison table. Main scope difference is documented: English includes a brief carbonate-chemistry section not separately structured in Japanese; some Japanese standalone graphics are summarized in prose."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked O-S, F-F, P-T, T-J, and K-Pg event names; marine versus all-species estimates; deoxygenation/anoxia; carbonate saturation; Siberian Traps, CAMP, Chicxulub, Deccan Traps, shocked quartz, impact spherules, Lilliput effect, and disaster taxa."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked carbon-isotope delta notation, the kinetic-energy formula and stated impactor assumptions, the separated carbonate/bicarbonate acid-base equilibria, and the carbonate saturation expression. A 12 km sphere at 2,500 kg/m³ has mass about 2.26×10^15 kg; at 20 km/s its kinetic energy is about 4.5×10^23 J, equivalent to roughly 10^8 megatons TNT. Corrected the displayed carbonate sequence and cited NOAA chemistry guidance."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable programming examples occur in the article. Reviewed all seven fenced Mermaid diagrams for structural consistency and balanced delimiters. The updated English site build succeeded; the diagrams are localized scientific figures."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Inventoried English citation destinations and matched their claims to the cited studies or institutional reference pages, including Raup–Sepkoski, Finnegan, Hammarlund, Qie, Stanley, Benton–Twitchett, Lindström, Chiarenza, Alvarez, Hildebrand, Schulte, Tabor, Lyons, Schoene, Sprain, Twitchett, IPBES, Alvarez recovery, and NOAA ocean chemistry. Several DOI publisher pages were blocked/unavailable on direct browser open; indexed bibliographic records/search excerpts were checked and end-to-end accessibility is not asserted for every target."
+        }
+      },
+      "summary": "AI review completed for the English edition. Scientific wording, translation scope, technical terminology, equations, diagrams, and citations were checked; the five-event comparison was restored, and a stoichiometric carbonate equilibrium issue was corrected.",
+      "limitations": [
+        "Reviewer is an AI system; no independent human or native-speaker review is claimed.",
+        "The English edition is a concise localization and is not paragraph-for-paragraph identical to Japanese. It includes a short chemical-chemistry section and summarizes some source graphics in prose; the review checked its full contents and documented the differences.",
+        "Several scholarly publisher pages could not be opened directly by the browser tool; indexed bibliographic records were checked, but browser accessibility was not established for every external URL.",
+        "This record applies only to the exact current source and translation revisions identified by hashes; later edits invalidate it."
+      ]
+    },
+    "post/big-five-mass-extinctions-geological-catastrophes-guide/index.ar.md": {
+      "source": "post/big-five-mass-extinctions-geological-catastrophes-guide/index.ja.md",
+      "sourceHash": "1dadc8f23688fad50425f147bd1ad18b04f68c603fdcb8ebeb7d6cdd3d2ff92a",
+      "translationHash": "50526f07114f070083fd6b22716735ae0f818d08253fcafbc40447caac4461bd",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Arabic edition against the Japanese source. It is a concise localization: the comparison table and summary prose cover all five events; added Ordovician, Late Devonian, and End-Triassic mechanisms; expanded the End-Permian and K-Pg discussions; and added post-extinction recovery. Corrected unsupported nuclear-winter, universal photosynthesis-stop, global-fire, unqualified extinction-beneficiary, and causal diagram claims. Some of the longer Japanese standalone diagrams and detail remain omitted and are recorded as scope limits."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Arabic terms and event labels for Phanerozoic, Ordovician, Late Devonian/F-F, Permian-Triassic/P-T, End-Triassic/T-J, K-Pg, CAMP, Siberian Traps, Deccan Traps, anoxia/deoxygenation, sulfate aerosols, shocked quartz, impact spherules, Lystrosaurus, and post-extinction recovery. Standard event abbreviations and source citations are retained."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the displayed carbon-isotope delta equation and Chicxulub kinetic-energy calculation. A 12 km spherical impactor at 2,500 kg/m³ has mass about 2.26×10^15 kg; at 20 km/s the energy is about 4.5×10^23 J. Removed an undefined CO2-forcing equation and unsupported energy comparison to billions of nuclear bombs."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable programming examples are present. Checked the timeline and Siberian-Traps Mermaid flowchart structure and balanced code/math fences; Hugo rendered the Arabic page and its Mermaid/math assets."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Inventoried and matched all 19 unique HTTPS citations to claims, including Raup–Sepkoski, Finnegan, Hammarlund, Qie, Stanley, Benton–Twitchett, Lindström, Chiarenza, Alvarez, Hildebrand, Schulte, Tabor, Lyons, Schoene, Sprain, Twitchett, Alvarez recovery, and IPBES. Several publisher DOI pages are unavailable to direct browser fetch; indexed scholarly records and bibliographic entries were used, and universal browser accessibility is not asserted."
+        }
+      },
+      "summary": "AI review completed for the Arabic edition of the Big Five mass-extinctions article. Corrected overconfident claims and added omitted event coverage, evidence, references, and recovery discussion; checked Arabic terminology, equations, Mermaid, and citation mapping.",
+      "limitations": [
+        "Reviewer is an AI system; no native-speaker or independent human review is claimed.",
+        "The Arabic edition is a concise localization and does not reproduce every paragraph or standalone diagram in the Japanese source. The full Arabic text was checked, core event meaning is represented, and omitted scope is documented.",
+        "Some DOI publisher pages could not be fetched directly; bibliographic claims were checked against indexed scholarly records, but every target’s browser accessibility was not established.",
+        "This record applies only to the exact source and Arabic revisions identified by hashes; subsequent edits invalidate it."
+      ]
+    },
+    "post/big-five-mass-extinctions-geological-catastrophes-guide/index.de.md": {
+      "source": "post/big-five-mass-extinctions-geological-catastrophes-guide/index.ja.md",
+      "sourceHash": "1dadc8f23688fad50425f147bd1ad18b04f68c603fdcb8ebeb7d6cdd3d2ff92a",
+      "translationHash": "8255fcd8454a14f9fe9d04233a5eae362e77b16ccc750456dae985661d777a32",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete German edition against the Japanese source. Corrected the Gondwana/Ordovician pulse account and the denominator for the ~85% estimate; qualified Late Devonian plant-driven causation; corrected global Permian ocean-stagnation and carbonate-collapse claims; removed the feather/air-sac survival explanation for T-J; qualified impact fires and winter; corrected universal Lilliput/adaptation claims and the exaggerated conclusion. Added the missing five-crisis comparison and modern-biodiversity sections. Core coverage now represents all eight source sections."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked German geological terminology and consistent names for O-S, F-F/Kellwasser/Hangenberg, P-T, T-J, K-Pg, Gondwana, Siberian Traps, CAMP, Deccan Traps, anoxia, ocean acidification, impact winter, shocked quartz, spherules, Lilliput effect, and disaster taxa."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the delta-13C definition and the worked Chicxulub kinetic-energy estimate. The stated 12 km spherical diameter, 2,500 kg/m³ density, and 20 km/s speed imply a mass of about 2.26×10^15 kg and energy about 4.5×10^23 J. Units and German decimal-comma notation are consistent."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable programming examples are included. Reviewed the timeline and three Mermaid flowcharts for balanced fences and claim structure. The article was generated in Hugo and its German page contains the rendered event, comparison, and recovery content."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Inventoried and matched citation targets to the claims: Raup–Sepkoski, Finnegan, Hammarlund, Qie, Stanley, Benton–Twitchett, Lindström, Chiarenza, Alvarez, Hildebrand, Schulte, Tabor, Lyons, Schoene, Sprain, Twitchett, IPBES, and Alvarez recovery. Some publisher DOI pages cannot be opened directly by the browser tool; indexed scholarly records and bibliographic details were used, and accessibility is not asserted for every target."
+        }
+      },
+      "summary": "AI review completed for the German edition. Corrected event mechanisms and scope, supplied the missing comparison and current-extinction sections, and checked terminology, equations, diagrams, and citations.",
+      "limitations": [
+        "Reviewer is an AI system; no native-speaker or independent human review is claimed.",
+        "The German edition is a concise localization and omits some standalone diagrams and explanatory detail from the longer Japanese source. Its complete contents were checked, and the main information is represented in text and a comparison table.",
+        "Several scholarly publisher pages were inaccessible to direct browser fetch; bibliographic and claim checks used indexed scholarly records, without asserting end-to-end availability for every URL.",
+        "The record applies only to the exact source and translation revisions identified by hashes; later edits invalidate it."
+      ]
+    },
+    "post/big-five-mass-extinctions-geological-catastrophes-guide/index.es.md": {
+      "source": "post/big-five-mass-extinctions-geological-catastrophes-guide/index.ja.md",
+      "sourceHash": "1dadc8f23688fad50425f147bd1ad18b04f68c603fdcb8ebeb7d6cdd3d2ff92a",
+      "translationHash": "605319cc315ce9aa3a8fb3110999c2c45841b5a16b164d2a68d5c089da59df68",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Spanish edition against the Japanese source. Corrected the Gondwana geography and Ordovician marine-species denominator; moderated the Late Devonian causal diagram; removed unsupported Siberian lava/gas quantities, global current collapse, shell dissolution, global fire, and total-photosynthesis claims; corrected the T-J feather/air-sac claim and the Chicxulub mechanism; added source-matched impact evidence and Deccan discussion. Added the missing comparison and modern-biodiversity sections and recovery timescale."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Spanish names and usage for O-S/Hirnantian, F-F/Kellwasser/Hangenberg, P-T, T-J, K-Pg, CAMP, Traps Siberianos, Traps del Decán, anoxia, desoxigenación, aerosoles de sulfato, cuarzo chocado, esférulas, efecto Liliput, and taxones de desastre."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the displayed delta-13C equation and impact-energy calculation. A 12 km spherical impactor at 2,500 kg/m³ has an estimated mass of 2.26×10^15 kg; at 20 km/s the kinetic energy is about 4.5×10^23 J. The units and decimal-comma conventions are consistent."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable programming examples are included. Reviewed four fenced Mermaid blocks for structure and balanced delimiters. A bundle-staged Hugo build generated the Spanish article page and the multilingual verifier checked reciprocal hreflang and sidebar URLs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Inventoried and mapped the 19 unique HTTPS citations to the related claims, including Raup–Sepkoski, Finnegan, Hammarlund, Qie, Stanley, Benton–Twitchett, Lindström, Chiarenza, Alvarez, Hildebrand, Schulte, Tabor, Lyons, Schoene, Sprain, Twitchett, IPBES, and Alvarez recovery. Several publisher DOI pages are unavailable through direct browser opening; indexed scholarly records were used and universal browser accessibility is not asserted."
+        }
+      },
+      "summary": "AI review completed for the Spanish edition. Corrected overclaims, expanded event and recovery coverage, restored the five-crisis comparison, and checked terminology, equations, diagrams, and citations.",
+      "limitations": [
+        "Reviewer is an AI system; no independent human or native-speaker review is claimed.",
+        "The Spanish edition is a concise localization; it does not reproduce every standalone diagram or explanatory detail from the Japanese edition. The complete Spanish text was checked and core coverage is represented through prose and the comparison table.",
+        "Several publisher pages could not be opened directly by the browser tool; bibliographic and claim checks used indexed scholarly records without asserting end-to-end accessibility for every link.",
+        "This record applies only to the exact source and translation revisions identified by hashes; later edits invalidate it."
+      ]
+    },
+    "post/big-five-mass-extinctions-geological-catastrophes-guide/index.fr.md": {
+      "source": "post/big-five-mass-extinctions-geological-catastrophes-guide/index.ja.md",
+      "sourceHash": "1dadc8f23688fad50425f147bd1ad18b04f68c603fdcb8ebeb7d6cdd3d2ff92a",
+      "translationHash": "21b6046fb81fdc5d638bb39bc397ea99e3d0cda8d609aeb721c0910416e1f00f",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete French edition with the Japanese source, using the reviewed English edition as a consistency reference. Replaced the previous brief text, which overstated uniform extinction percentages and presented disputed mechanisms as certain. The French edition now covers all five crises, evidence, recovery, comparison, and present biodiversity; calibrated claims and event chronology were checked against the source and reference."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked French usage and consistency for Phanérozoïque, Ordovicien, Dévonien supérieur, Permien–Trias, Trias–Jurassique, K-Pg, Gondwana, trapps de Sibérie, CAMP, trapps du Deccan, anoxie/désoxygénation, quartz choqués, tectites/microkrystites, effet Lilliput, and taxons de catastrophe."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the displayed delta-13C definition, carbonate-system equilibria, carbonate saturation expression, and Chicxulub kinetic-energy estimate. Under the stated 12 km spherical diameter, 2,500 kg/m³ density, and 20 km/s speed, mass is about 2.26×10^15 kg and energy about 4.5×10^23 J. French decimal-comma formatting and units were reviewed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable programming code occurs in the article. Inspected all seven Mermaid diagrams and all fenced delimiters; Hugo generated the French article page with math and diagram markup. The staged build passed the repository multilingual checker (193 pages, reciprocal hreflang and matching sidebar URLs)."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Inventoried 20 citation occurrences and 18 unique HTTPS destinations and mapped them to claims: Raup–Sepkoski, Finnegan, Hammarlund, Qie, Stanley, Benton–Twitchett, Lindström, Chiarenza, Alvarez, Hildebrand, Schulte, Tabor, Lyons, Schoene, Sprain, NOAA, and IPBES. Publisher pages for some DOI references may not be directly accessible in this environment; bibliography and source alignment were checked, and universal URL availability is not claimed."
+        }
+      },
+      "summary": "AI review completed for the full French edition against the Japanese source. Replaced unsupported blanket extinction and causal claims, supplied event-by-event context, comparison and modern-biodiversity coverage, and checked French terminology, equations, diagrams and citation mapping. The French article was rendered and its multilingual output validated.",
+      "limitations": [
+        "Reviewer is an AI system; no native-speaker or independent human review is claimed.",
+        "This record covers the exact source and translation revisions identified by hashes; any later edit invalidates it.",
+        "Some scholarly publisher pages may not be directly accessible; claims and bibliographic information were checked, but end-to-end URL availability is not asserted."
+      ]
+    },
+    "post/big-five-mass-extinctions-geological-catastrophes-guide/index.hi.md": {
+      "source": "post/big-five-mass-extinctions-geological-catastrophes-guide/index.ja.md",
+      "sourceHash": "1dadc8f23688fad50425f147bd1ad18b04f68c603fdcb8ebeb7d6cdd3d2ff92a",
+      "translationHash": "3125003d5baa9716b28ffdbe337f9e1d65f3632c355b6630d4a7a0a2728ba54c",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Hindi edition against the Japanese source and reviewed English reference. Replaced the short summary with full coverage of all five events, evidence, recovery, comparison, and present biodiversity. Corrected the scope of marine extinction estimates, event chronology, uncertain causal mechanisms, and overgeneralized impact effects. Core Japanese source meaning is represented; some standalone diagrams are consolidated into seven Mermaid diagrams and prose."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Hindi scientific usage and consistency for Phanerozoic, Ordovician, Late Devonian/Kellwasser/Hangenberg, Permian–Triassic, End-Triassic, K-Pg, Gondwana, Siberian Traps, CAMP, Deccan Traps, anoxia/deoxygenation, ocean acidification, shocked quartz, tektites/microkrystites, Lilliput effect, and disaster taxa. Retained standard international event abbreviations and organism names where useful."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the delta-13C definition, carbonate equilibria and saturation formula, plus the Chicxulub kinetic-energy estimate. Stated assumptions (12 km spherical diameter, 2,500 kg/m³ density, 20 km/s) give mass about 2.26×10^15 kg and energy about 4.5×10^23 J. Removed the prior undefined radiative-forcing equation. Units and displayed expressions were rendered in Hugo."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable programming code is present. Inspected all seven Mermaid diagrams and balanced all fenced blocks. A correctly staged Hugo build generated the Hindi article page with Mermaid and math markup; the multilingual verifier passed for 193 pages with reciprocal hreflang and matching sidebar URLs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Inventoried 22 citation occurrences and 19 unique HTTPS destinations, matching claims to Raup–Sepkoski, Finnegan, Hammarlund, Qie, Stanley, Benton–Twitchett, Lindström, Chiarenza, Alvarez, Hildebrand (1991 and 1992), Schulte, Tabor, Lyons, Schoene, Sprain, Twitchett, NOAA, and IPBES. Some scholarly publisher URLs may be inaccessible in this environment; their bibliographic and claim alignment was reviewed without claiming universal end-to-end availability."
+        }
+      },
+      "summary": "AI review completed for the full Hindi edition against the Japanese source. Expanded omitted event coverage, corrected unsupported claims and an undefined equation, and checked terminology, equations, diagrams, citations, and rendered multilingual output.",
+      "limitations": [
+        "Reviewer is an AI system; no independent Hindi-native-speaker review is claimed.",
+        "This evidence applies only to the exact source and translation hashes recorded; later edits invalidate it.",
+        "Some source diagrams are summarized or consolidated in the concise Hindi localization; their core claims are represented in text and diagrams.",
+        "Direct browser accessibility is not asserted for every scholarly publisher URL."
+      ]
+    },
+    "post/big-five-mass-extinctions-geological-catastrophes-guide/index.id.md": {
+      "source": "post/big-five-mass-extinctions-geological-catastrophes-guide/index.ja.md",
+      "sourceHash": "1dadc8f23688fad50425f147bd1ad18b04f68c603fdcb8ebeb7d6cdd3d2ff92a",
+      "translationHash": "7ac79a177e4328f5d760d5a745b3ffb97023584e47070d897d679d5e861a4ea0",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Indonesian edition against the Japanese source and the reviewed English edition. Corrected the unsupported claim that Gondwana drifted over the South Pole, the global thermohaline shutdown/anoxia claim, over-certain Devonian causal chain, universal carbonate-shell dissolution, and global fire/darkness/total-photosynthesis claims. Added impact evidence, Deccan caveats, the five-event comparison, chemistry, and recovery."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent Indonesian usage for Fanerozoikum, Ordovisium, Devon Akhir/Kellwasser/Hangenberg, Perm–Trias, Trias–Jura, K-Pg, Gondwana, Trapp Siberia, CAMP, Trapp Deccan, anoksia/deoksigenasi, asidifikasi laut, kuarsa terkejut, tektit/mikrokristit, efek Lilliput, and taksa bencana."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the displayed delta-13C definition, carbonate equilibrium and saturation expressions, and Chicxulub kinetic-energy estimate. Under stated assumptions of a 12 km spherical diameter, 2,500 kg/m³ density, and 20 km/s velocity, mass is about 2.26×10^15 kg and energy about 4.5×10^23 J. Units, Indonesian decimal notation, and rendered equations were checked."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable programming examples occur. Inspected all seven Mermaid diagrams and balanced fenced blocks. The correctly staged Hugo build generated the Indonesian article page with diagram/math markup, and the multilingual verifier passed for 193 pages with reciprocal hreflang and matching sidebar URLs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Inventoried 22 citation occurrences and 19 unique HTTPS destinations and matched them to the claims: Raup–Sepkoski, Finnegan, Hammarlund, Qie, Stanley, Benton–Twitchett, Lindström, Chiarenza, Alvarez, Hildebrand 1991/1992, Schulte, Tabor, Lyons, Schoene, Sprain, Twitchett, NOAA, and IPBES. Direct accessibility is not asserted for every scholarly publisher URL."
+        }
+      },
+      "summary": "AI review completed for the Indonesian edition against the Japanese source. Corrected major overclaims and expanded event evidence, comparison, chemistry, and recovery; checked Indonesian terminology, calculations, diagrams, citation mapping, and rendered multilingual output.",
+      "limitations": [
+        "Reviewer is an AI system; no independent Indonesian-native-speaker review is claimed.",
+        "Evidence is valid only for the exact source and Indonesian file hashes recorded; later edits invalidate it.",
+        "Some standalone Japanese diagrams are consolidated as text or summary diagrams in this localization.",
+        "Universal direct accessibility of scholarly publisher URLs is not asserted."
+      ]
+    },
+    "post/big-five-mass-extinctions-geological-catastrophes-guide/index.ko.md": {
+      "source": "post/big-five-mass-extinctions-geological-catastrophes-guide/index.ja.md",
+      "sourceHash": "1dadc8f23688fad50425f147bd1ad18b04f68c603fdcb8ebeb7d6cdd3d2ff92a",
+      "translationHash": "bf254783be377a69aa13c2e8facfea58f32037c0b11446cb02e4b0dc9fa71b55",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Korean edition with the Japanese source and reviewed English reference. Corrected the Gondwana migration, global circulation shutdown, over-certain Devonian mechanism, unsupported Permian lava/gas/temperature values and universal shell dissolution, and the T-J feather/air-sac survival explanation. Replaced global-fire, years-long darkness, and total-photosynthesis-stop claims with qualified impact effects. Added source-matched K-Pg evidence, Deccan context, comparison, chemistry, and modern biodiversity."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Korean terms and consistent event naming for 현생누대, 오르도비스기, 후기 데본기/켈바서/행엔베르크, 페름기 말, 트라이아스기 말, K-Pg, 곤드와나, 시베리아 트랩, CAMP, 데칸 트랩, 무산소화/탈산소화, 해양 산성화, 충격 변성 석영, 텍타이트/마이크로크리스타이트, 릴리풋 효과, and 재난 분류군."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the delta-13C equation, linked carbonate equilibria and saturation expression, and Chicxulub kinetic-energy estimate. A 12 km spherical body at 2,500 kg/m³ has mass about 2.26×10^15 kg; at 20 km/s the energy is about 4.5×10^23 J. Units, Korean decimal formatting, and rendered formulas were checked."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable programming code is present. Inspected seven Mermaid diagrams and balanced fenced blocks. The correctly staged Hugo build generated the Korean article with diagram/math markup; the multilingual verifier passed 193 pages with reciprocal hreflang and matching sidebar URLs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Inventoried 22 citation occurrences and 19 unique HTTPS destinations and matched them to claims: Raup–Sepkoski, Finnegan, Hammarlund, Qie, Stanley, Benton–Twitchett, Lindström, Chiarenza, Alvarez, Hildebrand (1991/1992), Schulte, Tabor, Lyons, Schoene, Sprain, Twitchett, NOAA, and IPBES. Some scholarly publisher pages may be inaccessible directly; universal end-to-end URL availability is not claimed."
+        }
+      },
+      "summary": "AI review completed for the full Korean edition against the Japanese source. Corrected major unsupported claims, expanded source-matched evidence and missing sections, and checked terminology, calculations, diagrams, references, and the rendered multilingual page.",
+      "limitations": [
+        "Reviewer is an AI system; no independent Korean-native-speaker review is claimed.",
+        "Evidence is limited to the exact source and translation hashes recorded; later edits invalidate it.",
+        "Some standalone source diagrams are represented in prose or consolidated summary diagrams in this localized edition.",
+        "Direct accessibility is not asserted for every scholarly publisher URL."
+      ]
+    },
+    "post/big-five-mass-extinctions-geological-catastrophes-guide/index.ru.md": {
+      "source": "post/big-five-mass-extinctions-geological-catastrophes-guide/index.ja.md",
+      "sourceHash": "1dadc8f23688fad50425f147bd1ad18b04f68c603fdcb8ebeb7d6cdd3d2ff92a",
+      "translationHash": "cad0c09ddb01f769b4d5719d1065eeb695e1b68072f6c2c37d7eb3ad6f205dd6",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Russian edition with the Japanese source and reviewed English reference. Corrected the Gondwana/pole and Ordovician-sea claims, over-causal Devonian diagram, unsupported Permian eruption/gas/temperature values and global purple ocean, the T-J feather/air-sac survival explanation, and global K-Pg fire, prolonged darkness, and total photosynthesis cessation. Added source-matched impact evidence and Deccan caveats, comparison, chemistry, and current biodiversity."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Russian geological terminology and event labels: фанерозой, ордовик, поздний девон/Кельвассер/Хангенберг, пермь–триас, конец триаса, K-Pg, Гондвана, Сибирские траппы, CAMP, Деканские траппы, аноксия/деоксигенация, закисление океана, ударный кварц, тектиты/микрокристаллиты, эффект Лилипута, таксоны-катастрофы."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the delta-13C definition, carbonate equilibria/saturation expression, and Chicxulub kinetic-energy calculation. A 12 km spherical impactor at 2,500 kg/m³ has mass about 2.26×10^15 kg; at 20 km/s its energy is about 4.5×10^23 J. Checked units, Russian decimal-comma convention, and rendered formulas."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable programming examples occur. Inspected seven Mermaid diagrams and balanced the fenced blocks. The correctly staged Hugo build generated the Russian article with diagram/math markup; the multilingual verifier passed for 193 pages with reciprocal hreflang and matching sidebar URLs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Inventoried 22 citation occurrences and 19 unique HTTPS destinations and mapped them to claims: Raup–Sepkoski, Finnegan, Hammarlund, Qie, Stanley, Benton–Twitchett, Lindström, Chiarenza, Alvarez, Hildebrand (1991/1992), Schulte, Tabor, Lyons, Schoene, Sprain, Twitchett, NOAA, and IPBES. Direct publisher-page accessibility is not asserted for every scholarly link."
+        }
+      },
+      "summary": "AI review completed for the Russian edition against the Japanese source. Corrected major overclaims and expanded source-matched evidence, comparison, chemistry, and modern-biodiversity sections; checked terminology, equations, diagrams, citations, and rendered output.",
+      "limitations": [
+        "Reviewer is an AI system; no independent Russian-native-speaker review is claimed.",
+        "This evidence applies only to the exact source and translation revisions identified by hashes; later edits invalidate it.",
+        "Some standalone source diagrams are consolidated into prose or summary diagrams in this localized edition.",
+        "Universal direct accessibility of scholarly publisher pages is not asserted."
+      ]
+    },
+    "post/big-five-mass-extinctions-geological-catastrophes-guide/index.zh-cn.md": {
+      "source": "post/big-five-mass-extinctions-geological-catastrophes-guide/index.ja.md",
+      "sourceHash": "1dadc8f23688fad50425f147bd1ad18b04f68c603fdcb8ebeb7d6cdd3d2ff92a",
+      "translationHash": "9901131461a384f01c266e86c94b20e40b941cde1cdf4c3d3ab8e0d30be5b0a2",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Simplified Chinese edition with the Japanese source and reviewed English reference. Corrected claims of near-total extinction/all-species percentages, the Gondwana poleward-drift story, global ocean-circulation shutdown, over-certain Devonian causation, unsupported Permian quantities and worldwide toxic effects, the T-J survival explanation, and global fires/years of darkness/total photosynthesis cessation at K-Pg. Removed claims that human and mammal evolution was inevitable. Added source-matched evidence, Deccan context, chemistry, comparison, and recovery."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Simplified Chinese usage for 显生宙, 奥陶纪, 晚泥盆世/凯尔瓦瑟/汉根堡, 二叠纪末, 三叠纪末, K-Pg, 冈瓦纳, 西伯利亚暗色岩, CAMP, 德干暗色岩, 缺氧/脱氧, 海洋酸化, 冲击石英, 玻陨石/微晶体, 小矮人效应, and 灾变类群; event abbreviations and scientific names remain consistent."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the delta-13C definition, carbonate equilibria/saturation expression, and Chicxulub kinetic-energy calculation. With a 12 km spherical diameter, 2,500 kg/m³ density, and 20 km/s speed, mass is about 2.26×10^15 kg and energy about 4.5×10^23 J. Units and rendered math were checked."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable programming code occurs. Inspected seven Mermaid diagrams and balanced all fenced blocks. The correctly staged Hugo build generated the Simplified Chinese article with diagram/math markup; the multilingual verifier passed for 193 pages with reciprocal hreflang and matching sidebar URLs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Inventoried 22 citation occurrences and 19 unique HTTPS destinations and mapped them to claims: Raup–Sepkoski, Finnegan, Hammarlund, Qie, Stanley, Benton–Twitchett, Lindström, Chiarenza, Alvarez, Hildebrand (1991/1992), Schulte, Tabor, Lyons, Schoene, Sprain, Twitchett, NOAA, and IPBES. Universal direct accessibility of scholarly publisher pages is not asserted."
+        }
+      },
+      "summary": "AI review completed for the Simplified Chinese edition against the Japanese source. Replaced pervasive unsupported claims with qualified, source-matched explanations and added missing evidence, chemistry, comparison, and recovery sections; validated terminology, formulas, diagrams, citations, and rendered output.",
+      "limitations": [
+        "Reviewer is an AI system; independent Simplified-Chinese native-speaker review is not claimed.",
+        "Evidence applies only to the exact source and translation hashes recorded; later edits invalidate it.",
+        "Some standalone source diagrams are represented through prose or consolidated diagrams in this localization.",
+        "End-to-end accessibility is not asserted for every scholarly publisher URL."
+      ]
+    },
+    "post/big-five-mass-extinctions-geological-catastrophes-guide/index.zh-tw.md": {
+      "source": "post/big-five-mass-extinctions-geological-catastrophes-guide/index.ja.md",
+      "sourceHash": "1dadc8f23688fad50425f147bd1ad18b04f68c603fdcb8ebeb7d6cdd3d2ff92a",
+      "translationHash": "0133f5bda79aca487a2151df3a719107e9b9350a5adcfbc6d4f80606f91c8e85",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Reviewed the complete Traditional Chinese text against the Japanese source using the fully checked Simplified Chinese edition as the semantic reference. The Traditional edition was generated with OpenCC s2twp from that reviewed text, then terminology, script consistency, heading/content coverage, equations, citations, and diagrams were checked. It retains the corrected uncertainty, event scope, impact evidence, Deccan caveats, comparison, chemistry, and recovery content."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Taiwan Traditional Chinese forms and event terms: 顯生宙, 奧陶紀, 晚泥盆世/凱爾瓦瑟/漢根堡, 二疊紀末, 三疊紀末, 白堊紀末, 岡瓦納, 西伯利亞暗色岩, CAMP, 德干暗色岩, 缺氧/脫氧, 海洋酸化, 衝擊石英, 玻隕石/微晶體, 小矮人效應, and 災變類群. Scanned for common Simplified-only characters and confirmed none remain."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the inherited delta-13C definition, carbonate-system equilibria and saturation expression, and Chicxulub kinetic-energy calculation. A 12 km spherical body at 2,500 kg/m³ and 20 km/s implies mass about 2.26×10^15 kg and energy about 4.5×10^23 J. Units and rendered formulas are consistent with the reviewed Simplified edition."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable programming code occurs. Inspected all seven converted Mermaid diagrams and balanced the fenced blocks. The correctly staged Hugo build generated the Traditional Chinese page with diagram/math markup; the multilingual verifier passed for 193 pages with reciprocal hreflang and matching sidebar URLs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified all 22 citation occurrences and 19 unique HTTPS destinations were preserved through conversion and matched the reviewed source claims: Raup–Sepkoski, Finnegan, Hammarlund, Qie, Stanley, Benton–Twitchett, Lindström, Chiarenza, Alvarez, Hildebrand (1991/1992), Schulte, Tabor, Lyons, Schoene, Sprain, Twitchett, NOAA, and IPBES. Universal direct accessibility of scholarly URLs is not claimed."
+        }
+      },
+      "summary": "AI review completed for the Traditional Chinese edition against Japanese, using the reviewed Simplified Chinese text as semantic reference. Converted and checked Taiwan script/terminology, preserved corrected claims and citations, and verified formulas, diagrams, and rendered multilingual output.",
+      "limitations": [
+        "Reviewer is an AI system; no independent Traditional Chinese-native-speaker review is claimed.",
+        "Traditional Chinese was produced from the reviewed Simplified Chinese edition with OpenCC s2twp, then checked; this is not an independent second translation.",
+        "Evidence applies only to the exact source and translation hashes recorded; later edits invalidate it.",
+        "Universal direct access to every scholarly publisher URL is not asserted."
+      ]
+    }
+  }
+}

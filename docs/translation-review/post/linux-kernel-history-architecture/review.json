@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/linux-kernel-history-architecture/index.ar.md": {
+      "source": "post/linux-kernel-history-architecture/index.md",
+      "sourceHash": "75287702d2e4e518803f44e0392ccb1d14a6101594bf54724b67b58b700a1676",
+      "translationHash": "5afc4d97a3d41628c4a28b593a862fbd7bd671894c27219a23bb9c25f776c2b7",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で1991年の投稿、GNUとLinuxの関係、1992年の論争、カーネル構造、VFS、権限分離を照合。Linux全体の優位性や普及率の無条件な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "LinuxカーネルとGNUユーザー空間、GPLv2 only、モジュール、マイクロカーネル、VFS、システムコールを資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式は含まれない。年号と版番号は資料で確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。/proc、/dev/urandom、open/read/write/closeの説明と2図を確認。特権モード移行とプロセス切替を区別し、13版で図を描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "歴史資料とLinux/GNUの文書11件、既存の内部26 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "初期ライセンスの制限を有償再配布と明確化。GNUを使わないLinux環境、設計のトレードオフ、VFSとソケット、システムコール時の権限移行を説明。図を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。OS専門家・母語話者の独立校閲は未実施。",
+        "コード例はAPI名とパスの静的照合。特定環境での実行や性能測定は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/linux-kernel-history-architecture/index.de.md": {
+      "source": "post/linux-kernel-history-architecture/index.md",
+      "sourceHash": "75287702d2e4e518803f44e0392ccb1d14a6101594bf54724b67b58b700a1676",
+      "translationHash": "a7b441443f5de2b3a0123cdf4633b0ba20139225b57d588d3827c6c3949d4b35",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で1991年の投稿、GNUとLinuxの関係、1992年の論争、カーネル構造、VFS、権限分離を照合。Linux全体の優位性や普及率の無条件な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "LinuxカーネルとGNUユーザー空間、GPLv2 only、モジュール、マイクロカーネル、VFS、システムコールを資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式は含まれない。年号と版番号は資料で確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。/proc、/dev/urandom、open/read/write/closeの説明と2図を確認。特権モード移行とプロセス切替を区別し、13版で図を描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "歴史資料とLinux/GNUの文書11件、既存の内部26 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "初期ライセンスの制限を有償再配布と明確化。GNUを使わないLinux環境、設計のトレードオフ、VFSとソケット、システムコール時の権限移行を説明。図を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。OS専門家・母語話者の独立校閲は未実施。",
+        "コード例はAPI名とパスの静的照合。特定環境での実行や性能測定は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/linux-kernel-history-architecture/index.en.md": {
+      "source": "post/linux-kernel-history-architecture/index.md",
+      "sourceHash": "75287702d2e4e518803f44e0392ccb1d14a6101594bf54724b67b58b700a1676",
+      "translationHash": "42dc500c3309e08cd13bbdde948578b53381dc099f4c8e72e9d06bd2c8858392",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で1991年の投稿、GNUとLinuxの関係、1992年の論争、カーネル構造、VFS、権限分離を照合。Linux全体の優位性や普及率の無条件な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "LinuxカーネルとGNUユーザー空間、GPLv2 only、モジュール、マイクロカーネル、VFS、システムコールを資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式は含まれない。年号と版番号は資料で確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。/proc、/dev/urandom、open/read/write/closeの説明と2図を確認。特権モード移行とプロセス切替を区別し、13版で図を描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "歴史資料とLinux/GNUの文書11件、既存の内部26 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "初期ライセンスの制限を有償再配布と明確化。GNUを使わないLinux環境、設計のトレードオフ、VFSとソケット、システムコール時の権限移行を説明。図を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。OS専門家・母語話者の独立校閲は未実施。",
+        "コード例はAPI名とパスの静的照合。特定環境での実行や性能測定は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/linux-kernel-history-architecture/index.es.md": {
+      "source": "post/linux-kernel-history-architecture/index.md",
+      "sourceHash": "75287702d2e4e518803f44e0392ccb1d14a6101594bf54724b67b58b700a1676",
+      "translationHash": "b46d8c4f3f57f72705799d641f944c6016e43d9e0a356755f9323d4eb6d0a62f",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で1991年の投稿、GNUとLinuxの関係、1992年の論争、カーネル構造、VFS、権限分離を照合。Linux全体の優位性や普及率の無条件な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "LinuxカーネルとGNUユーザー空間、GPLv2 only、モジュール、マイクロカーネル、VFS、システムコールを資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式は含まれない。年号と版番号は資料で確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。/proc、/dev/urandom、open/read/write/closeの説明と2図を確認。特権モード移行とプロセス切替を区別し、13版で図を描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "歴史資料とLinux/GNUの文書11件、既存の内部26 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "初期ライセンスの制限を有償再配布と明確化。GNUを使わないLinux環境、設計のトレードオフ、VFSとソケット、システムコール時の権限移行を説明。図を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。OS専門家・母語話者の独立校閲は未実施。",
+        "コード例はAPI名とパスの静的照合。特定環境での実行や性能測定は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/linux-kernel-history-architecture/index.fr.md": {
+      "source": "post/linux-kernel-history-architecture/index.md",
+      "sourceHash": "75287702d2e4e518803f44e0392ccb1d14a6101594bf54724b67b58b700a1676",
+      "translationHash": "3b4800d2b05c61bafa60adc313f78a82bd5a7cc1ef0a149a8d1bfb2eadd87453",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で1991年の投稿、GNUとLinuxの関係、1992年の論争、カーネル構造、VFS、権限分離を照合。Linux全体の優位性や普及率の無条件な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "LinuxカーネルとGNUユーザー空間、GPLv2 only、モジュール、マイクロカーネル、VFS、システムコールを資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式は含まれない。年号と版番号は資料で確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。/proc、/dev/urandom、open/read/write/closeの説明と2図を確認。特権モード移行とプロセス切替を区別し、13版で図を描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "歴史資料とLinux/GNUの文書11件、既存の内部26 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "初期ライセンスの制限を有償再配布と明確化。GNUを使わないLinux環境、設計のトレードオフ、VFSとソケット、システムコール時の権限移行を説明。図を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。OS専門家・母語話者の独立校閲は未実施。",
+        "コード例はAPI名とパスの静的照合。特定環境での実行や性能測定は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/linux-kernel-history-architecture/index.hi.md": {
+      "source": "post/linux-kernel-history-architecture/index.md",
+      "sourceHash": "75287702d2e4e518803f44e0392ccb1d14a6101594bf54724b67b58b700a1676",
+      "translationHash": "5420334a00f0e81e95dd90a4c0870c9e616b96afb466e9e950e3b1831fac8ff3",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で1991年の投稿、GNUとLinuxの関係、1992年の論争、カーネル構造、VFS、権限分離を照合。Linux全体の優位性や普及率の無条件な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "LinuxカーネルとGNUユーザー空間、GPLv2 only、モジュール、マイクロカーネル、VFS、システムコールを資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式は含まれない。年号と版番号は資料で確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。/proc、/dev/urandom、open/read/write/closeの説明と2図を確認。特権モード移行とプロセス切替を区別し、13版で図を描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "歴史資料とLinux/GNUの文書11件、既存の内部26 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "初期ライセンスの制限を有償再配布と明確化。GNUを使わないLinux環境、設計のトレードオフ、VFSとソケット、システムコール時の権限移行を説明。図を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。OS専門家・母語話者の独立校閲は未実施。",
+        "コード例はAPI名とパスの静的照合。特定環境での実行や性能測定は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/linux-kernel-history-architecture/index.id.md": {
+      "source": "post/linux-kernel-history-architecture/index.md",
+      "sourceHash": "75287702d2e4e518803f44e0392ccb1d14a6101594bf54724b67b58b700a1676",
+      "translationHash": "cd88a8c51ba336eb1e8290b62c7c29e3f32203c6dcb43ce43eae5476c5e7e009",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で1991年の投稿、GNUとLinuxの関係、1992年の論争、カーネル構造、VFS、権限分離を照合。Linux全体の優位性や普及率の無条件な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "LinuxカーネルとGNUユーザー空間、GPLv2 only、モジュール、マイクロカーネル、VFS、システムコールを資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式は含まれない。年号と版番号は資料で確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。/proc、/dev/urandom、open/read/write/closeの説明と2図を確認。特権モード移行とプロセス切替を区別し、13版で図を描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "歴史資料とLinux/GNUの文書11件、既存の内部26 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "初期ライセンスの制限を有償再配布と明確化。GNUを使わないLinux環境、設計のトレードオフ、VFSとソケット、システムコール時の権限移行を説明。図を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。OS専門家・母語話者の独立校閲は未実施。",
+        "コード例はAPI名とパスの静的照合。特定環境での実行や性能測定は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/linux-kernel-history-architecture/index.ko.md": {
+      "source": "post/linux-kernel-history-architecture/index.md",
+      "sourceHash": "75287702d2e4e518803f44e0392ccb1d14a6101594bf54724b67b58b700a1676",
+      "translationHash": "0557dc9c71b8e8819181f05c2a661ae18513065fc8c1d31fd109d1bbe39df0fd",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で1991年の投稿、GNUとLinuxの関係、1992年の論争、カーネル構造、VFS、権限分離を照合。Linux全体の優位性や普及率の無条件な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "LinuxカーネルとGNUユーザー空間、GPLv2 only、モジュール、マイクロカーネル、VFS、システムコールを資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式は含まれない。年号と版番号は資料で確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。/proc、/dev/urandom、open/read/write/closeの説明と2図を確認。特権モード移行とプロセス切替を区別し、13版で図を描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "歴史資料とLinux/GNUの文書11件、既存の内部26 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "初期ライセンスの制限を有償再配布と明確化。GNUを使わないLinux環境、設計のトレードオフ、VFSとソケット、システムコール時の権限移行を説明。図を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。OS専門家・母語話者の独立校閲は未実施。",
+        "コード例はAPI名とパスの静的照合。特定環境での実行や性能測定は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/linux-kernel-history-architecture/index.pt.md": {
+      "source": "post/linux-kernel-history-architecture/index.md",
+      "sourceHash": "75287702d2e4e518803f44e0392ccb1d14a6101594bf54724b67b58b700a1676",
+      "translationHash": "afaf99c32f1d1d104992be31daaed737c63c3b2999cfbfe80cbf49d9e3ba367a",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で1991年の投稿、GNUとLinuxの関係、1992年の論争、カーネル構造、VFS、権限分離を照合。Linux全体の優位性や普及率の無条件な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "LinuxカーネルとGNUユーザー空間、GPLv2 only、モジュール、マイクロカーネル、VFS、システムコールを資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式は含まれない。年号と版番号は資料で確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。/proc、/dev/urandom、open/read/write/closeの説明と2図を確認。特権モード移行とプロセス切替を区別し、13版で図を描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "歴史資料とLinux/GNUの文書11件、既存の内部26 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "初期ライセンスの制限を有償再配布と明確化。GNUを使わないLinux環境、設計のトレードオフ、VFSとソケット、システムコール時の権限移行を説明。図を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。OS専門家・母語話者の独立校閲は未実施。",
+        "コード例はAPI名とパスの静的照合。特定環境での実行や性能測定は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/linux-kernel-history-architecture/index.ru.md": {
+      "source": "post/linux-kernel-history-architecture/index.md",
+      "sourceHash": "75287702d2e4e518803f44e0392ccb1d14a6101594bf54724b67b58b700a1676",
+      "translationHash": "50effe3a8c88f27a4e51c39f10d8b6bb0302805f8f00a793052baeb4b7c2e609",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で1991年の投稿、GNUとLinuxの関係、1992年の論争、カーネル構造、VFS、権限分離を照合。Linux全体の優位性や普及率の無条件な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "LinuxカーネルとGNUユーザー空間、GPLv2 only、モジュール、マイクロカーネル、VFS、システムコールを資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式は含まれない。年号と版番号は資料で確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。/proc、/dev/urandom、open/read/write/closeの説明と2図を確認。特権モード移行とプロセス切替を区別し、13版で図を描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "歴史資料とLinux/GNUの文書11件、既存の内部26 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "初期ライセンスの制限を有償再配布と明確化。GNUを使わないLinux環境、設計のトレードオフ、VFSとソケット、システムコール時の権限移行を説明。図を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。OS専門家・母語話者の独立校閲は未実施。",
+        "コード例はAPI名とパスの静的照合。特定環境での実行や性能測定は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/linux-kernel-history-architecture/index.zh-cn.md": {
+      "source": "post/linux-kernel-history-architecture/index.md",
+      "sourceHash": "75287702d2e4e518803f44e0392ccb1d14a6101594bf54724b67b58b700a1676",
+      "translationHash": "2d81434e917a083c8f80950538e2e9c90d51e461afe93b42cb955f359780a21c",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で1991年の投稿、GNUとLinuxの関係、1992年の論争、カーネル構造、VFS、権限分離を照合。Linux全体の優位性や普及率の無条件な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "LinuxカーネルとGNUユーザー空間、GPLv2 only、モジュール、マイクロカーネル、VFS、システムコールを資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式は含まれない。年号と版番号は資料で確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。/proc、/dev/urandom、open/read/write/closeの説明と2図を確認。特権モード移行とプロセス切替を区別し、13版で図を描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "歴史資料とLinux/GNUの文書11件、既存の内部26 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "初期ライセンスの制限を有償再配布と明確化。GNUを使わないLinux環境、設計のトレードオフ、VFSとソケット、システムコール時の権限移行を説明。図を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。OS専門家・母語話者の独立校閲は未実施。",
+        "コード例はAPI名とパスの静的照合。特定環境での実行や性能測定は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/linux-kernel-history-architecture/index.zh-tw.md": {
+      "source": "post/linux-kernel-history-architecture/index.md",
+      "sourceHash": "75287702d2e4e518803f44e0392ccb1d14a6101594bf54724b67b58b700a1676",
+      "translationHash": "d195d9962e4fbcc80c702794bc552177b6646ae3166ce96419ca4d66b8e5656c",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で1991年の投稿、GNUとLinuxの関係、1992年の論争、カーネル構造、VFS、権限分離を照合。Linux全体の優位性や普及率の無条件な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "LinuxカーネルとGNUユーザー空間、GPLv2 only、モジュール、マイクロカーネル、VFS、システムコールを資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式は含まれない。年号と版番号は資料で確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。/proc、/dev/urandom、open/read/write/closeの説明と2図を確認。特権モード移行とプロセス切替を区別し、13版で図を描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "歴史資料とLinux/GNUの文書11件、既存の内部26 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "初期ライセンスの制限を有償再配布と明確化。GNUを使わないLinux環境、設計のトレードオフ、VFSとソケット、システムコール時の権限移行を説明。図を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。OS専門家・母語話者の独立校閲は未実施。",
+        "コード例はAPI名とパスの静的照合。特定環境での実行や性能測定は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    }
+  }
+}

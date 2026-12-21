@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/archimedes/index.en.md": {
+      "source": "post/archimedes/index.md",
+      "sourceHash": "0449602debb7255e979416381d469f337357bb841f92befd6c0f5e4a4d7dbf9a",
+      "translationHash": "aeec8d1995a4298245016dae659ba38add1784c6e6fb10a75d40c3a6c5b7c6a4",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared all six English chapters with the Japanese source, including meaning, mathematical terminology, equations, diagrams, and cross-links. Clarified that the cylinder total surface area includes both bases.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all six chapters and their subsections; the biography, mathematical results, physics, engineering, and conclusion are present."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terminology for the method of exhaustion, sphere/cylinder geometry, parabolic segment, Archimedean solids, buoyancy, lever, and center of gravity."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared pi bounds, sphere/cylinder formulas, geometric series, and numerical claims with the source; both Mermaid diagrams and equation count match."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams with source concepts. Neither article contains executable code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked localized Archimedes, Newton, Leibniz, and Descartes links; all four resolve to English article bundles."
+        }
+      },
+      "limitations": [
+        "AI review by Codex, not human proofreading. A native English editor and mathematics historian may refine prose and terminology.",
+        "Claims were compared with the supplied Japanese source, not independently fact-checked against outside references.",
+        "This is locale 3 of 12 for this article; 9 locales remain. No publication or deployment verification was performed."
+      ]
+    }
+  }
+}

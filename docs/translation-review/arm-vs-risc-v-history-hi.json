@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/arm-vs-risc-v-history/index.hi.md": {
+      "source": "post/arm-vs-risc-v-history/index.md",
+      "sourceHash": "8da192c755343d10ab5949795369a75b09554e4bd59a21ff8d4223a906d8ca7e",
+      "translationHash": "c4e650cbf006ff14afd231bf03905303461d5fb0bae7232573c9f39ef3af2547",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared all Hindi sections with the Japanese source, including ISA terminology, processor history, ARM licensing, mobile, Apple Silicon, NVIDIA, RISC-V, and diagrams. Clarified the description, replaced literal translations of “paradigm shift” and “second source,” and made the closed-to-open contrast natural in Hindi.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all eight main sections, 16 subsections, and 72 paragraph blocks; source topics and transitions are represented."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Hindi terms for ISA, CISC/RISC, second-source manufacturing, ARM IP licensing, mobile processors, Apple Silicon, GPU/AI, RISC-V, and policy discussion."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Neither source nor translation contains formulas, derivations, or data tables; checked major historical milestones and processor names against the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams. ISA family relationships and paid ARM licensing versus the open RISC-V specification flow match the source. No executable code occurs."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither source nor translation contains Markdown links or HTML anchors."
+        }
+      },
+      "limitations": [
+        "AI review by Codex, not human proofreading. A native Hindi technical editor may refine terminology and prose.",
+        "Historical and technical claims were compared with the supplied Japanese source, not independently fact-checked against external references.",
+        "This is locale 6 of 12 for this article; 6 locales remain. Publication verification is pending; no deployment was performed."
+      ]
+    }
+  }
+}

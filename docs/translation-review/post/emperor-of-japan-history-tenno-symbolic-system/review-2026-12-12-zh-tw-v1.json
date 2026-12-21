@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/emperor-of-japan-history-tenno-symbolic-system/index.zh-tw.md": {
+      "source": "post/emperor-of-japan-history-tenno-symbolic-system/index.md",
+      "sourceHash": "6323c795c463b4523917384e90bf687a8a384230a5e6f71207a8808efdfadbaf",
+      "translationHash": "f304c438139da5ef83c564498244d044f8e9afd7fddea55475c588c9a82d0490",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all Traditional Chinese article prose, frontmatter, quotations, and sections with the Japanese source. Corrected the unsupported Guinness certification wording; changed “approximately 1,500 or more” to approximately 1,500 years; removed unsupported Uchimura motive, whole-society denunciation and forced-resignation claims; aligned the projected casualty wording with the source; attributed the postwar decision to MacArthur; and corrected the “respond to the emperor’s wish” and private-domain wording."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked historical names, reign/succession terminology, imperial court rituals, constitutional concepts, heading hierarchy, quotations, and Traditional Chinese terms. Corrected “pilgrimage” to “journey” for the source’s general visit, and corrected the conclusion’s private domain and bodily purification wording."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared dates, counts, and durations, including approximately 1,500 years, eight million deities, eight women across ten reigns, the one-million-scale estimate, 126 reigns, 202 years, and the 2017/2019 dates. No mathematical formula is present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all 12 fenced blocks (seven Mermaid diagrams and five fixed-width structures). Both versions have 42 headings and the same fenced-block line counts; Mermaid edge counts match per diagram (7, 4, 5, 5, 4, 4, 6). Both Markdown tables have matching row counts (10 and 5 including headers). No executable code is present."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither the Japanese source nor the Traditional Chinese translation contains external URLs or internal Markdown link targets."
+        }
+      },
+      "summary": "Completed a full source-to-translation review of the Traditional Chinese version against the exact revisions recorded here. Corrected verified meaning, claim-strength, and terminology discrepancies; reviewed all prose, frontmatter, dates, counts, diagrams, tables, and link targets.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Traditional Chinese-language editor has not verified idiom, regional terminology, and register.",
+        "Historical assertions and quotations were compared against the Japanese source but were not independently verified against primary or secondary references.",
+        "This record covers the stated Japanese source and Traditional Chinese translation hashes; any later change to either file requires another review.",
+        "The site has not been published; post-publication verification remains pending."
+      ]
+    }
+  }
+}

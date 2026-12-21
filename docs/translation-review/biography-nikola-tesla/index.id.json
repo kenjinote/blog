@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-nikola-tesla/index.id.md": {
+      "source": "post/biography-nikola-tesla/index.md",
+      "sourceHash": "79db8f09e8027feb44cdec9e1a61d6abd2b5d2807be8d71146e6ce9ba98a6207",
+      "translationHash": "d801d25277f292aa67ec9ab23d12624a4d3ce53a169c90d7a6dba8ed179e5145",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete id edition with the corrected Japanese original, including metadata, headings, prose, and both Mermaid diagrams. Checked historical attribution, technical and legal context, dates, numerical claims, speculative wireless proposals, patents, custody, and quotations. Corrections are supported by Tesla primary writings and patent records, National Park Service Niagara documentation, the 1943 U.S. Supreme Court opinion, Tesla Science Center at Wardenclyffe, institutional technical histories, and the FBI explanation of Office of Alien Property custody; see source-notes.md."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terminology for AC/DC distribution, commutators, rotating magnetic fields, induction motors, transformers, wireless transmission, patents, and relevant institutions."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "There are no equations or calculations. Checked the stated dates, age, and Niagara transmission distance against historical records."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Checked both Mermaid diagrams for labels, sequence, and whether proposed transmission is distinguishable from demonstrated results; browser visual rendering was not inspected."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed there are no article Markdown links. Research sources are listed in source-notes.md and are not embedded in the article."
+        }
+      },
+      "summary": "Proofread the complete id edition against the Japanese source and corrected historical attribution, technical descriptions, chronology, speculative claims, Mermaid diagrams, and unsupported anecdotes or quotations.",
+      "limitations": [
+        "Reviewer is AI; independent native-speaker or electrical-engineering history expert review is not claimed.",
+        "This entry applies only to the exact Japanese source and translation SHA-256 hashes recorded here.",
+        "Institutional and primary sources listed in source-notes.md support the corrections; this is not exhaustive academic research.",
+        "The two Mermaid blocks were checked as source; their appearance in a browser was not visually inspected.",
+        "Publication and public-page verification remain pending; the Thai edition is absent and remains unreviewed."
+      ]
+    }
+  }
+}

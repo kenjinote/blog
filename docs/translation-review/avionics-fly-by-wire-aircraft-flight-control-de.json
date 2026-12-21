@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/avionics-fly-by-wire-aircraft-flight-control/index.de.md": {
+      "source": "post/avionics-fly-by-wire-aircraft-flight-control/index.md",
+      "sourceHash": "497e57c9128fa70c40102f508d454a578e16684e157f487991423eb99694a0d5",
+      "translationHash": "7f5aa988b96e2bfaeafac0f71ba7957f075b0950ea337fc8135fe6cc3ef281e0",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the complete German translation against Japanese and rewrote unsupported claims and sections on certification probability, redundancy, dissimilarity, AFDX, C*, Airbus/Boeing examples, control-law modes, envelope protection, autoland, navigation, IMA, fly-by-light, AI/eMCO/SiPO, conclusion, and equations. The German version now retains the source chapter structure and redundancy diagram while describing aircraft-specific behavior accurately.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read and aligned the full article. Removed universal claims about the Airbus/Boeing design divide, fail-safe modes, autoland procedures, navigation accuracy, and future AI or single-pilot operation; preserved A320-family and B777 examples as aircraft-specific."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed German terminology and consistency for FBW, Flugsteuerungscomputer, Redundanz, CCF, AFDX, C*, Normal/Alternate/Direct Law, Anstellwinkel, ADIRU/IRS, CAT III, IMA, EMA/EHA, eMCO, and SiPO."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared C* relation, simplified transfer function and PI-control expression with Japanese; all equations and symbols are present and consistent. Added valid display-math delimiters for the Japanese transfer function; equations are explicitly illustrative."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the one Mermaid redundancy diagram with the Japanese source. No executable code examples are present; the diagram retains the three channels, comparison logic, and actuators."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all five external references and their claims: FAA failure-condition guidance, SAE ARINC 664 Part 7, FAA-hosted NTSB A320 report, FAA CAT III RVR, and EASA eMCO-SiPO study. No internal article links are present."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native German editor or aviation specialist has proofread this revision.",
+        "This is an introductory overview, not a substitute for type-specific approved flight manuals or a complete safety analysis.",
+        "No deployment or public post-publication check has been performed."
+      ]
+    }
+  }
+}

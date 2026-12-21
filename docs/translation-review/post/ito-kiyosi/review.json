@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/ito-kiyosi/index.ar.md": {
+      "source": "post/ito-kiyosi/index.md",
+      "sourceHash": "db1dc80c883c28b2f5ad5df2ab60f2eff03be710db6ad117803382be2c5d55f3",
+      "translationHash": "84ea8372713c127ec63cc9c3c2cfb4440a31bf2b95612ce78858d19740f55e09",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で経歴、確率解析、金融と拡散モデルの説明を照合。就職年を1939年に修正し、出典を確認できない発言と晩餐会の逸話を削除。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "京都大学RIMS、MacTutor、IMUとFöllmerの講演資料を参照。伊藤積分、予測可能性、二次変分、ドリフト、拡散係数を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "一次元連続伊藤過程の公式と二次変分の略記を13版で照合。積分の可測性と期待二乗積分の条件、金融モデルの仮定を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。13版のMermaid図を確率解析の応用例に合わせて修正し、数式と図をHugo出力のEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "京都大学RIMS、MacTutor、IMU、Föllmerの講演資料、MIT講義資料、Songらの論文の6 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "経歴と受賞メッセージを資料に照らして修正し、裏付けのない逸話を削除。伊藤積分の条件、公式の二次変分、金融と拡散モデルの説明を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。確率解析の専門家と母語話者による独立校閲は未実施。",
+        "13版の数式とMermaid図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は確認箇所を探す補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/ito-kiyosi/index.de.md": {
+      "source": "post/ito-kiyosi/index.md",
+      "sourceHash": "db1dc80c883c28b2f5ad5df2ab60f2eff03be710db6ad117803382be2c5d55f3",
+      "translationHash": "0ae92f43e3371dbf46ee9a12555ace9e46eb564361e2edce8d564ac18860650c",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で経歴、確率解析、金融と拡散モデルの説明を照合。就職年を1939年に修正し、出典を確認できない発言と晩餐会の逸話を削除。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "京都大学RIMS、MacTutor、IMUとFöllmerの講演資料を参照。伊藤積分、予測可能性、二次変分、ドリフト、拡散係数を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "一次元連続伊藤過程の公式と二次変分の略記を13版で照合。積分の可測性と期待二乗積分の条件、金融モデルの仮定を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。13版のMermaid図を確率解析の応用例に合わせて修正し、数式と図をHugo出力のEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "京都大学RIMS、MacTutor、IMU、Föllmerの講演資料、MIT講義資料、Songらの論文の6 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "経歴と受賞メッセージを資料に照らして修正し、裏付けのない逸話を削除。伊藤積分の条件、公式の二次変分、金融と拡散モデルの説明を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。確率解析の専門家と母語話者による独立校閲は未実施。",
+        "13版の数式とMermaid図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は確認箇所を探す補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/ito-kiyosi/index.en.md": {
+      "source": "post/ito-kiyosi/index.md",
+      "sourceHash": "db1dc80c883c28b2f5ad5df2ab60f2eff03be710db6ad117803382be2c5d55f3",
+      "translationHash": "534cd3875576a364ad355f8468496c1d2b86096a14b6310a09e7bebfcc717e62",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で経歴、確率解析、金融と拡散モデルの説明を照合。就職年を1939年に修正し、出典を確認できない発言と晩餐会の逸話を削除。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "京都大学RIMS、MacTutor、IMUとFöllmerの講演資料を参照。伊藤積分、予測可能性、二次変分、ドリフト、拡散係数を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "一次元連続伊藤過程の公式と二次変分の略記を13版で照合。積分の可測性と期待二乗積分の条件、金融モデルの仮定を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。13版のMermaid図を確率解析の応用例に合わせて修正し、数式と図をHugo出力のEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "京都大学RIMS、MacTutor、IMU、Föllmerの講演資料、MIT講義資料、Songらの論文の6 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "経歴と受賞メッセージを資料に照らして修正し、裏付けのない逸話を削除。伊藤積分の条件、公式の二次変分、金融と拡散モデルの説明を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。確率解析の専門家と母語話者による独立校閲は未実施。",
+        "13版の数式とMermaid図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は確認箇所を探す補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/ito-kiyosi/index.es.md": {
+      "source": "post/ito-kiyosi/index.md",
+      "sourceHash": "db1dc80c883c28b2f5ad5df2ab60f2eff03be710db6ad117803382be2c5d55f3",
+      "translationHash": "f398a9434ebd5be6d82c4f35f6c7ab7857c80043af5486334a2537204fbd42e5",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で経歴、確率解析、金融と拡散モデルの説明を照合。就職年を1939年に修正し、出典を確認できない発言と晩餐会の逸話を削除。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "京都大学RIMS、MacTutor、IMUとFöllmerの講演資料を参照。伊藤積分、予測可能性、二次変分、ドリフト、拡散係数を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "一次元連続伊藤過程の公式と二次変分の略記を13版で照合。積分の可測性と期待二乗積分の条件、金融モデルの仮定を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。13版のMermaid図を確率解析の応用例に合わせて修正し、数式と図をHugo出力のEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "京都大学RIMS、MacTutor、IMU、Föllmerの講演資料、MIT講義資料、Songらの論文の6 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "経歴と受賞メッセージを資料に照らして修正し、裏付けのない逸話を削除。伊藤積分の条件、公式の二次変分、金融と拡散モデルの説明を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。確率解析の専門家と母語話者による独立校閲は未実施。",
+        "13版の数式とMermaid図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は確認箇所を探す補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/ito-kiyosi/index.fr.md": {
+      "source": "post/ito-kiyosi/index.md",
+      "sourceHash": "db1dc80c883c28b2f5ad5df2ab60f2eff03be710db6ad117803382be2c5d55f3",
+      "translationHash": "1c954c90e41583c349870073871075b35c2f10c6a9f1b260a113274d4079305f",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で経歴、確率解析、金融と拡散モデルの説明を照合。就職年を1939年に修正し、出典を確認できない発言と晩餐会の逸話を削除。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "京都大学RIMS、MacTutor、IMUとFöllmerの講演資料を参照。伊藤積分、予測可能性、二次変分、ドリフト、拡散係数を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "一次元連続伊藤過程の公式と二次変分の略記を13版で照合。積分の可測性と期待二乗積分の条件、金融モデルの仮定を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。13版のMermaid図を確率解析の応用例に合わせて修正し、数式と図をHugo出力のEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "京都大学RIMS、MacTutor、IMU、Föllmerの講演資料、MIT講義資料、Songらの論文の6 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "経歴と受賞メッセージを資料に照らして修正し、裏付けのない逸話を削除。伊藤積分の条件、公式の二次変分、金融と拡散モデルの説明を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。確率解析の専門家と母語話者による独立校閲は未実施。",
+        "13版の数式とMermaid図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は確認箇所を探す補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/ito-kiyosi/index.hi.md": {
+      "source": "post/ito-kiyosi/index.md",
+      "sourceHash": "db1dc80c883c28b2f5ad5df2ab60f2eff03be710db6ad117803382be2c5d55f3",
+      "translationHash": "3a5eaffdda09614e0dd83b0ff4d883a9b516f438fbd9d7d6056e5f0354a382fe",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で経歴、確率解析、金融と拡散モデルの説明を照合。就職年を1939年に修正し、出典を確認できない発言と晩餐会の逸話を削除。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "京都大学RIMS、MacTutor、IMUとFöllmerの講演資料を参照。伊藤積分、予測可能性、二次変分、ドリフト、拡散係数を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "一次元連続伊藤過程の公式と二次変分の略記を13版で照合。積分の可測性と期待二乗積分の条件、金融モデルの仮定を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。13版のMermaid図を確率解析の応用例に合わせて修正し、数式と図をHugo出力のEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "京都大学RIMS、MacTutor、IMU、Föllmerの講演資料、MIT講義資料、Songらの論文の6 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "経歴と受賞メッセージを資料に照らして修正し、裏付けのない逸話を削除。伊藤積分の条件、公式の二次変分、金融と拡散モデルの説明を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。確率解析の専門家と母語話者による独立校閲は未実施。",
+        "13版の数式とMermaid図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は確認箇所を探す補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/ito-kiyosi/index.id.md": {
+      "source": "post/ito-kiyosi/index.md",
+      "sourceHash": "db1dc80c883c28b2f5ad5df2ab60f2eff03be710db6ad117803382be2c5d55f3",
+      "translationHash": "e0db50e60c6a1de000180e920678ca11aca0f0da489b808a58b592da5a9afc5f",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で経歴、確率解析、金融と拡散モデルの説明を照合。就職年を1939年に修正し、出典を確認できない発言と晩餐会の逸話を削除。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "京都大学RIMS、MacTutor、IMUとFöllmerの講演資料を参照。伊藤積分、予測可能性、二次変分、ドリフト、拡散係数を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "一次元連続伊藤過程の公式と二次変分の略記を13版で照合。積分の可測性と期待二乗積分の条件、金融モデルの仮定を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。13版のMermaid図を確率解析の応用例に合わせて修正し、数式と図をHugo出力のEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "京都大学RIMS、MacTutor、IMU、Föllmerの講演資料、MIT講義資料、Songらの論文の6 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "経歴と受賞メッセージを資料に照らして修正し、裏付けのない逸話を削除。伊藤積分の条件、公式の二次変分、金融と拡散モデルの説明を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。確率解析の専門家と母語話者による独立校閲は未実施。",
+        "13版の数式とMermaid図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は確認箇所を探す補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/ito-kiyosi/index.ko.md": {
+      "source": "post/ito-kiyosi/index.md",
+      "sourceHash": "db1dc80c883c28b2f5ad5df2ab60f2eff03be710db6ad117803382be2c5d55f3",
+      "translationHash": "120364432bf9757a8e56befae51afffadd28a33385c32ce20c7625122832557e",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で経歴、確率解析、金融と拡散モデルの説明を照合。就職年を1939年に修正し、出典を確認できない発言と晩餐会の逸話を削除。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "京都大学RIMS、MacTutor、IMUとFöllmerの講演資料を参照。伊藤積分、予測可能性、二次変分、ドリフト、拡散係数を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "一次元連続伊藤過程の公式と二次変分の略記を13版で照合。積分の可測性と期待二乗積分の条件、金融モデルの仮定を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。13版のMermaid図を確率解析の応用例に合わせて修正し、数式と図をHugo出力のEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "京都大学RIMS、MacTutor、IMU、Föllmerの講演資料、MIT講義資料、Songらの論文の6 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "経歴と受賞メッセージを資料に照らして修正し、裏付けのない逸話を削除。伊藤積分の条件、公式の二次変分、金融と拡散モデルの説明を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。確率解析の専門家と母語話者による独立校閲は未実施。",
+        "13版の数式とMermaid図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は確認箇所を探す補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/ito-kiyosi/index.pt.md": {
+      "source": "post/ito-kiyosi/index.md",
+      "sourceHash": "db1dc80c883c28b2f5ad5df2ab60f2eff03be710db6ad117803382be2c5d55f3",
+      "translationHash": "51e10ef3be19a30820ae7fdc83adb86a12dfd6a65471dbe7818eb9e45d58e2b7",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で経歴、確率解析、金融と拡散モデルの説明を照合。就職年を1939年に修正し、出典を確認できない発言と晩餐会の逸話を削除。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "京都大学RIMS、MacTutor、IMUとFöllmerの講演資料を参照。伊藤積分、予測可能性、二次変分、ドリフト、拡散係数を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "一次元連続伊藤過程の公式と二次変分の略記を13版で照合。積分の可測性と期待二乗積分の条件、金融モデルの仮定を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。13版のMermaid図を確率解析の応用例に合わせて修正し、数式と図をHugo出力のEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "京都大学RIMS、MacTutor、IMU、Föllmerの講演資料、MIT講義資料、Songらの論文の6 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "経歴と受賞メッセージを資料に照らして修正し、裏付けのない逸話を削除。伊藤積分の条件、公式の二次変分、金融と拡散モデルの説明を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。確率解析の専門家と母語話者による独立校閲は未実施。",
+        "13版の数式とMermaid図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は確認箇所を探す補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/ito-kiyosi/index.ru.md": {
+      "source": "post/ito-kiyosi/index.md",
+      "sourceHash": "db1dc80c883c28b2f5ad5df2ab60f2eff03be710db6ad117803382be2c5d55f3",
+      "translationHash": "79e567f64869a0c3e4cedb0faa5c1b471383e66ce0efa1ccf1c968719d5454f2",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で経歴、確率解析、金融と拡散モデルの説明を照合。就職年を1939年に修正し、出典を確認できない発言と晩餐会の逸話を削除。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "京都大学RIMS、MacTutor、IMUとFöllmerの講演資料を参照。伊藤積分、予測可能性、二次変分、ドリフト、拡散係数を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "一次元連続伊藤過程の公式と二次変分の略記を13版で照合。積分の可測性と期待二乗積分の条件、金融モデルの仮定を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。13版のMermaid図を確率解析の応用例に合わせて修正し、数式と図をHugo出力のEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "京都大学RIMS、MacTutor、IMU、Föllmerの講演資料、MIT講義資料、Songらの論文の6 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "経歴と受賞メッセージを資料に照らして修正し、裏付けのない逸話を削除。伊藤積分の条件、公式の二次変分、金融と拡散モデルの説明を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。確率解析の専門家と母語話者による独立校閲は未実施。",
+        "13版の数式とMermaid図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は確認箇所を探す補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/ito-kiyosi/index.zh-cn.md": {
+      "source": "post/ito-kiyosi/index.md",
+      "sourceHash": "db1dc80c883c28b2f5ad5df2ab60f2eff03be710db6ad117803382be2c5d55f3",
+      "translationHash": "aa9d3336664de57710c7419c04ee90d88234a4d8022aa3922325841244f97bbb",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で経歴、確率解析、金融と拡散モデルの説明を照合。就職年を1939年に修正し、出典を確認できない発言と晩餐会の逸話を削除。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "京都大学RIMS、MacTutor、IMUとFöllmerの講演資料を参照。伊藤積分、予測可能性、二次変分、ドリフト、拡散係数を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "一次元連続伊藤過程の公式と二次変分の略記を13版で照合。積分の可測性と期待二乗積分の条件、金融モデルの仮定を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。13版のMermaid図を確率解析の応用例に合わせて修正し、数式と図をHugo出力のEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "京都大学RIMS、MacTutor、IMU、Föllmerの講演資料、MIT講義資料、Songらの論文の6 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "経歴と受賞メッセージを資料に照らして修正し、裏付けのない逸話を削除。伊藤積分の条件、公式の二次変分、金融と拡散モデルの説明を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。確率解析の専門家と母語話者による独立校閲は未実施。",
+        "13版の数式とMermaid図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は確認箇所を探す補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/ito-kiyosi/index.zh-tw.md": {
+      "source": "post/ito-kiyosi/index.md",
+      "sourceHash": "db1dc80c883c28b2f5ad5df2ab60f2eff03be710db6ad117803382be2c5d55f3",
+      "translationHash": "1e71e783bb93913365caad0c404e35b7be8a11590df8687b4d9c95234354e0f8",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で経歴、確率解析、金融と拡散モデルの説明を照合。就職年を1939年に修正し、出典を確認できない発言と晩餐会の逸話を削除。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "京都大学RIMS、MacTutor、IMUとFöllmerの講演資料を参照。伊藤積分、予測可能性、二次変分、ドリフト、拡散係数を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "一次元連続伊藤過程の公式と二次変分の略記を13版で照合。積分の可測性と期待二乗積分の条件、金融モデルの仮定を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。13版のMermaid図を確率解析の応用例に合わせて修正し、数式と図をHugo出力のEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "京都大学RIMS、MacTutor、IMU、Föllmerの講演資料、MIT講義資料、Songらの論文の6 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "経歴と受賞メッセージを資料に照らして修正し、裏付けのない逸話を削除。伊藤積分の条件、公式の二次変分、金融と拡散モデルの説明を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。確率解析の専門家と母語話者による独立校閲は未実施。",
+        "13版の数式とMermaid図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は確認箇所を探す補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    }
+  }
+}

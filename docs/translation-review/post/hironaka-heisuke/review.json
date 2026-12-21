@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/hironaka-heisuke/index.ar.md": {
+      "source": "post/hironaka-heisuke/index.md",
+      "sourceHash": "6fd3cf42cdfd8511e826928bb81dfbd76025b3ef8c9c568bfcff4d0d9aa876fa",
+      "translationHash": "797e1cd2f4c0e88bba1e7fd472383d7ac1375d0fc24f96ef1849be800aed6268",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の経歴、研究成果と教育活動を照合。京都大学とハーバード大学の追悼資料に合わせ没年月日を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "特異点、標数0、固有双有理射、滑らかな部分、ブローアップ、狭義変換を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "尖点 y²=x³ の媒介表示とブローアップの座標 u=x, y=uv を代入し、狭義変換 v²=u の滑らかさを確認。原点で接線が一意でないという説明を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの座標変換図と4件の数式を13版でEdge描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "京都大学、Harvard Mathematics、1964年論文I・IIのHTTPS参照先を追加。根拠が確認できない逸話を削除。"
+        }
+      },
+      "summary": "特異点解消の適用条件と尖点の説明を修正し、経歴と教育活動を大学の資料に照らして更新。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/hironaka-heisuke/index.de.md": {
+      "source": "post/hironaka-heisuke/index.md",
+      "sourceHash": "6fd3cf42cdfd8511e826928bb81dfbd76025b3ef8c9c568bfcff4d0d9aa876fa",
+      "translationHash": "229df1a520652a98acd20951f328f65d4f12ff006cd1fc44e5ee03febcbd77ea",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の経歴、研究成果と教育活動を照合。京都大学とハーバード大学の追悼資料に合わせ没年月日を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "特異点、標数0、固有双有理射、滑らかな部分、ブローアップ、狭義変換を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "尖点 y²=x³ の媒介表示とブローアップの座標 u=x, y=uv を代入し、狭義変換 v²=u の滑らかさを確認。原点で接線が一意でないという説明を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの座標変換図と4件の数式を13版でEdge描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "京都大学、Harvard Mathematics、1964年論文I・IIのHTTPS参照先を追加。根拠が確認できない逸話を削除。"
+        }
+      },
+      "summary": "特異点解消の適用条件と尖点の説明を修正し、経歴と教育活動を大学の資料に照らして更新。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/hironaka-heisuke/index.en.md": {
+      "source": "post/hironaka-heisuke/index.md",
+      "sourceHash": "6fd3cf42cdfd8511e826928bb81dfbd76025b3ef8c9c568bfcff4d0d9aa876fa",
+      "translationHash": "8f5d835a4abbffeefee7ca17f7a400d863b391a868d912868bf83c97c7452054",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の経歴、研究成果と教育活動を照合。京都大学とハーバード大学の追悼資料に合わせ没年月日を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "特異点、標数0、固有双有理射、滑らかな部分、ブローアップ、狭義変換を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "尖点 y²=x³ の媒介表示とブローアップの座標 u=x, y=uv を代入し、狭義変換 v²=u の滑らかさを確認。原点で接線が一意でないという説明を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの座標変換図と4件の数式を13版でEdge描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "京都大学、Harvard Mathematics、1964年論文I・IIのHTTPS参照先を追加。根拠が確認できない逸話を削除。"
+        }
+      },
+      "summary": "特異点解消の適用条件と尖点の説明を修正し、経歴と教育活動を大学の資料に照らして更新。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/hironaka-heisuke/index.es.md": {
+      "source": "post/hironaka-heisuke/index.md",
+      "sourceHash": "6fd3cf42cdfd8511e826928bb81dfbd76025b3ef8c9c568bfcff4d0d9aa876fa",
+      "translationHash": "2effa3a3332df312d7026285fcb2550cea33a75d32b8220249c97cd57bf3cace",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の経歴、研究成果と教育活動を照合。京都大学とハーバード大学の追悼資料に合わせ没年月日を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "特異点、標数0、固有双有理射、滑らかな部分、ブローアップ、狭義変換を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "尖点 y²=x³ の媒介表示とブローアップの座標 u=x, y=uv を代入し、狭義変換 v²=u の滑らかさを確認。原点で接線が一意でないという説明を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの座標変換図と4件の数式を13版でEdge描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "京都大学、Harvard Mathematics、1964年論文I・IIのHTTPS参照先を追加。根拠が確認できない逸話を削除。"
+        }
+      },
+      "summary": "特異点解消の適用条件と尖点の説明を修正し、経歴と教育活動を大学の資料に照らして更新。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/hironaka-heisuke/index.fr.md": {
+      "source": "post/hironaka-heisuke/index.md",
+      "sourceHash": "6fd3cf42cdfd8511e826928bb81dfbd76025b3ef8c9c568bfcff4d0d9aa876fa",
+      "translationHash": "83e6fbefec25f234a48cab745f76beb59616201795e577246972c8ec1f1b02c7",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の経歴、研究成果と教育活動を照合。京都大学とハーバード大学の追悼資料に合わせ没年月日を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "特異点、標数0、固有双有理射、滑らかな部分、ブローアップ、狭義変換を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "尖点 y²=x³ の媒介表示とブローアップの座標 u=x, y=uv を代入し、狭義変換 v²=u の滑らかさを確認。原点で接線が一意でないという説明を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの座標変換図と4件の数式を13版でEdge描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "京都大学、Harvard Mathematics、1964年論文I・IIのHTTPS参照先を追加。根拠が確認できない逸話を削除。"
+        }
+      },
+      "summary": "特異点解消の適用条件と尖点の説明を修正し、経歴と教育活動を大学の資料に照らして更新。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/hironaka-heisuke/index.hi.md": {
+      "source": "post/hironaka-heisuke/index.md",
+      "sourceHash": "6fd3cf42cdfd8511e826928bb81dfbd76025b3ef8c9c568bfcff4d0d9aa876fa",
+      "translationHash": "1848ac4ba1464944bbd5c7ef4967b6fa987fabc1d7d3be00aadd41319e401e07",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の経歴、研究成果と教育活動を照合。京都大学とハーバード大学の追悼資料に合わせ没年月日を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "特異点、標数0、固有双有理射、滑らかな部分、ブローアップ、狭義変換を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "尖点 y²=x³ の媒介表示とブローアップの座標 u=x, y=uv を代入し、狭義変換 v²=u の滑らかさを確認。原点で接線が一意でないという説明を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの座標変換図と4件の数式を13版でEdge描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "京都大学、Harvard Mathematics、1964年論文I・IIのHTTPS参照先を追加。根拠が確認できない逸話を削除。"
+        }
+      },
+      "summary": "特異点解消の適用条件と尖点の説明を修正し、経歴と教育活動を大学の資料に照らして更新。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/hironaka-heisuke/index.id.md": {
+      "source": "post/hironaka-heisuke/index.md",
+      "sourceHash": "6fd3cf42cdfd8511e826928bb81dfbd76025b3ef8c9c568bfcff4d0d9aa876fa",
+      "translationHash": "b56ec980464bf589f2a1c27fa9310936cb823eb09b8ad6054cc774253628a535",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の経歴、研究成果と教育活動を照合。京都大学とハーバード大学の追悼資料に合わせ没年月日を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "特異点、標数0、固有双有理射、滑らかな部分、ブローアップ、狭義変換を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "尖点 y²=x³ の媒介表示とブローアップの座標 u=x, y=uv を代入し、狭義変換 v²=u の滑らかさを確認。原点で接線が一意でないという説明を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの座標変換図と4件の数式を13版でEdge描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "京都大学、Harvard Mathematics、1964年論文I・IIのHTTPS参照先を追加。根拠が確認できない逸話を削除。"
+        }
+      },
+      "summary": "特異点解消の適用条件と尖点の説明を修正し、経歴と教育活動を大学の資料に照らして更新。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/hironaka-heisuke/index.ko.md": {
+      "source": "post/hironaka-heisuke/index.md",
+      "sourceHash": "6fd3cf42cdfd8511e826928bb81dfbd76025b3ef8c9c568bfcff4d0d9aa876fa",
+      "translationHash": "3d2a994b2eb1a9242a40d9acb00e3dc21509bf3ed7504e1cc285ec94a324df44",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の経歴、研究成果と教育活動を照合。京都大学とハーバード大学の追悼資料に合わせ没年月日を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "特異点、標数0、固有双有理射、滑らかな部分、ブローアップ、狭義変換を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "尖点 y²=x³ の媒介表示とブローアップの座標 u=x, y=uv を代入し、狭義変換 v²=u の滑らかさを確認。原点で接線が一意でないという説明を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの座標変換図と4件の数式を13版でEdge描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "京都大学、Harvard Mathematics、1964年論文I・IIのHTTPS参照先を追加。根拠が確認できない逸話を削除。"
+        }
+      },
+      "summary": "特異点解消の適用条件と尖点の説明を修正し、経歴と教育活動を大学の資料に照らして更新。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/hironaka-heisuke/index.pt.md": {
+      "source": "post/hironaka-heisuke/index.md",
+      "sourceHash": "6fd3cf42cdfd8511e826928bb81dfbd76025b3ef8c9c568bfcff4d0d9aa876fa",
+      "translationHash": "fd1f998f1e5f68e3a0e055e77b6dff306acfc711000f5a3c74b99c7c252ccc67",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の経歴、研究成果と教育活動を照合。京都大学とハーバード大学の追悼資料に合わせ没年月日を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "特異点、標数0、固有双有理射、滑らかな部分、ブローアップ、狭義変換を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "尖点 y²=x³ の媒介表示とブローアップの座標 u=x, y=uv を代入し、狭義変換 v²=u の滑らかさを確認。原点で接線が一意でないという説明を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの座標変換図と4件の数式を13版でEdge描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "京都大学、Harvard Mathematics、1964年論文I・IIのHTTPS参照先を追加。根拠が確認できない逸話を削除。"
+        }
+      },
+      "summary": "特異点解消の適用条件と尖点の説明を修正し、経歴と教育活動を大学の資料に照らして更新。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/hironaka-heisuke/index.ru.md": {
+      "source": "post/hironaka-heisuke/index.md",
+      "sourceHash": "6fd3cf42cdfd8511e826928bb81dfbd76025b3ef8c9c568bfcff4d0d9aa876fa",
+      "translationHash": "3a4d8f99dc826faaf3a5d4325afa6062a53e7053be3666b08174386a44e95ecb",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の経歴、研究成果と教育活動を照合。京都大学とハーバード大学の追悼資料に合わせ没年月日を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "特異点、標数0、固有双有理射、滑らかな部分、ブローアップ、狭義変換を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "尖点 y²=x³ の媒介表示とブローアップの座標 u=x, y=uv を代入し、狭義変換 v²=u の滑らかさを確認。原点で接線が一意でないという説明を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの座標変換図と4件の数式を13版でEdge描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "京都大学、Harvard Mathematics、1964年論文I・IIのHTTPS参照先を追加。根拠が確認できない逸話を削除。"
+        }
+      },
+      "summary": "特異点解消の適用条件と尖点の説明を修正し、経歴と教育活動を大学の資料に照らして更新。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/hironaka-heisuke/index.zh-cn.md": {
+      "source": "post/hironaka-heisuke/index.md",
+      "sourceHash": "6fd3cf42cdfd8511e826928bb81dfbd76025b3ef8c9c568bfcff4d0d9aa876fa",
+      "translationHash": "0396eff803600a2ab99e2a81f45761b98d447d819a6633c6356dc6a35c7bc627",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の経歴、研究成果と教育活動を照合。京都大学とハーバード大学の追悼資料に合わせ没年月日を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "特異点、標数0、固有双有理射、滑らかな部分、ブローアップ、狭義変換を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "尖点 y²=x³ の媒介表示とブローアップの座標 u=x, y=uv を代入し、狭義変換 v²=u の滑らかさを確認。原点で接線が一意でないという説明を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの座標変換図と4件の数式を13版でEdge描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "京都大学、Harvard Mathematics、1964年論文I・IIのHTTPS参照先を追加。根拠が確認できない逸話を削除。"
+        }
+      },
+      "summary": "特異点解消の適用条件と尖点の説明を修正し、経歴と教育活動を大学の資料に照らして更新。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/hironaka-heisuke/index.zh-tw.md": {
+      "source": "post/hironaka-heisuke/index.md",
+      "sourceHash": "6fd3cf42cdfd8511e826928bb81dfbd76025b3ef8c9c568bfcff4d0d9aa876fa",
+      "translationHash": "a0102db2f6fc1648498c9cbddcc488f968d0a67504edae266a5880a9a2a73ec6",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の経歴、研究成果と教育活動を照合。京都大学とハーバード大学の追悼資料に合わせ没年月日を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "特異点、標数0、固有双有理射、滑らかな部分、ブローアップ、狭義変換を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "尖点 y²=x³ の媒介表示とブローアップの座標 u=x, y=uv を代入し、狭義変換 v²=u の滑らかさを確認。原点で接線が一意でないという説明を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの座標変換図と4件の数式を13版でEdge描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "京都大学、Harvard Mathematics、1964年論文I・IIのHTTPS参照先を追加。根拠が確認できない逸話を削除。"
+        }
+      },
+      "summary": "特異点解消の適用条件と尖点の説明を修正し、経歴と教育活動を大学の資料に照らして更新。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/arm-vs-risc-v-history/index.en.md": {
+      "source": "post/arm-vs-risc-v-history/index.md",
+      "sourceHash": "8da192c755343d10ab5949795369a75b09554e4bd59a21ff8d4223a906d8ca7e",
+      "translationHash": "bb7c6b74335161a97018ecee14297f0014b65a49836aec44cfd1d1a1e47a4a91",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared all English sections with the Japanese source, including ISA terminology, historical milestones, corporate/architecture transitions, and diagrams. Rewrote the front-matter description for clarity and improved two literal translations.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all eight main sections, 16 subsections, and 72 paragraph blocks; source topics and transitions are represented."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terms for ISA, CISC/RISC, ARM IP licensing, mobile processors, Apple Silicon, GPU/AI, RISC-V ecosystem, and geopolitical/regulatory discussion."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Neither source nor translation contains formulas, derivations, or data tables; checked key historical milestone years and processor names against the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams. ISA relationships and ARM paid licensing versus the RISC-V open specification flow match the source. No executable code occurs."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither source nor translation contains Markdown links or HTML anchors."
+        }
+      },
+      "limitations": [
+        "AI review by Codex, not human proofreading. A native English technical editor may refine terminology and prose.",
+        "Historical and technical claims were compared with the supplied Japanese source, not independently fact-checked against external references.",
+        "This is locale 3 of 12 for this article; 9 locales remain. Publication verification is pending; no deployment was performed."
+      ]
+    }
+  }
+}

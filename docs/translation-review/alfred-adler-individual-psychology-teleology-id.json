@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/alfred-adler-individual-psychology-teleology/index.id.md": {
+      "source": "post/alfred-adler-individual-psychology-teleology/index.md",
+      "sourceHash": "cc9ef755ac449833603ef374d85e49f69d520d5a91a8b2b7bd89f1c027aed092",
+      "translationHash": "c5d0a05c492896e045fcdc3c5d55ddd11eb898e323a174c034cf16a4cac26809",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Mencocokkan edisi bahasa Indonesia secara menyeluruh dengan naskah sumber Jepang. Tidak ditemukan kesalahan terjemahan yang dapat dipastikan dalam pemeriksaan ini.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Membandingkan pendahuluan, sepuluh bab utama dan seluruh subbagian, uraian sejarah, contoh, konsep, serta kesimpulan. Memeriksa kausalitas/teleologi, rasa rendah diri/kompleks rendah diri, gaya hidup, perasaan komunitas, tugas hidup, pemisahan tugas, pemberian semangat, konstelasi keluarga, konseling, dan CBT. Daftar dan contoh yang merumuskan ulang prosa diperiksa dalam konteks; contoh 100 poin, lebih dari 30 klinik, dan 80% tetap sesuai sumber."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Memeriksa konsistensi Psikologi Individual, teleologi/kausalitas, inferioritas organ, rasa rendah diri/kompleks rendah diri, upaya meraih keunggulan, gaya hidup, perasaan komunitas, tugas hidup, pemisahan tugas, pemberian semangat, ingatan awal, konstelasi keluarga, dan reorientasi."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Kedua versi tidak memuat persamaan atau model matematika. Memeriksa tanggal, usia, dan contoh numerik: kelahiran 1870, penelitian inferioritas organ tahun 1907, kronologi 1902/1910/1911/1912, contoh 100 poin, lebih dari 30 klinik, dan contoh 80%; tidak ada perubahan angka yang terverifikasi."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Keempat diagram Mermaid mempertahankan simpul dan hubungan sumber (7/4, 6/4, 6/6, dan 4/2). Isi dan urutan delapan diagram teks diperiksa; baris tambahan pada gambar pertama berasal dari pemenggalan istilah bahasa Indonesia yang lebih panjang. Tidak ada kode yang dapat dieksekusi."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Naskah Jepang dan edisi Indonesia tidak memiliki tautan tujuan atau bagian bibliografi untuk dibandingkan."
+        }
+      },
+      "limitations": [
+        "Proofreading dilakukan oleh Codex sebagai AI; tidak disertifikasi oleh manusia atau penutur asli bahasa Indonesia.",
+        "Naskah sumber mengandung klaim sejarah, psikologi, dan sains tanpa sitasi; pemeriksaan ini membandingkan terjemahan dengan sumber dan tidak memverifikasi klaim secara independen.",
+        "Publikasi dan verifikasi pascapublikasi masih tertunda; peninjauan semua terjemahan artikel ini telah selesai, tetapi antrean global situs masih belum dituntaskan."
+      ]
+    }
+  }
+}

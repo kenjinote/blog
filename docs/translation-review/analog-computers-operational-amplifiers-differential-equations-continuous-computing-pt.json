@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/analog-computers-operational-amplifiers-differential-equations-continuous-computing/index.pt.md": {
+      "source": "post/analog-computers-operational-amplifiers-differential-equations-continuous-computing/index.ja.md",
+      "sourceHash": "1efc7e026408df4db6d2b2d8825ae8807522f5504846e8c52bfd1534bc8f3451",
+      "translationHash": "1edb3ede3ed040e504f779dafda4c72654d0f9119aa17b78c8f773702c795015",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "A tradução portuguesa foi cotejada integralmente com o original japonês. Foram completadas as seções de precisão e ruído, computadores híbridos Apollo, computação moderna e conclusão.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Comparados os oito capítulos e 20 títulos, incluindo história dos computadores mecânicos, circuitos com Op-Amp, método Bootstrap, escalonamento, ruído/precisão, Apollo, IA/compute-in-memory, fotônica e conclusão. O texto original só chegava às áreas modernas e resumia Apollo em uma frase; foram adicionados os subtópicos faltantes, os papéis dos subsistemas híbridos e a síntese final."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Verificados integrador, terra virtual, realimentação Bootstrap, escalonamento de amplitude/tempo, ruídos Johnson-Nyquist, shot e flicker, deriva de offset, ENOB, computador híbrido, gargalo de von Neumann, memristor crossbar, fotônica, chip neuromórfico, Neural ODE e máquina de Ising. Siglas e unidades foram preservadas e contextualizadas em português."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Conferidas as relações de integração mecânica, ganho e terra virtual do amplificador, somador/integrador, equação do oscilador e condições iniciais, derivada de maior ordem, multiplicador quarter-square, ruído térmico e de disparo, deriva, ENOB/SNR e custo de precisão, MVM, lei de Ohm e soma de correntes KCL. O original possui 13 blocos de matemática display e o português 9; as demais relações estão em linha. Nenhuma relação ou coeficiente de origem foi omitido."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Comparados os três diagramas Mermaid, com estruturas 18/8/6, 8/1/7 e 8/4/3 (linhas/nós/arestas). Foi acrescentado o diagrama crossbar que faltava. Não há código executável."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Nem o original japonês nem a tradução portuguesa contêm links Markdown ou bibliografia."
+        }
+      },
+      "limitations": [
+        "Esta revisão foi feita pelo Codex como IA; não substitui revisão humana por falante nativo de português ou especialista em computação analógica.",
+        "Afirmações históricas e científicas sem referências foram cotejadas com o original, mas não verificadas de forma independente.",
+        "A compilação de produção do Hugo e a validação multilíngue passaram: 303 páginas com hreflang único/recíproco e URLs de sidebar correspondentes. Não houve publicação nem verificação online; cinco outros idiomas deste artigo e o restante da fila do site seguem pendentes."
+      ]
+    }
+  }
+}

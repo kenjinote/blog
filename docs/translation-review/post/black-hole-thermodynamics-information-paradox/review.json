@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/black-hole-thermodynamics-information-paradox/index.ar.md": {
+      "source": "post/black-hole-thermodynamics-information-paradox/index.md",
+      "sourceHash": "ea87a1f56492320814a66a5c9fe27119c689a528dc92fb89cb0128cb71d5c896",
+      "translationHash": "d791ff04a42e3a4315ca95683034a8b44c389adf933e65a25079c89106f1ad77",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で情報問題、相補性、ファイアウォール、アイランドの前提と限界を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "表面重力、灰色体因子、ボゴリューボフ係数、量子極値面を論文の用語に照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "自然単位での温度、係数比、一般化エントロピーの極値処方を照合。13版の数式をEdgeで描画確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "情報問題の総説、AMPS論文、レプリカ・ワームホール論文への参照を追加。"
+        }
+      },
+      "summary": "温度の半古典的な導出、相補性とファイアウォール、面積とアイランドの計算を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "導出の主要な関係を説明。全ての場の理論の計算過程は省略。公開後確認は未実施。"
+      ]
+    },
+    "post/black-hole-thermodynamics-information-paradox/index.de.md": {
+      "source": "post/black-hole-thermodynamics-information-paradox/index.md",
+      "sourceHash": "ea87a1f56492320814a66a5c9fe27119c689a528dc92fb89cb0128cb71d5c896",
+      "translationHash": "e65a2983a9e1b8698fc0725c46559f0df3bf5382d29c33a18b1e156e3da10c40",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で情報問題、相補性、ファイアウォール、アイランドの前提と限界を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "表面重力、灰色体因子、ボゴリューボフ係数、量子極値面を論文の用語に照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "自然単位での温度、係数比、一般化エントロピーの極値処方を照合。13版の数式をEdgeで描画確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "情報問題の総説、AMPS論文、レプリカ・ワームホール論文への参照を追加。"
+        }
+      },
+      "summary": "温度の半古典的な導出、相補性とファイアウォール、面積とアイランドの計算を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "導出の主要な関係を説明。全ての場の理論の計算過程は省略。公開後確認は未実施。"
+      ]
+    },
+    "post/black-hole-thermodynamics-information-paradox/index.en.md": {
+      "source": "post/black-hole-thermodynamics-information-paradox/index.md",
+      "sourceHash": "ea87a1f56492320814a66a5c9fe27119c689a528dc92fb89cb0128cb71d5c896",
+      "translationHash": "0887c76f90d4547b9b85af1407ad909851056d8f3d1ca1630ed1c6e4b56eb2da",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で情報問題、相補性、ファイアウォール、アイランドの前提と限界を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "表面重力、灰色体因子、ボゴリューボフ係数、量子極値面を論文の用語に照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "自然単位での温度、係数比、一般化エントロピーの極値処方を照合。13版の数式をEdgeで描画確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "情報問題の総説、AMPS論文、レプリカ・ワームホール論文への参照を追加。"
+        }
+      },
+      "summary": "温度の半古典的な導出、相補性とファイアウォール、面積とアイランドの計算を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "導出の主要な関係を説明。全ての場の理論の計算過程は省略。公開後確認は未実施。"
+      ]
+    },
+    "post/black-hole-thermodynamics-information-paradox/index.es.md": {
+      "source": "post/black-hole-thermodynamics-information-paradox/index.md",
+      "sourceHash": "ea87a1f56492320814a66a5c9fe27119c689a528dc92fb89cb0128cb71d5c896",
+      "translationHash": "d0c3d2d352974697661802a5cb80a1bf618d97a385695f1c478748e510cdd649",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で情報問題、相補性、ファイアウォール、アイランドの前提と限界を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "表面重力、灰色体因子、ボゴリューボフ係数、量子極値面を論文の用語に照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "自然単位での温度、係数比、一般化エントロピーの極値処方を照合。13版の数式をEdgeで描画確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "情報問題の総説、AMPS論文、レプリカ・ワームホール論文への参照を追加。"
+        }
+      },
+      "summary": "温度の半古典的な導出、相補性とファイアウォール、面積とアイランドの計算を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "導出の主要な関係を説明。全ての場の理論の計算過程は省略。公開後確認は未実施。"
+      ]
+    },
+    "post/black-hole-thermodynamics-information-paradox/index.fr.md": {
+      "source": "post/black-hole-thermodynamics-information-paradox/index.md",
+      "sourceHash": "ea87a1f56492320814a66a5c9fe27119c689a528dc92fb89cb0128cb71d5c896",
+      "translationHash": "79404123e8e46d142c25f45aeee1775f87f28323929978588fe9fc7d96b57657",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で情報問題、相補性、ファイアウォール、アイランドの前提と限界を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "表面重力、灰色体因子、ボゴリューボフ係数、量子極値面を論文の用語に照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "自然単位での温度、係数比、一般化エントロピーの極値処方を照合。13版の数式をEdgeで描画確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "情報問題の総説、AMPS論文、レプリカ・ワームホール論文への参照を追加。"
+        }
+      },
+      "summary": "温度の半古典的な導出、相補性とファイアウォール、面積とアイランドの計算を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "導出の主要な関係を説明。全ての場の理論の計算過程は省略。公開後確認は未実施。"
+      ]
+    },
+    "post/black-hole-thermodynamics-information-paradox/index.hi.md": {
+      "source": "post/black-hole-thermodynamics-information-paradox/index.md",
+      "sourceHash": "ea87a1f56492320814a66a5c9fe27119c689a528dc92fb89cb0128cb71d5c896",
+      "translationHash": "fe2b3a667ec1b4b753f3f9de6cc8cebb27697b7e2599aca278d9eb540acf1a55",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で情報問題、相補性、ファイアウォール、アイランドの前提と限界を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "表面重力、灰色体因子、ボゴリューボフ係数、量子極値面を論文の用語に照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "自然単位での温度、係数比、一般化エントロピーの極値処方を照合。13版の数式をEdgeで描画確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "情報問題の総説、AMPS論文、レプリカ・ワームホール論文への参照を追加。"
+        }
+      },
+      "summary": "温度の半古典的な導出、相補性とファイアウォール、面積とアイランドの計算を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "導出の主要な関係を説明。全ての場の理論の計算過程は省略。公開後確認は未実施。"
+      ]
+    },
+    "post/black-hole-thermodynamics-information-paradox/index.id.md": {
+      "source": "post/black-hole-thermodynamics-information-paradox/index.md",
+      "sourceHash": "ea87a1f56492320814a66a5c9fe27119c689a528dc92fb89cb0128cb71d5c896",
+      "translationHash": "1a1f6e5736bd4b41f32c40833202da1a9ca2a562703958828ece6044eda191b5",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で情報問題、相補性、ファイアウォール、アイランドの前提と限界を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "表面重力、灰色体因子、ボゴリューボフ係数、量子極値面を論文の用語に照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "自然単位での温度、係数比、一般化エントロピーの極値処方を照合。13版の数式をEdgeで描画確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "情報問題の総説、AMPS論文、レプリカ・ワームホール論文への参照を追加。"
+        }
+      },
+      "summary": "温度の半古典的な導出、相補性とファイアウォール、面積とアイランドの計算を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "導出の主要な関係を説明。全ての場の理論の計算過程は省略。公開後確認は未実施。"
+      ]
+    },
+    "post/black-hole-thermodynamics-information-paradox/index.ko.md": {
+      "source": "post/black-hole-thermodynamics-information-paradox/index.md",
+      "sourceHash": "ea87a1f56492320814a66a5c9fe27119c689a528dc92fb89cb0128cb71d5c896",
+      "translationHash": "b9e4d859914e4a216ae3021edeaeeb299c4913cbbde491acc79c75147f799409",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で情報問題、相補性、ファイアウォール、アイランドの前提と限界を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "表面重力、灰色体因子、ボゴリューボフ係数、量子極値面を論文の用語に照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "自然単位での温度、係数比、一般化エントロピーの極値処方を照合。13版の数式をEdgeで描画確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "情報問題の総説、AMPS論文、レプリカ・ワームホール論文への参照を追加。"
+        }
+      },
+      "summary": "温度の半古典的な導出、相補性とファイアウォール、面積とアイランドの計算を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "導出の主要な関係を説明。全ての場の理論の計算過程は省略。公開後確認は未実施。"
+      ]
+    },
+    "post/black-hole-thermodynamics-information-paradox/index.pt.md": {
+      "source": "post/black-hole-thermodynamics-information-paradox/index.md",
+      "sourceHash": "ea87a1f56492320814a66a5c9fe27119c689a528dc92fb89cb0128cb71d5c896",
+      "translationHash": "4505635e4bbc9e4d8b951d63d31675d4d5ab6f5fa1f8f7865c1b2b29210ea840",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で情報問題、相補性、ファイアウォール、アイランドの前提と限界を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "表面重力、灰色体因子、ボゴリューボフ係数、量子極値面を論文の用語に照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "自然単位での温度、係数比、一般化エントロピーの極値処方を照合。13版の数式をEdgeで描画確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "情報問題の総説、AMPS論文、レプリカ・ワームホール論文への参照を追加。"
+        }
+      },
+      "summary": "温度の半古典的な導出、相補性とファイアウォール、面積とアイランドの計算を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "導出の主要な関係を説明。全ての場の理論の計算過程は省略。公開後確認は未実施。"
+      ]
+    },
+    "post/black-hole-thermodynamics-information-paradox/index.ru.md": {
+      "source": "post/black-hole-thermodynamics-information-paradox/index.md",
+      "sourceHash": "ea87a1f56492320814a66a5c9fe27119c689a528dc92fb89cb0128cb71d5c896",
+      "translationHash": "2e598b4a609f67f0a78ce82c6ad1e280299aa45b34ea8e401a8f10a02d7c4b95",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で情報問題、相補性、ファイアウォール、アイランドの前提と限界を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "表面重力、灰色体因子、ボゴリューボフ係数、量子極値面を論文の用語に照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "自然単位での温度、係数比、一般化エントロピーの極値処方を照合。13版の数式をEdgeで描画確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "情報問題の総説、AMPS論文、レプリカ・ワームホール論文への参照を追加。"
+        }
+      },
+      "summary": "温度の半古典的な導出、相補性とファイアウォール、面積とアイランドの計算を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "導出の主要な関係を説明。全ての場の理論の計算過程は省略。公開後確認は未実施。"
+      ]
+    },
+    "post/black-hole-thermodynamics-information-paradox/index.zh-cn.md": {
+      "source": "post/black-hole-thermodynamics-information-paradox/index.md",
+      "sourceHash": "ea87a1f56492320814a66a5c9fe27119c689a528dc92fb89cb0128cb71d5c896",
+      "translationHash": "8a42f7d076467fc95dca2f123ef33221ff844c4944e022294b018cb5e274b94f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で情報問題、相補性、ファイアウォール、アイランドの前提と限界を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "表面重力、灰色体因子、ボゴリューボフ係数、量子極値面を論文の用語に照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "自然単位での温度、係数比、一般化エントロピーの極値処方を照合。13版の数式をEdgeで描画確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "情報問題の総説、AMPS論文、レプリカ・ワームホール論文への参照を追加。"
+        }
+      },
+      "summary": "温度の半古典的な導出、相補性とファイアウォール、面積とアイランドの計算を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "導出の主要な関係を説明。全ての場の理論の計算過程は省略。公開後確認は未実施。"
+      ]
+    },
+    "post/black-hole-thermodynamics-information-paradox/index.zh-tw.md": {
+      "source": "post/black-hole-thermodynamics-information-paradox/index.md",
+      "sourceHash": "ea87a1f56492320814a66a5c9fe27119c689a528dc92fb89cb0128cb71d5c896",
+      "translationHash": "9b2ad30c5abfb4b1b2d023b0bfbb49fc4486a4b486a05a87210e0fc0ee6f7e92",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で情報問題、相補性、ファイアウォール、アイランドの前提と限界を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "表面重力、灰色体因子、ボゴリューボフ係数、量子極値面を論文の用語に照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "自然単位での温度、係数比、一般化エントロピーの極値処方を照合。13版の数式をEdgeで描画確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "情報問題の総説、AMPS論文、レプリカ・ワームホール論文への参照を追加。"
+        }
+      },
+      "summary": "温度の半古典的な導出、相補性とファイアウォール、面積とアイランドの計算を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "導出の主要な関係を説明。全ての場の理論の計算過程は省略。公開後確認は未実施。"
+      ]
+    }
+  }
+}

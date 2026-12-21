@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/climate-change-natural-disasters-history/index.ar.md": {
+      "source": "post/climate-change-natural-disasters-history/index.md",
+      "sourceHash": "d88ddc719641b189a2a5bdbbddc46d940dc7ffcd5a3265a637a2b7ab73814064",
+      "translationHash": "44f8eeadfc8bf094fa8680cb0b249db9c30e654b1f4b125a371b2f6671ff3763",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full seven-section article and conclusion against the Japanese source. Corrected the Hindi rendering of “several million years” (it had said several hundred thousand), corrected German Obliquity terminology to axial tilt, and removed Bengali-script contamination from the Russian translation. Preserved the source’s claims and caveats."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Milankovitch cycles, eccentricity, axial tilt/obliquity, precession, glacial and interglacial periods, Holocene, greenhouse effect, albedo, Stefan–Boltzmann constant, sulfur dioxide, sulfate aerosols, Clausius–Clapeyron, mitigation, adaptation, net zero, CCS, DAC, and resilience terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both energy-balance equations and symbols S0, A, sigma, T, Ein, and Eout. Checked orbital-cycle periods (100,000, 41,000, 26,000 years), Holocene start (~11,700 years), CO2 values (~280 and >420 ppm), and the ~7% water-vapor relationship against the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Inspected the single Mermaid greenhouse-effect flow diagram in the Japanese source and each translation; the shortwave input, surface heating, longwave radiation, atmospheric greenhouse gases, and outgoing/re-radiated branches are represented. Diagram text was inspected, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No Markdown links occur in the source or translations."
+        }
+      },
+      "summary": "AI proofreading of the complete ar translation against the Japanese source across all seven sections, both energy equations, the greenhouse-effect diagram, and technical terms; corrected identified terminology, numeric, and character-script errors.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native review can improve idiom and publication polish.",
+        "The article’s broader climate and historical claims were not systematically fact-checked. The statement that CO2 exceeds 420 ppm remains consistent with NOAA’s reported global monthly mean of 424.68 ppm for August 2026.",
+        "Formulas and Mermaid text were inspected statically, not rendered. No site build, deployment, or post-publication verification was performed."
+      ]
+    },
+    "post/climate-change-natural-disasters-history/index.de.md": {
+      "source": "post/climate-change-natural-disasters-history/index.md",
+      "sourceHash": "d88ddc719641b189a2a5bdbbddc46d940dc7ffcd5a3265a637a2b7ab73814064",
+      "translationHash": "93648c9d3207288803d67c6ef8d39a5463206d2a3e8920a7affd5494feb94cf9",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full seven-section article and conclusion against the Japanese source. Corrected the Hindi rendering of “several million years” (it had said several hundred thousand), corrected German Obliquity terminology to axial tilt, and removed Bengali-script contamination from the Russian translation. Preserved the source’s claims and caveats."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Milankovitch cycles, eccentricity, axial tilt/obliquity, precession, glacial and interglacial periods, Holocene, greenhouse effect, albedo, Stefan–Boltzmann constant, sulfur dioxide, sulfate aerosols, Clausius–Clapeyron, mitigation, adaptation, net zero, CCS, DAC, and resilience terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both energy-balance equations and symbols S0, A, sigma, T, Ein, and Eout. Checked orbital-cycle periods (100,000, 41,000, 26,000 years), Holocene start (~11,700 years), CO2 values (~280 and >420 ppm), and the ~7% water-vapor relationship against the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Inspected the single Mermaid greenhouse-effect flow diagram in the Japanese source and each translation; the shortwave input, surface heating, longwave radiation, atmospheric greenhouse gases, and outgoing/re-radiated branches are represented. Diagram text was inspected, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No Markdown links occur in the source or translations."
+        }
+      },
+      "summary": "AI proofreading of the complete de translation against the Japanese source across all seven sections, both energy equations, the greenhouse-effect diagram, and technical terms; corrected identified terminology, numeric, and character-script errors.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native review can improve idiom and publication polish.",
+        "The article’s broader climate and historical claims were not systematically fact-checked. The statement that CO2 exceeds 420 ppm remains consistent with NOAA’s reported global monthly mean of 424.68 ppm for August 2026.",
+        "Formulas and Mermaid text were inspected statically, not rendered. No site build, deployment, or post-publication verification was performed."
+      ]
+    },
+    "post/climate-change-natural-disasters-history/index.en.md": {
+      "source": "post/climate-change-natural-disasters-history/index.md",
+      "sourceHash": "d88ddc719641b189a2a5bdbbddc46d940dc7ffcd5a3265a637a2b7ab73814064",
+      "translationHash": "db967b4c1f17d00029c3052f9077cb82dc428ccb1842abbc86278da5ad80ab67",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full seven-section article and conclusion against the Japanese source. Corrected the Hindi rendering of “several million years” (it had said several hundred thousand), corrected German Obliquity terminology to axial tilt, and removed Bengali-script contamination from the Russian translation. Preserved the source’s claims and caveats."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Milankovitch cycles, eccentricity, axial tilt/obliquity, precession, glacial and interglacial periods, Holocene, greenhouse effect, albedo, Stefan–Boltzmann constant, sulfur dioxide, sulfate aerosols, Clausius–Clapeyron, mitigation, adaptation, net zero, CCS, DAC, and resilience terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both energy-balance equations and symbols S0, A, sigma, T, Ein, and Eout. Checked orbital-cycle periods (100,000, 41,000, 26,000 years), Holocene start (~11,700 years), CO2 values (~280 and >420 ppm), and the ~7% water-vapor relationship against the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Inspected the single Mermaid greenhouse-effect flow diagram in the Japanese source and each translation; the shortwave input, surface heating, longwave radiation, atmospheric greenhouse gases, and outgoing/re-radiated branches are represented. Diagram text was inspected, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No Markdown links occur in the source or translations."
+        }
+      },
+      "summary": "AI proofreading of the complete en translation against the Japanese source across all seven sections, both energy equations, the greenhouse-effect diagram, and technical terms; corrected identified terminology, numeric, and character-script errors.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native review can improve idiom and publication polish.",
+        "The article’s broader climate and historical claims were not systematically fact-checked. The statement that CO2 exceeds 420 ppm remains consistent with NOAA’s reported global monthly mean of 424.68 ppm for August 2026.",
+        "Formulas and Mermaid text were inspected statically, not rendered. No site build, deployment, or post-publication verification was performed."
+      ]
+    },
+    "post/climate-change-natural-disasters-history/index.es.md": {
+      "source": "post/climate-change-natural-disasters-history/index.md",
+      "sourceHash": "d88ddc719641b189a2a5bdbbddc46d940dc7ffcd5a3265a637a2b7ab73814064",
+      "translationHash": "22ad1f588d776ed24950bb98e8aa18b23c2ff2a6e7c76dc906b37803fafa3034",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full seven-section article and conclusion against the Japanese source. Corrected the Hindi rendering of “several million years” (it had said several hundred thousand), corrected German Obliquity terminology to axial tilt, and removed Bengali-script contamination from the Russian translation. Preserved the source’s claims and caveats."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Milankovitch cycles, eccentricity, axial tilt/obliquity, precession, glacial and interglacial periods, Holocene, greenhouse effect, albedo, Stefan–Boltzmann constant, sulfur dioxide, sulfate aerosols, Clausius–Clapeyron, mitigation, adaptation, net zero, CCS, DAC, and resilience terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both energy-balance equations and symbols S0, A, sigma, T, Ein, and Eout. Checked orbital-cycle periods (100,000, 41,000, 26,000 years), Holocene start (~11,700 years), CO2 values (~280 and >420 ppm), and the ~7% water-vapor relationship against the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Inspected the single Mermaid greenhouse-effect flow diagram in the Japanese source and each translation; the shortwave input, surface heating, longwave radiation, atmospheric greenhouse gases, and outgoing/re-radiated branches are represented. Diagram text was inspected, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No Markdown links occur in the source or translations."
+        }
+      },
+      "summary": "AI proofreading of the complete es translation against the Japanese source across all seven sections, both energy equations, the greenhouse-effect diagram, and technical terms; corrected identified terminology, numeric, and character-script errors.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native review can improve idiom and publication polish.",
+        "The article’s broader climate and historical claims were not systematically fact-checked. The statement that CO2 exceeds 420 ppm remains consistent with NOAA’s reported global monthly mean of 424.68 ppm for August 2026.",
+        "Formulas and Mermaid text were inspected statically, not rendered. No site build, deployment, or post-publication verification was performed."
+      ]
+    },
+    "post/climate-change-natural-disasters-history/index.fr.md": {
+      "source": "post/climate-change-natural-disasters-history/index.md",
+      "sourceHash": "d88ddc719641b189a2a5bdbbddc46d940dc7ffcd5a3265a637a2b7ab73814064",
+      "translationHash": "66e8fcc192c32f4e1533ddc0e672f8ebca6c5e60bd5bd5bb69884718b8bb4d9d",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full seven-section article and conclusion against the Japanese source. Corrected the Hindi rendering of “several million years” (it had said several hundred thousand), corrected German Obliquity terminology to axial tilt, and removed Bengali-script contamination from the Russian translation. Preserved the source’s claims and caveats."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Milankovitch cycles, eccentricity, axial tilt/obliquity, precession, glacial and interglacial periods, Holocene, greenhouse effect, albedo, Stefan–Boltzmann constant, sulfur dioxide, sulfate aerosols, Clausius–Clapeyron, mitigation, adaptation, net zero, CCS, DAC, and resilience terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both energy-balance equations and symbols S0, A, sigma, T, Ein, and Eout. Checked orbital-cycle periods (100,000, 41,000, 26,000 years), Holocene start (~11,700 years), CO2 values (~280 and >420 ppm), and the ~7% water-vapor relationship against the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Inspected the single Mermaid greenhouse-effect flow diagram in the Japanese source and each translation; the shortwave input, surface heating, longwave radiation, atmospheric greenhouse gases, and outgoing/re-radiated branches are represented. Diagram text was inspected, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No Markdown links occur in the source or translations."
+        }
+      },
+      "summary": "AI proofreading of the complete fr translation against the Japanese source across all seven sections, both energy equations, the greenhouse-effect diagram, and technical terms; corrected identified terminology, numeric, and character-script errors.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native review can improve idiom and publication polish.",
+        "The article’s broader climate and historical claims were not systematically fact-checked. The statement that CO2 exceeds 420 ppm remains consistent with NOAA’s reported global monthly mean of 424.68 ppm for August 2026.",
+        "Formulas and Mermaid text were inspected statically, not rendered. No site build, deployment, or post-publication verification was performed."
+      ]
+    },
+    "post/climate-change-natural-disasters-history/index.hi.md": {
+      "source": "post/climate-change-natural-disasters-history/index.md",
+      "sourceHash": "d88ddc719641b189a2a5bdbbddc46d940dc7ffcd5a3265a637a2b7ab73814064",
+      "translationHash": "610b8aded771fdbab11fdd1f3a5e68ea26e6e31258dfa5b3a0ea2bae285ae606",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full seven-section article and conclusion against the Japanese source. Corrected the Hindi rendering of “several million years” (it had said several hundred thousand), corrected German Obliquity terminology to axial tilt, and removed Bengali-script contamination from the Russian translation. Preserved the source’s claims and caveats."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Milankovitch cycles, eccentricity, axial tilt/obliquity, precession, glacial and interglacial periods, Holocene, greenhouse effect, albedo, Stefan–Boltzmann constant, sulfur dioxide, sulfate aerosols, Clausius–Clapeyron, mitigation, adaptation, net zero, CCS, DAC, and resilience terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both energy-balance equations and symbols S0, A, sigma, T, Ein, and Eout. Checked orbital-cycle periods (100,000, 41,000, 26,000 years), Holocene start (~11,700 years), CO2 values (~280 and >420 ppm), and the ~7% water-vapor relationship against the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Inspected the single Mermaid greenhouse-effect flow diagram in the Japanese source and each translation; the shortwave input, surface heating, longwave radiation, atmospheric greenhouse gases, and outgoing/re-radiated branches are represented. Diagram text was inspected, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No Markdown links occur in the source or translations."
+        }
+      },
+      "summary": "AI proofreading of the complete hi translation against the Japanese source across all seven sections, both energy equations, the greenhouse-effect diagram, and technical terms; corrected identified terminology, numeric, and character-script errors.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native review can improve idiom and publication polish.",
+        "The article’s broader climate and historical claims were not systematically fact-checked. The statement that CO2 exceeds 420 ppm remains consistent with NOAA’s reported global monthly mean of 424.68 ppm for August 2026.",
+        "Formulas and Mermaid text were inspected statically, not rendered. No site build, deployment, or post-publication verification was performed."
+      ]
+    },
+    "post/climate-change-natural-disasters-history/index.id.md": {
+      "source": "post/climate-change-natural-disasters-history/index.md",
+      "sourceHash": "d88ddc719641b189a2a5bdbbddc46d940dc7ffcd5a3265a637a2b7ab73814064",
+      "translationHash": "47924f3054a5aa584e15b916250d9b6a87efc929e8d381f38056ed354fa48552",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full seven-section article and conclusion against the Japanese source. Corrected the Hindi rendering of “several million years” (it had said several hundred thousand), corrected German Obliquity terminology to axial tilt, and removed Bengali-script contamination from the Russian translation. Preserved the source’s claims and caveats."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Milankovitch cycles, eccentricity, axial tilt/obliquity, precession, glacial and interglacial periods, Holocene, greenhouse effect, albedo, Stefan–Boltzmann constant, sulfur dioxide, sulfate aerosols, Clausius–Clapeyron, mitigation, adaptation, net zero, CCS, DAC, and resilience terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both energy-balance equations and symbols S0, A, sigma, T, Ein, and Eout. Checked orbital-cycle periods (100,000, 41,000, 26,000 years), Holocene start (~11,700 years), CO2 values (~280 and >420 ppm), and the ~7% water-vapor relationship against the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Inspected the single Mermaid greenhouse-effect flow diagram in the Japanese source and each translation; the shortwave input, surface heating, longwave radiation, atmospheric greenhouse gases, and outgoing/re-radiated branches are represented. Diagram text was inspected, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No Markdown links occur in the source or translations."
+        }
+      },
+      "summary": "AI proofreading of the complete id translation against the Japanese source across all seven sections, both energy equations, the greenhouse-effect diagram, and technical terms; corrected identified terminology, numeric, and character-script errors.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native review can improve idiom and publication polish.",
+        "The article’s broader climate and historical claims were not systematically fact-checked. The statement that CO2 exceeds 420 ppm remains consistent with NOAA’s reported global monthly mean of 424.68 ppm for August 2026.",
+        "Formulas and Mermaid text were inspected statically, not rendered. No site build, deployment, or post-publication verification was performed."
+      ]
+    },
+    "post/climate-change-natural-disasters-history/index.ko.md": {
+      "source": "post/climate-change-natural-disasters-history/index.md",
+      "sourceHash": "d88ddc719641b189a2a5bdbbddc46d940dc7ffcd5a3265a637a2b7ab73814064",
+      "translationHash": "7633253d90a276ec72aeff2256e2885c0101f026655730342c7592a09cdc2f6b",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full seven-section article and conclusion against the Japanese source. Corrected the Hindi rendering of “several million years” (it had said several hundred thousand), corrected German Obliquity terminology to axial tilt, and removed Bengali-script contamination from the Russian translation. Preserved the source’s claims and caveats."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Milankovitch cycles, eccentricity, axial tilt/obliquity, precession, glacial and interglacial periods, Holocene, greenhouse effect, albedo, Stefan–Boltzmann constant, sulfur dioxide, sulfate aerosols, Clausius–Clapeyron, mitigation, adaptation, net zero, CCS, DAC, and resilience terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both energy-balance equations and symbols S0, A, sigma, T, Ein, and Eout. Checked orbital-cycle periods (100,000, 41,000, 26,000 years), Holocene start (~11,700 years), CO2 values (~280 and >420 ppm), and the ~7% water-vapor relationship against the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Inspected the single Mermaid greenhouse-effect flow diagram in the Japanese source and each translation; the shortwave input, surface heating, longwave radiation, atmospheric greenhouse gases, and outgoing/re-radiated branches are represented. Diagram text was inspected, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No Markdown links occur in the source or translations."
+        }
+      },
+      "summary": "AI proofreading of the complete ko translation against the Japanese source across all seven sections, both energy equations, the greenhouse-effect diagram, and technical terms; corrected identified terminology, numeric, and character-script errors.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native review can improve idiom and publication polish.",
+        "The article’s broader climate and historical claims were not systematically fact-checked. The statement that CO2 exceeds 420 ppm remains consistent with NOAA’s reported global monthly mean of 424.68 ppm for August 2026.",
+        "Formulas and Mermaid text were inspected statically, not rendered. No site build, deployment, or post-publication verification was performed."
+      ]
+    },
+    "post/climate-change-natural-disasters-history/index.pt.md": {
+      "source": "post/climate-change-natural-disasters-history/index.md",
+      "sourceHash": "d88ddc719641b189a2a5bdbbddc46d940dc7ffcd5a3265a637a2b7ab73814064",
+      "translationHash": "c5caec53dd4f2020f0075523c7b0a9ac5166a03e699b51db438b5e0c0693d8de",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full seven-section article and conclusion against the Japanese source. Corrected the Hindi rendering of “several million years” (it had said several hundred thousand), corrected German Obliquity terminology to axial tilt, and removed Bengali-script contamination from the Russian translation. Preserved the source’s claims and caveats."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Milankovitch cycles, eccentricity, axial tilt/obliquity, precession, glacial and interglacial periods, Holocene, greenhouse effect, albedo, Stefan–Boltzmann constant, sulfur dioxide, sulfate aerosols, Clausius–Clapeyron, mitigation, adaptation, net zero, CCS, DAC, and resilience terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both energy-balance equations and symbols S0, A, sigma, T, Ein, and Eout. Checked orbital-cycle periods (100,000, 41,000, 26,000 years), Holocene start (~11,700 years), CO2 values (~280 and >420 ppm), and the ~7% water-vapor relationship against the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Inspected the single Mermaid greenhouse-effect flow diagram in the Japanese source and each translation; the shortwave input, surface heating, longwave radiation, atmospheric greenhouse gases, and outgoing/re-radiated branches are represented. Diagram text was inspected, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No Markdown links occur in the source or translations."
+        }
+      },
+      "summary": "AI proofreading of the complete pt translation against the Japanese source across all seven sections, both energy equations, the greenhouse-effect diagram, and technical terms; corrected identified terminology, numeric, and character-script errors.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native review can improve idiom and publication polish.",
+        "The article’s broader climate and historical claims were not systematically fact-checked. The statement that CO2 exceeds 420 ppm remains consistent with NOAA’s reported global monthly mean of 424.68 ppm for August 2026.",
+        "Formulas and Mermaid text were inspected statically, not rendered. No site build, deployment, or post-publication verification was performed."
+      ]
+    },
+    "post/climate-change-natural-disasters-history/index.ru.md": {
+      "source": "post/climate-change-natural-disasters-history/index.md",
+      "sourceHash": "d88ddc719641b189a2a5bdbbddc46d940dc7ffcd5a3265a637a2b7ab73814064",
+      "translationHash": "56ad9213140578c57bf79df82052ae65c4b6627c54f139c909c86d9fe451c1b8",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full seven-section article and conclusion against the Japanese source. Corrected the Hindi rendering of “several million years” (it had said several hundred thousand), corrected German Obliquity terminology to axial tilt, and removed Bengali-script contamination from the Russian translation. Preserved the source’s claims and caveats."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Milankovitch cycles, eccentricity, axial tilt/obliquity, precession, glacial and interglacial periods, Holocene, greenhouse effect, albedo, Stefan–Boltzmann constant, sulfur dioxide, sulfate aerosols, Clausius–Clapeyron, mitigation, adaptation, net zero, CCS, DAC, and resilience terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both energy-balance equations and symbols S0, A, sigma, T, Ein, and Eout. Checked orbital-cycle periods (100,000, 41,000, 26,000 years), Holocene start (~11,700 years), CO2 values (~280 and >420 ppm), and the ~7% water-vapor relationship against the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Inspected the single Mermaid greenhouse-effect flow diagram in the Japanese source and each translation; the shortwave input, surface heating, longwave radiation, atmospheric greenhouse gases, and outgoing/re-radiated branches are represented. Diagram text was inspected, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No Markdown links occur in the source or translations."
+        }
+      },
+      "summary": "AI proofreading of the complete ru translation against the Japanese source across all seven sections, both energy equations, the greenhouse-effect diagram, and technical terms; corrected identified terminology, numeric, and character-script errors.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native review can improve idiom and publication polish.",
+        "The article’s broader climate and historical claims were not systematically fact-checked. The statement that CO2 exceeds 420 ppm remains consistent with NOAA’s reported global monthly mean of 424.68 ppm for August 2026.",
+        "Formulas and Mermaid text were inspected statically, not rendered. No site build, deployment, or post-publication verification was performed."
+      ]
+    },
+    "post/climate-change-natural-disasters-history/index.zh-cn.md": {
+      "source": "post/climate-change-natural-disasters-history/index.md",
+      "sourceHash": "d88ddc719641b189a2a5bdbbddc46d940dc7ffcd5a3265a637a2b7ab73814064",
+      "translationHash": "acdf1a6529f89994b250aea571ed7ada21da1f0ddb374741dd398f9bc779671d",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full seven-section article and conclusion against the Japanese source. Corrected the Hindi rendering of “several million years” (it had said several hundred thousand), corrected German Obliquity terminology to axial tilt, and removed Bengali-script contamination from the Russian translation. Preserved the source’s claims and caveats."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Milankovitch cycles, eccentricity, axial tilt/obliquity, precession, glacial and interglacial periods, Holocene, greenhouse effect, albedo, Stefan–Boltzmann constant, sulfur dioxide, sulfate aerosols, Clausius–Clapeyron, mitigation, adaptation, net zero, CCS, DAC, and resilience terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both energy-balance equations and symbols S0, A, sigma, T, Ein, and Eout. Checked orbital-cycle periods (100,000, 41,000, 26,000 years), Holocene start (~11,700 years), CO2 values (~280 and >420 ppm), and the ~7% water-vapor relationship against the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Inspected the single Mermaid greenhouse-effect flow diagram in the Japanese source and each translation; the shortwave input, surface heating, longwave radiation, atmospheric greenhouse gases, and outgoing/re-radiated branches are represented. Diagram text was inspected, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No Markdown links occur in the source or translations."
+        }
+      },
+      "summary": "AI proofreading of the complete zh-cn translation against the Japanese source across all seven sections, both energy equations, the greenhouse-effect diagram, and technical terms; corrected identified terminology, numeric, and character-script errors.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native review can improve idiom and publication polish.",
+        "The article’s broader climate and historical claims were not systematically fact-checked. The statement that CO2 exceeds 420 ppm remains consistent with NOAA’s reported global monthly mean of 424.68 ppm for August 2026.",
+        "Formulas and Mermaid text were inspected statically, not rendered. No site build, deployment, or post-publication verification was performed."
+      ]
+    },
+    "post/climate-change-natural-disasters-history/index.zh-tw.md": {
+      "source": "post/climate-change-natural-disasters-history/index.md",
+      "sourceHash": "d88ddc719641b189a2a5bdbbddc46d940dc7ffcd5a3265a637a2b7ab73814064",
+      "translationHash": "17d249122756d3b18837fda5c9b6bbe25158a35398b5b89a3056018692f125ac",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full seven-section article and conclusion against the Japanese source. Corrected the Hindi rendering of “several million years” (it had said several hundred thousand), corrected German Obliquity terminology to axial tilt, and removed Bengali-script contamination from the Russian translation. Preserved the source’s claims and caveats."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Milankovitch cycles, eccentricity, axial tilt/obliquity, precession, glacial and interglacial periods, Holocene, greenhouse effect, albedo, Stefan–Boltzmann constant, sulfur dioxide, sulfate aerosols, Clausius–Clapeyron, mitigation, adaptation, net zero, CCS, DAC, and resilience terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both energy-balance equations and symbols S0, A, sigma, T, Ein, and Eout. Checked orbital-cycle periods (100,000, 41,000, 26,000 years), Holocene start (~11,700 years), CO2 values (~280 and >420 ppm), and the ~7% water-vapor relationship against the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Inspected the single Mermaid greenhouse-effect flow diagram in the Japanese source and each translation; the shortwave input, surface heating, longwave radiation, atmospheric greenhouse gases, and outgoing/re-radiated branches are represented. Diagram text was inspected, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No Markdown links occur in the source or translations."
+        }
+      },
+      "summary": "AI proofreading of the complete zh-tw translation against the Japanese source across all seven sections, both energy equations, the greenhouse-effect diagram, and technical terms; corrected identified terminology, numeric, and character-script errors.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; native review can improve idiom and publication polish.",
+        "The article’s broader climate and historical claims were not systematically fact-checked. The statement that CO2 exceeds 420 ppm remains consistent with NOAA’s reported global monthly mean of 424.68 ppm for August 2026.",
+        "Formulas and Mermaid text were inspected statically, not rendered. No site build, deployment, or post-publication verification was performed."
+      ]
+    }
+  }
+}

@@ -1,6 +1,5 @@
 ---
 title: 'GitHub Actions का उपयोग करके C++ प्रोजेक्ट के लिए CI/CD पाइपलाइन बनाना'
-date: "2026-09-24T19:44:38+09:00"
 slug: 'github-actions-cpp-cicd-pipeline'
 date: '2026-09-12T18:00:00+09:00'
 image: "eyecatch.jpg"
@@ -151,8 +150,8 @@ GitHub Actions को `.github/workflows/` निर्देशिका मे
 ```mermaid
 graph TD
     A["वर्कफ़्लो ट्रिगर करें"] --> B["मैट्रिक्स जॉब मूल्यांकन"]
-    B --> C["Ubuntu 22.04 (GCC 12)"]
-    B --> D["Ubuntu 22.04 (Clang 15)"]
+    B --> C["Ubuntu (GCC)"]
+    B --> D["Ubuntu (Clang)"]
     B --> E["Windows Server 2022 (MSVC)"]
     B --> F["macOS 14 (Apple Clang)"]
 ```
@@ -200,11 +199,11 @@ $$ S(N) = \frac{1}{(1 - P) + \frac{P}{N}} $$
 C++ बिल्ड प्रक्रिया में, स्रोत कोड के प्रत्येक अनुवाद इकाई (Translation Unit: `.cpp` फ़ाइल) का संकलन (compilation) पूरी तरह से स्वतंत्र है और इसे समानांतर किया जा सकता है। दूसरी ओर, CMake कॉन्फ़िगरेशन और अंतिम बाइनरी का लिंक चरण मूल रूप से क्रमिक (समानांतर करने योग्य नहीं) होते हैं।
 
 मान लीजिए कि कुल प्रोजेक्ट बिल्ड समय का 80% संकलन चरण ($P = 0.8$) है और 20% क्रमिक चरण ($1 - P = 0.2$) है।
-[GitHub Actions](https://kenji.blog/hi/p/cicd-pipeline-github-actions-best-practices/) मानक धावक (standard runner) (Linux) 2 कोर (थ्रेड्स) प्रदान करता है। इसलिए जब $N = 2$:
+GitHub-hosted runner में CPU की संख्या repository की visibility, plan और runner label के अनुसार बदलती है। नीचे की गणना में उदाहरण के लिए $N = 2$ लिया गया है। चुने गए runner की CPU संख्या [आधिकारिक runner specifications](https://docs.github.com/en/actions/reference/runners/github-hosted-runners) में जाँचें।
 
 $$ S(2) = \frac{1}{0.2 + \frac{0.8}{2}} = \frac{1}{0.2 + 0.4} = \frac{1}{0.6} \approx 1.67 $$
 
-केवल 2 कोर का उपयोग करके, आपको गति में लगभग 1.67 गुना सुधार मिलता है। इसे प्राप्त करने के लिए, CMake बिल्ड कमांड में `--parallel` विकल्प निर्दिष्ट करना आवश्यक है।
+इस मॉडल में $S(2) \approx 1.67$ एक आदर्शीकृत सैद्धांतिक मान है। वास्तविक गति I/O, memory, dependencies और parallel efficiency पर निर्भर करती है। CMake के `--parallel` में jobs की संख्या चुने गए runner के उपलब्ध संसाधनों के अनुसार तय करें।
 
 ```yaml
     - name: "प्रोजेक्ट बिल्ड करें"
@@ -274,7 +273,7 @@ endif()
     name: "Test Coverage Analysis"
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
     
     - name: "lcov इंस्टॉल करें"
       run: sudo apt-get update && sudo apt-get install -y lcov
@@ -294,7 +293,7 @@ endif()
         lcov --remove coverage.info '/usr/*' '*_deps/*' '*tests/*' --output-file coverage.info
         
     - name: "Codecov पर कवरेज अपलोड करें"
-      uses: codecov/codecov-action@v3
+      uses: codecov/codecov-action@v7
       with:
         files: build/coverage.info
 ```
@@ -314,7 +313,7 @@ endif()
 
     - name: "रिलीज़ एसेट्स अपलोड करें"
       if: startsWith(github.ref, 'refs/tags/v')
-      uses: softprops/action-gh-release@v1
+      uses: softprops/action-gh-release@v3
       with:
         files: |
           build/*.tar.gz
@@ -325,7 +324,7 @@ endif()
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 ```
 
-इस सेटिंग के साथ, केवल `git tag v1.0.0` और `git push origin v1.0.0` को निष्पादित करने से, बिना किसी मानवीय हस्तक्षेप के, Windows उपयोगकर्ताओं के लिए ZIP फ़ाइलें और Linux/macOS उपयोगकर्ताओं के लिए Tarball स्वचालित रूप से रिलीज़ पेज पर प्रकाशित हो जाएँगी। उपयोगकर्ताओं तक सॉफ़्टवेयर पहुँचाने के लिए यह एक अत्यंत शक्तिशाली विशेषता है।
+इस संरचना में tag push करने पर build artifacts एक अलग release job में एकत्र होकर release page पर प्रकाशित होते हैं। Release बनाने के लिए `contents: write` अनुमति चाहिए। उत्पादन में यह अनुमति केवल release job को दें और build तथा test jobs को `contents: read` तक सीमित रखें।
 
 ## 9. पूर्ण [Workflow](https://kenji.blog/hi/p/cicd-pipeline-github-actions-best-practices/) YAML फ़ाइल
 
@@ -341,10 +340,29 @@ on:
   pull_request:
     branches: [ "main" ]
 
+permissions:
+  contents: read
+
 env:
   BUILD_TYPE: Release
 
 jobs:
+  static-analysis:
+    name: "Static Analysis (Clang-Tidy)"
+    runs-on: ubuntu-latest
+    steps:
+    - name: "Checkout Repository"
+      uses: actions/checkout@v7
+
+    - name: "Install clang-tidy"
+      run: sudo apt-get update && sudo apt-get install -y clang-tidy
+
+    - name: "Configure CMake for clang-tidy"
+      run: cmake -B build -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DCMAKE_CXX_COMPILER=clang++
+
+    - name: "Run clang-tidy"
+      run: find src tests -name '*.cpp' -print0 | xargs -0 clang-tidy -p build
+
   build-and-test:
     name: "Build [${{ matrix.os }} | ${{ matrix.compiler }}]"
     runs-on: ${{ matrix.os }}
@@ -370,40 +388,65 @@ jobs:
             cpp_compiler: clang++
 
     steps:
-    - name: "रिपॉजिटरी चेकआउट करें"
-      uses: actions/checkout@v4
+    - name: "Checkout Repository"
+      uses: actions/checkout@v7
 
-    - name: "CMake कॉन्फ़िगर करें"
+    - name: "Configure CMake"
       env:
         CC: ${{ matrix.c_compiler }}
         CXX: ${{ matrix.cpp_compiler }}
       run: >
         cmake -B build
         -DCMAKE_BUILD_TYPE=${{ env.BUILD_TYPE }}
+        -DCPACK_PACKAGE_FILE_NAME=MyCppProject-${{ matrix.os }}-${{ matrix.compiler }}-${{ env.BUILD_TYPE }}
         -DENABLE_SANITIZERS=${{ matrix.os == 'ubuntu-latest' && 'ON' || 'OFF' }}
 
-    - name: "प्रोजेक्ट बिल्ड करें"
+    - name: "Build Project"
       run: cmake --build build --config ${{ env.BUILD_TYPE }} --parallel 2
 
-    - name: "यूनिट टेस्ट चलाएं (CTest)"
+    - name: "Run Unit Tests (CTest)"
       working-directory: build
       env:
         ASAN_OPTIONS: "detect_leaks=1:symbolize=1"
         UBSAN_OPTIONS: "print_stacktrace=1"
       run: ctest --build-config ${{ env.BUILD_TYPE }} --output-on-failure --parallel 2
 
-    - name: "CPack के साथ पैकेज करें"
+    - name: "Package with CPack"
       if: startsWith(github.ref, 'refs/tags/v')
       working-directory: build
       run: cpack -C ${{ env.BUILD_TYPE }}
 
-    - name: "GitHub रिलीज़ बनाएं और एसेट्स अपलोड करें"
+    - name: "Upload Release Packages"
       if: startsWith(github.ref, 'refs/tags/v')
-      uses: softprops/action-gh-release@v1
+      uses: actions/upload-artifact@v7
       with:
-        files: |
+        name: release-${{ matrix.os }}-${{ matrix.compiler }}
+        path: |
           build/*.tar.gz
           build/*.zip
+        if-no-files-found: error
+
+  release:
+    name: "Create GitHub Release"
+    runs-on: ubuntu-latest
+    needs: [build-and-test, static-analysis]
+    if: startsWith(github.ref, 'refs/tags/v')
+    permissions:
+      actions: read
+      contents: write
+    steps:
+    - name: "Download Release Packages"
+      uses: actions/download-artifact@v8
+      with:
+        pattern: release-*
+        path: release-assets
+
+    - name: "Create Release and Upload Assets"
+      uses: softprops/action-gh-release@v3
+      with:
+        files: |
+          release-assets/**/*.tar.gz
+          release-assets/**/*.zip
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
@@ -412,34 +455,33 @@ jobs:
     runs-on: ubuntu-latest
     if: github.event_name == 'pull_request' || github.ref == 'refs/heads/main'
     steps:
-    - name: "रिपॉजिटरी चेकआउट करें"
-      uses: actions/checkout@v4
-      
-    - name: "lcov इंस्टॉल करें"
+    - name: "Checkout Repository"
+      uses: actions/checkout@v7
+
+    - name: "Install lcov"
       run: sudo apt-get update && sudo apt-get install -y lcov
-      
-    - name: "कवरेज के लिए CMake कॉन्फ़िगर करें"
+
+    - name: "Configure CMake for Coverage"
       run: cmake -B build -DCMAKE_BUILD_TYPE=Debug -DENABLE_COVERAGE=ON
-      
-    - name: "प्रोजेक्ट बिल्ड करें"
+
+    - name: "Build Project"
       run: cmake --build build --parallel 2
-      
-    - name: "टेस्ट चलाएं"
+
+    - name: "Run Tests"
       working-directory: build
       run: ctest --output-on-failure
-      
-    - name: "lcov रिपोर्ट जनरेट करें"
+
+    - name: "Generate lcov Report"
       working-directory: build
       run: |
         lcov --capture --directory . --output-file coverage.info
         lcov --remove coverage.info '/usr/*' '*_deps/*' '*tests/*' --output-file coverage.info
-        
-    - name: "Codecov पर कवरेज अपलोड करें"
-      uses: codecov/codecov-action@v3
+
+    - name: "Upload Coverage to Codecov"
+      uses: codecov/codecov-action@v7
       with:
         files: build/coverage.info
-        fail_ci_if_error: false
-```
+        fail_ci_if_error: false```
 
 ## 10. अधिक उन्नत [CI/CD](https://kenji.blog/hi/p/cicd-pipeline-github-actions-best-practices/) की ओर (स्थिर विश्लेषण और स्वरूपण)
 

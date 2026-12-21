@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/mobius-strip-and-klein-bottle/index.ar.md": {
+      "source": "post/mobius-strip-and-klein-bottle/index.md",
+      "sourceHash": "f31d03ddfa850b296ca2208ff6624ac833756c8beabc065d8f496aa6a86ae2d9",
+      "translationHash": "87cbeb5ead56b648fff648f816bd0ae52f66c9c011762f550616113b86311b79",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で向き付け、境界、切断と貼り合わせ、応用を照合。平面切断や左右の向き、寿命倍増の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "メビウス帯とクライン瓶の非向き付け可能性、3次元の自己交差、芳香族性と軌道の説明を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "帯と壺の3次元パラメータ式、範囲、(0,v) と (2π,−v) の同一視を照合。UCIの図示資料と比較。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図で重複IDを修正。Edgeで図2件と数式を描画し、重複IDと描画エラーがないことを確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "UCIのクライン瓶資料を追加。自己参照リンクと英語版のEuclideanのリンク範囲を修正。繁体字版を台湾向け表記に変換。"
+        }
+      },
+      "summary": "貼り合わせの条件と応用の説明を明確にし、図の重複ID、リンク範囲、寿命の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図と数式を確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/mobius-strip-and-klein-bottle/index.de.md": {
+      "source": "post/mobius-strip-and-klein-bottle/index.md",
+      "sourceHash": "f31d03ddfa850b296ca2208ff6624ac833756c8beabc065d8f496aa6a86ae2d9",
+      "translationHash": "d0ea60e9cc6bccf09b8b9b87b7bf04a3651f57bdc763190e74fb793070fdb56c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で向き付け、境界、切断と貼り合わせ、応用を照合。平面切断や左右の向き、寿命倍増の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "メビウス帯とクライン瓶の非向き付け可能性、3次元の自己交差、芳香族性と軌道の説明を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "帯と壺の3次元パラメータ式、範囲、(0,v) と (2π,−v) の同一視を照合。UCIの図示資料と比較。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図で重複IDを修正。Edgeで図2件と数式を描画し、重複IDと描画エラーがないことを確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "UCIのクライン瓶資料を追加。自己参照リンクと英語版のEuclideanのリンク範囲を修正。繁体字版を台湾向け表記に変換。"
+        }
+      },
+      "summary": "貼り合わせの条件と応用の説明を明確にし、図の重複ID、リンク範囲、寿命の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図と数式を確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/mobius-strip-and-klein-bottle/index.en.md": {
+      "source": "post/mobius-strip-and-klein-bottle/index.md",
+      "sourceHash": "f31d03ddfa850b296ca2208ff6624ac833756c8beabc065d8f496aa6a86ae2d9",
+      "translationHash": "5c3ef183632a15e34f289e40010e70c9997afe5a03964eb8dd8555a6681c75af",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で向き付け、境界、切断と貼り合わせ、応用を照合。平面切断や左右の向き、寿命倍増の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "メビウス帯とクライン瓶の非向き付け可能性、3次元の自己交差、芳香族性と軌道の説明を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "帯と壺の3次元パラメータ式、範囲、(0,v) と (2π,−v) の同一視を照合。UCIの図示資料と比較。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図で重複IDを修正。Edgeで図2件と数式を描画し、重複IDと描画エラーがないことを確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "UCIのクライン瓶資料を追加。自己参照リンクと英語版のEuclideanのリンク範囲を修正。繁体字版を台湾向け表記に変換。"
+        }
+      },
+      "summary": "貼り合わせの条件と応用の説明を明確にし、図の重複ID、リンク範囲、寿命の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図と数式を確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/mobius-strip-and-klein-bottle/index.es.md": {
+      "source": "post/mobius-strip-and-klein-bottle/index.md",
+      "sourceHash": "f31d03ddfa850b296ca2208ff6624ac833756c8beabc065d8f496aa6a86ae2d9",
+      "translationHash": "21a0a078abc041540f269170581335bf0cd2384bd468e60ec773938cbbf81b9b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で向き付け、境界、切断と貼り合わせ、応用を照合。平面切断や左右の向き、寿命倍増の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "メビウス帯とクライン瓶の非向き付け可能性、3次元の自己交差、芳香族性と軌道の説明を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "帯と壺の3次元パラメータ式、範囲、(0,v) と (2π,−v) の同一視を照合。UCIの図示資料と比較。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図で重複IDを修正。Edgeで図2件と数式を描画し、重複IDと描画エラーがないことを確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "UCIのクライン瓶資料を追加。自己参照リンクと英語版のEuclideanのリンク範囲を修正。繁体字版を台湾向け表記に変換。"
+        }
+      },
+      "summary": "貼り合わせの条件と応用の説明を明確にし、図の重複ID、リンク範囲、寿命の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図と数式を確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/mobius-strip-and-klein-bottle/index.fr.md": {
+      "source": "post/mobius-strip-and-klein-bottle/index.md",
+      "sourceHash": "f31d03ddfa850b296ca2208ff6624ac833756c8beabc065d8f496aa6a86ae2d9",
+      "translationHash": "12cc8438c114e0e623ca112eae42b9263b30845764c3022a2d278934d4420d5e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で向き付け、境界、切断と貼り合わせ、応用を照合。平面切断や左右の向き、寿命倍増の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "メビウス帯とクライン瓶の非向き付け可能性、3次元の自己交差、芳香族性と軌道の説明を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "帯と壺の3次元パラメータ式、範囲、(0,v) と (2π,−v) の同一視を照合。UCIの図示資料と比較。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図で重複IDを修正。Edgeで図2件と数式を描画し、重複IDと描画エラーがないことを確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "UCIのクライン瓶資料を追加。自己参照リンクと英語版のEuclideanのリンク範囲を修正。繁体字版を台湾向け表記に変換。"
+        }
+      },
+      "summary": "貼り合わせの条件と応用の説明を明確にし、図の重複ID、リンク範囲、寿命の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図と数式を確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/mobius-strip-and-klein-bottle/index.hi.md": {
+      "source": "post/mobius-strip-and-klein-bottle/index.md",
+      "sourceHash": "f31d03ddfa850b296ca2208ff6624ac833756c8beabc065d8f496aa6a86ae2d9",
+      "translationHash": "ac050e2bd0447608fc430d95c547844a0d2b1862171905eb63fbdcfb314ccc20",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で向き付け、境界、切断と貼り合わせ、応用を照合。平面切断や左右の向き、寿命倍増の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "メビウス帯とクライン瓶の非向き付け可能性、3次元の自己交差、芳香族性と軌道の説明を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "帯と壺の3次元パラメータ式、範囲、(0,v) と (2π,−v) の同一視を照合。UCIの図示資料と比較。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図で重複IDを修正。Edgeで図2件と数式を描画し、重複IDと描画エラーがないことを確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "UCIのクライン瓶資料を追加。自己参照リンクと英語版のEuclideanのリンク範囲を修正。繁体字版を台湾向け表記に変換。"
+        }
+      },
+      "summary": "貼り合わせの条件と応用の説明を明確にし、図の重複ID、リンク範囲、寿命の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図と数式を確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/mobius-strip-and-klein-bottle/index.id.md": {
+      "source": "post/mobius-strip-and-klein-bottle/index.md",
+      "sourceHash": "f31d03ddfa850b296ca2208ff6624ac833756c8beabc065d8f496aa6a86ae2d9",
+      "translationHash": "d7d30064aa7db4744748af7a1ef25160005d2e12ba5d16d875c7fa75be33c9cc",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で向き付け、境界、切断と貼り合わせ、応用を照合。平面切断や左右の向き、寿命倍増の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "メビウス帯とクライン瓶の非向き付け可能性、3次元の自己交差、芳香族性と軌道の説明を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "帯と壺の3次元パラメータ式、範囲、(0,v) と (2π,−v) の同一視を照合。UCIの図示資料と比較。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図で重複IDを修正。Edgeで図2件と数式を描画し、重複IDと描画エラーがないことを確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "UCIのクライン瓶資料を追加。自己参照リンクと英語版のEuclideanのリンク範囲を修正。繁体字版を台湾向け表記に変換。"
+        }
+      },
+      "summary": "貼り合わせの条件と応用の説明を明確にし、図の重複ID、リンク範囲、寿命の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図と数式を確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/mobius-strip-and-klein-bottle/index.ko.md": {
+      "source": "post/mobius-strip-and-klein-bottle/index.md",
+      "sourceHash": "f31d03ddfa850b296ca2208ff6624ac833756c8beabc065d8f496aa6a86ae2d9",
+      "translationHash": "79e24a418632a031fbbe0515aa6847f481d36216d9ecb3bc75b093f99cc26243",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で向き付け、境界、切断と貼り合わせ、応用を照合。平面切断や左右の向き、寿命倍増の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "メビウス帯とクライン瓶の非向き付け可能性、3次元の自己交差、芳香族性と軌道の説明を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "帯と壺の3次元パラメータ式、範囲、(0,v) と (2π,−v) の同一視を照合。UCIの図示資料と比較。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図で重複IDを修正。Edgeで図2件と数式を描画し、重複IDと描画エラーがないことを確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "UCIのクライン瓶資料を追加。自己参照リンクと英語版のEuclideanのリンク範囲を修正。繁体字版を台湾向け表記に変換。"
+        }
+      },
+      "summary": "貼り合わせの条件と応用の説明を明確にし、図の重複ID、リンク範囲、寿命の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図と数式を確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/mobius-strip-and-klein-bottle/index.pt.md": {
+      "source": "post/mobius-strip-and-klein-bottle/index.md",
+      "sourceHash": "f31d03ddfa850b296ca2208ff6624ac833756c8beabc065d8f496aa6a86ae2d9",
+      "translationHash": "2c12736658cc11b01f61550532d26417a44a5170b2e43b6b7eda51cd90cc5c20",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で向き付け、境界、切断と貼り合わせ、応用を照合。平面切断や左右の向き、寿命倍増の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "メビウス帯とクライン瓶の非向き付け可能性、3次元の自己交差、芳香族性と軌道の説明を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "帯と壺の3次元パラメータ式、範囲、(0,v) と (2π,−v) の同一視を照合。UCIの図示資料と比較。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図で重複IDを修正。Edgeで図2件と数式を描画し、重複IDと描画エラーがないことを確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "UCIのクライン瓶資料を追加。自己参照リンクと英語版のEuclideanのリンク範囲を修正。繁体字版を台湾向け表記に変換。"
+        }
+      },
+      "summary": "貼り合わせの条件と応用の説明を明確にし、図の重複ID、リンク範囲、寿命の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図と数式を確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/mobius-strip-and-klein-bottle/index.ru.md": {
+      "source": "post/mobius-strip-and-klein-bottle/index.md",
+      "sourceHash": "f31d03ddfa850b296ca2208ff6624ac833756c8beabc065d8f496aa6a86ae2d9",
+      "translationHash": "61d3288ff9c76e69f98f3730ad3d0eed0e1e692a65f8f7133a82679aaea66cdb",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で向き付け、境界、切断と貼り合わせ、応用を照合。平面切断や左右の向き、寿命倍増の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "メビウス帯とクライン瓶の非向き付け可能性、3次元の自己交差、芳香族性と軌道の説明を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "帯と壺の3次元パラメータ式、範囲、(0,v) と (2π,−v) の同一視を照合。UCIの図示資料と比較。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図で重複IDを修正。Edgeで図2件と数式を描画し、重複IDと描画エラーがないことを確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "UCIのクライン瓶資料を追加。自己参照リンクと英語版のEuclideanのリンク範囲を修正。繁体字版を台湾向け表記に変換。"
+        }
+      },
+      "summary": "貼り合わせの条件と応用の説明を明確にし、図の重複ID、リンク範囲、寿命の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図と数式を確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/mobius-strip-and-klein-bottle/index.zh-cn.md": {
+      "source": "post/mobius-strip-and-klein-bottle/index.md",
+      "sourceHash": "f31d03ddfa850b296ca2208ff6624ac833756c8beabc065d8f496aa6a86ae2d9",
+      "translationHash": "0ee68d10a011c9d4cb3edf71ab1b6a2bd3f1e503850f4f75d2a833f7784c1cbd",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で向き付け、境界、切断と貼り合わせ、応用を照合。平面切断や左右の向き、寿命倍増の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "メビウス帯とクライン瓶の非向き付け可能性、3次元の自己交差、芳香族性と軌道の説明を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "帯と壺の3次元パラメータ式、範囲、(0,v) と (2π,−v) の同一視を照合。UCIの図示資料と比較。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図で重複IDを修正。Edgeで図2件と数式を描画し、重複IDと描画エラーがないことを確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "UCIのクライン瓶資料を追加。自己参照リンクと英語版のEuclideanのリンク範囲を修正。繁体字版を台湾向け表記に変換。"
+        }
+      },
+      "summary": "貼り合わせの条件と応用の説明を明確にし、図の重複ID、リンク範囲、寿命の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図と数式を確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/mobius-strip-and-klein-bottle/index.zh-tw.md": {
+      "source": "post/mobius-strip-and-klein-bottle/index.md",
+      "sourceHash": "f31d03ddfa850b296ca2208ff6624ac833756c8beabc065d8f496aa6a86ae2d9",
+      "translationHash": "21c1def4d50d473d6c9f9276ec55f34fe136a1cda99ba2e0f1895d3d706f8388",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で向き付け、境界、切断と貼り合わせ、応用を照合。平面切断や左右の向き、寿命倍増の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "メビウス帯とクライン瓶の非向き付け可能性、3次元の自己交差、芳香族性と軌道の説明を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "帯と壺の3次元パラメータ式、範囲、(0,v) と (2π,−v) の同一視を照合。UCIの図示資料と比較。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図で重複IDを修正。Edgeで図2件と数式を描画し、重複IDと描画エラーがないことを確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "UCIのクライン瓶資料を追加。自己参照リンクと英語版のEuclideanのリンク範囲を修正。繁体字版を台湾向け表記に変換。"
+        }
+      },
+      "summary": "貼り合わせの条件と応用の説明を明確にし、図の重複ID、リンク範囲、寿命の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図と数式を確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    }
+  }
+}

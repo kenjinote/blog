@@ -1,0 +1,497 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/vim入門/index.en.md": {
+      "source": "post/vim入門/index.md",
+      "sourceHash": "5ff176d2db0090fdbbea090fa11fe24d8915e813226bc20a7047f4e92538288f",
+      "translationHash": "2eaea37c87f1915a061401648cf143d505ba8c55fe3b2c56e6694d5e103e26bb",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read and compared the complete translated article with the Japanese source: installation, startup and exit instructions, Vim modes, all cursor/scroll movements, and auxiliary commands. Corrected :x/ZZ behavior and ensured their save-if-modified semantics match Vim documentation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized Vim terminology, mode names, command notation, key names, Windows download advice, and table labels against the Japanese source and current Vim documentation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, calculations, or mathematical claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked all executable examples (vim, vim filename.txt, :q, :q!, :wq, :x), the Normal-mode ZZ instruction, and the complete movement and scrolling key table. Corrected j aliases to include Ctrl+N and + / - to specify the first non-blank character."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the official Vim download-page link and the documented commands/motions against Vim’s official help. Removed the brittle version-specific Windows installer filename in favor of the current official download path and architecture selection."
+        }
+      },
+      "summary": "Proofread the full translation against the Japanese source. Updated Windows installation guidance, clarified the write behavior of :x and ZZ, corrected + / - cursor destinations and Ctrl+N notation, and retained the article structure and commands.",
+      "limitations": [
+        "AI review; no native-language editor or Vim maintainer has signed off.",
+        "The isolated Hugo build confirms rendering and locale metadata, but does not exercise Vim on Windows or validate every OS installer.",
+        "The site-wide translation queue remains incomplete; publication and post-publication checks are pending."
+      ],
+      "references": [
+        "https://www.vim.org/download.php",
+        "https://vimhelp.org/editing.txt.html",
+        "https://vimhelp.org/motion.txt.html"
+      ]
+    },
+    "post/vim入門/index.de.md": {
+      "source": "post/vim入門/index.md",
+      "sourceHash": "5ff176d2db0090fdbbea090fa11fe24d8915e813226bc20a7047f4e92538288f",
+      "translationHash": "5a333a69185c6b228c1e6c85f9a470c66d363d870e992998379351605dca7c50",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read and compared the complete translated article with the Japanese source: installation, startup and exit instructions, Vim modes, all cursor/scroll movements, and auxiliary commands. Corrected :x/ZZ behavior and ensured their save-if-modified semantics match Vim documentation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized Vim terminology, mode names, command notation, key names, Windows download advice, and table labels against the Japanese source and current Vim documentation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, calculations, or mathematical claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked all executable examples (vim, vim filename.txt, :q, :q!, :wq, :x), the Normal-mode ZZ instruction, and the complete movement and scrolling key table. Corrected j aliases to include Ctrl+N and + / - to specify the first non-blank character."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the official Vim download-page link and the documented commands/motions against Vim’s official help. Removed the brittle version-specific Windows installer filename in favor of the current official download path and architecture selection."
+        }
+      },
+      "summary": "Proofread the full translation against the Japanese source. Updated Windows installation guidance, clarified the write behavior of :x and ZZ, corrected + / - cursor destinations and Ctrl+N notation, and retained the article structure and commands.",
+      "limitations": [
+        "AI review; no native-language editor or Vim maintainer has signed off.",
+        "The isolated Hugo build confirms rendering and locale metadata, but does not exercise Vim on Windows or validate every OS installer.",
+        "The site-wide translation queue remains incomplete; publication and post-publication checks are pending."
+      ],
+      "references": [
+        "https://www.vim.org/download.php",
+        "https://vimhelp.org/editing.txt.html",
+        "https://vimhelp.org/motion.txt.html"
+      ]
+    },
+    "post/vim入門/index.es.md": {
+      "source": "post/vim入門/index.md",
+      "sourceHash": "5ff176d2db0090fdbbea090fa11fe24d8915e813226bc20a7047f4e92538288f",
+      "translationHash": "b0775598fe73c797128e08e1d4085991c5976990d88f88cf9d426dfc3cf554a9",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read and compared the complete translated article with the Japanese source: installation, startup and exit instructions, Vim modes, all cursor/scroll movements, and auxiliary commands. Corrected :x/ZZ behavior and ensured their save-if-modified semantics match Vim documentation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized Vim terminology, mode names, command notation, key names, Windows download advice, and table labels against the Japanese source and current Vim documentation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, calculations, or mathematical claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked all executable examples (vim, vim filename.txt, :q, :q!, :wq, :x), the Normal-mode ZZ instruction, and the complete movement and scrolling key table. Corrected j aliases to include Ctrl+N and + / - to specify the first non-blank character."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the official Vim download-page link and the documented commands/motions against Vim’s official help. Removed the brittle version-specific Windows installer filename in favor of the current official download path and architecture selection."
+        }
+      },
+      "summary": "Proofread the full translation against the Japanese source. Updated Windows installation guidance, clarified the write behavior of :x and ZZ, corrected + / - cursor destinations and Ctrl+N notation, and retained the article structure and commands.",
+      "limitations": [
+        "AI review; no native-language editor or Vim maintainer has signed off.",
+        "The isolated Hugo build confirms rendering and locale metadata, but does not exercise Vim on Windows or validate every OS installer.",
+        "The site-wide translation queue remains incomplete; publication and post-publication checks are pending."
+      ],
+      "references": [
+        "https://www.vim.org/download.php",
+        "https://vimhelp.org/editing.txt.html",
+        "https://vimhelp.org/motion.txt.html"
+      ]
+    },
+    "post/vim入門/index.fr.md": {
+      "source": "post/vim入門/index.md",
+      "sourceHash": "5ff176d2db0090fdbbea090fa11fe24d8915e813226bc20a7047f4e92538288f",
+      "translationHash": "1ba401e854cf644c2c82092ac12d01569db649a9e7c934e6082afc06b7f1cbba",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read and compared the complete translated article with the Japanese source: installation, startup and exit instructions, Vim modes, all cursor/scroll movements, and auxiliary commands. Corrected :x/ZZ behavior and ensured their save-if-modified semantics match Vim documentation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized Vim terminology, mode names, command notation, key names, Windows download advice, and table labels against the Japanese source and current Vim documentation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, calculations, or mathematical claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked all executable examples (vim, vim filename.txt, :q, :q!, :wq, :x), the Normal-mode ZZ instruction, and the complete movement and scrolling key table. Corrected j aliases to include Ctrl+N and + / - to specify the first non-blank character."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the official Vim download-page link and the documented commands/motions against Vim’s official help. Removed the brittle version-specific Windows installer filename in favor of the current official download path and architecture selection."
+        }
+      },
+      "summary": "Proofread the full translation against the Japanese source. Updated Windows installation guidance, clarified the write behavior of :x and ZZ, corrected + / - cursor destinations and Ctrl+N notation, and retained the article structure and commands.",
+      "limitations": [
+        "AI review; no native-language editor or Vim maintainer has signed off.",
+        "The isolated Hugo build confirms rendering and locale metadata, but does not exercise Vim on Windows or validate every OS installer.",
+        "The site-wide translation queue remains incomplete; publication and post-publication checks are pending."
+      ],
+      "references": [
+        "https://www.vim.org/download.php",
+        "https://vimhelp.org/editing.txt.html",
+        "https://vimhelp.org/motion.txt.html"
+      ]
+    },
+    "post/vim入門/index.hi.md": {
+      "source": "post/vim入門/index.md",
+      "sourceHash": "5ff176d2db0090fdbbea090fa11fe24d8915e813226bc20a7047f4e92538288f",
+      "translationHash": "23a9124d84b5f78929c1f1a40bdfed15d50ca4485f445d86e9498882bfd06644",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read and compared the complete translated article with the Japanese source: installation, startup and exit instructions, Vim modes, all cursor/scroll movements, and auxiliary commands. Corrected :x/ZZ behavior and ensured their save-if-modified semantics match Vim documentation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized Vim terminology, mode names, command notation, key names, Windows download advice, and table labels against the Japanese source and current Vim documentation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, calculations, or mathematical claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked all executable examples (vim, vim filename.txt, :q, :q!, :wq, :x), the Normal-mode ZZ instruction, and the complete movement and scrolling key table. Corrected j aliases to include Ctrl+N and + / - to specify the first non-blank character."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the official Vim download-page link and the documented commands/motions against Vim’s official help. Removed the brittle version-specific Windows installer filename in favor of the current official download path and architecture selection."
+        }
+      },
+      "summary": "Proofread the full translation against the Japanese source. Updated Windows installation guidance, clarified the write behavior of :x and ZZ, corrected + / - cursor destinations and Ctrl+N notation, and retained the article structure and commands.",
+      "limitations": [
+        "AI review; no native-language editor or Vim maintainer has signed off.",
+        "The isolated Hugo build confirms rendering and locale metadata, but does not exercise Vim on Windows or validate every OS installer.",
+        "The site-wide translation queue remains incomplete; publication and post-publication checks are pending."
+      ],
+      "references": [
+        "https://www.vim.org/download.php",
+        "https://vimhelp.org/editing.txt.html",
+        "https://vimhelp.org/motion.txt.html"
+      ]
+    },
+    "post/vim入門/index.id.md": {
+      "source": "post/vim入門/index.md",
+      "sourceHash": "5ff176d2db0090fdbbea090fa11fe24d8915e813226bc20a7047f4e92538288f",
+      "translationHash": "a9eba982782cb753cc045ce30738bc4ce742908f0d5845b5fda73c539892e5b2",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read and compared the complete translated article with the Japanese source: installation, startup and exit instructions, Vim modes, all cursor/scroll movements, and auxiliary commands. Corrected :x/ZZ behavior and ensured their save-if-modified semantics match Vim documentation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized Vim terminology, mode names, command notation, key names, Windows download advice, and table labels against the Japanese source and current Vim documentation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, calculations, or mathematical claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked all executable examples (vim, vim filename.txt, :q, :q!, :wq, :x), the Normal-mode ZZ instruction, and the complete movement and scrolling key table. Corrected j aliases to include Ctrl+N and + / - to specify the first non-blank character."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the official Vim download-page link and the documented commands/motions against Vim’s official help. Removed the brittle version-specific Windows installer filename in favor of the current official download path and architecture selection."
+        }
+      },
+      "summary": "Proofread the full translation against the Japanese source. Updated Windows installation guidance, clarified the write behavior of :x and ZZ, corrected + / - cursor destinations and Ctrl+N notation, and retained the article structure and commands.",
+      "limitations": [
+        "AI review; no native-language editor or Vim maintainer has signed off.",
+        "The isolated Hugo build confirms rendering and locale metadata, but does not exercise Vim on Windows or validate every OS installer.",
+        "The site-wide translation queue remains incomplete; publication and post-publication checks are pending."
+      ],
+      "references": [
+        "https://www.vim.org/download.php",
+        "https://vimhelp.org/editing.txt.html",
+        "https://vimhelp.org/motion.txt.html"
+      ]
+    },
+    "post/vim入門/index.ko.md": {
+      "source": "post/vim入門/index.md",
+      "sourceHash": "5ff176d2db0090fdbbea090fa11fe24d8915e813226bc20a7047f4e92538288f",
+      "translationHash": "4532bbe76185ac084990a1066f1a3d4b488af3f0b74579fb5626cb8e2b72a2b5",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read and compared the complete translated article with the Japanese source: installation, startup and exit instructions, Vim modes, all cursor/scroll movements, and auxiliary commands. Corrected :x/ZZ behavior and ensured their save-if-modified semantics match Vim documentation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized Vim terminology, mode names, command notation, key names, Windows download advice, and table labels against the Japanese source and current Vim documentation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, calculations, or mathematical claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked all executable examples (vim, vim filename.txt, :q, :q!, :wq, :x), the Normal-mode ZZ instruction, and the complete movement and scrolling key table. Corrected j aliases to include Ctrl+N and + / - to specify the first non-blank character."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the official Vim download-page link and the documented commands/motions against Vim’s official help. Removed the brittle version-specific Windows installer filename in favor of the current official download path and architecture selection."
+        }
+      },
+      "summary": "Proofread the full translation against the Japanese source. Updated Windows installation guidance, clarified the write behavior of :x and ZZ, corrected + / - cursor destinations and Ctrl+N notation, and retained the article structure and commands.",
+      "limitations": [
+        "AI review; no native-language editor or Vim maintainer has signed off.",
+        "The isolated Hugo build confirms rendering and locale metadata, but does not exercise Vim on Windows or validate every OS installer.",
+        "The site-wide translation queue remains incomplete; publication and post-publication checks are pending."
+      ],
+      "references": [
+        "https://www.vim.org/download.php",
+        "https://vimhelp.org/editing.txt.html",
+        "https://vimhelp.org/motion.txt.html"
+      ]
+    },
+    "post/vim入門/index.pt.md": {
+      "source": "post/vim入門/index.md",
+      "sourceHash": "5ff176d2db0090fdbbea090fa11fe24d8915e813226bc20a7047f4e92538288f",
+      "translationHash": "3712ccc12ed9eea3d21878821410c566880a34aa3dcaa8fd948b0f19069be1d0",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read and compared the complete translated article with the Japanese source: installation, startup and exit instructions, Vim modes, all cursor/scroll movements, and auxiliary commands. Corrected :x/ZZ behavior and ensured their save-if-modified semantics match Vim documentation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized Vim terminology, mode names, command notation, key names, Windows download advice, and table labels against the Japanese source and current Vim documentation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, calculations, or mathematical claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked all executable examples (vim, vim filename.txt, :q, :q!, :wq, :x), the Normal-mode ZZ instruction, and the complete movement and scrolling key table. Corrected j aliases to include Ctrl+N and + / - to specify the first non-blank character."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the official Vim download-page link and the documented commands/motions against Vim’s official help. Removed the brittle version-specific Windows installer filename in favor of the current official download path and architecture selection."
+        }
+      },
+      "summary": "Proofread the full translation against the Japanese source. Updated Windows installation guidance, clarified the write behavior of :x and ZZ, corrected + / - cursor destinations and Ctrl+N notation, and retained the article structure and commands.",
+      "limitations": [
+        "AI review; no native-language editor or Vim maintainer has signed off.",
+        "The isolated Hugo build confirms rendering and locale metadata, but does not exercise Vim on Windows or validate every OS installer.",
+        "The site-wide translation queue remains incomplete; publication and post-publication checks are pending."
+      ],
+      "references": [
+        "https://www.vim.org/download.php",
+        "https://vimhelp.org/editing.txt.html",
+        "https://vimhelp.org/motion.txt.html"
+      ]
+    },
+    "post/vim入門/index.ru.md": {
+      "source": "post/vim入門/index.md",
+      "sourceHash": "5ff176d2db0090fdbbea090fa11fe24d8915e813226bc20a7047f4e92538288f",
+      "translationHash": "05bc47075caaa5467906590552cc22eb1706ac08907427fb0348649640f76a69",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read and compared the complete translated article with the Japanese source: installation, startup and exit instructions, Vim modes, all cursor/scroll movements, and auxiliary commands. Corrected :x/ZZ behavior and ensured their save-if-modified semantics match Vim documentation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized Vim terminology, mode names, command notation, key names, Windows download advice, and table labels against the Japanese source and current Vim documentation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, calculations, or mathematical claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked all executable examples (vim, vim filename.txt, :q, :q!, :wq, :x), the Normal-mode ZZ instruction, and the complete movement and scrolling key table. Corrected j aliases to include Ctrl+N and + / - to specify the first non-blank character."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the official Vim download-page link and the documented commands/motions against Vim’s official help. Removed the brittle version-specific Windows installer filename in favor of the current official download path and architecture selection."
+        }
+      },
+      "summary": "Proofread the full translation against the Japanese source. Updated Windows installation guidance, clarified the write behavior of :x and ZZ, corrected + / - cursor destinations and Ctrl+N notation, and retained the article structure and commands.",
+      "limitations": [
+        "AI review; no native-language editor or Vim maintainer has signed off.",
+        "The isolated Hugo build confirms rendering and locale metadata, but does not exercise Vim on Windows or validate every OS installer.",
+        "The site-wide translation queue remains incomplete; publication and post-publication checks are pending."
+      ],
+      "references": [
+        "https://www.vim.org/download.php",
+        "https://vimhelp.org/editing.txt.html",
+        "https://vimhelp.org/motion.txt.html"
+      ]
+    },
+    "post/vim入門/index.zh-cn.md": {
+      "source": "post/vim入門/index.md",
+      "sourceHash": "5ff176d2db0090fdbbea090fa11fe24d8915e813226bc20a7047f4e92538288f",
+      "translationHash": "9e14e97d040cd68422cd263b54ac146bcd4e90f3d28a2d61f416aab470c2aea8",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read and compared the complete translated article with the Japanese source: installation, startup and exit instructions, Vim modes, all cursor/scroll movements, and auxiliary commands. Corrected :x/ZZ behavior and ensured their save-if-modified semantics match Vim documentation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized Vim terminology, mode names, command notation, key names, Windows download advice, and table labels against the Japanese source and current Vim documentation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, calculations, or mathematical claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked all executable examples (vim, vim filename.txt, :q, :q!, :wq, :x), the Normal-mode ZZ instruction, and the complete movement and scrolling key table. Corrected j aliases to include Ctrl+N and + / - to specify the first non-blank character."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the official Vim download-page link and the documented commands/motions against Vim’s official help. Removed the brittle version-specific Windows installer filename in favor of the current official download path and architecture selection."
+        }
+      },
+      "summary": "Proofread the full translation against the Japanese source. Updated Windows installation guidance, clarified the write behavior of :x and ZZ, corrected + / - cursor destinations and Ctrl+N notation, and retained the article structure and commands.",
+      "limitations": [
+        "AI review; no native-language editor or Vim maintainer has signed off.",
+        "The isolated Hugo build confirms rendering and locale metadata, but does not exercise Vim on Windows or validate every OS installer.",
+        "The site-wide translation queue remains incomplete; publication and post-publication checks are pending."
+      ],
+      "references": [
+        "https://www.vim.org/download.php",
+        "https://vimhelp.org/editing.txt.html",
+        "https://vimhelp.org/motion.txt.html"
+      ]
+    },
+    "post/vim入門/index.zh-tw.md": {
+      "source": "post/vim入門/index.md",
+      "sourceHash": "5ff176d2db0090fdbbea090fa11fe24d8915e813226bc20a7047f4e92538288f",
+      "translationHash": "721d09a0426ee8c889cc37ba34bf523ceca9060ed3a666c23f3d1f6d76172dd8",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read and compared the complete translated article with the Japanese source: installation, startup and exit instructions, Vim modes, all cursor/scroll movements, and auxiliary commands. Corrected :x/ZZ behavior and ensured their save-if-modified semantics match Vim documentation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized Vim terminology, mode names, command notation, key names, Windows download advice, and table labels against the Japanese source and current Vim documentation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, calculations, or mathematical claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked all executable examples (vim, vim filename.txt, :q, :q!, :wq, :x), the Normal-mode ZZ instruction, and the complete movement and scrolling key table. Corrected j aliases to include Ctrl+N and + / - to specify the first non-blank character."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the official Vim download-page link and the documented commands/motions against Vim’s official help. Removed the brittle version-specific Windows installer filename in favor of the current official download path and architecture selection."
+        }
+      },
+      "summary": "Proofread the full translation against the Japanese source. Updated Windows installation guidance, clarified the write behavior of :x and ZZ, corrected + / - cursor destinations and Ctrl+N notation, and retained the article structure and commands.",
+      "limitations": [
+        "AI review; no native-language editor or Vim maintainer has signed off.",
+        "The isolated Hugo build confirms rendering and locale metadata, but does not exercise Vim on Windows or validate every OS installer.",
+        "The site-wide translation queue remains incomplete; publication and post-publication checks are pending."
+      ],
+      "references": [
+        "https://www.vim.org/download.php",
+        "https://vimhelp.org/editing.txt.html",
+        "https://vimhelp.org/motion.txt.html"
+      ]
+    },
+    "post/vim入門/index.ar.md": {
+      "source": "post/vim入門/index.md",
+      "sourceHash": "5ff176d2db0090fdbbea090fa11fe24d8915e813226bc20a7047f4e92538288f",
+      "translationHash": "95b112f22c74234d7e4f6aa48c25010773493e7f2b372c6b2e57dc12c213df27",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read and compared the complete translated article with the Japanese source: installation, startup and exit instructions, Vim modes, all cursor/scroll movements, and auxiliary commands. Corrected :x/ZZ behavior and ensured their save-if-modified semantics match Vim documentation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized Vim terminology, mode names, command notation, key names, Windows download advice, and table labels against the Japanese source and current Vim documentation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, calculations, or mathematical claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked all executable examples (vim, vim filename.txt, :q, :q!, :wq, :x), the Normal-mode ZZ instruction, and the complete movement and scrolling key table. Corrected j aliases to include Ctrl+N and + / - to specify the first non-blank character."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the official Vim download-page link and the documented commands/motions against Vim’s official help. Removed the brittle version-specific Windows installer filename in favor of the current official download path and architecture selection."
+        }
+      },
+      "summary": "Proofread the full translation against the Japanese source. Updated Windows installation guidance, clarified the write behavior of :x and ZZ, corrected + / - cursor destinations and Ctrl+N notation, and retained the article structure and commands.",
+      "limitations": [
+        "AI review; no native-language editor or Vim maintainer has signed off.",
+        "The isolated Hugo build confirms rendering and locale metadata, but does not exercise Vim on Windows or validate every OS installer.",
+        "The site-wide translation queue remains incomplete; publication and post-publication checks are pending."
+      ],
+      "references": [
+        "https://www.vim.org/download.php",
+        "https://vimhelp.org/editing.txt.html",
+        "https://vimhelp.org/motion.txt.html"
+      ]
+    }
+  }
+}

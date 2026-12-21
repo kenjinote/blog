@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/avionics-fly-by-wire-aircraft-flight-control/index.en.md": {
+      "source": "post/avionics-fly-by-wire-aircraft-flight-control/index.md",
+      "sourceHash": "497e57c9128fa70c40102f508d454a578e16684e157f487991423eb99694a0d5",
+      "translationHash": "0e1623849b19edfdfba779cfebf6d1d4a207ced96954cb9323c23633cd4ce858",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete English article with the Japanese source. Corrected overclaims in mechanical controls, certification probability, redundancy and voting, hardware diversity, AFDX, control laws, Airbus/Boeing comparison, autoland, navigation accuracy, IMA, fly-by-light, AI and crew-size concepts, conclusion, and transfer-function model. Repaired missing Japanese display-math delimiters and aligned headings and scope.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete English translation against the Japanese source and rechecked all edited sections. Removed categorical claims and simplified comparisons that were not supported; the article now distinguishes general FBW concepts from A320-family and B777 examples."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed FBW, FCC, CCF, ARINC 429/664, AFDX, control-law modes, C*, ADIRU/IRS, autoland, CAT III, IMA, EMA/EHA, eMCO, and SiPO terminology for consistency and scope."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the C* equation, simplified elevator-to-pitch-rate transfer function, and illustrative PI-controller expression with Japanese; all are present and consistent. Japanese display math is now delimited correctly. These equations are explanatory models, not aircraft-specific data."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the one Mermaid redundancy diagram and all fenced/code regions; no executable code examples are present. Diagram structure and channel flow match the Japanese source."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all five external references and link placement: FAA flight-control guidance, SAE ARINC 664 Part 7, FAA-hosted NTSB A320 report, FAA RVR minima, and EASA eMCO-SiPO research. There are no internal article links in this translation."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native English editor or aviation specialist has proofread this revision.",
+        "The article remains an introductory overview. The simplified equations and aircraft examples are not substitutes for approved manuals or full safety-analysis sources.",
+        "No deployment or public post-publication check has been performed."
+      ]
+    }
+  }
+}

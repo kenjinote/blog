@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/プログラミング言語一覧/index.ar.md": {
+      "source": "post/プログラミング言語一覧/index.md",
+      "sourceHash": "3d78c311a7dddcef9ae5f287e8c757ce573c200eb43ef50021b3ce9b740c3805",
+      "translationHash": "8f51d27b8ec1fc809f3492024003dbc85caf9436d7d5bbb7e01455951d84eaaf",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the 50 language headings and available short descriptions with the Japanese draft. Corrected misleading “major/minor” title translations, fixed the malformed English heading, and added a notice that the 2023 list is still a draft, not exhaustive, and has no entry for 28 of the listed languages yet."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Corrected BASIC’s name to the historically documented acronym (Beginner’s All-purpose Symbolic Instruction Code), replaced the erroneous one-to-one Assembly claim with architecture/assembler-dependent wording, distinguished Windows PowerShell 5.1 from PowerShell 7, described SQL as a specialized relational query language, refined Ada’s classification, and normalized Lisp/OCaml wording."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples; programming languages are listed and described only."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Aligned seven internal reference topics across all editions (C, Rust/WebAssembly, programming language history, Pascal, object-oriented programming, functional programming, and C stack). Added the same Dartmouth BASIC history and Microsoft PowerShell installation references to all 13 editions. Confirmed each linked article has 13 localized source files. An isolated Hugo draft build succeeded for all 13 pages; one canonical and 14 unique hreflang values per page."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Rewrote misleading locale titles, repaired an English heading, clarified that this remains an incomplete draft, corrected technical terminology and the BASIC acronym, refined Assembly/SQL/PowerShell/Ada/OCaml entries, and aligned all relevant internal and authoritative external links across all locales.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker or subject-matter review.",
+        "Article remains draft. Twenty-eight of the 50 listed language entries have no description in the source; translations correctly mirror this gap. Complete those entries before considering publication.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/プログラミング言語一覧/index.de.md": {
+      "source": "post/プログラミング言語一覧/index.md",
+      "sourceHash": "3d78c311a7dddcef9ae5f287e8c757ce573c200eb43ef50021b3ce9b740c3805",
+      "translationHash": "29fbfcf2791cf8bcfb5b119b157865fca4bcd757411feb520e020d98daf69390",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the 50 language headings and available short descriptions with the Japanese draft. Corrected misleading “major/minor” title translations, fixed the malformed English heading, and added a notice that the 2023 list is still a draft, not exhaustive, and has no entry for 28 of the listed languages yet."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Corrected BASIC’s name to the historically documented acronym (Beginner’s All-purpose Symbolic Instruction Code), replaced the erroneous one-to-one Assembly claim with architecture/assembler-dependent wording, distinguished Windows PowerShell 5.1 from PowerShell 7, described SQL as a specialized relational query language, refined Ada’s classification, and normalized Lisp/OCaml wording."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples; programming languages are listed and described only."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Aligned seven internal reference topics across all editions (C, Rust/WebAssembly, programming language history, Pascal, object-oriented programming, functional programming, and C stack). Added the same Dartmouth BASIC history and Microsoft PowerShell installation references to all 13 editions. Confirmed each linked article has 13 localized source files. An isolated Hugo draft build succeeded for all 13 pages; one canonical and 14 unique hreflang values per page."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Rewrote misleading locale titles, repaired an English heading, clarified that this remains an incomplete draft, corrected technical terminology and the BASIC acronym, refined Assembly/SQL/PowerShell/Ada/OCaml entries, and aligned all relevant internal and authoritative external links across all locales.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker or subject-matter review.",
+        "Article remains draft. Twenty-eight of the 50 listed language entries have no description in the source; translations correctly mirror this gap. Complete those entries before considering publication.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/プログラミング言語一覧/index.en.md": {
+      "source": "post/プログラミング言語一覧/index.md",
+      "sourceHash": "3d78c311a7dddcef9ae5f287e8c757ce573c200eb43ef50021b3ce9b740c3805",
+      "translationHash": "2c4f766a6203c2e581a7df21ad8e1e3e08e942263125c6f9940465789285ac91",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the 50 language headings and available short descriptions with the Japanese draft. Corrected misleading “major/minor” title translations, fixed the malformed English heading, and added a notice that the 2023 list is still a draft, not exhaustive, and has no entry for 28 of the listed languages yet."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Corrected BASIC’s name to the historically documented acronym (Beginner’s All-purpose Symbolic Instruction Code), replaced the erroneous one-to-one Assembly claim with architecture/assembler-dependent wording, distinguished Windows PowerShell 5.1 from PowerShell 7, described SQL as a specialized relational query language, refined Ada’s classification, and normalized Lisp/OCaml wording."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples; programming languages are listed and described only."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Aligned seven internal reference topics across all editions (C, Rust/WebAssembly, programming language history, Pascal, object-oriented programming, functional programming, and C stack). Added the same Dartmouth BASIC history and Microsoft PowerShell installation references to all 13 editions. Confirmed each linked article has 13 localized source files. An isolated Hugo draft build succeeded for all 13 pages; one canonical and 14 unique hreflang values per page."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Rewrote misleading locale titles, repaired an English heading, clarified that this remains an incomplete draft, corrected technical terminology and the BASIC acronym, refined Assembly/SQL/PowerShell/Ada/OCaml entries, and aligned all relevant internal and authoritative external links across all locales.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker or subject-matter review.",
+        "Article remains draft. Twenty-eight of the 50 listed language entries have no description in the source; translations correctly mirror this gap. Complete those entries before considering publication.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/プログラミング言語一覧/index.es.md": {
+      "source": "post/プログラミング言語一覧/index.md",
+      "sourceHash": "3d78c311a7dddcef9ae5f287e8c757ce573c200eb43ef50021b3ce9b740c3805",
+      "translationHash": "ec42f362515694677a8a11eb71be9280e4692b2d018f4e5df9e6a2b37517a2ca",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the 50 language headings and available short descriptions with the Japanese draft. Corrected misleading “major/minor” title translations, fixed the malformed English heading, and added a notice that the 2023 list is still a draft, not exhaustive, and has no entry for 28 of the listed languages yet."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Corrected BASIC’s name to the historically documented acronym (Beginner’s All-purpose Symbolic Instruction Code), replaced the erroneous one-to-one Assembly claim with architecture/assembler-dependent wording, distinguished Windows PowerShell 5.1 from PowerShell 7, described SQL as a specialized relational query language, refined Ada’s classification, and normalized Lisp/OCaml wording."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples; programming languages are listed and described only."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Aligned seven internal reference topics across all editions (C, Rust/WebAssembly, programming language history, Pascal, object-oriented programming, functional programming, and C stack). Added the same Dartmouth BASIC history and Microsoft PowerShell installation references to all 13 editions. Confirmed each linked article has 13 localized source files. An isolated Hugo draft build succeeded for all 13 pages; one canonical and 14 unique hreflang values per page."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Rewrote misleading locale titles, repaired an English heading, clarified that this remains an incomplete draft, corrected technical terminology and the BASIC acronym, refined Assembly/SQL/PowerShell/Ada/OCaml entries, and aligned all relevant internal and authoritative external links across all locales.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker or subject-matter review.",
+        "Article remains draft. Twenty-eight of the 50 listed language entries have no description in the source; translations correctly mirror this gap. Complete those entries before considering publication.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/プログラミング言語一覧/index.fr.md": {
+      "source": "post/プログラミング言語一覧/index.md",
+      "sourceHash": "3d78c311a7dddcef9ae5f287e8c757ce573c200eb43ef50021b3ce9b740c3805",
+      "translationHash": "8827113a18896ff1201ce6d7bb36f48a536ff8c856e045372132255f7d378f33",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the 50 language headings and available short descriptions with the Japanese draft. Corrected misleading “major/minor” title translations, fixed the malformed English heading, and added a notice that the 2023 list is still a draft, not exhaustive, and has no entry for 28 of the listed languages yet."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Corrected BASIC’s name to the historically documented acronym (Beginner’s All-purpose Symbolic Instruction Code), replaced the erroneous one-to-one Assembly claim with architecture/assembler-dependent wording, distinguished Windows PowerShell 5.1 from PowerShell 7, described SQL as a specialized relational query language, refined Ada’s classification, and normalized Lisp/OCaml wording."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples; programming languages are listed and described only."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Aligned seven internal reference topics across all editions (C, Rust/WebAssembly, programming language history, Pascal, object-oriented programming, functional programming, and C stack). Added the same Dartmouth BASIC history and Microsoft PowerShell installation references to all 13 editions. Confirmed each linked article has 13 localized source files. An isolated Hugo draft build succeeded for all 13 pages; one canonical and 14 unique hreflang values per page."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Rewrote misleading locale titles, repaired an English heading, clarified that this remains an incomplete draft, corrected technical terminology and the BASIC acronym, refined Assembly/SQL/PowerShell/Ada/OCaml entries, and aligned all relevant internal and authoritative external links across all locales.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker or subject-matter review.",
+        "Article remains draft. Twenty-eight of the 50 listed language entries have no description in the source; translations correctly mirror this gap. Complete those entries before considering publication.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/プログラミング言語一覧/index.hi.md": {
+      "source": "post/プログラミング言語一覧/index.md",
+      "sourceHash": "3d78c311a7dddcef9ae5f287e8c757ce573c200eb43ef50021b3ce9b740c3805",
+      "translationHash": "017373dc71bd8355db940a6aa33ebda746faddf084189487d0be5f22c4385e18",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the 50 language headings and available short descriptions with the Japanese draft. Corrected misleading “major/minor” title translations, fixed the malformed English heading, and added a notice that the 2023 list is still a draft, not exhaustive, and has no entry for 28 of the listed languages yet."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Corrected BASIC’s name to the historically documented acronym (Beginner’s All-purpose Symbolic Instruction Code), replaced the erroneous one-to-one Assembly claim with architecture/assembler-dependent wording, distinguished Windows PowerShell 5.1 from PowerShell 7, described SQL as a specialized relational query language, refined Ada’s classification, and normalized Lisp/OCaml wording."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples; programming languages are listed and described only."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Aligned seven internal reference topics across all editions (C, Rust/WebAssembly, programming language history, Pascal, object-oriented programming, functional programming, and C stack). Added the same Dartmouth BASIC history and Microsoft PowerShell installation references to all 13 editions. Confirmed each linked article has 13 localized source files. An isolated Hugo draft build succeeded for all 13 pages; one canonical and 14 unique hreflang values per page."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Rewrote misleading locale titles, repaired an English heading, clarified that this remains an incomplete draft, corrected technical terminology and the BASIC acronym, refined Assembly/SQL/PowerShell/Ada/OCaml entries, and aligned all relevant internal and authoritative external links across all locales.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker or subject-matter review.",
+        "Article remains draft. Twenty-eight of the 50 listed language entries have no description in the source; translations correctly mirror this gap. Complete those entries before considering publication.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/プログラミング言語一覧/index.id.md": {
+      "source": "post/プログラミング言語一覧/index.md",
+      "sourceHash": "3d78c311a7dddcef9ae5f287e8c757ce573c200eb43ef50021b3ce9b740c3805",
+      "translationHash": "b62207067c0ec715b577d876e23e8a17222f79d4c229bb84abb7d4a59714335b",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the 50 language headings and available short descriptions with the Japanese draft. Corrected misleading “major/minor” title translations, fixed the malformed English heading, and added a notice that the 2023 list is still a draft, not exhaustive, and has no entry for 28 of the listed languages yet."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Corrected BASIC’s name to the historically documented acronym (Beginner’s All-purpose Symbolic Instruction Code), replaced the erroneous one-to-one Assembly claim with architecture/assembler-dependent wording, distinguished Windows PowerShell 5.1 from PowerShell 7, described SQL as a specialized relational query language, refined Ada’s classification, and normalized Lisp/OCaml wording."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples; programming languages are listed and described only."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Aligned seven internal reference topics across all editions (C, Rust/WebAssembly, programming language history, Pascal, object-oriented programming, functional programming, and C stack). Added the same Dartmouth BASIC history and Microsoft PowerShell installation references to all 13 editions. Confirmed each linked article has 13 localized source files. An isolated Hugo draft build succeeded for all 13 pages; one canonical and 14 unique hreflang values per page."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Rewrote misleading locale titles, repaired an English heading, clarified that this remains an incomplete draft, corrected technical terminology and the BASIC acronym, refined Assembly/SQL/PowerShell/Ada/OCaml entries, and aligned all relevant internal and authoritative external links across all locales.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker or subject-matter review.",
+        "Article remains draft. Twenty-eight of the 50 listed language entries have no description in the source; translations correctly mirror this gap. Complete those entries before considering publication.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/プログラミング言語一覧/index.ko.md": {
+      "source": "post/プログラミング言語一覧/index.md",
+      "sourceHash": "3d78c311a7dddcef9ae5f287e8c757ce573c200eb43ef50021b3ce9b740c3805",
+      "translationHash": "5ef508480d0255a9b8c6961298fb003465f07cef212546e97854dfc5473b7914",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the 50 language headings and available short descriptions with the Japanese draft. Corrected misleading “major/minor” title translations, fixed the malformed English heading, and added a notice that the 2023 list is still a draft, not exhaustive, and has no entry for 28 of the listed languages yet."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Corrected BASIC’s name to the historically documented acronym (Beginner’s All-purpose Symbolic Instruction Code), replaced the erroneous one-to-one Assembly claim with architecture/assembler-dependent wording, distinguished Windows PowerShell 5.1 from PowerShell 7, described SQL as a specialized relational query language, refined Ada’s classification, and normalized Lisp/OCaml wording."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples; programming languages are listed and described only."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Aligned seven internal reference topics across all editions (C, Rust/WebAssembly, programming language history, Pascal, object-oriented programming, functional programming, and C stack). Added the same Dartmouth BASIC history and Microsoft PowerShell installation references to all 13 editions. Confirmed each linked article has 13 localized source files. An isolated Hugo draft build succeeded for all 13 pages; one canonical and 14 unique hreflang values per page."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Rewrote misleading locale titles, repaired an English heading, clarified that this remains an incomplete draft, corrected technical terminology and the BASIC acronym, refined Assembly/SQL/PowerShell/Ada/OCaml entries, and aligned all relevant internal and authoritative external links across all locales.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker or subject-matter review.",
+        "Article remains draft. Twenty-eight of the 50 listed language entries have no description in the source; translations correctly mirror this gap. Complete those entries before considering publication.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/プログラミング言語一覧/index.pt.md": {
+      "source": "post/プログラミング言語一覧/index.md",
+      "sourceHash": "3d78c311a7dddcef9ae5f287e8c757ce573c200eb43ef50021b3ce9b740c3805",
+      "translationHash": "cba04948422a64f4d74c66fb19849e6de44460bb495eabf02e47e9bea749e7bc",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the 50 language headings and available short descriptions with the Japanese draft. Corrected misleading “major/minor” title translations, fixed the malformed English heading, and added a notice that the 2023 list is still a draft, not exhaustive, and has no entry for 28 of the listed languages yet."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Corrected BASIC’s name to the historically documented acronym (Beginner’s All-purpose Symbolic Instruction Code), replaced the erroneous one-to-one Assembly claim with architecture/assembler-dependent wording, distinguished Windows PowerShell 5.1 from PowerShell 7, described SQL as a specialized relational query language, refined Ada’s classification, and normalized Lisp/OCaml wording."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples; programming languages are listed and described only."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Aligned seven internal reference topics across all editions (C, Rust/WebAssembly, programming language history, Pascal, object-oriented programming, functional programming, and C stack). Added the same Dartmouth BASIC history and Microsoft PowerShell installation references to all 13 editions. Confirmed each linked article has 13 localized source files. An isolated Hugo draft build succeeded for all 13 pages; one canonical and 14 unique hreflang values per page."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Rewrote misleading locale titles, repaired an English heading, clarified that this remains an incomplete draft, corrected technical terminology and the BASIC acronym, refined Assembly/SQL/PowerShell/Ada/OCaml entries, and aligned all relevant internal and authoritative external links across all locales.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker or subject-matter review.",
+        "Article remains draft. Twenty-eight of the 50 listed language entries have no description in the source; translations correctly mirror this gap. Complete those entries before considering publication.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/プログラミング言語一覧/index.ru.md": {
+      "source": "post/プログラミング言語一覧/index.md",
+      "sourceHash": "3d78c311a7dddcef9ae5f287e8c757ce573c200eb43ef50021b3ce9b740c3805",
+      "translationHash": "d1a88d7295f2b890463de9529c25873b537b54985ee8f3dab701fa06cc9dfc90",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the 50 language headings and available short descriptions with the Japanese draft. Corrected misleading “major/minor” title translations, fixed the malformed English heading, and added a notice that the 2023 list is still a draft, not exhaustive, and has no entry for 28 of the listed languages yet."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Corrected BASIC’s name to the historically documented acronym (Beginner’s All-purpose Symbolic Instruction Code), replaced the erroneous one-to-one Assembly claim with architecture/assembler-dependent wording, distinguished Windows PowerShell 5.1 from PowerShell 7, described SQL as a specialized relational query language, refined Ada’s classification, and normalized Lisp/OCaml wording."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples; programming languages are listed and described only."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Aligned seven internal reference topics across all editions (C, Rust/WebAssembly, programming language history, Pascal, object-oriented programming, functional programming, and C stack). Added the same Dartmouth BASIC history and Microsoft PowerShell installation references to all 13 editions. Confirmed each linked article has 13 localized source files. An isolated Hugo draft build succeeded for all 13 pages; one canonical and 14 unique hreflang values per page."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Rewrote misleading locale titles, repaired an English heading, clarified that this remains an incomplete draft, corrected technical terminology and the BASIC acronym, refined Assembly/SQL/PowerShell/Ada/OCaml entries, and aligned all relevant internal and authoritative external links across all locales.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker or subject-matter review.",
+        "Article remains draft. Twenty-eight of the 50 listed language entries have no description in the source; translations correctly mirror this gap. Complete those entries before considering publication.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/プログラミング言語一覧/index.zh-cn.md": {
+      "source": "post/プログラミング言語一覧/index.md",
+      "sourceHash": "3d78c311a7dddcef9ae5f287e8c757ce573c200eb43ef50021b3ce9b740c3805",
+      "translationHash": "e0da722de25d899ecb8d2c61246349595090f5f901c460d90490f3691a7ab78b",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the 50 language headings and available short descriptions with the Japanese draft. Corrected misleading “major/minor” title translations, fixed the malformed English heading, and added a notice that the 2023 list is still a draft, not exhaustive, and has no entry for 28 of the listed languages yet."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Corrected BASIC’s name to the historically documented acronym (Beginner’s All-purpose Symbolic Instruction Code), replaced the erroneous one-to-one Assembly claim with architecture/assembler-dependent wording, distinguished Windows PowerShell 5.1 from PowerShell 7, described SQL as a specialized relational query language, refined Ada’s classification, and normalized Lisp/OCaml wording."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples; programming languages are listed and described only."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Aligned seven internal reference topics across all editions (C, Rust/WebAssembly, programming language history, Pascal, object-oriented programming, functional programming, and C stack). Added the same Dartmouth BASIC history and Microsoft PowerShell installation references to all 13 editions. Confirmed each linked article has 13 localized source files. An isolated Hugo draft build succeeded for all 13 pages; one canonical and 14 unique hreflang values per page."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Rewrote misleading locale titles, repaired an English heading, clarified that this remains an incomplete draft, corrected technical terminology and the BASIC acronym, refined Assembly/SQL/PowerShell/Ada/OCaml entries, and aligned all relevant internal and authoritative external links across all locales.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker or subject-matter review.",
+        "Article remains draft. Twenty-eight of the 50 listed language entries have no description in the source; translations correctly mirror this gap. Complete those entries before considering publication.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/プログラミング言語一覧/index.zh-tw.md": {
+      "source": "post/プログラミング言語一覧/index.md",
+      "sourceHash": "3d78c311a7dddcef9ae5f287e8c757ce573c200eb43ef50021b3ce9b740c3805",
+      "translationHash": "32d2cf01fb9ef00576437901d6bab3d3bae555fac1d38f813a519f0e97146ec1",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the 50 language headings and available short descriptions with the Japanese draft. Corrected misleading “major/minor” title translations, fixed the malformed English heading, and added a notice that the 2023 list is still a draft, not exhaustive, and has no entry for 28 of the listed languages yet."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Corrected BASIC’s name to the historically documented acronym (Beginner’s All-purpose Symbolic Instruction Code), replaced the erroneous one-to-one Assembly claim with architecture/assembler-dependent wording, distinguished Windows PowerShell 5.1 from PowerShell 7, described SQL as a specialized relational query language, refined Ada’s classification, and normalized Lisp/OCaml wording."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples; programming languages are listed and described only."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Aligned seven internal reference topics across all editions (C, Rust/WebAssembly, programming language history, Pascal, object-oriented programming, functional programming, and C stack). Added the same Dartmouth BASIC history and Microsoft PowerShell installation references to all 13 editions. Confirmed each linked article has 13 localized source files. An isolated Hugo draft build succeeded for all 13 pages; one canonical and 14 unique hreflang values per page."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Rewrote misleading locale titles, repaired an English heading, clarified that this remains an incomplete draft, corrected technical terminology and the BASIC acronym, refined Assembly/SQL/PowerShell/Ada/OCaml entries, and aligned all relevant internal and authoritative external links across all locales.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker or subject-matter review.",
+        "Article remains draft. Twenty-eight of the 50 listed language entries have no description in the source; translations correctly mirror this gap. Complete those entries before considering publication.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    }
+  }
+}

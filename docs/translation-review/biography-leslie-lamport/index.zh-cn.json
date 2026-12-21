@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-leslie-lamport/index.zh-cn.md": {
+      "source": "post/biography-leslie-lamport/index.md",
+      "sourceHash": "6ee4f6b4fcebf393c93a8549dce6d9effc88f58b41df6e582d28db142b314f64",
+      "translationHash": "43e21939c8068728554acd85f199890f450148b948a75aa59c999e3b5d9cf623",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Simplified Chinese article and all three diagrams with Japanese; main chronology, failure-model descriptions and technical narrative are preserved."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed distributed-systems terms for logical clocks, happens-before, Paxos, quorum, Byzantine fault tolerance, TeX/LaTeX and TLA+."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "The formula N >= 3f + 1 is unchanged from the Japanese source and the variables N and f are defined consistently."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Localized the three Mermaid diagrams’ Japanese labels into Chinese; preserved node and edge relationships and technical identifiers."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The only Markdown target is the local portrait image Leslie_Lamport.jpg; it exists. No article hyperlinks appear."
+        }
+      },
+      "summary": "Reviewed the full Simplified Chinese edition against Japanese; translated Japanese labels left inside all three Mermaid diagrams while preserving technical identifiers and diagram structure.",
+      "limitations": [
+        "AI-only review; no independent Simplified Chinese native-speaker or distributed-systems specialist review.",
+        "Public rendering and external verification remain pending."
+      ]
+    }
+  }
+}

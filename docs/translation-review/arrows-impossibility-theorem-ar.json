@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/arrows-impossibility-theorem/index.ar.md": {
+      "source": "post/arrows-impossibility-theorem/index.md",
+      "sourceHash": "805d0da79e557003f3d113bb79a744aa62f82c293e938cf505f3d294f901882c",
+      "translationHash": "3e412354f9cfdaf8f3b6b80f547e08c0066999fcd57a8728636a9641eb08b184",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the Arabic translation against the Japanese source, including the four Arrow conditions, Condorcet cycle, Borda-count example, formal expressions, diagrams, and internal links. Corrected the voter-count threshold to two or more to match the formal theorem in the article and a mathematical formalization of the two-voter, three-alternative case. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction, all six second-level sections, seven subsections, examples, conclusion, and section order; no missing sections were found. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Arabic terms for social welfare function, unrestricted domain, Pareto unanimity, independence of irrelevant alternatives, non-dictatorship, Condorcet paradox, and Borda count."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 94 math delimiters, including the preference-profile definitions, Pareto and IIA implications, dictatorship condition, theorem threshold, and both point-count examples. Corrected the overview's voter threshold from three to two to match the formal statement."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all three Mermaid diagrams: fairness conditions, Condorcet cycle, and the logical consequence of the Arrow conditions. No executable code occurs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all seven Markdown links; each translated theorem self-link uses the Arabic route, and no link target was missing."
+        }
+      },
+      "limitations": [
+        "AI review by Codex, not human proofreading; a native Arabic editor may refine style and specialist terminology.",
+        "The threshold correction was cross-checked against a formalization that proves the theorem for two individuals and three alternatives; other historical claims were compared with the Japanese source rather than independently fact-checked.",
+        "This is locale 1 of 12 for the article; 11 locales remain. Publication verification is pending; no deployment was performed."
+      ]
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/eye_strain_relief/index.hi.md": {
+      "reviewKind": "ai",
+      "source": "post/eye_strain_relief/index.md",
+      "sourceHash": "853c55acea4fffa4e974c1c228e0b47d241f329714cde38a0780db6ff5964c0c",
+      "translationHash": "aea48d03893244d974f6c1527c9ba087405844da593bb660e2c0e70e5efa98d0",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "हिंदी संस्करण को संशोधित जापानी मूल के प्रत्येक अध्याय और अनुभाग से मिलाया। लक्षण और कारक, ब्लू लाइट, रंगीन विपथन, निकट-दृष्टि, PWM, रिफ्रेश रेट, कंट्रास्ट, रंग प्रबंधन, रात की सेटिंग, रोशनी, E-Ink, मुद्रा, विराम और निष्कर्ष की तुलना कर अप्रमाणित स्वास्थ्य प्रभावों और कारण संबंधी दावों को सुधारा।"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "digital eye strain/CVS, chromatic aberration, accommodation demand, PWM/time-varying light, ICC profile, E-Ink और 20-20-20 जैसे शब्दों तथा शीर्षक/उपशीर्षक को मूल के अनुरूप जांचा; अतिशयोक्ति को हटाया।"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Planck-Einstein फोटॉन ऊर्जा, Cauchy dispersion approximation, A≈1/d का अनुमान, PWM duty-cycle model, tanθ=h/d और 60cm/15° की गणना जांची। पतले लेंस का अनुपयुक्त समीकरण और Weber-Fechner सूत्र हटाए।"
+        },
+        "code": {
+          "status": "checked",
+          "note": "वैकल्पिक विराम-सूचना Tkinter कोड को जांचकर after/mainloop वाले non-blocking उदाहरण में बदला। कारण-कारक, रंग सेटिंग और प्रकाश समायोजन वाले तीन Mermaid diagrams को जापानी मूल से मिलाया।"
+        },
+        "links": {
+          "status": "checked",
+          "note": "हिंदी Cauchy आंतरिक लेख का अस्तित्व देखा। AAO, Cochrane, European Commission SCHEER, OSHA और AOA के पांच संदर्भों के लक्ष्य व विषयगत अनुरूपता की जांच की। सभी बाहरी URL की पहुंच और निर्मित HTML में क्लिक व्यवहार की पुष्टि नहीं की।"
+        }
+      },
+      "summary": "संशोधित जापानी मूल से पूरे हिंदी लेख का मिलान करके रेटिना पर ब्लू-लाइट ऑक्सीडेटिव क्षति, स्क्रीन रंगीन विपथन से फोकस शिफ्ट, सिलिअरी मांसपेशी ऐंठन, कम आवृत्ति PWM से मतली और उच्च रिफ्रेश रेट से थकान कम होने जैसे अप्रमाणित दावे सुधारे। मनगढ़ंत कारण प्रतिशत और उत्सर्जन स्पेक्ट्रम चार्ट हटाए; सॉफ्टवेयर रंग, रात की रोशनी, ScreenBar, E-Ink, मुद्रा, विराम और Python उदाहरण संशोधित किए। पांच संदर्भ जोड़े।",
+      "limitations": [
+        "समीक्षक Codex (AI) है; हिंदी मातृभाषी संपादक ने समीक्षा नहीं की।",
+        "बाहरी URL की पूर्ण पहुंच, निर्मित HTML में चित्र/लिंक, build, प्रकाशन और प्रकाशन-पश्चात सत्यापन शेष हैं।"
+      ]
+    }
+  }
+}

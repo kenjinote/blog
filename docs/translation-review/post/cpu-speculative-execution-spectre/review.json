@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/cpu-speculative-execution-spectre/index.ar.md": {
+      "source": "post/cpu-speculative-execution-spectre/index.md",
+      "sourceHash": "cd767cce976347860a963abe99640f239fc2f9a0c5f4eccb1d59693139853d20",
+      "translationHash": "850d5f2b7b313426a84526b851f7673f4979d8b0d826b4a7813f4f8e2313b424",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と全節を照合。投機実行とアウトオブオーダ実行、投機ミス時のアーキテクチャ状態とマイクロアーキテクチャ痕跡、Spectreの成立条件・緩和策・影響範囲を確認し、過剰な一般化を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "分岐予測、投機実行、一時実行、コードガジェット、キャッシュタイミング攻撃、サイドチャネル、緩和策の用語と各言語での意味を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "計算式はなし。CVE識別子を原文と確認し、根拠のない分岐予測率90%以上と汎用的な性能低下率を削除・限定した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行可能なコードはなし。Mermaid図1件の構造・ラベル・簡略化例としての注意書きを全言語で静的確認。レンダリングは未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Spectre原論文とIntel公式の緩和策資料を追加し、13版のURL一致とリンク書式を確認。"
+        }
+      },
+      "summary": "日本語原文および全12翻訳の全節を照合し、技術的な過剰断定を修正。投機実行、CPUの状態、攻撃条件、キャッシュ側チャネル、対策の性能影響を調整し、図の説明と一次資料リンクを整備。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語の母語話者・専門家による独立校閲は未実施。",
+        "Mermaid図は静的確認のみで、サイト上の描画確認は未実施。",
+        "サイトビルド・公開・公開後確認は未実施。"
+      ]
+    },
+    "post/cpu-speculative-execution-spectre/index.de.md": {
+      "source": "post/cpu-speculative-execution-spectre/index.md",
+      "sourceHash": "cd767cce976347860a963abe99640f239fc2f9a0c5f4eccb1d59693139853d20",
+      "translationHash": "0691b37ea494ad8b533e2206b976c42803e79002652c2913c7f3aefd5f828e35",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と全節を照合。投機実行とアウトオブオーダ実行、投機ミス時のアーキテクチャ状態とマイクロアーキテクチャ痕跡、Spectreの成立条件・緩和策・影響範囲を確認し、過剰な一般化を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "分岐予測、投機実行、一時実行、コードガジェット、キャッシュタイミング攻撃、サイドチャネル、緩和策の用語と各言語での意味を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "計算式はなし。CVE識別子を原文と確認し、根拠のない分岐予測率90%以上と汎用的な性能低下率を削除・限定した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行可能なコードはなし。Mermaid図1件の構造・ラベル・簡略化例としての注意書きを全言語で静的確認。レンダリングは未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Spectre原論文とIntel公式の緩和策資料を追加し、13版のURL一致とリンク書式を確認。"
+        }
+      },
+      "summary": "日本語原文および全12翻訳の全節を照合し、技術的な過剰断定を修正。投機実行、CPUの状態、攻撃条件、キャッシュ側チャネル、対策の性能影響を調整し、図の説明と一次資料リンクを整備。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語の母語話者・専門家による独立校閲は未実施。",
+        "Mermaid図は静的確認のみで、サイト上の描画確認は未実施。",
+        "サイトビルド・公開・公開後確認は未実施。"
+      ]
+    },
+    "post/cpu-speculative-execution-spectre/index.en.md": {
+      "source": "post/cpu-speculative-execution-spectre/index.md",
+      "sourceHash": "cd767cce976347860a963abe99640f239fc2f9a0c5f4eccb1d59693139853d20",
+      "translationHash": "10f8bce88d9797bf0222b27a35dd2384ead23597f2c534a497ddfb8df4fb81cd",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と全節を照合。投機実行とアウトオブオーダ実行、投機ミス時のアーキテクチャ状態とマイクロアーキテクチャ痕跡、Spectreの成立条件・緩和策・影響範囲を確認し、過剰な一般化を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "分岐予測、投機実行、一時実行、コードガジェット、キャッシュタイミング攻撃、サイドチャネル、緩和策の用語と各言語での意味を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "計算式はなし。CVE識別子を原文と確認し、根拠のない分岐予測率90%以上と汎用的な性能低下率を削除・限定した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行可能なコードはなし。Mermaid図1件の構造・ラベル・簡略化例としての注意書きを全言語で静的確認。レンダリングは未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Spectre原論文とIntel公式の緩和策資料を追加し、13版のURL一致とリンク書式を確認。"
+        }
+      },
+      "summary": "日本語原文および全12翻訳の全節を照合し、技術的な過剰断定を修正。投機実行、CPUの状態、攻撃条件、キャッシュ側チャネル、対策の性能影響を調整し、図の説明と一次資料リンクを整備。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語の母語話者・専門家による独立校閲は未実施。",
+        "Mermaid図は静的確認のみで、サイト上の描画確認は未実施。",
+        "サイトビルド・公開・公開後確認は未実施。"
+      ]
+    },
+    "post/cpu-speculative-execution-spectre/index.es.md": {
+      "source": "post/cpu-speculative-execution-spectre/index.md",
+      "sourceHash": "cd767cce976347860a963abe99640f239fc2f9a0c5f4eccb1d59693139853d20",
+      "translationHash": "543cae16746616a22864a0d2f549e405001db1a902c745bd207aa38db8a374f9",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と全節を照合。投機実行とアウトオブオーダ実行、投機ミス時のアーキテクチャ状態とマイクロアーキテクチャ痕跡、Spectreの成立条件・緩和策・影響範囲を確認し、過剰な一般化を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "分岐予測、投機実行、一時実行、コードガジェット、キャッシュタイミング攻撃、サイドチャネル、緩和策の用語と各言語での意味を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "計算式はなし。CVE識別子を原文と確認し、根拠のない分岐予測率90%以上と汎用的な性能低下率を削除・限定した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行可能なコードはなし。Mermaid図1件の構造・ラベル・簡略化例としての注意書きを全言語で静的確認。レンダリングは未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Spectre原論文とIntel公式の緩和策資料を追加し、13版のURL一致とリンク書式を確認。"
+        }
+      },
+      "summary": "日本語原文および全12翻訳の全節を照合し、技術的な過剰断定を修正。投機実行、CPUの状態、攻撃条件、キャッシュ側チャネル、対策の性能影響を調整し、図の説明と一次資料リンクを整備。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語の母語話者・専門家による独立校閲は未実施。",
+        "Mermaid図は静的確認のみで、サイト上の描画確認は未実施。",
+        "サイトビルド・公開・公開後確認は未実施。"
+      ]
+    },
+    "post/cpu-speculative-execution-spectre/index.fr.md": {
+      "source": "post/cpu-speculative-execution-spectre/index.md",
+      "sourceHash": "cd767cce976347860a963abe99640f239fc2f9a0c5f4eccb1d59693139853d20",
+      "translationHash": "354bc72628f1a8cac9acc2080cee7bb7688a729b89f7e36c891e063c0551b3ae",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と全節を照合。投機実行とアウトオブオーダ実行、投機ミス時のアーキテクチャ状態とマイクロアーキテクチャ痕跡、Spectreの成立条件・緩和策・影響範囲を確認し、過剰な一般化を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "分岐予測、投機実行、一時実行、コードガジェット、キャッシュタイミング攻撃、サイドチャネル、緩和策の用語と各言語での意味を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "計算式はなし。CVE識別子を原文と確認し、根拠のない分岐予測率90%以上と汎用的な性能低下率を削除・限定した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行可能なコードはなし。Mermaid図1件の構造・ラベル・簡略化例としての注意書きを全言語で静的確認。レンダリングは未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Spectre原論文とIntel公式の緩和策資料を追加し、13版のURL一致とリンク書式を確認。"
+        }
+      },
+      "summary": "日本語原文および全12翻訳の全節を照合し、技術的な過剰断定を修正。投機実行、CPUの状態、攻撃条件、キャッシュ側チャネル、対策の性能影響を調整し、図の説明と一次資料リンクを整備。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語の母語話者・専門家による独立校閲は未実施。",
+        "Mermaid図は静的確認のみで、サイト上の描画確認は未実施。",
+        "サイトビルド・公開・公開後確認は未実施。"
+      ]
+    },
+    "post/cpu-speculative-execution-spectre/index.hi.md": {
+      "source": "post/cpu-speculative-execution-spectre/index.md",
+      "sourceHash": "cd767cce976347860a963abe99640f239fc2f9a0c5f4eccb1d59693139853d20",
+      "translationHash": "081f6bd28afab6ff3fbe96c10c70c4b4ede3609eadafc093e89c9bb032a0aead",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と全節を照合。投機実行とアウトオブオーダ実行、投機ミス時のアーキテクチャ状態とマイクロアーキテクチャ痕跡、Spectreの成立条件・緩和策・影響範囲を確認し、過剰な一般化を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "分岐予測、投機実行、一時実行、コードガジェット、キャッシュタイミング攻撃、サイドチャネル、緩和策の用語と各言語での意味を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "計算式はなし。CVE識別子を原文と確認し、根拠のない分岐予測率90%以上と汎用的な性能低下率を削除・限定した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行可能なコードはなし。Mermaid図1件の構造・ラベル・簡略化例としての注意書きを全言語で静的確認。レンダリングは未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Spectre原論文とIntel公式の緩和策資料を追加し、13版のURL一致とリンク書式を確認。"
+        }
+      },
+      "summary": "日本語原文および全12翻訳の全節を照合し、技術的な過剰断定を修正。投機実行、CPUの状態、攻撃条件、キャッシュ側チャネル、対策の性能影響を調整し、図の説明と一次資料リンクを整備。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語の母語話者・専門家による独立校閲は未実施。",
+        "Mermaid図は静的確認のみで、サイト上の描画確認は未実施。",
+        "サイトビルド・公開・公開後確認は未実施。"
+      ]
+    },
+    "post/cpu-speculative-execution-spectre/index.id.md": {
+      "source": "post/cpu-speculative-execution-spectre/index.md",
+      "sourceHash": "cd767cce976347860a963abe99640f239fc2f9a0c5f4eccb1d59693139853d20",
+      "translationHash": "1e1697a4e01d5c6e5d9b51aac8f9152137d4e9030dcaa8d70a572e9ee253dfa2",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と全節を照合。投機実行とアウトオブオーダ実行、投機ミス時のアーキテクチャ状態とマイクロアーキテクチャ痕跡、Spectreの成立条件・緩和策・影響範囲を確認し、過剰な一般化を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "分岐予測、投機実行、一時実行、コードガジェット、キャッシュタイミング攻撃、サイドチャネル、緩和策の用語と各言語での意味を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "計算式はなし。CVE識別子を原文と確認し、根拠のない分岐予測率90%以上と汎用的な性能低下率を削除・限定した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行可能なコードはなし。Mermaid図1件の構造・ラベル・簡略化例としての注意書きを全言語で静的確認。レンダリングは未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Spectre原論文とIntel公式の緩和策資料を追加し、13版のURL一致とリンク書式を確認。"
+        }
+      },
+      "summary": "日本語原文および全12翻訳の全節を照合し、技術的な過剰断定を修正。投機実行、CPUの状態、攻撃条件、キャッシュ側チャネル、対策の性能影響を調整し、図の説明と一次資料リンクを整備。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語の母語話者・専門家による独立校閲は未実施。",
+        "Mermaid図は静的確認のみで、サイト上の描画確認は未実施。",
+        "サイトビルド・公開・公開後確認は未実施。"
+      ]
+    },
+    "post/cpu-speculative-execution-spectre/index.ko.md": {
+      "source": "post/cpu-speculative-execution-spectre/index.md",
+      "sourceHash": "cd767cce976347860a963abe99640f239fc2f9a0c5f4eccb1d59693139853d20",
+      "translationHash": "494e2541ec9a47fc5599437208386d2ad61c70bd37c4213cd5095f21741a4f20",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と全節を照合。投機実行とアウトオブオーダ実行、投機ミス時のアーキテクチャ状態とマイクロアーキテクチャ痕跡、Spectreの成立条件・緩和策・影響範囲を確認し、過剰な一般化を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "分岐予測、投機実行、一時実行、コードガジェット、キャッシュタイミング攻撃、サイドチャネル、緩和策の用語と各言語での意味を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "計算式はなし。CVE識別子を原文と確認し、根拠のない分岐予測率90%以上と汎用的な性能低下率を削除・限定した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行可能なコードはなし。Mermaid図1件の構造・ラベル・簡略化例としての注意書きを全言語で静的確認。レンダリングは未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Spectre原論文とIntel公式の緩和策資料を追加し、13版のURL一致とリンク書式を確認。"
+        }
+      },
+      "summary": "日本語原文および全12翻訳の全節を照合し、技術的な過剰断定を修正。投機実行、CPUの状態、攻撃条件、キャッシュ側チャネル、対策の性能影響を調整し、図の説明と一次資料リンクを整備。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語の母語話者・専門家による独立校閲は未実施。",
+        "Mermaid図は静的確認のみで、サイト上の描画確認は未実施。",
+        "サイトビルド・公開・公開後確認は未実施。"
+      ]
+    },
+    "post/cpu-speculative-execution-spectre/index.pt.md": {
+      "source": "post/cpu-speculative-execution-spectre/index.md",
+      "sourceHash": "cd767cce976347860a963abe99640f239fc2f9a0c5f4eccb1d59693139853d20",
+      "translationHash": "04bb61b616ffcf8454a120c106cfc9f18af4d9e8554582fb111051ac26074b3e",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と全節を照合。投機実行とアウトオブオーダ実行、投機ミス時のアーキテクチャ状態とマイクロアーキテクチャ痕跡、Spectreの成立条件・緩和策・影響範囲を確認し、過剰な一般化を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "分岐予測、投機実行、一時実行、コードガジェット、キャッシュタイミング攻撃、サイドチャネル、緩和策の用語と各言語での意味を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "計算式はなし。CVE識別子を原文と確認し、根拠のない分岐予測率90%以上と汎用的な性能低下率を削除・限定した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行可能なコードはなし。Mermaid図1件の構造・ラベル・簡略化例としての注意書きを全言語で静的確認。レンダリングは未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Spectre原論文とIntel公式の緩和策資料を追加し、13版のURL一致とリンク書式を確認。"
+        }
+      },
+      "summary": "日本語原文および全12翻訳の全節を照合し、技術的な過剰断定を修正。投機実行、CPUの状態、攻撃条件、キャッシュ側チャネル、対策の性能影響を調整し、図の説明と一次資料リンクを整備。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語の母語話者・専門家による独立校閲は未実施。",
+        "Mermaid図は静的確認のみで、サイト上の描画確認は未実施。",
+        "サイトビルド・公開・公開後確認は未実施。"
+      ]
+    },
+    "post/cpu-speculative-execution-spectre/index.ru.md": {
+      "source": "post/cpu-speculative-execution-spectre/index.md",
+      "sourceHash": "cd767cce976347860a963abe99640f239fc2f9a0c5f4eccb1d59693139853d20",
+      "translationHash": "6f06e709bcc33ca0fad78c4d1aed6287f8bea5b31a2f0de68146c45891d98913",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と全節を照合。投機実行とアウトオブオーダ実行、投機ミス時のアーキテクチャ状態とマイクロアーキテクチャ痕跡、Spectreの成立条件・緩和策・影響範囲を確認し、過剰な一般化を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "分岐予測、投機実行、一時実行、コードガジェット、キャッシュタイミング攻撃、サイドチャネル、緩和策の用語と各言語での意味を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "計算式はなし。CVE識別子を原文と確認し、根拠のない分岐予測率90%以上と汎用的な性能低下率を削除・限定した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行可能なコードはなし。Mermaid図1件の構造・ラベル・簡略化例としての注意書きを全言語で静的確認。レンダリングは未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Spectre原論文とIntel公式の緩和策資料を追加し、13版のURL一致とリンク書式を確認。"
+        }
+      },
+      "summary": "日本語原文および全12翻訳の全節を照合し、技術的な過剰断定を修正。投機実行、CPUの状態、攻撃条件、キャッシュ側チャネル、対策の性能影響を調整し、図の説明と一次資料リンクを整備。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語の母語話者・専門家による独立校閲は未実施。",
+        "Mermaid図は静的確認のみで、サイト上の描画確認は未実施。",
+        "サイトビルド・公開・公開後確認は未実施。"
+      ]
+    },
+    "post/cpu-speculative-execution-spectre/index.zh-cn.md": {
+      "source": "post/cpu-speculative-execution-spectre/index.md",
+      "sourceHash": "cd767cce976347860a963abe99640f239fc2f9a0c5f4eccb1d59693139853d20",
+      "translationHash": "03e5b3bceb35c29c2d478f318af8722bdc17c7c01f73d9ad29af1647346b9646",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と全節を照合。投機実行とアウトオブオーダ実行、投機ミス時のアーキテクチャ状態とマイクロアーキテクチャ痕跡、Spectreの成立条件・緩和策・影響範囲を確認し、過剰な一般化を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "分岐予測、投機実行、一時実行、コードガジェット、キャッシュタイミング攻撃、サイドチャネル、緩和策の用語と各言語での意味を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "計算式はなし。CVE識別子を原文と確認し、根拠のない分岐予測率90%以上と汎用的な性能低下率を削除・限定した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行可能なコードはなし。Mermaid図1件の構造・ラベル・簡略化例としての注意書きを全言語で静的確認。レンダリングは未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Spectre原論文とIntel公式の緩和策資料を追加し、13版のURL一致とリンク書式を確認。"
+        }
+      },
+      "summary": "日本語原文および全12翻訳の全節を照合し、技術的な過剰断定を修正。投機実行、CPUの状態、攻撃条件、キャッシュ側チャネル、対策の性能影響を調整し、図の説明と一次資料リンクを整備。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語の母語話者・専門家による独立校閲は未実施。",
+        "Mermaid図は静的確認のみで、サイト上の描画確認は未実施。",
+        "サイトビルド・公開・公開後確認は未実施。"
+      ]
+    },
+    "post/cpu-speculative-execution-spectre/index.zh-tw.md": {
+      "source": "post/cpu-speculative-execution-spectre/index.md",
+      "sourceHash": "cd767cce976347860a963abe99640f239fc2f9a0c5f4eccb1d59693139853d20",
+      "translationHash": "689c629e6b24caa16297778cd03426dbe691f6abe5d271af786dbc9ba1468e07",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と全節を照合。投機実行とアウトオブオーダ実行、投機ミス時のアーキテクチャ状態とマイクロアーキテクチャ痕跡、Spectreの成立条件・緩和策・影響範囲を確認し、過剰な一般化を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "分岐予測、投機実行、一時実行、コードガジェット、キャッシュタイミング攻撃、サイドチャネル、緩和策の用語と各言語での意味を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "計算式はなし。CVE識別子を原文と確認し、根拠のない分岐予測率90%以上と汎用的な性能低下率を削除・限定した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行可能なコードはなし。Mermaid図1件の構造・ラベル・簡略化例としての注意書きを全言語で静的確認。レンダリングは未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Spectre原論文とIntel公式の緩和策資料を追加し、13版のURL一致とリンク書式を確認。"
+        }
+      },
+      "summary": "日本語原文および全12翻訳の全節を照合し、技術的な過剰断定を修正。投機実行、CPUの状態、攻撃条件、キャッシュ側チャネル、対策の性能影響を調整し、図の説明と一次資料リンクを整備。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語の母語話者・専門家による独立校閲は未実施。",
+        "Mermaid図は静的確認のみで、サイト上の描画確認は未実施。",
+        "サイトビルド・公開・公開後確認は未実施。"
+      ]
+    }
+  }
+}

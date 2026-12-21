@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "article": "post/agatha-christie-detective-fiction-misdirection-narrative-art",
+  "status": "partial_ai_revalidation_after_source_revision",
+  "updatedAt": "2026-12-19",
+  "source": "index.ja.md",
+  "sourceHash": "6ad630ea385548fb45abe2e4a9b4c9add6ecb9cfd723677ca08d84a585a9e05a",
+  "reviewer": "Codex (AI)",
+  "reviewedLocales": [
+    "ar",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "hi",
+    "id",
+    "ko",
+    "pt",
+    "ru",
+    "zh-cn",
+    "zh-tw"
+  ],
+  "pendingLocales": [],
+  "completedScope": "Revalidated all twelve existing translated editions (Arabic, German, English, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese) against the current Japanese source. Compared all sections, six diagrams, terminology, plot summaries, shared external links, and historical/medical claims; clarified the 1971 poisoning-investigation wording across translations.",
+  "remainingScope": [
+    "Independent native-speaker and Christie-studies editorial review is not recorded.",
+    "The local rendered article and public page have not been reviewed; publication remains pending."
+  ]
+}

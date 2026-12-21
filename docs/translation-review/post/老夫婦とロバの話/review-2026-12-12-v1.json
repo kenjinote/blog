@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/老夫婦とロバの話/index.ar.md": {
+      "source": "post/老夫婦とロバの話/index.md",
+      "sourceHash": "8232a602b4c1b7f607f497999a99698451413f23c93d36fe0bf0a6cca5c7ec52",
+      "translationHash": "407b0e8a2fe306222d4bfd59ad52588bbb5ea5e55de914c0bee222f7cfa7d517",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete ar article with the Japanese source, including the fable sequence, reflective argument, examples, and conclusion. Rephrased the example about using one’s past self as a standard so it refers clearly to the earlier self rather than persuading oneself in the past."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terms and expressions for fable, public opinion, social judgment, personal safety/reputation, and listening to advice; aligned the description with natural wording in this locale."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Not applicable: neither source nor translation contains equations, numerical claims, or mathematical notation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Not applicable: neither source nor translation contains code, commands, or code diagrams."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The article body contains no internal or external hyperlinks or citations. Confirmed the featured image exists in the isolated Hugo output."
+        }
+      },
+      "summary": "Completed full-article AI proofreading for ar against the Japanese original. Corrected confirmed wording and category metadata, recorded the revision date, and checked the generated route and featured image.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "The source presents a familiar fable without citing a historical source; the fable’s provenance was not independently verified.",
+        "No publication was performed; post-publication verification remains pending."
+      ],
+      "references": []
+    },
+    "post/老夫婦とロバの話/index.de.md": {
+      "source": "post/老夫婦とロバの話/index.md",
+      "sourceHash": "8232a602b4c1b7f607f497999a99698451413f23c93d36fe0bf0a6cca5c7ec52",
+      "translationHash": "387270b3fcfdc45f88e5bbe8d8c41410f5dc3d88255166e889827c92cb662e47",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete de article with the Japanese source, including the fable sequence, reflective argument, examples, and conclusion. Replaced the English calque “valide Argument” and clarified both the practical impossibility of following everyone and the past-self comparison."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terms and expressions for fable, public opinion, social judgment, personal safety/reputation, and listening to advice; aligned the description with natural wording in this locale."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Not applicable: neither source nor translation contains equations, numerical claims, or mathematical notation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Not applicable: neither source nor translation contains code, commands, or code diagrams."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The article body contains no internal or external hyperlinks or citations. Confirmed the featured image exists in the isolated Hugo output."
+        }
+      },
+      "summary": "Completed full-article AI proofreading for de against the Japanese original. Corrected confirmed wording and category metadata, recorded the revision date, and checked the generated route and featured image.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "The source presents a familiar fable without citing a historical source; the fable’s provenance was not independently verified.",
+        "No publication was performed; post-publication verification remains pending."
+      ],
+      "references": []
+    },
+    "post/老夫婦とロバの話/index.en.md": {
+      "source": "post/老夫婦とロバの話/index.md",
+      "sourceHash": "8232a602b4c1b7f607f497999a99698451413f23c93d36fe0bf0a6cca5c7ec52",
+      "translationHash": "c9188665abb3b7191a13942e3561beccefb12fb0b0eb643b1fcd256e4807f8d6",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete en article with the Japanese source, including the fable sequence, reflective argument, examples, and conclusion. Polished the description while preserving the source’s informal essay tone; checked the fable sequence and the advice about choosing whose opinions to heed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terms and expressions for fable, public opinion, social judgment, personal safety/reputation, and listening to advice; aligned the description with natural wording in this locale."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Not applicable: neither source nor translation contains equations, numerical claims, or mathematical notation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Not applicable: neither source nor translation contains code, commands, or code diagrams."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The article body contains no internal or external hyperlinks or citations. Confirmed the featured image exists in the isolated Hugo output."
+        }
+      },
+      "summary": "Completed full-article AI proofreading for en against the Japanese original. Corrected confirmed wording and category metadata, recorded the revision date, and checked the generated route and featured image.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "The source presents a familiar fable without citing a historical source; the fable’s provenance was not independently verified.",
+        "No publication was performed; post-publication verification remains pending."
+      ],
+      "references": []
+    },
+    "post/老夫婦とロバの話/index.es.md": {
+      "source": "post/老夫婦とロバの話/index.md",
+      "sourceHash": "8232a602b4c1b7f607f497999a99698451413f23c93d36fe0bf0a6cca5c7ec52",
+      "translationHash": "5f35282a5592f2f207f340555eff91546d1135db254100a4f9664229be3d3899",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete es article with the Japanese source, including the fable sequence, reflective argument, examples, and conclusion. Clarified the past-self example so it means asking whether one’s earlier self would have agreed with the choice."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terms and expressions for fable, public opinion, social judgment, personal safety/reputation, and listening to advice; aligned the description with natural wording in this locale."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Not applicable: neither source nor translation contains equations, numerical claims, or mathematical notation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Not applicable: neither source nor translation contains code, commands, or code diagrams."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The article body contains no internal or external hyperlinks or citations. Confirmed the featured image exists in the isolated Hugo output."
+        }
+      },
+      "summary": "Completed full-article AI proofreading for es against the Japanese original. Corrected confirmed wording and category metadata, recorded the revision date, and checked the generated route and featured image.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "The source presents a familiar fable without citing a historical source; the fable’s provenance was not independently verified.",
+        "No publication was performed; post-publication verification remains pending."
+      ],
+      "references": []
+    },
+    "post/老夫婦とロバの話/index.fr.md": {
+      "source": "post/老夫婦とロバの話/index.md",
+      "sourceHash": "8232a602b4c1b7f607f497999a99698451413f23c93d36fe0bf0a6cca5c7ec52",
+      "translationHash": "137a1fcb7af228f7c5b1b0e3098e783d415e7c5458bda83c90fbb5f489d25d52",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete fr article with the Japanese source, including the fable sequence, reflective argument, examples, and conclusion. Replaced the nonstandard “réalistement impossible” and clarified the past-self example."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terms and expressions for fable, public opinion, social judgment, personal safety/reputation, and listening to advice; aligned the description with natural wording in this locale."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Not applicable: neither source nor translation contains equations, numerical claims, or mathematical notation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Not applicable: neither source nor translation contains code, commands, or code diagrams."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The article body contains no internal or external hyperlinks or citations. Confirmed the featured image exists in the isolated Hugo output."
+        }
+      },
+      "summary": "Completed full-article AI proofreading for fr against the Japanese original. Corrected confirmed wording and category metadata, recorded the revision date, and checked the generated route and featured image.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "The source presents a familiar fable without citing a historical source; the fable’s provenance was not independently verified.",
+        "No publication was performed; post-publication verification remains pending."
+      ],
+      "references": []
+    },
+    "post/老夫婦とロバの話/index.hi.md": {
+      "source": "post/老夫婦とロバの話/index.md",
+      "sourceHash": "8232a602b4c1b7f607f497999a99698451413f23c93d36fe0bf0a6cca5c7ec52",
+      "translationHash": "73cb3bbda41439e9dae792f53559fa952211e69e6e44f876a429c48999153525",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete hi article with the Japanese source, including the fable sequence, reflective argument, examples, and conclusion. Localized the fable name and corrected the past-self criterion, which previously referred to a past situation rather than one’s earlier self."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terms and expressions for fable, public opinion, social judgment, personal safety/reputation, and listening to advice; aligned the description with natural wording in this locale."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Not applicable: neither source nor translation contains equations, numerical claims, or mathematical notation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Not applicable: neither source nor translation contains code, commands, or code diagrams."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The article body contains no internal or external hyperlinks or citations. Confirmed the featured image exists in the isolated Hugo output."
+        }
+      },
+      "summary": "Completed full-article AI proofreading for hi against the Japanese original. Corrected confirmed wording and category metadata, recorded the revision date, and checked the generated route and featured image.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "The source presents a familiar fable without citing a historical source; the fable’s provenance was not independently verified.",
+        "No publication was performed; post-publication verification remains pending."
+      ],
+      "references": []
+    },
+    "post/老夫婦とロバの話/index.id.md": {
+      "source": "post/老夫婦とロバの話/index.md",
+      "sourceHash": "8232a602b4c1b7f607f497999a99698451413f23c93d36fe0bf0a6cca5c7ec52",
+      "translationHash": "82902582fb557e7f46328bd93f4afc675527ccb5476cd595f05e5155b92c1faa",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete id article with the Japanese source, including the fable sequence, reflective argument, examples, and conclusion. Corrected the past-self example, which previously read as persuading oneself in the past."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terms and expressions for fable, public opinion, social judgment, personal safety/reputation, and listening to advice; aligned the description with natural wording in this locale."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Not applicable: neither source nor translation contains equations, numerical claims, or mathematical notation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Not applicable: neither source nor translation contains code, commands, or code diagrams."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The article body contains no internal or external hyperlinks or citations. Confirmed the featured image exists in the isolated Hugo output."
+        }
+      },
+      "summary": "Completed full-article AI proofreading for id against the Japanese original. Corrected confirmed wording and category metadata, recorded the revision date, and checked the generated route and featured image.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "The source presents a familiar fable without citing a historical source; the fable’s provenance was not independently verified.",
+        "No publication was performed; post-publication verification remains pending."
+      ],
+      "references": []
+    },
+    "post/老夫婦とロバの話/index.ko.md": {
+      "source": "post/老夫婦とロバの話/index.md",
+      "sourceHash": "8232a602b4c1b7f607f497999a99698451413f23c93d36fe0bf0a6cca5c7ec52",
+      "translationHash": "8fcf68f4ed8f5762714151d0e43508a78e59408562c7a3028d1654b34595ca8e",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete ko article with the Japanese source, including the fable sequence, reflective argument, examples, and conclusion. Polished the description and checked the fable sequence and distinction between listening to others and following everyone."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terms and expressions for fable, public opinion, social judgment, personal safety/reputation, and listening to advice; aligned the description with natural wording in this locale."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Not applicable: neither source nor translation contains equations, numerical claims, or mathematical notation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Not applicable: neither source nor translation contains code, commands, or code diagrams."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The article body contains no internal or external hyperlinks or citations. Confirmed the featured image exists in the isolated Hugo output."
+        }
+      },
+      "summary": "Completed full-article AI proofreading for ko against the Japanese original. Corrected confirmed wording and category metadata, recorded the revision date, and checked the generated route and featured image.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "The source presents a familiar fable without citing a historical source; the fable’s provenance was not independently verified.",
+        "No publication was performed; post-publication verification remains pending."
+      ],
+      "references": []
+    },
+    "post/老夫婦とロバの話/index.pt.md": {
+      "source": "post/老夫婦とロバの話/index.md",
+      "sourceHash": "8232a602b4c1b7f607f497999a99698451413f23c93d36fe0bf0a6cca5c7ec52",
+      "translationHash": "f8b716f9931c67dd9471d9fe2f7916be658714e93c6a4e3833f9cd863c54a3dc",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete pt article with the Japanese source, including the fable sequence, reflective argument, examples, and conclusion. Replaced the unnatural adverb for “realistically impossible” and clarified the past-self comparison."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terms and expressions for fable, public opinion, social judgment, personal safety/reputation, and listening to advice; aligned the description with natural wording in this locale."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Not applicable: neither source nor translation contains equations, numerical claims, or mathematical notation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Not applicable: neither source nor translation contains code, commands, or code diagrams."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The article body contains no internal or external hyperlinks or citations. Confirmed the featured image exists in the isolated Hugo output."
+        }
+      },
+      "summary": "Completed full-article AI proofreading for pt against the Japanese original. Corrected confirmed wording and category metadata, recorded the revision date, and checked the generated route and featured image.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "The source presents a familiar fable without citing a historical source; the fable’s provenance was not independently verified.",
+        "No publication was performed; post-publication verification remains pending."
+      ],
+      "references": []
+    },
+    "post/老夫婦とロバの話/index.ru.md": {
+      "source": "post/老夫婦とロバの話/index.md",
+      "sourceHash": "8232a602b4c1b7f607f497999a99698451413f23c93d36fe0bf0a6cca5c7ec52",
+      "translationHash": "89ab2aac19c4043d36e21c7793c7a765cda4a761e21a5483d90de6a63417f46d",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete ru article with the Japanese source, including the fable sequence, reflective argument, examples, and conclusion. Corrected the past-self example, which previously read as convincing oneself in the past."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terms and expressions for fable, public opinion, social judgment, personal safety/reputation, and listening to advice; aligned the description with natural wording in this locale."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Not applicable: neither source nor translation contains equations, numerical claims, or mathematical notation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Not applicable: neither source nor translation contains code, commands, or code diagrams."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The article body contains no internal or external hyperlinks or citations. Confirmed the featured image exists in the isolated Hugo output."
+        }
+      },
+      "summary": "Completed full-article AI proofreading for ru against the Japanese original. Corrected confirmed wording and category metadata, recorded the revision date, and checked the generated route and featured image.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "The source presents a familiar fable without citing a historical source; the fable’s provenance was not independently verified.",
+        "No publication was performed; post-publication verification remains pending."
+      ],
+      "references": []
+    },
+    "post/老夫婦とロバの話/index.zh-cn.md": {
+      "source": "post/老夫婦とロバの話/index.md",
+      "sourceHash": "8232a602b4c1b7f607f497999a99698451413f23c93d36fe0bf0a6cca5c7ec52",
+      "translationHash": "f5b7440dea47ce992f7971c7715a2e7663c526739d37cd99f2e52d4f15bf7996",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete zh-cn article with the Japanese source, including the fable sequence, reflective argument, examples, and conclusion. Checked the modern Chinese wording of the fable, the distinction between hearing and following opinions, and the past-self criterion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terms and expressions for fable, public opinion, social judgment, personal safety/reputation, and listening to advice; aligned the description with natural wording in this locale."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Not applicable: neither source nor translation contains equations, numerical claims, or mathematical notation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Not applicable: neither source nor translation contains code, commands, or code diagrams."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The article body contains no internal or external hyperlinks or citations. Confirmed the featured image exists in the isolated Hugo output."
+        }
+      },
+      "summary": "Completed full-article AI proofreading for zh-cn against the Japanese original. Corrected confirmed wording and category metadata, recorded the revision date, and checked the generated route and featured image.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "The source presents a familiar fable without citing a historical source; the fable’s provenance was not independently verified.",
+        "No publication was performed; post-publication verification remains pending."
+      ],
+      "references": []
+    },
+    "post/老夫婦とロバの話/index.zh-tw.md": {
+      "source": "post/老夫婦とロバの話/index.md",
+      "sourceHash": "8232a602b4c1b7f607f497999a99698451413f23c93d36fe0bf0a6cca5c7ec52",
+      "translationHash": "0944b74eb68d6d298cd4963cd4078b3c370e73dc9a59eeff56d1aee206a9b016",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete zh-tw article with the Japanese source, including the fable sequence, reflective argument, examples, and conclusion. Checked the Traditional Chinese wording of the fable, the distinction between hearing and following opinions, and the past-self criterion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terms and expressions for fable, public opinion, social judgment, personal safety/reputation, and listening to advice; aligned the description with natural wording in this locale."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Not applicable: neither source nor translation contains equations, numerical claims, or mathematical notation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Not applicable: neither source nor translation contains code, commands, or code diagrams."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The article body contains no internal or external hyperlinks or citations. Confirmed the featured image exists in the isolated Hugo output."
+        }
+      },
+      "summary": "Completed full-article AI proofreading for zh-tw against the Japanese original. Corrected confirmed wording and category metadata, recorded the revision date, and checked the generated route and featured image.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "The source presents a familiar fable without citing a historical source; the fable’s provenance was not independently verified.",
+        "No publication was performed; post-publication verification remains pending."
+      ],
+      "references": []
+    }
+  }
+}

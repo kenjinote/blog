@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-julius-caesar/index.ru.md": {
+      "source": "post/biography-julius-caesar/index.md",
+      "sourceHash": "4b36591d2cd27994b9527e17a0e62ec316dcc87972c2c13728c239ef7ed21efb",
+      "translationHash": "8214097049b2a9c15722b9bd9a088cee349b7932351d13788eb4dd0aa7c520af",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full edition with the Japanese source for chronology, agency, and qualification of later testimony."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Roman offices, informal alliance, civil-war actors, Principate, and calendar terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked dates, year length, leap-day interval, and chronology against cited sources; no derivation appears."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or code samples are present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the four reference destinations against the Japanese edition; URLs match."
+        }
+      },
+      "summary": "Revised the full edition against historical and astronomical references; qualified the Rubicon saying, clarified Pompey’s death, and aligned calendar chronology.",
+      "limitations": [
+        "AI-only review; no independent human or native-speaker proofreading.",
+        "External links and public production pages remain unverified after publication."
+      ]
+    }
+  }
+}

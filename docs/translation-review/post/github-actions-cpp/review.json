@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/github-actions-cpp/index.ar.md": {
+      "source": "post/github-actions-cpp/index.md",
+      "sourceHash": "9ff3e868f8d16726da680df1efe79396f6fbbdec2330a148074304ee6dfe4a35",
+      "translationHash": "568f575ed08283a307170b0a4ed65e29d66433b0beca5716fecb5968fb7aff4f",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Partial comparison of the runner CPU assumptions, Amdahl speedup qualification, release-permission explanation, and revised workflow behavior with the Japanese source. Other article sections remain unreviewed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for hosted runners, CPU count, parallel build jobs, build artifacts, release jobs, workflow permissions, and action names in the reviewed passages."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Rechecked the displayed Amdahl formula and S(2)=1/(0.2+0.8/2)≈1.67 calculation; confirmed the same equations are present in the 12 translations. No benchmark was run, and the idealized value is now labeled theoretical."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited."
+        }
+      },
+      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Only the identified technical passages, metadata correction, and noted Arabic links were reviewed; the remainder of the article is not certified.",
+        "Workflow examples were inspected statically but not executed; no cross-platform build or release was run.",
+        "No rendered or deployed-page review was performed, and links outside the recorded scope remain unchecked."
+      ]
+    },
+    "post/github-actions-cpp/index.de.md": {
+      "source": "post/github-actions-cpp/index.md",
+      "sourceHash": "9ff3e868f8d16726da680df1efe79396f6fbbdec2330a148074304ee6dfe4a35",
+      "translationHash": "2f394b6b31e3199b1f9c3f2857d619e5e4a2d9a5d400239daef736aed7d44115",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Partial comparison of the runner CPU assumptions, Amdahl speedup qualification, release-permission explanation, and revised workflow behavior with the Japanese source. Other article sections remain unreviewed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for hosted runners, CPU count, parallel build jobs, build artifacts, release jobs, workflow permissions, and action names in the reviewed passages."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Rechecked the displayed Amdahl formula and S(2)=1/(0.2+0.8/2)≈1.67 calculation; confirmed the same equations are present in the 12 translations. No benchmark was run, and the idealized value is now labeled theoretical."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited."
+        }
+      },
+      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Only the identified technical passages, metadata correction, and noted Arabic links were reviewed; the remainder of the article is not certified.",
+        "Workflow examples were inspected statically but not executed; no cross-platform build or release was run.",
+        "No rendered or deployed-page review was performed, and links outside the recorded scope remain unchecked."
+      ]
+    },
+    "post/github-actions-cpp/index.en.md": {
+      "source": "post/github-actions-cpp/index.md",
+      "sourceHash": "9ff3e868f8d16726da680df1efe79396f6fbbdec2330a148074304ee6dfe4a35",
+      "translationHash": "241f2730acef765b77fba03ebd58563ca8576cce4da1bee7e84bac5789a65a89",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Partial comparison of the runner CPU assumptions, Amdahl speedup qualification, release-permission explanation, and revised workflow behavior with the Japanese source. Other article sections remain unreviewed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for hosted runners, CPU count, parallel build jobs, build artifacts, release jobs, workflow permissions, and action names in the reviewed passages."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Rechecked the displayed Amdahl formula and S(2)=1/(0.2+0.8/2)≈1.67 calculation; confirmed the same equations are present in the 12 translations. No benchmark was run, and the idealized value is now labeled theoretical."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited."
+        }
+      },
+      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Only the identified technical passages, metadata correction, and noted Arabic links were reviewed; the remainder of the article is not certified.",
+        "Workflow examples were inspected statically but not executed; no cross-platform build or release was run.",
+        "No rendered or deployed-page review was performed, and links outside the recorded scope remain unchecked."
+      ]
+    },
+    "post/github-actions-cpp/index.es.md": {
+      "source": "post/github-actions-cpp/index.md",
+      "sourceHash": "9ff3e868f8d16726da680df1efe79396f6fbbdec2330a148074304ee6dfe4a35",
+      "translationHash": "61351e8a202744a1bee5f084466b4ddfc9df6faaacc66a1c9ea6ec314e3d48b1",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Partial comparison of the runner CPU assumptions, Amdahl speedup qualification, release-permission explanation, and revised workflow behavior with the Japanese source. Other article sections remain unreviewed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for hosted runners, CPU count, parallel build jobs, build artifacts, release jobs, workflow permissions, and action names in the reviewed passages."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Rechecked the displayed Amdahl formula and S(2)=1/(0.2+0.8/2)≈1.67 calculation; confirmed the same equations are present in the 12 translations. No benchmark was run, and the idealized value is now labeled theoretical."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited."
+        }
+      },
+      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Only the identified technical passages, metadata correction, and noted Arabic links were reviewed; the remainder of the article is not certified.",
+        "Workflow examples were inspected statically but not executed; no cross-platform build or release was run.",
+        "No rendered or deployed-page review was performed, and links outside the recorded scope remain unchecked."
+      ]
+    },
+    "post/github-actions-cpp/index.fr.md": {
+      "source": "post/github-actions-cpp/index.md",
+      "sourceHash": "9ff3e868f8d16726da680df1efe79396f6fbbdec2330a148074304ee6dfe4a35",
+      "translationHash": "0761ba6ff7d6a5a7652c4d269ac751021257cd73fd6f0715e0e0942bb89da048",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Partial comparison of the runner CPU assumptions, Amdahl speedup qualification, release-permission explanation, and revised workflow behavior with the Japanese source. Other article sections remain unreviewed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for hosted runners, CPU count, parallel build jobs, build artifacts, release jobs, workflow permissions, and action names in the reviewed passages."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Rechecked the displayed Amdahl formula and S(2)=1/(0.2+0.8/2)≈1.67 calculation; confirmed the same equations are present in the 12 translations. No benchmark was run, and the idealized value is now labeled theoretical."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited."
+        }
+      },
+      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Only the identified technical passages, metadata correction, and noted Arabic links were reviewed; the remainder of the article is not certified.",
+        "Workflow examples were inspected statically but not executed; no cross-platform build or release was run.",
+        "No rendered or deployed-page review was performed, and links outside the recorded scope remain unchecked."
+      ]
+    },
+    "post/github-actions-cpp/index.hi.md": {
+      "source": "post/github-actions-cpp/index.md",
+      "sourceHash": "9ff3e868f8d16726da680df1efe79396f6fbbdec2330a148074304ee6dfe4a35",
+      "translationHash": "fdccb8786e4da62ce9792a707771869ef651bec18808f104cb24f5cf7fcd2f2c",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Partial comparison of the runner CPU assumptions, Amdahl speedup qualification, release-permission explanation, and revised workflow behavior with the Japanese source. Other article sections remain unreviewed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for hosted runners, CPU count, parallel build jobs, build artifacts, release jobs, workflow permissions, and action names in the reviewed passages."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Rechecked the displayed Amdahl formula and S(2)=1/(0.2+0.8/2)≈1.67 calculation; confirmed the same equations are present in the 12 translations. No benchmark was run, and the idealized value is now labeled theoretical."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited."
+        }
+      },
+      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Only the identified technical passages, metadata correction, and noted Arabic links were reviewed; the remainder of the article is not certified.",
+        "Workflow examples were inspected statically but not executed; no cross-platform build or release was run.",
+        "No rendered or deployed-page review was performed, and links outside the recorded scope remain unchecked."
+      ]
+    },
+    "post/github-actions-cpp/index.id.md": {
+      "source": "post/github-actions-cpp/index.md",
+      "sourceHash": "9ff3e868f8d16726da680df1efe79396f6fbbdec2330a148074304ee6dfe4a35",
+      "translationHash": "a8d12308c5abc51b1d0e52ba8c90cd72191fc8de0de04b2f2bc4d7c1e05672e5",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Partial comparison of the runner CPU assumptions, Amdahl speedup qualification, release-permission explanation, and revised workflow behavior with the Japanese source. Other article sections remain unreviewed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for hosted runners, CPU count, parallel build jobs, build artifacts, release jobs, workflow permissions, and action names in the reviewed passages."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Rechecked the displayed Amdahl formula and S(2)=1/(0.2+0.8/2)≈1.67 calculation; confirmed the same equations are present in the 12 translations. No benchmark was run, and the idealized value is now labeled theoretical."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited."
+        }
+      },
+      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Only the identified technical passages, metadata correction, and noted Arabic links were reviewed; the remainder of the article is not certified.",
+        "Workflow examples were inspected statically but not executed; no cross-platform build or release was run.",
+        "No rendered or deployed-page review was performed, and links outside the recorded scope remain unchecked."
+      ]
+    },
+    "post/github-actions-cpp/index.ko.md": {
+      "source": "post/github-actions-cpp/index.md",
+      "sourceHash": "9ff3e868f8d16726da680df1efe79396f6fbbdec2330a148074304ee6dfe4a35",
+      "translationHash": "07b8f04783df71233c77ada626df5c1f4456a7160559a7eb3f8d873db1471f32",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Partial comparison of the runner CPU assumptions, Amdahl speedup qualification, release-permission explanation, and revised workflow behavior with the Japanese source. Other article sections remain unreviewed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for hosted runners, CPU count, parallel build jobs, build artifacts, release jobs, workflow permissions, and action names in the reviewed passages."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Rechecked the displayed Amdahl formula and S(2)=1/(0.2+0.8/2)≈1.67 calculation; confirmed the same equations are present in the 12 translations. No benchmark was run, and the idealized value is now labeled theoretical."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited."
+        }
+      },
+      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Only the identified technical passages, metadata correction, and noted Arabic links were reviewed; the remainder of the article is not certified.",
+        "Workflow examples were inspected statically but not executed; no cross-platform build or release was run.",
+        "No rendered or deployed-page review was performed, and links outside the recorded scope remain unchecked."
+      ]
+    },
+    "post/github-actions-cpp/index.pt.md": {
+      "source": "post/github-actions-cpp/index.md",
+      "sourceHash": "9ff3e868f8d16726da680df1efe79396f6fbbdec2330a148074304ee6dfe4a35",
+      "translationHash": "bd4b5daeccb801bbafd036841d871d189e2f3ccd200cdb74911fd7d2e434c513",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Partial comparison of the runner CPU assumptions, Amdahl speedup qualification, release-permission explanation, and revised workflow behavior with the Japanese source. Other article sections remain unreviewed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for hosted runners, CPU count, parallel build jobs, build artifacts, release jobs, workflow permissions, and action names in the reviewed passages."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Rechecked the displayed Amdahl formula and S(2)=1/(0.2+0.8/2)≈1.67 calculation; confirmed the same equations are present in the 12 translations. No benchmark was run, and the idealized value is now labeled theoretical."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited."
+        }
+      },
+      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Only the identified technical passages, metadata correction, and noted Arabic links were reviewed; the remainder of the article is not certified.",
+        "Workflow examples were inspected statically but not executed; no cross-platform build or release was run.",
+        "No rendered or deployed-page review was performed, and links outside the recorded scope remain unchecked."
+      ]
+    },
+    "post/github-actions-cpp/index.ru.md": {
+      "source": "post/github-actions-cpp/index.md",
+      "sourceHash": "9ff3e868f8d16726da680df1efe79396f6fbbdec2330a148074304ee6dfe4a35",
+      "translationHash": "dfc385684ee260f1ac3a24103cf4925dec536822e4ae9485399657c10360253c",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Partial comparison of the runner CPU assumptions, Amdahl speedup qualification, release-permission explanation, and revised workflow behavior with the Japanese source. Other article sections remain unreviewed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for hosted runners, CPU count, parallel build jobs, build artifacts, release jobs, workflow permissions, and action names in the reviewed passages."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Rechecked the displayed Amdahl formula and S(2)=1/(0.2+0.8/2)≈1.67 calculation; confirmed the same equations are present in the 12 translations. No benchmark was run, and the idealized value is now labeled theoretical."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited."
+        }
+      },
+      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Only the identified technical passages, metadata correction, and noted Arabic links were reviewed; the remainder of the article is not certified.",
+        "Workflow examples were inspected statically but not executed; no cross-platform build or release was run.",
+        "No rendered or deployed-page review was performed, and links outside the recorded scope remain unchecked."
+      ]
+    },
+    "post/github-actions-cpp/index.zh-cn.md": {
+      "source": "post/github-actions-cpp/index.md",
+      "sourceHash": "9ff3e868f8d16726da680df1efe79396f6fbbdec2330a148074304ee6dfe4a35",
+      "translationHash": "2ecce7c566fc05a0dc4e6aad48121ba20cdd8bf5567aa1616c1b729d5a893b07",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Partial comparison of the runner CPU assumptions, Amdahl speedup qualification, release-permission explanation, and revised workflow behavior with the Japanese source. Other article sections remain unreviewed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for hosted runners, CPU count, parallel build jobs, build artifacts, release jobs, workflow permissions, and action names in the reviewed passages."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Rechecked the displayed Amdahl formula and S(2)=1/(0.2+0.8/2)≈1.67 calculation; confirmed the same equations are present in the 12 translations. No benchmark was run, and the idealized value is now labeled theoretical."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited."
+        }
+      },
+      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Only the identified technical passages, metadata correction, and noted Arabic links were reviewed; the remainder of the article is not certified.",
+        "Workflow examples were inspected statically but not executed; no cross-platform build or release was run.",
+        "No rendered or deployed-page review was performed, and links outside the recorded scope remain unchecked."
+      ]
+    },
+    "post/github-actions-cpp/index.zh-tw.md": {
+      "source": "post/github-actions-cpp/index.md",
+      "sourceHash": "9ff3e868f8d16726da680df1efe79396f6fbbdec2330a148074304ee6dfe4a35",
+      "translationHash": "74258bb10f371b8e90a730a1d263490af78bc36241498013a0887e7c37105195",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Partial comparison of the runner CPU assumptions, Amdahl speedup qualification, release-permission explanation, and revised workflow behavior with the Japanese source. Other article sections remain unreviewed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for hosted runners, CPU count, parallel build jobs, build artifacts, release jobs, workflow permissions, and action names in the reviewed passages."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Rechecked the displayed Amdahl formula and S(2)=1/(0.2+0.8/2)≈1.67 calculation; confirmed the same equations are present in the 12 translations. No benchmark was run, and the idealized value is now labeled theoretical."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically reviewed the integrated workflow, including the Clang-Tidy job, release dependency on successful analysis, matrix artifact naming, tag-only release job, and least-privilege permissions. Fenced-block counts align across editions. No workflow or build was executed, and code outside the revised workflow was not comprehensively audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the added official runner-specification link and the official release information for checkout, upload/download-artifact, Codecov, and GitHub Release actions. Removed two Arabic internal links that pointed from generic CI/CMake terms to an unrelated Windows-path article. Remaining article links and deployed destinations were not audited."
+        }
+      },
+      "summary": "Partial AI review of selected CI runner, Amdahl-model, static-analysis, release workflow, action-version, permission, and link claims against the Japanese source. The front-matter duplicate date was removed and aligned to the Japanese edition. Full-article proofreading is not complete.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Only the identified technical passages, metadata correction, and noted Arabic links were reviewed; the remainder of the article is not certified.",
+        "Workflow examples were inspected statically but not executed; no cross-platform build or release was run.",
+        "No rendered or deployed-page review was performed, and links outside the recorded scope remain unchecked."
+      ]
+    }
+  }
+}

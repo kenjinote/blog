@@ -1,0 +1,468 @@
+{
+  "version": 1,
+  "article": "post/game-shogi-rules",
+  "reviewer": "Codex (AI)",
+  "reviewedAt": "2026-12-13",
+  "source": "post/game-shogi-rules/index.md",
+  "sourceHash": "c6da9989376ca9e44bbc8c7f14a258427906f4b5dfa42ef5919a2d6ff79399fa",
+  "translations": [
+    "ar",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "hi",
+    "id",
+    "ko",
+    "pt",
+    "ru",
+    "zh-cn",
+    "zh-tw"
+  ],
+  "reviews": {
+    "post/game-shogi-rules/index.ar.md": {
+      "source": "post/game-shogi-rules/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c6da9989376ca9e44bbc8c7f14a258427906f4b5dfa42ef5919a2d6ff79399fa",
+      "translationHash": "5310b5391f80be6e1e75ebef9471f7f571d193983e0dd4603361fad2142f3a94",
+      "reviewKind": "ai",
+      "summary": "Read the complete translation against the complete Japanese source. Corrected rule and history claims, localized terminology/direction and strategy overstatements; checked sections, diagrams and links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Japanese source and complete localized article, then compared the rules, strategy descriptions, outcome, examples and section structure. Corrected the uncertain Chaturanga history, drop restrictions overview, broad strategy classification, Shikenbisha file direction, and overstatements about strategy/castle strength."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked local terminology for shogi, pieces, promotion, drops, Static/Ranging Rook, castles, Shikenbisha and file direction against the Japanese source and standard rules."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical formulas or numerical calculations requiring verification."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The article has no executable code. Statically inspected both Mermaid diagrams as source and checked fenced-block balance; diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed unrelated leather-goods and poker internal links where present. Added Japan Shogi Association rules and history references to every edition. Internal link targets were reviewed; a full link crawl was not performed."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or shogi specialist independently confirmed every locale.",
+        "Japanese JSA primary references are not localized.",
+        "Mermaid diagrams were inspected as source, not rendered.",
+        "Production build, publication and post-publication verification remain pending."
+      ]
+    },
+    "post/game-shogi-rules/index.de.md": {
+      "source": "post/game-shogi-rules/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c6da9989376ca9e44bbc8c7f14a258427906f4b5dfa42ef5919a2d6ff79399fa",
+      "translationHash": "1cd700aadb4a3d7924d65a09d5aac6491e3be57c36fb4c8e09ac0a73304da964",
+      "reviewKind": "ai",
+      "summary": "Read the complete translation against the complete Japanese source. Corrected rule and history claims, localized terminology/direction and strategy overstatements; checked sections, diagrams and links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Japanese source and complete localized article, then compared the rules, strategy descriptions, outcome, examples and section structure. Corrected the uncertain Chaturanga history, drop restrictions overview, broad strategy classification, Shikenbisha file direction, and overstatements about strategy/castle strength."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked local terminology for shogi, pieces, promotion, drops, Static/Ranging Rook, castles, Shikenbisha and file direction against the Japanese source and standard rules."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical formulas or numerical calculations requiring verification."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The article has no executable code. Statically inspected both Mermaid diagrams as source and checked fenced-block balance; diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed unrelated leather-goods and poker internal links where present. Added Japan Shogi Association rules and history references to every edition. Internal link targets were reviewed; a full link crawl was not performed."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or shogi specialist independently confirmed every locale.",
+        "Japanese JSA primary references are not localized.",
+        "Mermaid diagrams were inspected as source, not rendered.",
+        "Production build, publication and post-publication verification remain pending."
+      ]
+    },
+    "post/game-shogi-rules/index.en.md": {
+      "source": "post/game-shogi-rules/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c6da9989376ca9e44bbc8c7f14a258427906f4b5dfa42ef5919a2d6ff79399fa",
+      "translationHash": "b6924cd2b3e2c7bf892d42e78a1addcf9fcfe8bbf2b75a3ac7974fdc372df1a0",
+      "reviewKind": "ai",
+      "summary": "Read the complete translation against the complete Japanese source. Corrected rule and history claims, localized terminology/direction and strategy overstatements; checked sections, diagrams and links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Japanese source and complete localized article, then compared the rules, strategy descriptions, outcome, examples and section structure. Corrected the uncertain Chaturanga history, drop restrictions overview, broad strategy classification, Shikenbisha file direction, and overstatements about strategy/castle strength."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked local terminology for shogi, pieces, promotion, drops, Static/Ranging Rook, castles, Shikenbisha and file direction against the Japanese source and standard rules."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical formulas or numerical calculations requiring verification."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The article has no executable code. Statically inspected both Mermaid diagrams as source and checked fenced-block balance; diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed unrelated leather-goods and poker internal links where present. Added Japan Shogi Association rules and history references to every edition. Internal link targets were reviewed; a full link crawl was not performed."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or shogi specialist independently confirmed every locale.",
+        "Japanese JSA primary references are not localized.",
+        "Mermaid diagrams were inspected as source, not rendered.",
+        "Production build, publication and post-publication verification remain pending."
+      ]
+    },
+    "post/game-shogi-rules/index.es.md": {
+      "source": "post/game-shogi-rules/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c6da9989376ca9e44bbc8c7f14a258427906f4b5dfa42ef5919a2d6ff79399fa",
+      "translationHash": "4f47fb0f9db7096951f1cbd94ae8e1f13258a20eade180ab6c3729b10d692f92",
+      "reviewKind": "ai",
+      "summary": "Read the complete translation against the complete Japanese source. Corrected rule and history claims, localized terminology/direction and strategy overstatements; checked sections, diagrams and links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Japanese source and complete localized article, then compared the rules, strategy descriptions, outcome, examples and section structure. Corrected the uncertain Chaturanga history, drop restrictions overview, broad strategy classification, Shikenbisha file direction, and overstatements about strategy/castle strength."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked local terminology for shogi, pieces, promotion, drops, Static/Ranging Rook, castles, Shikenbisha and file direction against the Japanese source and standard rules."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical formulas or numerical calculations requiring verification."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The article has no executable code. Statically inspected both Mermaid diagrams as source and checked fenced-block balance; diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed unrelated leather-goods and poker internal links where present. Added Japan Shogi Association rules and history references to every edition. Internal link targets were reviewed; a full link crawl was not performed."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or shogi specialist independently confirmed every locale.",
+        "Japanese JSA primary references are not localized.",
+        "Mermaid diagrams were inspected as source, not rendered.",
+        "Production build, publication and post-publication verification remain pending."
+      ]
+    },
+    "post/game-shogi-rules/index.fr.md": {
+      "source": "post/game-shogi-rules/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c6da9989376ca9e44bbc8c7f14a258427906f4b5dfa42ef5919a2d6ff79399fa",
+      "translationHash": "5c756ab2d56d2fd073546c4627a1dd69f78fce28abff9c42d9481e7a0536363e",
+      "reviewKind": "ai",
+      "summary": "Read the complete translation against the complete Japanese source. Corrected rule and history claims, localized terminology/direction and strategy overstatements; checked sections, diagrams and links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Japanese source and complete localized article, then compared the rules, strategy descriptions, outcome, examples and section structure. Corrected the uncertain Chaturanga history, drop restrictions overview, broad strategy classification, Shikenbisha file direction, and overstatements about strategy/castle strength."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked local terminology for shogi, pieces, promotion, drops, Static/Ranging Rook, castles, Shikenbisha and file direction against the Japanese source and standard rules."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical formulas or numerical calculations requiring verification."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The article has no executable code. Statically inspected both Mermaid diagrams as source and checked fenced-block balance; diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed unrelated leather-goods and poker internal links where present. Added Japan Shogi Association rules and history references to every edition. Internal link targets were reviewed; a full link crawl was not performed."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or shogi specialist independently confirmed every locale.",
+        "Japanese JSA primary references are not localized.",
+        "Mermaid diagrams were inspected as source, not rendered.",
+        "Production build, publication and post-publication verification remain pending."
+      ]
+    },
+    "post/game-shogi-rules/index.hi.md": {
+      "source": "post/game-shogi-rules/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c6da9989376ca9e44bbc8c7f14a258427906f4b5dfa42ef5919a2d6ff79399fa",
+      "translationHash": "c290284cd82469f35a8cc7e3c44d97535f0c7b665ae8d5ae121d3afd1a89982e",
+      "reviewKind": "ai",
+      "summary": "Read the complete translation against the complete Japanese source. Corrected rule and history claims, localized terminology/direction and strategy overstatements; checked sections, diagrams and links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Japanese source and complete localized article, then compared the rules, strategy descriptions, outcome, examples and section structure. Corrected the uncertain Chaturanga history, drop restrictions overview, broad strategy classification, Shikenbisha file direction, and overstatements about strategy/castle strength."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked local terminology for shogi, pieces, promotion, drops, Static/Ranging Rook, castles, Shikenbisha and file direction against the Japanese source and standard rules."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical formulas or numerical calculations requiring verification."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The article has no executable code. Statically inspected both Mermaid diagrams as source and checked fenced-block balance; diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed unrelated leather-goods and poker internal links where present. Added Japan Shogi Association rules and history references to every edition. Internal link targets were reviewed; a full link crawl was not performed."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or shogi specialist independently confirmed every locale.",
+        "Japanese JSA primary references are not localized.",
+        "Mermaid diagrams were inspected as source, not rendered.",
+        "Production build, publication and post-publication verification remain pending."
+      ]
+    },
+    "post/game-shogi-rules/index.id.md": {
+      "source": "post/game-shogi-rules/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c6da9989376ca9e44bbc8c7f14a258427906f4b5dfa42ef5919a2d6ff79399fa",
+      "translationHash": "ee0b281ed36f96da8d2a13f5da2ecad0db51093134f8e09a233dd741ae2772d7",
+      "reviewKind": "ai",
+      "summary": "Read the complete translation against the complete Japanese source. Corrected rule and history claims, localized terminology/direction and strategy overstatements; checked sections, diagrams and links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Japanese source and complete localized article, then compared the rules, strategy descriptions, outcome, examples and section structure. Corrected the uncertain Chaturanga history, drop restrictions overview, broad strategy classification, Shikenbisha file direction, and overstatements about strategy/castle strength."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked local terminology for shogi, pieces, promotion, drops, Static/Ranging Rook, castles, Shikenbisha and file direction against the Japanese source and standard rules."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical formulas or numerical calculations requiring verification."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The article has no executable code. Statically inspected both Mermaid diagrams as source and checked fenced-block balance; diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed unrelated leather-goods and poker internal links where present. Added Japan Shogi Association rules and history references to every edition. Internal link targets were reviewed; a full link crawl was not performed."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or shogi specialist independently confirmed every locale.",
+        "Japanese JSA primary references are not localized.",
+        "Mermaid diagrams were inspected as source, not rendered.",
+        "Production build, publication and post-publication verification remain pending."
+      ]
+    },
+    "post/game-shogi-rules/index.ko.md": {
+      "source": "post/game-shogi-rules/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c6da9989376ca9e44bbc8c7f14a258427906f4b5dfa42ef5919a2d6ff79399fa",
+      "translationHash": "554c361356cf5801c23546e27af9f4585ff4828365e25ac7e593029f56a2e09c",
+      "reviewKind": "ai",
+      "summary": "Read the complete translation against the complete Japanese source. Corrected rule and history claims, localized terminology/direction and strategy overstatements; checked sections, diagrams and links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Japanese source and complete localized article, then compared the rules, strategy descriptions, outcome, examples and section structure. Corrected the uncertain Chaturanga history, drop restrictions overview, broad strategy classification, Shikenbisha file direction, and overstatements about strategy/castle strength."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked local terminology for shogi, pieces, promotion, drops, Static/Ranging Rook, castles, Shikenbisha and file direction against the Japanese source and standard rules."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical formulas or numerical calculations requiring verification."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The article has no executable code. Statically inspected both Mermaid diagrams as source and checked fenced-block balance; diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed unrelated leather-goods and poker internal links where present. Added Japan Shogi Association rules and history references to every edition. Internal link targets were reviewed; a full link crawl was not performed."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or shogi specialist independently confirmed every locale.",
+        "Japanese JSA primary references are not localized.",
+        "Mermaid diagrams were inspected as source, not rendered.",
+        "Production build, publication and post-publication verification remain pending."
+      ]
+    },
+    "post/game-shogi-rules/index.pt.md": {
+      "source": "post/game-shogi-rules/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c6da9989376ca9e44bbc8c7f14a258427906f4b5dfa42ef5919a2d6ff79399fa",
+      "translationHash": "00c719365d2e868ed4b3678f46779cf369dd433e5e724dbeb1ac4904b9479c46",
+      "reviewKind": "ai",
+      "summary": "Read the complete translation against the complete Japanese source. Corrected rule and history claims, localized terminology/direction and strategy overstatements; checked sections, diagrams and links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Japanese source and complete localized article, then compared the rules, strategy descriptions, outcome, examples and section structure. Corrected the uncertain Chaturanga history, drop restrictions overview, broad strategy classification, Shikenbisha file direction, and overstatements about strategy/castle strength."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked local terminology for shogi, pieces, promotion, drops, Static/Ranging Rook, castles, Shikenbisha and file direction against the Japanese source and standard rules."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical formulas or numerical calculations requiring verification."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The article has no executable code. Statically inspected both Mermaid diagrams as source and checked fenced-block balance; diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed unrelated leather-goods and poker internal links where present. Added Japan Shogi Association rules and history references to every edition. Internal link targets were reviewed; a full link crawl was not performed."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or shogi specialist independently confirmed every locale.",
+        "Japanese JSA primary references are not localized.",
+        "Mermaid diagrams were inspected as source, not rendered.",
+        "Production build, publication and post-publication verification remain pending."
+      ]
+    },
+    "post/game-shogi-rules/index.ru.md": {
+      "source": "post/game-shogi-rules/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c6da9989376ca9e44bbc8c7f14a258427906f4b5dfa42ef5919a2d6ff79399fa",
+      "translationHash": "fc021e367a6b80664512b51d6836aace3ff83e91d4e926ff32dba05d3ac63fe3",
+      "reviewKind": "ai",
+      "summary": "Read the complete translation against the complete Japanese source. Corrected rule and history claims, localized terminology/direction and strategy overstatements; checked sections, diagrams and links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Japanese source and complete localized article, then compared the rules, strategy descriptions, outcome, examples and section structure. Corrected the uncertain Chaturanga history, drop restrictions overview, broad strategy classification, Shikenbisha file direction, and overstatements about strategy/castle strength."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked local terminology for shogi, pieces, promotion, drops, Static/Ranging Rook, castles, Shikenbisha and file direction against the Japanese source and standard rules."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical formulas or numerical calculations requiring verification."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The article has no executable code. Statically inspected both Mermaid diagrams as source and checked fenced-block balance; diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed unrelated leather-goods and poker internal links where present. Added Japan Shogi Association rules and history references to every edition. Internal link targets were reviewed; a full link crawl was not performed."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or shogi specialist independently confirmed every locale.",
+        "Japanese JSA primary references are not localized.",
+        "Mermaid diagrams were inspected as source, not rendered.",
+        "Production build, publication and post-publication verification remain pending."
+      ]
+    },
+    "post/game-shogi-rules/index.zh-cn.md": {
+      "source": "post/game-shogi-rules/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c6da9989376ca9e44bbc8c7f14a258427906f4b5dfa42ef5919a2d6ff79399fa",
+      "translationHash": "acdd61933e7c0bdf4613717fdb9bdb49639738193ad0d1c496e5a2b3388d6ea5",
+      "reviewKind": "ai",
+      "summary": "Read the complete translation against the complete Japanese source. Corrected rule and history claims, localized terminology/direction and strategy overstatements; checked sections, diagrams and links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Japanese source and complete localized article, then compared the rules, strategy descriptions, outcome, examples and section structure. Corrected the uncertain Chaturanga history, drop restrictions overview, broad strategy classification, Shikenbisha file direction, and overstatements about strategy/castle strength."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked local terminology for shogi, pieces, promotion, drops, Static/Ranging Rook, castles, Shikenbisha and file direction against the Japanese source and standard rules."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical formulas or numerical calculations requiring verification."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The article has no executable code. Statically inspected both Mermaid diagrams as source and checked fenced-block balance; diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed unrelated leather-goods and poker internal links where present. Added Japan Shogi Association rules and history references to every edition. Internal link targets were reviewed; a full link crawl was not performed."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or shogi specialist independently confirmed every locale.",
+        "Japanese JSA primary references are not localized.",
+        "Mermaid diagrams were inspected as source, not rendered.",
+        "Production build, publication and post-publication verification remain pending."
+      ]
+    },
+    "post/game-shogi-rules/index.zh-tw.md": {
+      "source": "post/game-shogi-rules/index.md",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "c6da9989376ca9e44bbc8c7f14a258427906f4b5dfa42ef5919a2d6ff79399fa",
+      "translationHash": "ff1ace5dbc4cbec47594cd23ebd3c7246672b29695356317fed8d77e1c57eaef",
+      "reviewKind": "ai",
+      "summary": "Read the complete translation against the complete Japanese source. Corrected rule and history claims, localized terminology/direction and strategy overstatements; checked sections, diagrams and links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Japanese source and complete localized article, then compared the rules, strategy descriptions, outcome, examples and section structure. Corrected the uncertain Chaturanga history, drop restrictions overview, broad strategy classification, Shikenbisha file direction, and overstatements about strategy/castle strength."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked local terminology for shogi, pieces, promotion, drops, Static/Ranging Rook, castles, Shikenbisha and file direction against the Japanese source and standard rules."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical formulas or numerical calculations requiring verification."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The article has no executable code. Statically inspected both Mermaid diagrams as source and checked fenced-block balance; diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed unrelated leather-goods and poker internal links where present. Added Japan Shogi Association rules and history references to every edition. Internal link targets were reviewed; a full link crawl was not performed."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native-language editor or shogi specialist independently confirmed every locale.",
+        "Japanese JSA primary references are not localized.",
+        "Mermaid diagrams were inspected as source, not rendered.",
+        "Production build, publication and post-publication verification remain pending."
+      ]
+    }
+  }
+}

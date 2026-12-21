@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-dennis-ritchie/index.es.md": {
+      "source": "post/biography-dennis-ritchie/index.md",
+      "sourceHash": "c398a9d19ec73a418b4e41e8a6a10dfb07f4afc7272e292be053b91319d7127d",
+      "translationHash": "31cb858f3770a14daa51c66e752363e8467dd4908c35b5c125948d4bbc5ecdb7",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Spanish edition against the revised Japanese source. Corrected the education claim, UNIX origins and collaboration, C history, portability, shared UNIX design culture, system lineage and awards; removed unsupported Jobs anecdote and quote."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked names, language and operating-system names, dates, degree status, kernel, portability and system lineage."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or quantitative reasoning. Checked dates, timeline and award chronology."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code. Mermaid diagram labels and lineage reviewed as source; rendered diagram inspection is not claimed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the five bibliography URLs against the Japanese source: Computer History Museum profile and Unix history, Ritchie’s C-language history, dissertation record and Brian Kernighan’s tribute."
+        }
+      },
+      "summary": "AI proofreading of the complete es edition against the revised Japanese source. Corrected historical and technical claims, clarified shared contributions and system lineage, removed unsupported anecdote and quote, and synchronized bibliography and metadata.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent es native-speaker copyedit is claimed.",
+        "Evidence applies only to the exact Japanese source and translation hashes listed.",
+        "Rendered-article inspection and public deployment/live verification remain pending."
+      ]
+    }
+  }
+}

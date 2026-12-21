@@ -1,0 +1,557 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/ergonomic_chairs/index.en.md": {
+      "source": "post/ergonomic_chairs/index.md",
+      "sourceHash": "408feda72a99d1a3108130c9a3349cee3b783e5a4223caa1479e967bff7c229b",
+      "translationHash": "edd4ebbe5b8d4c12151897f3f085298298ffc1f9bffa0d46c463b46ef5fbc8d6",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete English version with the revised Japanese source across the introduction, five numbered sections, conclusion, and references. Removed unsupported disease-prevention claims, corrected the summary of pressure measurements, and aligned chair-selection guidance."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked ergonomic chair, lumbar support, intradiscal pressure, average pressure, torque/moment, axis of rotation, force, and neutral workstation-position terminology; corrected the angle definition in the moment equation."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified P=F/A is described only as a simplified average-pressure relation and corrected moment magnitude to |tau|=rF sin(theta), with theta defined between r and F. Removed unsupported local-pressure calculations and causal conclusions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked both Mermaid diagrams. Replaced the unsupported five-category percentage chart and brand/budget decision tree with qualitative workstation-fit and movement checklists. No executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed the English source links, removed unrelated prompt-engineering and graph-data-structure links, and added PubMed, OSHA, and manufacturer references. Isolated rendered routes were checked; this article has no translated internal article links."
+        }
+      },
+      "summary": "Completed and rendered the English translation against the revised Japanese source. Reworked medical and product claims, corrected the mechanics explanation, removed unsupported percentages and irrelevant links, and added source citations.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "The other 11 available translations have not yet been reviewed or updated and remain unreviewed in the ledger.",
+        "This is content review only; the site has not been published and post-publication checks remain pending."
+      ],
+      "references": [
+        "https://pubmed.ncbi.nlm.nih.gov/7209680/",
+        "https://pubmed.ncbi.nlm.nih.gov/35330208/",
+        "https://pubmed.ncbi.nlm.nih.gov/17346987/",
+        "https://www.osha.gov/etools/computer-workstations/positions",
+        "https://www.hermanmiller.com/content/dam/hermanmiller/documents/product_literature/product_sheets/aeron_chairs_product_sheet.pdf",
+        "https://www.hermanmiller.com/products/seating/office-chairs/embody-chairs/product-details/",
+        "https://www.steelcase.com/products/office-chairs/gesture/",
+        "https://www.okamura.com/products/sylphy/"
+      ]
+    },
+    "post/ergonomic_chairs/index.ar.md": {
+      "source": "post/ergonomic_chairs/index.md",
+      "sourceHash": "408feda72a99d1a3108130c9a3349cee3b783e5a4223caa1479e967bff7c229b",
+      "translationHash": "aa44b046bab45108890c95295dd4b11421eaa9c8edcc1a5250b3175f8bca29ef",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all five numbered sections, introduction, conclusion, and references against the revised Japanese source. Replaced unsupported causal claims and absolute chair recommendations with qualified descriptions and fit-based guidance."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for lumbar support, intradiscal pressure, average pressure, lumbosacral joint, moment, force, and chair adjustment; clarified the moment-arm angle."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked P=F/A as a simplified average-pressure formula and the corrected moment magnitude |tau|=rF sin(theta), with theta measured between r and F. Removed the unsupported local-pressure-to-disease inference."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked both Mermaid diagrams after replacing the unsupported percentage chart and product/budget decision tree with qualitative fit and workstation checklists. No executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed irrelevant graph and prompt-engineering links. Added citations for the pressure measurements, systematic reviews, OSHA workstation guidance, and manufacturer feature descriptions. Rendered routes were checked for canonical and hreflang metadata."
+        }
+      },
+      "summary": "Completed the Arabic translation review against the current Japanese source. Updated the intro, mechanics, chair mechanisms and product descriptions, selection flowchart, workstation guidance, conclusion, and references.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Arabic editor has signed off.",
+        "The other 10 language translations have not yet completed a full review and remain unreviewed in the ledger.",
+        "No publication was performed; post-publication verification remains pending."
+      ],
+      "references": [
+        "https://pubmed.ncbi.nlm.nih.gov/7209680/",
+        "https://pubmed.ncbi.nlm.nih.gov/35330208/",
+        "https://pubmed.ncbi.nlm.nih.gov/17346987/",
+        "https://www.osha.gov/etools/computer-workstations/positions",
+        "https://www.hermanmiller.com/content/dam/hermanmiller/documents/product_literature/product_sheets/aeron_chairs_product_sheet.pdf",
+        "https://www.hermanmiller.com/products/seating/office-chairs/embody-chairs/product-details/",
+        "https://www.steelcase.com/products/office-chairs/gesture/",
+        "https://www.okamura.com/products/sylphy/"
+      ]
+    },
+    "post/ergonomic_chairs/index.de.md": {
+      "source": "post/ergonomic_chairs/index.md",
+      "sourceHash": "408feda72a99d1a3108130c9a3349cee3b783e5a4223caa1479e967bff7c229b",
+      "translationHash": "8fd23da58f5542d611c926e23e61d845c5ee94ecb03ca1d837ae3a88e2c86bb6",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete German article with the revised Japanese source, including the introduction, five numbered sections, conclusion, and references. Replaced unsupported medical and chair-benefit assertions with fit-based, qualified guidance."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked German ergonomic-chair, lumbar-support, intradiscal-pressure, average-pressure, moment-arm, rotation-axis, applied-force, and workstation terms; corrected the definition of theta."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified P=F/A is presented only as a simplified average-pressure relation and |tau|=rF sin(theta) uses the angle between r and F. Removed local-pressure calculations and causal claims about disc disease."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked the two Mermaid diagrams: the chair-selection flow and the workstation/movement flow. The fabricated posture percentages were removed. No executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed the reference list and removed unrelated internal links. Added PubMed, OSHA, and manufacturer sources. The isolated build rendered all language routes with one canonical and 14 unique hreflang references each."
+        }
+      },
+      "summary": "Completed the German translation review against the current Japanese source. Revised the chair-mechanism and product sections, workstation advice, selection diagrams, medical caveats, and source list.",
+      "limitations": [
+        "AI review; no native German editor has signed off.",
+        "The other nine localized versions have preliminary shared corrections but have not completed full proofreading and remain unreviewed.",
+        "Content has not been published; post-publication checks remain pending."
+      ],
+      "references": [
+        "https://pubmed.ncbi.nlm.nih.gov/7209680/",
+        "https://pubmed.ncbi.nlm.nih.gov/35330208/",
+        "https://pubmed.ncbi.nlm.nih.gov/17346987/",
+        "https://www.osha.gov/etools/computer-workstations/positions",
+        "https://www.hermanmiller.com/content/dam/hermanmiller/documents/product_literature/product_sheets/aeron_chairs_product_sheet.pdf",
+        "https://www.hermanmiller.com/products/seating/office-chairs/embody-chairs/product-details/",
+        "https://www.steelcase.com/products/office-chairs/gesture/",
+        "https://www.okamura.com/products/sylphy/"
+      ]
+    },
+    "post/ergonomic_chairs/index.es.md": {
+      "source": "post/ergonomic_chairs/index.md",
+      "sourceHash": "408feda72a99d1a3108130c9a3349cee3b783e5a4223caa1479e967bff7c229b",
+      "translationHash": "cfbe05a4b0cf9b69b0a4bb88141dc646f7d72cd411f85868936b8f82bd24cd5d",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Spanish article with the revised Japanese source, including introduction, all five sections, conclusion, and references. Removed unsupported causal claims and absolute chair-health recommendations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Spanish terms for ergonomic fit, lumbar support, intradiscal pressure, average pressure, moment arm, rotation axis, force, and workstation setup; corrected the angle definition."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified P=F/A is limited to simplified average pressure and |tau|=rF sin(theta) uses the angle between r and F. Removed unsupported local-pressure calculations and the claim that measurements directly cause disc disease."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed the two Mermaid diagrams. Replaced the unsupported posture-percentage pie chart and prescriptive brand/budget tree with chair-fit and workstation/movement checklists. No executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed unrelated internal graph links. Checked the Spanish reference list for PubMed, OSHA, and manufacturer sources. The isolated article build rendered 13 routes with one canonical and 14 unique hreflang values each."
+        }
+      },
+      "summary": "Completed the Spanish translation review against the current Japanese source, updating mechanics, chair mechanisms and model features, workstation advice, diagrams, conclusion, and references.",
+      "limitations": [
+        "AI review; no native Spanish editor has signed off.",
+        "The other eight localized versions have preliminary shared corrections but have not completed full proofreading and remain unreviewed.",
+        "Content is not published; post-publication checks remain pending."
+      ],
+      "references": [
+        "https://pubmed.ncbi.nlm.nih.gov/7209680/",
+        "https://pubmed.ncbi.nlm.nih.gov/35330208/",
+        "https://pubmed.ncbi.nlm.nih.gov/17346987/",
+        "https://www.osha.gov/etools/computer-workstations/positions",
+        "https://www.hermanmiller.com/content/dam/hermanmiller/documents/product_literature/product_sheets/aeron_chairs_product_sheet.pdf",
+        "https://www.hermanmiller.com/products/seating/office-chairs/embody-chairs/product-details/",
+        "https://www.steelcase.com/products/office-chairs/gesture/",
+        "https://www.okamura.com/products/sylphy/"
+      ]
+    },
+    "post/ergonomic_chairs/index.fr.md": {
+      "source": "post/ergonomic_chairs/index.md",
+      "sourceHash": "408feda72a99d1a3108130c9a3349cee3b783e5a4223caa1479e967bff7c229b",
+      "translationHash": "1c77a78028833def6e786d47196d545656f7b3507b771463f64e2b416b1da49c",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full French article with the revised Japanese source, including introduction, five numbered sections, conclusion, and references. Replaced unsupported causal claims and absolute product-health recommendations with qualified, fit-based guidance."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked French terms for ergonomic fit, lumbar support, intradiscal and average pressure, moment arm, rotation axis, applied force, and workstation setup; corrected the angle definition."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified P=F/A only as a simplified average-pressure relation and |tau|=rF sin(theta) with theta between r and F. Removed local-pressure claims and the inference from pressure readings to disease causation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed both Mermaid diagrams. Removed the unsupported posture-percentage pie chart and prescriptive brand/budget tree; replaced them with chair-fit and workstation/movement checks. No executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed the unrelated prompt-engineering link. Checked PubMed, OSHA, and manufacturer references. The isolated build rendered all 13 language routes with exactly one canonical and 14 unique hreflang values per route."
+        }
+      },
+      "summary": "Completed the French translation review against the current Japanese source, including equations, diagrams, product feature descriptions, workstation advice, and references.",
+      "limitations": [
+        "AI review; no native French editor has signed off.",
+        "The other seven localized versions have preliminary shared corrections but have not completed full proofreading and remain unreviewed.",
+        "Content is not published; post-publication verification remains pending."
+      ],
+      "references": [
+        "https://pubmed.ncbi.nlm.nih.gov/7209680/",
+        "https://pubmed.ncbi.nlm.nih.gov/35330208/",
+        "https://pubmed.ncbi.nlm.nih.gov/17346987/",
+        "https://www.osha.gov/etools/computer-workstations/positions",
+        "https://www.hermanmiller.com/content/dam/hermanmiller/documents/product_literature/product_sheets/aeron_chairs_product_sheet.pdf",
+        "https://www.hermanmiller.com/products/seating/office-chairs/embody-chairs/product-details/",
+        "https://www.steelcase.com/products/office-chairs/gesture/",
+        "https://www.okamura.com/products/sylphy/"
+      ]
+    },
+    "post/ergonomic_chairs/index.ko.md": {
+      "source": "post/ergonomic_chairs/index.md",
+      "sourceHash": "408feda72a99d1a3108130c9a3349cee3b783e5a4223caa1479e967bff7c229b",
+      "translationHash": "6d56f13bd2ee8d7f1e3e15d44acfed3aa38459d0d2cc12b13e28909f63f7b786",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Korean article with the revised Japanese source: introduction, mechanics, chair features, selection and workstation guidance, conclusion, and references. Removed unsupported causal and guaranteed-health claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Korean terms for ergonomic fit, lumbar support, intradiscal pressure, average pressure, rotation moment, moment arm, and workstation position; corrected the angle between r and F."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified P=F/A is described as a simplified average-pressure formula and |tau|=rF sin(theta) uses theta between r and F. Removed unsupported localized-pressure and disease-causation claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked both Mermaid diagrams. Replaced the fabricated posture-percentage chart and brand/budget decision tree with chair-fit and workstation/movement checklists. No executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed unrelated internal graph and prompt-engineering links. Reviewed PubMed, OSHA, and manufacturer references. The isolated build rendered all 13 routes with one canonical and 14 unique hreflang values each."
+        }
+      },
+      "summary": "Completed the Korean translation review against the current Japanese source, including full sections, equations, diagrams, product features, workstation guidance, and references.",
+      "limitations": [
+        "AI review; no native Korean editor has signed off.",
+        "The other six localized versions have preliminary shared edits but have not completed full proofreading and remain unreviewed.",
+        "Content is not published; post-publication verification remains pending."
+      ],
+      "references": [
+        "https://pubmed.ncbi.nlm.nih.gov/7209680/",
+        "https://pubmed.ncbi.nlm.nih.gov/35330208/",
+        "https://pubmed.ncbi.nlm.nih.gov/17346987/",
+        "https://www.osha.gov/etools/computer-workstations/positions",
+        "https://www.hermanmiller.com/content/dam/hermanmiller/documents/product_literature/product_sheets/aeron_chairs_product_sheet.pdf",
+        "https://www.hermanmiller.com/products/seating/office-chairs/embody-chairs/product-details/",
+        "https://www.steelcase.com/products/office-chairs/gesture/",
+        "https://www.okamura.com/products/sylphy/"
+      ]
+    },
+    "post/ergonomic_chairs/index.hi.md": {
+      "source": "post/ergonomic_chairs/index.md",
+      "sourceHash": "408feda72a99d1a3108130c9a3349cee3b783e5a4223caa1479e967bff7c229b",
+      "translationHash": "2f552dfd6933afc4e782da0e272877c31a8fc8abbd62b73d5482b45781a0da7a",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation with the revised Japanese source, including introduction, all five sections, conclusion, and references. Replaced unsupported causal claims and guaranteed chair-health benefits with qualified, fit-based guidance."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for ergonomic fit, lumbar support, intradiscal pressure, average pressure, moment arm, rotation axis, applied force, and workstation setup; corrected the angle definition."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified P=F/A is described only as simplified average pressure and |tau|=rF sin(theta) uses the angle between r and F. Removed the unsupported local-pressure calculation and disease-causation inference."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed both Mermaid diagrams. Replaced fabricated posture percentages and the brand/budget decision tree with qualitative chair-fit and workstation/movement checklists. No executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed unrelated links and checked PubMed, OSHA, and manufacturer references. The isolated render check covered all 13 routes with one canonical and 14 unique hreflang values each."
+        }
+      },
+      "summary": "Completed the hi translation review against the current Japanese source, including revised mechanics, chair features, fit-based diagrams, workstation advice, and references.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "The other four localized versions have preliminary shared edits but have not completed full proofreading and remain unreviewed.",
+        "Content is not published; post-publication checks remain pending."
+      ],
+      "references": [
+        "https://pubmed.ncbi.nlm.nih.gov/7209680/",
+        "https://pubmed.ncbi.nlm.nih.gov/35330208/",
+        "https://pubmed.ncbi.nlm.nih.gov/17346987/",
+        "https://www.osha.gov/etools/computer-workstations/positions",
+        "https://www.hermanmiller.com/content/dam/hermanmiller/documents/product_literature/product_sheets/aeron_chairs_product_sheet.pdf",
+        "https://www.hermanmiller.com/products/seating/office-chairs/embody-chairs/product-details/",
+        "https://www.steelcase.com/products/office-chairs/gesture/",
+        "https://www.okamura.com/products/sylphy/"
+      ]
+    },
+    "post/ergonomic_chairs/index.id.md": {
+      "source": "post/ergonomic_chairs/index.md",
+      "sourceHash": "408feda72a99d1a3108130c9a3349cee3b783e5a4223caa1479e967bff7c229b",
+      "translationHash": "d0227b03fc662e49e8cf2a0b7d4a0be01066f0bbb56d469f2d9dc88b183a1d59",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation with the revised Japanese source, including introduction, all five sections, conclusion, and references. Replaced unsupported causal claims and guaranteed chair-health benefits with qualified, fit-based guidance."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for ergonomic fit, lumbar support, intradiscal pressure, average pressure, moment arm, rotation axis, applied force, and workstation setup; corrected the angle definition."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified P=F/A is described only as simplified average pressure and |tau|=rF sin(theta) uses the angle between r and F. Removed the unsupported local-pressure calculation and disease-causation inference."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed both Mermaid diagrams. Replaced fabricated posture percentages and the brand/budget decision tree with qualitative chair-fit and workstation/movement checklists. No executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed unrelated links and checked PubMed, OSHA, and manufacturer references. The isolated render check covered all 13 routes with one canonical and 14 unique hreflang values each."
+        }
+      },
+      "summary": "Completed the id translation review against the current Japanese source, including revised mechanics, chair features, fit-based diagrams, workstation advice, and references.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "The other four localized versions have preliminary shared edits but have not completed full proofreading and remain unreviewed.",
+        "Content is not published; post-publication checks remain pending."
+      ],
+      "references": [
+        "https://pubmed.ncbi.nlm.nih.gov/7209680/",
+        "https://pubmed.ncbi.nlm.nih.gov/35330208/",
+        "https://pubmed.ncbi.nlm.nih.gov/17346987/",
+        "https://www.osha.gov/etools/computer-workstations/positions",
+        "https://www.hermanmiller.com/content/dam/hermanmiller/documents/product_literature/product_sheets/aeron_chairs_product_sheet.pdf",
+        "https://www.hermanmiller.com/products/seating/office-chairs/embody-chairs/product-details/",
+        "https://www.steelcase.com/products/office-chairs/gesture/",
+        "https://www.okamura.com/products/sylphy/"
+      ]
+    },
+    "post/ergonomic_chairs/index.pt.md": {
+      "source": "post/ergonomic_chairs/index.md",
+      "sourceHash": "408feda72a99d1a3108130c9a3349cee3b783e5a4223caa1479e967bff7c229b",
+      "translationHash": "fdd928446dbf75f42b6ae1f3b034e234db8a6625ba652631069b0cd0bae4b418",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full translation with the revised Japanese source across the introduction, five sections, conclusion, and references. Removed unsupported causal claims and guaranteed chair-health effects; aligned chair and workstation advice."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for ergonomic fit, lumbar support, intradiscal pressure, average pressure, moment arm, rotation axis, applied force, and workstation setup; corrected the angle definition."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified P=F/A is limited to simplified average pressure and |tau|=rF sin(theta) uses the angle between r and F. Removed unsupported local-pressure calculations and disease-causation claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed both Mermaid diagrams. Replaced fabricated posture percentages and prescriptive brand/price routing with qualitative chair-fit and workstation/movement checklists. No executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed unrelated internal links and checked PubMed, OSHA, and manufacturer sources. The isolated build rendered all 13 routes with one canonical and 14 unique hreflang values each."
+        }
+      },
+      "summary": "Completed the pt translation review against the current Japanese source, including corrected mechanics, chair features, diagrams, workstation guidance, and references.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "The other two localized versions have preliminary edits but have not completed full proofreading and remain unreviewed.",
+        "Content is not published; post-publication checks remain pending."
+      ],
+      "references": [
+        "https://pubmed.ncbi.nlm.nih.gov/7209680/",
+        "https://pubmed.ncbi.nlm.nih.gov/35330208/",
+        "https://pubmed.ncbi.nlm.nih.gov/17346987/",
+        "https://www.osha.gov/etools/computer-workstations/positions",
+        "https://www.hermanmiller.com/content/dam/hermanmiller/documents/product_literature/product_sheets/aeron_chairs_product_sheet.pdf",
+        "https://www.hermanmiller.com/products/seating/office-chairs/embody-chairs/product-details/",
+        "https://www.steelcase.com/products/office-chairs/gesture/",
+        "https://www.okamura.com/products/sylphy/"
+      ]
+    },
+    "post/ergonomic_chairs/index.ru.md": {
+      "source": "post/ergonomic_chairs/index.md",
+      "sourceHash": "408feda72a99d1a3108130c9a3349cee3b783e5a4223caa1479e967bff7c229b",
+      "translationHash": "34f913f61b4e7170fe581dc2e3b26bcddeaa27e36f96072a7c8a7f6f87adddfd",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full translation with the revised Japanese source across the introduction, five sections, conclusion, and references. Removed unsupported causal claims and guaranteed chair-health effects; aligned chair and workstation advice."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for ergonomic fit, lumbar support, intradiscal pressure, average pressure, moment arm, rotation axis, applied force, and workstation setup; corrected the angle definition."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified P=F/A is limited to simplified average pressure and |tau|=rF sin(theta) uses the angle between r and F. Removed unsupported local-pressure calculations and disease-causation claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed both Mermaid diagrams. Replaced fabricated posture percentages and prescriptive brand/price routing with qualitative chair-fit and workstation/movement checklists. No executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed unrelated internal links and checked PubMed, OSHA, and manufacturer sources. The isolated build rendered all 13 routes with one canonical and 14 unique hreflang values each."
+        }
+      },
+      "summary": "Completed the ru translation review against the current Japanese source, including corrected mechanics, chair features, diagrams, workstation guidance, and references.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "The other two localized versions have preliminary edits but have not completed full proofreading and remain unreviewed.",
+        "Content is not published; post-publication checks remain pending."
+      ],
+      "references": [
+        "https://pubmed.ncbi.nlm.nih.gov/7209680/",
+        "https://pubmed.ncbi.nlm.nih.gov/35330208/",
+        "https://pubmed.ncbi.nlm.nih.gov/17346987/",
+        "https://www.osha.gov/etools/computer-workstations/positions",
+        "https://www.hermanmiller.com/content/dam/hermanmiller/documents/product_literature/product_sheets/aeron_chairs_product_sheet.pdf",
+        "https://www.hermanmiller.com/products/seating/office-chairs/embody-chairs/product-details/",
+        "https://www.steelcase.com/products/office-chairs/gesture/",
+        "https://www.okamura.com/products/sylphy/"
+      ]
+    },
+    "post/ergonomic_chairs/index.zh-cn.md": {
+      "source": "post/ergonomic_chairs/index.md",
+      "sourceHash": "408feda72a99d1a3108130c9a3349cee3b783e5a4223caa1479e967bff7c229b",
+      "translationHash": "9f32da68938880a0fe59792fad6b70219fc942fc08e22c530e758e8dbd241a0c",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Simplified Chinese article with the Japanese source: introduction, five main sections, conclusion, and references. Preserved the source caveats on individual variation, pain causality, chair features, and medical advice."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for ergonomic seating, lumbar support, intervertebral disc and intradiscal pressure, average pressure, moment/torque, axis of rotation, and force."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified P=F/A is limited to simplified average pressure; confirmed |tau|=rF sin(theta) and that theta is the angle between r and force F. Removed the remaining unsupported claim that a forward-head/slouched posture necessarily creates a large torque."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed both Mermaid flowcharts, node wording, direction, and rendered output. No executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all PubMed, OSHA, and manufacturer reference URLs and confirmed no unrelated internal article links remain. Isolated rendered routes were checked for canonical and hreflang metadata."
+        }
+      },
+      "summary": "Completed full-article AI proofreading of the Simplified Chinese translation against the revised Japanese source, corrected confirmed content issues, checked terminology, equations, diagrams, and source links, and recorded exact revision hashes.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "This records content review only; no publication was performed and post-publication verification remains pending.",
+        "Rendering and URL presence do not independently prove translation quality or source accuracy."
+      ],
+      "references": [
+        "https://pubmed.ncbi.nlm.nih.gov/7209680/",
+        "https://pubmed.ncbi.nlm.nih.gov/35330208/",
+        "https://pubmed.ncbi.nlm.nih.gov/17346987/",
+        "https://www.osha.gov/etools/computer-workstations/positions",
+        "https://www.hermanmiller.com/content/dam/hermanmiller/documents/product_literature/product_sheets/aeron_chairs_product_sheet.pdf",
+        "https://www.hermanmiller.com/products/seating/office-chairs/embody-chairs/product-details/",
+        "https://www.steelcase.com/products/office-chairs/gesture/",
+        "https://www.okamura.com/products/sylphy/"
+      ]
+    },
+    "post/ergonomic_chairs/index.zh-tw.md": {
+      "source": "post/ergonomic_chairs/index.md",
+      "sourceHash": "408feda72a99d1a3108130c9a3349cee3b783e5a4223caa1479e967bff7c229b",
+      "translationHash": "bc3ad92277a7f1964d919ee8c0898c89a18439221ccd95b7b13f721fd72ca100",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Traditional Chinese article with the Japanese source: introduction, five main sections, conclusion, and references. Preserved the source caveats on individual variation, pain causality, chair features, and medical advice."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology for ergonomic seating, lumbar support, intervertebral disc and intradiscal pressure, average pressure, moment/torque, axis of rotation, and force."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified P=F/A is limited to simplified average pressure; confirmed |tau|=rF sin(theta) and that theta is the angle between r and force F. Checked the explanation against the source and rendered formula."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed both Mermaid flowcharts, node wording, direction, and rendered output. No executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all PubMed, OSHA, and manufacturer reference URLs and confirmed no unrelated internal article links remain. Isolated rendered routes were checked for canonical and hreflang metadata."
+        }
+      },
+      "summary": "Completed full-article AI proofreading of the Traditional Chinese translation against the revised Japanese source, corrected confirmed content issues, checked terminology, equations, diagrams, and source links, and recorded exact revision hashes.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "This records content review only; no publication was performed and post-publication verification remains pending.",
+        "Rendering and URL presence do not independently prove translation quality or source accuracy."
+      ],
+      "references": [
+        "https://pubmed.ncbi.nlm.nih.gov/7209680/",
+        "https://pubmed.ncbi.nlm.nih.gov/35330208/",
+        "https://pubmed.ncbi.nlm.nih.gov/17346987/",
+        "https://www.osha.gov/etools/computer-workstations/positions",
+        "https://www.hermanmiller.com/content/dam/hermanmiller/documents/product_literature/product_sheets/aeron_chairs_product_sheet.pdf",
+        "https://www.hermanmiller.com/products/seating/office-chairs/embody-chairs/product-details/",
+        "https://www.steelcase.com/products/office-chairs/gesture/",
+        "https://www.okamura.com/products/sylphy/"
+      ]
+    }
+  }
+}

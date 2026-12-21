@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/history-of-udp/index.ar.md": {
+      "source": "post/history-of-udp/index.md",
+      "sourceHash": "1ca4bd0877fc57912bbd1dfa9758acb80a861837fec1ff3926a51f3795f41ed7",
+      "translationHash": "188d93feb60f726fca1413544bc8a0fbe8fcfe06dd66725a1b20ca080b31acef",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のTCP、UDP、QUIC、HTTP/3の説明を照合。UDPが常に高速という断定とTCPの逐次ACKの説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "データグラム、バイトストリーム、累積ACK、再送、チェックサム、輻輳制御をRFCと照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。UDPの4フィールド各2バイトとTCPの例の次のバイト番号を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。TCPの欠落と再送のMermaid図を13版でEdge描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 768・9293・9000・9002・9114の仕様を参照。QUICの信頼性と暗号化、ストリームの区別を補足。"
+        }
+      },
+      "summary": "TCPのバイト番号と累積ACK、UDPのヘッダー、QUICの信頼性とHTTP/3の関係を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-udp/index.de.md": {
+      "source": "post/history-of-udp/index.md",
+      "sourceHash": "1ca4bd0877fc57912bbd1dfa9758acb80a861837fec1ff3926a51f3795f41ed7",
+      "translationHash": "ef36abfc5ed99943d3a2a05e9d7a72daee3249a4db5fbf457783637a089d610a",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のTCP、UDP、QUIC、HTTP/3の説明を照合。UDPが常に高速という断定とTCPの逐次ACKの説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "データグラム、バイトストリーム、累積ACK、再送、チェックサム、輻輳制御をRFCと照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。UDPの4フィールド各2バイトとTCPの例の次のバイト番号を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。TCPの欠落と再送のMermaid図を13版でEdge描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 768・9293・9000・9002・9114の仕様を参照。QUICの信頼性と暗号化、ストリームの区別を補足。"
+        }
+      },
+      "summary": "TCPのバイト番号と累積ACK、UDPのヘッダー、QUICの信頼性とHTTP/3の関係を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-udp/index.en.md": {
+      "source": "post/history-of-udp/index.md",
+      "sourceHash": "1ca4bd0877fc57912bbd1dfa9758acb80a861837fec1ff3926a51f3795f41ed7",
+      "translationHash": "37e19f27db2beb735f6ce2865927b0eaa862149c5b0fa23572b34a259771b98a",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のTCP、UDP、QUIC、HTTP/3の説明を照合。UDPが常に高速という断定とTCPの逐次ACKの説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "データグラム、バイトストリーム、累積ACK、再送、チェックサム、輻輳制御をRFCと照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。UDPの4フィールド各2バイトとTCPの例の次のバイト番号を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。TCPの欠落と再送のMermaid図を13版でEdge描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 768・9293・9000・9002・9114の仕様を参照。QUICの信頼性と暗号化、ストリームの区別を補足。"
+        }
+      },
+      "summary": "TCPのバイト番号と累積ACK、UDPのヘッダー、QUICの信頼性とHTTP/3の関係を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-udp/index.es.md": {
+      "source": "post/history-of-udp/index.md",
+      "sourceHash": "1ca4bd0877fc57912bbd1dfa9758acb80a861837fec1ff3926a51f3795f41ed7",
+      "translationHash": "dbb55d74808c9e2e4870f4e7ffbbdb1f70970e42ddf7923d7392b85dc69b5f04",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のTCP、UDP、QUIC、HTTP/3の説明を照合。UDPが常に高速という断定とTCPの逐次ACKの説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "データグラム、バイトストリーム、累積ACK、再送、チェックサム、輻輳制御をRFCと照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。UDPの4フィールド各2バイトとTCPの例の次のバイト番号を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。TCPの欠落と再送のMermaid図を13版でEdge描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 768・9293・9000・9002・9114の仕様を参照。QUICの信頼性と暗号化、ストリームの区別を補足。"
+        }
+      },
+      "summary": "TCPのバイト番号と累積ACK、UDPのヘッダー、QUICの信頼性とHTTP/3の関係を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-udp/index.fr.md": {
+      "source": "post/history-of-udp/index.md",
+      "sourceHash": "1ca4bd0877fc57912bbd1dfa9758acb80a861837fec1ff3926a51f3795f41ed7",
+      "translationHash": "e5a080d575ff8994d5711997974531c825b9421840b8a4a2f4cc683092ddb278",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のTCP、UDP、QUIC、HTTP/3の説明を照合。UDPが常に高速という断定とTCPの逐次ACKの説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "データグラム、バイトストリーム、累積ACK、再送、チェックサム、輻輳制御をRFCと照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。UDPの4フィールド各2バイトとTCPの例の次のバイト番号を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。TCPの欠落と再送のMermaid図を13版でEdge描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 768・9293・9000・9002・9114の仕様を参照。QUICの信頼性と暗号化、ストリームの区別を補足。"
+        }
+      },
+      "summary": "TCPのバイト番号と累積ACK、UDPのヘッダー、QUICの信頼性とHTTP/3の関係を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-udp/index.hi.md": {
+      "source": "post/history-of-udp/index.md",
+      "sourceHash": "1ca4bd0877fc57912bbd1dfa9758acb80a861837fec1ff3926a51f3795f41ed7",
+      "translationHash": "89387636b17b3a7158808cd11abecf7a9478bdfd3bcb59bba9c177f234b150c3",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のTCP、UDP、QUIC、HTTP/3の説明を照合。UDPが常に高速という断定とTCPの逐次ACKの説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "データグラム、バイトストリーム、累積ACK、再送、チェックサム、輻輳制御をRFCと照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。UDPの4フィールド各2バイトとTCPの例の次のバイト番号を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。TCPの欠落と再送のMermaid図を13版でEdge描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 768・9293・9000・9002・9114の仕様を参照。QUICの信頼性と暗号化、ストリームの区別を補足。"
+        }
+      },
+      "summary": "TCPのバイト番号と累積ACK、UDPのヘッダー、QUICの信頼性とHTTP/3の関係を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-udp/index.id.md": {
+      "source": "post/history-of-udp/index.md",
+      "sourceHash": "1ca4bd0877fc57912bbd1dfa9758acb80a861837fec1ff3926a51f3795f41ed7",
+      "translationHash": "82309cafe051e3d2f118ca4ea57ad36d887069e44ba969c0c901c4dd08bb1c27",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のTCP、UDP、QUIC、HTTP/3の説明を照合。UDPが常に高速という断定とTCPの逐次ACKの説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "データグラム、バイトストリーム、累積ACK、再送、チェックサム、輻輳制御をRFCと照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。UDPの4フィールド各2バイトとTCPの例の次のバイト番号を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。TCPの欠落と再送のMermaid図を13版でEdge描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 768・9293・9000・9002・9114の仕様を参照。QUICの信頼性と暗号化、ストリームの区別を補足。"
+        }
+      },
+      "summary": "TCPのバイト番号と累積ACK、UDPのヘッダー、QUICの信頼性とHTTP/3の関係を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-udp/index.ko.md": {
+      "source": "post/history-of-udp/index.md",
+      "sourceHash": "1ca4bd0877fc57912bbd1dfa9758acb80a861837fec1ff3926a51f3795f41ed7",
+      "translationHash": "394fd1fbc8b838e75f7db833bf8806afcd181f938b871147162acf6e83a8b2d4",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のTCP、UDP、QUIC、HTTP/3の説明を照合。UDPが常に高速という断定とTCPの逐次ACKの説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "データグラム、バイトストリーム、累積ACK、再送、チェックサム、輻輳制御をRFCと照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。UDPの4フィールド各2バイトとTCPの例の次のバイト番号を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。TCPの欠落と再送のMermaid図を13版でEdge描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 768・9293・9000・9002・9114の仕様を参照。QUICの信頼性と暗号化、ストリームの区別を補足。"
+        }
+      },
+      "summary": "TCPのバイト番号と累積ACK、UDPのヘッダー、QUICの信頼性とHTTP/3の関係を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-udp/index.pt.md": {
+      "source": "post/history-of-udp/index.md",
+      "sourceHash": "1ca4bd0877fc57912bbd1dfa9758acb80a861837fec1ff3926a51f3795f41ed7",
+      "translationHash": "e95584d1d7ada7a131f64ff4721937a26b87eb97cb660ba62524b3da3a6217fd",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のTCP、UDP、QUIC、HTTP/3の説明を照合。UDPが常に高速という断定とTCPの逐次ACKの説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "データグラム、バイトストリーム、累積ACK、再送、チェックサム、輻輳制御をRFCと照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。UDPの4フィールド各2バイトとTCPの例の次のバイト番号を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。TCPの欠落と再送のMermaid図を13版でEdge描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 768・9293・9000・9002・9114の仕様を参照。QUICの信頼性と暗号化、ストリームの区別を補足。"
+        }
+      },
+      "summary": "TCPのバイト番号と累積ACK、UDPのヘッダー、QUICの信頼性とHTTP/3の関係を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-udp/index.ru.md": {
+      "source": "post/history-of-udp/index.md",
+      "sourceHash": "1ca4bd0877fc57912bbd1dfa9758acb80a861837fec1ff3926a51f3795f41ed7",
+      "translationHash": "760334d372797ba453216ef8b7ca4550a0263da961222614406c4d43a90e9d37",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のTCP、UDP、QUIC、HTTP/3の説明を照合。UDPが常に高速という断定とTCPの逐次ACKの説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "データグラム、バイトストリーム、累積ACK、再送、チェックサム、輻輳制御をRFCと照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。UDPの4フィールド各2バイトとTCPの例の次のバイト番号を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。TCPの欠落と再送のMermaid図を13版でEdge描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 768・9293・9000・9002・9114の仕様を参照。QUICの信頼性と暗号化、ストリームの区別を補足。"
+        }
+      },
+      "summary": "TCPのバイト番号と累積ACK、UDPのヘッダー、QUICの信頼性とHTTP/3の関係を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-udp/index.zh-cn.md": {
+      "source": "post/history-of-udp/index.md",
+      "sourceHash": "1ca4bd0877fc57912bbd1dfa9758acb80a861837fec1ff3926a51f3795f41ed7",
+      "translationHash": "a357d69707375889a0b09bcdaba2ee0f8576536f543fe5f3e3d2b994f74def30",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のTCP、UDP、QUIC、HTTP/3の説明を照合。UDPが常に高速という断定とTCPの逐次ACKの説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "データグラム、バイトストリーム、累積ACK、再送、チェックサム、輻輳制御をRFCと照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。UDPの4フィールド各2バイトとTCPの例の次のバイト番号を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。TCPの欠落と再送のMermaid図を13版でEdge描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 768・9293・9000・9002・9114の仕様を参照。QUICの信頼性と暗号化、ストリームの区別を補足。"
+        }
+      },
+      "summary": "TCPのバイト番号と累積ACK、UDPのヘッダー、QUICの信頼性とHTTP/3の関係を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-udp/index.zh-tw.md": {
+      "source": "post/history-of-udp/index.md",
+      "sourceHash": "1ca4bd0877fc57912bbd1dfa9758acb80a861837fec1ff3926a51f3795f41ed7",
+      "translationHash": "d11ba02c5e56e7c3afe3206c891cae58425fffa5098eeb345188f6ac634a69c2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のTCP、UDP、QUIC、HTTP/3の説明を照合。UDPが常に高速という断定とTCPの逐次ACKの説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "データグラム、バイトストリーム、累積ACK、再送、チェックサム、輻輳制御をRFCと照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。UDPの4フィールド各2バイトとTCPの例の次のバイト番号を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。TCPの欠落と再送のMermaid図を13版でEdge描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 768・9293・9000・9002・9114の仕様を参照。QUICの信頼性と暗号化、ストリームの区別を補足。"
+        }
+      },
+      "summary": "TCPのバイト番号と累積ACK、UDPのヘッダー、QUICの信頼性とHTTP/3の関係を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    }
+  }
+}

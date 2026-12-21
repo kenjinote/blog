@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/augmented-reality-ar-virtual-reality-vr/index.pt.md": {
+      "source": "post/augmented-reality-ar-virtual-reality-vr/index.md",
+      "sourceHash": "3f631f2ad3e44059a72cf26855e767056368b4c8b79e8560cbe44aa4d3f93108",
+      "translationHash": "28a9ffe04f6d7b16ab712fa9efc9f0baaa7bc38dcacc71e2d1c043fe820bb9da",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the Portuguese introduction, technical sections, both diagrams, and conclusion with Japanese. Corrected overclaims about immersion, stereo-rendering costs, latency, ATW/ASW, VI-SLAM and LiDAR, GPU scaling, foveal vision, gaze tracking, VRS, and guaranteed savings.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Portuguese article against Japanese, including introduction, technical sections, diagrams, and conclusion. Preserved the core explanations while qualifying device-, environment-, and user-dependent behavior."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Portuguese terms for binocular disparity, stereo rendering, Motion-to-Photon, vestibular system, ATW, ASW, SLAM, VI-SLAM, IMU, LiDAR, foveated rendering, eye tracking, and VRS."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Neither article contains displayed equations or derivations. Reviewed numerical latency, visual-angle, and performance claims and qualified them."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Neither article contains executable code. Both Mermaid diagrams were reviewed under links."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams; each article has two. Neither body contains Markdown hyperlinks."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native Portuguese editor proofread the prose.",
+        "Hardware and vendor behavior were compared with Japanese but not independently verified against current primary documentation.",
+        "Isolated Hugo output was checked; no deployment or post-publication verification was performed."
+      ]
+    }
+  }
+}

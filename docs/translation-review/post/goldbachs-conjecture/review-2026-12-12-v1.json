@@ -1,0 +1,521 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/goldbachs-conjecture/index.ar.md": {
+      "source": "post/goldbachs-conjecture/index.md",
+      "sourceHash": "74bc2f86f415211cbe373672491b1acf50c443d7c7e7e26c0ba1dee2c5890338",
+      "translationHash": "9b745281cd2db77c21956ffbc1d824994a2b51b0aed497ce0f58c3a627f91876",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation against Japanese: the strong conjecture, examples, 1742 correspondence, computational checks, the weak conjecture, the implication from strong to weak, and the conclusion. Matched the weak statement’s threshold (odd integers greater than 5 / 7 and above) and corrected the date-bound wording."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for prime, even/odd integer, conjecture, strong/binary and weak/ternary Goldbach, proof, and computational verification."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified 2n=p1+p2 for n≥2, all listed sample decompositions, and the deduction 2n+3=p1+p2+3. Confirmed the weak conjecture threshold and that Helfgott proved it in 2013. Confirmed the 2014 computation checked the even case through 4×10^18; it is a finite verification, not a proof of the strong conjecture."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked the translated Mermaid history diagram: Goldbach sends a letter to Euler, who refines the conjecture. No executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed links back to the current article, normalized one localized Euler biography link, and added matching citations to the 2014 computational paper and Helfgott’s proof. Confirmed all destinations and the 13 rendered locale routes."
+        }
+      },
+      "summary": "Proofread the complete mathematical translation, checked its formulae and thresholds, corrected the computational result to identify the 2014 paper explicitly, and aligned citations for Euler, the numerical verification, and Helfgott’s proof.",
+      "limitations": [
+        "AI review; no mathematician or native-language editor has signed off.",
+        "The strong Goldbach conjecture remains unproved; the cited computation covers only a finite range.",
+        "The isolated Hugo build validates rendering and route metadata, not an independent formal proof audit.",
+        "The site-wide translation queue remains incomplete; publication and post-publication checks are pending."
+      ],
+      "references": [
+        "https://doi.org/10.1090/S0025-5718-2013-02787-1",
+        "https://arxiv.org/abs/1312.7748",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Goldbach/",
+        "https://kenji.blog/p/euler/"
+      ]
+    },
+    "post/goldbachs-conjecture/index.de.md": {
+      "source": "post/goldbachs-conjecture/index.md",
+      "sourceHash": "74bc2f86f415211cbe373672491b1acf50c443d7c7e7e26c0ba1dee2c5890338",
+      "translationHash": "68262c261183fdb8ae7370510d9aa89e62452c17c17576f09f85cfaf5bc1e569",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation against Japanese: the strong conjecture, examples, 1742 correspondence, computational checks, the weak conjecture, the implication from strong to weak, and the conclusion. Matched the weak statement’s threshold (odd integers greater than 5 / 7 and above) and corrected the date-bound wording."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for prime, even/odd integer, conjecture, strong/binary and weak/ternary Goldbach, proof, and computational verification."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified 2n=p1+p2 for n≥2, all listed sample decompositions, and the deduction 2n+3=p1+p2+3. Confirmed the weak conjecture threshold and that Helfgott proved it in 2013. Confirmed the 2014 computation checked the even case through 4×10^18; it is a finite verification, not a proof of the strong conjecture."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked the translated Mermaid history diagram: Goldbach sends a letter to Euler, who refines the conjecture. No executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed links back to the current article, normalized one localized Euler biography link, and added matching citations to the 2014 computational paper and Helfgott’s proof. Confirmed all destinations and the 13 rendered locale routes."
+        }
+      },
+      "summary": "Proofread the complete mathematical translation, checked its formulae and thresholds, corrected the computational result to identify the 2014 paper explicitly, and aligned citations for Euler, the numerical verification, and Helfgott’s proof.",
+      "limitations": [
+        "AI review; no mathematician or native-language editor has signed off.",
+        "The strong Goldbach conjecture remains unproved; the cited computation covers only a finite range.",
+        "The isolated Hugo build validates rendering and route metadata, not an independent formal proof audit.",
+        "The site-wide translation queue remains incomplete; publication and post-publication checks are pending."
+      ],
+      "references": [
+        "https://doi.org/10.1090/S0025-5718-2013-02787-1",
+        "https://arxiv.org/abs/1312.7748",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Goldbach/",
+        "https://kenji.blog/p/euler/"
+      ]
+    },
+    "post/goldbachs-conjecture/index.en.md": {
+      "source": "post/goldbachs-conjecture/index.md",
+      "sourceHash": "74bc2f86f415211cbe373672491b1acf50c443d7c7e7e26c0ba1dee2c5890338",
+      "translationHash": "43bc5ad36276fcfee79dc6899f90aa3107f76d3c3f316b3ef26b4816eb314f99",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation against Japanese: the strong conjecture, examples, 1742 correspondence, computational checks, the weak conjecture, the implication from strong to weak, and the conclusion. Matched the weak statement’s threshold (odd integers greater than 5 / 7 and above) and corrected the date-bound wording."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for prime, even/odd integer, conjecture, strong/binary and weak/ternary Goldbach, proof, and computational verification."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified 2n=p1+p2 for n≥2, all listed sample decompositions, and the deduction 2n+3=p1+p2+3. Confirmed the weak conjecture threshold and that Helfgott proved it in 2013. Confirmed the 2014 computation checked the even case through 4×10^18; it is a finite verification, not a proof of the strong conjecture."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked the translated Mermaid history diagram: Goldbach sends a letter to Euler, who refines the conjecture. No executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed links back to the current article, normalized one localized Euler biography link, and added matching citations to the 2014 computational paper and Helfgott’s proof. Confirmed all destinations and the 13 rendered locale routes."
+        }
+      },
+      "summary": "Proofread the complete mathematical translation, checked its formulae and thresholds, corrected the computational result to identify the 2014 paper explicitly, and aligned citations for Euler, the numerical verification, and Helfgott’s proof.",
+      "limitations": [
+        "AI review; no mathematician or native-language editor has signed off.",
+        "The strong Goldbach conjecture remains unproved; the cited computation covers only a finite range.",
+        "The isolated Hugo build validates rendering and route metadata, not an independent formal proof audit.",
+        "The site-wide translation queue remains incomplete; publication and post-publication checks are pending."
+      ],
+      "references": [
+        "https://doi.org/10.1090/S0025-5718-2013-02787-1",
+        "https://arxiv.org/abs/1312.7748",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Goldbach/",
+        "https://kenji.blog/p/euler/"
+      ]
+    },
+    "post/goldbachs-conjecture/index.es.md": {
+      "source": "post/goldbachs-conjecture/index.md",
+      "sourceHash": "74bc2f86f415211cbe373672491b1acf50c443d7c7e7e26c0ba1dee2c5890338",
+      "translationHash": "1fc8add15bd441d2e4f2de6efd00e68104e0bdac7255ac1ba1992f035037d5b4",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation against Japanese: the strong conjecture, examples, 1742 correspondence, computational checks, the weak conjecture, the implication from strong to weak, and the conclusion. Matched the weak statement’s threshold (odd integers greater than 5 / 7 and above) and corrected the date-bound wording."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for prime, even/odd integer, conjecture, strong/binary and weak/ternary Goldbach, proof, and computational verification."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified 2n=p1+p2 for n≥2, all listed sample decompositions, and the deduction 2n+3=p1+p2+3. Confirmed the weak conjecture threshold and that Helfgott proved it in 2013. Confirmed the 2014 computation checked the even case through 4×10^18; it is a finite verification, not a proof of the strong conjecture."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked the translated Mermaid history diagram: Goldbach sends a letter to Euler, who refines the conjecture. No executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed links back to the current article, normalized one localized Euler biography link, and added matching citations to the 2014 computational paper and Helfgott’s proof. Confirmed all destinations and the 13 rendered locale routes."
+        }
+      },
+      "summary": "Proofread the complete mathematical translation, checked its formulae and thresholds, corrected the computational result to identify the 2014 paper explicitly, and aligned citations for Euler, the numerical verification, and Helfgott’s proof.",
+      "limitations": [
+        "AI review; no mathematician or native-language editor has signed off.",
+        "The strong Goldbach conjecture remains unproved; the cited computation covers only a finite range.",
+        "The isolated Hugo build validates rendering and route metadata, not an independent formal proof audit.",
+        "The site-wide translation queue remains incomplete; publication and post-publication checks are pending."
+      ],
+      "references": [
+        "https://doi.org/10.1090/S0025-5718-2013-02787-1",
+        "https://arxiv.org/abs/1312.7748",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Goldbach/",
+        "https://kenji.blog/p/euler/"
+      ]
+    },
+    "post/goldbachs-conjecture/index.fr.md": {
+      "source": "post/goldbachs-conjecture/index.md",
+      "sourceHash": "74bc2f86f415211cbe373672491b1acf50c443d7c7e7e26c0ba1dee2c5890338",
+      "translationHash": "f6ba90378b17a123669e50502299202a40252b1b02dc9683c759974208d2b250",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation against Japanese: the strong conjecture, examples, 1742 correspondence, computational checks, the weak conjecture, the implication from strong to weak, and the conclusion. Matched the weak statement’s threshold (odd integers greater than 5 / 7 and above) and corrected the date-bound wording."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for prime, even/odd integer, conjecture, strong/binary and weak/ternary Goldbach, proof, and computational verification."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified 2n=p1+p2 for n≥2, all listed sample decompositions, and the deduction 2n+3=p1+p2+3. Confirmed the weak conjecture threshold and that Helfgott proved it in 2013. Confirmed the 2014 computation checked the even case through 4×10^18; it is a finite verification, not a proof of the strong conjecture."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked the translated Mermaid history diagram: Goldbach sends a letter to Euler, who refines the conjecture. No executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed links back to the current article, normalized one localized Euler biography link, and added matching citations to the 2014 computational paper and Helfgott’s proof. Confirmed all destinations and the 13 rendered locale routes."
+        }
+      },
+      "summary": "Proofread the complete mathematical translation, checked its formulae and thresholds, corrected the computational result to identify the 2014 paper explicitly, and aligned citations for Euler, the numerical verification, and Helfgott’s proof.",
+      "limitations": [
+        "AI review; no mathematician or native-language editor has signed off.",
+        "The strong Goldbach conjecture remains unproved; the cited computation covers only a finite range.",
+        "The isolated Hugo build validates rendering and route metadata, not an independent formal proof audit.",
+        "The site-wide translation queue remains incomplete; publication and post-publication checks are pending."
+      ],
+      "references": [
+        "https://doi.org/10.1090/S0025-5718-2013-02787-1",
+        "https://arxiv.org/abs/1312.7748",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Goldbach/",
+        "https://kenji.blog/p/euler/"
+      ]
+    },
+    "post/goldbachs-conjecture/index.hi.md": {
+      "source": "post/goldbachs-conjecture/index.md",
+      "sourceHash": "74bc2f86f415211cbe373672491b1acf50c443d7c7e7e26c0ba1dee2c5890338",
+      "translationHash": "7685b06909d4e9132a8a2bd117caeddcfdc69101e68c86cb2faf4fe49218faa3",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation against Japanese: the strong conjecture, examples, 1742 correspondence, computational checks, the weak conjecture, the implication from strong to weak, and the conclusion. Matched the weak statement’s threshold (odd integers greater than 5 / 7 and above) and corrected the date-bound wording."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for prime, even/odd integer, conjecture, strong/binary and weak/ternary Goldbach, proof, and computational verification."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified 2n=p1+p2 for n≥2, all listed sample decompositions, and the deduction 2n+3=p1+p2+3. Confirmed the weak conjecture threshold and that Helfgott proved it in 2013. Confirmed the 2014 computation checked the even case through 4×10^18; it is a finite verification, not a proof of the strong conjecture."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked the translated Mermaid history diagram: Goldbach sends a letter to Euler, who refines the conjecture. No executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed links back to the current article, normalized one localized Euler biography link, and added matching citations to the 2014 computational paper and Helfgott’s proof. Confirmed all destinations and the 13 rendered locale routes."
+        }
+      },
+      "summary": "Proofread the complete mathematical translation, checked its formulae and thresholds, corrected the computational result to identify the 2014 paper explicitly, and aligned citations for Euler, the numerical verification, and Helfgott’s proof.",
+      "limitations": [
+        "AI review; no mathematician or native-language editor has signed off.",
+        "The strong Goldbach conjecture remains unproved; the cited computation covers only a finite range.",
+        "The isolated Hugo build validates rendering and route metadata, not an independent formal proof audit.",
+        "The site-wide translation queue remains incomplete; publication and post-publication checks are pending."
+      ],
+      "references": [
+        "https://doi.org/10.1090/S0025-5718-2013-02787-1",
+        "https://arxiv.org/abs/1312.7748",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Goldbach/",
+        "https://kenji.blog/p/euler/"
+      ]
+    },
+    "post/goldbachs-conjecture/index.id.md": {
+      "source": "post/goldbachs-conjecture/index.md",
+      "sourceHash": "74bc2f86f415211cbe373672491b1acf50c443d7c7e7e26c0ba1dee2c5890338",
+      "translationHash": "1927ae3c63f2fbcf00c67f54918009d5056a92835f6bf4710971405096bbb45a",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation against Japanese: the strong conjecture, examples, 1742 correspondence, computational checks, the weak conjecture, the implication from strong to weak, and the conclusion. Matched the weak statement’s threshold (odd integers greater than 5 / 7 and above) and corrected the date-bound wording."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for prime, even/odd integer, conjecture, strong/binary and weak/ternary Goldbach, proof, and computational verification."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified 2n=p1+p2 for n≥2, all listed sample decompositions, and the deduction 2n+3=p1+p2+3. Confirmed the weak conjecture threshold and that Helfgott proved it in 2013. Confirmed the 2014 computation checked the even case through 4×10^18; it is a finite verification, not a proof of the strong conjecture."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked the translated Mermaid history diagram: Goldbach sends a letter to Euler, who refines the conjecture. No executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed links back to the current article, normalized one localized Euler biography link, and added matching citations to the 2014 computational paper and Helfgott’s proof. Confirmed all destinations and the 13 rendered locale routes."
+        }
+      },
+      "summary": "Proofread the complete mathematical translation, checked its formulae and thresholds, corrected the computational result to identify the 2014 paper explicitly, and aligned citations for Euler, the numerical verification, and Helfgott’s proof.",
+      "limitations": [
+        "AI review; no mathematician or native-language editor has signed off.",
+        "The strong Goldbach conjecture remains unproved; the cited computation covers only a finite range.",
+        "The isolated Hugo build validates rendering and route metadata, not an independent formal proof audit.",
+        "The site-wide translation queue remains incomplete; publication and post-publication checks are pending."
+      ],
+      "references": [
+        "https://doi.org/10.1090/S0025-5718-2013-02787-1",
+        "https://arxiv.org/abs/1312.7748",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Goldbach/",
+        "https://kenji.blog/p/euler/"
+      ]
+    },
+    "post/goldbachs-conjecture/index.ko.md": {
+      "source": "post/goldbachs-conjecture/index.md",
+      "sourceHash": "74bc2f86f415211cbe373672491b1acf50c443d7c7e7e26c0ba1dee2c5890338",
+      "translationHash": "226cce00c863a4bf7c3cea339d5c00204d36e497abc328f425780a723186ee95",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation against Japanese: the strong conjecture, examples, 1742 correspondence, computational checks, the weak conjecture, the implication from strong to weak, and the conclusion. Matched the weak statement’s threshold (odd integers greater than 5 / 7 and above) and corrected the date-bound wording."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for prime, even/odd integer, conjecture, strong/binary and weak/ternary Goldbach, proof, and computational verification."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified 2n=p1+p2 for n≥2, all listed sample decompositions, and the deduction 2n+3=p1+p2+3. Confirmed the weak conjecture threshold and that Helfgott proved it in 2013. Confirmed the 2014 computation checked the even case through 4×10^18; it is a finite verification, not a proof of the strong conjecture."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked the translated Mermaid history diagram: Goldbach sends a letter to Euler, who refines the conjecture. No executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed links back to the current article, normalized one localized Euler biography link, and added matching citations to the 2014 computational paper and Helfgott’s proof. Confirmed all destinations and the 13 rendered locale routes."
+        }
+      },
+      "summary": "Proofread the complete mathematical translation, checked its formulae and thresholds, corrected the computational result to identify the 2014 paper explicitly, and aligned citations for Euler, the numerical verification, and Helfgott’s proof.",
+      "limitations": [
+        "AI review; no mathematician or native-language editor has signed off.",
+        "The strong Goldbach conjecture remains unproved; the cited computation covers only a finite range.",
+        "The isolated Hugo build validates rendering and route metadata, not an independent formal proof audit.",
+        "The site-wide translation queue remains incomplete; publication and post-publication checks are pending."
+      ],
+      "references": [
+        "https://doi.org/10.1090/S0025-5718-2013-02787-1",
+        "https://arxiv.org/abs/1312.7748",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Goldbach/",
+        "https://kenji.blog/p/euler/"
+      ]
+    },
+    "post/goldbachs-conjecture/index.pt.md": {
+      "source": "post/goldbachs-conjecture/index.md",
+      "sourceHash": "74bc2f86f415211cbe373672491b1acf50c443d7c7e7e26c0ba1dee2c5890338",
+      "translationHash": "e0bb899a0dd3b52a0a3100cefd9597848f7898da0977a5e2e81234877ce7f75d",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation against Japanese: the strong conjecture, examples, 1742 correspondence, computational checks, the weak conjecture, the implication from strong to weak, and the conclusion. Matched the weak statement’s threshold (odd integers greater than 5 / 7 and above) and corrected the date-bound wording."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for prime, even/odd integer, conjecture, strong/binary and weak/ternary Goldbach, proof, and computational verification."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified 2n=p1+p2 for n≥2, all listed sample decompositions, and the deduction 2n+3=p1+p2+3. Confirmed the weak conjecture threshold and that Helfgott proved it in 2013. Confirmed the 2014 computation checked the even case through 4×10^18; it is a finite verification, not a proof of the strong conjecture."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked the translated Mermaid history diagram: Goldbach sends a letter to Euler, who refines the conjecture. No executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed links back to the current article, normalized one localized Euler biography link, and added matching citations to the 2014 computational paper and Helfgott’s proof. Confirmed all destinations and the 13 rendered locale routes."
+        }
+      },
+      "summary": "Proofread the complete mathematical translation, checked its formulae and thresholds, corrected the computational result to identify the 2014 paper explicitly, and aligned citations for Euler, the numerical verification, and Helfgott’s proof.",
+      "limitations": [
+        "AI review; no mathematician or native-language editor has signed off.",
+        "The strong Goldbach conjecture remains unproved; the cited computation covers only a finite range.",
+        "The isolated Hugo build validates rendering and route metadata, not an independent formal proof audit.",
+        "The site-wide translation queue remains incomplete; publication and post-publication checks are pending."
+      ],
+      "references": [
+        "https://doi.org/10.1090/S0025-5718-2013-02787-1",
+        "https://arxiv.org/abs/1312.7748",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Goldbach/",
+        "https://kenji.blog/p/euler/"
+      ]
+    },
+    "post/goldbachs-conjecture/index.ru.md": {
+      "source": "post/goldbachs-conjecture/index.md",
+      "sourceHash": "74bc2f86f415211cbe373672491b1acf50c443d7c7e7e26c0ba1dee2c5890338",
+      "translationHash": "62e1bd9250015eb7e59bddf215c84b2afa5a37ca0bfb255d5dfd3449020eca4d",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation against Japanese: the strong conjecture, examples, 1742 correspondence, computational checks, the weak conjecture, the implication from strong to weak, and the conclusion. Matched the weak statement’s threshold (odd integers greater than 5 / 7 and above) and corrected the date-bound wording."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for prime, even/odd integer, conjecture, strong/binary and weak/ternary Goldbach, proof, and computational verification."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified 2n=p1+p2 for n≥2, all listed sample decompositions, and the deduction 2n+3=p1+p2+3. Confirmed the weak conjecture threshold and that Helfgott proved it in 2013. Confirmed the 2014 computation checked the even case through 4×10^18; it is a finite verification, not a proof of the strong conjecture."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked the translated Mermaid history diagram: Goldbach sends a letter to Euler, who refines the conjecture. No executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed links back to the current article, normalized one localized Euler biography link, and added matching citations to the 2014 computational paper and Helfgott’s proof. Confirmed all destinations and the 13 rendered locale routes."
+        }
+      },
+      "summary": "Proofread the complete mathematical translation, checked its formulae and thresholds, corrected the computational result to identify the 2014 paper explicitly, and aligned citations for Euler, the numerical verification, and Helfgott’s proof.",
+      "limitations": [
+        "AI review; no mathematician or native-language editor has signed off.",
+        "The strong Goldbach conjecture remains unproved; the cited computation covers only a finite range.",
+        "The isolated Hugo build validates rendering and route metadata, not an independent formal proof audit.",
+        "The site-wide translation queue remains incomplete; publication and post-publication checks are pending."
+      ],
+      "references": [
+        "https://doi.org/10.1090/S0025-5718-2013-02787-1",
+        "https://arxiv.org/abs/1312.7748",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Goldbach/",
+        "https://kenji.blog/p/euler/"
+      ]
+    },
+    "post/goldbachs-conjecture/index.zh-cn.md": {
+      "source": "post/goldbachs-conjecture/index.md",
+      "sourceHash": "74bc2f86f415211cbe373672491b1acf50c443d7c7e7e26c0ba1dee2c5890338",
+      "translationHash": "1aae685664609ff1a9914b90bd1cb0ca5226e8cb1f131f9766ee1ffdd4c02fd5",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation against Japanese: the strong conjecture, examples, 1742 correspondence, computational checks, the weak conjecture, the implication from strong to weak, and the conclusion. Matched the weak statement’s threshold (odd integers greater than 5 / 7 and above) and corrected the date-bound wording."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for prime, even/odd integer, conjecture, strong/binary and weak/ternary Goldbach, proof, and computational verification."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified 2n=p1+p2 for n≥2, all listed sample decompositions, and the deduction 2n+3=p1+p2+3. Confirmed the weak conjecture threshold and that Helfgott proved it in 2013. Confirmed the 2014 computation checked the even case through 4×10^18; it is a finite verification, not a proof of the strong conjecture."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked the translated Mermaid history diagram: Goldbach sends a letter to Euler, who refines the conjecture. No executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed links back to the current article, normalized one localized Euler biography link, and added matching citations to the 2014 computational paper and Helfgott’s proof. Confirmed all destinations and the 13 rendered locale routes."
+        }
+      },
+      "summary": "Proofread the complete mathematical translation, checked its formulae and thresholds, corrected the computational result to identify the 2014 paper explicitly, and aligned citations for Euler, the numerical verification, and Helfgott’s proof.",
+      "limitations": [
+        "AI review; no mathematician or native-language editor has signed off.",
+        "The strong Goldbach conjecture remains unproved; the cited computation covers only a finite range.",
+        "The isolated Hugo build validates rendering and route metadata, not an independent formal proof audit.",
+        "The site-wide translation queue remains incomplete; publication and post-publication checks are pending."
+      ],
+      "references": [
+        "https://doi.org/10.1090/S0025-5718-2013-02787-1",
+        "https://arxiv.org/abs/1312.7748",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Goldbach/",
+        "https://kenji.blog/p/euler/"
+      ]
+    },
+    "post/goldbachs-conjecture/index.zh-tw.md": {
+      "source": "post/goldbachs-conjecture/index.md",
+      "sourceHash": "74bc2f86f415211cbe373672491b1acf50c443d7c7e7e26c0ba1dee2c5890338",
+      "translationHash": "fa32faf8020c88e42bdcce89412fa5cf0feba1589c84e70a74847023e4aa074a",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation against Japanese: the strong conjecture, examples, 1742 correspondence, computational checks, the weak conjecture, the implication from strong to weak, and the conclusion. Matched the weak statement’s threshold (odd integers greater than 5 / 7 and above) and corrected the date-bound wording."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for prime, even/odd integer, conjecture, strong/binary and weak/ternary Goldbach, proof, and computational verification."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified 2n=p1+p2 for n≥2, all listed sample decompositions, and the deduction 2n+3=p1+p2+3. Confirmed the weak conjecture threshold and that Helfgott proved it in 2013. Confirmed the 2014 computation checked the even case through 4×10^18; it is a finite verification, not a proof of the strong conjecture."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked the translated Mermaid history diagram: Goldbach sends a letter to Euler, who refines the conjecture. No executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed links back to the current article, normalized one localized Euler biography link, and added matching citations to the 2014 computational paper and Helfgott’s proof. Confirmed all destinations and the 13 rendered locale routes."
+        }
+      },
+      "summary": "Proofread the complete mathematical translation, checked its formulae and thresholds, corrected the computational result to identify the 2014 paper explicitly, and aligned citations for Euler, the numerical verification, and Helfgott’s proof.",
+      "limitations": [
+        "AI review; no mathematician or native-language editor has signed off.",
+        "The strong Goldbach conjecture remains unproved; the cited computation covers only a finite range.",
+        "The isolated Hugo build validates rendering and route metadata, not an independent formal proof audit.",
+        "The site-wide translation queue remains incomplete; publication and post-publication checks are pending."
+      ],
+      "references": [
+        "https://doi.org/10.1090/S0025-5718-2013-02787-1",
+        "https://arxiv.org/abs/1312.7748",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Goldbach/",
+        "https://kenji.blog/p/euler/"
+      ]
+    }
+  }
+}

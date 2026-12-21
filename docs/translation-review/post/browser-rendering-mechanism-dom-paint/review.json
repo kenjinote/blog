@@ -1,0 +1,426 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/browser-rendering-mechanism-dom-paint/index.en.md": {
+      "source": "post/browser-rendering-mechanism-dom-paint/index.md",
+      "sourceHash": "b01a1c5b0a38dedfeca00bed1daf72a74088175901a73c20aa9346edbd38c636",
+      "translationHash": "eb6aa784afed4b88635605561be92dff845e0e2e9b6da712be5ac57f0ae607e5",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete English article against the Japanese source and corrected claims about HTML parsing, stylesheet render blocking, scripts, browser-specific tree structures, layout invalidation, paint order, compositing, and framework-performance guarantees."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Distinguished standards behavior from Chromium-specific Render/Layout structures, Paint Records, rasterization paths, compositor threads, layers, and GPU usage; qualified selector matching and specificity terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Removed the misleading specificity comparison equation and replaced it with a qualified lexicographic tuple description. No substantive display equations remain."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically reviewed the HTML, CSS, JavaScript, JSON, and Mermaid source. Clarified forced-layout conditions and corrected batching comments. Code was not executed and diagrams were not rendered. The async timeline was statically corrected; Mermaid rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked two internal English links against local content slugs (both mapped) and added six official HTML, CSS, and Chromium references."
+        }
+      },
+      "summary": "Full English translation reviewed against the Japanese source. Corrected overgeneralized technical descriptions, refined the specificity and layout examples, removed duplicate frontmatter date, and added official references.",
+      "limitations": [
+        "AI review; no human editor has confirmed idiom or style.",
+        "No Hugo production build, browser rendering, Mermaid rendering, deployment, or public-site verification was performed.",
+        "Other extant language versions are not recorded as reviewed and still require full text-by-text proofreading."
+      ]
+    },
+    "post/browser-rendering-mechanism-dom-paint/index.ar.md": {
+      "source": "post/browser-rendering-mechanism-dom-paint/index.md",
+      "sourceHash": "b01a1c5b0a38dedfeca00bed1daf72a74088175901a73c20aa9346edbd38c636",
+      "translationHash": "de3f5fb667b41b27e7f25b7b0ae8d21c6e6c01cbb44b9e14eb291149ca3ef876",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Arabic page structure with the Japanese source and English reviewed version. Corrected the CSSOM/HTML parsing distinction, script execution, engine-specific style/layout terminology, layout invalidation, paint, compositing, and performance guarantees."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Clarified CSSOM, Render/Style Tree, selector matching, Layout, Paint, Rasterization, compositor, graphics layers, and will-change as standards behavior versus Chromium examples."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Replaced the inaccurate specificity-vector formula with a qualified verbal summary. No substantive display equations remain."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically reviewed the retained HTML and JavaScript examples and Mermaid source. The JS example is not executed; Mermaid diagrams were not rendered. The async timeline was statically corrected; Mermaid rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked two Arabic internal links against local content slugs (both mapped) and added official HTML, CSS, and Chromium references."
+        }
+      },
+      "summary": "Reviewed and corrected the Arabic article’s technical descriptions while preserving its section coverage. Added implementation caveats and primary references; removed the incorrect five-item paint-order list and unsupported performance guarantees.",
+      "limitations": [
+        "AI review; Arabic prose has not been confirmed by a human language editor.",
+        "No Hugo production build, browser rendering, Mermaid rendering, deployment, or public-site verification was performed."
+      ]
+    },
+    "post/browser-rendering-mechanism-dom-paint/index.de.md": {
+      "source": "post/browser-rendering-mechanism-dom-paint/index.md",
+      "sourceHash": "b01a1c5b0a38dedfeca00bed1daf72a74088175901a73c20aa9346edbd38c636",
+      "translationHash": "4ae8c572a82dc91f97b95cb5f6c6e70f736817b7f149b31541a2a60c119e3372",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Reviewed the complete German article against the Japanese source and corrected parsing, stylesheet rendering, script execution, style/layout structure terminology, layout invalidation, paint, compositing and animation claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Distinguished standards behavior from Chromium-specific Render/Layout trees, Paint Records, rasterization, compositor threads, layers, GPU behavior and will-change hints."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Replaced the inaccurate specificity equation with a qualified tuple explanation that distinguishes specificity from the full cascade. No other substantive equations remain."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically reviewed HTML, CSS, JavaScript, JSON and Mermaid source; corrected forced-layout comments and the async timeline. Snippets were not executed and Mermaid diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked two German internal links against local content slugs (both mapped) and added six official HTML, CSS and Chromium references."
+        }
+      },
+      "summary": "Reviewed and corrected the German translation, including the simplified specificity model, script parsing behavior, render-order explanation and Chromium-specific compositing examples. Corrected the async timeline and added official references.",
+      "limitations": [
+        "AI review; no human German editor has confirmed idiom or style.",
+        "No Hugo production build, browser rendering, Mermaid rendering, deployment, or public-site verification was performed."
+      ]
+    },
+    "post/browser-rendering-mechanism-dom-paint/index.es.md": {
+      "source": "post/browser-rendering-mechanism-dom-paint/index.md",
+      "sourceHash": "b01a1c5b0a38dedfeca00bed1daf72a74088175901a73c20aa9346edbd38c636",
+      "translationHash": "ff880ee717ceb5fa109014afb1116ea4b6b30c8eb4fced1551bfce43a19a9576",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Reviewed the complete Spanish article against the Japanese source. Corrected CSS parsing/render blocking, classic/module script behavior, implementation-specific style/layout structures, layout invalidation, paint ordering, rasterization, compositing, and animation performance claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Separated Web-standard behavior from Chromium-specific Render/Layout structures, Paint Records, tiles, raster paths, compositor threads/layers, GPU use, and will-change hints."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Replaced the invalid specificity equation with a qualified lexicographic tuple description distinguishing specificity from the full cascade. No substantive display equations remain."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically reviewed HTML, CSS, JavaScript, JSON, and Mermaid sources; clarified forced-layout conditions and the batching example, and corrected the async timeline. Snippets were not executed and Mermaid was not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked two Spanish internal links against local content slugs (both mapped) and added six official HTML, CSS, and Chromium references."
+        }
+      },
+      "summary": "Reviewed and corrected the Spanish translation, preserving article coverage while qualifying selector, render-tree, layout, paint, rasterization, compositing, CSS-trigger, and will-change descriptions. Corrected the async timeline and linked primary references.",
+      "limitations": [
+        "AI review; a human Spanish editor has not confirmed idiom or style.",
+        "No Hugo production build, browser rendering, Mermaid rendering, deployment, or public-site verification was performed."
+      ]
+    },
+    "post/browser-rendering-mechanism-dom-paint/index.fr.md": {
+      "source": "post/browser-rendering-mechanism-dom-paint/index.md",
+      "sourceHash": "b01a1c5b0a38dedfeca00bed1daf72a74088175901a73c20aa9346edbd38c636",
+      "translationHash": "2f3aaf0a731340a7ec920b2ff5f69a0270cede6e739928ad3cfc86f6d1ad2058",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Relu l’article français complet par rapport à la source japonaise et à la version anglaise déjà révisée. Corrigé les affirmations sur le CSSOM, l’analyse HTML, les scripts, les boîtes visuelles, la disposition, la peinture et la composition."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Distingué le comportement des standards des modèles et détails propres à Chromium ; vérifié les termes CSSOM, spécificité, Layout, Paint, Rasterization, calques, compositeur, GPU et will-change."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Supprimé la formule de spécificité trompeuse et conservé une explication qualifiée du tuple. Aucune autre équation affichée substantielle ne reste."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Examiné statiquement les exemples HTML, CSS, JavaScript, le bloc conceptuel de Paint Record et les diagrammes Mermaid ; clarifié les conditions de recalcul de disposition, les scripts async/defer et corrigé le commentaire CSS invalide. Les extraits n’ont pas été exécutés et Mermaid n’a pas été rendu."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Vérifié les deux URL internes françaises uniques contre les slugs locaux (toutes deux résolues) et ajouté six références officielles HTML, CSS et Chromium."
+        }
+      },
+      "summary": "Relecture de l’article français complet et correction de claims techniques exagérés, du détail async/defer, des exemples de disposition et de Paint, ainsi que du diagramme CSS. Retrait du lien hors sujet sur le flux de disposition et ajout de références primaires.",
+      "limitations": [
+        "Relecture effectuée par une IA ; un éditeur francophone humain n’a pas validé le style idiomatique.",
+        "Aucune compilation Hugo, exécution des extraits, visualisation Mermaid, publication, ni vérification du site public n’a été effectuée."
+      ]
+    },
+    "post/browser-rendering-mechanism-dom-paint/index.hi.md": {
+      "source": "post/browser-rendering-mechanism-dom-paint/index.md",
+      "sourceHash": "b01a1c5b0a38dedfeca00bed1daf72a74088175901a73c20aa9346edbd38c636",
+      "translationHash": "3a46423970682fd588f648de4607b62c6e9be3f621ce6ab40c753f0ff63c5dde",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "पूरे हिंदी लेख को जापानी स्रोत और पहले से जाँचे गए अंग्रेज़ी संस्करण से मिलाकर पढ़ा। CSSOM, HTML parsing, scripts, style/layout structures, paint order, compositing और performance claims सुधारे।"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CSSOM, specificity, Render/Style Tree, Layout, Paint, Rasterization, layers, compositor, GPU और will-change में standards और Chromium-विशिष्ट उदाहरणों का भेद स्पष्ट किया।"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "भ्रामक specificity formula हटाकर सीमित lexicographic tuple explanation दी। कोई अन्य substantive displayed equation शेष नहीं।"
+        },
+        "code": {
+          "status": "checked",
+          "note": "HTML, JavaScript, CSS, conceptual Paint Record और Mermaid को स्थिर रूप से पढ़ा; script timing, forced layout comments और pipeline diagram सुधारे। Snippets execute नहीं किए और Mermaid render नहीं किया।"
+        },
+        "links": {
+          "status": "checked",
+          "note": "एक unique Hindi internal link को local content slug से मिलाया (mapped) और छह आधिकारिक HTML, CSS तथा Chromium references जोड़े।"
+        }
+      },
+      "summary": "पूरे हिंदी अनुवाद की समीक्षा की और तकनीकी दावों, script timing, layout और paint examples, तथा Chromium compositing descriptions को ठीक किया। CSS specificity की गलत गणना हटाई और प्राथमिक references जोड़े।",
+      "limitations": [
+        "AI review; किसी मानव हिंदी संपादक ने भाषा की स्वाभाविकता की पुष्टि नहीं की।",
+        "Hugo build, code execution, Mermaid rendering, deployment या public-site verification नहीं किया गया।"
+      ]
+    },
+    "post/browser-rendering-mechanism-dom-paint/index.id.md": {
+      "source": "post/browser-rendering-mechanism-dom-paint/index.md",
+      "sourceHash": "b01a1c5b0a38dedfeca00bed1daf72a74088175901a73c20aa9346edbd38c636",
+      "translationHash": "2baf179434d83f9f36b281efe30cb4faf08cabef76589da699c9b5e2f65dc87d",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Seluruh artikel bahasa Indonesia dibaca dan dibandingkan dengan sumber Jepang serta versi Inggris yang telah ditinjau. Klaim tentang CSSOM, parsing HTML, skrip, struktur style/layout, urutan paint, compositing, dan kinerja diperbaiki."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Membedakan perilaku standar dari contoh khusus Chromium untuk CSSOM, specificity, Render/Style Tree, Layout, Paint, Rasterization, layers, compositor, GPU, dan will-change."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Menghapus rumus specificity yang menyesatkan dan menggantinya dengan uraian tuple leksikografis yang dibatasi. Tidak ada persamaan tampilan substantif lain."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Meninjau secara statis contoh HTML, JavaScript, CSS, blok Paint Record konseptual, dan Mermaid; memperbaiki waktu async/defer, komentar forced layout, dan diagram jalur pipeline. Snippet tidak dieksekusi dan Mermaid tidak dirender."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Memeriksa 2 URL internal unik terhadap slug lokal (semuanya terpetakan) dan meninjau enam referensi resmi HTML, CSS, dan Chromium."
+        }
+      },
+      "summary": "Meninjau seluruh terjemahan Indonesia dan memperbaiki klaim teknis berlebihan, detail async/defer, contoh layout dan paint, serta deskripsi compositing khusus Chromium. Memperbaiki model parsing HTML dan menambahkan referensi primer.",
+      "limitations": [
+        "Ditinjau oleh AI; editor manusia berbahasa Indonesia belum mengonfirmasi kealamian bahasa.",
+        "Tidak menjalankan build Hugo, snippet kode, render Mermaid, deployment, atau verifikasi situs publik."
+      ]
+    },
+    "post/browser-rendering-mechanism-dom-paint/index.ko.md": {
+      "source": "post/browser-rendering-mechanism-dom-paint/index.md",
+      "sourceHash": "b01a1c5b0a38dedfeca00bed1daf72a74088175901a73c20aa9346edbd38c636",
+      "translationHash": "1131e869d011290c964535ea2c66f159701524c99d7e5545d88f536a2ab9458f",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "한국어 전체 문서를 일본어 원문 및 검토된 영어판과 대조해 읽었다. CSSOM, HTML 파싱, 스크립트, 스타일/레이아웃 모델, 페인트 순서, 합성과 성능 관련 과도한 단정을 수정했다."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CSSOM, specificity, Render/Style Tree, Layout, Paint, Rasterization, layer, compositor, GPU, will-change에 대해 표준 동작과 Chromium 구현 예시를 구분했다."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "잘못된 specificity 수식을 제거하고 제한된 사전식 tuple 설명으로 바꿨다. 그 밖의 실질적인 표시 수식은 없다."
+        },
+        "code": {
+          "status": "checked",
+          "note": "HTML, JavaScript, CSS, 개념 설명용 Paint Record, Mermaid를 정적으로 검토했다. async/defer 시점, 강제 layout 주석, pipeline 다이어그램을 수정했다. 코드 실행과 Mermaid 렌더링은 하지 않았다."
+        },
+        "links": {
+          "status": "checked",
+          "note": "한국어 내부 링크 2개를 로컬 slug와 대조해 모두 연결됨을 확인하고 공식 HTML, CSS, Chromium 참고자료 6개를 확인했다."
+        }
+      },
+      "summary": "한국어 번역 전체를 검토하고 CSSOM과 파싱, async/defer, 선택자와 레이아웃, 페인트 및 Chromium 합성 관련 기술 오류와 과도한 주장을 수정했다. 공식 참고자료를 연결했다.",
+      "limitations": [
+        "AI 검토이며 한국어 편집자가 문체와 자연스러움을 확인하지 않았다.",
+        "Hugo 빌드, 코드 실행, Mermaid 렌더링, 배포, 공개 사이트 확인은 하지 않았다."
+      ]
+    },
+    "post/browser-rendering-mechanism-dom-paint/index.pt.md": {
+      "source": "post/browser-rendering-mechanism-dom-paint/index.md",
+      "sourceHash": "b01a1c5b0a38dedfeca00bed1daf72a74088175901a73c20aa9346edbd38c636",
+      "translationHash": "9b6d6821ae4d1c1dcc6d636511ae7fa0c0b22a4ca14d5201decb1ce5dc09557c",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Li o artigo completo em português em comparação com a fonte japonesa e a versão inglesa revisada. Corrigi afirmações sobre CSSOM, parsing HTML, scripts, estruturas de estilo/layout, ordem de pintura, composição e desempenho."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Distingui comportamentos dos padrões de exemplos específicos do Chromium para CSSOM, especificidade, Render/Style Tree, Layout, Paint, Rasterization, camadas, compositor, GPU e will-change."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Removi a fórmula enganosa de especificidade e a substituí por uma explicação qualificada da tupla lexicográfica. Não há outras equações exibidas substantivas."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Revisei estaticamente exemplos HTML, JavaScript, CSS, Paint Record conceitual e Mermaid; corrigi tempos async/defer, comentários de layout forçado e o diagrama do pipeline. Os snippets não foram executados e Mermaid não foi renderizado."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Conferi 2 URLs internas únicas em português com os slugs locais (todas mapeadas) e as seis referências oficiais de HTML, CSS e Chromium."
+        }
+      },
+      "summary": "Revisei toda a tradução para português e corrigi afirmações técnicas exageradas, detalhes de async/defer, exemplos de layout e pintura e descrições da composição no Chromium. Acrescentei referências primárias.",
+      "limitations": [
+        "Revisão feita por IA; um editor humano de português não confirmou a naturalidade do texto.",
+        "Não foram feitos build Hugo, execução de código, renderização Mermaid, publicação ou verificação do site público."
+      ]
+    },
+    "post/browser-rendering-mechanism-dom-paint/index.ru.md": {
+      "source": "post/browser-rendering-mechanism-dom-paint/index.md",
+      "sourceHash": "b01a1c5b0a38dedfeca00bed1daf72a74088175901a73c20aa9346edbd38c636",
+      "translationHash": "2168c5b78c9ebce4e79dee25c9581975181d1fac47c020850b60120754c1ca38",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Полностью прочитал русскую статью и сопоставил ее с японским оригиналом и проверенной английской версией. Исправил утверждения о CSSOM, разборе HTML, скриптах, структурах стилей/макета, порядке отрисовки, композитинге и производительности."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Разграничил поведение стандартов и примеры Chromium для CSSOM, специфичности, Render/Style Tree, Layout, Paint, Rasterization, слоев, композитора, GPU и will-change."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Удалена вводящая в заблуждение формула специфичности; вместо нее дано ограниченное пояснение лексикографического кортежа. Других существенных отображаемых уравнений нет."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Статически проверены примеры HTML, JavaScript, CSS, концептуальный Paint Record и Mermaid; исправлены сроки async/defer, комментарии о принудительном layout и диаграмма конвейера. Код не выполнялся, Mermaid не визуализировался."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Проверено уникальных внутренних ссылок на русском: 2, все сопоставлены с локальными slug; проверены шесть официальных источников HTML, CSS и Chromium."
+        }
+      },
+      "summary": "Проведена полная вычитка русского перевода; исправлены чрезмерные технические утверждения, объяснения async/defer, примеры layout и paint, а также описание композитинга Chromium. Добавлены первичные источники.",
+      "limitations": [
+        "Проверка выполнена ИИ; носитель русского языка не подтверждал естественность и стиль.",
+        "Сборка Hugo, запуск фрагментов кода, рендер Mermaid, публикация и проверка публичного сайта не выполнялись."
+      ]
+    },
+    "post/browser-rendering-mechanism-dom-paint/index.zh-cn.md": {
+      "source": "post/browser-rendering-mechanism-dom-paint/index.md",
+      "sourceHash": "b01a1c5b0a38dedfeca00bed1daf72a74088175901a73c20aa9346edbd38c636",
+      "translationHash": "c9672d5e9be5b0dcc162c8f17fe32d1cdcbf8deecf3fe0655a5c9c46c38405b1",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "完整阅读简体中文版并与日文原文及已校阅的英文版对照。修正了 CSSOM、HTML 解析、脚本行为、样式/布局模型、绘制顺序、合成和性能方面的错误断言。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "区分标准定义的行为与 Chromium 实现示例，检查 CSSOM、specificity、Render/Style Tree、Layout、Paint、Rasterization、图层、compositor、GPU 和 will-change。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "删除误导性的 specificity 公式，改为有范围限定的字典序元组说明。没有其他实质性显示公式。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "静态检查 HTML、JavaScript、CSS、概念性 Paint Record 和 Mermaid；修正 async/defer 时间线、强制布局说明及管线图。未执行代码，也未渲染 Mermaid。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "检查了 2 个唯一简体中文站内链接，均能映射到本地 slug；检查了六个 HTML、CSS 和 Chromium 官方参考。"
+        }
+      },
+      "summary": "完整校阅简体中文译文，修正技术过度断言、async/defer 说明、布局与绘制示例及 Chromium 合成描述，并添加权威参考。",
+      "limitations": [
+        "由 AI 校阅，尚无中文母语编辑确认语言自然度和风格。",
+        "未运行 Hugo 构建、代码片段、Mermaid 渲染、部署或公开网站核验。"
+      ]
+    },
+    "post/browser-rendering-mechanism-dom-paint/index.zh-tw.md": {
+      "source": "post/browser-rendering-mechanism-dom-paint/index.md",
+      "sourceHash": "b01a1c5b0a38dedfeca00bed1daf72a74088175901a73c20aa9346edbd38c636",
+      "translationHash": "e1eeef484e239079916218175f33117f225a3065e3f547417f6f307817d912d9",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "完整閱讀繁體中文版並與日文原文及已校閱的英文版對照。修正 CSSOM、HTML 解析、指令碼行為、樣式/佈局模型、繪製順序、合成與效能方面的錯誤斷言。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "區分標準定義的行為與 Chromium 實作範例，檢查 CSSOM、specificity、Render/Style Tree、Layout、Paint、Rasterization、圖層、compositor、GPU 與 will-change。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "移除具誤導性的 specificity 公式，改為有範圍限定的字典序 tuple 說明。沒有其他實質顯示公式。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "靜態檢查 HTML、JavaScript、CSS、概念性 Paint Record 與 Mermaid；修正 async/defer 時間線、強制佈局說明及管線圖。未執行程式碼，也未渲染 Mermaid。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "檢查 2 個繁體中文唯一站內連結，均可對應本機 slug；檢查六個 HTML、CSS 與 Chromium 官方參考。"
+        }
+      },
+      "summary": "完整校閱繁體中文譯文，修正技術過度斷言、async/defer 說明、佈局與繪製範例及 Chromium 合成描述，並確認官方參考連結。",
+      "limitations": [
+        "由 AI 校閱，尚無繁體中文母語編輯確認語言自然度與文風。",
+        "未執行 Hugo 建置、程式碼片段、Mermaid 渲染、部署或公開網站查核。"
+      ]
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/alfred-adler-individual-psychology-teleology/index.fr.md": {
+      "source": "post/alfred-adler-individual-psychology-teleology/index.md",
+      "sourceHash": "cc9ef755ac449833603ef374d85e49f69d520d5a91a8b2b7bd89f1c027aed092",
+      "translationHash": "373e36fd23ad267dd88640210e6efb5b4a6f6d4ba96685702870cfa7233f7bed",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "J’ai comparé l’édition française complète à la source japonaise. Aucune erreur de traduction vérifiable n’a été relevée dans cette passe.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Comparaison de l’introduction, des dix sections et sous-sections, du récit historique, des exemples, des concepts et de la conclusion. Vérification des oppositions causalité/téléologie et sentiment/complexe d’infériorité, ainsi que du style de vie, du sentiment communautaire, de la séparation des tâches, de l’encouragement, de la constellation familiale, du conseil clinique et de la TCC. Les reformulations en listes ont été contrôlées dans leur contexte; les exemples de 100 points, de plus de 30 centres et de 80 % sont conservés."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Vérification de Psychologie Individuelle, téléologie/causalisme, infériorité organique, sentiment et complexe d’infériorité, recherche de supériorité, style de vie, sentiment communautaire, tâches de la vie, séparation des tâches, encouragement, premiers souvenirs, constellation familiale et réorientation."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Aucune équation ni aucun modèle mathématique dans les deux versions. Contrôle des dates, âges et exemples chiffrés : naissance en 1870, étude de l’infériorité organique en 1907, chronologie 1902/1910/1911/1912, 100 points, plus de 30 centres et exemple des 80 %, sans écart numérique vérifié."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Les quatre graphes Mermaid conservent les nœuds et relations de la source (7/4, 6/4, 6/6 et 4/2). Contenu et ordre des huit diagrammes textuels comparés; les lignes supplémentaires des figures 1, 4 et 9 correspondent aux retours à la ligne du français. Aucun code exécutable."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Ni la source japonaise ni l’édition française ne comportent de cibles de liens hypertexte ou de bibliographie à comparer."
+        }
+      },
+      "limitations": [
+        "Relecture par Codex (IA), sans validation humaine ni certification d’un locuteur natif du français.",
+        "La source contient des affirmations historiques, psychologiques et scientifiques sans références; cette relecture vérifie la fidélité de la traduction, pas leur exactitude indépendante.",
+        "Le déploiement public et le contrôle après publication restent en attente; cinq autres traductions de cet article et la file globale ne sont pas encore relues."
+      ]
+    }
+  }
+}

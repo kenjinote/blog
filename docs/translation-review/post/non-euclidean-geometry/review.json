@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/non-euclidean-geometry/index.ar.md": {
+      "source": "post/non-euclidean-geometry/index.md",
+      "sourceHash": "9a3683ef847f893927f4cb578a51601f8bdd55a3eb56043858ab5e3277120e8c",
+      "translationHash": "2ef61c88e96fbd05c45ce1a5d6d196615d712cd026c288d085e712431b199fa9",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の平行線公準、双曲幾何学の成立、リーマンと相対論の関係を照合。ガウスの動機の断定を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "測地線、ガウス曲率、楕円幾何学、ローレンツ計量、応力エネルギーテンソルを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "一定曲率の測地三角形の角和 π+KA とアインシュタイン方程式の記号・係数を確認。真空でも曲率があり得ることを明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。年代と曲率のMermaid図、2件の数式を13版でEdge描画確認。英語の年代図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutor、MITの一般相対論講義、査読レビューを参照し、数式内に混入していた無関係なリンクを修正。"
+        }
+      },
+      "summary": "平行線と曲率の条件、球面と楕円幾何学、ローレンツ計量と場の方程式を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。英語の年代図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/non-euclidean-geometry/index.de.md": {
+      "source": "post/non-euclidean-geometry/index.md",
+      "sourceHash": "9a3683ef847f893927f4cb578a51601f8bdd55a3eb56043858ab5e3277120e8c",
+      "translationHash": "33c1c89ca4729e92a185a7368dcacda38d7409904d68a958a4e21d9327aa04da",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の平行線公準、双曲幾何学の成立、リーマンと相対論の関係を照合。ガウスの動機の断定を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "測地線、ガウス曲率、楕円幾何学、ローレンツ計量、応力エネルギーテンソルを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "一定曲率の測地三角形の角和 π+KA とアインシュタイン方程式の記号・係数を確認。真空でも曲率があり得ることを明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。年代と曲率のMermaid図、2件の数式を13版でEdge描画確認。英語の年代図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutor、MITの一般相対論講義、査読レビューを参照し、数式内に混入していた無関係なリンクを修正。"
+        }
+      },
+      "summary": "平行線と曲率の条件、球面と楕円幾何学、ローレンツ計量と場の方程式を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。英語の年代図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/non-euclidean-geometry/index.en.md": {
+      "source": "post/non-euclidean-geometry/index.md",
+      "sourceHash": "9a3683ef847f893927f4cb578a51601f8bdd55a3eb56043858ab5e3277120e8c",
+      "translationHash": "f6beba486c3046624e253d351170296a3f0b2cc9c5d169c88dd5091cf0594afb",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の平行線公準、双曲幾何学の成立、リーマンと相対論の関係を照合。ガウスの動機の断定を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "測地線、ガウス曲率、楕円幾何学、ローレンツ計量、応力エネルギーテンソルを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "一定曲率の測地三角形の角和 π+KA とアインシュタイン方程式の記号・係数を確認。真空でも曲率があり得ることを明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。年代と曲率のMermaid図、2件の数式を13版でEdge描画確認。英語の年代図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutor、MITの一般相対論講義、査読レビューを参照し、数式内に混入していた無関係なリンクを修正。"
+        }
+      },
+      "summary": "平行線と曲率の条件、球面と楕円幾何学、ローレンツ計量と場の方程式を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。英語の年代図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/non-euclidean-geometry/index.es.md": {
+      "source": "post/non-euclidean-geometry/index.md",
+      "sourceHash": "9a3683ef847f893927f4cb578a51601f8bdd55a3eb56043858ab5e3277120e8c",
+      "translationHash": "0e43ae79d443ad532c8fa295a1f3aa1ac06dbf9f9d2143993267319fce7f447a",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の平行線公準、双曲幾何学の成立、リーマンと相対論の関係を照合。ガウスの動機の断定を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "測地線、ガウス曲率、楕円幾何学、ローレンツ計量、応力エネルギーテンソルを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "一定曲率の測地三角形の角和 π+KA とアインシュタイン方程式の記号・係数を確認。真空でも曲率があり得ることを明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。年代と曲率のMermaid図、2件の数式を13版でEdge描画確認。英語の年代図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutor、MITの一般相対論講義、査読レビューを参照し、数式内に混入していた無関係なリンクを修正。"
+        }
+      },
+      "summary": "平行線と曲率の条件、球面と楕円幾何学、ローレンツ計量と場の方程式を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。英語の年代図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/non-euclidean-geometry/index.fr.md": {
+      "source": "post/non-euclidean-geometry/index.md",
+      "sourceHash": "9a3683ef847f893927f4cb578a51601f8bdd55a3eb56043858ab5e3277120e8c",
+      "translationHash": "22a5d2236ef1072c6710a40059c3f963382a27f2256ea6a4a90fab537c5b65dd",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の平行線公準、双曲幾何学の成立、リーマンと相対論の関係を照合。ガウスの動機の断定を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "測地線、ガウス曲率、楕円幾何学、ローレンツ計量、応力エネルギーテンソルを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "一定曲率の測地三角形の角和 π+KA とアインシュタイン方程式の記号・係数を確認。真空でも曲率があり得ることを明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。年代と曲率のMermaid図、2件の数式を13版でEdge描画確認。英語の年代図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutor、MITの一般相対論講義、査読レビューを参照し、数式内に混入していた無関係なリンクを修正。"
+        }
+      },
+      "summary": "平行線と曲率の条件、球面と楕円幾何学、ローレンツ計量と場の方程式を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。英語の年代図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/non-euclidean-geometry/index.hi.md": {
+      "source": "post/non-euclidean-geometry/index.md",
+      "sourceHash": "9a3683ef847f893927f4cb578a51601f8bdd55a3eb56043858ab5e3277120e8c",
+      "translationHash": "75cedda793b950031d6403f4a0bd1824f227f03245f6dd58094aa1fb698058c9",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の平行線公準、双曲幾何学の成立、リーマンと相対論の関係を照合。ガウスの動機の断定を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "測地線、ガウス曲率、楕円幾何学、ローレンツ計量、応力エネルギーテンソルを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "一定曲率の測地三角形の角和 π+KA とアインシュタイン方程式の記号・係数を確認。真空でも曲率があり得ることを明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。年代と曲率のMermaid図、2件の数式を13版でEdge描画確認。英語の年代図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutor、MITの一般相対論講義、査読レビューを参照し、数式内に混入していた無関係なリンクを修正。"
+        }
+      },
+      "summary": "平行線と曲率の条件、球面と楕円幾何学、ローレンツ計量と場の方程式を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。英語の年代図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/non-euclidean-geometry/index.id.md": {
+      "source": "post/non-euclidean-geometry/index.md",
+      "sourceHash": "9a3683ef847f893927f4cb578a51601f8bdd55a3eb56043858ab5e3277120e8c",
+      "translationHash": "f81336c454e352dc246b9bc6df0bad4c3ddfa0294054d21b354e1066846324ea",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の平行線公準、双曲幾何学の成立、リーマンと相対論の関係を照合。ガウスの動機の断定を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "測地線、ガウス曲率、楕円幾何学、ローレンツ計量、応力エネルギーテンソルを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "一定曲率の測地三角形の角和 π+KA とアインシュタイン方程式の記号・係数を確認。真空でも曲率があり得ることを明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。年代と曲率のMermaid図、2件の数式を13版でEdge描画確認。英語の年代図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutor、MITの一般相対論講義、査読レビューを参照し、数式内に混入していた無関係なリンクを修正。"
+        }
+      },
+      "summary": "平行線と曲率の条件、球面と楕円幾何学、ローレンツ計量と場の方程式を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。英語の年代図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/non-euclidean-geometry/index.ko.md": {
+      "source": "post/non-euclidean-geometry/index.md",
+      "sourceHash": "9a3683ef847f893927f4cb578a51601f8bdd55a3eb56043858ab5e3277120e8c",
+      "translationHash": "0caacb6550e9c5c59df8a49dd2101ab9d5bbf941e50e91c4d517e89030b40e44",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の平行線公準、双曲幾何学の成立、リーマンと相対論の関係を照合。ガウスの動機の断定を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "測地線、ガウス曲率、楕円幾何学、ローレンツ計量、応力エネルギーテンソルを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "一定曲率の測地三角形の角和 π+KA とアインシュタイン方程式の記号・係数を確認。真空でも曲率があり得ることを明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。年代と曲率のMermaid図、2件の数式を13版でEdge描画確認。英語の年代図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutor、MITの一般相対論講義、査読レビューを参照し、数式内に混入していた無関係なリンクを修正。"
+        }
+      },
+      "summary": "平行線と曲率の条件、球面と楕円幾何学、ローレンツ計量と場の方程式を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。英語の年代図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/non-euclidean-geometry/index.pt.md": {
+      "source": "post/non-euclidean-geometry/index.md",
+      "sourceHash": "9a3683ef847f893927f4cb578a51601f8bdd55a3eb56043858ab5e3277120e8c",
+      "translationHash": "367347257865c95f5ff0cf50680aa29462bbe7ffc889211686e94c53a8550709",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の平行線公準、双曲幾何学の成立、リーマンと相対論の関係を照合。ガウスの動機の断定を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "測地線、ガウス曲率、楕円幾何学、ローレンツ計量、応力エネルギーテンソルを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "一定曲率の測地三角形の角和 π+KA とアインシュタイン方程式の記号・係数を確認。真空でも曲率があり得ることを明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。年代と曲率のMermaid図、2件の数式を13版でEdge描画確認。英語の年代図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutor、MITの一般相対論講義、査読レビューを参照し、数式内に混入していた無関係なリンクを修正。"
+        }
+      },
+      "summary": "平行線と曲率の条件、球面と楕円幾何学、ローレンツ計量と場の方程式を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。英語の年代図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/non-euclidean-geometry/index.ru.md": {
+      "source": "post/non-euclidean-geometry/index.md",
+      "sourceHash": "9a3683ef847f893927f4cb578a51601f8bdd55a3eb56043858ab5e3277120e8c",
+      "translationHash": "21d0723e1bcd4d7aeb7a5ccfe5d60867f5139a9f02f212960d0ebd05c8fa9f6e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の平行線公準、双曲幾何学の成立、リーマンと相対論の関係を照合。ガウスの動機の断定を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "測地線、ガウス曲率、楕円幾何学、ローレンツ計量、応力エネルギーテンソルを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "一定曲率の測地三角形の角和 π+KA とアインシュタイン方程式の記号・係数を確認。真空でも曲率があり得ることを明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。年代と曲率のMermaid図、2件の数式を13版でEdge描画確認。英語の年代図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutor、MITの一般相対論講義、査読レビューを参照し、数式内に混入していた無関係なリンクを修正。"
+        }
+      },
+      "summary": "平行線と曲率の条件、球面と楕円幾何学、ローレンツ計量と場の方程式を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。英語の年代図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/non-euclidean-geometry/index.zh-cn.md": {
+      "source": "post/non-euclidean-geometry/index.md",
+      "sourceHash": "9a3683ef847f893927f4cb578a51601f8bdd55a3eb56043858ab5e3277120e8c",
+      "translationHash": "71c8f5e4a05f6ed2f90e3b53c284a905d88a928209d5811cb0d69590f8811c07",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の平行線公準、双曲幾何学の成立、リーマンと相対論の関係を照合。ガウスの動機の断定を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "測地線、ガウス曲率、楕円幾何学、ローレンツ計量、応力エネルギーテンソルを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "一定曲率の測地三角形の角和 π+KA とアインシュタイン方程式の記号・係数を確認。真空でも曲率があり得ることを明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。年代と曲率のMermaid図、2件の数式を13版でEdge描画確認。英語の年代図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutor、MITの一般相対論講義、査読レビューを参照し、数式内に混入していた無関係なリンクを修正。"
+        }
+      },
+      "summary": "平行線と曲率の条件、球面と楕円幾何学、ローレンツ計量と場の方程式を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。英語の年代図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/non-euclidean-geometry/index.zh-tw.md": {
+      "source": "post/non-euclidean-geometry/index.md",
+      "sourceHash": "9a3683ef847f893927f4cb578a51601f8bdd55a3eb56043858ab5e3277120e8c",
+      "translationHash": "60729ecb6c7656a7ce75fb3ee08e93c35e0a80746aa326b1cae1d263df29f70b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の平行線公準、双曲幾何学の成立、リーマンと相対論の関係を照合。ガウスの動機の断定を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "測地線、ガウス曲率、楕円幾何学、ローレンツ計量、応力エネルギーテンソルを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "一定曲率の測地三角形の角和 π+KA とアインシュタイン方程式の記号・係数を確認。真空でも曲率があり得ることを明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。年代と曲率のMermaid図、2件の数式を13版でEdge描画確認。英語の年代図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutor、MITの一般相対論講義、査読レビューを参照し、数式内に混入していた無関係なリンクを修正。"
+        }
+      },
+      "summary": "平行線と曲率の条件、球面と楕円幾何学、ローレンツ計量と場の方程式を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。英語の年代図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    }
+  }
+}

@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/time-space-complexity-big-o-notation-examples/index.ar.md": {
+      "source": "post/time-space-complexity-big-o-notation-examples/index.md",
+      "sourceHash": "7a8df8b0ca54136e46447c547e9059bdde9756a27bf7c40b0d1dfc40996b69e0",
+      "translationHash": "371f4012e4053af4101d933975cd88e41561bcfb087098787d3bc51ba513791c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の章構成、主要説明、表を照合。重複した末尾を除去し、不足していた空間計算量と時間のトレードオフの説明を補った。全言語の文章を多言語モデルで補助検査。類似度は意味の同一性を保証しない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "漸近上界、平均・最悪ケース、補助空間、平衡木、ハッシュ衝突の用語と前提を各版に追記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "O記法と最悪ケースを区別。再帰フィボナッチの上界、全順列の距離計算O(n·n!)、バブルソートとクイックソートの空間・時間の前提を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例を実行して探索、ソート、フィボナッチ、階乗、巡回路を検査。安定なマージ、戻り値、空入力と負の階乗入力を統一。英語のコードフェンスと数式区切りを修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "15件のサイト内リンクが全体ビルドに存在することを確認。PythonとPrincetonの資料を追加。13版のローカル描画で数式と図を確認。"
+        }
+      },
+      "summary": "重複とコード表示を修正。計算量の前提を明示し、欠落した空間計算量の説明とPython例を補完した。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語モデルの類似度は確認箇所の抽出用であり、全ての文の等価性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/time-space-complexity-big-o-notation-examples/index.de.md": {
+      "source": "post/time-space-complexity-big-o-notation-examples/index.md",
+      "sourceHash": "7a8df8b0ca54136e46447c547e9059bdde9756a27bf7c40b0d1dfc40996b69e0",
+      "translationHash": "80ba5d55db878faa22d9009fb894d046f80c5b168854a14bf6044b8e0baa1120",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の章構成、主要説明、表を照合。重複した末尾を除去し、不足していた空間計算量と時間のトレードオフの説明を補った。全言語の文章を多言語モデルで補助検査。類似度は意味の同一性を保証しない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "漸近上界、平均・最悪ケース、補助空間、平衡木、ハッシュ衝突の用語と前提を各版に追記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "O記法と最悪ケースを区別。再帰フィボナッチの上界、全順列の距離計算O(n·n!)、バブルソートとクイックソートの空間・時間の前提を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例を実行して探索、ソート、フィボナッチ、階乗、巡回路を検査。安定なマージ、戻り値、空入力と負の階乗入力を統一。英語のコードフェンスと数式区切りを修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "15件のサイト内リンクが全体ビルドに存在することを確認。PythonとPrincetonの資料を追加。13版のローカル描画で数式と図を確認。"
+        }
+      },
+      "summary": "重複とコード表示を修正。計算量の前提を明示し、欠落した空間計算量の説明とPython例を補完した。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語モデルの類似度は確認箇所の抽出用であり、全ての文の等価性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/time-space-complexity-big-o-notation-examples/index.en.md": {
+      "source": "post/time-space-complexity-big-o-notation-examples/index.md",
+      "sourceHash": "7a8df8b0ca54136e46447c547e9059bdde9756a27bf7c40b0d1dfc40996b69e0",
+      "translationHash": "9df434c092181b7b25a2711d8913ec1ed4e3dc8ed92b38cd97deee3d71840ae9",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の章構成、主要説明、表を照合。重複した末尾を除去し、不足していた空間計算量と時間のトレードオフの説明を補った。全言語の文章を多言語モデルで補助検査。類似度は意味の同一性を保証しない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "漸近上界、平均・最悪ケース、補助空間、平衡木、ハッシュ衝突の用語と前提を各版に追記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "O記法と最悪ケースを区別。再帰フィボナッチの上界、全順列の距離計算O(n·n!)、バブルソートとクイックソートの空間・時間の前提を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例を実行して探索、ソート、フィボナッチ、階乗、巡回路を検査。安定なマージ、戻り値、空入力と負の階乗入力を統一。英語のコードフェンスと数式区切りを修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "15件のサイト内リンクが全体ビルドに存在することを確認。PythonとPrincetonの資料を追加。13版のローカル描画で数式と図を確認。"
+        }
+      },
+      "summary": "重複とコード表示を修正。計算量の前提を明示し、欠落した空間計算量の説明とPython例を補完した。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語モデルの類似度は確認箇所の抽出用であり、全ての文の等価性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/time-space-complexity-big-o-notation-examples/index.es.md": {
+      "source": "post/time-space-complexity-big-o-notation-examples/index.md",
+      "sourceHash": "7a8df8b0ca54136e46447c547e9059bdde9756a27bf7c40b0d1dfc40996b69e0",
+      "translationHash": "d56f821ae6fa7e2e49d6083a9275c66d8468e484782e8d03cfbdd15b44ac94e9",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の章構成、主要説明、表を照合。重複した末尾を除去し、不足していた空間計算量と時間のトレードオフの説明を補った。全言語の文章を多言語モデルで補助検査。類似度は意味の同一性を保証しない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "漸近上界、平均・最悪ケース、補助空間、平衡木、ハッシュ衝突の用語と前提を各版に追記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "O記法と最悪ケースを区別。再帰フィボナッチの上界、全順列の距離計算O(n·n!)、バブルソートとクイックソートの空間・時間の前提を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例を実行して探索、ソート、フィボナッチ、階乗、巡回路を検査。安定なマージ、戻り値、空入力と負の階乗入力を統一。英語のコードフェンスと数式区切りを修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "15件のサイト内リンクが全体ビルドに存在することを確認。PythonとPrincetonの資料を追加。13版のローカル描画で数式と図を確認。"
+        }
+      },
+      "summary": "重複とコード表示を修正。計算量の前提を明示し、欠落した空間計算量の説明とPython例を補完した。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語モデルの類似度は確認箇所の抽出用であり、全ての文の等価性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/time-space-complexity-big-o-notation-examples/index.fr.md": {
+      "source": "post/time-space-complexity-big-o-notation-examples/index.md",
+      "sourceHash": "7a8df8b0ca54136e46447c547e9059bdde9756a27bf7c40b0d1dfc40996b69e0",
+      "translationHash": "7388a65bd8b9e6e8b634b71b5cd52da949c01e1d9d0942d961308ddead783421",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の章構成、主要説明、表を照合。重複した末尾を除去し、不足していた空間計算量と時間のトレードオフの説明を補った。全言語の文章を多言語モデルで補助検査。類似度は意味の同一性を保証しない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "漸近上界、平均・最悪ケース、補助空間、平衡木、ハッシュ衝突の用語と前提を各版に追記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "O記法と最悪ケースを区別。再帰フィボナッチの上界、全順列の距離計算O(n·n!)、バブルソートとクイックソートの空間・時間の前提を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例を実行して探索、ソート、フィボナッチ、階乗、巡回路を検査。安定なマージ、戻り値、空入力と負の階乗入力を統一。英語のコードフェンスと数式区切りを修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "15件のサイト内リンクが全体ビルドに存在することを確認。PythonとPrincetonの資料を追加。13版のローカル描画で数式と図を確認。"
+        }
+      },
+      "summary": "重複とコード表示を修正。計算量の前提を明示し、欠落した空間計算量の説明とPython例を補完した。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語モデルの類似度は確認箇所の抽出用であり、全ての文の等価性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/time-space-complexity-big-o-notation-examples/index.hi.md": {
+      "source": "post/time-space-complexity-big-o-notation-examples/index.md",
+      "sourceHash": "7a8df8b0ca54136e46447c547e9059bdde9756a27bf7c40b0d1dfc40996b69e0",
+      "translationHash": "6d641acade6495f51b701175820177db6c43a227bcac8624e9e96ee1c35edcbd",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の章構成、主要説明、表を照合。重複した末尾を除去し、不足していた空間計算量と時間のトレードオフの説明を補った。全言語の文章を多言語モデルで補助検査。類似度は意味の同一性を保証しない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "漸近上界、平均・最悪ケース、補助空間、平衡木、ハッシュ衝突の用語と前提を各版に追記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "O記法と最悪ケースを区別。再帰フィボナッチの上界、全順列の距離計算O(n·n!)、バブルソートとクイックソートの空間・時間の前提を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例を実行して探索、ソート、フィボナッチ、階乗、巡回路を検査。安定なマージ、戻り値、空入力と負の階乗入力を統一。英語のコードフェンスと数式区切りを修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "15件のサイト内リンクが全体ビルドに存在することを確認。PythonとPrincetonの資料を追加。13版のローカル描画で数式と図を確認。"
+        }
+      },
+      "summary": "重複とコード表示を修正。計算量の前提を明示し、欠落した空間計算量の説明とPython例を補完した。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語モデルの類似度は確認箇所の抽出用であり、全ての文の等価性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/time-space-complexity-big-o-notation-examples/index.id.md": {
+      "source": "post/time-space-complexity-big-o-notation-examples/index.md",
+      "sourceHash": "7a8df8b0ca54136e46447c547e9059bdde9756a27bf7c40b0d1dfc40996b69e0",
+      "translationHash": "9389accfa62b3b457d3c1040dcbcd888e84ae7dc7103c5406aad30bd5fa109ba",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の章構成、主要説明、表を照合。重複した末尾を除去し、不足していた空間計算量と時間のトレードオフの説明を補った。全言語の文章を多言語モデルで補助検査。類似度は意味の同一性を保証しない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "漸近上界、平均・最悪ケース、補助空間、平衡木、ハッシュ衝突の用語と前提を各版に追記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "O記法と最悪ケースを区別。再帰フィボナッチの上界、全順列の距離計算O(n·n!)、バブルソートとクイックソートの空間・時間の前提を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例を実行して探索、ソート、フィボナッチ、階乗、巡回路を検査。安定なマージ、戻り値、空入力と負の階乗入力を統一。英語のコードフェンスと数式区切りを修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "15件のサイト内リンクが全体ビルドに存在することを確認。PythonとPrincetonの資料を追加。13版のローカル描画で数式と図を確認。"
+        }
+      },
+      "summary": "重複とコード表示を修正。計算量の前提を明示し、欠落した空間計算量の説明とPython例を補完した。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語モデルの類似度は確認箇所の抽出用であり、全ての文の等価性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/time-space-complexity-big-o-notation-examples/index.ko.md": {
+      "source": "post/time-space-complexity-big-o-notation-examples/index.md",
+      "sourceHash": "7a8df8b0ca54136e46447c547e9059bdde9756a27bf7c40b0d1dfc40996b69e0",
+      "translationHash": "b7a96ffb7361b0199178cef4b83bb77dd02f04a987bcb436ffe75f85d82be8c3",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の章構成、主要説明、表を照合。重複した末尾を除去し、不足していた空間計算量と時間のトレードオフの説明を補った。全言語の文章を多言語モデルで補助検査。類似度は意味の同一性を保証しない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "漸近上界、平均・最悪ケース、補助空間、平衡木、ハッシュ衝突の用語と前提を各版に追記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "O記法と最悪ケースを区別。再帰フィボナッチの上界、全順列の距離計算O(n·n!)、バブルソートとクイックソートの空間・時間の前提を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例を実行して探索、ソート、フィボナッチ、階乗、巡回路を検査。安定なマージ、戻り値、空入力と負の階乗入力を統一。英語のコードフェンスと数式区切りを修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "15件のサイト内リンクが全体ビルドに存在することを確認。PythonとPrincetonの資料を追加。13版のローカル描画で数式と図を確認。"
+        }
+      },
+      "summary": "重複とコード表示を修正。計算量の前提を明示し、欠落した空間計算量の説明とPython例を補完した。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語モデルの類似度は確認箇所の抽出用であり、全ての文の等価性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/time-space-complexity-big-o-notation-examples/index.pt.md": {
+      "source": "post/time-space-complexity-big-o-notation-examples/index.md",
+      "sourceHash": "7a8df8b0ca54136e46447c547e9059bdde9756a27bf7c40b0d1dfc40996b69e0",
+      "translationHash": "223f9e5d9980c51859c698e199eb404038b1b2df0344b86408a7806c65184434",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の章構成、主要説明、表を照合。重複した末尾を除去し、不足していた空間計算量と時間のトレードオフの説明を補った。全言語の文章を多言語モデルで補助検査。類似度は意味の同一性を保証しない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "漸近上界、平均・最悪ケース、補助空間、平衡木、ハッシュ衝突の用語と前提を各版に追記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "O記法と最悪ケースを区別。再帰フィボナッチの上界、全順列の距離計算O(n·n!)、バブルソートとクイックソートの空間・時間の前提を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例を実行して探索、ソート、フィボナッチ、階乗、巡回路を検査。安定なマージ、戻り値、空入力と負の階乗入力を統一。英語のコードフェンスと数式区切りを修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "15件のサイト内リンクが全体ビルドに存在することを確認。PythonとPrincetonの資料を追加。13版のローカル描画で数式と図を確認。"
+        }
+      },
+      "summary": "重複とコード表示を修正。計算量の前提を明示し、欠落した空間計算量の説明とPython例を補完した。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語モデルの類似度は確認箇所の抽出用であり、全ての文の等価性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/time-space-complexity-big-o-notation-examples/index.ru.md": {
+      "source": "post/time-space-complexity-big-o-notation-examples/index.md",
+      "sourceHash": "7a8df8b0ca54136e46447c547e9059bdde9756a27bf7c40b0d1dfc40996b69e0",
+      "translationHash": "ae14bb318633157194a6033ae34c694d53df11179748445450c7f08a8dcb79d2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の章構成、主要説明、表を照合。重複した末尾を除去し、不足していた空間計算量と時間のトレードオフの説明を補った。全言語の文章を多言語モデルで補助検査。類似度は意味の同一性を保証しない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "漸近上界、平均・最悪ケース、補助空間、平衡木、ハッシュ衝突の用語と前提を各版に追記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "O記法と最悪ケースを区別。再帰フィボナッチの上界、全順列の距離計算O(n·n!)、バブルソートとクイックソートの空間・時間の前提を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例を実行して探索、ソート、フィボナッチ、階乗、巡回路を検査。安定なマージ、戻り値、空入力と負の階乗入力を統一。英語のコードフェンスと数式区切りを修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "15件のサイト内リンクが全体ビルドに存在することを確認。PythonとPrincetonの資料を追加。13版のローカル描画で数式と図を確認。"
+        }
+      },
+      "summary": "重複とコード表示を修正。計算量の前提を明示し、欠落した空間計算量の説明とPython例を補完した。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語モデルの類似度は確認箇所の抽出用であり、全ての文の等価性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/time-space-complexity-big-o-notation-examples/index.zh-cn.md": {
+      "source": "post/time-space-complexity-big-o-notation-examples/index.md",
+      "sourceHash": "7a8df8b0ca54136e46447c547e9059bdde9756a27bf7c40b0d1dfc40996b69e0",
+      "translationHash": "beb72e245688bc8a4ad6625951445bdd9c95d9fe16afdd4babb34296af6a0df3",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の章構成、主要説明、表を照合。重複した末尾を除去し、不足していた空間計算量と時間のトレードオフの説明を補った。全言語の文章を多言語モデルで補助検査。類似度は意味の同一性を保証しない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "漸近上界、平均・最悪ケース、補助空間、平衡木、ハッシュ衝突の用語と前提を各版に追記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "O記法と最悪ケースを区別。再帰フィボナッチの上界、全順列の距離計算O(n·n!)、バブルソートとクイックソートの空間・時間の前提を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例を実行して探索、ソート、フィボナッチ、階乗、巡回路を検査。安定なマージ、戻り値、空入力と負の階乗入力を統一。英語のコードフェンスと数式区切りを修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "15件のサイト内リンクが全体ビルドに存在することを確認。PythonとPrincetonの資料を追加。13版のローカル描画で数式と図を確認。"
+        }
+      },
+      "summary": "重複とコード表示を修正。計算量の前提を明示し、欠落した空間計算量の説明とPython例を補完した。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語モデルの類似度は確認箇所の抽出用であり、全ての文の等価性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/time-space-complexity-big-o-notation-examples/index.zh-tw.md": {
+      "source": "post/time-space-complexity-big-o-notation-examples/index.md",
+      "sourceHash": "7a8df8b0ca54136e46447c547e9059bdde9756a27bf7c40b0d1dfc40996b69e0",
+      "translationHash": "19ae207b0efea4d233dce976af87761d17c0a75111cf7ef195271cf2a7c1c877",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の章構成、主要説明、表を照合。重複した末尾を除去し、不足していた空間計算量と時間のトレードオフの説明を補った。全言語の文章を多言語モデルで補助検査。類似度は意味の同一性を保証しない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "漸近上界、平均・最悪ケース、補助空間、平衡木、ハッシュ衝突の用語と前提を各版に追記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "O記法と最悪ケースを区別。再帰フィボナッチの上界、全順列の距離計算O(n·n!)、バブルソートとクイックソートの空間・時間の前提を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例を実行して探索、ソート、フィボナッチ、階乗、巡回路を検査。安定なマージ、戻り値、空入力と負の階乗入力を統一。英語のコードフェンスと数式区切りを修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "15件のサイト内リンクが全体ビルドに存在することを確認。PythonとPrincetonの資料を追加。13版のローカル描画で数式と図を確認。"
+        }
+      },
+      "summary": "重複とコード表示を修正。計算量の前提を明示し、欠落した空間計算量の説明とPython例を補完した。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語モデルの類似度は確認箇所の抽出用であり、全ての文の等価性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    }
+  }
+}

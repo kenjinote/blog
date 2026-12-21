@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/automata-formal-language-theory/index.fr.md": {
+      "source": "post/automata-formal-language-theory/index.md",
+      "sourceHash": "ef7154e92e886c82e2a2da81888d1ffa660483d52b602dba8065c2dc969fe782",
+      "translationHash": "1804baed29c816bb99864a2ae8b1cc401875cbf7d078d0371d2c08ddf3c1aa53",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Corrected Type-0 decidability, semantic-analysis scope, natural-language claims, Turing-machine scope, regex implementation details, left-recursive BNF guidance, syntax highlighting, compiler stages and static-analysis limits; restored important internal references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full French article against Japanese, including formal-language definitions, hierarchy, DFA/PDA examples, grammars and parsing, context-sensitive languages, computability, regex security and conclusion. Corrected Type-0, semantic-analysis, natural-language, machine-model, regex-engine, compiler and static-analysis overclaims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked French terminology for alphabet, fermeture de Kleene, DFA/NFA, langages réguliers/hors-contexte, grammaire, automate à pile, CSL/LBA, récursivement énumérable, machine de Turing, récursion à gauche, retour arrière and ReDoS."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Both displayed equations match Japanese exactly. Checked the a^n b^n and a^n b^n c^n examples and clarified Type-0 recognition and grammar left recursion."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared two Python examples, three Mermaid diagrams and one BNF block. Executed both Python examples in French; the DFA and PDA returned the expected results."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 15 French internal links and confirmed translated target articles exist. Added relevant cross-references for programming languages, stacks, Turing machines, C and OWASP/ReDoS."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native French editor proofread the prose.",
+        "The article is an explanatory overview rather than a fully source-cited academic treatment; theory claims were checked against university course notes and a natural-language grammar survey.",
+        "Isolated Hugo output was checked; no deployment or post-publication verification was performed."
+      ]
+    }
+  }
+}

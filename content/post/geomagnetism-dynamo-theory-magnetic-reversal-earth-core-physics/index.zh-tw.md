@@ -24,7 +24,7 @@ draft: false
 
 然而，若從物質物理學深入審視，將浮現一個巨大的理論矛盾：<strong>地核深處怎麼可能存在磁鐵？</strong>
 
-許多人誤以為地球內部埋藏著天然磁石。但隨著向地球深處推進，地溫急遽攀升，在地下 2,900 公里以下的地核邊界，溫度高達 <strong>4,000 至 5,000 開爾文</strong>，媲美太陽表面。
+教科書有時把地球畫成內部埋著一根巨大的條形磁鐵。實際上，溫度隨深度上升，地球中心附近估計約為<strong>5,000–6,000°C（約5,300–6,300 K）</strong>，與太陽表面溫度相近。([NASA](https://science.nasa.gov/svs/a-guide-to-cosmic-temperatures/))
 
 在凝態物理學中，所有鐵磁性材料皆受限於<strong>居禮溫度（Curie Temperature）</strong>——純鐵的居禮點僅約 <strong>770 ℃</strong>。一旦超越該溫度，劇烈的熱擾動將徹底摧毀電子自旋的有序排列，磁性瞬間蕩然無存，轉變為無磁性的順磁態。
 
@@ -55,11 +55,9 @@ flowchart TD
 
 ## 1. 永磁假說的破滅：吉爾伯特與居禮點之牆
 
-人類對地磁的科學奠基於 1600 年英國威廉·吉爾伯特（William Gilbert）的《論磁》（*De Magnete*）。他以天然磁石製成小球模型，證實地球本質是一顆大磁石。
+人類對地磁的科學奠基於 1600 年英國威廉·吉爾伯特（William Gilbert）的《論磁》（*De Magnete*）。他以天然磁石製成小球模型，據此主張地球表現得像一顆大磁石。
 
-但 1895 年皮埃爾·居禮（Pierre Curie）的研究揭示，鐵磁物質在達到居禮溫度 $T_C$（鐵為 770 ℃）時會因熱運動而瓦解自旋排列，徹底失去自發磁化強度。地表下僅數十公里處地溫即已突破千度，證明<strong>佔地球體積 99% 以上的深部物質早已完全退磁</strong>。
-
-地球的磁場必然由<strong>地下深處規模龐大的流動電流</strong>所引發。
+但 1895 年皮埃爾·居禮（Pierre Curie）的研究揭示，鐵磁物質在達到居禮溫度 $T_C$（鐵為 770 ℃）時會失去自發磁化。地球內部的溫度不會以固定梯度隨深度增加，因此不能把近地表的地溫梯度直接外推數十公里。含磁性礦物的岩石能保持磁化的深度會隨當地熱流與礦物組成而變，磁性岩石圈通常約厚 10 至 50 公里。地表觀測到的磁場由多種來源疊加而成，其中主磁場占地表磁場強度的 95% 以上；岩石圈磁化通常較弱，但在特定地區可形成數千 nT 的局部異常。因此，液態外核中導電流體的運動透過地磁發電機產生地磁主場，而地殼磁化也是可測量的組成部分。([NOAA 磁場來源綜述](https://www.ngdc.noaa.gov/IAGA/vmod/papers/PositionPaperRevised_FLowes.pdf#page=2)、[NOAA 世界磁場模型說明](https://www.ncei.noaa.gov/products/world-magnetic-model)、[GFZ 岩石圈磁場介紹](https://www.gfz.de/en/section/geomagnetism/topics/sources-of-the-earths-magnetic-field/lithospheric-field))
 
 ---
 

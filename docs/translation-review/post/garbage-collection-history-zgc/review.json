@@ -1,0 +1,617 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/garbage-collection-history-zgc/index.ar.md": {
+      "source": "post/garbage-collection-history-zgc/index.md",
+      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
+      "translationHash": "ce52564e037d69e879f6cbb47de4608fd8e6f87e617c4673bba34f6f74d31f18",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese source and this edition in the corrected high-risk passages: manual-memory ownership framing, reference-count synchronization cost, generational collection terminology, card-table scanning scope, G1 pause-target guarantee, and ZGC/Shenandoah pause behavior and limits. Full prose-by-prose review of every section is still pending. On 2026-12-19, section 6 and the conclusion were revised in the source and all 12 translations: G1 pause behavior is no longer described as proportional to heap size; the unsupported fixed 0–10 ms Shenandoah figure was removed in favor of OpenJDK guidance on root-set work; concurrent relocation is distinguished from zero-pause operation. Section 3 was also revised in all 12 translations to remove unsupported ranges of several seconds to tens of minutes and the blanket claim that early GCs always stopped every thread; the wording now matches the source’s qualified description of simple STW implementations and workload-dependent pause duration. Full paragraph-by-paragraph review remains pending. Also corrected section 3: the former claim that McCarthy’s Mark & Sweep underlies almost all advanced collectors was too broad. It now describes Mark & Sweep as one tracing algorithm and distinguishes Go’s mark-sweep from V8 Major GC’s mark-compact, with primary references."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology in the revised passages for reference counting, Old/Young generations, Major/Full GC, card table and write barrier, pause targets, colored pointers, load barriers, and collector-specific behavior. Remaining article sections have not all received a full terminology pass. Section 6 now uses consistent wording for concurrent relocation, stop-the-world pauses, and root-set scanning/updating; brief pauses are not described as eliminated. Section 3 terminology was aligned on simple stop-the-world implementations and pause duration. Section 3 now distinguishes tracing GC as a category from the specific Mark & Sweep and Mark-Compact algorithms."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or quantitative derivations to compare; performance figures and technical claims were checked against the listed primary documentation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both C code blocks with the Japanese source in all 13 editions. After removing localized // comments and whitespace, both code bodies match exactly. Mermaid block structure was also checked; code was not executed and rendered diagrams were not visually reviewed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed all nine external reference URLs appear in all 13 editions, including McCarthy’s 1960 LISP paper, the Go GC guide, the V8 GC article, Oracle JDK 24 ZGC, OpenJDK Shenandoah, and the cited JEPs. No internal Markdown links occur in these editions. Presence and cross-locale parity were checked; every external target has not been independently re-audited. The recorded rendered pages predate the latest edits and are stale."
+        }
+      },
+      "summary": "Partial AI review of the ar edition: corrected and cross-checked high-risk GC explanations across all 13 editions, including Java 24 ZGC/Shenandoah performance qualifications and matching C code bodies and references. This is not a full-article proofreading sign-off; unreviewed prose, internal link targets, rendered-page inspection, and native-speaker review remain open. Section 6 and the conclusion were revised across all editions to qualify GC pause behavior and remove zero-pause claims; these changes do not complete line-by-line review. A section 3 divergence about historical STW duration and blanket thread stopping was corrected across all translations; this remains a targeted pass, not complete proofreading. Section 3’s overbroad Mark & Sweep history claim was corrected and the Go and V8 algorithm descriptions are now distinguished with primary-source references.",
+      "limitations": [
+        "This is a partial technical review. Every paragraph in all sections has not been compared line by line with the source; the ledger entry remains scope-incomplete.",
+        "Reviewer was Codex (AI); native-speaking editorial review has not been completed.",
+        "C code bodies were compared but not executed. Mermaid diagrams were structurally checked but not visually reviewed in the browser.",
+        "Nine external reference URLs were checked for cross-locale presence and parity; every destination has not yet been independently re-audited.",
+        "The article has not been published from this review milestone; deployed-page and post-publication checks remain pending.",
+        "The 2026-12-19 rendered article build predates the latest section 6 edits and is stale; generated-page review must be repeated."
+      ],
+      "referencesChecked": [
+        "https://www-formal.stanford.edu/jmc/recursive/",
+        "https://go.dev/doc/gc-guide",
+        "https://v8.dev/blog/trash-talk",
+        "https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html",
+        "https://wiki.openjdk.org/display/shenandoah/Main",
+        "https://openjdk.org/jeps/333",
+        "https://openjdk.org/jeps/189",
+        "https://openjdk.org/jeps/439",
+        "https://openjdk.org/jeps/490"
+      ]
+    },
+    "post/garbage-collection-history-zgc/index.de.md": {
+      "source": "post/garbage-collection-history-zgc/index.md",
+      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
+      "translationHash": "7aa2296a1fab27295be2a581462e6bb493ceefd93346b1bc2f92c7cd19f434a4",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese source and this edition in the corrected high-risk passages: manual-memory ownership framing, reference-count synchronization cost, generational collection terminology, card-table scanning scope, G1 pause-target guarantee, and ZGC/Shenandoah pause behavior and limits. Full prose-by-prose review of every section is still pending. On 2026-12-19, section 6 and the conclusion were revised in the source and all 12 translations: G1 pause behavior is no longer described as proportional to heap size; the unsupported fixed 0–10 ms Shenandoah figure was removed in favor of OpenJDK guidance on root-set work; concurrent relocation is distinguished from zero-pause operation. Section 3 was also revised in all 12 translations to remove unsupported ranges of several seconds to tens of minutes and the blanket claim that early GCs always stopped every thread; the wording now matches the source’s qualified description of simple STW implementations and workload-dependent pause duration. Full paragraph-by-paragraph review remains pending. Also corrected section 3: the former claim that McCarthy’s Mark & Sweep underlies almost all advanced collectors was too broad. It now describes Mark & Sweep as one tracing algorithm and distinguishes Go’s mark-sweep from V8 Major GC’s mark-compact, with primary references."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology in the revised passages for reference counting, Old/Young generations, Major/Full GC, card table and write barrier, pause targets, colored pointers, load barriers, and collector-specific behavior. Remaining article sections have not all received a full terminology pass. Section 6 now uses consistent wording for concurrent relocation, stop-the-world pauses, and root-set scanning/updating; brief pauses are not described as eliminated. Section 3 terminology was aligned on simple stop-the-world implementations and pause duration. Section 3 now distinguishes tracing GC as a category from the specific Mark & Sweep and Mark-Compact algorithms."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or quantitative derivations to compare; performance figures and technical claims were checked against the listed primary documentation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both C code blocks with the Japanese source in all 13 editions. After removing localized // comments and whitespace, both code bodies match exactly. Mermaid block structure was also checked; code was not executed and rendered diagrams were not visually reviewed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed all nine external reference URLs appear in all 13 editions, including McCarthy’s 1960 LISP paper, the Go GC guide, the V8 GC article, Oracle JDK 24 ZGC, OpenJDK Shenandoah, and the cited JEPs. No internal Markdown links occur in these editions. Presence and cross-locale parity were checked; every external target has not been independently re-audited. The recorded rendered pages predate the latest edits and are stale."
+        }
+      },
+      "summary": "Partial AI review of the de edition: corrected and cross-checked high-risk GC explanations across all 13 editions, including Java 24 ZGC/Shenandoah performance qualifications and matching C code bodies and references. This is not a full-article proofreading sign-off; unreviewed prose, internal link targets, rendered-page inspection, and native-speaker review remain open. Section 6 and the conclusion were revised across all editions to qualify GC pause behavior and remove zero-pause claims; these changes do not complete line-by-line review. A section 3 divergence about historical STW duration and blanket thread stopping was corrected across all translations; this remains a targeted pass, not complete proofreading. Section 3’s overbroad Mark & Sweep history claim was corrected and the Go and V8 algorithm descriptions are now distinguished with primary-source references.",
+      "limitations": [
+        "This is a partial technical review. Every paragraph in all sections has not been compared line by line with the source; the ledger entry remains scope-incomplete.",
+        "Reviewer was Codex (AI); native-speaking editorial review has not been completed.",
+        "C code bodies were compared but not executed. Mermaid diagrams were structurally checked but not visually reviewed in the browser.",
+        "Nine external reference URLs were checked for cross-locale presence and parity; every destination has not yet been independently re-audited.",
+        "The article has not been published from this review milestone; deployed-page and post-publication checks remain pending.",
+        "The 2026-12-19 rendered article build predates the latest section 6 edits and is stale; generated-page review must be repeated."
+      ],
+      "referencesChecked": [
+        "https://www-formal.stanford.edu/jmc/recursive/",
+        "https://go.dev/doc/gc-guide",
+        "https://v8.dev/blog/trash-talk",
+        "https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html",
+        "https://wiki.openjdk.org/display/shenandoah/Main",
+        "https://openjdk.org/jeps/333",
+        "https://openjdk.org/jeps/189",
+        "https://openjdk.org/jeps/439",
+        "https://openjdk.org/jeps/490"
+      ]
+    },
+    "post/garbage-collection-history-zgc/index.en.md": {
+      "source": "post/garbage-collection-history-zgc/index.md",
+      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
+      "translationHash": "7927f00a4232908c373314052a5fa7285cabd347b3b822a37e9ef1e12ac19e0b",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese source and this edition in the corrected high-risk passages: manual-memory ownership framing, reference-count synchronization cost, generational collection terminology, card-table scanning scope, G1 pause-target guarantee, and ZGC/Shenandoah pause behavior and limits. Full prose-by-prose review of every section is still pending. On 2026-12-19, section 6 and the conclusion were revised in the source and all 12 translations: G1 pause behavior is no longer described as proportional to heap size; the unsupported fixed 0–10 ms Shenandoah figure was removed in favor of OpenJDK guidance on root-set work; concurrent relocation is distinguished from zero-pause operation. Section 3 was also revised in all 12 translations to remove unsupported ranges of several seconds to tens of minutes and the blanket claim that early GCs always stopped every thread; the wording now matches the source’s qualified description of simple STW implementations and workload-dependent pause duration. Full paragraph-by-paragraph review remains pending. Also corrected section 3: the former claim that McCarthy’s Mark & Sweep underlies almost all advanced collectors was too broad. It now describes Mark & Sweep as one tracing algorithm and distinguishes Go’s mark-sweep from V8 Major GC’s mark-compact, with primary references."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology in the revised passages for reference counting, Old/Young generations, Major/Full GC, card table and write barrier, pause targets, colored pointers, load barriers, and collector-specific behavior. Remaining article sections have not all received a full terminology pass. Section 6 now uses consistent wording for concurrent relocation, stop-the-world pauses, and root-set scanning/updating; brief pauses are not described as eliminated. Section 3 terminology was aligned on simple stop-the-world implementations and pause duration. Section 3 now distinguishes tracing GC as a category from the specific Mark & Sweep and Mark-Compact algorithms."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or quantitative derivations to compare; performance figures and technical claims were checked against the listed primary documentation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both C code blocks with the Japanese source in all 13 editions. After removing localized // comments and whitespace, both code bodies match exactly. Mermaid block structure was also checked; code was not executed and rendered diagrams were not visually reviewed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed all nine external reference URLs appear in all 13 editions, including McCarthy’s 1960 LISP paper, the Go GC guide, the V8 GC article, Oracle JDK 24 ZGC, OpenJDK Shenandoah, and the cited JEPs. No internal Markdown links occur in these editions. Presence and cross-locale parity were checked; every external target has not been independently re-audited. The recorded rendered pages predate the latest edits and are stale."
+        }
+      },
+      "summary": "Partial AI review of the en edition: corrected and cross-checked high-risk GC explanations across all 13 editions, including Java 24 ZGC/Shenandoah performance qualifications and matching C code bodies and references. This is not a full-article proofreading sign-off; unreviewed prose, internal link targets, rendered-page inspection, and native-speaker review remain open. Section 6 and the conclusion were revised across all editions to qualify GC pause behavior and remove zero-pause claims; these changes do not complete line-by-line review. A section 3 divergence about historical STW duration and blanket thread stopping was corrected across all translations; this remains a targeted pass, not complete proofreading. Section 3’s overbroad Mark & Sweep history claim was corrected and the Go and V8 algorithm descriptions are now distinguished with primary-source references.",
+      "limitations": [
+        "This is a partial technical review. Every paragraph in all sections has not been compared line by line with the source; the ledger entry remains scope-incomplete.",
+        "Reviewer was Codex (AI); native-speaking editorial review has not been completed.",
+        "C code bodies were compared but not executed. Mermaid diagrams were structurally checked but not visually reviewed in the browser.",
+        "Nine external reference URLs were checked for cross-locale presence and parity; every destination has not yet been independently re-audited.",
+        "The article has not been published from this review milestone; deployed-page and post-publication checks remain pending.",
+        "The 2026-12-19 rendered article build predates the latest section 6 edits and is stale; generated-page review must be repeated."
+      ],
+      "referencesChecked": [
+        "https://www-formal.stanford.edu/jmc/recursive/",
+        "https://go.dev/doc/gc-guide",
+        "https://v8.dev/blog/trash-talk",
+        "https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html",
+        "https://wiki.openjdk.org/display/shenandoah/Main",
+        "https://openjdk.org/jeps/333",
+        "https://openjdk.org/jeps/189",
+        "https://openjdk.org/jeps/439",
+        "https://openjdk.org/jeps/490"
+      ]
+    },
+    "post/garbage-collection-history-zgc/index.es.md": {
+      "source": "post/garbage-collection-history-zgc/index.md",
+      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
+      "translationHash": "cc9fafc04ce2bf8c0d5be094ea4eb4900e88ce8f6866bea2f6bedcd994c09613",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese source and this edition in the corrected high-risk passages: manual-memory ownership framing, reference-count synchronization cost, generational collection terminology, card-table scanning scope, G1 pause-target guarantee, and ZGC/Shenandoah pause behavior and limits. Full prose-by-prose review of every section is still pending. On 2026-12-19, section 6 and the conclusion were revised in the source and all 12 translations: G1 pause behavior is no longer described as proportional to heap size; the unsupported fixed 0–10 ms Shenandoah figure was removed in favor of OpenJDK guidance on root-set work; concurrent relocation is distinguished from zero-pause operation. Section 3 was also revised in all 12 translations to remove unsupported ranges of several seconds to tens of minutes and the blanket claim that early GCs always stopped every thread; the wording now matches the source’s qualified description of simple STW implementations and workload-dependent pause duration. Full paragraph-by-paragraph review remains pending. Also corrected section 3: the former claim that McCarthy’s Mark & Sweep underlies almost all advanced collectors was too broad. It now describes Mark & Sweep as one tracing algorithm and distinguishes Go’s mark-sweep from V8 Major GC’s mark-compact, with primary references."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology in the revised passages for reference counting, Old/Young generations, Major/Full GC, card table and write barrier, pause targets, colored pointers, load barriers, and collector-specific behavior. Remaining article sections have not all received a full terminology pass. Section 6 now uses consistent wording for concurrent relocation, stop-the-world pauses, and root-set scanning/updating; brief pauses are not described as eliminated. Section 3 terminology was aligned on simple stop-the-world implementations and pause duration. Section 3 now distinguishes tracing GC as a category from the specific Mark & Sweep and Mark-Compact algorithms."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or quantitative derivations to compare; performance figures and technical claims were checked against the listed primary documentation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both C code blocks with the Japanese source in all 13 editions. After removing localized // comments and whitespace, both code bodies match exactly. Mermaid block structure was also checked; code was not executed and rendered diagrams were not visually reviewed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed all nine external reference URLs appear in all 13 editions, including McCarthy’s 1960 LISP paper, the Go GC guide, the V8 GC article, Oracle JDK 24 ZGC, OpenJDK Shenandoah, and the cited JEPs. No internal Markdown links occur in these editions. Presence and cross-locale parity were checked; every external target has not been independently re-audited. The recorded rendered pages predate the latest edits and are stale."
+        }
+      },
+      "summary": "Partial AI review of the es edition: corrected and cross-checked high-risk GC explanations across all 13 editions, including Java 24 ZGC/Shenandoah performance qualifications and matching C code bodies and references. This is not a full-article proofreading sign-off; unreviewed prose, internal link targets, rendered-page inspection, and native-speaker review remain open. Section 6 and the conclusion were revised across all editions to qualify GC pause behavior and remove zero-pause claims; these changes do not complete line-by-line review. A section 3 divergence about historical STW duration and blanket thread stopping was corrected across all translations; this remains a targeted pass, not complete proofreading. Section 3’s overbroad Mark & Sweep history claim was corrected and the Go and V8 algorithm descriptions are now distinguished with primary-source references.",
+      "limitations": [
+        "This is a partial technical review. Every paragraph in all sections has not been compared line by line with the source; the ledger entry remains scope-incomplete.",
+        "Reviewer was Codex (AI); native-speaking editorial review has not been completed.",
+        "C code bodies were compared but not executed. Mermaid diagrams were structurally checked but not visually reviewed in the browser.",
+        "Nine external reference URLs were checked for cross-locale presence and parity; every destination has not yet been independently re-audited.",
+        "The article has not been published from this review milestone; deployed-page and post-publication checks remain pending.",
+        "The 2026-12-19 rendered article build predates the latest section 6 edits and is stale; generated-page review must be repeated."
+      ],
+      "referencesChecked": [
+        "https://www-formal.stanford.edu/jmc/recursive/",
+        "https://go.dev/doc/gc-guide",
+        "https://v8.dev/blog/trash-talk",
+        "https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html",
+        "https://wiki.openjdk.org/display/shenandoah/Main",
+        "https://openjdk.org/jeps/333",
+        "https://openjdk.org/jeps/189",
+        "https://openjdk.org/jeps/439",
+        "https://openjdk.org/jeps/490"
+      ]
+    },
+    "post/garbage-collection-history-zgc/index.fr.md": {
+      "source": "post/garbage-collection-history-zgc/index.md",
+      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
+      "translationHash": "e768b5f263a871dea63a976a180bf7877371d2809e1fb1055295091a4ff789d8",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese source and this edition in the corrected high-risk passages: manual-memory ownership framing, reference-count synchronization cost, generational collection terminology, card-table scanning scope, G1 pause-target guarantee, and ZGC/Shenandoah pause behavior and limits. Full prose-by-prose review of every section is still pending. On 2026-12-19, section 6 and the conclusion were revised in the source and all 12 translations: G1 pause behavior is no longer described as proportional to heap size; the unsupported fixed 0–10 ms Shenandoah figure was removed in favor of OpenJDK guidance on root-set work; concurrent relocation is distinguished from zero-pause operation. Section 3 was also revised in all 12 translations to remove unsupported ranges of several seconds to tens of minutes and the blanket claim that early GCs always stopped every thread; the wording now matches the source’s qualified description of simple STW implementations and workload-dependent pause duration. Full paragraph-by-paragraph review remains pending. Also corrected section 3: the former claim that McCarthy’s Mark & Sweep underlies almost all advanced collectors was too broad. It now describes Mark & Sweep as one tracing algorithm and distinguishes Go’s mark-sweep from V8 Major GC’s mark-compact, with primary references."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology in the revised passages for reference counting, Old/Young generations, Major/Full GC, card table and write barrier, pause targets, colored pointers, load barriers, and collector-specific behavior. Remaining article sections have not all received a full terminology pass. Section 6 now uses consistent wording for concurrent relocation, stop-the-world pauses, and root-set scanning/updating; brief pauses are not described as eliminated. Section 3 terminology was aligned on simple stop-the-world implementations and pause duration. Section 3 now distinguishes tracing GC as a category from the specific Mark & Sweep and Mark-Compact algorithms."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or quantitative derivations to compare; performance figures and technical claims were checked against the listed primary documentation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both C code blocks with the Japanese source in all 13 editions. After removing localized // comments and whitespace, both code bodies match exactly. Mermaid block structure was also checked; code was not executed and rendered diagrams were not visually reviewed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed all nine external reference URLs appear in all 13 editions, including McCarthy’s 1960 LISP paper, the Go GC guide, the V8 GC article, Oracle JDK 24 ZGC, OpenJDK Shenandoah, and the cited JEPs. No internal Markdown links occur in these editions. Presence and cross-locale parity were checked; every external target has not been independently re-audited. The recorded rendered pages predate the latest edits and are stale."
+        }
+      },
+      "summary": "Partial AI review of the fr edition: corrected and cross-checked high-risk GC explanations across all 13 editions, including Java 24 ZGC/Shenandoah performance qualifications and matching C code bodies and references. This is not a full-article proofreading sign-off; unreviewed prose, internal link targets, rendered-page inspection, and native-speaker review remain open. Section 6 and the conclusion were revised across all editions to qualify GC pause behavior and remove zero-pause claims; these changes do not complete line-by-line review. A section 3 divergence about historical STW duration and blanket thread stopping was corrected across all translations; this remains a targeted pass, not complete proofreading. Section 3’s overbroad Mark & Sweep history claim was corrected and the Go and V8 algorithm descriptions are now distinguished with primary-source references.",
+      "limitations": [
+        "This is a partial technical review. Every paragraph in all sections has not been compared line by line with the source; the ledger entry remains scope-incomplete.",
+        "Reviewer was Codex (AI); native-speaking editorial review has not been completed.",
+        "C code bodies were compared but not executed. Mermaid diagrams were structurally checked but not visually reviewed in the browser.",
+        "Nine external reference URLs were checked for cross-locale presence and parity; every destination has not yet been independently re-audited.",
+        "The article has not been published from this review milestone; deployed-page and post-publication checks remain pending.",
+        "The 2026-12-19 rendered article build predates the latest section 6 edits and is stale; generated-page review must be repeated."
+      ],
+      "referencesChecked": [
+        "https://www-formal.stanford.edu/jmc/recursive/",
+        "https://go.dev/doc/gc-guide",
+        "https://v8.dev/blog/trash-talk",
+        "https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html",
+        "https://wiki.openjdk.org/display/shenandoah/Main",
+        "https://openjdk.org/jeps/333",
+        "https://openjdk.org/jeps/189",
+        "https://openjdk.org/jeps/439",
+        "https://openjdk.org/jeps/490"
+      ]
+    },
+    "post/garbage-collection-history-zgc/index.hi.md": {
+      "source": "post/garbage-collection-history-zgc/index.md",
+      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
+      "translationHash": "686ac23207622b182b26a0500fa08648fef6cbeaef6c59a5afeb9b75ce303723",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese source and this edition in the corrected high-risk passages: manual-memory ownership framing, reference-count synchronization cost, generational collection terminology, card-table scanning scope, G1 pause-target guarantee, and ZGC/Shenandoah pause behavior and limits. Full prose-by-prose review of every section is still pending. On 2026-12-19, section 6 and the conclusion were revised in the source and all 12 translations: G1 pause behavior is no longer described as proportional to heap size; the unsupported fixed 0–10 ms Shenandoah figure was removed in favor of OpenJDK guidance on root-set work; concurrent relocation is distinguished from zero-pause operation. Section 3 was also revised in all 12 translations to remove unsupported ranges of several seconds to tens of minutes and the blanket claim that early GCs always stopped every thread; the wording now matches the source’s qualified description of simple STW implementations and workload-dependent pause duration. Full paragraph-by-paragraph review remains pending. Also corrected section 3: the former claim that McCarthy’s Mark & Sweep underlies almost all advanced collectors was too broad. It now describes Mark & Sweep as one tracing algorithm and distinguishes Go’s mark-sweep from V8 Major GC’s mark-compact, with primary references."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology in the revised passages for reference counting, Old/Young generations, Major/Full GC, card table and write barrier, pause targets, colored pointers, load barriers, and collector-specific behavior. Remaining article sections have not all received a full terminology pass. Section 6 now uses consistent wording for concurrent relocation, stop-the-world pauses, and root-set scanning/updating; brief pauses are not described as eliminated. Section 3 terminology was aligned on simple stop-the-world implementations and pause duration. Section 3 now distinguishes tracing GC as a category from the specific Mark & Sweep and Mark-Compact algorithms."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or quantitative derivations to compare; performance figures and technical claims were checked against the listed primary documentation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both C code blocks with the Japanese source in all 13 editions. After removing localized // comments and whitespace, both code bodies match exactly. Mermaid block structure was also checked; code was not executed and rendered diagrams were not visually reviewed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed all nine external reference URLs appear in all 13 editions, including McCarthy’s 1960 LISP paper, the Go GC guide, the V8 GC article, Oracle JDK 24 ZGC, OpenJDK Shenandoah, and the cited JEPs. No internal Markdown links occur in these editions. Presence and cross-locale parity were checked; every external target has not been independently re-audited. The recorded rendered pages predate the latest edits and are stale."
+        }
+      },
+      "summary": "Partial AI review of the hi edition: corrected and cross-checked high-risk GC explanations across all 13 editions, including Java 24 ZGC/Shenandoah performance qualifications and matching C code bodies and references. This is not a full-article proofreading sign-off; unreviewed prose, internal link targets, rendered-page inspection, and native-speaker review remain open. Section 6 and the conclusion were revised across all editions to qualify GC pause behavior and remove zero-pause claims; these changes do not complete line-by-line review. A section 3 divergence about historical STW duration and blanket thread stopping was corrected across all translations; this remains a targeted pass, not complete proofreading. Section 3’s overbroad Mark & Sweep history claim was corrected and the Go and V8 algorithm descriptions are now distinguished with primary-source references.",
+      "limitations": [
+        "This is a partial technical review. Every paragraph in all sections has not been compared line by line with the source; the ledger entry remains scope-incomplete.",
+        "Reviewer was Codex (AI); native-speaking editorial review has not been completed.",
+        "C code bodies were compared but not executed. Mermaid diagrams were structurally checked but not visually reviewed in the browser.",
+        "Nine external reference URLs were checked for cross-locale presence and parity; every destination has not yet been independently re-audited.",
+        "The article has not been published from this review milestone; deployed-page and post-publication checks remain pending.",
+        "The 2026-12-19 rendered article build predates the latest section 6 edits and is stale; generated-page review must be repeated."
+      ],
+      "referencesChecked": [
+        "https://www-formal.stanford.edu/jmc/recursive/",
+        "https://go.dev/doc/gc-guide",
+        "https://v8.dev/blog/trash-talk",
+        "https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html",
+        "https://wiki.openjdk.org/display/shenandoah/Main",
+        "https://openjdk.org/jeps/333",
+        "https://openjdk.org/jeps/189",
+        "https://openjdk.org/jeps/439",
+        "https://openjdk.org/jeps/490"
+      ]
+    },
+    "post/garbage-collection-history-zgc/index.id.md": {
+      "source": "post/garbage-collection-history-zgc/index.md",
+      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
+      "translationHash": "a22d6aa8104989aaa9de14750bc64f25142a18722f8bc50bdef185c8c83586ab",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese source and this edition in the corrected high-risk passages: manual-memory ownership framing, reference-count synchronization cost, generational collection terminology, card-table scanning scope, G1 pause-target guarantee, and ZGC/Shenandoah pause behavior and limits. Full prose-by-prose review of every section is still pending. On 2026-12-19, section 6 and the conclusion were revised in the source and all 12 translations: G1 pause behavior is no longer described as proportional to heap size; the unsupported fixed 0–10 ms Shenandoah figure was removed in favor of OpenJDK guidance on root-set work; concurrent relocation is distinguished from zero-pause operation. Section 3 was also revised in all 12 translations to remove unsupported ranges of several seconds to tens of minutes and the blanket claim that early GCs always stopped every thread; the wording now matches the source’s qualified description of simple STW implementations and workload-dependent pause duration. Full paragraph-by-paragraph review remains pending. Also corrected section 3: the former claim that McCarthy’s Mark & Sweep underlies almost all advanced collectors was too broad. It now describes Mark & Sweep as one tracing algorithm and distinguishes Go’s mark-sweep from V8 Major GC’s mark-compact, with primary references."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology in the revised passages for reference counting, Old/Young generations, Major/Full GC, card table and write barrier, pause targets, colored pointers, load barriers, and collector-specific behavior. Remaining article sections have not all received a full terminology pass. Section 6 now uses consistent wording for concurrent relocation, stop-the-world pauses, and root-set scanning/updating; brief pauses are not described as eliminated. Section 3 terminology was aligned on simple stop-the-world implementations and pause duration. Section 3 now distinguishes tracing GC as a category from the specific Mark & Sweep and Mark-Compact algorithms."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or quantitative derivations to compare; performance figures and technical claims were checked against the listed primary documentation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both C code blocks with the Japanese source in all 13 editions. After removing localized // comments and whitespace, both code bodies match exactly. Mermaid block structure was also checked; code was not executed and rendered diagrams were not visually reviewed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed all nine external reference URLs appear in all 13 editions, including McCarthy’s 1960 LISP paper, the Go GC guide, the V8 GC article, Oracle JDK 24 ZGC, OpenJDK Shenandoah, and the cited JEPs. No internal Markdown links occur in these editions. Presence and cross-locale parity were checked; every external target has not been independently re-audited. The recorded rendered pages predate the latest edits and are stale."
+        }
+      },
+      "summary": "Partial AI review of the id edition: corrected and cross-checked high-risk GC explanations across all 13 editions, including Java 24 ZGC/Shenandoah performance qualifications and matching C code bodies and references. This is not a full-article proofreading sign-off; unreviewed prose, internal link targets, rendered-page inspection, and native-speaker review remain open. Section 6 and the conclusion were revised across all editions to qualify GC pause behavior and remove zero-pause claims; these changes do not complete line-by-line review. A section 3 divergence about historical STW duration and blanket thread stopping was corrected across all translations; this remains a targeted pass, not complete proofreading. Section 3’s overbroad Mark & Sweep history claim was corrected and the Go and V8 algorithm descriptions are now distinguished with primary-source references.",
+      "limitations": [
+        "This is a partial technical review. Every paragraph in all sections has not been compared line by line with the source; the ledger entry remains scope-incomplete.",
+        "Reviewer was Codex (AI); native-speaking editorial review has not been completed.",
+        "C code bodies were compared but not executed. Mermaid diagrams were structurally checked but not visually reviewed in the browser.",
+        "Nine external reference URLs were checked for cross-locale presence and parity; every destination has not yet been independently re-audited.",
+        "The article has not been published from this review milestone; deployed-page and post-publication checks remain pending.",
+        "The 2026-12-19 rendered article build predates the latest section 6 edits and is stale; generated-page review must be repeated."
+      ],
+      "referencesChecked": [
+        "https://www-formal.stanford.edu/jmc/recursive/",
+        "https://go.dev/doc/gc-guide",
+        "https://v8.dev/blog/trash-talk",
+        "https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html",
+        "https://wiki.openjdk.org/display/shenandoah/Main",
+        "https://openjdk.org/jeps/333",
+        "https://openjdk.org/jeps/189",
+        "https://openjdk.org/jeps/439",
+        "https://openjdk.org/jeps/490"
+      ]
+    },
+    "post/garbage-collection-history-zgc/index.ko.md": {
+      "source": "post/garbage-collection-history-zgc/index.md",
+      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
+      "translationHash": "088d1d30636a8c150945c082b21b657e74a3613f1b434c1b673bc14b5b2a453e",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese source and this edition in the corrected high-risk passages: manual-memory ownership framing, reference-count synchronization cost, generational collection terminology, card-table scanning scope, G1 pause-target guarantee, and ZGC/Shenandoah pause behavior and limits. Full prose-by-prose review of every section is still pending. On 2026-12-19, section 6 and the conclusion were revised in the source and all 12 translations: G1 pause behavior is no longer described as proportional to heap size; the unsupported fixed 0–10 ms Shenandoah figure was removed in favor of OpenJDK guidance on root-set work; concurrent relocation is distinguished from zero-pause operation. Section 3 was also revised in all 12 translations to remove unsupported ranges of several seconds to tens of minutes and the blanket claim that early GCs always stopped every thread; the wording now matches the source’s qualified description of simple STW implementations and workload-dependent pause duration. Full paragraph-by-paragraph review remains pending. Also corrected section 3: the former claim that McCarthy’s Mark & Sweep underlies almost all advanced collectors was too broad. It now describes Mark & Sweep as one tracing algorithm and distinguishes Go’s mark-sweep from V8 Major GC’s mark-compact, with primary references."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology in the revised passages for reference counting, Old/Young generations, Major/Full GC, card table and write barrier, pause targets, colored pointers, load barriers, and collector-specific behavior. Remaining article sections have not all received a full terminology pass. Section 6 now uses consistent wording for concurrent relocation, stop-the-world pauses, and root-set scanning/updating; brief pauses are not described as eliminated. Section 3 terminology was aligned on simple stop-the-world implementations and pause duration. Section 3 now distinguishes tracing GC as a category from the specific Mark & Sweep and Mark-Compact algorithms."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or quantitative derivations to compare; performance figures and technical claims were checked against the listed primary documentation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both C code blocks with the Japanese source in all 13 editions. After removing localized // comments and whitespace, both code bodies match exactly. Mermaid block structure was also checked; code was not executed and rendered diagrams were not visually reviewed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed all nine external reference URLs appear in all 13 editions, including McCarthy’s 1960 LISP paper, the Go GC guide, the V8 GC article, Oracle JDK 24 ZGC, OpenJDK Shenandoah, and the cited JEPs. No internal Markdown links occur in these editions. Presence and cross-locale parity were checked; every external target has not been independently re-audited. The recorded rendered pages predate the latest edits and are stale."
+        }
+      },
+      "summary": "Partial AI review of the ko edition: corrected and cross-checked high-risk GC explanations across all 13 editions, including Java 24 ZGC/Shenandoah performance qualifications and matching C code bodies and references. This is not a full-article proofreading sign-off; unreviewed prose, internal link targets, rendered-page inspection, and native-speaker review remain open. Section 6 and the conclusion were revised across all editions to qualify GC pause behavior and remove zero-pause claims; these changes do not complete line-by-line review. A section 3 divergence about historical STW duration and blanket thread stopping was corrected across all translations; this remains a targeted pass, not complete proofreading. Section 3’s overbroad Mark & Sweep history claim was corrected and the Go and V8 algorithm descriptions are now distinguished with primary-source references.",
+      "limitations": [
+        "This is a partial technical review. Every paragraph in all sections has not been compared line by line with the source; the ledger entry remains scope-incomplete.",
+        "Reviewer was Codex (AI); native-speaking editorial review has not been completed.",
+        "C code bodies were compared but not executed. Mermaid diagrams were structurally checked but not visually reviewed in the browser.",
+        "Nine external reference URLs were checked for cross-locale presence and parity; every destination has not yet been independently re-audited.",
+        "The article has not been published from this review milestone; deployed-page and post-publication checks remain pending.",
+        "The 2026-12-19 rendered article build predates the latest section 6 edits and is stale; generated-page review must be repeated."
+      ],
+      "referencesChecked": [
+        "https://www-formal.stanford.edu/jmc/recursive/",
+        "https://go.dev/doc/gc-guide",
+        "https://v8.dev/blog/trash-talk",
+        "https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html",
+        "https://wiki.openjdk.org/display/shenandoah/Main",
+        "https://openjdk.org/jeps/333",
+        "https://openjdk.org/jeps/189",
+        "https://openjdk.org/jeps/439",
+        "https://openjdk.org/jeps/490"
+      ]
+    },
+    "post/garbage-collection-history-zgc/index.pt.md": {
+      "source": "post/garbage-collection-history-zgc/index.md",
+      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
+      "translationHash": "38b1c76b73e2259cf32460a51a9c8944d427b934e36e43e7e78b115d31a7ecb7",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese source and this edition in the corrected high-risk passages: manual-memory ownership framing, reference-count synchronization cost, generational collection terminology, card-table scanning scope, G1 pause-target guarantee, and ZGC/Shenandoah pause behavior and limits. Full prose-by-prose review of every section is still pending. On 2026-12-19, section 6 and the conclusion were revised in the source and all 12 translations: G1 pause behavior is no longer described as proportional to heap size; the unsupported fixed 0–10 ms Shenandoah figure was removed in favor of OpenJDK guidance on root-set work; concurrent relocation is distinguished from zero-pause operation. Section 3 was also revised in all 12 translations to remove unsupported ranges of several seconds to tens of minutes and the blanket claim that early GCs always stopped every thread; the wording now matches the source’s qualified description of simple STW implementations and workload-dependent pause duration. Full paragraph-by-paragraph review remains pending. Also corrected section 3: the former claim that McCarthy’s Mark & Sweep underlies almost all advanced collectors was too broad. It now describes Mark & Sweep as one tracing algorithm and distinguishes Go’s mark-sweep from V8 Major GC’s mark-compact, with primary references."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology in the revised passages for reference counting, Old/Young generations, Major/Full GC, card table and write barrier, pause targets, colored pointers, load barriers, and collector-specific behavior. Remaining article sections have not all received a full terminology pass. Section 6 now uses consistent wording for concurrent relocation, stop-the-world pauses, and root-set scanning/updating; brief pauses are not described as eliminated. Section 3 terminology was aligned on simple stop-the-world implementations and pause duration. Section 3 now distinguishes tracing GC as a category from the specific Mark & Sweep and Mark-Compact algorithms."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or quantitative derivations to compare; performance figures and technical claims were checked against the listed primary documentation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both C code blocks with the Japanese source in all 13 editions. After removing localized // comments and whitespace, both code bodies match exactly. Mermaid block structure was also checked; code was not executed and rendered diagrams were not visually reviewed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed all nine external reference URLs appear in all 13 editions, including McCarthy’s 1960 LISP paper, the Go GC guide, the V8 GC article, Oracle JDK 24 ZGC, OpenJDK Shenandoah, and the cited JEPs. No internal Markdown links occur in these editions. Presence and cross-locale parity were checked; every external target has not been independently re-audited. The recorded rendered pages predate the latest edits and are stale."
+        }
+      },
+      "summary": "Partial AI review of the pt edition: corrected and cross-checked high-risk GC explanations across all 13 editions, including Java 24 ZGC/Shenandoah performance qualifications and matching C code bodies and references. This is not a full-article proofreading sign-off; unreviewed prose, internal link targets, rendered-page inspection, and native-speaker review remain open. Section 6 and the conclusion were revised across all editions to qualify GC pause behavior and remove zero-pause claims; these changes do not complete line-by-line review. A section 3 divergence about historical STW duration and blanket thread stopping was corrected across all translations; this remains a targeted pass, not complete proofreading. Section 3’s overbroad Mark & Sweep history claim was corrected and the Go and V8 algorithm descriptions are now distinguished with primary-source references.",
+      "limitations": [
+        "This is a partial technical review. Every paragraph in all sections has not been compared line by line with the source; the ledger entry remains scope-incomplete.",
+        "Reviewer was Codex (AI); native-speaking editorial review has not been completed.",
+        "C code bodies were compared but not executed. Mermaid diagrams were structurally checked but not visually reviewed in the browser.",
+        "Nine external reference URLs were checked for cross-locale presence and parity; every destination has not yet been independently re-audited.",
+        "The article has not been published from this review milestone; deployed-page and post-publication checks remain pending.",
+        "The 2026-12-19 rendered article build predates the latest section 6 edits and is stale; generated-page review must be repeated."
+      ],
+      "referencesChecked": [
+        "https://www-formal.stanford.edu/jmc/recursive/",
+        "https://go.dev/doc/gc-guide",
+        "https://v8.dev/blog/trash-talk",
+        "https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html",
+        "https://wiki.openjdk.org/display/shenandoah/Main",
+        "https://openjdk.org/jeps/333",
+        "https://openjdk.org/jeps/189",
+        "https://openjdk.org/jeps/439",
+        "https://openjdk.org/jeps/490"
+      ]
+    },
+    "post/garbage-collection-history-zgc/index.ru.md": {
+      "source": "post/garbage-collection-history-zgc/index.md",
+      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
+      "translationHash": "e4b1a407693f2c869a7097f88b61c2109498f17f1e35aaba6ceee61aee83e02e",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese source and this edition in the corrected high-risk passages: manual-memory ownership framing, reference-count synchronization cost, generational collection terminology, card-table scanning scope, G1 pause-target guarantee, and ZGC/Shenandoah pause behavior and limits. Full prose-by-prose review of every section is still pending. On 2026-12-19, section 6 and the conclusion were revised in the source and all 12 translations: G1 pause behavior is no longer described as proportional to heap size; the unsupported fixed 0–10 ms Shenandoah figure was removed in favor of OpenJDK guidance on root-set work; concurrent relocation is distinguished from zero-pause operation. Section 3 was also revised in all 12 translations to remove unsupported ranges of several seconds to tens of minutes and the blanket claim that early GCs always stopped every thread; the wording now matches the source’s qualified description of simple STW implementations and workload-dependent pause duration. Full paragraph-by-paragraph review remains pending. Also corrected section 3: the former claim that McCarthy’s Mark & Sweep underlies almost all advanced collectors was too broad. It now describes Mark & Sweep as one tracing algorithm and distinguishes Go’s mark-sweep from V8 Major GC’s mark-compact, with primary references."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology in the revised passages for reference counting, Old/Young generations, Major/Full GC, card table and write barrier, pause targets, colored pointers, load barriers, and collector-specific behavior. Remaining article sections have not all received a full terminology pass. Section 6 now uses consistent wording for concurrent relocation, stop-the-world pauses, and root-set scanning/updating; brief pauses are not described as eliminated. Section 3 terminology was aligned on simple stop-the-world implementations and pause duration. Section 3 now distinguishes tracing GC as a category from the specific Mark & Sweep and Mark-Compact algorithms."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or quantitative derivations to compare; performance figures and technical claims were checked against the listed primary documentation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both C code blocks with the Japanese source in all 13 editions. After removing localized // comments and whitespace, both code bodies match exactly. Mermaid block structure was also checked; code was not executed and rendered diagrams were not visually reviewed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed all nine external reference URLs appear in all 13 editions, including McCarthy’s 1960 LISP paper, the Go GC guide, the V8 GC article, Oracle JDK 24 ZGC, OpenJDK Shenandoah, and the cited JEPs. No internal Markdown links occur in these editions. Presence and cross-locale parity were checked; every external target has not been independently re-audited. The recorded rendered pages predate the latest edits and are stale."
+        }
+      },
+      "summary": "Partial AI review of the ru edition: corrected and cross-checked high-risk GC explanations across all 13 editions, including Java 24 ZGC/Shenandoah performance qualifications and matching C code bodies and references. This is not a full-article proofreading sign-off; unreviewed prose, internal link targets, rendered-page inspection, and native-speaker review remain open. Section 6 and the conclusion were revised across all editions to qualify GC pause behavior and remove zero-pause claims; these changes do not complete line-by-line review. A section 3 divergence about historical STW duration and blanket thread stopping was corrected across all translations; this remains a targeted pass, not complete proofreading. Section 3’s overbroad Mark & Sweep history claim was corrected and the Go and V8 algorithm descriptions are now distinguished with primary-source references.",
+      "limitations": [
+        "This is a partial technical review. Every paragraph in all sections has not been compared line by line with the source; the ledger entry remains scope-incomplete.",
+        "Reviewer was Codex (AI); native-speaking editorial review has not been completed.",
+        "C code bodies were compared but not executed. Mermaid diagrams were structurally checked but not visually reviewed in the browser.",
+        "Nine external reference URLs were checked for cross-locale presence and parity; every destination has not yet been independently re-audited.",
+        "The article has not been published from this review milestone; deployed-page and post-publication checks remain pending.",
+        "The 2026-12-19 rendered article build predates the latest section 6 edits and is stale; generated-page review must be repeated."
+      ],
+      "referencesChecked": [
+        "https://www-formal.stanford.edu/jmc/recursive/",
+        "https://go.dev/doc/gc-guide",
+        "https://v8.dev/blog/trash-talk",
+        "https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html",
+        "https://wiki.openjdk.org/display/shenandoah/Main",
+        "https://openjdk.org/jeps/333",
+        "https://openjdk.org/jeps/189",
+        "https://openjdk.org/jeps/439",
+        "https://openjdk.org/jeps/490"
+      ]
+    },
+    "post/garbage-collection-history-zgc/index.zh-cn.md": {
+      "source": "post/garbage-collection-history-zgc/index.md",
+      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
+      "translationHash": "0f58be5f93f5babf13f521f25388d20830c3d1699086c0ef4f5a5c65926d1d70",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese source and this edition in the corrected high-risk passages: manual-memory ownership framing, reference-count synchronization cost, generational collection terminology, card-table scanning scope, G1 pause-target guarantee, and ZGC/Shenandoah pause behavior and limits. Full prose-by-prose review of every section is still pending. On 2026-12-19, section 6 and the conclusion were revised in the source and all 12 translations: G1 pause behavior is no longer described as proportional to heap size; the unsupported fixed 0–10 ms Shenandoah figure was removed in favor of OpenJDK guidance on root-set work; concurrent relocation is distinguished from zero-pause operation. Section 3 was also revised in all 12 translations to remove unsupported ranges of several seconds to tens of minutes and the blanket claim that early GCs always stopped every thread; the wording now matches the source’s qualified description of simple STW implementations and workload-dependent pause duration. Full paragraph-by-paragraph review remains pending. Also corrected section 3: the former claim that McCarthy’s Mark & Sweep underlies almost all advanced collectors was too broad. It now describes Mark & Sweep as one tracing algorithm and distinguishes Go’s mark-sweep from V8 Major GC’s mark-compact, with primary references."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology in the revised passages for reference counting, Old/Young generations, Major/Full GC, card table and write barrier, pause targets, colored pointers, load barriers, and collector-specific behavior. Remaining article sections have not all received a full terminology pass. Section 6 now uses consistent wording for concurrent relocation, stop-the-world pauses, and root-set scanning/updating; brief pauses are not described as eliminated. Section 3 terminology was aligned on simple stop-the-world implementations and pause duration. Section 3 now distinguishes tracing GC as a category from the specific Mark & Sweep and Mark-Compact algorithms."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or quantitative derivations to compare; performance figures and technical claims were checked against the listed primary documentation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both C code blocks with the Japanese source in all 13 editions. After removing localized // comments and whitespace, both code bodies match exactly. Mermaid block structure was also checked; code was not executed and rendered diagrams were not visually reviewed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed all nine external reference URLs appear in all 13 editions, including McCarthy’s 1960 LISP paper, the Go GC guide, the V8 GC article, Oracle JDK 24 ZGC, OpenJDK Shenandoah, and the cited JEPs. No internal Markdown links occur in these editions. Presence and cross-locale parity were checked; every external target has not been independently re-audited. The recorded rendered pages predate the latest edits and are stale."
+        }
+      },
+      "summary": "Partial AI review of the zh-cn edition: corrected and cross-checked high-risk GC explanations across all 13 editions, including Java 24 ZGC/Shenandoah performance qualifications and matching C code bodies and references. This is not a full-article proofreading sign-off; unreviewed prose, internal link targets, rendered-page inspection, and native-speaker review remain open. Section 6 and the conclusion were revised across all editions to qualify GC pause behavior and remove zero-pause claims; these changes do not complete line-by-line review. A section 3 divergence about historical STW duration and blanket thread stopping was corrected across all translations; this remains a targeted pass, not complete proofreading. Section 3’s overbroad Mark & Sweep history claim was corrected and the Go and V8 algorithm descriptions are now distinguished with primary-source references.",
+      "limitations": [
+        "This is a partial technical review. Every paragraph in all sections has not been compared line by line with the source; the ledger entry remains scope-incomplete.",
+        "Reviewer was Codex (AI); native-speaking editorial review has not been completed.",
+        "C code bodies were compared but not executed. Mermaid diagrams were structurally checked but not visually reviewed in the browser.",
+        "Nine external reference URLs were checked for cross-locale presence and parity; every destination has not yet been independently re-audited.",
+        "The article has not been published from this review milestone; deployed-page and post-publication checks remain pending.",
+        "The 2026-12-19 rendered article build predates the latest section 6 edits and is stale; generated-page review must be repeated."
+      ],
+      "referencesChecked": [
+        "https://www-formal.stanford.edu/jmc/recursive/",
+        "https://go.dev/doc/gc-guide",
+        "https://v8.dev/blog/trash-talk",
+        "https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html",
+        "https://wiki.openjdk.org/display/shenandoah/Main",
+        "https://openjdk.org/jeps/333",
+        "https://openjdk.org/jeps/189",
+        "https://openjdk.org/jeps/439",
+        "https://openjdk.org/jeps/490"
+      ]
+    },
+    "post/garbage-collection-history-zgc/index.zh-tw.md": {
+      "source": "post/garbage-collection-history-zgc/index.md",
+      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
+      "translationHash": "f96a9ae79cb2b3651aa0375e4a0f7ff6e91d6051443a7de7479f30c1277b91d5",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Japanese source and this edition in the corrected high-risk passages: manual-memory ownership framing, reference-count synchronization cost, generational collection terminology, card-table scanning scope, G1 pause-target guarantee, and ZGC/Shenandoah pause behavior and limits. Full prose-by-prose review of every section is still pending. On 2026-12-19, section 6 and the conclusion were revised in the source and all 12 translations: G1 pause behavior is no longer described as proportional to heap size; the unsupported fixed 0–10 ms Shenandoah figure was removed in favor of OpenJDK guidance on root-set work; concurrent relocation is distinguished from zero-pause operation. Section 3 was also revised in all 12 translations to remove unsupported ranges of several seconds to tens of minutes and the blanket claim that early GCs always stopped every thread; the wording now matches the source’s qualified description of simple STW implementations and workload-dependent pause duration. Full paragraph-by-paragraph review remains pending. Also corrected section 3: the former claim that McCarthy’s Mark & Sweep underlies almost all advanced collectors was too broad. It now describes Mark & Sweep as one tracing algorithm and distinguishes Go’s mark-sweep from V8 Major GC’s mark-compact, with primary references."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology in the revised passages for reference counting, Old/Young generations, Major/Full GC, card table and write barrier, pause targets, colored pointers, load barriers, and collector-specific behavior. Remaining article sections have not all received a full terminology pass. Section 6 now uses consistent wording for concurrent relocation, stop-the-world pauses, and root-set scanning/updating; brief pauses are not described as eliminated. Section 3 terminology was aligned on simple stop-the-world implementations and pause duration. Section 3 now distinguishes tracing GC as a category from the specific Mark & Sweep and Mark-Compact algorithms."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical equations or quantitative derivations to compare; performance figures and technical claims were checked against the listed primary documentation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both C code blocks with the Japanese source in all 13 editions. After removing localized // comments and whitespace, both code bodies match exactly. Mermaid block structure was also checked; code was not executed and rendered diagrams were not visually reviewed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed all nine external reference URLs appear in all 13 editions, including McCarthy’s 1960 LISP paper, the Go GC guide, the V8 GC article, Oracle JDK 24 ZGC, OpenJDK Shenandoah, and the cited JEPs. No internal Markdown links occur in these editions. Presence and cross-locale parity were checked; every external target has not been independently re-audited. The recorded rendered pages predate the latest edits and are stale."
+        }
+      },
+      "summary": "Partial AI review of the zh-tw edition: corrected and cross-checked high-risk GC explanations across all 13 editions, including Java 24 ZGC/Shenandoah performance qualifications and matching C code bodies and references. This is not a full-article proofreading sign-off; unreviewed prose, internal link targets, rendered-page inspection, and native-speaker review remain open. Section 6 and the conclusion were revised across all editions to qualify GC pause behavior and remove zero-pause claims; these changes do not complete line-by-line review. A section 3 divergence about historical STW duration and blanket thread stopping was corrected across all translations; this remains a targeted pass, not complete proofreading. Section 3’s overbroad Mark & Sweep history claim was corrected and the Go and V8 algorithm descriptions are now distinguished with primary-source references.",
+      "limitations": [
+        "This is a partial technical review. Every paragraph in all sections has not been compared line by line with the source; the ledger entry remains scope-incomplete.",
+        "Reviewer was Codex (AI); native-speaking editorial review has not been completed.",
+        "C code bodies were compared but not executed. Mermaid diagrams were structurally checked but not visually reviewed in the browser.",
+        "Nine external reference URLs were checked for cross-locale presence and parity; every destination has not yet been independently re-audited.",
+        "The article has not been published from this review milestone; deployed-page and post-publication checks remain pending.",
+        "The 2026-12-19 rendered article build predates the latest section 6 edits and is stale; generated-page review must be repeated."
+      ],
+      "referencesChecked": [
+        "https://www-formal.stanford.edu/jmc/recursive/",
+        "https://go.dev/doc/gc-guide",
+        "https://v8.dev/blog/trash-talk",
+        "https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html",
+        "https://wiki.openjdk.org/display/shenandoah/Main",
+        "https://openjdk.org/jeps/333",
+        "https://openjdk.org/jeps/189",
+        "https://openjdk.org/jeps/439",
+        "https://openjdk.org/jeps/490"
+      ]
+    }
+  }
+}

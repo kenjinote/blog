@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/history-of-https/index.ar.md": {
+      "source": "post/history-of-https/index.md",
+      "sourceHash": "29c052a675149c773f416a619c9de1ccd6cb30ccef3f9e0cce8704ab73f5ba2b",
+      "translationHash": "61058574abd4552b9b80f2311b7ad2d6f85314d845608432b689687288707405",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でHTTP、SSL/TLS、鍵共有、PKI、常時HTTPSを照合。旧RSA鍵配送を現行方式として扱う説明と普及率の無根拠な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "TLS 1.3、ECDHE、HKDF、AEAD、証明書検証、HSTS、HTTP/3とQUICの関係を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。鍵共有と鍵導出の役割をRFC 9846に照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図をTLS 1.3の証明書認証ハンドシェイクに更新。Edgeで描画し英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 9846、9110、9325を追加。既存の楕円曲線関連記事リンクを保持。"
+        }
+      },
+      "summary": "TLS 1.3の鍵共有と証明書認証に図と本文を更新し、HTTPSの保証範囲とHSTSの注意点を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-https/index.de.md": {
+      "source": "post/history-of-https/index.md",
+      "sourceHash": "29c052a675149c773f416a619c9de1ccd6cb30ccef3f9e0cce8704ab73f5ba2b",
+      "translationHash": "a57db66a2a4f52c29ca6a70c206b80f5029cbae76a9e19b2d70263b84ff207ad",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でHTTP、SSL/TLS、鍵共有、PKI、常時HTTPSを照合。旧RSA鍵配送を現行方式として扱う説明と普及率の無根拠な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "TLS 1.3、ECDHE、HKDF、AEAD、証明書検証、HSTS、HTTP/3とQUICの関係を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。鍵共有と鍵導出の役割をRFC 9846に照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図をTLS 1.3の証明書認証ハンドシェイクに更新。Edgeで描画し英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 9846、9110、9325を追加。既存の楕円曲線関連記事リンクを保持。"
+        }
+      },
+      "summary": "TLS 1.3の鍵共有と証明書認証に図と本文を更新し、HTTPSの保証範囲とHSTSの注意点を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-https/index.en.md": {
+      "source": "post/history-of-https/index.md",
+      "sourceHash": "29c052a675149c773f416a619c9de1ccd6cb30ccef3f9e0cce8704ab73f5ba2b",
+      "translationHash": "f437bdce1fc6c0a53f569a7a5cffec8684dfc59ba21d79486defb91df8e71558",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でHTTP、SSL/TLS、鍵共有、PKI、常時HTTPSを照合。旧RSA鍵配送を現行方式として扱う説明と普及率の無根拠な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "TLS 1.3、ECDHE、HKDF、AEAD、証明書検証、HSTS、HTTP/3とQUICの関係を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。鍵共有と鍵導出の役割をRFC 9846に照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図をTLS 1.3の証明書認証ハンドシェイクに更新。Edgeで描画し英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 9846、9110、9325を追加。既存の楕円曲線関連記事リンクを保持。"
+        }
+      },
+      "summary": "TLS 1.3の鍵共有と証明書認証に図と本文を更新し、HTTPSの保証範囲とHSTSの注意点を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-https/index.es.md": {
+      "source": "post/history-of-https/index.md",
+      "sourceHash": "29c052a675149c773f416a619c9de1ccd6cb30ccef3f9e0cce8704ab73f5ba2b",
+      "translationHash": "899c56258db3afe31f3a101da38099e8005bb3d727b4ee9fa3e0f5406380792f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でHTTP、SSL/TLS、鍵共有、PKI、常時HTTPSを照合。旧RSA鍵配送を現行方式として扱う説明と普及率の無根拠な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "TLS 1.3、ECDHE、HKDF、AEAD、証明書検証、HSTS、HTTP/3とQUICの関係を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。鍵共有と鍵導出の役割をRFC 9846に照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図をTLS 1.3の証明書認証ハンドシェイクに更新。Edgeで描画し英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 9846、9110、9325を追加。既存の楕円曲線関連記事リンクを保持。"
+        }
+      },
+      "summary": "TLS 1.3の鍵共有と証明書認証に図と本文を更新し、HTTPSの保証範囲とHSTSの注意点を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-https/index.fr.md": {
+      "source": "post/history-of-https/index.md",
+      "sourceHash": "29c052a675149c773f416a619c9de1ccd6cb30ccef3f9e0cce8704ab73f5ba2b",
+      "translationHash": "4cd6388060d4dec069fb7f7ab73f6388813b42949fc121bc9fbd2f78a6a961dd",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でHTTP、SSL/TLS、鍵共有、PKI、常時HTTPSを照合。旧RSA鍵配送を現行方式として扱う説明と普及率の無根拠な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "TLS 1.3、ECDHE、HKDF、AEAD、証明書検証、HSTS、HTTP/3とQUICの関係を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。鍵共有と鍵導出の役割をRFC 9846に照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図をTLS 1.3の証明書認証ハンドシェイクに更新。Edgeで描画し英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 9846、9110、9325を追加。既存の楕円曲線関連記事リンクを保持。"
+        }
+      },
+      "summary": "TLS 1.3の鍵共有と証明書認証に図と本文を更新し、HTTPSの保証範囲とHSTSの注意点を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-https/index.hi.md": {
+      "source": "post/history-of-https/index.md",
+      "sourceHash": "29c052a675149c773f416a619c9de1ccd6cb30ccef3f9e0cce8704ab73f5ba2b",
+      "translationHash": "698f5bdc82a40e730ab1da0925f6e00986aeec23551e7cae80cd53af5b743bd1",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でHTTP、SSL/TLS、鍵共有、PKI、常時HTTPSを照合。旧RSA鍵配送を現行方式として扱う説明と普及率の無根拠な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "TLS 1.3、ECDHE、HKDF、AEAD、証明書検証、HSTS、HTTP/3とQUICの関係を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。鍵共有と鍵導出の役割をRFC 9846に照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図をTLS 1.3の証明書認証ハンドシェイクに更新。Edgeで描画し英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 9846、9110、9325を追加。既存の楕円曲線関連記事リンクを保持。"
+        }
+      },
+      "summary": "TLS 1.3の鍵共有と証明書認証に図と本文を更新し、HTTPSの保証範囲とHSTSの注意点を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-https/index.id.md": {
+      "source": "post/history-of-https/index.md",
+      "sourceHash": "29c052a675149c773f416a619c9de1ccd6cb30ccef3f9e0cce8704ab73f5ba2b",
+      "translationHash": "05e33bb01d0f03b81087ec2eae8aba61f56a8820340e51fcb52cbdbeb6b51080",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でHTTP、SSL/TLS、鍵共有、PKI、常時HTTPSを照合。旧RSA鍵配送を現行方式として扱う説明と普及率の無根拠な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "TLS 1.3、ECDHE、HKDF、AEAD、証明書検証、HSTS、HTTP/3とQUICの関係を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。鍵共有と鍵導出の役割をRFC 9846に照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図をTLS 1.3の証明書認証ハンドシェイクに更新。Edgeで描画し英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 9846、9110、9325を追加。既存の楕円曲線関連記事リンクを保持。"
+        }
+      },
+      "summary": "TLS 1.3の鍵共有と証明書認証に図と本文を更新し、HTTPSの保証範囲とHSTSの注意点を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-https/index.ko.md": {
+      "source": "post/history-of-https/index.md",
+      "sourceHash": "29c052a675149c773f416a619c9de1ccd6cb30ccef3f9e0cce8704ab73f5ba2b",
+      "translationHash": "87b055ac87bdf2e20b5bb82907eb09f72fff12c807f6cc953501f8d910f5af8a",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でHTTP、SSL/TLS、鍵共有、PKI、常時HTTPSを照合。旧RSA鍵配送を現行方式として扱う説明と普及率の無根拠な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "TLS 1.3、ECDHE、HKDF、AEAD、証明書検証、HSTS、HTTP/3とQUICの関係を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。鍵共有と鍵導出の役割をRFC 9846に照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図をTLS 1.3の証明書認証ハンドシェイクに更新。Edgeで描画し英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 9846、9110、9325を追加。既存の楕円曲線関連記事リンクを保持。"
+        }
+      },
+      "summary": "TLS 1.3の鍵共有と証明書認証に図と本文を更新し、HTTPSの保証範囲とHSTSの注意点を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-https/index.pt.md": {
+      "source": "post/history-of-https/index.md",
+      "sourceHash": "29c052a675149c773f416a619c9de1ccd6cb30ccef3f9e0cce8704ab73f5ba2b",
+      "translationHash": "ddfcd24ff7b85349c9d15c2e4ec2af71ef4e2f926a78759932c5ea63a30ebc54",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でHTTP、SSL/TLS、鍵共有、PKI、常時HTTPSを照合。旧RSA鍵配送を現行方式として扱う説明と普及率の無根拠な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "TLS 1.3、ECDHE、HKDF、AEAD、証明書検証、HSTS、HTTP/3とQUICの関係を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。鍵共有と鍵導出の役割をRFC 9846に照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図をTLS 1.3の証明書認証ハンドシェイクに更新。Edgeで描画し英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 9846、9110、9325を追加。既存の楕円曲線関連記事リンクを保持。"
+        }
+      },
+      "summary": "TLS 1.3の鍵共有と証明書認証に図と本文を更新し、HTTPSの保証範囲とHSTSの注意点を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-https/index.ru.md": {
+      "source": "post/history-of-https/index.md",
+      "sourceHash": "29c052a675149c773f416a619c9de1ccd6cb30ccef3f9e0cce8704ab73f5ba2b",
+      "translationHash": "d9157fbcbee5d873597a22ce80fe085ac7e05b310c50b1e23e70affcd4f285fb",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でHTTP、SSL/TLS、鍵共有、PKI、常時HTTPSを照合。旧RSA鍵配送を現行方式として扱う説明と普及率の無根拠な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "TLS 1.3、ECDHE、HKDF、AEAD、証明書検証、HSTS、HTTP/3とQUICの関係を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。鍵共有と鍵導出の役割をRFC 9846に照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図をTLS 1.3の証明書認証ハンドシェイクに更新。Edgeで描画し英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 9846、9110、9325を追加。既存の楕円曲線関連記事リンクを保持。"
+        }
+      },
+      "summary": "TLS 1.3の鍵共有と証明書認証に図と本文を更新し、HTTPSの保証範囲とHSTSの注意点を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-https/index.zh-cn.md": {
+      "source": "post/history-of-https/index.md",
+      "sourceHash": "29c052a675149c773f416a619c9de1ccd6cb30ccef3f9e0cce8704ab73f5ba2b",
+      "translationHash": "1766ee75d6f227e28830d0c2baab15476487c9300c9bc764208a3ff722f3a52d",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でHTTP、SSL/TLS、鍵共有、PKI、常時HTTPSを照合。旧RSA鍵配送を現行方式として扱う説明と普及率の無根拠な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "TLS 1.3、ECDHE、HKDF、AEAD、証明書検証、HSTS、HTTP/3とQUICの関係を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。鍵共有と鍵導出の役割をRFC 9846に照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図をTLS 1.3の証明書認証ハンドシェイクに更新。Edgeで描画し英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 9846、9110、9325を追加。既存の楕円曲線関連記事リンクを保持。"
+        }
+      },
+      "summary": "TLS 1.3の鍵共有と証明書認証に図と本文を更新し、HTTPSの保証範囲とHSTSの注意点を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-https/index.zh-tw.md": {
+      "source": "post/history-of-https/index.md",
+      "sourceHash": "29c052a675149c773f416a619c9de1ccd6cb30ccef3f9e0cce8704ab73f5ba2b",
+      "translationHash": "5d1eccc4d3835907e28440d02a39c8cbce3f0d29ca315e279f8a45418a3216a6",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でHTTP、SSL/TLS、鍵共有、PKI、常時HTTPSを照合。旧RSA鍵配送を現行方式として扱う説明と普及率の無根拠な断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "TLS 1.3、ECDHE、HKDF、AEAD、証明書検証、HSTS、HTTP/3とQUICの関係を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。鍵共有と鍵導出の役割をRFC 9846に照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid図をTLS 1.3の証明書認証ハンドシェイクに更新。Edgeで描画し英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 9846、9110、9325を追加。既存の楕円曲線関連記事リンクを保持。"
+        }
+      },
+      "summary": "TLS 1.3の鍵共有と証明書認証に図と本文を更新し、HTTPSの保証範囲とHSTSの注意点を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    }
+  }
+}

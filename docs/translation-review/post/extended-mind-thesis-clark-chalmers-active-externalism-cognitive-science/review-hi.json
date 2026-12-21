@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "article": "post/extended-mind-thesis-clark-chalmers-active-externalism-cognitive-science/index.ja.md",
+  "reviews": {
+    "post/extended-mind-thesis-clark-chalmers-active-externalism-cognitive-science/index.hi.md": {
+      "reviewKind": "ai",
+      "source": "post/extended-mind-thesis-clark-chalmers-active-externalism-cognitive-science/index.ja.md",
+      "sourceHash": "a4aa9cbb6283086abe054e590cf91bfd1b5832bc4d3a4123aa0e3e97d40cc01c",
+      "translationHash": "954484dc5a5c6cb33bf53d3aa92a6aa3267c46cb9311611ecfeab42dcd1b1f24",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "पूरे हिंदी संक्षिप्त लेख का जापानी स्रोत के संबंधित अंशों से मिलान किया। मन के गठन, इंगा की स्मृति, ओटो, विचार-प्रयोग को प्रमाण बताने, परिटी सिद्धांत और कानूनी परिणाम के बारे में अतिरंजित दावे सुधारे। संक्षेप में शामिल न किए गए स्रोत-अंशों को जाँचा हुआ नहीं माना गया।"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "सक्रिय बाह्यतावाद, समता सिद्धांत, स्वभावगत विश्वास, ओटो के चार गुण, रूपर्ट का HEMC और स्टेरेलनी का पर्यावरणीय सहारा जाँचे। अप्रमाणित ‘गोंद और विश्वास’ नाम हटाया; रूपर्ट और स्टेरेलनी को अलग किया और संज्ञानात्मक नियमों के उदाहरण स्रोत के अनुरूप किए।"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "परिवर्तनशील मुक्त-ऊर्जा पहचान, उसके चिह्न और surprisal की ऊपरी सीमा वाला अर्थ जाँचा। सूत्र को मुक्त-ऊर्जा ढाँचे की पहचान बताया है, 1998 के लेख का सूत्र नहीं।"
+        },
+        "code": {
+          "status": "checked",
+          "note": "चलाने योग्य कोड नहीं है। दोनों Mermaid चित्रों के लेबल और प्रवाह जाँचे; इंगा की स्मृति को हिप्पोकैम्पस और नियोकोर्टेक्स में रखने वाला असमर्थित दावा हटाया।"
+        },
+        "links": {
+          "status": "checked",
+          "note": "सात संदर्भ जाँचे। The Bounds of Cognition के पुराने Wiley लिंक को वर्तमान आधिकारिक Wiley Online Books पृष्ठ से बदला। Riley, Clark और Chalmers, Wiley, Kirsh और Maglio, Sterelny तथा Gallagher के पृष्ठ खुले। Rupert का DOI सीधे नहीं खुला; लेख की जानकारी और DOI का PhilPapers तथा University of Edinburgh के अभिलेखों से मिलान किया। तैयार साइट में लिंक क्लिक करना अभी बाकी है।"
+        }
+      },
+      "summary": "AI समीक्षा में अतिरंजित दावे, मस्तिष्क में स्मृति का असमर्थित स्थान-निर्धारण, समान कार्य की पूर्ण समानता, समता सिद्धांत का श्रेय, ‘Glue and Trust’ नाम, चार गुणों का विवरण और Rupert तथा Sterelny की स्थिति का मिश्रण सुधारा। तुलना-सारणी ठीक की, बिना सूत्र के सूत्र-सूचना हटाई, और Adams तथा Aizawa (2008) का वर्तमान आधिकारिक Wiley संदर्भ जोड़ा।",
+      "limitations": [
+        "हिंदी पाठ जापानी स्रोत का संक्षिप्त सार है; हटाए गए स्रोत-अंशों का अनुवाद या समीक्षा नहीं हुई।",
+        "समीक्षक AI है; हिंदी के मूल-भाषी संपादक की अंतिम समीक्षा दर्ज नहीं है।",
+        "Rupert का DOI सीधे नहीं खुला, हालांकि अकादमिक कैटलॉग में ग्रंथसूची और DOI का मिलान किया। साइट रेंडरिंग, तैयार पृष्ठों के लिंक, बिल्ड और प्रकाशन की जाँच बाकी है।"
+      ]
+    }
+  }
+}

@@ -38,44 +38,17 @@ flowchart TD
 
 Über die Grenzen des Prompt-Engineerings hinaus treten wir nun in eine Phase ein, in der Systeme mithilfe von Multi-Agenten-Frameworks wie LangChain, AutoGen oder CrewAI in die Lage versetzt werden, Probleme autonom zu lösen. Zwischen dieser Schicht, die "den Bauplan zeichnet und die KI ausführen lässt", und der Schicht, die "Routinearbeiten immer noch manuell erledigt", entsteht eine Diskrepanz in der Produktivität mit einer Geschwindigkeit, die die Menschheit noch nie zuvor erlebt hat.
 
-## 3. Der Matthäus-Effekt der Produktivität: Visualisierung der Kluft durch einen mathematischen Ansatz
+## 3. Produktivitätseffekte generativer KI: gemessene Ergebnisse und ihre Grenzen
 
-Der "Matthäus-Effekt" (Matthew Effect), der aus den Worten des Neuen Testaments "Denn wer da hat, dem wird gegeben; wer aber nicht hat, dem wird auch das genommen, was er hat" stammt, beschreibt in der Soziologie und Wirtschaftswissenschaft ein Phänomen, bei dem anfängliche Vorteile kumulative Gewinne bringen. Mit der Einführung generativer KI manifestiert sich dieser Matthäus-Effekt stark auf dem Arbeitsmarkt und in der intellektuellen Produktion.
+Generative KI kann Arbeitszeit und Ergebnisqualität beeinflussen; die Wirkung hängt jedoch von der Aufgabe und der Person ab. In einem randomisierten Experiment mit 453 Fachkräften bei Schreibaufgaben benötigte die Gruppe mit ChatGPT im Durchschnitt 40 % weniger Zeit und erhielt um 18 % höhere Qualitätsbewertungen ([Noy & Zhang, 2023](https://pubmed.ncbi.nlm.nih.gov/37440646/)). Eine separate Feldstudie mit 5.179 Kundendienstmitarbeitenden ergab, dass generative KI die Zahl der pro Stunde gelösten Anliegen im Durchschnitt um 14 % und bei Berufsanfängern sowie geringer Qualifizierten um 34 % erhöhte; bei erfahrenen, hoch qualifizierten Beschäftigten war der Effekt gering ([Brynjolfsson et al., 2023](https://www.nber.org/papers/w31161)). Die Studien untersuchten unterschiedliche Aufgaben und Umgebungen und sind nicht direkt vergleichbar.
 
-Die Produktivität von Personen, die KI effektiv nutzen, wächst nicht linear, sondern exponentiell mit der Zeit. Der Grund dafür ist, dass die durch KI eingesparte Zeit in den Aufbau noch fortschrittlicherer KI-Systeme, die Optimierung von Prompts und selbstgesteuertes Lernen investiert werden kann. Lassen Sie uns dies in einem mathematischen Modell ausdrücken.
-
-Die Produktivität $P_{human}(t)$ eines Nicht-KI-Nutzers und die Produktivität $P_{AI}(t)$ eines KI-Orchestrators zum Zeitpunkt $t$ lassen sich jeweils durch die folgenden Modelle darstellen.
+Sie belegen weder ein exponentielles Produktivitätswachstum für KI-Nutzende noch, dass Menschen ohne KI mathematisch niemals aufholen können. Als vereinfachtes Beispiel sei $s$ der Anteil gleich gewichteter Aufgaben, bei denen KI unterstützen kann, und $g$ der relative Produktionszuwachs bei gleichbleibender Qualität. Das Verhältnis der Gesamtleistung lautet dann:
 
 $$
-P_{human}(t) = P_0 (1 + r_{human})^t
-$$
-Hierbei ist $P_0$ die anfängliche Produktivität und $r_{human}$ die natürliche Lernrate des Menschen (Wachstumsrate basierend auf der Erfahrungskurve). Im Allgemeinen ist $r_{human}$ sehr klein, und das Wachstum tendiert dazu, arithmetisch zu verlaufen.
-
-Andererseits kombiniert die Produktivität von Benutzern, die KI voll ausschöpfen, die Leistungssteigerungsrate $r_{model}$ des verwendeten KI-Modells mit dem Zinseszinseffekt $\alpha$ der Automatisierung von KI-[Workflow](https://kenji.blog/de/p/cicd-pipeline-github-actions-best-practices/)s.
-
-$$
-P_{AI}(t) = P_0 \cdot \exp\left( \int_0^t (r_{human} + \alpha \cdot r_{model}(\tau)) d\tau \right)
+\frac{Q_{AI}}{Q_0} = (1-s) + s(1+g) = 1 + sg
 $$
 
-Da sich das KI-Modell selbst exponentiell entwickelt (Erhöhung der Parameteranzahl und der Rechenleistung basierend auf den Skalierungsgesetzen), nimmt $r_{model}(t)$ selbst im Laufe der Zeit zu. Infolgedessen vergrößert sich der Produktivitätsunterschied $\Delta P(t)$ zwischen den beiden rapide.
-
-$$
-\Delta P(t) = P_{AI}(t) - P_{human}(t)
-$$
-
-Das folgende Diagramm zeigt diese Divergenz visuell.
-
-```mermaid
-xychart-beta
-    title "Produktivitätsdivergenz im Laufe der Zeit (Der Matthäus-Effekt)"
-    x-axis ["Jahr 1", "Jahr 2", "Jahr 3", "Jahr 4", "Jahr 5", "Jahr 6"]
-    y-axis "Ausgabevolumen" 0 --> 200
-    line [10, 15, 30, 60, 110, 180]
-    line [10, 12, 14, 16, 18, 20]
-```
-*(Anmerkung: Die blaue Linie repräsentiert die Produktivität des KI-Orchestrators, die untere Linie die Produktivität des Nicht-KI-Nutzers)*
-
-Im ersten Jahr mag der Unterschied gering erscheinen, aber jedes Mal, wenn sich das KI-Modell von GPT-3 zu GPT-4 und weiter zu seiner nächsten Generation entwickelt, profitieren KI-Nutzer von einer dramatischen Produktivitätssteigerung, indem sie einfach das neue Modell in ihre bestehenden Automatisierungs-[Pipeline](https://kenji.blog/de/p/cicd-pipeline-github-actions-best-practices/)s einstecken (plug-in). Für Nicht-KI-Nutzer wird es mit der Zeit mathematisch nahezu unmöglich, diese Lücke zu schließen.
+Dabei steht $Q_0$ für die Leistung vor der KI-Nutzung. Dieses Erklärungsmodell berücksichtigt weder Vorbereitungs- und Prüfaufwand noch Qualitätsänderungen und ist keine Prognose. Für eine belastbare Einschätzung müssen Qualität und Prüfkosten im jeweiligen Arbeitsablauf mitgemessen werden. KI-Zugang, Anwendungskompetenz und die Fähigkeit, Ergebnisse zu überprüfen, können Ungleichheit beeinflussen; ob sich die Kluft vergrößert oder verkleinert, muss empirisch untersucht werden.
 
 ## 4. Hardware-Kluft: Die Barriere der lokalen Inferenz und die Falle der Cloud-APIs
 

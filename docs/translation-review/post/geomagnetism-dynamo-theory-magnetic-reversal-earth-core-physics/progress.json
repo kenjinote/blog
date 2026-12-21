@@ -1,0 +1,171 @@
+{
+  "version": 1,
+  "article": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics",
+  "updatedAt": "2026-12-19",
+  "reviewer": "Codex (AI)",
+  "status": "partial_opening_and_section_review_complete_article_scope_incomplete_publication_checks_pending",
+  "scope": "Compared the Japanese opening and Section 1 against the same passages in all 12 existing translations. Corrected physical, numerical, historical, and translation overstatements. Other sections were not reviewed.",
+  "source": {
+    "file": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
+    "hash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
+    "editions": 1
+  },
+  "translations": {
+    "ar": {
+      "file": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ar.md",
+      "hash": "e0f9fe6befb231c87321e42dde0f3ba66dd1c039bcd5c3b0acc2bba057d06578",
+      "status": "scope_incomplete",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)"
+    },
+    "de": {
+      "file": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.de.md",
+      "hash": "77828d29108e9a3fbf7f98372c91fa7819e9c9a4adac447194cfb289bd029e63",
+      "status": "scope_incomplete",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)"
+    },
+    "en": {
+      "file": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.en.md",
+      "hash": "bf5877d41c28259c5068b12321f5581fa32fd4296e8faf3fa01207018ae57234",
+      "status": "scope_incomplete",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)"
+    },
+    "es": {
+      "file": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.es.md",
+      "hash": "0b5ef0584fa39de587fdb81b975ee25417da5b7ada861237fd470e82bb984d6e",
+      "status": "scope_incomplete",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)"
+    },
+    "fr": {
+      "file": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.fr.md",
+      "hash": "b66c0871b09a660e75d4b07a45c3578209d40e0e95c0666cf41feab13775142e",
+      "status": "scope_incomplete",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)"
+    },
+    "hi": {
+      "file": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.hi.md",
+      "hash": "7993a8bd7034fa90df0b274e86ac91d854120901784835751c1beafe40f915b9",
+      "status": "scope_incomplete",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)"
+    },
+    "id": {
+      "file": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.id.md",
+      "hash": "7b1485931d572e3af322756172592e64528bcd14ba9e0c62c7b1c87b412d448f",
+      "status": "scope_incomplete",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)"
+    },
+    "ko": {
+      "file": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ko.md",
+      "hash": "65ee20b3c1e82bec53a0fa7e8b389e46077e2dcbf322229427e3da04d499a768",
+      "status": "scope_incomplete",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)"
+    },
+    "pt": {
+      "file": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.pt.md",
+      "hash": "41adf3597109e0f0d07187754b84e0fbf911d8138673e01f9c9eac7f89e0990b",
+      "status": "scope_incomplete",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)"
+    },
+    "ru": {
+      "file": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ru.md",
+      "hash": "f4d860a14633c69d696620a8447573fe6a09184946d21767dfdaf87311006f4a",
+      "status": "scope_incomplete",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)"
+    },
+    "zh-cn": {
+      "file": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.zh-cn.md",
+      "hash": "1507d6e09bf4055f8a9bad0efbf8ce39d07fc295870c8b99bfc83e23619cadca",
+      "status": "scope_incomplete",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)"
+    },
+    "zh-tw": {
+      "file": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.zh-tw.md",
+      "hash": "9d08cfd271e53c2dfa788e81331c2bd6e5d3d18ff67394ad8033237867b23eda",
+      "status": "scope_incomplete",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)"
+    }
+  },
+  "sectionReviews": {
+    "opening_and_section1": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Compared the source opening and Section 1 across all 12 translations. Reviewed Curie/Neel terminology, Curie temperature table, central temperature conversion, Gilbert's terrella evidence, the distinction between core-generated main field and lithospheric anomalies, and the English Mermaid node labels.",
+      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
+      "translationHashes": {
+        "ar": "e0f9fe6befb231c87321e42dde0f3ba66dd1c039bcd5c3b0acc2bba057d06578",
+        "de": "77828d29108e9a3fbf7f98372c91fa7819e9c9a4adac447194cfb289bd029e63",
+        "en": "bf5877d41c28259c5068b12321f5581fa32fd4296e8faf3fa01207018ae57234",
+        "es": "0b5ef0584fa39de587fdb81b975ee25417da5b7ada861237fd470e82bb984d6e",
+        "fr": "b66c0871b09a660e75d4b07a45c3578209d40e0e95c0666cf41feab13775142e",
+        "hi": "7993a8bd7034fa90df0b274e86ac91d854120901784835751c1beafe40f915b9",
+        "id": "7b1485931d572e3af322756172592e64528bcd14ba9e0c62c7b1c87b412d448f",
+        "ko": "65ee20b3c1e82bec53a0fa7e8b389e46077e2dcbf322229427e3da04d499a768",
+        "pt": "41adf3597109e0f0d07187754b84e0fbf911d8138673e01f9c9eac7f89e0990b",
+        "ru": "f4d860a14633c69d696620a8447573fe6a09184946d21767dfdaf87311006f4a",
+        "zh-cn": "1507d6e09bf4055f8a9bad0efbf8ce39d07fc295870c8b99bfc83e23619cadca",
+        "zh-tw": "9d08cfd271e53c2dfa788e81331c2bd6e5d3d18ff67394ad8033237867b23eda"
+      },
+      "findings": [
+        "The core dynamo generates the dominant large-scale field; the observed field also includes localized lithospheric anomalies. The previous <1% and >99% statements were unsupported as phrased and have been removed.",
+        "The ferromagnetic transition is continuous at the Curie point; hematite's transition is identified as a Néel temperature, not labeled a Curie temperature.",
+        "Gilbert's terrella experiment supported his analogy that Earth behaves like a great magnet; it did not determine Earth's interior composition or the modern field-generation mechanism."
+      ],
+      "referencesChecked": [
+        "NASA Goddard, Earth's core temperature (up to 5,600 K): https://science.nasa.gov/svs/a-guide-to-cosmic-temperatures/",
+        "NOAA/NCEI, Sources of Magnetic Field (core field ~50,000 nT rms; lithospheric field ~150–200 nT rms): https://www.ngdc.noaa.gov/IAGA/vmod/papers/PositionPaperRevised_FLowes.pdf#page=2",
+        "NOAA/NCEI, World Magnetic Model (main field >95% of surface field strength): https://www.ncei.noaa.gov/products/world-magnetic-model",
+        "GFZ German Research Centre for Geosciences, Lithospheric Field (magnetic lithosphere thickness and local anomalies): https://www.gfz.de/en/section/geomagnetism/topics/sources-of-the-earths-magnetic-field/lithospheric-field",
+        "AGU, Measuring the Curie temperature (magnetite and hematite magnetic transition temperatures): https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2012GC004440",
+        "AGU Reviews of Geophysics, The study of Earth's magnetism (Gilbert and De Magnete): https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2006RG000198",
+        "AGU, Second-order magnetic phase transition (continuous vanishing of spontaneous magnetization): https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2005GL024199"
+      ]
+    }
+  },
+  "build": {
+    "command": "hugo --contentDir .tmp/geomagnetism-review-20261219-final/content --destination .tmp/geomagnetism-review-20261219-final/public --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT",
+    "hugoVersion": "v0.139.0 extended",
+    "exitCode": 0,
+    "generatedLocalizedArticlePages": 13,
+    "routes": [
+      "ar/p/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.html",
+      "de/p/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.html",
+      "en/p/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.html",
+      "es/p/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.html",
+      "fr/p/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.html",
+      "hi/p/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.html",
+      "id/p/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.html",
+      "ko/p/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.html",
+      "p/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.html",
+      "pt/p/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.html",
+      "ru/p/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.html",
+      "zh-cn/p/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.html",
+      "zh-tw/p/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.html"
+    ],
+    "warnings": "Start building sites 窶ｦ \nhugo v0.139.0-dacef0df92a9a20072b4eaa42003e1a63ace8f41+extended windows/amd64 BuildDate=2024-11-18T16:17:45Z VendorInfo=gohugoio\n\nWARN  Failed to get translated string for language \"pt\" and ID \"toggleMenu\": %!s(<nil>)\nWARN  Failed to get translated string for language \"pt\" and ID \"darkMode\": %!s(<nil>)\nWARN  Failed to get translated string for language \"pt\" and ID \"article.tableOfContents\": %!s(<nil>)\nWARN  Failed to get translated string for language \"pt\" and ID \"notFound.title\": %!s(<nil>)\nWARN  Failed to get translated string for language \"pt\" and ID \"notFound.subtitle\": %!s(<nil>)\nWARN  Failed to get translated string for language \"pt\" and ID \"footer.builtWith\": %!s(<nil>)\nWARN  Failed to get translated string for language \"pt\" and ID \"footer.designedBy\": %!s(<nil>)\nWARN  Failed to get translated string for language \"pt\" and ID \"article.readingTime\": %!s(<nil>)\n\n                   | JA | EN | ZH-CN | ES | KO | PT | ZH-TW | HI | FR | DE | AR | RU | ID | TH  \n-------------------+----+----+-------+----+----+----+-------+----+----+----+----+----+----+-----\n  Pages            |  2 |  2 |     2 |  2 |  2 |  2 |     2 |  2 |  2 |  2 |  2 |  2 |  2 |  1  \n  Paginator pages  |  0 |  0 |     0 |  0 |  0 |  0 |     0 |  0 |  0 |  0 |  0 |  0 |  0 |  0  \n  Non-page files   |  0 |  0 |     0 |  0 |  0 |  0 |     0 |  0 |  0 |  0 |  0 |  0 |  0 |  0  \n  Static files     | 28 | 28 |    28 | 28 | 28 | 28 |    28 | 28 | 28 | 28 | 28 | 28 | 28 | 28  \n  Processed images |  1 |  0 |     0 |  0 |  0 |  0 |     0 |  0 |  0 |  0 |  0 |  0 |  0 |  0  \n  Aliases          |  1 |  0 |     0 |  0 |  0 |  0 |     0 |  0 |  0 |  0 |  0 |  0 |  0 |  0  \n  Cleaned          |  0 |  0 |     0 |  0 |  0 |  0 |     0 |  0 |  0 |  0 |  0 |  0 |  0 |  0  \n\nTotal in 342 ms\n\n"
+  },
+  "integration": {
+    "status": "review_branch_unpublished",
+    "note": "Full-site integration and deployed-route checks remain pending."
+  },
+  "publication": {
+    "status": "not_published",
+    "postPublicationChecks": "Pending publication and verification of deployed localized pages."
+  },
+  "remaining": [
+    "Review every remaining section of the Japanese source and all translations, including the induction equation, dynamo scaling, paleomagnetic claims, reversal simulations, and magnetosphere section.",
+    "Obtain native-language review where available.",
+    "Run full-site integration, visual/accessibility, deployment, and post-publication checks."
+  ]
+}

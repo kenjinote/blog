@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/benfords-law/index.en.md": {
+      "source": "post/benfords-law/index.md",
+      "sourceHash": "082cb414e8d1d0c161993510a67b3960c22cca07d8ea30d997d14119055e69e4",
+      "translationHash": "cb312664219e173b728d1f406b3b6bd167b32c80fc5b32b0218fc130c11bcc90",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete translation with the Japanese source across meaning, terminology, equations, diagram/code, and links. Applied documented corrections. This is AI review, not human proofreading.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation with the Japanese source section by section, including the definition, digit probabilities, historical claims, logarithmic explanation, growth example, applicability conditions, audit limitations, election-data caveat, conclusion, summaries, and metadata. Corrected the introduction in all 13 locales so it describes conditional audit screening rather than promising fraud detection."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific terminology for leading/first significant digit, logarithmic mantissa, data-generating process, screening, audit evidence, precinct-level totals, and fraud claims; corrected language-specific phrasing and terminology where identified."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both displayed formulas and the nine first-digit probabilities across locales. Independently calculated P(d)=log10(1+1/d), the rounded percentage table (sum 100.0%), and the 10% compound-growth intervals 7.3, 1.9, and 1.1 years."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Mermaid audit-flow diagram, its labels and decision meaning across locales; verified executable code blocks are absent. Production HTML contains one Mermaid block per locale; the English diagram was visually inspected in the local browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the Japanese and translation link/citation sets and checked the four shared references against Newcomb (1881), Benford (1938), Mebane (2006), and Nigrini (2017). No claim is made that every external URL was independently rechecked for live availability."
+        }
+      },
+      "limitations": [
+        "AI review only; no human or native-speaker proofreading is recorded.",
+        "The historical and methodological claims were checked against the cited research papers; this is not an independent exhaustive statistical peer review.",
+        "A scoped production-template Hugo build generated pages for all 13 locales. Rendered HTML was statically checked for headings, formula delimiters, and Mermaid blocks; KaTeX and the Mermaid flowchart were visually inspected in the English local page. Browser-side visual inspection was not performed for every locale.",
+        "The current public deployment was not verified after these local edits. Live post-publication verification remains pending."
+      ]
+    },
+    "post/benfords-law/index.ar.md": {
+      "source": "post/benfords-law/index.md",
+      "sourceHash": "082cb414e8d1d0c161993510a67b3960c22cca07d8ea30d997d14119055e69e4",
+      "translationHash": "f874623177ca843775ff574f1b9090b306c0ad64a9fc873d8985de568159a5b1",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete translation with the Japanese source across meaning, terminology, equations, diagram/code, and links. Applied documented corrections. This is AI review, not human proofreading.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation with the Japanese source section by section, including the definition, digit probabilities, historical claims, logarithmic explanation, growth example, applicability conditions, audit limitations, election-data caveat, conclusion, summaries, and metadata. Corrected the introduction in all 13 locales so it describes conditional audit screening rather than promising fraud detection."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific terminology for leading/first significant digit, logarithmic mantissa, data-generating process, screening, audit evidence, precinct-level totals, and fraud claims; corrected language-specific phrasing and terminology where identified."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both displayed formulas and the nine first-digit probabilities across locales. Independently calculated P(d)=log10(1+1/d), the rounded percentage table (sum 100.0%), and the 10% compound-growth intervals 7.3, 1.9, and 1.1 years."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Mermaid audit-flow diagram, its labels and decision meaning across locales; verified executable code blocks are absent. Production HTML contains one Mermaid block per locale; the English diagram was visually inspected in the local browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the Japanese and translation link/citation sets and checked the four shared references against Newcomb (1881), Benford (1938), Mebane (2006), and Nigrini (2017). No claim is made that every external URL was independently rechecked for live availability."
+        }
+      },
+      "limitations": [
+        "AI review only; no human or native-speaker proofreading is recorded.",
+        "The historical and methodological claims were checked against the cited research papers; this is not an independent exhaustive statistical peer review.",
+        "A scoped production-template Hugo build generated pages for all 13 locales. Rendered HTML was statically checked for headings, formula delimiters, and Mermaid blocks; KaTeX and the Mermaid flowchart were visually inspected in the English local page. Browser-side visual inspection was not performed for every locale.",
+        "The current public deployment was not verified after these local edits. Live post-publication verification remains pending."
+      ]
+    },
+    "post/benfords-law/index.de.md": {
+      "source": "post/benfords-law/index.md",
+      "sourceHash": "082cb414e8d1d0c161993510a67b3960c22cca07d8ea30d997d14119055e69e4",
+      "translationHash": "5578a1544a54fe5c8f8ef6387043a8748e8f9c5bfedf2fddf47b98ecefb4ef42",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete translation with the Japanese source across meaning, terminology, equations, diagram/code, and links. Applied documented corrections. This is AI review, not human proofreading.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation with the Japanese source section by section, including the definition, digit probabilities, historical claims, logarithmic explanation, growth example, applicability conditions, audit limitations, election-data caveat, conclusion, summaries, and metadata. Corrected the introduction in all 13 locales so it describes conditional audit screening rather than promising fraud detection."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific terminology for leading/first significant digit, logarithmic mantissa, data-generating process, screening, audit evidence, precinct-level totals, and fraud claims; corrected language-specific phrasing and terminology where identified."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both displayed formulas and the nine first-digit probabilities across locales. Independently calculated P(d)=log10(1+1/d), the rounded percentage table (sum 100.0%), and the 10% compound-growth intervals 7.3, 1.9, and 1.1 years."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Mermaid audit-flow diagram, its labels and decision meaning across locales; verified executable code blocks are absent. Production HTML contains one Mermaid block per locale; the English diagram was visually inspected in the local browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the Japanese and translation link/citation sets and checked the four shared references against Newcomb (1881), Benford (1938), Mebane (2006), and Nigrini (2017). No claim is made that every external URL was independently rechecked for live availability."
+        }
+      },
+      "limitations": [
+        "AI review only; no human or native-speaker proofreading is recorded.",
+        "The historical and methodological claims were checked against the cited research papers; this is not an independent exhaustive statistical peer review.",
+        "A scoped production-template Hugo build generated pages for all 13 locales. Rendered HTML was statically checked for headings, formula delimiters, and Mermaid blocks; KaTeX and the Mermaid flowchart were visually inspected in the English local page. Browser-side visual inspection was not performed for every locale.",
+        "The current public deployment was not verified after these local edits. Live post-publication verification remains pending."
+      ]
+    },
+    "post/benfords-law/index.es.md": {
+      "source": "post/benfords-law/index.md",
+      "sourceHash": "082cb414e8d1d0c161993510a67b3960c22cca07d8ea30d997d14119055e69e4",
+      "translationHash": "73b2e2c2284f07d6f177dc63cb1d15c9036d635957a689837b041d55320995df",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete translation with the Japanese source across meaning, terminology, equations, diagram/code, and links. Applied documented corrections. This is AI review, not human proofreading.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation with the Japanese source section by section, including the definition, digit probabilities, historical claims, logarithmic explanation, growth example, applicability conditions, audit limitations, election-data caveat, conclusion, summaries, and metadata. Corrected the introduction in all 13 locales so it describes conditional audit screening rather than promising fraud detection."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific terminology for leading/first significant digit, logarithmic mantissa, data-generating process, screening, audit evidence, precinct-level totals, and fraud claims; corrected language-specific phrasing and terminology where identified."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both displayed formulas and the nine first-digit probabilities across locales. Independently calculated P(d)=log10(1+1/d), the rounded percentage table (sum 100.0%), and the 10% compound-growth intervals 7.3, 1.9, and 1.1 years."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Mermaid audit-flow diagram, its labels and decision meaning across locales; verified executable code blocks are absent. Production HTML contains one Mermaid block per locale; the English diagram was visually inspected in the local browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the Japanese and translation link/citation sets and checked the four shared references against Newcomb (1881), Benford (1938), Mebane (2006), and Nigrini (2017). No claim is made that every external URL was independently rechecked for live availability."
+        }
+      },
+      "limitations": [
+        "AI review only; no human or native-speaker proofreading is recorded.",
+        "The historical and methodological claims were checked against the cited research papers; this is not an independent exhaustive statistical peer review.",
+        "A scoped production-template Hugo build generated pages for all 13 locales. Rendered HTML was statically checked for headings, formula delimiters, and Mermaid blocks; KaTeX and the Mermaid flowchart were visually inspected in the English local page. Browser-side visual inspection was not performed for every locale.",
+        "The current public deployment was not verified after these local edits. Live post-publication verification remains pending."
+      ]
+    },
+    "post/benfords-law/index.fr.md": {
+      "source": "post/benfords-law/index.md",
+      "sourceHash": "082cb414e8d1d0c161993510a67b3960c22cca07d8ea30d997d14119055e69e4",
+      "translationHash": "db489146a62812ec443d4273ad485ba84f4856672841faba65ad774141937b0a",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete translation with the Japanese source across meaning, terminology, equations, diagram/code, and links. Applied documented corrections. This is AI review, not human proofreading.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation with the Japanese source section by section, including the definition, digit probabilities, historical claims, logarithmic explanation, growth example, applicability conditions, audit limitations, election-data caveat, conclusion, summaries, and metadata. Corrected the introduction in all 13 locales so it describes conditional audit screening rather than promising fraud detection."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific terminology for leading/first significant digit, logarithmic mantissa, data-generating process, screening, audit evidence, precinct-level totals, and fraud claims; corrected language-specific phrasing and terminology where identified."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both displayed formulas and the nine first-digit probabilities across locales. Independently calculated P(d)=log10(1+1/d), the rounded percentage table (sum 100.0%), and the 10% compound-growth intervals 7.3, 1.9, and 1.1 years."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Mermaid audit-flow diagram, its labels and decision meaning across locales; verified executable code blocks are absent. Production HTML contains one Mermaid block per locale; the English diagram was visually inspected in the local browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the Japanese and translation link/citation sets and checked the four shared references against Newcomb (1881), Benford (1938), Mebane (2006), and Nigrini (2017). No claim is made that every external URL was independently rechecked for live availability."
+        }
+      },
+      "limitations": [
+        "AI review only; no human or native-speaker proofreading is recorded.",
+        "The historical and methodological claims were checked against the cited research papers; this is not an independent exhaustive statistical peer review.",
+        "A scoped production-template Hugo build generated pages for all 13 locales. Rendered HTML was statically checked for headings, formula delimiters, and Mermaid blocks; KaTeX and the Mermaid flowchart were visually inspected in the English local page. Browser-side visual inspection was not performed for every locale.",
+        "The current public deployment was not verified after these local edits. Live post-publication verification remains pending."
+      ]
+    },
+    "post/benfords-law/index.hi.md": {
+      "source": "post/benfords-law/index.md",
+      "sourceHash": "082cb414e8d1d0c161993510a67b3960c22cca07d8ea30d997d14119055e69e4",
+      "translationHash": "54b81600279cfde9048a1bad44e8dcd2390ac825d7f1206dbd731a01e38623b3",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete translation with the Japanese source across meaning, terminology, equations, diagram/code, and links. Applied documented corrections. This is AI review, not human proofreading.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation with the Japanese source section by section, including the definition, digit probabilities, historical claims, logarithmic explanation, growth example, applicability conditions, audit limitations, election-data caveat, conclusion, summaries, and metadata. Corrected the introduction in all 13 locales so it describes conditional audit screening rather than promising fraud detection."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific terminology for leading/first significant digit, logarithmic mantissa, data-generating process, screening, audit evidence, precinct-level totals, and fraud claims; corrected language-specific phrasing and terminology where identified."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both displayed formulas and the nine first-digit probabilities across locales. Independently calculated P(d)=log10(1+1/d), the rounded percentage table (sum 100.0%), and the 10% compound-growth intervals 7.3, 1.9, and 1.1 years."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Mermaid audit-flow diagram, its labels and decision meaning across locales; verified executable code blocks are absent. Production HTML contains one Mermaid block per locale; the English diagram was visually inspected in the local browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the Japanese and translation link/citation sets and checked the four shared references against Newcomb (1881), Benford (1938), Mebane (2006), and Nigrini (2017). No claim is made that every external URL was independently rechecked for live availability."
+        }
+      },
+      "limitations": [
+        "AI review only; no human or native-speaker proofreading is recorded.",
+        "The historical and methodological claims were checked against the cited research papers; this is not an independent exhaustive statistical peer review.",
+        "A scoped production-template Hugo build generated pages for all 13 locales. Rendered HTML was statically checked for headings, formula delimiters, and Mermaid blocks; KaTeX and the Mermaid flowchart were visually inspected in the English local page. Browser-side visual inspection was not performed for every locale.",
+        "The current public deployment was not verified after these local edits. Live post-publication verification remains pending."
+      ]
+    },
+    "post/benfords-law/index.id.md": {
+      "source": "post/benfords-law/index.md",
+      "sourceHash": "082cb414e8d1d0c161993510a67b3960c22cca07d8ea30d997d14119055e69e4",
+      "translationHash": "ae668d5e2296bf334ca2b63bdfbc779bad3e1a0789de0bf4e6904d743170da5c",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete translation with the Japanese source across meaning, terminology, equations, diagram/code, and links. Applied documented corrections. This is AI review, not human proofreading.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation with the Japanese source section by section, including the definition, digit probabilities, historical claims, logarithmic explanation, growth example, applicability conditions, audit limitations, election-data caveat, conclusion, summaries, and metadata. Corrected the introduction in all 13 locales so it describes conditional audit screening rather than promising fraud detection."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific terminology for leading/first significant digit, logarithmic mantissa, data-generating process, screening, audit evidence, precinct-level totals, and fraud claims; corrected language-specific phrasing and terminology where identified."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both displayed formulas and the nine first-digit probabilities across locales. Independently calculated P(d)=log10(1+1/d), the rounded percentage table (sum 100.0%), and the 10% compound-growth intervals 7.3, 1.9, and 1.1 years."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Mermaid audit-flow diagram, its labels and decision meaning across locales; verified executable code blocks are absent. Production HTML contains one Mermaid block per locale; the English diagram was visually inspected in the local browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the Japanese and translation link/citation sets and checked the four shared references against Newcomb (1881), Benford (1938), Mebane (2006), and Nigrini (2017). No claim is made that every external URL was independently rechecked for live availability."
+        }
+      },
+      "limitations": [
+        "AI review only; no human or native-speaker proofreading is recorded.",
+        "The historical and methodological claims were checked against the cited research papers; this is not an independent exhaustive statistical peer review.",
+        "A scoped production-template Hugo build generated pages for all 13 locales. Rendered HTML was statically checked for headings, formula delimiters, and Mermaid blocks; KaTeX and the Mermaid flowchart were visually inspected in the English local page. Browser-side visual inspection was not performed for every locale.",
+        "The current public deployment was not verified after these local edits. Live post-publication verification remains pending."
+      ]
+    },
+    "post/benfords-law/index.ko.md": {
+      "source": "post/benfords-law/index.md",
+      "sourceHash": "082cb414e8d1d0c161993510a67b3960c22cca07d8ea30d997d14119055e69e4",
+      "translationHash": "774ceca1eef5183721442aba6344b94f3aae0878a778f3db7430f07091a1af5c",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete translation with the Japanese source across meaning, terminology, equations, diagram/code, and links. Applied documented corrections. This is AI review, not human proofreading.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation with the Japanese source section by section, including the definition, digit probabilities, historical claims, logarithmic explanation, growth example, applicability conditions, audit limitations, election-data caveat, conclusion, summaries, and metadata. Corrected the introduction in all 13 locales so it describes conditional audit screening rather than promising fraud detection."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific terminology for leading/first significant digit, logarithmic mantissa, data-generating process, screening, audit evidence, precinct-level totals, and fraud claims; corrected language-specific phrasing and terminology where identified."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both displayed formulas and the nine first-digit probabilities across locales. Independently calculated P(d)=log10(1+1/d), the rounded percentage table (sum 100.0%), and the 10% compound-growth intervals 7.3, 1.9, and 1.1 years."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Mermaid audit-flow diagram, its labels and decision meaning across locales; verified executable code blocks are absent. Production HTML contains one Mermaid block per locale; the English diagram was visually inspected in the local browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the Japanese and translation link/citation sets and checked the four shared references against Newcomb (1881), Benford (1938), Mebane (2006), and Nigrini (2017). No claim is made that every external URL was independently rechecked for live availability."
+        }
+      },
+      "limitations": [
+        "AI review only; no human or native-speaker proofreading is recorded.",
+        "The historical and methodological claims were checked against the cited research papers; this is not an independent exhaustive statistical peer review.",
+        "A scoped production-template Hugo build generated pages for all 13 locales. Rendered HTML was statically checked for headings, formula delimiters, and Mermaid blocks; KaTeX and the Mermaid flowchart were visually inspected in the English local page. Browser-side visual inspection was not performed for every locale.",
+        "The current public deployment was not verified after these local edits. Live post-publication verification remains pending."
+      ]
+    },
+    "post/benfords-law/index.pt.md": {
+      "source": "post/benfords-law/index.md",
+      "sourceHash": "082cb414e8d1d0c161993510a67b3960c22cca07d8ea30d997d14119055e69e4",
+      "translationHash": "67f43c18d167e2c2bb88d99902ffac61750ca8005064d6e071a0d79f01a1d5e8",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete translation with the Japanese source across meaning, terminology, equations, diagram/code, and links. Applied documented corrections. This is AI review, not human proofreading.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation with the Japanese source section by section, including the definition, digit probabilities, historical claims, logarithmic explanation, growth example, applicability conditions, audit limitations, election-data caveat, conclusion, summaries, and metadata. Corrected the introduction in all 13 locales so it describes conditional audit screening rather than promising fraud detection."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific terminology for leading/first significant digit, logarithmic mantissa, data-generating process, screening, audit evidence, precinct-level totals, and fraud claims; corrected language-specific phrasing and terminology where identified."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both displayed formulas and the nine first-digit probabilities across locales. Independently calculated P(d)=log10(1+1/d), the rounded percentage table (sum 100.0%), and the 10% compound-growth intervals 7.3, 1.9, and 1.1 years."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Mermaid audit-flow diagram, its labels and decision meaning across locales; verified executable code blocks are absent. Production HTML contains one Mermaid block per locale; the English diagram was visually inspected in the local browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the Japanese and translation link/citation sets and checked the four shared references against Newcomb (1881), Benford (1938), Mebane (2006), and Nigrini (2017). No claim is made that every external URL was independently rechecked for live availability."
+        }
+      },
+      "limitations": [
+        "AI review only; no human or native-speaker proofreading is recorded.",
+        "The historical and methodological claims were checked against the cited research papers; this is not an independent exhaustive statistical peer review.",
+        "A scoped production-template Hugo build generated pages for all 13 locales. Rendered HTML was statically checked for headings, formula delimiters, and Mermaid blocks; KaTeX and the Mermaid flowchart were visually inspected in the English local page. Browser-side visual inspection was not performed for every locale.",
+        "The current public deployment was not verified after these local edits. Live post-publication verification remains pending."
+      ]
+    },
+    "post/benfords-law/index.ru.md": {
+      "source": "post/benfords-law/index.md",
+      "sourceHash": "082cb414e8d1d0c161993510a67b3960c22cca07d8ea30d997d14119055e69e4",
+      "translationHash": "5fca2b9048c35df9a16e0d9dadf3e676f5c68c744509818e2f9bffad313de028",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete translation with the Japanese source across meaning, terminology, equations, diagram/code, and links. Applied documented corrections. This is AI review, not human proofreading.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation with the Japanese source section by section, including the definition, digit probabilities, historical claims, logarithmic explanation, growth example, applicability conditions, audit limitations, election-data caveat, conclusion, summaries, and metadata. Corrected the introduction in all 13 locales so it describes conditional audit screening rather than promising fraud detection."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific terminology for leading/first significant digit, logarithmic mantissa, data-generating process, screening, audit evidence, precinct-level totals, and fraud claims; corrected language-specific phrasing and terminology where identified."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both displayed formulas and the nine first-digit probabilities across locales. Independently calculated P(d)=log10(1+1/d), the rounded percentage table (sum 100.0%), and the 10% compound-growth intervals 7.3, 1.9, and 1.1 years."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Mermaid audit-flow diagram, its labels and decision meaning across locales; verified executable code blocks are absent. Production HTML contains one Mermaid block per locale; the English diagram was visually inspected in the local browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the Japanese and translation link/citation sets and checked the four shared references against Newcomb (1881), Benford (1938), Mebane (2006), and Nigrini (2017). No claim is made that every external URL was independently rechecked for live availability."
+        }
+      },
+      "limitations": [
+        "AI review only; no human or native-speaker proofreading is recorded.",
+        "The historical and methodological claims were checked against the cited research papers; this is not an independent exhaustive statistical peer review.",
+        "A scoped production-template Hugo build generated pages for all 13 locales. Rendered HTML was statically checked for headings, formula delimiters, and Mermaid blocks; KaTeX and the Mermaid flowchart were visually inspected in the English local page. Browser-side visual inspection was not performed for every locale.",
+        "The current public deployment was not verified after these local edits. Live post-publication verification remains pending."
+      ]
+    },
+    "post/benfords-law/index.zh-cn.md": {
+      "source": "post/benfords-law/index.md",
+      "sourceHash": "082cb414e8d1d0c161993510a67b3960c22cca07d8ea30d997d14119055e69e4",
+      "translationHash": "40169231a44ba262501ac9b8102ac817bb195819b9998154ecdc5126501a7454",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete translation with the Japanese source across meaning, terminology, equations, diagram/code, and links. Applied documented corrections. This is AI review, not human proofreading.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation with the Japanese source section by section, including the definition, digit probabilities, historical claims, logarithmic explanation, growth example, applicability conditions, audit limitations, election-data caveat, conclusion, summaries, and metadata. Corrected the introduction in all 13 locales so it describes conditional audit screening rather than promising fraud detection."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific terminology for leading/first significant digit, logarithmic mantissa, data-generating process, screening, audit evidence, precinct-level totals, and fraud claims; corrected language-specific phrasing and terminology where identified."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both displayed formulas and the nine first-digit probabilities across locales. Independently calculated P(d)=log10(1+1/d), the rounded percentage table (sum 100.0%), and the 10% compound-growth intervals 7.3, 1.9, and 1.1 years."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Mermaid audit-flow diagram, its labels and decision meaning across locales; verified executable code blocks are absent. Production HTML contains one Mermaid block per locale; the English diagram was visually inspected in the local browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the Japanese and translation link/citation sets and checked the four shared references against Newcomb (1881), Benford (1938), Mebane (2006), and Nigrini (2017). No claim is made that every external URL was independently rechecked for live availability."
+        }
+      },
+      "limitations": [
+        "AI review only; no human or native-speaker proofreading is recorded.",
+        "The historical and methodological claims were checked against the cited research papers; this is not an independent exhaustive statistical peer review.",
+        "A scoped production-template Hugo build generated pages for all 13 locales. Rendered HTML was statically checked for headings, formula delimiters, and Mermaid blocks; KaTeX and the Mermaid flowchart were visually inspected in the English local page. Browser-side visual inspection was not performed for every locale.",
+        "The current public deployment was not verified after these local edits. Live post-publication verification remains pending."
+      ]
+    },
+    "post/benfords-law/index.zh-tw.md": {
+      "source": "post/benfords-law/index.md",
+      "sourceHash": "082cb414e8d1d0c161993510a67b3960c22cca07d8ea30d997d14119055e69e4",
+      "translationHash": "65b443ba51a7d79733f9b11476f22aa70b5031aba29eb89054d08f83b1dba512",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete translation with the Japanese source across meaning, terminology, equations, diagram/code, and links. Applied documented corrections. This is AI review, not human proofreading.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation with the Japanese source section by section, including the definition, digit probabilities, historical claims, logarithmic explanation, growth example, applicability conditions, audit limitations, election-data caveat, conclusion, summaries, and metadata. Corrected the introduction in all 13 locales so it describes conditional audit screening rather than promising fraud detection."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific terminology for leading/first significant digit, logarithmic mantissa, data-generating process, screening, audit evidence, precinct-level totals, and fraud claims; corrected language-specific phrasing and terminology where identified."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared both displayed formulas and the nine first-digit probabilities across locales. Independently calculated P(d)=log10(1+1/d), the rounded percentage table (sum 100.0%), and the 10% compound-growth intervals 7.3, 1.9, and 1.1 years."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the single Mermaid audit-flow diagram, its labels and decision meaning across locales; verified executable code blocks are absent. Production HTML contains one Mermaid block per locale; the English diagram was visually inspected in the local browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the Japanese and translation link/citation sets and checked the four shared references against Newcomb (1881), Benford (1938), Mebane (2006), and Nigrini (2017). No claim is made that every external URL was independently rechecked for live availability."
+        }
+      },
+      "limitations": [
+        "AI review only; no human or native-speaker proofreading is recorded.",
+        "The historical and methodological claims were checked against the cited research papers; this is not an independent exhaustive statistical peer review.",
+        "A scoped production-template Hugo build generated pages for all 13 locales. Rendered HTML was statically checked for headings, formula delimiters, and Mermaid blocks; KaTeX and the Mermaid flowchart were visually inspected in the English local page. Browser-side visual inspection was not performed for every locale.",
+        "The current public deployment was not verified after these local edits. Live post-publication verification remains pending."
+      ]
+    }
+  }
+}

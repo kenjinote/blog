@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/byzantine-generals-problem/index.ar.md": {
+      "source": "post/byzantine-generals-problem/index.md",
+      "sourceHash": "7464ab1a5dd5c030b7ca2d527bf9d54c8fc92ae79f1627bdf875818ce852f669",
+      "translationHash": "cc9053113758c2e8bdcbdaa655d1f86a29463719f3c9f598269789eba058f987",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation narrative with the Japanese source across the generals scenario, interactive consistency conditions, oral-message and signed-message algorithms, PBFT, Nakamoto consensus, PoS/Tendermint, the mathematical model, and conclusion. Corrected the inclusive 51% threshold in de/es/fr/pt; clarified the id wording. No other material meaning discrepancy was found. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Byzantine Generals Problem, loyal/traitor nodes, interactive consistency, Oral Messages Algorithm, signed messages/digital signatures, PBFT, Nakamoto Consensus, PoW/PoS, validators, and BFT. Corrected an Indonesian heading typo and an untranslated Japanese aside in es."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared inline and display equations and numeric thresholds: n >= 3m+1, the n=3/m=1 and n=4/m=1 cases, n >= m+2 for signed messages, the 1/3 bound, majority/51%, the 2/3 validator threshold, state update s_i^(r+1)=delta(...), and the convergence expression. Equivalent math is present; some inline symbols are grouped differently by locale."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all four Mermaid diagrams with the source. Their edge counts align (4, 3, 3, and 11); labels are localized. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Validated internal destinations against generated public pages and reviewed anchor context. Removed repeated links back to this same article in every locale; removed unrelated partial-word links from “block” to a database-lock page (ja), “engineers” to prompt engineering (ar/de/en/fr/pt/ru), German “Zustand” to frontend state management, and zh-tw “認可” to OAuth. Relevant remaining internal links resolve."
+        }
+      },
+      "summary": "Complete static AI proofreading of the ar article against the Japanese source; checked the whole narrative, technical conditions, formulas, diagrams, and internal links; corrected confirmed defects and recorded limitations. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "AI proofreading; no native-language editor or distributed-systems specialist has confirmed these translations.",
+        "Static repository review only: diagrams were not rendered, Hugo was not rebuilt, and no deployment or live published-page check was performed.",
+        "The set of related-article links differs between the source and translations; this review checked remaining link relevance and destinations but did not standardize cross-reference parity.",
+        "The article makes technical claims that were compared with the source text, not independently fact-checked against protocol specifications or current implementations."
+      ]
+    },
+    "post/byzantine-generals-problem/index.de.md": {
+      "source": "post/byzantine-generals-problem/index.md",
+      "sourceHash": "7464ab1a5dd5c030b7ca2d527bf9d54c8fc92ae79f1627bdf875818ce852f669",
+      "translationHash": "110ebb325d4a9425080df455359678207c58ae3c6c0ec02775f70585b095844d",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation narrative with the Japanese source across the generals scenario, interactive consistency conditions, oral-message and signed-message algorithms, PBFT, Nakamoto consensus, PoS/Tendermint, the mathematical model, and conclusion. Corrected the inclusive 51% threshold in de/es/fr/pt; clarified the id wording. No other material meaning discrepancy was found. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Byzantine Generals Problem, loyal/traitor nodes, interactive consistency, Oral Messages Algorithm, signed messages/digital signatures, PBFT, Nakamoto Consensus, PoW/PoS, validators, and BFT. Corrected an Indonesian heading typo and an untranslated Japanese aside in es."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared inline and display equations and numeric thresholds: n >= 3m+1, the n=3/m=1 and n=4/m=1 cases, n >= m+2 for signed messages, the 1/3 bound, majority/51%, the 2/3 validator threshold, state update s_i^(r+1)=delta(...), and the convergence expression. Equivalent math is present; some inline symbols are grouped differently by locale."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all four Mermaid diagrams with the source. Their edge counts align (4, 3, 3, and 11); labels are localized. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Validated internal destinations against generated public pages and reviewed anchor context. Removed repeated links back to this same article in every locale; removed unrelated partial-word links from “block” to a database-lock page (ja), “engineers” to prompt engineering (ar/de/en/fr/pt/ru), German “Zustand” to frontend state management, and zh-tw “認可” to OAuth. Relevant remaining internal links resolve."
+        }
+      },
+      "summary": "Complete static AI proofreading of the de article against the Japanese source; checked the whole narrative, technical conditions, formulas, diagrams, and internal links; corrected confirmed defects and recorded limitations. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "AI proofreading; no native-language editor or distributed-systems specialist has confirmed these translations.",
+        "Static repository review only: diagrams were not rendered, Hugo was not rebuilt, and no deployment or live published-page check was performed.",
+        "The set of related-article links differs between the source and translations; this review checked remaining link relevance and destinations but did not standardize cross-reference parity.",
+        "The article makes technical claims that were compared with the source text, not independently fact-checked against protocol specifications or current implementations."
+      ]
+    },
+    "post/byzantine-generals-problem/index.en.md": {
+      "source": "post/byzantine-generals-problem/index.md",
+      "sourceHash": "7464ab1a5dd5c030b7ca2d527bf9d54c8fc92ae79f1627bdf875818ce852f669",
+      "translationHash": "8e88110960a62f3b8d4218b9bd720d9688eef920663f2ff74cbdc38fd0be50bc",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation narrative with the Japanese source across the generals scenario, interactive consistency conditions, oral-message and signed-message algorithms, PBFT, Nakamoto consensus, PoS/Tendermint, the mathematical model, and conclusion. Corrected the inclusive 51% threshold in de/es/fr/pt; clarified the id wording. No other material meaning discrepancy was found. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Byzantine Generals Problem, loyal/traitor nodes, interactive consistency, Oral Messages Algorithm, signed messages/digital signatures, PBFT, Nakamoto Consensus, PoW/PoS, validators, and BFT. Corrected an Indonesian heading typo and an untranslated Japanese aside in es."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared inline and display equations and numeric thresholds: n >= 3m+1, the n=3/m=1 and n=4/m=1 cases, n >= m+2 for signed messages, the 1/3 bound, majority/51%, the 2/3 validator threshold, state update s_i^(r+1)=delta(...), and the convergence expression. Equivalent math is present; some inline symbols are grouped differently by locale."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all four Mermaid diagrams with the source. Their edge counts align (4, 3, 3, and 11); labels are localized. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Validated internal destinations against generated public pages and reviewed anchor context. Removed repeated links back to this same article in every locale; removed unrelated partial-word links from “block” to a database-lock page (ja), “engineers” to prompt engineering (ar/de/en/fr/pt/ru), German “Zustand” to frontend state management, and zh-tw “認可” to OAuth. Relevant remaining internal links resolve."
+        }
+      },
+      "summary": "Complete static AI proofreading of the en article against the Japanese source; checked the whole narrative, technical conditions, formulas, diagrams, and internal links; corrected confirmed defects and recorded limitations. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "AI proofreading; no native-language editor or distributed-systems specialist has confirmed these translations.",
+        "Static repository review only: diagrams were not rendered, Hugo was not rebuilt, and no deployment or live published-page check was performed.",
+        "The set of related-article links differs between the source and translations; this review checked remaining link relevance and destinations but did not standardize cross-reference parity.",
+        "The article makes technical claims that were compared with the source text, not independently fact-checked against protocol specifications or current implementations."
+      ]
+    },
+    "post/byzantine-generals-problem/index.es.md": {
+      "source": "post/byzantine-generals-problem/index.md",
+      "sourceHash": "7464ab1a5dd5c030b7ca2d527bf9d54c8fc92ae79f1627bdf875818ce852f669",
+      "translationHash": "ef5f3d67ded291d26d42b6e705d2e54ab19a6b5fe37f76081b3369ed2e2dffcd",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation narrative with the Japanese source across the generals scenario, interactive consistency conditions, oral-message and signed-message algorithms, PBFT, Nakamoto consensus, PoS/Tendermint, the mathematical model, and conclusion. Corrected the inclusive 51% threshold in de/es/fr/pt; clarified the id wording. No other material meaning discrepancy was found. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Byzantine Generals Problem, loyal/traitor nodes, interactive consistency, Oral Messages Algorithm, signed messages/digital signatures, PBFT, Nakamoto Consensus, PoW/PoS, validators, and BFT. Corrected an Indonesian heading typo and an untranslated Japanese aside in es."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared inline and display equations and numeric thresholds: n >= 3m+1, the n=3/m=1 and n=4/m=1 cases, n >= m+2 for signed messages, the 1/3 bound, majority/51%, the 2/3 validator threshold, state update s_i^(r+1)=delta(...), and the convergence expression. Equivalent math is present; some inline symbols are grouped differently by locale."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all four Mermaid diagrams with the source. Their edge counts align (4, 3, 3, and 11); labels are localized. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Validated internal destinations against generated public pages and reviewed anchor context. Removed repeated links back to this same article in every locale; removed unrelated partial-word links from “block” to a database-lock page (ja), “engineers” to prompt engineering (ar/de/en/fr/pt/ru), German “Zustand” to frontend state management, and zh-tw “認可” to OAuth. Relevant remaining internal links resolve."
+        }
+      },
+      "summary": "Complete static AI proofreading of the es article against the Japanese source; checked the whole narrative, technical conditions, formulas, diagrams, and internal links; corrected confirmed defects and recorded limitations. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "AI proofreading; no native-language editor or distributed-systems specialist has confirmed these translations.",
+        "Static repository review only: diagrams were not rendered, Hugo was not rebuilt, and no deployment or live published-page check was performed.",
+        "The set of related-article links differs between the source and translations; this review checked remaining link relevance and destinations but did not standardize cross-reference parity.",
+        "The article makes technical claims that were compared with the source text, not independently fact-checked against protocol specifications or current implementations."
+      ]
+    },
+    "post/byzantine-generals-problem/index.fr.md": {
+      "source": "post/byzantine-generals-problem/index.md",
+      "sourceHash": "7464ab1a5dd5c030b7ca2d527bf9d54c8fc92ae79f1627bdf875818ce852f669",
+      "translationHash": "6ef84102822667277281174dca89d8e97c9873e0aa3d263c7d27789ac18e1752",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation narrative with the Japanese source across the generals scenario, interactive consistency conditions, oral-message and signed-message algorithms, PBFT, Nakamoto consensus, PoS/Tendermint, the mathematical model, and conclusion. Corrected the inclusive 51% threshold in de/es/fr/pt; clarified the id wording. No other material meaning discrepancy was found. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Byzantine Generals Problem, loyal/traitor nodes, interactive consistency, Oral Messages Algorithm, signed messages/digital signatures, PBFT, Nakamoto Consensus, PoW/PoS, validators, and BFT. Corrected an Indonesian heading typo and an untranslated Japanese aside in es."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared inline and display equations and numeric thresholds: n >= 3m+1, the n=3/m=1 and n=4/m=1 cases, n >= m+2 for signed messages, the 1/3 bound, majority/51%, the 2/3 validator threshold, state update s_i^(r+1)=delta(...), and the convergence expression. Equivalent math is present; some inline symbols are grouped differently by locale."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all four Mermaid diagrams with the source. Their edge counts align (4, 3, 3, and 11); labels are localized. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Validated internal destinations against generated public pages and reviewed anchor context. Removed repeated links back to this same article in every locale; removed unrelated partial-word links from “block” to a database-lock page (ja), “engineers” to prompt engineering (ar/de/en/fr/pt/ru), German “Zustand” to frontend state management, and zh-tw “認可” to OAuth. Relevant remaining internal links resolve."
+        }
+      },
+      "summary": "Complete static AI proofreading of the fr article against the Japanese source; checked the whole narrative, technical conditions, formulas, diagrams, and internal links; corrected confirmed defects and recorded limitations. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "AI proofreading; no native-language editor or distributed-systems specialist has confirmed these translations.",
+        "Static repository review only: diagrams were not rendered, Hugo was not rebuilt, and no deployment or live published-page check was performed.",
+        "The set of related-article links differs between the source and translations; this review checked remaining link relevance and destinations but did not standardize cross-reference parity.",
+        "The article makes technical claims that were compared with the source text, not independently fact-checked against protocol specifications or current implementations."
+      ]
+    },
+    "post/byzantine-generals-problem/index.hi.md": {
+      "source": "post/byzantine-generals-problem/index.md",
+      "sourceHash": "7464ab1a5dd5c030b7ca2d527bf9d54c8fc92ae79f1627bdf875818ce852f669",
+      "translationHash": "76e9e3c280cf7270cfe33edb0d1981bbcc77afa3cda3b764e0dad16efdb4b79a",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation narrative with the Japanese source across the generals scenario, interactive consistency conditions, oral-message and signed-message algorithms, PBFT, Nakamoto consensus, PoS/Tendermint, the mathematical model, and conclusion. Corrected the inclusive 51% threshold in de/es/fr/pt; clarified the id wording. No other material meaning discrepancy was found. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Byzantine Generals Problem, loyal/traitor nodes, interactive consistency, Oral Messages Algorithm, signed messages/digital signatures, PBFT, Nakamoto Consensus, PoW/PoS, validators, and BFT. Corrected an Indonesian heading typo and an untranslated Japanese aside in es."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared inline and display equations and numeric thresholds: n >= 3m+1, the n=3/m=1 and n=4/m=1 cases, n >= m+2 for signed messages, the 1/3 bound, majority/51%, the 2/3 validator threshold, state update s_i^(r+1)=delta(...), and the convergence expression. Equivalent math is present; some inline symbols are grouped differently by locale."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all four Mermaid diagrams with the source. Their edge counts align (4, 3, 3, and 11); labels are localized. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Validated internal destinations against generated public pages and reviewed anchor context. Removed repeated links back to this same article in every locale; removed unrelated partial-word links from “block” to a database-lock page (ja), “engineers” to prompt engineering (ar/de/en/fr/pt/ru), German “Zustand” to frontend state management, and zh-tw “認可” to OAuth. Relevant remaining internal links resolve."
+        }
+      },
+      "summary": "Complete static AI proofreading of the hi article against the Japanese source; checked the whole narrative, technical conditions, formulas, diagrams, and internal links; corrected confirmed defects and recorded limitations. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "AI proofreading; no native-language editor or distributed-systems specialist has confirmed these translations.",
+        "Static repository review only: diagrams were not rendered, Hugo was not rebuilt, and no deployment or live published-page check was performed.",
+        "The set of related-article links differs between the source and translations; this review checked remaining link relevance and destinations but did not standardize cross-reference parity.",
+        "The article makes technical claims that were compared with the source text, not independently fact-checked against protocol specifications or current implementations."
+      ]
+    },
+    "post/byzantine-generals-problem/index.id.md": {
+      "source": "post/byzantine-generals-problem/index.md",
+      "sourceHash": "7464ab1a5dd5c030b7ca2d527bf9d54c8fc92ae79f1627bdf875818ce852f669",
+      "translationHash": "7b78ec4c9d9db527508a6199f24f6af0e0887b255021dad200963de47de90c45",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation narrative with the Japanese source across the generals scenario, interactive consistency conditions, oral-message and signed-message algorithms, PBFT, Nakamoto consensus, PoS/Tendermint, the mathematical model, and conclusion. Corrected the inclusive 51% threshold in de/es/fr/pt; clarified the id wording. No other material meaning discrepancy was found. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Byzantine Generals Problem, loyal/traitor nodes, interactive consistency, Oral Messages Algorithm, signed messages/digital signatures, PBFT, Nakamoto Consensus, PoW/PoS, validators, and BFT. Corrected an Indonesian heading typo and an untranslated Japanese aside in es."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared inline and display equations and numeric thresholds: n >= 3m+1, the n=3/m=1 and n=4/m=1 cases, n >= m+2 for signed messages, the 1/3 bound, majority/51%, the 2/3 validator threshold, state update s_i^(r+1)=delta(...), and the convergence expression. Equivalent math is present; some inline symbols are grouped differently by locale."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all four Mermaid diagrams with the source. Their edge counts align (4, 3, 3, and 11); labels are localized. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Validated internal destinations against generated public pages and reviewed anchor context. Removed repeated links back to this same article in every locale; removed unrelated partial-word links from “block” to a database-lock page (ja), “engineers” to prompt engineering (ar/de/en/fr/pt/ru), German “Zustand” to frontend state management, and zh-tw “認可” to OAuth. Relevant remaining internal links resolve."
+        }
+      },
+      "summary": "Complete static AI proofreading of the id article against the Japanese source; checked the whole narrative, technical conditions, formulas, diagrams, and internal links; corrected confirmed defects and recorded limitations. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "AI proofreading; no native-language editor or distributed-systems specialist has confirmed these translations.",
+        "Static repository review only: diagrams were not rendered, Hugo was not rebuilt, and no deployment or live published-page check was performed.",
+        "The set of related-article links differs between the source and translations; this review checked remaining link relevance and destinations but did not standardize cross-reference parity.",
+        "The article makes technical claims that were compared with the source text, not independently fact-checked against protocol specifications or current implementations."
+      ]
+    },
+    "post/byzantine-generals-problem/index.ko.md": {
+      "source": "post/byzantine-generals-problem/index.md",
+      "sourceHash": "7464ab1a5dd5c030b7ca2d527bf9d54c8fc92ae79f1627bdf875818ce852f669",
+      "translationHash": "04c65a38d0fe47561cc7fb75a909671e4f176154c71ec8cd33b65002796a7c13",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation narrative with the Japanese source across the generals scenario, interactive consistency conditions, oral-message and signed-message algorithms, PBFT, Nakamoto consensus, PoS/Tendermint, the mathematical model, and conclusion. Corrected the inclusive 51% threshold in de/es/fr/pt; clarified the id wording. No other material meaning discrepancy was found. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Byzantine Generals Problem, loyal/traitor nodes, interactive consistency, Oral Messages Algorithm, signed messages/digital signatures, PBFT, Nakamoto Consensus, PoW/PoS, validators, and BFT. Corrected an Indonesian heading typo and an untranslated Japanese aside in es."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared inline and display equations and numeric thresholds: n >= 3m+1, the n=3/m=1 and n=4/m=1 cases, n >= m+2 for signed messages, the 1/3 bound, majority/51%, the 2/3 validator threshold, state update s_i^(r+1)=delta(...), and the convergence expression. Equivalent math is present; some inline symbols are grouped differently by locale."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all four Mermaid diagrams with the source. Their edge counts align (4, 3, 3, and 11); labels are localized. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Validated internal destinations against generated public pages and reviewed anchor context. Removed repeated links back to this same article in every locale; removed unrelated partial-word links from “block” to a database-lock page (ja), “engineers” to prompt engineering (ar/de/en/fr/pt/ru), German “Zustand” to frontend state management, and zh-tw “認可” to OAuth. Relevant remaining internal links resolve."
+        }
+      },
+      "summary": "Complete static AI proofreading of the ko article against the Japanese source; checked the whole narrative, technical conditions, formulas, diagrams, and internal links; corrected confirmed defects and recorded limitations. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "AI proofreading; no native-language editor or distributed-systems specialist has confirmed these translations.",
+        "Static repository review only: diagrams were not rendered, Hugo was not rebuilt, and no deployment or live published-page check was performed.",
+        "The set of related-article links differs between the source and translations; this review checked remaining link relevance and destinations but did not standardize cross-reference parity.",
+        "The article makes technical claims that were compared with the source text, not independently fact-checked against protocol specifications or current implementations."
+      ]
+    },
+    "post/byzantine-generals-problem/index.pt.md": {
+      "source": "post/byzantine-generals-problem/index.md",
+      "sourceHash": "7464ab1a5dd5c030b7ca2d527bf9d54c8fc92ae79f1627bdf875818ce852f669",
+      "translationHash": "7e94801fbd1ac518e7955a3e92a42897564ade192b180654df0706a4adaee8b9",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation narrative with the Japanese source across the generals scenario, interactive consistency conditions, oral-message and signed-message algorithms, PBFT, Nakamoto consensus, PoS/Tendermint, the mathematical model, and conclusion. Corrected the inclusive 51% threshold in de/es/fr/pt; clarified the id wording. No other material meaning discrepancy was found. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Byzantine Generals Problem, loyal/traitor nodes, interactive consistency, Oral Messages Algorithm, signed messages/digital signatures, PBFT, Nakamoto Consensus, PoW/PoS, validators, and BFT. Corrected an Indonesian heading typo and an untranslated Japanese aside in es."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared inline and display equations and numeric thresholds: n >= 3m+1, the n=3/m=1 and n=4/m=1 cases, n >= m+2 for signed messages, the 1/3 bound, majority/51%, the 2/3 validator threshold, state update s_i^(r+1)=delta(...), and the convergence expression. Equivalent math is present; some inline symbols are grouped differently by locale."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all four Mermaid diagrams with the source. Their edge counts align (4, 3, 3, and 11); labels are localized. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Validated internal destinations against generated public pages and reviewed anchor context. Removed repeated links back to this same article in every locale; removed unrelated partial-word links from “block” to a database-lock page (ja), “engineers” to prompt engineering (ar/de/en/fr/pt/ru), German “Zustand” to frontend state management, and zh-tw “認可” to OAuth. Relevant remaining internal links resolve."
+        }
+      },
+      "summary": "Complete static AI proofreading of the pt article against the Japanese source; checked the whole narrative, technical conditions, formulas, diagrams, and internal links; corrected confirmed defects and recorded limitations. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "AI proofreading; no native-language editor or distributed-systems specialist has confirmed these translations.",
+        "Static repository review only: diagrams were not rendered, Hugo was not rebuilt, and no deployment or live published-page check was performed.",
+        "The set of related-article links differs between the source and translations; this review checked remaining link relevance and destinations but did not standardize cross-reference parity.",
+        "The article makes technical claims that were compared with the source text, not independently fact-checked against protocol specifications or current implementations."
+      ]
+    },
+    "post/byzantine-generals-problem/index.ru.md": {
+      "source": "post/byzantine-generals-problem/index.md",
+      "sourceHash": "7464ab1a5dd5c030b7ca2d527bf9d54c8fc92ae79f1627bdf875818ce852f669",
+      "translationHash": "b3b38ae78fb54152cac2b1c0e6049ff094bcf8291fd4d102ab7305ad06bbc8f3",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation narrative with the Japanese source across the generals scenario, interactive consistency conditions, oral-message and signed-message algorithms, PBFT, Nakamoto consensus, PoS/Tendermint, the mathematical model, and conclusion. Corrected the inclusive 51% threshold in de/es/fr/pt; clarified the id wording. No other material meaning discrepancy was found. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Byzantine Generals Problem, loyal/traitor nodes, interactive consistency, Oral Messages Algorithm, signed messages/digital signatures, PBFT, Nakamoto Consensus, PoW/PoS, validators, and BFT. Corrected an Indonesian heading typo and an untranslated Japanese aside in es."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared inline and display equations and numeric thresholds: n >= 3m+1, the n=3/m=1 and n=4/m=1 cases, n >= m+2 for signed messages, the 1/3 bound, majority/51%, the 2/3 validator threshold, state update s_i^(r+1)=delta(...), and the convergence expression. Equivalent math is present; some inline symbols are grouped differently by locale."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all four Mermaid diagrams with the source. Their edge counts align (4, 3, 3, and 11); labels are localized. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Validated internal destinations against generated public pages and reviewed anchor context. Removed repeated links back to this same article in every locale; removed unrelated partial-word links from “block” to a database-lock page (ja), “engineers” to prompt engineering (ar/de/en/fr/pt/ru), German “Zustand” to frontend state management, and zh-tw “認可” to OAuth. Relevant remaining internal links resolve."
+        }
+      },
+      "summary": "Complete static AI proofreading of the ru article against the Japanese source; checked the whole narrative, technical conditions, formulas, diagrams, and internal links; corrected confirmed defects and recorded limitations. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "AI proofreading; no native-language editor or distributed-systems specialist has confirmed these translations.",
+        "Static repository review only: diagrams were not rendered, Hugo was not rebuilt, and no deployment or live published-page check was performed.",
+        "The set of related-article links differs between the source and translations; this review checked remaining link relevance and destinations but did not standardize cross-reference parity.",
+        "The article makes technical claims that were compared with the source text, not independently fact-checked against protocol specifications or current implementations."
+      ]
+    },
+    "post/byzantine-generals-problem/index.zh-cn.md": {
+      "source": "post/byzantine-generals-problem/index.md",
+      "sourceHash": "7464ab1a5dd5c030b7ca2d527bf9d54c8fc92ae79f1627bdf875818ce852f669",
+      "translationHash": "35b8b9fa2bc1a4056d3c4b5dbd8b929cdce5b4124e3043100acb0c4c20ea45a2",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation narrative with the Japanese source across the generals scenario, interactive consistency conditions, oral-message and signed-message algorithms, PBFT, Nakamoto consensus, PoS/Tendermint, the mathematical model, and conclusion. Corrected the inclusive 51% threshold in de/es/fr/pt; clarified the id wording. No other material meaning discrepancy was found. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Byzantine Generals Problem, loyal/traitor nodes, interactive consistency, Oral Messages Algorithm, signed messages/digital signatures, PBFT, Nakamoto Consensus, PoW/PoS, validators, and BFT. Corrected an Indonesian heading typo and an untranslated Japanese aside in es."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared inline and display equations and numeric thresholds: n >= 3m+1, the n=3/m=1 and n=4/m=1 cases, n >= m+2 for signed messages, the 1/3 bound, majority/51%, the 2/3 validator threshold, state update s_i^(r+1)=delta(...), and the convergence expression. Equivalent math is present; some inline symbols are grouped differently by locale."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all four Mermaid diagrams with the source. Their edge counts align (4, 3, 3, and 11); labels are localized. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Validated internal destinations against generated public pages and reviewed anchor context. Removed repeated links back to this same article in every locale; removed unrelated partial-word links from “block” to a database-lock page (ja), “engineers” to prompt engineering (ar/de/en/fr/pt/ru), German “Zustand” to frontend state management, and zh-tw “認可” to OAuth. Relevant remaining internal links resolve."
+        }
+      },
+      "summary": "Complete static AI proofreading of the zh-cn article against the Japanese source; checked the whole narrative, technical conditions, formulas, diagrams, and internal links; corrected confirmed defects and recorded limitations. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "AI proofreading; no native-language editor or distributed-systems specialist has confirmed these translations.",
+        "Static repository review only: diagrams were not rendered, Hugo was not rebuilt, and no deployment or live published-page check was performed.",
+        "The set of related-article links differs between the source and translations; this review checked remaining link relevance and destinations but did not standardize cross-reference parity.",
+        "The article makes technical claims that were compared with the source text, not independently fact-checked against protocol specifications or current implementations."
+      ]
+    },
+    "post/byzantine-generals-problem/index.zh-tw.md": {
+      "source": "post/byzantine-generals-problem/index.md",
+      "sourceHash": "7464ab1a5dd5c030b7ca2d527bf9d54c8fc92ae79f1627bdf875818ce852f669",
+      "translationHash": "9f35831511344de95c950985a99f609ea2b4469153ba6e7f50d5ff065449ab0d",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation narrative with the Japanese source across the generals scenario, interactive consistency conditions, oral-message and signed-message algorithms, PBFT, Nakamoto consensus, PoS/Tendermint, the mathematical model, and conclusion. Corrected the inclusive 51% threshold in de/es/fr/pt; clarified the id wording. No other material meaning discrepancy was found. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Byzantine Generals Problem, loyal/traitor nodes, interactive consistency, Oral Messages Algorithm, signed messages/digital signatures, PBFT, Nakamoto Consensus, PoW/PoS, validators, and BFT. Corrected an Indonesian heading typo and an untranslated Japanese aside in es."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared inline and display equations and numeric thresholds: n >= 3m+1, the n=3/m=1 and n=4/m=1 cases, n >= m+2 for signed messages, the 1/3 bound, majority/51%, the 2/3 validator threshold, state update s_i^(r+1)=delta(...), and the convergence expression. Equivalent math is present; some inline symbols are grouped differently by locale."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all four Mermaid diagrams with the source. Their edge counts align (4, 3, 3, and 11); labels are localized. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Validated internal destinations against generated public pages and reviewed anchor context. Removed repeated links back to this same article in every locale; removed unrelated partial-word links from “block” to a database-lock page (ja), “engineers” to prompt engineering (ar/de/en/fr/pt/ru), German “Zustand” to frontend state management, and zh-tw “認可” to OAuth. Relevant remaining internal links resolve."
+        }
+      },
+      "summary": "Complete static AI proofreading of the zh-tw article against the Japanese source; checked the whole narrative, technical conditions, formulas, diagrams, and internal links; corrected confirmed defects and recorded limitations. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "AI proofreading; no native-language editor or distributed-systems specialist has confirmed these translations.",
+        "Static repository review only: diagrams were not rendered, Hugo was not rebuilt, and no deployment or live published-page check was performed.",
+        "The set of related-article links differs between the source and translations; this review checked remaining link relevance and destinations but did not standardize cross-reference parity.",
+        "The article makes technical claims that were compared with the source text, not independently fact-checked against protocol specifications or current implementations."
+      ]
+    }
+  }
+}

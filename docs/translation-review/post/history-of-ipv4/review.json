@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/history-of-ipv4/index.ar.md": {
+      "source": "post/history-of-ipv4/index.md",
+      "sourceHash": "50aa8e71a861ee9de49fd4f4c977bafa9aae0882c5fecd35e8e1c78825b767d8",
+      "translationHash": "424f386aacbb1a5cd66fc9eeeb505e1f8b5fcc61a7ac99ef7747ca1b88427b91",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のIPv4史、アドレス割り当て、NAT、IPv6移行をRFCとNRO資料に照合。2011年に尽きたのは当時のIANA未割り当てプールであることを明示。全端末に公開IPが必要との説明と出典のない設計者の発言を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でIPインターフェース、クラス方式、CIDR、IANA、RIR、NAT、NAPT、CGN、デュアルスタックの対応を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "2³²=4,294,967,296、2²⁴=16,777,216、2¹²⁸≈3.4×10³⁸を再計算。総ビット列と公開割り当て可能なアドレス数を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。TCP送信元のNAPT変換図をRFC 3022と照合し、文書用アドレスを明示。Edgeで13版の図の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 791、1519、4632、1918、3022、5737、2460、4291、8200、NROの2011年発表、13言語のIoT関連記事を確認。23 URLがHTTPS HEADで200。"
+        }
+      },
+      "summary": "全版でIPv4の割り当て履歴とIANA枯渇の範囲を明確化。NATとポート変換、IPv6の空間と移行方法を修正し、一次資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。アラビア語の初期画面と英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    },
+    "post/history-of-ipv4/index.de.md": {
+      "source": "post/history-of-ipv4/index.md",
+      "sourceHash": "50aa8e71a861ee9de49fd4f4c977bafa9aae0882c5fecd35e8e1c78825b767d8",
+      "translationHash": "7bfc1a36ab5520759e8ca4aa38bb76c08465b88337f3135652be49e2748fb0e3",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のIPv4史、アドレス割り当て、NAT、IPv6移行をRFCとNRO資料に照合。2011年に尽きたのは当時のIANA未割り当てプールであることを明示。全端末に公開IPが必要との説明と出典のない設計者の発言を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でIPインターフェース、クラス方式、CIDR、IANA、RIR、NAT、NAPT、CGN、デュアルスタックの対応を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "2³²=4,294,967,296、2²⁴=16,777,216、2¹²⁸≈3.4×10³⁸を再計算。総ビット列と公開割り当て可能なアドレス数を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。TCP送信元のNAPT変換図をRFC 3022と照合し、文書用アドレスを明示。Edgeで13版の図の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 791、1519、4632、1918、3022、5737、2460、4291、8200、NROの2011年発表、13言語のIoT関連記事を確認。23 URLがHTTPS HEADで200。"
+        }
+      },
+      "summary": "全版でIPv4の割り当て履歴とIANA枯渇の範囲を明確化。NATとポート変換、IPv6の空間と移行方法を修正し、一次資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。アラビア語の初期画面と英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    },
+    "post/history-of-ipv4/index.en.md": {
+      "source": "post/history-of-ipv4/index.md",
+      "sourceHash": "50aa8e71a861ee9de49fd4f4c977bafa9aae0882c5fecd35e8e1c78825b767d8",
+      "translationHash": "b7b4c7d3b6b9376a66356621423b8a230794551e8d997ad87375d57964d148d0",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のIPv4史、アドレス割り当て、NAT、IPv6移行をRFCとNRO資料に照合。2011年に尽きたのは当時のIANA未割り当てプールであることを明示。全端末に公開IPが必要との説明と出典のない設計者の発言を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でIPインターフェース、クラス方式、CIDR、IANA、RIR、NAT、NAPT、CGN、デュアルスタックの対応を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "2³²=4,294,967,296、2²⁴=16,777,216、2¹²⁸≈3.4×10³⁸を再計算。総ビット列と公開割り当て可能なアドレス数を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。TCP送信元のNAPT変換図をRFC 3022と照合し、文書用アドレスを明示。Edgeで13版の図の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 791、1519、4632、1918、3022、5737、2460、4291、8200、NROの2011年発表、13言語のIoT関連記事を確認。23 URLがHTTPS HEADで200。"
+        }
+      },
+      "summary": "全版でIPv4の割り当て履歴とIANA枯渇の範囲を明確化。NATとポート変換、IPv6の空間と移行方法を修正し、一次資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。アラビア語の初期画面と英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    },
+    "post/history-of-ipv4/index.es.md": {
+      "source": "post/history-of-ipv4/index.md",
+      "sourceHash": "50aa8e71a861ee9de49fd4f4c977bafa9aae0882c5fecd35e8e1c78825b767d8",
+      "translationHash": "e4b1af31b439fa599a1a08a2c991b68e96a5055a41ccfbac8169288444bcf1e9",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のIPv4史、アドレス割り当て、NAT、IPv6移行をRFCとNRO資料に照合。2011年に尽きたのは当時のIANA未割り当てプールであることを明示。全端末に公開IPが必要との説明と出典のない設計者の発言を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でIPインターフェース、クラス方式、CIDR、IANA、RIR、NAT、NAPT、CGN、デュアルスタックの対応を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "2³²=4,294,967,296、2²⁴=16,777,216、2¹²⁸≈3.4×10³⁸を再計算。総ビット列と公開割り当て可能なアドレス数を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。TCP送信元のNAPT変換図をRFC 3022と照合し、文書用アドレスを明示。Edgeで13版の図の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 791、1519、4632、1918、3022、5737、2460、4291、8200、NROの2011年発表、13言語のIoT関連記事を確認。23 URLがHTTPS HEADで200。"
+        }
+      },
+      "summary": "全版でIPv4の割り当て履歴とIANA枯渇の範囲を明確化。NATとポート変換、IPv6の空間と移行方法を修正し、一次資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。アラビア語の初期画面と英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    },
+    "post/history-of-ipv4/index.fr.md": {
+      "source": "post/history-of-ipv4/index.md",
+      "sourceHash": "50aa8e71a861ee9de49fd4f4c977bafa9aae0882c5fecd35e8e1c78825b767d8",
+      "translationHash": "2539bd09f970f9b23fc06f19fa530a46f4b7bfa755bb6e7dd1771f717915c3ca",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のIPv4史、アドレス割り当て、NAT、IPv6移行をRFCとNRO資料に照合。2011年に尽きたのは当時のIANA未割り当てプールであることを明示。全端末に公開IPが必要との説明と出典のない設計者の発言を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でIPインターフェース、クラス方式、CIDR、IANA、RIR、NAT、NAPT、CGN、デュアルスタックの対応を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "2³²=4,294,967,296、2²⁴=16,777,216、2¹²⁸≈3.4×10³⁸を再計算。総ビット列と公開割り当て可能なアドレス数を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。TCP送信元のNAPT変換図をRFC 3022と照合し、文書用アドレスを明示。Edgeで13版の図の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 791、1519、4632、1918、3022、5737、2460、4291、8200、NROの2011年発表、13言語のIoT関連記事を確認。23 URLがHTTPS HEADで200。"
+        }
+      },
+      "summary": "全版でIPv4の割り当て履歴とIANA枯渇の範囲を明確化。NATとポート変換、IPv6の空間と移行方法を修正し、一次資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。アラビア語の初期画面と英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    },
+    "post/history-of-ipv4/index.hi.md": {
+      "source": "post/history-of-ipv4/index.md",
+      "sourceHash": "50aa8e71a861ee9de49fd4f4c977bafa9aae0882c5fecd35e8e1c78825b767d8",
+      "translationHash": "0a3c38453aa1e950b3e3c5759d77d328ebcb7cba4a4c91a898b4e0dd3f840c4f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のIPv4史、アドレス割り当て、NAT、IPv6移行をRFCとNRO資料に照合。2011年に尽きたのは当時のIANA未割り当てプールであることを明示。全端末に公開IPが必要との説明と出典のない設計者の発言を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でIPインターフェース、クラス方式、CIDR、IANA、RIR、NAT、NAPT、CGN、デュアルスタックの対応を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "2³²=4,294,967,296、2²⁴=16,777,216、2¹²⁸≈3.4×10³⁸を再計算。総ビット列と公開割り当て可能なアドレス数を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。TCP送信元のNAPT変換図をRFC 3022と照合し、文書用アドレスを明示。Edgeで13版の図の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 791、1519、4632、1918、3022、5737、2460、4291、8200、NROの2011年発表、13言語のIoT関連記事を確認。23 URLがHTTPS HEADで200。"
+        }
+      },
+      "summary": "全版でIPv4の割り当て履歴とIANA枯渇の範囲を明確化。NATとポート変換、IPv6の空間と移行方法を修正し、一次資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。アラビア語の初期画面と英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    },
+    "post/history-of-ipv4/index.id.md": {
+      "source": "post/history-of-ipv4/index.md",
+      "sourceHash": "50aa8e71a861ee9de49fd4f4c977bafa9aae0882c5fecd35e8e1c78825b767d8",
+      "translationHash": "9c2d6fb0af772104aea7b884d8c30491b0abce3628ad534bd380fe429e0f1ecb",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のIPv4史、アドレス割り当て、NAT、IPv6移行をRFCとNRO資料に照合。2011年に尽きたのは当時のIANA未割り当てプールであることを明示。全端末に公開IPが必要との説明と出典のない設計者の発言を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でIPインターフェース、クラス方式、CIDR、IANA、RIR、NAT、NAPT、CGN、デュアルスタックの対応を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "2³²=4,294,967,296、2²⁴=16,777,216、2¹²⁸≈3.4×10³⁸を再計算。総ビット列と公開割り当て可能なアドレス数を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。TCP送信元のNAPT変換図をRFC 3022と照合し、文書用アドレスを明示。Edgeで13版の図の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 791、1519、4632、1918、3022、5737、2460、4291、8200、NROの2011年発表、13言語のIoT関連記事を確認。23 URLがHTTPS HEADで200。"
+        }
+      },
+      "summary": "全版でIPv4の割り当て履歴とIANA枯渇の範囲を明確化。NATとポート変換、IPv6の空間と移行方法を修正し、一次資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。アラビア語の初期画面と英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    },
+    "post/history-of-ipv4/index.ko.md": {
+      "source": "post/history-of-ipv4/index.md",
+      "sourceHash": "50aa8e71a861ee9de49fd4f4c977bafa9aae0882c5fecd35e8e1c78825b767d8",
+      "translationHash": "388cfa5bb1b1da8a7f9fe3fe1df49cd210304698ea7e52bf03971bfdec739ac5",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のIPv4史、アドレス割り当て、NAT、IPv6移行をRFCとNRO資料に照合。2011年に尽きたのは当時のIANA未割り当てプールであることを明示。全端末に公開IPが必要との説明と出典のない設計者の発言を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でIPインターフェース、クラス方式、CIDR、IANA、RIR、NAT、NAPT、CGN、デュアルスタックの対応を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "2³²=4,294,967,296、2²⁴=16,777,216、2¹²⁸≈3.4×10³⁸を再計算。総ビット列と公開割り当て可能なアドレス数を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。TCP送信元のNAPT変換図をRFC 3022と照合し、文書用アドレスを明示。Edgeで13版の図の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 791、1519、4632、1918、3022、5737、2460、4291、8200、NROの2011年発表、13言語のIoT関連記事を確認。23 URLがHTTPS HEADで200。"
+        }
+      },
+      "summary": "全版でIPv4の割り当て履歴とIANA枯渇の範囲を明確化。NATとポート変換、IPv6の空間と移行方法を修正し、一次資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。アラビア語の初期画面と英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    },
+    "post/history-of-ipv4/index.pt.md": {
+      "source": "post/history-of-ipv4/index.md",
+      "sourceHash": "50aa8e71a861ee9de49fd4f4c977bafa9aae0882c5fecd35e8e1c78825b767d8",
+      "translationHash": "6fde87822c8cd46b00c000fb7b3e9330e6ca617239cef5f9c43435404d0028ec",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のIPv4史、アドレス割り当て、NAT、IPv6移行をRFCとNRO資料に照合。2011年に尽きたのは当時のIANA未割り当てプールであることを明示。全端末に公開IPが必要との説明と出典のない設計者の発言を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でIPインターフェース、クラス方式、CIDR、IANA、RIR、NAT、NAPT、CGN、デュアルスタックの対応を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "2³²=4,294,967,296、2²⁴=16,777,216、2¹²⁸≈3.4×10³⁸を再計算。総ビット列と公開割り当て可能なアドレス数を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。TCP送信元のNAPT変換図をRFC 3022と照合し、文書用アドレスを明示。Edgeで13版の図の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 791、1519、4632、1918、3022、5737、2460、4291、8200、NROの2011年発表、13言語のIoT関連記事を確認。23 URLがHTTPS HEADで200。"
+        }
+      },
+      "summary": "全版でIPv4の割り当て履歴とIANA枯渇の範囲を明確化。NATとポート変換、IPv6の空間と移行方法を修正し、一次資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。アラビア語の初期画面と英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    },
+    "post/history-of-ipv4/index.ru.md": {
+      "source": "post/history-of-ipv4/index.md",
+      "sourceHash": "50aa8e71a861ee9de49fd4f4c977bafa9aae0882c5fecd35e8e1c78825b767d8",
+      "translationHash": "1ccc99e52565415d1ba403f383ce17becea348e23e602880df467e0ec6739d6f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のIPv4史、アドレス割り当て、NAT、IPv6移行をRFCとNRO資料に照合。2011年に尽きたのは当時のIANA未割り当てプールであることを明示。全端末に公開IPが必要との説明と出典のない設計者の発言を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でIPインターフェース、クラス方式、CIDR、IANA、RIR、NAT、NAPT、CGN、デュアルスタックの対応を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "2³²=4,294,967,296、2²⁴=16,777,216、2¹²⁸≈3.4×10³⁸を再計算。総ビット列と公開割り当て可能なアドレス数を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。TCP送信元のNAPT変換図をRFC 3022と照合し、文書用アドレスを明示。Edgeで13版の図の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 791、1519、4632、1918、3022、5737、2460、4291、8200、NROの2011年発表、13言語のIoT関連記事を確認。23 URLがHTTPS HEADで200。"
+        }
+      },
+      "summary": "全版でIPv4の割り当て履歴とIANA枯渇の範囲を明確化。NATとポート変換、IPv6の空間と移行方法を修正し、一次資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。アラビア語の初期画面と英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    },
+    "post/history-of-ipv4/index.zh-cn.md": {
+      "source": "post/history-of-ipv4/index.md",
+      "sourceHash": "50aa8e71a861ee9de49fd4f4c977bafa9aae0882c5fecd35e8e1c78825b767d8",
+      "translationHash": "3a0b84dc8b6c15f61f121d5b31d806b2a95e07390152e8348f95b61c304a4dd6",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のIPv4史、アドレス割り当て、NAT、IPv6移行をRFCとNRO資料に照合。2011年に尽きたのは当時のIANA未割り当てプールであることを明示。全端末に公開IPが必要との説明と出典のない設計者の発言を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でIPインターフェース、クラス方式、CIDR、IANA、RIR、NAT、NAPT、CGN、デュアルスタックの対応を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "2³²=4,294,967,296、2²⁴=16,777,216、2¹²⁸≈3.4×10³⁸を再計算。総ビット列と公開割り当て可能なアドレス数を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。TCP送信元のNAPT変換図をRFC 3022と照合し、文書用アドレスを明示。Edgeで13版の図の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 791、1519、4632、1918、3022、5737、2460、4291、8200、NROの2011年発表、13言語のIoT関連記事を確認。23 URLがHTTPS HEADで200。"
+        }
+      },
+      "summary": "全版でIPv4の割り当て履歴とIANA枯渇の範囲を明確化。NATとポート変換、IPv6の空間と移行方法を修正し、一次資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。アラビア語の初期画面と英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    },
+    "post/history-of-ipv4/index.zh-tw.md": {
+      "source": "post/history-of-ipv4/index.md",
+      "sourceHash": "50aa8e71a861ee9de49fd4f4c977bafa9aae0882c5fecd35e8e1c78825b767d8",
+      "translationHash": "040cd0c991dea7fac9151ac00e7813fbe4d3115418c910f1cb992949306a0b75",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳のIPv4史、アドレス割り当て、NAT、IPv6移行をRFCとNRO資料に照合。2011年に尽きたのは当時のIANA未割り当てプールであることを明示。全端末に公開IPが必要との説明と出典のない設計者の発言を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でIPインターフェース、クラス方式、CIDR、IANA、RIR、NAT、NAPT、CGN、デュアルスタックの対応を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "2³²=4,294,967,296、2²⁴=16,777,216、2¹²⁸≈3.4×10³⁸を再計算。総ビット列と公開割り当て可能なアドレス数を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。TCP送信元のNAPT変換図をRFC 3022と照合し、文書用アドレスを明示。Edgeで13版の図の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 791、1519、4632、1918、3022、5737、2460、4291、8200、NROの2011年発表、13言語のIoT関連記事を確認。23 URLがHTTPS HEADで200。"
+        }
+      },
+      "summary": "全版でIPv4の割り当て履歴とIANA枯渇の範囲を明確化。NATとポート変換、IPv6の空間と移行方法を修正し、一次資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。アラビア語の初期画面と英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    }
+  }
+}

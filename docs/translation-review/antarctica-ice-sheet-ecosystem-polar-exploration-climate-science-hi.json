@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/antarctica-ice-sheet-ecosystem-polar-exploration-climate-science/index.hi.md": {
+      "source": "post/antarctica-ice-sheet-ecosystem-polar-exploration-climate-science/index.ja.md",
+      "sourceHash": "ed08cf1a246b66542ca45190fd87a095ea7e2c74d13b90c85487c59a3300fd39",
+      "translationHash": "4210c4088c2db4ad13a03a082e75eb55fa4bf07bb83beaf4b2f08540a9f01fcb",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "हिंदी संस्करण को जापानी मूल के सभी नौ अध्यायों से मिलाकर पूरा किया गया। 26 शीर्षक, आठ समीकरण और सात आरेख शामिल हैं; छूटे हुए विषय व मात्रात्मक विवरण वापस जोड़े गए।",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "नौ अध्याय और 26 शीर्षक मिलाए: हिमचादर संरचना, प्रवाह, MISI, वोस्तोक, AABW, अभियान, हिम-कोर, CDW/MICI और निष्कर्ष। पहले के संक्षिप्त अनुवाद में छूटे विषय व माप जोड़े; MICI परिदृश्यों को अनिश्चित बताया।"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "EAIS/WAIS/APIS, ग्लेन प्रवाह नियम, SIA, ग्राउंडिंग लाइन, MISI/MICI, अभिवृद्धि-बर्फ, HSSW, AABW, CDW, VSMOW, मिलांकोविच चक्र और अंटार्कटिक संधि के हिंदी पद जाँचे।"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "आठ प्रदर्शित समीकरण और प्रमुख संख्याएँ मिलाईं: 52m/5.3m समुद्र-स्तर समतुल्य, 40MPa, 3,750m बर्फ, HSSW −1.9°C और >34.7 PSU, AABW घनत्व >27.88kg/m³ तथा कुछ क्षेत्रों में >30% गिरावट, EPICA/Dome Fuji अवधि और CO₂ सीमा।"
+        },
+        "code": {
+          "status": "checked",
+          "note": "हिमचादर, ग्लेन प्रवाह, MISI, वोस्तोक झील, AABW, अभियान तुलना और हिम-कोर प्रक्रिया के सात Mermaid आरेखों की संरचना व प्रवाह जाँचा। कोई executable code नहीं है।"
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "जापानी मूल और हिंदी अनुवाद में Markdown लिंक नहीं हैं।"
+        }
+      },
+      "limitations": [
+        "यह Codex द्वारा AI समीक्षा है; हिंदी संपादक या हिमनद-विज्ञान विशेषज्ञ की मानवीय समीक्षा नहीं।",
+        "वैज्ञानिक और ऐतिहासिक दावों का जापानी मूल से मिलान किया गया; बाहरी स्रोतों से स्वतंत्र सत्यापन नहीं किया।",
+        "साइट प्रकाशित नहीं हुई है; इस लेख की दो अन्य भाषाएँ और पूरी साइट की समीक्षा कतार बाकी है।"
+      ]
+    }
+  }
+}

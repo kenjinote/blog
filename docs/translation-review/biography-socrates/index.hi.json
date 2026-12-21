@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-socrates/index.hi.md": {
+      "source": "post/biography-socrates/index.md",
+      "sourceHash": "394d70a9e76f317035207fb67a3e51448568b30afcb2014ea9752d2203a5a888",
+      "translationHash": "7747994879760dee219fe896b149c32b324fce03547c2364e9c90eae5a39d1bf",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Japanese article and all 12 available translations: source limitations, reported Delphic oracle, Socratic questioning, trial charges, execution, Crito, and later reception."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Aligned names and titles (Plato, Xenophon, Aristophanes, Aristotle, Apology, Phaedo, Crito), the Socratic problem, the later slogan about ignorance, and trial terminology across locales."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical expressions or calculations. Approximate historical dates are treated as prose and were checked as factual claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Checked the single Mermaid timeline and its localized labels; the reduced Hugo build rendered one SVG on each article page."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The article bodies contain no Markdown links in the Japanese source or any of the 12 translations, so there are no article link targets to resolve or compare. The reduced build checked the generated localized pages."
+        }
+      },
+      "summary": "全本文を日本語原文と照合し、ソクラテス像を伝える史料の違い、後世の要約と逐語引用の区別、裁判の伝承とプラトン対話篇の位置づけを修正。",
+      "limitations": [
+        "Reviewer is AI; no independent native-speaker, classicist, or professional human proofreading is claimed.",
+        "This record applies only to the exact Japanese source and translation hashes stored here.",
+        "Historical and textual claims were checked against the sources listed in source-notes.md; this is not exhaustive classical scholarship.",
+        "No mathematical content, executable code, or inline article links are present. Mermaid source and reduced-build rendering were checked.",
+        "The deployed public pages were not inspected. Publication and public-page verification remain pending.",
+        "A Thai translation is not present in the repository and remains unreviewed."
+      ]
+    }
+  }
+}

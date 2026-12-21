@@ -1,0 +1,965 @@
+{
+  "version": 1,
+  "article": "post/2つの封筒のパラドックス",
+  "updatedAt": "2026-12-19",
+  "reviewer": "Codex (AI)",
+  "status": "all_translations_reviewed_article_scope_complete_publication_checks_pending",
+  "source": {
+    "file": "post/2つの封筒のパラドックス/index.md",
+    "hash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+    "editions": 1
+  },
+  "structuralAudit": {
+    "method": "Compared top-level sections and checked every English section against the Japanese source; all checks are article/language scoped.",
+    "sourceTopLevelSections": 9,
+    "translationTopLevelSections": {
+      "en": 9,
+      "zh-cn": 9,
+      "zh-tw": 9,
+      "fr": 9,
+      "es": 9,
+      "ko": 9,
+      "de": 9,
+      "ru": 9,
+      "pt": 9,
+      "id": 9,
+      "hi": 9,
+      "ar": 9
+    },
+    "findings": [
+      "All 12 existing translations have nine top-level sections and full section-by-section comparison records against the current Japanese source. Full-site integration, visual, accessibility, native-language, and post-publication checks remain outstanding."
+    ]
+  },
+  "sectionReviews": {
+    "section1_en": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "English section 1 compared with Japanese: envelope-selection mechanism, positive finite realized amounts, fair coin independent of contents, and distinction between realized amount and finite mean.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "ddfa92c7410d730faf52017272f67828cc533640604bca83a19fb86b5573d870"
+    },
+    "section2_en": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "English section 2 checked against Japanese: tempting 25% calculation, unsupported equal posterior probabilities, reasoning-cycle diagram, and explanation of the actual conditioning error.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "ddfa92c7410d730faf52017272f67828cc533640604bca83a19fb86b5573d870"
+    },
+    "section3_en": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "English section 3 compared with Japanese: symmetry before opening, equality of X/Y distributions, finite-mean consequence, and limitation when expectations are infinite.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "ddfa92c7410d730faf52017272f67828cc533640604bca83a19fb86b5573d870"
+    },
+    "section4_en": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "English section 4 checked against Japanese and Bayes rule: discrete prior masses, support convention, q(x) posterior, conditional-switch gain formula, and denominator/support conditions.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "ddfa92c7410d730faf52017272f67828cc533640604bca83a19fb86b5573d870"
+    },
+    "section5_en": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "English section 5 checked against Japanese: 5,000/10,000-yen prior, conditional probabilities and 12,500 expected other amount, full observation probabilities, zero unconditional gain, and finite-budget prior counterexample.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "ddfa92c7410d730faf52017272f67828cc533640604bca83a19fb86b5573d870"
+    },
+    "section6_en": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "English section 6 checked against Japanese and MIT conditional-expectation recitation: integrability under a finite mean and the zero expected conditional switching gain.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "ddfa92c7410d730faf52017272f67828cc533640604bca83a19fb86b5573d870"
+    },
+    "section7_en": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "English section 7 checked against Broome’s original paper: normalized geometric prior, infinite mean, 2/5 posterior, positive conditional gain at every supported observation, positive/negative parts both infinite, and the distinction between nonnegative total expectation and undefined signed expectation.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "ddfa92c7410d730faf52017272f67828cc533640604bca83a19fb86b5573d870"
+    },
+    "section8_en": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "English section 8 checked against Broome’s derivation: continuous change-of-variables factor, conditional density formula, density normalization/infinite mean, and q(x)>1/3 result.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "ddfa92c7410d730faf52017272f67828cc533640604bca83a19fb86b5573d870"
+    },
+    "section9_en": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "English section 9 checked against Japanese: reciprocal switching ratios are dependent, two switches return to original amount, observed amounts remove the uncertainty, and decision-theory conclusion is appropriately limited.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "ddfa92c7410d730faf52017272f67828cc533640604bca83a19fb86b5573d870"
+    },
+    "section1_zh-cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "简体中文第1节对照日文原文：信封生成模型、公平独立选择、正且有限的单次金额实现值，以及实现值不意味着均值有限。",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "91423e62eb767c9a3140c041b7e004791bf8988c417855b61be3193743880ceb"
+    },
+    "section2_zh-cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "第2节核对25%诱人计算、观测后等概率假设无依据、错误推理循环图及真正的条件概率错误。",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "91423e62eb767c9a3140c041b7e004791bf8988c417855b61be3193743880ceb"
+    },
+    "section3_zh-cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "第3节核对开封前对称性、X/Y同分布、有限均值结论和无限均值下不能相减的限制。",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "91423e62eb767c9a3140c041b7e004791bf8988c417855b61be3193743880ceb"
+    },
+    "section4_zh-cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "第4节根据离散先验和贝叶斯公式核对q(x)、后验切换收益公式、支持集和分母条件。",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "91423e62eb767c9a3140c041b7e004791bf8988c417855b61be3193743880ceb"
+    },
+    "section5_zh-cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "第5节核对5000/10000日元先验、观测条件概率、12500期望、总体概率与零平均收益，以及有限预算的先验反例。",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "91423e62eb767c9a3140c041b7e004791bf8988c417855b61be3193743880ceb"
+    },
+    "section6_zh-cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "第6节核对有限均值下g(X)可积、全期望公式和平均切换收益为零；MIT课程讲义确认相关定理条件。",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "91423e62eb767c9a3140c041b7e004791bf8988c417855b61be3193743880ceb"
+    },
+    "section7_zh-cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "第7节对照Broome原文核对规范化几何先验、无穷均值、2/5后验、所有支持点上的正条件收益、正负部均为无穷及有符号期望未定义。",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "91423e62eb767c9a3140c041b7e004791bf8988c417855b61be3193743880ceb"
+    },
+    "section8_zh-cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "第8节对照Broome推导核对连续变量变换因子、条件密度、积分为1/均值无穷及q(x)>1/3。",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "91423e62eb767c9a3140c041b7e004791bf8988c417855b61be3193743880ceb"
+    },
+    "section9_zh-cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "第9节核对倒数交换比率的依赖关系、往返交换、信息变化和决策结论的适用范围。",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "91423e62eb767c9a3140c041b7e004791bf8988c417855b61be3193743880ceb"
+    },
+    "section1_zh-tw": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "繁體中文第1節對照日文：信封選擇機制、公平且獨立的選擇、正且有限的單次金額實現值，以及該實現值不代表均值有限。",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "b8592684364f320823f7f2d1d9b1492437786067e89c147a0d1f607a4184a6c6"
+    },
+    "section2_zh-tw": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "第2節核對25%誘人計算、觀測後等機率假設無根據、錯誤推理循環圖和真正的條件機率錯誤。",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "b8592684364f320823f7f2d1d9b1492437786067e89c147a0d1f607a4184a6c6"
+    },
+    "section3_zh-tw": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "第3節核對開封前對稱性、X/Y同分配、有限期望值結論，以及無窮期望值下不可相減的限制。",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "b8592684364f320823f7f2d1d9b1492437786067e89c147a0d1f607a4184a6c6"
+    },
+    "section4_zh-tw": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "第4節依離散先驗與貝氏定理核對q(x)、條件交換利得公式、支持集和分母條件。",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "b8592684364f320823f7f2d1d9b1492437786067e89c147a0d1f607a4184a6c6"
+    },
+    "section5_zh-tw": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "第5節核對5000/10000日圓先驗、觀測後條件機率、12500期望值、整體觀測機率與零平均利得，以及有限預算反例。",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "b8592684364f320823f7f2d1d9b1492437786067e89c147a0d1f607a4184a6c6"
+    },
+    "section6_zh-tw": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "第6節核對有限期望值下g(X)可積、全期望法則與平均交換利得為零；MIT課程講義支持定理條件。",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "b8592684364f320823f7f2d1d9b1492437786067e89c147a0d1f607a4184a6c6"
+    },
+    "section7_zh-tw": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "第7節對照Broome原文核對正規化幾何先驗、無窮期望值、2/5後驗、所有支持點的正條件利得、正負部均無窮及帶正負號期望未定義。",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "b8592684364f320823f7f2d1d9b1492437786067e89c147a0d1f607a4184a6c6"
+    },
+    "section8_zh-tw": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "第8節對照Broome推導核對連續變數變換係數、條件密度、密度正規化/無窮期望值與q(x)>1/3。",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "b8592684364f320823f7f2d1d9b1492437786067e89c147a0d1f607a4184a6c6"
+    },
+    "section9_zh-tw": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "第9節核對倒數交換比率彼此相依、往返交換、觀察後資訊改變，以及決策結論的適用範圍。",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "b8592684364f320823f7f2d1d9b1492437786067e89c147a0d1f607a4184a6c6"
+    },
+    "section1_fr": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Section française 1 comparée au japonais : mécanisme de choix des enveloppes, tirage équitable indépendant, réalisations finies et distinction entre montant réalisé et espérance finie.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "5b647de1a4fa97eb51cc13dd6f5178f32f6ee4ad5b2b141d23f76b022d950b54"
+    },
+    "section2_fr": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Section 2 vérifiée : calcul tentant de 25 %, hypothèse injustifiée de probabilités égales après observation, diagramme du raisonnement circulaire et erreur de conditionnement.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "5b647de1a4fa97eb51cc13dd6f5178f32f6ee4ad5b2b141d23f76b022d950b54"
+    },
+    "section3_fr": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Section 3 vérifiée : symétrie avant ouverture, égalité des lois de X et Y, conséquence d’une espérance finie et limite de la soustraction en cas d’espérances infinies.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "5b647de1a4fa97eb51cc13dd6f5178f32f6ee4ad5b2b141d23f76b022d950b54"
+    },
+    "section4_fr": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Section 4 vérifiée avec Bayes : masse a priori discrète, formule q(x), gain conditionnel, support et condition sur le dénominateur.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "5b647de1a4fa97eb51cc13dd6f5178f32f6ee4ad5b2b141d23f76b022d950b54"
+    },
+    "section5_fr": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Section 5 vérifiée : loi 5 000/10 000 yens, probabilités conditionnelles, moyenne 12 500, probabilités globales, gain moyen nul et contre-exemple avec budget fini.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "5b647de1a4fa97eb51cc13dd6f5178f32f6ee4ad5b2b141d23f76b022d950b54"
+    },
+    "section6_fr": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Section 6 vérifiée : intégrabilité de g(X) sous une espérance finie, loi de l’espérance totale et gain moyen d’échange nul; les notes MIT confirment les conditions.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "5b647de1a4fa97eb51cc13dd6f5178f32f6ee4ad5b2b141d23f76b022d950b54"
+    },
+    "section7_fr": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Section 7 comparée à Broome : loi géométrique propre normalisée, espérance infinie, postérieure 2/5, gains conditionnels positifs sur le support, parties positive et négative infinies, différence signée non définie.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "5b647de1a4fa97eb51cc13dd6f5178f32f6ee4ad5b2b141d23f76b022d950b54"
+    },
+    "section8_fr": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Section 8 comparée à la dérivation de Broome : facteur de changement de variable, formule de densité conditionnelle, normalisation/espérance infinie et résultat q(x)>1/3.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "5b647de1a4fa97eb51cc13dd6f5178f32f6ee4ad5b2b141d23f76b022d950b54"
+    },
+    "section9_fr": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Section 9 vérifiée : rapports d’échange réciproques et dépendants, retour à l’enveloppe initiale, changement d’information et limites des conclusions décisionnelles.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "5b647de1a4fa97eb51cc13dd6f5178f32f6ee4ad5b2b141d23f76b022d950b54"
+    },
+    "section1_es": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Sección española 1 comparada con japonés: modelo de elección, selección justa e independiente, realizaciones finitas y distinción entre importe realizado y esperanza finita.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "4b113e688b49d2f21fa5d9253ef01f22119b3f8540c43e77bd1b83ab02446a9f"
+    },
+    "section2_es": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Sección 2 comprobada: cálculo tentador del 25 %, equiprobabilidad posterior injustificada, diagrama circular y error de condicionamiento.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "4b113e688b49d2f21fa5d9253ef01f22119b3f8540c43e77bd1b83ab02446a9f"
+    },
+    "section3_es": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Sección 3 comprobada: simetría antes de abrir, igualdad de distribuciones de X/Y, consecuencia de esperanza finita y límite al restar infinitos.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "4b113e688b49d2f21fa5d9253ef01f22119b3f8540c43e77bd1b83ab02446a9f"
+    },
+    "section4_es": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Sección 4 comprobada con Bayes: prior discreto, fórmula q(x), ganancia condicional, soporte y denominador positivo.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "4b113e688b49d2f21fa5d9253ef01f22119b3f8540c43e77bd1b83ab02446a9f"
+    },
+    "section5_es": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Sección 5 comprobada: prior 5 000/10 000 yenes, probabilidades condicionales, media 12 500, distribución global, ganancia media cero y contraejemplo de presupuesto finito.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "4b113e688b49d2f21fa5d9253ef01f22119b3f8540c43e77bd1b83ab02446a9f"
+    },
+    "section6_es": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Sección 6 comprobada: integrabilidad de g(X) con esperanza finita, ley de esperanza total y ganancia media cero; las notas MIT respaldan las condiciones.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "4b113e688b49d2f21fa5d9253ef01f22119b3f8540c43e77bd1b83ab02446a9f"
+    },
+    "section7_es": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Sección 7 comparada con Broome: prior geométrico propio normalizado, esperanza infinita, posterior 2/5, ganancia positiva en todo el soporte, partes positiva/negativa infinitas y diferencia con signo indefinida.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "4b113e688b49d2f21fa5d9253ef01f22119b3f8540c43e77bd1b83ab02446a9f"
+    },
+    "section8_es": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Sección 8 comparada con la derivación de Broome: factor de cambio de variable, fórmula de densidad condicional, normalización/media infinita y q(x)>1/3.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "4b113e688b49d2f21fa5d9253ef01f22119b3f8540c43e77bd1b83ab02446a9f"
+    },
+    "section9_es": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Sección 9 comprobada: cocientes recíprocos dependientes, vuelta al sobre inicial, cambio de información y límites de la conclusión decisional.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "4b113e688b49d2f21fa5d9253ef01f22119b3f8540c43e77bd1b83ab02446a9f"
+    },
+    "section1_ko": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "한국어 1절을 일본어 원문과 비교: 봉투 생성 방식, 공정·독립 선택, 매회 유한한 실현액과 유한 기대값의 구분.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "ba1726107e4f185cfd7938b4945b3b7383e875817d65cfcd99421afcda93d3ad"
+    },
+    "section2_ko": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "2절의 25% 계산, 관측 후 등확률 가정의 근거 부족, 잘못된 순환 추론도와 조건화 오류를 확인.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "ba1726107e4f185cfd7938b4945b3b7383e875817d65cfcd99421afcda93d3ad"
+    },
+    "section3_ko": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "3절의 개봉 전 대칭성, X/Y의 동일 분포, 유한 기대값 결론과 무한대 차감의 한계를 확인.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "ba1726107e4f185cfd7938b4945b3b7383e875817d65cfcd99421afcda93d3ad"
+    },
+    "section4_ko": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "4절의 이산 사전분포, 베이즈 식 q(x), 조건부 교환 이득 식, 지지집합과 양의 분모 조건을 확인.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "ba1726107e4f185cfd7938b4945b3b7383e875817d65cfcd99421afcda93d3ad"
+    },
+    "section5_ko": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "5절의 5,000/10,000엔 사전분포, 조건부 확률, 12,500엔 기대값, 전체 관측 확률과 평균 이득 0, 유한 예산 반례를 확인.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "ba1726107e4f185cfd7938b4945b3b7383e875817d65cfcd99421afcda93d3ad"
+    },
+    "section6_ko": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "6절의 유한 기대값하 g(X)의 적분 가능성, 전체 기댓값 법칙, 평균 교환 이득 0을 확인; MIT 강의 노트로 조건 확인.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "ba1726107e4f185cfd7938b4945b3b7383e875817d65cfcd99421afcda93d3ad"
+    },
+    "section7_ko": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "7절을 Broome 원문과 대조: 정규화된 기하 사전분포, 무한 기대값, 2/5 사후확률, 지지집합 전반의 양의 조건부 이득, 양·음 부분의 무한대와 부호 있는 차이의 미정의성을 확인.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "ba1726107e4f185cfd7938b4945b3b7383e875817d65cfcd99421afcda93d3ad"
+    },
+    "section8_ko": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "8절을 Broome 유도와 대조: 연속 변수변환 계수, 조건부 밀도 공식, 정규화/무한 기대값, q(x)>1/3을 확인.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "ba1726107e4f185cfd7938b4945b3b7383e875817d65cfcd99421afcda93d3ad"
+    },
+    "section9_ko": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "9절의 역수이자 종속적인 교환비, 원래 봉투로 돌아옴, 관측 후 정보 변화와 의사결정 결론의 한계를 확인.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "ba1726107e4f185cfd7938b4945b3b7383e875817d65cfcd99421afcda93d3ad"
+    },
+    "section1_de": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Deutscher Abschnitt 1 mit Japanisch verglichen: Auswahlmodell, faire unabhängige Wahl, endliche Einzelrealisierungen und Abgrenzung zum endlichen Erwartungswert.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "61694e2a7ec98a53e72fc6bb4df631c2ec004d7f6293b4a9695715182b5faf97"
+    },
+    "section2_de": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Abschnitt 2 geprüft: verlockende 25%-Rechnung, unbegründete gleiche Posteriorwahrscheinlichkeit, Zirkelschlussdiagramm und Konditionierungsfehler.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "61694e2a7ec98a53e72fc6bb4df631c2ec004d7f6293b4a9695715182b5faf97"
+    },
+    "section3_de": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Abschnitt 3 geprüft: Symmetrie vor dem Öffnen, gleiche Verteilung von X/Y, Folgerung bei endlichem Erwartungswert und Grenze der Subtraktion unendlicher Werte.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "61694e2a7ec98a53e72fc6bb4df631c2ec004d7f6293b4a9695715182b5faf97"
+    },
+    "section4_de": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Abschnitt 4 mit Bayes geprüft: diskrete A-priori-Masse, q(x)-Formel, bedingter Tauschgewinn, Träger und positiver Nenner.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "61694e2a7ec98a53e72fc6bb4df631c2ec004d7f6293b4a9695715182b5faf97"
+    },
+    "section5_de": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Abschnitt 5 geprüft: 5.000/10.000-Yen-Prior, bedingte Wahrscheinlichkeiten, Erwartungswert 12.500, Gesamtverteilung und Nullmittel, endliches-Budget-Gegenbeispiel.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "61694e2a7ec98a53e72fc6bb4df631c2ec004d7f6293b4a9695715182b5faf97"
+    },
+    "section6_de": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Abschnitt 6 geprüft: Integrierbarkeit von g(X) bei endlichem Erwartungswert und Satz vom totalen Erwartungswert; MIT-Unterlagen bestätigen die Bedingungen.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "61694e2a7ec98a53e72fc6bb4df631c2ec004d7f6293b4a9695715182b5faf97"
+    },
+    "section7_de": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Abschnitt 7 mit Broome abgeglichen: normierter geometrischer Prior, unendlicher Erwartungswert, Posterior 2/5, positiver bedingter Vorteil auf dem Träger, beide signierten Teile unendlich und Differenzerwartungswert undefiniert.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "61694e2a7ec98a53e72fc6bb4df631c2ec004d7f6293b4a9695715182b5faf97"
+    },
+    "section8_de": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Abschnitt 8 mit Broome-Herleitung abgeglichen: Variablentransformationsfaktor, bedingte Dichte, Normierung/unendlicher Mittelwert und q(x)>1/3.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "61694e2a7ec98a53e72fc6bb4df631c2ec004d7f6293b4a9695715182b5faf97"
+    },
+    "section9_de": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Abschnitt 9 geprüft: reziproke abhängige Tauschverhältnisse, Rücktausch, Informationsänderung und Reichweite der Entscheidungsaussage.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "61694e2a7ec98a53e72fc6bb4df631c2ec004d7f6293b4a9695715182b5faf97"
+    },
+    "section1_ru": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Русский раздел 1 сравнен с японским: модель выбора конверта, независимый честный выбор, конечные реализации и отличие конечной реализации от конечного ожидания.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "b67640ffe895321915ee7a50ac96b59eda6df23bf38613ca70f98e4666e5c973"
+    },
+    "section2_ru": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Раздел 2 проверен: соблазнительный расчёт 25 %, необоснованная равновероятность после наблюдения, диаграмма кругового рассуждения и ошибка условного распределения.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "b67640ffe895321915ee7a50ac96b59eda6df23bf38613ca70f98e4666e5c973"
+    },
+    "section3_ru": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Раздел 3 проверен: симметрия до открытия, одинаковые распределения X/Y, следствие конечного ожидания и ограничение вычитания бесконечностей.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "b67640ffe895321915ee7a50ac96b59eda6df23bf38613ca70f98e4666e5c973"
+    },
+    "section4_ru": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Раздел 4 проверен по Байесу: дискретный априорный закон, формула q(x), условный выигрыш при обмене, носитель и положительный знаменатель.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "b67640ffe895321915ee7a50ac96b59eda6df23bf38613ca70f98e4666e5c973"
+    },
+    "section5_ru": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Раздел 5 проверен: закон 5000/10000 иен, условные вероятности, ожидание 12500, общая вероятность наблюдений, нулевой средний выигрыш и пример с конечным бюджетом.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "b67640ffe895321915ee7a50ac96b59eda6df23bf38613ca70f98e4666e5c973"
+    },
+    "section6_ru": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Раздел 6 проверен: интегрируемость g(X) при конечном ожидании, формула полного ожидания и нулевой средний выигрыш; условия сопоставлены с MIT.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "b67640ffe895321915ee7a50ac96b59eda6df23bf38613ca70f98e4666e5c973"
+    },
+    "section7_ru": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Раздел 7 сопоставлен с Broome: нормированный геометрический закон, бесконечное ожидание, апостериорная вероятность 2/5, положительное условное преимущество на носителе, бесконечные положительная/отрицательная части и неопределённость знакопеременного ожидания.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "b67640ffe895321915ee7a50ac96b59eda6df23bf38613ca70f98e4666e5c973"
+    },
+    "section8_ru": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Раздел 8 сверён с выводом Broome: множитель замены переменной, условная плотность, нормировка/бесконечное ожидание и q(x)>1/3.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "b67640ffe895321915ee7a50ac96b59eda6df23bf38613ca70f98e4666e5c973"
+    },
+    "section9_ru": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Раздел 9 проверен: обратные зависимые отношения обмена, возврат к исходному конверту, изменение информации и ограничения выводов о решении.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "b67640ffe895321915ee7a50ac96b59eda6df23bf38613ca70f98e4666e5c973"
+    },
+    "section1_pt": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Seção portuguesa 1 comparada ao japonês: modelo de escolha dos envelopes, seleção justa e independente, realizações finitas e distinção entre realização e esperança finita.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "0dab21bf3e06c3f56045d2aa331c0f5c15de61606ed14d29074a9ba1527d52b0"
+    },
+    "section2_pt": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Seção 2 verificada: cálculo tentador de 25%, equiprobabilidade posterior sem fundamento, diagrama de raciocínio circular e erro de condicionamento.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "0dab21bf3e06c3f56045d2aa331c0f5c15de61606ed14d29074a9ba1527d52b0"
+    },
+    "section3_pt": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Seção 3 verificada: simetria antes de abrir, mesma distribuição de X/Y, resultado sob esperança finita e limite ao subtrair infinitos.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "0dab21bf3e06c3f56045d2aa331c0f5c15de61606ed14d29074a9ba1527d52b0"
+    },
+    "section4_pt": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Seção 4 verificada com Bayes: prior discreto, fórmula q(x), ganho condicional de troca, suporte e denominador positivo.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "0dab21bf3e06c3f56045d2aa331c0f5c15de61606ed14d29074a9ba1527d52b0"
+    },
+    "section5_pt": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Seção 5 verificada: prior 5.000/10.000 ienes, probabilidades condicionais, esperança 12.500, distribuição total e ganho médio nulo, contraexemplo de orçamento finito.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "0dab21bf3e06c3f56045d2aa331c0f5c15de61606ed14d29074a9ba1527d52b0"
+    },
+    "section6_pt": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Seção 6 verificada: integrabilidade de g(X) com esperança finita, lei da esperança total e ganho médio zero; notas MIT confirmam condições.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "0dab21bf3e06c3f56045d2aa331c0f5c15de61606ed14d29074a9ba1527d52b0"
+    },
+    "section7_pt": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Seção 7 comparada com Broome: prior geométrico próprio normalizado, esperança infinita, posterior 2/5, ganho condicional positivo no suporte, partes positiva/negativa infinitas e diferença com sinal indefinida.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "0dab21bf3e06c3f56045d2aa331c0f5c15de61606ed14d29074a9ba1527d52b0"
+    },
+    "section8_pt": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Seção 8 comparada à derivação de Broome: fator de mudança de variável, densidade condicional, normalização/esperança infinita e q(x)>1/3.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "0dab21bf3e06c3f56045d2aa331c0f5c15de61606ed14d29074a9ba1527d52b0"
+    },
+    "section9_pt": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Seção 9 verificada: razões recíprocas dependentes, retorno ao envelope original, mudança de informação e limites da conclusão decisória.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "0dab21bf3e06c3f56045d2aa331c0f5c15de61606ed14d29074a9ba1527d52b0"
+    },
+    "section1_id": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Bagian Indonesia 1 dibandingkan dengan Jepang: model pemilihan amplop, pemilihan adil dan independen, realisasi berhingga dan perbedaannya dari nilai harapan berhingga.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "922416e6e3dbe0e09670e192f539e41586f49a3991f9ad968cff7bbafbea35ef"
+    },
+    "section2_id": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Bagian 2 diperiksa: hitungan 25% yang menggoda, asumsi posterior setara tanpa dasar, diagram penalaran melingkar, dan kesalahan pengondisian.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "922416e6e3dbe0e09670e192f539e41586f49a3991f9ad968cff7bbafbea35ef"
+    },
+    "section3_id": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Bagian 3 diperiksa: simetri sebelum dibuka, distribusi X/Y yang sama, hasil ketika nilai harapan berhingga, dan batas pengurangan dua tak terhingga.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "922416e6e3dbe0e09670e192f539e41586f49a3991f9ad968cff7bbafbea35ef"
+    },
+    "section4_id": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Bagian 4 diperiksa dengan Bayes: prior diskret, rumus q(x), keuntungan bersyarat, support, dan penyebut positif.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "922416e6e3dbe0e09670e192f539e41586f49a3991f9ad968cff7bbafbea35ef"
+    },
+    "section5_id": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Bagian 5 diperiksa: prior 5.000/10.000 yen, peluang bersyarat, harapan 12.500, distribusi pengamatan keseluruhan, keuntungan rata-rata nol, dan contoh anggaran berhingga.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "922416e6e3dbe0e09670e192f539e41586f49a3991f9ad968cff7bbafbea35ef"
+    },
+    "section6_id": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Bagian 6 diperiksa: integrabilitas g(X) pada nilai harapan berhingga, hukum nilai harapan total, dan keuntungan rata-rata nol; catatan MIT mengonfirmasi syaratnya.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "922416e6e3dbe0e09670e192f539e41586f49a3991f9ad968cff7bbafbea35ef"
+    },
+    "section7_id": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Bagian 7 dibandingkan dengan Broome: prior geometrik ternormalisasi yang proper, nilai harapan tak terhingga, posterior 2/5, keuntungan bersyarat positif pada support, bagian positif/negatif tak terhingga dan selisih bertanda tak terdefinisi.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "922416e6e3dbe0e09670e192f539e41586f49a3991f9ad968cff7bbafbea35ef"
+    },
+    "section8_id": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Bagian 8 dibandingkan dengan derivasi Broome: faktor perubahan variabel, rumus densitas bersyarat, normalisasi/nilai harapan tak terhingga, dan q(x)>1/3.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "922416e6e3dbe0e09670e192f539e41586f49a3991f9ad968cff7bbafbea35ef"
+    },
+    "section9_id": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Bagian 9 diperiksa: rasio pertukaran saling berkebalikan dan dependen, kembali ke amplop awal, perubahan informasi, dan batas kesimpulan keputusan.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "922416e6e3dbe0e09670e192f539e41586f49a3991f9ad968cff7bbafbea35ef"
+    },
+    "section1_hi": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Hindi section 1 compared with Japanese: Section 1: envelope-generation model, positive finite realized amounts, independent fair choice, and finite realization versus finite mean.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "c8d5a871a46b7c8096bed89cea2d7cd13af04af1a9f87abf226d45742e2ab0ab"
+    },
+    "section2_hi": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Hindi section 2 compared with Japanese: Section 2: tempting 25% calculation, unsupported equal posterior probabilities, reasoning-cycle diagram, and conditioning error.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "c8d5a871a46b7c8096bed89cea2d7cd13af04af1a9f87abf226d45742e2ab0ab"
+    },
+    "section3_hi": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Hindi section 3 compared with Japanese: Section 3: symmetry before opening, equality of X/Y distributions, finite-mean consequence, and infinite-expectation limitation.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "c8d5a871a46b7c8096bed89cea2d7cd13af04af1a9f87abf226d45742e2ab0ab"
+    },
+    "section4_hi": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Hindi section 4 compared with Japanese: Section 4: discrete prior masses, support convention, q(x), conditional switching gain, and denominator/support conditions.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "c8d5a871a46b7c8096bed89cea2d7cd13af04af1a9f87abf226d45742e2ab0ab"
+    },
+    "section5_hi": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Hindi section 5 compared with Japanese: Section 5: 5,000/10,000-yen prior, 12,500 conditional expectation, observation probabilities, zero unconditional gain, and finite-budget counterexample.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "c8d5a871a46b7c8096bed89cea2d7cd13af04af1a9f87abf226d45742e2ab0ab"
+    },
+    "section6_hi": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Hindi section 6 compared with Japanese: Section 6: integrability under finite mean, law of total expectation, and zero expected conditional switching gain.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "c8d5a871a46b7c8096bed89cea2d7cd13af04af1a9f87abf226d45742e2ab0ab"
+    },
+    "section7_hi": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Hindi section 7 compared with Japanese: Section 7: normalized geometric prior, infinite mean, 2/5 posterior, 11x/10 conditional value, infinite positive/negative parts, and undefined signed expectation.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "c8d5a871a46b7c8096bed89cea2d7cd13af04af1a9f87abf226d45742e2ab0ab"
+    },
+    "section8_hi": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Hindi section 8 compared with Japanese: Section 8: continuous change-of-variables factor, conditional density, normalization/infinite mean, and q(x)>1/3.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "c8d5a871a46b7c8096bed89cea2d7cd13af04af1a9f87abf226d45742e2ab0ab"
+    },
+    "section9_hi": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Hindi section 9 compared with Japanese: Section 9: dependent reciprocal switching ratios, return to original amount, information after observing both amounts, and decision-theory limits.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "c8d5a871a46b7c8096bed89cea2d7cd13af04af1a9f87abf226d45742e2ab0ab"
+    },
+    "section1_ar": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Arabic section 1 compared with Japanese: Section 1: envelope-generation model, positive finite realized amounts, independent fair choice, and finite realization versus finite mean.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "5d84aeba571b1e874dff4784622f290aec078799fb4e1bf328ae8e5c1e7029f0"
+    },
+    "section2_ar": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Arabic section 2 compared with Japanese: Section 2: tempting 25% calculation, unsupported equal posterior probabilities, reasoning-cycle diagram, and conditioning error.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "5d84aeba571b1e874dff4784622f290aec078799fb4e1bf328ae8e5c1e7029f0"
+    },
+    "section3_ar": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Arabic section 3 compared with Japanese: Section 3: symmetry before opening, equality of X/Y distributions, finite-mean consequence, and infinite-expectation limitation.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "5d84aeba571b1e874dff4784622f290aec078799fb4e1bf328ae8e5c1e7029f0"
+    },
+    "section4_ar": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Arabic section 4 compared with Japanese: Section 4: discrete prior masses, support convention, q(x), conditional switching gain, and denominator/support conditions.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "5d84aeba571b1e874dff4784622f290aec078799fb4e1bf328ae8e5c1e7029f0"
+    },
+    "section5_ar": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Arabic section 5 compared with Japanese: Section 5: 5,000/10,000-yen prior, conditional probabilities and 12,500 expectation, full observation probabilities, zero unconditional gain, and finite-budget counterexample.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "5d84aeba571b1e874dff4784622f290aec078799fb4e1bf328ae8e5c1e7029f0"
+    },
+    "section6_ar": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Arabic section 6 compared with Japanese: Section 6: integrability under finite mean, law of total expectation, and zero expected conditional switching gain.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "5d84aeba571b1e874dff4784622f290aec078799fb4e1bf328ae8e5c1e7029f0"
+    },
+    "section7_ar": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Arabic section 7 compared with Japanese: Section 7: normalized geometric prior, infinite mean, 2/5 posterior, 11x/10 conditional value, infinite positive/negative parts, and undefined signed expectation.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "5d84aeba571b1e874dff4784622f290aec078799fb4e1bf328ae8e5c1e7029f0"
+    },
+    "section8_ar": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Arabic section 8 compared with Japanese: Section 8: continuous change-of-variables factor, conditional density formula, normalization/infinite mean, and q(x)>1/3.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "5d84aeba571b1e874dff4784622f290aec078799fb4e1bf328ae8e5c1e7029f0"
+    },
+    "section9_ar": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Arabic section 9 compared with Japanese: Section 9: dependent reciprocal switching ratios, return to original amount, information after observing both amounts, and decision-theory limits.",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "5d84aeba571b1e874dff4784622f290aec078799fb4e1bf328ae8e5c1e7029f0"
+    }
+  },
+  "translations": {
+    "post/2つの封筒のパラドックス/index.en.md": {
+      "status": "current",
+      "note": "All nine sections were compared against the current Japanese source; this locale has current source and translation hashes and full-scope AI review evidence. Native-language, browser visual/accessibility, full-site integration, and deployment checks remain pending."
+    },
+    "post/2つの封筒のパラドックス/index.zh-cn.md": {
+      "status": "current",
+      "note": "All nine sections were compared against the current Japanese source; this locale has current source and translation hashes and full-scope AI review evidence. Native-language, browser visual/accessibility, full-site integration, and deployment checks remain pending."
+    },
+    "post/2つの封筒のパラドックス/index.zh-tw.md": {
+      "status": "current",
+      "note": "All nine sections were compared against the current Japanese source; this locale has current source and translation hashes and full-scope AI review evidence. Native-language, browser visual/accessibility, full-site integration, and deployment checks remain pending."
+    },
+    "post/2つの封筒のパラドックス/index.fr.md": {
+      "status": "current",
+      "note": "All nine sections were compared against the current Japanese source; this locale has current source and translation hashes and full-scope AI review evidence. Native-language, browser visual/accessibility, full-site integration, and deployment checks remain pending."
+    },
+    "post/2つの封筒のパラドックス/index.es.md": {
+      "status": "current",
+      "note": "All nine sections were compared against the current Japanese source; this locale has current source and translation hashes and full-scope AI review evidence. Native-language, browser visual/accessibility, full-site integration, and deployment checks remain pending."
+    },
+    "post/2つの封筒のパラドックス/index.ko.md": {
+      "status": "current",
+      "note": "All nine sections were compared against the current Japanese source; this locale has current source and translation hashes and full-scope AI review evidence. Native-language, browser visual/accessibility, full-site integration, and deployment checks remain pending."
+    },
+    "post/2つの封筒のパラドックス/index.de.md": {
+      "status": "current",
+      "note": "All nine sections were compared against the current Japanese source; this locale has current source and translation hashes and full-scope AI review evidence. Native-language, browser visual/accessibility, full-site integration, and deployment checks remain pending."
+    },
+    "post/2つの封筒のパラドックス/index.ru.md": {
+      "status": "current",
+      "note": "All nine sections were compared against the current Japanese source; this locale has current source and translation hashes and full-scope AI review evidence. Native-language, browser visual/accessibility, full-site integration, and deployment checks remain pending."
+    },
+    "post/2つの封筒のパラドックス/index.pt.md": {
+      "status": "current",
+      "note": "All nine sections were compared against the current Japanese source; this locale has current source and translation hashes and full-scope AI review evidence. Native-language, browser visual/accessibility, full-site integration, and deployment checks remain pending."
+    },
+    "post/2つの封筒のパラドックス/index.id.md": {
+      "status": "current",
+      "note": "All nine sections were compared against the current Japanese source; this locale has current source and translation hashes and full-scope AI review evidence. Native-language, browser visual/accessibility, full-site integration, and deployment checks remain pending."
+    }
+  },
+  "build": {
+    "command": "hugo --contentDir .tmp/envelopes-review-20261219/content --destination .tmp/envelopes-review-20261219/public",
+    "hugoVersion": "v0.139.0 extended",
+    "exitCode": 0,
+    "generatedLocalizedArticlePages": 13,
+    "renderedChecks": "Article-only Hugo build generated the English route and localized article routes. Inspected English HTML for the conditional-probability discussion, infinite-mean prior, variable-change section, and two Mermaid blocks. No browser visual review.",
+    "warnings": [
+      "Article-only build warns about missing search, archives, and JSON home layouts.",
+      "Portuguese theme translation warnings remain.",
+      "Full-site build and deployed-page verification not performed."
+    ]
+  },
+  "integration": {
+    "status": "review_branch_unpublished",
+    "note": "The English review evidence is committed only after review; production publication and deployed checks remain pending."
+  },
+  "publication": {
+    "status": "not_published",
+    "postPublicationChecks": "Pending publication and verification of deployed localized pages."
+  },
+  "remaining": [
+    "Obtain native-language review where available and visually inspect both Mermaid diagrams.",
+    "Run full-site integration checks and verify published localized pages and links."
+  ]
+}

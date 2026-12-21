@@ -1,0 +1,441 @@
+{
+  "version": 1,
+  "article": "post/biography-abraham-lincoln",
+  "sourceLocale": "default",
+  "reviewedAt": "2026-11-26",
+  "reviewer": "Codex (AI)",
+  "reviews": {
+    "post/biography-abraham-lincoln/index.ar.md": {
+      "source": "post/biography-abraham-lincoln/index.md",
+      "sourceHash": "57604e436ac2d0cb93e78c0eddfbf3b22b853c0b5a3de188ee5b8e31c3cfd0b2",
+      "translationHash": "a3780f873daf30b93ff67997c7b176fe307135cb4b10ea1f7e31426084d15fc7",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Arabic edition against the Japanese source. Corrected the Emancipation Proclamation scope: it applied to designated areas still in rebellion and did not abolish slavery nationwide; added the 13th Amendment distinction. Corrected the implication that Lee’s April 9, 1865 surrender ended the whole war, and aligned the Arabic flowchart with the amendment chronology. Compared the remaining biography, offices, speeches, and assassination narrative with the source; no other material meaning divergence was found."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Arabic terminology for Union, Confederate States, slavery and emancipation, Emancipation Proclamation, 13th Amendment, Gettysburg Address, Reconstruction, secession, and Appomattox. Names and dates follow the Japanese source with clarified historical scope."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, quantitative calculations, or mathematical claims requiring derivation occur in this Arabic article."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable programming code occurs. Inspected the single Mermaid biography timeline/flowchart and checked its sequence and balanced fenced block. Hugo generated the Arabic article page; multilingual verification passed for 104 pages with unique reciprocal hreflang and matching sidebar URLs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked two unique HTTPS references added to substantiate the corrected passages: the U.S. National Archives explanation of the Emancipation Proclamation and 13th Amendment, and the U.S. National Park Service account of Confederate surrenders after Appomattox. Both links are attached to the claims they support."
+        }
+      },
+      "summary": "AI review completed for the Arabic Lincoln biography against the Japanese source. Corrected two material historical overstatements shared with the source, aligned the flowchart, checked Arabic terminology and citation support, and verified the rendered page.",
+      "limitations": [
+        "Reviewer is an AI system; independent Arabic-native-speaker review is not claimed.",
+        "Evidence applies only to the exact source and translation hashes recorded; later edits invalidate it.",
+        "The source article itself was corrected before review; the Arabic edition was checked against that revised source."
+      ]
+    },
+    "post/biography-abraham-lincoln/index.de.md": {
+      "source": "post/biography-abraham-lincoln/index.md",
+      "sourceHash": "57604e436ac2d0cb93e78c0eddfbf3b22b853c0b5a3de188ee5b8e31c3cfd0b2",
+      "translationHash": "0a835c560c12768eb9e67e87ef951991df3d5b0b103888922721b84170a25963",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete German edition against the corrected Japanese source. Corrected the Emancipation Proclamation’s geographic/legal scope, explained the 13th Amendment distinction and ratification chronology, and corrected the claim that the entire Civil War ended on April 9, 1865. Checked the remaining biographical and speech narrative for material divergence."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked German historical and legal terms for Union, Confederacy, slavery, Emancipation Proclamation, 13th Amendment, Gettysburg Address, Reconstruction, secession, and Appomattox. Corrected truncated metadata description and duplicate date metadata."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, quantitative calculations, or mathematical claims requiring derivation occur in this article."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable programming code occurs. Inspected the single Mermaid timeline/flowchart and its chronology and balanced fence. The article uses no other diagrams; Hugo article rendering is scheduled with the sitewide build."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the two HTTPS citations to U.S. primary sources added to the corrected passages: National Archives documentation of the Emancipation Proclamation/13th Amendment and National Park Service documentation of surrenders after Appomattox."
+        }
+      },
+      "summary": "AI review completed for the full German Lincoln biography against the corrected Japanese source. Corrected emancipation scope and war chronology, metadata, flowchart, terminology, and primary-source mapping.",
+      "limitations": [
+        "Reviewer is an AI system; no independent German-native-speaker review is claimed.",
+        "Evidence applies only to exact source and translation hashes recorded; later edits invalidate it.",
+        "Historical citations were checked against the cited official National Archives and National Park Service pages."
+      ]
+    },
+    "post/biography-abraham-lincoln/index.en.md": {
+      "source": "post/biography-abraham-lincoln/index.md",
+      "sourceHash": "57604e436ac2d0cb93e78c0eddfbf3b22b853c0b5a3de188ee5b8e31c3cfd0b2",
+      "translationHash": "1f67f474416ab4d16b9011acfe34396f44b6ba84d6ba7e82ddf3bbd66f3118d1",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete English edition with the corrected Japanese source. Clarified that the Emancipation Proclamation applied to designated areas still in rebellion, not every enslaved person nationwide, and that the 13th Amendment completed nationwide abolition. Corrected the implication that Lee’s April 9, 1865 surrender ended the entire Civil War; aligned the diagram with the amendment chronology. Checked the other biography and Gettysburg passages for meaning."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked historical/legal terms and consistency for Union, Confederacy, secession, Emancipation Proclamation, 13th Amendment, Gettysburg Address, Reconstruction, and Appomattox. Replaced the truncated English description and duplicate date metadata."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical calculations requiring review occur in the article."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Inspected the single Mermaid life/policy flowchart and chronology, and confirmed its fenced block is balanced. A staged Hugo build rendered the English article and passed multilingual verification for 104 pages."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked two primary-source HTTPS references added to the relevant claims: the U.S. National Archives on the Emancipation Proclamation and 13th Amendment, and the U.S. National Park Service on the sequence of surrenders after Appomattox. Both rendered in the English article."
+        }
+      },
+      "summary": "AI review completed for the full English edition against the corrected Japanese source. Corrected historical scope and chronology, metadata and the flowchart; checked terminology, primary references and rendered output.",
+      "limitations": [
+        "Reviewer is an AI system; no independent human copyedit is claimed.",
+        "This review applies only to the exact source and translation hashes recorded; later edits invalidate it.",
+        "Primary-source claims were checked against the linked U.S. National Archives and National Park Service pages."
+      ]
+    },
+    "post/biography-abraham-lincoln/index.es.md": {
+      "source": "post/biography-abraham-lincoln/index.md",
+      "sourceHash": "57604e436ac2d0cb93e78c0eddfbf3b22b853c0b5a3de188ee5b8e31c3cfd0b2",
+      "translationHash": "b0f1740616003b4829641b4be24d4898db853ed447c874e71aaf2d578bc90d85",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Spanish edition with the corrected Japanese source. Clarified the Proclamation’s scope to designated rebellious areas, distinguished nationwide abolition by the 13th Amendment, and corrected the implication that the war ended with Lee’s April 9, 1865 surrender. Aligned the flowchart with the 1865 amendment. Checked the remaining political and biographical narrative for material divergence."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Spanish historical/legal terminology for Unión, Confederación, secesión, Proclamación de Emancipación, Decimotercera Enmienda, Discurso de Gettysburg, Reconstrucción, and Appomattox. Fixed the duplicate date and truncated description metadata."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical derivations occur in the article."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Inspected the single Mermaid life-and-policy flowchart and its chronology and balanced fenced block. A bundle-staged Hugo build rendered the Spanish article; the multilingual verifier passed for 104 pages with reciprocal hreflang and sidebar links."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the two primary-source HTTPS citations added to the Spanish claims: U.S. National Archives on the Emancipation Proclamation/13th Amendment and U.S. National Park Service on the sequence of surrenders after Appomattox. Both links appear in the rendered article."
+        }
+      },
+      "summary": "AI review completed for the complete Spanish edition against the corrected Japanese source. Corrected emancipation scope, war chronology, flowchart and metadata; checked terminology, official citations and rendered page.",
+      "limitations": [
+        "Reviewer is an AI system; independent Spanish-native-speaker review is not claimed.",
+        "Evidence applies to the exact source and Spanish revision hashes recorded; later edits invalidate it.",
+        "Primary-source claims were checked against the linked official National Archives and National Park Service pages."
+      ]
+    },
+    "post/biography-abraham-lincoln/index.fr.md": {
+      "source": "post/biography-abraham-lincoln/index.md",
+      "sourceHash": "57604e436ac2d0cb93e78c0eddfbf3b22b853c0b5a3de188ee5b8e31c3cfd0b2",
+      "translationHash": "b429ad5103861cdb8db31c91b8017adff60b2c7966b68c27e1a8a3e5fe2417d1",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete French edition with the revised Japanese source. Corrected the Proclamation’s scope to designated areas still in rebellion, its limits in loyal border states and the role of the 13th Amendment; corrected the claim that the full Civil War ended on April 9, 1865. Aligned the flowchart with ratification timing and checked the remaining biography and Gettysburg account."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked French historical/legal terms for Union, États confédérés, sécession, Proclamation d’émancipation, treizième amendement, discours de Gettysburg, Reconstruction, and Appomattox. Repaired duplicate date and truncated description metadata."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical calculations occur in the article."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Inspected the single Mermaid life-and-policy flowchart and its chronology and balanced fence. The staged Hugo build generated the French article; multilingual verification passed for 104 pages with reciprocal hreflang and matching sidebar URLs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked two HTTPS citations to primary official sources added to support corrected claims: the U.S. National Archives on the Emancipation Proclamation and 13th Amendment, and the National Park Service on Confederate surrenders after Appomattox. Both appear in the rendered French article."
+        }
+      },
+      "summary": "AI review completed for the full French edition against the revised Japanese source. Corrected emancipation scope and war chronology, metadata and flowchart; checked terminology, official source links and rendered page.",
+      "limitations": [
+        "Reviewer is an AI system; independent French-native-speaker review is not claimed.",
+        "This record applies only to the exact source and translation hashes recorded; later edits invalidate it.",
+        "Historical claims were checked against the linked official National Archives and National Park Service pages."
+      ]
+    },
+    "post/biography-abraham-lincoln/index.hi.md": {
+      "source": "post/biography-abraham-lincoln/index.md",
+      "sourceHash": "57604e436ac2d0cb93e78c0eddfbf3b22b853c0b5a3de188ee5b8e31c3cfd0b2",
+      "translationHash": "40f1b7fa7b579548b3e112cb514b21bc3dbb4ce1bae6ae2faeb77ee9303d7b6f",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Hindi edition with the corrected Japanese source. Clarified that the Emancipation Proclamation applied to designated areas still in rebellion, distinguished the 13th Amendment, and corrected the implication that the entire Civil War ended on April 9, 1865. Updated the Mermaid chronology and checked the remaining biography and Gettysburg speech for material meaning."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Hindi historical/legal terminology for Union, Confederacy, secession, Emancipation Proclamation, 13th Amendment, Gettysburg Address, Reconstruction, and Appomattox. Repaired the duplicate date and truncated description metadata."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical calculations occur in the article."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Inspected the single Mermaid life/policy flowchart and checked chronology and fence balance. The staged Hugo build generated the Hindi page; the multilingual verifier passed for 104 pages with reciprocal hreflang and matching sidebar URLs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked two primary-source HTTPS citations: U.S. National Archives on the Emancipation Proclamation and 13th Amendment and U.S. National Park Service on Confederate surrenders after Appomattox. Both are present in the rendered Hindi article."
+        }
+      },
+      "summary": "AI review completed for the full Hindi edition against the corrected Japanese source. Fixed emancipation scope and war chronology, metadata and diagram; checked terminology, official links, and rendered output.",
+      "limitations": [
+        "Reviewer is an AI system; independent Hindi-native-speaker review is not claimed.",
+        "Evidence applies only to exact source and translation revisions identified by hashes; later edits invalidate it.",
+        "Historical claims were checked against linked official National Archives and National Park Service pages."
+      ]
+    },
+    "post/biography-abraham-lincoln/index.id.md": {
+      "source": "post/biography-abraham-lincoln/index.md",
+      "sourceHash": "57604e436ac2d0cb93e78c0eddfbf3b22b853c0b5a3de188ee5b8e31c3cfd0b2",
+      "translationHash": "fa7f6868fbf587f26e276c08b4326c0a91a93a9833ce329682bdcbf8049c7290",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Indonesian edition with the corrected Japanese source. Clarified the designated rebellious-area scope and limits of the Emancipation Proclamation, distinguished nationwide abolition under the 13th Amendment, and corrected the claim that the Civil War ended on Lee’s April 9 surrender. Updated the flowchart and checked the remaining biography and Gettysburg narrative."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Indonesian historical/legal terminology for Union, Confederacy, secession, Proklamasi Emansipasi, Amendemen ke-13, Gettysburg Address, Rekonstruksi, and Appomattox. Repaired duplicate date and truncated description metadata."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical calculations requiring review occur in the article."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Inspected the single Mermaid life/policy flowchart and balanced fence. A staged Hugo build generated the Indonesian article page; multilingual verification passed for 104 pages with reciprocal hreflang and matching sidebar URLs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the two primary-source HTTPS citations added to the Indonesian edition: U.S. National Archives documentation of the Emancipation Proclamation and 13th Amendment and National Park Service documentation of the post-Appomattox surrender sequence. Both references appear in the generated article."
+        }
+      },
+      "summary": "AI review completed for the full Indonesian edition against the corrected Japanese source. Corrected the Emancipation Proclamation scope, Civil War chronology, flowchart and metadata; checked terminology, official references, and rendered output.",
+      "limitations": [
+        "Reviewer is an AI system; no independent Indonesian-native-speaker review is claimed.",
+        "Evidence applies only to the exact source and Indonesian revision hashes recorded; later edits invalidate it.",
+        "Historical claims were checked against the linked official National Archives and National Park Service pages."
+      ]
+    },
+    "post/biography-abraham-lincoln/index.ko.md": {
+      "source": "post/biography-abraham-lincoln/index.md",
+      "sourceHash": "57604e436ac2d0cb93e78c0eddfbf3b22b853c0b5a3de188ee5b8e31c3cfd0b2",
+      "translationHash": "ecd8803399cdbae3f50a0f6f8a7c4f0719fc6b4e6b199bda537994e550df8c9b",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Korean edition against the corrected Japanese source. Clarified the Emancipation Proclamation’s designated-area scope and the 13th Amendment’s nationwide role; corrected the implication that the Civil War ended on April 9, 1865. Aligned the flowchart with ratification timing and checked the remaining biography and Gettysburg material."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Korean historical/legal terminology for 연방/남군·북군, 노예 해방 선언, 수정헌법 제13조, 게티즈버그 연설, 재건, 애퍼매턱스, and secession. Removed duplicate date metadata; description was already complete."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or mathematical calculations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Inspected the single Mermaid flowchart for chronology and balanced fences. The staged Hugo build generated the Korean article; the multilingual verifier passed for 104 pages with reciprocal hreflang and sidebar URLs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked two official HTTPS references added to the relevant Korean passages: U.S. National Archives explanation of the Proclamation/13th Amendment and National Park Service chronology of surrenders after Appomattox. Both appear in the rendered output."
+        }
+      },
+      "summary": "AI review completed for the full Korean edition against the revised Japanese source. Corrected emancipation scope and Civil War chronology, aligned the flowchart, and checked terminology, official citations, and rendered page.",
+      "limitations": [
+        "Reviewer is an AI system; no independent Korean-native-speaker review is claimed.",
+        "Evidence applies only to the exact source and translation revisions identified by hashes; subsequent edits invalidate it.",
+        "Historical claims were checked against the linked official National Archives and National Park Service pages."
+      ]
+    },
+    "post/biography-abraham-lincoln/index.pt.md": {
+      "source": "post/biography-abraham-lincoln/index.md",
+      "sourceHash": "57604e436ac2d0cb93e78c0eddfbf3b22b853c0b5a3de188ee5b8e31c3cfd0b2",
+      "translationHash": "493a366cf207c20070730ef5bf4c431298970e60e4c938a13e2459cfbb1bc293",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Portuguese edition with the corrected Japanese source. Clarified the Emancipation Proclamation’s application only to designated areas still in rebellion and the nationwide role of the 13th Amendment; corrected the claim that the war ended on April 9, 1865. Updated the flowchart and checked the remaining biographical narrative."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Portuguese historical/legal terminology for União, Confederação, secessão, Proclamação de Emancipação, 13ª Emenda, Discurso de Gettysburg, Reconstrução, and Appomattox. Removed the duplicate date and corrected the metadata description."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical calculations occur in this article."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Inspected the single Mermaid life/policy flowchart and its chronology and balanced fence. Staged Hugo build generated the Portuguese article; multilingual verification passed for 104 pages with reciprocal hreflang and sidebar URLs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the two official HTTPS references added for corrected claims: U.S. National Archives on the Emancipation Proclamation/13th Amendment and National Park Service documentation of surrenders after Appomattox. Both render in the Portuguese article."
+        }
+      },
+      "summary": "AI review completed for the full Portuguese edition against the revised Japanese source. Corrected emancipation scope, war chronology, metadata and flowchart; checked terminology, official-source mapping, and rendered output.",
+      "limitations": [
+        "Reviewer is an AI system; independent Portuguese-native-speaker review is not claimed.",
+        "This evidence applies only to the exact source and translation hashes recorded; subsequent edits invalidate it.",
+        "Historical claims were checked against linked official National Archives and National Park Service sources."
+      ]
+    },
+    "post/biography-abraham-lincoln/index.ru.md": {
+      "source": "post/biography-abraham-lincoln/index.md",
+      "sourceHash": "57604e436ac2d0cb93e78c0eddfbf3b22b853c0b5a3de188ee5b8e31c3cfd0b2",
+      "translationHash": "c2172a9deb889362acc1cc4ae4a7c1351cca0827024bcafaba86656f1844d251",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Russian edition against the revised Japanese source. Clarified that the Emancipation Proclamation applied to designated rebellious areas, not all enslaved people nationwide, and distinguished the 13th Amendment. Corrected the claim that the entire war ended upon Lee’s April 9 surrender; updated the Mermaid chronology. Checked the rest of the biography and Gettysburg speech for material divergence."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Russian historical/legal terms for Союз, Конфедерация, сецессия, Прокламация об освобождении рабов, 13-я поправка, Геттисбергская речь, Реконструкция, and Аппоматтокс. Removed duplicate date and repaired the truncated description."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical calculations occur in the article."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Inspected the single Mermaid life/policy flowchart and chronology and balanced fence. Staged Hugo rendered the Russian article; the multilingual verifier passed 104 pages with reciprocal hreflang and matching sidebar links."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the two official HTTPS links supporting corrected passages: U.S. National Archives information on the Proclamation and 13th Amendment and National Park Service documentation of surrenders following Appomattox. Both are present in the rendered Russian page."
+        }
+      },
+      "summary": "AI review completed for the full Russian edition against the corrected Japanese source. Corrected the Proclamation’s scope, war-end chronology, metadata and flowchart; checked terminology, primary links, and rendered output.",
+      "limitations": [
+        "Reviewer is an AI system; no independent Russian-native-speaker review is claimed.",
+        "This record covers only the exact source and translation hashes recorded; later edits invalidate it.",
+        "Historical claims were checked against linked official National Archives and National Park Service pages."
+      ]
+    },
+    "post/biography-abraham-lincoln/index.zh-cn.md": {
+      "source": "post/biography-abraham-lincoln/index.md",
+      "sourceHash": "57604e436ac2d0cb93e78c0eddfbf3b22b853c0b5a3de188ee5b8e31c3cfd0b2",
+      "translationHash": "c97b71dea941c8e7485e57fb66a686d37b76cc974f1483cf29867c8f3b891c1a",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Simplified Chinese edition against the revised Japanese source. Clarified that the Emancipation Proclamation applied only to designated areas still in rebellion, not loyal border states or the whole country, and distinguished abolition under the 13th Amendment. Corrected the claim that the entire war ended with Lee’s April 9 surrender and aligned the flowchart."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Simplified Chinese historical/legal terminology for 联邦, 邦联, 脱离联邦, 《解放奴隶宣言》, 第十三修正案, 葛底斯堡演说, 重建, and 阿波马托克斯. Removed duplicate date metadata; description is complete."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical derivations occur in this biography."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Inspected the single Mermaid life/policy flowchart and checked chronology and balanced fences. The staged Hugo build generated the Simplified Chinese article; the multilingual verifier passed 104 pages with reciprocal hreflang and matching sidebar URLs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked two official-source HTTPS references added to the relevant Simplified Chinese passages: U.S. National Archives on the Proclamation and 13th Amendment, and U.S. National Park Service on surrenders after Appomattox. Both appear in generated HTML."
+        }
+      },
+      "summary": "AI review completed for the Simplified Chinese edition against the corrected Japanese source. Corrected proclamation scope and war chronology, aligned the flowchart, and checked terminology, metadata, official links and rendered output.",
+      "limitations": [
+        "Reviewer is an AI system; independent Simplified-Chinese native-speaker review is not claimed.",
+        "Evidence applies only to the exact source and translation hashes recorded; later edits invalidate it.",
+        "Historical claims were checked against linked official U.S. sources."
+      ]
+    },
+    "post/biography-abraham-lincoln/index.zh-tw.md": {
+      "source": "post/biography-abraham-lincoln/index.md",
+      "sourceHash": "57604e436ac2d0cb93e78c0eddfbf3b22b853c0b5a3de188ee5b8e31c3cfd0b2",
+      "translationHash": "98fb750c3ffc2bbb08c169233502ce0cdf4da8f52d5f21396d210839f59eab34",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Traditional Chinese edition with the revised Japanese source using the fully reviewed Simplified Chinese edition as the semantic reference. Generated the Taiwan Traditional edition with OpenCC s2twp, then checked preservation of the corrected Proclamation scope, the 13th Amendment, post-Appomattox war chronology, flowchart, dates, and citations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Traditional Chinese Taiwan script and terms for 聯邦, 邦聯, 《解放奴隸宣言》, 第十三修正案, 蓋茲堡演說, 重建, and 阿波馬托克斯. Scanned for common Simplified-only characters and corrected the remaining simplified 后 in 後. No Simplified marker remained."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical calculations occur in this biography."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Inspected the converted Mermaid life/policy flowchart, chronology, and fence balance. Hugo generated the Traditional Chinese article; multilingual validation passed for 104 pages with reciprocal hreflang and matching sidebar links."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified both official-source HTTPS links from the reviewed Simplified Chinese edition were preserved and rendered: U.S. National Archives on the Proclamation/13th Amendment and U.S. National Park Service on surrenders after Appomattox."
+        }
+      },
+      "summary": "AI review completed for the Traditional Chinese edition against the revised Japanese source, using the reviewed Simplified Chinese text as the semantic reference. Checked Taiwan script/terms, corrected chronology, links, diagram and rendered output.",
+      "limitations": [
+        "Reviewer is an AI system; independent Traditional-Chinese native-speaker review is not claimed.",
+        "This version was converted from the reviewed Simplified Chinese edition with OpenCC s2twp and checked; it is not an independent second translation.",
+        "Evidence applies only to the exact source and translation hashes recorded; later edits invalidate it."
+      ]
+    }
+  }
+}

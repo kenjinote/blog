@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/好きな洋楽/index.ar.md": {
+      "source": "post/好きな洋楽/index.md",
+      "sourceHash": "feb1e2f70412d8306eb2c8cb71b2d86a7dcae6feaaf106c99e2f9241a2088b0b",
+      "translationHash": "e2d10071673c67f6148c6616b653fc00181199bfaee71480d5bd1b25aa268cc5",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と34件の曲名・アーティスト表記を全体照合。全34の動画埋め込みが各翻訳で同じ順序・同じIDであることを機械的に比較。重複していた「Viva La Vida」と、曲名として誤っていた23番のラベルを各版で修正。スペイン語・韓国語版に不足していた説明メタデータも補った。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "アーティスト名、曲名、feat.表記、動画説明が各言語の見出し・メタデータと整合しているか確認。「Blowin' in the Wind」の英題表記を統一。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例・実行可能なコードなし。YouTube埋め込みショートコードはコードとしては扱わず、リンク対象として確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "34個のYouTube動画IDが日本語版と12翻訳版で順序を含め一致することを確認。23番のID 27cedsZpN4wはYouTube上で「TWO LANES - Live from Málaga, Spain 2024」と確認し、誤って「フィーリング/Feelings」としていたラベルを修正。他33本の動画ページ内容とリンク到達性は個別確認していない。"
+        }
+      },
+      "summary": "洋楽動画リストを日本語原文と照合。全34動画IDの版間一致を確認し、タイトル重複と動画23の誤ラベルを修正。スペイン語・韓国語の説明メタデータも整備。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "YouTubeリンクは全版のID・順序を比較したが、動画23以外の33本はリンク先の動画内容・公開状況を個別確認していない。",
+        "本記録は本記事と現行12翻訳版のみを対象とする。Thai翻訳、公開、公開後確認は未完了。"
+      ]
+    },
+    "post/好きな洋楽/index.de.md": {
+      "source": "post/好きな洋楽/index.md",
+      "sourceHash": "feb1e2f70412d8306eb2c8cb71b2d86a7dcae6feaaf106c99e2f9241a2088b0b",
+      "translationHash": "6f803f1be86d143c27ac17f2a2a2af2c7422a3aad4ec419f721724e802d09fc5",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と34件の曲名・アーティスト表記を全体照合。全34の動画埋め込みが各翻訳で同じ順序・同じIDであることを機械的に比較。重複していた「Viva La Vida」と、曲名として誤っていた23番のラベルを各版で修正。スペイン語・韓国語版に不足していた説明メタデータも補った。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "アーティスト名、曲名、feat.表記、動画説明が各言語の見出し・メタデータと整合しているか確認。「Blowin' in the Wind」の英題表記を統一。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例・実行可能なコードなし。YouTube埋め込みショートコードはコードとしては扱わず、リンク対象として確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "34個のYouTube動画IDが日本語版と12翻訳版で順序を含め一致することを確認。23番のID 27cedsZpN4wはYouTube上で「TWO LANES - Live from Málaga, Spain 2024」と確認し、誤って「フィーリング/Feelings」としていたラベルを修正。他33本の動画ページ内容とリンク到達性は個別確認していない。"
+        }
+      },
+      "summary": "洋楽動画リストを日本語原文と照合。全34動画IDの版間一致を確認し、タイトル重複と動画23の誤ラベルを修正。スペイン語・韓国語の説明メタデータも整備。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "YouTubeリンクは全版のID・順序を比較したが、動画23以外の33本はリンク先の動画内容・公開状況を個別確認していない。",
+        "本記録は本記事と現行12翻訳版のみを対象とする。Thai翻訳、公開、公開後確認は未完了。"
+      ]
+    },
+    "post/好きな洋楽/index.en.md": {
+      "source": "post/好きな洋楽/index.md",
+      "sourceHash": "feb1e2f70412d8306eb2c8cb71b2d86a7dcae6feaaf106c99e2f9241a2088b0b",
+      "translationHash": "ed5ce163534ebd0c4ebb12744a69a7b8b3a849de4982ed67098d8f48c5caf005",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と34件の曲名・アーティスト表記を全体照合。全34の動画埋め込みが各翻訳で同じ順序・同じIDであることを機械的に比較。重複していた「Viva La Vida」と、曲名として誤っていた23番のラベルを各版で修正。スペイン語・韓国語版に不足していた説明メタデータも補った。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "アーティスト名、曲名、feat.表記、動画説明が各言語の見出し・メタデータと整合しているか確認。「Blowin' in the Wind」の英題表記を統一。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例・実行可能なコードなし。YouTube埋め込みショートコードはコードとしては扱わず、リンク対象として確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "34個のYouTube動画IDが日本語版と12翻訳版で順序を含め一致することを確認。23番のID 27cedsZpN4wはYouTube上で「TWO LANES - Live from Málaga, Spain 2024」と確認し、誤って「フィーリング/Feelings」としていたラベルを修正。他33本の動画ページ内容とリンク到達性は個別確認していない。"
+        }
+      },
+      "summary": "洋楽動画リストを日本語原文と照合。全34動画IDの版間一致を確認し、タイトル重複と動画23の誤ラベルを修正。スペイン語・韓国語の説明メタデータも整備。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "YouTubeリンクは全版のID・順序を比較したが、動画23以外の33本はリンク先の動画内容・公開状況を個別確認していない。",
+        "本記録は本記事と現行12翻訳版のみを対象とする。Thai翻訳、公開、公開後確認は未完了。"
+      ]
+    },
+    "post/好きな洋楽/index.es.md": {
+      "source": "post/好きな洋楽/index.md",
+      "sourceHash": "feb1e2f70412d8306eb2c8cb71b2d86a7dcae6feaaf106c99e2f9241a2088b0b",
+      "translationHash": "82541a0a26b1fc795f1c19809a8320426bcf41be8305b47dcbf8fc907670f84c",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と34件の曲名・アーティスト表記を全体照合。全34の動画埋め込みが各翻訳で同じ順序・同じIDであることを機械的に比較。重複していた「Viva La Vida」と、曲名として誤っていた23番のラベルを各版で修正。スペイン語・韓国語版に不足していた説明メタデータも補った。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "アーティスト名、曲名、feat.表記、動画説明が各言語の見出し・メタデータと整合しているか確認。「Blowin' in the Wind」の英題表記を統一。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例・実行可能なコードなし。YouTube埋め込みショートコードはコードとしては扱わず、リンク対象として確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "34個のYouTube動画IDが日本語版と12翻訳版で順序を含め一致することを確認。23番のID 27cedsZpN4wはYouTube上で「TWO LANES - Live from Málaga, Spain 2024」と確認し、誤って「フィーリング/Feelings」としていたラベルを修正。他33本の動画ページ内容とリンク到達性は個別確認していない。"
+        }
+      },
+      "summary": "洋楽動画リストを日本語原文と照合。全34動画IDの版間一致を確認し、タイトル重複と動画23の誤ラベルを修正。スペイン語・韓国語の説明メタデータも整備。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "YouTubeリンクは全版のID・順序を比較したが、動画23以外の33本はリンク先の動画内容・公開状況を個別確認していない。",
+        "本記録は本記事と現行12翻訳版のみを対象とする。Thai翻訳、公開、公開後確認は未完了。"
+      ]
+    },
+    "post/好きな洋楽/index.fr.md": {
+      "source": "post/好きな洋楽/index.md",
+      "sourceHash": "feb1e2f70412d8306eb2c8cb71b2d86a7dcae6feaaf106c99e2f9241a2088b0b",
+      "translationHash": "c1ea80ccb3cded6b809ded41735dcc0cad7ddac4fe4ddb02339f01c79d335101",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と34件の曲名・アーティスト表記を全体照合。全34の動画埋め込みが各翻訳で同じ順序・同じIDであることを機械的に比較。重複していた「Viva La Vida」と、曲名として誤っていた23番のラベルを各版で修正。スペイン語・韓国語版に不足していた説明メタデータも補った。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "アーティスト名、曲名、feat.表記、動画説明が各言語の見出し・メタデータと整合しているか確認。「Blowin' in the Wind」の英題表記を統一。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例・実行可能なコードなし。YouTube埋め込みショートコードはコードとしては扱わず、リンク対象として確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "34個のYouTube動画IDが日本語版と12翻訳版で順序を含め一致することを確認。23番のID 27cedsZpN4wはYouTube上で「TWO LANES - Live from Málaga, Spain 2024」と確認し、誤って「フィーリング/Feelings」としていたラベルを修正。他33本の動画ページ内容とリンク到達性は個別確認していない。"
+        }
+      },
+      "summary": "洋楽動画リストを日本語原文と照合。全34動画IDの版間一致を確認し、タイトル重複と動画23の誤ラベルを修正。スペイン語・韓国語の説明メタデータも整備。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "YouTubeリンクは全版のID・順序を比較したが、動画23以外の33本はリンク先の動画内容・公開状況を個別確認していない。",
+        "本記録は本記事と現行12翻訳版のみを対象とする。Thai翻訳、公開、公開後確認は未完了。"
+      ]
+    },
+    "post/好きな洋楽/index.hi.md": {
+      "source": "post/好きな洋楽/index.md",
+      "sourceHash": "feb1e2f70412d8306eb2c8cb71b2d86a7dcae6feaaf106c99e2f9241a2088b0b",
+      "translationHash": "d6f77a70abe8017ef99604883cf9e652bd469e7f4360cd4a57c0a33126e59176",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と34件の曲名・アーティスト表記を全体照合。全34の動画埋め込みが各翻訳で同じ順序・同じIDであることを機械的に比較。重複していた「Viva La Vida」と、曲名として誤っていた23番のラベルを各版で修正。スペイン語・韓国語版に不足していた説明メタデータも補った。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "アーティスト名、曲名、feat.表記、動画説明が各言語の見出し・メタデータと整合しているか確認。「Blowin' in the Wind」の英題表記を統一。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例・実行可能なコードなし。YouTube埋め込みショートコードはコードとしては扱わず、リンク対象として確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "34個のYouTube動画IDが日本語版と12翻訳版で順序を含め一致することを確認。23番のID 27cedsZpN4wはYouTube上で「TWO LANES - Live from Málaga, Spain 2024」と確認し、誤って「フィーリング/Feelings」としていたラベルを修正。他33本の動画ページ内容とリンク到達性は個別確認していない。"
+        }
+      },
+      "summary": "洋楽動画リストを日本語原文と照合。全34動画IDの版間一致を確認し、タイトル重複と動画23の誤ラベルを修正。スペイン語・韓国語の説明メタデータも整備。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "YouTubeリンクは全版のID・順序を比較したが、動画23以外の33本はリンク先の動画内容・公開状況を個別確認していない。",
+        "本記録は本記事と現行12翻訳版のみを対象とする。Thai翻訳、公開、公開後確認は未完了。"
+      ]
+    },
+    "post/好きな洋楽/index.id.md": {
+      "source": "post/好きな洋楽/index.md",
+      "sourceHash": "feb1e2f70412d8306eb2c8cb71b2d86a7dcae6feaaf106c99e2f9241a2088b0b",
+      "translationHash": "07ca122d27ed35c66ad4d2e3ba6bdc5048b165dbac64e4a8579645efa9842615",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と34件の曲名・アーティスト表記を全体照合。全34の動画埋め込みが各翻訳で同じ順序・同じIDであることを機械的に比較。重複していた「Viva La Vida」と、曲名として誤っていた23番のラベルを各版で修正。スペイン語・韓国語版に不足していた説明メタデータも補った。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "アーティスト名、曲名、feat.表記、動画説明が各言語の見出し・メタデータと整合しているか確認。「Blowin' in the Wind」の英題表記を統一。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例・実行可能なコードなし。YouTube埋め込みショートコードはコードとしては扱わず、リンク対象として確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "34個のYouTube動画IDが日本語版と12翻訳版で順序を含め一致することを確認。23番のID 27cedsZpN4wはYouTube上で「TWO LANES - Live from Málaga, Spain 2024」と確認し、誤って「フィーリング/Feelings」としていたラベルを修正。他33本の動画ページ内容とリンク到達性は個別確認していない。"
+        }
+      },
+      "summary": "洋楽動画リストを日本語原文と照合。全34動画IDの版間一致を確認し、タイトル重複と動画23の誤ラベルを修正。スペイン語・韓国語の説明メタデータも整備。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "YouTubeリンクは全版のID・順序を比較したが、動画23以外の33本はリンク先の動画内容・公開状況を個別確認していない。",
+        "本記録は本記事と現行12翻訳版のみを対象とする。Thai翻訳、公開、公開後確認は未完了。"
+      ]
+    },
+    "post/好きな洋楽/index.ko.md": {
+      "source": "post/好きな洋楽/index.md",
+      "sourceHash": "feb1e2f70412d8306eb2c8cb71b2d86a7dcae6feaaf106c99e2f9241a2088b0b",
+      "translationHash": "d0cc3e5bac7c934a16f4ec14ef986b1a46ac3e796572324d5e1b1d5d9b69efb4",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と34件の曲名・アーティスト表記を全体照合。全34の動画埋め込みが各翻訳で同じ順序・同じIDであることを機械的に比較。重複していた「Viva La Vida」と、曲名として誤っていた23番のラベルを各版で修正。スペイン語・韓国語版に不足していた説明メタデータも補った。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "アーティスト名、曲名、feat.表記、動画説明が各言語の見出し・メタデータと整合しているか確認。「Blowin' in the Wind」の英題表記を統一。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例・実行可能なコードなし。YouTube埋め込みショートコードはコードとしては扱わず、リンク対象として確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "34個のYouTube動画IDが日本語版と12翻訳版で順序を含め一致することを確認。23番のID 27cedsZpN4wはYouTube上で「TWO LANES - Live from Málaga, Spain 2024」と確認し、誤って「フィーリング/Feelings」としていたラベルを修正。他33本の動画ページ内容とリンク到達性は個別確認していない。"
+        }
+      },
+      "summary": "洋楽動画リストを日本語原文と照合。全34動画IDの版間一致を確認し、タイトル重複と動画23の誤ラベルを修正。スペイン語・韓国語の説明メタデータも整備。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "YouTubeリンクは全版のID・順序を比較したが、動画23以外の33本はリンク先の動画内容・公開状況を個別確認していない。",
+        "本記録は本記事と現行12翻訳版のみを対象とする。Thai翻訳、公開、公開後確認は未完了。"
+      ]
+    },
+    "post/好きな洋楽/index.pt.md": {
+      "source": "post/好きな洋楽/index.md",
+      "sourceHash": "feb1e2f70412d8306eb2c8cb71b2d86a7dcae6feaaf106c99e2f9241a2088b0b",
+      "translationHash": "b7a553b6482c2575d9a503fb35ef4c1a2b29c46262fb848672ca6a30b2e31f0a",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と34件の曲名・アーティスト表記を全体照合。全34の動画埋め込みが各翻訳で同じ順序・同じIDであることを機械的に比較。重複していた「Viva La Vida」と、曲名として誤っていた23番のラベルを各版で修正。スペイン語・韓国語版に不足していた説明メタデータも補った。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "アーティスト名、曲名、feat.表記、動画説明が各言語の見出し・メタデータと整合しているか確認。「Blowin' in the Wind」の英題表記を統一。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例・実行可能なコードなし。YouTube埋め込みショートコードはコードとしては扱わず、リンク対象として確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "34個のYouTube動画IDが日本語版と12翻訳版で順序を含め一致することを確認。23番のID 27cedsZpN4wはYouTube上で「TWO LANES - Live from Málaga, Spain 2024」と確認し、誤って「フィーリング/Feelings」としていたラベルを修正。他33本の動画ページ内容とリンク到達性は個別確認していない。"
+        }
+      },
+      "summary": "洋楽動画リストを日本語原文と照合。全34動画IDの版間一致を確認し、タイトル重複と動画23の誤ラベルを修正。スペイン語・韓国語の説明メタデータも整備。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "YouTubeリンクは全版のID・順序を比較したが、動画23以外の33本はリンク先の動画内容・公開状況を個別確認していない。",
+        "本記録は本記事と現行12翻訳版のみを対象とする。Thai翻訳、公開、公開後確認は未完了。"
+      ]
+    },
+    "post/好きな洋楽/index.ru.md": {
+      "source": "post/好きな洋楽/index.md",
+      "sourceHash": "feb1e2f70412d8306eb2c8cb71b2d86a7dcae6feaaf106c99e2f9241a2088b0b",
+      "translationHash": "4eadbffb1fffd8aa40b334ab6a1ef863a0a4016a5e62e4025d700bcefcec68fa",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と34件の曲名・アーティスト表記を全体照合。全34の動画埋め込みが各翻訳で同じ順序・同じIDであることを機械的に比較。重複していた「Viva La Vida」と、曲名として誤っていた23番のラベルを各版で修正。スペイン語・韓国語版に不足していた説明メタデータも補った。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "アーティスト名、曲名、feat.表記、動画説明が各言語の見出し・メタデータと整合しているか確認。「Blowin' in the Wind」の英題表記を統一。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例・実行可能なコードなし。YouTube埋め込みショートコードはコードとしては扱わず、リンク対象として確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "34個のYouTube動画IDが日本語版と12翻訳版で順序を含め一致することを確認。23番のID 27cedsZpN4wはYouTube上で「TWO LANES - Live from Málaga, Spain 2024」と確認し、誤って「フィーリング/Feelings」としていたラベルを修正。他33本の動画ページ内容とリンク到達性は個別確認していない。"
+        }
+      },
+      "summary": "洋楽動画リストを日本語原文と照合。全34動画IDの版間一致を確認し、タイトル重複と動画23の誤ラベルを修正。スペイン語・韓国語の説明メタデータも整備。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "YouTubeリンクは全版のID・順序を比較したが、動画23以外の33本はリンク先の動画内容・公開状況を個別確認していない。",
+        "本記録は本記事と現行12翻訳版のみを対象とする。Thai翻訳、公開、公開後確認は未完了。"
+      ]
+    },
+    "post/好きな洋楽/index.zh-cn.md": {
+      "source": "post/好きな洋楽/index.md",
+      "sourceHash": "feb1e2f70412d8306eb2c8cb71b2d86a7dcae6feaaf106c99e2f9241a2088b0b",
+      "translationHash": "ba8a5a267e43456d791d84331cc16d9ca4691e2c860fd658bd7b6463256e0544",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と34件の曲名・アーティスト表記を全体照合。全34の動画埋め込みが各翻訳で同じ順序・同じIDであることを機械的に比較。重複していた「Viva La Vida」と、曲名として誤っていた23番のラベルを各版で修正。スペイン語・韓国語版に不足していた説明メタデータも補った。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "アーティスト名、曲名、feat.表記、動画説明が各言語の見出し・メタデータと整合しているか確認。「Blowin' in the Wind」の英題表記を統一。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例・実行可能なコードなし。YouTube埋め込みショートコードはコードとしては扱わず、リンク対象として確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "34個のYouTube動画IDが日本語版と12翻訳版で順序を含め一致することを確認。23番のID 27cedsZpN4wはYouTube上で「TWO LANES - Live from Málaga, Spain 2024」と確認し、誤って「フィーリング/Feelings」としていたラベルを修正。他33本の動画ページ内容とリンク到達性は個別確認していない。"
+        }
+      },
+      "summary": "洋楽動画リストを日本語原文と照合。全34動画IDの版間一致を確認し、タイトル重複と動画23の誤ラベルを修正。スペイン語・韓国語の説明メタデータも整備。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "YouTubeリンクは全版のID・順序を比較したが、動画23以外の33本はリンク先の動画内容・公開状況を個別確認していない。",
+        "本記録は本記事と現行12翻訳版のみを対象とする。Thai翻訳、公開、公開後確認は未完了。"
+      ]
+    },
+    "post/好きな洋楽/index.zh-tw.md": {
+      "source": "post/好きな洋楽/index.md",
+      "sourceHash": "feb1e2f70412d8306eb2c8cb71b2d86a7dcae6feaaf106c99e2f9241a2088b0b",
+      "translationHash": "587d9667c8b805efb49d23e9da7caebcee5434c0e0bb614c047949ac45a1ba36",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と34件の曲名・アーティスト表記を全体照合。全34の動画埋め込みが各翻訳で同じ順序・同じIDであることを機械的に比較。重複していた「Viva La Vida」と、曲名として誤っていた23番のラベルを各版で修正。スペイン語・韓国語版に不足していた説明メタデータも補った。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "アーティスト名、曲名、feat.表記、動画説明が各言語の見出し・メタデータと整合しているか確認。「Blowin' in the Wind」の英題表記を統一。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例・実行可能なコードなし。YouTube埋め込みショートコードはコードとしては扱わず、リンク対象として確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "34個のYouTube動画IDが日本語版と12翻訳版で順序を含め一致することを確認。23番のID 27cedsZpN4wはYouTube上で「TWO LANES - Live from Málaga, Spain 2024」と確認し、誤って「フィーリング/Feelings」としていたラベルを修正。他33本の動画ページ内容とリンク到達性は個別確認していない。"
+        }
+      },
+      "summary": "洋楽動画リストを日本語原文と照合。全34動画IDの版間一致を確認し、タイトル重複と動画23の誤ラベルを修正。スペイン語・韓国語の説明メタデータも整備。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "YouTubeリンクは全版のID・順序を比較したが、動画23以外の33本はリンク先の動画内容・公開状況を個別確認していない。",
+        "本記録は本記事と現行12翻訳版のみを対象とする。Thai翻訳、公開、公開後確認は未完了。"
+      ]
+    }
+  }
+}

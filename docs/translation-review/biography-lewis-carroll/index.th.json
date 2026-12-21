@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-lewis-carroll/index.th.md": {
+      "source": "post/biography-lewis-carroll/index.md",
+      "sourceHash": "302ff21492ca229d412765092c1552b0802ef56ac17d52591a77fee75ce2f604",
+      "translationHash": "c440cfb933f74c6fd1cab2c090e6e6427ea018aeb31a7e5ff221c8d02d463a94",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Thai prose, article structure, chronology and conceptual Mermaid diagram with Japanese. Major biographical events, dates, works, philosophical discussion and cultural influence were reviewed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked transliterations, nonsense literature, determinant terminology, syllogistic reasoning and title references. Corrected an incomplete description, an inaccurate phrase for linguistic arbitrariness, and an over-literal phrase meaning “invincible” for the source’s “lives on.”"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, formulas or derivations appear; mathematics is discussed historically."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The Mermaid diagram is conceptual and translated; no executable program code appears."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added both omitted cross-references using English target pages because this article has no Thai determinant or Wittgenstein target translations. Both English targets exist."
+        }
+      },
+      "summary": "Reviewed the entire Thai edition against Japanese. Corrected the incomplete description, two inaccurate or unnatural expressions, and added the two missing cross-references to available English target pages. The conceptual diagram, chronology and translated titles were checked.",
+      "limitations": [
+        "AI-only review; no independent Thai native-speaker or Lewis Carroll studies specialist review.",
+        "Thai is not configured as a Hugo site language; public rendering of this lone Thai file must be separately verified before treating it as published.",
+        "Public rendering and external-link verification remain pending."
+      ]
+    }
+  }
+}

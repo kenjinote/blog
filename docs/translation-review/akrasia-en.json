@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "article": "Akrasia: weakness of will",
+  "reviews": {
+    "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.en.md": {
+      "reviewKind": "ai",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "source": "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ja.md",
+      "sourceHash": "2b8226675bf3882c8fb07bbc10bbb5d26ba38b3b45d0869106f85689fc64086b",
+      "translationHash": "fdc0bf1ef9953ac8d980ce1675ee118467dfa4d076e05f6a4b8bde85fbac3aa6",
+      "summary": "Compared the complete English edition paragraph by paragraph with the Japanese source and checked meaning, terminology, equations and numerical examples, both Mermaid diagrams, and references/links. Corrected omissions and unsupported details during the review.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Reviewed the introduction, sections 2–8, and conclusion against the Japanese source. Restored missing context and explanations in the Davidson, Watson/Holton, neuroeconomics, self-binding, and conclusion sections; checked the strict three-part definition and source examples."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent use and distinctions for akrasia/incontinence, continence/enkrateia, the four Aristotelian states and weakness/impetuosity, all-things-considered, prima facie/all-out judgments, exponential/hyperbolic discounting, SS/LL, precommitment, bundling, and Hot/Cool analogy."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked exponential discounting and time cancellation, hyperbolic value and instantaneous rate, preference-reversal derivation, the t=0/4/7/9/10 table, and N+1 bundled-choice totals. Independently recalculated the example values and bundle sums; equivalent formulas are sometimes inline or in tables rather than separate display blocks."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams with the Japanese source: the practical-syllogism graph has 7 nodes/6 edges; the self-control graph has 9 nodes/8 edges. Node labels and edge relationships correspond. No executable fenced code block occurs in either edition."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all seven Markdown DOI label/target pairs and all 32 canonical bibliography rows with the Japanese edition; targets and reference entries match. DOI landing-page retrieval was restricted by publisher redirects/403 responses during this review, so endpoint content was not independently fetched."
+        }
+      },
+      "limitations": [
+        "This is an AI-assisted review by Codex; no human or native-speaker certification.",
+        "The review checks the current source and translation hashes recorded in the ledger; a later edit makes this record stale.",
+        "Publisher landing pages for DOI links could not be fetched through the review browser; the DOI identifiers and destinations match the Japanese source.",
+        "Public deployment and post-publication verification remain pending; the other eleven translations of this article remain unreviewed."
+      ]
+    }
+  }
+}

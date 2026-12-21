@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/archimedes/index.hi.md": {
+      "source": "post/archimedes/index.md",
+      "sourceHash": "0449602debb7255e979416381d469f337357bb841f92befd6c0f5e4a4d7dbf9a",
+      "translationHash": "0d1b3c03b57a764979532dcaa89b8f79222894190ddb0292c81fd1c86c0fb1a4",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared all six Hindi chapters with the Japanese source, including meaning, terminology, formulas, diagrams, and links. Clarified crown purity testing, the bounding method, the 96-sided polygon, both cylinder bases, and the mechanical estimate; added localized Archimedes and Leibniz links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all six chapters and subsections; biography, mathematical results, physics, engineering, and conclusion are present."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Hindi terms for the method of exhaustion, sphere/cylinder geometry, parabolic segment, Archimedean solids, buoyancy, lever, and center of gravity."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared pi bounds, sphere/cylinder volumes and surface areas, geometric series, and numeric claims; both Mermaid diagrams and equation counts match."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams with source concepts. Neither article contains executable code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added localized first-mention Archimedes link and Leibniz link; verified four distinct Hindi internal article links resolve to translated bundles."
+        }
+      },
+      "limitations": [
+        "AI review by Codex, not human proofreading. A native Hindi editor and mathematics historian may refine prose and terminology.",
+        "Claims were compared with the supplied Japanese source, not independently fact-checked against outside references.",
+        "This is locale 6 of 12 for this article; 6 locales remain. No publication or deployment verification was performed."
+      ]
+    }
+  }
+}

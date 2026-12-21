@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/philosophy-haskell-monads/index.ar.md": {
+      "source": "post/philosophy-haskell-monads/index.md",
+      "sourceHash": "a9201dd42560cbe8e69388f1dc1eb588009387ee81f3252639d5dcb5ad59db7a",
+      "translationHash": "c6c28ea67079662071572d0ee24d1c1d5190f8825931c9fa65ad97d968202836",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で純粋性、IO、Functor、Applicative、Monadの役割を照合。可変状態や競合が一切なくなるという誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Haskell 2010 ReportとGHCのControl.Monad、Data.Functorを参照。モナド則、型クラス、圏論上の定義と非同期処理の区別を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "左単位律、右単位律、結合律の式とbindの型をGHC資料に照らして確認。Maybeの有限例で各法則をテスト。一般的な証明は未実施。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のHaskellコードブロックがテスト対象と一致することを確認。GHC 9.4.7でコンパイルし、Maybeの写像、bind、法則の有限例を実行。2図をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Haskell ReportとGHCドキュメントの3 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "不変性と並行性、IOの実行、ApplicativeとMonadの違いを修正。モナド則と実行可能なMaybeの例を追加し、GHCでテスト。",
+      "limitations": [
+        "Codex (AI) による校閲。Haskell・圏論の専門家と母語話者の独立校閲は未実施。",
+        "GHC 9.4.7で掲載例と有限個の法則テストを実行。すべての型や入力に対する証明は未実施。",
+        "13版の図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/philosophy-haskell-monads/index.de.md": {
+      "source": "post/philosophy-haskell-monads/index.md",
+      "sourceHash": "a9201dd42560cbe8e69388f1dc1eb588009387ee81f3252639d5dcb5ad59db7a",
+      "translationHash": "207b46a5bb8f39a0bcb756ca8c75d69e070875cfb943347b9aec1264750f3e0d",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で純粋性、IO、Functor、Applicative、Monadの役割を照合。可変状態や競合が一切なくなるという誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Haskell 2010 ReportとGHCのControl.Monad、Data.Functorを参照。モナド則、型クラス、圏論上の定義と非同期処理の区別を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "左単位律、右単位律、結合律の式とbindの型をGHC資料に照らして確認。Maybeの有限例で各法則をテスト。一般的な証明は未実施。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のHaskellコードブロックがテスト対象と一致することを確認。GHC 9.4.7でコンパイルし、Maybeの写像、bind、法則の有限例を実行。2図をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Haskell ReportとGHCドキュメントの3 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "不変性と並行性、IOの実行、ApplicativeとMonadの違いを修正。モナド則と実行可能なMaybeの例を追加し、GHCでテスト。",
+      "limitations": [
+        "Codex (AI) による校閲。Haskell・圏論の専門家と母語話者の独立校閲は未実施。",
+        "GHC 9.4.7で掲載例と有限個の法則テストを実行。すべての型や入力に対する証明は未実施。",
+        "13版の図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/philosophy-haskell-monads/index.en.md": {
+      "source": "post/philosophy-haskell-monads/index.md",
+      "sourceHash": "a9201dd42560cbe8e69388f1dc1eb588009387ee81f3252639d5dcb5ad59db7a",
+      "translationHash": "fc2c0c41820cb825d59fcae95f719da4af277a7c976cf53108a6d9489cc7a482",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で純粋性、IO、Functor、Applicative、Monadの役割を照合。可変状態や競合が一切なくなるという誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Haskell 2010 ReportとGHCのControl.Monad、Data.Functorを参照。モナド則、型クラス、圏論上の定義と非同期処理の区別を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "左単位律、右単位律、結合律の式とbindの型をGHC資料に照らして確認。Maybeの有限例で各法則をテスト。一般的な証明は未実施。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のHaskellコードブロックがテスト対象と一致することを確認。GHC 9.4.7でコンパイルし、Maybeの写像、bind、法則の有限例を実行。2図をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Haskell ReportとGHCドキュメントの3 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "不変性と並行性、IOの実行、ApplicativeとMonadの違いを修正。モナド則と実行可能なMaybeの例を追加し、GHCでテスト。",
+      "limitations": [
+        "Codex (AI) による校閲。Haskell・圏論の専門家と母語話者の独立校閲は未実施。",
+        "GHC 9.4.7で掲載例と有限個の法則テストを実行。すべての型や入力に対する証明は未実施。",
+        "13版の図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/philosophy-haskell-monads/index.es.md": {
+      "source": "post/philosophy-haskell-monads/index.md",
+      "sourceHash": "a9201dd42560cbe8e69388f1dc1eb588009387ee81f3252639d5dcb5ad59db7a",
+      "translationHash": "b618db771534043d5c6650dd1308f020f88beac2cbb58e463607fc70dcfc3b39",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で純粋性、IO、Functor、Applicative、Monadの役割を照合。可変状態や競合が一切なくなるという誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Haskell 2010 ReportとGHCのControl.Monad、Data.Functorを参照。モナド則、型クラス、圏論上の定義と非同期処理の区別を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "左単位律、右単位律、結合律の式とbindの型をGHC資料に照らして確認。Maybeの有限例で各法則をテスト。一般的な証明は未実施。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のHaskellコードブロックがテスト対象と一致することを確認。GHC 9.4.7でコンパイルし、Maybeの写像、bind、法則の有限例を実行。2図をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Haskell ReportとGHCドキュメントの3 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "不変性と並行性、IOの実行、ApplicativeとMonadの違いを修正。モナド則と実行可能なMaybeの例を追加し、GHCでテスト。",
+      "limitations": [
+        "Codex (AI) による校閲。Haskell・圏論の専門家と母語話者の独立校閲は未実施。",
+        "GHC 9.4.7で掲載例と有限個の法則テストを実行。すべての型や入力に対する証明は未実施。",
+        "13版の図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/philosophy-haskell-monads/index.fr.md": {
+      "source": "post/philosophy-haskell-monads/index.md",
+      "sourceHash": "a9201dd42560cbe8e69388f1dc1eb588009387ee81f3252639d5dcb5ad59db7a",
+      "translationHash": "9434eb3d20d392523510c2479b14a998ccff81c7a020ecc92cbc92b0a6425de8",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で純粋性、IO、Functor、Applicative、Monadの役割を照合。可変状態や競合が一切なくなるという誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Haskell 2010 ReportとGHCのControl.Monad、Data.Functorを参照。モナド則、型クラス、圏論上の定義と非同期処理の区別を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "左単位律、右単位律、結合律の式とbindの型をGHC資料に照らして確認。Maybeの有限例で各法則をテスト。一般的な証明は未実施。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のHaskellコードブロックがテスト対象と一致することを確認。GHC 9.4.7でコンパイルし、Maybeの写像、bind、法則の有限例を実行。2図をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Haskell ReportとGHCドキュメントの3 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "不変性と並行性、IOの実行、ApplicativeとMonadの違いを修正。モナド則と実行可能なMaybeの例を追加し、GHCでテスト。",
+      "limitations": [
+        "Codex (AI) による校閲。Haskell・圏論の専門家と母語話者の独立校閲は未実施。",
+        "GHC 9.4.7で掲載例と有限個の法則テストを実行。すべての型や入力に対する証明は未実施。",
+        "13版の図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/philosophy-haskell-monads/index.hi.md": {
+      "source": "post/philosophy-haskell-monads/index.md",
+      "sourceHash": "a9201dd42560cbe8e69388f1dc1eb588009387ee81f3252639d5dcb5ad59db7a",
+      "translationHash": "2cf07c73bf6904cece52e0e50d52d00d86789235044375aac3e88223626b1cac",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で純粋性、IO、Functor、Applicative、Monadの役割を照合。可変状態や競合が一切なくなるという誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Haskell 2010 ReportとGHCのControl.Monad、Data.Functorを参照。モナド則、型クラス、圏論上の定義と非同期処理の区別を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "左単位律、右単位律、結合律の式とbindの型をGHC資料に照らして確認。Maybeの有限例で各法則をテスト。一般的な証明は未実施。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のHaskellコードブロックがテスト対象と一致することを確認。GHC 9.4.7でコンパイルし、Maybeの写像、bind、法則の有限例を実行。2図をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Haskell ReportとGHCドキュメントの3 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "不変性と並行性、IOの実行、ApplicativeとMonadの違いを修正。モナド則と実行可能なMaybeの例を追加し、GHCでテスト。",
+      "limitations": [
+        "Codex (AI) による校閲。Haskell・圏論の専門家と母語話者の独立校閲は未実施。",
+        "GHC 9.4.7で掲載例と有限個の法則テストを実行。すべての型や入力に対する証明は未実施。",
+        "13版の図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/philosophy-haskell-monads/index.id.md": {
+      "source": "post/philosophy-haskell-monads/index.md",
+      "sourceHash": "a9201dd42560cbe8e69388f1dc1eb588009387ee81f3252639d5dcb5ad59db7a",
+      "translationHash": "ba67f1f09ec90bbd183340147003c3390a438c9c4023c8c5a2d52209e85941d9",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で純粋性、IO、Functor、Applicative、Monadの役割を照合。可変状態や競合が一切なくなるという誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Haskell 2010 ReportとGHCのControl.Monad、Data.Functorを参照。モナド則、型クラス、圏論上の定義と非同期処理の区別を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "左単位律、右単位律、結合律の式とbindの型をGHC資料に照らして確認。Maybeの有限例で各法則をテスト。一般的な証明は未実施。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のHaskellコードブロックがテスト対象と一致することを確認。GHC 9.4.7でコンパイルし、Maybeの写像、bind、法則の有限例を実行。2図をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Haskell ReportとGHCドキュメントの3 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "不変性と並行性、IOの実行、ApplicativeとMonadの違いを修正。モナド則と実行可能なMaybeの例を追加し、GHCでテスト。",
+      "limitations": [
+        "Codex (AI) による校閲。Haskell・圏論の専門家と母語話者の独立校閲は未実施。",
+        "GHC 9.4.7で掲載例と有限個の法則テストを実行。すべての型や入力に対する証明は未実施。",
+        "13版の図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/philosophy-haskell-monads/index.ko.md": {
+      "source": "post/philosophy-haskell-monads/index.md",
+      "sourceHash": "a9201dd42560cbe8e69388f1dc1eb588009387ee81f3252639d5dcb5ad59db7a",
+      "translationHash": "a9c5b5073e88b1ab13200ac2cb2bab9e7d4f38b0e18e74008831a702289fd4b6",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で純粋性、IO、Functor、Applicative、Monadの役割を照合。可変状態や競合が一切なくなるという誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Haskell 2010 ReportとGHCのControl.Monad、Data.Functorを参照。モナド則、型クラス、圏論上の定義と非同期処理の区別を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "左単位律、右単位律、結合律の式とbindの型をGHC資料に照らして確認。Maybeの有限例で各法則をテスト。一般的な証明は未実施。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のHaskellコードブロックがテスト対象と一致することを確認。GHC 9.4.7でコンパイルし、Maybeの写像、bind、法則の有限例を実行。2図をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Haskell ReportとGHCドキュメントの3 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "不変性と並行性、IOの実行、ApplicativeとMonadの違いを修正。モナド則と実行可能なMaybeの例を追加し、GHCでテスト。",
+      "limitations": [
+        "Codex (AI) による校閲。Haskell・圏論の専門家と母語話者の独立校閲は未実施。",
+        "GHC 9.4.7で掲載例と有限個の法則テストを実行。すべての型や入力に対する証明は未実施。",
+        "13版の図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/philosophy-haskell-monads/index.pt.md": {
+      "source": "post/philosophy-haskell-monads/index.md",
+      "sourceHash": "a9201dd42560cbe8e69388f1dc1eb588009387ee81f3252639d5dcb5ad59db7a",
+      "translationHash": "43a54c4fc59fed72b62f8778ac55eb67028650b93ca3549ceace150e002c82c6",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で純粋性、IO、Functor、Applicative、Monadの役割を照合。可変状態や競合が一切なくなるという誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Haskell 2010 ReportとGHCのControl.Monad、Data.Functorを参照。モナド則、型クラス、圏論上の定義と非同期処理の区別を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "左単位律、右単位律、結合律の式とbindの型をGHC資料に照らして確認。Maybeの有限例で各法則をテスト。一般的な証明は未実施。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のHaskellコードブロックがテスト対象と一致することを確認。GHC 9.4.7でコンパイルし、Maybeの写像、bind、法則の有限例を実行。2図をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Haskell ReportとGHCドキュメントの3 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "不変性と並行性、IOの実行、ApplicativeとMonadの違いを修正。モナド則と実行可能なMaybeの例を追加し、GHCでテスト。",
+      "limitations": [
+        "Codex (AI) による校閲。Haskell・圏論の専門家と母語話者の独立校閲は未実施。",
+        "GHC 9.4.7で掲載例と有限個の法則テストを実行。すべての型や入力に対する証明は未実施。",
+        "13版の図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/philosophy-haskell-monads/index.ru.md": {
+      "source": "post/philosophy-haskell-monads/index.md",
+      "sourceHash": "a9201dd42560cbe8e69388f1dc1eb588009387ee81f3252639d5dcb5ad59db7a",
+      "translationHash": "a173dedc38059ba0071009812953a98b320f93968cc3136037d817df37167360",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で純粋性、IO、Functor、Applicative、Monadの役割を照合。可変状態や競合が一切なくなるという誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Haskell 2010 ReportとGHCのControl.Monad、Data.Functorを参照。モナド則、型クラス、圏論上の定義と非同期処理の区別を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "左単位律、右単位律、結合律の式とbindの型をGHC資料に照らして確認。Maybeの有限例で各法則をテスト。一般的な証明は未実施。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のHaskellコードブロックがテスト対象と一致することを確認。GHC 9.4.7でコンパイルし、Maybeの写像、bind、法則の有限例を実行。2図をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Haskell ReportとGHCドキュメントの3 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "不変性と並行性、IOの実行、ApplicativeとMonadの違いを修正。モナド則と実行可能なMaybeの例を追加し、GHCでテスト。",
+      "limitations": [
+        "Codex (AI) による校閲。Haskell・圏論の専門家と母語話者の独立校閲は未実施。",
+        "GHC 9.4.7で掲載例と有限個の法則テストを実行。すべての型や入力に対する証明は未実施。",
+        "13版の図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/philosophy-haskell-monads/index.zh-cn.md": {
+      "source": "post/philosophy-haskell-monads/index.md",
+      "sourceHash": "a9201dd42560cbe8e69388f1dc1eb588009387ee81f3252639d5dcb5ad59db7a",
+      "translationHash": "e87c0b811d4e782463b5e6c6c18b891793815e9da4eed0ac5d2dc59e5094ccde",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で純粋性、IO、Functor、Applicative、Monadの役割を照合。可変状態や競合が一切なくなるという誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Haskell 2010 ReportとGHCのControl.Monad、Data.Functorを参照。モナド則、型クラス、圏論上の定義と非同期処理の区別を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "左単位律、右単位律、結合律の式とbindの型をGHC資料に照らして確認。Maybeの有限例で各法則をテスト。一般的な証明は未実施。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のHaskellコードブロックがテスト対象と一致することを確認。GHC 9.4.7でコンパイルし、Maybeの写像、bind、法則の有限例を実行。2図をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Haskell ReportとGHCドキュメントの3 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "不変性と並行性、IOの実行、ApplicativeとMonadの違いを修正。モナド則と実行可能なMaybeの例を追加し、GHCでテスト。",
+      "limitations": [
+        "Codex (AI) による校閲。Haskell・圏論の専門家と母語話者の独立校閲は未実施。",
+        "GHC 9.4.7で掲載例と有限個の法則テストを実行。すべての型や入力に対する証明は未実施。",
+        "13版の図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/philosophy-haskell-monads/index.zh-tw.md": {
+      "source": "post/philosophy-haskell-monads/index.md",
+      "sourceHash": "a9201dd42560cbe8e69388f1dc1eb588009387ee81f3252639d5dcb5ad59db7a",
+      "translationHash": "286081f516d33cf3798a2514c0a82c1a0ea87fe5abb8f8e3e431836d2bf09e13",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で純粋性、IO、Functor、Applicative、Monadの役割を照合。可変状態や競合が一切なくなるという誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Haskell 2010 ReportとGHCのControl.Monad、Data.Functorを参照。モナド則、型クラス、圏論上の定義と非同期処理の区別を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "左単位律、右単位律、結合律の式とbindの型をGHC資料に照らして確認。Maybeの有限例で各法則をテスト。一般的な証明は未実施。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のHaskellコードブロックがテスト対象と一致することを確認。GHC 9.4.7でコンパイルし、Maybeの写像、bind、法則の有限例を実行。2図をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Haskell ReportとGHCドキュメントの3 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "不変性と並行性、IOの実行、ApplicativeとMonadの違いを修正。モナド則と実行可能なMaybeの例を追加し、GHCでテスト。",
+      "limitations": [
+        "Codex (AI) による校閲。Haskell・圏論の専門家と母語話者の独立校閲は未実施。",
+        "GHC 9.4.7で掲載例と有限個の法則テストを実行。すべての型や入力に対する証明は未実施。",
+        "13版の図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    }
+  }
+}

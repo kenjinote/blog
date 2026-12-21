@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/ham-sandwich-theorem/index.ar.md": {
+      "source": "post/ham-sandwich-theorem/index.md",
+      "sourceHash": "77df3759cbaeb819e9563c917dae46024bca013f68c8f369c91593de60e63c74",
+      "translationHash": "be5c03b823fdbc3552326ec868f02c20bdc341580093aa0d314fb533e06f19ac",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の定理、証明、適用範囲を照合。曖昧な平面の一意性に依存する説明を修正。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "対蹠点、測度、向き付き平面、超平面、連続写像を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "向きと位置を含む S³ のパラメータと符号付き体積差で証明を整理。有限体積と境界面の体積ゼロを明記。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。4つのMermaid図を描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "25件の固有サイト内パスを全体ビルドで確認。Cornellの資料はHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "証明を平面の一意性に依存しない形に修正。図の重複IDも解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/ham-sandwich-theorem/index.de.md": {
+      "source": "post/ham-sandwich-theorem/index.md",
+      "sourceHash": "77df3759cbaeb819e9563c917dae46024bca013f68c8f369c91593de60e63c74",
+      "translationHash": "9170b7bdee864f755b29743c68c32f502342cab87cab11b1f034d20232d60cde",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の定理、証明、適用範囲を照合。曖昧な平面の一意性に依存する説明を修正。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "対蹠点、測度、向き付き平面、超平面、連続写像を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "向きと位置を含む S³ のパラメータと符号付き体積差で証明を整理。有限体積と境界面の体積ゼロを明記。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。4つのMermaid図を描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "25件の固有サイト内パスを全体ビルドで確認。Cornellの資料はHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "証明を平面の一意性に依存しない形に修正。図の重複IDも解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/ham-sandwich-theorem/index.en.md": {
+      "source": "post/ham-sandwich-theorem/index.md",
+      "sourceHash": "77df3759cbaeb819e9563c917dae46024bca013f68c8f369c91593de60e63c74",
+      "translationHash": "326877d2220e79c4fe58bf05501ac34cda3d32217fe2308d0c9050f0d2ce3af7",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の定理、証明、適用範囲を照合。曖昧な平面の一意性に依存する説明を修正。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "対蹠点、測度、向き付き平面、超平面、連続写像を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "向きと位置を含む S³ のパラメータと符号付き体積差で証明を整理。有限体積と境界面の体積ゼロを明記。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。4つのMermaid図を描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "25件の固有サイト内パスを全体ビルドで確認。Cornellの資料はHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "証明を平面の一意性に依存しない形に修正。図の重複IDも解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/ham-sandwich-theorem/index.es.md": {
+      "source": "post/ham-sandwich-theorem/index.md",
+      "sourceHash": "77df3759cbaeb819e9563c917dae46024bca013f68c8f369c91593de60e63c74",
+      "translationHash": "b18d97b92acb68871e402f7b617b9b443b1112b2d3a0e2db2fb0baf851ecf9a7",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の定理、証明、適用範囲を照合。曖昧な平面の一意性に依存する説明を修正。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "対蹠点、測度、向き付き平面、超平面、連続写像を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "向きと位置を含む S³ のパラメータと符号付き体積差で証明を整理。有限体積と境界面の体積ゼロを明記。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。4つのMermaid図を描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "25件の固有サイト内パスを全体ビルドで確認。Cornellの資料はHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "証明を平面の一意性に依存しない形に修正。図の重複IDも解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/ham-sandwich-theorem/index.fr.md": {
+      "source": "post/ham-sandwich-theorem/index.md",
+      "sourceHash": "77df3759cbaeb819e9563c917dae46024bca013f68c8f369c91593de60e63c74",
+      "translationHash": "b790785f46545dff78f8fdca5f0cbe448ae1cd423fc4eb383dddf6034b7b9e93",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の定理、証明、適用範囲を照合。曖昧な平面の一意性に依存する説明を修正。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "対蹠点、測度、向き付き平面、超平面、連続写像を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "向きと位置を含む S³ のパラメータと符号付き体積差で証明を整理。有限体積と境界面の体積ゼロを明記。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。4つのMermaid図を描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "25件の固有サイト内パスを全体ビルドで確認。Cornellの資料はHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "証明を平面の一意性に依存しない形に修正。図の重複IDも解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/ham-sandwich-theorem/index.hi.md": {
+      "source": "post/ham-sandwich-theorem/index.md",
+      "sourceHash": "77df3759cbaeb819e9563c917dae46024bca013f68c8f369c91593de60e63c74",
+      "translationHash": "586d357c71d703cd3784b1b4ae910c01aa75e22208bc179a16ddeed3baad55c5",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の定理、証明、適用範囲を照合。曖昧な平面の一意性に依存する説明を修正。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "対蹠点、測度、向き付き平面、超平面、連続写像を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "向きと位置を含む S³ のパラメータと符号付き体積差で証明を整理。有限体積と境界面の体積ゼロを明記。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。4つのMermaid図を描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "25件の固有サイト内パスを全体ビルドで確認。Cornellの資料はHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "証明を平面の一意性に依存しない形に修正。図の重複IDも解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/ham-sandwich-theorem/index.id.md": {
+      "source": "post/ham-sandwich-theorem/index.md",
+      "sourceHash": "77df3759cbaeb819e9563c917dae46024bca013f68c8f369c91593de60e63c74",
+      "translationHash": "b23bc13f2c1d1cc67788beb73bc132a52a5d91ee16737d52114cb7c90a230e95",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の定理、証明、適用範囲を照合。曖昧な平面の一意性に依存する説明を修正。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "対蹠点、測度、向き付き平面、超平面、連続写像を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "向きと位置を含む S³ のパラメータと符号付き体積差で証明を整理。有限体積と境界面の体積ゼロを明記。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。4つのMermaid図を描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "25件の固有サイト内パスを全体ビルドで確認。Cornellの資料はHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "証明を平面の一意性に依存しない形に修正。図の重複IDも解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/ham-sandwich-theorem/index.ko.md": {
+      "source": "post/ham-sandwich-theorem/index.md",
+      "sourceHash": "77df3759cbaeb819e9563c917dae46024bca013f68c8f369c91593de60e63c74",
+      "translationHash": "5645ec9f6feb37f9281e150c47a4bdb8b148f75c697372dbbe892eff4896c327",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の定理、証明、適用範囲を照合。曖昧な平面の一意性に依存する説明を修正。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "対蹠点、測度、向き付き平面、超平面、連続写像を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "向きと位置を含む S³ のパラメータと符号付き体積差で証明を整理。有限体積と境界面の体積ゼロを明記。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。4つのMermaid図を描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "25件の固有サイト内パスを全体ビルドで確認。Cornellの資料はHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "証明を平面の一意性に依存しない形に修正。図の重複IDも解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/ham-sandwich-theorem/index.pt.md": {
+      "source": "post/ham-sandwich-theorem/index.md",
+      "sourceHash": "77df3759cbaeb819e9563c917dae46024bca013f68c8f369c91593de60e63c74",
+      "translationHash": "84e11cbd5715deb4ab1a207fc71edce3fd874dfdc427d341696480ec894be3bc",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の定理、証明、適用範囲を照合。曖昧な平面の一意性に依存する説明を修正。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "対蹠点、測度、向き付き平面、超平面、連続写像を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "向きと位置を含む S³ のパラメータと符号付き体積差で証明を整理。有限体積と境界面の体積ゼロを明記。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。4つのMermaid図を描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "25件の固有サイト内パスを全体ビルドで確認。Cornellの資料はHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "証明を平面の一意性に依存しない形に修正。図の重複IDも解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/ham-sandwich-theorem/index.ru.md": {
+      "source": "post/ham-sandwich-theorem/index.md",
+      "sourceHash": "77df3759cbaeb819e9563c917dae46024bca013f68c8f369c91593de60e63c74",
+      "translationHash": "38830b042a7d6b9ab99765242a14b0e94c30fa60bc0b12213d27fc696c536bb3",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の定理、証明、適用範囲を照合。曖昧な平面の一意性に依存する説明を修正。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "対蹠点、測度、向き付き平面、超平面、連続写像を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "向きと位置を含む S³ のパラメータと符号付き体積差で証明を整理。有限体積と境界面の体積ゼロを明記。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。4つのMermaid図を描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "25件の固有サイト内パスを全体ビルドで確認。Cornellの資料はHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "証明を平面の一意性に依存しない形に修正。図の重複IDも解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/ham-sandwich-theorem/index.zh-cn.md": {
+      "source": "post/ham-sandwich-theorem/index.md",
+      "sourceHash": "77df3759cbaeb819e9563c917dae46024bca013f68c8f369c91593de60e63c74",
+      "translationHash": "c0017ef20b12801b6c6ddf9a4c981239f4b972b0736012a5ef391cf44f5f2bf9",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の定理、証明、適用範囲を照合。曖昧な平面の一意性に依存する説明を修正。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "対蹠点、測度、向き付き平面、超平面、連続写像を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "向きと位置を含む S³ のパラメータと符号付き体積差で証明を整理。有限体積と境界面の体積ゼロを明記。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。4つのMermaid図を描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "25件の固有サイト内パスを全体ビルドで確認。Cornellの資料はHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "証明を平面の一意性に依存しない形に修正。図の重複IDも解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/ham-sandwich-theorem/index.zh-tw.md": {
+      "source": "post/ham-sandwich-theorem/index.md",
+      "sourceHash": "77df3759cbaeb819e9563c917dae46024bca013f68c8f369c91593de60e63c74",
+      "translationHash": "5415f17e33b126ab77c0ca11b25665566b35d7a8ebfcaadeea53abfd73f42077",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の定理、証明、適用範囲を照合。曖昧な平面の一意性に依存する説明を修正。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "対蹠点、測度、向き付き平面、超平面、連続写像を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "向きと位置を含む S³ のパラメータと符号付き体積差で証明を整理。有限体積と境界面の体積ゼロを明記。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。4つのMermaid図を描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "25件の固有サイト内パスを全体ビルドで確認。Cornellの資料はHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "証明を平面の一意性に依存しない形に修正。図の重複IDも解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    }
+  }
+}

@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/dune-worldbuilding-ecology-spice-feudal-politics-mythology-guide/index.ar.md": {
+      "source": "post/dune-worldbuilding-ecology-spice-feudal-politics-mythology-guide/index.ja.md",
+      "sourceHash": "963d17ae195a03f0f067a3814690d695e758fa5cf0eb86b018abf558a2dace39",
+      "translationHash": "bba5cbe23bafe9b5df500a037dd8729d9c47f47e553fe06cc1835d07c89402ce",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でアラキスの生態、資源、帝国、宗教、後半作品の解釈を照合。緑化と資源の緊張を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "砂虫、メランジ、CHOAM、ベネ・ゲセリットなどの固有名詞と翻訳を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。架空設定と現実の生態学を区別。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "原作と批評資料の位置づけを確認し、Tim O’Reillyの解説を追加。"
+        }
+      },
+      "summary": "生態系の変化とスパイス供給の関係、CHOAMを通じた政治経済の説明を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "文学的解釈には異なる読みがある。13版をEdgeで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/dune-worldbuilding-ecology-spice-feudal-politics-mythology-guide/index.de.md": {
+      "source": "post/dune-worldbuilding-ecology-spice-feudal-politics-mythology-guide/index.ja.md",
+      "sourceHash": "963d17ae195a03f0f067a3814690d695e758fa5cf0eb86b018abf558a2dace39",
+      "translationHash": "ad73c4f2421553e8da840f0bdaf21a6936e2337bd0db754724033a7059bb021b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でアラキスの生態、資源、帝国、宗教、後半作品の解釈を照合。緑化と資源の緊張を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "砂虫、メランジ、CHOAM、ベネ・ゲセリットなどの固有名詞と翻訳を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。架空設定と現実の生態学を区別。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "原作と批評資料の位置づけを確認し、Tim O’Reillyの解説を追加。"
+        }
+      },
+      "summary": "生態系の変化とスパイス供給の関係、CHOAMを通じた政治経済の説明を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "文学的解釈には異なる読みがある。13版をEdgeで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/dune-worldbuilding-ecology-spice-feudal-politics-mythology-guide/index.en.md": {
+      "source": "post/dune-worldbuilding-ecology-spice-feudal-politics-mythology-guide/index.ja.md",
+      "sourceHash": "963d17ae195a03f0f067a3814690d695e758fa5cf0eb86b018abf558a2dace39",
+      "translationHash": "27ea1ec8f510b6b586cea0174de763ce643ef7863734866b3eb0bc10da674ff5",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でアラキスの生態、資源、帝国、宗教、後半作品の解釈を照合。緑化と資源の緊張を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "砂虫、メランジ、CHOAM、ベネ・ゲセリットなどの固有名詞と翻訳を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。架空設定と現実の生態学を区別。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "原作と批評資料の位置づけを確認し、Tim O’Reillyの解説を追加。"
+        }
+      },
+      "summary": "生態系の変化とスパイス供給の関係、CHOAMを通じた政治経済の説明を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "文学的解釈には異なる読みがある。13版をEdgeで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/dune-worldbuilding-ecology-spice-feudal-politics-mythology-guide/index.es.md": {
+      "source": "post/dune-worldbuilding-ecology-spice-feudal-politics-mythology-guide/index.ja.md",
+      "sourceHash": "963d17ae195a03f0f067a3814690d695e758fa5cf0eb86b018abf558a2dace39",
+      "translationHash": "5f2fea7ad963c99d50b4df79fe0bca135d64c5fe23d360e5616ad49b6f70b905",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でアラキスの生態、資源、帝国、宗教、後半作品の解釈を照合。緑化と資源の緊張を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "砂虫、メランジ、CHOAM、ベネ・ゲセリットなどの固有名詞と翻訳を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。架空設定と現実の生態学を区別。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "原作と批評資料の位置づけを確認し、Tim O’Reillyの解説を追加。"
+        }
+      },
+      "summary": "生態系の変化とスパイス供給の関係、CHOAMを通じた政治経済の説明を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "文学的解釈には異なる読みがある。13版をEdgeで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/dune-worldbuilding-ecology-spice-feudal-politics-mythology-guide/index.fr.md": {
+      "source": "post/dune-worldbuilding-ecology-spice-feudal-politics-mythology-guide/index.ja.md",
+      "sourceHash": "963d17ae195a03f0f067a3814690d695e758fa5cf0eb86b018abf558a2dace39",
+      "translationHash": "32a0e5cb04b5ce9fb74a83c72478078f4a171b44aff56eba35249f8486470693",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でアラキスの生態、資源、帝国、宗教、後半作品の解釈を照合。緑化と資源の緊張を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "砂虫、メランジ、CHOAM、ベネ・ゲセリットなどの固有名詞と翻訳を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。架空設定と現実の生態学を区別。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "原作と批評資料の位置づけを確認し、Tim O’Reillyの解説を追加。"
+        }
+      },
+      "summary": "生態系の変化とスパイス供給の関係、CHOAMを通じた政治経済の説明を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "文学的解釈には異なる読みがある。13版をEdgeで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/dune-worldbuilding-ecology-spice-feudal-politics-mythology-guide/index.hi.md": {
+      "source": "post/dune-worldbuilding-ecology-spice-feudal-politics-mythology-guide/index.ja.md",
+      "sourceHash": "963d17ae195a03f0f067a3814690d695e758fa5cf0eb86b018abf558a2dace39",
+      "translationHash": "78dcbe047e6f09d9f8352e736b9ab2ae7ef095989e80d692efd9d87ebf128191",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でアラキスの生態、資源、帝国、宗教、後半作品の解釈を照合。緑化と資源の緊張を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "砂虫、メランジ、CHOAM、ベネ・ゲセリットなどの固有名詞と翻訳を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。架空設定と現実の生態学を区別。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "原作と批評資料の位置づけを確認し、Tim O’Reillyの解説を追加。"
+        }
+      },
+      "summary": "生態系の変化とスパイス供給の関係、CHOAMを通じた政治経済の説明を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "文学的解釈には異なる読みがある。13版をEdgeで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/dune-worldbuilding-ecology-spice-feudal-politics-mythology-guide/index.id.md": {
+      "source": "post/dune-worldbuilding-ecology-spice-feudal-politics-mythology-guide/index.ja.md",
+      "sourceHash": "963d17ae195a03f0f067a3814690d695e758fa5cf0eb86b018abf558a2dace39",
+      "translationHash": "b1ea7b1db3d0d2f5e86b064fec821d5eb0e9aed2843e4030992dffaa6407437b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でアラキスの生態、資源、帝国、宗教、後半作品の解釈を照合。緑化と資源の緊張を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "砂虫、メランジ、CHOAM、ベネ・ゲセリットなどの固有名詞と翻訳を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。架空設定と現実の生態学を区別。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "原作と批評資料の位置づけを確認し、Tim O’Reillyの解説を追加。"
+        }
+      },
+      "summary": "生態系の変化とスパイス供給の関係、CHOAMを通じた政治経済の説明を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "文学的解釈には異なる読みがある。13版をEdgeで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/dune-worldbuilding-ecology-spice-feudal-politics-mythology-guide/index.ko.md": {
+      "source": "post/dune-worldbuilding-ecology-spice-feudal-politics-mythology-guide/index.ja.md",
+      "sourceHash": "963d17ae195a03f0f067a3814690d695e758fa5cf0eb86b018abf558a2dace39",
+      "translationHash": "9a5d3debc2d4bb3e6183d99f8dbc87c052f7074e50ea134ae99b6d6686f5b091",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でアラキスの生態、資源、帝国、宗教、後半作品の解釈を照合。緑化と資源の緊張を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "砂虫、メランジ、CHOAM、ベネ・ゲセリットなどの固有名詞と翻訳を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。架空設定と現実の生態学を区別。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "原作と批評資料の位置づけを確認し、Tim O’Reillyの解説を追加。"
+        }
+      },
+      "summary": "生態系の変化とスパイス供給の関係、CHOAMを通じた政治経済の説明を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "文学的解釈には異なる読みがある。13版をEdgeで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/dune-worldbuilding-ecology-spice-feudal-politics-mythology-guide/index.pt.md": {
+      "source": "post/dune-worldbuilding-ecology-spice-feudal-politics-mythology-guide/index.ja.md",
+      "sourceHash": "963d17ae195a03f0f067a3814690d695e758fa5cf0eb86b018abf558a2dace39",
+      "translationHash": "12947751d98c765f6c0da12e50e02d237834fbfef051ec0033ee7fcb1f50db2e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でアラキスの生態、資源、帝国、宗教、後半作品の解釈を照合。緑化と資源の緊張を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "砂虫、メランジ、CHOAM、ベネ・ゲセリットなどの固有名詞と翻訳を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。架空設定と現実の生態学を区別。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "原作と批評資料の位置づけを確認し、Tim O’Reillyの解説を追加。"
+        }
+      },
+      "summary": "生態系の変化とスパイス供給の関係、CHOAMを通じた政治経済の説明を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "文学的解釈には異なる読みがある。13版をEdgeで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/dune-worldbuilding-ecology-spice-feudal-politics-mythology-guide/index.ru.md": {
+      "source": "post/dune-worldbuilding-ecology-spice-feudal-politics-mythology-guide/index.ja.md",
+      "sourceHash": "963d17ae195a03f0f067a3814690d695e758fa5cf0eb86b018abf558a2dace39",
+      "translationHash": "d90258c5bfe9d069b2e1662f5ec050a16b27ea60353e0756441508f5513152bf",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でアラキスの生態、資源、帝国、宗教、後半作品の解釈を照合。緑化と資源の緊張を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "砂虫、メランジ、CHOAM、ベネ・ゲセリットなどの固有名詞と翻訳を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。架空設定と現実の生態学を区別。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "原作と批評資料の位置づけを確認し、Tim O’Reillyの解説を追加。"
+        }
+      },
+      "summary": "生態系の変化とスパイス供給の関係、CHOAMを通じた政治経済の説明を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "文学的解釈には異なる読みがある。13版をEdgeで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/dune-worldbuilding-ecology-spice-feudal-politics-mythology-guide/index.zh-cn.md": {
+      "source": "post/dune-worldbuilding-ecology-spice-feudal-politics-mythology-guide/index.ja.md",
+      "sourceHash": "963d17ae195a03f0f067a3814690d695e758fa5cf0eb86b018abf558a2dace39",
+      "translationHash": "aab73f4aa060bb6bb6961229e17e0fc762b07e05088e15b9c2d41a794c7559c3",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でアラキスの生態、資源、帝国、宗教、後半作品の解釈を照合。緑化と資源の緊張を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "砂虫、メランジ、CHOAM、ベネ・ゲセリットなどの固有名詞と翻訳を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。架空設定と現実の生態学を区別。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "原作と批評資料の位置づけを確認し、Tim O’Reillyの解説を追加。"
+        }
+      },
+      "summary": "生態系の変化とスパイス供給の関係、CHOAMを通じた政治経済の説明を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "文学的解釈には異なる読みがある。13版をEdgeで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/dune-worldbuilding-ecology-spice-feudal-politics-mythology-guide/index.zh-tw.md": {
+      "source": "post/dune-worldbuilding-ecology-spice-feudal-politics-mythology-guide/index.ja.md",
+      "sourceHash": "963d17ae195a03f0f067a3814690d695e758fa5cf0eb86b018abf558a2dace39",
+      "translationHash": "ba74ec0b97b4467f14279b15d0f923b9053396f356092d8c94adf9cded6e33a6",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でアラキスの生態、資源、帝国、宗教、後半作品の解釈を照合。緑化と資源の緊張を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "砂虫、メランジ、CHOAM、ベネ・ゲセリットなどの固有名詞と翻訳を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。架空設定と現実の生態学を区別。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "原作と批評資料の位置づけを確認し、Tim O’Reillyの解説を追加。"
+        }
+      },
+      "summary": "生態系の変化とスパイス供給の関係、CHOAMを通じた政治経済の説明を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "文学的解釈には異なる読みがある。13版をEdgeで確認。公開後確認は未実施。"
+      ]
+    }
+  }
+}

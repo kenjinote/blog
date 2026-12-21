@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/physics-wifi/index.ar.md": {
+      "source": "post/physics-wifi/index.md",
+      "sourceHash": "63084b44c5ef02a6066b923c6b13f2a886750ce72c7d1dbe9913240dfd72a0e5",
+      "translationHash": "2c7dbd66b0c3366684725ce5c01bcb8970a4caaf261a846901ff9d0cc70c3b0e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で無線リンク、QAM、OFDM、MIMOの説明を照合。伝搬速度と空間ストリーム数に関する誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "振幅・周波数・位相、循環プレフィックス、PHY速度をIEEE資料と照合。地域と機器による周波数利用の違いを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "256と4096のビット数、波長 c/f の例を13版で確認。scripts/test_wifi_examples.pyの3テスト成功。 サブキャリア間隔と2×2の無雑音分離の式を追記して照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。OFDM図を更新し、13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IEEEの802.11be資料とOFDMの循環プレフィックスの説明を追加。"
+        }
+      },
+      "summary": "QAMはシンボル単位、OFDMはサブキャリアと循環プレフィックス、MIMOは経路条件に依存することを明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/physics-wifi/index.de.md": {
+      "source": "post/physics-wifi/index.md",
+      "sourceHash": "63084b44c5ef02a6066b923c6b13f2a886750ce72c7d1dbe9913240dfd72a0e5",
+      "translationHash": "d1c77f36f54c45a24b2508ef5ed2c990bfa06aa7c68f538be7c029c713355602",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で無線リンク、QAM、OFDM、MIMOの説明を照合。伝搬速度と空間ストリーム数に関する誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "振幅・周波数・位相、循環プレフィックス、PHY速度をIEEE資料と照合。地域と機器による周波数利用の違いを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "256と4096のビット数、波長 c/f の例を13版で確認。scripts/test_wifi_examples.pyの3テスト成功。 サブキャリア間隔と2×2の無雑音分離の式を追記して照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。OFDM図を更新し、13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IEEEの802.11be資料とOFDMの循環プレフィックスの説明を追加。"
+        }
+      },
+      "summary": "QAMはシンボル単位、OFDMはサブキャリアと循環プレフィックス、MIMOは経路条件に依存することを明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/physics-wifi/index.en.md": {
+      "source": "post/physics-wifi/index.md",
+      "sourceHash": "63084b44c5ef02a6066b923c6b13f2a886750ce72c7d1dbe9913240dfd72a0e5",
+      "translationHash": "cd94b74e978dc4f63c210a4d8f7c6a1e65c4a3636e416f16a1396135702cf217",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で無線リンク、QAM、OFDM、MIMOの説明を照合。伝搬速度と空間ストリーム数に関する誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "振幅・周波数・位相、循環プレフィックス、PHY速度をIEEE資料と照合。地域と機器による周波数利用の違いを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "256と4096のビット数、波長 c/f の例を13版で確認。scripts/test_wifi_examples.pyの3テスト成功。 サブキャリア間隔と2×2の無雑音分離の式を追記して照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。OFDM図を更新し、13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IEEEの802.11be資料とOFDMの循環プレフィックスの説明を追加。"
+        }
+      },
+      "summary": "QAMはシンボル単位、OFDMはサブキャリアと循環プレフィックス、MIMOは経路条件に依存することを明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/physics-wifi/index.es.md": {
+      "source": "post/physics-wifi/index.md",
+      "sourceHash": "63084b44c5ef02a6066b923c6b13f2a886750ce72c7d1dbe9913240dfd72a0e5",
+      "translationHash": "e0cb2070005e741253d34077a802480dbb4c619a909e7f4adda81a79947218ec",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で無線リンク、QAM、OFDM、MIMOの説明を照合。伝搬速度と空間ストリーム数に関する誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "振幅・周波数・位相、循環プレフィックス、PHY速度をIEEE資料と照合。地域と機器による周波数利用の違いを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "256と4096のビット数、波長 c/f の例を13版で確認。scripts/test_wifi_examples.pyの3テスト成功。 サブキャリア間隔と2×2の無雑音分離の式を追記して照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。OFDM図を更新し、13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IEEEの802.11be資料とOFDMの循環プレフィックスの説明を追加。"
+        }
+      },
+      "summary": "QAMはシンボル単位、OFDMはサブキャリアと循環プレフィックス、MIMOは経路条件に依存することを明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/physics-wifi/index.fr.md": {
+      "source": "post/physics-wifi/index.md",
+      "sourceHash": "63084b44c5ef02a6066b923c6b13f2a886750ce72c7d1dbe9913240dfd72a0e5",
+      "translationHash": "4d64b93d1e3a37cb45e429d9ecaa1c21fb809c316e5cd893259846a2c6d6d70d",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で無線リンク、QAM、OFDM、MIMOの説明を照合。伝搬速度と空間ストリーム数に関する誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "振幅・周波数・位相、循環プレフィックス、PHY速度をIEEE資料と照合。地域と機器による周波数利用の違いを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "256と4096のビット数、波長 c/f の例を13版で確認。scripts/test_wifi_examples.pyの3テスト成功。 サブキャリア間隔と2×2の無雑音分離の式を追記して照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。OFDM図を更新し、13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IEEEの802.11be資料とOFDMの循環プレフィックスの説明を追加。"
+        }
+      },
+      "summary": "QAMはシンボル単位、OFDMはサブキャリアと循環プレフィックス、MIMOは経路条件に依存することを明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/physics-wifi/index.hi.md": {
+      "source": "post/physics-wifi/index.md",
+      "sourceHash": "63084b44c5ef02a6066b923c6b13f2a886750ce72c7d1dbe9913240dfd72a0e5",
+      "translationHash": "789b5de1bb170dc39044573358ae1e9b0688c96bf9cca0965184335246f5cadf",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で無線リンク、QAM、OFDM、MIMOの説明を照合。伝搬速度と空間ストリーム数に関する誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "振幅・周波数・位相、循環プレフィックス、PHY速度をIEEE資料と照合。地域と機器による周波数利用の違いを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "256と4096のビット数、波長 c/f の例を13版で確認。scripts/test_wifi_examples.pyの3テスト成功。 サブキャリア間隔と2×2の無雑音分離の式を追記して照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。OFDM図を更新し、13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IEEEの802.11be資料とOFDMの循環プレフィックスの説明を追加。"
+        }
+      },
+      "summary": "QAMはシンボル単位、OFDMはサブキャリアと循環プレフィックス、MIMOは経路条件に依存することを明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/physics-wifi/index.id.md": {
+      "source": "post/physics-wifi/index.md",
+      "sourceHash": "63084b44c5ef02a6066b923c6b13f2a886750ce72c7d1dbe9913240dfd72a0e5",
+      "translationHash": "934c3d514b9a4f6cc53142f0cf1f8d5f826a9207914afc966666e838849c3f26",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で無線リンク、QAM、OFDM、MIMOの説明を照合。伝搬速度と空間ストリーム数に関する誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "振幅・周波数・位相、循環プレフィックス、PHY速度をIEEE資料と照合。地域と機器による周波数利用の違いを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "256と4096のビット数、波長 c/f の例を13版で確認。scripts/test_wifi_examples.pyの3テスト成功。 サブキャリア間隔と2×2の無雑音分離の式を追記して照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。OFDM図を更新し、13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IEEEの802.11be資料とOFDMの循環プレフィックスの説明を追加。"
+        }
+      },
+      "summary": "QAMはシンボル単位、OFDMはサブキャリアと循環プレフィックス、MIMOは経路条件に依存することを明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/physics-wifi/index.ko.md": {
+      "source": "post/physics-wifi/index.md",
+      "sourceHash": "63084b44c5ef02a6066b923c6b13f2a886750ce72c7d1dbe9913240dfd72a0e5",
+      "translationHash": "9991d10ba7aa5c508ca4cecbc3c094467ac783b3076a7ab3d99e0afdf9e90305",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で無線リンク、QAM、OFDM、MIMOの説明を照合。伝搬速度と空間ストリーム数に関する誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "振幅・周波数・位相、循環プレフィックス、PHY速度をIEEE資料と照合。地域と機器による周波数利用の違いを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "256と4096のビット数、波長 c/f の例を13版で確認。scripts/test_wifi_examples.pyの3テスト成功。 サブキャリア間隔と2×2の無雑音分離の式を追記して照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。OFDM図を更新し、13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IEEEの802.11be資料とOFDMの循環プレフィックスの説明を追加。"
+        }
+      },
+      "summary": "QAMはシンボル単位、OFDMはサブキャリアと循環プレフィックス、MIMOは経路条件に依存することを明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/physics-wifi/index.pt.md": {
+      "source": "post/physics-wifi/index.md",
+      "sourceHash": "63084b44c5ef02a6066b923c6b13f2a886750ce72c7d1dbe9913240dfd72a0e5",
+      "translationHash": "9d553caa246520b100b209d0153ad28f324ee1c41f4a7f0bca0c2441b7d7e1d0",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で無線リンク、QAM、OFDM、MIMOの説明を照合。伝搬速度と空間ストリーム数に関する誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "振幅・周波数・位相、循環プレフィックス、PHY速度をIEEE資料と照合。地域と機器による周波数利用の違いを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "256と4096のビット数、波長 c/f の例を13版で確認。scripts/test_wifi_examples.pyの3テスト成功。 サブキャリア間隔と2×2の無雑音分離の式を追記して照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。OFDM図を更新し、13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IEEEの802.11be資料とOFDMの循環プレフィックスの説明を追加。"
+        }
+      },
+      "summary": "QAMはシンボル単位、OFDMはサブキャリアと循環プレフィックス、MIMOは経路条件に依存することを明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/physics-wifi/index.ru.md": {
+      "source": "post/physics-wifi/index.md",
+      "sourceHash": "63084b44c5ef02a6066b923c6b13f2a886750ce72c7d1dbe9913240dfd72a0e5",
+      "translationHash": "4e0434cf685a431e3a150211382807768e58d93b01423809e4115ce23138f47b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で無線リンク、QAM、OFDM、MIMOの説明を照合。伝搬速度と空間ストリーム数に関する誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "振幅・周波数・位相、循環プレフィックス、PHY速度をIEEE資料と照合。地域と機器による周波数利用の違いを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "256と4096のビット数、波長 c/f の例を13版で確認。scripts/test_wifi_examples.pyの3テスト成功。 サブキャリア間隔と2×2の無雑音分離の式を追記して照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。OFDM図を更新し、13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IEEEの802.11be資料とOFDMの循環プレフィックスの説明を追加。"
+        }
+      },
+      "summary": "QAMはシンボル単位、OFDMはサブキャリアと循環プレフィックス、MIMOは経路条件に依存することを明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/physics-wifi/index.zh-cn.md": {
+      "source": "post/physics-wifi/index.md",
+      "sourceHash": "63084b44c5ef02a6066b923c6b13f2a886750ce72c7d1dbe9913240dfd72a0e5",
+      "translationHash": "c62341adaee4608e84071c9f4ec563e188d2a3b6933015926d737e716fd38007",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で無線リンク、QAM、OFDM、MIMOの説明を照合。伝搬速度と空間ストリーム数に関する誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "振幅・周波数・位相、循環プレフィックス、PHY速度をIEEE資料と照合。地域と機器による周波数利用の違いを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "256と4096のビット数、波長 c/f の例を13版で確認。scripts/test_wifi_examples.pyの3テスト成功。 サブキャリア間隔と2×2の無雑音分離の式を追記して照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。OFDM図を更新し、13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IEEEの802.11be資料とOFDMの循環プレフィックスの説明を追加。"
+        }
+      },
+      "summary": "QAMはシンボル単位、OFDMはサブキャリアと循環プレフィックス、MIMOは経路条件に依存することを明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/physics-wifi/index.zh-tw.md": {
+      "source": "post/physics-wifi/index.md",
+      "sourceHash": "63084b44c5ef02a6066b923c6b13f2a886750ce72c7d1dbe9913240dfd72a0e5",
+      "translationHash": "8ac738b1d8facaca405319c6d0883bb4659ff99939f7b9b462ad9f22d1d17a98",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で無線リンク、QAM、OFDM、MIMOの説明を照合。伝搬速度と空間ストリーム数に関する誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "振幅・周波数・位相、循環プレフィックス、PHY速度をIEEE資料と照合。地域と機器による周波数利用の違いを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "256と4096のビット数、波長 c/f の例を13版で確認。scripts/test_wifi_examples.pyの3テスト成功。 サブキャリア間隔と2×2の無雑音分離の式を追記して照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。OFDM図を更新し、13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IEEEの802.11be資料とOFDMの循環プレフィックスの説明を追加。"
+        }
+      },
+      "summary": "QAMはシンボル単位、OFDMはサブキャリアと循環プレフィックス、MIMOは経路条件に依存することを明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    }
+  }
+}

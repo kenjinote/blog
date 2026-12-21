@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/gram-schmidt-process/index.ar.md": {
+      "source": "post/gram-schmidt-process/index.md",
+      "sourceHash": "d154d4d9a5ea0ca3f28a2138c7f6db38b69f97830f8df76beb880165dcdda92d",
+      "translationHash": "27dda3de28c5dced6469dcba1e62d5790908b636b0b767680f67078cf36c3cef",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の射影、直交化、3次元例、数値安定性、直交多項式、QRと最小二乗の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CGSとMGS、再直交化、薄いQR、階数、ルジャンドル多項式の正規化を区別。MGSの安定性の保証を限定。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "3次元例の内積と直交性、単項式から得るモニックなルジャンドル多項式、独立列の場合の最小二乗式を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "CGSが更新済みベクトルで射影していた例を修正。実数・有限値・数値的従属の検査を追加。13版のコード一致、直交性、入力例、悪条件例の4テストが成功。Edgeで13版の数式と2図を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Cornellの数値線形代数資料を参照。24件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "CGSとMGSのPython例を数式に合わせ、入力検査とテストを追加。数値安定性、QRの条件、ルジャンドル多項式の正規化を明確化し、図の重複IDを修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "コードは実数行列の教育用例。許容誤差による階数判定は近似。13版のローカル描画を確認。公開後確認は未実施。"
+      ]
+    },
+    "post/gram-schmidt-process/index.de.md": {
+      "source": "post/gram-schmidt-process/index.md",
+      "sourceHash": "d154d4d9a5ea0ca3f28a2138c7f6db38b69f97830f8df76beb880165dcdda92d",
+      "translationHash": "a44d20ebea3d889d9b745691396c1a86ad1971857ee118f799aa83233f4a8a01",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の射影、直交化、3次元例、数値安定性、直交多項式、QRと最小二乗の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CGSとMGS、再直交化、薄いQR、階数、ルジャンドル多項式の正規化を区別。MGSの安定性の保証を限定。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "3次元例の内積と直交性、単項式から得るモニックなルジャンドル多項式、独立列の場合の最小二乗式を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "CGSが更新済みベクトルで射影していた例を修正。実数・有限値・数値的従属の検査を追加。13版のコード一致、直交性、入力例、悪条件例の4テストが成功。Edgeで13版の数式と2図を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Cornellの数値線形代数資料を参照。24件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "CGSとMGSのPython例を数式に合わせ、入力検査とテストを追加。数値安定性、QRの条件、ルジャンドル多項式の正規化を明確化し、図の重複IDを修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "コードは実数行列の教育用例。許容誤差による階数判定は近似。13版のローカル描画を確認。公開後確認は未実施。"
+      ]
+    },
+    "post/gram-schmidt-process/index.en.md": {
+      "source": "post/gram-schmidt-process/index.md",
+      "sourceHash": "d154d4d9a5ea0ca3f28a2138c7f6db38b69f97830f8df76beb880165dcdda92d",
+      "translationHash": "bdd39aac2f3ed54f04986f9589e0787fc2e2e10b2568cc00f0016778c11f3ae7",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の射影、直交化、3次元例、数値安定性、直交多項式、QRと最小二乗の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CGSとMGS、再直交化、薄いQR、階数、ルジャンドル多項式の正規化を区別。MGSの安定性の保証を限定。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "3次元例の内積と直交性、単項式から得るモニックなルジャンドル多項式、独立列の場合の最小二乗式を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "CGSが更新済みベクトルで射影していた例を修正。実数・有限値・数値的従属の検査を追加。13版のコード一致、直交性、入力例、悪条件例の4テストが成功。Edgeで13版の数式と2図を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Cornellの数値線形代数資料を参照。24件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "CGSとMGSのPython例を数式に合わせ、入力検査とテストを追加。数値安定性、QRの条件、ルジャンドル多項式の正規化を明確化し、図の重複IDを修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "コードは実数行列の教育用例。許容誤差による階数判定は近似。13版のローカル描画を確認。公開後確認は未実施。"
+      ]
+    },
+    "post/gram-schmidt-process/index.es.md": {
+      "source": "post/gram-schmidt-process/index.md",
+      "sourceHash": "d154d4d9a5ea0ca3f28a2138c7f6db38b69f97830f8df76beb880165dcdda92d",
+      "translationHash": "c187038c483d476c02fbc578c65e76922d092e1234be50233232cb5e0ae9f40e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の射影、直交化、3次元例、数値安定性、直交多項式、QRと最小二乗の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CGSとMGS、再直交化、薄いQR、階数、ルジャンドル多項式の正規化を区別。MGSの安定性の保証を限定。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "3次元例の内積と直交性、単項式から得るモニックなルジャンドル多項式、独立列の場合の最小二乗式を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "CGSが更新済みベクトルで射影していた例を修正。実数・有限値・数値的従属の検査を追加。13版のコード一致、直交性、入力例、悪条件例の4テストが成功。Edgeで13版の数式と2図を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Cornellの数値線形代数資料を参照。24件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "CGSとMGSのPython例を数式に合わせ、入力検査とテストを追加。数値安定性、QRの条件、ルジャンドル多項式の正規化を明確化し、図の重複IDを修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "コードは実数行列の教育用例。許容誤差による階数判定は近似。13版のローカル描画を確認。公開後確認は未実施。"
+      ]
+    },
+    "post/gram-schmidt-process/index.fr.md": {
+      "source": "post/gram-schmidt-process/index.md",
+      "sourceHash": "d154d4d9a5ea0ca3f28a2138c7f6db38b69f97830f8df76beb880165dcdda92d",
+      "translationHash": "fe1168b0b352a8c5738c6f8069beeb1d6a3112bb72311e8b79b8756ee3d8e550",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の射影、直交化、3次元例、数値安定性、直交多項式、QRと最小二乗の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CGSとMGS、再直交化、薄いQR、階数、ルジャンドル多項式の正規化を区別。MGSの安定性の保証を限定。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "3次元例の内積と直交性、単項式から得るモニックなルジャンドル多項式、独立列の場合の最小二乗式を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "CGSが更新済みベクトルで射影していた例を修正。実数・有限値・数値的従属の検査を追加。13版のコード一致、直交性、入力例、悪条件例の4テストが成功。Edgeで13版の数式と2図を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Cornellの数値線形代数資料を参照。24件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "CGSとMGSのPython例を数式に合わせ、入力検査とテストを追加。数値安定性、QRの条件、ルジャンドル多項式の正規化を明確化し、図の重複IDを修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "コードは実数行列の教育用例。許容誤差による階数判定は近似。13版のローカル描画を確認。公開後確認は未実施。"
+      ]
+    },
+    "post/gram-schmidt-process/index.hi.md": {
+      "source": "post/gram-schmidt-process/index.md",
+      "sourceHash": "d154d4d9a5ea0ca3f28a2138c7f6db38b69f97830f8df76beb880165dcdda92d",
+      "translationHash": "328b29bd3bb780ce35519242e7b79191b9771298cef87d268d7680a96bc01d4c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の射影、直交化、3次元例、数値安定性、直交多項式、QRと最小二乗の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CGSとMGS、再直交化、薄いQR、階数、ルジャンドル多項式の正規化を区別。MGSの安定性の保証を限定。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "3次元例の内積と直交性、単項式から得るモニックなルジャンドル多項式、独立列の場合の最小二乗式を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "CGSが更新済みベクトルで射影していた例を修正。実数・有限値・数値的従属の検査を追加。13版のコード一致、直交性、入力例、悪条件例の4テストが成功。Edgeで13版の数式と2図を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Cornellの数値線形代数資料を参照。24件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "CGSとMGSのPython例を数式に合わせ、入力検査とテストを追加。数値安定性、QRの条件、ルジャンドル多項式の正規化を明確化し、図の重複IDを修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "コードは実数行列の教育用例。許容誤差による階数判定は近似。13版のローカル描画を確認。公開後確認は未実施。"
+      ]
+    },
+    "post/gram-schmidt-process/index.id.md": {
+      "source": "post/gram-schmidt-process/index.md",
+      "sourceHash": "d154d4d9a5ea0ca3f28a2138c7f6db38b69f97830f8df76beb880165dcdda92d",
+      "translationHash": "49e708e8b963ff1dff2f0208a4718d721eb1410bc518d5c8a072255b9eee485b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の射影、直交化、3次元例、数値安定性、直交多項式、QRと最小二乗の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CGSとMGS、再直交化、薄いQR、階数、ルジャンドル多項式の正規化を区別。MGSの安定性の保証を限定。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "3次元例の内積と直交性、単項式から得るモニックなルジャンドル多項式、独立列の場合の最小二乗式を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "CGSが更新済みベクトルで射影していた例を修正。実数・有限値・数値的従属の検査を追加。13版のコード一致、直交性、入力例、悪条件例の4テストが成功。Edgeで13版の数式と2図を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Cornellの数値線形代数資料を参照。24件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "CGSとMGSのPython例を数式に合わせ、入力検査とテストを追加。数値安定性、QRの条件、ルジャンドル多項式の正規化を明確化し、図の重複IDを修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "コードは実数行列の教育用例。許容誤差による階数判定は近似。13版のローカル描画を確認。公開後確認は未実施。"
+      ]
+    },
+    "post/gram-schmidt-process/index.ko.md": {
+      "source": "post/gram-schmidt-process/index.md",
+      "sourceHash": "d154d4d9a5ea0ca3f28a2138c7f6db38b69f97830f8df76beb880165dcdda92d",
+      "translationHash": "6714af44147501919d80d68ce16725f2155b4213b63f22fe8dbf63ba8355f77b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の射影、直交化、3次元例、数値安定性、直交多項式、QRと最小二乗の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CGSとMGS、再直交化、薄いQR、階数、ルジャンドル多項式の正規化を区別。MGSの安定性の保証を限定。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "3次元例の内積と直交性、単項式から得るモニックなルジャンドル多項式、独立列の場合の最小二乗式を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "CGSが更新済みベクトルで射影していた例を修正。実数・有限値・数値的従属の検査を追加。13版のコード一致、直交性、入力例、悪条件例の4テストが成功。Edgeで13版の数式と2図を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Cornellの数値線形代数資料を参照。24件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "CGSとMGSのPython例を数式に合わせ、入力検査とテストを追加。数値安定性、QRの条件、ルジャンドル多項式の正規化を明確化し、図の重複IDを修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "コードは実数行列の教育用例。許容誤差による階数判定は近似。13版のローカル描画を確認。公開後確認は未実施。"
+      ]
+    },
+    "post/gram-schmidt-process/index.pt.md": {
+      "source": "post/gram-schmidt-process/index.md",
+      "sourceHash": "d154d4d9a5ea0ca3f28a2138c7f6db38b69f97830f8df76beb880165dcdda92d",
+      "translationHash": "d416af82928d2f0b86001e13bf0cc48bb4d6a42744f7be730d64f1b61141cfc6",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の射影、直交化、3次元例、数値安定性、直交多項式、QRと最小二乗の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CGSとMGS、再直交化、薄いQR、階数、ルジャンドル多項式の正規化を区別。MGSの安定性の保証を限定。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "3次元例の内積と直交性、単項式から得るモニックなルジャンドル多項式、独立列の場合の最小二乗式を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "CGSが更新済みベクトルで射影していた例を修正。実数・有限値・数値的従属の検査を追加。13版のコード一致、直交性、入力例、悪条件例の4テストが成功。Edgeで13版の数式と2図を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Cornellの数値線形代数資料を参照。24件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "CGSとMGSのPython例を数式に合わせ、入力検査とテストを追加。数値安定性、QRの条件、ルジャンドル多項式の正規化を明確化し、図の重複IDを修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "コードは実数行列の教育用例。許容誤差による階数判定は近似。13版のローカル描画を確認。公開後確認は未実施。"
+      ]
+    },
+    "post/gram-schmidt-process/index.ru.md": {
+      "source": "post/gram-schmidt-process/index.md",
+      "sourceHash": "d154d4d9a5ea0ca3f28a2138c7f6db38b69f97830f8df76beb880165dcdda92d",
+      "translationHash": "15a6a3e81e7e2463763e894dacd64dfec163b88d8fc6164a556ede833fad1cad",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の射影、直交化、3次元例、数値安定性、直交多項式、QRと最小二乗の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CGSとMGS、再直交化、薄いQR、階数、ルジャンドル多項式の正規化を区別。MGSの安定性の保証を限定。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "3次元例の内積と直交性、単項式から得るモニックなルジャンドル多項式、独立列の場合の最小二乗式を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "CGSが更新済みベクトルで射影していた例を修正。実数・有限値・数値的従属の検査を追加。13版のコード一致、直交性、入力例、悪条件例の4テストが成功。Edgeで13版の数式と2図を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Cornellの数値線形代数資料を参照。24件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "CGSとMGSのPython例を数式に合わせ、入力検査とテストを追加。数値安定性、QRの条件、ルジャンドル多項式の正規化を明確化し、図の重複IDを修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "コードは実数行列の教育用例。許容誤差による階数判定は近似。13版のローカル描画を確認。公開後確認は未実施。"
+      ]
+    },
+    "post/gram-schmidt-process/index.zh-cn.md": {
+      "source": "post/gram-schmidt-process/index.md",
+      "sourceHash": "d154d4d9a5ea0ca3f28a2138c7f6db38b69f97830f8df76beb880165dcdda92d",
+      "translationHash": "c99b47cf21674a486ed3a7d48768e77f98a45873bd5540272a064f00550379e5",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の射影、直交化、3次元例、数値安定性、直交多項式、QRと最小二乗の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CGSとMGS、再直交化、薄いQR、階数、ルジャンドル多項式の正規化を区別。MGSの安定性の保証を限定。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "3次元例の内積と直交性、単項式から得るモニックなルジャンドル多項式、独立列の場合の最小二乗式を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "CGSが更新済みベクトルで射影していた例を修正。実数・有限値・数値的従属の検査を追加。13版のコード一致、直交性、入力例、悪条件例の4テストが成功。Edgeで13版の数式と2図を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Cornellの数値線形代数資料を参照。24件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "CGSとMGSのPython例を数式に合わせ、入力検査とテストを追加。数値安定性、QRの条件、ルジャンドル多項式の正規化を明確化し、図の重複IDを修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "コードは実数行列の教育用例。許容誤差による階数判定は近似。13版のローカル描画を確認。公開後確認は未実施。"
+      ]
+    },
+    "post/gram-schmidt-process/index.zh-tw.md": {
+      "source": "post/gram-schmidt-process/index.md",
+      "sourceHash": "d154d4d9a5ea0ca3f28a2138c7f6db38b69f97830f8df76beb880165dcdda92d",
+      "translationHash": "42df2e85a098e918435e6da1697edbfccccbfa1a6effc9999be9bfeeccd20613",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の射影、直交化、3次元例、数値安定性、直交多項式、QRと最小二乗の説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CGSとMGS、再直交化、薄いQR、階数、ルジャンドル多項式の正規化を区別。MGSの安定性の保証を限定。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "3次元例の内積と直交性、単項式から得るモニックなルジャンドル多項式、独立列の場合の最小二乗式を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "CGSが更新済みベクトルで射影していた例を修正。実数・有限値・数値的従属の検査を追加。13版のコード一致、直交性、入力例、悪条件例の4テストが成功。Edgeで13版の数式と2図を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Cornellの数値線形代数資料を参照。24件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "CGSとMGSのPython例を数式に合わせ、入力検査とテストを追加。数値安定性、QRの条件、ルジャンドル多項式の正規化を明確化し、図の重複IDを修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "コードは実数行列の教育用例。許容誤差による階数判定は近似。13版のローカル描画を確認。公開後確認は未実施。"
+      ]
+    }
+  }
+}

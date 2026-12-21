@@ -1,0 +1,580 @@
+{
+  "version": 1,
+  "article": "post/dockerローカル開発環境構築",
+  "source": "post/dockerローカル開発環境構築/index.md",
+  "sourceHash": "8ed6be2083a74252c5b02bef0bd97df9ebcab9bebbcfdf418ad7937ec6202108",
+  "reviewedAt": "2026-12-12",
+  "reviewer": "Codex (AI)",
+  "reviewKind": "ai",
+  "reviews": {
+    "post/dockerローカル開発環境構築/index.ar.md": {
+      "source": "post/dockerローカル開発環境構築/index.md",
+      "sourceHash": "8ed6be2083a74252c5b02bef0bd97df9ebcab9bebbcfdf418ad7937ec6202108",
+      "translationHash": "fc743dcbba92fdd58816bda629d8ceb802ddd086de82a6bc9307ee0452026159",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full translation with the Japanese source across the 10 numbered sections and 12 subsections. Aligned the introduction and conclusion with realistic reproducibility guarantees and added a localized operational caveat section in every edition. Corrected overclaims about idempotency, memory-limit planning and host OOM, image-size/security conclusions, volume persistence/performance, .env injection, local network latency, cache invalidation scope, cleanup risk and UID/GID assumptions. Removed an unrelated broken internal link in the Hindi edition."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent use of Dockerfile, Compose, Dev Containers, namespaces/cgroups, storage backend/image layers, bind mount/named volume, environment interpolation, health checks, OOM, image digest, and build cache terminology. Updated the product name to VS Code and provided localized operational notes with official Docker documentation."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all six display-math blocks (the memory capacity inequality, image-size reduction definition and numerical example, request-latency expectation, and build-time cache model) across the 13 editions. Preserved variables and formulas, qualified the memory inequality as conservative peak reservation rather than a necessary stability condition, and labeled the image-size numbers as hypothetical."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all 10 fenced blocks: three Dockerfiles, Compose YAML, .env, .dockerignore, Dev Container JSON, safe cleanup commands, and two Mermaid diagrams. Non-Mermaid code is identical across editions; diagram edges, actors, and calls match. Parsed Compose YAML and Dev Container JSON with PyYAML/JSON and checked health-based dependencies. The destructive docker system prune -a --volumes example was replaced with inspect-first targeted cleanup."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 83 internal article-route references across all editions against existing localized post files; all resolve. Fixed one unrelated Hindi route. Added and opened six official Docker documentation URLs for Compose environment variables, volumes, prune, resource constraints, storage drivers, and build cache. Other existing external URLs and heading fragments were not exhaustively crawled."
+        }
+      },
+      "summary": "Full AI comparison of the ar edition against the Japanese source, including the complete article prose, equations, code examples, Mermaid topology, and links. Applied confirmed corrections and recorded the final file hashes.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all 12 translations.",
+        "Docker CLI/Compose is not installed in the environment, so the example stack and commands were not run. Compose YAML and Dev Container JSON were parsed statically.",
+        "Mermaid topology was compared, but client-side rendering in a browser was not checked.",
+        "Only an isolated Hugo v0.139.0 extended build of the 13-page article bundle was run. The generated pages passed lang, one canonical, 14 unique hreflang, and two Mermaid-container checks.",
+        "The isolated build reported 15 site/theme warnings: missing search/archive layouts, a JSON home layout, and untranslated Portuguese theme UI strings.",
+        "External URL status was checked for the six new official Docker documentation links only; other existing URLs and fragments were not exhaustively checked.",
+        "Full-site production build, deployment, and post-publication verification remain outstanding."
+      ]
+    },
+    "post/dockerローカル開発環境構築/index.de.md": {
+      "source": "post/dockerローカル開発環境構築/index.md",
+      "sourceHash": "8ed6be2083a74252c5b02bef0bd97df9ebcab9bebbcfdf418ad7937ec6202108",
+      "translationHash": "bd2f27b503dc9f660e906e064f022bfdd341a69815cdc656da2f2dca26999891",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full translation with the Japanese source across the 10 numbered sections and 12 subsections. Aligned the introduction and conclusion with realistic reproducibility guarantees and added a localized operational caveat section in every edition. Corrected overclaims about idempotency, memory-limit planning and host OOM, image-size/security conclusions, volume persistence/performance, .env injection, local network latency, cache invalidation scope, cleanup risk and UID/GID assumptions. Removed an unrelated broken internal link in the Hindi edition."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent use of Dockerfile, Compose, Dev Containers, namespaces/cgroups, storage backend/image layers, bind mount/named volume, environment interpolation, health checks, OOM, image digest, and build cache terminology. Updated the product name to VS Code and provided localized operational notes with official Docker documentation."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all six display-math blocks (the memory capacity inequality, image-size reduction definition and numerical example, request-latency expectation, and build-time cache model) across the 13 editions. Preserved variables and formulas, qualified the memory inequality as conservative peak reservation rather than a necessary stability condition, and labeled the image-size numbers as hypothetical."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all 10 fenced blocks: three Dockerfiles, Compose YAML, .env, .dockerignore, Dev Container JSON, safe cleanup commands, and two Mermaid diagrams. Non-Mermaid code is identical across editions; diagram edges, actors, and calls match. Parsed Compose YAML and Dev Container JSON with PyYAML/JSON and checked health-based dependencies. The destructive docker system prune -a --volumes example was replaced with inspect-first targeted cleanup."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 83 internal article-route references across all editions against existing localized post files; all resolve. Fixed one unrelated Hindi route. Added and opened six official Docker documentation URLs for Compose environment variables, volumes, prune, resource constraints, storage drivers, and build cache. Other existing external URLs and heading fragments were not exhaustively crawled."
+        }
+      },
+      "summary": "Full AI comparison of the de edition against the Japanese source, including the complete article prose, equations, code examples, Mermaid topology, and links. Applied confirmed corrections and recorded the final file hashes.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all 12 translations.",
+        "Docker CLI/Compose is not installed in the environment, so the example stack and commands were not run. Compose YAML and Dev Container JSON were parsed statically.",
+        "Mermaid topology was compared, but client-side rendering in a browser was not checked.",
+        "Only an isolated Hugo v0.139.0 extended build of the 13-page article bundle was run. The generated pages passed lang, one canonical, 14 unique hreflang, and two Mermaid-container checks.",
+        "The isolated build reported 15 site/theme warnings: missing search/archive layouts, a JSON home layout, and untranslated Portuguese theme UI strings.",
+        "External URL status was checked for the six new official Docker documentation links only; other existing URLs and fragments were not exhaustively checked.",
+        "Full-site production build, deployment, and post-publication verification remain outstanding."
+      ]
+    },
+    "post/dockerローカル開発環境構築/index.en.md": {
+      "source": "post/dockerローカル開発環境構築/index.md",
+      "sourceHash": "8ed6be2083a74252c5b02bef0bd97df9ebcab9bebbcfdf418ad7937ec6202108",
+      "translationHash": "bb6bc308bab68c7f63f031a54e9890e5302687e61d4153384e9e22412d8c1877",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full translation with the Japanese source across the 10 numbered sections and 12 subsections. Aligned the introduction and conclusion with realistic reproducibility guarantees and added a localized operational caveat section in every edition. Corrected overclaims about idempotency, memory-limit planning and host OOM, image-size/security conclusions, volume persistence/performance, .env injection, local network latency, cache invalidation scope, cleanup risk and UID/GID assumptions. Removed an unrelated broken internal link in the Hindi edition."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent use of Dockerfile, Compose, Dev Containers, namespaces/cgroups, storage backend/image layers, bind mount/named volume, environment interpolation, health checks, OOM, image digest, and build cache terminology. Updated the product name to VS Code and provided localized operational notes with official Docker documentation."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all six display-math blocks (the memory capacity inequality, image-size reduction definition and numerical example, request-latency expectation, and build-time cache model) across the 13 editions. Preserved variables and formulas, qualified the memory inequality as conservative peak reservation rather than a necessary stability condition, and labeled the image-size numbers as hypothetical."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all 10 fenced blocks: three Dockerfiles, Compose YAML, .env, .dockerignore, Dev Container JSON, safe cleanup commands, and two Mermaid diagrams. Non-Mermaid code is identical across editions; diagram edges, actors, and calls match. Parsed Compose YAML and Dev Container JSON with PyYAML/JSON and checked health-based dependencies. The destructive docker system prune -a --volumes example was replaced with inspect-first targeted cleanup."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 83 internal article-route references across all editions against existing localized post files; all resolve. Fixed one unrelated Hindi route. Added and opened six official Docker documentation URLs for Compose environment variables, volumes, prune, resource constraints, storage drivers, and build cache. Other existing external URLs and heading fragments were not exhaustively crawled."
+        }
+      },
+      "summary": "Full AI comparison of the en edition against the Japanese source, including the complete article prose, equations, code examples, Mermaid topology, and links. Applied confirmed corrections and recorded the final file hashes.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all 12 translations.",
+        "Docker CLI/Compose is not installed in the environment, so the example stack and commands were not run. Compose YAML and Dev Container JSON were parsed statically.",
+        "Mermaid topology was compared, but client-side rendering in a browser was not checked.",
+        "Only an isolated Hugo v0.139.0 extended build of the 13-page article bundle was run. The generated pages passed lang, one canonical, 14 unique hreflang, and two Mermaid-container checks.",
+        "The isolated build reported 15 site/theme warnings: missing search/archive layouts, a JSON home layout, and untranslated Portuguese theme UI strings.",
+        "External URL status was checked for the six new official Docker documentation links only; other existing URLs and fragments were not exhaustively checked.",
+        "Full-site production build, deployment, and post-publication verification remain outstanding."
+      ]
+    },
+    "post/dockerローカル開発環境構築/index.es.md": {
+      "source": "post/dockerローカル開発環境構築/index.md",
+      "sourceHash": "8ed6be2083a74252c5b02bef0bd97df9ebcab9bebbcfdf418ad7937ec6202108",
+      "translationHash": "a3a06b9b8945aa26eca9061f761524ea55f3578015c61dd885d73faeccf1800d",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full translation with the Japanese source across the 10 numbered sections and 12 subsections. Aligned the introduction and conclusion with realistic reproducibility guarantees and added a localized operational caveat section in every edition. Corrected overclaims about idempotency, memory-limit planning and host OOM, image-size/security conclusions, volume persistence/performance, .env injection, local network latency, cache invalidation scope, cleanup risk and UID/GID assumptions. Removed an unrelated broken internal link in the Hindi edition."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent use of Dockerfile, Compose, Dev Containers, namespaces/cgroups, storage backend/image layers, bind mount/named volume, environment interpolation, health checks, OOM, image digest, and build cache terminology. Updated the product name to VS Code and provided localized operational notes with official Docker documentation."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all six display-math blocks (the memory capacity inequality, image-size reduction definition and numerical example, request-latency expectation, and build-time cache model) across the 13 editions. Preserved variables and formulas, qualified the memory inequality as conservative peak reservation rather than a necessary stability condition, and labeled the image-size numbers as hypothetical."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all 10 fenced blocks: three Dockerfiles, Compose YAML, .env, .dockerignore, Dev Container JSON, safe cleanup commands, and two Mermaid diagrams. Non-Mermaid code is identical across editions; diagram edges, actors, and calls match. Parsed Compose YAML and Dev Container JSON with PyYAML/JSON and checked health-based dependencies. The destructive docker system prune -a --volumes example was replaced with inspect-first targeted cleanup."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 83 internal article-route references across all editions against existing localized post files; all resolve. Fixed one unrelated Hindi route. Added and opened six official Docker documentation URLs for Compose environment variables, volumes, prune, resource constraints, storage drivers, and build cache. Other existing external URLs and heading fragments were not exhaustively crawled."
+        }
+      },
+      "summary": "Full AI comparison of the es edition against the Japanese source, including the complete article prose, equations, code examples, Mermaid topology, and links. Applied confirmed corrections and recorded the final file hashes.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all 12 translations.",
+        "Docker CLI/Compose is not installed in the environment, so the example stack and commands were not run. Compose YAML and Dev Container JSON were parsed statically.",
+        "Mermaid topology was compared, but client-side rendering in a browser was not checked.",
+        "Only an isolated Hugo v0.139.0 extended build of the 13-page article bundle was run. The generated pages passed lang, one canonical, 14 unique hreflang, and two Mermaid-container checks.",
+        "The isolated build reported 15 site/theme warnings: missing search/archive layouts, a JSON home layout, and untranslated Portuguese theme UI strings.",
+        "External URL status was checked for the six new official Docker documentation links only; other existing URLs and fragments were not exhaustively checked.",
+        "Full-site production build, deployment, and post-publication verification remain outstanding."
+      ]
+    },
+    "post/dockerローカル開発環境構築/index.fr.md": {
+      "source": "post/dockerローカル開発環境構築/index.md",
+      "sourceHash": "8ed6be2083a74252c5b02bef0bd97df9ebcab9bebbcfdf418ad7937ec6202108",
+      "translationHash": "cdd581870697b77d0ffd8f1ac17b124a8d84917690bfe0ad4ec58cbc2693d67e",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full translation with the Japanese source across the 10 numbered sections and 12 subsections. Aligned the introduction and conclusion with realistic reproducibility guarantees and added a localized operational caveat section in every edition. Corrected overclaims about idempotency, memory-limit planning and host OOM, image-size/security conclusions, volume persistence/performance, .env injection, local network latency, cache invalidation scope, cleanup risk and UID/GID assumptions. Removed an unrelated broken internal link in the Hindi edition."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent use of Dockerfile, Compose, Dev Containers, namespaces/cgroups, storage backend/image layers, bind mount/named volume, environment interpolation, health checks, OOM, image digest, and build cache terminology. Updated the product name to VS Code and provided localized operational notes with official Docker documentation."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all six display-math blocks (the memory capacity inequality, image-size reduction definition and numerical example, request-latency expectation, and build-time cache model) across the 13 editions. Preserved variables and formulas, qualified the memory inequality as conservative peak reservation rather than a necessary stability condition, and labeled the image-size numbers as hypothetical."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all 10 fenced blocks: three Dockerfiles, Compose YAML, .env, .dockerignore, Dev Container JSON, safe cleanup commands, and two Mermaid diagrams. Non-Mermaid code is identical across editions; diagram edges, actors, and calls match. Parsed Compose YAML and Dev Container JSON with PyYAML/JSON and checked health-based dependencies. The destructive docker system prune -a --volumes example was replaced with inspect-first targeted cleanup."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 83 internal article-route references across all editions against existing localized post files; all resolve. Fixed one unrelated Hindi route. Added and opened six official Docker documentation URLs for Compose environment variables, volumes, prune, resource constraints, storage drivers, and build cache. Other existing external URLs and heading fragments were not exhaustively crawled."
+        }
+      },
+      "summary": "Full AI comparison of the fr edition against the Japanese source, including the complete article prose, equations, code examples, Mermaid topology, and links. Applied confirmed corrections and recorded the final file hashes.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all 12 translations.",
+        "Docker CLI/Compose is not installed in the environment, so the example stack and commands were not run. Compose YAML and Dev Container JSON were parsed statically.",
+        "Mermaid topology was compared, but client-side rendering in a browser was not checked.",
+        "Only an isolated Hugo v0.139.0 extended build of the 13-page article bundle was run. The generated pages passed lang, one canonical, 14 unique hreflang, and two Mermaid-container checks.",
+        "The isolated build reported 15 site/theme warnings: missing search/archive layouts, a JSON home layout, and untranslated Portuguese theme UI strings.",
+        "External URL status was checked for the six new official Docker documentation links only; other existing URLs and fragments were not exhaustively checked.",
+        "Full-site production build, deployment, and post-publication verification remain outstanding."
+      ]
+    },
+    "post/dockerローカル開発環境構築/index.hi.md": {
+      "source": "post/dockerローカル開発環境構築/index.md",
+      "sourceHash": "8ed6be2083a74252c5b02bef0bd97df9ebcab9bebbcfdf418ad7937ec6202108",
+      "translationHash": "ca58b06d7ca6b383fb9cfdad359f6d866f250ec177ac41e92d421a050cf92d63",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full translation with the Japanese source across the 10 numbered sections and 12 subsections. Aligned the introduction and conclusion with realistic reproducibility guarantees and added a localized operational caveat section in every edition. Corrected overclaims about idempotency, memory-limit planning and host OOM, image-size/security conclusions, volume persistence/performance, .env injection, local network latency, cache invalidation scope, cleanup risk and UID/GID assumptions. Removed an unrelated broken internal link in the Hindi edition."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent use of Dockerfile, Compose, Dev Containers, namespaces/cgroups, storage backend/image layers, bind mount/named volume, environment interpolation, health checks, OOM, image digest, and build cache terminology. Updated the product name to VS Code and provided localized operational notes with official Docker documentation."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all six display-math blocks (the memory capacity inequality, image-size reduction definition and numerical example, request-latency expectation, and build-time cache model) across the 13 editions. Preserved variables and formulas, qualified the memory inequality as conservative peak reservation rather than a necessary stability condition, and labeled the image-size numbers as hypothetical."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all 10 fenced blocks: three Dockerfiles, Compose YAML, .env, .dockerignore, Dev Container JSON, safe cleanup commands, and two Mermaid diagrams. Non-Mermaid code is identical across editions; diagram edges, actors, and calls match. Parsed Compose YAML and Dev Container JSON with PyYAML/JSON and checked health-based dependencies. The destructive docker system prune -a --volumes example was replaced with inspect-first targeted cleanup."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 83 internal article-route references across all editions against existing localized post files; all resolve. Fixed one unrelated Hindi route. Added and opened six official Docker documentation URLs for Compose environment variables, volumes, prune, resource constraints, storage drivers, and build cache. Other existing external URLs and heading fragments were not exhaustively crawled."
+        }
+      },
+      "summary": "Full AI comparison of the hi edition against the Japanese source, including the complete article prose, equations, code examples, Mermaid topology, and links. Applied confirmed corrections and recorded the final file hashes.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all 12 translations.",
+        "Docker CLI/Compose is not installed in the environment, so the example stack and commands were not run. Compose YAML and Dev Container JSON were parsed statically.",
+        "Mermaid topology was compared, but client-side rendering in a browser was not checked.",
+        "Only an isolated Hugo v0.139.0 extended build of the 13-page article bundle was run. The generated pages passed lang, one canonical, 14 unique hreflang, and two Mermaid-container checks.",
+        "The isolated build reported 15 site/theme warnings: missing search/archive layouts, a JSON home layout, and untranslated Portuguese theme UI strings.",
+        "External URL status was checked for the six new official Docker documentation links only; other existing URLs and fragments were not exhaustively checked.",
+        "Full-site production build, deployment, and post-publication verification remain outstanding."
+      ]
+    },
+    "post/dockerローカル開発環境構築/index.id.md": {
+      "source": "post/dockerローカル開発環境構築/index.md",
+      "sourceHash": "8ed6be2083a74252c5b02bef0bd97df9ebcab9bebbcfdf418ad7937ec6202108",
+      "translationHash": "ecc6c28cf5371010e86d0698f18cef433b2ee36f3b11f86d07e7269e59bf2de6",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full translation with the Japanese source across the 10 numbered sections and 12 subsections. Aligned the introduction and conclusion with realistic reproducibility guarantees and added a localized operational caveat section in every edition. Corrected overclaims about idempotency, memory-limit planning and host OOM, image-size/security conclusions, volume persistence/performance, .env injection, local network latency, cache invalidation scope, cleanup risk and UID/GID assumptions. Removed an unrelated broken internal link in the Hindi edition."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent use of Dockerfile, Compose, Dev Containers, namespaces/cgroups, storage backend/image layers, bind mount/named volume, environment interpolation, health checks, OOM, image digest, and build cache terminology. Updated the product name to VS Code and provided localized operational notes with official Docker documentation."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all six display-math blocks (the memory capacity inequality, image-size reduction definition and numerical example, request-latency expectation, and build-time cache model) across the 13 editions. Preserved variables and formulas, qualified the memory inequality as conservative peak reservation rather than a necessary stability condition, and labeled the image-size numbers as hypothetical."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all 10 fenced blocks: three Dockerfiles, Compose YAML, .env, .dockerignore, Dev Container JSON, safe cleanup commands, and two Mermaid diagrams. Non-Mermaid code is identical across editions; diagram edges, actors, and calls match. Parsed Compose YAML and Dev Container JSON with PyYAML/JSON and checked health-based dependencies. The destructive docker system prune -a --volumes example was replaced with inspect-first targeted cleanup."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 83 internal article-route references across all editions against existing localized post files; all resolve. Fixed one unrelated Hindi route. Added and opened six official Docker documentation URLs for Compose environment variables, volumes, prune, resource constraints, storage drivers, and build cache. Other existing external URLs and heading fragments were not exhaustively crawled."
+        }
+      },
+      "summary": "Full AI comparison of the id edition against the Japanese source, including the complete article prose, equations, code examples, Mermaid topology, and links. Applied confirmed corrections and recorded the final file hashes.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all 12 translations.",
+        "Docker CLI/Compose is not installed in the environment, so the example stack and commands were not run. Compose YAML and Dev Container JSON were parsed statically.",
+        "Mermaid topology was compared, but client-side rendering in a browser was not checked.",
+        "Only an isolated Hugo v0.139.0 extended build of the 13-page article bundle was run. The generated pages passed lang, one canonical, 14 unique hreflang, and two Mermaid-container checks.",
+        "The isolated build reported 15 site/theme warnings: missing search/archive layouts, a JSON home layout, and untranslated Portuguese theme UI strings.",
+        "External URL status was checked for the six new official Docker documentation links only; other existing URLs and fragments were not exhaustively checked.",
+        "Full-site production build, deployment, and post-publication verification remain outstanding."
+      ]
+    },
+    "post/dockerローカル開発環境構築/index.ko.md": {
+      "source": "post/dockerローカル開発環境構築/index.md",
+      "sourceHash": "8ed6be2083a74252c5b02bef0bd97df9ebcab9bebbcfdf418ad7937ec6202108",
+      "translationHash": "46903295476530fbe3276e56d5628abaa2241506f6b3483dbe2fe14925251d87",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full translation with the Japanese source across the 10 numbered sections and 12 subsections. Aligned the introduction and conclusion with realistic reproducibility guarantees and added a localized operational caveat section in every edition. Corrected overclaims about idempotency, memory-limit planning and host OOM, image-size/security conclusions, volume persistence/performance, .env injection, local network latency, cache invalidation scope, cleanup risk and UID/GID assumptions. Removed an unrelated broken internal link in the Hindi edition."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent use of Dockerfile, Compose, Dev Containers, namespaces/cgroups, storage backend/image layers, bind mount/named volume, environment interpolation, health checks, OOM, image digest, and build cache terminology. Updated the product name to VS Code and provided localized operational notes with official Docker documentation."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all six display-math blocks (the memory capacity inequality, image-size reduction definition and numerical example, request-latency expectation, and build-time cache model) across the 13 editions. Preserved variables and formulas, qualified the memory inequality as conservative peak reservation rather than a necessary stability condition, and labeled the image-size numbers as hypothetical."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all 10 fenced blocks: three Dockerfiles, Compose YAML, .env, .dockerignore, Dev Container JSON, safe cleanup commands, and two Mermaid diagrams. Non-Mermaid code is identical across editions; diagram edges, actors, and calls match. Parsed Compose YAML and Dev Container JSON with PyYAML/JSON and checked health-based dependencies. The destructive docker system prune -a --volumes example was replaced with inspect-first targeted cleanup."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 83 internal article-route references across all editions against existing localized post files; all resolve. Fixed one unrelated Hindi route. Added and opened six official Docker documentation URLs for Compose environment variables, volumes, prune, resource constraints, storage drivers, and build cache. Other existing external URLs and heading fragments were not exhaustively crawled."
+        }
+      },
+      "summary": "Full AI comparison of the ko edition against the Japanese source, including the complete article prose, equations, code examples, Mermaid topology, and links. Applied confirmed corrections and recorded the final file hashes.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all 12 translations.",
+        "Docker CLI/Compose is not installed in the environment, so the example stack and commands were not run. Compose YAML and Dev Container JSON were parsed statically.",
+        "Mermaid topology was compared, but client-side rendering in a browser was not checked.",
+        "Only an isolated Hugo v0.139.0 extended build of the 13-page article bundle was run. The generated pages passed lang, one canonical, 14 unique hreflang, and two Mermaid-container checks.",
+        "The isolated build reported 15 site/theme warnings: missing search/archive layouts, a JSON home layout, and untranslated Portuguese theme UI strings.",
+        "External URL status was checked for the six new official Docker documentation links only; other existing URLs and fragments were not exhaustively checked.",
+        "Full-site production build, deployment, and post-publication verification remain outstanding."
+      ]
+    },
+    "post/dockerローカル開発環境構築/index.pt.md": {
+      "source": "post/dockerローカル開発環境構築/index.md",
+      "sourceHash": "8ed6be2083a74252c5b02bef0bd97df9ebcab9bebbcfdf418ad7937ec6202108",
+      "translationHash": "f89322d297043e330e97219bedd5324cbdc9309b420c61787d5b6ab3ee69cd33",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full translation with the Japanese source across the 10 numbered sections and 12 subsections. Aligned the introduction and conclusion with realistic reproducibility guarantees and added a localized operational caveat section in every edition. Corrected overclaims about idempotency, memory-limit planning and host OOM, image-size/security conclusions, volume persistence/performance, .env injection, local network latency, cache invalidation scope, cleanup risk and UID/GID assumptions. Removed an unrelated broken internal link in the Hindi edition."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent use of Dockerfile, Compose, Dev Containers, namespaces/cgroups, storage backend/image layers, bind mount/named volume, environment interpolation, health checks, OOM, image digest, and build cache terminology. Updated the product name to VS Code and provided localized operational notes with official Docker documentation."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all six display-math blocks (the memory capacity inequality, image-size reduction definition and numerical example, request-latency expectation, and build-time cache model) across the 13 editions. Preserved variables and formulas, qualified the memory inequality as conservative peak reservation rather than a necessary stability condition, and labeled the image-size numbers as hypothetical."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all 10 fenced blocks: three Dockerfiles, Compose YAML, .env, .dockerignore, Dev Container JSON, safe cleanup commands, and two Mermaid diagrams. Non-Mermaid code is identical across editions; diagram edges, actors, and calls match. Parsed Compose YAML and Dev Container JSON with PyYAML/JSON and checked health-based dependencies. The destructive docker system prune -a --volumes example was replaced with inspect-first targeted cleanup."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 83 internal article-route references across all editions against existing localized post files; all resolve. Fixed one unrelated Hindi route. Added and opened six official Docker documentation URLs for Compose environment variables, volumes, prune, resource constraints, storage drivers, and build cache. Other existing external URLs and heading fragments were not exhaustively crawled."
+        }
+      },
+      "summary": "Full AI comparison of the pt edition against the Japanese source, including the complete article prose, equations, code examples, Mermaid topology, and links. Applied confirmed corrections and recorded the final file hashes.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all 12 translations.",
+        "Docker CLI/Compose is not installed in the environment, so the example stack and commands were not run. Compose YAML and Dev Container JSON were parsed statically.",
+        "Mermaid topology was compared, but client-side rendering in a browser was not checked.",
+        "Only an isolated Hugo v0.139.0 extended build of the 13-page article bundle was run. The generated pages passed lang, one canonical, 14 unique hreflang, and two Mermaid-container checks.",
+        "The isolated build reported 15 site/theme warnings: missing search/archive layouts, a JSON home layout, and untranslated Portuguese theme UI strings.",
+        "External URL status was checked for the six new official Docker documentation links only; other existing URLs and fragments were not exhaustively checked.",
+        "Full-site production build, deployment, and post-publication verification remain outstanding."
+      ]
+    },
+    "post/dockerローカル開発環境構築/index.ru.md": {
+      "source": "post/dockerローカル開発環境構築/index.md",
+      "sourceHash": "8ed6be2083a74252c5b02bef0bd97df9ebcab9bebbcfdf418ad7937ec6202108",
+      "translationHash": "778ed940c24aecda5761984bc17b259e612250bcd6cf7d0d472f56a2440ff681",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full translation with the Japanese source across the 10 numbered sections and 12 subsections. Aligned the introduction and conclusion with realistic reproducibility guarantees and added a localized operational caveat section in every edition. Corrected overclaims about idempotency, memory-limit planning and host OOM, image-size/security conclusions, volume persistence/performance, .env injection, local network latency, cache invalidation scope, cleanup risk and UID/GID assumptions. Removed an unrelated broken internal link in the Hindi edition."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent use of Dockerfile, Compose, Dev Containers, namespaces/cgroups, storage backend/image layers, bind mount/named volume, environment interpolation, health checks, OOM, image digest, and build cache terminology. Updated the product name to VS Code and provided localized operational notes with official Docker documentation."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all six display-math blocks (the memory capacity inequality, image-size reduction definition and numerical example, request-latency expectation, and build-time cache model) across the 13 editions. Preserved variables and formulas, qualified the memory inequality as conservative peak reservation rather than a necessary stability condition, and labeled the image-size numbers as hypothetical."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all 10 fenced blocks: three Dockerfiles, Compose YAML, .env, .dockerignore, Dev Container JSON, safe cleanup commands, and two Mermaid diagrams. Non-Mermaid code is identical across editions; diagram edges, actors, and calls match. Parsed Compose YAML and Dev Container JSON with PyYAML/JSON and checked health-based dependencies. The destructive docker system prune -a --volumes example was replaced with inspect-first targeted cleanup."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 83 internal article-route references across all editions against existing localized post files; all resolve. Fixed one unrelated Hindi route. Added and opened six official Docker documentation URLs for Compose environment variables, volumes, prune, resource constraints, storage drivers, and build cache. Other existing external URLs and heading fragments were not exhaustively crawled."
+        }
+      },
+      "summary": "Full AI comparison of the ru edition against the Japanese source, including the complete article prose, equations, code examples, Mermaid topology, and links. Applied confirmed corrections and recorded the final file hashes.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all 12 translations.",
+        "Docker CLI/Compose is not installed in the environment, so the example stack and commands were not run. Compose YAML and Dev Container JSON were parsed statically.",
+        "Mermaid topology was compared, but client-side rendering in a browser was not checked.",
+        "Only an isolated Hugo v0.139.0 extended build of the 13-page article bundle was run. The generated pages passed lang, one canonical, 14 unique hreflang, and two Mermaid-container checks.",
+        "The isolated build reported 15 site/theme warnings: missing search/archive layouts, a JSON home layout, and untranslated Portuguese theme UI strings.",
+        "External URL status was checked for the six new official Docker documentation links only; other existing URLs and fragments were not exhaustively checked.",
+        "Full-site production build, deployment, and post-publication verification remain outstanding."
+      ]
+    },
+    "post/dockerローカル開発環境構築/index.zh-cn.md": {
+      "source": "post/dockerローカル開発環境構築/index.md",
+      "sourceHash": "8ed6be2083a74252c5b02bef0bd97df9ebcab9bebbcfdf418ad7937ec6202108",
+      "translationHash": "b6ec338f3b439cae07aad9f9f4613dad96f419a61a5d5a1c58f50da32f993a4c",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full translation with the Japanese source across the 10 numbered sections and 12 subsections. Aligned the introduction and conclusion with realistic reproducibility guarantees and added a localized operational caveat section in every edition. Corrected overclaims about idempotency, memory-limit planning and host OOM, image-size/security conclusions, volume persistence/performance, .env injection, local network latency, cache invalidation scope, cleanup risk and UID/GID assumptions. Removed an unrelated broken internal link in the Hindi edition."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent use of Dockerfile, Compose, Dev Containers, namespaces/cgroups, storage backend/image layers, bind mount/named volume, environment interpolation, health checks, OOM, image digest, and build cache terminology. Updated the product name to VS Code and provided localized operational notes with official Docker documentation."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all six display-math blocks (the memory capacity inequality, image-size reduction definition and numerical example, request-latency expectation, and build-time cache model) across the 13 editions. Preserved variables and formulas, qualified the memory inequality as conservative peak reservation rather than a necessary stability condition, and labeled the image-size numbers as hypothetical."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all 10 fenced blocks: three Dockerfiles, Compose YAML, .env, .dockerignore, Dev Container JSON, safe cleanup commands, and two Mermaid diagrams. Non-Mermaid code is identical across editions; diagram edges, actors, and calls match. Parsed Compose YAML and Dev Container JSON with PyYAML/JSON and checked health-based dependencies. The destructive docker system prune -a --volumes example was replaced with inspect-first targeted cleanup."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 83 internal article-route references across all editions against existing localized post files; all resolve. Fixed one unrelated Hindi route. Added and opened six official Docker documentation URLs for Compose environment variables, volumes, prune, resource constraints, storage drivers, and build cache. Other existing external URLs and heading fragments were not exhaustively crawled."
+        }
+      },
+      "summary": "Full AI comparison of the zh-cn edition against the Japanese source, including the complete article prose, equations, code examples, Mermaid topology, and links. Applied confirmed corrections and recorded the final file hashes.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all 12 translations.",
+        "Docker CLI/Compose is not installed in the environment, so the example stack and commands were not run. Compose YAML and Dev Container JSON were parsed statically.",
+        "Mermaid topology was compared, but client-side rendering in a browser was not checked.",
+        "Only an isolated Hugo v0.139.0 extended build of the 13-page article bundle was run. The generated pages passed lang, one canonical, 14 unique hreflang, and two Mermaid-container checks.",
+        "The isolated build reported 15 site/theme warnings: missing search/archive layouts, a JSON home layout, and untranslated Portuguese theme UI strings.",
+        "External URL status was checked for the six new official Docker documentation links only; other existing URLs and fragments were not exhaustively checked.",
+        "Full-site production build, deployment, and post-publication verification remain outstanding."
+      ]
+    },
+    "post/dockerローカル開発環境構築/index.zh-tw.md": {
+      "source": "post/dockerローカル開発環境構築/index.md",
+      "sourceHash": "8ed6be2083a74252c5b02bef0bd97df9ebcab9bebbcfdf418ad7937ec6202108",
+      "translationHash": "d4446b5429e1c2ab0ffa0d35e149d0a2e340b0f930eb4760825563c66e6a9eba",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full translation with the Japanese source across the 10 numbered sections and 12 subsections. Aligned the introduction and conclusion with realistic reproducibility guarantees and added a localized operational caveat section in every edition. Corrected overclaims about idempotency, memory-limit planning and host OOM, image-size/security conclusions, volume persistence/performance, .env injection, local network latency, cache invalidation scope, cleanup risk and UID/GID assumptions. Removed an unrelated broken internal link in the Hindi edition."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent use of Dockerfile, Compose, Dev Containers, namespaces/cgroups, storage backend/image layers, bind mount/named volume, environment interpolation, health checks, OOM, image digest, and build cache terminology. Updated the product name to VS Code and provided localized operational notes with official Docker documentation."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all six display-math blocks (the memory capacity inequality, image-size reduction definition and numerical example, request-latency expectation, and build-time cache model) across the 13 editions. Preserved variables and formulas, qualified the memory inequality as conservative peak reservation rather than a necessary stability condition, and labeled the image-size numbers as hypothetical."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all 10 fenced blocks: three Dockerfiles, Compose YAML, .env, .dockerignore, Dev Container JSON, safe cleanup commands, and two Mermaid diagrams. Non-Mermaid code is identical across editions; diagram edges, actors, and calls match. Parsed Compose YAML and Dev Container JSON with PyYAML/JSON and checked health-based dependencies. The destructive docker system prune -a --volumes example was replaced with inspect-first targeted cleanup."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 83 internal article-route references across all editions against existing localized post files; all resolve. Fixed one unrelated Hindi route. Added and opened six official Docker documentation URLs for Compose environment variables, volumes, prune, resource constraints, storage drivers, and build cache. Other existing external URLs and heading fragments were not exhaustively crawled."
+        }
+      },
+      "summary": "Full AI comparison of the zh-tw edition against the Japanese source, including the complete article prose, equations, code examples, Mermaid topology, and links. Applied confirmed corrections and recorded the final file hashes.",
+      "limitations": [
+        "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all 12 translations.",
+        "Docker CLI/Compose is not installed in the environment, so the example stack and commands were not run. Compose YAML and Dev Container JSON were parsed statically.",
+        "Mermaid topology was compared, but client-side rendering in a browser was not checked.",
+        "Only an isolated Hugo v0.139.0 extended build of the 13-page article bundle was run. The generated pages passed lang, one canonical, 14 unique hreflang, and two Mermaid-container checks.",
+        "The isolated build reported 15 site/theme warnings: missing search/archive layouts, a JSON home layout, and untranslated Portuguese theme UI strings.",
+        "External URL status was checked for the six new official Docker documentation links only; other existing URLs and fragments were not exhaustively checked.",
+        "Full-site production build, deployment, and post-publication verification remain outstanding."
+      ]
+    }
+  },
+  "translationsAvailable": [
+    "post/dockerローカル開発環境構築/index.ar.md",
+    "post/dockerローカル開発環境構築/index.de.md",
+    "post/dockerローカル開発環境構築/index.en.md",
+    "post/dockerローカル開発環境構築/index.es.md",
+    "post/dockerローカル開発環境構築/index.fr.md",
+    "post/dockerローカル開発環境構築/index.hi.md",
+    "post/dockerローカル開発環境構築/index.id.md",
+    "post/dockerローカル開発環境構築/index.ko.md",
+    "post/dockerローカル開発環境構築/index.pt.md",
+    "post/dockerローカル開発環境構築/index.ru.md",
+    "post/dockerローカル開発環境構築/index.zh-cn.md",
+    "post/dockerローカル開発環境構築/index.zh-tw.md"
+  ],
+  "translationsReviewed": [
+    "post/dockerローカル開発環境構築/index.ar.md",
+    "post/dockerローカル開発環境構築/index.de.md",
+    "post/dockerローカル開発環境構築/index.en.md",
+    "post/dockerローカル開発環境構築/index.es.md",
+    "post/dockerローカル開発環境構築/index.fr.md",
+    "post/dockerローカル開発環境構築/index.hi.md",
+    "post/dockerローカル開発環境構築/index.id.md",
+    "post/dockerローカル開発環境構築/index.ko.md",
+    "post/dockerローカル開発環境構築/index.pt.md",
+    "post/dockerローカル開発環境構築/index.ru.md",
+    "post/dockerローカル開発環境構築/index.zh-cn.md",
+    "post/dockerローカル開発環境構築/index.zh-tw.md"
+  ],
+  "translationHashes": {
+    "post/dockerローカル開発環境構築/index.ar.md": "fc743dcbba92fdd58816bda629d8ceb802ddd086de82a6bc9307ee0452026159",
+    "post/dockerローカル開発環境構築/index.de.md": "bd2f27b503dc9f660e906e064f022bfdd341a69815cdc656da2f2dca26999891",
+    "post/dockerローカル開発環境構築/index.en.md": "bb6bc308bab68c7f63f031a54e9890e5302687e61d4153384e9e22412d8c1877",
+    "post/dockerローカル開発環境構築/index.es.md": "a3a06b9b8945aa26eca9061f761524ea55f3578015c61dd885d73faeccf1800d",
+    "post/dockerローカル開発環境構築/index.fr.md": "cdd581870697b77d0ffd8f1ac17b124a8d84917690bfe0ad4ec58cbc2693d67e",
+    "post/dockerローカル開発環境構築/index.hi.md": "ca58b06d7ca6b383fb9cfdad359f6d866f250ec177ac41e92d421a050cf92d63",
+    "post/dockerローカル開発環境構築/index.id.md": "ecc6c28cf5371010e86d0698f18cef433b2ee36f3b11f86d07e7269e59bf2de6",
+    "post/dockerローカル開発環境構築/index.ko.md": "46903295476530fbe3276e56d5628abaa2241506f6b3483dbe2fe14925251d87",
+    "post/dockerローカル開発環境構築/index.pt.md": "f89322d297043e330e97219bedd5324cbdc9309b420c61787d5b6ab3ee69cd33",
+    "post/dockerローカル開発環境構築/index.ru.md": "778ed940c24aecda5761984bc17b259e612250bcd6cf7d0d472f56a2440ff681",
+    "post/dockerローカル開発環境構築/index.zh-cn.md": "b6ec338f3b439cae07aad9f9f4613dad96f419a61a5d5a1c58f50da32f993a4c",
+    "post/dockerローカル開発環境構築/index.zh-tw.md": "d4446b5429e1c2ab0ffa0d35e149d0a2e340b0f930eb4760825563c66e6a9eba"
+  },
+  "reviewedTranslationCount": 12,
+  "workCompleted": [
+    "Compared the Japanese source and all 12 complete translations, preserving the 10 numbered sections and 12 subsections.",
+    "Corrected the absolute reproducibility claims, idempotency definition, kernel/storage-backend description, memory-capacity interpretation and cgroup OOM caveat.",
+    "Qualified illustrative image-size math and security claims; corrected volume, .env interpolation/secrets, local latency, layer caching, cleanup and UID/GID guidance.",
+    "Aligned the Dockerfile/Compose/Dev Container examples, added .dockerignore guidance, and replaced the destructive bulk-prune command with targeted inspection and cleanup.",
+    "Checked six display equations, 10 fenced examples, Mermaid topology, 83 localized internal routes, and official Docker documentation links.",
+    "Built the isolated Hugo article bundle and checked the output metadata for all 13 locale pages."
+  ],
+  "findings": [
+    "Pinned dependency manifests and immutable image digests improve reproducibility but cannot erase host OS, architecture, tag, or toolchain differences.",
+    "The memory-limit sum is a conservative reserve for simultaneous peaks, not a necessary condition; cgroup limits do not ensure the host cannot OOM.",
+    "Image-size figures are hypothetical and a smaller image alone does not guarantee security.",
+    "Compose .env interpolation does not automatically inject variables into the container; the example uses env_file/environment and .dockerignore excludes local secrets from the build context.",
+    "Volume location and performance vary by engine/platform; named-volume deletion and prune commands can remove persistent data.",
+    "Local network latency is nonzero, bind-mount performance is platform-dependent, cache invalidation is stage-scoped, and UID/GID assumptions vary by OS."
+  ],
+  "sources": [
+    "https://docs.docker.com/compose/how-tos/environment-variables/set-environment-variables/",
+    "https://docs.docker.com/engine/storage/volumes/",
+    "https://docs.docker.com/reference/cli/docker/system/prune/",
+    "https://docs.docker.com/engine/containers/resource_constraints/",
+    "https://docs.docker.com/engine/storage/drivers/",
+    "https://docs.docker.com/build/cache/",
+    "https://code.visualstudio.com/docs/devcontainers/containers"
+  ],
+  "generatedOutput": {
+    "command": "hugo --contentDir <temporary staged content> --destination <temporary output> --baseURL https://kenji.blog/",
+    "builder": "Hugo v0.139.0 extended",
+    "result": "Isolated article-bundle build succeeded. All 13 locale pages passed html lang, one canonical link, 14 unique hreflang values, and two Mermaid containers. Static checks confirmed six display equations, ten code fences, valid Compose YAML/Dev Container JSON, matching diagram topology, and 83 internal routes with no unresolved targets.",
+    "warnings": [
+      "Search page layout missing.",
+      "Archives page layout missing.",
+      "No JSON home layout.",
+      "Twelve missing Portuguese theme UI translations (menu, theme, list, footer, 404, reading-time, and table-of-contents strings)."
+    ],
+    "deployment": "Not performed."
+  },
+  "remaining": [
+    "Reviewer is Codex (AI); native-speaker proofreading remains outstanding for all 12 translations.",
+    "Docker CLI/Compose is not installed in the environment, so the example stack and commands were not run. Compose YAML and Dev Container JSON were parsed statically.",
+    "Mermaid topology was compared, but client-side rendering in a browser was not checked.",
+    "Only an isolated Hugo v0.139.0 extended build of the 13-page article bundle was run. The generated pages passed lang, one canonical, 14 unique hreflang, and two Mermaid-container checks.",
+    "The isolated build reported 15 site/theme warnings: missing search/archive layouts, a JSON home layout, and untranslated Portuguese theme UI strings.",
+    "External URL status was checked for the six new official Docker documentation links only; other existing URLs and fragments were not exhaustively checked.",
+    "Full-site production build, deployment, and post-publication verification remain outstanding."
+  ]
+}

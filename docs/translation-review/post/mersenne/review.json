@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/mersenne/index.ar.md": {
+      "source": "post/mersenne/index.md",
+      "sourceHash": "0bb602f5a16c6d07cbfd40ae0ace5e86f92bea438b9b3c06ebb70c693b2d13f8",
+      "translationHash": "22ab778ae71d4f97225536f35eda297b8e3538a20a92cbaf81d6763590d0cc86",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の全章を対象に、人物史、書簡ネットワーク、1644年の指数リスト、素数探索、弦振動、デカルト『省察』の異議集、結論の主張を照合。ガリレオの著作翻訳、科学革命への因果、学術アカデミーとの関係を根拠に合わせて限定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Mersenne number/prime、Lucas–Lehmer test、Mersenne Twister、線密度、弦振動、書簡交流を13版で照合。ツイスタが暗号用でない点を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "M_n=2^n−1の定義、指数が素数である必要条件、n=11の2047=23×89、1644年リストの5件の誤り、弦の基本振動数式と理想化条件を確認。Lucas–Lehmerコードに指数の素数判定を追加し、複数の既知入力で実行確認。13版のブラウザ数式描画エラー0。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPythonコードを検査。指数入力の前提をコード内で検証し、p=2,3,5,7,11,4,1,0の結果を実行確認。Mermaid図は全13版で描画成功。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "抽出したkenji.blog内リンク28件はHTTP 200。Stanford Encyclopedia of Philosophy、MacTutor、Oxford研究PDF、GIMPSを確認しHTTP 200。13版ローカル記事ページもHTTP 200。"
+        }
+      },
+      "summary": "メルセンヌ素数をRSAの基盤とする誤説明とメルセンヌ・ツイスタの暗号用途を修正。指数検証がないルカ＝レーマー実装を補強。ガリレオ著作の翻訳内容・年代、書簡交流と現代査読・後年のアカデミーとの因果関係を資料に合わせて修正。弦公式の先行研究と理想化条件を補い、13版に参考資料を追加。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者・数学史・音響学専門家による独立校閲は未実施。翻訳類似度スクリーニングは依存パッケージtokenizersが実行環境になく実施できず、類似度を校閲証拠として使用していない。",
+        "Hugoの全サイトビルドは約5.7GBのメモリを使用したため中断し、メルセンヌ記事だけを含む隔離コンテンツで再ビルド・検査した。全サイトの統合ビルドと公開後確認は未実施。",
+        "ポルトガル語テーマUIの未翻訳警告が隔離ビルドに残った。記事ページ13版の描画検査は全件成功。"
+      ]
+    },
+    "post/mersenne/index.de.md": {
+      "source": "post/mersenne/index.md",
+      "sourceHash": "0bb602f5a16c6d07cbfd40ae0ace5e86f92bea438b9b3c06ebb70c693b2d13f8",
+      "translationHash": "6274308f05354f81043a629f5a43c500194193701f61644921aed0b2c7042a7c",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の全章を対象に、人物史、書簡ネットワーク、1644年の指数リスト、素数探索、弦振動、デカルト『省察』の異議集、結論の主張を照合。ガリレオの著作翻訳、科学革命への因果、学術アカデミーとの関係を根拠に合わせて限定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Mersenne number/prime、Lucas–Lehmer test、Mersenne Twister、線密度、弦振動、書簡交流を13版で照合。ツイスタが暗号用でない点を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "M_n=2^n−1の定義、指数が素数である必要条件、n=11の2047=23×89、1644年リストの5件の誤り、弦の基本振動数式と理想化条件を確認。Lucas–Lehmerコードに指数の素数判定を追加し、複数の既知入力で実行確認。13版のブラウザ数式描画エラー0。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPythonコードを検査。指数入力の前提をコード内で検証し、p=2,3,5,7,11,4,1,0の結果を実行確認。Mermaid図は全13版で描画成功。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "抽出したkenji.blog内リンク28件はHTTP 200。Stanford Encyclopedia of Philosophy、MacTutor、Oxford研究PDF、GIMPSを確認しHTTP 200。13版ローカル記事ページもHTTP 200。"
+        }
+      },
+      "summary": "メルセンヌ素数をRSAの基盤とする誤説明とメルセンヌ・ツイスタの暗号用途を修正。指数検証がないルカ＝レーマー実装を補強。ガリレオ著作の翻訳内容・年代、書簡交流と現代査読・後年のアカデミーとの因果関係を資料に合わせて修正。弦公式の先行研究と理想化条件を補い、13版に参考資料を追加。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者・数学史・音響学専門家による独立校閲は未実施。翻訳類似度スクリーニングは依存パッケージtokenizersが実行環境になく実施できず、類似度を校閲証拠として使用していない。",
+        "Hugoの全サイトビルドは約5.7GBのメモリを使用したため中断し、メルセンヌ記事だけを含む隔離コンテンツで再ビルド・検査した。全サイトの統合ビルドと公開後確認は未実施。",
+        "ポルトガル語テーマUIの未翻訳警告が隔離ビルドに残った。記事ページ13版の描画検査は全件成功。"
+      ]
+    },
+    "post/mersenne/index.en.md": {
+      "source": "post/mersenne/index.md",
+      "sourceHash": "0bb602f5a16c6d07cbfd40ae0ace5e86f92bea438b9b3c06ebb70c693b2d13f8",
+      "translationHash": "e02d5f9d52b2d300366f2187478b32a3417a49461ae940217b96774fbe09f83b",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の全章を対象に、人物史、書簡ネットワーク、1644年の指数リスト、素数探索、弦振動、デカルト『省察』の異議集、結論の主張を照合。ガリレオの著作翻訳、科学革命への因果、学術アカデミーとの関係を根拠に合わせて限定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Mersenne number/prime、Lucas–Lehmer test、Mersenne Twister、線密度、弦振動、書簡交流を13版で照合。ツイスタが暗号用でない点を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "M_n=2^n−1の定義、指数が素数である必要条件、n=11の2047=23×89、1644年リストの5件の誤り、弦の基本振動数式と理想化条件を確認。Lucas–Lehmerコードに指数の素数判定を追加し、複数の既知入力で実行確認。13版のブラウザ数式描画エラー0。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPythonコードを検査。指数入力の前提をコード内で検証し、p=2,3,5,7,11,4,1,0の結果を実行確認。Mermaid図は全13版で描画成功。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "抽出したkenji.blog内リンク28件はHTTP 200。Stanford Encyclopedia of Philosophy、MacTutor、Oxford研究PDF、GIMPSを確認しHTTP 200。13版ローカル記事ページもHTTP 200。"
+        }
+      },
+      "summary": "メルセンヌ素数をRSAの基盤とする誤説明とメルセンヌ・ツイスタの暗号用途を修正。指数検証がないルカ＝レーマー実装を補強。ガリレオ著作の翻訳内容・年代、書簡交流と現代査読・後年のアカデミーとの因果関係を資料に合わせて修正。弦公式の先行研究と理想化条件を補い、13版に参考資料を追加。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者・数学史・音響学専門家による独立校閲は未実施。翻訳類似度スクリーニングは依存パッケージtokenizersが実行環境になく実施できず、類似度を校閲証拠として使用していない。",
+        "Hugoの全サイトビルドは約5.7GBのメモリを使用したため中断し、メルセンヌ記事だけを含む隔離コンテンツで再ビルド・検査した。全サイトの統合ビルドと公開後確認は未実施。",
+        "ポルトガル語テーマUIの未翻訳警告が隔離ビルドに残った。記事ページ13版の描画検査は全件成功。"
+      ]
+    },
+    "post/mersenne/index.es.md": {
+      "source": "post/mersenne/index.md",
+      "sourceHash": "0bb602f5a16c6d07cbfd40ae0ace5e86f92bea438b9b3c06ebb70c693b2d13f8",
+      "translationHash": "973f8266de07f6eff8b3d138bd163efc42f2fb4b1254982d16f74cb3063195e7",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の全章を対象に、人物史、書簡ネットワーク、1644年の指数リスト、素数探索、弦振動、デカルト『省察』の異議集、結論の主張を照合。ガリレオの著作翻訳、科学革命への因果、学術アカデミーとの関係を根拠に合わせて限定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Mersenne number/prime、Lucas–Lehmer test、Mersenne Twister、線密度、弦振動、書簡交流を13版で照合。ツイスタが暗号用でない点を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "M_n=2^n−1の定義、指数が素数である必要条件、n=11の2047=23×89、1644年リストの5件の誤り、弦の基本振動数式と理想化条件を確認。Lucas–Lehmerコードに指数の素数判定を追加し、複数の既知入力で実行確認。13版のブラウザ数式描画エラー0。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPythonコードを検査。指数入力の前提をコード内で検証し、p=2,3,5,7,11,4,1,0の結果を実行確認。Mermaid図は全13版で描画成功。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "抽出したkenji.blog内リンク28件はHTTP 200。Stanford Encyclopedia of Philosophy、MacTutor、Oxford研究PDF、GIMPSを確認しHTTP 200。13版ローカル記事ページもHTTP 200。"
+        }
+      },
+      "summary": "メルセンヌ素数をRSAの基盤とする誤説明とメルセンヌ・ツイスタの暗号用途を修正。指数検証がないルカ＝レーマー実装を補強。ガリレオ著作の翻訳内容・年代、書簡交流と現代査読・後年のアカデミーとの因果関係を資料に合わせて修正。弦公式の先行研究と理想化条件を補い、13版に参考資料を追加。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者・数学史・音響学専門家による独立校閲は未実施。翻訳類似度スクリーニングは依存パッケージtokenizersが実行環境になく実施できず、類似度を校閲証拠として使用していない。",
+        "Hugoの全サイトビルドは約5.7GBのメモリを使用したため中断し、メルセンヌ記事だけを含む隔離コンテンツで再ビルド・検査した。全サイトの統合ビルドと公開後確認は未実施。",
+        "ポルトガル語テーマUIの未翻訳警告が隔離ビルドに残った。記事ページ13版の描画検査は全件成功。"
+      ]
+    },
+    "post/mersenne/index.fr.md": {
+      "source": "post/mersenne/index.md",
+      "sourceHash": "0bb602f5a16c6d07cbfd40ae0ace5e86f92bea438b9b3c06ebb70c693b2d13f8",
+      "translationHash": "796c97099c9a3683f8212a998654b7474abced81db32f7f0ef3348de578d72b8",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の全章を対象に、人物史、書簡ネットワーク、1644年の指数リスト、素数探索、弦振動、デカルト『省察』の異議集、結論の主張を照合。ガリレオの著作翻訳、科学革命への因果、学術アカデミーとの関係を根拠に合わせて限定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Mersenne number/prime、Lucas–Lehmer test、Mersenne Twister、線密度、弦振動、書簡交流を13版で照合。ツイスタが暗号用でない点を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "M_n=2^n−1の定義、指数が素数である必要条件、n=11の2047=23×89、1644年リストの5件の誤り、弦の基本振動数式と理想化条件を確認。Lucas–Lehmerコードに指数の素数判定を追加し、複数の既知入力で実行確認。13版のブラウザ数式描画エラー0。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPythonコードを検査。指数入力の前提をコード内で検証し、p=2,3,5,7,11,4,1,0の結果を実行確認。Mermaid図は全13版で描画成功。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "抽出したkenji.blog内リンク28件はHTTP 200。Stanford Encyclopedia of Philosophy、MacTutor、Oxford研究PDF、GIMPSを確認しHTTP 200。13版ローカル記事ページもHTTP 200。"
+        }
+      },
+      "summary": "メルセンヌ素数をRSAの基盤とする誤説明とメルセンヌ・ツイスタの暗号用途を修正。指数検証がないルカ＝レーマー実装を補強。ガリレオ著作の翻訳内容・年代、書簡交流と現代査読・後年のアカデミーとの因果関係を資料に合わせて修正。弦公式の先行研究と理想化条件を補い、13版に参考資料を追加。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者・数学史・音響学専門家による独立校閲は未実施。翻訳類似度スクリーニングは依存パッケージtokenizersが実行環境になく実施できず、類似度を校閲証拠として使用していない。",
+        "Hugoの全サイトビルドは約5.7GBのメモリを使用したため中断し、メルセンヌ記事だけを含む隔離コンテンツで再ビルド・検査した。全サイトの統合ビルドと公開後確認は未実施。",
+        "ポルトガル語テーマUIの未翻訳警告が隔離ビルドに残った。記事ページ13版の描画検査は全件成功。"
+      ]
+    },
+    "post/mersenne/index.hi.md": {
+      "source": "post/mersenne/index.md",
+      "sourceHash": "0bb602f5a16c6d07cbfd40ae0ace5e86f92bea438b9b3c06ebb70c693b2d13f8",
+      "translationHash": "84f5712925100819891bf3931e6c1ead7ed64b0f9c9106921c51db7d1bc98896",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の全章を対象に、人物史、書簡ネットワーク、1644年の指数リスト、素数探索、弦振動、デカルト『省察』の異議集、結論の主張を照合。ガリレオの著作翻訳、科学革命への因果、学術アカデミーとの関係を根拠に合わせて限定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Mersenne number/prime、Lucas–Lehmer test、Mersenne Twister、線密度、弦振動、書簡交流を13版で照合。ツイスタが暗号用でない点を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "M_n=2^n−1の定義、指数が素数である必要条件、n=11の2047=23×89、1644年リストの5件の誤り、弦の基本振動数式と理想化条件を確認。Lucas–Lehmerコードに指数の素数判定を追加し、複数の既知入力で実行確認。13版のブラウザ数式描画エラー0。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPythonコードを検査。指数入力の前提をコード内で検証し、p=2,3,5,7,11,4,1,0の結果を実行確認。Mermaid図は全13版で描画成功。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "抽出したkenji.blog内リンク28件はHTTP 200。Stanford Encyclopedia of Philosophy、MacTutor、Oxford研究PDF、GIMPSを確認しHTTP 200。13版ローカル記事ページもHTTP 200。"
+        }
+      },
+      "summary": "メルセンヌ素数をRSAの基盤とする誤説明とメルセンヌ・ツイスタの暗号用途を修正。指数検証がないルカ＝レーマー実装を補強。ガリレオ著作の翻訳内容・年代、書簡交流と現代査読・後年のアカデミーとの因果関係を資料に合わせて修正。弦公式の先行研究と理想化条件を補い、13版に参考資料を追加。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者・数学史・音響学専門家による独立校閲は未実施。翻訳類似度スクリーニングは依存パッケージtokenizersが実行環境になく実施できず、類似度を校閲証拠として使用していない。",
+        "Hugoの全サイトビルドは約5.7GBのメモリを使用したため中断し、メルセンヌ記事だけを含む隔離コンテンツで再ビルド・検査した。全サイトの統合ビルドと公開後確認は未実施。",
+        "ポルトガル語テーマUIの未翻訳警告が隔離ビルドに残った。記事ページ13版の描画検査は全件成功。"
+      ]
+    },
+    "post/mersenne/index.id.md": {
+      "source": "post/mersenne/index.md",
+      "sourceHash": "0bb602f5a16c6d07cbfd40ae0ace5e86f92bea438b9b3c06ebb70c693b2d13f8",
+      "translationHash": "d0fc6fc9649bcf8512b8bb6a43d8cc9bffa5617c12cd0a456340d23248a71548",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の全章を対象に、人物史、書簡ネットワーク、1644年の指数リスト、素数探索、弦振動、デカルト『省察』の異議集、結論の主張を照合。ガリレオの著作翻訳、科学革命への因果、学術アカデミーとの関係を根拠に合わせて限定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Mersenne number/prime、Lucas–Lehmer test、Mersenne Twister、線密度、弦振動、書簡交流を13版で照合。ツイスタが暗号用でない点を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "M_n=2^n−1の定義、指数が素数である必要条件、n=11の2047=23×89、1644年リストの5件の誤り、弦の基本振動数式と理想化条件を確認。Lucas–Lehmerコードに指数の素数判定を追加し、複数の既知入力で実行確認。13版のブラウザ数式描画エラー0。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPythonコードを検査。指数入力の前提をコード内で検証し、p=2,3,5,7,11,4,1,0の結果を実行確認。Mermaid図は全13版で描画成功。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "抽出したkenji.blog内リンク28件はHTTP 200。Stanford Encyclopedia of Philosophy、MacTutor、Oxford研究PDF、GIMPSを確認しHTTP 200。13版ローカル記事ページもHTTP 200。"
+        }
+      },
+      "summary": "メルセンヌ素数をRSAの基盤とする誤説明とメルセンヌ・ツイスタの暗号用途を修正。指数検証がないルカ＝レーマー実装を補強。ガリレオ著作の翻訳内容・年代、書簡交流と現代査読・後年のアカデミーとの因果関係を資料に合わせて修正。弦公式の先行研究と理想化条件を補い、13版に参考資料を追加。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者・数学史・音響学専門家による独立校閲は未実施。翻訳類似度スクリーニングは依存パッケージtokenizersが実行環境になく実施できず、類似度を校閲証拠として使用していない。",
+        "Hugoの全サイトビルドは約5.7GBのメモリを使用したため中断し、メルセンヌ記事だけを含む隔離コンテンツで再ビルド・検査した。全サイトの統合ビルドと公開後確認は未実施。",
+        "ポルトガル語テーマUIの未翻訳警告が隔離ビルドに残った。記事ページ13版の描画検査は全件成功。"
+      ]
+    },
+    "post/mersenne/index.ko.md": {
+      "source": "post/mersenne/index.md",
+      "sourceHash": "0bb602f5a16c6d07cbfd40ae0ace5e86f92bea438b9b3c06ebb70c693b2d13f8",
+      "translationHash": "9142d72ea74d56f4f590460ff7af8e2263098da8ed1f1cdf457d0157d073a718",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の全章を対象に、人物史、書簡ネットワーク、1644年の指数リスト、素数探索、弦振動、デカルト『省察』の異議集、結論の主張を照合。ガリレオの著作翻訳、科学革命への因果、学術アカデミーとの関係を根拠に合わせて限定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Mersenne number/prime、Lucas–Lehmer test、Mersenne Twister、線密度、弦振動、書簡交流を13版で照合。ツイスタが暗号用でない点を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "M_n=2^n−1の定義、指数が素数である必要条件、n=11の2047=23×89、1644年リストの5件の誤り、弦の基本振動数式と理想化条件を確認。Lucas–Lehmerコードに指数の素数判定を追加し、複数の既知入力で実行確認。13版のブラウザ数式描画エラー0。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPythonコードを検査。指数入力の前提をコード内で検証し、p=2,3,5,7,11,4,1,0の結果を実行確認。Mermaid図は全13版で描画成功。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "抽出したkenji.blog内リンク28件はHTTP 200。Stanford Encyclopedia of Philosophy、MacTutor、Oxford研究PDF、GIMPSを確認しHTTP 200。13版ローカル記事ページもHTTP 200。"
+        }
+      },
+      "summary": "メルセンヌ素数をRSAの基盤とする誤説明とメルセンヌ・ツイスタの暗号用途を修正。指数検証がないルカ＝レーマー実装を補強。ガリレオ著作の翻訳内容・年代、書簡交流と現代査読・後年のアカデミーとの因果関係を資料に合わせて修正。弦公式の先行研究と理想化条件を補い、13版に参考資料を追加。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者・数学史・音響学専門家による独立校閲は未実施。翻訳類似度スクリーニングは依存パッケージtokenizersが実行環境になく実施できず、類似度を校閲証拠として使用していない。",
+        "Hugoの全サイトビルドは約5.7GBのメモリを使用したため中断し、メルセンヌ記事だけを含む隔離コンテンツで再ビルド・検査した。全サイトの統合ビルドと公開後確認は未実施。",
+        "ポルトガル語テーマUIの未翻訳警告が隔離ビルドに残った。記事ページ13版の描画検査は全件成功。"
+      ]
+    },
+    "post/mersenne/index.pt.md": {
+      "source": "post/mersenne/index.md",
+      "sourceHash": "0bb602f5a16c6d07cbfd40ae0ace5e86f92bea438b9b3c06ebb70c693b2d13f8",
+      "translationHash": "db93f78fd7d9c999bcadbd9aeea9f83edfd9a43705bdfc8dfb6f00aa7ba26f39",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の全章を対象に、人物史、書簡ネットワーク、1644年の指数リスト、素数探索、弦振動、デカルト『省察』の異議集、結論の主張を照合。ガリレオの著作翻訳、科学革命への因果、学術アカデミーとの関係を根拠に合わせて限定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Mersenne number/prime、Lucas–Lehmer test、Mersenne Twister、線密度、弦振動、書簡交流を13版で照合。ツイスタが暗号用でない点を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "M_n=2^n−1の定義、指数が素数である必要条件、n=11の2047=23×89、1644年リストの5件の誤り、弦の基本振動数式と理想化条件を確認。Lucas–Lehmerコードに指数の素数判定を追加し、複数の既知入力で実行確認。13版のブラウザ数式描画エラー0。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPythonコードを検査。指数入力の前提をコード内で検証し、p=2,3,5,7,11,4,1,0の結果を実行確認。Mermaid図は全13版で描画成功。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "抽出したkenji.blog内リンク28件はHTTP 200。Stanford Encyclopedia of Philosophy、MacTutor、Oxford研究PDF、GIMPSを確認しHTTP 200。13版ローカル記事ページもHTTP 200。"
+        }
+      },
+      "summary": "メルセンヌ素数をRSAの基盤とする誤説明とメルセンヌ・ツイスタの暗号用途を修正。指数検証がないルカ＝レーマー実装を補強。ガリレオ著作の翻訳内容・年代、書簡交流と現代査読・後年のアカデミーとの因果関係を資料に合わせて修正。弦公式の先行研究と理想化条件を補い、13版に参考資料を追加。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者・数学史・音響学専門家による独立校閲は未実施。翻訳類似度スクリーニングは依存パッケージtokenizersが実行環境になく実施できず、類似度を校閲証拠として使用していない。",
+        "Hugoの全サイトビルドは約5.7GBのメモリを使用したため中断し、メルセンヌ記事だけを含む隔離コンテンツで再ビルド・検査した。全サイトの統合ビルドと公開後確認は未実施。",
+        "ポルトガル語テーマUIの未翻訳警告が隔離ビルドに残った。記事ページ13版の描画検査は全件成功。"
+      ]
+    },
+    "post/mersenne/index.ru.md": {
+      "source": "post/mersenne/index.md",
+      "sourceHash": "0bb602f5a16c6d07cbfd40ae0ace5e86f92bea438b9b3c06ebb70c693b2d13f8",
+      "translationHash": "1b712c3f8f1e0119d8f6a7cd5eb0d6cf353a5a0e3cbf1366ecf4e8e2291eb500",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の全章を対象に、人物史、書簡ネットワーク、1644年の指数リスト、素数探索、弦振動、デカルト『省察』の異議集、結論の主張を照合。ガリレオの著作翻訳、科学革命への因果、学術アカデミーとの関係を根拠に合わせて限定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Mersenne number/prime、Lucas–Lehmer test、Mersenne Twister、線密度、弦振動、書簡交流を13版で照合。ツイスタが暗号用でない点を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "M_n=2^n−1の定義、指数が素数である必要条件、n=11の2047=23×89、1644年リストの5件の誤り、弦の基本振動数式と理想化条件を確認。Lucas–Lehmerコードに指数の素数判定を追加し、複数の既知入力で実行確認。13版のブラウザ数式描画エラー0。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPythonコードを検査。指数入力の前提をコード内で検証し、p=2,3,5,7,11,4,1,0の結果を実行確認。Mermaid図は全13版で描画成功。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "抽出したkenji.blog内リンク28件はHTTP 200。Stanford Encyclopedia of Philosophy、MacTutor、Oxford研究PDF、GIMPSを確認しHTTP 200。13版ローカル記事ページもHTTP 200。"
+        }
+      },
+      "summary": "メルセンヌ素数をRSAの基盤とする誤説明とメルセンヌ・ツイスタの暗号用途を修正。指数検証がないルカ＝レーマー実装を補強。ガリレオ著作の翻訳内容・年代、書簡交流と現代査読・後年のアカデミーとの因果関係を資料に合わせて修正。弦公式の先行研究と理想化条件を補い、13版に参考資料を追加。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者・数学史・音響学専門家による独立校閲は未実施。翻訳類似度スクリーニングは依存パッケージtokenizersが実行環境になく実施できず、類似度を校閲証拠として使用していない。",
+        "Hugoの全サイトビルドは約5.7GBのメモリを使用したため中断し、メルセンヌ記事だけを含む隔離コンテンツで再ビルド・検査した。全サイトの統合ビルドと公開後確認は未実施。",
+        "ポルトガル語テーマUIの未翻訳警告が隔離ビルドに残った。記事ページ13版の描画検査は全件成功。"
+      ]
+    },
+    "post/mersenne/index.zh-cn.md": {
+      "source": "post/mersenne/index.md",
+      "sourceHash": "0bb602f5a16c6d07cbfd40ae0ace5e86f92bea438b9b3c06ebb70c693b2d13f8",
+      "translationHash": "900a00b202848709fa909ab8f9dfce64a80e47b1309b066b3935af5483852e0d",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の全章を対象に、人物史、書簡ネットワーク、1644年の指数リスト、素数探索、弦振動、デカルト『省察』の異議集、結論の主張を照合。ガリレオの著作翻訳、科学革命への因果、学術アカデミーとの関係を根拠に合わせて限定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Mersenne number/prime、Lucas–Lehmer test、Mersenne Twister、線密度、弦振動、書簡交流を13版で照合。ツイスタが暗号用でない点を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "M_n=2^n−1の定義、指数が素数である必要条件、n=11の2047=23×89、1644年リストの5件の誤り、弦の基本振動数式と理想化条件を確認。Lucas–Lehmerコードに指数の素数判定を追加し、複数の既知入力で実行確認。13版のブラウザ数式描画エラー0。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPythonコードを検査。指数入力の前提をコード内で検証し、p=2,3,5,7,11,4,1,0の結果を実行確認。Mermaid図は全13版で描画成功。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "抽出したkenji.blog内リンク28件はHTTP 200。Stanford Encyclopedia of Philosophy、MacTutor、Oxford研究PDF、GIMPSを確認しHTTP 200。13版ローカル記事ページもHTTP 200。"
+        }
+      },
+      "summary": "メルセンヌ素数をRSAの基盤とする誤説明とメルセンヌ・ツイスタの暗号用途を修正。指数検証がないルカ＝レーマー実装を補強。ガリレオ著作の翻訳内容・年代、書簡交流と現代査読・後年のアカデミーとの因果関係を資料に合わせて修正。弦公式の先行研究と理想化条件を補い、13版に参考資料を追加。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者・数学史・音響学専門家による独立校閲は未実施。翻訳類似度スクリーニングは依存パッケージtokenizersが実行環境になく実施できず、類似度を校閲証拠として使用していない。",
+        "Hugoの全サイトビルドは約5.7GBのメモリを使用したため中断し、メルセンヌ記事だけを含む隔離コンテンツで再ビルド・検査した。全サイトの統合ビルドと公開後確認は未実施。",
+        "ポルトガル語テーマUIの未翻訳警告が隔離ビルドに残った。記事ページ13版の描画検査は全件成功。"
+      ]
+    },
+    "post/mersenne/index.zh-tw.md": {
+      "source": "post/mersenne/index.md",
+      "sourceHash": "0bb602f5a16c6d07cbfd40ae0ace5e86f92bea438b9b3c06ebb70c693b2d13f8",
+      "translationHash": "ee7852734ff36090cfebf07bb92a6ccbaf2324ffc6f03070dcf25201036d409d",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の全章を対象に、人物史、書簡ネットワーク、1644年の指数リスト、素数探索、弦振動、デカルト『省察』の異議集、結論の主張を照合。ガリレオの著作翻訳、科学革命への因果、学術アカデミーとの関係を根拠に合わせて限定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Mersenne number/prime、Lucas–Lehmer test、Mersenne Twister、線密度、弦振動、書簡交流を13版で照合。ツイスタが暗号用でない点を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "M_n=2^n−1の定義、指数が素数である必要条件、n=11の2047=23×89、1644年リストの5件の誤り、弦の基本振動数式と理想化条件を確認。Lucas–Lehmerコードに指数の素数判定を追加し、複数の既知入力で実行確認。13版のブラウザ数式描画エラー0。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPythonコードを検査。指数入力の前提をコード内で検証し、p=2,3,5,7,11,4,1,0の結果を実行確認。Mermaid図は全13版で描画成功。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "抽出したkenji.blog内リンク28件はHTTP 200。Stanford Encyclopedia of Philosophy、MacTutor、Oxford研究PDF、GIMPSを確認しHTTP 200。13版ローカル記事ページもHTTP 200。"
+        }
+      },
+      "summary": "メルセンヌ素数をRSAの基盤とする誤説明とメルセンヌ・ツイスタの暗号用途を修正。指数検証がないルカ＝レーマー実装を補強。ガリレオ著作の翻訳内容・年代、書簡交流と現代査読・後年のアカデミーとの因果関係を資料に合わせて修正。弦公式の先行研究と理想化条件を補い、13版に参考資料を追加。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者・数学史・音響学専門家による独立校閲は未実施。翻訳類似度スクリーニングは依存パッケージtokenizersが実行環境になく実施できず、類似度を校閲証拠として使用していない。",
+        "Hugoの全サイトビルドは約5.7GBのメモリを使用したため中断し、メルセンヌ記事だけを含む隔離コンテンツで再ビルド・検査した。全サイトの統合ビルドと公開後確認は未実施。",
+        "ポルトガル語テーマUIの未翻訳警告が隔離ビルドに残った。記事ページ13版の描画検査は全件成功。"
+      ]
+    }
+  }
+}

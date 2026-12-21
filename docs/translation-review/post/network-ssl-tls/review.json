@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/network-ssl-tls/index.en.md": {
+      "source": "post/network-ssl-tls/index.md",
+      "sourceHash": "9416d1f711b3d8a1695975f4f7f1f41b1a4538b7deeb872525fa71988cd11ecf",
+      "translationHash": "c4a71666e0b5cb570c0e4026ad6ed30d1ce5bb7425e116a3cf2d8fe41fb76ad8",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と全6節を照合。HTTP/HTTPS、HTTP/3とQUIC、TLS 1.3の一時鍵合意、証明書検証、AEAD、旧版の廃止とTLS 1.2の制約をRFCに照らして修正。証明書は事業者の誠実さを保証しないことと、TLSの保護範囲を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "TLS/SSL、ECDHE、HKDF、AEAD、CertificateVerify、Finished、CA、証明書チェーン、RSA鍵交換とRSA署名の区別を全版で照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はありません。鍵合意と鍵導出の概念、およびプロトコルの版番号は意味の確認に含めました。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。全版のMermaidシーケンス図をTLS 1.3の証明書認証による完全なハンドシェイクと照合し、ClientHello、ServerHello、CertificateVerify、Finishedの順序を確認。HTMLには各1個の図ソースが残っています。ブラウザーでのSVG描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 9846、9525、9325、10015、9852、8996、7568、9114、9001の内容を確認し、全版にRFC Editorの同一参照9件を追加。"
+        }
+      },
+      "summary": "全6節とTLS 1.3の図を原文と照合。旧式RSA鍵配送を現行一般の動作とする説明、証明書と事業者の信頼性の混同を修正し、RFCに基づく説明と参照を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "記事単体のHugoビルドと13版のHTML構造・Mermaidソース存在確認を実施。ブラウザー操作環境の初期化に失敗したため、SVGの視覚・アクセシビリティ確認は未実施。",
+        "共有ワークスペースへ統合済み、未公開。全サイトビルド、公開、公開後確認は未完了。",
+        "Hugoから既存のポルトガル語(pt)テーマ翻訳文字列7件の警告が出ました。"
+      ]
+    },
+    "post/network-ssl-tls/index.de.md": {
+      "source": "post/network-ssl-tls/index.md",
+      "sourceHash": "9416d1f711b3d8a1695975f4f7f1f41b1a4538b7deeb872525fa71988cd11ecf",
+      "translationHash": "93f3f3e8a7968d845a713b21ca1d21abe82d45c97e5bd8fe5e8111c431975914",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と全6節を照合。HTTP/HTTPS、HTTP/3とQUIC、TLS 1.3の一時鍵合意、証明書検証、AEAD、旧版の廃止とTLS 1.2の制約をRFCに照らして修正。証明書は事業者の誠実さを保証しないことと、TLSの保護範囲を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "TLS/SSL、ECDHE、HKDF、AEAD、CertificateVerify、Finished、CA、証明書チェーン、RSA鍵交換とRSA署名の区別を全版で照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はありません。鍵合意と鍵導出の概念、およびプロトコルの版番号は意味の確認に含めました。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。全版のMermaidシーケンス図をTLS 1.3の証明書認証による完全なハンドシェイクと照合し、ClientHello、ServerHello、CertificateVerify、Finishedの順序を確認。HTMLには各1個の図ソースが残っています。ブラウザーでのSVG描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 9846、9525、9325、10015、9852、8996、7568、9114、9001の内容を確認し、全版にRFC Editorの同一参照9件を追加。"
+        }
+      },
+      "summary": "全6節とTLS 1.3の図を原文と照合。旧式RSA鍵配送を現行一般の動作とする説明、証明書と事業者の信頼性の混同を修正し、RFCに基づく説明と参照を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "記事単体のHugoビルドと13版のHTML構造・Mermaidソース存在確認を実施。ブラウザー操作環境の初期化に失敗したため、SVGの視覚・アクセシビリティ確認は未実施。",
+        "共有ワークスペースへ統合済み、未公開。全サイトビルド、公開、公開後確認は未完了。",
+        "Hugoから既存のポルトガル語(pt)テーマ翻訳文字列7件の警告が出ました。"
+      ]
+    },
+    "post/network-ssl-tls/index.es.md": {
+      "source": "post/network-ssl-tls/index.md",
+      "sourceHash": "9416d1f711b3d8a1695975f4f7f1f41b1a4538b7deeb872525fa71988cd11ecf",
+      "translationHash": "239acf26d792183f90e64b4de13a8c879a024226d08bdc3389a7e35a072bf7ec",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と全6節を照合。HTTP/HTTPS、HTTP/3とQUIC、TLS 1.3の一時鍵合意、証明書検証、AEAD、旧版の廃止とTLS 1.2の制約をRFCに照らして修正。証明書は事業者の誠実さを保証しないことと、TLSの保護範囲を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "TLS/SSL、ECDHE、HKDF、AEAD、CertificateVerify、Finished、CA、証明書チェーン、RSA鍵交換とRSA署名の区別を全版で照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はありません。鍵合意と鍵導出の概念、およびプロトコルの版番号は意味の確認に含めました。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。全版のMermaidシーケンス図をTLS 1.3の証明書認証による完全なハンドシェイクと照合し、ClientHello、ServerHello、CertificateVerify、Finishedの順序を確認。HTMLには各1個の図ソースが残っています。ブラウザーでのSVG描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 9846、9525、9325、10015、9852、8996、7568、9114、9001の内容を確認し、全版にRFC Editorの同一参照9件を追加。"
+        }
+      },
+      "summary": "全6節とTLS 1.3の図を原文と照合。旧式RSA鍵配送を現行一般の動作とする説明、証明書と事業者の信頼性の混同を修正し、RFCに基づく説明と参照を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "記事単体のHugoビルドと13版のHTML構造・Mermaidソース存在確認を実施。ブラウザー操作環境の初期化に失敗したため、SVGの視覚・アクセシビリティ確認は未実施。",
+        "共有ワークスペースへ統合済み、未公開。全サイトビルド、公開、公開後確認は未完了。",
+        "Hugoから既存のポルトガル語(pt)テーマ翻訳文字列7件の警告が出ました。"
+      ]
+    },
+    "post/network-ssl-tls/index.fr.md": {
+      "source": "post/network-ssl-tls/index.md",
+      "sourceHash": "9416d1f711b3d8a1695975f4f7f1f41b1a4538b7deeb872525fa71988cd11ecf",
+      "translationHash": "10a01f0302f0d6fa4dffb631a3882ca9a54af19e289db68e4c204453f7cec8ac",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と全6節を照合。HTTP/HTTPS、HTTP/3とQUIC、TLS 1.3の一時鍵合意、証明書検証、AEAD、旧版の廃止とTLS 1.2の制約をRFCに照らして修正。証明書は事業者の誠実さを保証しないことと、TLSの保護範囲を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "TLS/SSL、ECDHE、HKDF、AEAD、CertificateVerify、Finished、CA、証明書チェーン、RSA鍵交換とRSA署名の区別を全版で照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はありません。鍵合意と鍵導出の概念、およびプロトコルの版番号は意味の確認に含めました。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。全版のMermaidシーケンス図をTLS 1.3の証明書認証による完全なハンドシェイクと照合し、ClientHello、ServerHello、CertificateVerify、Finishedの順序を確認。HTMLには各1個の図ソースが残っています。ブラウザーでのSVG描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 9846、9525、9325、10015、9852、8996、7568、9114、9001の内容を確認し、全版にRFC Editorの同一参照9件を追加。"
+        }
+      },
+      "summary": "全6節とTLS 1.3の図を原文と照合。旧式RSA鍵配送を現行一般の動作とする説明、証明書と事業者の信頼性の混同を修正し、RFCに基づく説明と参照を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "記事単体のHugoビルドと13版のHTML構造・Mermaidソース存在確認を実施。ブラウザー操作環境の初期化に失敗したため、SVGの視覚・アクセシビリティ確認は未実施。",
+        "共有ワークスペースへ統合済み、未公開。全サイトビルド、公開、公開後確認は未完了。",
+        "Hugoから既存のポルトガル語(pt)テーマ翻訳文字列7件の警告が出ました。"
+      ]
+    },
+    "post/network-ssl-tls/index.hi.md": {
+      "source": "post/network-ssl-tls/index.md",
+      "sourceHash": "9416d1f711b3d8a1695975f4f7f1f41b1a4538b7deeb872525fa71988cd11ecf",
+      "translationHash": "6ee9a0ce9f0a6b4d3cc583ef8c03f533294947283996ed23dd7e376aa231ac5f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と全6節を照合。HTTP/HTTPS、HTTP/3とQUIC、TLS 1.3の一時鍵合意、証明書検証、AEAD、旧版の廃止とTLS 1.2の制約をRFCに照らして修正。証明書は事業者の誠実さを保証しないことと、TLSの保護範囲を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "TLS/SSL、ECDHE、HKDF、AEAD、CertificateVerify、Finished、CA、証明書チェーン、RSA鍵交換とRSA署名の区別を全版で照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はありません。鍵合意と鍵導出の概念、およびプロトコルの版番号は意味の確認に含めました。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。全版のMermaidシーケンス図をTLS 1.3の証明書認証による完全なハンドシェイクと照合し、ClientHello、ServerHello、CertificateVerify、Finishedの順序を確認。HTMLには各1個の図ソースが残っています。ブラウザーでのSVG描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 9846、9525、9325、10015、9852、8996、7568、9114、9001の内容を確認し、全版にRFC Editorの同一参照9件を追加。"
+        }
+      },
+      "summary": "全6節とTLS 1.3の図を原文と照合。旧式RSA鍵配送を現行一般の動作とする説明、証明書と事業者の信頼性の混同を修正し、RFCに基づく説明と参照を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "記事単体のHugoビルドと13版のHTML構造・Mermaidソース存在確認を実施。ブラウザー操作環境の初期化に失敗したため、SVGの視覚・アクセシビリティ確認は未実施。",
+        "共有ワークスペースへ統合済み、未公開。全サイトビルド、公開、公開後確認は未完了。",
+        "Hugoから既存のポルトガル語(pt)テーマ翻訳文字列7件の警告が出ました。"
+      ]
+    },
+    "post/network-ssl-tls/index.id.md": {
+      "source": "post/network-ssl-tls/index.md",
+      "sourceHash": "9416d1f711b3d8a1695975f4f7f1f41b1a4538b7deeb872525fa71988cd11ecf",
+      "translationHash": "ecd12b360fa747e29ccbf54e3b7caf381b10c9aa5bd9fbeefe8cac193ea9f30c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と全6節を照合。HTTP/HTTPS、HTTP/3とQUIC、TLS 1.3の一時鍵合意、証明書検証、AEAD、旧版の廃止とTLS 1.2の制約をRFCに照らして修正。証明書は事業者の誠実さを保証しないことと、TLSの保護範囲を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "TLS/SSL、ECDHE、HKDF、AEAD、CertificateVerify、Finished、CA、証明書チェーン、RSA鍵交換とRSA署名の区別を全版で照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はありません。鍵合意と鍵導出の概念、およびプロトコルの版番号は意味の確認に含めました。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。全版のMermaidシーケンス図をTLS 1.3の証明書認証による完全なハンドシェイクと照合し、ClientHello、ServerHello、CertificateVerify、Finishedの順序を確認。HTMLには各1個の図ソースが残っています。ブラウザーでのSVG描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 9846、9525、9325、10015、9852、8996、7568、9114、9001の内容を確認し、全版にRFC Editorの同一参照9件を追加。"
+        }
+      },
+      "summary": "全6節とTLS 1.3の図を原文と照合。旧式RSA鍵配送を現行一般の動作とする説明、証明書と事業者の信頼性の混同を修正し、RFCに基づく説明と参照を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "記事単体のHugoビルドと13版のHTML構造・Mermaidソース存在確認を実施。ブラウザー操作環境の初期化に失敗したため、SVGの視覚・アクセシビリティ確認は未実施。",
+        "共有ワークスペースへ統合済み、未公開。全サイトビルド、公開、公開後確認は未完了。",
+        "Hugoから既存のポルトガル語(pt)テーマ翻訳文字列7件の警告が出ました。"
+      ]
+    },
+    "post/network-ssl-tls/index.ko.md": {
+      "source": "post/network-ssl-tls/index.md",
+      "sourceHash": "9416d1f711b3d8a1695975f4f7f1f41b1a4538b7deeb872525fa71988cd11ecf",
+      "translationHash": "62d2b0113d47a8adb0e8dd2d6a94a1dd4953d580158faad8c011d5f8bb4a9f93",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と全6節を照合。HTTP/HTTPS、HTTP/3とQUIC、TLS 1.3の一時鍵合意、証明書検証、AEAD、旧版の廃止とTLS 1.2の制約をRFCに照らして修正。証明書は事業者の誠実さを保証しないことと、TLSの保護範囲を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "TLS/SSL、ECDHE、HKDF、AEAD、CertificateVerify、Finished、CA、証明書チェーン、RSA鍵交換とRSA署名の区別を全版で照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はありません。鍵合意と鍵導出の概念、およびプロトコルの版番号は意味の確認に含めました。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。全版のMermaidシーケンス図をTLS 1.3の証明書認証による完全なハンドシェイクと照合し、ClientHello、ServerHello、CertificateVerify、Finishedの順序を確認。HTMLには各1個の図ソースが残っています。ブラウザーでのSVG描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 9846、9525、9325、10015、9852、8996、7568、9114、9001の内容を確認し、全版にRFC Editorの同一参照9件を追加。"
+        }
+      },
+      "summary": "全6節とTLS 1.3の図を原文と照合。旧式RSA鍵配送を現行一般の動作とする説明、証明書と事業者の信頼性の混同を修正し、RFCに基づく説明と参照を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "記事単体のHugoビルドと13版のHTML構造・Mermaidソース存在確認を実施。ブラウザー操作環境の初期化に失敗したため、SVGの視覚・アクセシビリティ確認は未実施。",
+        "共有ワークスペースへ統合済み、未公開。全サイトビルド、公開、公開後確認は未完了。",
+        "Hugoから既存のポルトガル語(pt)テーマ翻訳文字列7件の警告が出ました。"
+      ]
+    },
+    "post/network-ssl-tls/index.pt.md": {
+      "source": "post/network-ssl-tls/index.md",
+      "sourceHash": "9416d1f711b3d8a1695975f4f7f1f41b1a4538b7deeb872525fa71988cd11ecf",
+      "translationHash": "05e2a78a3a565ff3156bff3c68f0bc60444d4e31ab995bf657de9de6ef452e02",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と全6節を照合。HTTP/HTTPS、HTTP/3とQUIC、TLS 1.3の一時鍵合意、証明書検証、AEAD、旧版の廃止とTLS 1.2の制約をRFCに照らして修正。証明書は事業者の誠実さを保証しないことと、TLSの保護範囲を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "TLS/SSL、ECDHE、HKDF、AEAD、CertificateVerify、Finished、CA、証明書チェーン、RSA鍵交換とRSA署名の区別を全版で照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はありません。鍵合意と鍵導出の概念、およびプロトコルの版番号は意味の確認に含めました。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。全版のMermaidシーケンス図をTLS 1.3の証明書認証による完全なハンドシェイクと照合し、ClientHello、ServerHello、CertificateVerify、Finishedの順序を確認。HTMLには各1個の図ソースが残っています。ブラウザーでのSVG描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 9846、9525、9325、10015、9852、8996、7568、9114、9001の内容を確認し、全版にRFC Editorの同一参照9件を追加。"
+        }
+      },
+      "summary": "全6節とTLS 1.3の図を原文と照合。旧式RSA鍵配送を現行一般の動作とする説明、証明書と事業者の信頼性の混同を修正し、RFCに基づく説明と参照を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "記事単体のHugoビルドと13版のHTML構造・Mermaidソース存在確認を実施。ブラウザー操作環境の初期化に失敗したため、SVGの視覚・アクセシビリティ確認は未実施。",
+        "共有ワークスペースへ統合済み、未公開。全サイトビルド、公開、公開後確認は未完了。",
+        "Hugoから既存のポルトガル語(pt)テーマ翻訳文字列7件の警告が出ました。"
+      ]
+    },
+    "post/network-ssl-tls/index.ru.md": {
+      "source": "post/network-ssl-tls/index.md",
+      "sourceHash": "9416d1f711b3d8a1695975f4f7f1f41b1a4538b7deeb872525fa71988cd11ecf",
+      "translationHash": "fe767468f74bfa1362d8c384b7680b32399a9fd904520730a1cdeb68837fdb3f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と全6節を照合。HTTP/HTTPS、HTTP/3とQUIC、TLS 1.3の一時鍵合意、証明書検証、AEAD、旧版の廃止とTLS 1.2の制約をRFCに照らして修正。証明書は事業者の誠実さを保証しないことと、TLSの保護範囲を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "TLS/SSL、ECDHE、HKDF、AEAD、CertificateVerify、Finished、CA、証明書チェーン、RSA鍵交換とRSA署名の区別を全版で照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はありません。鍵合意と鍵導出の概念、およびプロトコルの版番号は意味の確認に含めました。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。全版のMermaidシーケンス図をTLS 1.3の証明書認証による完全なハンドシェイクと照合し、ClientHello、ServerHello、CertificateVerify、Finishedの順序を確認。HTMLには各1個の図ソースが残っています。ブラウザーでのSVG描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 9846、9525、9325、10015、9852、8996、7568、9114、9001の内容を確認し、全版にRFC Editorの同一参照9件を追加。"
+        }
+      },
+      "summary": "全6節とTLS 1.3の図を原文と照合。旧式RSA鍵配送を現行一般の動作とする説明、証明書と事業者の信頼性の混同を修正し、RFCに基づく説明と参照を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "記事単体のHugoビルドと13版のHTML構造・Mermaidソース存在確認を実施。ブラウザー操作環境の初期化に失敗したため、SVGの視覚・アクセシビリティ確認は未実施。",
+        "共有ワークスペースへ統合済み、未公開。全サイトビルド、公開、公開後確認は未完了。",
+        "Hugoから既存のポルトガル語(pt)テーマ翻訳文字列7件の警告が出ました。"
+      ]
+    },
+    "post/network-ssl-tls/index.zh-cn.md": {
+      "source": "post/network-ssl-tls/index.md",
+      "sourceHash": "9416d1f711b3d8a1695975f4f7f1f41b1a4538b7deeb872525fa71988cd11ecf",
+      "translationHash": "a1d13f66bdaf80f69cce9ea2becf80ae225d7f461e51735328c136f12ef7a770",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と全6節を照合。HTTP/HTTPS、HTTP/3とQUIC、TLS 1.3の一時鍵合意、証明書検証、AEAD、旧版の廃止とTLS 1.2の制約をRFCに照らして修正。証明書は事業者の誠実さを保証しないことと、TLSの保護範囲を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "TLS/SSL、ECDHE、HKDF、AEAD、CertificateVerify、Finished、CA、証明書チェーン、RSA鍵交換とRSA署名の区別を全版で照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はありません。鍵合意と鍵導出の概念、およびプロトコルの版番号は意味の確認に含めました。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。全版のMermaidシーケンス図をTLS 1.3の証明書認証による完全なハンドシェイクと照合し、ClientHello、ServerHello、CertificateVerify、Finishedの順序を確認。HTMLには各1個の図ソースが残っています。ブラウザーでのSVG描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 9846、9525、9325、10015、9852、8996、7568、9114、9001の内容を確認し、全版にRFC Editorの同一参照9件を追加。"
+        }
+      },
+      "summary": "全6節とTLS 1.3の図を原文と照合。旧式RSA鍵配送を現行一般の動作とする説明、証明書と事業者の信頼性の混同を修正し、RFCに基づく説明と参照を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "記事単体のHugoビルドと13版のHTML構造・Mermaidソース存在確認を実施。ブラウザー操作環境の初期化に失敗したため、SVGの視覚・アクセシビリティ確認は未実施。",
+        "共有ワークスペースへ統合済み、未公開。全サイトビルド、公開、公開後確認は未完了。",
+        "Hugoから既存のポルトガル語(pt)テーマ翻訳文字列7件の警告が出ました。"
+      ]
+    },
+    "post/network-ssl-tls/index.zh-tw.md": {
+      "source": "post/network-ssl-tls/index.md",
+      "sourceHash": "9416d1f711b3d8a1695975f4f7f1f41b1a4538b7deeb872525fa71988cd11ecf",
+      "translationHash": "6c75a77c2a334a983b329b9da390de1211042a05c4c041ed39a97d7fd199ef72",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と全6節を照合。HTTP/HTTPS、HTTP/3とQUIC、TLS 1.3の一時鍵合意、証明書検証、AEAD、旧版の廃止とTLS 1.2の制約をRFCに照らして修正。証明書は事業者の誠実さを保証しないことと、TLSの保護範囲を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "TLS/SSL、ECDHE、HKDF、AEAD、CertificateVerify、Finished、CA、証明書チェーン、RSA鍵交換とRSA署名の区別を全版で照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はありません。鍵合意と鍵導出の概念、およびプロトコルの版番号は意味の確認に含めました。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。全版のMermaidシーケンス図をTLS 1.3の証明書認証による完全なハンドシェイクと照合し、ClientHello、ServerHello、CertificateVerify、Finishedの順序を確認。HTMLには各1個の図ソースが残っています。ブラウザーでのSVG描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 9846、9525、9325、10015、9852、8996、7568、9114、9001の内容を確認し、全版にRFC Editorの同一参照9件を追加。"
+        }
+      },
+      "summary": "全6節とTLS 1.3の図を原文と照合。旧式RSA鍵配送を現行一般の動作とする説明、証明書と事業者の信頼性の混同を修正し、RFCに基づく説明と参照を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "記事単体のHugoビルドと13版のHTML構造・Mermaidソース存在確認を実施。ブラウザー操作環境の初期化に失敗したため、SVGの視覚・アクセシビリティ確認は未実施。",
+        "共有ワークスペースへ統合済み、未公開。全サイトビルド、公開、公開後確認は未完了。",
+        "Hugoから既存のポルトガル語(pt)テーマ翻訳文字列7件の警告が出ました。"
+      ]
+    },
+    "post/network-ssl-tls/index.ar.md": {
+      "source": "post/network-ssl-tls/index.md",
+      "sourceHash": "9416d1f711b3d8a1695975f4f7f1f41b1a4538b7deeb872525fa71988cd11ecf",
+      "translationHash": "3e2fce31c2c6e4760419e5a02ef6d8767bcfb0bae2e5c213c13eb720f4d92930",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と全6節を照合。HTTP/HTTPS、HTTP/3とQUIC、TLS 1.3の一時鍵合意、証明書検証、AEAD、旧版の廃止とTLS 1.2の制約をRFCに照らして修正。証明書は事業者の誠実さを保証しないことと、TLSの保護範囲を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "TLS/SSL、ECDHE、HKDF、AEAD、CertificateVerify、Finished、CA、証明書チェーン、RSA鍵交換とRSA署名の区別を全版で照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はありません。鍵合意と鍵導出の概念、およびプロトコルの版番号は意味の確認に含めました。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはありません。全版のMermaidシーケンス図をTLS 1.3の証明書認証による完全なハンドシェイクと照合し、ClientHello、ServerHello、CertificateVerify、Finishedの順序を確認。HTMLには各1個の図ソースが残っています。ブラウザーでのSVG描画は未確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 9846、9525、9325、10015、9852、8996、7568、9114、9001の内容を確認し、全版にRFC Editorの同一参照9件を追加。"
+        }
+      },
+      "summary": "全6節とTLS 1.3の図を原文と照合。旧式RSA鍵配送を現行一般の動作とする説明、証明書と事業者の信頼性の混同を修正し、RFCに基づく説明と参照を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "記事単体のHugoビルドと13版のHTML構造・Mermaidソース存在確認を実施。ブラウザー操作環境の初期化に失敗したため、SVGの視覚・アクセシビリティ確認は未実施。",
+        "共有ワークスペースへ統合済み、未公開。全サイトビルド、公開、公開後確認は未完了。",
+        "Hugoから既存のポルトガル語(pt)テーマ翻訳文字列7件の警告が出ました。"
+      ]
+    }
+  }
+}

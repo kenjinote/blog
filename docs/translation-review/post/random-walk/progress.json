@@ -1,0 +1,1074 @@
+{
+  "version": 1,
+  "article": "post/random-walk",
+  "updatedAt": "2026-12-19",
+  "reviewer": "Codex (AI)",
+  "status": "translations_compared_article_scope_incomplete",
+  "source": {
+    "file": "post/random-walk/index.md",
+    "hash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+    "editions": 1
+  },
+  "structuralAudit": {
+    "method": "Compared all available translations with the Japanese source section by section; checked the equations, historical sequence, probability assumptions, code structure, diagrams, and internal links.",
+    "sourceTopLevelSections": 10,
+    "translationTopLevelSections": {
+      "en": 10,
+      "es": 10,
+      "fr": 10,
+      "de": 10,
+      "pt": 10,
+      "ru": 10,
+      "id": 10,
+      "hi": 10,
+      "ar": 10,
+      "ko": 10,
+      "zh-cn": 10,
+      "zh-tw": 10
+    },
+    "sourceSubsections": 2,
+    "translationSubsections": {
+      "en": 2,
+      "es": 2,
+      "fr": 2,
+      "de": 2,
+      "pt": 2,
+      "ru": 2,
+      "id": 2,
+      "hi": 2,
+      "ar": 2,
+      "ko": 2,
+      "zh-cn": 2,
+      "zh-tw": 2
+    },
+    "displayedEquationsPerEdition": {
+      "en": 14,
+      "es": 14,
+      "fr": 14,
+      "de": 14,
+      "pt": 14,
+      "ru": 14,
+      "id": 14,
+      "hi": 14,
+      "ar": 14,
+      "ko": 14,
+      "zh-cn": 14,
+      "zh-tw": 14
+    },
+    "mermaidArrowsPerEdition": {
+      "en": 14,
+      "es": 14,
+      "fr": 14,
+      "de": 14,
+      "pt": 14,
+      "ru": 14,
+      "id": 14,
+      "hi": 14,
+      "ar": 14,
+      "ko": 14,
+      "zh-cn": 14,
+      "zh-tw": 14
+    },
+    "pythonAstMatchesSource": {
+      "en": true,
+      "es": true,
+      "fr": true,
+      "de": true,
+      "pt": true,
+      "ru": true,
+      "id": true,
+      "hi": true,
+      "ar": true,
+      "ko": true,
+      "zh-cn": true,
+      "zh-tw": true
+    },
+    "findings": [
+      "All twelve language editions now cover the introduction and ten top-level sections; six abbreviated translations were expanded, and omitted equation steps in German and French were restored.",
+      "All editions contain the same fourteen displayed equations, three Mermaid diagrams with fourteen total directed edges, and the Python simulation with AST structure matching the Japanese source.",
+      "Clarified the central-limit-theorem statement: convergence applies after centering and scaling; the displayed density approximates the unstandardized sum with variance n.",
+      "Qualified the recurrence probabilities for the simple symmetric nearest-neighbor walk on Z^d, with each of the 2d neighbors equally likely. Corrected the Japanese source wording about Brown’s pollen observation.",
+      "All 24 localized article and central-limit-theorem routes returned HTTP 200; all 12 article-only rendered pages preserve ten main sections and correct locale-specific hrefs.",
+      "No Thai translation file exists in this article bundle; the twelve available editions were reviewed."
+    ]
+  },
+  "verification": {
+    "articleOnlyHugoBuild": "success",
+    "liveLocalizedRoutesChecked": 24,
+    "http200": 24,
+    "renderedArticlePages": 12,
+    "renderedTopLevelSectionsPerPage": 10,
+    "renderedMermaidBlocksPerPage": 3,
+    "renderedPythonBlocksPerPage": 1,
+    "pythonAstParity": true,
+    "formulaBlocksPerEdition": 14,
+    "snapshot": ".tmp/random-walk-review-20261219/public"
+  },
+  "remainingWork": [
+    "Native-language editor review for each translation.",
+    "Independent derivation of the 3D return probability decimal and broader review of historical/financial claims.",
+    "Execute the Python example, visually review the Mermaid diagrams, and perform full-site, accessibility, performance, and deployed-page checks."
+  ],
+  "sectionReviews": {
+    "section0_en": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "EN compared with Japanese source: section 1, 歴史的背景：カール・ピアソンの問いかけ.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "1b6ca66f09a6086a1a995c2faee49f5683e3a0f39795b6a0f083616fba6e654f"
+    },
+    "section0_es": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "ES compared with Japanese source: section 1, 歴史的背景：カール・ピアソンの問いかけ.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "c621f5c2b3414de42a29073301c0e2bc43b8a68f6f58f895d3f18b5c51bb6249"
+    },
+    "section0_fr": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "FR compared with Japanese source: section 1, 歴史的背景：カール・ピアソンの問いかけ.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "db04594f340d3a22315339e9ef574ccb5c5c1f21cf7a2dba9a189f71a0941c48"
+    },
+    "section0_de": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "DE compared with Japanese source: section 1, 歴史的背景：カール・ピアソンの問いかけ.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "d67eb96e235528db7fc0fd105cbb76fd098b267d2c53508810be730b6a7c82d7"
+    },
+    "section0_pt": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "PT compared with Japanese source: section 1, 歴史的背景：カール・ピアソンの問いかけ.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "495844924ebb0c654cdd5f30481b434475251e3786b2e303c4bab9da6c710a3c"
+    },
+    "section0_ru": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "RU compared with Japanese source: section 1, 歴史的背景：カール・ピアソンの問いかけ.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "97a89060f80c34cb97493e7eeb3932f1a0c62bcc393ac8cf99b7c67c01763609"
+    },
+    "section0_id": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "ID compared with Japanese source: section 1, 歴史的背景：カール・ピアソンの問いかけ.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "d0b76c0650c580dbf79a45f3cbf652f9df28ce7a9624421b7fb17d2a1bc56e4c"
+    },
+    "section0_hi": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "HI compared with Japanese source: section 1, 歴史的背景：カール・ピアソンの問いかけ.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "54efd186f518efd7e253807493839cf7d569279d6c221cac22bfccccc9fd28b4"
+    },
+    "section0_ar": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "AR compared with Japanese source: section 1, 歴史的背景：カール・ピアソンの問いかけ.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "46f2e41d3103bc8005aa9f8ec8e032ed4278e601e9eb92acf87e823434dd7d87"
+    },
+    "section0_ko": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "KO compared with Japanese source: section 1, 歴史的背景：カール・ピアソンの問いかけ.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "4dea51e5ebca0a0f2bc2f29675a8833fbc1da76b4861ed5eeb6828b13cd56df1"
+    },
+    "section0_zh-cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "ZH-CN compared with Japanese source: section 1, 歴史的背景：カール・ピアソンの問いかけ.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "643e0c38bcc2b7e445aac51659c92ac6ec065c312b351761de25dc76d98f6cc6"
+    },
+    "section0_zh-tw": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "ZH-TW compared with Japanese source: section 1, 歴史的背景：カール・ピアソンの問いかけ.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "7d23aabb3e153768fd388847f4c56557d4554fe19543d3fecc83f6f67cc4c4dd"
+    },
+    "section1_en": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "EN compared with Japanese source: section 2, 1次元[ランダムウォーク](https://kenji.blog/p/random-walk/)の厳密な数学的定式化.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "1b6ca66f09a6086a1a995c2faee49f5683e3a0f39795b6a0f083616fba6e654f"
+    },
+    "section1_es": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "ES compared with Japanese source: section 2, 1次元[ランダムウォーク](https://kenji.blog/p/random-walk/)の厳密な数学的定式化.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "c621f5c2b3414de42a29073301c0e2bc43b8a68f6f58f895d3f18b5c51bb6249"
+    },
+    "section1_fr": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "FR compared with Japanese source: section 2, 1次元[ランダムウォーク](https://kenji.blog/p/random-walk/)の厳密な数学的定式化.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "db04594f340d3a22315339e9ef574ccb5c5c1f21cf7a2dba9a189f71a0941c48"
+    },
+    "section1_de": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "DE compared with Japanese source: section 2, 1次元[ランダムウォーク](https://kenji.blog/p/random-walk/)の厳密な数学的定式化.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "d67eb96e235528db7fc0fd105cbb76fd098b267d2c53508810be730b6a7c82d7"
+    },
+    "section1_pt": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "PT compared with Japanese source: section 2, 1次元[ランダムウォーク](https://kenji.blog/p/random-walk/)の厳密な数学的定式化.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "495844924ebb0c654cdd5f30481b434475251e3786b2e303c4bab9da6c710a3c"
+    },
+    "section1_ru": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "RU compared with Japanese source: section 2, 1次元[ランダムウォーク](https://kenji.blog/p/random-walk/)の厳密な数学的定式化.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "97a89060f80c34cb97493e7eeb3932f1a0c62bcc393ac8cf99b7c67c01763609"
+    },
+    "section1_id": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "ID compared with Japanese source: section 2, 1次元[ランダムウォーク](https://kenji.blog/p/random-walk/)の厳密な数学的定式化.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "d0b76c0650c580dbf79a45f3cbf652f9df28ce7a9624421b7fb17d2a1bc56e4c"
+    },
+    "section1_hi": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "HI compared with Japanese source: section 2, 1次元[ランダムウォーク](https://kenji.blog/p/random-walk/)の厳密な数学的定式化.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "54efd186f518efd7e253807493839cf7d569279d6c221cac22bfccccc9fd28b4"
+    },
+    "section1_ar": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "AR compared with Japanese source: section 2, 1次元[ランダムウォーク](https://kenji.blog/p/random-walk/)の厳密な数学的定式化.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "46f2e41d3103bc8005aa9f8ec8e032ed4278e601e9eb92acf87e823434dd7d87"
+    },
+    "section1_ko": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "KO compared with Japanese source: section 2, 1次元[ランダムウォーク](https://kenji.blog/p/random-walk/)の厳密な数学的定式化.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "4dea51e5ebca0a0f2bc2f29675a8833fbc1da76b4861ed5eeb6828b13cd56df1"
+    },
+    "section1_zh-cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "ZH-CN compared with Japanese source: section 2, 1次元[ランダムウォーク](https://kenji.blog/p/random-walk/)の厳密な数学的定式化.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "643e0c38bcc2b7e445aac51659c92ac6ec065c312b351761de25dc76d98f6cc6"
+    },
+    "section1_zh-tw": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "ZH-TW compared with Japanese source: section 2, 1次元[ランダムウォーク](https://kenji.blog/p/random-walk/)の厳密な数学的定式化.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "7d23aabb3e153768fd388847f4c56557d4554fe19543d3fecc83f6f67cc4c4dd"
+    },
+    "section2_en": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "EN compared with Japanese source: section 3, 期待値と分散の計算：ふらつきの広がり.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "1b6ca66f09a6086a1a995c2faee49f5683e3a0f39795b6a0f083616fba6e654f"
+    },
+    "section2_es": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "ES compared with Japanese source: section 3, 期待値と分散の計算：ふらつきの広がり.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "c621f5c2b3414de42a29073301c0e2bc43b8a68f6f58f895d3f18b5c51bb6249"
+    },
+    "section2_fr": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "FR compared with Japanese source: section 3, 期待値と分散の計算：ふらつきの広がり.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "db04594f340d3a22315339e9ef574ccb5c5c1f21cf7a2dba9a189f71a0941c48"
+    },
+    "section2_de": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "DE compared with Japanese source: section 3, 期待値と分散の計算：ふらつきの広がり.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "d67eb96e235528db7fc0fd105cbb76fd098b267d2c53508810be730b6a7c82d7"
+    },
+    "section2_pt": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "PT compared with Japanese source: section 3, 期待値と分散の計算：ふらつきの広がり.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "495844924ebb0c654cdd5f30481b434475251e3786b2e303c4bab9da6c710a3c"
+    },
+    "section2_ru": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "RU compared with Japanese source: section 3, 期待値と分散の計算：ふらつきの広がり.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "97a89060f80c34cb97493e7eeb3932f1a0c62bcc393ac8cf99b7c67c01763609"
+    },
+    "section2_id": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "ID compared with Japanese source: section 3, 期待値と分散の計算：ふらつきの広がり.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "d0b76c0650c580dbf79a45f3cbf652f9df28ce7a9624421b7fb17d2a1bc56e4c"
+    },
+    "section2_hi": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "HI compared with Japanese source: section 3, 期待値と分散の計算：ふらつきの広がり.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "54efd186f518efd7e253807493839cf7d569279d6c221cac22bfccccc9fd28b4"
+    },
+    "section2_ar": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "AR compared with Japanese source: section 3, 期待値と分散の計算：ふらつきの広がり.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "46f2e41d3103bc8005aa9f8ec8e032ed4278e601e9eb92acf87e823434dd7d87"
+    },
+    "section2_ko": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "KO compared with Japanese source: section 3, 期待値と分散の計算：ふらつきの広がり.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "4dea51e5ebca0a0f2bc2f29675a8833fbc1da76b4861ed5eeb6828b13cd56df1"
+    },
+    "section2_zh-cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "ZH-CN compared with Japanese source: section 3, 期待値と分散の計算：ふらつきの広がり.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "643e0c38bcc2b7e445aac51659c92ac6ec065c312b351761de25dc76d98f6cc6"
+    },
+    "section2_zh-tw": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "ZH-TW compared with Japanese source: section 3, 期待値と分散の計算：ふらつきの広がり.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "7d23aabb3e153768fd388847f4c56557d4554fe19543d3fecc83f6f67cc4c4dd"
+    },
+    "section3_en": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "EN compared with Japanese source: section 4, スターリングの近似と[中心極限定理](https://kenji.blog/p/central-limit-theorem/)：[ガウス](https://kenji.blog/p/gauss/)分布への収束.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "1b6ca66f09a6086a1a995c2faee49f5683e3a0f39795b6a0f083616fba6e654f"
+    },
+    "section3_es": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "ES compared with Japanese source: section 4, スターリングの近似と[中心極限定理](https://kenji.blog/p/central-limit-theorem/)：[ガウス](https://kenji.blog/p/gauss/)分布への収束.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "c621f5c2b3414de42a29073301c0e2bc43b8a68f6f58f895d3f18b5c51bb6249"
+    },
+    "section3_fr": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "FR compared with Japanese source: section 4, スターリングの近似と[中心極限定理](https://kenji.blog/p/central-limit-theorem/)：[ガウス](https://kenji.blog/p/gauss/)分布への収束.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "db04594f340d3a22315339e9ef574ccb5c5c1f21cf7a2dba9a189f71a0941c48"
+    },
+    "section3_de": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "DE compared with Japanese source: section 4, スターリングの近似と[中心極限定理](https://kenji.blog/p/central-limit-theorem/)：[ガウス](https://kenji.blog/p/gauss/)分布への収束.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "d67eb96e235528db7fc0fd105cbb76fd098b267d2c53508810be730b6a7c82d7"
+    },
+    "section3_pt": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "PT compared with Japanese source: section 4, スターリングの近似と[中心極限定理](https://kenji.blog/p/central-limit-theorem/)：[ガウス](https://kenji.blog/p/gauss/)分布への収束.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "495844924ebb0c654cdd5f30481b434475251e3786b2e303c4bab9da6c710a3c"
+    },
+    "section3_ru": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "RU compared with Japanese source: section 4, スターリングの近似と[中心極限定理](https://kenji.blog/p/central-limit-theorem/)：[ガウス](https://kenji.blog/p/gauss/)分布への収束.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "97a89060f80c34cb97493e7eeb3932f1a0c62bcc393ac8cf99b7c67c01763609"
+    },
+    "section3_id": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "ID compared with Japanese source: section 4, スターリングの近似と[中心極限定理](https://kenji.blog/p/central-limit-theorem/)：[ガウス](https://kenji.blog/p/gauss/)分布への収束.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "d0b76c0650c580dbf79a45f3cbf652f9df28ce7a9624421b7fb17d2a1bc56e4c"
+    },
+    "section3_hi": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "HI compared with Japanese source: section 4, スターリングの近似と[中心極限定理](https://kenji.blog/p/central-limit-theorem/)：[ガウス](https://kenji.blog/p/gauss/)分布への収束.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "54efd186f518efd7e253807493839cf7d569279d6c221cac22bfccccc9fd28b4"
+    },
+    "section3_ar": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "AR compared with Japanese source: section 4, スターリングの近似と[中心極限定理](https://kenji.blog/p/central-limit-theorem/)：[ガウス](https://kenji.blog/p/gauss/)分布への収束.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "46f2e41d3103bc8005aa9f8ec8e032ed4278e601e9eb92acf87e823434dd7d87"
+    },
+    "section3_ko": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "KO compared with Japanese source: section 4, スターリングの近似と[中心極限定理](https://kenji.blog/p/central-limit-theorem/)：[ガウス](https://kenji.blog/p/gauss/)分布への収束.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "4dea51e5ebca0a0f2bc2f29675a8833fbc1da76b4861ed5eeb6828b13cd56df1"
+    },
+    "section3_zh-cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "ZH-CN compared with Japanese source: section 4, スターリングの近似と[中心極限定理](https://kenji.blog/p/central-limit-theorem/)：[ガウス](https://kenji.blog/p/gauss/)分布への収束.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "643e0c38bcc2b7e445aac51659c92ac6ec065c312b351761de25dc76d98f6cc6"
+    },
+    "section3_zh-tw": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "ZH-TW compared with Japanese source: section 4, スターリングの近似と[中心極限定理](https://kenji.blog/p/central-limit-theorem/)：[ガウス](https://kenji.blog/p/gauss/)分布への収束.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "7d23aabb3e153768fd388847f4c56557d4554fe19543d3fecc83f6f67cc4c4dd"
+    },
+    "section4_en": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "EN compared with Japanese source: section 5, 拡散方程式（熱伝導方程式）の導出：離散から連続へ.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "1b6ca66f09a6086a1a995c2faee49f5683e3a0f39795b6a0f083616fba6e654f"
+    },
+    "section4_es": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "ES compared with Japanese source: section 5, 拡散方程式（熱伝導方程式）の導出：離散から連続へ.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "c621f5c2b3414de42a29073301c0e2bc43b8a68f6f58f895d3f18b5c51bb6249"
+    },
+    "section4_fr": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "FR compared with Japanese source: section 5, 拡散方程式（熱伝導方程式）の導出：離散から連続へ.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "db04594f340d3a22315339e9ef574ccb5c5c1f21cf7a2dba9a189f71a0941c48"
+    },
+    "section4_de": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "DE compared with Japanese source: section 5, 拡散方程式（熱伝導方程式）の導出：離散から連続へ.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "d67eb96e235528db7fc0fd105cbb76fd098b267d2c53508810be730b6a7c82d7"
+    },
+    "section4_pt": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "PT compared with Japanese source: section 5, 拡散方程式（熱伝導方程式）の導出：離散から連続へ.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "495844924ebb0c654cdd5f30481b434475251e3786b2e303c4bab9da6c710a3c"
+    },
+    "section4_ru": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "RU compared with Japanese source: section 5, 拡散方程式（熱伝導方程式）の導出：離散から連続へ.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "97a89060f80c34cb97493e7eeb3932f1a0c62bcc393ac8cf99b7c67c01763609"
+    },
+    "section4_id": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "ID compared with Japanese source: section 5, 拡散方程式（熱伝導方程式）の導出：離散から連続へ.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "d0b76c0650c580dbf79a45f3cbf652f9df28ce7a9624421b7fb17d2a1bc56e4c"
+    },
+    "section4_hi": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "HI compared with Japanese source: section 5, 拡散方程式（熱伝導方程式）の導出：離散から連続へ.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "54efd186f518efd7e253807493839cf7d569279d6c221cac22bfccccc9fd28b4"
+    },
+    "section4_ar": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "AR compared with Japanese source: section 5, 拡散方程式（熱伝導方程式）の導出：離散から連続へ.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "46f2e41d3103bc8005aa9f8ec8e032ed4278e601e9eb92acf87e823434dd7d87"
+    },
+    "section4_ko": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "KO compared with Japanese source: section 5, 拡散方程式（熱伝導方程式）の導出：離散から連続へ.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "4dea51e5ebca0a0f2bc2f29675a8833fbc1da76b4861ed5eeb6828b13cd56df1"
+    },
+    "section4_zh-cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "ZH-CN compared with Japanese source: section 5, 拡散方程式（熱伝導方程式）の導出：離散から連続へ.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "643e0c38bcc2b7e445aac51659c92ac6ec065c312b351761de25dc76d98f6cc6"
+    },
+    "section4_zh-tw": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "ZH-TW compared with Japanese source: section 5, 拡散方程式（熱伝導方程式）の導出：離散から連続へ.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "7d23aabb3e153768fd388847f4c56557d4554fe19543d3fecc83f6f67cc4c4dd"
+    },
+    "section5_en": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "EN compared with Japanese source: section 6, ブラウン運動とウィーナー過程：アインシュタインの業績.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "1b6ca66f09a6086a1a995c2faee49f5683e3a0f39795b6a0f083616fba6e654f"
+    },
+    "section5_es": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "ES compared with Japanese source: section 6, ブラウン運動とウィーナー過程：アインシュタインの業績.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "c621f5c2b3414de42a29073301c0e2bc43b8a68f6f58f895d3f18b5c51bb6249"
+    },
+    "section5_fr": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "FR compared with Japanese source: section 6, ブラウン運動とウィーナー過程：アインシュタインの業績.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "db04594f340d3a22315339e9ef574ccb5c5c1f21cf7a2dba9a189f71a0941c48"
+    },
+    "section5_de": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "DE compared with Japanese source: section 6, ブラウン運動とウィーナー過程：アインシュタインの業績.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "d67eb96e235528db7fc0fd105cbb76fd098b267d2c53508810be730b6a7c82d7"
+    },
+    "section5_pt": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "PT compared with Japanese source: section 6, ブラウン運動とウィーナー過程：アインシュタインの業績.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "495844924ebb0c654cdd5f30481b434475251e3786b2e303c4bab9da6c710a3c"
+    },
+    "section5_ru": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "RU compared with Japanese source: section 6, ブラウン運動とウィーナー過程：アインシュタインの業績.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "97a89060f80c34cb97493e7eeb3932f1a0c62bcc393ac8cf99b7c67c01763609"
+    },
+    "section5_id": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "ID compared with Japanese source: section 6, ブラウン運動とウィーナー過程：アインシュタインの業績.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "d0b76c0650c580dbf79a45f3cbf652f9df28ce7a9624421b7fb17d2a1bc56e4c"
+    },
+    "section5_hi": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "HI compared with Japanese source: section 6, ブラウン運動とウィーナー過程：アインシュタインの業績.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "54efd186f518efd7e253807493839cf7d569279d6c221cac22bfccccc9fd28b4"
+    },
+    "section5_ar": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "AR compared with Japanese source: section 6, ブラウン運動とウィーナー過程：アインシュタインの業績.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "46f2e41d3103bc8005aa9f8ec8e032ed4278e601e9eb92acf87e823434dd7d87"
+    },
+    "section5_ko": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "KO compared with Japanese source: section 6, ブラウン運動とウィーナー過程：アインシュタインの業績.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "4dea51e5ebca0a0f2bc2f29675a8833fbc1da76b4861ed5eeb6828b13cd56df1"
+    },
+    "section5_zh-cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "ZH-CN compared with Japanese source: section 6, ブラウン運動とウィーナー過程：アインシュタインの業績.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "643e0c38bcc2b7e445aac51659c92ac6ec065c312b351761de25dc76d98f6cc6"
+    },
+    "section5_zh-tw": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "ZH-TW compared with Japanese source: section 6, ブラウン運動とウィーナー過程：アインシュタインの業績.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "7d23aabb3e153768fd388847f4c56557d4554fe19543d3fecc83f6f67cc4c4dd"
+    },
+    "section6_en": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "EN compared with Japanese source: section 7, 高次元への拡張：ポリアの再帰定理.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "1b6ca66f09a6086a1a995c2faee49f5683e3a0f39795b6a0f083616fba6e654f"
+    },
+    "section6_es": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "ES compared with Japanese source: section 7, 高次元への拡張：ポリアの再帰定理.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "c621f5c2b3414de42a29073301c0e2bc43b8a68f6f58f895d3f18b5c51bb6249"
+    },
+    "section6_fr": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "FR compared with Japanese source: section 7, 高次元への拡張：ポリアの再帰定理.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "db04594f340d3a22315339e9ef574ccb5c5c1f21cf7a2dba9a189f71a0941c48"
+    },
+    "section6_de": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "DE compared with Japanese source: section 7, 高次元への拡張：ポリアの再帰定理.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "d67eb96e235528db7fc0fd105cbb76fd098b267d2c53508810be730b6a7c82d7"
+    },
+    "section6_pt": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "PT compared with Japanese source: section 7, 高次元への拡張：ポリアの再帰定理.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "495844924ebb0c654cdd5f30481b434475251e3786b2e303c4bab9da6c710a3c"
+    },
+    "section6_ru": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "RU compared with Japanese source: section 7, 高次元への拡張：ポリアの再帰定理.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "97a89060f80c34cb97493e7eeb3932f1a0c62bcc393ac8cf99b7c67c01763609"
+    },
+    "section6_id": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "ID compared with Japanese source: section 7, 高次元への拡張：ポリアの再帰定理.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "d0b76c0650c580dbf79a45f3cbf652f9df28ce7a9624421b7fb17d2a1bc56e4c"
+    },
+    "section6_hi": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "HI compared with Japanese source: section 7, 高次元への拡張：ポリアの再帰定理.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "54efd186f518efd7e253807493839cf7d569279d6c221cac22bfccccc9fd28b4"
+    },
+    "section6_ar": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "AR compared with Japanese source: section 7, 高次元への拡張：ポリアの再帰定理.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "46f2e41d3103bc8005aa9f8ec8e032ed4278e601e9eb92acf87e823434dd7d87"
+    },
+    "section6_ko": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "KO compared with Japanese source: section 7, 高次元への拡張：ポリアの再帰定理.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "4dea51e5ebca0a0f2bc2f29675a8833fbc1da76b4861ed5eeb6828b13cd56df1"
+    },
+    "section6_zh-cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "ZH-CN compared with Japanese source: section 7, 高次元への拡張：ポリアの再帰定理.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "643e0c38bcc2b7e445aac51659c92ac6ec065c312b351761de25dc76d98f6cc6"
+    },
+    "section6_zh-tw": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "ZH-TW compared with Japanese source: section 7, 高次元への拡張：ポリアの再帰定理.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "7d23aabb3e153768fd388847f4c56557d4554fe19543d3fecc83f6f67cc4c4dd"
+    },
+    "section7_en": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "EN compared with Japanese source: section 8, 金融工学への応用：幾何ブラウン運動とブラック・ショールズ方程式.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "1b6ca66f09a6086a1a995c2faee49f5683e3a0f39795b6a0f083616fba6e654f"
+    },
+    "section7_es": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "ES compared with Japanese source: section 8, 金融工学への応用：幾何ブラウン運動とブラック・ショールズ方程式.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "c621f5c2b3414de42a29073301c0e2bc43b8a68f6f58f895d3f18b5c51bb6249"
+    },
+    "section7_fr": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "FR compared with Japanese source: section 8, 金融工学への応用：幾何ブラウン運動とブラック・ショールズ方程式.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "db04594f340d3a22315339e9ef574ccb5c5c1f21cf7a2dba9a189f71a0941c48"
+    },
+    "section7_de": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "DE compared with Japanese source: section 8, 金融工学への応用：幾何ブラウン運動とブラック・ショールズ方程式.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "d67eb96e235528db7fc0fd105cbb76fd098b267d2c53508810be730b6a7c82d7"
+    },
+    "section7_pt": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "PT compared with Japanese source: section 8, 金融工学への応用：幾何ブラウン運動とブラック・ショールズ方程式.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "495844924ebb0c654cdd5f30481b434475251e3786b2e303c4bab9da6c710a3c"
+    },
+    "section7_ru": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "RU compared with Japanese source: section 8, 金融工学への応用：幾何ブラウン運動とブラック・ショールズ方程式.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "97a89060f80c34cb97493e7eeb3932f1a0c62bcc393ac8cf99b7c67c01763609"
+    },
+    "section7_id": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "ID compared with Japanese source: section 8, 金融工学への応用：幾何ブラウン運動とブラック・ショールズ方程式.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "d0b76c0650c580dbf79a45f3cbf652f9df28ce7a9624421b7fb17d2a1bc56e4c"
+    },
+    "section7_hi": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "HI compared with Japanese source: section 8, 金融工学への応用：幾何ブラウン運動とブラック・ショールズ方程式.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "54efd186f518efd7e253807493839cf7d569279d6c221cac22bfccccc9fd28b4"
+    },
+    "section7_ar": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "AR compared with Japanese source: section 8, 金融工学への応用：幾何ブラウン運動とブラック・ショールズ方程式.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "46f2e41d3103bc8005aa9f8ec8e032ed4278e601e9eb92acf87e823434dd7d87"
+    },
+    "section7_ko": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "KO compared with Japanese source: section 8, 金融工学への応用：幾何ブラウン運動とブラック・ショールズ方程式.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "4dea51e5ebca0a0f2bc2f29675a8833fbc1da76b4861ed5eeb6828b13cd56df1"
+    },
+    "section7_zh-cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "ZH-CN compared with Japanese source: section 8, 金融工学への応用：幾何ブラウン運動とブラック・ショールズ方程式.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "643e0c38bcc2b7e445aac51659c92ac6ec065c312b351761de25dc76d98f6cc6"
+    },
+    "section7_zh-tw": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "ZH-TW compared with Japanese source: section 8, 金融工学への応用：幾何ブラウン運動とブラック・ショールズ方程式.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "7d23aabb3e153768fd388847f4c56557d4554fe19543d3fecc83f6f67cc4c4dd"
+    },
+    "section8_en": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "EN compared with Japanese source: section 9, Pythonによる[ランダムウォーク](https://kenji.blog/p/random-walk/)のシミュレーション.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "1b6ca66f09a6086a1a995c2faee49f5683e3a0f39795b6a0f083616fba6e654f"
+    },
+    "section8_es": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "ES compared with Japanese source: section 9, Pythonによる[ランダムウォーク](https://kenji.blog/p/random-walk/)のシミュレーション.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "c621f5c2b3414de42a29073301c0e2bc43b8a68f6f58f895d3f18b5c51bb6249"
+    },
+    "section8_fr": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "FR compared with Japanese source: section 9, Pythonによる[ランダムウォーク](https://kenji.blog/p/random-walk/)のシミュレーション.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "db04594f340d3a22315339e9ef574ccb5c5c1f21cf7a2dba9a189f71a0941c48"
+    },
+    "section8_de": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "DE compared with Japanese source: section 9, Pythonによる[ランダムウォーク](https://kenji.blog/p/random-walk/)のシミュレーション.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "d67eb96e235528db7fc0fd105cbb76fd098b267d2c53508810be730b6a7c82d7"
+    },
+    "section8_pt": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "PT compared with Japanese source: section 9, Pythonによる[ランダムウォーク](https://kenji.blog/p/random-walk/)のシミュレーション.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "495844924ebb0c654cdd5f30481b434475251e3786b2e303c4bab9da6c710a3c"
+    },
+    "section8_ru": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "RU compared with Japanese source: section 9, Pythonによる[ランダムウォーク](https://kenji.blog/p/random-walk/)のシミュレーション.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "97a89060f80c34cb97493e7eeb3932f1a0c62bcc393ac8cf99b7c67c01763609"
+    },
+    "section8_id": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "ID compared with Japanese source: section 9, Pythonによる[ランダムウォーク](https://kenji.blog/p/random-walk/)のシミュレーション.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "d0b76c0650c580dbf79a45f3cbf652f9df28ce7a9624421b7fb17d2a1bc56e4c"
+    },
+    "section8_hi": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "HI compared with Japanese source: section 9, Pythonによる[ランダムウォーク](https://kenji.blog/p/random-walk/)のシミュレーション.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "54efd186f518efd7e253807493839cf7d569279d6c221cac22bfccccc9fd28b4"
+    },
+    "section8_ar": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "AR compared with Japanese source: section 9, Pythonによる[ランダムウォーク](https://kenji.blog/p/random-walk/)のシミュレーション.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "46f2e41d3103bc8005aa9f8ec8e032ed4278e601e9eb92acf87e823434dd7d87"
+    },
+    "section8_ko": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "KO compared with Japanese source: section 9, Pythonによる[ランダムウォーク](https://kenji.blog/p/random-walk/)のシミュレーション.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "4dea51e5ebca0a0f2bc2f29675a8833fbc1da76b4861ed5eeb6828b13cd56df1"
+    },
+    "section8_zh-cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "ZH-CN compared with Japanese source: section 9, Pythonによる[ランダムウォーク](https://kenji.blog/p/random-walk/)のシミュレーション.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "643e0c38bcc2b7e445aac51659c92ac6ec065c312b351761de25dc76d98f6cc6"
+    },
+    "section8_zh-tw": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "ZH-TW compared with Japanese source: section 9, Pythonによる[ランダムウォーク](https://kenji.blog/p/random-walk/)のシミュレーション.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "7d23aabb3e153768fd388847f4c56557d4554fe19543d3fecc83f6f67cc4c4dd"
+    },
+    "section9_en": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "EN compared with Japanese source: section 10, おわりに.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "1b6ca66f09a6086a1a995c2faee49f5683e3a0f39795b6a0f083616fba6e654f"
+    },
+    "section9_es": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "ES compared with Japanese source: section 10, おわりに.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "c621f5c2b3414de42a29073301c0e2bc43b8a68f6f58f895d3f18b5c51bb6249"
+    },
+    "section9_fr": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "FR compared with Japanese source: section 10, おわりに.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "db04594f340d3a22315339e9ef574ccb5c5c1f21cf7a2dba9a189f71a0941c48"
+    },
+    "section9_de": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "DE compared with Japanese source: section 10, おわりに.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "d67eb96e235528db7fc0fd105cbb76fd098b267d2c53508810be730b6a7c82d7"
+    },
+    "section9_pt": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "PT compared with Japanese source: section 10, おわりに.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "495844924ebb0c654cdd5f30481b434475251e3786b2e303c4bab9da6c710a3c"
+    },
+    "section9_ru": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "RU compared with Japanese source: section 10, おわりに.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "97a89060f80c34cb97493e7eeb3932f1a0c62bcc393ac8cf99b7c67c01763609"
+    },
+    "section9_id": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "ID compared with Japanese source: section 10, おわりに.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "d0b76c0650c580dbf79a45f3cbf652f9df28ce7a9624421b7fb17d2a1bc56e4c"
+    },
+    "section9_hi": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "HI compared with Japanese source: section 10, おわりに.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "54efd186f518efd7e253807493839cf7d569279d6c221cac22bfccccc9fd28b4"
+    },
+    "section9_ar": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "AR compared with Japanese source: section 10, おわりに.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "46f2e41d3103bc8005aa9f8ec8e032ed4278e601e9eb92acf87e823434dd7d87"
+    },
+    "section9_ko": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "KO compared with Japanese source: section 10, おわりに.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "4dea51e5ebca0a0f2bc2f29675a8833fbc1da76b4861ed5eeb6828b13cd56df1"
+    },
+    "section9_zh-cn": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "ZH-CN compared with Japanese source: section 10, おわりに.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "643e0c38bcc2b7e445aac51659c92ac6ec065c312b351761de25dc76d98f6cc6"
+    },
+    "section9_zh-tw": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "status": "section_compared_article_scope_incomplete",
+      "scope": "ZH-TW compared with Japanese source: section 10, おわりに.",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "7d23aabb3e153768fd388847f4c56557d4554fe19543d3fecc83f6f67cc4c4dd"
+    }
+  }
+}

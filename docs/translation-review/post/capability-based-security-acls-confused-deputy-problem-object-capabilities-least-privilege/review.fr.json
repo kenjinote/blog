@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/capability-based-security-acls-confused-deputy-problem-object-capabilities-least-privilege/index.fr.md": {
+      "source": "post/capability-based-security-acls-confused-deputy-problem-object-capabilities-least-privilege/index.ja.md",
+      "sourceHash": "0133f8ffadabcea0fc4b4e72c5c2d372a5d6b7cb0fe338125817a71619874fe8",
+      "translationHash": "797882f15cf3921ff4602bfcbd2c0b286cb8a13499b0abbfbd0240d7e35a894f",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete French article with the Japanese source across all 32 headings and through the conclusion. Expanded the former condensed translation to restore sections 3.3–3.5, OCap invariants and acquisition laws, all four delegation/attenuation/revocation patterns, and the detailed kernel, hardware, WASI, SES, and Macaroon sections. Expanded kernel sections to retain the source details on seL4 Badges, Capsicum ECAPMODE/openat confinement and fine-grained rights, and Fuchsia handle size/rights."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked French terms for ACL, autorité ambiante, désignation/autorité, capacité/OCap, POLA, TOCTOU, CSRF, SSRF, facette, Caretaker, membrane, Sealer/Unsealer, CSpace, seL4, Capsicum, CHERI, WASI, SES, Macaroons, and Biscuit. Kept standard product/API names and code identifiers unchanged. Also aligned the illustrative access-right set with the Japanese source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared six displayed formulas: access-control matrix, ACL(o), CSpace(s), introduction rule, CHERI bit layout, and Macaroon HMAC chain. The CHERI layout clearly separates the 128-bit payload from the 1-bit out-of-band validity tag."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared three JavaScript code examples and both Mermaid diagrams. Restored facet/quota, Caretaker, and membrane content; the membrane explanation states the sketch omits argument/callback, write, reflection, and receiver handling. Code was inspected, not run; diagrams were inspected as text, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Neither source nor translation contains Markdown link targets. Compared inline illustrative URLs and endpoints; live availability was not checked."
+        }
+      },
+      "summary": "Proofread the full French capability-security article against the Japanese source: 32 headings, six displayed formulas, three JavaScript code fences, two Mermaid diagrams, and content through the conclusion. Replaced the condensed translation with the omitted material and restored source alignment. Preserved additional Capsicum and Fuchsia implementation details during final comparison. Corrected the illustrative access-right set to match the source.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native French editor; native-speaker review remains useful for idiom and publication polish.",
+        "This was a translation-fidelity review, not independent fact-checking of all historical, hardware, cryptographic, or security claims in the Japanese source.",
+        "Code was inspected but not run; Mermaid was inspected as text but not rendered. No site build, deployment, or public-page check was performed."
+      ]
+    }
+  }
+}

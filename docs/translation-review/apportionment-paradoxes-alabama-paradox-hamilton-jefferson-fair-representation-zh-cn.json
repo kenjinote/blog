@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/apportionment-paradoxes-alabama-paradox-hamilton-jefferson-fair-representation/index.zh-cn.md": {
+      "source": "post/apportionment-paradoxes-alabama-paradox-hamilton-jefferson-fair-representation/index.ja.md",
+      "sourceHash": "831ced1f165a1bfdea82825d4ac962f9358b4dd21ccd5a3a3a9e776b59506d94",
+      "translationHash": "90468a5c92181144a34da433ba5663199234bf4fb81431ce98ae9c4d5b715ec8",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Simplified Chinese article with the Japanese source. Restored the standalone Hamilton algorithm and Vinton history, historical and full numerical paradox examples/tables, divisor-method detail, Webster counterexamples, theorem proof outline, and Arrow comparison/conclusion. Corrected the signpost boundary and tie rule, priority formula equivalence, and missing consistency condition.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Checked all seven source topics; added material missing from the abridged translation, including the population-growth history, 1907 new-state example, theorem logic, and Arrow comparison."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Chinese terms for quota rule, lower/upper quota, Hamilton/largest remainder, signpost/divisor/highest-averages methods, monotonicity, consistency, and impossibility theorem."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all numeric examples and five source tables. Corrected strict signpost bounds with explicit tie handling; separated the divisor interval from the priority definition; checked theorem assumptions, Webster quota counterexamples, and seat-allocation equations. Some equivalent expressions are combined, reducing displayed math blocks while preserving the source statements."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams. Both diagrams are present with matching node and edge structure; the labels are translated into Simplified Chinese."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither source nor Simplified Chinese translation contains Markdown links or HTML anchors."
+        }
+      },
+      "limitations": [
+        "This is an AI review by Codex, not a human review; a native Simplified Chinese editor and a mathematical specialist may further refine wording.",
+        "Historical and legal claims were checked against the Japanese source for translation fidelity, not independently verified against external references.",
+        "This is the third of 12 translated locales reviewed for this article; 9 locales remain. No public deployment was performed."
+      ]
+    }
+  }
+}

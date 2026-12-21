@@ -1,0 +1,451 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/iOS 向けの ffmpeg パラメータ/index.ar.md": {
+      "source": "post/iOS 向けの ffmpeg パラメータ/index.md",
+      "sourceHash": "14fe1c338b6c001cb0ee042318513ca5635f2fa13c04af61c72011f1ae46918a",
+      "translationHash": "cb3f6de6b5aefce08b5342be5f94aac99dbef86c6c6937d9231277be3c6364d1",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳版を照合。H.264/AACは設定例で全端末への保証ではないことを明示。最大1920×1080、縦横比維持、拡大なしの縮小式に変更。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "H.264 High Profile/Level、CRF、fps、等倍拡大、音声サンプルレート、MP4 moovメタデータの用語を各版で見直した。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "FFmpegコマンドの各オプションと11項目の説明を照合。コマンドが全13版で完全一致することを確認。slowはエンコード時間と圧縮効率、faststartはmoovメタデータの配置として説明を修正。入力動画を使った実行はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で3つのFFmpeg公式ドキュメントURLが一致。scale、libx264、MOV/MP4の説明を参照し、出力寸法とfaststartの説明を確認。iOS実機・複数世代機での再生確認は未実施。"
+        }
+      },
+      "summary": "iOS向けと断定的に見えた記事を設定例として説明し直し、縮小フィルターを最大1920×1080・拡大なしに変更。fps変換、CRF、slow、音声レート、faststartの説明を原文と全翻訳で更新した。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者校閲は未実施。",
+        "FFmpegコマンドをサンプル動画で実行しておらず、iOS端末での再生確認も未実施。利用環境や素材に合わせた調整が必要。",
+        "タイ語版は存在せず対象外。公開と公開後確認は未実施。"
+      ]
+    },
+    "post/iOS 向けの ffmpeg パラメータ/index.de.md": {
+      "source": "post/iOS 向けの ffmpeg パラメータ/index.md",
+      "sourceHash": "14fe1c338b6c001cb0ee042318513ca5635f2fa13c04af61c72011f1ae46918a",
+      "translationHash": "8ec1f4efa278df9db36b86758822465cea78e0e3a113b007731a1b05e54fae88",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳版を照合。H.264/AACは設定例で全端末への保証ではないことを明示。最大1920×1080、縦横比維持、拡大なしの縮小式に変更。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "H.264 High Profile/Level、CRF、fps、等倍拡大、音声サンプルレート、MP4 moovメタデータの用語を各版で見直した。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "FFmpegコマンドの各オプションと11項目の説明を照合。コマンドが全13版で完全一致することを確認。slowはエンコード時間と圧縮効率、faststartはmoovメタデータの配置として説明を修正。入力動画を使った実行はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で3つのFFmpeg公式ドキュメントURLが一致。scale、libx264、MOV/MP4の説明を参照し、出力寸法とfaststartの説明を確認。iOS実機・複数世代機での再生確認は未実施。"
+        }
+      },
+      "summary": "iOS向けと断定的に見えた記事を設定例として説明し直し、縮小フィルターを最大1920×1080・拡大なしに変更。fps変換、CRF、slow、音声レート、faststartの説明を原文と全翻訳で更新した。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者校閲は未実施。",
+        "FFmpegコマンドをサンプル動画で実行しておらず、iOS端末での再生確認も未実施。利用環境や素材に合わせた調整が必要。",
+        "タイ語版は存在せず対象外。公開と公開後確認は未実施。"
+      ]
+    },
+    "post/iOS 向けの ffmpeg パラメータ/index.en.md": {
+      "source": "post/iOS 向けの ffmpeg パラメータ/index.md",
+      "sourceHash": "14fe1c338b6c001cb0ee042318513ca5635f2fa13c04af61c72011f1ae46918a",
+      "translationHash": "7128f75c93914ab50aeeb477239aa1e52685fbb96e89b26f9fa86a1ff1f6f774",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳版を照合。H.264/AACは設定例で全端末への保証ではないことを明示。最大1920×1080、縦横比維持、拡大なしの縮小式に変更。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "H.264 High Profile/Level、CRF、fps、等倍拡大、音声サンプルレート、MP4 moovメタデータの用語を各版で見直した。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "FFmpegコマンドの各オプションと11項目の説明を照合。コマンドが全13版で完全一致することを確認。slowはエンコード時間と圧縮効率、faststartはmoovメタデータの配置として説明を修正。入力動画を使った実行はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で3つのFFmpeg公式ドキュメントURLが一致。scale、libx264、MOV/MP4の説明を参照し、出力寸法とfaststartの説明を確認。iOS実機・複数世代機での再生確認は未実施。"
+        }
+      },
+      "summary": "iOS向けと断定的に見えた記事を設定例として説明し直し、縮小フィルターを最大1920×1080・拡大なしに変更。fps変換、CRF、slow、音声レート、faststartの説明を原文と全翻訳で更新した。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者校閲は未実施。",
+        "FFmpegコマンドをサンプル動画で実行しておらず、iOS端末での再生確認も未実施。利用環境や素材に合わせた調整が必要。",
+        "タイ語版は存在せず対象外。公開と公開後確認は未実施。"
+      ]
+    },
+    "post/iOS 向けの ffmpeg パラメータ/index.es.md": {
+      "source": "post/iOS 向けの ffmpeg パラメータ/index.md",
+      "sourceHash": "14fe1c338b6c001cb0ee042318513ca5635f2fa13c04af61c72011f1ae46918a",
+      "translationHash": "5e3a6e0eb402f6b198fe98f27291ff2bf6ac151a0f0cc57761d7e5cd7ae15cc4",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳版を照合。H.264/AACは設定例で全端末への保証ではないことを明示。最大1920×1080、縦横比維持、拡大なしの縮小式に変更。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "H.264 High Profile/Level、CRF、fps、等倍拡大、音声サンプルレート、MP4 moovメタデータの用語を各版で見直した。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "FFmpegコマンドの各オプションと11項目の説明を照合。コマンドが全13版で完全一致することを確認。slowはエンコード時間と圧縮効率、faststartはmoovメタデータの配置として説明を修正。入力動画を使った実行はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で3つのFFmpeg公式ドキュメントURLが一致。scale、libx264、MOV/MP4の説明を参照し、出力寸法とfaststartの説明を確認。iOS実機・複数世代機での再生確認は未実施。"
+        }
+      },
+      "summary": "iOS向けと断定的に見えた記事を設定例として説明し直し、縮小フィルターを最大1920×1080・拡大なしに変更。fps変換、CRF、slow、音声レート、faststartの説明を原文と全翻訳で更新した。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者校閲は未実施。",
+        "FFmpegコマンドをサンプル動画で実行しておらず、iOS端末での再生確認も未実施。利用環境や素材に合わせた調整が必要。",
+        "タイ語版は存在せず対象外。公開と公開後確認は未実施。"
+      ]
+    },
+    "post/iOS 向けの ffmpeg パラメータ/index.fr.md": {
+      "source": "post/iOS 向けの ffmpeg パラメータ/index.md",
+      "sourceHash": "14fe1c338b6c001cb0ee042318513ca5635f2fa13c04af61c72011f1ae46918a",
+      "translationHash": "5888f741b5c99389fc73b5fe42193005f7e4f0a9908570b54dc11c8258f0a091",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳版を照合。H.264/AACは設定例で全端末への保証ではないことを明示。最大1920×1080、縦横比維持、拡大なしの縮小式に変更。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "H.264 High Profile/Level、CRF、fps、等倍拡大、音声サンプルレート、MP4 moovメタデータの用語を各版で見直した。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "FFmpegコマンドの各オプションと11項目の説明を照合。コマンドが全13版で完全一致することを確認。slowはエンコード時間と圧縮効率、faststartはmoovメタデータの配置として説明を修正。入力動画を使った実行はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で3つのFFmpeg公式ドキュメントURLが一致。scale、libx264、MOV/MP4の説明を参照し、出力寸法とfaststartの説明を確認。iOS実機・複数世代機での再生確認は未実施。"
+        }
+      },
+      "summary": "iOS向けと断定的に見えた記事を設定例として説明し直し、縮小フィルターを最大1920×1080・拡大なしに変更。fps変換、CRF、slow、音声レート、faststartの説明を原文と全翻訳で更新した。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者校閲は未実施。",
+        "FFmpegコマンドをサンプル動画で実行しておらず、iOS端末での再生確認も未実施。利用環境や素材に合わせた調整が必要。",
+        "タイ語版は存在せず対象外。公開と公開後確認は未実施。"
+      ]
+    },
+    "post/iOS 向けの ffmpeg パラメータ/index.hi.md": {
+      "source": "post/iOS 向けの ffmpeg パラメータ/index.md",
+      "sourceHash": "14fe1c338b6c001cb0ee042318513ca5635f2fa13c04af61c72011f1ae46918a",
+      "translationHash": "a82a95be5f25739c0385c1b857a0f145b5dea627236cb6a32e3ab21fb86816f6",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳版を照合。H.264/AACは設定例で全端末への保証ではないことを明示。最大1920×1080、縦横比維持、拡大なしの縮小式に変更。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "H.264 High Profile/Level、CRF、fps、等倍拡大、音声サンプルレート、MP4 moovメタデータの用語を各版で見直した。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "FFmpegコマンドの各オプションと11項目の説明を照合。コマンドが全13版で完全一致することを確認。slowはエンコード時間と圧縮効率、faststartはmoovメタデータの配置として説明を修正。入力動画を使った実行はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で3つのFFmpeg公式ドキュメントURLが一致。scale、libx264、MOV/MP4の説明を参照し、出力寸法とfaststartの説明を確認。iOS実機・複数世代機での再生確認は未実施。"
+        }
+      },
+      "summary": "iOS向けと断定的に見えた記事を設定例として説明し直し、縮小フィルターを最大1920×1080・拡大なしに変更。fps変換、CRF、slow、音声レート、faststartの説明を原文と全翻訳で更新した。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者校閲は未実施。",
+        "FFmpegコマンドをサンプル動画で実行しておらず、iOS端末での再生確認も未実施。利用環境や素材に合わせた調整が必要。",
+        "タイ語版は存在せず対象外。公開と公開後確認は未実施。"
+      ]
+    },
+    "post/iOS 向けの ffmpeg パラメータ/index.id.md": {
+      "source": "post/iOS 向けの ffmpeg パラメータ/index.md",
+      "sourceHash": "14fe1c338b6c001cb0ee042318513ca5635f2fa13c04af61c72011f1ae46918a",
+      "translationHash": "b3bdd618ba23ac6a754e4fb402d44d16a6884f8d3744566d7908190e8c7aa13e",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳版を照合。H.264/AACは設定例で全端末への保証ではないことを明示。最大1920×1080、縦横比維持、拡大なしの縮小式に変更。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "H.264 High Profile/Level、CRF、fps、等倍拡大、音声サンプルレート、MP4 moovメタデータの用語を各版で見直した。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "FFmpegコマンドの各オプションと11項目の説明を照合。コマンドが全13版で完全一致することを確認。slowはエンコード時間と圧縮効率、faststartはmoovメタデータの配置として説明を修正。入力動画を使った実行はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で3つのFFmpeg公式ドキュメントURLが一致。scale、libx264、MOV/MP4の説明を参照し、出力寸法とfaststartの説明を確認。iOS実機・複数世代機での再生確認は未実施。"
+        }
+      },
+      "summary": "iOS向けと断定的に見えた記事を設定例として説明し直し、縮小フィルターを最大1920×1080・拡大なしに変更。fps変換、CRF、slow、音声レート、faststartの説明を原文と全翻訳で更新した。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者校閲は未実施。",
+        "FFmpegコマンドをサンプル動画で実行しておらず、iOS端末での再生確認も未実施。利用環境や素材に合わせた調整が必要。",
+        "タイ語版は存在せず対象外。公開と公開後確認は未実施。"
+      ]
+    },
+    "post/iOS 向けの ffmpeg パラメータ/index.ko.md": {
+      "source": "post/iOS 向けの ffmpeg パラメータ/index.md",
+      "sourceHash": "14fe1c338b6c001cb0ee042318513ca5635f2fa13c04af61c72011f1ae46918a",
+      "translationHash": "19eba25d897ca2a35a120c72cf4e21bbe341794937f728a1e60bbfab1439d34b",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳版を照合。H.264/AACは設定例で全端末への保証ではないことを明示。最大1920×1080、縦横比維持、拡大なしの縮小式に変更。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "H.264 High Profile/Level、CRF、fps、等倍拡大、音声サンプルレート、MP4 moovメタデータの用語を各版で見直した。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "FFmpegコマンドの各オプションと11項目の説明を照合。コマンドが全13版で完全一致することを確認。slowはエンコード時間と圧縮効率、faststartはmoovメタデータの配置として説明を修正。入力動画を使った実行はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で3つのFFmpeg公式ドキュメントURLが一致。scale、libx264、MOV/MP4の説明を参照し、出力寸法とfaststartの説明を確認。iOS実機・複数世代機での再生確認は未実施。"
+        }
+      },
+      "summary": "iOS向けと断定的に見えた記事を設定例として説明し直し、縮小フィルターを最大1920×1080・拡大なしに変更。fps変換、CRF、slow、音声レート、faststartの説明を原文と全翻訳で更新した。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者校閲は未実施。",
+        "FFmpegコマンドをサンプル動画で実行しておらず、iOS端末での再生確認も未実施。利用環境や素材に合わせた調整が必要。",
+        "タイ語版は存在せず対象外。公開と公開後確認は未実施。"
+      ]
+    },
+    "post/iOS 向けの ffmpeg パラメータ/index.pt.md": {
+      "source": "post/iOS 向けの ffmpeg パラメータ/index.md",
+      "sourceHash": "14fe1c338b6c001cb0ee042318513ca5635f2fa13c04af61c72011f1ae46918a",
+      "translationHash": "897420a0342821f7c4cf1d97295165a7330702462480278a924716d94dcfb401",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳版を照合。H.264/AACは設定例で全端末への保証ではないことを明示。最大1920×1080、縦横比維持、拡大なしの縮小式に変更。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "H.264 High Profile/Level、CRF、fps、等倍拡大、音声サンプルレート、MP4 moovメタデータの用語を各版で見直した。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "FFmpegコマンドの各オプションと11項目の説明を照合。コマンドが全13版で完全一致することを確認。slowはエンコード時間と圧縮効率、faststartはmoovメタデータの配置として説明を修正。入力動画を使った実行はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で3つのFFmpeg公式ドキュメントURLが一致。scale、libx264、MOV/MP4の説明を参照し、出力寸法とfaststartの説明を確認。iOS実機・複数世代機での再生確認は未実施。"
+        }
+      },
+      "summary": "iOS向けと断定的に見えた記事を設定例として説明し直し、縮小フィルターを最大1920×1080・拡大なしに変更。fps変換、CRF、slow、音声レート、faststartの説明を原文と全翻訳で更新した。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者校閲は未実施。",
+        "FFmpegコマンドをサンプル動画で実行しておらず、iOS端末での再生確認も未実施。利用環境や素材に合わせた調整が必要。",
+        "タイ語版は存在せず対象外。公開と公開後確認は未実施。"
+      ]
+    },
+    "post/iOS 向けの ffmpeg パラメータ/index.ru.md": {
+      "source": "post/iOS 向けの ffmpeg パラメータ/index.md",
+      "sourceHash": "14fe1c338b6c001cb0ee042318513ca5635f2fa13c04af61c72011f1ae46918a",
+      "translationHash": "d25bfb95da03f7b327a088ba226b9df3cdf2eed931c2c4dea11c77345b43f020",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳版を照合。H.264/AACは設定例で全端末への保証ではないことを明示。最大1920×1080、縦横比維持、拡大なしの縮小式に変更。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "H.264 High Profile/Level、CRF、fps、等倍拡大、音声サンプルレート、MP4 moovメタデータの用語を各版で見直した。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "FFmpegコマンドの各オプションと11項目の説明を照合。コマンドが全13版で完全一致することを確認。slowはエンコード時間と圧縮効率、faststartはmoovメタデータの配置として説明を修正。入力動画を使った実行はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で3つのFFmpeg公式ドキュメントURLが一致。scale、libx264、MOV/MP4の説明を参照し、出力寸法とfaststartの説明を確認。iOS実機・複数世代機での再生確認は未実施。"
+        }
+      },
+      "summary": "iOS向けと断定的に見えた記事を設定例として説明し直し、縮小フィルターを最大1920×1080・拡大なしに変更。fps変換、CRF、slow、音声レート、faststartの説明を原文と全翻訳で更新した。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者校閲は未実施。",
+        "FFmpegコマンドをサンプル動画で実行しておらず、iOS端末での再生確認も未実施。利用環境や素材に合わせた調整が必要。",
+        "タイ語版は存在せず対象外。公開と公開後確認は未実施。"
+      ]
+    },
+    "post/iOS 向けの ffmpeg パラメータ/index.zh-cn.md": {
+      "source": "post/iOS 向けの ffmpeg パラメータ/index.md",
+      "sourceHash": "14fe1c338b6c001cb0ee042318513ca5635f2fa13c04af61c72011f1ae46918a",
+      "translationHash": "0cc91f9bfbf8ae8f10835500b8725af7024558a7c5250d81365ea6ce605755a7",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳版を照合。H.264/AACは設定例で全端末への保証ではないことを明示。最大1920×1080、縦横比維持、拡大なしの縮小式に変更。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "H.264 High Profile/Level、CRF、fps、等倍拡大、音声サンプルレート、MP4 moovメタデータの用語を各版で見直した。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "FFmpegコマンドの各オプションと11項目の説明を照合。コマンドが全13版で完全一致することを確認。slowはエンコード時間と圧縮効率、faststartはmoovメタデータの配置として説明を修正。入力動画を使った実行はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で3つのFFmpeg公式ドキュメントURLが一致。scale、libx264、MOV/MP4の説明を参照し、出力寸法とfaststartの説明を確認。iOS実機・複数世代機での再生確認は未実施。"
+        }
+      },
+      "summary": "iOS向けと断定的に見えた記事を設定例として説明し直し、縮小フィルターを最大1920×1080・拡大なしに変更。fps変換、CRF、slow、音声レート、faststartの説明を原文と全翻訳で更新した。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者校閲は未実施。",
+        "FFmpegコマンドをサンプル動画で実行しておらず、iOS端末での再生確認も未実施。利用環境や素材に合わせた調整が必要。",
+        "タイ語版は存在せず対象外。公開と公開後確認は未実施。"
+      ]
+    },
+    "post/iOS 向けの ffmpeg パラメータ/index.zh-tw.md": {
+      "source": "post/iOS 向けの ffmpeg パラメータ/index.md",
+      "sourceHash": "14fe1c338b6c001cb0ee042318513ca5635f2fa13c04af61c72011f1ae46918a",
+      "translationHash": "e345eeb01d852815995c5ccc9319bfcd2ca407ba3d8c7986e729b574274cecc6",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳版を照合。H.264/AACは設定例で全端末への保証ではないことを明示。最大1920×1080、縦横比維持、拡大なしの縮小式に変更。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "H.264 High Profile/Level、CRF、fps、等倍拡大、音声サンプルレート、MP4 moovメタデータの用語を各版で見直した。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "FFmpegコマンドの各オプションと11項目の説明を照合。コマンドが全13版で完全一致することを確認。slowはエンコード時間と圧縮効率、faststartはmoovメタデータの配置として説明を修正。入力動画を使った実行はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で3つのFFmpeg公式ドキュメントURLが一致。scale、libx264、MOV/MP4の説明を参照し、出力寸法とfaststartの説明を確認。iOS実機・複数世代機での再生確認は未実施。"
+        }
+      },
+      "summary": "iOS向けと断定的に見えた記事を設定例として説明し直し、縮小フィルターを最大1920×1080・拡大なしに変更。fps変換、CRF、slow、音声レート、faststartの説明を原文と全翻訳で更新した。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者校閲は未実施。",
+        "FFmpegコマンドをサンプル動画で実行しておらず、iOS端末での再生確認も未実施。利用環境や素材に合わせた調整が必要。",
+        "タイ語版は存在せず対象外。公開と公開後確認は未実施。"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "title": "FFmpeg scale filter",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html#scale"
+    },
+    {
+      "title": "FFmpeg libx264 options",
+      "url": "https://ffmpeg.org/ffmpeg-codecs.html#libx264"
+    },
+    {
+      "title": "FFmpeg MOV/MP4 options",
+      "url": "https://ffmpeg.org/ffmpeg-formats.html#MOV_002fMP4_002fISMV"
+    }
+  ]
+}

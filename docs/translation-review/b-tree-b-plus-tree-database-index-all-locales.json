@@ -1,0 +1,452 @@
+{
+  "version": 1,
+  "article": "post/b-tree-b-plus-tree-database-index/index.md",
+  "sources": [
+    {
+      "claim": "InnoDB index physical structure, leaf pages and configured page size",
+      "url": "https://dev.mysql.com/doc/refman/8.0/en/innodb-physical-structure.html"
+    },
+    {
+      "claim": "PostgreSQL B-tree page levels, sibling links and range/order behavior",
+      "url": "https://www.postgresql.org/docs/current/btree.html"
+    },
+    {
+      "claim": "Foundational B-tree definition and page-oriented design",
+      "url": "https://doi.org/10.1007/BF00288683"
+    }
+  ],
+  "reviews": {
+    "post/b-tree-b-plus-tree-database-index/index.ar.md": {
+      "source": "post/b-tree-b-plus-tree-database-index/index.md",
+      "sourceHash": "42192e3a1c7995c8917539bad83db435c338e4643c6f6781de2d422460ae34cb",
+      "translationHash": "b1befe96e0e433ed46a7a7affe8e6ee518331f7cdba9f0df6186cbad4c9976d9",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the complete Japanese source and complete locale article across sections 1–5. Corrected product-specific page-size claims, B-tree page/record layout generalizations, cache-versus-storage reads, the fixed 100^3 I/O claim, range-scan and split/delete explanations, and the claim that B+ trees are universal. Rendered all 13 language routes with Hugo and checked the article diagrams and references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all five sections with the Japanese source. Qualified the universal B+ tree adoption claim, corrected the simplified capacity/I/O example to state its assumptions and limits, and aligned the discussion of ordered range scans, page splitting and deletion/rebalancing."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked B-tree/B+ tree, binary search tree, root/internal/leaf page, separator/routing key, child-page reference, fanout, buffer pool, range scan, split, redistribution, merge, and product-specific InnoDB/PostgreSQL naming."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked O(log N) and O(N) BST behavior, equal leaf depth, and the 100×100×100 illustrative capacity model. The page-path example is now explicitly approximate; it does not claim that every lookup causes exactly three physical reads. Inline formulas and their placement are present in all locales."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There are no executable code samples. Checked all three Mermaid diagrams for tree relationships and the leaf-sibling illustration, and confirmed the diagrams and article routes survive Hugo rendering for all 13 languages."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the official MySQL InnoDB physical-structure documentation, official PostgreSQL B-tree documentation, and the Bayer–McCreight DOI in Japanese/English. Confirmed localized articles retain the official MySQL and PostgreSQL references and found no unresolved internal Markdown links."
+        }
+      },
+      "limitations": [
+        "AI-only review by Codex; no native-language editor or database-engine specialist has proofread this revision.",
+        "The review checks the full article meaning and technical content, but it is not a line-by-line stylistic localization pass; idiom and regional terminology should receive native editorial review.",
+        "The Hugo verification used an isolated minimal template, not the production site theme. No deployment or public post-publication verification has been performed."
+      ]
+    },
+    "post/b-tree-b-plus-tree-database-index/index.de.md": {
+      "source": "post/b-tree-b-plus-tree-database-index/index.md",
+      "sourceHash": "42192e3a1c7995c8917539bad83db435c338e4643c6f6781de2d422460ae34cb",
+      "translationHash": "2c694df4346e6f0ee12e3f09af4ae54068f0f63bdf2fe32571cc8a70c8975aba",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the complete Japanese source and complete locale article across sections 1–5. Corrected product-specific page-size claims, B-tree page/record layout generalizations, cache-versus-storage reads, the fixed 100^3 I/O claim, range-scan and split/delete explanations, and the claim that B+ trees are universal. Rendered all 13 language routes with Hugo and checked the article diagrams and references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all five sections with the Japanese source. Qualified the universal B+ tree adoption claim, corrected the simplified capacity/I/O example to state its assumptions and limits, and aligned the discussion of ordered range scans, page splitting and deletion/rebalancing."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked B-tree/B+ tree, binary search tree, root/internal/leaf page, separator/routing key, child-page reference, fanout, buffer pool, range scan, split, redistribution, merge, and product-specific InnoDB/PostgreSQL naming."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked O(log N) and O(N) BST behavior, equal leaf depth, and the 100×100×100 illustrative capacity model. The page-path example is now explicitly approximate; it does not claim that every lookup causes exactly three physical reads. Inline formulas and their placement are present in all locales."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There are no executable code samples. Checked all three Mermaid diagrams for tree relationships and the leaf-sibling illustration, and confirmed the diagrams and article routes survive Hugo rendering for all 13 languages."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the official MySQL InnoDB physical-structure documentation, official PostgreSQL B-tree documentation, and the Bayer–McCreight DOI in Japanese/English. Confirmed localized articles retain the official MySQL and PostgreSQL references and found no unresolved internal Markdown links."
+        }
+      },
+      "limitations": [
+        "AI-only review by Codex; no native-language editor or database-engine specialist has proofread this revision.",
+        "The review checks the full article meaning and technical content, but it is not a line-by-line stylistic localization pass; idiom and regional terminology should receive native editorial review.",
+        "The Hugo verification used an isolated minimal template, not the production site theme. No deployment or public post-publication verification has been performed."
+      ]
+    },
+    "post/b-tree-b-plus-tree-database-index/index.en.md": {
+      "source": "post/b-tree-b-plus-tree-database-index/index.md",
+      "sourceHash": "42192e3a1c7995c8917539bad83db435c338e4643c6f6781de2d422460ae34cb",
+      "translationHash": "65460090328ea404274823a02db2e744a9229c0a5ba67bcd0a8193e06e0e1d4e",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the complete Japanese source and complete locale article across sections 1–5. Corrected product-specific page-size claims, B-tree page/record layout generalizations, cache-versus-storage reads, the fixed 100^3 I/O claim, range-scan and split/delete explanations, and the claim that B+ trees are universal. Rendered all 13 language routes with Hugo and checked the article diagrams and references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all five sections with the Japanese source. Qualified the universal B+ tree adoption claim, corrected the simplified capacity/I/O example to state its assumptions and limits, and aligned the discussion of ordered range scans, page splitting and deletion/rebalancing."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked B-tree/B+ tree, binary search tree, root/internal/leaf page, separator/routing key, child-page reference, fanout, buffer pool, range scan, split, redistribution, merge, and product-specific InnoDB/PostgreSQL naming."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked O(log N) and O(N) BST behavior, equal leaf depth, and the 100×100×100 illustrative capacity model. The page-path example is now explicitly approximate; it does not claim that every lookup causes exactly three physical reads. Inline formulas and their placement are present in all locales."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There are no executable code samples. Checked all three Mermaid diagrams for tree relationships and the leaf-sibling illustration, and confirmed the diagrams and article routes survive Hugo rendering for all 13 languages."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the official MySQL InnoDB physical-structure documentation, official PostgreSQL B-tree documentation, and the Bayer–McCreight DOI in Japanese/English. Confirmed localized articles retain the official MySQL and PostgreSQL references and found no unresolved internal Markdown links."
+        }
+      },
+      "limitations": [
+        "AI-only review by Codex; no native-language editor or database-engine specialist has proofread this revision.",
+        "The review checks the full article meaning and technical content, but it is not a line-by-line stylistic localization pass; idiom and regional terminology should receive native editorial review.",
+        "The Hugo verification used an isolated minimal template, not the production site theme. No deployment or public post-publication verification has been performed."
+      ]
+    },
+    "post/b-tree-b-plus-tree-database-index/index.es.md": {
+      "source": "post/b-tree-b-plus-tree-database-index/index.md",
+      "sourceHash": "42192e3a1c7995c8917539bad83db435c338e4643c6f6781de2d422460ae34cb",
+      "translationHash": "e03f00940ed76fa282acbca76fecd00b791d8a71d3b495252283baed5943dc49",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the complete Japanese source and complete locale article across sections 1–5. Corrected product-specific page-size claims, B-tree page/record layout generalizations, cache-versus-storage reads, the fixed 100^3 I/O claim, range-scan and split/delete explanations, and the claim that B+ trees are universal. Rendered all 13 language routes with Hugo and checked the article diagrams and references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all five sections with the Japanese source. Qualified the universal B+ tree adoption claim, corrected the simplified capacity/I/O example to state its assumptions and limits, and aligned the discussion of ordered range scans, page splitting and deletion/rebalancing."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked B-tree/B+ tree, binary search tree, root/internal/leaf page, separator/routing key, child-page reference, fanout, buffer pool, range scan, split, redistribution, merge, and product-specific InnoDB/PostgreSQL naming."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked O(log N) and O(N) BST behavior, equal leaf depth, and the 100×100×100 illustrative capacity model. The page-path example is now explicitly approximate; it does not claim that every lookup causes exactly three physical reads. Inline formulas and their placement are present in all locales."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There are no executable code samples. Checked all three Mermaid diagrams for tree relationships and the leaf-sibling illustration, and confirmed the diagrams and article routes survive Hugo rendering for all 13 languages."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the official MySQL InnoDB physical-structure documentation, official PostgreSQL B-tree documentation, and the Bayer–McCreight DOI in Japanese/English. Confirmed localized articles retain the official MySQL and PostgreSQL references and found no unresolved internal Markdown links."
+        }
+      },
+      "limitations": [
+        "AI-only review by Codex; no native-language editor or database-engine specialist has proofread this revision.",
+        "The review checks the full article meaning and technical content, but it is not a line-by-line stylistic localization pass; idiom and regional terminology should receive native editorial review.",
+        "The Hugo verification used an isolated minimal template, not the production site theme. No deployment or public post-publication verification has been performed."
+      ]
+    },
+    "post/b-tree-b-plus-tree-database-index/index.fr.md": {
+      "source": "post/b-tree-b-plus-tree-database-index/index.md",
+      "sourceHash": "42192e3a1c7995c8917539bad83db435c338e4643c6f6781de2d422460ae34cb",
+      "translationHash": "cfdfe21cead262d139a8b9d6b81e6f0ddfb9140278da85670498c760b0967d07",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the complete Japanese source and complete locale article across sections 1–5. Corrected product-specific page-size claims, B-tree page/record layout generalizations, cache-versus-storage reads, the fixed 100^3 I/O claim, range-scan and split/delete explanations, and the claim that B+ trees are universal. Rendered all 13 language routes with Hugo and checked the article diagrams and references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all five sections with the Japanese source. Qualified the universal B+ tree adoption claim, corrected the simplified capacity/I/O example to state its assumptions and limits, and aligned the discussion of ordered range scans, page splitting and deletion/rebalancing."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked B-tree/B+ tree, binary search tree, root/internal/leaf page, separator/routing key, child-page reference, fanout, buffer pool, range scan, split, redistribution, merge, and product-specific InnoDB/PostgreSQL naming."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked O(log N) and O(N) BST behavior, equal leaf depth, and the 100×100×100 illustrative capacity model. The page-path example is now explicitly approximate; it does not claim that every lookup causes exactly three physical reads. Inline formulas and their placement are present in all locales."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There are no executable code samples. Checked all three Mermaid diagrams for tree relationships and the leaf-sibling illustration, and confirmed the diagrams and article routes survive Hugo rendering for all 13 languages."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the official MySQL InnoDB physical-structure documentation, official PostgreSQL B-tree documentation, and the Bayer–McCreight DOI in Japanese/English. Confirmed localized articles retain the official MySQL and PostgreSQL references and found no unresolved internal Markdown links."
+        }
+      },
+      "limitations": [
+        "AI-only review by Codex; no native-language editor or database-engine specialist has proofread this revision.",
+        "The review checks the full article meaning and technical content, but it is not a line-by-line stylistic localization pass; idiom and regional terminology should receive native editorial review.",
+        "The Hugo verification used an isolated minimal template, not the production site theme. No deployment or public post-publication verification has been performed."
+      ]
+    },
+    "post/b-tree-b-plus-tree-database-index/index.hi.md": {
+      "source": "post/b-tree-b-plus-tree-database-index/index.md",
+      "sourceHash": "42192e3a1c7995c8917539bad83db435c338e4643c6f6781de2d422460ae34cb",
+      "translationHash": "73b04208b2ce34e11b440dd6dafde668f2e3bf817cc6b1dcd22dddc598525059",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the complete Japanese source and complete locale article across sections 1–5. Corrected product-specific page-size claims, B-tree page/record layout generalizations, cache-versus-storage reads, the fixed 100^3 I/O claim, range-scan and split/delete explanations, and the claim that B+ trees are universal. Rendered all 13 language routes with Hugo and checked the article diagrams and references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all five sections with the Japanese source. Qualified the universal B+ tree adoption claim, corrected the simplified capacity/I/O example to state its assumptions and limits, and aligned the discussion of ordered range scans, page splitting and deletion/rebalancing."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked B-tree/B+ tree, binary search tree, root/internal/leaf page, separator/routing key, child-page reference, fanout, buffer pool, range scan, split, redistribution, merge, and product-specific InnoDB/PostgreSQL naming."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked O(log N) and O(N) BST behavior, equal leaf depth, and the 100×100×100 illustrative capacity model. The page-path example is now explicitly approximate; it does not claim that every lookup causes exactly three physical reads. Inline formulas and their placement are present in all locales."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There are no executable code samples. Checked all three Mermaid diagrams for tree relationships and the leaf-sibling illustration, and confirmed the diagrams and article routes survive Hugo rendering for all 13 languages."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the official MySQL InnoDB physical-structure documentation, official PostgreSQL B-tree documentation, and the Bayer–McCreight DOI in Japanese/English. Confirmed localized articles retain the official MySQL and PostgreSQL references and found no unresolved internal Markdown links."
+        }
+      },
+      "limitations": [
+        "AI-only review by Codex; no native-language editor or database-engine specialist has proofread this revision.",
+        "The review checks the full article meaning and technical content, but it is not a line-by-line stylistic localization pass; idiom and regional terminology should receive native editorial review.",
+        "The Hugo verification used an isolated minimal template, not the production site theme. No deployment or public post-publication verification has been performed."
+      ]
+    },
+    "post/b-tree-b-plus-tree-database-index/index.id.md": {
+      "source": "post/b-tree-b-plus-tree-database-index/index.md",
+      "sourceHash": "42192e3a1c7995c8917539bad83db435c338e4643c6f6781de2d422460ae34cb",
+      "translationHash": "9b3f3f816b3000e7488a01949b4285b2c74e9217c788d8c80abb3f222066d051",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the complete Japanese source and complete locale article across sections 1–5. Corrected product-specific page-size claims, B-tree page/record layout generalizations, cache-versus-storage reads, the fixed 100^3 I/O claim, range-scan and split/delete explanations, and the claim that B+ trees are universal. Rendered all 13 language routes with Hugo and checked the article diagrams and references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all five sections with the Japanese source. Qualified the universal B+ tree adoption claim, corrected the simplified capacity/I/O example to state its assumptions and limits, and aligned the discussion of ordered range scans, page splitting and deletion/rebalancing."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked B-tree/B+ tree, binary search tree, root/internal/leaf page, separator/routing key, child-page reference, fanout, buffer pool, range scan, split, redistribution, merge, and product-specific InnoDB/PostgreSQL naming."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked O(log N) and O(N) BST behavior, equal leaf depth, and the 100×100×100 illustrative capacity model. The page-path example is now explicitly approximate; it does not claim that every lookup causes exactly three physical reads. Inline formulas and their placement are present in all locales."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There are no executable code samples. Checked all three Mermaid diagrams for tree relationships and the leaf-sibling illustration, and confirmed the diagrams and article routes survive Hugo rendering for all 13 languages."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the official MySQL InnoDB physical-structure documentation, official PostgreSQL B-tree documentation, and the Bayer–McCreight DOI in Japanese/English. Confirmed localized articles retain the official MySQL and PostgreSQL references and found no unresolved internal Markdown links."
+        }
+      },
+      "limitations": [
+        "AI-only review by Codex; no native-language editor or database-engine specialist has proofread this revision.",
+        "The review checks the full article meaning and technical content, but it is not a line-by-line stylistic localization pass; idiom and regional terminology should receive native editorial review.",
+        "The Hugo verification used an isolated minimal template, not the production site theme. No deployment or public post-publication verification has been performed."
+      ]
+    },
+    "post/b-tree-b-plus-tree-database-index/index.ko.md": {
+      "source": "post/b-tree-b-plus-tree-database-index/index.md",
+      "sourceHash": "42192e3a1c7995c8917539bad83db435c338e4643c6f6781de2d422460ae34cb",
+      "translationHash": "6535a4499d33eb0b12c290dbfe70f0500adff6b55f1cb94bbd0850ff78d23956",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the complete Japanese source and complete locale article across sections 1–5. Corrected product-specific page-size claims, B-tree page/record layout generalizations, cache-versus-storage reads, the fixed 100^3 I/O claim, range-scan and split/delete explanations, and the claim that B+ trees are universal. Rendered all 13 language routes with Hugo and checked the article diagrams and references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all five sections with the Japanese source. Qualified the universal B+ tree adoption claim, corrected the simplified capacity/I/O example to state its assumptions and limits, and aligned the discussion of ordered range scans, page splitting and deletion/rebalancing."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked B-tree/B+ tree, binary search tree, root/internal/leaf page, separator/routing key, child-page reference, fanout, buffer pool, range scan, split, redistribution, merge, and product-specific InnoDB/PostgreSQL naming."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked O(log N) and O(N) BST behavior, equal leaf depth, and the 100×100×100 illustrative capacity model. The page-path example is now explicitly approximate; it does not claim that every lookup causes exactly three physical reads. Inline formulas and their placement are present in all locales."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There are no executable code samples. Checked all three Mermaid diagrams for tree relationships and the leaf-sibling illustration, and confirmed the diagrams and article routes survive Hugo rendering for all 13 languages."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the official MySQL InnoDB physical-structure documentation, official PostgreSQL B-tree documentation, and the Bayer–McCreight DOI in Japanese/English. Confirmed localized articles retain the official MySQL and PostgreSQL references and found no unresolved internal Markdown links."
+        }
+      },
+      "limitations": [
+        "AI-only review by Codex; no native-language editor or database-engine specialist has proofread this revision.",
+        "The review checks the full article meaning and technical content, but it is not a line-by-line stylistic localization pass; idiom and regional terminology should receive native editorial review.",
+        "The Hugo verification used an isolated minimal template, not the production site theme. No deployment or public post-publication verification has been performed."
+      ]
+    },
+    "post/b-tree-b-plus-tree-database-index/index.pt.md": {
+      "source": "post/b-tree-b-plus-tree-database-index/index.md",
+      "sourceHash": "42192e3a1c7995c8917539bad83db435c338e4643c6f6781de2d422460ae34cb",
+      "translationHash": "4e4592ec4384fb9ef64ecf194e4a9116a7c93d6caa3db9fbe4a18b2fccf6c1f1",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the complete Japanese source and complete locale article across sections 1–5. Corrected product-specific page-size claims, B-tree page/record layout generalizations, cache-versus-storage reads, the fixed 100^3 I/O claim, range-scan and split/delete explanations, and the claim that B+ trees are universal. Rendered all 13 language routes with Hugo and checked the article diagrams and references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all five sections with the Japanese source. Qualified the universal B+ tree adoption claim, corrected the simplified capacity/I/O example to state its assumptions and limits, and aligned the discussion of ordered range scans, page splitting and deletion/rebalancing."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked B-tree/B+ tree, binary search tree, root/internal/leaf page, separator/routing key, child-page reference, fanout, buffer pool, range scan, split, redistribution, merge, and product-specific InnoDB/PostgreSQL naming."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked O(log N) and O(N) BST behavior, equal leaf depth, and the 100×100×100 illustrative capacity model. The page-path example is now explicitly approximate; it does not claim that every lookup causes exactly three physical reads. Inline formulas and their placement are present in all locales."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There are no executable code samples. Checked all three Mermaid diagrams for tree relationships and the leaf-sibling illustration, and confirmed the diagrams and article routes survive Hugo rendering for all 13 languages."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the official MySQL InnoDB physical-structure documentation, official PostgreSQL B-tree documentation, and the Bayer–McCreight DOI in Japanese/English. Confirmed localized articles retain the official MySQL and PostgreSQL references and found no unresolved internal Markdown links."
+        }
+      },
+      "limitations": [
+        "AI-only review by Codex; no native-language editor or database-engine specialist has proofread this revision.",
+        "The review checks the full article meaning and technical content, but it is not a line-by-line stylistic localization pass; idiom and regional terminology should receive native editorial review.",
+        "The Hugo verification used an isolated minimal template, not the production site theme. No deployment or public post-publication verification has been performed."
+      ]
+    },
+    "post/b-tree-b-plus-tree-database-index/index.ru.md": {
+      "source": "post/b-tree-b-plus-tree-database-index/index.md",
+      "sourceHash": "42192e3a1c7995c8917539bad83db435c338e4643c6f6781de2d422460ae34cb",
+      "translationHash": "0f345eaa108c135a8a141ac8a970e2b58020ec2284abe5101c4473920fa9783f",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the complete Japanese source and complete locale article across sections 1–5. Corrected product-specific page-size claims, B-tree page/record layout generalizations, cache-versus-storage reads, the fixed 100^3 I/O claim, range-scan and split/delete explanations, and the claim that B+ trees are universal. Rendered all 13 language routes with Hugo and checked the article diagrams and references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all five sections with the Japanese source. Qualified the universal B+ tree adoption claim, corrected the simplified capacity/I/O example to state its assumptions and limits, and aligned the discussion of ordered range scans, page splitting and deletion/rebalancing."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked B-tree/B+ tree, binary search tree, root/internal/leaf page, separator/routing key, child-page reference, fanout, buffer pool, range scan, split, redistribution, merge, and product-specific InnoDB/PostgreSQL naming."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked O(log N) and O(N) BST behavior, equal leaf depth, and the 100×100×100 illustrative capacity model. The page-path example is now explicitly approximate; it does not claim that every lookup causes exactly three physical reads. Inline formulas and their placement are present in all locales."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There are no executable code samples. Checked all three Mermaid diagrams for tree relationships and the leaf-sibling illustration, and confirmed the diagrams and article routes survive Hugo rendering for all 13 languages."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the official MySQL InnoDB physical-structure documentation, official PostgreSQL B-tree documentation, and the Bayer–McCreight DOI in Japanese/English. Confirmed localized articles retain the official MySQL and PostgreSQL references and found no unresolved internal Markdown links."
+        }
+      },
+      "limitations": [
+        "AI-only review by Codex; no native-language editor or database-engine specialist has proofread this revision.",
+        "The review checks the full article meaning and technical content, but it is not a line-by-line stylistic localization pass; idiom and regional terminology should receive native editorial review.",
+        "The Hugo verification used an isolated minimal template, not the production site theme. No deployment or public post-publication verification has been performed."
+      ]
+    },
+    "post/b-tree-b-plus-tree-database-index/index.zh-cn.md": {
+      "source": "post/b-tree-b-plus-tree-database-index/index.md",
+      "sourceHash": "42192e3a1c7995c8917539bad83db435c338e4643c6f6781de2d422460ae34cb",
+      "translationHash": "6f55e0b3074dabb668e48c492ae66dc47ba26d0ab00459ef2a516e96eaa344e1",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the complete Japanese source and complete locale article across sections 1–5. Corrected product-specific page-size claims, B-tree page/record layout generalizations, cache-versus-storage reads, the fixed 100^3 I/O claim, range-scan and split/delete explanations, and the claim that B+ trees are universal. Rendered all 13 language routes with Hugo and checked the article diagrams and references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all five sections with the Japanese source. Qualified the universal B+ tree adoption claim, corrected the simplified capacity/I/O example to state its assumptions and limits, and aligned the discussion of ordered range scans, page splitting and deletion/rebalancing."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked B-tree/B+ tree, binary search tree, root/internal/leaf page, separator/routing key, child-page reference, fanout, buffer pool, range scan, split, redistribution, merge, and product-specific InnoDB/PostgreSQL naming."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked O(log N) and O(N) BST behavior, equal leaf depth, and the 100×100×100 illustrative capacity model. The page-path example is now explicitly approximate; it does not claim that every lookup causes exactly three physical reads. Inline formulas and their placement are present in all locales."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There are no executable code samples. Checked all three Mermaid diagrams for tree relationships and the leaf-sibling illustration, and confirmed the diagrams and article routes survive Hugo rendering for all 13 languages."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the official MySQL InnoDB physical-structure documentation, official PostgreSQL B-tree documentation, and the Bayer–McCreight DOI in Japanese/English. Confirmed localized articles retain the official MySQL and PostgreSQL references and found no unresolved internal Markdown links."
+        }
+      },
+      "limitations": [
+        "AI-only review by Codex; no native-language editor or database-engine specialist has proofread this revision.",
+        "The review checks the full article meaning and technical content, but it is not a line-by-line stylistic localization pass; idiom and regional terminology should receive native editorial review.",
+        "The Hugo verification used an isolated minimal template, not the production site theme. No deployment or public post-publication verification has been performed."
+      ]
+    },
+    "post/b-tree-b-plus-tree-database-index/index.zh-tw.md": {
+      "source": "post/b-tree-b-plus-tree-database-index/index.md",
+      "sourceHash": "42192e3a1c7995c8917539bad83db435c338e4643c6f6781de2d422460ae34cb",
+      "translationHash": "74d798ff35892cb281bca6b4cf4a6b2843e231a026e05390d4b5987024ecc394",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the complete Japanese source and complete locale article across sections 1–5. Corrected product-specific page-size claims, B-tree page/record layout generalizations, cache-versus-storage reads, the fixed 100^3 I/O claim, range-scan and split/delete explanations, and the claim that B+ trees are universal. Rendered all 13 language routes with Hugo and checked the article diagrams and references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all five sections with the Japanese source. Qualified the universal B+ tree adoption claim, corrected the simplified capacity/I/O example to state its assumptions and limits, and aligned the discussion of ordered range scans, page splitting and deletion/rebalancing."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked B-tree/B+ tree, binary search tree, root/internal/leaf page, separator/routing key, child-page reference, fanout, buffer pool, range scan, split, redistribution, merge, and product-specific InnoDB/PostgreSQL naming."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked O(log N) and O(N) BST behavior, equal leaf depth, and the 100×100×100 illustrative capacity model. The page-path example is now explicitly approximate; it does not claim that every lookup causes exactly three physical reads. Inline formulas and their placement are present in all locales."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There are no executable code samples. Checked all three Mermaid diagrams for tree relationships and the leaf-sibling illustration, and confirmed the diagrams and article routes survive Hugo rendering for all 13 languages."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the official MySQL InnoDB physical-structure documentation, official PostgreSQL B-tree documentation, and the Bayer–McCreight DOI in Japanese/English. Confirmed localized articles retain the official MySQL and PostgreSQL references and found no unresolved internal Markdown links."
+        }
+      },
+      "limitations": [
+        "AI-only review by Codex; no native-language editor or database-engine specialist has proofread this revision.",
+        "The review checks the full article meaning and technical content, but it is not a line-by-line stylistic localization pass; idiom and regional terminology should receive native editorial review.",
+        "The Hugo verification used an isolated minimal template, not the production site theme. No deployment or public post-publication verification has been performed."
+      ]
+    }
+  }
+}

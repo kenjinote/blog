@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-confucius/index.es.md": {
+      "source": "post/biography-confucius/index.md",
+      "sourceHash": "2af9bc153bcddf105bd25c600ad33bdd03f22234aadd9c373243b3a4504c04c1",
+      "translationHash": "9c8ebe8ec7e33df19c7146985b9bf0331e53feef5bb3e381182431e9c214f15e",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Spanish edition with the revised Japanese source. Corrected traditional dates, inconsistent office records, travel chronology and pupil figures; distinguished the Analects from later tradition; corrected the ren/li and virtue-governance discussion; and qualified Han policy, examinations, and East Asian influence."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Spanish terms and names for Kong Qiu, Zhongni, Lu, Analectas, ren, li, Sikou, dinastía Han, Sui and Tang; removed OS/influencer framing."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical arguments; checked chronology and qualified traditional counts."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code. The Mermaid map was updated to reflect later reception; generated SVG was not separately inspected."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed five references matching the source: Stanford Encyclopedia of Philosophy, Columbia University primary-source selections, Oxford Research Encyclopedia and U.S. Government Publishing Office. Removed an unnecessary internal Steve Jobs link."
+        }
+      },
+      "summary": "AI proofreading of the complete Spanish edition against the revised Japanese source. Corrected biographical overclaims, source attribution and timelines; qualified modern comparisons; updated the diagram and added sources.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent Spanish native-speaker copyedit is claimed.",
+        "Evidence applies only to the exact Japanese source and Spanish translation hashes listed.",
+        "Eight translations remain unreviewed against this source revision. Hugo rendering and public verification are pending."
+      ]
+    }
+  }
+}

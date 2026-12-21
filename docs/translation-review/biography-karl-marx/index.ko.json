@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-karl-marx/index.ko.md": {
+      "source": "post/biography-karl-marx/index.md",
+      "sourceHash": "5b866f7c8b7b94d72067bcb1d0d073b332a218307fe65abadeb7012f915e06dc",
+      "translationHash": "2ed49affc82bd29b4f75536c77f9b2c1979de9755a4225dc96e52db56ff3d5b3",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every section to the Japanese source; aligned biographical sequence, coauthorship and publication facts, theoretical caveats, and later influence."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked political-economic terms including class relations, surplus value, Capital, and posthumous editing."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulae or derivations are included."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or samples are included."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All five reference targets match the Japanese source."
+        }
+      },
+      "summary": "Rewrote the complete translation against the corrected Japanese source, preserving factual chronology and the distinction between Marx’s writings and later political regimes.",
+      "limitations": [
+        "AI-only review; no independent historian or native-speaker proofreading.",
+        "Public pages and remote link availability remain unverified after publication."
+      ]
+    }
+  }
+}

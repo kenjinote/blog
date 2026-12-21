@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/business-peter-principle/index.ar.md": {
+      "source": "post/business-peter-principle/index.md",
+      "sourceHash": "6ca2bdfb70834369cc9900664a2cb28528cbded6645c3e3a44b4bb939bce401b",
+      "translationHash": "11a9c8c900ac4c1ff2076d85632b6e5f3f1703462cc06c2f1f318c72b8bea8db",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete ar article with the Japanese source: the Peter Principle, examples of promotion to incompetence, organizational consequences, causes, individual and organizational countermeasures, and conclusion. No material meaning discrepancy found. Reviewed the examples, organizational mechanisms, career paths, and proposed countermeasures."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent terminology for hierarchy/level of incompetence, lateral Arabesque, creative incompetence, dual ladder, trial promotion, and honorable retreat."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No formulas or calculations appear. Checked the publication year 1969 and the trial promotion period of approximately 3–6 months across the source and translation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the Japanese source: the organization diagram has 5 nodes and 3 directed edges; the dual-ladder diagram has 4 nodes and 2 directed edges. Structures align; diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and all translations contain no hyperlinks; there are no destinations to validate."
+        }
+      },
+      "summary": "Complete static AI proofreading of the ar article against the Japanese source. No material meaning discrepancy found. Reviewed the examples, organizational mechanisms, career paths, and proposed countermeasures. Checked all 13 headings, the key claims and examples, terminology, and both Mermaid structures.",
+      "limitations": [
+        "AI proofreading; no native-language editor or management/organizational-design subject expert has confirmed the result.",
+        "Static repository review only: no Hugo rebuild, rendered Mermaid check, deployment, or live published-page check was performed."
+      ]
+    },
+    "post/business-peter-principle/index.de.md": {
+      "source": "post/business-peter-principle/index.md",
+      "sourceHash": "6ca2bdfb70834369cc9900664a2cb28528cbded6645c3e3a44b4bb939bce401b",
+      "translationHash": "e53ed0916dfcf05f3a18de3f0779d47849c15921aace7f624baf16da89ec018d",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete de article with the Japanese source: the Peter Principle, examples of promotion to incompetence, organizational consequences, causes, individual and organizational countermeasures, and conclusion. No material meaning discrepancy found. Reviewed hierarchy terminology, Arabesque, creative incompetence, dual ladder, and trial promotion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent terminology for hierarchy/level of incompetence, lateral Arabesque, creative incompetence, dual ladder, trial promotion, and honorable retreat."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No formulas or calculations appear. Checked the publication year 1969 and the trial promotion period of approximately 3–6 months across the source and translation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the Japanese source: the organization diagram has 5 nodes and 3 directed edges; the dual-ladder diagram has 4 nodes and 2 directed edges. Structures align; diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and all translations contain no hyperlinks; there are no destinations to validate."
+        }
+      },
+      "summary": "Complete static AI proofreading of the de article against the Japanese source. No material meaning discrepancy found. Reviewed hierarchy terminology, Arabesque, creative incompetence, dual ladder, and trial promotion. Checked all 13 headings, the key claims and examples, terminology, and both Mermaid structures.",
+      "limitations": [
+        "AI proofreading; no native-language editor or management/organizational-design subject expert has confirmed the result.",
+        "Static repository review only: no Hugo rebuild, rendered Mermaid check, deployment, or live published-page check was performed."
+      ]
+    },
+    "post/business-peter-principle/index.en.md": {
+      "source": "post/business-peter-principle/index.md",
+      "sourceHash": "6ca2bdfb70834369cc9900664a2cb28528cbded6645c3e3a44b4bb939bce401b",
+      "translationHash": "cfd76a19473b386b0509a143f8b6b1ddba974d3b349f6e21686bb34d62737ab7",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete en article with the Japanese source: the Peter Principle, examples of promotion to incompetence, organizational consequences, causes, individual and organizational countermeasures, and conclusion. No material meaning discrepancy found. Reviewed the hierarchy, promotion examples, lateral arabesque, and proposed countermeasures."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent terminology for hierarchy/level of incompetence, lateral Arabesque, creative incompetence, dual ladder, trial promotion, and honorable retreat."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No formulas or calculations appear. Checked the publication year 1969 and the trial promotion period of approximately 3–6 months across the source and translation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the Japanese source: the organization diagram has 5 nodes and 3 directed edges; the dual-ladder diagram has 4 nodes and 2 directed edges. Structures align; diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and all translations contain no hyperlinks; there are no destinations to validate."
+        }
+      },
+      "summary": "Complete static AI proofreading of the en article against the Japanese source. No material meaning discrepancy found. Reviewed the hierarchy, promotion examples, lateral arabesque, and proposed countermeasures. Checked all 13 headings, the key claims and examples, terminology, and both Mermaid structures.",
+      "limitations": [
+        "AI proofreading; no native-language editor or management/organizational-design subject expert has confirmed the result.",
+        "Static repository review only: no Hugo rebuild, rendered Mermaid check, deployment, or live published-page check was performed."
+      ]
+    },
+    "post/business-peter-principle/index.es.md": {
+      "source": "post/business-peter-principle/index.md",
+      "sourceHash": "6ca2bdfb70834369cc9900664a2cb28528cbded6645c3e3a44b4bb939bce401b",
+      "translationHash": "9d4f548aa334469d41f6c373f97a692e069be82faa0b49ab85f2646595c541a9",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete es article with the Japanese source: the Peter Principle, examples of promotion to incompetence, organizational consequences, causes, individual and organizational countermeasures, and conclusion. No material meaning discrepancy found. Reviewed the hierarchy, lateral Arabesque, creative incompetence, dual ladder, and trial period."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent terminology for hierarchy/level of incompetence, lateral Arabesque, creative incompetence, dual ladder, trial promotion, and honorable retreat."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No formulas or calculations appear. Checked the publication year 1969 and the trial promotion period of approximately 3–6 months across the source and translation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the Japanese source: the organization diagram has 5 nodes and 3 directed edges; the dual-ladder diagram has 4 nodes and 2 directed edges. Structures align; diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and all translations contain no hyperlinks; there are no destinations to validate."
+        }
+      },
+      "summary": "Complete static AI proofreading of the es article against the Japanese source. No material meaning discrepancy found. Reviewed the hierarchy, lateral Arabesque, creative incompetence, dual ladder, and trial period. Checked all 13 headings, the key claims and examples, terminology, and both Mermaid structures.",
+      "limitations": [
+        "AI proofreading; no native-language editor or management/organizational-design subject expert has confirmed the result.",
+        "Static repository review only: no Hugo rebuild, rendered Mermaid check, deployment, or live published-page check was performed."
+      ]
+    },
+    "post/business-peter-principle/index.fr.md": {
+      "source": "post/business-peter-principle/index.md",
+      "sourceHash": "6ca2bdfb70834369cc9900664a2cb28528cbded6645c3e3a44b4bb939bce401b",
+      "translationHash": "36cac1a258c09a99dff53cedc9483b8d6f3355ed81c829357fd047946445039d",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete fr article with the Japanese source: the Peter Principle, examples of promotion to incompetence, organizational consequences, causes, individual and organizational countermeasures, and conclusion. No material meaning discrepancy found. Reviewed terminology and all proposed individual and organizational countermeasures."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent terminology for hierarchy/level of incompetence, lateral Arabesque, creative incompetence, dual ladder, trial promotion, and honorable retreat."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No formulas or calculations appear. Checked the publication year 1969 and the trial promotion period of approximately 3–6 months across the source and translation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the Japanese source: the organization diagram has 5 nodes and 3 directed edges; the dual-ladder diagram has 4 nodes and 2 directed edges. Structures align; diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and all translations contain no hyperlinks; there are no destinations to validate."
+        }
+      },
+      "summary": "Complete static AI proofreading of the fr article against the Japanese source. No material meaning discrepancy found. Reviewed terminology and all proposed individual and organizational countermeasures. Checked all 13 headings, the key claims and examples, terminology, and both Mermaid structures.",
+      "limitations": [
+        "AI proofreading; no native-language editor or management/organizational-design subject expert has confirmed the result.",
+        "Static repository review only: no Hugo rebuild, rendered Mermaid check, deployment, or live published-page check was performed."
+      ]
+    },
+    "post/business-peter-principle/index.hi.md": {
+      "source": "post/business-peter-principle/index.md",
+      "sourceHash": "6ca2bdfb70834369cc9900664a2cb28528cbded6645c3e3a44b4bb939bce401b",
+      "translationHash": "182258c69942d779ed11bd26582de722f518eaf39db87fae01ec427a20704755",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete hi article with the Japanese source: the Peter Principle, examples of promotion to incompetence, organizational consequences, causes, individual and organizational countermeasures, and conclusion. Corrected an accidental Chinese character in the phrase about not exceeding one’s ability limits; reviewed the complete article."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent terminology for hierarchy/level of incompetence, lateral Arabesque, creative incompetence, dual ladder, trial promotion, and honorable retreat."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No formulas or calculations appear. Checked the publication year 1969 and the trial promotion period of approximately 3–6 months across the source and translation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the Japanese source: the organization diagram has 5 nodes and 3 directed edges; the dual-ladder diagram has 4 nodes and 2 directed edges. Structures align; diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and all translations contain no hyperlinks; there are no destinations to validate."
+        }
+      },
+      "summary": "Complete static AI proofreading of the hi article against the Japanese source. Corrected an accidental Chinese character in the phrase about not exceeding one’s ability limits; reviewed the complete article. Checked all 13 headings, the key claims and examples, terminology, and both Mermaid structures.",
+      "limitations": [
+        "AI proofreading; no native-language editor or management/organizational-design subject expert has confirmed the result.",
+        "Static repository review only: no Hugo rebuild, rendered Mermaid check, deployment, or live published-page check was performed."
+      ]
+    },
+    "post/business-peter-principle/index.id.md": {
+      "source": "post/business-peter-principle/index.md",
+      "sourceHash": "6ca2bdfb70834369cc9900664a2cb28528cbded6645c3e3a44b4bb939bce401b",
+      "translationHash": "921b2600290f425a20aeddfbde92286db7d41709d33f2895b642a9369f08a7f5",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete id article with the Japanese source: the Peter Principle, examples of promotion to incompetence, organizational consequences, causes, individual and organizational countermeasures, and conclusion. No material meaning discrepancy found. Reviewed the hierarchy, lateral Arabesque, creative incompetence, dual ladder, and trial period."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent terminology for hierarchy/level of incompetence, lateral Arabesque, creative incompetence, dual ladder, trial promotion, and honorable retreat."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No formulas or calculations appear. Checked the publication year 1969 and the trial promotion period of approximately 3–6 months across the source and translation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the Japanese source: the organization diagram has 5 nodes and 3 directed edges; the dual-ladder diagram has 4 nodes and 2 directed edges. Structures align; diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and all translations contain no hyperlinks; there are no destinations to validate."
+        }
+      },
+      "summary": "Complete static AI proofreading of the id article against the Japanese source. No material meaning discrepancy found. Reviewed the hierarchy, lateral Arabesque, creative incompetence, dual ladder, and trial period. Checked all 13 headings, the key claims and examples, terminology, and both Mermaid structures.",
+      "limitations": [
+        "AI proofreading; no native-language editor or management/organizational-design subject expert has confirmed the result.",
+        "Static repository review only: no Hugo rebuild, rendered Mermaid check, deployment, or live published-page check was performed."
+      ]
+    },
+    "post/business-peter-principle/index.ko.md": {
+      "source": "post/business-peter-principle/index.md",
+      "sourceHash": "6ca2bdfb70834369cc9900664a2cb28528cbded6645c3e3a44b4bb939bce401b",
+      "translationHash": "a98e25cb46d07035f60d83dc8653d084427689dae04669abe3371e6ea926b085",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete ko article with the Japanese source: the Peter Principle, examples of promotion to incompetence, organizational consequences, causes, individual and organizational countermeasures, and conclusion. No material meaning discrepancy found. Reviewed the hierarchy terminology, lateral Arabesque, and trial-promotion proposal."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent terminology for hierarchy/level of incompetence, lateral Arabesque, creative incompetence, dual ladder, trial promotion, and honorable retreat."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No formulas or calculations appear. Checked the publication year 1969 and the trial promotion period of approximately 3–6 months across the source and translation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the Japanese source: the organization diagram has 5 nodes and 3 directed edges; the dual-ladder diagram has 4 nodes and 2 directed edges. Structures align; diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and all translations contain no hyperlinks; there are no destinations to validate."
+        }
+      },
+      "summary": "Complete static AI proofreading of the ko article against the Japanese source. No material meaning discrepancy found. Reviewed the hierarchy terminology, lateral Arabesque, and trial-promotion proposal. Checked all 13 headings, the key claims and examples, terminology, and both Mermaid structures.",
+      "limitations": [
+        "AI proofreading; no native-language editor or management/organizational-design subject expert has confirmed the result.",
+        "Static repository review only: no Hugo rebuild, rendered Mermaid check, deployment, or live published-page check was performed."
+      ]
+    },
+    "post/business-peter-principle/index.pt.md": {
+      "source": "post/business-peter-principle/index.md",
+      "sourceHash": "6ca2bdfb70834369cc9900664a2cb28528cbded6645c3e3a44b4bb939bce401b",
+      "translationHash": "67c6a819b2bfede84291b3cbb5f08731a634fc18051474c80a60a42faba61675",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete pt article with the Japanese source: the Peter Principle, examples of promotion to incompetence, organizational consequences, causes, individual and organizational countermeasures, and conclusion. No material meaning discrepancy found. Reviewed the hierarchy, Arabesque, dual-career ladder, and trial-promotion period."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent terminology for hierarchy/level of incompetence, lateral Arabesque, creative incompetence, dual ladder, trial promotion, and honorable retreat."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No formulas or calculations appear. Checked the publication year 1969 and the trial promotion period of approximately 3–6 months across the source and translation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the Japanese source: the organization diagram has 5 nodes and 3 directed edges; the dual-ladder diagram has 4 nodes and 2 directed edges. Structures align; diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and all translations contain no hyperlinks; there are no destinations to validate."
+        }
+      },
+      "summary": "Complete static AI proofreading of the pt article against the Japanese source. No material meaning discrepancy found. Reviewed the hierarchy, Arabesque, dual-career ladder, and trial-promotion period. Checked all 13 headings, the key claims and examples, terminology, and both Mermaid structures.",
+      "limitations": [
+        "AI proofreading; no native-language editor or management/organizational-design subject expert has confirmed the result.",
+        "Static repository review only: no Hugo rebuild, rendered Mermaid check, deployment, or live published-page check was performed."
+      ]
+    },
+    "post/business-peter-principle/index.ru.md": {
+      "source": "post/business-peter-principle/index.md",
+      "sourceHash": "6ca2bdfb70834369cc9900664a2cb28528cbded6645c3e3a44b4bb939bce401b",
+      "translationHash": "06de0ea3fa295853dab78d2bba5eb40808313d31a721566bc19370bc91374e22",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete ru article with the Japanese source: the Peter Principle, examples of promotion to incompetence, organizational consequences, causes, individual and organizational countermeasures, and conclusion. Corrected the grammatical case in the phrase “position of an incompetent manager”; reviewed the complete article."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent terminology for hierarchy/level of incompetence, lateral Arabesque, creative incompetence, dual ladder, trial promotion, and honorable retreat."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No formulas or calculations appear. Checked the publication year 1969 and the trial promotion period of approximately 3–6 months across the source and translation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the Japanese source: the organization diagram has 5 nodes and 3 directed edges; the dual-ladder diagram has 4 nodes and 2 directed edges. Structures align; diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and all translations contain no hyperlinks; there are no destinations to validate."
+        }
+      },
+      "summary": "Complete static AI proofreading of the ru article against the Japanese source. Corrected the grammatical case in the phrase “position of an incompetent manager”; reviewed the complete article. Checked all 13 headings, the key claims and examples, terminology, and both Mermaid structures.",
+      "limitations": [
+        "AI proofreading; no native-language editor or management/organizational-design subject expert has confirmed the result.",
+        "Static repository review only: no Hugo rebuild, rendered Mermaid check, deployment, or live published-page check was performed."
+      ]
+    },
+    "post/business-peter-principle/index.zh-cn.md": {
+      "source": "post/business-peter-principle/index.md",
+      "sourceHash": "6ca2bdfb70834369cc9900664a2cb28528cbded6645c3e3a44b4bb939bce401b",
+      "translationHash": "3b0195ab4343941b1439280039f14d08cc9beeb861e80645c08350147a512d50",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete zh-cn article with the Japanese source: the Peter Principle, examples of promotion to incompetence, organizational consequences, causes, individual and organizational countermeasures, and conclusion. Corrected a duplicated character in the conclusion; reviewed the complete article and all terminology."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent terminology for hierarchy/level of incompetence, lateral Arabesque, creative incompetence, dual ladder, trial promotion, and honorable retreat."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No formulas or calculations appear. Checked the publication year 1969 and the trial promotion period of approximately 3–6 months across the source and translation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the Japanese source: the organization diagram has 5 nodes and 3 directed edges; the dual-ladder diagram has 4 nodes and 2 directed edges. Structures align; diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and all translations contain no hyperlinks; there are no destinations to validate."
+        }
+      },
+      "summary": "Complete static AI proofreading of the zh-cn article against the Japanese source. Corrected a duplicated character in the conclusion; reviewed the complete article and all terminology. Checked all 13 headings, the key claims and examples, terminology, and both Mermaid structures.",
+      "limitations": [
+        "AI proofreading; no native-language editor or management/organizational-design subject expert has confirmed the result.",
+        "Static repository review only: no Hugo rebuild, rendered Mermaid check, deployment, or live published-page check was performed."
+      ]
+    },
+    "post/business-peter-principle/index.zh-tw.md": {
+      "source": "post/business-peter-principle/index.md",
+      "sourceHash": "6ca2bdfb70834369cc9900664a2cb28528cbded6645c3e3a44b4bb939bce401b",
+      "translationHash": "3c0fd525688c7ce7691cbfdbfa1adb763269d4ca4835082f88ab697c39650c5d",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete zh-tw article with the Japanese source: the Peter Principle, examples of promotion to incompetence, organizational consequences, causes, individual and organizational countermeasures, and conclusion. Corrected a duplicated 的 in the dual-ladder countermeasure; reviewed the complete article and all terminology."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent terminology for hierarchy/level of incompetence, lateral Arabesque, creative incompetence, dual ladder, trial promotion, and honorable retreat."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No formulas or calculations appear. Checked the publication year 1969 and the trial promotion period of approximately 3–6 months across the source and translation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the Japanese source: the organization diagram has 5 nodes and 3 directed edges; the dual-ladder diagram has 4 nodes and 2 directed edges. Structures align; diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and all translations contain no hyperlinks; there are no destinations to validate."
+        }
+      },
+      "summary": "Complete static AI proofreading of the zh-tw article against the Japanese source. Corrected a duplicated 的 in the dual-ladder countermeasure; reviewed the complete article and all terminology. Checked all 13 headings, the key claims and examples, terminology, and both Mermaid structures.",
+      "limitations": [
+        "AI proofreading; no native-language editor or management/organizational-design subject expert has confirmed the result.",
+        "Static repository review only: no Hugo rebuild, rendered Mermaid check, deployment, or live published-page check was performed."
+      ]
+    }
+  }
+}

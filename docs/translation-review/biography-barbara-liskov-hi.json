@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-barbara-liskov/index.hi.md": {
+      "source": "post/biography-barbara-liskov/index.md",
+      "sourceHash": "b2fe9693b03f2aeb86e0b09e15e765135a48af8e51d52b3598e76984747e61fb",
+      "translationHash": "4938019009f3556f82d8a722defa17d0c4a1a30a463b406a4f2deeac49069d48",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete locale edition with the Japanese source, including metadata, biography, all technical sections, chronology, definitions, qualifications, ending, and Mermaid labels. Corrected the education timeline, abstract-data-type attribution, CLU lineage, Argus failure semantics, LSP history and contract examples, award ceremony date, and promotional overclaims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked MITRE versus MIT, CLU, abstract data types/data abstraction, iterators, exceptions, parameterized types, Argus guardians and atomic actions, subtype/supertype specifications, preconditions, postconditions, ACM Turing Award naming, and translated proper names."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the formal S-as-a-subtype-of-T statement and its behavioral-contract implications against Liskov and Wing's paper, including stronger preconditions and weaker postconditions. No numerical calculations occur."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable application code occurs. Reviewed the Mermaid ADT diagram for consistency with the prose and rendered it in the staged build for all locale pages."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed links to the Computer History Museum biography, MIT News, MIT CSAIL, the CLU history, Liskov and Zilles's 1974 ADT paper, Liskov's OOPSLA keynote paper, Liskov and Wing's 1994 subtyping paper, and the Argus technical report. Locale pages link to the corresponding sources."
+        }
+      },
+      "summary": "AI proofreading of the complete hi Barbara Liskov edition against the complete Japanese source. Corrected biography, abstract-data-type and CLU history, Argus semantics, behavioral-subtyping explanation, award timing, references, and translated metadata; reduced Hugo and multilingual checks passed.",
+      "limitations": [
+        "The reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence covers only the exact Japanese source and locale hashes recorded here. Later edits make the corresponding ledger record stale.",
+        "Validation used a reduced build containing this article bundle and repository tags. It is not a full-site build or a post-deployment verification."
+      ]
+    }
+  }
+}

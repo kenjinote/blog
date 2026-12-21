@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/android-os-architecture-history/index.ar.md": {
+      "source": "post/android-os-architecture-history/index.md",
+      "sourceHash": "ae186b600ff53f7662f6919829f2d65521f784310a81e1cc03b63c8ef4c8bdf4",
+      "translationHash": "775d2177f2022e75a1cad5cb1f9be27e9e263739f53dad74b1bc5f6749a2dad8",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "تمت مراجعة المقال العربي كاملًا مقارنة بالأصل الياباني، بما يشمل البنية والروابط ومخطط Mermaid وتسلسل Dalvik/JIT وART/AOT وAOSP.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "طوبقت المقدمة والطبقات الخمس ونواة Linux وإدارة العمليات والذاكرة وLMK والعزل الأمني وHAL وDalvik/JIT وART/AOT/PGO وAOSP والخاتمة. يحافظ النص العربي على الأمثلة والتسلسل التاريخي والمعنى في جميع الأقسام الأحد عشر."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "تم التحقق من Linux kernel وUID وApplication Sandbox وHAL وAPI وDalvik وDEX وJIT وART وAOT وPGO وAOSP وApache License وGPL وCustom ROM بالمصطلحات العربية والسياق التقني المناسب."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "لا يتضمن المصدر أو الترجمة معادلات رياضية. تمت مطابقة الأرقام والتسلسل: خمس طبقات، Android 2.2 و4.4 و5.0 و7.0، وملفات .dex وواجهات HAL."
+        },
+        "code": {
+          "status": "checked",
+          "note": "تمت مقارنة مخطط Mermaid الوحيد؛ تتطابق الطبقات والعلاقات بين Apps وFramework والمكتبات وART وHAL وLinux Kernel. لا يوجد كود تنفيذي."
+        },
+        "links": {
+          "status": "checked",
+          "note": "تمت مقارنة الرابطين الداخليين للمقالين عن Linux kernel وGarbage Collection؛ كلاهما يحافظ على المسار المحلي المعرّب /ar/."
+        }
+      },
+      "limitations": [
+        "هذه مراجعة بواسطة Codex كذكاء اصطناعي وليست تدقيقًا بشريًا من محرر عربي أو مهندس Android.",
+        "تمت مقارنة الادعاءات التقنية والتاريخية بالأصل الياباني، ولم تُراجع صحتها مستقلاً عن المصدر.",
+        "لم يُنشر الموقع ولم يُجر تحقق بعد النشر؛ بقية لغات المقال وطابور الموقع ما زالت مفتوحة."
+      ]
+    }
+  }
+}

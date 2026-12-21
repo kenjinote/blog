@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/business-brooks-law/index.en.md": {
+      "source": "post/business-brooks-law/index.md",
+      "sourceHash": "009c76a6773b0d286fdc803850b01de851045d8cb7c93b7bf3aae828defb9a42",
+      "translationHash": "43ac74c2f19191644dd04ece5f2b9c1aad695460c84ef44321c9609ade2a0092",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete en translation was compared with the Japanese source across the statement of Brooks’s Law, three causes, death-march scenario, and four countermeasures. Corrected the growth description to quadratic growth in the number of member pairs."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Brooks’s Law, man-month, communication overhead, onboarding/ramp-up, indivisible and sequential work, critical path, scope, cross-functional team, Two-Pizza Team, CI, ADR, and tacit/explicit knowledge terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the pair-count formula n(n−1)/2 and examples: n=3→3, 5→10, 10→45, 20→190. Corrected the inaccurate exponential-growth wording to quadratic growth in n."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the communication graph has 4 nodes and 6 edges; the team-architecture diagram has 4 nodes and 3 directed edges. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The localized microservices-architecture link in en points to an existing translation file; removed an unrelated Windows-path link where it appeared."
+        }
+      },
+      "summary": "Complete translation review. Corrected the growth description to quadratic growth in the number of member pairs. Compared the law statement, examples, pair-count formula, communication and team diagrams, death-march sequence, and modern countermeasures with the Japanese source.",
+      "limitations": [
+        "AI review; a native-language editor or software project-management specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not built, and the published page was not checked."
+      ]
+    },
+    "post/business-brooks-law/index.de.md": {
+      "source": "post/business-brooks-law/index.md",
+      "sourceHash": "009c76a6773b0d286fdc803850b01de851045d8cb7c93b7bf3aae828defb9a42",
+      "translationHash": "314b3df26f1175a8542c8d00b955adee355a4eaece24f96dc313a268f40e648c",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete de translation was compared with the Japanese source across the statement of Brooks’s Law, three causes, death-march scenario, and four countermeasures. Corrected the growth description to quadratic growth and removed an unrelated Windows-path link; the localized microservices link remains valid."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Brooks’s Law, man-month, communication overhead, onboarding/ramp-up, indivisible and sequential work, critical path, scope, cross-functional team, Two-Pizza Team, CI, ADR, and tacit/explicit knowledge terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the pair-count formula n(n−1)/2 and examples: n=3→3, 5→10, 10→45, 20→190. Corrected the inaccurate exponential-growth wording to quadratic growth in n."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the communication graph has 4 nodes and 6 edges; the team-architecture diagram has 4 nodes and 3 directed edges. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The localized microservices-architecture link in de points to an existing translation file; removed an unrelated Windows-path link where it appeared."
+        }
+      },
+      "summary": "Complete translation review. Corrected the growth description to quadratic growth and removed an unrelated Windows-path link; the localized microservices link remains valid. Compared the law statement, examples, pair-count formula, communication and team diagrams, death-march sequence, and modern countermeasures with the Japanese source.",
+      "limitations": [
+        "AI review; a native-language editor or software project-management specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not built, and the published page was not checked."
+      ]
+    },
+    "post/business-brooks-law/index.es.md": {
+      "source": "post/business-brooks-law/index.md",
+      "sourceHash": "009c76a6773b0d286fdc803850b01de851045d8cb7c93b7bf3aae828defb9a42",
+      "translationHash": "14e930c881e19ecb6277c88716a388d3c9cd6c2a4d7960aed8945ae1f65412a1",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete es translation was compared with the Japanese source across the statement of Brooks’s Law, three causes, death-march scenario, and four countermeasures. Corrected the growth description, clarified onboarding as incorporation/training, and made the pregnancy metaphor idiomatic."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Brooks’s Law, man-month, communication overhead, onboarding/ramp-up, indivisible and sequential work, critical path, scope, cross-functional team, Two-Pizza Team, CI, ADR, and tacit/explicit knowledge terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the pair-count formula n(n−1)/2 and examples: n=3→3, 5→10, 10→45, 20→190. Corrected the inaccurate exponential-growth wording to quadratic growth in n."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the communication graph has 4 nodes and 6 edges; the team-architecture diagram has 4 nodes and 3 directed edges. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The localized microservices-architecture link in es points to an existing translation file; removed an unrelated Windows-path link where it appeared."
+        }
+      },
+      "summary": "Complete translation review. Corrected the growth description, clarified onboarding as incorporation/training, and made the pregnancy metaphor idiomatic. Compared the law statement, examples, pair-count formula, communication and team diagrams, death-march sequence, and modern countermeasures with the Japanese source.",
+      "limitations": [
+        "AI review; a native-language editor or software project-management specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not built, and the published page was not checked."
+      ]
+    },
+    "post/business-brooks-law/index.fr.md": {
+      "source": "post/business-brooks-law/index.md",
+      "sourceHash": "009c76a6773b0d286fdc803850b01de851045d8cb7c93b7bf3aae828defb9a42",
+      "translationHash": "897eefca519b20a68b371f52fd976043b6a534e773f9c02a7c89ce724c35ddda",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete fr translation was compared with the Japanese source across the statement of Brooks’s Law, three causes, death-march scenario, and four countermeasures. Corrected the growth description, clarified onboarding costs, and made the pregnancy metaphor idiomatic."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Brooks’s Law, man-month, communication overhead, onboarding/ramp-up, indivisible and sequential work, critical path, scope, cross-functional team, Two-Pizza Team, CI, ADR, and tacit/explicit knowledge terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the pair-count formula n(n−1)/2 and examples: n=3→3, 5→10, 10→45, 20→190. Corrected the inaccurate exponential-growth wording to quadratic growth in n."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the communication graph has 4 nodes and 6 edges; the team-architecture diagram has 4 nodes and 3 directed edges. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The translation contains no hyperlinks. The Japanese source also has no links to validate."
+        }
+      },
+      "summary": "Complete translation review. Corrected the growth description, clarified onboarding costs, and made the pregnancy metaphor idiomatic. Compared the law statement, examples, pair-count formula, communication and team diagrams, death-march sequence, and modern countermeasures with the Japanese source.",
+      "limitations": [
+        "AI review; a native-language editor or software project-management specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not built, and the published page was not checked."
+      ]
+    },
+    "post/business-brooks-law/index.ar.md": {
+      "source": "post/business-brooks-law/index.md",
+      "sourceHash": "009c76a6773b0d286fdc803850b01de851045d8cb7c93b7bf3aae828defb9a42",
+      "translationHash": "1c7debe189470ba9a61279809024ecacc12ea9b4410bf9df7ecf232f121cbbe9",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete ar translation was compared with the Japanese source across the statement of Brooks’s Law, three causes, death-march scenario, and four countermeasures. Corrected the growth description to the quadratic count of possible member pairs and removed an unrelated Windows-path link."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Brooks’s Law, man-month, communication overhead, onboarding/ramp-up, indivisible and sequential work, critical path, scope, cross-functional team, Two-Pizza Team, CI, ADR, and tacit/explicit knowledge terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the pair-count formula n(n−1)/2 and examples: n=3→3, 5→10, 10→45, 20→190. Corrected the inaccurate exponential-growth wording to quadratic growth in n."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the communication graph has 4 nodes and 6 edges; the team-architecture diagram has 4 nodes and 3 directed edges. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The translation contains no hyperlinks. The Japanese source also has no links to validate."
+        }
+      },
+      "summary": "Complete translation review. Corrected the growth description to the quadratic count of possible member pairs and removed an unrelated Windows-path link. Compared the law statement, examples, pair-count formula, communication and team diagrams, death-march sequence, and modern countermeasures with the Japanese source.",
+      "limitations": [
+        "AI review; a native-language editor or software project-management specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not built, and the published page was not checked."
+      ]
+    },
+    "post/business-brooks-law/index.hi.md": {
+      "source": "post/business-brooks-law/index.md",
+      "sourceHash": "009c76a6773b0d286fdc803850b01de851045d8cb7c93b7bf3aae828defb9a42",
+      "translationHash": "fbae0c73dfb884f066508c1c7fddb84b3055be4d9a79ed282682b9839f5ca6b0",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete hi translation was compared with the Japanese source across the statement of Brooks’s Law, three causes, death-march scenario, and four countermeasures. Corrected the growth description to quadratic pair counts and checked the onboarding and countermeasure terminology."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Brooks’s Law, man-month, communication overhead, onboarding/ramp-up, indivisible and sequential work, critical path, scope, cross-functional team, Two-Pizza Team, CI, ADR, and tacit/explicit knowledge terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the pair-count formula n(n−1)/2 and examples: n=3→3, 5→10, 10→45, 20→190. Corrected the inaccurate exponential-growth wording to quadratic growth in n."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the communication graph has 4 nodes and 6 edges; the team-architecture diagram has 4 nodes and 3 directed edges. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The translation contains no hyperlinks. The Japanese source also has no links to validate."
+        }
+      },
+      "summary": "Complete translation review. Corrected the growth description to quadratic pair counts and checked the onboarding and countermeasure terminology. Compared the law statement, examples, pair-count formula, communication and team diagrams, death-march sequence, and modern countermeasures with the Japanese source.",
+      "limitations": [
+        "AI review; a native-language editor or software project-management specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not built, and the published page was not checked."
+      ]
+    },
+    "post/business-brooks-law/index.id.md": {
+      "source": "post/business-brooks-law/index.md",
+      "sourceHash": "009c76a6773b0d286fdc803850b01de851045d8cb7c93b7bf3aae828defb9a42",
+      "translationHash": "7e9a5a33ecad9af75a12784ec5fa1f7a3fe9e28d6ef71357e7ca4eff6eee3457",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete id translation was compared with the Japanese source across the statement of Brooks’s Law, three causes, death-march scenario, and four countermeasures. Corrected the growth description to quadratic pair counts and checked onboarding, task-sequencing, and countermeasure terminology."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Brooks’s Law, man-month, communication overhead, onboarding/ramp-up, indivisible and sequential work, critical path, scope, cross-functional team, Two-Pizza Team, CI, ADR, and tacit/explicit knowledge terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the pair-count formula n(n−1)/2 and examples: n=3→3, 5→10, 10→45, 20→190. Corrected the inaccurate exponential-growth wording to quadratic growth in n."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the communication graph has 4 nodes and 6 edges; the team-architecture diagram has 4 nodes and 3 directed edges. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The localized microservices-architecture link in id points to an existing translation file; removed an unrelated Windows-path link where it appeared."
+        }
+      },
+      "summary": "Complete translation review. Corrected the growth description to quadratic pair counts and checked onboarding, task-sequencing, and countermeasure terminology. Compared the law statement, examples, pair-count formula, communication and team diagrams, death-march sequence, and modern countermeasures with the Japanese source.",
+      "limitations": [
+        "AI review; a native-language editor or software project-management specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not built, and the published page was not checked."
+      ]
+    },
+    "post/business-brooks-law/index.ko.md": {
+      "source": "post/business-brooks-law/index.md",
+      "sourceHash": "009c76a6773b0d286fdc803850b01de851045d8cb7c93b7bf3aae828defb9a42",
+      "translationHash": "b5629de3ae692f9efa4e16da03dd6cdba8092a2b05f413f413068686859fe42e",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete ko translation was compared with the Japanese source across the statement of Brooks’s Law, three causes, death-march scenario, and four countermeasures. Corrected the growth description to quadratic pair counts and checked onboarding and the childbirth metaphor."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Brooks’s Law, man-month, communication overhead, onboarding/ramp-up, indivisible and sequential work, critical path, scope, cross-functional team, Two-Pizza Team, CI, ADR, and tacit/explicit knowledge terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the pair-count formula n(n−1)/2 and examples: n=3→3, 5→10, 10→45, 20→190. Corrected the inaccurate exponential-growth wording to quadratic growth in n."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the communication graph has 4 nodes and 6 edges; the team-architecture diagram has 4 nodes and 3 directed edges. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The localized microservices-architecture link in ko points to an existing translation file; removed an unrelated Windows-path link where it appeared."
+        }
+      },
+      "summary": "Complete translation review. Corrected the growth description to quadratic pair counts and checked onboarding and the childbirth metaphor. Compared the law statement, examples, pair-count formula, communication and team diagrams, death-march sequence, and modern countermeasures with the Japanese source.",
+      "limitations": [
+        "AI review; a native-language editor or software project-management specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not built, and the published page was not checked."
+      ]
+    },
+    "post/business-brooks-law/index.pt.md": {
+      "source": "post/business-brooks-law/index.md",
+      "sourceHash": "009c76a6773b0d286fdc803850b01de851045d8cb7c93b7bf3aae828defb9a42",
+      "translationHash": "a88ada85e3f1922d39de1b94ef0107ba469d23ee50ab3e94592a137719459f6b",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete pt translation was compared with the Japanese source across the statement of Brooks’s Law, three causes, death-march scenario, and four countermeasures. Corrected the growth description and clarified onboarding as the cost of integrating and training new members."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Brooks’s Law, man-month, communication overhead, onboarding/ramp-up, indivisible and sequential work, critical path, scope, cross-functional team, Two-Pizza Team, CI, ADR, and tacit/explicit knowledge terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the pair-count formula n(n−1)/2 and examples: n=3→3, 5→10, 10→45, 20→190. Corrected the inaccurate exponential-growth wording to quadratic growth in n."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the communication graph has 4 nodes and 6 edges; the team-architecture diagram has 4 nodes and 3 directed edges. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The localized microservices-architecture link in pt points to an existing translation file; removed an unrelated Windows-path link where it appeared."
+        }
+      },
+      "summary": "Complete translation review. Corrected the growth description and clarified onboarding as the cost of integrating and training new members. Compared the law statement, examples, pair-count formula, communication and team diagrams, death-march sequence, and modern countermeasures with the Japanese source.",
+      "limitations": [
+        "AI review; a native-language editor or software project-management specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not built, and the published page was not checked."
+      ]
+    },
+    "post/business-brooks-law/index.ru.md": {
+      "source": "post/business-brooks-law/index.md",
+      "sourceHash": "009c76a6773b0d286fdc803850b01de851045d8cb7c93b7bf3aae828defb9a42",
+      "translationHash": "43209935fd9677fef7af7eb5db9a4d6eaffdd3eb6dc1f80744f34d3d6affda82",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete ru translation was compared with the Japanese source across the statement of Brooks’s Law, three causes, death-march scenario, and four countermeasures. Corrected the growth description and changed the metaphor to say that nine women cannot give birth to a baby in one month."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Brooks’s Law, man-month, communication overhead, onboarding/ramp-up, indivisible and sequential work, critical path, scope, cross-functional team, Two-Pizza Team, CI, ADR, and tacit/explicit knowledge terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the pair-count formula n(n−1)/2 and examples: n=3→3, 5→10, 10→45, 20→190. Corrected the inaccurate exponential-growth wording to quadratic growth in n."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the communication graph has 4 nodes and 6 edges; the team-architecture diagram has 4 nodes and 3 directed edges. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The translation contains no hyperlinks. The Japanese source also has no links to validate."
+        }
+      },
+      "summary": "Complete translation review. Corrected the growth description and changed the metaphor to say that nine women cannot give birth to a baby in one month. Compared the law statement, examples, pair-count formula, communication and team diagrams, death-march sequence, and modern countermeasures with the Japanese source.",
+      "limitations": [
+        "AI review; a native-language editor or software project-management specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not built, and the published page was not checked."
+      ]
+    },
+    "post/business-brooks-law/index.zh-cn.md": {
+      "source": "post/business-brooks-law/index.md",
+      "sourceHash": "009c76a6773b0d286fdc803850b01de851045d8cb7c93b7bf3aae828defb9a42",
+      "translationHash": "feac81be030f84d4570851771b585199b286531e229aff0feef99ac59b18588e",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete zh-cn translation was compared with the Japanese source across the statement of Brooks’s Law, three causes, death-march scenario, and four countermeasures. Corrected the growth description to quadratic pair counts and fixed the classifier for pregnant women."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Brooks’s Law, man-month, communication overhead, onboarding/ramp-up, indivisible and sequential work, critical path, scope, cross-functional team, Two-Pizza Team, CI, ADR, and tacit/explicit knowledge terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the pair-count formula n(n−1)/2 and examples: n=3→3, 5→10, 10→45, 20→190. Corrected the inaccurate exponential-growth wording to quadratic growth in n."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the communication graph has 4 nodes and 6 edges; the team-architecture diagram has 4 nodes and 3 directed edges. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The localized microservices-architecture link in zh-cn points to an existing translation file; removed an unrelated Windows-path link where it appeared."
+        }
+      },
+      "summary": "Complete translation review. Corrected the growth description to quadratic pair counts and fixed the classifier for pregnant women. Compared the law statement, examples, pair-count formula, communication and team diagrams, death-march sequence, and modern countermeasures with the Japanese source.",
+      "limitations": [
+        "AI review; a native-language editor or software project-management specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not built, and the published page was not checked."
+      ]
+    },
+    "post/business-brooks-law/index.zh-tw.md": {
+      "source": "post/business-brooks-law/index.md",
+      "sourceHash": "009c76a6773b0d286fdc803850b01de851045d8cb7c93b7bf3aae828defb9a42",
+      "translationHash": "fc042b43de52366b6cdf03498e6c5e8343bc44227999228147b7de459b71463c",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete zh-tw translation was compared with the Japanese source across the statement of Brooks’s Law, three causes, death-march scenario, and four countermeasures. Corrected the growth description to quadratic pair counts and fixed the classifier for pregnant women."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Brooks’s Law, man-month, communication overhead, onboarding/ramp-up, indivisible and sequential work, critical path, scope, cross-functional team, Two-Pizza Team, CI, ADR, and tacit/explicit knowledge terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the pair-count formula n(n−1)/2 and examples: n=3→3, 5→10, 10→45, 20→190. Corrected the inaccurate exponential-growth wording to quadratic growth in n."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the communication graph has 4 nodes and 6 edges; the team-architecture diagram has 4 nodes and 3 directed edges. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The localized microservices-architecture link in zh-tw points to an existing translation file; removed an unrelated Windows-path link where it appeared."
+        }
+      },
+      "summary": "Complete translation review. Corrected the growth description to quadratic pair counts and fixed the classifier for pregnant women. Compared the law statement, examples, pair-count formula, communication and team diagrams, death-march sequence, and modern countermeasures with the Japanese source.",
+      "limitations": [
+        "AI review; a native-language editor or software project-management specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not built, and the published page was not checked."
+      ]
+    }
+  }
+}

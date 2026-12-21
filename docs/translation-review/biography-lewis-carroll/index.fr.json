@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-lewis-carroll/index.fr.md": {
+      "source": "post/biography-lewis-carroll/index.md",
+      "sourceHash": "302ff21492ca229d412765092c1552b0802ef56ac17d52591a77fee75ce2f604",
+      "translationHash": "3c910966788b109bf4fcd26a666859569cc270f40e959390e13f0f3f8f5c8eda",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the entire article, including all prose sections and the translated Mermaid diagram, with Japanese; biographical chronology, works, philosophical claims and discussion of influence were checked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked names, Christ Church, littérature de l’absurde, determinants, syllogistic fallacies, book titles and localized links."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, mathematical formulas or derivations appear; mathematics is discussed historically."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The Mermaid diagram is conceptual and translated; no executable program code appears."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Both localized internal article links (determinants and Wittgenstein) resolve to existing fr target pages; the shared eyecatch image is present."
+        }
+      },
+      "summary": "Compared the complete French edition and translated diagram with Japanese. Replaced literal phrasing in the two-facets description and closing metaphor; confirmed both localized links.",
+      "limitations": [
+        "AI-only review; no independent native-speaker or Lewis Carroll studies specialist review.",
+        "Public rendering and external-link verification remain pending."
+      ]
+    }
+  }
+}

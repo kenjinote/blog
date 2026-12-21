@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/coupon-collector-problem/index.en.md": {
+      "source": "post/coupon-collector-problem/index.md",
+      "sourceHash": "36afa86c6a4ca74881d2bd5fd8de64b71101a911d53c6f8938b9c1a756940bef",
+      "translationHash": "a13916a9b29a0867770c6c37608c7239a5223ce54877f315895590fce2209989",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete en translation with the Japanese source for this revision. The explanation, assumptions, expectations, completion probabilities, dynamic-programming recurrence, variance, unequal-probability case, examples, code, and references are consistent. All 13 display equations match the source; the Python block compiles; localized images/data files exist; internal article links resolve. Corrected an unrelated state-management link in the German translation.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article section by section, including the uniform-with-replacement assumptions, stage decomposition, expectation, CDF recurrence, probability examples and caveats."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for coupon/collectible, geometric waiting time, harmonic number, expected value, variance, dynamic programming and sampling with replacement in context."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 13 display-math blocks with the Japanese source; independently checked the stated n=10 values against the shared calculation JSON and simulation output."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compiled the single Python code block in this translation and checked that its described deterministic simulation agrees with the shared calculation results."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked external MIT OCW reference and resolved local article links against available localized post slugs; confirmed referenced localized image, Python script and JSON files exist."
+        }
+      },
+      "limitations": [
+        "AI proofreading is not a substitute for sign-off by a native-language editor; native human review remains pending.",
+        "SVGs and other figures were checked for file presence and referenced values, but were not visually rendered for layout/accessibility review.",
+        "Production build, publication, and post-publication checks remain pending."
+      ]
+    },
+    "post/coupon-collector-problem/index.zh-cn.md": {
+      "source": "post/coupon-collector-problem/index.md",
+      "sourceHash": "36afa86c6a4ca74881d2bd5fd8de64b71101a911d53c6f8938b9c1a756940bef",
+      "translationHash": "effcd995b4658d5606eccf060de3d0c8b8c64e717c6f0bdb9f9646e40c3ba2bc",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete zh-cn translation with the Japanese source for this revision. The explanation, assumptions, expectations, completion probabilities, dynamic-programming recurrence, variance, unequal-probability case, examples, code, and references are consistent. All 13 display equations match the source; the Python block compiles; localized images/data files exist; internal article links resolve. Corrected an unrelated state-management link in the German translation.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article section by section, including the uniform-with-replacement assumptions, stage decomposition, expectation, CDF recurrence, probability examples and caveats."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for coupon/collectible, geometric waiting time, harmonic number, expected value, variance, dynamic programming and sampling with replacement in context."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 13 display-math blocks with the Japanese source; independently checked the stated n=10 values against the shared calculation JSON and simulation output."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compiled the single Python code block in this translation and checked that its described deterministic simulation agrees with the shared calculation results."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked external MIT OCW reference and resolved local article links against available localized post slugs; confirmed referenced localized image, Python script and JSON files exist."
+        }
+      },
+      "limitations": [
+        "AI proofreading is not a substitute for sign-off by a native-language editor; native human review remains pending.",
+        "SVGs and other figures were checked for file presence and referenced values, but were not visually rendered for layout/accessibility review.",
+        "Production build, publication, and post-publication checks remain pending."
+      ]
+    },
+    "post/coupon-collector-problem/index.es.md": {
+      "source": "post/coupon-collector-problem/index.md",
+      "sourceHash": "36afa86c6a4ca74881d2bd5fd8de64b71101a911d53c6f8938b9c1a756940bef",
+      "translationHash": "1fb8430731708f63ba23793530d2c5818c815606bdd8240e47aea23ec6d5a2f8",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete es translation with the Japanese source for this revision. The explanation, assumptions, expectations, completion probabilities, dynamic-programming recurrence, variance, unequal-probability case, examples, code, and references are consistent. All 13 display equations match the source; the Python block compiles; localized images/data files exist; internal article links resolve. Corrected an unrelated state-management link in the German translation.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article section by section, including the uniform-with-replacement assumptions, stage decomposition, expectation, CDF recurrence, probability examples and caveats."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for coupon/collectible, geometric waiting time, harmonic number, expected value, variance, dynamic programming and sampling with replacement in context."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 13 display-math blocks with the Japanese source; independently checked the stated n=10 values against the shared calculation JSON and simulation output."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compiled the single Python code block in this translation and checked that its described deterministic simulation agrees with the shared calculation results."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked external MIT OCW reference and resolved local article links against available localized post slugs; confirmed referenced localized image, Python script and JSON files exist."
+        }
+      },
+      "limitations": [
+        "AI proofreading is not a substitute for sign-off by a native-language editor; native human review remains pending.",
+        "SVGs and other figures were checked for file presence and referenced values, but were not visually rendered for layout/accessibility review.",
+        "Production build, publication, and post-publication checks remain pending."
+      ]
+    },
+    "post/coupon-collector-problem/index.ko.md": {
+      "source": "post/coupon-collector-problem/index.md",
+      "sourceHash": "36afa86c6a4ca74881d2bd5fd8de64b71101a911d53c6f8938b9c1a756940bef",
+      "translationHash": "cdf0c3eb8d7756cfc93d977205d3684249ea0ea84242e864bd53d5204b07daa6",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete ko translation with the Japanese source for this revision. The explanation, assumptions, expectations, completion probabilities, dynamic-programming recurrence, variance, unequal-probability case, examples, code, and references are consistent. All 13 display equations match the source; the Python block compiles; localized images/data files exist; internal article links resolve. Corrected an unrelated state-management link in the German translation.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article section by section, including the uniform-with-replacement assumptions, stage decomposition, expectation, CDF recurrence, probability examples and caveats."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for coupon/collectible, geometric waiting time, harmonic number, expected value, variance, dynamic programming and sampling with replacement in context."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 13 display-math blocks with the Japanese source; independently checked the stated n=10 values against the shared calculation JSON and simulation output."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compiled the single Python code block in this translation and checked that its described deterministic simulation agrees with the shared calculation results."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked external MIT OCW reference and resolved local article links against available localized post slugs; confirmed referenced localized image, Python script and JSON files exist."
+        }
+      },
+      "limitations": [
+        "AI proofreading is not a substitute for sign-off by a native-language editor; native human review remains pending.",
+        "SVGs and other figures were checked for file presence and referenced values, but were not visually rendered for layout/accessibility review.",
+        "Production build, publication, and post-publication checks remain pending."
+      ]
+    },
+    "post/coupon-collector-problem/index.pt.md": {
+      "source": "post/coupon-collector-problem/index.md",
+      "sourceHash": "36afa86c6a4ca74881d2bd5fd8de64b71101a911d53c6f8938b9c1a756940bef",
+      "translationHash": "1aea9647737f9f2847936d8d805e811924e4dfeb90c6fbb61a8fd827a826f12f",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete pt translation with the Japanese source for this revision. The explanation, assumptions, expectations, completion probabilities, dynamic-programming recurrence, variance, unequal-probability case, examples, code, and references are consistent. All 13 display equations match the source; the Python block compiles; localized images/data files exist; internal article links resolve. Corrected an unrelated state-management link in the German translation.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article section by section, including the uniform-with-replacement assumptions, stage decomposition, expectation, CDF recurrence, probability examples and caveats."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for coupon/collectible, geometric waiting time, harmonic number, expected value, variance, dynamic programming and sampling with replacement in context."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 13 display-math blocks with the Japanese source; independently checked the stated n=10 values against the shared calculation JSON and simulation output."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compiled the single Python code block in this translation and checked that its described deterministic simulation agrees with the shared calculation results."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked external MIT OCW reference and resolved local article links against available localized post slugs; confirmed referenced localized image, Python script and JSON files exist."
+        }
+      },
+      "limitations": [
+        "AI proofreading is not a substitute for sign-off by a native-language editor; native human review remains pending.",
+        "SVGs and other figures were checked for file presence and referenced values, but were not visually rendered for layout/accessibility review.",
+        "Production build, publication, and post-publication checks remain pending."
+      ]
+    },
+    "post/coupon-collector-problem/index.zh-tw.md": {
+      "source": "post/coupon-collector-problem/index.md",
+      "sourceHash": "36afa86c6a4ca74881d2bd5fd8de64b71101a911d53c6f8938b9c1a756940bef",
+      "translationHash": "e87a63384557bfd6b2242283d2a6a4a0551b8da59c6823768053a3b7a51da9ef",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete zh-tw translation with the Japanese source for this revision. The explanation, assumptions, expectations, completion probabilities, dynamic-programming recurrence, variance, unequal-probability case, examples, code, and references are consistent. All 13 display equations match the source; the Python block compiles; localized images/data files exist; internal article links resolve. Corrected an unrelated state-management link in the German translation.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article section by section, including the uniform-with-replacement assumptions, stage decomposition, expectation, CDF recurrence, probability examples and caveats."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for coupon/collectible, geometric waiting time, harmonic number, expected value, variance, dynamic programming and sampling with replacement in context."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 13 display-math blocks with the Japanese source; independently checked the stated n=10 values against the shared calculation JSON and simulation output."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compiled the single Python code block in this translation and checked that its described deterministic simulation agrees with the shared calculation results."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked external MIT OCW reference and resolved local article links against available localized post slugs; confirmed referenced localized image, Python script and JSON files exist."
+        }
+      },
+      "limitations": [
+        "AI proofreading is not a substitute for sign-off by a native-language editor; native human review remains pending.",
+        "SVGs and other figures were checked for file presence and referenced values, but were not visually rendered for layout/accessibility review.",
+        "Production build, publication, and post-publication checks remain pending."
+      ]
+    },
+    "post/coupon-collector-problem/index.hi.md": {
+      "source": "post/coupon-collector-problem/index.md",
+      "sourceHash": "36afa86c6a4ca74881d2bd5fd8de64b71101a911d53c6f8938b9c1a756940bef",
+      "translationHash": "194b77e4e002167ae83333e702730b9597ed5e8d2f834a082f2154c0d0d8dd7a",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete hi translation with the Japanese source for this revision. The explanation, assumptions, expectations, completion probabilities, dynamic-programming recurrence, variance, unequal-probability case, examples, code, and references are consistent. All 13 display equations match the source; the Python block compiles; localized images/data files exist; internal article links resolve. Corrected an unrelated state-management link in the German translation.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article section by section, including the uniform-with-replacement assumptions, stage decomposition, expectation, CDF recurrence, probability examples and caveats."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for coupon/collectible, geometric waiting time, harmonic number, expected value, variance, dynamic programming and sampling with replacement in context."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 13 display-math blocks with the Japanese source; independently checked the stated n=10 values against the shared calculation JSON and simulation output."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compiled the single Python code block in this translation and checked that its described deterministic simulation agrees with the shared calculation results."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked external MIT OCW reference and resolved local article links against available localized post slugs; confirmed referenced localized image, Python script and JSON files exist."
+        }
+      },
+      "limitations": [
+        "AI proofreading is not a substitute for sign-off by a native-language editor; native human review remains pending.",
+        "SVGs and other figures were checked for file presence and referenced values, but were not visually rendered for layout/accessibility review.",
+        "Production build, publication, and post-publication checks remain pending."
+      ]
+    },
+    "post/coupon-collector-problem/index.fr.md": {
+      "source": "post/coupon-collector-problem/index.md",
+      "sourceHash": "36afa86c6a4ca74881d2bd5fd8de64b71101a911d53c6f8938b9c1a756940bef",
+      "translationHash": "b516212a8fdb82e9d8137b468d1e6de590c2bba7a1d908dced1b53c0d2fc866b",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete fr translation with the Japanese source for this revision. The explanation, assumptions, expectations, completion probabilities, dynamic-programming recurrence, variance, unequal-probability case, examples, code, and references are consistent. All 13 display equations match the source; the Python block compiles; localized images/data files exist; internal article links resolve. Corrected an unrelated state-management link in the German translation.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article section by section, including the uniform-with-replacement assumptions, stage decomposition, expectation, CDF recurrence, probability examples and caveats."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for coupon/collectible, geometric waiting time, harmonic number, expected value, variance, dynamic programming and sampling with replacement in context."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 13 display-math blocks with the Japanese source; independently checked the stated n=10 values against the shared calculation JSON and simulation output."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compiled the single Python code block in this translation and checked that its described deterministic simulation agrees with the shared calculation results."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked external MIT OCW reference and resolved local article links against available localized post slugs; confirmed referenced localized image, Python script and JSON files exist."
+        }
+      },
+      "limitations": [
+        "AI proofreading is not a substitute for sign-off by a native-language editor; native human review remains pending.",
+        "SVGs and other figures were checked for file presence and referenced values, but were not visually rendered for layout/accessibility review.",
+        "Production build, publication, and post-publication checks remain pending."
+      ]
+    },
+    "post/coupon-collector-problem/index.de.md": {
+      "source": "post/coupon-collector-problem/index.md",
+      "sourceHash": "36afa86c6a4ca74881d2bd5fd8de64b71101a911d53c6f8938b9c1a756940bef",
+      "translationHash": "31f87f77b2106e63963e7b06369101ac80477f3b0f1c51ef7aa4b69827712b86",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete de translation with the Japanese source for this revision. The explanation, assumptions, expectations, completion probabilities, dynamic-programming recurrence, variance, unequal-probability case, examples, code, and references are consistent. All 13 display equations match the source; the Python block compiles; localized images/data files exist; internal article links resolve. Corrected an unrelated state-management link in the German translation.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article section by section, including the uniform-with-replacement assumptions, stage decomposition, expectation, CDF recurrence, probability examples and caveats."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for coupon/collectible, geometric waiting time, harmonic number, expected value, variance, dynamic programming and sampling with replacement in context."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 13 display-math blocks with the Japanese source; independently checked the stated n=10 values against the shared calculation JSON and simulation output."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compiled the single Python code block in this translation and checked that its described deterministic simulation agrees with the shared calculation results."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked external MIT OCW reference and resolved local article links against available localized post slugs; confirmed referenced localized image, Python script and JSON files exist."
+        }
+      },
+      "limitations": [
+        "AI proofreading is not a substitute for sign-off by a native-language editor; native human review remains pending.",
+        "SVGs and other figures were checked for file presence and referenced values, but were not visually rendered for layout/accessibility review.",
+        "Production build, publication, and post-publication checks remain pending."
+      ]
+    },
+    "post/coupon-collector-problem/index.ar.md": {
+      "source": "post/coupon-collector-problem/index.md",
+      "sourceHash": "36afa86c6a4ca74881d2bd5fd8de64b71101a911d53c6f8938b9c1a756940bef",
+      "translationHash": "ed078e78017ef693d2e5ce24ffcea3b8b1ceaeee8056fd7650466222511dd331",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete ar translation with the Japanese source for this revision. The explanation, assumptions, expectations, completion probabilities, dynamic-programming recurrence, variance, unequal-probability case, examples, code, and references are consistent. All 13 display equations match the source; the Python block compiles; localized images/data files exist; internal article links resolve. Corrected an unrelated state-management link in the German translation.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article section by section, including the uniform-with-replacement assumptions, stage decomposition, expectation, CDF recurrence, probability examples and caveats."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for coupon/collectible, geometric waiting time, harmonic number, expected value, variance, dynamic programming and sampling with replacement in context."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 13 display-math blocks with the Japanese source; independently checked the stated n=10 values against the shared calculation JSON and simulation output."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compiled the single Python code block in this translation and checked that its described deterministic simulation agrees with the shared calculation results."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked external MIT OCW reference and resolved local article links against available localized post slugs; confirmed referenced localized image, Python script and JSON files exist."
+        }
+      },
+      "limitations": [
+        "AI proofreading is not a substitute for sign-off by a native-language editor; native human review remains pending.",
+        "SVGs and other figures were checked for file presence and referenced values, but were not visually rendered for layout/accessibility review.",
+        "Production build, publication, and post-publication checks remain pending."
+      ]
+    },
+    "post/coupon-collector-problem/index.ru.md": {
+      "source": "post/coupon-collector-problem/index.md",
+      "sourceHash": "36afa86c6a4ca74881d2bd5fd8de64b71101a911d53c6f8938b9c1a756940bef",
+      "translationHash": "fd0f694c95d3ee69153cab2bdef05de96ffb24e65deb173b03c6290953f6cf43",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete ru translation with the Japanese source for this revision. The explanation, assumptions, expectations, completion probabilities, dynamic-programming recurrence, variance, unequal-probability case, examples, code, and references are consistent. All 13 display equations match the source; the Python block compiles; localized images/data files exist; internal article links resolve. Corrected an unrelated state-management link in the German translation.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article section by section, including the uniform-with-replacement assumptions, stage decomposition, expectation, CDF recurrence, probability examples and caveats."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for coupon/collectible, geometric waiting time, harmonic number, expected value, variance, dynamic programming and sampling with replacement in context."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 13 display-math blocks with the Japanese source; independently checked the stated n=10 values against the shared calculation JSON and simulation output."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compiled the single Python code block in this translation and checked that its described deterministic simulation agrees with the shared calculation results."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked external MIT OCW reference and resolved local article links against available localized post slugs; confirmed referenced localized image, Python script and JSON files exist."
+        }
+      },
+      "limitations": [
+        "AI proofreading is not a substitute for sign-off by a native-language editor; native human review remains pending.",
+        "SVGs and other figures were checked for file presence and referenced values, but were not visually rendered for layout/accessibility review.",
+        "Production build, publication, and post-publication checks remain pending."
+      ]
+    },
+    "post/coupon-collector-problem/index.id.md": {
+      "source": "post/coupon-collector-problem/index.md",
+      "sourceHash": "36afa86c6a4ca74881d2bd5fd8de64b71101a911d53c6f8938b9c1a756940bef",
+      "translationHash": "daaa1d1a81902a023561bd397262a160f76e23d8ea03e826d9bcfdee55bfe657",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete id translation with the Japanese source for this revision. The explanation, assumptions, expectations, completion probabilities, dynamic-programming recurrence, variance, unequal-probability case, examples, code, and references are consistent. All 13 display equations match the source; the Python block compiles; localized images/data files exist; internal article links resolve. Corrected an unrelated state-management link in the German translation.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article section by section, including the uniform-with-replacement assumptions, stage decomposition, expectation, CDF recurrence, probability examples and caveats."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for coupon/collectible, geometric waiting time, harmonic number, expected value, variance, dynamic programming and sampling with replacement in context."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 13 display-math blocks with the Japanese source; independently checked the stated n=10 values against the shared calculation JSON and simulation output."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compiled the single Python code block in this translation and checked that its described deterministic simulation agrees with the shared calculation results."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked external MIT OCW reference and resolved local article links against available localized post slugs; confirmed referenced localized image, Python script and JSON files exist."
+        }
+      },
+      "limitations": [
+        "AI proofreading is not a substitute for sign-off by a native-language editor; native human review remains pending.",
+        "SVGs and other figures were checked for file presence and referenced values, but were not visually rendered for layout/accessibility review.",
+        "Production build, publication, and post-publication checks remain pending."
+      ]
+    }
+  }
+}

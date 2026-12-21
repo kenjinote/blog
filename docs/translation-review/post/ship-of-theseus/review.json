@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/ship-of-theseus/index.ar.md": {
+      "source": "post/ship-of-theseus/index.md",
+      "sourceHash": "2bd716c360ceee5f9960cdb1be9a02c330eb5d9cf8a3730d0be859881383522a",
+      "translationHash": "24d1e0f7c0ae8e3911c782fd4c462190003d77c787f586760a2ae808f83dd899",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で移行、同一性、DDD、テスト、フォーク、チームの例を照合。判断を契約と運用の文脈に限定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "参照同一性、値の等価性、エンティティ、値オブジェクトを.NETとDDDの資料に照らして修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式なし。識別子による同一性と値の比較の区別を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid 4図をEdgeで確認。図間のノードとサブグラフID衝突を修正。テスト合格の保証範囲を明記。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Microsoft、Fowler、MariaDBの資料を参照。哲学記事へのリンクを修正し、23件のサイト内パスの存在を全体ビルドで確認。"
+        }
+      },
+      "summary": "参照と値とドメインの同一性を区別。テストの限界、板のモデル化の選択、フォークの説明を修正。図のIDと哲学記事へのリンクを整備。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/ship-of-theseus/index.de.md": {
+      "source": "post/ship-of-theseus/index.md",
+      "sourceHash": "2bd716c360ceee5f9960cdb1be9a02c330eb5d9cf8a3730d0be859881383522a",
+      "translationHash": "565d900be0629b9906098d40c1d5b36da077b60159c09ab1a5c6cd6241d6e03f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で移行、同一性、DDD、テスト、フォーク、チームの例を照合。判断を契約と運用の文脈に限定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "参照同一性、値の等価性、エンティティ、値オブジェクトを.NETとDDDの資料に照らして修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式なし。識別子による同一性と値の比較の区別を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid 4図をEdgeで確認。図間のノードとサブグラフID衝突を修正。テスト合格の保証範囲を明記。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Microsoft、Fowler、MariaDBの資料を参照。哲学記事へのリンクを修正し、23件のサイト内パスの存在を全体ビルドで確認。"
+        }
+      },
+      "summary": "参照と値とドメインの同一性を区別。テストの限界、板のモデル化の選択、フォークの説明を修正。図のIDと哲学記事へのリンクを整備。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/ship-of-theseus/index.en.md": {
+      "source": "post/ship-of-theseus/index.md",
+      "sourceHash": "2bd716c360ceee5f9960cdb1be9a02c330eb5d9cf8a3730d0be859881383522a",
+      "translationHash": "769bd9ae63b768b37a679977e26d4fa048805bec55267bbcfd855e8f99583afc",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で移行、同一性、DDD、テスト、フォーク、チームの例を照合。判断を契約と運用の文脈に限定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "参照同一性、値の等価性、エンティティ、値オブジェクトを.NETとDDDの資料に照らして修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式なし。識別子による同一性と値の比較の区別を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid 4図をEdgeで確認。図間のノードとサブグラフID衝突を修正。テスト合格の保証範囲を明記。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Microsoft、Fowler、MariaDBの資料を参照。哲学記事へのリンクを修正し、23件のサイト内パスの存在を全体ビルドで確認。"
+        }
+      },
+      "summary": "参照と値とドメインの同一性を区別。テストの限界、板のモデル化の選択、フォークの説明を修正。図のIDと哲学記事へのリンクを整備。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/ship-of-theseus/index.es.md": {
+      "source": "post/ship-of-theseus/index.md",
+      "sourceHash": "2bd716c360ceee5f9960cdb1be9a02c330eb5d9cf8a3730d0be859881383522a",
+      "translationHash": "f5dc9bdc14559d824e0f459b4ddb57b5574e0abad510592c7c5aed40e2a20db4",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で移行、同一性、DDD、テスト、フォーク、チームの例を照合。判断を契約と運用の文脈に限定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "参照同一性、値の等価性、エンティティ、値オブジェクトを.NETとDDDの資料に照らして修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式なし。識別子による同一性と値の比較の区別を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid 4図をEdgeで確認。図間のノードとサブグラフID衝突を修正。テスト合格の保証範囲を明記。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Microsoft、Fowler、MariaDBの資料を参照。哲学記事へのリンクを修正し、23件のサイト内パスの存在を全体ビルドで確認。"
+        }
+      },
+      "summary": "参照と値とドメインの同一性を区別。テストの限界、板のモデル化の選択、フォークの説明を修正。図のIDと哲学記事へのリンクを整備。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/ship-of-theseus/index.fr.md": {
+      "source": "post/ship-of-theseus/index.md",
+      "sourceHash": "2bd716c360ceee5f9960cdb1be9a02c330eb5d9cf8a3730d0be859881383522a",
+      "translationHash": "70e4c1f6c070012a08afed3c631f6707c68211bf5fdd6dbcc62b755152ac55a1",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で移行、同一性、DDD、テスト、フォーク、チームの例を照合。判断を契約と運用の文脈に限定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "参照同一性、値の等価性、エンティティ、値オブジェクトを.NETとDDDの資料に照らして修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式なし。識別子による同一性と値の比較の区別を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid 4図をEdgeで確認。図間のノードとサブグラフID衝突を修正。テスト合格の保証範囲を明記。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Microsoft、Fowler、MariaDBの資料を参照。哲学記事へのリンクを修正し、23件のサイト内パスの存在を全体ビルドで確認。"
+        }
+      },
+      "summary": "参照と値とドメインの同一性を区別。テストの限界、板のモデル化の選択、フォークの説明を修正。図のIDと哲学記事へのリンクを整備。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/ship-of-theseus/index.hi.md": {
+      "source": "post/ship-of-theseus/index.md",
+      "sourceHash": "2bd716c360ceee5f9960cdb1be9a02c330eb5d9cf8a3730d0be859881383522a",
+      "translationHash": "ba8108fa07c9e9d480595dcbf42868484eff61f573aaa1698dbb7f6e6797de15",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で移行、同一性、DDD、テスト、フォーク、チームの例を照合。判断を契約と運用の文脈に限定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "参照同一性、値の等価性、エンティティ、値オブジェクトを.NETとDDDの資料に照らして修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式なし。識別子による同一性と値の比較の区別を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid 4図をEdgeで確認。図間のノードとサブグラフID衝突を修正。テスト合格の保証範囲を明記。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Microsoft、Fowler、MariaDBの資料を参照。哲学記事へのリンクを修正し、23件のサイト内パスの存在を全体ビルドで確認。"
+        }
+      },
+      "summary": "参照と値とドメインの同一性を区別。テストの限界、板のモデル化の選択、フォークの説明を修正。図のIDと哲学記事へのリンクを整備。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/ship-of-theseus/index.id.md": {
+      "source": "post/ship-of-theseus/index.md",
+      "sourceHash": "2bd716c360ceee5f9960cdb1be9a02c330eb5d9cf8a3730d0be859881383522a",
+      "translationHash": "7867ce426608637aeca2c310b7002a324a4ed597f4c4231d8c58321731c915a7",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で移行、同一性、DDD、テスト、フォーク、チームの例を照合。判断を契約と運用の文脈に限定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "参照同一性、値の等価性、エンティティ、値オブジェクトを.NETとDDDの資料に照らして修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式なし。識別子による同一性と値の比較の区別を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid 4図をEdgeで確認。図間のノードとサブグラフID衝突を修正。テスト合格の保証範囲を明記。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Microsoft、Fowler、MariaDBの資料を参照。哲学記事へのリンクを修正し、23件のサイト内パスの存在を全体ビルドで確認。"
+        }
+      },
+      "summary": "参照と値とドメインの同一性を区別。テストの限界、板のモデル化の選択、フォークの説明を修正。図のIDと哲学記事へのリンクを整備。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/ship-of-theseus/index.ko.md": {
+      "source": "post/ship-of-theseus/index.md",
+      "sourceHash": "2bd716c360ceee5f9960cdb1be9a02c330eb5d9cf8a3730d0be859881383522a",
+      "translationHash": "15af61b3c0e2e205264199a982da237441b27fdb99e5d3529d20db11dcb89e3b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で移行、同一性、DDD、テスト、フォーク、チームの例を照合。判断を契約と運用の文脈に限定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "参照同一性、値の等価性、エンティティ、値オブジェクトを.NETとDDDの資料に照らして修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式なし。識別子による同一性と値の比較の区別を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid 4図をEdgeで確認。図間のノードとサブグラフID衝突を修正。テスト合格の保証範囲を明記。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Microsoft、Fowler、MariaDBの資料を参照。哲学記事へのリンクを修正し、23件のサイト内パスの存在を全体ビルドで確認。"
+        }
+      },
+      "summary": "参照と値とドメインの同一性を区別。テストの限界、板のモデル化の選択、フォークの説明を修正。図のIDと哲学記事へのリンクを整備。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/ship-of-theseus/index.pt.md": {
+      "source": "post/ship-of-theseus/index.md",
+      "sourceHash": "2bd716c360ceee5f9960cdb1be9a02c330eb5d9cf8a3730d0be859881383522a",
+      "translationHash": "dc162e14fbcc0962084396dedf30a89b3fc4cb75784a7ed06db8daf299e9564a",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で移行、同一性、DDD、テスト、フォーク、チームの例を照合。判断を契約と運用の文脈に限定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "参照同一性、値の等価性、エンティティ、値オブジェクトを.NETとDDDの資料に照らして修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式なし。識別子による同一性と値の比較の区別を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid 4図をEdgeで確認。図間のノードとサブグラフID衝突を修正。テスト合格の保証範囲を明記。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Microsoft、Fowler、MariaDBの資料を参照。哲学記事へのリンクを修正し、23件のサイト内パスの存在を全体ビルドで確認。"
+        }
+      },
+      "summary": "参照と値とドメインの同一性を区別。テストの限界、板のモデル化の選択、フォークの説明を修正。図のIDと哲学記事へのリンクを整備。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/ship-of-theseus/index.ru.md": {
+      "source": "post/ship-of-theseus/index.md",
+      "sourceHash": "2bd716c360ceee5f9960cdb1be9a02c330eb5d9cf8a3730d0be859881383522a",
+      "translationHash": "aa81202bc37470bc03e7b3a385e9c10c68e2749a9ff73e82c57b0c0445d1f332",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で移行、同一性、DDD、テスト、フォーク、チームの例を照合。判断を契約と運用の文脈に限定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "参照同一性、値の等価性、エンティティ、値オブジェクトを.NETとDDDの資料に照らして修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式なし。識別子による同一性と値の比較の区別を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid 4図をEdgeで確認。図間のノードとサブグラフID衝突を修正。テスト合格の保証範囲を明記。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Microsoft、Fowler、MariaDBの資料を参照。哲学記事へのリンクを修正し、23件のサイト内パスの存在を全体ビルドで確認。"
+        }
+      },
+      "summary": "参照と値とドメインの同一性を区別。テストの限界、板のモデル化の選択、フォークの説明を修正。図のIDと哲学記事へのリンクを整備。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/ship-of-theseus/index.zh-cn.md": {
+      "source": "post/ship-of-theseus/index.md",
+      "sourceHash": "2bd716c360ceee5f9960cdb1be9a02c330eb5d9cf8a3730d0be859881383522a",
+      "translationHash": "03bce81115341c1f70a67639d8ce7dcc5bf60c5facbae42a2d6d22b74488ed9c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で移行、同一性、DDD、テスト、フォーク、チームの例を照合。判断を契約と運用の文脈に限定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "参照同一性、値の等価性、エンティティ、値オブジェクトを.NETとDDDの資料に照らして修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式なし。識別子による同一性と値の比較の区別を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid 4図をEdgeで確認。図間のノードとサブグラフID衝突を修正。テスト合格の保証範囲を明記。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Microsoft、Fowler、MariaDBの資料を参照。哲学記事へのリンクを修正し、23件のサイト内パスの存在を全体ビルドで確認。"
+        }
+      },
+      "summary": "参照と値とドメインの同一性を区別。テストの限界、板のモデル化の選択、フォークの説明を修正。図のIDと哲学記事へのリンクを整備。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/ship-of-theseus/index.zh-tw.md": {
+      "source": "post/ship-of-theseus/index.md",
+      "sourceHash": "2bd716c360ceee5f9960cdb1be9a02c330eb5d9cf8a3730d0be859881383522a",
+      "translationHash": "319d3e5b63ecccbb5c838514c94adc50b33ea232fa42bddb4595eb54241edc31",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で移行、同一性、DDD、テスト、フォーク、チームの例を照合。判断を契約と運用の文脈に限定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "参照同一性、値の等価性、エンティティ、値オブジェクトを.NETとDDDの資料に照らして修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式なし。識別子による同一性と値の比較の区別を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のMermaid 4図をEdgeで確認。図間のノードとサブグラフID衝突を修正。テスト合格の保証範囲を明記。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Microsoft、Fowler、MariaDBの資料を参照。哲学記事へのリンクを修正し、23件のサイト内パスの存在を全体ビルドで確認。"
+        }
+      },
+      "summary": "参照と値とドメインの同一性を区別。テストの限界、板のモデル化の選択、フォークの説明を修正。図のIDと哲学記事へのリンクを整備。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    }
+  }
+}

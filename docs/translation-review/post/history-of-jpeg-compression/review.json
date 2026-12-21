@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/history-of-jpeg-compression/index.ar.md": {
+      "source": "post/history-of-jpeg-compression/index.md",
+      "sourceHash": "af089d91fa7af18591e2dd450b20cf79fc023f6e018adb3185f38c45f5bbb7c1",
+      "translationHash": "55726ba4f2429d0e7f02abd0499d6d4bfa705f7c9ab2bb122a3e7d7e943e6955",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でJPEGの成立、色変換、DCT、量子化、エントロピー符号化、後継形式を照合し、説明を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "輝度と色差、サブサンプリング、ハフマン符号、WebPの比較指標、AVIFとJPEG XLを資料と照合した。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はない。8×8ブロックとDCTの概念説明を確認した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "2つのMermaid図を13版で描画検査し、重複するノードIDを修正した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ITU、Google WebP比較、AOMedia、JPEG XLの4 URLを確認。自動HTTP検査はすべて200。"
+        }
+      },
+      "summary": "JPEGの規格化、YCbCr、量子化、符号化、後継形式の説明を修正し、2つの図を各言語に対応させた。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と画像符号化の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-jpeg-compression/index.de.md": {
+      "source": "post/history-of-jpeg-compression/index.md",
+      "sourceHash": "af089d91fa7af18591e2dd450b20cf79fc023f6e018adb3185f38c45f5bbb7c1",
+      "translationHash": "a0bb837fd59ab2e591f7e0a07df79bc434a4ca461ff12d839389a0dd1bd1be96",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でJPEGの成立、色変換、DCT、量子化、エントロピー符号化、後継形式を照合し、説明を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "輝度と色差、サブサンプリング、ハフマン符号、WebPの比較指標、AVIFとJPEG XLを資料と照合した。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はない。8×8ブロックとDCTの概念説明を確認した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "2つのMermaid図を13版で描画検査し、重複するノードIDを修正した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ITU、Google WebP比較、AOMedia、JPEG XLの4 URLを確認。自動HTTP検査はすべて200。"
+        }
+      },
+      "summary": "JPEGの規格化、YCbCr、量子化、符号化、後継形式の説明を修正し、2つの図を各言語に対応させた。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と画像符号化の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-jpeg-compression/index.en.md": {
+      "source": "post/history-of-jpeg-compression/index.md",
+      "sourceHash": "af089d91fa7af18591e2dd450b20cf79fc023f6e018adb3185f38c45f5bbb7c1",
+      "translationHash": "5e0fcfced8612d1a2c1a807b58bedc202830e6d451e115f0f663659451a2f004",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でJPEGの成立、色変換、DCT、量子化、エントロピー符号化、後継形式を照合し、説明を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "輝度と色差、サブサンプリング、ハフマン符号、WebPの比較指標、AVIFとJPEG XLを資料と照合した。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はない。8×8ブロックとDCTの概念説明を確認した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "2つのMermaid図を13版で描画検査し、重複するノードIDを修正した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ITU、Google WebP比較、AOMedia、JPEG XLの4 URLを確認。自動HTTP検査はすべて200。"
+        }
+      },
+      "summary": "JPEGの規格化、YCbCr、量子化、符号化、後継形式の説明を修正し、2つの図を各言語に対応させた。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と画像符号化の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-jpeg-compression/index.es.md": {
+      "source": "post/history-of-jpeg-compression/index.md",
+      "sourceHash": "af089d91fa7af18591e2dd450b20cf79fc023f6e018adb3185f38c45f5bbb7c1",
+      "translationHash": "5987f9e039e12e7726b0a13dcb9724905c25f0c7fb046faab8f10c65c1ba72c7",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でJPEGの成立、色変換、DCT、量子化、エントロピー符号化、後継形式を照合し、説明を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "輝度と色差、サブサンプリング、ハフマン符号、WebPの比較指標、AVIFとJPEG XLを資料と照合した。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はない。8×8ブロックとDCTの概念説明を確認した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "2つのMermaid図を13版で描画検査し、重複するノードIDを修正した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ITU、Google WebP比較、AOMedia、JPEG XLの4 URLを確認。自動HTTP検査はすべて200。"
+        }
+      },
+      "summary": "JPEGの規格化、YCbCr、量子化、符号化、後継形式の説明を修正し、2つの図を各言語に対応させた。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と画像符号化の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-jpeg-compression/index.fr.md": {
+      "source": "post/history-of-jpeg-compression/index.md",
+      "sourceHash": "af089d91fa7af18591e2dd450b20cf79fc023f6e018adb3185f38c45f5bbb7c1",
+      "translationHash": "dcb29537790a3e3e5494c25d116ae5ef9ae8331709da06ef54e70e4a56895a04",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でJPEGの成立、色変換、DCT、量子化、エントロピー符号化、後継形式を照合し、説明を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "輝度と色差、サブサンプリング、ハフマン符号、WebPの比較指標、AVIFとJPEG XLを資料と照合した。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はない。8×8ブロックとDCTの概念説明を確認した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "2つのMermaid図を13版で描画検査し、重複するノードIDを修正した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ITU、Google WebP比較、AOMedia、JPEG XLの4 URLを確認。自動HTTP検査はすべて200。"
+        }
+      },
+      "summary": "JPEGの規格化、YCbCr、量子化、符号化、後継形式の説明を修正し、2つの図を各言語に対応させた。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と画像符号化の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-jpeg-compression/index.hi.md": {
+      "source": "post/history-of-jpeg-compression/index.md",
+      "sourceHash": "af089d91fa7af18591e2dd450b20cf79fc023f6e018adb3185f38c45f5bbb7c1",
+      "translationHash": "060c9431a10dd91c7f26e068f99f50a1383b49f233095a21a883d572cc9324e1",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でJPEGの成立、色変換、DCT、量子化、エントロピー符号化、後継形式を照合し、説明を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "輝度と色差、サブサンプリング、ハフマン符号、WebPの比較指標、AVIFとJPEG XLを資料と照合した。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はない。8×8ブロックとDCTの概念説明を確認した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "2つのMermaid図を13版で描画検査し、重複するノードIDを修正した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ITU、Google WebP比較、AOMedia、JPEG XLの4 URLを確認。自動HTTP検査はすべて200。"
+        }
+      },
+      "summary": "JPEGの規格化、YCbCr、量子化、符号化、後継形式の説明を修正し、2つの図を各言語に対応させた。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と画像符号化の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-jpeg-compression/index.id.md": {
+      "source": "post/history-of-jpeg-compression/index.md",
+      "sourceHash": "af089d91fa7af18591e2dd450b20cf79fc023f6e018adb3185f38c45f5bbb7c1",
+      "translationHash": "d94e82698fcf2b79a1069c2440f60b5440cf68b3e1d9f9313a99cf6c029e22ab",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でJPEGの成立、色変換、DCT、量子化、エントロピー符号化、後継形式を照合し、説明を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "輝度と色差、サブサンプリング、ハフマン符号、WebPの比較指標、AVIFとJPEG XLを資料と照合した。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はない。8×8ブロックとDCTの概念説明を確認した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "2つのMermaid図を13版で描画検査し、重複するノードIDを修正した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ITU、Google WebP比較、AOMedia、JPEG XLの4 URLを確認。自動HTTP検査はすべて200。"
+        }
+      },
+      "summary": "JPEGの規格化、YCbCr、量子化、符号化、後継形式の説明を修正し、2つの図を各言語に対応させた。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と画像符号化の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-jpeg-compression/index.ko.md": {
+      "source": "post/history-of-jpeg-compression/index.md",
+      "sourceHash": "af089d91fa7af18591e2dd450b20cf79fc023f6e018adb3185f38c45f5bbb7c1",
+      "translationHash": "88569ddc77f25cf5605e9cc023436340b1513a9e981a1084e21b9722b5c13c0a",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でJPEGの成立、色変換、DCT、量子化、エントロピー符号化、後継形式を照合し、説明を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "輝度と色差、サブサンプリング、ハフマン符号、WebPの比較指標、AVIFとJPEG XLを資料と照合した。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はない。8×8ブロックとDCTの概念説明を確認した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "2つのMermaid図を13版で描画検査し、重複するノードIDを修正した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ITU、Google WebP比較、AOMedia、JPEG XLの4 URLを確認。自動HTTP検査はすべて200。"
+        }
+      },
+      "summary": "JPEGの規格化、YCbCr、量子化、符号化、後継形式の説明を修正し、2つの図を各言語に対応させた。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と画像符号化の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-jpeg-compression/index.pt.md": {
+      "source": "post/history-of-jpeg-compression/index.md",
+      "sourceHash": "af089d91fa7af18591e2dd450b20cf79fc023f6e018adb3185f38c45f5bbb7c1",
+      "translationHash": "049f153fab0196bc7733efb4e3647dd0ec467a285230b6403ff8ea505eecd9bb",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でJPEGの成立、色変換、DCT、量子化、エントロピー符号化、後継形式を照合し、説明を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "輝度と色差、サブサンプリング、ハフマン符号、WebPの比較指標、AVIFとJPEG XLを資料と照合した。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はない。8×8ブロックとDCTの概念説明を確認した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "2つのMermaid図を13版で描画検査し、重複するノードIDを修正した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ITU、Google WebP比較、AOMedia、JPEG XLの4 URLを確認。自動HTTP検査はすべて200。"
+        }
+      },
+      "summary": "JPEGの規格化、YCbCr、量子化、符号化、後継形式の説明を修正し、2つの図を各言語に対応させた。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と画像符号化の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-jpeg-compression/index.ru.md": {
+      "source": "post/history-of-jpeg-compression/index.md",
+      "sourceHash": "af089d91fa7af18591e2dd450b20cf79fc023f6e018adb3185f38c45f5bbb7c1",
+      "translationHash": "5c33eb4a8b9a032291b3f33069fec57c753555e8d8011cdf31202daa906bdb9d",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でJPEGの成立、色変換、DCT、量子化、エントロピー符号化、後継形式を照合し、説明を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "輝度と色差、サブサンプリング、ハフマン符号、WebPの比較指標、AVIFとJPEG XLを資料と照合した。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はない。8×8ブロックとDCTの概念説明を確認した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "2つのMermaid図を13版で描画検査し、重複するノードIDを修正した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ITU、Google WebP比較、AOMedia、JPEG XLの4 URLを確認。自動HTTP検査はすべて200。"
+        }
+      },
+      "summary": "JPEGの規格化、YCbCr、量子化、符号化、後継形式の説明を修正し、2つの図を各言語に対応させた。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と画像符号化の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-jpeg-compression/index.zh-cn.md": {
+      "source": "post/history-of-jpeg-compression/index.md",
+      "sourceHash": "af089d91fa7af18591e2dd450b20cf79fc023f6e018adb3185f38c45f5bbb7c1",
+      "translationHash": "56e3f591beb13a0092b649257c619327c56afe9b319e51e23543a46654d0bed2",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でJPEGの成立、色変換、DCT、量子化、エントロピー符号化、後継形式を照合し、説明を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "輝度と色差、サブサンプリング、ハフマン符号、WebPの比較指標、AVIFとJPEG XLを資料と照合した。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はない。8×8ブロックとDCTの概念説明を確認した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "2つのMermaid図を13版で描画検査し、重複するノードIDを修正した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ITU、Google WebP比較、AOMedia、JPEG XLの4 URLを確認。自動HTTP検査はすべて200。"
+        }
+      },
+      "summary": "JPEGの規格化、YCbCr、量子化、符号化、後継形式の説明を修正し、2つの図を各言語に対応させた。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と画像符号化の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-jpeg-compression/index.zh-tw.md": {
+      "source": "post/history-of-jpeg-compression/index.md",
+      "sourceHash": "af089d91fa7af18591e2dd450b20cf79fc023f6e018adb3185f38c45f5bbb7c1",
+      "translationHash": "7299a7154c0a6752563835567d62f0dffa891530c88ad122dfbdfdbd8500f3b4",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でJPEGの成立、色変換、DCT、量子化、エントロピー符号化、後継形式を照合し、説明を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "輝度と色差、サブサンプリング、ハフマン符号、WebPの比較指標、AVIFとJPEG XLを資料と照合した。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はない。8×8ブロックとDCTの概念説明を確認した。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "2つのMermaid図を13版で描画検査し、重複するノードIDを修正した。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ITU、Google WebP比較、AOMedia、JPEG XLの4 URLを確認。自動HTTP検査はすべて200。"
+        }
+      },
+      "summary": "JPEGの規格化、YCbCr、量子化、符号化、後継形式の説明を修正し、2つの図を各言語に対応させた。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と画像符号化の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/alfred-adler-individual-psychology-teleology/index.en.md": {
+      "source": "post/alfred-adler-individual-psychology-teleology/index.md",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete English edition section by section with the Japanese source. No verified translation defect was found in this pass; English list formatting and wrapped text figures were checked against their corresponding source content.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction, all ten main sections and subsections, historical timeline, examples, concepts and conclusion with the Japanese source. Checked core contrasts including causality/teleology, inferiority feeling/complex, lifestyle, social interest, separation of tasks, encouragement, family constellation, counseling and CBT. English bullets that reorganize source prose were checked in context; the 100-point praise example, 30-clinic reference and 80% feedback example were retained."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent use of Individual Psychology, teleology/causality, organ inferiority, inferiority feeling vs. inferiority complex, striving for superiority, lifestyle, social interest, life tasks, separation of tasks, encouragement, early recollections, family constellation and reorientation."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Neither version contains equations or a mathematical model. Compared dates, ages and numerical examples; the 1870 birth date, 1907 organ-inferiority milestone, 1902/1910/1911/1912 society chronology, 100 points, 30 clinics and 80% example are represented without a verified value change."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all four Mermaid diagrams and eight fenced text figures. Mermaid node/edge structures match the Japanese source (7/4, 6/4, 6/6 and 4/2). Text figure content and ordering match; longer English figures 1 and 7 use additional wrapped rows for English wording. No executable code is present."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither the Japanese source nor the English edition contains hyperlink targets or a bibliography section to compare."
+        }
+      },
+      "limitations": [
+        "AI review by Codex; no human or native-English-speaker certification.",
+        "The source itself contains uncited historical, psychological and scientific claims; this review checks the translation against the source and does not independently fact-check those claims.",
+        "Public deployment and post-publication verification remain pending; ten other translations of this article and the wider site review queue are unreviewed."
+      ],
+      "sourceHash": "cc9ef755ac449833603ef374d85e49f69d520d5a91a8b2b7bd89f1c027aed092",
+      "translationHash": "94cec75305cfa8f565a5819345e7a72f4f42cd6f9b36a2e013927585c62a7f0b"
+    }
+  }
+}

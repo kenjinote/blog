@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/si-prefixes-from-milli-to-mega/index.ar.md": {
+      "source": "post/si-prefixes-from-milli-to-mega/index.md",
+      "sourceHash": "0c1aa64a832b26ab8fdfe13857f9828f7e43a1021a8f7c29a8ca4ee339065e62",
+      "translationHash": "32be1b213c75a9e075f106a946b5c517f65be311666b9779561cdd11c785dc8c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で日常・天体・微小スケールの例を照合。地球の質量のグラム換算と英語版の木星の桁を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "BIPMのSI接頭語24種の名称、記号、倍率を照合。十進と二進の接頭語、大小文字を区別する例を追加。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "地球約5.97×10^27 g、木星約1.9×10^30 g、太陽約1.99×10^33 g、電子約9.1×10^-28 gを各接頭語に換算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のスケール図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "BIPMのSI接頭語一覧と2022年CGPM決議を参照。"
+        }
+      },
+      "summary": "地球と木星の質量例の桁を修正し、24接頭語の記号と倍率、十進と二進の換算を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/si-prefixes-from-milli-to-mega/index.de.md": {
+      "source": "post/si-prefixes-from-milli-to-mega/index.md",
+      "sourceHash": "0c1aa64a832b26ab8fdfe13857f9828f7e43a1021a8f7c29a8ca4ee339065e62",
+      "translationHash": "0b13cc99b36693f5aa5a7c27ba17dcb908fd28eac15d7689a990c97c8e0ba5e8",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で日常・天体・微小スケールの例を照合。地球の質量のグラム換算と英語版の木星の桁を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "BIPMのSI接頭語24種の名称、記号、倍率を照合。十進と二進の接頭語、大小文字を区別する例を追加。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "地球約5.97×10^27 g、木星約1.9×10^30 g、太陽約1.99×10^33 g、電子約9.1×10^-28 gを各接頭語に換算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のスケール図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "BIPMのSI接頭語一覧と2022年CGPM決議を参照。"
+        }
+      },
+      "summary": "地球と木星の質量例の桁を修正し、24接頭語の記号と倍率、十進と二進の換算を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/si-prefixes-from-milli-to-mega/index.en.md": {
+      "source": "post/si-prefixes-from-milli-to-mega/index.md",
+      "sourceHash": "0c1aa64a832b26ab8fdfe13857f9828f7e43a1021a8f7c29a8ca4ee339065e62",
+      "translationHash": "6516e7dea30064d188beb5a7eace0d320d59d2d0a879f51670a7b725e54419bb",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で日常・天体・微小スケールの例を照合。地球の質量のグラム換算と英語版の木星の桁を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "BIPMのSI接頭語24種の名称、記号、倍率を照合。十進と二進の接頭語、大小文字を区別する例を追加。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "地球約5.97×10^27 g、木星約1.9×10^30 g、太陽約1.99×10^33 g、電子約9.1×10^-28 gを各接頭語に換算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のスケール図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "BIPMのSI接頭語一覧と2022年CGPM決議を参照。"
+        }
+      },
+      "summary": "地球と木星の質量例の桁を修正し、24接頭語の記号と倍率、十進と二進の換算を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/si-prefixes-from-milli-to-mega/index.es.md": {
+      "source": "post/si-prefixes-from-milli-to-mega/index.md",
+      "sourceHash": "0c1aa64a832b26ab8fdfe13857f9828f7e43a1021a8f7c29a8ca4ee339065e62",
+      "translationHash": "71d30e727e6bdfe314da7360541394c76369f8b1b009e1fe7a2a45ab3e5b8790",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で日常・天体・微小スケールの例を照合。地球の質量のグラム換算と英語版の木星の桁を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "BIPMのSI接頭語24種の名称、記号、倍率を照合。十進と二進の接頭語、大小文字を区別する例を追加。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "地球約5.97×10^27 g、木星約1.9×10^30 g、太陽約1.99×10^33 g、電子約9.1×10^-28 gを各接頭語に換算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のスケール図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "BIPMのSI接頭語一覧と2022年CGPM決議を参照。"
+        }
+      },
+      "summary": "地球と木星の質量例の桁を修正し、24接頭語の記号と倍率、十進と二進の換算を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/si-prefixes-from-milli-to-mega/index.fr.md": {
+      "source": "post/si-prefixes-from-milli-to-mega/index.md",
+      "sourceHash": "0c1aa64a832b26ab8fdfe13857f9828f7e43a1021a8f7c29a8ca4ee339065e62",
+      "translationHash": "59f926f1086eab922afd237f6fa1f07d12a9952181652df993b6bc428c8764c1",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で日常・天体・微小スケールの例を照合。地球の質量のグラム換算と英語版の木星の桁を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "BIPMのSI接頭語24種の名称、記号、倍率を照合。十進と二進の接頭語、大小文字を区別する例を追加。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "地球約5.97×10^27 g、木星約1.9×10^30 g、太陽約1.99×10^33 g、電子約9.1×10^-28 gを各接頭語に換算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のスケール図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "BIPMのSI接頭語一覧と2022年CGPM決議を参照。"
+        }
+      },
+      "summary": "地球と木星の質量例の桁を修正し、24接頭語の記号と倍率、十進と二進の換算を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/si-prefixes-from-milli-to-mega/index.hi.md": {
+      "source": "post/si-prefixes-from-milli-to-mega/index.md",
+      "sourceHash": "0c1aa64a832b26ab8fdfe13857f9828f7e43a1021a8f7c29a8ca4ee339065e62",
+      "translationHash": "9ee9b072a3bce2851ca914e360b2639f7d2a0bf6e70ae9e21a6e58393a66a81f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で日常・天体・微小スケールの例を照合。地球の質量のグラム換算と英語版の木星の桁を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "BIPMのSI接頭語24種の名称、記号、倍率を照合。十進と二進の接頭語、大小文字を区別する例を追加。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "地球約5.97×10^27 g、木星約1.9×10^30 g、太陽約1.99×10^33 g、電子約9.1×10^-28 gを各接頭語に換算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のスケール図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "BIPMのSI接頭語一覧と2022年CGPM決議を参照。"
+        }
+      },
+      "summary": "地球と木星の質量例の桁を修正し、24接頭語の記号と倍率、十進と二進の換算を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/si-prefixes-from-milli-to-mega/index.id.md": {
+      "source": "post/si-prefixes-from-milli-to-mega/index.md",
+      "sourceHash": "0c1aa64a832b26ab8fdfe13857f9828f7e43a1021a8f7c29a8ca4ee339065e62",
+      "translationHash": "0f681da5d40f215daa1b1a48f5a1d64b6729056067d78a92e2a8de667de046e2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で日常・天体・微小スケールの例を照合。地球の質量のグラム換算と英語版の木星の桁を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "BIPMのSI接頭語24種の名称、記号、倍率を照合。十進と二進の接頭語、大小文字を区別する例を追加。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "地球約5.97×10^27 g、木星約1.9×10^30 g、太陽約1.99×10^33 g、電子約9.1×10^-28 gを各接頭語に換算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のスケール図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "BIPMのSI接頭語一覧と2022年CGPM決議を参照。"
+        }
+      },
+      "summary": "地球と木星の質量例の桁を修正し、24接頭語の記号と倍率、十進と二進の換算を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/si-prefixes-from-milli-to-mega/index.ko.md": {
+      "source": "post/si-prefixes-from-milli-to-mega/index.md",
+      "sourceHash": "0c1aa64a832b26ab8fdfe13857f9828f7e43a1021a8f7c29a8ca4ee339065e62",
+      "translationHash": "a8310f786f595290bc6278392ddefbc4d9bf15a61801e46fcf2b4944325413e0",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で日常・天体・微小スケールの例を照合。地球の質量のグラム換算と英語版の木星の桁を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "BIPMのSI接頭語24種の名称、記号、倍率を照合。十進と二進の接頭語、大小文字を区別する例を追加。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "地球約5.97×10^27 g、木星約1.9×10^30 g、太陽約1.99×10^33 g、電子約9.1×10^-28 gを各接頭語に換算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のスケール図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "BIPMのSI接頭語一覧と2022年CGPM決議を参照。"
+        }
+      },
+      "summary": "地球と木星の質量例の桁を修正し、24接頭語の記号と倍率、十進と二進の換算を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/si-prefixes-from-milli-to-mega/index.pt.md": {
+      "source": "post/si-prefixes-from-milli-to-mega/index.md",
+      "sourceHash": "0c1aa64a832b26ab8fdfe13857f9828f7e43a1021a8f7c29a8ca4ee339065e62",
+      "translationHash": "517c1617dacc0b9e79d2005a40f7133a007966b43c0e2b82aef9efe62fbb5f5a",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で日常・天体・微小スケールの例を照合。地球の質量のグラム換算と英語版の木星の桁を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "BIPMのSI接頭語24種の名称、記号、倍率を照合。十進と二進の接頭語、大小文字を区別する例を追加。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "地球約5.97×10^27 g、木星約1.9×10^30 g、太陽約1.99×10^33 g、電子約9.1×10^-28 gを各接頭語に換算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のスケール図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "BIPMのSI接頭語一覧と2022年CGPM決議を参照。"
+        }
+      },
+      "summary": "地球と木星の質量例の桁を修正し、24接頭語の記号と倍率、十進と二進の換算を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/si-prefixes-from-milli-to-mega/index.ru.md": {
+      "source": "post/si-prefixes-from-milli-to-mega/index.md",
+      "sourceHash": "0c1aa64a832b26ab8fdfe13857f9828f7e43a1021a8f7c29a8ca4ee339065e62",
+      "translationHash": "514d538f631b1a86ad786fc560a2b51bc51b1c6335331c4519f4188e329eb603",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で日常・天体・微小スケールの例を照合。地球の質量のグラム換算と英語版の木星の桁を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "BIPMのSI接頭語24種の名称、記号、倍率を照合。十進と二進の接頭語、大小文字を区別する例を追加。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "地球約5.97×10^27 g、木星約1.9×10^30 g、太陽約1.99×10^33 g、電子約9.1×10^-28 gを各接頭語に換算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のスケール図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "BIPMのSI接頭語一覧と2022年CGPM決議を参照。"
+        }
+      },
+      "summary": "地球と木星の質量例の桁を修正し、24接頭語の記号と倍率、十進と二進の換算を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/si-prefixes-from-milli-to-mega/index.zh-cn.md": {
+      "source": "post/si-prefixes-from-milli-to-mega/index.md",
+      "sourceHash": "0c1aa64a832b26ab8fdfe13857f9828f7e43a1021a8f7c29a8ca4ee339065e62",
+      "translationHash": "e5bc87614fa65446c64c3b89c64a1ed73d59b06f4151e7d670296a247168a9a2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で日常・天体・微小スケールの例を照合。地球の質量のグラム換算と英語版の木星の桁を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "BIPMのSI接頭語24種の名称、記号、倍率を照合。十進と二進の接頭語、大小文字を区別する例を追加。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "地球約5.97×10^27 g、木星約1.9×10^30 g、太陽約1.99×10^33 g、電子約9.1×10^-28 gを各接頭語に換算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のスケール図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "BIPMのSI接頭語一覧と2022年CGPM決議を参照。"
+        }
+      },
+      "summary": "地球と木星の質量例の桁を修正し、24接頭語の記号と倍率、十進と二進の換算を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/si-prefixes-from-milli-to-mega/index.zh-tw.md": {
+      "source": "post/si-prefixes-from-milli-to-mega/index.md",
+      "sourceHash": "0c1aa64a832b26ab8fdfe13857f9828f7e43a1021a8f7c29a8ca4ee339065e62",
+      "translationHash": "190663446c0dac0ca88173e52740ac5973139c681187ca6fc35afa2b23e1335c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で日常・天体・微小スケールの例を照合。地球の質量のグラム換算と英語版の木星の桁を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "BIPMのSI接頭語24種の名称、記号、倍率を照合。十進と二進の接頭語、大小文字を区別する例を追加。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "地球約5.97×10^27 g、木星約1.9×10^30 g、太陽約1.99×10^33 g、電子約9.1×10^-28 gを各接頭語に換算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のスケール図をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "BIPMのSI接頭語一覧と2022年CGPM決議を参照。"
+        }
+      },
+      "summary": "地球と木星の質量例の桁を修正し、24接頭語の記号と倍率、十進と二進の換算を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    }
+  }
+}

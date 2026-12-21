@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-richard-feynman/index.ar.md": {
+      "source": "post/biography-richard-feynman/index.md",
+      "sourceHash": "e04797117a05fe88cf21dd9998c65cd25d382728dfad23f2976949757ddf34d5",
+      "translationHash": "79ff247840ede6be9c5bd6f2813e73d3aafa6193324a9a605cd5bd77d3e07cc6",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each complete localized edition with the Japanese source, including the QED award, Manhattan Project, lecture dates, Challenger technical and organizational findings, and the scope of the O-ring demonstration."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names, institutions, quantum electrodynamics, path integrals, Feynman diagrams, rocket-booster field joint, O-ring seals, and commission terminology."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The reviewed article contains no equations or mathematical derivations; physics terminology and dates were checked as factual claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Checked the Mermaid chronology labels and order; a reduced Hugo build rendered the timeline on all 13 article pages."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No Markdown links occur in the source or translations. NASA, Nobel, Caltech, and National Park Service sources are documented in source-notes.md."
+        }
+      },
+      "summary": "日本語原文と全本文を照合し、QEDの共同受賞・研究内容、講義と書籍の年代、チャレンジャー号の技術的・組織的原因、Oリング実演の範囲、出典未確認の名言や逸話を確認・修正。",
+      "limitations": [
+        "Reviewer is AI; no independent native-speaker, theoretical-physics, or aerospace-safety expert review is claimed.",
+        "This record applies only to the exact source and translation hashes recorded here.",
+        "Technical and historical claims were checked against the primary and institutional references listed in source-notes.md; this is not a complete technical accident reconstruction.",
+        "The Mermaid source and reduced-build rendering were checked; the deployed public page was not visually inspected.",
+        "Publication and public-page verification remain pending. The Thai edition is absent and remains unreviewed."
+      ]
+    }
+  }
+}

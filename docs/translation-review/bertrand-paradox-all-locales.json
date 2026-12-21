@@ -1,0 +1,441 @@
+{
+  "version": 1,
+  "article": "post/bertrand-paradox-principle-of-indifference-geometric-probability-jaynes-invariance",
+  "sourceLocale": "ja",
+  "reviewedAt": "2026-11-26",
+  "reviewer": "Codex (AI)",
+  "reviews": {
+    "post/bertrand-paradox-principle-of-indifference-geometric-probability-jaynes-invariance/index.en.md": {
+      "source": "post/bertrand-paradox-principle-of-indifference-geometric-probability-jaynes-invariance/index.ja.md",
+      "sourceHash": "b711f68dc6a45711efad584edd228cad8e31cfffa8f6399cdce20fdf8d90d556",
+      "translationHash": "78613ddee1eccf75de15152fc4f7e7661c8be33899ed43ea460230aebef5cc6c",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article with the Japanese source and the full English reference, including headings, prose, diagrams, formulas, tables, code, simulation claims, and references. The translation is a condensed edition that retains the central methods and conclusions. Corrected the coordinate convention and line-space integration domain; verified the Monte Carlo output."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized names and distinctions for the three chord-sampling rules, probability measure, E(2) invariance, Jeffreys rule, and reciprocal symmetry; corrected language-specific wording where noted."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the chord geometry, density and probability formulas, wine-water change of variables, Crofton perimeter ratio, Jeffreys volume element, and the displayed numerical values against the stated models."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Parsed and executed the localized NumPy simulation with N=1,000,000 and seed 42; its four displayed event probabilities match the recorded output."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the article reference targets: Jaynes DOI 10.1007/BF00709116, Jeffreys DOI 10.1098/rspa.1946.0056, and mean-chord review DOI 10.1051/epjn/2018010."
+        }
+      },
+      "summary": "AI translation review completed for this locale. The three exact probabilities remain tied to their stated sampling rules; Jaynes’s P=1/2 is scoped to the adopted invariant line-sampling model, and the truncated dx/x choice is distinguished from Jeffreys’s general rule.",
+      "limitations": [
+        "Reviewer is an AI system; no native-speaker or independent human review is claimed.",
+        "This locale is a condensed adaptation relative to the full Japanese and English versions; omitted supplementary derivations are listed in docs/translation-review/bertrand-paradox-source-notes.md.",
+        "The review covers the exact source and translation revisions identified by these hashes; later edits invalidate the record."
+      ]
+    },
+    "post/bertrand-paradox-principle-of-indifference-geometric-probability-jaynes-invariance/index.zh-cn.md": {
+      "source": "post/bertrand-paradox-principle-of-indifference-geometric-probability-jaynes-invariance/index.ja.md",
+      "sourceHash": "b711f68dc6a45711efad584edd228cad8e31cfffa8f6399cdce20fdf8d90d556",
+      "translationHash": "3a311b5a5064273e2d1b15927b5ce5b3731d050d6ec64b7af54cce16bfb487dc",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article with the Japanese source and the full English reference, including headings, prose, diagrams, formulas, tables, code, simulation claims, and references. The translation is a condensed edition that retains the central methods and conclusions. Corrected the Bertrand transliteration in the diagram and scoped the Jeffreys/Haar claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized names and distinctions for the three chord-sampling rules, probability measure, E(2) invariance, Jeffreys rule, and reciprocal symmetry; corrected language-specific wording where noted."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the chord geometry, density and probability formulas, wine-water change of variables, Crofton perimeter ratio, Jeffreys volume element, and the displayed numerical values against the stated models."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Parsed and executed the localized NumPy simulation with N=1,000,000 and seed 42; its four displayed event probabilities match the recorded output."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the article reference targets: Jaynes DOI 10.1007/BF00709116, Jeffreys DOI 10.1098/rspa.1946.0056, and mean-chord review DOI 10.1051/epjn/2018010."
+        }
+      },
+      "summary": "AI translation review completed for this locale. The three exact probabilities remain tied to their stated sampling rules; Jaynes’s P=1/2 is scoped to the adopted invariant line-sampling model, and the truncated dx/x choice is distinguished from Jeffreys’s general rule.",
+      "limitations": [
+        "Reviewer is an AI system; no native-speaker or independent human review is claimed.",
+        "This locale is a condensed adaptation relative to the full Japanese and English versions; omitted supplementary derivations are listed in docs/translation-review/bertrand-paradox-source-notes.md.",
+        "The review covers the exact source and translation revisions identified by these hashes; later edits invalidate the record."
+      ]
+    },
+    "post/bertrand-paradox-principle-of-indifference-geometric-probability-jaynes-invariance/index.es.md": {
+      "source": "post/bertrand-paradox-principle-of-indifference-geometric-probability-jaynes-invariance/index.ja.md",
+      "sourceHash": "b711f68dc6a45711efad584edd228cad8e31cfffa8f6399cdce20fdf8d90d556",
+      "translationHash": "b4b8fe4b90d3d0889819d3d75f0f894e991e3f4f43406b30f9a47723c8d62a8b",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article with the Japanese source and the full English reference, including headings, prose, diagrams, formulas, tables, code, simulation claims, and references. The translation is a condensed edition that retains the central methods and conclusions. Qualified the Buffon application and checked the compact formula coverage."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized names and distinctions for the three chord-sampling rules, probability measure, E(2) invariance, Jeffreys rule, and reciprocal symmetry; corrected language-specific wording where noted."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the chord geometry, density and probability formulas, wine-water change of variables, Crofton perimeter ratio, Jeffreys volume element, and the displayed numerical values against the stated models."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Parsed and executed the localized NumPy simulation with N=1,000,000 and seed 42; its four displayed event probabilities match the recorded output."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the article reference targets: Jaynes DOI 10.1007/BF00709116, Jeffreys DOI 10.1098/rspa.1946.0056, and mean-chord review DOI 10.1051/epjn/2018010."
+        }
+      },
+      "summary": "AI translation review completed for this locale. The three exact probabilities remain tied to their stated sampling rules; Jaynes’s P=1/2 is scoped to the adopted invariant line-sampling model, and the truncated dx/x choice is distinguished from Jeffreys’s general rule.",
+      "limitations": [
+        "Reviewer is an AI system; no native-speaker or independent human review is claimed.",
+        "This locale is a condensed adaptation relative to the full Japanese and English versions; omitted supplementary derivations are listed in docs/translation-review/bertrand-paradox-source-notes.md.",
+        "The review covers the exact source and translation revisions identified by these hashes; later edits invalidate the record."
+      ]
+    },
+    "post/bertrand-paradox-principle-of-indifference-geometric-probability-jaynes-invariance/index.ko.md": {
+      "source": "post/bertrand-paradox-principle-of-indifference-geometric-probability-jaynes-invariance/index.ja.md",
+      "sourceHash": "b711f68dc6a45711efad584edd228cad8e31cfffa8f6399cdce20fdf8d90d556",
+      "translationHash": "d10a12455c7ebb6c3c1d14b0759effad1bf0794608d317e80a818c41a31895e6",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article with the Japanese source and the full English reference, including headings, prose, diagrams, formulas, tables, code, simulation claims, and references. The translation is a condensed edition that retains the central methods and conclusions. Removed the claim of a unique physical solution and scoped the E(2)-invariant result to the stated model."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized names and distinctions for the three chord-sampling rules, probability measure, E(2) invariance, Jeffreys rule, and reciprocal symmetry; corrected language-specific wording where noted."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the chord geometry, density and probability formulas, wine-water change of variables, Crofton perimeter ratio, Jeffreys volume element, and the displayed numerical values against the stated models."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Parsed and executed the localized NumPy simulation with N=1,000,000 and seed 42; its four displayed event probabilities match the recorded output."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the article reference targets: Jaynes DOI 10.1007/BF00709116, Jeffreys DOI 10.1098/rspa.1946.0056, and mean-chord review DOI 10.1051/epjn/2018010."
+        }
+      },
+      "summary": "AI translation review completed for this locale. The three exact probabilities remain tied to their stated sampling rules; Jaynes’s P=1/2 is scoped to the adopted invariant line-sampling model, and the truncated dx/x choice is distinguished from Jeffreys’s general rule.",
+      "limitations": [
+        "Reviewer is an AI system; no native-speaker or independent human review is claimed.",
+        "This locale is a condensed adaptation relative to the full Japanese and English versions; omitted supplementary derivations are listed in docs/translation-review/bertrand-paradox-source-notes.md.",
+        "The review covers the exact source and translation revisions identified by these hashes; later edits invalidate the record."
+      ]
+    },
+    "post/bertrand-paradox-principle-of-indifference-geometric-probability-jaynes-invariance/index.pt.md": {
+      "source": "post/bertrand-paradox-principle-of-indifference-geometric-probability-jaynes-invariance/index.ja.md",
+      "sourceHash": "b711f68dc6a45711efad584edd228cad8e31cfffa8f6399cdce20fdf8d90d556",
+      "translationHash": "d9bc8886e0919bddb115c4b01d76d27482d4caae676c02cad44f0a17c21bded9",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article with the Japanese source and the full English reference, including headings, prose, diagrams, formulas, tables, code, simulation claims, and references. The translation is a condensed edition that retains the central methods and conclusions. Qualified the Buffon application and checked the compact formula coverage."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized names and distinctions for the three chord-sampling rules, probability measure, E(2) invariance, Jeffreys rule, and reciprocal symmetry; corrected language-specific wording where noted."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the chord geometry, density and probability formulas, wine-water change of variables, Crofton perimeter ratio, Jeffreys volume element, and the displayed numerical values against the stated models."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Parsed and executed the localized NumPy simulation with N=1,000,000 and seed 42; its four displayed event probabilities match the recorded output."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the article reference targets: Jaynes DOI 10.1007/BF00709116, Jeffreys DOI 10.1098/rspa.1946.0056, and mean-chord review DOI 10.1051/epjn/2018010."
+        }
+      },
+      "summary": "AI translation review completed for this locale. The three exact probabilities remain tied to their stated sampling rules; Jaynes’s P=1/2 is scoped to the adopted invariant line-sampling model, and the truncated dx/x choice is distinguished from Jeffreys’s general rule.",
+      "limitations": [
+        "Reviewer is an AI system; no native-speaker or independent human review is claimed.",
+        "This locale is a condensed adaptation relative to the full Japanese and English versions; omitted supplementary derivations are listed in docs/translation-review/bertrand-paradox-source-notes.md.",
+        "The review covers the exact source and translation revisions identified by these hashes; later edits invalidate the record."
+      ]
+    },
+    "post/bertrand-paradox-principle-of-indifference-geometric-probability-jaynes-invariance/index.zh-tw.md": {
+      "source": "post/bertrand-paradox-principle-of-indifference-geometric-probability-jaynes-invariance/index.ja.md",
+      "sourceHash": "b711f68dc6a45711efad584edd228cad8e31cfffa8f6399cdce20fdf8d90d556",
+      "translationHash": "2b31364408405b7c8d427c2173f34a1e944d16cbaf7c57876baa42e057ad21cc",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article with the Japanese source and the full English reference, including headings, prose, diagrams, formulas, tables, code, simulation claims, and references. The translation is a condensed edition that retains the central methods and conclusions. Corrected the Bertrand transliteration in the diagram and checked the wine-water inversion example."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized names and distinctions for the three chord-sampling rules, probability measure, E(2) invariance, Jeffreys rule, and reciprocal symmetry; corrected language-specific wording where noted."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the chord geometry, density and probability formulas, wine-water change of variables, Crofton perimeter ratio, Jeffreys volume element, and the displayed numerical values against the stated models."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Parsed and executed the localized NumPy simulation with N=1,000,000 and seed 42; its four displayed event probabilities match the recorded output."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the article reference targets: Jaynes DOI 10.1007/BF00709116, Jeffreys DOI 10.1098/rspa.1946.0056, and mean-chord review DOI 10.1051/epjn/2018010."
+        }
+      },
+      "summary": "AI translation review completed for this locale. The three exact probabilities remain tied to their stated sampling rules; Jaynes’s P=1/2 is scoped to the adopted invariant line-sampling model, and the truncated dx/x choice is distinguished from Jeffreys’s general rule.",
+      "limitations": [
+        "Reviewer is an AI system; no native-speaker or independent human review is claimed.",
+        "This locale is a condensed adaptation relative to the full Japanese and English versions; omitted supplementary derivations are listed in docs/translation-review/bertrand-paradox-source-notes.md.",
+        "The review covers the exact source and translation revisions identified by these hashes; later edits invalidate the record."
+      ]
+    },
+    "post/bertrand-paradox-principle-of-indifference-geometric-probability-jaynes-invariance/index.hi.md": {
+      "source": "post/bertrand-paradox-principle-of-indifference-geometric-probability-jaynes-invariance/index.ja.md",
+      "sourceHash": "b711f68dc6a45711efad584edd228cad8e31cfffa8f6399cdce20fdf8d90d556",
+      "translationHash": "e47452a7bb549a940fb2ea213d71df0fb46c647f4f393511b24fbe0a2f132826",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article with the Japanese source and the full English reference, including headings, prose, diagrams, formulas, tables, code, simulation claims, and references. The translation is a condensed edition that retains the central methods and conclusions. Corrected translation issues in the Buffon description, Jeffreys volume-element explanation, and smooth reparameterization caveat."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized names and distinctions for the three chord-sampling rules, probability measure, E(2) invariance, Jeffreys rule, and reciprocal symmetry; corrected language-specific wording where noted."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the chord geometry, density and probability formulas, wine-water change of variables, Crofton perimeter ratio, Jeffreys volume element, and the displayed numerical values against the stated models."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Parsed and executed the localized NumPy simulation with N=1,000,000 and seed 42; its four displayed event probabilities match the recorded output."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the article reference targets: Jaynes DOI 10.1007/BF00709116, Jeffreys DOI 10.1098/rspa.1946.0056, and mean-chord review DOI 10.1051/epjn/2018010."
+        }
+      },
+      "summary": "AI translation review completed for this locale. The three exact probabilities remain tied to their stated sampling rules; Jaynes’s P=1/2 is scoped to the adopted invariant line-sampling model, and the truncated dx/x choice is distinguished from Jeffreys’s general rule.",
+      "limitations": [
+        "Reviewer is an AI system; no native-speaker or independent human review is claimed.",
+        "This locale is a condensed adaptation relative to the full Japanese and English versions; omitted supplementary derivations are listed in docs/translation-review/bertrand-paradox-source-notes.md.",
+        "The review covers the exact source and translation revisions identified by these hashes; later edits invalidate the record."
+      ]
+    },
+    "post/bertrand-paradox-principle-of-indifference-geometric-probability-jaynes-invariance/index.fr.md": {
+      "source": "post/bertrand-paradox-principle-of-indifference-geometric-probability-jaynes-invariance/index.ja.md",
+      "sourceHash": "b711f68dc6a45711efad584edd228cad8e31cfffa8f6399cdce20fdf8d90d556",
+      "translationHash": "6b2ae64a45efa6e25729ab38ed1beeae8cbf63d644ecd70b579b9c3717c14870",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article with the Japanese source and the full English reference, including headings, prose, diagrams, formulas, tables, code, simulation claims, and references. The translation is a condensed edition that retains the central methods and conclusions. Clarified uniqueness of line measure up to a positive factor and improved Buffon wording."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized names and distinctions for the three chord-sampling rules, probability measure, E(2) invariance, Jeffreys rule, and reciprocal symmetry; corrected language-specific wording where noted."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the chord geometry, density and probability formulas, wine-water change of variables, Crofton perimeter ratio, Jeffreys volume element, and the displayed numerical values against the stated models."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Parsed and executed the localized NumPy simulation with N=1,000,000 and seed 42; its four displayed event probabilities match the recorded output."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the article reference targets: Jaynes DOI 10.1007/BF00709116, Jeffreys DOI 10.1098/rspa.1946.0056, and mean-chord review DOI 10.1051/epjn/2018010."
+        }
+      },
+      "summary": "AI translation review completed for this locale. The three exact probabilities remain tied to their stated sampling rules; Jaynes’s P=1/2 is scoped to the adopted invariant line-sampling model, and the truncated dx/x choice is distinguished from Jeffreys’s general rule.",
+      "limitations": [
+        "Reviewer is an AI system; no native-speaker or independent human review is claimed.",
+        "This locale is a condensed adaptation relative to the full Japanese and English versions; omitted supplementary derivations are listed in docs/translation-review/bertrand-paradox-source-notes.md.",
+        "The review covers the exact source and translation revisions identified by these hashes; later edits invalidate the record."
+      ]
+    },
+    "post/bertrand-paradox-principle-of-indifference-geometric-probability-jaynes-invariance/index.de.md": {
+      "source": "post/bertrand-paradox-principle-of-indifference-geometric-probability-jaynes-invariance/index.ja.md",
+      "sourceHash": "b711f68dc6a45711efad584edd228cad8e31cfffa8f6399cdce20fdf8d90d556",
+      "translationHash": "ae6654657458892f481300cc15fdc7d0ead6ffa9c1fc8ed0a8dd7610c553324c",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article with the Japanese source and the full English reference, including headings, prose, diagrams, formulas, tables, code, simulation claims, and references. The translation is a condensed edition that retains the central methods and conclusions. Corrected the invariance sentence grammar and qualified the Buffon application."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized names and distinctions for the three chord-sampling rules, probability measure, E(2) invariance, Jeffreys rule, and reciprocal symmetry; corrected language-specific wording where noted."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the chord geometry, density and probability formulas, wine-water change of variables, Crofton perimeter ratio, Jeffreys volume element, and the displayed numerical values against the stated models."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Parsed and executed the localized NumPy simulation with N=1,000,000 and seed 42; its four displayed event probabilities match the recorded output."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the article reference targets: Jaynes DOI 10.1007/BF00709116, Jeffreys DOI 10.1098/rspa.1946.0056, and mean-chord review DOI 10.1051/epjn/2018010."
+        }
+      },
+      "summary": "AI translation review completed for this locale. The three exact probabilities remain tied to their stated sampling rules; Jaynes’s P=1/2 is scoped to the adopted invariant line-sampling model, and the truncated dx/x choice is distinguished from Jeffreys’s general rule.",
+      "limitations": [
+        "Reviewer is an AI system; no native-speaker or independent human review is claimed.",
+        "This locale is a condensed adaptation relative to the full Japanese and English versions; omitted supplementary derivations are listed in docs/translation-review/bertrand-paradox-source-notes.md.",
+        "The review covers the exact source and translation revisions identified by these hashes; later edits invalidate the record."
+      ]
+    },
+    "post/bertrand-paradox-principle-of-indifference-geometric-probability-jaynes-invariance/index.ar.md": {
+      "source": "post/bertrand-paradox-principle-of-indifference-geometric-probability-jaynes-invariance/index.ja.md",
+      "sourceHash": "b711f68dc6a45711efad584edd228cad8e31cfffa8f6399cdce20fdf8d90d556",
+      "translationHash": "7bf27c1aace7dfc19dda7c09207eb8457b063e557c839fa729c851fb78ea383e",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article with the Japanese source and the full English reference, including headings, prose, diagrams, formulas, tables, code, simulation claims, and references. The translation is a condensed edition that retains the central methods and conclusions. Clarified the Jeffreys heading and Fisher-information description; improved Buffon wording."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized names and distinctions for the three chord-sampling rules, probability measure, E(2) invariance, Jeffreys rule, and reciprocal symmetry; corrected language-specific wording where noted."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the chord geometry, density and probability formulas, wine-water change of variables, Crofton perimeter ratio, Jeffreys volume element, and the displayed numerical values against the stated models."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Parsed and executed the localized NumPy simulation with N=1,000,000 and seed 42; its four displayed event probabilities match the recorded output."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the article reference targets: Jaynes DOI 10.1007/BF00709116, Jeffreys DOI 10.1098/rspa.1946.0056, and mean-chord review DOI 10.1051/epjn/2018010."
+        }
+      },
+      "summary": "AI translation review completed for this locale. The three exact probabilities remain tied to their stated sampling rules; Jaynes’s P=1/2 is scoped to the adopted invariant line-sampling model, and the truncated dx/x choice is distinguished from Jeffreys’s general rule.",
+      "limitations": [
+        "Reviewer is an AI system; no native-speaker or independent human review is claimed.",
+        "This locale is a condensed adaptation relative to the full Japanese and English versions; omitted supplementary derivations are listed in docs/translation-review/bertrand-paradox-source-notes.md.",
+        "The review covers the exact source and translation revisions identified by these hashes; later edits invalidate the record."
+      ]
+    },
+    "post/bertrand-paradox-principle-of-indifference-geometric-probability-jaynes-invariance/index.ru.md": {
+      "source": "post/bertrand-paradox-principle-of-indifference-geometric-probability-jaynes-invariance/index.ja.md",
+      "sourceHash": "b711f68dc6a45711efad584edd228cad8e31cfffa8f6399cdce20fdf8d90d556",
+      "translationHash": "10563a27699185257cdd924a0787d88ce46ce6fbf4015ce900d19db6d4e168f5",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article with the Japanese source and the full English reference, including headings, prose, diagrams, formulas, tables, code, simulation claims, and references. The translation is a condensed edition that retains the central methods and conclusions. Clarified uniqueness of the invariant line measure up to positive scale and checked the simulation caveat."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized names and distinctions for the three chord-sampling rules, probability measure, E(2) invariance, Jeffreys rule, and reciprocal symmetry; corrected language-specific wording where noted."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the chord geometry, density and probability formulas, wine-water change of variables, Crofton perimeter ratio, Jeffreys volume element, and the displayed numerical values against the stated models."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Parsed and executed the localized NumPy simulation with N=1,000,000 and seed 42; its four displayed event probabilities match the recorded output."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the article reference targets: Jaynes DOI 10.1007/BF00709116, Jeffreys DOI 10.1098/rspa.1946.0056, and mean-chord review DOI 10.1051/epjn/2018010."
+        }
+      },
+      "summary": "AI translation review completed for this locale. The three exact probabilities remain tied to their stated sampling rules; Jaynes’s P=1/2 is scoped to the adopted invariant line-sampling model, and the truncated dx/x choice is distinguished from Jeffreys’s general rule.",
+      "limitations": [
+        "Reviewer is an AI system; no native-speaker or independent human review is claimed.",
+        "This locale is a condensed adaptation relative to the full Japanese and English versions; omitted supplementary derivations are listed in docs/translation-review/bertrand-paradox-source-notes.md.",
+        "The review covers the exact source and translation revisions identified by these hashes; later edits invalidate the record."
+      ]
+    },
+    "post/bertrand-paradox-principle-of-indifference-geometric-probability-jaynes-invariance/index.id.md": {
+      "source": "post/bertrand-paradox-principle-of-indifference-geometric-probability-jaynes-invariance/index.ja.md",
+      "sourceHash": "b711f68dc6a45711efad584edd228cad8e31cfffa8f6399cdce20fdf8d90d556",
+      "translationHash": "f2a5be31ac93a74d71b29288644716281cafded3659350f03d0ac8c2438c3989",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized article with the Japanese source and the full English reference, including headings, prose, diagrams, formulas, tables, code, simulation claims, and references. The translation is a condensed edition that retains the central methods and conclusions. Checked the compact derivations, simulation output, and model-specific caveats."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized names and distinctions for the three chord-sampling rules, probability measure, E(2) invariance, Jeffreys rule, and reciprocal symmetry; corrected language-specific wording where noted."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the chord geometry, density and probability formulas, wine-water change of variables, Crofton perimeter ratio, Jeffreys volume element, and the displayed numerical values against the stated models."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Parsed and executed the localized NumPy simulation with N=1,000,000 and seed 42; its four displayed event probabilities match the recorded output."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the article reference targets: Jaynes DOI 10.1007/BF00709116, Jeffreys DOI 10.1098/rspa.1946.0056, and mean-chord review DOI 10.1051/epjn/2018010."
+        }
+      },
+      "summary": "AI translation review completed for this locale. The three exact probabilities remain tied to their stated sampling rules; Jaynes’s P=1/2 is scoped to the adopted invariant line-sampling model, and the truncated dx/x choice is distinguished from Jeffreys’s general rule.",
+      "limitations": [
+        "Reviewer is an AI system; no native-speaker or independent human review is claimed.",
+        "This locale is a condensed adaptation relative to the full Japanese and English versions; omitted supplementary derivations are listed in docs/translation-review/bertrand-paradox-source-notes.md.",
+        "The review covers the exact source and translation revisions identified by these hashes; later edits invalidate the record."
+      ]
+    }
+  }
+}

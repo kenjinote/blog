@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-martin-fowler/index.pt.md": {
+      "source": "post/biography-martin-fowler/index.md",
+      "sourceHash": "7a4c2baa26208a59e128def2365adcb96733e3470bf526c8dc4ff8481d47ab20",
+      "translationHash": "5854171e5e37a47de7dd062e86546880ec7aa18d6cca7ebe1447745eea80275e",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete biography, timeline, Fowler’s contribution descriptions, technical definitions and the full conceptual Mermaid diagram with Japanese; also aligned the full quotation consistently with the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked waterfall, object-oriented programming, design patterns, refactoring, Active Record, Data Mapper, Agile Manifesto, CI, TDD, monolith, microservices and dependency injection."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, formulas, calculations or numerical derivations occur; dates and book years were checked as prose details."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains a conceptual Mermaid contribution diagram and no executable code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified the sole source link and its equivalent in all 12 translations resolve to existing localized object-oriented-programming pages with matching slugs. Removed misleading links to prompt-engineering pages and a Spanish microservices page."
+        }
+      },
+      "summary": "Compared the entire translation and contribution diagram with Japanese, checking software-engineering terminology and the one localized internal link. Removed conflicting duplicate dates, completed truncated English/Hindi/Indonesian descriptions, replaced misleading prompt-engineering or microservices links with the source-aligned OOP link, and expanded the Japanese quotation to match its full published wording in the translations.",
+      "limitations": [
+        "AI-only translation review; no native-speaker or professional translator independently reviewed the language editions.",
+        "Biographical and software-history claims were checked for translation fidelity, not independently fact-checked; the complete Fowler quotation was checked against the publisher-distributed Refactoring sample noted in source-notes.md.",
+        "No public deployment was performed; public rendering and post-publication link checks remain pending."
+      ]
+    }
+  }
+}

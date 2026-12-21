@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/hash-function-collision-sha3-keccak/index.ar.md": {
+      "source": "post/hash-function-collision-sha3-keccak/index.md",
+      "sourceHash": "51d8784c39c179492d4172c4c7415a8ef1ff01c39b12af538d96f50e294a112c",
+      "translationHash": "08b1fe0967ea2644af1b287378c914450a6b56971e3c03b55a69cce55e3938e5",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で原像・第2原像・衝突耐性、MD5・SHA-1の衝突、SHA-2、SHA-3の選定、スポンジの吸収と出力を照合。ハッシュ単独の認証という誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "FIPS 180-4、202、SP 800-185、RFC 9106を参照。SHA-2の伸長、HMAC、SHAKE、KMAC、Keccak-256とSHA3-256の違いを明確化。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "理想的なNビット出力の誕生日境界2^(N/2)、SHA3-256のr=1088、c=512、合計1600、衝突強度約128ビットと原像強度約256ビットを照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。圧縮連鎖とスポンジのMermaid図、数式を13版でローカル描画確認。ヒンディー語図の構文エラーと混入文字を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST、RFC Editor、SHAtteredの6 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "SHA-3-256の衝突強度、SHA-2伸長時のパディング、SHA-3選定の背景、パスワードとMACの扱いを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。暗号専門家と母語話者の独立校閲は未実施。",
+        "安全強度は一般的な攻撃を想定した概算。暗号方式の実装監査や安全性の証明は行っていない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/hash-function-collision-sha3-keccak/index.de.md": {
+      "source": "post/hash-function-collision-sha3-keccak/index.md",
+      "sourceHash": "51d8784c39c179492d4172c4c7415a8ef1ff01c39b12af538d96f50e294a112c",
+      "translationHash": "30358e0aedd32a108800b54d164fd0b80021479b723a21e940ebe574eabc290b",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で原像・第2原像・衝突耐性、MD5・SHA-1の衝突、SHA-2、SHA-3の選定、スポンジの吸収と出力を照合。ハッシュ単独の認証という誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "FIPS 180-4、202、SP 800-185、RFC 9106を参照。SHA-2の伸長、HMAC、SHAKE、KMAC、Keccak-256とSHA3-256の違いを明確化。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "理想的なNビット出力の誕生日境界2^(N/2)、SHA3-256のr=1088、c=512、合計1600、衝突強度約128ビットと原像強度約256ビットを照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。圧縮連鎖とスポンジのMermaid図、数式を13版でローカル描画確認。ヒンディー語図の構文エラーと混入文字を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST、RFC Editor、SHAtteredの6 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "SHA-3-256の衝突強度、SHA-2伸長時のパディング、SHA-3選定の背景、パスワードとMACの扱いを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。暗号専門家と母語話者の独立校閲は未実施。",
+        "安全強度は一般的な攻撃を想定した概算。暗号方式の実装監査や安全性の証明は行っていない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/hash-function-collision-sha3-keccak/index.en.md": {
+      "source": "post/hash-function-collision-sha3-keccak/index.md",
+      "sourceHash": "51d8784c39c179492d4172c4c7415a8ef1ff01c39b12af538d96f50e294a112c",
+      "translationHash": "4e3d4a1a57a97b53991b4024d82c60eb1e5dc7e244581d4397ce680d487f5560",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で原像・第2原像・衝突耐性、MD5・SHA-1の衝突、SHA-2、SHA-3の選定、スポンジの吸収と出力を照合。ハッシュ単独の認証という誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "FIPS 180-4、202、SP 800-185、RFC 9106を参照。SHA-2の伸長、HMAC、SHAKE、KMAC、Keccak-256とSHA3-256の違いを明確化。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "理想的なNビット出力の誕生日境界2^(N/2)、SHA3-256のr=1088、c=512、合計1600、衝突強度約128ビットと原像強度約256ビットを照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。圧縮連鎖とスポンジのMermaid図、数式を13版でローカル描画確認。ヒンディー語図の構文エラーと混入文字を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST、RFC Editor、SHAtteredの6 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "SHA-3-256の衝突強度、SHA-2伸長時のパディング、SHA-3選定の背景、パスワードとMACの扱いを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。暗号専門家と母語話者の独立校閲は未実施。",
+        "安全強度は一般的な攻撃を想定した概算。暗号方式の実装監査や安全性の証明は行っていない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/hash-function-collision-sha3-keccak/index.es.md": {
+      "source": "post/hash-function-collision-sha3-keccak/index.md",
+      "sourceHash": "51d8784c39c179492d4172c4c7415a8ef1ff01c39b12af538d96f50e294a112c",
+      "translationHash": "fbdb5b8db5f3c39c73444b0a4649035973becd4beb5ddfa5dc9b0bae38115924",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で原像・第2原像・衝突耐性、MD5・SHA-1の衝突、SHA-2、SHA-3の選定、スポンジの吸収と出力を照合。ハッシュ単独の認証という誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "FIPS 180-4、202、SP 800-185、RFC 9106を参照。SHA-2の伸長、HMAC、SHAKE、KMAC、Keccak-256とSHA3-256の違いを明確化。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "理想的なNビット出力の誕生日境界2^(N/2)、SHA3-256のr=1088、c=512、合計1600、衝突強度約128ビットと原像強度約256ビットを照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。圧縮連鎖とスポンジのMermaid図、数式を13版でローカル描画確認。ヒンディー語図の構文エラーと混入文字を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST、RFC Editor、SHAtteredの6 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "SHA-3-256の衝突強度、SHA-2伸長時のパディング、SHA-3選定の背景、パスワードとMACの扱いを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。暗号専門家と母語話者の独立校閲は未実施。",
+        "安全強度は一般的な攻撃を想定した概算。暗号方式の実装監査や安全性の証明は行っていない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/hash-function-collision-sha3-keccak/index.fr.md": {
+      "source": "post/hash-function-collision-sha3-keccak/index.md",
+      "sourceHash": "51d8784c39c179492d4172c4c7415a8ef1ff01c39b12af538d96f50e294a112c",
+      "translationHash": "10944f764c6ea839972327dd7169b492dd3fa07e1bbe254e7d63b588bbfad933",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で原像・第2原像・衝突耐性、MD5・SHA-1の衝突、SHA-2、SHA-3の選定、スポンジの吸収と出力を照合。ハッシュ単独の認証という誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "FIPS 180-4、202、SP 800-185、RFC 9106を参照。SHA-2の伸長、HMAC、SHAKE、KMAC、Keccak-256とSHA3-256の違いを明確化。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "理想的なNビット出力の誕生日境界2^(N/2)、SHA3-256のr=1088、c=512、合計1600、衝突強度約128ビットと原像強度約256ビットを照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。圧縮連鎖とスポンジのMermaid図、数式を13版でローカル描画確認。ヒンディー語図の構文エラーと混入文字を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST、RFC Editor、SHAtteredの6 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "SHA-3-256の衝突強度、SHA-2伸長時のパディング、SHA-3選定の背景、パスワードとMACの扱いを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。暗号専門家と母語話者の独立校閲は未実施。",
+        "安全強度は一般的な攻撃を想定した概算。暗号方式の実装監査や安全性の証明は行っていない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/hash-function-collision-sha3-keccak/index.hi.md": {
+      "source": "post/hash-function-collision-sha3-keccak/index.md",
+      "sourceHash": "51d8784c39c179492d4172c4c7415a8ef1ff01c39b12af538d96f50e294a112c",
+      "translationHash": "c693e0a130a7f5308e9a23278df8cb0f5e483561573e000de3f4f36c873dcd51",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で原像・第2原像・衝突耐性、MD5・SHA-1の衝突、SHA-2、SHA-3の選定、スポンジの吸収と出力を照合。ハッシュ単独の認証という誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "FIPS 180-4、202、SP 800-185、RFC 9106を参照。SHA-2の伸長、HMAC、SHAKE、KMAC、Keccak-256とSHA3-256の違いを明確化。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "理想的なNビット出力の誕生日境界2^(N/2)、SHA3-256のr=1088、c=512、合計1600、衝突強度約128ビットと原像強度約256ビットを照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。圧縮連鎖とスポンジのMermaid図、数式を13版でローカル描画確認。ヒンディー語図の構文エラーと混入文字を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST、RFC Editor、SHAtteredの6 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "SHA-3-256の衝突強度、SHA-2伸長時のパディング、SHA-3選定の背景、パスワードとMACの扱いを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。暗号専門家と母語話者の独立校閲は未実施。",
+        "安全強度は一般的な攻撃を想定した概算。暗号方式の実装監査や安全性の証明は行っていない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/hash-function-collision-sha3-keccak/index.id.md": {
+      "source": "post/hash-function-collision-sha3-keccak/index.md",
+      "sourceHash": "51d8784c39c179492d4172c4c7415a8ef1ff01c39b12af538d96f50e294a112c",
+      "translationHash": "3b459f571795dfb68eb4cad3026102554df80c24be8d3b68bc28a5fa4886b690",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で原像・第2原像・衝突耐性、MD5・SHA-1の衝突、SHA-2、SHA-3の選定、スポンジの吸収と出力を照合。ハッシュ単独の認証という誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "FIPS 180-4、202、SP 800-185、RFC 9106を参照。SHA-2の伸長、HMAC、SHAKE、KMAC、Keccak-256とSHA3-256の違いを明確化。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "理想的なNビット出力の誕生日境界2^(N/2)、SHA3-256のr=1088、c=512、合計1600、衝突強度約128ビットと原像強度約256ビットを照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。圧縮連鎖とスポンジのMermaid図、数式を13版でローカル描画確認。ヒンディー語図の構文エラーと混入文字を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST、RFC Editor、SHAtteredの6 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "SHA-3-256の衝突強度、SHA-2伸長時のパディング、SHA-3選定の背景、パスワードとMACの扱いを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。暗号専門家と母語話者の独立校閲は未実施。",
+        "安全強度は一般的な攻撃を想定した概算。暗号方式の実装監査や安全性の証明は行っていない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/hash-function-collision-sha3-keccak/index.ko.md": {
+      "source": "post/hash-function-collision-sha3-keccak/index.md",
+      "sourceHash": "51d8784c39c179492d4172c4c7415a8ef1ff01c39b12af538d96f50e294a112c",
+      "translationHash": "895cbdfcde298c97820ed2fe7c991a87039c3bfcf49757709a1b607d818eeec6",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で原像・第2原像・衝突耐性、MD5・SHA-1の衝突、SHA-2、SHA-3の選定、スポンジの吸収と出力を照合。ハッシュ単独の認証という誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "FIPS 180-4、202、SP 800-185、RFC 9106を参照。SHA-2の伸長、HMAC、SHAKE、KMAC、Keccak-256とSHA3-256の違いを明確化。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "理想的なNビット出力の誕生日境界2^(N/2)、SHA3-256のr=1088、c=512、合計1600、衝突強度約128ビットと原像強度約256ビットを照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。圧縮連鎖とスポンジのMermaid図、数式を13版でローカル描画確認。ヒンディー語図の構文エラーと混入文字を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST、RFC Editor、SHAtteredの6 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "SHA-3-256の衝突強度、SHA-2伸長時のパディング、SHA-3選定の背景、パスワードとMACの扱いを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。暗号専門家と母語話者の独立校閲は未実施。",
+        "安全強度は一般的な攻撃を想定した概算。暗号方式の実装監査や安全性の証明は行っていない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/hash-function-collision-sha3-keccak/index.pt.md": {
+      "source": "post/hash-function-collision-sha3-keccak/index.md",
+      "sourceHash": "51d8784c39c179492d4172c4c7415a8ef1ff01c39b12af538d96f50e294a112c",
+      "translationHash": "a06ac5f42c69cb581e4b0faaf979ca09012ec49689776546554acc1ab7383675",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で原像・第2原像・衝突耐性、MD5・SHA-1の衝突、SHA-2、SHA-3の選定、スポンジの吸収と出力を照合。ハッシュ単独の認証という誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "FIPS 180-4、202、SP 800-185、RFC 9106を参照。SHA-2の伸長、HMAC、SHAKE、KMAC、Keccak-256とSHA3-256の違いを明確化。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "理想的なNビット出力の誕生日境界2^(N/2)、SHA3-256のr=1088、c=512、合計1600、衝突強度約128ビットと原像強度約256ビットを照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。圧縮連鎖とスポンジのMermaid図、数式を13版でローカル描画確認。ヒンディー語図の構文エラーと混入文字を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST、RFC Editor、SHAtteredの6 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "SHA-3-256の衝突強度、SHA-2伸長時のパディング、SHA-3選定の背景、パスワードとMACの扱いを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。暗号専門家と母語話者の独立校閲は未実施。",
+        "安全強度は一般的な攻撃を想定した概算。暗号方式の実装監査や安全性の証明は行っていない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/hash-function-collision-sha3-keccak/index.ru.md": {
+      "source": "post/hash-function-collision-sha3-keccak/index.md",
+      "sourceHash": "51d8784c39c179492d4172c4c7415a8ef1ff01c39b12af538d96f50e294a112c",
+      "translationHash": "44b7c8b41117f8b25e187a66752c6847c97723ade80432afe0f7682569ec9a64",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で原像・第2原像・衝突耐性、MD5・SHA-1の衝突、SHA-2、SHA-3の選定、スポンジの吸収と出力を照合。ハッシュ単独の認証という誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "FIPS 180-4、202、SP 800-185、RFC 9106を参照。SHA-2の伸長、HMAC、SHAKE、KMAC、Keccak-256とSHA3-256の違いを明確化。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "理想的なNビット出力の誕生日境界2^(N/2)、SHA3-256のr=1088、c=512、合計1600、衝突強度約128ビットと原像強度約256ビットを照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。圧縮連鎖とスポンジのMermaid図、数式を13版でローカル描画確認。ヒンディー語図の構文エラーと混入文字を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST、RFC Editor、SHAtteredの6 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "SHA-3-256の衝突強度、SHA-2伸長時のパディング、SHA-3選定の背景、パスワードとMACの扱いを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。暗号専門家と母語話者の独立校閲は未実施。",
+        "安全強度は一般的な攻撃を想定した概算。暗号方式の実装監査や安全性の証明は行っていない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/hash-function-collision-sha3-keccak/index.zh-cn.md": {
+      "source": "post/hash-function-collision-sha3-keccak/index.md",
+      "sourceHash": "51d8784c39c179492d4172c4c7415a8ef1ff01c39b12af538d96f50e294a112c",
+      "translationHash": "68839bc4d0489775523c327e665a194401400befb82beeb2c7a92e1235d862f4",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で原像・第2原像・衝突耐性、MD5・SHA-1の衝突、SHA-2、SHA-3の選定、スポンジの吸収と出力を照合。ハッシュ単独の認証という誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "FIPS 180-4、202、SP 800-185、RFC 9106を参照。SHA-2の伸長、HMAC、SHAKE、KMAC、Keccak-256とSHA3-256の違いを明確化。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "理想的なNビット出力の誕生日境界2^(N/2)、SHA3-256のr=1088、c=512、合計1600、衝突強度約128ビットと原像強度約256ビットを照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。圧縮連鎖とスポンジのMermaid図、数式を13版でローカル描画確認。ヒンディー語図の構文エラーと混入文字を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST、RFC Editor、SHAtteredの6 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "SHA-3-256の衝突強度、SHA-2伸長時のパディング、SHA-3選定の背景、パスワードとMACの扱いを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。暗号専門家と母語話者の独立校閲は未実施。",
+        "安全強度は一般的な攻撃を想定した概算。暗号方式の実装監査や安全性の証明は行っていない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/hash-function-collision-sha3-keccak/index.zh-tw.md": {
+      "source": "post/hash-function-collision-sha3-keccak/index.md",
+      "sourceHash": "51d8784c39c179492d4172c4c7415a8ef1ff01c39b12af538d96f50e294a112c",
+      "translationHash": "9bf6700c013b2f0440d4aaa7b038dc13c96720d68cab804cb185135fe41c1ea9",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で原像・第2原像・衝突耐性、MD5・SHA-1の衝突、SHA-2、SHA-3の選定、スポンジの吸収と出力を照合。ハッシュ単独の認証という誤解を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "FIPS 180-4、202、SP 800-185、RFC 9106を参照。SHA-2の伸長、HMAC、SHAKE、KMAC、Keccak-256とSHA3-256の違いを明確化。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "理想的なNビット出力の誕生日境界2^(N/2)、SHA3-256のr=1088、c=512、合計1600、衝突強度約128ビットと原像強度約256ビットを照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。圧縮連鎖とスポンジのMermaid図、数式を13版でローカル描画確認。ヒンディー語図の構文エラーと混入文字を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NIST、RFC Editor、SHAtteredの6 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "SHA-3-256の衝突強度、SHA-2伸長時のパディング、SHA-3選定の背景、パスワードとMACの扱いを修正。",
+      "limitations": [
+        "Codex (AI) による校閲。暗号専門家と母語話者の独立校閲は未実施。",
+        "安全強度は一般的な攻撃を想定した概算。暗号方式の実装監査や安全性の証明は行っていない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    }
+  }
+}

@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/business-dunbars-number/index.ar.md": {
+      "source": "post/business-dunbars-number/index.md",
+      "sourceHash": "5c9b2af0f60a9de7ea7129dcdc28f4ebe6b0145a15e4f8c1f5ada4eb0f946cc1",
+      "translationHash": "c57d335f32bc99a5cb4db4e4f5aaa1a851752b6351569d6d690d41027785b143",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete ar translation was compared with the Japanese source across all five sections, the Dunbar layers, historical and social examples, the digital-society discussion, organizational strategies, conclusion, and all numerical claims. No meaning-changing omissions or numerical discrepancies were found in the article comparison."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Dunbar’s number, stable social relationships, support/sympathy/affinity groups, active network, neocortex, social layers, tribes, and organizational-design terminology. Corrected the support-group wording where it was mistranslated or misleading."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "There are no mathematical formulas or derivations in the source or translation. Compared the numerical claims (148, 150, 3–5×, layer sizes, and military/company ranges) with the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the relationship-layer diagram has 7 nodes and 6 directed edges; the organization diagram has 7 nodes and 7 directed edges. Both structures match. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks; there are no link targets to validate."
+        }
+      },
+      "summary": "Complete static article review for ar. Compared all sections and numerical claims with the Japanese source, checked core terminology and both diagram structures, and corrected the verified wording or typography issues noted above where applicable.",
+      "limitations": [
+        "AI review; a native-language editor or organizational-behavior specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not built, and the published page was not checked."
+      ]
+    },
+    "post/business-dunbars-number/index.de.md": {
+      "source": "post/business-dunbars-number/index.md",
+      "sourceHash": "5c9b2af0f60a9de7ea7129dcdc28f4ebe6b0145a15e4f8c1f5ada4eb0f946cc1",
+      "translationHash": "db0b7f08917e3448b66be62b427532546052f2e0faae3bb92814849d776872e0",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete de translation was compared with the Japanese source across all five sections, the Dunbar layers, historical and social examples, the digital-society discussion, organizational strategies, conclusion, and all numerical claims. Corrected the literal, misleading phrase for tacit understanding to “stillschweigendes Einvernehmen.”"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Dunbar’s number, stable social relationships, support/sympathy/affinity groups, active network, neocortex, social layers, tribes, and organizational-design terminology. Corrected the support-group wording where it was mistranslated or misleading."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "There are no mathematical formulas or derivations in the source or translation. Compared the numerical claims (148, 150, 3–5×, layer sizes, and military/company ranges) with the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the relationship-layer diagram has 7 nodes and 6 directed edges; the organization diagram has 7 nodes and 7 directed edges. Both structures match. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks; there are no link targets to validate."
+        }
+      },
+      "summary": "Complete static article review for de. Compared all sections and numerical claims with the Japanese source, checked core terminology and both diagram structures, and corrected the verified wording or typography issues noted above where applicable.",
+      "limitations": [
+        "AI review; a native-language editor or organizational-behavior specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not built, and the published page was not checked."
+      ]
+    },
+    "post/business-dunbars-number/index.en.md": {
+      "source": "post/business-dunbars-number/index.md",
+      "sourceHash": "5c9b2af0f60a9de7ea7129dcdc28f4ebe6b0145a15e4f8c1f5ada4eb0f946cc1",
+      "translationHash": "243b35ca695fdd9a66707a265757c6e9ab616cb0076d806d75523ab342e202b3",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete en translation was compared with the Japanese source across all five sections, the Dunbar layers, historical and social examples, the digital-society discussion, organizational strategies, conclusion, and all numerical claims. No meaning-changing omissions or numerical discrepancies were found in the article comparison."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Dunbar’s number, stable social relationships, support/sympathy/affinity groups, active network, neocortex, social layers, tribes, and organizational-design terminology. Corrected the support-group wording where it was mistranslated or misleading."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "There are no mathematical formulas or derivations in the source or translation. Compared the numerical claims (148, 150, 3–5×, layer sizes, and military/company ranges) with the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the relationship-layer diagram has 7 nodes and 6 directed edges; the organization diagram has 7 nodes and 7 directed edges. Both structures match. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks; there are no link targets to validate."
+        }
+      },
+      "summary": "Complete static article review for en. Compared all sections and numerical claims with the Japanese source, checked core terminology and both diagram structures, and corrected the verified wording or typography issues noted above where applicable.",
+      "limitations": [
+        "AI review; a native-language editor or organizational-behavior specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not built, and the published page was not checked."
+      ]
+    },
+    "post/business-dunbars-number/index.es.md": {
+      "source": "post/business-dunbars-number/index.md",
+      "sourceHash": "5c9b2af0f60a9de7ea7129dcdc28f4ebe6b0145a15e4f8c1f5ada4eb0f946cc1",
+      "translationHash": "50f788c7917325b45b6185c25edf94acac851380b229c0257d22185be60bcc92",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete es translation was compared with the Japanese source across all five sections, the Dunbar layers, historical and social examples, the digital-society discussion, organizational strategies, conclusion, and all numerical claims. No meaning-changing omissions or numerical discrepancies were found in the article comparison."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Dunbar’s number, stable social relationships, support/sympathy/affinity groups, active network, neocortex, social layers, tribes, and organizational-design terminology. Corrected the support-group wording where it was mistranslated or misleading."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "There are no mathematical formulas or derivations in the source or translation. Compared the numerical claims (148, 150, 3–5×, layer sizes, and military/company ranges) with the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the relationship-layer diagram has 7 nodes and 6 directed edges; the organization diagram has 7 nodes and 7 directed edges. Both structures match. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks; there are no link targets to validate."
+        }
+      },
+      "summary": "Complete static article review for es. Compared all sections and numerical claims with the Japanese source, checked core terminology and both diagram structures, and corrected the verified wording or typography issues noted above where applicable.",
+      "limitations": [
+        "AI review; a native-language editor or organizational-behavior specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not built, and the published page was not checked."
+      ]
+    },
+    "post/business-dunbars-number/index.fr.md": {
+      "source": "post/business-dunbars-number/index.md",
+      "sourceHash": "5c9b2af0f60a9de7ea7129dcdc28f4ebe6b0145a15e4f8c1f5ada4eb0f946cc1",
+      "translationHash": "6fc99c9c9e1b13cb775880ffbf39ec757ed61f43a6cb3e38090ca28f725bbd74",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete fr translation was compared with the Japanese source across all five sections, the Dunbar layers, historical and social examples, the digital-society discussion, organizational strategies, conclusion, and all numerical claims. Restored French accents in Mermaid labels."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Dunbar’s number, stable social relationships, support/sympathy/affinity groups, active network, neocortex, social layers, tribes, and organizational-design terminology. Corrected the support-group wording where it was mistranslated or misleading."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "There are no mathematical formulas or derivations in the source or translation. Compared the numerical claims (148, 150, 3–5×, layer sizes, and military/company ranges) with the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the relationship-layer diagram has 7 nodes and 6 directed edges; the organization diagram has 7 nodes and 7 directed edges. Both structures match. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks; there are no link targets to validate."
+        }
+      },
+      "summary": "Complete static article review for fr. Compared all sections and numerical claims with the Japanese source, checked core terminology and both diagram structures, and corrected the verified wording or typography issues noted above where applicable.",
+      "limitations": [
+        "AI review; a native-language editor or organizational-behavior specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not built, and the published page was not checked."
+      ]
+    },
+    "post/business-dunbars-number/index.hi.md": {
+      "source": "post/business-dunbars-number/index.md",
+      "sourceHash": "5c9b2af0f60a9de7ea7129dcdc28f4ebe6b0145a15e4f8c1f5ada4eb0f946cc1",
+      "translationHash": "9c6a4ab7425af1d5f355047dd9e40dfa61c7af9a92648a17fd8028f2b7bf6979",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete hi translation was compared with the Japanese source across all five sections, the Dunbar layers, historical and social examples, the digital-society discussion, organizational strategies, conclusion, and all numerical claims. Corrected “support clique” to support group and corrected “hundreds of thousands” to “tens of thousands” to match the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Dunbar’s number, stable social relationships, support/sympathy/affinity groups, active network, neocortex, social layers, tribes, and organizational-design terminology. Corrected the support-group wording where it was mistranslated or misleading."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "There are no mathematical formulas or derivations in the source or translation. Compared the numerical claims (148, 150, 3–5×, layer sizes, and military/company ranges) with the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the relationship-layer diagram has 7 nodes and 6 directed edges; the organization diagram has 7 nodes and 7 directed edges. Both structures match. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks; there are no link targets to validate."
+        }
+      },
+      "summary": "Complete static article review for hi. Compared all sections and numerical claims with the Japanese source, checked core terminology and both diagram structures, and corrected the verified wording or typography issues noted above where applicable.",
+      "limitations": [
+        "AI review; a native-language editor or organizational-behavior specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not built, and the published page was not checked."
+      ]
+    },
+    "post/business-dunbars-number/index.id.md": {
+      "source": "post/business-dunbars-number/index.md",
+      "sourceHash": "5c9b2af0f60a9de7ea7129dcdc28f4ebe6b0145a15e4f8c1f5ada4eb0f946cc1",
+      "translationHash": "a0834e0f3e589658adc9eef57f5fdd5743836603a88ff6275925584ac190441b",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete id translation was compared with the Japanese source across all five sections, the Dunbar layers, historical and social examples, the digital-society discussion, organizational strategies, conclusion, and all numerical claims. Corrected “Klik Dukungan” (support click) to “Kelompok Dukungan” (support group)."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Dunbar’s number, stable social relationships, support/sympathy/affinity groups, active network, neocortex, social layers, tribes, and organizational-design terminology. Corrected the support-group wording where it was mistranslated or misleading."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "There are no mathematical formulas or derivations in the source or translation. Compared the numerical claims (148, 150, 3–5×, layer sizes, and military/company ranges) with the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the relationship-layer diagram has 7 nodes and 6 directed edges; the organization diagram has 7 nodes and 7 directed edges. Both structures match. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks; there are no link targets to validate."
+        }
+      },
+      "summary": "Complete static article review for id. Compared all sections and numerical claims with the Japanese source, checked core terminology and both diagram structures, and corrected the verified wording or typography issues noted above where applicable.",
+      "limitations": [
+        "AI review; a native-language editor or organizational-behavior specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not built, and the published page was not checked."
+      ]
+    },
+    "post/business-dunbars-number/index.ko.md": {
+      "source": "post/business-dunbars-number/index.md",
+      "sourceHash": "5c9b2af0f60a9de7ea7129dcdc28f4ebe6b0145a15e4f8c1f5ada4eb0f946cc1",
+      "translationHash": "37800bbda454ac84d9454d7175355564bc4b8d28cce49e3860ec16578616a93c",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete ko translation was compared with the Japanese source across all five sections, the Dunbar layers, historical and social examples, the digital-society discussion, organizational strategies, conclusion, and all numerical claims. Corrected the transliteration of “support clique” from “click” to “support group.”"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Dunbar’s number, stable social relationships, support/sympathy/affinity groups, active network, neocortex, social layers, tribes, and organizational-design terminology. Corrected the support-group wording where it was mistranslated or misleading."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "There are no mathematical formulas or derivations in the source or translation. Compared the numerical claims (148, 150, 3–5×, layer sizes, and military/company ranges) with the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the relationship-layer diagram has 7 nodes and 6 directed edges; the organization diagram has 7 nodes and 7 directed edges. Both structures match. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks; there are no link targets to validate."
+        }
+      },
+      "summary": "Complete static article review for ko. Compared all sections and numerical claims with the Japanese source, checked core terminology and both diagram structures, and corrected the verified wording or typography issues noted above where applicable.",
+      "limitations": [
+        "AI review; a native-language editor or organizational-behavior specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not built, and the published page was not checked."
+      ]
+    },
+    "post/business-dunbars-number/index.pt.md": {
+      "source": "post/business-dunbars-number/index.md",
+      "sourceHash": "5c9b2af0f60a9de7ea7129dcdc28f4ebe6b0145a15e4f8c1f5ada4eb0f946cc1",
+      "translationHash": "29e0a117a191fa09ad83bdf7cff2251e964f5e52644c4b009eaae53374e85e86",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete pt translation was compared with the Japanese source across all five sections, the Dunbar layers, historical and social examples, the digital-society discussion, organizational strategies, conclusion, and all numerical claims. Fixed the typo “ineviramente” to “inevitavelmente.”"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Dunbar’s number, stable social relationships, support/sympathy/affinity groups, active network, neocortex, social layers, tribes, and organizational-design terminology. Corrected the support-group wording where it was mistranslated or misleading."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "There are no mathematical formulas or derivations in the source or translation. Compared the numerical claims (148, 150, 3–5×, layer sizes, and military/company ranges) with the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the relationship-layer diagram has 7 nodes and 6 directed edges; the organization diagram has 7 nodes and 7 directed edges. Both structures match. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks; there are no link targets to validate."
+        }
+      },
+      "summary": "Complete static article review for pt. Compared all sections and numerical claims with the Japanese source, checked core terminology and both diagram structures, and corrected the verified wording or typography issues noted above where applicable.",
+      "limitations": [
+        "AI review; a native-language editor or organizational-behavior specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not built, and the published page was not checked."
+      ]
+    },
+    "post/business-dunbars-number/index.ru.md": {
+      "source": "post/business-dunbars-number/index.md",
+      "sourceHash": "5c9b2af0f60a9de7ea7129dcdc28f4ebe6b0145a15e4f8c1f5ada4eb0f946cc1",
+      "translationHash": "f22f91f1bd465f3912156f4598ec75fd8a97f86ac58c930ec1c50bb4f7a0c7d1",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete ru translation was compared with the Japanese source across all five sections, the Dunbar layers, historical and social examples, the digital-society discussion, organizational strategies, conclusion, and all numerical claims. No meaning-changing omissions or numerical discrepancies were found in the article comparison."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Dunbar’s number, stable social relationships, support/sympathy/affinity groups, active network, neocortex, social layers, tribes, and organizational-design terminology. Corrected the support-group wording where it was mistranslated or misleading."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "There are no mathematical formulas or derivations in the source or translation. Compared the numerical claims (148, 150, 3–5×, layer sizes, and military/company ranges) with the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the relationship-layer diagram has 7 nodes and 6 directed edges; the organization diagram has 7 nodes and 7 directed edges. Both structures match. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks; there are no link targets to validate."
+        }
+      },
+      "summary": "Complete static article review for ru. Compared all sections and numerical claims with the Japanese source, checked core terminology and both diagram structures, and corrected the verified wording or typography issues noted above where applicable.",
+      "limitations": [
+        "AI review; a native-language editor or organizational-behavior specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not built, and the published page was not checked."
+      ]
+    },
+    "post/business-dunbars-number/index.zh-cn.md": {
+      "source": "post/business-dunbars-number/index.md",
+      "sourceHash": "5c9b2af0f60a9de7ea7129dcdc28f4ebe6b0145a15e4f8c1f5ada4eb0f946cc1",
+      "translationHash": "18744f43c53bf67e8cbcbd38b596dc849cdaa94ad5ce7482afaae9c80c4bf18d",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete zh-cn translation was compared with the Japanese source across all five sections, the Dunbar layers, historical and social examples, the digital-society discussion, organizational strategies, conclusion, and all numerical claims. No meaning-changing omissions or numerical discrepancies were found in the article comparison."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Dunbar’s number, stable social relationships, support/sympathy/affinity groups, active network, neocortex, social layers, tribes, and organizational-design terminology. Corrected the support-group wording where it was mistranslated or misleading."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "There are no mathematical formulas or derivations in the source or translation. Compared the numerical claims (148, 150, 3–5×, layer sizes, and military/company ranges) with the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the relationship-layer diagram has 7 nodes and 6 directed edges; the organization diagram has 7 nodes and 7 directed edges. Both structures match. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks; there are no link targets to validate."
+        }
+      },
+      "summary": "Complete static article review for zh-cn. Compared all sections and numerical claims with the Japanese source, checked core terminology and both diagram structures, and corrected the verified wording or typography issues noted above where applicable.",
+      "limitations": [
+        "AI review; a native-language editor or organizational-behavior specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not built, and the published page was not checked."
+      ]
+    },
+    "post/business-dunbars-number/index.zh-tw.md": {
+      "source": "post/business-dunbars-number/index.md",
+      "sourceHash": "5c9b2af0f60a9de7ea7129dcdc28f4ebe6b0145a15e4f8c1f5ada4eb0f946cc1",
+      "translationHash": "822cac00267a4338647dd5fa72e68d69ba8696eb7860a4be081d9697c889740c",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete zh-tw translation was compared with the Japanese source across all five sections, the Dunbar layers, historical and social examples, the digital-society discussion, organizational strategies, conclusion, and all numerical claims. No meaning-changing omissions or numerical discrepancies were found in the article comparison."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Dunbar’s number, stable social relationships, support/sympathy/affinity groups, active network, neocortex, social layers, tribes, and organizational-design terminology. Corrected the support-group wording where it was mistranslated or misleading."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "There are no mathematical formulas or derivations in the source or translation. Compared the numerical claims (148, 150, 3–5×, layer sizes, and military/company ranges) with the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the relationship-layer diagram has 7 nodes and 6 directed edges; the organization diagram has 7 nodes and 7 directed edges. Both structures match. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks; there are no link targets to validate."
+        }
+      },
+      "summary": "Complete static article review for zh-tw. Compared all sections and numerical claims with the Japanese source, checked core terminology and both diagram structures, and corrected the verified wording or typography issues noted above where applicable.",
+      "limitations": [
+        "AI review; a native-language editor or organizational-behavior specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not built, and the published page was not checked."
+      ]
+    }
+  }
+}

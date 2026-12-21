@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/android-os-architecture-history/index.hi.md": {
+      "source": "post/android-os-architecture-history/index.md",
+      "sourceHash": "ae186b600ff53f7662f6919829f2d65521f784310a81e1cc03b63c8ef4c8bdf4",
+      "translationHash": "0d2040b219b83b218919fe63eb847baf3f03f124f9ae26e607c557138e82c0ab",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "हिंदी अनुवाद की सभी ग्यारह धाराओं को मूल से मिलाया और “Linux” तथा PGO के दो शब्दावली/टाइपोग्राफी दोष सुधारे।",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Android की पाँच परतें, Linux संसाधन प्रबंधन और LMK, UID/सैंडबॉक्स, HAL, Dalvik/JIT, ART/AOT, AOSP और निष्कर्ष जाँचे। सभी खंड और मुख्य तर्क मौजूद हैं।"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Linux को “लाइनक्स” लिखने की त्रुटि सुधारी और PGO को “प्रोफाइल-निर्देशित ऑप्टिमाइज़ेशन” के रूप में स्पष्ट किया। Linux kernel, LMK, UID, HAL/API, Dalvik, .dex, JIT, ART/AOT, AOSP, Apache License और GPL शब्द भी जाँचे।"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "गणितीय समीकरण नहीं हैं; पाँच परतें, Android 2.2/4.4/5.0/7.0, .dex और लाइसेंस संस्करण मूल से मिलाए।"
+        },
+        "code": {
+          "status": "checked",
+          "note": "एकमात्र Mermaid आरेख में घटक और सात दिशात्मक संबंध मूल से मेल खाते हैं; executable code नहीं है।"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Linux kernel और garbage collection के दो लिंक /hi/ पथ पर सही हैं।"
+        }
+      },
+      "limitations": [
+        "校閲はCodexによるAI作業であり、母語話者編集者またはAndroid専門家の人手承認ではありません。",
+        "技術・歴史情報は日本語原文と照合しましたが、独立した外部検証は行っていません。",
+        "Hugoビルドと多言語検査は156ページで成功し、hreflangとサイドバーURLを確認しました。公開と公開後確認は未実施で、他言語と記事が残っています。"
+      ]
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/auction-theory-game-theory-vickrey-mechanism-design-guide/index.fr.md": {
+      "source": "post/auction-theory-game-theory-vickrey-mechanism-design-guide/index.ja.md",
+      "sourceHash": "f787af42e90bc8a8fdc3028e6be33ca87bdedb6bfae0cc5e5733b42a07581d87",
+      "translationHash": "960fa91f3e5efd40e259d3acf0f24c7fe3aa980a7bb8d9ad1d1b02b48cc0e5c1",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared and revised the complete French article against the Japanese source. Restored all seven main sections, 17 subsections, seven sub-subsections, and nine Mermaid diagrams. Reviewed auction formats, the Vickrey payoff proof, VCG allocation and pivot payment, revenue-equivalence assumptions, first-price equilibrium derivation, common-value conditioning, SMRA, GSP, and header bidding. Corrected the winner's-curse overstatement and sourced the New Zealand examples.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Restored omitted format and information-model detail, VCG, equilibrium derivation, the New Zealand auction, separate digital-ad sections, header bidding, and the concluding lessons. Described winner's curse as a conditional-selection risk rather than a guaranteed overestimate."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked French terminology and standard English labels for private/common values, weakly dominant strategy, bid shading, VCG/Clarke pivot, revenue equivalence, winner's curse, SMRA, GSP, and header bidding. Native French editorial review is still advisable."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the Vickrey payoff and deviation cases, VCG allocation/payment, theorem assumptions, uniform-value expected utility and equilibrium derivation, conditional common-value expression, and GSP rank/payment equations. French has 15 display-math blocks versus 24 in the source; the main derivation was restored while some intermediate expressions are summarized in prose."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all nine Mermaid diagrams covering the timeline, four formats, Vickrey proof, VCG, revenue equivalence, winner's curse, SMRA, GSP, and header bidding. No executable code appears in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Japanese source has no body links. Added two opened references for the New Zealand spectrum auction: the Radio Spectrum Management New Zealand report and John McMillan's American Economic Association article."
+        }
+      },
+      "limitations": [
+        "AI review by Codex, not human proofreading; a native French editor should review style and specialist terminology.",
+        "The New Zealand examples were checked against the cited government report and AEA article. Other historical and empirical claims were not independently fact-checked.",
+        "This is locale 12 of 12 for the article. Publication verification is pending; no deployment was performed."
+      ]
+    }
+  }
+}

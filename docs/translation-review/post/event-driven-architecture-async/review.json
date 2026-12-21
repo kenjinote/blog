@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/event-driven-architecture-async/index.en.md": {
+      "source": "post/event-driven-architecture-async/index.md",
+      "sourceHash": "f6f60223f0ef6ec5601f5145842bc318118b71e0482750dc14c946f9e0bfc859",
+      "translationHash": "8984186656f596f28b21cb52723f7bc91f9e505aa46f20d12719d1989c0eeb7d",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the full English edition with the Japanese source: asynchronous throughput claims, Node.js delegation, callback behavior, task races, Actor isolation, Rust code, throughput model, broker durability, CQRS/Event Sourcing distinction, formula, use cases and internal links. Clarified overgeneralized performance and lock claims.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Checked every section, diagrams and examples. Clarified that async work may help I/O-heavy workloads but does not guarantee throughput gains; async tasks can still race; single-threaded JavaScript does not need a lock for state used only on that thread; Actor isolation is a design property, not a universal lock-free guarantee."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed asynchronous processing, Node.js Event Loop, callback queues, actor state/mailboxes, Rust mpsc/oneshot, CQRS, Event Sourcing, eventual consistency and idempotency terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the account-balance equation and the simplified actor-throughput model. The latter is explicitly caveated; it is not presented as a performance guarantee. No other equations or derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the JavaScript Promise/async example, Rust Tokio mpsc/oneshot Actor example, and all Mermaid diagrams across the translation. Removed the unused Arc import from source and translations. Snippets were not executed as standalone projects."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared internal links with the Japanese source. All seven source target articles are linked in this locale using locale-specific paths, and each target translation exists. German also retains a relevant extra state-management link. No external bibliography is embedded; Node.js, Tokio and Microsoft CQRS primary documentation were consulted for factual checks."
+        }
+      },
+      "limitations": [
+        "AI proofreading only; no native-language editor sign-off.",
+        "Complete article content, mathematics, code examples, Mermaid diagrams, and internal links were reviewed; code snippets were not independently executed.",
+        "No full-site build, deployment, or live post-publication verification has been performed."
+      ]
+    },
+    "post/event-driven-architecture-async/index.zh-cn.md": {
+      "source": "post/event-driven-architecture-async/index.md",
+      "sourceHash": "f6f60223f0ef6ec5601f5145842bc318118b71e0482750dc14c946f9e0bfc859",
+      "translationHash": "dea7c883b419a65effe8a013a5a1ce43b5a4cc5f8bf77bac34f2b39f56ee6f5e",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared all Simplified Chinese sections with the Japanese source, including event-loop behavior, asynchronous races, actor state, Rust example, throughput formula, event broker durability, CQRS/Event Sourcing distinction, eventual consistency and internal links. Corrected overly broad performance and lock assertions.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "逐节比对正文、图示与示例。说明异步处理可能有助于 I/O 密集型负载，但不保证吞吐量提升；异步任务仍可能产生逻辑竞争；Actor 状态隔离不能概括为任何情况下都无锁。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed 异步处理、Event Loop、Actor、任务队列、Rust 消息通道、CQRS、事件溯源、最终一致性与幂等性术语。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the account-balance equation and the simplified actor-throughput model. The latter is explicitly caveated; it is not presented as a performance guarantee. No other equations or derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the JavaScript Promise/async example, Rust Tokio mpsc/oneshot Actor example, and all Mermaid diagrams across the translation. Removed the unused Arc import from source and translations. Snippets were not executed as standalone projects."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared internal links with the Japanese source. All seven source target articles are linked in this locale using locale-specific paths, and each target translation exists. German also retains a relevant extra state-management link. No external bibliography is embedded; Node.js, Tokio and Microsoft CQRS primary documentation were consulted for factual checks."
+        }
+      },
+      "limitations": [
+        "AI proofreading only; no native-language editor sign-off.",
+        "Complete article content, mathematics, code examples, Mermaid diagrams, and internal links were reviewed; code snippets were not independently executed.",
+        "No full-site build, deployment, or live post-publication verification has been performed."
+      ]
+    },
+    "post/event-driven-architecture-async/index.es.md": {
+      "source": "post/event-driven-architecture-async/index.md",
+      "sourceHash": "f6f60223f0ef6ec5601f5145842bc318118b71e0482750dc14c946f9e0bfc859",
+      "translationHash": "3fae0b01ee219f108dc07099ab35e985aed78c5c27dae2c5335eb576d22e2eb8",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Comparé l’ensemble de la version espagnole à la source japonaise : modèle asynchrone, Event Loop, concurrence, isolation des Acteurs, code Rust, formule de débit, persistance du broker, relation CQRS/Event Sourcing, cas d’usage et liens internes. Nuancé les affirmations sur performances et verrous.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Comparé toutes les sections, les schémas et les exemples. Précisé que l’asynchrone peut aider les charges riches en E/S sans garantir un gain de débit, que les tâches asynchrones peuvent encore entrer en concurrence et que l’isolation des Acteurs n’implique pas l’absence universelle de verrous."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Revisé el uso de procesamiento asíncrono, Event Loop, callbacks, modelo de Actores, canales Rust, CQRS, Event Sourcing, consistencia eventual e idempotencia."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the account-balance equation and the simplified actor-throughput model. The latter is explicitly caveated; it is not presented as a performance guarantee. No other equations or derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the JavaScript Promise/async example, Rust Tokio mpsc/oneshot Actor example, and all Mermaid diagrams across the translation. Removed the unused Arc import from source and translations. Snippets were not executed as standalone projects."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared internal links with the Japanese source. All seven source target articles are linked in this locale using locale-specific paths, and each target translation exists. German also retains a relevant extra state-management link. No external bibliography is embedded; Node.js, Tokio and Microsoft CQRS primary documentation were consulted for factual checks."
+        }
+      },
+      "limitations": [
+        "AI proofreading only; no native-language editor sign-off.",
+        "Complete article content, mathematics, code examples, Mermaid diagrams, and internal links were reviewed; code snippets were not independently executed.",
+        "No full-site build, deployment, or live post-publication verification has been performed."
+      ]
+    },
+    "post/event-driven-architecture-async/index.ko.md": {
+      "source": "post/event-driven-architecture-async/index.md",
+      "sourceHash": "f6f60223f0ef6ec5601f5145842bc318118b71e0482750dc14c946f9e0bfc859",
+      "translationHash": "3cf6a1d5ecb0189a62cd83b748817cab0ce96f007f99019eda221ad0da7956f0",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "한국어판 전체를 일본어 원문과 대조해 비동기 처리, Event Loop, 경쟁 상태, Actor 격리, Rust 코드, 처리량 수식, 브로커 보존, CQRS/이벤트 소싱 관계, 사용 사례와 링크를 확인하고 과도한 성능·락 단정을 수정했습니다.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "모든 절·도해·예제를 대조했습니다. I/O 중심 작업에서 비동기가 도움이 될 수 있지만 처리량 향상을 보장하지 않고, 비동기 작업 간 논리적 경쟁이 가능하며, Actor 격리가 언제나 무락을 뜻하지 않는다고 명확히 했습니다."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "비동기 처리, Event Loop, 콜백, Actor 상태/메일박스, Rust 채널, CQRS, 이벤트 소싱, 최종 일관성, 멱등성 용어를 검토했습니다."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the account-balance equation and the simplified actor-throughput model. The latter is explicitly caveated; it is not presented as a performance guarantee. No other equations or derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the JavaScript Promise/async example, Rust Tokio mpsc/oneshot Actor example, and all Mermaid diagrams across the translation. Removed the unused Arc import from source and translations. Snippets were not executed as standalone projects."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared internal links with the Japanese source. All seven source target articles are linked in this locale using locale-specific paths, and each target translation exists. German also retains a relevant extra state-management link. No external bibliography is embedded; Node.js, Tokio and Microsoft CQRS primary documentation were consulted for factual checks."
+        }
+      },
+      "limitations": [
+        "AI proofreading only; no native-language editor sign-off.",
+        "Complete article content, mathematics, code examples, Mermaid diagrams, and internal links were reviewed; code snippets were not independently executed.",
+        "No full-site build, deployment, or live post-publication verification has been performed."
+      ]
+    },
+    "post/event-driven-architecture-async/index.pt.md": {
+      "source": "post/event-driven-architecture-async/index.md",
+      "sourceHash": "f6f60223f0ef6ec5601f5145842bc318118b71e0482750dc14c946f9e0bfc859",
+      "translationHash": "bbfa4c05264e6865525ecb276b974a0029a3115b3d0e48cd90b7702d7f68d111",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Comparei toda a edição em português com a fonte japonesa, incluindo Event Loop, concorrência, isolamento de Atores, código Rust, fórmula de throughput, persistência do broker, relação CQRS/Event Sourcing, casos de uso e links internos. Ajustei afirmações excessivas sobre desempenho e locks.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Comparei todas as seções, diagramas e exemplos. Esclareci que o processamento assíncrono pode ajudar cargas com muita espera de I/O, sem garantir aumento de throughput; tarefas assíncronas ainda podem competir e isolamento de Atores não garante ausência total de locks."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Revisei os termos de processamento assíncrono, Event Loop, callbacks, modelo de Atores, canais Rust, CQRS, Event Sourcing, consistência eventual e idempotência."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the account-balance equation and the simplified actor-throughput model. The latter is explicitly caveated; it is not presented as a performance guarantee. No other equations or derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the JavaScript Promise/async example, Rust Tokio mpsc/oneshot Actor example, and all Mermaid diagrams across the translation. Removed the unused Arc import from source and translations. Snippets were not executed as standalone projects."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared internal links with the Japanese source. All seven source target articles are linked in this locale using locale-specific paths, and each target translation exists. German also retains a relevant extra state-management link. No external bibliography is embedded; Node.js, Tokio and Microsoft CQRS primary documentation were consulted for factual checks."
+        }
+      },
+      "limitations": [
+        "AI proofreading only; no native-language editor sign-off.",
+        "Complete article content, mathematics, code examples, Mermaid diagrams, and internal links were reviewed; code snippets were not independently executed.",
+        "No full-site build, deployment, or live post-publication verification has been performed."
+      ]
+    },
+    "post/event-driven-architecture-async/index.zh-tw.md": {
+      "source": "post/event-driven-architecture-async/index.md",
+      "sourceHash": "f6f60223f0ef6ec5601f5145842bc318118b71e0482750dc14c946f9e0bfc859",
+      "translationHash": "f4dde766ff600c6d795fa71c9bc3a83522c6236b3b9b77e7e3d2b21408fdd9b6",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "已將繁體中文版全文與日文原文比對，檢查 Event Loop、競爭條件、Actor 隔離、Rust 程式碼、吞吐量公式、代理程式持久化、CQRS 與事件溯源的關係及內部連結，並修正效能與鎖定相關的過度斷言。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "逐節比對內文、圖表與範例。釐清非同步處理可能有助於 I/O 等待較多的負載，但不保證吞吐量提升；非同步工作仍可能發生競爭，Actor 隔離也不代表必然完全無鎖。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "檢查非同步處理、Event Loop、回呼、Actor 狀態與 Mailbox、Rust 通道、CQRS、事件溯源、最終一致性及冪等性術語。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the account-balance equation and the simplified actor-throughput model. The latter is explicitly caveated; it is not presented as a performance guarantee. No other equations or derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the JavaScript Promise/async example, Rust Tokio mpsc/oneshot Actor example, and all Mermaid diagrams across the translation. Removed the unused Arc import from source and translations. Snippets were not executed as standalone projects."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared internal links with the Japanese source. All seven source target articles are linked in this locale using locale-specific paths, and each target translation exists. German also retains a relevant extra state-management link. No external bibliography is embedded; Node.js, Tokio and Microsoft CQRS primary documentation were consulted for factual checks."
+        }
+      },
+      "limitations": [
+        "AI proofreading only; no native-language editor sign-off.",
+        "Complete article content, mathematics, code examples, Mermaid diagrams, and internal links were reviewed; code snippets were not independently executed.",
+        "No full-site build, deployment, or live post-publication verification has been performed."
+      ]
+    },
+    "post/event-driven-architecture-async/index.hi.md": {
+      "source": "post/event-driven-architecture-async/index.md",
+      "sourceHash": "f6f60223f0ef6ec5601f5145842bc318118b71e0482750dc14c946f9e0bfc859",
+      "translationHash": "ca6db7e9e866646f4783ccfcdedf991a91d082324fb683dabe3a26fd99897313",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "हिंदी संस्करण के सभी अनुभागों की जापानी स्रोत से तुलना की: Event Loop, async races, Actor isolation, Rust code, throughput formula, broker durability, CQRS/Event Sourcing का अंतर, उपयोग-स्थितियाँ और links. प्रदर्शन तथा lock संबंधी अतिरंजित दावों को ठीक किया।",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "सभी अनुभागों, आरेखों और उदाहरणों की तुलना की। स्पष्ट किया कि async processing I/O-heavy कार्यों में मदद कर सकती है पर throughput बढ़ने की गारंटी नहीं; async कार्यों में race रह सकती है; Actor isolation का अर्थ हर स्थिति में lock-free होना नहीं है।"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "एसिंक्रोनस प्रोसेसिंग, Event Loop, callback, Actor state/mailbox, Rust channels, CQRS, Event Sourcing, eventual consistency और idempotency के शब्दों की जाँच की।"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the account-balance equation and the simplified actor-throughput model. The latter is explicitly caveated; it is not presented as a performance guarantee. No other equations or derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the JavaScript Promise/async example, Rust Tokio mpsc/oneshot Actor example, and all Mermaid diagrams across the translation. Removed the unused Arc import from source and translations. Snippets were not executed as standalone projects."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared internal links with the Japanese source. All seven source target articles are linked in this locale using locale-specific paths, and each target translation exists. German also retains a relevant extra state-management link. No external bibliography is embedded; Node.js, Tokio and Microsoft CQRS primary documentation were consulted for factual checks."
+        }
+      },
+      "limitations": [
+        "AI proofreading only; no native-language editor sign-off.",
+        "Complete article content, mathematics, code examples, Mermaid diagrams, and internal links were reviewed; code snippets were not independently executed.",
+        "No full-site build, deployment, or live post-publication verification has been performed."
+      ]
+    },
+    "post/event-driven-architecture-async/index.fr.md": {
+      "source": "post/event-driven-architecture-async/index.md",
+      "sourceHash": "f6f60223f0ef6ec5601f5145842bc318118b71e0482750dc14c946f9e0bfc859",
+      "translationHash": "bfd76bab3655f3aa6dbe229718db4fe71c5bb8a63640fae93b2e20e5198017b9",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Version française complète comparée à la source japonaise : Event Loop, courses asynchrones, isolation des Acteurs, code Rust, formule de débit, persistance du broker, distinction CQRS/Event Sourcing, cas d’usage et liens. Affirmations excessives sur performances et verrous corrigées.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Toutes les sections, tous les schémas et exemples ont été comparés. Précision : l’asynchrone peut aider les charges riches en E/S sans garantir un gain de débit ; les tâches asynchrones peuvent encore entrer en concurrence ; l’isolation des Acteurs ne garantit pas l’absence de verrous."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Terminologie vérifiée : traitement asynchrone, Event Loop, callbacks, état/boîte aux lettres des Acteurs, canaux Rust, CQRS, Event Sourcing, cohérence à terme et idempotence."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the account-balance equation and the simplified actor-throughput model. The latter is explicitly caveated; it is not presented as a performance guarantee. No other equations or derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the JavaScript Promise/async example, Rust Tokio mpsc/oneshot Actor example, and all Mermaid diagrams across the translation. Removed the unused Arc import from source and translations. Snippets were not executed as standalone projects."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared internal links with the Japanese source. All seven source target articles are linked in this locale using locale-specific paths, and each target translation exists. German also retains a relevant extra state-management link. No external bibliography is embedded; Node.js, Tokio and Microsoft CQRS primary documentation were consulted for factual checks."
+        }
+      },
+      "limitations": [
+        "AI proofreading only; no native-language editor sign-off.",
+        "Complete article content, mathematics, code examples, Mermaid diagrams, and internal links were reviewed; code snippets were not independently executed.",
+        "No full-site build, deployment, or live post-publication verification has been performed."
+      ]
+    },
+    "post/event-driven-architecture-async/index.de.md": {
+      "source": "post/event-driven-architecture-async/index.md",
+      "sourceHash": "f6f60223f0ef6ec5601f5145842bc318118b71e0482750dc14c946f9e0bfc859",
+      "translationHash": "f70bdac008ee37f416dbe98ddbb584fe5182465f2795e427f908097902a3bc22",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Die vollständige deutsche Ausgabe wurde mit der japanischen Quelle verglichen: Event Loop, asynchrone Race Conditions, Actor-Isolation, Rust-Code, Durchsatzmodell, Broker-Persistenz, Abgrenzung CQRS/Event Sourcing, Anwendungsfälle und Links. Überzogene Leistungs- und Lock-Aussagen wurden präzisiert.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Alle Abschnitte, Diagramme und Beispiele verglichen. Präzisiert: Asynchrone Verarbeitung kann I/O-lastigen Aufgaben helfen, garantiert aber keinen höheren Durchsatz; asynchrone Aufgaben können weiterhin konkurrieren; Actor-Isolation bedeutet nicht grundsätzlich Lock-Freiheit."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Begriffe zu asynchroner Verarbeitung, Event Loop, Callbacks, Actor-Zustand/Mailbox, Rust-Kanälen, CQRS, Event Sourcing, Eventual Consistency und Idempotenz geprüft."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the account-balance equation and the simplified actor-throughput model. The latter is explicitly caveated; it is not presented as a performance guarantee. No other equations or derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the JavaScript Promise/async example, Rust Tokio mpsc/oneshot Actor example, and all Mermaid diagrams across the translation. Removed the unused Arc import from source and translations. Snippets were not executed as standalone projects."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared internal links with the Japanese source. All seven source target articles are linked in this locale using locale-specific paths, and each target translation exists. German also retains a relevant extra state-management link. No external bibliography is embedded; Node.js, Tokio and Microsoft CQRS primary documentation were consulted for factual checks."
+        }
+      },
+      "limitations": [
+        "AI proofreading only; no native-language editor sign-off.",
+        "Complete article content, mathematics, code examples, Mermaid diagrams, and internal links were reviewed; code snippets were not independently executed.",
+        "No full-site build, deployment, or live post-publication verification has been performed."
+      ]
+    },
+    "post/event-driven-architecture-async/index.ar.md": {
+      "source": "post/event-driven-architecture-async/index.md",
+      "sourceHash": "f6f60223f0ef6ec5601f5145842bc318118b71e0482750dc14c946f9e0bfc859",
+      "translationHash": "abfb9375815eee0de546195eee8ca95df416807261c755708860f7fa9dc2f3a2",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "قارنت النسخة العربية كاملة بالمصدر الياباني، بما في ذلك حلقة الحدث، وتعارضات المهام غير المتزامنة، وعزل الفاعل، وشيفرة Rust، ومعادلة الإنتاجية، وحفظ الوسيط للأحداث، والتمييز بين CQRS ومصادر الأحداث، وحالة الاستخدام والروابط. صححت التعميمات المتعلقة بالأداء والأقفال.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "قورنت الأقسام والمخططات والأمثلة كلها. أوضحت أن المعالجة غير المتزامنة قد تفيد الأحمال كثيفة الإدخال/الإخراج دون ضمان زيادة الإنتاجية، وأن المهام غير المتزامنة قد تتنافس منطقياً، وأن عزل الفاعل لا يعني انعدام الأقفال دائماً."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "راجعت مصطلحات المعالجة غير المتزامنة، وحلقة الحدث، وردود النداء، وحالة الفاعل وصندوق البريد، وقنوات Rust، وCQRS، ومصادر الأحداث، والاتساق النهائي، وقابلية التكرار."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the account-balance equation and the simplified actor-throughput model. The latter is explicitly caveated; it is not presented as a performance guarantee. No other equations or derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the JavaScript Promise/async example, Rust Tokio mpsc/oneshot Actor example, and all Mermaid diagrams across the translation. Removed the unused Arc import from source and translations. Snippets were not executed as standalone projects."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared internal links with the Japanese source. All seven source target articles are linked in this locale using locale-specific paths, and each target translation exists. German also retains a relevant extra state-management link. No external bibliography is embedded; Node.js, Tokio and Microsoft CQRS primary documentation were consulted for factual checks."
+        }
+      },
+      "limitations": [
+        "AI proofreading only; no native-language editor sign-off.",
+        "Complete article content, mathematics, code examples, Mermaid diagrams, and internal links were reviewed; code snippets were not independently executed.",
+        "No full-site build, deployment, or live post-publication verification has been performed."
+      ]
+    },
+    "post/event-driven-architecture-async/index.ru.md": {
+      "source": "post/event-driven-architecture-async/index.md",
+      "sourceHash": "f6f60223f0ef6ec5601f5145842bc318118b71e0482750dc14c946f9e0bfc859",
+      "translationHash": "d7502ab0b1f96cf45840f7788caefc56a66b214c5d4bb5b6da8f56503253b5f2",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Полная русская версия сопоставлена с японским источником: Event Loop, гонки асинхронных задач, изоляция акторов, код Rust, модель пропускной способности, хранение событий брокером, различие CQRS и Event Sourcing, сценарии и ссылки. Уточнены чрезмерные утверждения о производительности и блокировках.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Сверены все разделы, схемы и примеры. Уточнено, что асинхронность может помочь при большом количестве операций ввода-вывода, но не гарантирует роста пропускной способности; асинхронные задачи могут конфликтовать, а изоляция акторов не означает безусловного отсутствия блокировок."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Проверены термины асинхронной обработки, Event Loop, коллбэков, состояния акторов и Mailbox, каналов Rust, CQRS, Event Sourcing, конечной согласованности и идемпотентности."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the account-balance equation and the simplified actor-throughput model. The latter is explicitly caveated; it is not presented as a performance guarantee. No other equations or derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the JavaScript Promise/async example, Rust Tokio mpsc/oneshot Actor example, and all Mermaid diagrams across the translation. Removed the unused Arc import from source and translations. Snippets were not executed as standalone projects."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared internal links with the Japanese source. All seven source target articles are linked in this locale using locale-specific paths, and each target translation exists. German also retains a relevant extra state-management link. No external bibliography is embedded; Node.js, Tokio and Microsoft CQRS primary documentation were consulted for factual checks."
+        }
+      },
+      "limitations": [
+        "AI proofreading only; no native-language editor sign-off.",
+        "Complete article content, mathematics, code examples, Mermaid diagrams, and internal links were reviewed; code snippets were not independently executed.",
+        "No full-site build, deployment, or live post-publication verification has been performed."
+      ]
+    },
+    "post/event-driven-architecture-async/index.id.md": {
+      "source": "post/event-driven-architecture-async/index.md",
+      "sourceHash": "f6f60223f0ef6ec5601f5145842bc318118b71e0482750dc14c946f9e0bfc859",
+      "translationHash": "7e2056bdde66c67b327c404e05a957d875ac3e506041ae3d1b4b212829919418",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Membandingkan seluruh edisi bahasa Indonesia dengan sumber Jepang: Event Loop, race asinkron, isolasi Actor, kode Rust, rumus throughput, persistensi broker, perbedaan CQRS/Event Sourcing, kasus penggunaan, dan tautan internal. Klaim kinerja dan lock yang terlalu luas diperjelas.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Membandingkan semua bagian, diagram, dan contoh. Menjelaskan bahwa asinkron dapat membantu beban yang banyak menunggu I/O tetapi tidak menjamin throughput naik; tugas asinkron tetap dapat mengalami race; isolasi Actor tidak berarti selalu bebas lock."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Memeriksa istilah pemrosesan asinkron, Event Loop, callback, state/mailbox Actor, kanal Rust, CQRS, Event Sourcing, konsistensi eventual, dan idempotensi."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the account-balance equation and the simplified actor-throughput model. The latter is explicitly caveated; it is not presented as a performance guarantee. No other equations or derivations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the JavaScript Promise/async example, Rust Tokio mpsc/oneshot Actor example, and all Mermaid diagrams across the translation. Removed the unused Arc import from source and translations. Snippets were not executed as standalone projects."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared internal links with the Japanese source. All seven source target articles are linked in this locale using locale-specific paths, and each target translation exists. German also retains a relevant extra state-management link. No external bibliography is embedded; Node.js, Tokio and Microsoft CQRS primary documentation were consulted for factual checks."
+        }
+      },
+      "limitations": [
+        "AI proofreading only; no native-language editor sign-off.",
+        "Complete article content, mathematics, code examples, Mermaid diagrams, and internal links were reviewed; code snippets were not independently executed.",
+        "No full-site build, deployment, or live post-publication verification has been performed."
+      ]
+    }
+  }
+}

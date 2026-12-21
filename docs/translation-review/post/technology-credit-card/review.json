@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/technology-credit-card/index.ar.md": {
+      "source": "post/technology-credit-card/index.md",
+      "sourceHash": "7da0456e0580e3a7f8f83fd5a0be65cd782226037e0579dae9d243304faef2b1",
+      "translationHash": "3ea63d8c5fe45b3d18d05b8689791c90e1db5c4f9285ae4246743de8ac907acd",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で四者モデル、承認、清算、資金決済を照合。承認と資金移動の違いを明確化。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "加盟店契約会社、発行会社、インターチェンジと加盟店手数料、EMVを資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。根拠のない固定時間や手数料額の記述を削除。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Mermaidの承認要求と応答の経路を修正し、13版をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "端末とターミナルを混同した内部リンクを除き、EMVCoとVisaの解説を追加。"
+        }
+      },
+      "summary": "承認と清算・資金決済の区別を明確にし、本人確認と不正検知、手数料の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/technology-credit-card/index.de.md": {
+      "source": "post/technology-credit-card/index.md",
+      "sourceHash": "7da0456e0580e3a7f8f83fd5a0be65cd782226037e0579dae9d243304faef2b1",
+      "translationHash": "9adece684b83329d9700767c550871b854174f63f0de47a52cf30bb4991d69bd",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で四者モデル、承認、清算、資金決済を照合。承認と資金移動の違いを明確化。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "加盟店契約会社、発行会社、インターチェンジと加盟店手数料、EMVを資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。根拠のない固定時間や手数料額の記述を削除。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Mermaidの承認要求と応答の経路を修正し、13版をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "端末とターミナルを混同した内部リンクを除き、EMVCoとVisaの解説を追加。"
+        }
+      },
+      "summary": "承認と清算・資金決済の区別を明確にし、本人確認と不正検知、手数料の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/technology-credit-card/index.en.md": {
+      "source": "post/technology-credit-card/index.md",
+      "sourceHash": "7da0456e0580e3a7f8f83fd5a0be65cd782226037e0579dae9d243304faef2b1",
+      "translationHash": "fde21f46e8aa25ee3caee415bf5d2abe55b670fc60045b600267de6cc8efae8f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で四者モデル、承認、清算、資金決済を照合。承認と資金移動の違いを明確化。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "加盟店契約会社、発行会社、インターチェンジと加盟店手数料、EMVを資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。根拠のない固定時間や手数料額の記述を削除。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Mermaidの承認要求と応答の経路を修正し、13版をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "端末とターミナルを混同した内部リンクを除き、EMVCoとVisaの解説を追加。"
+        }
+      },
+      "summary": "承認と清算・資金決済の区別を明確にし、本人確認と不正検知、手数料の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/technology-credit-card/index.es.md": {
+      "source": "post/technology-credit-card/index.md",
+      "sourceHash": "7da0456e0580e3a7f8f83fd5a0be65cd782226037e0579dae9d243304faef2b1",
+      "translationHash": "fc411defcc65d4ff6476b6d407b1b37d3ce9005bc382c14016edf19902283e5d",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で四者モデル、承認、清算、資金決済を照合。承認と資金移動の違いを明確化。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "加盟店契約会社、発行会社、インターチェンジと加盟店手数料、EMVを資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。根拠のない固定時間や手数料額の記述を削除。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Mermaidの承認要求と応答の経路を修正し、13版をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "端末とターミナルを混同した内部リンクを除き、EMVCoとVisaの解説を追加。"
+        }
+      },
+      "summary": "承認と清算・資金決済の区別を明確にし、本人確認と不正検知、手数料の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/technology-credit-card/index.fr.md": {
+      "source": "post/technology-credit-card/index.md",
+      "sourceHash": "7da0456e0580e3a7f8f83fd5a0be65cd782226037e0579dae9d243304faef2b1",
+      "translationHash": "21cbd30b2ca09eb78d6fe29e3c95dcb354ecc0b6d482a7d8cbddb918f7891136",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で四者モデル、承認、清算、資金決済を照合。承認と資金移動の違いを明確化。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "加盟店契約会社、発行会社、インターチェンジと加盟店手数料、EMVを資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。根拠のない固定時間や手数料額の記述を削除。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Mermaidの承認要求と応答の経路を修正し、13版をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "端末とターミナルを混同した内部リンクを除き、EMVCoとVisaの解説を追加。"
+        }
+      },
+      "summary": "承認と清算・資金決済の区別を明確にし、本人確認と不正検知、手数料の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/technology-credit-card/index.hi.md": {
+      "source": "post/technology-credit-card/index.md",
+      "sourceHash": "7da0456e0580e3a7f8f83fd5a0be65cd782226037e0579dae9d243304faef2b1",
+      "translationHash": "f861b946ce7911f2fa3e6a9f902de27ecff4dfafa11b3f93c387a94e72222ed4",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で四者モデル、承認、清算、資金決済を照合。承認と資金移動の違いを明確化。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "加盟店契約会社、発行会社、インターチェンジと加盟店手数料、EMVを資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。根拠のない固定時間や手数料額の記述を削除。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Mermaidの承認要求と応答の経路を修正し、13版をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "端末とターミナルを混同した内部リンクを除き、EMVCoとVisaの解説を追加。"
+        }
+      },
+      "summary": "承認と清算・資金決済の区別を明確にし、本人確認と不正検知、手数料の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/technology-credit-card/index.id.md": {
+      "source": "post/technology-credit-card/index.md",
+      "sourceHash": "7da0456e0580e3a7f8f83fd5a0be65cd782226037e0579dae9d243304faef2b1",
+      "translationHash": "19eb761ce3806ed830a5a66ab0e7c9bfff47252ca5f559e36dbd5549638ca313",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で四者モデル、承認、清算、資金決済を照合。承認と資金移動の違いを明確化。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "加盟店契約会社、発行会社、インターチェンジと加盟店手数料、EMVを資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。根拠のない固定時間や手数料額の記述を削除。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Mermaidの承認要求と応答の経路を修正し、13版をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "端末とターミナルを混同した内部リンクを除き、EMVCoとVisaの解説を追加。"
+        }
+      },
+      "summary": "承認と清算・資金決済の区別を明確にし、本人確認と不正検知、手数料の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/technology-credit-card/index.ko.md": {
+      "source": "post/technology-credit-card/index.md",
+      "sourceHash": "7da0456e0580e3a7f8f83fd5a0be65cd782226037e0579dae9d243304faef2b1",
+      "translationHash": "c66d8f14b829339beb7d76b6beab4c3e2af7cc9895a4307a29647b3579f8c385",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で四者モデル、承認、清算、資金決済を照合。承認と資金移動の違いを明確化。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "加盟店契約会社、発行会社、インターチェンジと加盟店手数料、EMVを資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。根拠のない固定時間や手数料額の記述を削除。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Mermaidの承認要求と応答の経路を修正し、13版をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "端末とターミナルを混同した内部リンクを除き、EMVCoとVisaの解説を追加。"
+        }
+      },
+      "summary": "承認と清算・資金決済の区別を明確にし、本人確認と不正検知、手数料の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/technology-credit-card/index.pt.md": {
+      "source": "post/technology-credit-card/index.md",
+      "sourceHash": "7da0456e0580e3a7f8f83fd5a0be65cd782226037e0579dae9d243304faef2b1",
+      "translationHash": "c19f4e09b5e33aefb9e8c22415eab34f9894170d9ae37fe238f2cb4428851162",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で四者モデル、承認、清算、資金決済を照合。承認と資金移動の違いを明確化。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "加盟店契約会社、発行会社、インターチェンジと加盟店手数料、EMVを資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。根拠のない固定時間や手数料額の記述を削除。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Mermaidの承認要求と応答の経路を修正し、13版をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "端末とターミナルを混同した内部リンクを除き、EMVCoとVisaの解説を追加。"
+        }
+      },
+      "summary": "承認と清算・資金決済の区別を明確にし、本人確認と不正検知、手数料の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/technology-credit-card/index.ru.md": {
+      "source": "post/technology-credit-card/index.md",
+      "sourceHash": "7da0456e0580e3a7f8f83fd5a0be65cd782226037e0579dae9d243304faef2b1",
+      "translationHash": "0da384cffa33451a4824e1b38f5efa4e0b11c1241aaab137cda8d47e4d2b69af",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で四者モデル、承認、清算、資金決済を照合。承認と資金移動の違いを明確化。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "加盟店契約会社、発行会社、インターチェンジと加盟店手数料、EMVを資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。根拠のない固定時間や手数料額の記述を削除。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Mermaidの承認要求と応答の経路を修正し、13版をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "端末とターミナルを混同した内部リンクを除き、EMVCoとVisaの解説を追加。"
+        }
+      },
+      "summary": "承認と清算・資金決済の区別を明確にし、本人確認と不正検知、手数料の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/technology-credit-card/index.zh-cn.md": {
+      "source": "post/technology-credit-card/index.md",
+      "sourceHash": "7da0456e0580e3a7f8f83fd5a0be65cd782226037e0579dae9d243304faef2b1",
+      "translationHash": "ee71bd915ad0c3cbe51cdc475e6fe8128f52e0f6ecba99bf55cd4e88779368b4",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で四者モデル、承認、清算、資金決済を照合。承認と資金移動の違いを明確化。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "加盟店契約会社、発行会社、インターチェンジと加盟店手数料、EMVを資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。根拠のない固定時間や手数料額の記述を削除。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Mermaidの承認要求と応答の経路を修正し、13版をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "端末とターミナルを混同した内部リンクを除き、EMVCoとVisaの解説を追加。"
+        }
+      },
+      "summary": "承認と清算・資金決済の区別を明確にし、本人確認と不正検知、手数料の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/technology-credit-card/index.zh-tw.md": {
+      "source": "post/technology-credit-card/index.md",
+      "sourceHash": "7da0456e0580e3a7f8f83fd5a0be65cd782226037e0579dae9d243304faef2b1",
+      "translationHash": "e03a45d98ae77f4ca831fa8c9d84ba8ff7b2a801f8cc0b8a1723bd5c0c253a98",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で四者モデル、承認、清算、資金決済を照合。承認と資金移動の違いを明確化。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "加盟店契約会社、発行会社、インターチェンジと加盟店手数料、EMVを資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。根拠のない固定時間や手数料額の記述を削除。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Mermaidの承認要求と応答の経路を修正し、13版をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "端末とターミナルを混同した内部リンクを除き、EMVCoとVisaの解説を追加。"
+        }
+      },
+      "summary": "承認と清算・資金決済の区別を明確にし、本人確認と不正検知、手数料の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    }
+  }
+}

@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/poincare-conjecture/index.ar.md": {
+      "source": "post/poincare-conjecture/index.md",
+      "sourceHash": "c35359a950e26e8d3405e458e61244a4b60e372d8d299bfc022d358da48bd6ea",
+      "translationHash": "ae6a9f59ddc875c4d69f8b3aba135ac86147cc7ee450bcd8d0ee92bf68aa65a6",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で単連結、幾何化、リッチフロー、ペレルマンの証明史を照合。宇宙への適用に必要な仮定を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "閉多様体、道連結、種数、計量、曲率、手術の用語を確認。穴の数による一般的な分類という説明を限定。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ポアンカレ予想の閉・単連結・3次元の条件、リッチフローの式、4次元の位相的・滑らかな問題の違いを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図と数式をEdgeで描画し、図間のノードID衝突を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Clay数学研究所の問題説明と解説を参照。31件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "単連結性と幾何化の条件、次元4の滑らかな問題、リッチフローの限界と特異点の扱いを修正。賞の辞退と証明検証の記述を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/poincare-conjecture/index.de.md": {
+      "source": "post/poincare-conjecture/index.md",
+      "sourceHash": "c35359a950e26e8d3405e458e61244a4b60e372d8d299bfc022d358da48bd6ea",
+      "translationHash": "25fed05e99a1b1c1e210f26079cb3d494ff62817cc6b4c6e275074ad3258fc19",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で単連結、幾何化、リッチフロー、ペレルマンの証明史を照合。宇宙への適用に必要な仮定を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "閉多様体、道連結、種数、計量、曲率、手術の用語を確認。穴の数による一般的な分類という説明を限定。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ポアンカレ予想の閉・単連結・3次元の条件、リッチフローの式、4次元の位相的・滑らかな問題の違いを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図と数式をEdgeで描画し、図間のノードID衝突を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Clay数学研究所の問題説明と解説を参照。31件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "単連結性と幾何化の条件、次元4の滑らかな問題、リッチフローの限界と特異点の扱いを修正。賞の辞退と証明検証の記述を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/poincare-conjecture/index.en.md": {
+      "source": "post/poincare-conjecture/index.md",
+      "sourceHash": "c35359a950e26e8d3405e458e61244a4b60e372d8d299bfc022d358da48bd6ea",
+      "translationHash": "2d83965bbd344864506cae4ed3a3115b54cf0a7e05f25dd717027cf2d6c5ab71",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で単連結、幾何化、リッチフロー、ペレルマンの証明史を照合。宇宙への適用に必要な仮定を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "閉多様体、道連結、種数、計量、曲率、手術の用語を確認。穴の数による一般的な分類という説明を限定。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ポアンカレ予想の閉・単連結・3次元の条件、リッチフローの式、4次元の位相的・滑らかな問題の違いを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図と数式をEdgeで描画し、図間のノードID衝突を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Clay数学研究所の問題説明と解説を参照。31件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "単連結性と幾何化の条件、次元4の滑らかな問題、リッチフローの限界と特異点の扱いを修正。賞の辞退と証明検証の記述を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/poincare-conjecture/index.es.md": {
+      "source": "post/poincare-conjecture/index.md",
+      "sourceHash": "c35359a950e26e8d3405e458e61244a4b60e372d8d299bfc022d358da48bd6ea",
+      "translationHash": "360af5a1d63b1d54f402003be0d1eb665b306fa634e1d06ace415dab3b6c7e91",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で単連結、幾何化、リッチフロー、ペレルマンの証明史を照合。宇宙への適用に必要な仮定を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "閉多様体、道連結、種数、計量、曲率、手術の用語を確認。穴の数による一般的な分類という説明を限定。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ポアンカレ予想の閉・単連結・3次元の条件、リッチフローの式、4次元の位相的・滑らかな問題の違いを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図と数式をEdgeで描画し、図間のノードID衝突を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Clay数学研究所の問題説明と解説を参照。31件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "単連結性と幾何化の条件、次元4の滑らかな問題、リッチフローの限界と特異点の扱いを修正。賞の辞退と証明検証の記述を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/poincare-conjecture/index.fr.md": {
+      "source": "post/poincare-conjecture/index.md",
+      "sourceHash": "c35359a950e26e8d3405e458e61244a4b60e372d8d299bfc022d358da48bd6ea",
+      "translationHash": "bb11c7bdb0a434265fce6da6d203e7f15c5bf25da62b77cf7e4f9a2472b22a0c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で単連結、幾何化、リッチフロー、ペレルマンの証明史を照合。宇宙への適用に必要な仮定を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "閉多様体、道連結、種数、計量、曲率、手術の用語を確認。穴の数による一般的な分類という説明を限定。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ポアンカレ予想の閉・単連結・3次元の条件、リッチフローの式、4次元の位相的・滑らかな問題の違いを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図と数式をEdgeで描画し、図間のノードID衝突を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Clay数学研究所の問題説明と解説を参照。31件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "単連結性と幾何化の条件、次元4の滑らかな問題、リッチフローの限界と特異点の扱いを修正。賞の辞退と証明検証の記述を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/poincare-conjecture/index.hi.md": {
+      "source": "post/poincare-conjecture/index.md",
+      "sourceHash": "c35359a950e26e8d3405e458e61244a4b60e372d8d299bfc022d358da48bd6ea",
+      "translationHash": "9d16ed1dd81bb153791b4016d43e272149bdfdacc6d5db100efc68db89fec98e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で単連結、幾何化、リッチフロー、ペレルマンの証明史を照合。宇宙への適用に必要な仮定を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "閉多様体、道連結、種数、計量、曲率、手術の用語を確認。穴の数による一般的な分類という説明を限定。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ポアンカレ予想の閉・単連結・3次元の条件、リッチフローの式、4次元の位相的・滑らかな問題の違いを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図と数式をEdgeで描画し、図間のノードID衝突を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Clay数学研究所の問題説明と解説を参照。31件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "単連結性と幾何化の条件、次元4の滑らかな問題、リッチフローの限界と特異点の扱いを修正。賞の辞退と証明検証の記述を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/poincare-conjecture/index.id.md": {
+      "source": "post/poincare-conjecture/index.md",
+      "sourceHash": "c35359a950e26e8d3405e458e61244a4b60e372d8d299bfc022d358da48bd6ea",
+      "translationHash": "16346512c8bf3921f30d34f35b65f27554017895361e26669453572cd15c5b03",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で単連結、幾何化、リッチフロー、ペレルマンの証明史を照合。宇宙への適用に必要な仮定を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "閉多様体、道連結、種数、計量、曲率、手術の用語を確認。穴の数による一般的な分類という説明を限定。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ポアンカレ予想の閉・単連結・3次元の条件、リッチフローの式、4次元の位相的・滑らかな問題の違いを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図と数式をEdgeで描画し、図間のノードID衝突を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Clay数学研究所の問題説明と解説を参照。31件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "単連結性と幾何化の条件、次元4の滑らかな問題、リッチフローの限界と特異点の扱いを修正。賞の辞退と証明検証の記述を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/poincare-conjecture/index.ko.md": {
+      "source": "post/poincare-conjecture/index.md",
+      "sourceHash": "c35359a950e26e8d3405e458e61244a4b60e372d8d299bfc022d358da48bd6ea",
+      "translationHash": "e1377df595547b2ea7d2f0fceb4e5085b200a35823d730281159027c279043aa",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で単連結、幾何化、リッチフロー、ペレルマンの証明史を照合。宇宙への適用に必要な仮定を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "閉多様体、道連結、種数、計量、曲率、手術の用語を確認。穴の数による一般的な分類という説明を限定。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ポアンカレ予想の閉・単連結・3次元の条件、リッチフローの式、4次元の位相的・滑らかな問題の違いを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図と数式をEdgeで描画し、図間のノードID衝突を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Clay数学研究所の問題説明と解説を参照。31件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "単連結性と幾何化の条件、次元4の滑らかな問題、リッチフローの限界と特異点の扱いを修正。賞の辞退と証明検証の記述を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/poincare-conjecture/index.pt.md": {
+      "source": "post/poincare-conjecture/index.md",
+      "sourceHash": "c35359a950e26e8d3405e458e61244a4b60e372d8d299bfc022d358da48bd6ea",
+      "translationHash": "c81ecfd19e0f17b5a9fb9967d4115a8e49a28410a14bb950339b74104cccd106",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で単連結、幾何化、リッチフロー、ペレルマンの証明史を照合。宇宙への適用に必要な仮定を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "閉多様体、道連結、種数、計量、曲率、手術の用語を確認。穴の数による一般的な分類という説明を限定。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ポアンカレ予想の閉・単連結・3次元の条件、リッチフローの式、4次元の位相的・滑らかな問題の違いを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図と数式をEdgeで描画し、図間のノードID衝突を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Clay数学研究所の問題説明と解説を参照。31件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "単連結性と幾何化の条件、次元4の滑らかな問題、リッチフローの限界と特異点の扱いを修正。賞の辞退と証明検証の記述を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/poincare-conjecture/index.ru.md": {
+      "source": "post/poincare-conjecture/index.md",
+      "sourceHash": "c35359a950e26e8d3405e458e61244a4b60e372d8d299bfc022d358da48bd6ea",
+      "translationHash": "ccf6d12eaac239568a132b2cc5bf026f2ae5eb53cce82f3688f850dc264be36e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で単連結、幾何化、リッチフロー、ペレルマンの証明史を照合。宇宙への適用に必要な仮定を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "閉多様体、道連結、種数、計量、曲率、手術の用語を確認。穴の数による一般的な分類という説明を限定。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ポアンカレ予想の閉・単連結・3次元の条件、リッチフローの式、4次元の位相的・滑らかな問題の違いを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図と数式をEdgeで描画し、図間のノードID衝突を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Clay数学研究所の問題説明と解説を参照。31件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "単連結性と幾何化の条件、次元4の滑らかな問題、リッチフローの限界と特異点の扱いを修正。賞の辞退と証明検証の記述を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/poincare-conjecture/index.zh-cn.md": {
+      "source": "post/poincare-conjecture/index.md",
+      "sourceHash": "c35359a950e26e8d3405e458e61244a4b60e372d8d299bfc022d358da48bd6ea",
+      "translationHash": "6d5becf2345ce997d4185f29b04844f2dc800af9c90a495a12b04285cdf95a2f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で単連結、幾何化、リッチフロー、ペレルマンの証明史を照合。宇宙への適用に必要な仮定を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "閉多様体、道連結、種数、計量、曲率、手術の用語を確認。穴の数による一般的な分類という説明を限定。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ポアンカレ予想の閉・単連結・3次元の条件、リッチフローの式、4次元の位相的・滑らかな問題の違いを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図と数式をEdgeで描画し、図間のノードID衝突を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Clay数学研究所の問題説明と解説を参照。31件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "単連結性と幾何化の条件、次元4の滑らかな問題、リッチフローの限界と特異点の扱いを修正。賞の辞退と証明検証の記述を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/poincare-conjecture/index.zh-tw.md": {
+      "source": "post/poincare-conjecture/index.md",
+      "sourceHash": "c35359a950e26e8d3405e458e61244a4b60e372d8d299bfc022d358da48bd6ea",
+      "translationHash": "a3224f67f8bc21fab18084166c204bdffa44a2fefe196e6c3b8524e6ef4c80c4",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳で単連結、幾何化、リッチフロー、ペレルマンの証明史を照合。宇宙への適用に必要な仮定を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "閉多様体、道連結、種数、計量、曲率、手術の用語を確認。穴の数による一般的な分類という説明を限定。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ポアンカレ予想の閉・単連結・3次元の条件、リッチフローの式、4次元の位相的・滑らかな問題の違いを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 2図と数式をEdgeで描画し、図間のノードID衝突を修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Clay数学研究所の問題説明と解説を参照。31件のサイト内パスが全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "単連結性と幾何化の条件、次元4の滑らかな問題、リッチフローの限界と特異点の扱いを修正。賞の辞退と証明検証の記述を整理。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    }
+  }
+}

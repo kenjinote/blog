@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/augmented-reality-ar-virtual-reality-vr/index.zh-cn.md": {
+      "source": "post/augmented-reality-ar-virtual-reality-vr/index.md",
+      "sourceHash": "3f631f2ad3e44059a72cf26855e767056368b4c8b79e8560cbe44aa4d3f93108",
+      "translationHash": "7470f143cf7c684112d8e0e0ed550c461c8b5ada307492cddab2a184dd0705b5",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the zh-cn article with Japanese and corrected overclaims about immersion, stereo-rendering costs, latency, ATW/ASW, VI-SLAM and LiDAR, GPU scaling, foveal vision, gaze tracking, VRS, and guaranteed savings. Structure and diagrams match.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete article in this locale against Japanese, including the introduction, technical sections, diagrams, and conclusion; qualified claims that depend on hardware, environment, implementation, or user."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale-specific terminology for binocular disparity, stereo rendering, Motion-to-Photon, vestibular system, ATW, ASW, SLAM, VI-SLAM, IMU, LiDAR, foveated rendering, eye tracking, and VRS."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Neither article contains displayed equations or derivations. Numerical latency, visual-angle, and performance claims were checked and qualified."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Neither article contains executable code. Both Mermaid diagrams were compared under links."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams; each article contains two. Neither body contains Markdown hyperlinks."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native editor proofread this locale.",
+        "Hardware and vendor behavior were compared with Japanese but not independently verified against current primary documentation.",
+        "Isolated Hugo output was checked; no deployment or post-publication verification was performed."
+      ]
+    }
+  }
+}

@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/history-of-tcpip/index.ar.md": {
+      "source": "post/history-of-tcpip/index.md",
+      "sourceHash": "d55958d9cbe97cf2c934d4abff7fc6afca25d0db9b6fdb8b80081161d682946a",
+      "translationHash": "9c4d0c933115c6af61ddd62eec1e316c92c0184d92cc5093dce5d6ce77db2ec3",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でARPANETの資源共有、1974年のTCP、1983年の移行、BSD、NSFNETとWebの経緯を照合。ARPANETの目的と別系統の研究を混同する記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Internet Society、DARPA、FreeBSD、W3CとRFCを参照。TCP・IP・UDPの役割、OSPFとBGPの範囲、IPv4・IPv6の併用を明確化。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "経路費用の最小化に容量と需要の制約を明記し、OSPFやBGPが全体の遅延を最小化するという誤解を修正。2^32と2^128の概数を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。13版のTCP/IP階層図と数式をHugo出力のEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Internet Society、DARPA、FreeBSD、W3C、RFC Editorの10 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "ARPANETの目的、TCP/IPの分離とBSDの普及、OSPFとBGPの役割を資料に照らして修正。経路最適化の制約とIPv4・IPv6のアドレス数を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネットワーク史・運用の専門家と母語話者の独立校閲は未実施。",
+        "13版の図と数式をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-tcpip/index.de.md": {
+      "source": "post/history-of-tcpip/index.md",
+      "sourceHash": "d55958d9cbe97cf2c934d4abff7fc6afca25d0db9b6fdb8b80081161d682946a",
+      "translationHash": "abbff2fb90a9fee2c3961b35006429e62e17166921f4b6d2538582b78831c55d",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でARPANETの資源共有、1974年のTCP、1983年の移行、BSD、NSFNETとWebの経緯を照合。ARPANETの目的と別系統の研究を混同する記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Internet Society、DARPA、FreeBSD、W3CとRFCを参照。TCP・IP・UDPの役割、OSPFとBGPの範囲、IPv4・IPv6の併用を明確化。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "経路費用の最小化に容量と需要の制約を明記し、OSPFやBGPが全体の遅延を最小化するという誤解を修正。2^32と2^128の概数を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。13版のTCP/IP階層図と数式をHugo出力のEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Internet Society、DARPA、FreeBSD、W3C、RFC Editorの10 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "ARPANETの目的、TCP/IPの分離とBSDの普及、OSPFとBGPの役割を資料に照らして修正。経路最適化の制約とIPv4・IPv6のアドレス数を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネットワーク史・運用の専門家と母語話者の独立校閲は未実施。",
+        "13版の図と数式をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-tcpip/index.en.md": {
+      "source": "post/history-of-tcpip/index.md",
+      "sourceHash": "d55958d9cbe97cf2c934d4abff7fc6afca25d0db9b6fdb8b80081161d682946a",
+      "translationHash": "b4f63b736e5c146b3a4b1f1592c879ce0ffc6cbaff3a41d491490d2a07927176",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でARPANETの資源共有、1974年のTCP、1983年の移行、BSD、NSFNETとWebの経緯を照合。ARPANETの目的と別系統の研究を混同する記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Internet Society、DARPA、FreeBSD、W3CとRFCを参照。TCP・IP・UDPの役割、OSPFとBGPの範囲、IPv4・IPv6の併用を明確化。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "経路費用の最小化に容量と需要の制約を明記し、OSPFやBGPが全体の遅延を最小化するという誤解を修正。2^32と2^128の概数を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。13版のTCP/IP階層図と数式をHugo出力のEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Internet Society、DARPA、FreeBSD、W3C、RFC Editorの10 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "ARPANETの目的、TCP/IPの分離とBSDの普及、OSPFとBGPの役割を資料に照らして修正。経路最適化の制約とIPv4・IPv6のアドレス数を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネットワーク史・運用の専門家と母語話者の独立校閲は未実施。",
+        "13版の図と数式をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-tcpip/index.es.md": {
+      "source": "post/history-of-tcpip/index.md",
+      "sourceHash": "d55958d9cbe97cf2c934d4abff7fc6afca25d0db9b6fdb8b80081161d682946a",
+      "translationHash": "7e472128ef69fc9345a7fde2ad31962f3260490df5af20948753266b54297b01",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でARPANETの資源共有、1974年のTCP、1983年の移行、BSD、NSFNETとWebの経緯を照合。ARPANETの目的と別系統の研究を混同する記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Internet Society、DARPA、FreeBSD、W3CとRFCを参照。TCP・IP・UDPの役割、OSPFとBGPの範囲、IPv4・IPv6の併用を明確化。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "経路費用の最小化に容量と需要の制約を明記し、OSPFやBGPが全体の遅延を最小化するという誤解を修正。2^32と2^128の概数を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。13版のTCP/IP階層図と数式をHugo出力のEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Internet Society、DARPA、FreeBSD、W3C、RFC Editorの10 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "ARPANETの目的、TCP/IPの分離とBSDの普及、OSPFとBGPの役割を資料に照らして修正。経路最適化の制約とIPv4・IPv6のアドレス数を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネットワーク史・運用の専門家と母語話者の独立校閲は未実施。",
+        "13版の図と数式をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-tcpip/index.fr.md": {
+      "source": "post/history-of-tcpip/index.md",
+      "sourceHash": "d55958d9cbe97cf2c934d4abff7fc6afca25d0db9b6fdb8b80081161d682946a",
+      "translationHash": "1f54dea0fe0374b1d22317d12633cf9f5ce7fa6fce324df717782614af9331c0",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でARPANETの資源共有、1974年のTCP、1983年の移行、BSD、NSFNETとWebの経緯を照合。ARPANETの目的と別系統の研究を混同する記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Internet Society、DARPA、FreeBSD、W3CとRFCを参照。TCP・IP・UDPの役割、OSPFとBGPの範囲、IPv4・IPv6の併用を明確化。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "経路費用の最小化に容量と需要の制約を明記し、OSPFやBGPが全体の遅延を最小化するという誤解を修正。2^32と2^128の概数を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。13版のTCP/IP階層図と数式をHugo出力のEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Internet Society、DARPA、FreeBSD、W3C、RFC Editorの10 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "ARPANETの目的、TCP/IPの分離とBSDの普及、OSPFとBGPの役割を資料に照らして修正。経路最適化の制約とIPv4・IPv6のアドレス数を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネットワーク史・運用の専門家と母語話者の独立校閲は未実施。",
+        "13版の図と数式をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-tcpip/index.hi.md": {
+      "source": "post/history-of-tcpip/index.md",
+      "sourceHash": "d55958d9cbe97cf2c934d4abff7fc6afca25d0db9b6fdb8b80081161d682946a",
+      "translationHash": "51f3820646efd3fef5f0f093d1a49b84121d7a134b91c017839b81f3d9af42c2",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でARPANETの資源共有、1974年のTCP、1983年の移行、BSD、NSFNETとWebの経緯を照合。ARPANETの目的と別系統の研究を混同する記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Internet Society、DARPA、FreeBSD、W3CとRFCを参照。TCP・IP・UDPの役割、OSPFとBGPの範囲、IPv4・IPv6の併用を明確化。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "経路費用の最小化に容量と需要の制約を明記し、OSPFやBGPが全体の遅延を最小化するという誤解を修正。2^32と2^128の概数を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。13版のTCP/IP階層図と数式をHugo出力のEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Internet Society、DARPA、FreeBSD、W3C、RFC Editorの10 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "ARPANETの目的、TCP/IPの分離とBSDの普及、OSPFとBGPの役割を資料に照らして修正。経路最適化の制約とIPv4・IPv6のアドレス数を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネットワーク史・運用の専門家と母語話者の独立校閲は未実施。",
+        "13版の図と数式をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-tcpip/index.id.md": {
+      "source": "post/history-of-tcpip/index.md",
+      "sourceHash": "d55958d9cbe97cf2c934d4abff7fc6afca25d0db9b6fdb8b80081161d682946a",
+      "translationHash": "6521bb0af087a061913a64649faa3fcf5ff108858defb6d2b892009504aefbd9",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でARPANETの資源共有、1974年のTCP、1983年の移行、BSD、NSFNETとWebの経緯を照合。ARPANETの目的と別系統の研究を混同する記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Internet Society、DARPA、FreeBSD、W3CとRFCを参照。TCP・IP・UDPの役割、OSPFとBGPの範囲、IPv4・IPv6の併用を明確化。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "経路費用の最小化に容量と需要の制約を明記し、OSPFやBGPが全体の遅延を最小化するという誤解を修正。2^32と2^128の概数を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。13版のTCP/IP階層図と数式をHugo出力のEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Internet Society、DARPA、FreeBSD、W3C、RFC Editorの10 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "ARPANETの目的、TCP/IPの分離とBSDの普及、OSPFとBGPの役割を資料に照らして修正。経路最適化の制約とIPv4・IPv6のアドレス数を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネットワーク史・運用の専門家と母語話者の独立校閲は未実施。",
+        "13版の図と数式をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-tcpip/index.ko.md": {
+      "source": "post/history-of-tcpip/index.md",
+      "sourceHash": "d55958d9cbe97cf2c934d4abff7fc6afca25d0db9b6fdb8b80081161d682946a",
+      "translationHash": "1bce557f3f3a2a36dfc0f05d6adf2153768d247e6afd9b4bb050636dc74ac764",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でARPANETの資源共有、1974年のTCP、1983年の移行、BSD、NSFNETとWebの経緯を照合。ARPANETの目的と別系統の研究を混同する記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Internet Society、DARPA、FreeBSD、W3CとRFCを参照。TCP・IP・UDPの役割、OSPFとBGPの範囲、IPv4・IPv6の併用を明確化。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "経路費用の最小化に容量と需要の制約を明記し、OSPFやBGPが全体の遅延を最小化するという誤解を修正。2^32と2^128の概数を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。13版のTCP/IP階層図と数式をHugo出力のEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Internet Society、DARPA、FreeBSD、W3C、RFC Editorの10 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "ARPANETの目的、TCP/IPの分離とBSDの普及、OSPFとBGPの役割を資料に照らして修正。経路最適化の制約とIPv4・IPv6のアドレス数を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネットワーク史・運用の専門家と母語話者の独立校閲は未実施。",
+        "13版の図と数式をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-tcpip/index.pt.md": {
+      "source": "post/history-of-tcpip/index.md",
+      "sourceHash": "d55958d9cbe97cf2c934d4abff7fc6afca25d0db9b6fdb8b80081161d682946a",
+      "translationHash": "0febb6083b0d963046d21050192a45e0df2a4b4f692b04ef3ad43d14f63d5fae",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でARPANETの資源共有、1974年のTCP、1983年の移行、BSD、NSFNETとWebの経緯を照合。ARPANETの目的と別系統の研究を混同する記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Internet Society、DARPA、FreeBSD、W3CとRFCを参照。TCP・IP・UDPの役割、OSPFとBGPの範囲、IPv4・IPv6の併用を明確化。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "経路費用の最小化に容量と需要の制約を明記し、OSPFやBGPが全体の遅延を最小化するという誤解を修正。2^32と2^128の概数を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。13版のTCP/IP階層図と数式をHugo出力のEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Internet Society、DARPA、FreeBSD、W3C、RFC Editorの10 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "ARPANETの目的、TCP/IPの分離とBSDの普及、OSPFとBGPの役割を資料に照らして修正。経路最適化の制約とIPv4・IPv6のアドレス数を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネットワーク史・運用の専門家と母語話者の独立校閲は未実施。",
+        "13版の図と数式をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-tcpip/index.ru.md": {
+      "source": "post/history-of-tcpip/index.md",
+      "sourceHash": "d55958d9cbe97cf2c934d4abff7fc6afca25d0db9b6fdb8b80081161d682946a",
+      "translationHash": "cc5c00810f0bad644c19a60a371ee00869aad39471a1159b2f1f166331657a8f",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でARPANETの資源共有、1974年のTCP、1983年の移行、BSD、NSFNETとWebの経緯を照合。ARPANETの目的と別系統の研究を混同する記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Internet Society、DARPA、FreeBSD、W3CとRFCを参照。TCP・IP・UDPの役割、OSPFとBGPの範囲、IPv4・IPv6の併用を明確化。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "経路費用の最小化に容量と需要の制約を明記し、OSPFやBGPが全体の遅延を最小化するという誤解を修正。2^32と2^128の概数を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。13版のTCP/IP階層図と数式をHugo出力のEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Internet Society、DARPA、FreeBSD、W3C、RFC Editorの10 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "ARPANETの目的、TCP/IPの分離とBSDの普及、OSPFとBGPの役割を資料に照らして修正。経路最適化の制約とIPv4・IPv6のアドレス数を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネットワーク史・運用の専門家と母語話者の独立校閲は未実施。",
+        "13版の図と数式をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-tcpip/index.zh-cn.md": {
+      "source": "post/history-of-tcpip/index.md",
+      "sourceHash": "d55958d9cbe97cf2c934d4abff7fc6afca25d0db9b6fdb8b80081161d682946a",
+      "translationHash": "34576f6f933562e3495284569de85b8ca44cda26f85356b5270881bc4fcf4f3c",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でARPANETの資源共有、1974年のTCP、1983年の移行、BSD、NSFNETとWebの経緯を照合。ARPANETの目的と別系統の研究を混同する記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Internet Society、DARPA、FreeBSD、W3CとRFCを参照。TCP・IP・UDPの役割、OSPFとBGPの範囲、IPv4・IPv6の併用を明確化。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "経路費用の最小化に容量と需要の制約を明記し、OSPFやBGPが全体の遅延を最小化するという誤解を修正。2^32と2^128の概数を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。13版のTCP/IP階層図と数式をHugo出力のEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Internet Society、DARPA、FreeBSD、W3C、RFC Editorの10 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "ARPANETの目的、TCP/IPの分離とBSDの普及、OSPFとBGPの役割を資料に照らして修正。経路最適化の制約とIPv4・IPv6のアドレス数を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネットワーク史・運用の専門家と母語話者の独立校閲は未実施。",
+        "13版の図と数式をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-tcpip/index.zh-tw.md": {
+      "source": "post/history-of-tcpip/index.md",
+      "sourceHash": "d55958d9cbe97cf2c934d4abff7fc6afca25d0db9b6fdb8b80081161d682946a",
+      "translationHash": "6aa24852eafb5da89bbd2c65dd82010ce96e9ac48b8fda9f81b266cd4008248c",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でARPANETの資源共有、1974年のTCP、1983年の移行、BSD、NSFNETとWebの経緯を照合。ARPANETの目的と別系統の研究を混同する記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Internet Society、DARPA、FreeBSD、W3CとRFCを参照。TCP・IP・UDPの役割、OSPFとBGPの範囲、IPv4・IPv6の併用を明確化。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "経路費用の最小化に容量と需要の制約を明記し、OSPFやBGPが全体の遅延を最小化するという誤解を修正。2^32と2^128の概数を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。13版のTCP/IP階層図と数式をHugo出力のEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Internet Society、DARPA、FreeBSD、W3C、RFC Editorの10 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "ARPANETの目的、TCP/IPの分離とBSDの普及、OSPFとBGPの役割を資料に照らして修正。経路最適化の制約とIPv4・IPv6のアドレス数を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネットワーク史・運用の専門家と母語話者の独立校閲は未実施。",
+        "13版の図と数式をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    }
+  }
+}

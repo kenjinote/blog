@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/history-of-timekeeping-technology/index.ar.md": {
+      "source": "post/history-of-timekeeping-technology/index.md",
+      "sourceHash": "d3cd6bcc89c8215621008cb4f8e6a974fe03950f62138a5d40df252f65f660bb",
+      "translationHash": "73de4756aa065fd55c5505409a0ba805a133da57938717f3d41453448818d431",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の時間計測史、振り子、航海時計、石英時計、原子時計、GPS、光格子時計を照合。実用化と普及の区別を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "小振幅近似、圧電効果、超微細遷移、座標時間と固有時間、相対周波数不確かさ、相対論的測地学の説明を統一。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "単振り子の近似式、32,768=2^15、速度による固有時間の式、10^-18と138億年の積が約0.44秒となることを確認。石英の棒の式を一般の振動子に適用する記述を削除。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 3図と数式をEdgeで描画確認し、描画エラーと重複IDを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "BIPM、NIST、セイコー、スミソニアンの資料を参照し、対応するHTTPSリンクを全版に追加。"
+        }
+      },
+      "summary": "振り子の小振幅近似、ホイヘンスの設計と特許、アストロンの価格と精度、GPSの固有時間、光格子時計の不確かさの説明を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/history-of-timekeeping-technology/index.de.md": {
+      "source": "post/history-of-timekeeping-technology/index.md",
+      "sourceHash": "d3cd6bcc89c8215621008cb4f8e6a974fe03950f62138a5d40df252f65f660bb",
+      "translationHash": "66064237dd7de2130bb49f22803f02de0bda2cc0d0215a1302a68e020889fbcd",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の時間計測史、振り子、航海時計、石英時計、原子時計、GPS、光格子時計を照合。実用化と普及の区別を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "小振幅近似、圧電効果、超微細遷移、座標時間と固有時間、相対周波数不確かさ、相対論的測地学の説明を統一。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "単振り子の近似式、32,768=2^15、速度による固有時間の式、10^-18と138億年の積が約0.44秒となることを確認。石英の棒の式を一般の振動子に適用する記述を削除。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 3図と数式をEdgeで描画確認し、描画エラーと重複IDを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "BIPM、NIST、セイコー、スミソニアンの資料を参照し、対応するHTTPSリンクを全版に追加。"
+        }
+      },
+      "summary": "振り子の小振幅近似、ホイヘンスの設計と特許、アストロンの価格と精度、GPSの固有時間、光格子時計の不確かさの説明を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/history-of-timekeeping-technology/index.en.md": {
+      "source": "post/history-of-timekeeping-technology/index.md",
+      "sourceHash": "d3cd6bcc89c8215621008cb4f8e6a974fe03950f62138a5d40df252f65f660bb",
+      "translationHash": "b44030c70b72ed57a9935a5869bc73a549a3dae3fa9118d26553a6044abed743",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の時間計測史、振り子、航海時計、石英時計、原子時計、GPS、光格子時計を照合。実用化と普及の区別を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "小振幅近似、圧電効果、超微細遷移、座標時間と固有時間、相対周波数不確かさ、相対論的測地学の説明を統一。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "単振り子の近似式、32,768=2^15、速度による固有時間の式、10^-18と138億年の積が約0.44秒となることを確認。石英の棒の式を一般の振動子に適用する記述を削除。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 3図と数式をEdgeで描画確認し、描画エラーと重複IDを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "BIPM、NIST、セイコー、スミソニアンの資料を参照し、対応するHTTPSリンクを全版に追加。"
+        }
+      },
+      "summary": "振り子の小振幅近似、ホイヘンスの設計と特許、アストロンの価格と精度、GPSの固有時間、光格子時計の不確かさの説明を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/history-of-timekeeping-technology/index.es.md": {
+      "source": "post/history-of-timekeeping-technology/index.md",
+      "sourceHash": "d3cd6bcc89c8215621008cb4f8e6a974fe03950f62138a5d40df252f65f660bb",
+      "translationHash": "a1ec1f08b1b16d02fa76556a79db2a55b1c0dcf54fb4661450013c650f95d313",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の時間計測史、振り子、航海時計、石英時計、原子時計、GPS、光格子時計を照合。実用化と普及の区別を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "小振幅近似、圧電効果、超微細遷移、座標時間と固有時間、相対周波数不確かさ、相対論的測地学の説明を統一。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "単振り子の近似式、32,768=2^15、速度による固有時間の式、10^-18と138億年の積が約0.44秒となることを確認。石英の棒の式を一般の振動子に適用する記述を削除。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 3図と数式をEdgeで描画確認し、描画エラーと重複IDを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "BIPM、NIST、セイコー、スミソニアンの資料を参照し、対応するHTTPSリンクを全版に追加。"
+        }
+      },
+      "summary": "振り子の小振幅近似、ホイヘンスの設計と特許、アストロンの価格と精度、GPSの固有時間、光格子時計の不確かさの説明を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/history-of-timekeeping-technology/index.fr.md": {
+      "source": "post/history-of-timekeeping-technology/index.md",
+      "sourceHash": "d3cd6bcc89c8215621008cb4f8e6a974fe03950f62138a5d40df252f65f660bb",
+      "translationHash": "28004d162ea0299f3a42eb38a2cad6982a64bf6bdafaa4e31067fe160b680c20",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の時間計測史、振り子、航海時計、石英時計、原子時計、GPS、光格子時計を照合。実用化と普及の区別を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "小振幅近似、圧電効果、超微細遷移、座標時間と固有時間、相対周波数不確かさ、相対論的測地学の説明を統一。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "単振り子の近似式、32,768=2^15、速度による固有時間の式、10^-18と138億年の積が約0.44秒となることを確認。石英の棒の式を一般の振動子に適用する記述を削除。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 3図と数式をEdgeで描画確認し、描画エラーと重複IDを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "BIPM、NIST、セイコー、スミソニアンの資料を参照し、対応するHTTPSリンクを全版に追加。"
+        }
+      },
+      "summary": "振り子の小振幅近似、ホイヘンスの設計と特許、アストロンの価格と精度、GPSの固有時間、光格子時計の不確かさの説明を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/history-of-timekeeping-technology/index.hi.md": {
+      "source": "post/history-of-timekeeping-technology/index.md",
+      "sourceHash": "d3cd6bcc89c8215621008cb4f8e6a974fe03950f62138a5d40df252f65f660bb",
+      "translationHash": "83eabedad3b5dd58e2b338ef51b5e4e87a730c064d2929dd4256bdfcf821e745",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の時間計測史、振り子、航海時計、石英時計、原子時計、GPS、光格子時計を照合。実用化と普及の区別を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "小振幅近似、圧電効果、超微細遷移、座標時間と固有時間、相対周波数不確かさ、相対論的測地学の説明を統一。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "単振り子の近似式、32,768=2^15、速度による固有時間の式、10^-18と138億年の積が約0.44秒となることを確認。石英の棒の式を一般の振動子に適用する記述を削除。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 3図と数式をEdgeで描画確認し、描画エラーと重複IDを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "BIPM、NIST、セイコー、スミソニアンの資料を参照し、対応するHTTPSリンクを全版に追加。"
+        }
+      },
+      "summary": "振り子の小振幅近似、ホイヘンスの設計と特許、アストロンの価格と精度、GPSの固有時間、光格子時計の不確かさの説明を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/history-of-timekeeping-technology/index.id.md": {
+      "source": "post/history-of-timekeeping-technology/index.md",
+      "sourceHash": "d3cd6bcc89c8215621008cb4f8e6a974fe03950f62138a5d40df252f65f660bb",
+      "translationHash": "24ce28613c8970f55c44a0f44b1895e2788e63f0d36b0833c875112b4af2f130",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の時間計測史、振り子、航海時計、石英時計、原子時計、GPS、光格子時計を照合。実用化と普及の区別を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "小振幅近似、圧電効果、超微細遷移、座標時間と固有時間、相対周波数不確かさ、相対論的測地学の説明を統一。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "単振り子の近似式、32,768=2^15、速度による固有時間の式、10^-18と138億年の積が約0.44秒となることを確認。石英の棒の式を一般の振動子に適用する記述を削除。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 3図と数式をEdgeで描画確認し、描画エラーと重複IDを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "BIPM、NIST、セイコー、スミソニアンの資料を参照し、対応するHTTPSリンクを全版に追加。"
+        }
+      },
+      "summary": "振り子の小振幅近似、ホイヘンスの設計と特許、アストロンの価格と精度、GPSの固有時間、光格子時計の不確かさの説明を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/history-of-timekeeping-technology/index.ko.md": {
+      "source": "post/history-of-timekeeping-technology/index.md",
+      "sourceHash": "d3cd6bcc89c8215621008cb4f8e6a974fe03950f62138a5d40df252f65f660bb",
+      "translationHash": "44c7c84d8f30b203949221ea59b939dd746c4fc68769c95dd4313d806861e7d1",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の時間計測史、振り子、航海時計、石英時計、原子時計、GPS、光格子時計を照合。実用化と普及の区別を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "小振幅近似、圧電効果、超微細遷移、座標時間と固有時間、相対周波数不確かさ、相対論的測地学の説明を統一。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "単振り子の近似式、32,768=2^15、速度による固有時間の式、10^-18と138億年の積が約0.44秒となることを確認。石英の棒の式を一般の振動子に適用する記述を削除。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 3図と数式をEdgeで描画確認し、描画エラーと重複IDを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "BIPM、NIST、セイコー、スミソニアンの資料を参照し、対応するHTTPSリンクを全版に追加。"
+        }
+      },
+      "summary": "振り子の小振幅近似、ホイヘンスの設計と特許、アストロンの価格と精度、GPSの固有時間、光格子時計の不確かさの説明を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/history-of-timekeeping-technology/index.pt.md": {
+      "source": "post/history-of-timekeeping-technology/index.md",
+      "sourceHash": "d3cd6bcc89c8215621008cb4f8e6a974fe03950f62138a5d40df252f65f660bb",
+      "translationHash": "18e9984a93fb25fa04f2eab2a3d0efa42c34845b142e7db333bee086c67d1652",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の時間計測史、振り子、航海時計、石英時計、原子時計、GPS、光格子時計を照合。実用化と普及の区別を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "小振幅近似、圧電効果、超微細遷移、座標時間と固有時間、相対周波数不確かさ、相対論的測地学の説明を統一。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "単振り子の近似式、32,768=2^15、速度による固有時間の式、10^-18と138億年の積が約0.44秒となることを確認。石英の棒の式を一般の振動子に適用する記述を削除。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 3図と数式をEdgeで描画確認し、描画エラーと重複IDを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "BIPM、NIST、セイコー、スミソニアンの資料を参照し、対応するHTTPSリンクを全版に追加。"
+        }
+      },
+      "summary": "振り子の小振幅近似、ホイヘンスの設計と特許、アストロンの価格と精度、GPSの固有時間、光格子時計の不確かさの説明を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/history-of-timekeeping-technology/index.ru.md": {
+      "source": "post/history-of-timekeeping-technology/index.md",
+      "sourceHash": "d3cd6bcc89c8215621008cb4f8e6a974fe03950f62138a5d40df252f65f660bb",
+      "translationHash": "8eba898eafb16d36bf051ce54b76169a5a5b94a130001de962bac10a72cfd624",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の時間計測史、振り子、航海時計、石英時計、原子時計、GPS、光格子時計を照合。実用化と普及の区別を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "小振幅近似、圧電効果、超微細遷移、座標時間と固有時間、相対周波数不確かさ、相対論的測地学の説明を統一。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "単振り子の近似式、32,768=2^15、速度による固有時間の式、10^-18と138億年の積が約0.44秒となることを確認。石英の棒の式を一般の振動子に適用する記述を削除。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 3図と数式をEdgeで描画確認し、描画エラーと重複IDを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "BIPM、NIST、セイコー、スミソニアンの資料を参照し、対応するHTTPSリンクを全版に追加。"
+        }
+      },
+      "summary": "振り子の小振幅近似、ホイヘンスの設計と特許、アストロンの価格と精度、GPSの固有時間、光格子時計の不確かさの説明を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/history-of-timekeeping-technology/index.zh-cn.md": {
+      "source": "post/history-of-timekeeping-technology/index.md",
+      "sourceHash": "d3cd6bcc89c8215621008cb4f8e6a974fe03950f62138a5d40df252f65f660bb",
+      "translationHash": "09eb262a1f3998e73b099dd1efcc2d96eb01fb7ea8800c7d70c6ba72d433ce7a",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の時間計測史、振り子、航海時計、石英時計、原子時計、GPS、光格子時計を照合。実用化と普及の区別を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "小振幅近似、圧電効果、超微細遷移、座標時間と固有時間、相対周波数不確かさ、相対論的測地学の説明を統一。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "単振り子の近似式、32,768=2^15、速度による固有時間の式、10^-18と138億年の積が約0.44秒となることを確認。石英の棒の式を一般の振動子に適用する記述を削除。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 3図と数式をEdgeで描画確認し、描画エラーと重複IDを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "BIPM、NIST、セイコー、スミソニアンの資料を参照し、対応するHTTPSリンクを全版に追加。"
+        }
+      },
+      "summary": "振り子の小振幅近似、ホイヘンスの設計と特許、アストロンの価格と精度、GPSの固有時間、光格子時計の不確かさの説明を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    },
+    "post/history-of-timekeeping-technology/index.zh-tw.md": {
+      "source": "post/history-of-timekeeping-technology/index.md",
+      "sourceHash": "d3cd6bcc89c8215621008cb4f8e6a974fe03950f62138a5d40df252f65f660bb",
+      "translationHash": "f69b2e1c149dc0f450af3e698eed0fad3701817f98d241b770970c4f88a729e7",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の時間計測史、振り子、航海時計、石英時計、原子時計、GPS、光格子時計を照合。実用化と普及の区別を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "小振幅近似、圧電効果、超微細遷移、座標時間と固有時間、相対周波数不確かさ、相対論的測地学の説明を統一。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "単振り子の近似式、32,768=2^15、速度による固有時間の式、10^-18と138億年の積が約0.44秒となることを確認。石英の棒の式を一般の振動子に適用する記述を削除。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のMermaid 3図と数式をEdgeで描画確認し、描画エラーと重複IDを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "BIPM、NIST、セイコー、スミソニアンの資料を参照し、対応するHTTPSリンクを全版に追加。"
+        }
+      },
+      "summary": "振り子の小振幅近似、ホイヘンスの設計と特許、アストロンの価格と精度、GPSの固有時間、光格子時計の不確かさの説明を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで描画確認。公開後確認と全ページのアクセシビリティ確認は未実施。"
+      ]
+    }
+  }
+}

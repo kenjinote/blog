@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-aristotle/index.ru.md": {
+      "source": "post/biography-aristotle/index.md",
+      "sourceHash": "f925449368b74bf792f93bac0667f69f2ae5b44e14fc68007527b66ab416af8d",
+      "translationHash": "0756ade59ad5a68b5bb30a01e67b0110fecf6680e05f67b37f866717e0ad4193",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete locale article with the complete Japanese source: metadata, lead, chronology, all sections, qualifications, conclusion, and diagram labels. Corrected the unsupported father-of-all-fields framing, overstatement of Aristotle's influence, simplified Plato contrast, tutoring claim, historical transmission narrative, and accounts of scholasticism and early modern science."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked names and dates, Academy and Lyceum, matter and form, syllogism, teleology, eudaimonia, virtue's context-relative mean, Peripatetic tradition, scholasticism, and Greek/Syriac/Arabic/Latin transmission. Replaced modern-empiricism framing with neutral inquiry wording where it overstated the source."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, formulas, or quantitative derivations occur. Checked the article's historical dates and ages as chronology claims; these are documented in the cited biographical source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code occurs. Compared the Mermaid influence diagram to the prose and revised it to show Greek manuscript and Syriac/Arabic translation routes feeding later Latin reception. The staged Hugo build rendered the diagram in all locale pages."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed the article's source links for relevance to biography, Aristotelian ethics, and the textual transmission of the corpus. The cited Stanford Encyclopedia of Philosophy, Internet Encyclopedia of Philosophy, and transmission-history entry support the revised claims; the locale editions retain their language-appropriate links."
+        }
+      },
+      "summary": "AI proofreading of the complete ru Aristotle edition against the complete Japanese source. Corrected historical qualifications, philosophical terminology, transmission history, translated metadata and titles, conclusion, and Mermaid diagram; reduced Hugo and multilingual checks passed.",
+      "limitations": [
+        "The reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence covers only the exact Japanese source and locale hashes recorded here. Later edits make the corresponding ledger record stale.",
+        "The rendered validation used a reduced build containing this bundle and repository tags. It is not a full-site build, publication check, or post-deployment verification."
+      ]
+    }
+  }
+}

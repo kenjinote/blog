@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/年賀状作成アプリ開発配信 VOL.1/index.ar.md": {
+      "source": "post/年賀状作成アプリ開発配信 VOL.1/index.md",
+      "sourceHash": "1e90b708bf8af65ddf541b9496b66917efcb0fcf953346b0f0974ba6137dec92",
+      "translationHash": "ec62ffff77721cc3fbda9212b1a40bd3fc23d08de37691e9f669f13aeb8f8e13",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the stream introduction, planned tasks, progress recap, and next-episode notes with Japanese; identifies this as a script outline and points to the current repository."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++, Git/GitHub, Direct2D, main window, resource release, and HelloWorld terminology checked across editions."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No runnable code listings; checked the technical work-plan references. The linked public repo currently contains a C++ Visual Studio project. No build/run of the application."
+        },
+        "links": {
+          "status": "checked",
+          "note": "GitHub repository link is present identically three times in each edition. Verified public repository and NengaCardApp C++ source/project files via GitHub API."
+        }
+      },
+      "summary": "Compared the Japanese livestream script with all 12 available translations. Reframed metadata as a script outline rather than an in-article source-code tutorial, and added a note directing readers to the current GitHub project if planned steps differ from implementation. Verified that the public repository and C++ project files exist; normalized GIT to Git.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "The project was not built or run; implementation details may change after this review.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/年賀状作成アプリ開発配信 VOL.1/index.de.md": {
+      "source": "post/年賀状作成アプリ開発配信 VOL.1/index.md",
+      "sourceHash": "1e90b708bf8af65ddf541b9496b66917efcb0fcf953346b0f0974ba6137dec92",
+      "translationHash": "e52551613683d9903afd5eeed4c84f1ce368af016577f41ad952e01a25520b91",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the stream introduction, planned tasks, progress recap, and next-episode notes with Japanese; identifies this as a script outline and points to the current repository."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++, Git/GitHub, Direct2D, main window, resource release, and HelloWorld terminology checked across editions."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No runnable code listings; checked the technical work-plan references. The linked public repo currently contains a C++ Visual Studio project. No build/run of the application."
+        },
+        "links": {
+          "status": "checked",
+          "note": "GitHub repository link is present identically three times in each edition. Verified public repository and NengaCardApp C++ source/project files via GitHub API."
+        }
+      },
+      "summary": "Compared the Japanese livestream script with all 12 available translations. Reframed metadata as a script outline rather than an in-article source-code tutorial, and added a note directing readers to the current GitHub project if planned steps differ from implementation. Verified that the public repository and C++ project files exist; normalized GIT to Git.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "The project was not built or run; implementation details may change after this review.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/年賀状作成アプリ開発配信 VOL.1/index.en.md": {
+      "source": "post/年賀状作成アプリ開発配信 VOL.1/index.md",
+      "sourceHash": "1e90b708bf8af65ddf541b9496b66917efcb0fcf953346b0f0974ba6137dec92",
+      "translationHash": "15425ad3a6aa824669dd5e43b6b92f2964d8a8742425078bb5984bfa98ea5f65",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the stream introduction, planned tasks, progress recap, and next-episode notes with Japanese; identifies this as a script outline and points to the current repository."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++, Git/GitHub, Direct2D, main window, resource release, and HelloWorld terminology checked across editions."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No runnable code listings; checked the technical work-plan references. The linked public repo currently contains a C++ Visual Studio project. No build/run of the application."
+        },
+        "links": {
+          "status": "checked",
+          "note": "GitHub repository link is present identically three times in each edition. Verified public repository and NengaCardApp C++ source/project files via GitHub API."
+        }
+      },
+      "summary": "Compared the Japanese livestream script with all 12 available translations. Reframed metadata as a script outline rather than an in-article source-code tutorial, and added a note directing readers to the current GitHub project if planned steps differ from implementation. Verified that the public repository and C++ project files exist; normalized GIT to Git.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "The project was not built or run; implementation details may change after this review.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/年賀状作成アプリ開発配信 VOL.1/index.es.md": {
+      "source": "post/年賀状作成アプリ開発配信 VOL.1/index.md",
+      "sourceHash": "1e90b708bf8af65ddf541b9496b66917efcb0fcf953346b0f0974ba6137dec92",
+      "translationHash": "28e871c9fb848f75768dba9af497d6a10120377fcb771c640b7e221ecf871ae2",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the stream introduction, planned tasks, progress recap, and next-episode notes with Japanese; identifies this as a script outline and points to the current repository."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++, Git/GitHub, Direct2D, main window, resource release, and HelloWorld terminology checked across editions."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No runnable code listings; checked the technical work-plan references. The linked public repo currently contains a C++ Visual Studio project. No build/run of the application."
+        },
+        "links": {
+          "status": "checked",
+          "note": "GitHub repository link is present identically three times in each edition. Verified public repository and NengaCardApp C++ source/project files via GitHub API."
+        }
+      },
+      "summary": "Compared the Japanese livestream script with all 12 available translations. Reframed metadata as a script outline rather than an in-article source-code tutorial, and added a note directing readers to the current GitHub project if planned steps differ from implementation. Verified that the public repository and C++ project files exist; normalized GIT to Git.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "The project was not built or run; implementation details may change after this review.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/年賀状作成アプリ開発配信 VOL.1/index.fr.md": {
+      "source": "post/年賀状作成アプリ開発配信 VOL.1/index.md",
+      "sourceHash": "1e90b708bf8af65ddf541b9496b66917efcb0fcf953346b0f0974ba6137dec92",
+      "translationHash": "4d35ae043a76b28b43701d6b1babe28dd1d389ef81237ead54ae6dc7fa57b12b",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the stream introduction, planned tasks, progress recap, and next-episode notes with Japanese; identifies this as a script outline and points to the current repository."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++, Git/GitHub, Direct2D, main window, resource release, and HelloWorld terminology checked across editions."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No runnable code listings; checked the technical work-plan references. The linked public repo currently contains a C++ Visual Studio project. No build/run of the application."
+        },
+        "links": {
+          "status": "checked",
+          "note": "GitHub repository link is present identically three times in each edition. Verified public repository and NengaCardApp C++ source/project files via GitHub API."
+        }
+      },
+      "summary": "Compared the Japanese livestream script with all 12 available translations. Reframed metadata as a script outline rather than an in-article source-code tutorial, and added a note directing readers to the current GitHub project if planned steps differ from implementation. Verified that the public repository and C++ project files exist; normalized GIT to Git.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "The project was not built or run; implementation details may change after this review.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/年賀状作成アプリ開発配信 VOL.1/index.hi.md": {
+      "source": "post/年賀状作成アプリ開発配信 VOL.1/index.md",
+      "sourceHash": "1e90b708bf8af65ddf541b9496b66917efcb0fcf953346b0f0974ba6137dec92",
+      "translationHash": "7dcb9a4a0e1151bf3ed6d1f77f187d6a33092d9175c11984fca72bfa43f39b36",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the stream introduction, planned tasks, progress recap, and next-episode notes with Japanese; identifies this as a script outline and points to the current repository."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++, Git/GitHub, Direct2D, main window, resource release, and HelloWorld terminology checked across editions."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No runnable code listings; checked the technical work-plan references. The linked public repo currently contains a C++ Visual Studio project. No build/run of the application."
+        },
+        "links": {
+          "status": "checked",
+          "note": "GitHub repository link is present identically three times in each edition. Verified public repository and NengaCardApp C++ source/project files via GitHub API."
+        }
+      },
+      "summary": "Compared the Japanese livestream script with all 12 available translations. Reframed metadata as a script outline rather than an in-article source-code tutorial, and added a note directing readers to the current GitHub project if planned steps differ from implementation. Verified that the public repository and C++ project files exist; normalized GIT to Git.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "The project was not built or run; implementation details may change after this review.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/年賀状作成アプリ開発配信 VOL.1/index.id.md": {
+      "source": "post/年賀状作成アプリ開発配信 VOL.1/index.md",
+      "sourceHash": "1e90b708bf8af65ddf541b9496b66917efcb0fcf953346b0f0974ba6137dec92",
+      "translationHash": "8afff8e27c0f20edb49c8173fca9890b18344dea8756e5d8437dc330a3e651c6",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the stream introduction, planned tasks, progress recap, and next-episode notes with Japanese; identifies this as a script outline and points to the current repository."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++, Git/GitHub, Direct2D, main window, resource release, and HelloWorld terminology checked across editions."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No runnable code listings; checked the technical work-plan references. The linked public repo currently contains a C++ Visual Studio project. No build/run of the application."
+        },
+        "links": {
+          "status": "checked",
+          "note": "GitHub repository link is present identically three times in each edition. Verified public repository and NengaCardApp C++ source/project files via GitHub API."
+        }
+      },
+      "summary": "Compared the Japanese livestream script with all 12 available translations. Reframed metadata as a script outline rather than an in-article source-code tutorial, and added a note directing readers to the current GitHub project if planned steps differ from implementation. Verified that the public repository and C++ project files exist; normalized GIT to Git.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "The project was not built or run; implementation details may change after this review.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/年賀状作成アプリ開発配信 VOL.1/index.ko.md": {
+      "source": "post/年賀状作成アプリ開発配信 VOL.1/index.md",
+      "sourceHash": "1e90b708bf8af65ddf541b9496b66917efcb0fcf953346b0f0974ba6137dec92",
+      "translationHash": "e1cb9895d33f3b7ad26e61a7aca31d6bdc594801176198a2fe7235a6676de8f3",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the stream introduction, planned tasks, progress recap, and next-episode notes with Japanese; identifies this as a script outline and points to the current repository."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++, Git/GitHub, Direct2D, main window, resource release, and HelloWorld terminology checked across editions."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No runnable code listings; checked the technical work-plan references. The linked public repo currently contains a C++ Visual Studio project. No build/run of the application."
+        },
+        "links": {
+          "status": "checked",
+          "note": "GitHub repository link is present identically three times in each edition. Verified public repository and NengaCardApp C++ source/project files via GitHub API."
+        }
+      },
+      "summary": "Compared the Japanese livestream script with all 12 available translations. Reframed metadata as a script outline rather than an in-article source-code tutorial, and added a note directing readers to the current GitHub project if planned steps differ from implementation. Verified that the public repository and C++ project files exist; normalized GIT to Git.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "The project was not built or run; implementation details may change after this review.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/年賀状作成アプリ開発配信 VOL.1/index.pt.md": {
+      "source": "post/年賀状作成アプリ開発配信 VOL.1/index.md",
+      "sourceHash": "1e90b708bf8af65ddf541b9496b66917efcb0fcf953346b0f0974ba6137dec92",
+      "translationHash": "f72008bd3fbff91afe47358838477711f88044e277d20c13b07f7fcbe28b01ba",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the stream introduction, planned tasks, progress recap, and next-episode notes with Japanese; identifies this as a script outline and points to the current repository."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++, Git/GitHub, Direct2D, main window, resource release, and HelloWorld terminology checked across editions."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No runnable code listings; checked the technical work-plan references. The linked public repo currently contains a C++ Visual Studio project. No build/run of the application."
+        },
+        "links": {
+          "status": "checked",
+          "note": "GitHub repository link is present identically three times in each edition. Verified public repository and NengaCardApp C++ source/project files via GitHub API."
+        }
+      },
+      "summary": "Compared the Japanese livestream script with all 12 available translations. Reframed metadata as a script outline rather than an in-article source-code tutorial, and added a note directing readers to the current GitHub project if planned steps differ from implementation. Verified that the public repository and C++ project files exist; normalized GIT to Git.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "The project was not built or run; implementation details may change after this review.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/年賀状作成アプリ開発配信 VOL.1/index.ru.md": {
+      "source": "post/年賀状作成アプリ開発配信 VOL.1/index.md",
+      "sourceHash": "1e90b708bf8af65ddf541b9496b66917efcb0fcf953346b0f0974ba6137dec92",
+      "translationHash": "973c06342f66143758fd9d6877b6210fbee714048c681885f2ea42e5c0bd5b6a",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the stream introduction, planned tasks, progress recap, and next-episode notes with Japanese; identifies this as a script outline and points to the current repository."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++, Git/GitHub, Direct2D, main window, resource release, and HelloWorld terminology checked across editions."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No runnable code listings; checked the technical work-plan references. The linked public repo currently contains a C++ Visual Studio project. No build/run of the application."
+        },
+        "links": {
+          "status": "checked",
+          "note": "GitHub repository link is present identically three times in each edition. Verified public repository and NengaCardApp C++ source/project files via GitHub API."
+        }
+      },
+      "summary": "Compared the Japanese livestream script with all 12 available translations. Reframed metadata as a script outline rather than an in-article source-code tutorial, and added a note directing readers to the current GitHub project if planned steps differ from implementation. Verified that the public repository and C++ project files exist; normalized GIT to Git.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "The project was not built or run; implementation details may change after this review.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/年賀状作成アプリ開発配信 VOL.1/index.zh-cn.md": {
+      "source": "post/年賀状作成アプリ開発配信 VOL.1/index.md",
+      "sourceHash": "1e90b708bf8af65ddf541b9496b66917efcb0fcf953346b0f0974ba6137dec92",
+      "translationHash": "e9aec94e234828c10eeddfdedea2daa97821dcecc861df285dc37a60d54f53fa",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the stream introduction, planned tasks, progress recap, and next-episode notes with Japanese; identifies this as a script outline and points to the current repository."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++, Git/GitHub, Direct2D, main window, resource release, and HelloWorld terminology checked across editions."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No runnable code listings; checked the technical work-plan references. The linked public repo currently contains a C++ Visual Studio project. No build/run of the application."
+        },
+        "links": {
+          "status": "checked",
+          "note": "GitHub repository link is present identically three times in each edition. Verified public repository and NengaCardApp C++ source/project files via GitHub API."
+        }
+      },
+      "summary": "Compared the Japanese livestream script with all 12 available translations. Reframed metadata as a script outline rather than an in-article source-code tutorial, and added a note directing readers to the current GitHub project if planned steps differ from implementation. Verified that the public repository and C++ project files exist; normalized GIT to Git.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "The project was not built or run; implementation details may change after this review.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/年賀状作成アプリ開発配信 VOL.1/index.zh-tw.md": {
+      "source": "post/年賀状作成アプリ開発配信 VOL.1/index.md",
+      "sourceHash": "1e90b708bf8af65ddf541b9496b66917efcb0fcf953346b0f0974ba6137dec92",
+      "translationHash": "d7eb54f70ae131c6298f5ec6ac5bf41e7bdb2545ffe65d70bbd3bfcf282999ce",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the stream introduction, planned tasks, progress recap, and next-episode notes with Japanese; identifies this as a script outline and points to the current repository."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "C++, Git/GitHub, Direct2D, main window, resource release, and HelloWorld terminology checked across editions."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No runnable code listings; checked the technical work-plan references. The linked public repo currently contains a C++ Visual Studio project. No build/run of the application."
+        },
+        "links": {
+          "status": "checked",
+          "note": "GitHub repository link is present identically three times in each edition. Verified public repository and NengaCardApp C++ source/project files via GitHub API."
+        }
+      },
+      "summary": "Compared the Japanese livestream script with all 12 available translations. Reframed metadata as a script outline rather than an in-article source-code tutorial, and added a note directing readers to the current GitHub project if planned steps differ from implementation. Verified that the public repository and C++ project files exist; normalized GIT to Git.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "The project was not built or run; implementation details may change after this review.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    }
+  }
+}

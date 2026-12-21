@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/バースデイパラドックス/index.ar.md": {
+      "source": "post/バースデイパラドックス/index.md",
+      "sourceHash": "33adafe7a0d7d01fa9dc3e42a8612028edd8171c97213aa89d5af052645f2976",
+      "translationHash": "eaa462adf8e4045dca2592bf18ad878721a691eab1f13c31e03029acd631a43f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の任意の二人と特定の一人の比較を照合。独立・一様分布の仮定を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "余事象、組合せ、ハッシュ衝突、誕生日攻撃を区別。ハッシュ値をランダムとする説明を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "固定した本人を含む23人では1−(364/365)^22≈5.86%。50%超は他の253人、計254人。全組の正確な積と指数近似、22人と23人の値を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版の図2件と数式をローカル表示で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "無関係な内部リンクを含む近似・ハッシュ節を整理。説明と無関係なリンクを除去。"
+        }
+      },
+      "summary": "特定の一人との一致確率の人数と丸め、50%近似、ハッシュの説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/バースデイパラドックス/index.de.md": {
+      "source": "post/バースデイパラドックス/index.md",
+      "sourceHash": "33adafe7a0d7d01fa9dc3e42a8612028edd8171c97213aa89d5af052645f2976",
+      "translationHash": "5419d3b63614859b33ef7483d9fa65b8dfc3b2187f0d87c1e9d7ef877156c5de",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の任意の二人と特定の一人の比較を照合。独立・一様分布の仮定を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "余事象、組合せ、ハッシュ衝突、誕生日攻撃を区別。ハッシュ値をランダムとする説明を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "固定した本人を含む23人では1−(364/365)^22≈5.86%。50%超は他の253人、計254人。全組の正確な積と指数近似、22人と23人の値を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版の図2件と数式をローカル表示で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "無関係な内部リンクを含む近似・ハッシュ節を整理。説明と無関係なリンクを除去。"
+        }
+      },
+      "summary": "特定の一人との一致確率の人数と丸め、50%近似、ハッシュの説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/バースデイパラドックス/index.en.md": {
+      "source": "post/バースデイパラドックス/index.md",
+      "sourceHash": "33adafe7a0d7d01fa9dc3e42a8612028edd8171c97213aa89d5af052645f2976",
+      "translationHash": "0d28f0f4f1d6cf6c504bd9ec848d4c78235b7f2bab09cf8853a9ea44070aa3f7",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の任意の二人と特定の一人の比較を照合。独立・一様分布の仮定を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "余事象、組合せ、ハッシュ衝突、誕生日攻撃を区別。ハッシュ値をランダムとする説明を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "固定した本人を含む23人では1−(364/365)^22≈5.86%。50%超は他の253人、計254人。全組の正確な積と指数近似、22人と23人の値を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版の図2件と数式をローカル表示で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "無関係な内部リンクを含む近似・ハッシュ節を整理。説明と無関係なリンクを除去。"
+        }
+      },
+      "summary": "特定の一人との一致確率の人数と丸め、50%近似、ハッシュの説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/バースデイパラドックス/index.es.md": {
+      "source": "post/バースデイパラドックス/index.md",
+      "sourceHash": "33adafe7a0d7d01fa9dc3e42a8612028edd8171c97213aa89d5af052645f2976",
+      "translationHash": "8bfab66b90f61520c2d5f2ddce7b7b426b01e6756f04d814b7037656655753aa",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の任意の二人と特定の一人の比較を照合。独立・一様分布の仮定を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "余事象、組合せ、ハッシュ衝突、誕生日攻撃を区別。ハッシュ値をランダムとする説明を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "固定した本人を含む23人では1−(364/365)^22≈5.86%。50%超は他の253人、計254人。全組の正確な積と指数近似、22人と23人の値を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版の図2件と数式をローカル表示で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "無関係な内部リンクを含む近似・ハッシュ節を整理。説明と無関係なリンクを除去。"
+        }
+      },
+      "summary": "特定の一人との一致確率の人数と丸め、50%近似、ハッシュの説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/バースデイパラドックス/index.fr.md": {
+      "source": "post/バースデイパラドックス/index.md",
+      "sourceHash": "33adafe7a0d7d01fa9dc3e42a8612028edd8171c97213aa89d5af052645f2976",
+      "translationHash": "cc0d837d46bf763d69dd478dccabaeaad1eb5941fd074d30b66d867130cb116b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の任意の二人と特定の一人の比較を照合。独立・一様分布の仮定を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "余事象、組合せ、ハッシュ衝突、誕生日攻撃を区別。ハッシュ値をランダムとする説明を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "固定した本人を含む23人では1−(364/365)^22≈5.86%。50%超は他の253人、計254人。全組の正確な積と指数近似、22人と23人の値を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版の図2件と数式をローカル表示で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "無関係な内部リンクを含む近似・ハッシュ節を整理。説明と無関係なリンクを除去。"
+        }
+      },
+      "summary": "特定の一人との一致確率の人数と丸め、50%近似、ハッシュの説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/バースデイパラドックス/index.hi.md": {
+      "source": "post/バースデイパラドックス/index.md",
+      "sourceHash": "33adafe7a0d7d01fa9dc3e42a8612028edd8171c97213aa89d5af052645f2976",
+      "translationHash": "a3b97d5af6bdee7f8d89fffd8dcf1f6bcd7e8823b9c34b14ed6c2db6508727e9",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の任意の二人と特定の一人の比較を照合。独立・一様分布の仮定を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "余事象、組合せ、ハッシュ衝突、誕生日攻撃を区別。ハッシュ値をランダムとする説明を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "固定した本人を含む23人では1−(364/365)^22≈5.86%。50%超は他の253人、計254人。全組の正確な積と指数近似、22人と23人の値を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版の図2件と数式をローカル表示で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "無関係な内部リンクを含む近似・ハッシュ節を整理。説明と無関係なリンクを除去。"
+        }
+      },
+      "summary": "特定の一人との一致確率の人数と丸め、50%近似、ハッシュの説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/バースデイパラドックス/index.id.md": {
+      "source": "post/バースデイパラドックス/index.md",
+      "sourceHash": "33adafe7a0d7d01fa9dc3e42a8612028edd8171c97213aa89d5af052645f2976",
+      "translationHash": "ae128e75e698225d7a12313fd57dbad002d1b42174146a26b417da01874c15c2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の任意の二人と特定の一人の比較を照合。独立・一様分布の仮定を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "余事象、組合せ、ハッシュ衝突、誕生日攻撃を区別。ハッシュ値をランダムとする説明を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "固定した本人を含む23人では1−(364/365)^22≈5.86%。50%超は他の253人、計254人。全組の正確な積と指数近似、22人と23人の値を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版の図2件と数式をローカル表示で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "無関係な内部リンクを含む近似・ハッシュ節を整理。説明と無関係なリンクを除去。"
+        }
+      },
+      "summary": "特定の一人との一致確率の人数と丸め、50%近似、ハッシュの説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/バースデイパラドックス/index.ko.md": {
+      "source": "post/バースデイパラドックス/index.md",
+      "sourceHash": "33adafe7a0d7d01fa9dc3e42a8612028edd8171c97213aa89d5af052645f2976",
+      "translationHash": "316b99cdcb9cc84a64f01de72cd5378f5b96c97acd91d81cb9e04e9755d81393",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の任意の二人と特定の一人の比較を照合。独立・一様分布の仮定を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "余事象、組合せ、ハッシュ衝突、誕生日攻撃を区別。ハッシュ値をランダムとする説明を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "固定した本人を含む23人では1−(364/365)^22≈5.86%。50%超は他の253人、計254人。全組の正確な積と指数近似、22人と23人の値を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版の図2件と数式をローカル表示で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "無関係な内部リンクを含む近似・ハッシュ節を整理。説明と無関係なリンクを除去。"
+        }
+      },
+      "summary": "特定の一人との一致確率の人数と丸め、50%近似、ハッシュの説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/バースデイパラドックス/index.pt.md": {
+      "source": "post/バースデイパラドックス/index.md",
+      "sourceHash": "33adafe7a0d7d01fa9dc3e42a8612028edd8171c97213aa89d5af052645f2976",
+      "translationHash": "4b68eeb6854240a0f03f4e7a37e2239d22aeb79456e641323a58880678421766",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の任意の二人と特定の一人の比較を照合。独立・一様分布の仮定を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "余事象、組合せ、ハッシュ衝突、誕生日攻撃を区別。ハッシュ値をランダムとする説明を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "固定した本人を含む23人では1−(364/365)^22≈5.86%。50%超は他の253人、計254人。全組の正確な積と指数近似、22人と23人の値を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版の図2件と数式をローカル表示で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "無関係な内部リンクを含む近似・ハッシュ節を整理。説明と無関係なリンクを除去。"
+        }
+      },
+      "summary": "特定の一人との一致確率の人数と丸め、50%近似、ハッシュの説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/バースデイパラドックス/index.ru.md": {
+      "source": "post/バースデイパラドックス/index.md",
+      "sourceHash": "33adafe7a0d7d01fa9dc3e42a8612028edd8171c97213aa89d5af052645f2976",
+      "translationHash": "319295e0751bfb7982e208baec009db25b05847aa657fab41e6af9776f4e7990",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の任意の二人と特定の一人の比較を照合。独立・一様分布の仮定を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "余事象、組合せ、ハッシュ衝突、誕生日攻撃を区別。ハッシュ値をランダムとする説明を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "固定した本人を含む23人では1−(364/365)^22≈5.86%。50%超は他の253人、計254人。全組の正確な積と指数近似、22人と23人の値を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版の図2件と数式をローカル表示で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "無関係な内部リンクを含む近似・ハッシュ節を整理。説明と無関係なリンクを除去。"
+        }
+      },
+      "summary": "特定の一人との一致確率の人数と丸め、50%近似、ハッシュの説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/バースデイパラドックス/index.zh-cn.md": {
+      "source": "post/バースデイパラドックス/index.md",
+      "sourceHash": "33adafe7a0d7d01fa9dc3e42a8612028edd8171c97213aa89d5af052645f2976",
+      "translationHash": "a631f771fcccd391770cb46d254aa1f695ca771c8219b42b2360426f577cac30",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の任意の二人と特定の一人の比較を照合。独立・一様分布の仮定を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "余事象、組合せ、ハッシュ衝突、誕生日攻撃を区別。ハッシュ値をランダムとする説明を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "固定した本人を含む23人では1−(364/365)^22≈5.86%。50%超は他の253人、計254人。全組の正確な積と指数近似、22人と23人の値を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版の図2件と数式をローカル表示で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "無関係な内部リンクを含む近似・ハッシュ節を整理。説明と無関係なリンクを除去。"
+        }
+      },
+      "summary": "特定の一人との一致確率の人数と丸め、50%近似、ハッシュの説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/バースデイパラドックス/index.zh-tw.md": {
+      "source": "post/バースデイパラドックス/index.md",
+      "sourceHash": "33adafe7a0d7d01fa9dc3e42a8612028edd8171c97213aa89d5af052645f2976",
+      "translationHash": "cf50320ce3b9f34d96f93f407d26100755b12c8087e6dbdfc8729a735d0ae4b6",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の任意の二人と特定の一人の比較を照合。独立・一様分布の仮定を追記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "余事象、組合せ、ハッシュ衝突、誕生日攻撃を区別。ハッシュ値をランダムとする説明を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "固定した本人を含む23人では1−(364/365)^22≈5.86%。50%超は他の253人、計254人。全組の正確な積と指数近似、22人と23人の値を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版の図2件と数式をローカル表示で確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "無関係な内部リンクを含む近似・ハッシュ節を整理。説明と無関係なリンクを除去。"
+        }
+      },
+      "summary": "特定の一人との一致確率の人数と丸め、50%近似、ハッシュの説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    }
+  }
+}

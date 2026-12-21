@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/clean-architecture-hexagonal-onion/index.ar.md": {
+      "source": "post/clean-architecture-hexagonal-onion/index.md",
+      "sourceHash": "d652f1916d0c24f07257e69c1c88aeaf6ce07949f2b274fdeaf300118a3ab718",
+      "translationHash": "c25779ef2b569dda463a56146afbe224d2af6ab00c18f9b8d87a0261ef581192",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article structure and claims with the Japanese source. Corrected the conflation of three-tier architecture with MVC, clarified the DIP compile-time dependency direction, and replaced the incorrect claim that the three architecture styles are identical. Checked the introduction, the three architecture descriptions, DIP explanation, infrastructure rationale, and conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked three-tier architecture versus MVC, presentation/business/data-access layers, Hexagonal/Onion/Clean Architecture, ports and adapters, domain model, use cases, abstraction, infrastructure, DIP, SOLID, and the testability/deferred-decision terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No mathematical formulas or numeric examples occur. Checked the technical abbreviations and names (MVC, DIP, SOLID, UI, DB) for consistency."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Inspected both Mermaid diagrams in the source and translation; corrected the DIP diagram so business logic depends on the port and infrastructure implements it. Diagram text was checked but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No Markdown links occur in this article."
+        }
+      },
+      "summary": "AI proofreading of the complete ar translation against the Japanese source, covering the five sections, two diagrams, terminology, and links; corrected identified source-alignment and technical-direction issues.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; a native-speaker review may improve idiom and publication polish.",
+        "Proofreading aligned the translations to the source; the article’s broader software-architecture claims were not independently fact-checked against external references.",
+        "Mermaid source was inspected as text but not rendered. No site build, deployment, or post-publication verification was performed."
+      ]
+    },
+    "post/clean-architecture-hexagonal-onion/index.de.md": {
+      "source": "post/clean-architecture-hexagonal-onion/index.md",
+      "sourceHash": "d652f1916d0c24f07257e69c1c88aeaf6ce07949f2b274fdeaf300118a3ab718",
+      "translationHash": "c52daeb1fdddb64d5fa68be0b4660379d6aae261e2f6e5a521b1e7f737afce8e",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article structure and claims with the Japanese source. Corrected the conflation of three-tier architecture with MVC, clarified the DIP compile-time dependency direction, and replaced the incorrect claim that the three architecture styles are identical. Checked the introduction, the three architecture descriptions, DIP explanation, infrastructure rationale, and conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked three-tier architecture versus MVC, presentation/business/data-access layers, Hexagonal/Onion/Clean Architecture, ports and adapters, domain model, use cases, abstraction, infrastructure, DIP, SOLID, and the testability/deferred-decision terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No mathematical formulas or numeric examples occur. Checked the technical abbreviations and names (MVC, DIP, SOLID, UI, DB) for consistency."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Inspected both Mermaid diagrams in the source and translation; corrected the DIP diagram so business logic depends on the port and infrastructure implements it. Diagram text was checked but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No Markdown links occur in this article."
+        }
+      },
+      "summary": "AI proofreading of the complete de translation against the Japanese source, covering the five sections, two diagrams, terminology, and links; corrected identified source-alignment and technical-direction issues.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; a native-speaker review may improve idiom and publication polish.",
+        "Proofreading aligned the translations to the source; the article’s broader software-architecture claims were not independently fact-checked against external references.",
+        "Mermaid source was inspected as text but not rendered. No site build, deployment, or post-publication verification was performed."
+      ]
+    },
+    "post/clean-architecture-hexagonal-onion/index.en.md": {
+      "source": "post/clean-architecture-hexagonal-onion/index.md",
+      "sourceHash": "d652f1916d0c24f07257e69c1c88aeaf6ce07949f2b274fdeaf300118a3ab718",
+      "translationHash": "32701af7cf219c82361599cc0aca745b429671c79d09f7a286f57b03bbff4a17",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article structure and claims with the Japanese source. Corrected the conflation of three-tier architecture with MVC, clarified the DIP compile-time dependency direction, and replaced the incorrect claim that the three architecture styles are identical. Checked the introduction, the three architecture descriptions, DIP explanation, infrastructure rationale, and conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked three-tier architecture versus MVC, presentation/business/data-access layers, Hexagonal/Onion/Clean Architecture, ports and adapters, domain model, use cases, abstraction, infrastructure, DIP, SOLID, and the testability/deferred-decision terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No mathematical formulas or numeric examples occur. Checked the technical abbreviations and names (MVC, DIP, SOLID, UI, DB) for consistency."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Inspected both Mermaid diagrams in the source and translation; corrected the DIP diagram so business logic depends on the port and infrastructure implements it. Diagram text was checked but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No Markdown links occur in this article."
+        }
+      },
+      "summary": "AI proofreading of the complete en translation against the Japanese source, covering the five sections, two diagrams, terminology, and links; corrected identified source-alignment and technical-direction issues.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; a native-speaker review may improve idiom and publication polish.",
+        "Proofreading aligned the translations to the source; the article’s broader software-architecture claims were not independently fact-checked against external references.",
+        "Mermaid source was inspected as text but not rendered. No site build, deployment, or post-publication verification was performed."
+      ]
+    },
+    "post/clean-architecture-hexagonal-onion/index.es.md": {
+      "source": "post/clean-architecture-hexagonal-onion/index.md",
+      "sourceHash": "d652f1916d0c24f07257e69c1c88aeaf6ce07949f2b274fdeaf300118a3ab718",
+      "translationHash": "7fab16974da6e2473924a3cedf40658710609459ffdd8a9748e5d215f08b40dd",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article structure and claims with the Japanese source. Corrected the conflation of three-tier architecture with MVC, clarified the DIP compile-time dependency direction, and replaced the incorrect claim that the three architecture styles are identical. Checked the introduction, the three architecture descriptions, DIP explanation, infrastructure rationale, and conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked three-tier architecture versus MVC, presentation/business/data-access layers, Hexagonal/Onion/Clean Architecture, ports and adapters, domain model, use cases, abstraction, infrastructure, DIP, SOLID, and the testability/deferred-decision terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No mathematical formulas or numeric examples occur. Checked the technical abbreviations and names (MVC, DIP, SOLID, UI, DB) for consistency."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Inspected both Mermaid diagrams in the source and translation; corrected the DIP diagram so business logic depends on the port and infrastructure implements it. Diagram text was checked but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No Markdown links occur in this article."
+        }
+      },
+      "summary": "AI proofreading of the complete es translation against the Japanese source, covering the five sections, two diagrams, terminology, and links; corrected identified source-alignment and technical-direction issues.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; a native-speaker review may improve idiom and publication polish.",
+        "Proofreading aligned the translations to the source; the article’s broader software-architecture claims were not independently fact-checked against external references.",
+        "Mermaid source was inspected as text but not rendered. No site build, deployment, or post-publication verification was performed."
+      ]
+    },
+    "post/clean-architecture-hexagonal-onion/index.fr.md": {
+      "source": "post/clean-architecture-hexagonal-onion/index.md",
+      "sourceHash": "d652f1916d0c24f07257e69c1c88aeaf6ce07949f2b274fdeaf300118a3ab718",
+      "translationHash": "a8f1dcb1004102692d4448e9bd6e60e48ee51dc3e20bce37b837d551f9942dce",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article structure and claims with the Japanese source. Corrected the conflation of three-tier architecture with MVC, clarified the DIP compile-time dependency direction, and replaced the incorrect claim that the three architecture styles are identical. Checked the introduction, the three architecture descriptions, DIP explanation, infrastructure rationale, and conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked three-tier architecture versus MVC, presentation/business/data-access layers, Hexagonal/Onion/Clean Architecture, ports and adapters, domain model, use cases, abstraction, infrastructure, DIP, SOLID, and the testability/deferred-decision terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No mathematical formulas or numeric examples occur. Checked the technical abbreviations and names (MVC, DIP, SOLID, UI, DB) for consistency."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Inspected both Mermaid diagrams in the source and translation; corrected the DIP diagram so business logic depends on the port and infrastructure implements it. Diagram text was checked but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No Markdown links occur in this article."
+        }
+      },
+      "summary": "AI proofreading of the complete fr translation against the Japanese source, covering the five sections, two diagrams, terminology, and links; corrected identified source-alignment and technical-direction issues.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; a native-speaker review may improve idiom and publication polish.",
+        "Proofreading aligned the translations to the source; the article’s broader software-architecture claims were not independently fact-checked against external references.",
+        "Mermaid source was inspected as text but not rendered. No site build, deployment, or post-publication verification was performed."
+      ]
+    },
+    "post/clean-architecture-hexagonal-onion/index.hi.md": {
+      "source": "post/clean-architecture-hexagonal-onion/index.md",
+      "sourceHash": "d652f1916d0c24f07257e69c1c88aeaf6ce07949f2b274fdeaf300118a3ab718",
+      "translationHash": "04dfa5eb02164a8c2d6f1764ff65dd2d53a5f0dde326886224b297502b3cedfa",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article structure and claims with the Japanese source. Corrected the conflation of three-tier architecture with MVC, clarified the DIP compile-time dependency direction, and replaced the incorrect claim that the three architecture styles are identical. Checked the introduction, the three architecture descriptions, DIP explanation, infrastructure rationale, and conclusion. A stray Bengali-script word embedded in the Hindi text was replaced with the Hindi word दुःस्वप्न."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked three-tier architecture versus MVC, presentation/business/data-access layers, Hexagonal/Onion/Clean Architecture, ports and adapters, domain model, use cases, abstraction, infrastructure, DIP, SOLID, and the testability/deferred-decision terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No mathematical formulas or numeric examples occur. Checked the technical abbreviations and names (MVC, DIP, SOLID, UI, DB) for consistency."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Inspected both Mermaid diagrams in the source and translation; corrected the DIP diagram so business logic depends on the port and infrastructure implements it. Diagram text was checked but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No Markdown links occur in this article."
+        }
+      },
+      "summary": "AI proofreading of the complete hi translation against the Japanese source, covering the five sections, two diagrams, terminology, and links; corrected identified source-alignment and technical-direction issues.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; a native-speaker review may improve idiom and publication polish.",
+        "Proofreading aligned the translations to the source; the article’s broader software-architecture claims were not independently fact-checked against external references.",
+        "Mermaid source was inspected as text but not rendered. No site build, deployment, or post-publication verification was performed."
+      ]
+    },
+    "post/clean-architecture-hexagonal-onion/index.id.md": {
+      "source": "post/clean-architecture-hexagonal-onion/index.md",
+      "sourceHash": "d652f1916d0c24f07257e69c1c88aeaf6ce07949f2b274fdeaf300118a3ab718",
+      "translationHash": "afdf3cc7e7c5c31cd991c32777c00117b0e35809ab34a6ee0808451811aede49",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article structure and claims with the Japanese source. Corrected the conflation of three-tier architecture with MVC, clarified the DIP compile-time dependency direction, and replaced the incorrect claim that the three architecture styles are identical. Checked the introduction, the three architecture descriptions, DIP explanation, infrastructure rationale, and conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked three-tier architecture versus MVC, presentation/business/data-access layers, Hexagonal/Onion/Clean Architecture, ports and adapters, domain model, use cases, abstraction, infrastructure, DIP, SOLID, and the testability/deferred-decision terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No mathematical formulas or numeric examples occur. Checked the technical abbreviations and names (MVC, DIP, SOLID, UI, DB) for consistency."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Inspected both Mermaid diagrams in the source and translation; corrected the DIP diagram so business logic depends on the port and infrastructure implements it. Diagram text was checked but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No Markdown links occur in this article."
+        }
+      },
+      "summary": "AI proofreading of the complete id translation against the Japanese source, covering the five sections, two diagrams, terminology, and links; corrected identified source-alignment and technical-direction issues.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; a native-speaker review may improve idiom and publication polish.",
+        "Proofreading aligned the translations to the source; the article’s broader software-architecture claims were not independently fact-checked against external references.",
+        "Mermaid source was inspected as text but not rendered. No site build, deployment, or post-publication verification was performed."
+      ]
+    },
+    "post/clean-architecture-hexagonal-onion/index.ko.md": {
+      "source": "post/clean-architecture-hexagonal-onion/index.md",
+      "sourceHash": "d652f1916d0c24f07257e69c1c88aeaf6ce07949f2b274fdeaf300118a3ab718",
+      "translationHash": "29ee2e429aa8259ab1b8e54646ce4c8763548f62473a78c4455a13d96b0e788b",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article structure and claims with the Japanese source. Corrected the conflation of three-tier architecture with MVC, clarified the DIP compile-time dependency direction, and replaced the incorrect claim that the three architecture styles are identical. Checked the introduction, the three architecture descriptions, DIP explanation, infrastructure rationale, and conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked three-tier architecture versus MVC, presentation/business/data-access layers, Hexagonal/Onion/Clean Architecture, ports and adapters, domain model, use cases, abstraction, infrastructure, DIP, SOLID, and the testability/deferred-decision terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No mathematical formulas or numeric examples occur. Checked the technical abbreviations and names (MVC, DIP, SOLID, UI, DB) for consistency."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Inspected both Mermaid diagrams in the source and translation; corrected the DIP diagram so business logic depends on the port and infrastructure implements it. Diagram text was checked but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No Markdown links occur in this article."
+        }
+      },
+      "summary": "AI proofreading of the complete ko translation against the Japanese source, covering the five sections, two diagrams, terminology, and links; corrected identified source-alignment and technical-direction issues.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; a native-speaker review may improve idiom and publication polish.",
+        "Proofreading aligned the translations to the source; the article’s broader software-architecture claims were not independently fact-checked against external references.",
+        "Mermaid source was inspected as text but not rendered. No site build, deployment, or post-publication verification was performed."
+      ]
+    },
+    "post/clean-architecture-hexagonal-onion/index.pt.md": {
+      "source": "post/clean-architecture-hexagonal-onion/index.md",
+      "sourceHash": "d652f1916d0c24f07257e69c1c88aeaf6ce07949f2b274fdeaf300118a3ab718",
+      "translationHash": "f76e287eaede499b09d4beba6d691c7d6e597eea10c4445c75cf5079b70d7fe2",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article structure and claims with the Japanese source. Corrected the conflation of three-tier architecture with MVC, clarified the DIP compile-time dependency direction, and replaced the incorrect claim that the three architecture styles are identical. Checked the introduction, the three architecture descriptions, DIP explanation, infrastructure rationale, and conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked three-tier architecture versus MVC, presentation/business/data-access layers, Hexagonal/Onion/Clean Architecture, ports and adapters, domain model, use cases, abstraction, infrastructure, DIP, SOLID, and the testability/deferred-decision terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No mathematical formulas or numeric examples occur. Checked the technical abbreviations and names (MVC, DIP, SOLID, UI, DB) for consistency."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Inspected both Mermaid diagrams in the source and translation; corrected the DIP diagram so business logic depends on the port and infrastructure implements it. Diagram text was checked but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No Markdown links occur in this article."
+        }
+      },
+      "summary": "AI proofreading of the complete pt translation against the Japanese source, covering the five sections, two diagrams, terminology, and links; corrected identified source-alignment and technical-direction issues.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; a native-speaker review may improve idiom and publication polish.",
+        "Proofreading aligned the translations to the source; the article’s broader software-architecture claims were not independently fact-checked against external references.",
+        "Mermaid source was inspected as text but not rendered. No site build, deployment, or post-publication verification was performed."
+      ]
+    },
+    "post/clean-architecture-hexagonal-onion/index.ru.md": {
+      "source": "post/clean-architecture-hexagonal-onion/index.md",
+      "sourceHash": "d652f1916d0c24f07257e69c1c88aeaf6ce07949f2b274fdeaf300118a3ab718",
+      "translationHash": "38eb59ae2c722cb8a28be9a711a792e88dd0cedca011f4f29f7a2e4751fff98f",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article structure and claims with the Japanese source. Corrected the conflation of three-tier architecture with MVC, clarified the DIP compile-time dependency direction, and replaced the incorrect claim that the three architecture styles are identical. Checked the introduction, the three architecture descriptions, DIP explanation, infrastructure rationale, and conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked three-tier architecture versus MVC, presentation/business/data-access layers, Hexagonal/Onion/Clean Architecture, ports and adapters, domain model, use cases, abstraction, infrastructure, DIP, SOLID, and the testability/deferred-decision terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No mathematical formulas or numeric examples occur. Checked the technical abbreviations and names (MVC, DIP, SOLID, UI, DB) for consistency."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Inspected both Mermaid diagrams in the source and translation; corrected the DIP diagram so business logic depends on the port and infrastructure implements it. Diagram text was checked but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No Markdown links occur in this article."
+        }
+      },
+      "summary": "AI proofreading of the complete ru translation against the Japanese source, covering the five sections, two diagrams, terminology, and links; corrected identified source-alignment and technical-direction issues.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; a native-speaker review may improve idiom and publication polish.",
+        "Proofreading aligned the translations to the source; the article’s broader software-architecture claims were not independently fact-checked against external references.",
+        "Mermaid source was inspected as text but not rendered. No site build, deployment, or post-publication verification was performed."
+      ]
+    },
+    "post/clean-architecture-hexagonal-onion/index.zh-cn.md": {
+      "source": "post/clean-architecture-hexagonal-onion/index.md",
+      "sourceHash": "d652f1916d0c24f07257e69c1c88aeaf6ce07949f2b274fdeaf300118a3ab718",
+      "translationHash": "5613918d7e947b6aaebaa83cc4692b0efaf1a70778ec24883313b48a0ae7da29",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article structure and claims with the Japanese source. Corrected the conflation of three-tier architecture with MVC, clarified the DIP compile-time dependency direction, and replaced the incorrect claim that the three architecture styles are identical. Checked the introduction, the three architecture descriptions, DIP explanation, infrastructure rationale, and conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked three-tier architecture versus MVC, presentation/business/data-access layers, Hexagonal/Onion/Clean Architecture, ports and adapters, domain model, use cases, abstraction, infrastructure, DIP, SOLID, and the testability/deferred-decision terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No mathematical formulas or numeric examples occur. Checked the technical abbreviations and names (MVC, DIP, SOLID, UI, DB) for consistency."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Inspected both Mermaid diagrams in the source and translation; corrected the DIP diagram so business logic depends on the port and infrastructure implements it. Diagram text was checked but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No Markdown links occur in this article."
+        }
+      },
+      "summary": "AI proofreading of the complete zh-cn translation against the Japanese source, covering the five sections, two diagrams, terminology, and links; corrected identified source-alignment and technical-direction issues.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; a native-speaker review may improve idiom and publication polish.",
+        "Proofreading aligned the translations to the source; the article’s broader software-architecture claims were not independently fact-checked against external references.",
+        "Mermaid source was inspected as text but not rendered. No site build, deployment, or post-publication verification was performed."
+      ]
+    },
+    "post/clean-architecture-hexagonal-onion/index.zh-tw.md": {
+      "source": "post/clean-architecture-hexagonal-onion/index.md",
+      "sourceHash": "d652f1916d0c24f07257e69c1c88aeaf6ce07949f2b274fdeaf300118a3ab718",
+      "translationHash": "60084a75fda21981022e2e8c098fe19f33c1e5dfe894379aced7395d8193bb8b",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article structure and claims with the Japanese source. Corrected the conflation of three-tier architecture with MVC, clarified the DIP compile-time dependency direction, and replaced the incorrect claim that the three architecture styles are identical. Checked the introduction, the three architecture descriptions, DIP explanation, infrastructure rationale, and conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked three-tier architecture versus MVC, presentation/business/data-access layers, Hexagonal/Onion/Clean Architecture, ports and adapters, domain model, use cases, abstraction, infrastructure, DIP, SOLID, and the testability/deferred-decision terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No mathematical formulas or numeric examples occur. Checked the technical abbreviations and names (MVC, DIP, SOLID, UI, DB) for consistency."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Inspected both Mermaid diagrams in the source and translation; corrected the DIP diagram so business logic depends on the port and infrastructure implements it. Diagram text was checked but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No Markdown links occur in this article."
+        }
+      },
+      "summary": "AI proofreading of the complete zh-tw translation against the Japanese source, covering the five sections, two diagrams, terminology, and links; corrected identified source-alignment and technical-direction issues.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native-language editor; a native-speaker review may improve idiom and publication polish.",
+        "Proofreading aligned the translations to the source; the article’s broader software-architecture claims were not independently fact-checked against external references.",
+        "Mermaid source was inspected as text but not rendered. No site build, deployment, or post-publication verification was performed."
+      ]
+    }
+  }
+}

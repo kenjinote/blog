@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-karl-marx/index.en.md": {
+      "source": "post/biography-karl-marx/index.md",
+      "sourceHash": "5b866f7c8b7b94d72067bcb1d0d073b332a218307fe65abadeb7012f915e06dc",
+      "translationHash": "65df64b7e5e280f9048f9016e31b52210f4ec04bfa42eea89411c8e59b79ea59",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections against the Japanese source; aligned family chronology, exile, coauthorship, publication history, theoretical qualifications, and later influence."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked historical materialism, class relations, surplus value, Capital, Communist Manifesto, and political movement terminology."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical derivations appear."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or code samples appear."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All five reference destinations match the Japanese source."
+        }
+      },
+      "summary": "Rewrote the full edition against the corrected Japanese source and cited biographical, philosophical, and editorial references.",
+      "limitations": [
+        "AI-only review; no independent historian or native-speaker proofreading.",
+        "Public rendered pages and external link availability remain unverified after publication."
+      ]
+    }
+  }
+}

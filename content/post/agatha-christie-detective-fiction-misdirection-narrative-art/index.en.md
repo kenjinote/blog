@@ -1,9 +1,9 @@
 ---
-title: "Agatha Christie's Narrative and Psychological Misdirection: Epistemological Blindspots and the Structural Mechanics of Golden Age Detective Fiction"
+title: "Agatha Christie's Narrative Misdirection and the Reader's Cognitive Blind Spots"
 slug: "agatha-christie-detective-fiction-misdirection-narrative-art"
 date: 2026-10-14T01:00:00+09:00
 image: "eyecatch.jpg"
-description: "A definitive academic exploration of Agatha Christie's narrative architecture and cognitive misdirection. Analyze the structural deconstruction of genre conventions in The Murder of Roger Ackroyd (the unreliable narrator), Murder on the Orient Express (collective justice), The A.B.C. Murders (serial murder camouflage), and And Then There Were None (the solipsistic closed circle). Examine confirmation bias, inattentional blindness, Poirot's Cartesian deduction versus Miss Marple's village anthropology, wartime dispensary pharmacology, and the narratological legacy shaping modern psychological thrillers."
+description: "A careful look at narrative misdirection in Agatha Christie's mysteries, from cognitive bias and four major novels to detective methods, poison, and narrative perspective. This article discusses plot details."
 categories:
   - "Literary Criticism & Theory"
   - "Detective Fiction & Narratology"
@@ -20,203 +20,205 @@ math: true
 draft: false
 ---
 
-Surpassed in total publication volume only by the Holy Bible and the complete works of William Shakespeare, the literary corpus of Dame Agatha Christie (1890–1976) encompasses over two billion copies printed across more than one hundred languages. While commercial longevity on this planetary scale is frequently dismissed by high-modernist literary gatekeepers as the product of formulaic escapism, rigorous narratological and cognitive analysis reveals an entirely different reality: Christie was a supreme master of narrative architecture and applied epistemological deception.
+Agatha Christie (1890–1976), often called the “Queen of Crime,” was a British writer. [Agatha Christie Limited](https://www.agathachristielimited.com/about) says her books have sold more than two billion copies and have been published in over 100 languages. The company describes this as the second-largest book circulation after the Bible and Shakespeare's works.
 
-During the "Golden Age of Detective Fiction" in the 1920s and 1930s—a period dominated by the forensic materialism of Arthur Conan Doyle's Sherlock Holmes and the rigid formalist canons of the Detection Club—Christie orchestrated a profound shift from the external mechanics of footprints, tobacco ash, and alibi timetables to the internal landscape of <strong>human cognitive bias, perceptual vulnerability, and linguistic ambiguity</strong>.
+During the Golden Age of Detective Fiction in the 1920s and 1930s, Christie published many mysteries that combine the placement of clues with the psychology of characters. Her work also invites us to consider how readers interpret information and how prior assumptions can lead them to mistaken conclusions.
 
-Like a master prestidigitator whose left hand palmates a coin while the right hand draws applause through flamboyant flourish, Christie pioneered the rigorous craft of <strong>psychological and narrative misdirection</strong>. Her genius resided not in concealing clues behind clandestine ciphers or esoteric arcana, but in displaying the decisive instruments of homicide in plain, unvarnished sight. By exploiting readers' deeply ingrained heuristics—our moral prejudices, class assumptions, gender expectations, and syntactical habits—she compelled readers to construct their own erroneous deductions, walking willingly into intellectual ambushes of their own making.
+The term *misdirection*, borrowed from stage magic, offers one way to think about how a story guides attention. In Christie's fiction, clues interact with readers' expectations, moral judgments, and interpretations of language; readers may consequently adopt a false hypothesis. This essay uses “psychological and narrative misdirection” as a lens for examining that effect. Reading a novel and watching a magic performance are different experiences, however, and should not be treated as the same psychological process.
 
-From the taboo-shattering revelation of the narrator-murderer in *The Murder of Roger Ackroyd* (1926), to the collective execution of *Murder on the Orient Express* (1934), the inversion of serial homicide in *The A.B.C. Murders* (1936), and the post-modern nihilism of *And Then There Were None* (1939), Christie systematically dismantled the axiomatic assumptions of the mystery genre.
+The discussion refers to the narrator of *The Murder of Roger Ackroyd*, the group of killers in *Murder on the Orient Express*, the staged pattern of crimes in *The A.B.C. Murders*, and the island setting and identity of the killer in *And Then There Were None*. These works use different devices, which we can compare through narration and the reader's reasoning.
 
-This scholarly monograph presents an exhaustive inquiry into Christie's mechanics of deception: the cognitive science of perceptual blindspots, structural autopsies of her four foundational masterpieces, the epistemological divergence between Hercule Poirot's Cartesian rationalism and Miss Jane Marple's village anthropology, the forensic pharmacology acquired during her wartime dispensary service, and the enduring structural lineage connecting her work to contemporary narratology and Japanese *Shin-Honkaku* (New Orthodox) mystery fiction.
+The article also considers cognitive bias, the structure of these four novels, the investigative approaches of Poirot and Miss Marple, Christie's wartime dispensing experience and her use of poisons, and narrative perspective as a way to read fiction.
+
+## 1. Cognitive blind spots: why readers can be misled
+
+In stage magic, misdirection guides an audience's attention. A similar idea can be useful in discussing mysteries, but it does not mean that readers and spectators process information in identical ways.
 
 ```mermaid
 flowchart TD
-    subgraph COGNITIVE ["Cognitive Architecture of Narrative Misdirection"]
-        direction TB
-        TEXT["Explicit Narrative Text: Unambiguous Presentation of Clues"] --> FILTER["Reader's Cognitive Processing (Heuristics & Schemas)"]
-        
-        FILTER --> BIAS_CONFIRM["Confirmation Bias: Selective Gathering of Hypothesis-Confirming Data"]
-        FILTER --> BLINDNESS["Inattentional Blindness: Overlooking Salient Clues Due to Focused Attention"]
-        FILTER --> FRAMING["Framing Effect: Societal Personas (Respectable Doctor / Chivalrous Hero)"]
-        FILTER --> SYNTAX["Syntactical Ellipsis: Exploiting Passive Voice & Ambiguous Pronouns"]
-        
-        BIAS_CONFIRM & BLINDNESS & FRAMING & SYNTAX --> ILLUSION["Erection of False Paradigm (Misdirected Certainty)"]
-        ILLUSION --> TWIST["Denouement (Anagnorisis): Catastrophic Cognitive Reversal & Catharsis"]
-    end
+    TEXT["Text and clues"] --> FILTER["Reader assumptions and schemas"]
+    FILTER --> CONFIRM["Confirmation bias"]
+    FILTER --> INATTENTION["Inattentional blindness"]
+    FILTER --> FRAMING["Social framing"]
+    FILTER --> LANGUAGE["Ambiguous language"]
+    CONFIRM --> THEORY["A mistaken hypothesis"]
+    INATTENTION --> THEORY
+    FRAMING --> THEORY
+    LANGUAGE --> THEORY
+    THEORY --> REVEAL["A revised reading at the reveal"]
 ```
 
----
+### 1.1 Confirmation bias and framing
 
-## 1. Epistemological Blindspots: The Cognitive Science of Misdirection
+When people settle on a hypothesis, they may pay more attention to information that supports it and overlook or downplay evidence that challenges it. In psychology, this tendency is called **confirmation bias**.
 
-In stage magic, misdirection is rigorously defined not as merely distracting the observer's gaze, but as <strong>actively controlling the spectator's cognitive frame of reference</strong>. Christie operated upon the human psyche with identical precision, leveraging intrinsic evolutionary shortcuts in human information processing.
+Mystery writers can build on this tendency by presenting a familiar-looking situation: a domineering victim, an heir with financial troubles, a suspicious servant, or a secret romance. A reader may form an early theory around one of these details. Later actions by the real culprit can then be interpreted as ordinary behavior or as an attempt to protect someone else. The reader's interpretation, rather than an explicit lie by the narrator, may help sustain the mistaken theory.
 
-### 1.1 Confirmation Bias and the Primacy Effect
+This is one possible way to understand framing in a mystery. It is not a claim that Christie uses the same formula in every novel.
 
-Human cognition relies on heuristic shortcuts (*schemas*) to rapidly interpret complex sensory reality. When an individual constructs an initial explanatory hypothesis, <strong>confirmation bias</strong> drives the subconscious mind to disproportionately register, weigh, and remember data that validates that hypothesis, while systematically ignoring, discounting, or reinterpreting conflicting evidence as irrelevant background noise.
+### 1.2 Inattentional blindness and “hiding a tree in a forest”
 
-Christie exploits this heuristic vulnerability through the strategic deployment of the <strong>Primacy Effect</strong>. Within the opening chapters of her novels, she constructs an effortless, socially recognizable melodrama: an imperious patriarch threatening to disinherit his family, a hot-tempered prodigal son laden with gambling debts, an impoverished niece, or a secretive foreign secretary. The reader immediately adopts the culturally primed narrative frame: *"The spendthrift heir is the obvious culprit."*
+In the “Invisible Gorilla” experiment, participants who focused on counting passes in a video sometimes failed to notice a person in a gorilla costume. The study by Daniel Simons and Christopher Chabris showed that focused attention can cause people to miss an unexpected, visible event. This phenomenon is known as **inattentional blindness**.
 
-Once this cognitive frame is established, Christie can parade the true culprit's incriminating actions across the text with near-brazen transparency. If the actual murderer is observed burning a document, slipping a phial into an overcoat, or manipulating a mantlepiece clock, the reader's bias automatically rationalizes the anomaly: *"He is merely shielding his beloved cousin,"* or *"It is an innocent domestic quirk."* The deception is enacted not by the author's lies, but by the reader's self-generated rationalizations.
+As an analogy, a mystery may surround an important detail with other information that seems more urgent. A reader concentrating on a locked window or a suspected poison might give little attention to a change in the room's arrangement. The familiar phrase “hiding a tree in a forest” describes how something can be overlooked among other details. The specific clues and their functions must still be checked in each novel; examples in this paragraph are illustrative, not quotations from Christie.
 
-### 1.2 Inattentional Blindness and the "Forest for the Trees" Principle
+### 1.3 Fair play and the appearance of candor
 
-Cognitive psychologists Christopher Chabris and Daniel Simons demonstrated through their landmark "Invisible Gorilla" experiment (1999) that intense visual and mental focus on a primary task blinds human observers to glaring anomalies occupying the center of their perceptual field (<strong>Inattentional Blindness</strong>).
+During the Golden Age, writers including Ronald Knox and S. S. Van Dine proposed rules about how detective stories should present clues. **Fair play**—giving readers a chance to reason about the case—became an important idea in discussions of the genre. Authors and novels did not all follow a single, universally binding code.
 
-In Christie's narrative mechanics, this operates via <strong>information flooding and decoy prominence</strong>:
-- When a murder occurs, Christie saturates the crime scene with high-voltage, sensational curiosities: an antique dagger inscribed with exotic runes, a torn scrap of a love letter scented with attar of roses, a locked bedroom window, and an unconsumed cup of hot chocolate.
-- Amidst this flurry of romantic forensic signifiers, she embeds the single mathematically fatal clue: an armchair shifted two feet from its original angle against the wall (to mask a dictaphone or obscure sightlines), or a calendar that has not been turned.
+One pleasure of some Christie novels is rereading them after learning the solution and reconsidering earlier clues. It would be too broad to say that every relevant fact in every novel is always stated explicitly. The way clues work should be examined in each individual story.
 
-Because the reader's cognitive bandwidth is entirely consumed by analyzing the chemical potency of the poisoned chocolate or the mechanical locks of the windows, the displaced chair is unconsciously discarded as mundane interior decor. Christie masterfully applies G.K. Chesterton's paradox: *"Where does a wise man hide a pebble? On the beach. Where does a wise man hide a leaf? In the forest."*
+## 2. Four novels and their narrative structures
 
-### 1.3 The Paradox of Fair Play: Deception Through Absolute Candor
-
-The Golden Age of detective fiction was governed by strict normative covenants, epitomized by Ronald Knox's "Ten Commandments" (1928) and S.S. Van Dine's "Twenty Rules for Writing Detective Stories" (1928). These manifestos demanded absolute "Fair Play": the author was ethically bound to place every evidentiary puzzle piece before the reader simultaneously with the fictional detective, prohibiting supernatural solutions, unannounced twins, and secret poisons unknown to science.
-
-While mediocre writers resorted to cheating—withholding forensic findings or introducing eleventh-hour confessions—Christie achieved her masterpieces through <strong>hyper-conformity to the Fair Play doctrine</strong>. 
-
-Upon reaching the final chapter of a Christie novel, the flabbergasted reader can re-read the entire volume with a critical scalpel and verify that every material fact, timeline coordinate, and psychological clue was laid bare on the page. The devastating aesthetic pleasure of the Christie denouement is rooted precisely in this humiliating epiphany: the author never lied; she told the absolute truth, and the reader's own unexamined assumptions forged the illusion.
-
----
-
-## 2. Structural Autopsies of the Four Foundational Masterpieces
-
-Christie's enduring stature in world literature rests upon four paradigm-shattering novels that dismantled the foundational axioms of the mystery genre.
+Christie's mysteries sometimes use familiar conventions in surprising ways. The following four novels illustrate different structures.
 
 ```mermaid
-graph TD
-    A["Agatha Christie's Four Foundational Masterpieces"] --> B["① The Murder of Roger Ackroyd (1926)"]
-    A --> C["② Murder on the Orient Express (1934)"]
-    A --> D["③ The A.B.C. Murders (1936)"]
-    A --> E["④ And Then There Were None (1939)"]
-    
-    B --> B1["The Unreliable Narrator: Dr. Sheppard as the Killer"]
-    B --> B2["Linguistic Strictness: Deception via Deliberate Ellipsis"]
-    
-    C --> C1["Deconstruction of the Lone Culprit: 12 Passengers = 12 Executioners"]
-    C --> C2["Jury of Twelve: Moral Retribution vs. Statutory Legality"]
-    
-    D --> D1["The Illusion of Serial Homicide: The Alphabetical Masquerade"]
-    D --> D2["The 'Forest for the Trees': Masking the Single Lucrative Murder"]
-    
-    E --> E1["The Solipsistic Closed Circle: Ten Sinners on Indian Island"]
-    E --> E2["The Death of the Detective: Closure via Posthumous Manuscript"]
+flowchart TD
+    A["Four narrative structures"] --> B["The Murder of Roger Ackroyd: narrator"]
+    A --> C["Murder on the Orient Express: group of perpetrators"]
+    A --> D["The A.B.C. Murders: staged serial pattern"]
+    A --> E["And Then There Were None: isolated setting and later confession"]
 ```
 
-### 2.1 *The Murder of Roger Ackroyd* (1926): The Apotheosis of the Unreliable Narrator
+### 2.1 *The Murder of Roger Ackroyd* (1926): an unreliable narrator
 
-Published in 1926, *The Murder of Roger Ackroyd* ignited one of the fiercest controversies in 20th-century literary history. In traditional detective fiction, the first-person narrator—modeled on Dr. John H. Watson—represented a sacred moral contract: the objective, dependable proxy of the reader, intellectually slower than the Great Detective, but unimpeachably honest.
+The novel is known for the role of its narrator, Dr. James Sheppard. Readers accustomed to a narrator who serves as a neutral record of events may initially give his account their trust. The novel's effect depends on what his narration includes, omits, and leads readers to infer. The reader's assumptions about the narrator are part of the reading experience; this does not require the claim that every sentence is a direct lie.
 
-Christie shattered this covenant. The narrator of the novel, the genial village physician <strong>Dr. James Sheppard</strong>, is revealed in the final chapter to be the blackmailer and cold-blooded murderer of Roger Ackroyd.
+### 2.2 *Murder on the Orient Express* (1934): a group of perpetrators
 
-The artistic brilliance of the novel lies in Sheppard's <strong>absolute linguistic strictness</strong>. A microscopic textual autopsy reveals that Sheppard never utters an untruth; he merely practices <strong>narrative ellipsis (deliberate omission)</strong>. Consider the fateful passage describing his departure from Ackroyd's study:
+The investigation of Samuel Ratchett's murder aboard a snowbound train leads Poirot to a solution involving several passengers. The ending puts legal justice and the passengers' moral judgment in tension. The group solution complicates the expectation that a murder mystery must end with one culprit identified and handed over to the authorities.
 
-> *"The letter had been brought in at twenty minutes to nine. It was just on ten minutes to nine when I left him, the letter still unread. I hesitated with my hand on the door handle, looking back and wondering if there was anything I had left undone."*
+### 2.3 *The A.B.C. Murders* (1936): a pattern used as camouflage
 
-The reader, primed by the archetype of the compassionate country doctor, automatically fills in the silence: *"Dr. Sheppard said goodnight to his friend, who was alive reading his mail, and walked home."* 
+The case appears to involve killings arranged in alphabetical order, with an *A.B.C. Railway Guide* left at the scenes. The narrative combines Captain Hastings's account with scenes following Alexander Bonaparte Cust, a travelling stocking salesman, directing attention toward him.
 
-In reality, Sheppard had already driven the dagger into Ackroyd's neck. The *"anything I had left undone"* refers strictly to his mechanical concealment protocols: positioning the dictaphone with a timer to simulate Ackroyd's voice, locking the French windows from the outside, and shifting an armchair to mask the phonograph.
+The apparent series is a cover for a murder motivated by inheritance. Franklin Clarke seeks to inherit from his brother, Sir Carmichael Clarke. Making the killing look like one part of an unrelated series is intended to draw suspicion away from the beneficiary. The novel thus uses the pattern of a serial case to influence both the investigation and the reader's expectations.
 
-When critics accused Christie of an unethical breach of Fair Play, G.K. Chesterton famously defended her: *"The doctor did not tell lies; he told the literal truth, and it is not his fault if the reader was too stupid to understand what a murderer was thinking."* Christie proved that the first-person pronoun *"I"* is inherently subjective, volatile, and potentially monstrous, anticipating the postmodern unreliable narrators of Vladimir Nabokov (*Pale Fire*) and Kazuo Ishiguro (*The Remains of the Day*).
+### 2.4 *And Then There Were None* (1939): a closed circle
 
-### 2.2 *Murder on the Orient Express* (1934): The Dissolution of the Lone Culprit
+Ten people are invited to Soldier Island, off the coast of Devon. Each has been connected to a death for which they were not brought to justice. Their unseen host uses the name U. N. Owen, which evokes “Unknown.” As the guests die, the island becomes increasingly isolated, and no outsider is found there. All ten eventually die.
 
-Stranded in a snowdrift in the mountains of Yugoslavia aboard the Simplon-Orient Express, an American tycoon named Samuel Edward Ratchett is found stabbed twelve times in his locked first-class compartment. 
+The novel removes several familiar supports of the detective puzzle: there is no conventional detective solving the case during the events, no guest survives to be exposed as the killer, and the truth is disclosed later through a confession in a bottle. The confession explains that Judge Lawrence Wargrave faked his death with Dr. Armstrong's help, then killed the remaining guests and himself. This is one example of a mystery whose solution reaches the reader retrospectively rather than through a surviving detective's final explanation.
 
-As Hercule Poirot interrogates the passengers, he confronts an evidentiary labyrinth: every single suspect possesses an ironclad alibi corroborated by another passenger, while contradictory clues proliferate wildly—a pipe cleaner, a lady's cambric handkerchief with the initial "H", a conductor's passkey, and a charred fragment of paper referencing the kidnapping of baby Daisy Armstrong.
+## 3. Two investigative approaches: Poirot and Miss Marple
 
-Christie dismantled the foundational dogma that <strong>a murder is the act of a single isolated individual (or a mastermind and an accomplice)</strong>. Poirot's ultimate revelation unmasks an astonishing truth: <strong>all twelve suspects in the coach conspired together, and all twelve took turns plunging the dagger into Ratchett's flesh</strong>.
-
-The victim was, in reality, Cassetti—the fugitive child-murderer whose wealth had corrupted the American judicial system, escaping execution after brutally killing three-year-old Daisy Armstrong. The twelve passengers—ranging from an elderly Russian princess to an English governess, a Swedish missionary, an Italian chauffeur, and an American grandmother—were all surviving family members, retainers, and loved ones whose lives had been destroyed by Cassetti's crime. They assembled as a self-appointed <strong>Jury of Twelve</strong>, executing the death sentence that human law had failed to deliver.
-
-The masterpiece transcends pure puzzle mechanics to interrogate jurisprudence: when the formal state fails to enforce justice, does natural law permit collective moral retribution? Poirot's ultimate decision to present an alternative, fabricated explanation to the Yugoslav authorities—attributing the crime to an unknown assassin who fled into the snow—remains one of the most morally complex endings in crime literature.
-
-### 2.3 *The A.B.C. Murders* (1936): The Deconstruction of Serial Homicide
-
-Decades before the FBI coined the term "serial killer" or Hollywood fixated on psychotic sociopaths, Christie authored the definitive deconstruction of the serial murder trope in *The A.B.C. Murders*.
-
-A maniacal correspondent signing himself "A.B.C." taunts Poirot with letters announcing upcoming murders occurring in alphabetical order:
-- <strong>A</strong>: Mrs. Ascher, a poor tobacconist in Andover.
-- <strong>B</strong>: Betty Barnard, a flirtatious waitress in Bexhill-on-Sea.
-- <strong>C</strong>: Sir Carmichael Clarke, an ultra-wealthy collector in Churston.
-
-Beside each corpse lies an open copy of the *ABC Railway Guide*. Meanwhile, the narrative shifts between Hastings' first-person chronicle and chilling third-person perspectives following Alexander Bonaparte Cust, an epileptic travelling stocking salesman whose movements uncannily coincide with every crime.
-
-The psychological misdirection here operates through the creation of a <strong>false serial paradigm</strong>:
-The murderer's sole true objective was the elimination of <strong>Sir Carmichael Clarke</strong> to secure his brother Franklin Clarke's inheritance. Under normal investigative protocols, Franklin would be the immediate prime suspect. To insulate himself from scrutiny, Franklin invented the fictional persona of a deranged alphabetical mass murderer, executing two completely innocent strangers (Mrs. Ascher and Betty Barnard) simply to create a synthetic statistical pattern into which the single profitable murder could be seamlessly camouflaged.
-
-By manufacturing a fictitious macro-narrative of madness, the killer concealed an intensely rational, micro-economic motive—a brilliant narratological execution of Chestertonian camouflage.
-
-### 2.4 *And Then There Were None* (1939): The Solipsistic Closed Circle
-
-Ten disparate individuals, each responsible for an unpunished death in their past, are lured under false pretenses to an austere modern mansion on isolated Soldier Island off the coast of Devon. Trapped by a violent Atlantic tempest, they discover a framed nursery rhyme on their bedroom walls—*"Ten Little Soldier Boys"*—and ten porcelain figurines on the dining table.
-
-One by one, the guests are executed in strict accordance with the verses of the rhyme. With each death, a porcelain figurine vanishes. When the survivors search the island, they confirm that no other living soul exists upon the rock. Suspicion turns into paranoid terror, until every single person on the island is dead.
-
-Christie accomplished here the <strong>ultimate structural deconstruction of the detective novel</strong>:
-1. <strong>The Annihilation of the Detective Hero</strong>: There is no outside rational authority; the cast consists solely of suspects who are simultaneously victims.
-2. <strong>The Extermination of All Suspects</strong>: The basic premise that the survivor is the killer is demolished, as all ten bodies are discovered by Scotland Yard.
-3. <strong>Closure via Posthumous Manuscript</strong>: The solution cannot be derived from forensic reconstruction, but is revealed only through a confession sealed in a bottle recovered from the sea by fishermen—penned by the terminal cancer patient <strong>Justice Lawrence Wargrave</strong>.
-
-Wargrave, seeking to unite his lifelong passion for justice with an artist's compulsion to commit a flawless masterpiece of homicide, orchestrated his own faked execution with the aid of the gullible Dr. Armstrong, before finishing off the final survivors and taking his own life. *And Then There Were None* remains the quintessential closed-circle mystery against which all subsequent psychological thrillers are measured.
-
----
-
-## 8. Case Studies in Advanced Misdirection: *Five Little Pigs*, *Crooked House*, and *Curtain*
-
-Beyond the four canonical monuments, Christie repeatedly expanded the boundaries of psychological deception in later works that pushed crime literature into acute psychological portraiture.
+Hercule Poirot and Miss Jane Marple offer contrasting ways of investigating. Describing them as a strict binary would oversimplify the characters, but the contrast is a useful starting point.
 
 ```mermaid
-graph TD
-    A["Advanced Paradigms of Christie's Psychological Deception"] --> B["Five Little Pigs (1942): Retrospective Rashomon Multi-Perspective"]
-    A --> C["Crooked House (1949): Subversion of Childhood Innocence"]
-    A --> D["Curtain (1975): The Subliminal Murderer (The Iago Catalyst)"]
-    
-    B --> B1["Memory as Untrustworthy Medium: Five Subjective Reconstructions"]
-    B --> B2["Poetic Justice vs. The Tragic Execution of an Innocent Woman"]
-    
-    C --> C1["The Taboo of the Juvenile Psychopath: Josephine Leonides"]
-    C --> C2["Ballet, Egotism, and the Poisoning of the Patriarch"]
-    
-    D --> D1["The Ultimate Antagonist: Stephen Norton Never Commits Physical Act"]
-    D --> D2["Poirot's Transgression: The Detective as Executioner and Suicide"]
+flowchart LR
+    P["Poirot"] --> P1["Compare accounts and timelines"]
+    P --> P2["Attend to motives and inconsistencies"]
+    M["Miss Marple"] --> M1["Observe everyday behavior"]
+    M --> M2["Compare cases by analogy"]
 ```
 
-### 8.1 *Five Little Pigs* (1942): The Epistemology of Retrospective Memory
+### 3.1 Hercule Poirot: order and method
 
-In *Five Little Pigs* (*Murder in Retrospect*), Christie dispensed entirely with contemporaneous physical investigation. Sixteen years after painter Amyas Crale was poisoned with coniine (hemlock extract) and his passionate wife Caroline was convicted and died in prison, their daughter Carla Lemarchant enlists Hercule Poirot to clear her mother's memory.
+Poirot often emphasizes “order and method” and his “little grey cells.” He compares accounts, timelines, and physical circumstances, looking for inconsistencies that can clarify the case. He also attends to pride, fear, and other motives that shape what people say. His way of working combines reasoning from evidence with observation of human behavior; it should not be reduced to pure deduction or to a claim that he never examines physical evidence.
 
-Poirot interviews the five surviving witnesses—the "Five Little Pigs":
-1. Philip Blake (the stockbroker)
-2. Meredith Blake (the herbalist)
-3. Elsa Greer (the young muse/mistress)
-4. Cecilia Williams (the devoted governess)
-5. Angela Warren (the disfigured half-sister)
+### 3.2 Miss Marple: analogy from everyday life
 
-Each witness provides a subjective, written memoir of the fateful day. Christie anticipates Akira Kurosawa's *Rashomon* (1950) by eight years: the exact same events, conversations, and physical gestures are reconstructed through five distinct emotional prisms colored by jealousy, shame, unrequited love, and protective guilt.
+Miss Marple draws on her observations of people in the village of St. Mary Mead. She compares people and situations in a new case with patterns of behavior she has encountered before. This **analogy** is a recurring way to describe her reasoning: distant settings may still contain familiar forms of vanity, greed, deception, or kindness.
 
-The psychological misdirection hinges upon Caroline Crale's fatal silence during her trial. The reader, alongside the original jury, assumes Caroline's refusal to defend herself was an admission of guilt. Poirot uncovers the heartbreaking reality: Caroline remained silent because she mistakenly believed her beloved half-sister Angela had slipped the poison into Amyas's beer in a juvenile prank, choosing to hang rather than see her sister condemned. The true poisoner was the predatory mistress Elsa Greer, who murdered Amyas precisely when she realized he viewed her merely as a temporary canvas rather than a permanent love.
+Her knowledge of ordinary social life complements formal investigative methods. The novels invite readers to consider how small observations and comparisons can help interpret a case, without implying that every crime is identical to village gossip.
 
-### 8.2 *Crooked House* (1949): Breaking the Taboo of Childhood Innocence
+## 4. Poison, chemistry, and historical experience
 
-In *Crooked House*, which Christie considered one of her two finest personal achievements (alongside *Ordeal by Innocence*), she shattered the deepest cultural taboo of Victorian and Edwardian detective fiction: <strong>the sanctity and innocence of the child</strong>.
+Poison appears repeatedly as a means of murder or as a clue in Christie's fiction. Her experience working in a hospital dispensary during the First World War provided background for her writing about medicines and poisons. This article does not assign a numerical share of her works to poison murders.
 
-When the tyrannical octogenarian patriarch Aristide Leonides is poisoned with his own eserine eye drops, Scotland Yard focuses on his glamorous young widow Brenda and her illicit lover, the family tutor. The entire family dynamic is poisoned by mutual suspicion. The investigator Charles Hayward is guided and provoked by Aristide's twelve-year-old granddaughter, <strong>Josephine Leonides</strong>—an awkward, unlovely child with a passion for detective stories and a habit of recording family secrets in a black notebook.
+```mermaid
+flowchart TD
+    WORK["Wartime hospital and dispensary work"] --> CERT["1917 Assistant to an Apothecary Certificate"]
+    CERT --> FICTION["Background for medicine and poison in fiction"]
+    FICTION --> PALE["The Pale Horse and thallium cases"]
+```
 
-The monstrous revelation, revealed through Josephine's hidden journal after she and her great-aunt Edith de Haviland perish, is that twelve-year-old Josephine herself was the calculating murderer:
-- She poisoned her grandfather simply because he refused to pay for her ballet lessons.
-- She subsequently murdered the family nanny who suspected her, and even staged a fake assault on herself to deflect suspicion.
+### 4.1 Wartime dispensing work and a certificate
 
-Christie demonstrated that sociopathic egotism and lethal entitlement are not exclusive to cynical adults, unmasking childhood not as an idyllic sanctuary of innocence, but as a primitive cognitive state where unchecked narcissism can blossom into homicide.
+During the First World War, Christie first worked as a volunteer nurse at a Red Cross hospital in Torquay, Devon, and later moved to its dispensary. In 1917 she passed the examination for the **Assistant to an Apothecary Certificate**. This was a dispensing-related qualification of its time, not the equivalent of a modern pharmacist's license. Her work included experience with prescriptions and the preparation of medicines, one background to the medical details in her fiction.
 
-### 8.3 *Curtain: Poirot's Last Case* (1975): The Subliminal Catalyst
+### 4.2 *The Pale Horse* and real thallium cases
 
-Written during the London Blitz of the 1940s and locked in a bank vault for over thirty years to be published posthumously, *Curtain* presents the dark, tragic finale of Hercule Poirot.
+*The Pale Horse* (1961) is a well-known example of a Christie novel involving thallium. Thallium poisoning can cause hair loss among other symptoms, though symptoms and their course vary with exposure and treatment.
 
-Returning to Styles Court—the country estate where he and Hastings solved their first English case—an aged, crippled, and dying Poirot warns Hastings that a brilliant murderer, designated "X", is residing among the guests. "X" has been present at five separate homicides, yet in every case, another individual was tried and convicted or committed suicide.
+Agatha Christie Limited describes three cases associated with the novel:
 
-Christie invents here the concept of the <strong>psychological catalyst</strong>:
-The killer, <strong>Stephen Norton</strong>, never touches a weapon, administers a poison, or enters a crime scene. Instead, he possesses an uncanny, demonic genius for psychological manipulation—an avatar of Shakespeare's Iago. Operating on individuals experiencing marital strain or familial jealousy, Norton gently whispers toxic suggestions, amplifies paranoid insecurities, and orchestrates confrontations until his targets are provoked into committing murder on his behalf.
+1. In 1971, workers at a photographic equipment factory in Bovingdon, England, suffered thallium poisoning and three died. A doctor consulting with Scotland Yard suspected poisoning after recalling the novel, helping investigators uncover the case of serial killer Graham Frederick Young.
+2. In 1975, a woman in Latin America wrote to Christie after recognizing from the book's symptom descriptions that she might be at risk of slow poisoning by her husband.
+3. In 1977, a nurse who had read the novel suggested thallium poisoning as a possibility in the case of a 19-month-old girl brought from Qatar to London. Tests confirmed poisoning, and the child recovered with treatment.
 
-Because Norton's crimes reside entirely within the realm of interpersonal psychology, he is utterly immune to statutory law. To stop this monster, Poirot faces the ultimate ethical breakdown of the detective hero: he executes Norton himself, shooting him through the forehead, and deliberately withholds his own amyl nitrite heart medication, dying as a murderer who has sacrificed his soul for the preservation of others.
+These are cases in which symptoms described in a novel were reported as clues that prompted suspicion of poisoning. They do not establish that the novel was generally more medically accurate than medical references. The details here follow the company's account.
+
+## 5. Language as a lens for reading misdirection
+
+Misdirection can be considered at the level of a whole plot, but also through point of view and the placement of information in sentences. The following are analytical lenses, not claims about a formula used in every Christie novel.
+
+```mermaid
+flowchart TD
+    L["Language and information"] --> PRONOUN["Pronouns and withheld identity"]
+    L --> PASSIVE["Passive voice and omitted agent"]
+    L --> DIALOGUE["Double meanings in dialogue"]
+```
+
+### 5.1 Pronouns and withheld identity
+
+English pronouns and nouns that do not specify gender can sometimes delay identification, depending on context. In translation or adaptation, it is useful to ask whether the wording reveals information earlier than the source does. A concrete example should be tied to a specific passage and edition before it is presented as evidence.
+
+### 5.2 Passive voice and the agent of an action
+
+Passive constructions or expressions that omit an agent can foreground what happened while leaving who did it less prominent. This can be a useful general lens for reading mysteries. To claim that a particular Christie sentence conceals a culprit in this way, one should identify and verify the passage in the original text.
+
+### 5.3 Double meanings in dialogue
+
+A line of dialogue can carry one meaning for a character and another for the reader, and may then contribute to misdirection. The interpretation depends on the particular work and passage. Unverified lines should not be quoted or attributed to a specific scene.
+
+## 6. Later detective fiction and narratology
+
+Christie's work is often used as a point of comparison when discussing later detective fiction. Comparisons with Japan's **Shin-Honkaku** (“New Orthodox”) mystery movement should distinguish similarities between works from claims of direct influence.
+
+```mermaid
+flowchart LR
+    C["Christie's narrative techniques"] --> COMPARE["Compare specific works"]
+    COMPARE --> SHIN["Japanese Shin-Honkaku fiction"]
+    SHIN --> AYA["Yukito Ayatsuji"]
+    SHIN --> UTANO["Shogo Utano"]
+    SHIN --> ORIHARA["Hajime Orihara"]
+    C --> NARR["Narratology: point of view and information"]
+    C --> SCREEN["Adaptation: timing of visual information"]
+```
+
+### 6.1 Comparing Christie with Japanese Shin-Honkaku fiction
+
+Yukito Ayatsuji's *The Decagon House Murders* (1987) is an early representative work of Japanese Shin-Honkaku fiction. Its isolated setting and presentation of information can be compared with aspects of *And Then There Were None*. Shared features alone do not prove direct adaptation or homage; such a claim would require specific evidence, such as a statement by the author.
+
+Shogo Utano's *葉桜の季節に君を想うということ* (2003) can also be compared as a work that uses readers' assumptions about character identity. This is a comparison of works, not a claim that Utano was directly influenced by Christie.
+
+### 6.2 Narratology and screen adaptations
+
+Gerard Genette's concepts of **focalization** and narrative discourse provide a framework for asking what a narrator knows and when information reaches the reader. Here they are used as one way to discuss Christie's narration, not as an empirical model that settles how every reader responds.
+
+Screen adaptations face a related but distinct problem: when should the camera or editing show the audience information that a novel's narrator has withheld? Novels and films use different expressive tools, so the methods of misdirection can change from one version to another.
+
+## 7. Conclusion: the pleasure of being misled
+
+One pleasure of a detective story is finding that an initial interpretation was incomplete. Readers may bring assumptions to a novel about which characters are trustworthy, which details matter, and what a clue means. When the solution changes the way earlier passages are understood, the reader's own reasoning becomes part of the mystery's effect.
+
+Christie's lasting appeal is not limited to puzzle construction. Her stories portray ordinary relationships shaped by vanity, fear, love, money, and other motives. A seemingly familiar social setting can contain serious harm, and a character's public appearance may not reveal the whole of their motives. These possibilities make narrative misdirection a way to examine how little people may know about one another—and about their own assumptions.
+
+## References and further reading
+
+1. Christie, Agatha. *The Murder of Roger Ackroyd*.
+2. Christie, Agatha. *Murder on the Orient Express*.
+3. Christie, Agatha. *And Then There Were None*.
+4. Christie, Agatha. *The A.B.C. Murders*.
+5. Christie, Agatha. *An Autobiography*.
+6. Harkup, Kathryn. *A Is for Arsenic: The Poisons of Agatha Christie*. Bloomsbury, 2015.
+7. Kasai, Kiyoshi. *Honkaku Mystery Today* (Japanese).
+8. Chabris, Christopher and Daniel Simons. *The Science of Illusion* (Japanese edition of *The Invisible Gorilla*).
+9. Genette, Gérard. *Narrative Discourse: An Essay in Method* (Japanese translation by Hikaru Hanawa and Ryoichi Izumi, Suiseisha, 1985).
+10. Knox, Ronald. “The Ten Commandments” (1928).
+11. Agatha Christie Limited, [“The Pale Horse”](https://www.agathachristie.com/stories/the-pale-horse).
+12. National WWI Museum and Memorial, [“A Mysterious Museum Affair”](https://www.theworldwar.org/learn/about-wwi/mysterious-museum-affair).
+13. Simons, Daniel J. and Christopher F. Chabris, [“Gorillas in Our Midst: Sustained Inattentional Blindness for Dynamic Events”](https://doi.org/10.1068/p281059), *Perception*, 28(9), 1999, 1059–1074.
+14. T. G. Matthews and V. Dubowitz, [“Diagnostic mousetrap”](https://pubmed.ncbi.nlm.nih.gov/880422/), *British Journal of Hospital Medicine*, 17(6), June 1977, 607–608.
+15. Agency for Toxic Substances and Disease Registry, [“Thallium: ToxFAQs”](https://wwwn.cdc.gov/tsp/ToxFAQs/ToxFAQsDetails.aspx?faqid=308&toxid=49), symptoms of thallium poisoning.

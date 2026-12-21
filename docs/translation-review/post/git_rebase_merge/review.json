@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/git_rebase_merge/index.ar.md": {
+      "source": "post/git_rebase_merge/index.md",
+      "sourceHash": "ee808afaf60833f0b20ee31ed457ab70aae0a36a2d5f30feaa54eb2036dfe04d",
+      "translationHash": "5c43f64629ee4505207727b1bd43a31a13a57fd4351d97c39364cc5e8e4c1640",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の主要な操作説明、共有履歴の注意、実務例を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "親コミット、最良共通祖先、早送り、再適用、競合を区別して公式文書と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ハッシュ衝突の不可能性と任意の並べ替えが可能という説明を修正。DAGの辺の向きを統一。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "一時Gitリポジトリでrebase、早送り、--no-ff、統合済みの動作を検査。13版の図と数式を描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "内部リンクの存在を確認し、語の途中に挿入された誤リンクを除去。Git公式文書を参照。"
+        }
+      },
+      "summary": "GitのオブジェクトID、共通祖先、リベースの適用条件と共有履歴の注意を修正。誤リンクと図のID重複を解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/git_rebase_merge/index.de.md": {
+      "source": "post/git_rebase_merge/index.md",
+      "sourceHash": "ee808afaf60833f0b20ee31ed457ab70aae0a36a2d5f30feaa54eb2036dfe04d",
+      "translationHash": "d4f2ccc5523d17f99ec7533c0d060c482a238213f726d1f4f5e411df27e855ee",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の主要な操作説明、共有履歴の注意、実務例を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "親コミット、最良共通祖先、早送り、再適用、競合を区別して公式文書と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ハッシュ衝突の不可能性と任意の並べ替えが可能という説明を修正。DAGの辺の向きを統一。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "一時Gitリポジトリでrebase、早送り、--no-ff、統合済みの動作を検査。13版の図と数式を描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "内部リンクの存在を確認し、語の途中に挿入された誤リンクを除去。Git公式文書を参照。"
+        }
+      },
+      "summary": "GitのオブジェクトID、共通祖先、リベースの適用条件と共有履歴の注意を修正。誤リンクと図のID重複を解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/git_rebase_merge/index.en.md": {
+      "source": "post/git_rebase_merge/index.md",
+      "sourceHash": "ee808afaf60833f0b20ee31ed457ab70aae0a36a2d5f30feaa54eb2036dfe04d",
+      "translationHash": "a5cd5e4c42f8f381cdbcbfd7d92e7214ec1f9436076316fb2696cc5c2d091cd2",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の主要な操作説明、共有履歴の注意、実務例を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "親コミット、最良共通祖先、早送り、再適用、競合を区別して公式文書と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ハッシュ衝突の不可能性と任意の並べ替えが可能という説明を修正。DAGの辺の向きを統一。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "一時Gitリポジトリでrebase、早送り、--no-ff、統合済みの動作を検査。13版の図と数式を描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "内部リンクの存在を確認し、語の途中に挿入された誤リンクを除去。Git公式文書を参照。"
+        }
+      },
+      "summary": "GitのオブジェクトID、共通祖先、リベースの適用条件と共有履歴の注意を修正。誤リンクと図のID重複を解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/git_rebase_merge/index.es.md": {
+      "source": "post/git_rebase_merge/index.md",
+      "sourceHash": "ee808afaf60833f0b20ee31ed457ab70aae0a36a2d5f30feaa54eb2036dfe04d",
+      "translationHash": "2dd6b81eb3b17eba72792e458df32a287ac9304ce90b2a893546df6acd48081c",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の主要な操作説明、共有履歴の注意、実務例を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "親コミット、最良共通祖先、早送り、再適用、競合を区別して公式文書と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ハッシュ衝突の不可能性と任意の並べ替えが可能という説明を修正。DAGの辺の向きを統一。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "一時Gitリポジトリでrebase、早送り、--no-ff、統合済みの動作を検査。13版の図と数式を描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "内部リンクの存在を確認し、語の途中に挿入された誤リンクを除去。Git公式文書を参照。"
+        }
+      },
+      "summary": "GitのオブジェクトID、共通祖先、リベースの適用条件と共有履歴の注意を修正。誤リンクと図のID重複を解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/git_rebase_merge/index.fr.md": {
+      "source": "post/git_rebase_merge/index.md",
+      "sourceHash": "ee808afaf60833f0b20ee31ed457ab70aae0a36a2d5f30feaa54eb2036dfe04d",
+      "translationHash": "fe4c95b6c3a18c5deb3c85747820f2d5d8863d07a98e6f15f4cccc1f269dd29b",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の主要な操作説明、共有履歴の注意、実務例を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "親コミット、最良共通祖先、早送り、再適用、競合を区別して公式文書と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ハッシュ衝突の不可能性と任意の並べ替えが可能という説明を修正。DAGの辺の向きを統一。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "一時Gitリポジトリでrebase、早送り、--no-ff、統合済みの動作を検査。13版の図と数式を描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "内部リンクの存在を確認し、語の途中に挿入された誤リンクを除去。Git公式文書を参照。"
+        }
+      },
+      "summary": "GitのオブジェクトID、共通祖先、リベースの適用条件と共有履歴の注意を修正。誤リンクと図のID重複を解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/git_rebase_merge/index.hi.md": {
+      "source": "post/git_rebase_merge/index.md",
+      "sourceHash": "ee808afaf60833f0b20ee31ed457ab70aae0a36a2d5f30feaa54eb2036dfe04d",
+      "translationHash": "a74d4c7a777e74405d2aaaa3c72b7ee391390621cd5285a85c314b93c0b0b520",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の主要な操作説明、共有履歴の注意、実務例を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "親コミット、最良共通祖先、早送り、再適用、競合を区別して公式文書と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ハッシュ衝突の不可能性と任意の並べ替えが可能という説明を修正。DAGの辺の向きを統一。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "一時Gitリポジトリでrebase、早送り、--no-ff、統合済みの動作を検査。13版の図と数式を描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "内部リンクの存在を確認し、語の途中に挿入された誤リンクを除去。Git公式文書を参照。"
+        }
+      },
+      "summary": "GitのオブジェクトID、共通祖先、リベースの適用条件と共有履歴の注意を修正。誤リンクと図のID重複を解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/git_rebase_merge/index.id.md": {
+      "source": "post/git_rebase_merge/index.md",
+      "sourceHash": "ee808afaf60833f0b20ee31ed457ab70aae0a36a2d5f30feaa54eb2036dfe04d",
+      "translationHash": "1d393a537e632708ac60e60ced389a051986b7e1c7f968a4230a7cb32289aa25",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の主要な操作説明、共有履歴の注意、実務例を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "親コミット、最良共通祖先、早送り、再適用、競合を区別して公式文書と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ハッシュ衝突の不可能性と任意の並べ替えが可能という説明を修正。DAGの辺の向きを統一。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "一時Gitリポジトリでrebase、早送り、--no-ff、統合済みの動作を検査。13版の図と数式を描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "内部リンクの存在を確認し、語の途中に挿入された誤リンクを除去。Git公式文書を参照。"
+        }
+      },
+      "summary": "GitのオブジェクトID、共通祖先、リベースの適用条件と共有履歴の注意を修正。誤リンクと図のID重複を解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/git_rebase_merge/index.ko.md": {
+      "source": "post/git_rebase_merge/index.md",
+      "sourceHash": "ee808afaf60833f0b20ee31ed457ab70aae0a36a2d5f30feaa54eb2036dfe04d",
+      "translationHash": "7805fc3c9e92529c1f2590ffd49ad9ddfdb4ea0b49302fdae560f0eb3f62e8c4",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の主要な操作説明、共有履歴の注意、実務例を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "親コミット、最良共通祖先、早送り、再適用、競合を区別して公式文書と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ハッシュ衝突の不可能性と任意の並べ替えが可能という説明を修正。DAGの辺の向きを統一。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "一時Gitリポジトリでrebase、早送り、--no-ff、統合済みの動作を検査。13版の図と数式を描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "内部リンクの存在を確認し、語の途中に挿入された誤リンクを除去。Git公式文書を参照。"
+        }
+      },
+      "summary": "GitのオブジェクトID、共通祖先、リベースの適用条件と共有履歴の注意を修正。誤リンクと図のID重複を解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/git_rebase_merge/index.pt.md": {
+      "source": "post/git_rebase_merge/index.md",
+      "sourceHash": "ee808afaf60833f0b20ee31ed457ab70aae0a36a2d5f30feaa54eb2036dfe04d",
+      "translationHash": "518d2d3acd187e15b1076288f02d312a6d2e30d54d000a34f50578cc1e98e0d7",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の主要な操作説明、共有履歴の注意、実務例を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "親コミット、最良共通祖先、早送り、再適用、競合を区別して公式文書と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ハッシュ衝突の不可能性と任意の並べ替えが可能という説明を修正。DAGの辺の向きを統一。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "一時Gitリポジトリでrebase、早送り、--no-ff、統合済みの動作を検査。13版の図と数式を描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "内部リンクの存在を確認し、語の途中に挿入された誤リンクを除去。Git公式文書を参照。"
+        }
+      },
+      "summary": "GitのオブジェクトID、共通祖先、リベースの適用条件と共有履歴の注意を修正。誤リンクと図のID重複を解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/git_rebase_merge/index.ru.md": {
+      "source": "post/git_rebase_merge/index.md",
+      "sourceHash": "ee808afaf60833f0b20ee31ed457ab70aae0a36a2d5f30feaa54eb2036dfe04d",
+      "translationHash": "ea3f3c2eb880906f03a99074ce91cbf666777b8418789ae273b24e010d92cb6e",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の主要な操作説明、共有履歴の注意、実務例を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "親コミット、最良共通祖先、早送り、再適用、競合を区別して公式文書と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ハッシュ衝突の不可能性と任意の並べ替えが可能という説明を修正。DAGの辺の向きを統一。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "一時Gitリポジトリでrebase、早送り、--no-ff、統合済みの動作を検査。13版の図と数式を描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "内部リンクの存在を確認し、語の途中に挿入された誤リンクを除去。Git公式文書を参照。"
+        }
+      },
+      "summary": "GitのオブジェクトID、共通祖先、リベースの適用条件と共有履歴の注意を修正。誤リンクと図のID重複を解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/git_rebase_merge/index.zh-cn.md": {
+      "source": "post/git_rebase_merge/index.md",
+      "sourceHash": "ee808afaf60833f0b20ee31ed457ab70aae0a36a2d5f30feaa54eb2036dfe04d",
+      "translationHash": "507e8016e50d3bbdb38f3acc2595f5f5bda513c97ca3d552b07437e082a71e74",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の主要な操作説明、共有履歴の注意、実務例を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "親コミット、最良共通祖先、早送り、再適用、競合を区別して公式文書と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ハッシュ衝突の不可能性と任意の並べ替えが可能という説明を修正。DAGの辺の向きを統一。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "一時Gitリポジトリでrebase、早送り、--no-ff、統合済みの動作を検査。13版の図と数式を描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "内部リンクの存在を確認し、語の途中に挿入された誤リンクを除去。Git公式文書を参照。"
+        }
+      },
+      "summary": "GitのオブジェクトID、共通祖先、リベースの適用条件と共有履歴の注意を修正。誤リンクと図のID重複を解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/git_rebase_merge/index.zh-tw.md": {
+      "source": "post/git_rebase_merge/index.md",
+      "sourceHash": "ee808afaf60833f0b20ee31ed457ab70aae0a36a2d5f30feaa54eb2036dfe04d",
+      "translationHash": "f6d52864c3bf24df16090106d0b6d5e938f9014c46846ad783efb39d95854d52",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の主要な操作説明、共有履歴の注意、実務例を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "親コミット、最良共通祖先、早送り、再適用、競合を区別して公式文書と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ハッシュ衝突の不可能性と任意の並べ替えが可能という説明を修正。DAGの辺の向きを統一。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "一時Gitリポジトリでrebase、早送り、--no-ff、統合済みの動作を検査。13版の図と数式を描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "内部リンクの存在を確認し、語の途中に挿入された誤リンクを除去。Git公式文書を参照。"
+        }
+      },
+      "summary": "GitのオブジェクトID、共通祖先、リベースの適用条件と共有履歴の注意を修正。誤リンクと図のID重複を解消。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/emperor-of-japan-history-tenno-symbolic-system/index.id.md": {
+      "source": "post/emperor-of-japan-history-tenno-symbolic-system/index.md",
+      "sourceHash": "6323c795c463b4523917384e90bf687a8a384230a5e6f71207a8808efdfadbaf",
+      "translationHash": "373764e97c6d1f2d3eadcf473765eb7cfe858be9bbe92317d674c93e2da19180",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Indonesian translation section by section against the Japanese source. Corrected unsupported official Guinness wording, overly precise duration, distorted dynastic continuity phrase, expanded guerrilla estimate, and added widow status in the Jito row; checked quoted passages and the argument in every section."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed names, titles, rituals, political and constitutional terms, succession terminology, headings and frontmatter. Corrected 皇室典範 romanization from Kōshitsu Tempen to Kōshitsu Tenpan."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared dates, reigns and quantities throughout, including approximately 1,500 years, eight million deities, 8 female emperors across 10 reigns, the one-million-scale estimate, 126 reigns and approximately 200 years. Corrected the guerrilla estimate and replaced “126 generations” with 126 imperial reigns. No formula is present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all 12 fenced blocks: seven Mermaid diagrams preserve source edge topology and five fixed-width outlines/tables were checked. Both files contain 42 headings and two Markdown tables with matching row counts (10 and 5, including headers). No executable code is present."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither the Japanese source nor Indonesian translation contains external URLs or internal Markdown link targets."
+        }
+      },
+      "summary": "Full Indonesian source-to-translation review completed against the exact revisions recorded here. Corrected verified meaning, quantity and terminology discrepancies; checked the entire article, frontmatter, dates, diagrams, tables and link targets.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Indonesian-language editor has not verified idiom and register.",
+        "Historical assertions and quotations were compared against the Japanese source but not independently verified against cited primary or secondary references.",
+        "Six other translations of this article remain unreviewed.",
+        "The site has not been published; post-publication verification remains pending."
+      ]
+    }
+  }
+}

@@ -1,6 +1,5 @@
 ---
 title: "Carl Friedrich Gauss: Kehidupan dan Prestasi Pangeran Matematika"
-date: "2026-09-24T19:44:38+09:00"
 description: "Penjelasan mendetail tentang kehidupan, episode menakjubkan, dan kontribusi besar bagi sains modern dari Carl Friedrich Gauss, yang dikenal sebagai 'Pangeran Matematika'."
 slug: "gauss"
 date: 2026-09-20T19:10:00+09:00
@@ -92,7 +91,7 @@ Bakat Gauss tidak terbatas pada matematika murni; ia juga mencapai hasil yang fe
 
 Pada tanggal 1 Januari 1801, astronom Italia Giuseppe Piazzi menemukan benda langit baru (kemudian disebut planet katai Ceres). Namun, setelah beberapa hari observasi, benda langit itu bersembunyi di balik matahari dan hilang dari pandangan. Para astronom pada waktu itu berusaha memprediksi orbitnya selanjutnya hanya dari beberapa hari data observasi, namun semuanya gagal.
 
-Di sinilah Gauss masuk. Ia menghitung orbit Ceres menggunakan teknik matematika baru yang secara rahasia telah ia bangun selama beberapa waktu, **"[Metode Kuadrat Terkecil](https://kenji.blog/id/p/method-of-least-squares/)"**. [Metode kuadrat terkecil](/id/p/method-of-least-squares/) adalah teknik untuk memperkirakan parameter yang paling mungkin untuk meminimalkan kesalahan yang terkandung dalam data pengamatan.
+Gauss menghitung orbit Ceres dari sejumlah kecil pengamatan, dan prediksinya membantu penemuan kembali Ceres pada akhir 1801. Metode kuadrat terkecil juga digunakan untuk menyempurnakan orbit, tetapi prosedur khusus pada perhitungan pertama tidak sama dengan metode yang kemudian diterbitkan Gauss. Gauss sendiri menulis bahwa ia mengubah metode itu secara substansial setelah penerapan pertamanya. Karena itu, terlalu menyederhanakan jika dikatakan bahwa sejak awal ia menghitung orbit hanya dengan bentuk metode kuadrat terkecil yang telah berkembang penuh seperti yang dikenal sekarang ([catatan Gauss tentang metode orbitnya](https://mathshistory.st-andrews.ac.uk/Extras/Gauss_preface/), [sejarah riset benda kecil NASA](https://www.nasa.gov/wp-content/uploads/2025/07/a-history-of-near-earth-object-research-sp-4235.pdf#page=29)).
 
 Dengan asumsi nilai yang diamati adalah $y_i$ dan nilai teoritisnya adalah $f(x_i, \boldsymbol{\theta})$, kita menemukan parameter $\boldsymbol{\theta}$ yang meminimalkan jumlah kesalahan kuadrat $S$.
 
@@ -105,7 +104,7 @@ Prediksi posisi yang dihitung oleh Gauss jauh berbeda dari prediksi astronom lai
 ```mermaid
 flowchart TD
     A["Januari 1801: Penemuan Ceres oleh Piazzi"] --> B["Ceres bersembunyi di balik matahari dan hilang"]
-    B --> C["Perhitungan orbit menggunakan 'Metode Kuadrat Terkecil' oleh Gauss"]
+    B --> C["Penghitungan dan penyempurnaan orbit"]
     C --> D["Pengamatan ulang berhasil pada posisi yang ditentukan oleh Gauss"]
     D --> E["1807: Diangkat menjadi Direktur Observatorium Göttingen"]
 ```

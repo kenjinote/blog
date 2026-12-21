@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/double-slit-experiment-ultimate-guide/index.ar.md": {
+      "source": "post/double-slit-experiment-ultimate-guide/index.md",
+      "sourceHash": "ac6261bd1f233338c519be7513ccb6407059f53a3eafbf29e07a0c8d1ab38f43",
+      "translationHash": "c8bbc2363d0c5e965eda860b1e498f65576c350b9a57f3be65255a1dc4bab390",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で光・電子の実験史、経路情報、量子消しゴム、解釈と応用を照合。元記事の定量的な説明を補った。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "光路差、確率振幅、仕事関数、ド・ブロイ波、シュレーディンガー方程式をOpenStax資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "遠方・小角近似の縞間隔、光電効果、物質波、一次元非相対論的方程式を照合。13版の9個の数式表示をEdgeで確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。数式のKaTeX描画を検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ファインマン物理学講義、OpenStax、単一電子干渉と遅延選択量子消しゴムの論文への参照を照合。"
+        }
+      },
+      "summary": "省略されていた縞間隔、光電効果、物質波、時間発展と応用の説明を補い、近似の条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "元記事の重複した説明は整理。全ての旧表現の逐語的な復元は行っていない。公開後確認は未実施。"
+      ]
+    },
+    "post/double-slit-experiment-ultimate-guide/index.de.md": {
+      "source": "post/double-slit-experiment-ultimate-guide/index.md",
+      "sourceHash": "ac6261bd1f233338c519be7513ccb6407059f53a3eafbf29e07a0c8d1ab38f43",
+      "translationHash": "a7ab6c135b0489d8135b40a4a840f4fe41d1daec21f14214170c1151c32eae99",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で光・電子の実験史、経路情報、量子消しゴム、解釈と応用を照合。元記事の定量的な説明を補った。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "光路差、確率振幅、仕事関数、ド・ブロイ波、シュレーディンガー方程式をOpenStax資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "遠方・小角近似の縞間隔、光電効果、物質波、一次元非相対論的方程式を照合。13版の9個の数式表示をEdgeで確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。数式のKaTeX描画を検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ファインマン物理学講義、OpenStax、単一電子干渉と遅延選択量子消しゴムの論文への参照を照合。"
+        }
+      },
+      "summary": "省略されていた縞間隔、光電効果、物質波、時間発展と応用の説明を補い、近似の条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "元記事の重複した説明は整理。全ての旧表現の逐語的な復元は行っていない。公開後確認は未実施。"
+      ]
+    },
+    "post/double-slit-experiment-ultimate-guide/index.en.md": {
+      "source": "post/double-slit-experiment-ultimate-guide/index.md",
+      "sourceHash": "ac6261bd1f233338c519be7513ccb6407059f53a3eafbf29e07a0c8d1ab38f43",
+      "translationHash": "5709c90476a28f9b37014513231ec19fe1aa14839690110a8fee293e483ebb49",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で光・電子の実験史、経路情報、量子消しゴム、解釈と応用を照合。元記事の定量的な説明を補った。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "光路差、確率振幅、仕事関数、ド・ブロイ波、シュレーディンガー方程式をOpenStax資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "遠方・小角近似の縞間隔、光電効果、物質波、一次元非相対論的方程式を照合。13版の9個の数式表示をEdgeで確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。数式のKaTeX描画を検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ファインマン物理学講義、OpenStax、単一電子干渉と遅延選択量子消しゴムの論文への参照を照合。"
+        }
+      },
+      "summary": "省略されていた縞間隔、光電効果、物質波、時間発展と応用の説明を補い、近似の条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "元記事の重複した説明は整理。全ての旧表現の逐語的な復元は行っていない。公開後確認は未実施。"
+      ]
+    },
+    "post/double-slit-experiment-ultimate-guide/index.es.md": {
+      "source": "post/double-slit-experiment-ultimate-guide/index.md",
+      "sourceHash": "ac6261bd1f233338c519be7513ccb6407059f53a3eafbf29e07a0c8d1ab38f43",
+      "translationHash": "ddb2cf5d3a414a3aaa91d512f1af6d7b52200dc34a97e287e3b368884058bc75",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で光・電子の実験史、経路情報、量子消しゴム、解釈と応用を照合。元記事の定量的な説明を補った。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "光路差、確率振幅、仕事関数、ド・ブロイ波、シュレーディンガー方程式をOpenStax資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "遠方・小角近似の縞間隔、光電効果、物質波、一次元非相対論的方程式を照合。13版の9個の数式表示をEdgeで確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。数式のKaTeX描画を検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ファインマン物理学講義、OpenStax、単一電子干渉と遅延選択量子消しゴムの論文への参照を照合。"
+        }
+      },
+      "summary": "省略されていた縞間隔、光電効果、物質波、時間発展と応用の説明を補い、近似の条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "元記事の重複した説明は整理。全ての旧表現の逐語的な復元は行っていない。公開後確認は未実施。"
+      ]
+    },
+    "post/double-slit-experiment-ultimate-guide/index.fr.md": {
+      "source": "post/double-slit-experiment-ultimate-guide/index.md",
+      "sourceHash": "ac6261bd1f233338c519be7513ccb6407059f53a3eafbf29e07a0c8d1ab38f43",
+      "translationHash": "194181a98c1de786382997733509bfdf4b60110f89272cc77386b52ecbf23b11",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で光・電子の実験史、経路情報、量子消しゴム、解釈と応用を照合。元記事の定量的な説明を補った。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "光路差、確率振幅、仕事関数、ド・ブロイ波、シュレーディンガー方程式をOpenStax資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "遠方・小角近似の縞間隔、光電効果、物質波、一次元非相対論的方程式を照合。13版の9個の数式表示をEdgeで確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。数式のKaTeX描画を検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ファインマン物理学講義、OpenStax、単一電子干渉と遅延選択量子消しゴムの論文への参照を照合。"
+        }
+      },
+      "summary": "省略されていた縞間隔、光電効果、物質波、時間発展と応用の説明を補い、近似の条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "元記事の重複した説明は整理。全ての旧表現の逐語的な復元は行っていない。公開後確認は未実施。"
+      ]
+    },
+    "post/double-slit-experiment-ultimate-guide/index.hi.md": {
+      "source": "post/double-slit-experiment-ultimate-guide/index.md",
+      "sourceHash": "ac6261bd1f233338c519be7513ccb6407059f53a3eafbf29e07a0c8d1ab38f43",
+      "translationHash": "32d87c80ff4b691d9c86bf08d1ad0bb28305d93148522f66a3380489d022e2b1",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で光・電子の実験史、経路情報、量子消しゴム、解釈と応用を照合。元記事の定量的な説明を補った。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "光路差、確率振幅、仕事関数、ド・ブロイ波、シュレーディンガー方程式をOpenStax資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "遠方・小角近似の縞間隔、光電効果、物質波、一次元非相対論的方程式を照合。13版の9個の数式表示をEdgeで確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。数式のKaTeX描画を検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ファインマン物理学講義、OpenStax、単一電子干渉と遅延選択量子消しゴムの論文への参照を照合。"
+        }
+      },
+      "summary": "省略されていた縞間隔、光電効果、物質波、時間発展と応用の説明を補い、近似の条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "元記事の重複した説明は整理。全ての旧表現の逐語的な復元は行っていない。公開後確認は未実施。"
+      ]
+    },
+    "post/double-slit-experiment-ultimate-guide/index.id.md": {
+      "source": "post/double-slit-experiment-ultimate-guide/index.md",
+      "sourceHash": "ac6261bd1f233338c519be7513ccb6407059f53a3eafbf29e07a0c8d1ab38f43",
+      "translationHash": "61cf4ed734c3ce1c80c70574d0445b257d5a7ca9c493def5cb987995e45a3a09",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で光・電子の実験史、経路情報、量子消しゴム、解釈と応用を照合。元記事の定量的な説明を補った。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "光路差、確率振幅、仕事関数、ド・ブロイ波、シュレーディンガー方程式をOpenStax資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "遠方・小角近似の縞間隔、光電効果、物質波、一次元非相対論的方程式を照合。13版の9個の数式表示をEdgeで確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。数式のKaTeX描画を検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ファインマン物理学講義、OpenStax、単一電子干渉と遅延選択量子消しゴムの論文への参照を照合。"
+        }
+      },
+      "summary": "省略されていた縞間隔、光電効果、物質波、時間発展と応用の説明を補い、近似の条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "元記事の重複した説明は整理。全ての旧表現の逐語的な復元は行っていない。公開後確認は未実施。"
+      ]
+    },
+    "post/double-slit-experiment-ultimate-guide/index.ko.md": {
+      "source": "post/double-slit-experiment-ultimate-guide/index.md",
+      "sourceHash": "ac6261bd1f233338c519be7513ccb6407059f53a3eafbf29e07a0c8d1ab38f43",
+      "translationHash": "f426dbe12a434452c36cbf71d55a3b035b6dd74518dbf78c9130bb00a2ffed18",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で光・電子の実験史、経路情報、量子消しゴム、解釈と応用を照合。元記事の定量的な説明を補った。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "光路差、確率振幅、仕事関数、ド・ブロイ波、シュレーディンガー方程式をOpenStax資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "遠方・小角近似の縞間隔、光電効果、物質波、一次元非相対論的方程式を照合。13版の9個の数式表示をEdgeで確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。数式のKaTeX描画を検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ファインマン物理学講義、OpenStax、単一電子干渉と遅延選択量子消しゴムの論文への参照を照合。"
+        }
+      },
+      "summary": "省略されていた縞間隔、光電効果、物質波、時間発展と応用の説明を補い、近似の条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "元記事の重複した説明は整理。全ての旧表現の逐語的な復元は行っていない。公開後確認は未実施。"
+      ]
+    },
+    "post/double-slit-experiment-ultimate-guide/index.pt.md": {
+      "source": "post/double-slit-experiment-ultimate-guide/index.md",
+      "sourceHash": "ac6261bd1f233338c519be7513ccb6407059f53a3eafbf29e07a0c8d1ab38f43",
+      "translationHash": "a9a593c7831df0bcf73908aafa4e45621a2115b5b685732be762fe3775812c4f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で光・電子の実験史、経路情報、量子消しゴム、解釈と応用を照合。元記事の定量的な説明を補った。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "光路差、確率振幅、仕事関数、ド・ブロイ波、シュレーディンガー方程式をOpenStax資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "遠方・小角近似の縞間隔、光電効果、物質波、一次元非相対論的方程式を照合。13版の9個の数式表示をEdgeで確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。数式のKaTeX描画を検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ファインマン物理学講義、OpenStax、単一電子干渉と遅延選択量子消しゴムの論文への参照を照合。"
+        }
+      },
+      "summary": "省略されていた縞間隔、光電効果、物質波、時間発展と応用の説明を補い、近似の条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "元記事の重複した説明は整理。全ての旧表現の逐語的な復元は行っていない。公開後確認は未実施。"
+      ]
+    },
+    "post/double-slit-experiment-ultimate-guide/index.ru.md": {
+      "source": "post/double-slit-experiment-ultimate-guide/index.md",
+      "sourceHash": "ac6261bd1f233338c519be7513ccb6407059f53a3eafbf29e07a0c8d1ab38f43",
+      "translationHash": "8f02d0e92f10718b52158753c232699d2028af28021945726e31c36769d9111a",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で光・電子の実験史、経路情報、量子消しゴム、解釈と応用を照合。元記事の定量的な説明を補った。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "光路差、確率振幅、仕事関数、ド・ブロイ波、シュレーディンガー方程式をOpenStax資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "遠方・小角近似の縞間隔、光電効果、物質波、一次元非相対論的方程式を照合。13版の9個の数式表示をEdgeで確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。数式のKaTeX描画を検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ファインマン物理学講義、OpenStax、単一電子干渉と遅延選択量子消しゴムの論文への参照を照合。"
+        }
+      },
+      "summary": "省略されていた縞間隔、光電効果、物質波、時間発展と応用の説明を補い、近似の条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "元記事の重複した説明は整理。全ての旧表現の逐語的な復元は行っていない。公開後確認は未実施。"
+      ]
+    },
+    "post/double-slit-experiment-ultimate-guide/index.zh-cn.md": {
+      "source": "post/double-slit-experiment-ultimate-guide/index.md",
+      "sourceHash": "ac6261bd1f233338c519be7513ccb6407059f53a3eafbf29e07a0c8d1ab38f43",
+      "translationHash": "a3a1e45fdbc110d3974dc7a3f0b672ac430632f7aaf3f78e7fa66882cfa2d76a",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で光・電子の実験史、経路情報、量子消しゴム、解釈と応用を照合。元記事の定量的な説明を補った。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "光路差、確率振幅、仕事関数、ド・ブロイ波、シュレーディンガー方程式をOpenStax資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "遠方・小角近似の縞間隔、光電効果、物質波、一次元非相対論的方程式を照合。13版の9個の数式表示をEdgeで確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。数式のKaTeX描画を検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ファインマン物理学講義、OpenStax、単一電子干渉と遅延選択量子消しゴムの論文への参照を照合。"
+        }
+      },
+      "summary": "省略されていた縞間隔、光電効果、物質波、時間発展と応用の説明を補い、近似の条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "元記事の重複した説明は整理。全ての旧表現の逐語的な復元は行っていない。公開後確認は未実施。"
+      ]
+    },
+    "post/double-slit-experiment-ultimate-guide/index.zh-tw.md": {
+      "source": "post/double-slit-experiment-ultimate-guide/index.md",
+      "sourceHash": "ac6261bd1f233338c519be7513ccb6407059f53a3eafbf29e07a0c8d1ab38f43",
+      "translationHash": "aca7675d5b4097965cb9c673b57b35e276e18a13afcd06101ab5713e6ed64f0e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で光・電子の実験史、経路情報、量子消しゴム、解釈と応用を照合。元記事の定量的な説明を補った。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "光路差、確率振幅、仕事関数、ド・ブロイ波、シュレーディンガー方程式をOpenStax資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "遠方・小角近似の縞間隔、光電効果、物質波、一次元非相対論的方程式を照合。13版の9個の数式表示をEdgeで確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。数式のKaTeX描画を検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ファインマン物理学講義、OpenStax、単一電子干渉と遅延選択量子消しゴムの論文への参照を照合。"
+        }
+      },
+      "summary": "省略されていた縞間隔、光電効果、物質波、時間発展と応用の説明を補い、近似の条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "元記事の重複した説明は整理。全ての旧表現の逐語的な復元は行っていない。公開後確認は未実施。"
+      ]
+    }
+  }
+}

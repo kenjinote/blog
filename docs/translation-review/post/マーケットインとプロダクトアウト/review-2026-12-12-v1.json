@@ -1,0 +1,497 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/マーケットインとプロダクトアウト/index.ar.md": {
+      "source": "post/マーケットインとプロダクトアウト/index.md",
+      "sourceHash": "b6fd28a531e3cdf3a5c417c688c3a43d31b9fa5231fe331a9a7194ceb26c6661",
+      "translationHash": "acac2524ca6b8393fa66a749d956b2b8e0dd37f86a4caf098f310c4188440a2f",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated article with Japanese: definitions, ramen analogy, strengths and limitations, the iPhone example, combined approaches, and conclusion. Qualified the categorical iPhone claim and made clear the two approaches are not mutually exclusive or sales guarantees."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for market-in, product-out, customer needs, product development, market research, and the casual examples; preserved the author’s first-person tone."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or numerical derivations appear in this article."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code blocks or diagrams appear in this article."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The article body contains no external or internal links to check."
+        }
+      },
+      "summary": "Proofread the full translation, clarified that market-in and product-out are simplified lenses that are often combined, and corrected the iPhone story so it does not claim Apple ignored market research.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "The original discussion is a personal, informal interpretation of business concepts, not a formal marketing taxonomy.",
+        "Hugo rendering verifies page generation but not native-speaker fluency.",
+        "The remaining site review queue and publication/post-publication checks are pending."
+      ],
+      "references": [
+        "https://www.wired.com/2017/01/phil-schiller-on-iphones-launch-how-it-changed-apple-and-why-it-will-keep-going-for-50-years/",
+        "https://www.sciencedirect.com/science/article/pii/S0308596109001323"
+      ]
+    },
+    "post/マーケットインとプロダクトアウト/index.de.md": {
+      "source": "post/マーケットインとプロダクトアウト/index.md",
+      "sourceHash": "b6fd28a531e3cdf3a5c417c688c3a43d31b9fa5231fe331a9a7194ceb26c6661",
+      "translationHash": "2441f44233ae401e07b6e5dfc9e8c62474c7b2f3e791a07869332246ac24d112",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated article with Japanese: definitions, ramen analogy, strengths and limitations, the iPhone example, combined approaches, and conclusion. Qualified the categorical iPhone claim and made clear the two approaches are not mutually exclusive or sales guarantees."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for market-in, product-out, customer needs, product development, market research, and the casual examples; preserved the author’s first-person tone."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or numerical derivations appear in this article."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code blocks or diagrams appear in this article."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The article body contains no external or internal links to check."
+        }
+      },
+      "summary": "Proofread the full translation, clarified that market-in and product-out are simplified lenses that are often combined, and corrected the iPhone story so it does not claim Apple ignored market research.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "The original discussion is a personal, informal interpretation of business concepts, not a formal marketing taxonomy.",
+        "Hugo rendering verifies page generation but not native-speaker fluency.",
+        "The remaining site review queue and publication/post-publication checks are pending."
+      ],
+      "references": [
+        "https://www.wired.com/2017/01/phil-schiller-on-iphones-launch-how-it-changed-apple-and-why-it-will-keep-going-for-50-years/",
+        "https://www.sciencedirect.com/science/article/pii/S0308596109001323"
+      ]
+    },
+    "post/マーケットインとプロダクトアウト/index.en.md": {
+      "source": "post/マーケットインとプロダクトアウト/index.md",
+      "sourceHash": "b6fd28a531e3cdf3a5c417c688c3a43d31b9fa5231fe331a9a7194ceb26c6661",
+      "translationHash": "0cfcf42c1254c863641d97e5101a8bc7217de97b5b7d42aec7a18f5d2cbe34a6",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated article with Japanese: definitions, ramen analogy, strengths and limitations, the iPhone example, combined approaches, and conclusion. Qualified the categorical iPhone claim and made clear the two approaches are not mutually exclusive or sales guarantees."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for market-in, product-out, customer needs, product development, market research, and the casual examples; preserved the author’s first-person tone."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or numerical derivations appear in this article."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code blocks or diagrams appear in this article."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The article body contains no external or internal links to check."
+        }
+      },
+      "summary": "Proofread the full translation, clarified that market-in and product-out are simplified lenses that are often combined, and corrected the iPhone story so it does not claim Apple ignored market research.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "The original discussion is a personal, informal interpretation of business concepts, not a formal marketing taxonomy.",
+        "Hugo rendering verifies page generation but not native-speaker fluency.",
+        "The remaining site review queue and publication/post-publication checks are pending."
+      ],
+      "references": [
+        "https://www.wired.com/2017/01/phil-schiller-on-iphones-launch-how-it-changed-apple-and-why-it-will-keep-going-for-50-years/",
+        "https://www.sciencedirect.com/science/article/pii/S0308596109001323"
+      ]
+    },
+    "post/マーケットインとプロダクトアウト/index.es.md": {
+      "source": "post/マーケットインとプロダクトアウト/index.md",
+      "sourceHash": "b6fd28a531e3cdf3a5c417c688c3a43d31b9fa5231fe331a9a7194ceb26c6661",
+      "translationHash": "ac24d162e678641fd2cceb3e569cb498cb1d3ac3e0599ec6bba6a28f759cf582",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated article with Japanese: definitions, ramen analogy, strengths and limitations, the iPhone example, combined approaches, and conclusion. Qualified the categorical iPhone claim and made clear the two approaches are not mutually exclusive or sales guarantees."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for market-in, product-out, customer needs, product development, market research, and the casual examples; preserved the author’s first-person tone."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or numerical derivations appear in this article."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code blocks or diagrams appear in this article."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The article body contains no external or internal links to check."
+        }
+      },
+      "summary": "Proofread the full translation, clarified that market-in and product-out are simplified lenses that are often combined, and corrected the iPhone story so it does not claim Apple ignored market research.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "The original discussion is a personal, informal interpretation of business concepts, not a formal marketing taxonomy.",
+        "Hugo rendering verifies page generation but not native-speaker fluency.",
+        "The remaining site review queue and publication/post-publication checks are pending."
+      ],
+      "references": [
+        "https://www.wired.com/2017/01/phil-schiller-on-iphones-launch-how-it-changed-apple-and-why-it-will-keep-going-for-50-years/",
+        "https://www.sciencedirect.com/science/article/pii/S0308596109001323"
+      ]
+    },
+    "post/マーケットインとプロダクトアウト/index.fr.md": {
+      "source": "post/マーケットインとプロダクトアウト/index.md",
+      "sourceHash": "b6fd28a531e3cdf3a5c417c688c3a43d31b9fa5231fe331a9a7194ceb26c6661",
+      "translationHash": "e17b7d401657393ee6351a944ecce78ab55bcbe66fe88e4c1d5be37cef4381de",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated article with Japanese: definitions, ramen analogy, strengths and limitations, the iPhone example, combined approaches, and conclusion. Qualified the categorical iPhone claim and made clear the two approaches are not mutually exclusive or sales guarantees."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for market-in, product-out, customer needs, product development, market research, and the casual examples; preserved the author’s first-person tone."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or numerical derivations appear in this article."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code blocks or diagrams appear in this article."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The article body contains no external or internal links to check."
+        }
+      },
+      "summary": "Proofread the full translation, clarified that market-in and product-out are simplified lenses that are often combined, and corrected the iPhone story so it does not claim Apple ignored market research.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "The original discussion is a personal, informal interpretation of business concepts, not a formal marketing taxonomy.",
+        "Hugo rendering verifies page generation but not native-speaker fluency.",
+        "The remaining site review queue and publication/post-publication checks are pending."
+      ],
+      "references": [
+        "https://www.wired.com/2017/01/phil-schiller-on-iphones-launch-how-it-changed-apple-and-why-it-will-keep-going-for-50-years/",
+        "https://www.sciencedirect.com/science/article/pii/S0308596109001323"
+      ]
+    },
+    "post/マーケットインとプロダクトアウト/index.hi.md": {
+      "source": "post/マーケットインとプロダクトアウト/index.md",
+      "sourceHash": "b6fd28a531e3cdf3a5c417c688c3a43d31b9fa5231fe331a9a7194ceb26c6661",
+      "translationHash": "7d33200467f6675ce301c7582d8c72a6195b13509ff0a96545cccc39697ae57b",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated article with Japanese: definitions, ramen analogy, strengths and limitations, the iPhone example, combined approaches, and conclusion. Qualified the categorical iPhone claim and made clear the two approaches are not mutually exclusive or sales guarantees."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for market-in, product-out, customer needs, product development, market research, and the casual examples; preserved the author’s first-person tone."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or numerical derivations appear in this article."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code blocks or diagrams appear in this article."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The article body contains no external or internal links to check."
+        }
+      },
+      "summary": "Proofread the full translation, clarified that market-in and product-out are simplified lenses that are often combined, and corrected the iPhone story so it does not claim Apple ignored market research.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "The original discussion is a personal, informal interpretation of business concepts, not a formal marketing taxonomy.",
+        "Hugo rendering verifies page generation but not native-speaker fluency.",
+        "The remaining site review queue and publication/post-publication checks are pending."
+      ],
+      "references": [
+        "https://www.wired.com/2017/01/phil-schiller-on-iphones-launch-how-it-changed-apple-and-why-it-will-keep-going-for-50-years/",
+        "https://www.sciencedirect.com/science/article/pii/S0308596109001323"
+      ]
+    },
+    "post/マーケットインとプロダクトアウト/index.id.md": {
+      "source": "post/マーケットインとプロダクトアウト/index.md",
+      "sourceHash": "b6fd28a531e3cdf3a5c417c688c3a43d31b9fa5231fe331a9a7194ceb26c6661",
+      "translationHash": "1912037dba9e5367fba7b0613b9f39f5f7593a8d8616a8ddcba622cfb2456eab",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated article with Japanese: definitions, ramen analogy, strengths and limitations, the iPhone example, combined approaches, and conclusion. Qualified the categorical iPhone claim and made clear the two approaches are not mutually exclusive or sales guarantees."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for market-in, product-out, customer needs, product development, market research, and the casual examples; preserved the author’s first-person tone."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or numerical derivations appear in this article."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code blocks or diagrams appear in this article."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The article body contains no external or internal links to check."
+        }
+      },
+      "summary": "Proofread the full translation, clarified that market-in and product-out are simplified lenses that are often combined, and corrected the iPhone story so it does not claim Apple ignored market research.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "The original discussion is a personal, informal interpretation of business concepts, not a formal marketing taxonomy.",
+        "Hugo rendering verifies page generation but not native-speaker fluency.",
+        "The remaining site review queue and publication/post-publication checks are pending."
+      ],
+      "references": [
+        "https://www.wired.com/2017/01/phil-schiller-on-iphones-launch-how-it-changed-apple-and-why-it-will-keep-going-for-50-years/",
+        "https://www.sciencedirect.com/science/article/pii/S0308596109001323"
+      ]
+    },
+    "post/マーケットインとプロダクトアウト/index.ko.md": {
+      "source": "post/マーケットインとプロダクトアウト/index.md",
+      "sourceHash": "b6fd28a531e3cdf3a5c417c688c3a43d31b9fa5231fe331a9a7194ceb26c6661",
+      "translationHash": "6d3f225c3f66f48e5a4c4c52f487b03ac51772ff5c04470a04e7c330d1443146",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated article with Japanese: definitions, ramen analogy, strengths and limitations, the iPhone example, combined approaches, and conclusion. Qualified the categorical iPhone claim and made clear the two approaches are not mutually exclusive or sales guarantees."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for market-in, product-out, customer needs, product development, market research, and the casual examples; preserved the author’s first-person tone."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or numerical derivations appear in this article."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code blocks or diagrams appear in this article."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The article body contains no external or internal links to check."
+        }
+      },
+      "summary": "Proofread the full translation, clarified that market-in and product-out are simplified lenses that are often combined, and corrected the iPhone story so it does not claim Apple ignored market research.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "The original discussion is a personal, informal interpretation of business concepts, not a formal marketing taxonomy.",
+        "Hugo rendering verifies page generation but not native-speaker fluency.",
+        "The remaining site review queue and publication/post-publication checks are pending."
+      ],
+      "references": [
+        "https://www.wired.com/2017/01/phil-schiller-on-iphones-launch-how-it-changed-apple-and-why-it-will-keep-going-for-50-years/",
+        "https://www.sciencedirect.com/science/article/pii/S0308596109001323"
+      ]
+    },
+    "post/マーケットインとプロダクトアウト/index.pt.md": {
+      "source": "post/マーケットインとプロダクトアウト/index.md",
+      "sourceHash": "b6fd28a531e3cdf3a5c417c688c3a43d31b9fa5231fe331a9a7194ceb26c6661",
+      "translationHash": "55ecf0be3540fe489d2dd89eab85108212382c1a1cc328d0743263fb0b5d218c",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated article with Japanese: definitions, ramen analogy, strengths and limitations, the iPhone example, combined approaches, and conclusion. Qualified the categorical iPhone claim and made clear the two approaches are not mutually exclusive or sales guarantees."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for market-in, product-out, customer needs, product development, market research, and the casual examples; preserved the author’s first-person tone."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or numerical derivations appear in this article."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code blocks or diagrams appear in this article."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The article body contains no external or internal links to check."
+        }
+      },
+      "summary": "Proofread the full translation, clarified that market-in and product-out are simplified lenses that are often combined, and corrected the iPhone story so it does not claim Apple ignored market research.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "The original discussion is a personal, informal interpretation of business concepts, not a formal marketing taxonomy.",
+        "Hugo rendering verifies page generation but not native-speaker fluency.",
+        "The remaining site review queue and publication/post-publication checks are pending."
+      ],
+      "references": [
+        "https://www.wired.com/2017/01/phil-schiller-on-iphones-launch-how-it-changed-apple-and-why-it-will-keep-going-for-50-years/",
+        "https://www.sciencedirect.com/science/article/pii/S0308596109001323"
+      ]
+    },
+    "post/マーケットインとプロダクトアウト/index.ru.md": {
+      "source": "post/マーケットインとプロダクトアウト/index.md",
+      "sourceHash": "b6fd28a531e3cdf3a5c417c688c3a43d31b9fa5231fe331a9a7194ceb26c6661",
+      "translationHash": "c54af938e2989c85f3239686809860d04cf18c4e338028b790e8946fb8a1a74f",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated article with Japanese: definitions, ramen analogy, strengths and limitations, the iPhone example, combined approaches, and conclusion. Qualified the categorical iPhone claim and made clear the two approaches are not mutually exclusive or sales guarantees."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for market-in, product-out, customer needs, product development, market research, and the casual examples; preserved the author’s first-person tone."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or numerical derivations appear in this article."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code blocks or diagrams appear in this article."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The article body contains no external or internal links to check."
+        }
+      },
+      "summary": "Proofread the full translation, clarified that market-in and product-out are simplified lenses that are often combined, and corrected the iPhone story so it does not claim Apple ignored market research.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "The original discussion is a personal, informal interpretation of business concepts, not a formal marketing taxonomy.",
+        "Hugo rendering verifies page generation but not native-speaker fluency.",
+        "The remaining site review queue and publication/post-publication checks are pending."
+      ],
+      "references": [
+        "https://www.wired.com/2017/01/phil-schiller-on-iphones-launch-how-it-changed-apple-and-why-it-will-keep-going-for-50-years/",
+        "https://www.sciencedirect.com/science/article/pii/S0308596109001323"
+      ]
+    },
+    "post/マーケットインとプロダクトアウト/index.zh-cn.md": {
+      "source": "post/マーケットインとプロダクトアウト/index.md",
+      "sourceHash": "b6fd28a531e3cdf3a5c417c688c3a43d31b9fa5231fe331a9a7194ceb26c6661",
+      "translationHash": "bdc5c0c8a06cf272cf68559b2955cca8bb44106ae4e618953ecac3a4ad0c2121",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated article with Japanese: definitions, ramen analogy, strengths and limitations, the iPhone example, combined approaches, and conclusion. Qualified the categorical iPhone claim and made clear the two approaches are not mutually exclusive or sales guarantees."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for market-in, product-out, customer needs, product development, market research, and the casual examples; preserved the author’s first-person tone."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or numerical derivations appear in this article."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code blocks or diagrams appear in this article."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The article body contains no external or internal links to check."
+        }
+      },
+      "summary": "Proofread the full translation, clarified that market-in and product-out are simplified lenses that are often combined, and corrected the iPhone story so it does not claim Apple ignored market research.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "The original discussion is a personal, informal interpretation of business concepts, not a formal marketing taxonomy.",
+        "Hugo rendering verifies page generation but not native-speaker fluency.",
+        "The remaining site review queue and publication/post-publication checks are pending."
+      ],
+      "references": [
+        "https://www.wired.com/2017/01/phil-schiller-on-iphones-launch-how-it-changed-apple-and-why-it-will-keep-going-for-50-years/",
+        "https://www.sciencedirect.com/science/article/pii/S0308596109001323"
+      ]
+    },
+    "post/マーケットインとプロダクトアウト/index.zh-tw.md": {
+      "source": "post/マーケットインとプロダクトアウト/index.md",
+      "sourceHash": "b6fd28a531e3cdf3a5c417c688c3a43d31b9fa5231fe331a9a7194ceb26c6661",
+      "translationHash": "e35fc0d50dcf3a18c78d97f6e849eba5bbfb56591b94499563b874632b984d59",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translated article with Japanese: definitions, ramen analogy, strengths and limitations, the iPhone example, combined approaches, and conclusion. Qualified the categorical iPhone claim and made clear the two approaches are not mutually exclusive or sales guarantees."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for market-in, product-out, customer needs, product development, market research, and the casual examples; preserved the author’s first-person tone."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or numerical derivations appear in this article."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code blocks or diagrams appear in this article."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The article body contains no external or internal links to check."
+        }
+      },
+      "summary": "Proofread the full translation, clarified that market-in and product-out are simplified lenses that are often combined, and corrected the iPhone story so it does not claim Apple ignored market research.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "The original discussion is a personal, informal interpretation of business concepts, not a formal marketing taxonomy.",
+        "Hugo rendering verifies page generation but not native-speaker fluency.",
+        "The remaining site review queue and publication/post-publication checks are pending."
+      ],
+      "references": [
+        "https://www.wired.com/2017/01/phil-schiller-on-iphones-launch-how-it-changed-apple-and-why-it-will-keep-going-for-50-years/",
+        "https://www.sciencedirect.com/science/article/pii/S0308596109001323"
+      ]
+    }
+  }
+}

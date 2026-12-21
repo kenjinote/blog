@@ -1,0 +1,464 @@
+{
+  "version": 1,
+  "article": "post/axiom-of-choice-and-zorns-lemma/index.md",
+  "sources": [
+    {
+      "claim": "Zorn formulated a related maximal principle in 1935",
+      "url": "https://doi.org/10.1090/S0002-9904-1935-06166-X"
+    },
+    {
+      "claim": "Gödel relative-consistency result for Choice",
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/9781400881635-fm/pdf"
+    },
+    {
+      "claim": "Cohen result that Choice is not derivable from ZF under relative-consistency assumptions",
+      "url": "https://doi.org/10.1073/pnas.50.6.1143"
+    },
+    {
+      "claim": "Zorn and Choice equivalences, applications including Hahn–Banach",
+      "url": "https://math.uchicago.edu/~may/REU2016/REUPapers/Wilson.pdf"
+    },
+    {
+      "claim": "Tychonoff theorem and Choice equivalence",
+      "url": "https://pi.math.cornell.edu/~zbnorwood/ucla/files/tychonoffimpliesac.pdf"
+    },
+    {
+      "claim": "Hahn–Banach theorem proof notes",
+      "url": "https://web.math.princeton.edu/~js129/PDFs/teaching/MAT520_fall_2025/MAT520_Lecture_Notes.pdf"
+    }
+  ],
+  "reviews": {
+    "post/axiom-of-choice-and-zorns-lemma/index.ar.md": {
+      "source": "post/axiom-of-choice-and-zorns-lemma/index.md",
+      "sourceHash": "9966b93caaf64fc69c9d8a195f6b442f1936bcea66a81125ac240eb7596faaa7",
+      "translationHash": "5a4241ccd3cce9881a63040f3a8b35e585cb0fbd7747426d00e6f1732067fbe6",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Read the complete Japanese article and this complete locale file. Corrected and aligned the choice-function explanation (including the shoes/socks analogy and removal of false direct quotation), Zorn’s lemma statement and diagram, the partial-choice-function proof of Zorn ⇒ AC, the Hahn–Banach proof outline, Banach–Tarski measure explanation, and the ZF/ZFC independence discussion. Removed duplicate date metadata and links back to the current article; retained valid cross-article links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven main sections and their application examples with the Japanese source. Corrected the misleading claim that an infinite family needs a pre-given selection rule, made the Russell shoes/socks passage an analogy rather than a quotation, and aligned the equivalence proof and ZFC discussion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed the article terminology for choice function, family of sets, partial order, chain, upper bound in P, maximal versus greatest element, Hamel basis, proper/maximal ideal, Tychonoff product, Hahn–Banach, Lebesgue measure, and ZF/ZFC."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the choice-function definition, Zorn condition (nonempty P, every chain has an upper bound in P, maximal-element conclusion), equivalence proof, vector-space basis and Krull applications, Tychonoff statement, Hahn–Banach outline, Banach–Tarski nonmeasurability, and ZFC consistency claims. Four display-math blocks are present and the Zorn formula is consistent across all locales."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There are no executable code examples. Checked both Mermaid diagrams: the equivalence arrows are correct, and the chain upper bound is no longer shown as implying or being the maximal element."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the AMS record for Zorn’s 1935 paper, Gödel and Cohen source links, and any localized Euclid/Banach–Tarski cross-article routes against local content slugs. Removed self-links; every internal route checked exists."
+        }
+      },
+      "limitations": [
+        "AI-only review by Codex; no native-language editor or set-theory/functional-analysis specialist has proofread this revision.",
+        "The review checks the complete article and mathematical claims, but it is not a line-by-line stylistic localization pass; idiom and regional terminology should still receive native editorial review.",
+        "No full production-site build, deployment, or public post-publication verification has been performed."
+      ]
+    },
+    "post/axiom-of-choice-and-zorns-lemma/index.de.md": {
+      "source": "post/axiom-of-choice-and-zorns-lemma/index.md",
+      "sourceHash": "9966b93caaf64fc69c9d8a195f6b442f1936bcea66a81125ac240eb7596faaa7",
+      "translationHash": "3fb86a19f7c117382c3b6b44264ec9bbe97e95c0a7d27f997f9e7c653b66f790",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Read the complete Japanese article and this complete locale file. Corrected and aligned the choice-function explanation (including the shoes/socks analogy and removal of false direct quotation), Zorn’s lemma statement and diagram, the partial-choice-function proof of Zorn ⇒ AC, the Hahn–Banach proof outline, Banach–Tarski measure explanation, and the ZF/ZFC independence discussion. Removed duplicate date metadata and links back to the current article; retained valid cross-article links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven main sections and their application examples with the Japanese source. Corrected the misleading claim that an infinite family needs a pre-given selection rule, made the Russell shoes/socks passage an analogy rather than a quotation, and aligned the equivalence proof and ZFC discussion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed the article terminology for choice function, family of sets, partial order, chain, upper bound in P, maximal versus greatest element, Hamel basis, proper/maximal ideal, Tychonoff product, Hahn–Banach, Lebesgue measure, and ZF/ZFC."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the choice-function definition, Zorn condition (nonempty P, every chain has an upper bound in P, maximal-element conclusion), equivalence proof, vector-space basis and Krull applications, Tychonoff statement, Hahn–Banach outline, Banach–Tarski nonmeasurability, and ZFC consistency claims. Four display-math blocks are present and the Zorn formula is consistent across all locales."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There are no executable code examples. Checked both Mermaid diagrams: the equivalence arrows are correct, and the chain upper bound is no longer shown as implying or being the maximal element."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the AMS record for Zorn’s 1935 paper, Gödel and Cohen source links, and any localized Euclid/Banach–Tarski cross-article routes against local content slugs. Removed self-links; every internal route checked exists."
+        }
+      },
+      "limitations": [
+        "AI-only review by Codex; no native-language editor or set-theory/functional-analysis specialist has proofread this revision.",
+        "The review checks the complete article and mathematical claims, but it is not a line-by-line stylistic localization pass; idiom and regional terminology should still receive native editorial review.",
+        "No full production-site build, deployment, or public post-publication verification has been performed."
+      ]
+    },
+    "post/axiom-of-choice-and-zorns-lemma/index.en.md": {
+      "source": "post/axiom-of-choice-and-zorns-lemma/index.md",
+      "sourceHash": "9966b93caaf64fc69c9d8a195f6b442f1936bcea66a81125ac240eb7596faaa7",
+      "translationHash": "01e08cb979b1c1c51a73c03e528ccfc342b4ba076ccdb8f8ffa90aee3111d035",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Read the complete Japanese article and this complete locale file. Corrected and aligned the choice-function explanation (including the shoes/socks analogy and removal of false direct quotation), Zorn’s lemma statement and diagram, the partial-choice-function proof of Zorn ⇒ AC, the Hahn–Banach proof outline, Banach–Tarski measure explanation, and the ZF/ZFC independence discussion. Removed duplicate date metadata and links back to the current article; retained valid cross-article links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven main sections and their application examples with the Japanese source. Corrected the misleading claim that an infinite family needs a pre-given selection rule, made the Russell shoes/socks passage an analogy rather than a quotation, and aligned the equivalence proof and ZFC discussion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed the article terminology for choice function, family of sets, partial order, chain, upper bound in P, maximal versus greatest element, Hamel basis, proper/maximal ideal, Tychonoff product, Hahn–Banach, Lebesgue measure, and ZF/ZFC."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the choice-function definition, Zorn condition (nonempty P, every chain has an upper bound in P, maximal-element conclusion), equivalence proof, vector-space basis and Krull applications, Tychonoff statement, Hahn–Banach outline, Banach–Tarski nonmeasurability, and ZFC consistency claims. Four display-math blocks are present and the Zorn formula is consistent across all locales."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There are no executable code examples. Checked both Mermaid diagrams: the equivalence arrows are correct, and the chain upper bound is no longer shown as implying or being the maximal element."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the AMS record for Zorn’s 1935 paper, Gödel and Cohen source links, and any localized Euclid/Banach–Tarski cross-article routes against local content slugs. Removed self-links; every internal route checked exists."
+        }
+      },
+      "limitations": [
+        "AI-only review by Codex; no native-language editor or set-theory/functional-analysis specialist has proofread this revision.",
+        "The review checks the complete article and mathematical claims, but it is not a line-by-line stylistic localization pass; idiom and regional terminology should still receive native editorial review.",
+        "No full production-site build, deployment, or public post-publication verification has been performed."
+      ]
+    },
+    "post/axiom-of-choice-and-zorns-lemma/index.es.md": {
+      "source": "post/axiom-of-choice-and-zorns-lemma/index.md",
+      "sourceHash": "9966b93caaf64fc69c9d8a195f6b442f1936bcea66a81125ac240eb7596faaa7",
+      "translationHash": "111736ee3c6eef49662630597b13afae81138cfa020528bfaf019690b8934834",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Read the complete Japanese article and this complete locale file. Corrected and aligned the choice-function explanation (including the shoes/socks analogy and removal of false direct quotation), Zorn’s lemma statement and diagram, the partial-choice-function proof of Zorn ⇒ AC, the Hahn–Banach proof outline, Banach–Tarski measure explanation, and the ZF/ZFC independence discussion. Removed duplicate date metadata and links back to the current article; retained valid cross-article links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven main sections and their application examples with the Japanese source. Corrected the misleading claim that an infinite family needs a pre-given selection rule, made the Russell shoes/socks passage an analogy rather than a quotation, and aligned the equivalence proof and ZFC discussion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed the article terminology for choice function, family of sets, partial order, chain, upper bound in P, maximal versus greatest element, Hamel basis, proper/maximal ideal, Tychonoff product, Hahn–Banach, Lebesgue measure, and ZF/ZFC."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the choice-function definition, Zorn condition (nonempty P, every chain has an upper bound in P, maximal-element conclusion), equivalence proof, vector-space basis and Krull applications, Tychonoff statement, Hahn–Banach outline, Banach–Tarski nonmeasurability, and ZFC consistency claims. Four display-math blocks are present and the Zorn formula is consistent across all locales."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There are no executable code examples. Checked both Mermaid diagrams: the equivalence arrows are correct, and the chain upper bound is no longer shown as implying or being the maximal element."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the AMS record for Zorn’s 1935 paper, Gödel and Cohen source links, and any localized Euclid/Banach–Tarski cross-article routes against local content slugs. Removed self-links; every internal route checked exists."
+        }
+      },
+      "limitations": [
+        "AI-only review by Codex; no native-language editor or set-theory/functional-analysis specialist has proofread this revision.",
+        "The review checks the complete article and mathematical claims, but it is not a line-by-line stylistic localization pass; idiom and regional terminology should still receive native editorial review.",
+        "No full production-site build, deployment, or public post-publication verification has been performed."
+      ]
+    },
+    "post/axiom-of-choice-and-zorns-lemma/index.fr.md": {
+      "source": "post/axiom-of-choice-and-zorns-lemma/index.md",
+      "sourceHash": "9966b93caaf64fc69c9d8a195f6b442f1936bcea66a81125ac240eb7596faaa7",
+      "translationHash": "258c0bf41eaf245f4c765271ece0c5b5653f01923711989f296d25b998ea9aef",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Read the complete Japanese article and this complete locale file. Corrected and aligned the choice-function explanation (including the shoes/socks analogy and removal of false direct quotation), Zorn’s lemma statement and diagram, the partial-choice-function proof of Zorn ⇒ AC, the Hahn–Banach proof outline, Banach–Tarski measure explanation, and the ZF/ZFC independence discussion. Removed duplicate date metadata and links back to the current article; retained valid cross-article links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven main sections and their application examples with the Japanese source. Corrected the misleading claim that an infinite family needs a pre-given selection rule, made the Russell shoes/socks passage an analogy rather than a quotation, and aligned the equivalence proof and ZFC discussion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed the article terminology for choice function, family of sets, partial order, chain, upper bound in P, maximal versus greatest element, Hamel basis, proper/maximal ideal, Tychonoff product, Hahn–Banach, Lebesgue measure, and ZF/ZFC."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the choice-function definition, Zorn condition (nonempty P, every chain has an upper bound in P, maximal-element conclusion), equivalence proof, vector-space basis and Krull applications, Tychonoff statement, Hahn–Banach outline, Banach–Tarski nonmeasurability, and ZFC consistency claims. Four display-math blocks are present and the Zorn formula is consistent across all locales."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There are no executable code examples. Checked both Mermaid diagrams: the equivalence arrows are correct, and the chain upper bound is no longer shown as implying or being the maximal element."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the AMS record for Zorn’s 1935 paper, Gödel and Cohen source links, and any localized Euclid/Banach–Tarski cross-article routes against local content slugs. Removed self-links; every internal route checked exists."
+        }
+      },
+      "limitations": [
+        "AI-only review by Codex; no native-language editor or set-theory/functional-analysis specialist has proofread this revision.",
+        "The review checks the complete article and mathematical claims, but it is not a line-by-line stylistic localization pass; idiom and regional terminology should still receive native editorial review.",
+        "No full production-site build, deployment, or public post-publication verification has been performed."
+      ]
+    },
+    "post/axiom-of-choice-and-zorns-lemma/index.hi.md": {
+      "source": "post/axiom-of-choice-and-zorns-lemma/index.md",
+      "sourceHash": "9966b93caaf64fc69c9d8a195f6b442f1936bcea66a81125ac240eb7596faaa7",
+      "translationHash": "712c72c24ddd6d659143e5c8038aa91ba7dc5b7e4e1e9ea146938de582b0a0ed",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Read the complete Japanese article and this complete locale file. Corrected and aligned the choice-function explanation (including the shoes/socks analogy and removal of false direct quotation), Zorn’s lemma statement and diagram, the partial-choice-function proof of Zorn ⇒ AC, the Hahn–Banach proof outline, Banach–Tarski measure explanation, and the ZF/ZFC independence discussion. Removed duplicate date metadata and links back to the current article; retained valid cross-article links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven main sections and their application examples with the Japanese source. Corrected the misleading claim that an infinite family needs a pre-given selection rule, made the Russell shoes/socks passage an analogy rather than a quotation, and aligned the equivalence proof and ZFC discussion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed the article terminology for choice function, family of sets, partial order, chain, upper bound in P, maximal versus greatest element, Hamel basis, proper/maximal ideal, Tychonoff product, Hahn–Banach, Lebesgue measure, and ZF/ZFC. Corrected the Krull-theorem translation from “maximal multiple” to “maximal ideal” and repaired the Euclidean-adjective link break."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the choice-function definition, Zorn condition (nonempty P, every chain has an upper bound in P, maximal-element conclusion), equivalence proof, vector-space basis and Krull applications, Tychonoff statement, Hahn–Banach outline, Banach–Tarski nonmeasurability, and ZFC consistency claims. Four display-math blocks are present and the Zorn formula is consistent across all locales."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There are no executable code examples. Checked both Mermaid diagrams: the equivalence arrows are correct, and the chain upper bound is no longer shown as implying or being the maximal element."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the AMS record for Zorn’s 1935 paper, Gödel and Cohen source links, and any localized Euclid/Banach–Tarski cross-article routes against local content slugs. Removed self-links; every internal route checked exists."
+        }
+      },
+      "limitations": [
+        "AI-only review by Codex; no native-language editor or set-theory/functional-analysis specialist has proofread this revision.",
+        "The review checks the complete article and mathematical claims, but it is not a line-by-line stylistic localization pass; idiom and regional terminology should still receive native editorial review.",
+        "No full production-site build, deployment, or public post-publication verification has been performed."
+      ]
+    },
+    "post/axiom-of-choice-and-zorns-lemma/index.id.md": {
+      "source": "post/axiom-of-choice-and-zorns-lemma/index.md",
+      "sourceHash": "9966b93caaf64fc69c9d8a195f6b442f1936bcea66a81125ac240eb7596faaa7",
+      "translationHash": "719f768f63de448258504f04f17e7743c55e0d0e157e8b04b3269ac66f0aefcc",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Read the complete Japanese article and this complete locale file. Corrected and aligned the choice-function explanation (including the shoes/socks analogy and removal of false direct quotation), Zorn’s lemma statement and diagram, the partial-choice-function proof of Zorn ⇒ AC, the Hahn–Banach proof outline, Banach–Tarski measure explanation, and the ZF/ZFC independence discussion. Removed duplicate date metadata and links back to the current article; retained valid cross-article links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven main sections and their application examples with the Japanese source. Corrected the misleading claim that an infinite family needs a pre-given selection rule, made the Russell shoes/socks passage an analogy rather than a quotation, and aligned the equivalence proof and ZFC discussion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed the article terminology for choice function, family of sets, partial order, chain, upper bound in P, maximal versus greatest element, Hamel basis, proper/maximal ideal, Tychonoff product, Hahn–Banach, Lebesgue measure, and ZF/ZFC."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the choice-function definition, Zorn condition (nonempty P, every chain has an upper bound in P, maximal-element conclusion), equivalence proof, vector-space basis and Krull applications, Tychonoff statement, Hahn–Banach outline, Banach–Tarski nonmeasurability, and ZFC consistency claims. Four display-math blocks are present and the Zorn formula is consistent across all locales."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There are no executable code examples. Checked both Mermaid diagrams: the equivalence arrows are correct, and the chain upper bound is no longer shown as implying or being the maximal element."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the AMS record for Zorn’s 1935 paper, Gödel and Cohen source links, and any localized Euclid/Banach–Tarski cross-article routes against local content slugs. Removed self-links; every internal route checked exists."
+        }
+      },
+      "limitations": [
+        "AI-only review by Codex; no native-language editor or set-theory/functional-analysis specialist has proofread this revision.",
+        "The review checks the complete article and mathematical claims, but it is not a line-by-line stylistic localization pass; idiom and regional terminology should still receive native editorial review.",
+        "No full production-site build, deployment, or public post-publication verification has been performed."
+      ]
+    },
+    "post/axiom-of-choice-and-zorns-lemma/index.ko.md": {
+      "source": "post/axiom-of-choice-and-zorns-lemma/index.md",
+      "sourceHash": "9966b93caaf64fc69c9d8a195f6b442f1936bcea66a81125ac240eb7596faaa7",
+      "translationHash": "e9054268f66c69ba5045c5fb6a411d1b220e79fd66e8196282febda10076e62d",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Read the complete Japanese article and this complete locale file. Corrected and aligned the choice-function explanation (including the shoes/socks analogy and removal of false direct quotation), Zorn’s lemma statement and diagram, the partial-choice-function proof of Zorn ⇒ AC, the Hahn–Banach proof outline, Banach–Tarski measure explanation, and the ZF/ZFC independence discussion. Removed duplicate date metadata and links back to the current article; retained valid cross-article links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven main sections and their application examples with the Japanese source. Corrected the misleading claim that an infinite family needs a pre-given selection rule, made the Russell shoes/socks passage an analogy rather than a quotation, and aligned the equivalence proof and ZFC discussion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed the article terminology for choice function, family of sets, partial order, chain, upper bound in P, maximal versus greatest element, Hamel basis, proper/maximal ideal, Tychonoff product, Hahn–Banach, Lebesgue measure, and ZF/ZFC."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the choice-function definition, Zorn condition (nonempty P, every chain has an upper bound in P, maximal-element conclusion), equivalence proof, vector-space basis and Krull applications, Tychonoff statement, Hahn–Banach outline, Banach–Tarski nonmeasurability, and ZFC consistency claims. Four display-math blocks are present and the Zorn formula is consistent across all locales."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There are no executable code examples. Checked both Mermaid diagrams: the equivalence arrows are correct, and the chain upper bound is no longer shown as implying or being the maximal element."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the AMS record for Zorn’s 1935 paper, Gödel and Cohen source links, and any localized Euclid/Banach–Tarski cross-article routes against local content slugs. Removed self-links; every internal route checked exists."
+        }
+      },
+      "limitations": [
+        "AI-only review by Codex; no native-language editor or set-theory/functional-analysis specialist has proofread this revision.",
+        "The review checks the complete article and mathematical claims, but it is not a line-by-line stylistic localization pass; idiom and regional terminology should still receive native editorial review.",
+        "No full production-site build, deployment, or public post-publication verification has been performed."
+      ]
+    },
+    "post/axiom-of-choice-and-zorns-lemma/index.pt.md": {
+      "source": "post/axiom-of-choice-and-zorns-lemma/index.md",
+      "sourceHash": "9966b93caaf64fc69c9d8a195f6b442f1936bcea66a81125ac240eb7596faaa7",
+      "translationHash": "41c2808703720b7a242dd9aed152bc12215b5b344d51dbd9bd78c0f9805d2a11",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Read the complete Japanese article and this complete locale file. Corrected and aligned the choice-function explanation (including the shoes/socks analogy and removal of false direct quotation), Zorn’s lemma statement and diagram, the partial-choice-function proof of Zorn ⇒ AC, the Hahn–Banach proof outline, Banach–Tarski measure explanation, and the ZF/ZFC independence discussion. Removed duplicate date metadata and links back to the current article; retained valid cross-article links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven main sections and their application examples with the Japanese source. Corrected the misleading claim that an infinite family needs a pre-given selection rule, made the Russell shoes/socks passage an analogy rather than a quotation, and aligned the equivalence proof and ZFC discussion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed the article terminology for choice function, family of sets, partial order, chain, upper bound in P, maximal versus greatest element, Hamel basis, proper/maximal ideal, Tychonoff product, Hahn–Banach, Lebesgue measure, and ZF/ZFC."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the choice-function definition, Zorn condition (nonempty P, every chain has an upper bound in P, maximal-element conclusion), equivalence proof, vector-space basis and Krull applications, Tychonoff statement, Hahn–Banach outline, Banach–Tarski nonmeasurability, and ZFC consistency claims. Four display-math blocks are present and the Zorn formula is consistent across all locales."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There are no executable code examples. Checked both Mermaid diagrams: the equivalence arrows are correct, and the chain upper bound is no longer shown as implying or being the maximal element."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the AMS record for Zorn’s 1935 paper, Gödel and Cohen source links, and any localized Euclid/Banach–Tarski cross-article routes against local content slugs. Removed self-links; every internal route checked exists."
+        }
+      },
+      "limitations": [
+        "AI-only review by Codex; no native-language editor or set-theory/functional-analysis specialist has proofread this revision.",
+        "The review checks the complete article and mathematical claims, but it is not a line-by-line stylistic localization pass; idiom and regional terminology should still receive native editorial review.",
+        "No full production-site build, deployment, or public post-publication verification has been performed."
+      ]
+    },
+    "post/axiom-of-choice-and-zorns-lemma/index.ru.md": {
+      "source": "post/axiom-of-choice-and-zorns-lemma/index.md",
+      "sourceHash": "9966b93caaf64fc69c9d8a195f6b442f1936bcea66a81125ac240eb7596faaa7",
+      "translationHash": "394ae1a615a94a926b2d820a29e99acb0691ff6f9b3ffd15ed3b3df4ba3d5250",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Read the complete Japanese article and this complete locale file. Corrected and aligned the choice-function explanation (including the shoes/socks analogy and removal of false direct quotation), Zorn’s lemma statement and diagram, the partial-choice-function proof of Zorn ⇒ AC, the Hahn–Banach proof outline, Banach–Tarski measure explanation, and the ZF/ZFC independence discussion. Removed duplicate date metadata and links back to the current article; retained valid cross-article links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven main sections and their application examples with the Japanese source. Corrected the misleading claim that an infinite family needs a pre-given selection rule, made the Russell shoes/socks passage an analogy rather than a quotation, and aligned the equivalence proof and ZFC discussion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed the article terminology for choice function, family of sets, partial order, chain, upper bound in P, maximal versus greatest element, Hamel basis, proper/maximal ideal, Tychonoff product, Hahn–Banach, Lebesgue measure, and ZF/ZFC. Corrected the Zorn-chain term so it denotes a totally ordered subset rather than a well-ordered subset."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the choice-function definition, Zorn condition (nonempty P, every chain has an upper bound in P, maximal-element conclusion), equivalence proof, vector-space basis and Krull applications, Tychonoff statement, Hahn–Banach outline, Banach–Tarski nonmeasurability, and ZFC consistency claims. Four display-math blocks are present and the Zorn formula is consistent across all locales."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There are no executable code examples. Checked both Mermaid diagrams: the equivalence arrows are correct, and the chain upper bound is no longer shown as implying or being the maximal element."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the AMS record for Zorn’s 1935 paper, Gödel and Cohen source links, and any localized Euclid/Banach–Tarski cross-article routes against local content slugs. Removed self-links; every internal route checked exists."
+        }
+      },
+      "limitations": [
+        "AI-only review by Codex; no native-language editor or set-theory/functional-analysis specialist has proofread this revision.",
+        "The review checks the complete article and mathematical claims, but it is not a line-by-line stylistic localization pass; idiom and regional terminology should still receive native editorial review.",
+        "No full production-site build, deployment, or public post-publication verification has been performed."
+      ]
+    },
+    "post/axiom-of-choice-and-zorns-lemma/index.zh-cn.md": {
+      "source": "post/axiom-of-choice-and-zorns-lemma/index.md",
+      "sourceHash": "9966b93caaf64fc69c9d8a195f6b442f1936bcea66a81125ac240eb7596faaa7",
+      "translationHash": "65899f1b1cdfc2e65cd4ee837a696e1a0cd9bf2ad0aea7a23ea54e4fa0f75d76",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Read the complete Japanese article and this complete locale file. Corrected and aligned the choice-function explanation (including the shoes/socks analogy and removal of false direct quotation), Zorn’s lemma statement and diagram, the partial-choice-function proof of Zorn ⇒ AC, the Hahn–Banach proof outline, Banach–Tarski measure explanation, and the ZF/ZFC independence discussion. Removed duplicate date metadata and links back to the current article; retained valid cross-article links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven main sections and their application examples with the Japanese source. Corrected the misleading claim that an infinite family needs a pre-given selection rule, made the Russell shoes/socks passage an analogy rather than a quotation, and aligned the equivalence proof and ZFC discussion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed the article terminology for choice function, family of sets, partial order, chain, upper bound in P, maximal versus greatest element, Hamel basis, proper/maximal ideal, Tychonoff product, Hahn–Banach, Lebesgue measure, and ZF/ZFC."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the choice-function definition, Zorn condition (nonempty P, every chain has an upper bound in P, maximal-element conclusion), equivalence proof, vector-space basis and Krull applications, Tychonoff statement, Hahn–Banach outline, Banach–Tarski nonmeasurability, and ZFC consistency claims. Four display-math blocks are present and the Zorn formula is consistent across all locales."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There are no executable code examples. Checked both Mermaid diagrams: the equivalence arrows are correct, and the chain upper bound is no longer shown as implying or being the maximal element."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the AMS record for Zorn’s 1935 paper, Gödel and Cohen source links, and any localized Euclid/Banach–Tarski cross-article routes against local content slugs. Removed self-links; every internal route checked exists."
+        }
+      },
+      "limitations": [
+        "AI-only review by Codex; no native-language editor or set-theory/functional-analysis specialist has proofread this revision.",
+        "The review checks the complete article and mathematical claims, but it is not a line-by-line stylistic localization pass; idiom and regional terminology should still receive native editorial review.",
+        "No full production-site build, deployment, or public post-publication verification has been performed."
+      ]
+    },
+    "post/axiom-of-choice-and-zorns-lemma/index.zh-tw.md": {
+      "source": "post/axiom-of-choice-and-zorns-lemma/index.md",
+      "sourceHash": "9966b93caaf64fc69c9d8a195f6b442f1936bcea66a81125ac240eb7596faaa7",
+      "translationHash": "66378347ddc829c1eb34f9af8c768a97189e9648f3a7925bae7ccfc6e5026be0",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Read the complete Japanese article and this complete locale file. Corrected and aligned the choice-function explanation (including the shoes/socks analogy and removal of false direct quotation), Zorn’s lemma statement and diagram, the partial-choice-function proof of Zorn ⇒ AC, the Hahn–Banach proof outline, Banach–Tarski measure explanation, and the ZF/ZFC independence discussion. Removed duplicate date metadata and links back to the current article; retained valid cross-article links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven main sections and their application examples with the Japanese source. Corrected the misleading claim that an infinite family needs a pre-given selection rule, made the Russell shoes/socks passage an analogy rather than a quotation, and aligned the equivalence proof and ZFC discussion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed the article terminology for choice function, family of sets, partial order, chain, upper bound in P, maximal versus greatest element, Hamel basis, proper/maximal ideal, Tychonoff product, Hahn–Banach, Lebesgue measure, and ZF/ZFC."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the choice-function definition, Zorn condition (nonempty P, every chain has an upper bound in P, maximal-element conclusion), equivalence proof, vector-space basis and Krull applications, Tychonoff statement, Hahn–Banach outline, Banach–Tarski nonmeasurability, and ZFC consistency claims. Four display-math blocks are present and the Zorn formula is consistent across all locales."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There are no executable code examples. Checked both Mermaid diagrams: the equivalence arrows are correct, and the chain upper bound is no longer shown as implying or being the maximal element."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the AMS record for Zorn’s 1935 paper, Gödel and Cohen source links, and any localized Euclid/Banach–Tarski cross-article routes against local content slugs. Removed self-links; every internal route checked exists."
+        }
+      },
+      "limitations": [
+        "AI-only review by Codex; no native-language editor or set-theory/functional-analysis specialist has proofread this revision.",
+        "The review checks the complete article and mathematical claims, but it is not a line-by-line stylistic localization pass; idiom and regional terminology should still receive native editorial review.",
+        "No full production-site build, deployment, or public post-publication verification has been performed."
+      ]
+    }
+  }
+}

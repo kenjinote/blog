@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/solid-state-battery-technology/index.ar.md": {
+      "source": "post/solid-state-battery-technology/index.md",
+      "sourceHash": "d3c3f0343703f4e63531f93fefb7910de4734489f6fbb2f6a89f54080a11792e",
+      "translationHash": "48dbb8987539ef00673fab22d430f44b1da4d2d9b1d582bb6527fad7bbdfa2fc",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の電解質、充放電、材料別の特徴と量産課題を照合。安全性、航続距離、急速充電の無条件な保証を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "固体電解質、イオン伝導度、界面抵抗、セルとパックの区別を照合。硫化物・酸化物・ポリマーの差を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式はなし。根拠のない2倍、1000km、数分、固定動作温度などの断定を除き、条件依存性を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。安全性を保証する旧図を削除し、13版のローカル表示を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Nature Reviews MaterialsとNature Energyの総説を参照リンクとして追加。"
+        }
+      },
+      "summary": "全固体電池の安全性、性能、材料特性を条件付きの説明に修正し、界面と量産課題を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/solid-state-battery-technology/index.de.md": {
+      "source": "post/solid-state-battery-technology/index.md",
+      "sourceHash": "d3c3f0343703f4e63531f93fefb7910de4734489f6fbb2f6a89f54080a11792e",
+      "translationHash": "0ba7475d86873d0ff6aaa3fdde5ef60e8c95b542cf7a9af86d712e883df352f9",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の電解質、充放電、材料別の特徴と量産課題を照合。安全性、航続距離、急速充電の無条件な保証を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "固体電解質、イオン伝導度、界面抵抗、セルとパックの区別を照合。硫化物・酸化物・ポリマーの差を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式はなし。根拠のない2倍、1000km、数分、固定動作温度などの断定を除き、条件依存性を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。安全性を保証する旧図を削除し、13版のローカル表示を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Nature Reviews MaterialsとNature Energyの総説を参照リンクとして追加。"
+        }
+      },
+      "summary": "全固体電池の安全性、性能、材料特性を条件付きの説明に修正し、界面と量産課題を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/solid-state-battery-technology/index.en.md": {
+      "source": "post/solid-state-battery-technology/index.md",
+      "sourceHash": "d3c3f0343703f4e63531f93fefb7910de4734489f6fbb2f6a89f54080a11792e",
+      "translationHash": "61f6f48b707101b5e7ec5a557746b02090b23e618dd6b0567cb931ab67e99faa",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の電解質、充放電、材料別の特徴と量産課題を照合。安全性、航続距離、急速充電の無条件な保証を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "固体電解質、イオン伝導度、界面抵抗、セルとパックの区別を照合。硫化物・酸化物・ポリマーの差を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式はなし。根拠のない2倍、1000km、数分、固定動作温度などの断定を除き、条件依存性を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。安全性を保証する旧図を削除し、13版のローカル表示を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Nature Reviews MaterialsとNature Energyの総説を参照リンクとして追加。"
+        }
+      },
+      "summary": "全固体電池の安全性、性能、材料特性を条件付きの説明に修正し、界面と量産課題を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/solid-state-battery-technology/index.es.md": {
+      "source": "post/solid-state-battery-technology/index.md",
+      "sourceHash": "d3c3f0343703f4e63531f93fefb7910de4734489f6fbb2f6a89f54080a11792e",
+      "translationHash": "75b9ba5afc627b47c82f505559160a35665d52420f42f9dd6b55c0164f5d3cec",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の電解質、充放電、材料別の特徴と量産課題を照合。安全性、航続距離、急速充電の無条件な保証を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "固体電解質、イオン伝導度、界面抵抗、セルとパックの区別を照合。硫化物・酸化物・ポリマーの差を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式はなし。根拠のない2倍、1000km、数分、固定動作温度などの断定を除き、条件依存性を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。安全性を保証する旧図を削除し、13版のローカル表示を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Nature Reviews MaterialsとNature Energyの総説を参照リンクとして追加。"
+        }
+      },
+      "summary": "全固体電池の安全性、性能、材料特性を条件付きの説明に修正し、界面と量産課題を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/solid-state-battery-technology/index.fr.md": {
+      "source": "post/solid-state-battery-technology/index.md",
+      "sourceHash": "d3c3f0343703f4e63531f93fefb7910de4734489f6fbb2f6a89f54080a11792e",
+      "translationHash": "49b7457a09831c1fe29430ea4286a1817c83dd9a34f44eeb71ab64c27bebcbc8",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の電解質、充放電、材料別の特徴と量産課題を照合。安全性、航続距離、急速充電の無条件な保証を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "固体電解質、イオン伝導度、界面抵抗、セルとパックの区別を照合。硫化物・酸化物・ポリマーの差を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式はなし。根拠のない2倍、1000km、数分、固定動作温度などの断定を除き、条件依存性を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。安全性を保証する旧図を削除し、13版のローカル表示を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Nature Reviews MaterialsとNature Energyの総説を参照リンクとして追加。"
+        }
+      },
+      "summary": "全固体電池の安全性、性能、材料特性を条件付きの説明に修正し、界面と量産課題を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/solid-state-battery-technology/index.hi.md": {
+      "source": "post/solid-state-battery-technology/index.md",
+      "sourceHash": "d3c3f0343703f4e63531f93fefb7910de4734489f6fbb2f6a89f54080a11792e",
+      "translationHash": "6e392d803619dd1231b5bb053df196e28cf4139845741a3497432aaa9c85696b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の電解質、充放電、材料別の特徴と量産課題を照合。安全性、航続距離、急速充電の無条件な保証を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "固体電解質、イオン伝導度、界面抵抗、セルとパックの区別を照合。硫化物・酸化物・ポリマーの差を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式はなし。根拠のない2倍、1000km、数分、固定動作温度などの断定を除き、条件依存性を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。安全性を保証する旧図を削除し、13版のローカル表示を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Nature Reviews MaterialsとNature Energyの総説を参照リンクとして追加。"
+        }
+      },
+      "summary": "全固体電池の安全性、性能、材料特性を条件付きの説明に修正し、界面と量産課題を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/solid-state-battery-technology/index.id.md": {
+      "source": "post/solid-state-battery-technology/index.md",
+      "sourceHash": "d3c3f0343703f4e63531f93fefb7910de4734489f6fbb2f6a89f54080a11792e",
+      "translationHash": "539abbea66edb999de3717c508a1eb425488e057c7012bcdffdce78dbd06a4f9",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の電解質、充放電、材料別の特徴と量産課題を照合。安全性、航続距離、急速充電の無条件な保証を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "固体電解質、イオン伝導度、界面抵抗、セルとパックの区別を照合。硫化物・酸化物・ポリマーの差を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式はなし。根拠のない2倍、1000km、数分、固定動作温度などの断定を除き、条件依存性を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。安全性を保証する旧図を削除し、13版のローカル表示を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Nature Reviews MaterialsとNature Energyの総説を参照リンクとして追加。"
+        }
+      },
+      "summary": "全固体電池の安全性、性能、材料特性を条件付きの説明に修正し、界面と量産課題を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/solid-state-battery-technology/index.ko.md": {
+      "source": "post/solid-state-battery-technology/index.md",
+      "sourceHash": "d3c3f0343703f4e63531f93fefb7910de4734489f6fbb2f6a89f54080a11792e",
+      "translationHash": "e3abbbdd61fe8169715553a4ca7913d663e88b4b977d2de0dabfb177b1daaa7e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の電解質、充放電、材料別の特徴と量産課題を照合。安全性、航続距離、急速充電の無条件な保証を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "固体電解質、イオン伝導度、界面抵抗、セルとパックの区別を照合。硫化物・酸化物・ポリマーの差を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式はなし。根拠のない2倍、1000km、数分、固定動作温度などの断定を除き、条件依存性を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。安全性を保証する旧図を削除し、13版のローカル表示を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Nature Reviews MaterialsとNature Energyの総説を参照リンクとして追加。"
+        }
+      },
+      "summary": "全固体電池の安全性、性能、材料特性を条件付きの説明に修正し、界面と量産課題を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/solid-state-battery-technology/index.pt.md": {
+      "source": "post/solid-state-battery-technology/index.md",
+      "sourceHash": "d3c3f0343703f4e63531f93fefb7910de4734489f6fbb2f6a89f54080a11792e",
+      "translationHash": "9a06fbff6af3b562693647f4b0c1acac4bb946d755bae89fcac1a102a0742d42",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の電解質、充放電、材料別の特徴と量産課題を照合。安全性、航続距離、急速充電の無条件な保証を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "固体電解質、イオン伝導度、界面抵抗、セルとパックの区別を照合。硫化物・酸化物・ポリマーの差を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式はなし。根拠のない2倍、1000km、数分、固定動作温度などの断定を除き、条件依存性を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。安全性を保証する旧図を削除し、13版のローカル表示を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Nature Reviews MaterialsとNature Energyの総説を参照リンクとして追加。"
+        }
+      },
+      "summary": "全固体電池の安全性、性能、材料特性を条件付きの説明に修正し、界面と量産課題を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/solid-state-battery-technology/index.ru.md": {
+      "source": "post/solid-state-battery-technology/index.md",
+      "sourceHash": "d3c3f0343703f4e63531f93fefb7910de4734489f6fbb2f6a89f54080a11792e",
+      "translationHash": "81d13efc9b3f8c704a6f024f1df5027d8871022a31426d493c3dbf08826435ea",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の電解質、充放電、材料別の特徴と量産課題を照合。安全性、航続距離、急速充電の無条件な保証を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "固体電解質、イオン伝導度、界面抵抗、セルとパックの区別を照合。硫化物・酸化物・ポリマーの差を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式はなし。根拠のない2倍、1000km、数分、固定動作温度などの断定を除き、条件依存性を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。安全性を保証する旧図を削除し、13版のローカル表示を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Nature Reviews MaterialsとNature Energyの総説を参照リンクとして追加。"
+        }
+      },
+      "summary": "全固体電池の安全性、性能、材料特性を条件付きの説明に修正し、界面と量産課題を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/solid-state-battery-technology/index.zh-cn.md": {
+      "source": "post/solid-state-battery-technology/index.md",
+      "sourceHash": "d3c3f0343703f4e63531f93fefb7910de4734489f6fbb2f6a89f54080a11792e",
+      "translationHash": "b45a284c8edaf0eb15755874c6d971c94e77becf49d05c38d194a69dadd262e8",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の電解質、充放電、材料別の特徴と量産課題を照合。安全性、航続距離、急速充電の無条件な保証を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "固体電解質、イオン伝導度、界面抵抗、セルとパックの区別を照合。硫化物・酸化物・ポリマーの差を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式はなし。根拠のない2倍、1000km、数分、固定動作温度などの断定を除き、条件依存性を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。安全性を保証する旧図を削除し、13版のローカル表示を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Nature Reviews MaterialsとNature Energyの総説を参照リンクとして追加。"
+        }
+      },
+      "summary": "全固体電池の安全性、性能、材料特性を条件付きの説明に修正し、界面と量産課題を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/solid-state-battery-technology/index.zh-tw.md": {
+      "source": "post/solid-state-battery-technology/index.md",
+      "sourceHash": "d3c3f0343703f4e63531f93fefb7910de4734489f6fbb2f6a89f54080a11792e",
+      "translationHash": "04cc675ab67f3766bb713462a040165cb234716e4c5afe4cc3b272daa3d05849",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版の電解質、充放電、材料別の特徴と量産課題を照合。安全性、航続距離、急速充電の無条件な保証を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "固体電解質、イオン伝導度、界面抵抗、セルとパックの区別を照合。硫化物・酸化物・ポリマーの差を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式はなし。根拠のない2倍、1000km、数分、固定動作温度などの断定を除き、条件依存性を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。安全性を保証する旧図を削除し、13版のローカル表示を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Nature Reviews MaterialsとNature Energyの総説を参照リンクとして追加。"
+        }
+      },
+      "summary": "全固体電池の安全性、性能、材料特性を条件付きの説明に修正し、界面と量産課題を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    }
+  }
+}

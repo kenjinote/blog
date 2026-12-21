@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-walt-disney/index.hi.md": {
+      "source": "post/biography-walt-disney/index.md",
+      "sourceHash": "c31006846d7b1c1de2ae4340eb087d2dcc03730861ecf1a5005f0bb97565718b",
+      "translationHash": "f4c76fa70f8e2e97b7b17b7650d54f4b9826f5b1f08e852e985a43ccccfe24e6",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all three sections with the Japanese source: distribution-contract rights and Mickey collaborators; Snow White’s studio-first status and production collaboration; Disneyland opening and the distinct original EPCOT city plan versus the later park."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names for Walt and Roy Disney, Ub Iwerks, Oswald the Lucky Rabbit, Steamboat Willie, Snow White and the Seven Dwarfs, Disneyland, EPCOT, and Tom Fitzgerald, including dates and rights/quote attributions."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No formulas, calculations, or quantitative derivations occur in the revised text."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code remains. The original Mermaid chart was removed because it implied a simplistic one-person causal chain and an unqualified progression to a global empire."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the frontmatter hero image path eyecatch.jpg resolves inside the article bundle. There are no inline Markdown links in the revised article; source references are recorded in source-notes.md."
+        }
+      },
+      "summary": "オズワルドの契約上の権利、ミッキーとアニメ制作の協働、白雪姫の位置づけ、EPCOT都市構想と後のテーマパークを区別し、誤引用を訂正。",
+      "limitations": [
+        "Reviewer is AI (Codex); no independent film historian or native-speaker review is claimed.",
+        "Applies only to the exact source and translation hashes recorded here.",
+        "The account is limited to selected milestones, not a comprehensive history of the studio or animation industry.",
+        "Thai translation is absent and remains unreviewed. No deployment or post-publication inspection was performed."
+      ]
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-leslie-lamport/index.de.md": {
+      "source": "post/biography-leslie-lamport/index.md",
+      "sourceHash": "6ee4f6b4fcebf393c93a8549dce6d9effc88f58b41df6e582d28db142b314f64",
+      "translationHash": "b23afec030e580233091b557038d94dcba2ad77d83700fd1c10f2643cddb5270",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full German edition and three diagrams with Japanese; corrected the opening fragment and preserved the technical narrative and diagram relationships."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked logische Uhr, happens-before, Proposer/Acceptor/Learner, Quorum, byzantinische Fehlertoleranz, LaTeX and TLA+ terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "N >= 3f + 1 is unchanged; N and f have consistent definitions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Translated Japanese labels in all three Mermaid diagrams into German; kept protocol names and graph relationships."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The sole Markdown target in both editions is the local portrait image Leslie_Lamport.jpg, which exists; no article hyperlinks appear."
+        }
+      },
+      "summary": "Reviewed the complete German edition against Japanese; corrected a sentence fragment and translated Japanese labels remaining in its three diagrams.",
+      "limitations": [
+        "AI-only review; no independent German native-speaker or distributed-systems specialist review.",
+        "Public rendering and external verification remain pending."
+      ]
+    }
+  }
+}

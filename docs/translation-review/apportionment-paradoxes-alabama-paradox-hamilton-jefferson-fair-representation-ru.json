@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/apportionment-paradoxes-alabama-paradox-hamilton-jefferson-fair-representation/index.ru.md": {
+      "source": "post/apportionment-paradoxes-alabama-paradox-hamilton-jefferson-fair-representation/index.ja.md",
+      "sourceHash": "831ced1f165a1bfdea82825d4ac962f9358b4dd21ccd5a3a3a9e776b59506d94",
+      "translationHash": "1f34d909c364d43fbad4b831bebf805ec80e45fdf30b7eb448b2e7c1211aa331",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Russian article with the Japanese source. Restored the Hamilton algorithm and Vinton history, Seaton’s historical table, separate population/new-state examples and tables, the theorem proof diagram, and Arrow comparison. Corrected the overbroad monotonicity claim, signpost bounds/ties, priority presentation, and theorem assumptions.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven chapters and restored missing procedure, historical and numerical examples, theorem reasoning, trade-offs, and concluding discussion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Russian terminology for exact/lower/upper quota, largest remainder, divisor/signpost/highest-averages methods, house and population monotonicity, consistency, and theorem names."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all five tables and numeric examples; corrected strict signpost boundaries and tie handling, separated divisor interval from priority values, and checked Webster counterexamples and theorem assumptions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams with the source reasoning. No executable code blocks occur in either article."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither source nor translation contains Markdown links or HTML anchors."
+        }
+      },
+      "limitations": [
+        "AI review by Codex, not human proofreading; a native Russian editor and apportionment specialist may refine prose and terminology.",
+        "Historical claims were compared with the supplied Japanese source, not independently fact-checked against outside references.",
+        "This is locale 11 of 12 for this article; 1 locale remains. Publication verification is pending; no deployment was performed."
+      ]
+    }
+  }
+}

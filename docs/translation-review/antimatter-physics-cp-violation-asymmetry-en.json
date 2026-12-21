@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/antimatter-physics-cp-violation-asymmetry/index.en.md": {
+      "source": "post/antimatter-physics-cp-violation-asymmetry/index.md",
+      "sourceHash": "77e7df8eee8e37de10b33bba45b15fa66f30b630fd7678280f1720283a4d6672",
+      "translationHash": "850216054c7cbc39c4cc58b62a5250fa02b9deeb6abdd8430807c4356dbac841",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "The English article was reviewed across all six chapters and the conclusion. All 15 displayed equations match the Japanese source exactly. Corrected a misleading heading that implied Earth falls onto antimatter.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the six chapters and conclusion (24 headings): Dirac and negative-energy solutions, positron/antiproton discovery, pair production and PET, C/P/CP/CPT symmetry, Sakharov conditions and baryon asymmetry, CKM physics, ALPHA/ALPHA-g and AMS-02. Corrected the Chapter 6 heading to clearly mean antimatter falling in Earth’s gravity."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Dirac and Klein–Gordon equations, gamma matrices, Dirac sea, positron, antiproton, antihydrogen, cloud chamber, pair annihilation, discrete symmetries, baryogenesis, CKM/Jarlskog invariant, and CERN experiments."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "All 15 displayed equations were compared textually with the Japanese source and match exactly, including Klein–Gordon and Dirac equations, anticommutation relations, pair-annihilation reaction, CKM matrix and Jarlskog invariant."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Neither source nor translation contains Mermaid diagrams or executable code."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither the Japanese source nor English translation contains Markdown links."
+        }
+      },
+      "limitations": [
+        "This is an AI review by Codex, not human editorial or particle-physics review.",
+        "Scientific and historical statements were compared with the Japanese source, not independently checked against external references. The English text contains supplementary explanatory details.",
+        "The site has not been published; ten other locales for this article and the wider review queue remain open."
+      ]
+    }
+  }
+}

@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/cap-theorem-distributed-systems-tradeoff/index.ar.md": {
+      "source": "post/cap-theorem-distributed-systems-tradeoff/index.md",
+      "sourceHash": "492b445712f6bf06505032f304c38f426e3bfef50e5e9f5c363f9ebe161237c6",
+      "translationHash": "8163d195134a6267d82fea032da7da84f00fb368dc43e990a300c789410e0995",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete article across all 20 headings and eight numbered sections, including the CP/AP examples, eventual consistency, conflict strategies, PACELC, quorum settings, Spanner, and design recommendations. No structural omission found."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Arabic renderings of consistency, availability, partition tolerance, linearizability, quorum, eventual consistency, vector clocks, CRDT, PACELC, and tunable consistency. Corrected the CRDT property mistranslated as neutrality to الثبات عند التكرار (Idempotence)."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the CAP and quorum explanations and the W + R > N condition against the Japanese source. Preserved formulas and variables in the explanatory Python example."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all three Mermaid diagrams and the Python-style shopping-cart conflict-resolution pseudocode, including retry, context, and set-merge steps. Mermaid was inspected as text; it was not rendered in a browser and the pseudocode was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 14 Arabic internal-link occurrences across 2 localized target paths (RDBMS transaction and NoSQL selection); all Arabic target files exist."
+        }
+      },
+      "summary": "Proofread the full Arabic CAP article against the Japanese source across all 20 headings, three Mermaid diagrams, one Python-style code sample, and 14 internal-link occurrences. Corrected the CRDT idempotence terminology.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Arabic-language editor; native-speaker editorial review remains advisable.",
+        "This review checks translation fidelity and internal consistency, not an independent distributed-systems fact-check of the Japanese source or the product-specific claims it contains.",
+        "Mermaid was inspected as source text but not browser-rendered; the Python-style pseudocode was inspected but not executed. The site has not been rebuilt or published, so live rendered-page verification remains pending."
+      ]
+    },
+    "post/cap-theorem-distributed-systems-tradeoff/index.de.md": {
+      "source": "post/cap-theorem-distributed-systems-tradeoff/index.md",
+      "sourceHash": "492b445712f6bf06505032f304c38f426e3bfef50e5e9f5c363f9ebe161237c6",
+      "translationHash": "e64aa764230a10251dc6262ecd4b5476977be75c47c53a628dcad02d39982506",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all 20 headings and eight numbered sections with the Japanese original, including CAP definitions and proof sketch, CP/AP behavior, conflict resolution, PACELC, quorum, Spanner, and final recommendations. Smoothed several literal German phrases without changing meaning."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked German terms for Konsistenz, Verfügbarkeit, Partitionstoleranz, Linearisierbarkeit, Eventual Consistency, Vektoruhren, Konfliktauflösung, Quorum, Idempotenz, and PACELC."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the CAP scenario, W + R > N relation and examples, and variable/value references in the translated Python-style pseudocode against the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all three Mermaid diagrams and the Python-style shopping-cart conflict-resolution pseudocode. The source has four fenced blocks total (three Mermaid, one Python-style). Diagram syntax was inspected as text but not browser-rendered; pseudocode was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 14 German internal-link occurrences across 2 localized targets (RDBMS transaction and NoSQL selection); both target files exist."
+        }
+      },
+      "summary": "Proofread the complete German article against the Japanese source across all 20 headings, three Mermaid diagrams, one Python-style code sample, and 14 internal-link occurrences. Clarified several literal phrases and the Quorum heading.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native German-language editor; native-speaker editorial review remains advisable.",
+        "This review checks translation fidelity and internal consistency, not an independent distributed-systems fact-check of the Japanese source or product-specific claims.",
+        "Mermaid diagrams were inspected as text but not browser-rendered; the pseudocode was inspected but not executed. The site has not been rebuilt or published; rendered-page and live URL verification remain pending."
+      ]
+    },
+    "post/cap-theorem-distributed-systems-tradeoff/index.en.md": {
+      "source": "post/cap-theorem-distributed-systems-tradeoff/index.md",
+      "sourceHash": "492b445712f6bf06505032f304c38f426e3bfef50e5e9f5c363f9ebe161237c6",
+      "translationHash": "2d0abd54d87d344bbfa1eb35c778ddb4969341340a3500c03bbb6c7f47ebc6a8",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all 20 headings and eight numbered sections with the Japanese source, including CAP definitions, CP/AP behavior, conflict resolution, PACELC, quorum, Spanner, and design guidance. Smoothed two awkward phrases without altering technical meaning."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked English renderings of linearizability, CAP, CP/AP, eventual consistency, vector clocks, CRDT, PACELC, quorum, consistency levels, and Spanner external consistency."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the CAP partition scenario and the W + R > N formula/examples against the source. Verified variables and version-context references in the shopping-cart pseudocode."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all three Mermaid diagrams and the Python-style shopping-cart conflict-resolution pseudocode. Mermaid was inspected as text but not browser-rendered; the pseudocode was inspected but not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 14 English internal-link occurrences across 2 localized targets (RDBMS transaction and NoSQL selection); both target files exist."
+        }
+      },
+      "summary": "Proofread the complete English article against the Japanese source across all 20 headings, three Mermaid diagrams, one Python-style code sample, and 14 internal-link occurrences. Refined the single-node consistency description and vector-clock explanation.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native English-language editor; native-speaker editorial review remains advisable.",
+        "This review checks translation fidelity and internal consistency, not an independent distributed-systems fact-check of the Japanese source or product-specific claims.",
+        "Mermaid diagrams were inspected as text but not browser-rendered; the pseudocode was inspected but not executed. The site has not been rebuilt or published; rendered-page and live URL verification remain pending."
+      ]
+    },
+    "post/cap-theorem-distributed-systems-tradeoff/index.es.md": {
+      "source": "post/cap-theorem-distributed-systems-tradeoff/index.md",
+      "sourceHash": "492b445712f6bf06505032f304c38f426e3bfef50e5e9f5c363f9ebe161237c6",
+      "translationHash": "8116e3321551278eca4aeb18f6f5af630de51c22f4b5421a91a9487c794f34ff",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all 20 headings and eight numbered sections against the Japanese source, including CAP definitions, CP/AP examples, conflict handling, PACELC, quorum, Spanner, and recommendations. Corrected a duplicated phrase and improved clarity in several sentences."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Spanish terms for consistencia, disponibilidad, tolerancia a particiones, linealizabilidad, consistencia eventual, relojes vectoriales, CRDT, quorum/cuórum, PACELC, and consistencia ajustable."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the partition scenario and W + R > N formula/examples against the source; checked that variable names and version-context flow in the pseudocode remain aligned."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all three Mermaid diagrams and the Python-style shopping-cart conflict-resolution pseudocode. Mermaid was inspected as text, not browser-rendered; pseudocode was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 14 Spanish internal-link occurrences across 2 localized targets (RDBMS transaction and NoSQL selection); both localized pages exist."
+        }
+      },
+      "summary": "Proofread the complete Spanish article against the Japanese source across all 20 headings, three Mermaid diagrams, one Python-style code sample, and 14 internal-link occurrences. Fixed a duplicated translation and clarified code commentary and several phrases.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Spanish-language editor; native-speaker editorial review remains advisable.",
+        "This review checks translation fidelity and internal consistency, not an independent distributed-systems fact-check of the Japanese source or product-specific claims.",
+        "Mermaid diagrams were inspected as source text but not browser-rendered; the pseudocode was inspected but not run. The site has not been rebuilt or published, so rendered-page and live URL checks remain pending."
+      ]
+    },
+    "post/cap-theorem-distributed-systems-tradeoff/index.fr.md": {
+      "source": "post/cap-theorem-distributed-systems-tradeoff/index.md",
+      "sourceHash": "492b445712f6bf06505032f304c38f426e3bfef50e5e9f5c363f9ebe161237c6",
+      "translationHash": "2c4a9cf557feda5ff8fd4bb6c0538780485895ea092a9e390e4ee62dc113b100",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all 20 headings and eight numbered sections with the Japanese original, including the CAP proof sketch, CP/AP scenarios, conflict strategies, PACELC, quorum, Spanner, and recommendations. Reworked several literal phrases while preserving the source meaning."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked French terminology for cohérence, disponibilité, tolérance au partitionnement, linéarisabilité, cohérence éventuelle, horloges vectorielles, CRDT, idempotence, PACELC, and quorum."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the CAP scenario and W + R > N equation/examples against the Japanese source and checked the pseudocode variables and version context."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all three Mermaid diagrams and the Python-style cart conflict-resolution pseudocode. The diagrams were inspected as text only, not browser-rendered; pseudocode was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 13 French internal-link occurrences across 2 localized targets (RDBMS transaction and NoSQL selection); both French target files exist."
+        }
+      },
+      "summary": "Proofread the complete French article against the Japanese source across all 20 headings, three Mermaid diagrams, one Python-style code example, and 13 internal-link occurrences. Improved literal French phrasing, the quorum label, and the final recommendation paragraph.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native French-language editor; native-speaker editorial review remains advisable.",
+        "This review checks translation fidelity and internal consistency, not an independent distributed-systems fact-check of the Japanese source or its product-specific claims.",
+        "Mermaid was inspected as text but not rendered in a browser; pseudocode was inspected but not executed. The site has not been rebuilt or published, so live and rendered-page verification remains pending."
+      ]
+    },
+    "post/cap-theorem-distributed-systems-tradeoff/index.hi.md": {
+      "source": "post/cap-theorem-distributed-systems-tradeoff/index.md",
+      "sourceHash": "492b445712f6bf06505032f304c38f426e3bfef50e5e9f5c363f9ebe161237c6",
+      "translationHash": "db79edc11c86e7c0e640183a2da622d2db0ec715b2055549ed6f38a479ae75f7",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all 20 headings and eight numbered sections with the Japanese original, including CAP behavior, conflict resolution, PACELC, quorum, Spanner, and recommendations. Corrected the consistency term throughout and refined eventual-consistency wording."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Standardized CAP consistency as संगतता (rather than एकता, which means unity), checked उपलब्धता and विभाजन सहिष्णुता, and used लीनियराइज़ेबिलिटी for Linearizability. Explained Idempotence as repeated application leaving the result unchanged."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the CAP scenario, W + R > N equation and quorum examples against the source, and checked that values and variables in the pseudocode remain aligned."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all three Mermaid diagrams and the Python-style shopping-cart conflict-resolution pseudocode. Mermaid was inspected as text, not browser-rendered; pseudocode was inspected but not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 14 Hindi internal-link occurrences across 2 localized targets (RDBMS transaction and NoSQL selection); both Hindi target files exist."
+        }
+      },
+      "summary": "Proofread the complete Hindi article against the Japanese source across all 20 headings, three Mermaid diagrams, one Python-style code example, and 14 internal-link occurrences. Replaced the misleading unity translation for consistency throughout, clarified eventual consistency and idempotence, and corrected the Spanner network description.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Hindi-language editor; native-speaker editorial review remains advisable.",
+        "This review checks translation fidelity and internal consistency, not an independent distributed-systems fact-check of the Japanese source or its product-specific claims.",
+        "Mermaid diagrams were inspected as text but not browser-rendered; pseudocode was inspected but not executed. The site has not been rebuilt or published, so rendered-page and live URL verification remain pending."
+      ]
+    },
+    "post/cap-theorem-distributed-systems-tradeoff/index.id.md": {
+      "source": "post/cap-theorem-distributed-systems-tradeoff/index.md",
+      "sourceHash": "492b445712f6bf06505032f304c38f426e3bfef50e5e9f5c363f9ebe161237c6",
+      "translationHash": "bd3673cb938882e5d18e36cf39aa5969d94ecb29f23c126cf541b8181bec6cef",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all 20 headings and eight numbered sections against the Japanese original, including CAP behavior, conflict resolution, PACELC, quorum, Spanner, and recommendations. Improved several literal Indonesian phrases and clarified consistency terminology."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Indonesian terms for konsistensi, ketersediaan, toleransi partisi, linearizability, konsistensi eventual, jam vektor, CRDT, kuorum, and penguncian optimistis."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the CAP scenario and W + R > N formula/examples against the source, and checked the relationships among W, R, N and version-context use in the pseudocode."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all three Mermaid diagrams and the Python-style shopping-cart conflict-resolution pseudocode, including retries and set-union merge. Mermaid was inspected as text, not browser-rendered; pseudocode was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 14 Indonesian internal-link occurrences across 2 localized targets (RDBMS transaction and NoSQL selection); both Indonesian target files exist."
+        }
+      },
+      "summary": "Proofread the complete Indonesian article against the Japanese source across all 20 headings, three Mermaid diagrams, one Python-style code example, and 14 internal-link occurrences. Improved phrasing around eventual consistency and optimistic locking.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Indonesian-language editor; native-speaker editorial review remains advisable.",
+        "This review checks translation fidelity and internal consistency, not an independent distributed-systems fact-check of the Japanese source or product-specific claims.",
+        "Mermaid was inspected as text but not browser-rendered; pseudocode was inspected but not executed. The site has not been rebuilt or published, so live and rendered-page verification remains pending."
+      ]
+    },
+    "post/cap-theorem-distributed-systems-tradeoff/index.ko.md": {
+      "source": "post/cap-theorem-distributed-systems-tradeoff/index.md",
+      "sourceHash": "492b445712f6bf06505032f304c38f426e3bfef50e5e9f5c363f9ebe161237c6",
+      "translationHash": "9fd07ebb1d1ce8da62419fd70f22365445f95a4d16298ba64a7173fa6d079cc2",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Korean article with the Japanese source across all 20 headings and eight numbered sections, including definitions and proof sketch, CP/AP behavior, conflict strategies, PACELC, consistency tuning, Spanner, and recommendations. Corrected the final-section typo 선택해야만 단다 and normalized nine occurrences of the eventual-consistency term to 결과적 일관성."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Korean renderings of 일관성/Consistency, 가용성/Availability, 분단 내성/Partition Tolerance, 선형화 가능성/Linearizability, quorum, eventual consistency, vector clocks, CRDT, idempotence, PACELC, optimistic locking, and tunable consistency."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the CAP partition scenario, V=0/V=1 examples, W + R > N formula and quorum examples with the Japanese original; checked variable references in the translated Python-style pseudocode."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all three Mermaid diagrams and the Python-style shopping-cart conflict-resolution pseudocode, including retry, version context, and set-union merge. Diagrams were inspected as text, not browser-rendered; pseudocode was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 14 Korean internal-link occurrences across 2 localized target paths (RDBMS transaction and NoSQL selection); both Korean target files exist."
+        }
+      },
+      "summary": "Proofread the full Korean CAP article against the Japanese source across all 20 headings, three Mermaid diagrams, one Python-style pseudocode sample, and 14 internal-link occurrences. Corrected an ending typo and standardized eventual-consistency terminology.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Korean-language editor; native-speaker editorial review remains advisable.",
+        "This review checks translation fidelity and internal consistency, not an independent distributed-systems fact-check of the Japanese source or product-specific claims.",
+        "Mermaid was inspected as text but not browser-rendered; pseudocode was inspected but not executed. The site has not been rebuilt or published, so rendered-page and live URL verification remain pending."
+      ]
+    },
+    "post/cap-theorem-distributed-systems-tradeoff/index.pt.md": {
+      "source": "post/cap-theorem-distributed-systems-tradeoff/index.md",
+      "sourceHash": "492b445712f6bf06505032f304c38f426e3bfef50e5e9f5c363f9ebe161237c6",
+      "translationHash": "b7adfdf5e62d86df592654d7952584549b9fb859ab4614e72671bd316327c9ea",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Portuguese article with the Japanese source across all 20 headings and eight numbered sections. Rewrote sections 6–8, where wording had become substantially distorted, and corrected the conflict explanation from synchronous updates to simultaneous updates without a causal relationship."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Portuguese terms for consistência, disponibilidade, tolerância à partição, linearizabilidade, consistência eventual, relógios vetoriais, CRDT, idempotência, PACELC, quorum, and consistência ajustável; normalized the database and distributed-systems wording in sections 6–8."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the CAP partition example and W + R > N relation/configuration examples with the Japanese source. Kept variables and values aligned; clarified that freshness in the W=All, R=1 example depends on the system configuration."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all three Mermaid diagrams and the Python-style shopping-cart pseudocode, including retries, version context, and set-union conflict resolution. Mermaid was inspected as source text but not rendered; pseudocode was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 12 Portuguese internal-link occurrences across 2 localized target paths (RDBMS transaction and NoSQL selection); both Portuguese target files exist."
+        }
+      },
+      "summary": "Proofread the full Portuguese CAP article against the Japanese source across all 20 headings, three Mermaid diagrams, one Python-style pseudocode sample, and 12 internal-link occurrences. Rewrote the heavily distorted final three sections and corrected terminology and concurrent-update wording.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Portuguese-language editor; native-speaker editorial review remains advisable, including review of regional language preferences.",
+        "This review checks translation fidelity and internal consistency, not an independent distributed-systems fact-check of the Japanese source or its product-specific claims.",
+        "Mermaid was inspected as text but not browser-rendered; pseudocode was inspected but not executed. The site has not been rebuilt or published, so rendered-page and live URL verification remain pending."
+      ]
+    },
+    "post/cap-theorem-distributed-systems-tradeoff/index.ru.md": {
+      "source": "post/cap-theorem-distributed-systems-tradeoff/index.md",
+      "sourceHash": "492b445712f6bf06505032f304c38f426e3bfef50e5e9f5c363f9ebe161237c6",
+      "translationHash": "7431081ead48745e20ab2b464a6e499668ff3af49ee6d97f3f09769ba922c24f",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all 20 headings and eight numbered sections of the Russian article against the Japanese source, including the CAP scenario, CP/AP behavior, conflict strategies, PACELC, quorum, Spanner, and recommendations. Clarified the conflict-free simultaneous-update wording and repaired several grammatical and clarity issues."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Russian terminology for согласованность, доступность, устойчивость к разделению, линеаризуемость, согласованность в конечном счете, векторные часы, CRDT, идемпотентность, PACELC, кворум, and Tunable Consistency. Removed a duplicated verb in the Tunable Consistency explanation."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the CAP partition scenario and W + R > N condition/examples with the Japanese original; checked the V values and W/R/N references."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all three Mermaid diagrams and the Python-style shopping-cart conflict-resolution pseudocode, including retry loop, version context, and set-union merge. Diagrams were inspected as text only, not rendered; pseudocode was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 14 Russian internal-link occurrences across 2 localized target paths (RDBMS transaction and NoSQL selection); both Russian target files exist."
+        }
+      },
+      "summary": "Proofread the full Russian CAP article against the Japanese source across all 20 headings, three Mermaid diagrams, one Python-style pseudocode sample, and 14 internal-link occurrences. Corrected grammar, clarified several phrases, and removed duplicated wording.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Russian-language editor; native-speaker editorial review remains advisable.",
+        "This review checks translation fidelity and internal consistency, not an independent distributed-systems fact-check of the Japanese source or product-specific claims.",
+        "Mermaid was inspected as text but not browser-rendered; pseudocode was inspected but not executed. The site has not been rebuilt or published, so rendered-page and live URL verification remain pending."
+      ]
+    },
+    "post/cap-theorem-distributed-systems-tradeoff/index.zh-cn.md": {
+      "source": "post/cap-theorem-distributed-systems-tradeoff/index.md",
+      "sourceHash": "492b445712f6bf06505032f304c38f426e3bfef50e5e9f5c363f9ebe161237c6",
+      "translationHash": "df51f167508b8f7a60ca10151edd56dd4f9eb499f6675813f2c50678eecc5d97",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all 20 headings and eight numbered sections with the Japanese source, including the CAP scenario, CP/AP behavior, conflict resolution, PACELC, quorum examples, Spanner, and recommendations. No material omissions or meaning changes were identified."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Simplified Chinese terms including 一致性, 可用性, 分区容错性, 线性一致性, 最终一致性, 向量时钟, CRDT, 幂等性, PACELC, quorum, and tunable consistency."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the CAP example and W + R > N equation/configuration examples with the Japanese source; checked the V values and W/R/N references."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all three Mermaid diagrams and the Python-style shopping-cart conflict-resolution pseudocode, including retries, version context, and set-union merge. Mermaid was inspected as text, not rendered; pseudocode was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 14 zh-cn internal-link occurrences across 2 localized target paths (RDBMS transaction and NoSQL selection); both target files exist."
+        }
+      },
+      "summary": "Proofread the complete Simplified Chinese CAP article against Japanese, covering 20 headings, three Mermaid diagrams, one Python-style pseudocode sample, and 14 internal links. No confirmed translation defect requiring a text correction was found.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Chinese-language editor; native-speaker editorial review remains advisable.",
+        "This review checks translation fidelity and internal consistency, not an independent distributed-systems fact-check of the Japanese source or product-specific claims.",
+        "Mermaid was inspected as text but not browser-rendered; pseudocode was inspected but not executed. The site has not been rebuilt or published, so rendered-page and live URL verification remain pending."
+      ]
+    },
+    "post/cap-theorem-distributed-systems-tradeoff/index.zh-tw.md": {
+      "source": "post/cap-theorem-distributed-systems-tradeoff/index.md",
+      "sourceHash": "492b445712f6bf06505032f304c38f426e3bfef50e5e9f5c363f9ebe161237c6",
+      "translationHash": "03a75825b5479056e62161ab205f14db94116731a63e9ee6bfcedf65a5e03874",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all 20 headings and eight numbered sections with the Japanese source, including the CAP scenario, CP/AP behavior, conflict resolution, PACELC, quorum examples, Spanner, and recommendations. Corrected the eventual-consistency definition."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Traditional Chinese terms including 一致性, 可用性, 分斷容忍性, 線性一致性, 最終一致性, 向量時鐘, CRDT, 冪等性, PACELC, quorum, and tunable consistency. Corrected the Linearizability term and a malformed eventual-consistency sentence."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the CAP example and W + R > N equation/configuration examples with the Japanese source; checked the V values and W/R/N references."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all three Mermaid diagrams and the Python-style shopping-cart conflict-resolution pseudocode, including retries, version context, and set-union merge. Mermaid was inspected as text, not rendered; pseudocode was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 14 zh-tw internal-link occurrences across 2 localized target paths (RDBMS transaction and NoSQL selection); both target files exist."
+        }
+      },
+      "summary": "Proofread the complete Traditional Chinese CAP article against Japanese, covering 20 headings, three Mermaid diagrams, one Python-style pseudocode sample, and 14 internal links. Corrected a mistranslation in the eventual-consistency definition and the Linearizability term.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Chinese-language editor; native-speaker editorial review remains advisable.",
+        "This review checks translation fidelity and internal consistency, not an independent distributed-systems fact-check of the Japanese source or product-specific claims.",
+        "Mermaid was inspected as text but not browser-rendered; pseudocode was inspected but not executed. The site has not been rebuilt or published, so rendered-page and live URL verification remain pending."
+      ]
+    }
+  }
+}

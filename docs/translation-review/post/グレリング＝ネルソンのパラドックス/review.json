@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/グレリング＝ネルソンのパラドックス/index.ar.md": {
+      "source": "post/グレリング＝ネルソンのパラドックス/index.md",
+      "sourceHash": "70fa81a45ca7381be7c826f82ec74dbd7038aed080df68ca1e6177929c1a4519",
+      "translationHash": "fac2c84c6377027d5005a89ab80160f70e7d1880fcfb4692f1b9b0dbae9e8d8c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。英語の形容詞を例に限定し、自己適用の両仮定から矛盾が生じることを明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "自己記述的・非自己記述的、自己言及、ラッセルの逆説をStanford Encyclopedia of Philosophyと照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "H(h)とその否定の同値を両方の真理値で確認。ラッセルの集合形成は無制限の場合の仮定であることを明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの2通りの仮定と結論を照合。13版の図と数式をEdgeで描画し英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophyの自己言及・ラッセルの逆説を参照。内部リンクは各言語のラッセル記事のslugに合わせた。"
+        }
+      },
+      "summary": "英語の形容詞の例と自己適用を整理し、H(h)とその否定の同値を明示。ラッセルの逆説に必要な集合形成の仮定を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/グレリング＝ネルソンのパラドックス/index.de.md": {
+      "source": "post/グレリング＝ネルソンのパラドックス/index.md",
+      "sourceHash": "70fa81a45ca7381be7c826f82ec74dbd7038aed080df68ca1e6177929c1a4519",
+      "translationHash": "6a949bc913d175cf8032efd13260afef66f43e47f6561422d7fac677d47cabb6",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。英語の形容詞を例に限定し、自己適用の両仮定から矛盾が生じることを明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "自己記述的・非自己記述的、自己言及、ラッセルの逆説をStanford Encyclopedia of Philosophyと照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "H(h)とその否定の同値を両方の真理値で確認。ラッセルの集合形成は無制限の場合の仮定であることを明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの2通りの仮定と結論を照合。13版の図と数式をEdgeで描画し英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophyの自己言及・ラッセルの逆説を参照。内部リンクは各言語のラッセル記事のslugに合わせた。"
+        }
+      },
+      "summary": "英語の形容詞の例と自己適用を整理し、H(h)とその否定の同値を明示。ラッセルの逆説に必要な集合形成の仮定を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/グレリング＝ネルソンのパラドックス/index.en.md": {
+      "source": "post/グレリング＝ネルソンのパラドックス/index.md",
+      "sourceHash": "70fa81a45ca7381be7c826f82ec74dbd7038aed080df68ca1e6177929c1a4519",
+      "translationHash": "b74af2c15dd01f7a2f3c84681e5fa6e785fe5cb5320191970e4e46a69c1a3ba7",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。英語の形容詞を例に限定し、自己適用の両仮定から矛盾が生じることを明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "自己記述的・非自己記述的、自己言及、ラッセルの逆説をStanford Encyclopedia of Philosophyと照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "H(h)とその否定の同値を両方の真理値で確認。ラッセルの集合形成は無制限の場合の仮定であることを明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの2通りの仮定と結論を照合。13版の図と数式をEdgeで描画し英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophyの自己言及・ラッセルの逆説を参照。内部リンクは各言語のラッセル記事のslugに合わせた。"
+        }
+      },
+      "summary": "英語の形容詞の例と自己適用を整理し、H(h)とその否定の同値を明示。ラッセルの逆説に必要な集合形成の仮定を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/グレリング＝ネルソンのパラドックス/index.es.md": {
+      "source": "post/グレリング＝ネルソンのパラドックス/index.md",
+      "sourceHash": "70fa81a45ca7381be7c826f82ec74dbd7038aed080df68ca1e6177929c1a4519",
+      "translationHash": "c54ba513176e14fd451f88a009ad1db60299f59e10006c44c02ddaddffda8356",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。英語の形容詞を例に限定し、自己適用の両仮定から矛盾が生じることを明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "自己記述的・非自己記述的、自己言及、ラッセルの逆説をStanford Encyclopedia of Philosophyと照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "H(h)とその否定の同値を両方の真理値で確認。ラッセルの集合形成は無制限の場合の仮定であることを明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの2通りの仮定と結論を照合。13版の図と数式をEdgeで描画し英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophyの自己言及・ラッセルの逆説を参照。内部リンクは各言語のラッセル記事のslugに合わせた。"
+        }
+      },
+      "summary": "英語の形容詞の例と自己適用を整理し、H(h)とその否定の同値を明示。ラッセルの逆説に必要な集合形成の仮定を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/グレリング＝ネルソンのパラドックス/index.fr.md": {
+      "source": "post/グレリング＝ネルソンのパラドックス/index.md",
+      "sourceHash": "70fa81a45ca7381be7c826f82ec74dbd7038aed080df68ca1e6177929c1a4519",
+      "translationHash": "ab3a223d36823ad20e37ebfd687858779de23607bbca045ce7c7e823d74d95eb",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。英語の形容詞を例に限定し、自己適用の両仮定から矛盾が生じることを明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "自己記述的・非自己記述的、自己言及、ラッセルの逆説をStanford Encyclopedia of Philosophyと照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "H(h)とその否定の同値を両方の真理値で確認。ラッセルの集合形成は無制限の場合の仮定であることを明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの2通りの仮定と結論を照合。13版の図と数式をEdgeで描画し英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophyの自己言及・ラッセルの逆説を参照。内部リンクは各言語のラッセル記事のslugに合わせた。"
+        }
+      },
+      "summary": "英語の形容詞の例と自己適用を整理し、H(h)とその否定の同値を明示。ラッセルの逆説に必要な集合形成の仮定を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/グレリング＝ネルソンのパラドックス/index.hi.md": {
+      "source": "post/グレリング＝ネルソンのパラドックス/index.md",
+      "sourceHash": "70fa81a45ca7381be7c826f82ec74dbd7038aed080df68ca1e6177929c1a4519",
+      "translationHash": "8d36bc69b35959f2720446cb80119ee58e49d053ba5c208ba40a21ab5bc4542f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。英語の形容詞を例に限定し、自己適用の両仮定から矛盾が生じることを明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "自己記述的・非自己記述的、自己言及、ラッセルの逆説をStanford Encyclopedia of Philosophyと照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "H(h)とその否定の同値を両方の真理値で確認。ラッセルの集合形成は無制限の場合の仮定であることを明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの2通りの仮定と結論を照合。13版の図と数式をEdgeで描画し英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophyの自己言及・ラッセルの逆説を参照。内部リンクは各言語のラッセル記事のslugに合わせた。"
+        }
+      },
+      "summary": "英語の形容詞の例と自己適用を整理し、H(h)とその否定の同値を明示。ラッセルの逆説に必要な集合形成の仮定を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/グレリング＝ネルソンのパラドックス/index.id.md": {
+      "source": "post/グレリング＝ネルソンのパラドックス/index.md",
+      "sourceHash": "70fa81a45ca7381be7c826f82ec74dbd7038aed080df68ca1e6177929c1a4519",
+      "translationHash": "ac1d3437a3c2b70888fa3f24e8e7bcc172bea7c67d2ba122b0e2c1c7e3529868",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。英語の形容詞を例に限定し、自己適用の両仮定から矛盾が生じることを明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "自己記述的・非自己記述的、自己言及、ラッセルの逆説をStanford Encyclopedia of Philosophyと照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "H(h)とその否定の同値を両方の真理値で確認。ラッセルの集合形成は無制限の場合の仮定であることを明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの2通りの仮定と結論を照合。13版の図と数式をEdgeで描画し英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophyの自己言及・ラッセルの逆説を参照。内部リンクは各言語のラッセル記事のslugに合わせた。"
+        }
+      },
+      "summary": "英語の形容詞の例と自己適用を整理し、H(h)とその否定の同値を明示。ラッセルの逆説に必要な集合形成の仮定を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/グレリング＝ネルソンのパラドックス/index.ko.md": {
+      "source": "post/グレリング＝ネルソンのパラドックス/index.md",
+      "sourceHash": "70fa81a45ca7381be7c826f82ec74dbd7038aed080df68ca1e6177929c1a4519",
+      "translationHash": "2390be1af0c376b0064b09fec2076dec97c99eb1350eedc7fc259584bdbc1f0c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。英語の形容詞を例に限定し、自己適用の両仮定から矛盾が生じることを明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "自己記述的・非自己記述的、自己言及、ラッセルの逆説をStanford Encyclopedia of Philosophyと照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "H(h)とその否定の同値を両方の真理値で確認。ラッセルの集合形成は無制限の場合の仮定であることを明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの2通りの仮定と結論を照合。13版の図と数式をEdgeで描画し英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophyの自己言及・ラッセルの逆説を参照。内部リンクは各言語のラッセル記事のslugに合わせた。"
+        }
+      },
+      "summary": "英語の形容詞の例と自己適用を整理し、H(h)とその否定の同値を明示。ラッセルの逆説に必要な集合形成の仮定を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/グレリング＝ネルソンのパラドックス/index.pt.md": {
+      "source": "post/グレリング＝ネルソンのパラドックス/index.md",
+      "sourceHash": "70fa81a45ca7381be7c826f82ec74dbd7038aed080df68ca1e6177929c1a4519",
+      "translationHash": "0b121ef967412bead6166d557cc130937fe68b25cfa3c673a2e5be827669095a",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。英語の形容詞を例に限定し、自己適用の両仮定から矛盾が生じることを明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "自己記述的・非自己記述的、自己言及、ラッセルの逆説をStanford Encyclopedia of Philosophyと照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "H(h)とその否定の同値を両方の真理値で確認。ラッセルの集合形成は無制限の場合の仮定であることを明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの2通りの仮定と結論を照合。13版の図と数式をEdgeで描画し英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophyの自己言及・ラッセルの逆説を参照。内部リンクは各言語のラッセル記事のslugに合わせた。"
+        }
+      },
+      "summary": "英語の形容詞の例と自己適用を整理し、H(h)とその否定の同値を明示。ラッセルの逆説に必要な集合形成の仮定を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/グレリング＝ネルソンのパラドックス/index.ru.md": {
+      "source": "post/グレリング＝ネルソンのパラドックス/index.md",
+      "sourceHash": "70fa81a45ca7381be7c826f82ec74dbd7038aed080df68ca1e6177929c1a4519",
+      "translationHash": "5700f8546a74e0f9b17f3d2778d7547ed70834f4abed8db9f9c1fb46c3405d61",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。英語の形容詞を例に限定し、自己適用の両仮定から矛盾が生じることを明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "自己記述的・非自己記述的、自己言及、ラッセルの逆説をStanford Encyclopedia of Philosophyと照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "H(h)とその否定の同値を両方の真理値で確認。ラッセルの集合形成は無制限の場合の仮定であることを明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの2通りの仮定と結論を照合。13版の図と数式をEdgeで描画し英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophyの自己言及・ラッセルの逆説を参照。内部リンクは各言語のラッセル記事のslugに合わせた。"
+        }
+      },
+      "summary": "英語の形容詞の例と自己適用を整理し、H(h)とその否定の同値を明示。ラッセルの逆説に必要な集合形成の仮定を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/グレリング＝ネルソンのパラドックス/index.zh-cn.md": {
+      "source": "post/グレリング＝ネルソンのパラドックス/index.md",
+      "sourceHash": "70fa81a45ca7381be7c826f82ec74dbd7038aed080df68ca1e6177929c1a4519",
+      "translationHash": "6ad020dfb79fb79ff5168df1ac32f81fe5190eb0fb4290b3f8e29d3b8b7c2406",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。英語の形容詞を例に限定し、自己適用の両仮定から矛盾が生じることを明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "自己記述的・非自己記述的、自己言及、ラッセルの逆説をStanford Encyclopedia of Philosophyと照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "H(h)とその否定の同値を両方の真理値で確認。ラッセルの集合形成は無制限の場合の仮定であることを明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの2通りの仮定と結論を照合。13版の図と数式をEdgeで描画し英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophyの自己言及・ラッセルの逆説を参照。内部リンクは各言語のラッセル記事のslugに合わせた。"
+        }
+      },
+      "summary": "英語の形容詞の例と自己適用を整理し、H(h)とその否定の同値を明示。ラッセルの逆説に必要な集合形成の仮定を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/グレリング＝ネルソンのパラドックス/index.zh-tw.md": {
+      "source": "post/グレリング＝ネルソンのパラドックス/index.md",
+      "sourceHash": "70fa81a45ca7381be7c826f82ec74dbd7038aed080df68ca1e6177929c1a4519",
+      "translationHash": "1561eeeb16415f96eae92a62282f1ee1eb53ec45a3b9ed3781ae95aa95d88dce",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。英語の形容詞を例に限定し、自己適用の両仮定から矛盾が生じることを明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "自己記述的・非自己記述的、自己言及、ラッセルの逆説をStanford Encyclopedia of Philosophyと照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "H(h)とその否定の同値を両方の真理値で確認。ラッセルの集合形成は無制限の場合の仮定であることを明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaidの2通りの仮定と結論を照合。13版の図と数式をEdgeで描画し英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophyの自己言及・ラッセルの逆説を参照。内部リンクは各言語のラッセル記事のslugに合わせた。"
+        }
+      },
+      "summary": "英語の形容詞の例と自己適用を整理し、H(h)とその否定の同値を明示。ラッセルの逆説に必要な集合形成の仮定を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    }
+  }
+}

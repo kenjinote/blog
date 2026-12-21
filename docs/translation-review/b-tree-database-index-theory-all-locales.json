@@ -1,0 +1,452 @@
+{
+  "version": 1,
+  "article": "post/b-tree-database-index-theory/index.md",
+  "sources": [
+    {
+      "claim": "InnoDB index records, leaf pages, and configurable page size",
+      "url": "https://dev.mysql.com/doc/refman/8.0/en/innodb-physical-structure.html"
+    },
+    {
+      "claim": "PostgreSQL B-tree page levels and linked-page implementation",
+      "url": "https://www.postgresql.org/docs/current/btree.html"
+    },
+    {
+      "claim": "Textbook B-tree definition and height theorem, Chapter 18",
+      "url": "https://mitpress.mit.edu/9780262033848/introduction-to-algorithms/"
+    }
+  ],
+  "reviews": {
+    "post/b-tree-database-index-theory/index.ar.md": {
+      "source": "post/b-tree-database-index-theory/index.md",
+      "sourceHash": "26c226b41162e09d0b8228304780b32ecdcc6cd55532bb49fa4e77d9a4db82f3",
+      "translationHash": "9d21ecb21554fb590abba80bc50936fd7eefe29400b5c394a8072f500e71cbfc",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the full Japanese source and each complete locale article across sections 1–6. Corrected page-size/cache claims, BST page-read assumptions, the minimum-degree definition (leaves have no children), B-tree height/page-count interpretation, B/B+ implementation differences, range-scan claims, and the universal B+ tree conclusion. Retained and checked the Python B-tree insertion/search example and Mermaid diagram.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the six sections against the Japanese source. Replaced the incorrect “every node has k+1 children” statement with the internal-node-only rule; corrected the height versus page-path count; qualified database product claims; and removed the claim that B-tree range scans must restart at the root."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked B-tree/B+ tree, minimum degree t, key, internal node, leaf, child pointer, fanout, page, physical I/O, buffer pool, separator key, range scan, and LSM tree terminology in each locale."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the minimum-degree constraints and h ≤ log_t((n+1)/2) under the stated convention that h counts edges. Checked the n=10^9, t=100 example (integer h ≤ 4; at most 5 pages on the path), and qualified physical reads as cache- and implementation-dependent. Inline and display math remain present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compiled and executed the single Python sample from all 13 article files. In each locale, inserted the sample keys, found key 12, and confirmed key 99 is absent. Confirmed the Mermaid diagram is retained and rendered in all locale routes."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the official MySQL InnoDB physical-structure page, official PostgreSQL B-tree implementation page, and MIT Press listing for CLRS Chapter 18. Audited local Markdown links against content slugs; no broken internal targets were found."
+        }
+      },
+      "limitations": [
+        "AI-only review by Codex; no native-language editor or database-engine specialist has proofread this revision.",
+        "The review covers the article’s technical meaning and examples, but it is not a line-by-line stylistic localization pass; native editorial review is still useful for idiom and regional terminology.",
+        "Hugo rendering used an isolated minimal template rather than the production theme. No deployment or public post-publication verification has been performed."
+      ]
+    },
+    "post/b-tree-database-index-theory/index.de.md": {
+      "source": "post/b-tree-database-index-theory/index.md",
+      "sourceHash": "26c226b41162e09d0b8228304780b32ecdcc6cd55532bb49fa4e77d9a4db82f3",
+      "translationHash": "b95c508ed7a8a787137413bf7cd42cbee1d40fd1871b38a730b11a35a91b7b26",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the full Japanese source and each complete locale article across sections 1–6. Corrected page-size/cache claims, BST page-read assumptions, the minimum-degree definition (leaves have no children), B-tree height/page-count interpretation, B/B+ implementation differences, range-scan claims, and the universal B+ tree conclusion. Retained and checked the Python B-tree insertion/search example and Mermaid diagram.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the six sections against the Japanese source. Replaced the incorrect “every node has k+1 children” statement with the internal-node-only rule; corrected the height versus page-path count; qualified database product claims; and removed the claim that B-tree range scans must restart at the root."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked B-tree/B+ tree, minimum degree t, key, internal node, leaf, child pointer, fanout, page, physical I/O, buffer pool, separator key, range scan, and LSM tree terminology in each locale."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the minimum-degree constraints and h ≤ log_t((n+1)/2) under the stated convention that h counts edges. Checked the n=10^9, t=100 example (integer h ≤ 4; at most 5 pages on the path), and qualified physical reads as cache- and implementation-dependent. Inline and display math remain present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compiled and executed the single Python sample from all 13 article files. In each locale, inserted the sample keys, found key 12, and confirmed key 99 is absent. Confirmed the Mermaid diagram is retained and rendered in all locale routes."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the official MySQL InnoDB physical-structure page, official PostgreSQL B-tree implementation page, and MIT Press listing for CLRS Chapter 18. Audited local Markdown links against content slugs; no broken internal targets were found."
+        }
+      },
+      "limitations": [
+        "AI-only review by Codex; no native-language editor or database-engine specialist has proofread this revision.",
+        "The review covers the article’s technical meaning and examples, but it is not a line-by-line stylistic localization pass; native editorial review is still useful for idiom and regional terminology.",
+        "Hugo rendering used an isolated minimal template rather than the production theme. No deployment or public post-publication verification has been performed."
+      ]
+    },
+    "post/b-tree-database-index-theory/index.en.md": {
+      "source": "post/b-tree-database-index-theory/index.md",
+      "sourceHash": "26c226b41162e09d0b8228304780b32ecdcc6cd55532bb49fa4e77d9a4db82f3",
+      "translationHash": "b6091653465a3ccf2781801e18cae990c881701306c0a29397bd393484e68036",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the full Japanese source and each complete locale article across sections 1–6. Corrected page-size/cache claims, BST page-read assumptions, the minimum-degree definition (leaves have no children), B-tree height/page-count interpretation, B/B+ implementation differences, range-scan claims, and the universal B+ tree conclusion. Retained and checked the Python B-tree insertion/search example and Mermaid diagram.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the six sections against the Japanese source. Replaced the incorrect “every node has k+1 children” statement with the internal-node-only rule; corrected the height versus page-path count; qualified database product claims; and removed the claim that B-tree range scans must restart at the root."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked B-tree/B+ tree, minimum degree t, key, internal node, leaf, child pointer, fanout, page, physical I/O, buffer pool, separator key, range scan, and LSM tree terminology in each locale."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the minimum-degree constraints and h ≤ log_t((n+1)/2) under the stated convention that h counts edges. Checked the n=10^9, t=100 example (integer h ≤ 4; at most 5 pages on the path), and qualified physical reads as cache- and implementation-dependent. Inline and display math remain present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compiled and executed the single Python sample from all 13 article files. In each locale, inserted the sample keys, found key 12, and confirmed key 99 is absent. Confirmed the Mermaid diagram is retained and rendered in all locale routes."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the official MySQL InnoDB physical-structure page, official PostgreSQL B-tree implementation page, and MIT Press listing for CLRS Chapter 18. Audited local Markdown links against content slugs; no broken internal targets were found."
+        }
+      },
+      "limitations": [
+        "AI-only review by Codex; no native-language editor or database-engine specialist has proofread this revision.",
+        "The review covers the article’s technical meaning and examples, but it is not a line-by-line stylistic localization pass; native editorial review is still useful for idiom and regional terminology.",
+        "Hugo rendering used an isolated minimal template rather than the production theme. No deployment or public post-publication verification has been performed."
+      ]
+    },
+    "post/b-tree-database-index-theory/index.es.md": {
+      "source": "post/b-tree-database-index-theory/index.md",
+      "sourceHash": "26c226b41162e09d0b8228304780b32ecdcc6cd55532bb49fa4e77d9a4db82f3",
+      "translationHash": "6aadb31ff8d04a9a74c35744ccbc21ccb8bc1d218291e17ba23a8ccad230e270",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the full Japanese source and each complete locale article across sections 1–6. Corrected page-size/cache claims, BST page-read assumptions, the minimum-degree definition (leaves have no children), B-tree height/page-count interpretation, B/B+ implementation differences, range-scan claims, and the universal B+ tree conclusion. Retained and checked the Python B-tree insertion/search example and Mermaid diagram.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the six sections against the Japanese source. Replaced the incorrect “every node has k+1 children” statement with the internal-node-only rule; corrected the height versus page-path count; qualified database product claims; and removed the claim that B-tree range scans must restart at the root."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked B-tree/B+ tree, minimum degree t, key, internal node, leaf, child pointer, fanout, page, physical I/O, buffer pool, separator key, range scan, and LSM tree terminology in each locale."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the minimum-degree constraints and h ≤ log_t((n+1)/2) under the stated convention that h counts edges. Checked the n=10^9, t=100 example (integer h ≤ 4; at most 5 pages on the path), and qualified physical reads as cache- and implementation-dependent. Inline and display math remain present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compiled and executed the single Python sample from all 13 article files. In each locale, inserted the sample keys, found key 12, and confirmed key 99 is absent. Confirmed the Mermaid diagram is retained and rendered in all locale routes."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the official MySQL InnoDB physical-structure page, official PostgreSQL B-tree implementation page, and MIT Press listing for CLRS Chapter 18. Audited local Markdown links against content slugs; no broken internal targets were found."
+        }
+      },
+      "limitations": [
+        "AI-only review by Codex; no native-language editor or database-engine specialist has proofread this revision.",
+        "The review covers the article’s technical meaning and examples, but it is not a line-by-line stylistic localization pass; native editorial review is still useful for idiom and regional terminology.",
+        "Hugo rendering used an isolated minimal template rather than the production theme. No deployment or public post-publication verification has been performed."
+      ]
+    },
+    "post/b-tree-database-index-theory/index.fr.md": {
+      "source": "post/b-tree-database-index-theory/index.md",
+      "sourceHash": "26c226b41162e09d0b8228304780b32ecdcc6cd55532bb49fa4e77d9a4db82f3",
+      "translationHash": "b33b7038879845f2ac0845f6893b81966cb8e0d1d21c464df4ffb4483f21ca50",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the full Japanese source and each complete locale article across sections 1–6. Corrected page-size/cache claims, BST page-read assumptions, the minimum-degree definition (leaves have no children), B-tree height/page-count interpretation, B/B+ implementation differences, range-scan claims, and the universal B+ tree conclusion. Retained and checked the Python B-tree insertion/search example and Mermaid diagram.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the six sections against the Japanese source. Replaced the incorrect “every node has k+1 children” statement with the internal-node-only rule; corrected the height versus page-path count; qualified database product claims; and removed the claim that B-tree range scans must restart at the root."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked B-tree/B+ tree, minimum degree t, key, internal node, leaf, child pointer, fanout, page, physical I/O, buffer pool, separator key, range scan, and LSM tree terminology in each locale."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the minimum-degree constraints and h ≤ log_t((n+1)/2) under the stated convention that h counts edges. Checked the n=10^9, t=100 example (integer h ≤ 4; at most 5 pages on the path), and qualified physical reads as cache- and implementation-dependent. Inline and display math remain present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compiled and executed the single Python sample from all 13 article files. In each locale, inserted the sample keys, found key 12, and confirmed key 99 is absent. Confirmed the Mermaid diagram is retained and rendered in all locale routes."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the official MySQL InnoDB physical-structure page, official PostgreSQL B-tree implementation page, and MIT Press listing for CLRS Chapter 18. Audited local Markdown links against content slugs; no broken internal targets were found."
+        }
+      },
+      "limitations": [
+        "AI-only review by Codex; no native-language editor or database-engine specialist has proofread this revision.",
+        "The review covers the article’s technical meaning and examples, but it is not a line-by-line stylistic localization pass; native editorial review is still useful for idiom and regional terminology.",
+        "Hugo rendering used an isolated minimal template rather than the production theme. No deployment or public post-publication verification has been performed."
+      ]
+    },
+    "post/b-tree-database-index-theory/index.hi.md": {
+      "source": "post/b-tree-database-index-theory/index.md",
+      "sourceHash": "26c226b41162e09d0b8228304780b32ecdcc6cd55532bb49fa4e77d9a4db82f3",
+      "translationHash": "efc34111757b2205a820a07235db31975957297d957f4fee9e7d0b44ab66e61e",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the full Japanese source and each complete locale article across sections 1–6. Corrected page-size/cache claims, BST page-read assumptions, the minimum-degree definition (leaves have no children), B-tree height/page-count interpretation, B/B+ implementation differences, range-scan claims, and the universal B+ tree conclusion. Retained and checked the Python B-tree insertion/search example and Mermaid diagram.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the six sections against the Japanese source. Replaced the incorrect “every node has k+1 children” statement with the internal-node-only rule; corrected the height versus page-path count; qualified database product claims; and removed the claim that B-tree range scans must restart at the root."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked B-tree/B+ tree, minimum degree t, key, internal node, leaf, child pointer, fanout, page, physical I/O, buffer pool, separator key, range scan, and LSM tree terminology in each locale."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the minimum-degree constraints and h ≤ log_t((n+1)/2) under the stated convention that h counts edges. Checked the n=10^9, t=100 example (integer h ≤ 4; at most 5 pages on the path), and qualified physical reads as cache- and implementation-dependent. Inline and display math remain present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compiled and executed the single Python sample from all 13 article files. In each locale, inserted the sample keys, found key 12, and confirmed key 99 is absent. Confirmed the Mermaid diagram is retained and rendered in all locale routes."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the official MySQL InnoDB physical-structure page, official PostgreSQL B-tree implementation page, and MIT Press listing for CLRS Chapter 18. Audited local Markdown links against content slugs; no broken internal targets were found."
+        }
+      },
+      "limitations": [
+        "AI-only review by Codex; no native-language editor or database-engine specialist has proofread this revision.",
+        "The review covers the article’s technical meaning and examples, but it is not a line-by-line stylistic localization pass; native editorial review is still useful for idiom and regional terminology.",
+        "Hugo rendering used an isolated minimal template rather than the production theme. No deployment or public post-publication verification has been performed."
+      ]
+    },
+    "post/b-tree-database-index-theory/index.id.md": {
+      "source": "post/b-tree-database-index-theory/index.md",
+      "sourceHash": "26c226b41162e09d0b8228304780b32ecdcc6cd55532bb49fa4e77d9a4db82f3",
+      "translationHash": "c81b312b31aa2aa4ccc2c413c18387e08dc208a79c463edbf59ff207a2711a13",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the full Japanese source and each complete locale article across sections 1–6. Corrected page-size/cache claims, BST page-read assumptions, the minimum-degree definition (leaves have no children), B-tree height/page-count interpretation, B/B+ implementation differences, range-scan claims, and the universal B+ tree conclusion. Retained and checked the Python B-tree insertion/search example and Mermaid diagram.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the six sections against the Japanese source. Replaced the incorrect “every node has k+1 children” statement with the internal-node-only rule; corrected the height versus page-path count; qualified database product claims; and removed the claim that B-tree range scans must restart at the root."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked B-tree/B+ tree, minimum degree t, key, internal node, leaf, child pointer, fanout, page, physical I/O, buffer pool, separator key, range scan, and LSM tree terminology in each locale."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the minimum-degree constraints and h ≤ log_t((n+1)/2) under the stated convention that h counts edges. Checked the n=10^9, t=100 example (integer h ≤ 4; at most 5 pages on the path), and qualified physical reads as cache- and implementation-dependent. Inline and display math remain present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compiled and executed the single Python sample from all 13 article files. In each locale, inserted the sample keys, found key 12, and confirmed key 99 is absent. Confirmed the Mermaid diagram is retained and rendered in all locale routes."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the official MySQL InnoDB physical-structure page, official PostgreSQL B-tree implementation page, and MIT Press listing for CLRS Chapter 18. Audited local Markdown links against content slugs; no broken internal targets were found."
+        }
+      },
+      "limitations": [
+        "AI-only review by Codex; no native-language editor or database-engine specialist has proofread this revision.",
+        "The review covers the article’s technical meaning and examples, but it is not a line-by-line stylistic localization pass; native editorial review is still useful for idiom and regional terminology.",
+        "Hugo rendering used an isolated minimal template rather than the production theme. No deployment or public post-publication verification has been performed."
+      ]
+    },
+    "post/b-tree-database-index-theory/index.ko.md": {
+      "source": "post/b-tree-database-index-theory/index.md",
+      "sourceHash": "26c226b41162e09d0b8228304780b32ecdcc6cd55532bb49fa4e77d9a4db82f3",
+      "translationHash": "36fbdff277497e7a7d168c8a1893f1676164b844424a01952d83cb2fdf021762",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the full Japanese source and each complete locale article across sections 1–6. Corrected page-size/cache claims, BST page-read assumptions, the minimum-degree definition (leaves have no children), B-tree height/page-count interpretation, B/B+ implementation differences, range-scan claims, and the universal B+ tree conclusion. Retained and checked the Python B-tree insertion/search example and Mermaid diagram.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the six sections against the Japanese source. Replaced the incorrect “every node has k+1 children” statement with the internal-node-only rule; corrected the height versus page-path count; qualified database product claims; and removed the claim that B-tree range scans must restart at the root."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked B-tree/B+ tree, minimum degree t, key, internal node, leaf, child pointer, fanout, page, physical I/O, buffer pool, separator key, range scan, and LSM tree terminology in each locale."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the minimum-degree constraints and h ≤ log_t((n+1)/2) under the stated convention that h counts edges. Checked the n=10^9, t=100 example (integer h ≤ 4; at most 5 pages on the path), and qualified physical reads as cache- and implementation-dependent. Inline and display math remain present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compiled and executed the single Python sample from all 13 article files. In each locale, inserted the sample keys, found key 12, and confirmed key 99 is absent. Confirmed the Mermaid diagram is retained and rendered in all locale routes."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the official MySQL InnoDB physical-structure page, official PostgreSQL B-tree implementation page, and MIT Press listing for CLRS Chapter 18. Audited local Markdown links against content slugs; no broken internal targets were found."
+        }
+      },
+      "limitations": [
+        "AI-only review by Codex; no native-language editor or database-engine specialist has proofread this revision.",
+        "The review covers the article’s technical meaning and examples, but it is not a line-by-line stylistic localization pass; native editorial review is still useful for idiom and regional terminology.",
+        "Hugo rendering used an isolated minimal template rather than the production theme. No deployment or public post-publication verification has been performed."
+      ]
+    },
+    "post/b-tree-database-index-theory/index.pt.md": {
+      "source": "post/b-tree-database-index-theory/index.md",
+      "sourceHash": "26c226b41162e09d0b8228304780b32ecdcc6cd55532bb49fa4e77d9a4db82f3",
+      "translationHash": "c397e813b1eceec592f42c47ab41c606be0879d322df9463f6a6e9c4269bae90",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the full Japanese source and each complete locale article across sections 1–6. Corrected page-size/cache claims, BST page-read assumptions, the minimum-degree definition (leaves have no children), B-tree height/page-count interpretation, B/B+ implementation differences, range-scan claims, and the universal B+ tree conclusion. Retained and checked the Python B-tree insertion/search example and Mermaid diagram.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the six sections against the Japanese source. Replaced the incorrect “every node has k+1 children” statement with the internal-node-only rule; corrected the height versus page-path count; qualified database product claims; and removed the claim that B-tree range scans must restart at the root."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked B-tree/B+ tree, minimum degree t, key, internal node, leaf, child pointer, fanout, page, physical I/O, buffer pool, separator key, range scan, and LSM tree terminology in each locale."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the minimum-degree constraints and h ≤ log_t((n+1)/2) under the stated convention that h counts edges. Checked the n=10^9, t=100 example (integer h ≤ 4; at most 5 pages on the path), and qualified physical reads as cache- and implementation-dependent. Inline and display math remain present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compiled and executed the single Python sample from all 13 article files. In each locale, inserted the sample keys, found key 12, and confirmed key 99 is absent. Confirmed the Mermaid diagram is retained and rendered in all locale routes."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the official MySQL InnoDB physical-structure page, official PostgreSQL B-tree implementation page, and MIT Press listing for CLRS Chapter 18. Audited local Markdown links against content slugs; no broken internal targets were found."
+        }
+      },
+      "limitations": [
+        "AI-only review by Codex; no native-language editor or database-engine specialist has proofread this revision.",
+        "The review covers the article’s technical meaning and examples, but it is not a line-by-line stylistic localization pass; native editorial review is still useful for idiom and regional terminology.",
+        "Hugo rendering used an isolated minimal template rather than the production theme. No deployment or public post-publication verification has been performed."
+      ]
+    },
+    "post/b-tree-database-index-theory/index.ru.md": {
+      "source": "post/b-tree-database-index-theory/index.md",
+      "sourceHash": "26c226b41162e09d0b8228304780b32ecdcc6cd55532bb49fa4e77d9a4db82f3",
+      "translationHash": "caae1d99bb70f6ae2a6eba9f74275c7a965a9040488e3d660e291e9cc72ed13b",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the full Japanese source and each complete locale article across sections 1–6. Corrected page-size/cache claims, BST page-read assumptions, the minimum-degree definition (leaves have no children), B-tree height/page-count interpretation, B/B+ implementation differences, range-scan claims, and the universal B+ tree conclusion. Retained and checked the Python B-tree insertion/search example and Mermaid diagram.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the six sections against the Japanese source. Replaced the incorrect “every node has k+1 children” statement with the internal-node-only rule; corrected the height versus page-path count; qualified database product claims; and removed the claim that B-tree range scans must restart at the root."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked B-tree/B+ tree, minimum degree t, key, internal node, leaf, child pointer, fanout, page, physical I/O, buffer pool, separator key, range scan, and LSM tree terminology in each locale."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the minimum-degree constraints and h ≤ log_t((n+1)/2) under the stated convention that h counts edges. Checked the n=10^9, t=100 example (integer h ≤ 4; at most 5 pages on the path), and qualified physical reads as cache- and implementation-dependent. Inline and display math remain present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compiled and executed the single Python sample from all 13 article files. In each locale, inserted the sample keys, found key 12, and confirmed key 99 is absent. Confirmed the Mermaid diagram is retained and rendered in all locale routes."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the official MySQL InnoDB physical-structure page, official PostgreSQL B-tree implementation page, and MIT Press listing for CLRS Chapter 18. Audited local Markdown links against content slugs; no broken internal targets were found."
+        }
+      },
+      "limitations": [
+        "AI-only review by Codex; no native-language editor or database-engine specialist has proofread this revision.",
+        "The review covers the article’s technical meaning and examples, but it is not a line-by-line stylistic localization pass; native editorial review is still useful for idiom and regional terminology.",
+        "Hugo rendering used an isolated minimal template rather than the production theme. No deployment or public post-publication verification has been performed."
+      ]
+    },
+    "post/b-tree-database-index-theory/index.zh-cn.md": {
+      "source": "post/b-tree-database-index-theory/index.md",
+      "sourceHash": "26c226b41162e09d0b8228304780b32ecdcc6cd55532bb49fa4e77d9a4db82f3",
+      "translationHash": "ce1edaf0501364f215f07d325b0ea5b2f63a5422d24d7759d540909a1c0e3533",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the full Japanese source and each complete locale article across sections 1–6. Corrected page-size/cache claims, BST page-read assumptions, the minimum-degree definition (leaves have no children), B-tree height/page-count interpretation, B/B+ implementation differences, range-scan claims, and the universal B+ tree conclusion. Retained and checked the Python B-tree insertion/search example and Mermaid diagram.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the six sections against the Japanese source. Replaced the incorrect “every node has k+1 children” statement with the internal-node-only rule; corrected the height versus page-path count; qualified database product claims; and removed the claim that B-tree range scans must restart at the root."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked B-tree/B+ tree, minimum degree t, key, internal node, leaf, child pointer, fanout, page, physical I/O, buffer pool, separator key, range scan, and LSM tree terminology in each locale."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the minimum-degree constraints and h ≤ log_t((n+1)/2) under the stated convention that h counts edges. Checked the n=10^9, t=100 example (integer h ≤ 4; at most 5 pages on the path), and qualified physical reads as cache- and implementation-dependent. Inline and display math remain present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compiled and executed the single Python sample from all 13 article files. In each locale, inserted the sample keys, found key 12, and confirmed key 99 is absent. Confirmed the Mermaid diagram is retained and rendered in all locale routes."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the official MySQL InnoDB physical-structure page, official PostgreSQL B-tree implementation page, and MIT Press listing for CLRS Chapter 18. Audited local Markdown links against content slugs; no broken internal targets were found."
+        }
+      },
+      "limitations": [
+        "AI-only review by Codex; no native-language editor or database-engine specialist has proofread this revision.",
+        "The review covers the article’s technical meaning and examples, but it is not a line-by-line stylistic localization pass; native editorial review is still useful for idiom and regional terminology.",
+        "Hugo rendering used an isolated minimal template rather than the production theme. No deployment or public post-publication verification has been performed."
+      ]
+    },
+    "post/b-tree-database-index-theory/index.zh-tw.md": {
+      "source": "post/b-tree-database-index-theory/index.md",
+      "sourceHash": "26c226b41162e09d0b8228304780b32ecdcc6cd55532bb49fa4e77d9a4db82f3",
+      "translationHash": "5d4bb18eac3226ac0f7edf193029a03f88d22c592b08b4bdeebe568c6b2f1af3",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the full Japanese source and each complete locale article across sections 1–6. Corrected page-size/cache claims, BST page-read assumptions, the minimum-degree definition (leaves have no children), B-tree height/page-count interpretation, B/B+ implementation differences, range-scan claims, and the universal B+ tree conclusion. Retained and checked the Python B-tree insertion/search example and Mermaid diagram.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the six sections against the Japanese source. Replaced the incorrect “every node has k+1 children” statement with the internal-node-only rule; corrected the height versus page-path count; qualified database product claims; and removed the claim that B-tree range scans must restart at the root."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked B-tree/B+ tree, minimum degree t, key, internal node, leaf, child pointer, fanout, page, physical I/O, buffer pool, separator key, range scan, and LSM tree terminology in each locale."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the minimum-degree constraints and h ≤ log_t((n+1)/2) under the stated convention that h counts edges. Checked the n=10^9, t=100 example (integer h ≤ 4; at most 5 pages on the path), and qualified physical reads as cache- and implementation-dependent. Inline and display math remain present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compiled and executed the single Python sample from all 13 article files. In each locale, inserted the sample keys, found key 12, and confirmed key 99 is absent. Confirmed the Mermaid diagram is retained and rendered in all locale routes."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the official MySQL InnoDB physical-structure page, official PostgreSQL B-tree implementation page, and MIT Press listing for CLRS Chapter 18. Audited local Markdown links against content slugs; no broken internal targets were found."
+        }
+      },
+      "limitations": [
+        "AI-only review by Codex; no native-language editor or database-engine specialist has proofread this revision.",
+        "The review covers the article’s technical meaning and examples, but it is not a line-by-line stylistic localization pass; native editorial review is still useful for idiom and regional terminology.",
+        "Hugo rendering used an isolated minimal template rather than the production theme. No deployment or public post-publication verification has been performed."
+      ]
+    }
+  }
+}

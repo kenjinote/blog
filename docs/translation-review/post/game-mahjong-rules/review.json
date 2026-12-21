@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/game-mahjong-rules/index.ar.md": {
+      "source": "post/game-mahjong-rules/index.md",
+      "sourceHash": "9c081cb6b1fe78b33e3e48a5a5384e17ff04fd7db16d80a585dd6a7950ceed44",
+      "translationHash": "29bc158822669ec35ae015563a94e6c5f20f2ecd6551c5984c72bb1e686e8772",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳をWRC 2025とMリーグ公式戦ルールに照合。四人打ちの範囲、親の初手、チーの制限、特殊なアガリ形、ドラと役、フリテンを補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で面子、雀頭、門前、テンパイ、ロン、ツモ、リーチ、タンヤオ、役牌を照合。役牌に場風を追加し、鳴いたタンヤオの扱いをルール別に明示。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数牌108枚と字牌28枚の計136枚、標準形4×3＋2＝14枚を再計算。例の234m 456m 345p 678s 55pが4面子1雀頭で2～8のみであることを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。面子の表記と役のMermaid分類図を照合。Edgeで13版の図の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "World Riichi Championshipの2025年規則とMリーグ公式戦ルールを参照。両公式ページはHTTPS HEADで200。"
+        }
+      },
+      "summary": "四人打ちリーチ麻雀に対象を明確化。役牌、リーチ、タンヤオの条件、ドラ、フリテン、特殊形と牌数の説明を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。英語の図とアラビア語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "ルールの全細則や得点計算の網羅的な解説は未実施。対局ごとの採用規則の確認が必要。"
+      ]
+    },
+    "post/game-mahjong-rules/index.de.md": {
+      "source": "post/game-mahjong-rules/index.md",
+      "sourceHash": "9c081cb6b1fe78b33e3e48a5a5384e17ff04fd7db16d80a585dd6a7950ceed44",
+      "translationHash": "ec8f22b8cd205b689d08a67383fb6f63ee758ea58b3a679ded16fbb38d01774b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳をWRC 2025とMリーグ公式戦ルールに照合。四人打ちの範囲、親の初手、チーの制限、特殊なアガリ形、ドラと役、フリテンを補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で面子、雀頭、門前、テンパイ、ロン、ツモ、リーチ、タンヤオ、役牌を照合。役牌に場風を追加し、鳴いたタンヤオの扱いをルール別に明示。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数牌108枚と字牌28枚の計136枚、標準形4×3＋2＝14枚を再計算。例の234m 456m 345p 678s 55pが4面子1雀頭で2～8のみであることを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。面子の表記と役のMermaid分類図を照合。Edgeで13版の図の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "World Riichi Championshipの2025年規則とMリーグ公式戦ルールを参照。両公式ページはHTTPS HEADで200。"
+        }
+      },
+      "summary": "四人打ちリーチ麻雀に対象を明確化。役牌、リーチ、タンヤオの条件、ドラ、フリテン、特殊形と牌数の説明を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。英語の図とアラビア語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "ルールの全細則や得点計算の網羅的な解説は未実施。対局ごとの採用規則の確認が必要。"
+      ]
+    },
+    "post/game-mahjong-rules/index.en.md": {
+      "source": "post/game-mahjong-rules/index.md",
+      "sourceHash": "9c081cb6b1fe78b33e3e48a5a5384e17ff04fd7db16d80a585dd6a7950ceed44",
+      "translationHash": "ebaa29a9bd8e60ccfdfa7eedba0d0a80f2eb37cfa3355c2c2574fb4361db545b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳をWRC 2025とMリーグ公式戦ルールに照合。四人打ちの範囲、親の初手、チーの制限、特殊なアガリ形、ドラと役、フリテンを補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で面子、雀頭、門前、テンパイ、ロン、ツモ、リーチ、タンヤオ、役牌を照合。役牌に場風を追加し、鳴いたタンヤオの扱いをルール別に明示。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数牌108枚と字牌28枚の計136枚、標準形4×3＋2＝14枚を再計算。例の234m 456m 345p 678s 55pが4面子1雀頭で2～8のみであることを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。面子の表記と役のMermaid分類図を照合。Edgeで13版の図の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "World Riichi Championshipの2025年規則とMリーグ公式戦ルールを参照。両公式ページはHTTPS HEADで200。"
+        }
+      },
+      "summary": "四人打ちリーチ麻雀に対象を明確化。役牌、リーチ、タンヤオの条件、ドラ、フリテン、特殊形と牌数の説明を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。英語の図とアラビア語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "ルールの全細則や得点計算の網羅的な解説は未実施。対局ごとの採用規則の確認が必要。"
+      ]
+    },
+    "post/game-mahjong-rules/index.es.md": {
+      "source": "post/game-mahjong-rules/index.md",
+      "sourceHash": "9c081cb6b1fe78b33e3e48a5a5384e17ff04fd7db16d80a585dd6a7950ceed44",
+      "translationHash": "336aff9aeb3025eb3f93fc17ba9f360054f58fee4abca4a4a3274e88c27fbfc7",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳をWRC 2025とMリーグ公式戦ルールに照合。四人打ちの範囲、親の初手、チーの制限、特殊なアガリ形、ドラと役、フリテンを補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で面子、雀頭、門前、テンパイ、ロン、ツモ、リーチ、タンヤオ、役牌を照合。役牌に場風を追加し、鳴いたタンヤオの扱いをルール別に明示。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数牌108枚と字牌28枚の計136枚、標準形4×3＋2＝14枚を再計算。例の234m 456m 345p 678s 55pが4面子1雀頭で2～8のみであることを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。面子の表記と役のMermaid分類図を照合。Edgeで13版の図の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "World Riichi Championshipの2025年規則とMリーグ公式戦ルールを参照。両公式ページはHTTPS HEADで200。"
+        }
+      },
+      "summary": "四人打ちリーチ麻雀に対象を明確化。役牌、リーチ、タンヤオの条件、ドラ、フリテン、特殊形と牌数の説明を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。英語の図とアラビア語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "ルールの全細則や得点計算の網羅的な解説は未実施。対局ごとの採用規則の確認が必要。"
+      ]
+    },
+    "post/game-mahjong-rules/index.fr.md": {
+      "source": "post/game-mahjong-rules/index.md",
+      "sourceHash": "9c081cb6b1fe78b33e3e48a5a5384e17ff04fd7db16d80a585dd6a7950ceed44",
+      "translationHash": "b6ffa7b8389c060d48865d40f883140959118f687b4c15fc26c93f5abd337cdf",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳をWRC 2025とMリーグ公式戦ルールに照合。四人打ちの範囲、親の初手、チーの制限、特殊なアガリ形、ドラと役、フリテンを補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で面子、雀頭、門前、テンパイ、ロン、ツモ、リーチ、タンヤオ、役牌を照合。役牌に場風を追加し、鳴いたタンヤオの扱いをルール別に明示。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数牌108枚と字牌28枚の計136枚、標準形4×3＋2＝14枚を再計算。例の234m 456m 345p 678s 55pが4面子1雀頭で2～8のみであることを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。面子の表記と役のMermaid分類図を照合。Edgeで13版の図の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "World Riichi Championshipの2025年規則とMリーグ公式戦ルールを参照。両公式ページはHTTPS HEADで200。"
+        }
+      },
+      "summary": "四人打ちリーチ麻雀に対象を明確化。役牌、リーチ、タンヤオの条件、ドラ、フリテン、特殊形と牌数の説明を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。英語の図とアラビア語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "ルールの全細則や得点計算の網羅的な解説は未実施。対局ごとの採用規則の確認が必要。"
+      ]
+    },
+    "post/game-mahjong-rules/index.hi.md": {
+      "source": "post/game-mahjong-rules/index.md",
+      "sourceHash": "9c081cb6b1fe78b33e3e48a5a5384e17ff04fd7db16d80a585dd6a7950ceed44",
+      "translationHash": "d472f7775c9fac50de2daf28262f905a3e18da2452144994f9f2feef12d56058",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳をWRC 2025とMリーグ公式戦ルールに照合。四人打ちの範囲、親の初手、チーの制限、特殊なアガリ形、ドラと役、フリテンを補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で面子、雀頭、門前、テンパイ、ロン、ツモ、リーチ、タンヤオ、役牌を照合。役牌に場風を追加し、鳴いたタンヤオの扱いをルール別に明示。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数牌108枚と字牌28枚の計136枚、標準形4×3＋2＝14枚を再計算。例の234m 456m 345p 678s 55pが4面子1雀頭で2～8のみであることを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。面子の表記と役のMermaid分類図を照合。Edgeで13版の図の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "World Riichi Championshipの2025年規則とMリーグ公式戦ルールを参照。両公式ページはHTTPS HEADで200。"
+        }
+      },
+      "summary": "四人打ちリーチ麻雀に対象を明確化。役牌、リーチ、タンヤオの条件、ドラ、フリテン、特殊形と牌数の説明を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。英語の図とアラビア語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "ルールの全細則や得点計算の網羅的な解説は未実施。対局ごとの採用規則の確認が必要。"
+      ]
+    },
+    "post/game-mahjong-rules/index.id.md": {
+      "source": "post/game-mahjong-rules/index.md",
+      "sourceHash": "9c081cb6b1fe78b33e3e48a5a5384e17ff04fd7db16d80a585dd6a7950ceed44",
+      "translationHash": "050c3ee890eb37f1dcfeff582a8b18658815999068d26a2c278f0df453c28385",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳をWRC 2025とMリーグ公式戦ルールに照合。四人打ちの範囲、親の初手、チーの制限、特殊なアガリ形、ドラと役、フリテンを補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で面子、雀頭、門前、テンパイ、ロン、ツモ、リーチ、タンヤオ、役牌を照合。役牌に場風を追加し、鳴いたタンヤオの扱いをルール別に明示。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数牌108枚と字牌28枚の計136枚、標準形4×3＋2＝14枚を再計算。例の234m 456m 345p 678s 55pが4面子1雀頭で2～8のみであることを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。面子の表記と役のMermaid分類図を照合。Edgeで13版の図の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "World Riichi Championshipの2025年規則とMリーグ公式戦ルールを参照。両公式ページはHTTPS HEADで200。"
+        }
+      },
+      "summary": "四人打ちリーチ麻雀に対象を明確化。役牌、リーチ、タンヤオの条件、ドラ、フリテン、特殊形と牌数の説明を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。英語の図とアラビア語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "ルールの全細則や得点計算の網羅的な解説は未実施。対局ごとの採用規則の確認が必要。"
+      ]
+    },
+    "post/game-mahjong-rules/index.ko.md": {
+      "source": "post/game-mahjong-rules/index.md",
+      "sourceHash": "9c081cb6b1fe78b33e3e48a5a5384e17ff04fd7db16d80a585dd6a7950ceed44",
+      "translationHash": "bf7131541b3dad54cb993b322dd943ae089b6ee985d6316b1382479f0a517534",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳をWRC 2025とMリーグ公式戦ルールに照合。四人打ちの範囲、親の初手、チーの制限、特殊なアガリ形、ドラと役、フリテンを補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で面子、雀頭、門前、テンパイ、ロン、ツモ、リーチ、タンヤオ、役牌を照合。役牌に場風を追加し、鳴いたタンヤオの扱いをルール別に明示。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数牌108枚と字牌28枚の計136枚、標準形4×3＋2＝14枚を再計算。例の234m 456m 345p 678s 55pが4面子1雀頭で2～8のみであることを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。面子の表記と役のMermaid分類図を照合。Edgeで13版の図の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "World Riichi Championshipの2025年規則とMリーグ公式戦ルールを参照。両公式ページはHTTPS HEADで200。"
+        }
+      },
+      "summary": "四人打ちリーチ麻雀に対象を明確化。役牌、リーチ、タンヤオの条件、ドラ、フリテン、特殊形と牌数の説明を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。英語の図とアラビア語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "ルールの全細則や得点計算の網羅的な解説は未実施。対局ごとの採用規則の確認が必要。"
+      ]
+    },
+    "post/game-mahjong-rules/index.pt.md": {
+      "source": "post/game-mahjong-rules/index.md",
+      "sourceHash": "9c081cb6b1fe78b33e3e48a5a5384e17ff04fd7db16d80a585dd6a7950ceed44",
+      "translationHash": "53c57a369574e865af0418b5ce842d83f7229c91add6bacfbe1aef59c2067ec1",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳をWRC 2025とMリーグ公式戦ルールに照合。四人打ちの範囲、親の初手、チーの制限、特殊なアガリ形、ドラと役、フリテンを補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で面子、雀頭、門前、テンパイ、ロン、ツモ、リーチ、タンヤオ、役牌を照合。役牌に場風を追加し、鳴いたタンヤオの扱いをルール別に明示。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数牌108枚と字牌28枚の計136枚、標準形4×3＋2＝14枚を再計算。例の234m 456m 345p 678s 55pが4面子1雀頭で2～8のみであることを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。面子の表記と役のMermaid分類図を照合。Edgeで13版の図の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "World Riichi Championshipの2025年規則とMリーグ公式戦ルールを参照。両公式ページはHTTPS HEADで200。"
+        }
+      },
+      "summary": "四人打ちリーチ麻雀に対象を明確化。役牌、リーチ、タンヤオの条件、ドラ、フリテン、特殊形と牌数の説明を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。英語の図とアラビア語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "ルールの全細則や得点計算の網羅的な解説は未実施。対局ごとの採用規則の確認が必要。"
+      ]
+    },
+    "post/game-mahjong-rules/index.ru.md": {
+      "source": "post/game-mahjong-rules/index.md",
+      "sourceHash": "9c081cb6b1fe78b33e3e48a5a5384e17ff04fd7db16d80a585dd6a7950ceed44",
+      "translationHash": "cd61cdda51d1a82839182d1d1ec11a336ea864a21b866f8a1d58362c384c0902",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳をWRC 2025とMリーグ公式戦ルールに照合。四人打ちの範囲、親の初手、チーの制限、特殊なアガリ形、ドラと役、フリテンを補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で面子、雀頭、門前、テンパイ、ロン、ツモ、リーチ、タンヤオ、役牌を照合。役牌に場風を追加し、鳴いたタンヤオの扱いをルール別に明示。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数牌108枚と字牌28枚の計136枚、標準形4×3＋2＝14枚を再計算。例の234m 456m 345p 678s 55pが4面子1雀頭で2～8のみであることを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。面子の表記と役のMermaid分類図を照合。Edgeで13版の図の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "World Riichi Championshipの2025年規則とMリーグ公式戦ルールを参照。両公式ページはHTTPS HEADで200。"
+        }
+      },
+      "summary": "四人打ちリーチ麻雀に対象を明確化。役牌、リーチ、タンヤオの条件、ドラ、フリテン、特殊形と牌数の説明を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。英語の図とアラビア語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "ルールの全細則や得点計算の網羅的な解説は未実施。対局ごとの採用規則の確認が必要。"
+      ]
+    },
+    "post/game-mahjong-rules/index.zh-cn.md": {
+      "source": "post/game-mahjong-rules/index.md",
+      "sourceHash": "9c081cb6b1fe78b33e3e48a5a5384e17ff04fd7db16d80a585dd6a7950ceed44",
+      "translationHash": "137463c9b1ce12dd0967cce68211c4eb3baef1319db65dbebb609f4db9f41f24",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳をWRC 2025とMリーグ公式戦ルールに照合。四人打ちの範囲、親の初手、チーの制限、特殊なアガリ形、ドラと役、フリテンを補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で面子、雀頭、門前、テンパイ、ロン、ツモ、リーチ、タンヤオ、役牌を照合。役牌に場風を追加し、鳴いたタンヤオの扱いをルール別に明示。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数牌108枚と字牌28枚の計136枚、標準形4×3＋2＝14枚を再計算。例の234m 456m 345p 678s 55pが4面子1雀頭で2～8のみであることを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。面子の表記と役のMermaid分類図を照合。Edgeで13版の図の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "World Riichi Championshipの2025年規則とMリーグ公式戦ルールを参照。両公式ページはHTTPS HEADで200。"
+        }
+      },
+      "summary": "四人打ちリーチ麻雀に対象を明確化。役牌、リーチ、タンヤオの条件、ドラ、フリテン、特殊形と牌数の説明を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。英語の図とアラビア語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "ルールの全細則や得点計算の網羅的な解説は未実施。対局ごとの採用規則の確認が必要。"
+      ]
+    },
+    "post/game-mahjong-rules/index.zh-tw.md": {
+      "source": "post/game-mahjong-rules/index.md",
+      "sourceHash": "9c081cb6b1fe78b33e3e48a5a5384e17ff04fd7db16d80a585dd6a7950ceed44",
+      "translationHash": "251b3af314925f602958b52815cb33f32b4736b62c6d0855569f3408e9efe1eb",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳をWRC 2025とMリーグ公式戦ルールに照合。四人打ちの範囲、親の初手、チーの制限、特殊なアガリ形、ドラと役、フリテンを補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で面子、雀頭、門前、テンパイ、ロン、ツモ、リーチ、タンヤオ、役牌を照合。役牌に場風を追加し、鳴いたタンヤオの扱いをルール別に明示。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数牌108枚と字牌28枚の計136枚、標準形4×3＋2＝14枚を再計算。例の234m 456m 345p 678s 55pが4面子1雀頭で2～8のみであることを確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。面子の表記と役のMermaid分類図を照合。Edgeで13版の図の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "World Riichi Championshipの2025年規則とMリーグ公式戦ルールを参照。両公式ページはHTTPS HEADで200。"
+        }
+      },
+      "summary": "四人打ちリーチ麻雀に対象を明確化。役牌、リーチ、タンヤオの条件、ドラ、フリテン、特殊形と牌数の説明を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。英語の図とアラビア語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "ルールの全細則や得点計算の網羅的な解説は未実施。対局ごとの採用規則の確認が必要。"
+      ]
+    }
+  }
+}

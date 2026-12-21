@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "article": "post/philosophy-c-language-pointers",
+  "source": "post/philosophy-c-language-pointers/index.md",
+  "sourceHash": "130f38c256580d34fcd9f21d2ad4c116bebac3b85c7105aafbc91684947fbd45",
+  "status": "ai_review_all_12_locales_pending_native_signoff_and_deployment_check",
+  "updatedAt": "2026-12-19",
+  "reviewer": "Codex (AI)",
+  "translationsAvailable": [
+    "content/post/philosophy-c-language-pointers/index.ar.md",
+    "content/post/philosophy-c-language-pointers/index.de.md",
+    "content/post/philosophy-c-language-pointers/index.en.md",
+    "content/post/philosophy-c-language-pointers/index.es.md",
+    "content/post/philosophy-c-language-pointers/index.fr.md",
+    "content/post/philosophy-c-language-pointers/index.hi.md",
+    "content/post/philosophy-c-language-pointers/index.id.md",
+    "content/post/philosophy-c-language-pointers/index.ko.md",
+    "content/post/philosophy-c-language-pointers/index.pt.md",
+    "content/post/philosophy-c-language-pointers/index.ru.md",
+    "content/post/philosophy-c-language-pointers/index.zh-cn.md",
+    "content/post/philosophy-c-language-pointers/index.zh-tw.md"
+  ],
+  "translationsRead": [
+    "content/post/philosophy-c-language-pointers/index.ar.md",
+    "content/post/philosophy-c-language-pointers/index.de.md",
+    "content/post/philosophy-c-language-pointers/index.en.md",
+    "content/post/philosophy-c-language-pointers/index.es.md",
+    "content/post/philosophy-c-language-pointers/index.fr.md",
+    "content/post/philosophy-c-language-pointers/index.hi.md",
+    "content/post/philosophy-c-language-pointers/index.id.md",
+    "content/post/philosophy-c-language-pointers/index.ko.md",
+    "content/post/philosophy-c-language-pointers/index.pt.md",
+    "content/post/philosophy-c-language-pointers/index.ru.md",
+    "content/post/philosophy-c-language-pointers/index.zh-cn.md",
+    "content/post/philosophy-c-language-pointers/index.zh-tw.md"
+  ],
+  "translationsReviewed": [
+    "content/post/philosophy-c-language-pointers/index.ar.md",
+    "content/post/philosophy-c-language-pointers/index.de.md",
+    "content/post/philosophy-c-language-pointers/index.en.md",
+    "content/post/philosophy-c-language-pointers/index.es.md",
+    "content/post/philosophy-c-language-pointers/index.fr.md",
+    "content/post/philosophy-c-language-pointers/index.hi.md",
+    "content/post/philosophy-c-language-pointers/index.id.md",
+    "content/post/philosophy-c-language-pointers/index.ko.md",
+    "content/post/philosophy-c-language-pointers/index.pt.md",
+    "content/post/philosophy-c-language-pointers/index.ru.md",
+    "content/post/philosophy-c-language-pointers/index.zh-cn.md",
+    "content/post/philosophy-c-language-pointers/index.zh-tw.md"
+  ],
+  "reviewedTranslationCount": 12,
+  "remaining": [
+    "No native-language editor or C subject-matter expert has signed off.",
+    "Full production build, accessibility/browser review, deployment, and live post-deployment verification remain outstanding."
+  ],
+  "reviewEvidence": "docs/translation-review/post/philosophy-c-language-pointers/review.json",
+  "reviewedAt": "2026-12-19",
+  "partialWork": {
+    "scopeNote": "All twelve available translation editions were compared with the Japanese source. There is no Thai translation in this article bundle.",
+    "findings": "Corrected the French dangling-pointer terminology and removed its unrelated Hegel link. Added missing localized pointer-guide links to Arabic, Russian, Simplified Chinese, and Traditional Chinese editions; restored the Russian Dennis Ritchie biography link. The Russian finite-automata link is relevant and its target was verified.",
+    "renderCheck": "Hugo article-slice build generated the Japanese source, all twelve translations, and all localized biography and pointer-guide targets; it also generated the additional Russian automata target. Every article page has six H2 headings and two Mermaid diagrams with three directed edges each."
+  },
+  "buildEvidence": "docs/translation-review/post/philosophy-c-language-pointers/render-2026-12-19.json"
+}

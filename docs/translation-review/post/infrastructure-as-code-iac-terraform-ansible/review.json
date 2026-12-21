@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/infrastructure-as-code-iac-terraform-ansible/index.ar.md": {
+      "source": "post/infrastructure-as-code-iac-terraform-ansible/index.md",
+      "sourceHash": "0cd6870613224da3024938e543b5a56bcadd2a484b72f5db5542d19ff0a4b647",
+      "translationHash": "23800416d2b43e5f01cfca59707097aca9428e27a6e2754a994fe89ff284150f",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でIaC、置き換え、Terraformの計画と状態、Ansibleの実行順序、Packerとの連携を照合。ドリフトの検出と変更適用を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "宣言的構成、状態、ロック、冪等性、エージェントレス、イメージの用語を公式文書と照合。S3のロック設定とDynamoDBロックの非推奨を明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式は含まれない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のTerraform init、plan、show、applyとAnsible checkの引数を公式文書と静的照合。3図をEdgeで描画確認。実インフラへの適用は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Terraform、Ansible、Packerの公式文書11件をHTTP 200で確認。"
+        }
+      },
+      "summary": "状態ファイルを現実の全状態と同一視する説明、ロックの必須条件、Ansibleの冪等性と接続方式の断定を修正。適用前の計画確認と秘密情報の扱いを追記。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と運用専門家の独立校閲は未実施。",
+        "コードは公式文書との静的照合。TerraformとAnsibleの実環境での実行は未実施。applyは実資源を変更し得る。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/infrastructure-as-code-iac-terraform-ansible/index.de.md": {
+      "source": "post/infrastructure-as-code-iac-terraform-ansible/index.md",
+      "sourceHash": "0cd6870613224da3024938e543b5a56bcadd2a484b72f5db5542d19ff0a4b647",
+      "translationHash": "6613282f9f100f5400a2d8dd8091721252f1531e20040ab1e1f7a9b2043c1847",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でIaC、置き換え、Terraformの計画と状態、Ansibleの実行順序、Packerとの連携を照合。ドリフトの検出と変更適用を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "宣言的構成、状態、ロック、冪等性、エージェントレス、イメージの用語を公式文書と照合。S3のロック設定とDynamoDBロックの非推奨を明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式は含まれない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のTerraform init、plan、show、applyとAnsible checkの引数を公式文書と静的照合。3図をEdgeで描画確認。実インフラへの適用は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Terraform、Ansible、Packerの公式文書11件をHTTP 200で確認。"
+        }
+      },
+      "summary": "状態ファイルを現実の全状態と同一視する説明、ロックの必須条件、Ansibleの冪等性と接続方式の断定を修正。適用前の計画確認と秘密情報の扱いを追記。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と運用専門家の独立校閲は未実施。",
+        "コードは公式文書との静的照合。TerraformとAnsibleの実環境での実行は未実施。applyは実資源を変更し得る。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/infrastructure-as-code-iac-terraform-ansible/index.en.md": {
+      "source": "post/infrastructure-as-code-iac-terraform-ansible/index.md",
+      "sourceHash": "0cd6870613224da3024938e543b5a56bcadd2a484b72f5db5542d19ff0a4b647",
+      "translationHash": "ab5627f735b91aa6b5d1125fbe6a3f1f069603d1d4bee12210f30c743f932a12",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でIaC、置き換え、Terraformの計画と状態、Ansibleの実行順序、Packerとの連携を照合。ドリフトの検出と変更適用を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "宣言的構成、状態、ロック、冪等性、エージェントレス、イメージの用語を公式文書と照合。S3のロック設定とDynamoDBロックの非推奨を明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式は含まれない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のTerraform init、plan、show、applyとAnsible checkの引数を公式文書と静的照合。3図をEdgeで描画確認。実インフラへの適用は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Terraform、Ansible、Packerの公式文書11件をHTTP 200で確認。"
+        }
+      },
+      "summary": "状態ファイルを現実の全状態と同一視する説明、ロックの必須条件、Ansibleの冪等性と接続方式の断定を修正。適用前の計画確認と秘密情報の扱いを追記。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と運用専門家の独立校閲は未実施。",
+        "コードは公式文書との静的照合。TerraformとAnsibleの実環境での実行は未実施。applyは実資源を変更し得る。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/infrastructure-as-code-iac-terraform-ansible/index.es.md": {
+      "source": "post/infrastructure-as-code-iac-terraform-ansible/index.md",
+      "sourceHash": "0cd6870613224da3024938e543b5a56bcadd2a484b72f5db5542d19ff0a4b647",
+      "translationHash": "dea9414f5ccab003065dd3c17e12d6b3cf823d21cfe2621db472e4c7111cc7f8",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でIaC、置き換え、Terraformの計画と状態、Ansibleの実行順序、Packerとの連携を照合。ドリフトの検出と変更適用を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "宣言的構成、状態、ロック、冪等性、エージェントレス、イメージの用語を公式文書と照合。S3のロック設定とDynamoDBロックの非推奨を明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式は含まれない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のTerraform init、plan、show、applyとAnsible checkの引数を公式文書と静的照合。3図をEdgeで描画確認。実インフラへの適用は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Terraform、Ansible、Packerの公式文書11件をHTTP 200で確認。"
+        }
+      },
+      "summary": "状態ファイルを現実の全状態と同一視する説明、ロックの必須条件、Ansibleの冪等性と接続方式の断定を修正。適用前の計画確認と秘密情報の扱いを追記。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と運用専門家の独立校閲は未実施。",
+        "コードは公式文書との静的照合。TerraformとAnsibleの実環境での実行は未実施。applyは実資源を変更し得る。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/infrastructure-as-code-iac-terraform-ansible/index.fr.md": {
+      "source": "post/infrastructure-as-code-iac-terraform-ansible/index.md",
+      "sourceHash": "0cd6870613224da3024938e543b5a56bcadd2a484b72f5db5542d19ff0a4b647",
+      "translationHash": "c05e401678ccc5602e40552e791c53d2265a81fbb6bee3a5101e8f6d69117347",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でIaC、置き換え、Terraformの計画と状態、Ansibleの実行順序、Packerとの連携を照合。ドリフトの検出と変更適用を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "宣言的構成、状態、ロック、冪等性、エージェントレス、イメージの用語を公式文書と照合。S3のロック設定とDynamoDBロックの非推奨を明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式は含まれない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のTerraform init、plan、show、applyとAnsible checkの引数を公式文書と静的照合。3図をEdgeで描画確認。実インフラへの適用は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Terraform、Ansible、Packerの公式文書11件をHTTP 200で確認。"
+        }
+      },
+      "summary": "状態ファイルを現実の全状態と同一視する説明、ロックの必須条件、Ansibleの冪等性と接続方式の断定を修正。適用前の計画確認と秘密情報の扱いを追記。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と運用専門家の独立校閲は未実施。",
+        "コードは公式文書との静的照合。TerraformとAnsibleの実環境での実行は未実施。applyは実資源を変更し得る。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/infrastructure-as-code-iac-terraform-ansible/index.hi.md": {
+      "source": "post/infrastructure-as-code-iac-terraform-ansible/index.md",
+      "sourceHash": "0cd6870613224da3024938e543b5a56bcadd2a484b72f5db5542d19ff0a4b647",
+      "translationHash": "ceff5a74d037818fb44ef20bcca0171c8c3e6d9cd1b037578fdc070d33a233c8",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でIaC、置き換え、Terraformの計画と状態、Ansibleの実行順序、Packerとの連携を照合。ドリフトの検出と変更適用を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "宣言的構成、状態、ロック、冪等性、エージェントレス、イメージの用語を公式文書と照合。S3のロック設定とDynamoDBロックの非推奨を明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式は含まれない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のTerraform init、plan、show、applyとAnsible checkの引数を公式文書と静的照合。3図をEdgeで描画確認。実インフラへの適用は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Terraform、Ansible、Packerの公式文書11件をHTTP 200で確認。"
+        }
+      },
+      "summary": "状態ファイルを現実の全状態と同一視する説明、ロックの必須条件、Ansibleの冪等性と接続方式の断定を修正。適用前の計画確認と秘密情報の扱いを追記。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と運用専門家の独立校閲は未実施。",
+        "コードは公式文書との静的照合。TerraformとAnsibleの実環境での実行は未実施。applyは実資源を変更し得る。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/infrastructure-as-code-iac-terraform-ansible/index.id.md": {
+      "source": "post/infrastructure-as-code-iac-terraform-ansible/index.md",
+      "sourceHash": "0cd6870613224da3024938e543b5a56bcadd2a484b72f5db5542d19ff0a4b647",
+      "translationHash": "b1a2bfec7f35101ca4c34f1b376ef88abc1e6b4921087c401d5eb7aa662cd41c",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でIaC、置き換え、Terraformの計画と状態、Ansibleの実行順序、Packerとの連携を照合。ドリフトの検出と変更適用を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "宣言的構成、状態、ロック、冪等性、エージェントレス、イメージの用語を公式文書と照合。S3のロック設定とDynamoDBロックの非推奨を明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式は含まれない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のTerraform init、plan、show、applyとAnsible checkの引数を公式文書と静的照合。3図をEdgeで描画確認。実インフラへの適用は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Terraform、Ansible、Packerの公式文書11件をHTTP 200で確認。"
+        }
+      },
+      "summary": "状態ファイルを現実の全状態と同一視する説明、ロックの必須条件、Ansibleの冪等性と接続方式の断定を修正。適用前の計画確認と秘密情報の扱いを追記。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と運用専門家の独立校閲は未実施。",
+        "コードは公式文書との静的照合。TerraformとAnsibleの実環境での実行は未実施。applyは実資源を変更し得る。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/infrastructure-as-code-iac-terraform-ansible/index.ko.md": {
+      "source": "post/infrastructure-as-code-iac-terraform-ansible/index.md",
+      "sourceHash": "0cd6870613224da3024938e543b5a56bcadd2a484b72f5db5542d19ff0a4b647",
+      "translationHash": "3d0f21a6255908aaf043b4ed2618a740f4dd3030522382b6a05633acd072278d",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でIaC、置き換え、Terraformの計画と状態、Ansibleの実行順序、Packerとの連携を照合。ドリフトの検出と変更適用を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "宣言的構成、状態、ロック、冪等性、エージェントレス、イメージの用語を公式文書と照合。S3のロック設定とDynamoDBロックの非推奨を明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式は含まれない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のTerraform init、plan、show、applyとAnsible checkの引数を公式文書と静的照合。3図をEdgeで描画確認。実インフラへの適用は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Terraform、Ansible、Packerの公式文書11件をHTTP 200で確認。"
+        }
+      },
+      "summary": "状態ファイルを現実の全状態と同一視する説明、ロックの必須条件、Ansibleの冪等性と接続方式の断定を修正。適用前の計画確認と秘密情報の扱いを追記。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と運用専門家の独立校閲は未実施。",
+        "コードは公式文書との静的照合。TerraformとAnsibleの実環境での実行は未実施。applyは実資源を変更し得る。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/infrastructure-as-code-iac-terraform-ansible/index.pt.md": {
+      "source": "post/infrastructure-as-code-iac-terraform-ansible/index.md",
+      "sourceHash": "0cd6870613224da3024938e543b5a56bcadd2a484b72f5db5542d19ff0a4b647",
+      "translationHash": "5c19d437690972317746921fd185e2d70ef072025a9e13b40dbe4691c5a3e640",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でIaC、置き換え、Terraformの計画と状態、Ansibleの実行順序、Packerとの連携を照合。ドリフトの検出と変更適用を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "宣言的構成、状態、ロック、冪等性、エージェントレス、イメージの用語を公式文書と照合。S3のロック設定とDynamoDBロックの非推奨を明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式は含まれない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のTerraform init、plan、show、applyとAnsible checkの引数を公式文書と静的照合。3図をEdgeで描画確認。実インフラへの適用は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Terraform、Ansible、Packerの公式文書11件をHTTP 200で確認。"
+        }
+      },
+      "summary": "状態ファイルを現実の全状態と同一視する説明、ロックの必須条件、Ansibleの冪等性と接続方式の断定を修正。適用前の計画確認と秘密情報の扱いを追記。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と運用専門家の独立校閲は未実施。",
+        "コードは公式文書との静的照合。TerraformとAnsibleの実環境での実行は未実施。applyは実資源を変更し得る。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/infrastructure-as-code-iac-terraform-ansible/index.ru.md": {
+      "source": "post/infrastructure-as-code-iac-terraform-ansible/index.md",
+      "sourceHash": "0cd6870613224da3024938e543b5a56bcadd2a484b72f5db5542d19ff0a4b647",
+      "translationHash": "d4372a862971a15534a6c07d0b967724fb575197bd43cefcc94487922f6f1de1",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でIaC、置き換え、Terraformの計画と状態、Ansibleの実行順序、Packerとの連携を照合。ドリフトの検出と変更適用を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "宣言的構成、状態、ロック、冪等性、エージェントレス、イメージの用語を公式文書と照合。S3のロック設定とDynamoDBロックの非推奨を明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式は含まれない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のTerraform init、plan、show、applyとAnsible checkの引数を公式文書と静的照合。3図をEdgeで描画確認。実インフラへの適用は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Terraform、Ansible、Packerの公式文書11件をHTTP 200で確認。"
+        }
+      },
+      "summary": "状態ファイルを現実の全状態と同一視する説明、ロックの必須条件、Ansibleの冪等性と接続方式の断定を修正。適用前の計画確認と秘密情報の扱いを追記。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と運用専門家の独立校閲は未実施。",
+        "コードは公式文書との静的照合。TerraformとAnsibleの実環境での実行は未実施。applyは実資源を変更し得る。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/infrastructure-as-code-iac-terraform-ansible/index.zh-cn.md": {
+      "source": "post/infrastructure-as-code-iac-terraform-ansible/index.md",
+      "sourceHash": "0cd6870613224da3024938e543b5a56bcadd2a484b72f5db5542d19ff0a4b647",
+      "translationHash": "51e4cf0ae20f70924a4a5cba21c11ff70d84e38ddc0c7c22d620057c16dfc93c",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でIaC、置き換え、Terraformの計画と状態、Ansibleの実行順序、Packerとの連携を照合。ドリフトの検出と変更適用を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "宣言的構成、状態、ロック、冪等性、エージェントレス、イメージの用語を公式文書と照合。S3のロック設定とDynamoDBロックの非推奨を明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式は含まれない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のTerraform init、plan、show、applyとAnsible checkの引数を公式文書と静的照合。3図をEdgeで描画確認。実インフラへの適用は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Terraform、Ansible、Packerの公式文書11件をHTTP 200で確認。"
+        }
+      },
+      "summary": "状態ファイルを現実の全状態と同一視する説明、ロックの必須条件、Ansibleの冪等性と接続方式の断定を修正。適用前の計画確認と秘密情報の扱いを追記。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と運用専門家の独立校閲は未実施。",
+        "コードは公式文書との静的照合。TerraformとAnsibleの実環境での実行は未実施。applyは実資源を変更し得る。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/infrastructure-as-code-iac-terraform-ansible/index.zh-tw.md": {
+      "source": "post/infrastructure-as-code-iac-terraform-ansible/index.md",
+      "sourceHash": "0cd6870613224da3024938e543b5a56bcadd2a484b72f5db5542d19ff0a4b647",
+      "translationHash": "6d70fba804010e3d7ade4a3bc7a7103c77a08c38801526c5debc0a6f5512c49b",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でIaC、置き換え、Terraformの計画と状態、Ansibleの実行順序、Packerとの連携を照合。ドリフトの検出と変更適用を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "宣言的構成、状態、ロック、冪等性、エージェントレス、イメージの用語を公式文書と照合。S3のロック設定とDynamoDBロックの非推奨を明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式は含まれない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のTerraform init、plan、show、applyとAnsible checkの引数を公式文書と静的照合。3図をEdgeで描画確認。実インフラへの適用は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Terraform、Ansible、Packerの公式文書11件をHTTP 200で確認。"
+        }
+      },
+      "summary": "状態ファイルを現実の全状態と同一視する説明、ロックの必須条件、Ansibleの冪等性と接続方式の断定を修正。適用前の計画確認と秘密情報の扱いを追記。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と運用専門家の独立校閲は未実施。",
+        "コードは公式文書との静的照合。TerraformとAnsibleの実環境での実行は未実施。applyは実資源を変更し得る。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    }
+  }
+}

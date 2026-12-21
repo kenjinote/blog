@@ -1,0 +1,894 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/galois/index.ar.md": {
+      "source": "post/galois/index.md",
+      "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
+      "translationHash": "18e81dea6a56d1ec94b6f96e8bf43bbf03707145e7c370f1b94cc6a6fcae5a08",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Completed a sentence-by-sentence comparison of all 44 Markdown body blocks with the Japanese source. Corrected the examination and father-death context, Academy submission chronology, duel heading and uncertainty, manuscript-note anecdote, and final-words account."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Arabic mathematical and historical terminology throughout, including Galois correspondence, fields and groups, splitting fields, finite Galois extensions, radical solvability, and generic polynomials."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all mathematical statements, formulas, and Mermaid node/arrow relationships with the source; checked finite Galois correspondence with Gal(L/M), reversed inclusion, the characteristic-zero criterion, and the generic S_n versus specific-polynomial subgroup distinction."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The article contains no executable code. Compared the Mermaid diagram text and graph structure with the source and confirmed Hugo generated the page; no Mermaid renderer was run."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Audited all article links. The eight unique Arabic routes for Galois, Galois theory, Legendre, Lagrange, Cauchy, Abel, Liouville, and groups/rings/fields were generated in the targeted Hugo build. Site-wide navigation and external URLs were outside this check."
+        }
+      },
+      "summary": "Full AI sentence-by-sentence comparison of the Arabic translation with the Japanese source across all 44 Markdown body blocks. Corrected historical phrasing and Arabic math terminology, checked formulas and diagram structure, and verified all linked article routes in a targeted Hugo build.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Arabic editor has signed off.",
+        "Historical claims outside corrected passages were checked for translation fidelity but not all independently re-researched.",
+        "The Mermaid diagram was compared structurally but not rendered by a Mermaid renderer; no RTL visual review was performed.",
+        "No full-site build or deployed-page review was performed; site-wide navigation and external links were outside the targeted route check."
+      ],
+      "sources": [
+        {
+          "title": "MacTutor History of Mathematics: Évariste Galois biography",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Galois/"
+        },
+        {
+          "title": "T. Rothman, “Genius and Biographers: The Fictionalization of Évariste Galois,” American Mathematical Monthly 89 (1982)",
+          "url": "https://bpb-us-e1.wpmucdn.com/sites.tufts.edu/dist/8/3572/files/2015/11/rothman.pdf"
+        },
+        {
+          "title": "MIT lecture notes on Galois theory and solvable groups",
+          "url": "https://math.mit.edu/classes/18.095/2015IAP/lecture10/lect_notes.pdf"
+        },
+        {
+          "title": "MIT notes: Number Fields and Galois Theory",
+          "url": "https://math.mit.edu/research/highschool/primes/circle/documents/2021/Choe_Rastogi.pdf"
+        }
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/galois-bio-ar-content --destination .tmp/galois-bio-ar-review/public --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "generatedReviewedRoutes": [
+          "/ar/p/galois/",
+          "/ar/p/galois-theory/",
+          "/ar/p/legendre/",
+          "/ar/p/lagrange/",
+          "/ar/p/cauchy/",
+          "/ar/p/abel/",
+          "/ar/p/liouville/",
+          "/ar/p/groups-rings-and-fields/"
+        ],
+        "renderedChecks": "All eight unique linked Arabic article routes were generated. Rendered Galois HTML contains the corrected Arabic term for splitting field, the Galois-correspondence heading and diagram labels, and the corrected historical wording.",
+        "warnings": [
+          "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
+          "Site-wide routes were outside the targeted bundle. No Mermaid visual, RTL browser, full-site, or deployed-page review was performed."
+        ]
+      }
+    },
+    "post/galois/index.en.md": {
+      "source": "post/galois/index.md",
+      "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
+      "translationHash": "bac712f4e97d616ea4d1c16b68d64280f67bb6e8e7446ce8ad83824160c686d6",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Completed a sentence-by-sentence comparison of all 44 Markdown blocks against the Japanese source. Corrected the opening chronology, father’s death context, Academy submission account, duel uncertainty, and wording around the final-words anecdote. The translation now follows the source throughout."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terminology throughout the English article, including fields, groups, intermediate and splitting fields, finite Galois extensions, solvability by radicals, characteristic zero, general polynomials, and proper subgroups."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared every mathematical explanation and formula with the Japanese source; verified the finite Galois correspondence using Gal(L/M), the characteristic-zero radical criterion, and the distinction between the generic polynomial group S_n and a specific polynomial’s subgroup."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The article contains no executable source code. Compared the Mermaid flowchart text and node/arrow relationships against the Japanese source; Hugo parsed and generated the page, but the Mermaid diagram was not independently rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Audited every article link: seven unique English article routes (Galois, Galois theory, Legendre, Cauchy, Abel, Liouville, and groups/rings/fields) were generated in the targeted Hugo build. The article contains no links to external hosts."
+        }
+      },
+      "summary": "Full AI sentence-by-sentence comparison of the English translation with the Japanese source, covering all 44 Markdown blocks. Verified and corrected historical wording and mathematical scope, checked diagram structure and all article links, and confirmed the targeted Hugo output.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native English editor has signed off.",
+        "Historical claims outside the corrected passages were checked for faithful translation but not all independently re-researched.",
+        "The Mermaid diagram was compared structurally but not rendered by a Mermaid renderer.",
+        "No full-site build or deployed-page review was performed."
+      ],
+      "sources": [
+        {
+          "title": "MacTutor History of Mathematics: Évariste Galois biography",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Galois/"
+        },
+        {
+          "title": "T. Rothman, “Genius and Biographers: The Fictionalization of Évariste Galois,” American Mathematical Monthly 89 (1982)",
+          "url": "https://bpb-us-e1.wpmucdn.com/sites.tufts.edu/dist/8/3572/files/2015/11/rothman.pdf"
+        },
+        {
+          "title": "MIT lecture notes on Galois theory and solvable groups",
+          "url": "https://math.mit.edu/classes/18.095/2015IAP/lecture10/lect_notes.pdf"
+        },
+        {
+          "title": "MIT notes: Number Fields and Galois Theory",
+          "url": "https://math.mit.edu/research/highschool/primes/circle/documents/2021/Choe_Rastogi.pdf"
+        }
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/galois-bio-en-content --destination .tmp/galois-bio-en-review/public --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "generatedReviewedRoutes": [
+          "/en/p/galois/",
+          "/en/p/galois-theory/",
+          "/en/p/legendre/",
+          "/en/p/cauchy/",
+          "/en/p/abel/",
+          "/en/p/liouville/",
+          "/en/p/groups-rings-and-fields/"
+        ],
+        "renderedChecks": "All seven unique internal article routes were generated. Rendered Galois HTML contains the characteristic-zero and splitting-field criterion and the revised ending; all 44 Markdown blocks align with the Japanese source. No external hosts are linked from the article.",
+        "warnings": [
+          "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
+          "Site-wide routes were outside the targeted bundle. The Mermaid diagram was not parsed or visually rendered; no full-site or deployed-page review was performed."
+        ]
+      }
+    },
+    "post/galois/index.de.md": {
+      "source": "post/galois/index.md",
+      "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
+      "translationHash": "dea8bd5f4d2cbb4a205b152be5948aae6ea723805c019d3a331d1d3356ba526d",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Completed a sentence-by-sentence comparison of all 44 Markdown blocks against the Japanese source. Corrected the opening chronology, exam context and oral-communication caveat, Academy submission timeline, Poisson review, duel participants and uncertainty, the manuscript-note legend, and the final-words anecdote."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terminology throughout the German article, including fields, groups, intermediate and splitting fields, finite Galois extensions, solvability by radicals, characteristic zero, and general polynomials."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all mathematical explanations and formulas with the source; checked finite Galois correspondence with Gal(L/M), its inclusion-reversing property, the characteristic-zero radical criterion, and the distinction between the generic polynomial group S_n and specific-polynomial subgroups."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There is no executable source code. The Mermaid flowchart and its nodes/arrows were compared structurally with the Japanese source; Hugo generated the page, but no Mermaid renderer was run."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Audited all article links: the seven unique German routes for Galois, Galois theory, Legendre, Cauchy, Abel, Liouville, and groups/rings/fields were generated. The article contains no links to external hosts."
+        }
+      },
+      "summary": "Full AI sentence-by-sentence comparison of the German translation with the Japanese source across all 44 Markdown blocks. Corrected historical timeline and scope, checked mathematical language and formulas, compared the diagram structure, and verified all article routes in a targeted Hugo build.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native German editor has signed off.",
+        "Historical claims outside the corrected passages were checked for faithful translation but not all independently re-researched.",
+        "The Mermaid diagram was compared structurally but not rendered by a Mermaid renderer.",
+        "No full-site build or deployed-page review was performed."
+      ],
+      "sources": [
+        {
+          "title": "MacTutor History of Mathematics: Évariste Galois biography",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Galois/"
+        },
+        {
+          "title": "T. Rothman, “Genius and Biographers: The Fictionalization of Évariste Galois,” American Mathematical Monthly 89 (1982)",
+          "url": "https://bpb-us-e1.wpmucdn.com/sites.tufts.edu/dist/8/3572/files/2015/11/rothman.pdf"
+        },
+        {
+          "title": "MIT lecture notes on Galois theory and solvable groups",
+          "url": "https://math.mit.edu/classes/18.095/2015IAP/lecture10/lect_notes.pdf"
+        },
+        {
+          "title": "MIT notes: Number Fields and Galois Theory",
+          "url": "https://math.mit.edu/research/highschool/primes/circle/documents/2021/Choe_Rastogi.pdf"
+        }
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/galois-bio-de-content --destination .tmp/galois-bio-de-review/public --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "generatedReviewedRoutes": [
+          "/de/p/galois/",
+          "/de/p/galois-theory/",
+          "/de/p/legendre/",
+          "/de/p/cauchy/",
+          "/de/p/abel/",
+          "/de/p/liouville/",
+          "/de/p/groups-rings-and-fields/"
+        ],
+        "renderedChecks": "All seven unique German article routes were generated. Rendered Galois HTML contains the corrected Poisson-review passage and named duel participant; all 44 Markdown blocks align with the Japanese source. No external hosts are linked from the article.",
+        "warnings": [
+          "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
+          "Site-wide routes were outside the targeted bundle. The Mermaid diagram was not parsed or visually rendered; no full-site or deployed-page review was performed."
+        ]
+      }
+    },
+    "post/galois/index.es.md": {
+      "source": "post/galois/index.md",
+      "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
+      "translationHash": "e31571bee60922a3ee26a2840ef664d70b40f0ab79a94ad35758c044f9aa95ce",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Comparación frase por frase completada para los 44 bloques Markdown. Se corrigieron el contexto y la cronología del examen y del suicidio del padre, el proceso de revisión de Cauchy/Fourier/Poisson, los participantes y la incertidumbre del duelo, la leyenda de la nota marginal y la anécdota de las últimas palabras."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Terminología revisada en todo el artículo: cuerpos, grupos, cuerpos intermedios y de descomposición, extensiones finitas de Galois, resolubilidad por radicales, característica cero y polinomios generales."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Todas las explicaciones y fórmulas se compararon con la fuente; se verificaron la correspondencia de Galois finita con Gal(L/M) y el orden inverso, el criterio de característica cero y la diferencia entre el grupo S_n genérico y subgrupos de polinomios concretos."
+        },
+        "code": {
+          "status": "checked",
+          "note": "El artículo no contiene código fuente ejecutable. El texto y la estructura del diagrama Mermaid se compararon con la fuente japonesa; Hugo generó la página, pero el diagrama no se procesó con un renderizador Mermaid."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Se revisaron todos los enlaces del artículo: se generaron las siete rutas únicas en español para Galois, teoría de Galois, Legendre, Cauchy, Abel, Liouville y grupos/anillos/cuerpos. El artículo no enlaza hosts externos."
+        }
+      },
+      "summary": "Comparación completa por IA, frase por frase, de los 44 bloques Markdown de la versión española con la fuente japonesa. Se corrigieron cronología y alcance histórico, se verificaron términos y fórmulas y se generaron todas las rutas enlazadas en un build Hugo dirigido.",
+      "limitations": [
+        "Revisor: Codex (IA); ningún editor nativo de español ha aprobado el texto.",
+        "Los datos históricos fuera de los pasajes corregidos se comprobaron para fidelidad de traducción, pero no todos se investigaron de nuevo de forma independiente.",
+        "El diagrama Mermaid se comparó estructuralmente, pero no se renderizó con Mermaid.",
+        "No se ejecutó una compilación completa del sitio ni una revisión de la página publicada."
+      ],
+      "sources": [
+        {
+          "title": "MacTutor History of Mathematics: Évariste Galois biography",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Galois/"
+        },
+        {
+          "title": "T. Rothman, “Genius and Biographers: The Fictionalization of Évariste Galois,” American Mathematical Monthly 89 (1982)",
+          "url": "https://bpb-us-e1.wpmucdn.com/sites.tufts.edu/dist/8/3572/files/2015/11/rothman.pdf"
+        },
+        {
+          "title": "MIT lecture notes on Galois theory and solvable groups",
+          "url": "https://math.mit.edu/classes/18.095/2015IAP/lecture10/lect_notes.pdf"
+        },
+        {
+          "title": "MIT notes: Number Fields and Galois Theory",
+          "url": "https://math.mit.edu/research/highschool/primes/circle/documents/2021/Choe_Rastogi.pdf"
+        }
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/galois-bio-es-content --destination .tmp/galois-bio-es-review/public --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "generatedReviewedRoutes": [
+          "/es/p/galois/",
+          "/es/p/galois-theory/",
+          "/es/p/legendre/",
+          "/es/p/cauchy/",
+          "/es/p/abel/",
+          "/es/p/liouville/",
+          "/es/p/groups-rings-and-fields/"
+        ],
+        "renderedChecks": "Se generaron las siete rutas únicas enlazadas en español. El HTML renderizado contiene las revisiones de las memorias de Fourier y Poisson y el participante identificado del duelo; los 44 bloques Markdown están alineados con la fuente. El artículo no enlaza hosts externos.",
+        "warnings": [
+          "El build limitado a artículos advierte de layouts search/archive/JSON ausentes y cadenas de interfaz portuguesa sin traducir.",
+          "Las rutas globales quedaron fuera del bundle. El diagrama Mermaid no se procesó ni renderizó; no hubo build completo ni revisión tras publicación."
+        ]
+      }
+    },
+    "post/galois/index.fr.md": {
+      "source": "post/galois/index.md",
+      "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
+      "translationHash": "dd7c8e8e18198f287823276a1da60c73ffd87e7f9fa176505394817a9ca6791f",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Comparaison phrase par phrase terminée pour les 44 blocs Markdown. Corrections : contexte et chronologie de l’examen et du suicide du père, processus d’évaluation par Cauchy/Fourier/Poisson, participants et incertitudes du duel, légende de la note marginale et anecdote des derniers mots."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Terminologie vérifiée dans tout l’article : corps, groupes, corps intermédiaires et de décomposition, extensions finies de Galois, résolubilité par radicaux, caractéristique zéro et polynômes généraux."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Toutes les explications et formules ont été comparées à la source ; vérification de la correspondance de Galois finie avec Gal(L/M) et l’inversion de l’inclusion, du critère en caractéristique zéro et de la distinction entre le groupe S_n générique et les sous-groupes de polynômes particuliers."
+        },
+        "code": {
+          "status": "checked",
+          "note": "L’article ne contient pas de code source exécutable. La structure et le texte du diagramme Mermaid ont été comparés à la source japonaise ; Hugo a généré la page, mais le diagramme n’a pas été traité par un moteur Mermaid."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Tous les liens de l’article ont été vérifiés : les sept routes françaises distinctes vers Galois, théorie de Galois, Legendre, Cauchy, Abel, Liouville et groupes/anneaux/corps ont été générées. Aucun lien vers un hôte externe ne figure dans l’article."
+        }
+      },
+      "summary": "Comparaison complète par IA, phrase par phrase, des 44 blocs Markdown de la version française avec la source japonaise. La chronologie et la portée historique ont été corrigées, les termes et formules vérifiés, et toutes les routes liées générées dans un build Hugo ciblé.",
+      "limitations": [
+        "Relecteur : Codex (IA) ; aucun éditeur francophone natif n’a validé le texte.",
+        "Les affirmations historiques hors des passages corrigés ont été vérifiées quant à leur traduction, mais n’ont pas toutes été recherchées à nouveau indépendamment.",
+        "Le diagramme Mermaid a été comparé structurellement, mais n’a pas été rendu par un moteur Mermaid.",
+        "Aucun build complet du site ni contrôle de la page publiée n’a été effectué."
+      ],
+      "sources": [
+        {
+          "title": "MacTutor History of Mathematics: Évariste Galois biography",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Galois/"
+        },
+        {
+          "title": "T. Rothman, “Genius and Biographers: The Fictionalization of Évariste Galois,” American Mathematical Monthly 89 (1982)",
+          "url": "https://bpb-us-e1.wpmucdn.com/sites.tufts.edu/dist/8/3572/files/2015/11/rothman.pdf"
+        },
+        {
+          "title": "MIT lecture notes on Galois theory and solvable groups",
+          "url": "https://math.mit.edu/classes/18.095/2015IAP/lecture10/lect_notes.pdf"
+        },
+        {
+          "title": "MIT notes: Number Fields and Galois Theory",
+          "url": "https://math.mit.edu/research/highschool/primes/circle/documents/2021/Choe_Rastogi.pdf"
+        }
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/galois-bio-fr-content --destination .tmp/galois-bio-fr-review/public --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "generatedReviewedRoutes": [
+          "/fr/p/galois/",
+          "/fr/p/galois-theory/",
+          "/fr/p/legendre/",
+          "/fr/p/cauchy/",
+          "/fr/p/abel/",
+          "/fr/p/liouville/",
+          "/fr/p/groups-rings-and-fields/"
+        ],
+        "renderedChecks": "Les sept routes françaises distinctes liées ont été générées. Le HTML rendu contient les corrections sur l’évaluation des mémoires de Fourier et Poisson ainsi que le nom du participant au duel ; les 44 blocs sont alignés avec la source. Aucun hôte externe n’est lié depuis l’article.",
+        "warnings": [
+          "Le build limité à quelques articles signale des layouts search/archive/JSON absents et des chaînes d’interface portugaises non traduites.",
+          "Les routes globales sont hors du bundle. Le diagramme Mermaid n’a pas été traité ni rendu ; aucun build complet ou contrôle après publication."
+        ]
+      }
+    },
+    "post/galois/index.hi.md": {
+      "source": "post/galois/index.md",
+      "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
+      "translationHash": "631fce774ccc79cf4843d98e85a3cfeed8ea31471dd7e4a54464f73b75e5eeeb",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Completed a sentence-by-sentence comparison of all 44 Markdown body blocks with the Japanese source. Corrected the exam chronology and father’s death context, Academy submission and review history, duel participants and uncertainty, the manuscript-margin legend, and the final-words anecdote."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Hindi terminology throughout, including fields, groups, intermediate and splitting fields, finite Galois extensions, solvability by radicals, characteristic zero, and general polynomials."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared every mathematical explanation and formula with the source; checked finite Galois correspondence with Gal(L/M) and reversed inclusion, the characteristic-zero radical criterion, and the distinction between the generic polynomial group S_n and a specific polynomial’s subgroup."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The article contains no executable source code. Compared the Mermaid flowchart text, nodes, and arrow relationships with the Japanese source. Hugo parsed and generated the page, but the diagram was not independently rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Audited every article link. The seven unique Hindi routes for Galois, Galois theory, Legendre, Cauchy, Abel, Liouville, and groups/rings/fields were generated in the targeted Hugo build. Site-wide navigation routes and external URLs were outside this check."
+        }
+      },
+      "summary": "Full AI sentence-by-sentence comparison of the Hindi translation with the Japanese source across all 44 Markdown body blocks. Corrected historical wording, checked terminology and mathematical scope, compared diagram structure, and verified all linked article routes in a targeted Hugo build.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Hindi editor has signed off.",
+        "Historical claims outside the corrected passages were checked for faithful translation but not all independently re-researched.",
+        "The Mermaid diagram was compared structurally but not rendered by a Mermaid renderer.",
+        "No full-site build or deployed-page review was performed; site-wide navigation and external links were outside the targeted route check."
+      ],
+      "sources": [
+        {
+          "title": "MacTutor History of Mathematics: Évariste Galois biography",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Galois/"
+        },
+        {
+          "title": "T. Rothman, “Genius and Biographers: The Fictionalization of Évariste Galois,” American Mathematical Monthly 89 (1982)",
+          "url": "https://bpb-us-e1.wpmucdn.com/sites.tufts.edu/dist/8/3572/files/2015/11/rothman.pdf"
+        },
+        {
+          "title": "MIT lecture notes on Galois theory and solvable groups",
+          "url": "https://math.mit.edu/classes/18.095/2015IAP/lecture10/lect_notes.pdf"
+        },
+        {
+          "title": "MIT notes: Number Fields and Galois Theory",
+          "url": "https://math.mit.edu/research/highschool/primes/circle/documents/2021/Choe_Rastogi.pdf"
+        }
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/galois-bio-hi-content --destination .tmp/galois-bio-hi-review/public --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "generatedReviewedRoutes": [
+          "/hi/p/galois/",
+          "/hi/p/galois-theory/",
+          "/hi/p/legendre/",
+          "/hi/p/cauchy/",
+          "/hi/p/abel/",
+          "/hi/p/liouville/",
+          "/hi/p/groups-rings-and-fields/"
+        ],
+        "renderedChecks": "All seven unique linked Hindi article routes were generated. The Galois page was rendered by Hugo; the changed historical passages, mathematics, diagram source, and all 44 Markdown body blocks were checked against the Japanese source.",
+        "warnings": [
+          "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
+          "Site-wide routes were outside the targeted bundle. The Mermaid diagram was not independently rendered; no full-site or deployed-page review was performed."
+        ]
+      }
+    },
+    "post/galois/index.id.md": {
+      "source": "post/galois/index.md",
+      "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
+      "translationHash": "deed9f7246d9e76665efabcaf5fc08aac39cfa61655387079a5c9f0c8bea0f6d",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Completed a sentence-by-sentence comparison of all 44 Markdown body blocks with the Japanese source. Corrected the father-death chronology and context, Academy submission and review history, duel participants and uncertainty, manuscript-margin legend, and final-words anecdote."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Indonesian terminology throughout, including fields/lapangan, groups/grup, Galois correspondence, splitting fields, finite Galois extensions, radical solvability, and generic polynomials."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared mathematical explanations and formulas with the source; checked finite Galois correspondence with Gal(L/M) and reversed inclusion, the characteristic-zero criterion, and the generic S_n versus specific-polynomial subgroup distinction."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There is no executable source code. Compared the Mermaid flowchart text and nodes/arrows against the Japanese source; Hugo generated the page, but the diagram was not independently rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Audited all article links. The seven unique Indonesian routes for Galois, Galois theory, Legendre, Cauchy, Abel, Liouville, and groups/rings/fields were generated in the targeted Hugo build. Site-wide navigation and external URLs were outside this check."
+        }
+      },
+      "summary": "Full AI sentence-by-sentence comparison of the Indonesian translation with the Japanese source across all 44 Markdown body blocks. Corrected historical wording, checked mathematical terminology and scope, compared diagram structure, and verified all linked article routes in a targeted Hugo build.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Indonesian editor has signed off.",
+        "Historical claims outside the corrected passages were checked for translation fidelity but not all independently re-researched.",
+        "The Mermaid diagram was compared structurally but not rendered by a Mermaid renderer.",
+        "No full-site build or deployed-page review was performed; site-wide navigation and external links were outside the targeted route check."
+      ],
+      "sources": [
+        {
+          "title": "MacTutor History of Mathematics: Évariste Galois biography",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Galois/"
+        },
+        {
+          "title": "T. Rothman, “Genius and Biographers: The Fictionalization of Évariste Galois,” American Mathematical Monthly 89 (1982)",
+          "url": "https://bpb-us-e1.wpmucdn.com/sites.tufts.edu/dist/8/3572/files/2015/11/rothman.pdf"
+        },
+        {
+          "title": "MIT lecture notes on Galois theory and solvable groups",
+          "url": "https://math.mit.edu/classes/18.095/2015IAP/lecture10/lect_notes.pdf"
+        },
+        {
+          "title": "MIT notes: Number Fields and Galois Theory",
+          "url": "https://math.mit.edu/research/highschool/primes/circle/documents/2021/Choe_Rastogi.pdf"
+        }
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/galois-bio-id-content --destination .tmp/galois-bio-id-review/public --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "generatedReviewedRoutes": [
+          "/id/p/galois/",
+          "/id/p/galois-theory/",
+          "/id/p/legendre/",
+          "/id/p/cauchy/",
+          "/id/p/abel/",
+          "/id/p/liouville/",
+          "/id/p/groups-rings-and-fields/"
+        ],
+        "renderedChecks": "All seven unique linked Indonesian article routes were generated. Rendered Galois HTML contains the corrected splitting-field term, Galois-correspondence title, and revised historical chronology.",
+        "warnings": [
+          "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
+          "Site-wide routes were outside the targeted bundle. The Mermaid diagram was not independently rendered; no full-site or deployed-page review was performed."
+        ]
+      }
+    },
+    "post/galois/index.ko.md": {
+      "source": "post/galois/index.md",
+      "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
+      "translationHash": "faac78291a9e825082c01a4f37ffb1beb6ab020f3dfe32b65d67494edf6a26f1",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Completed a sentence-by-sentence comparison of all 44 Markdown body blocks with the Japanese source. Corrected the exam chronology and father-death context, Academy submission and review history, duel participants and uncertainty, manuscript-margin legend, and final-words anecdote."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Korean mathematical and historical terms throughout, including fields, groups, Galois correspondence, splitting fields, finite Galois extensions, solvability by radicals, and general polynomials."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all mathematical explanations and formulas with the source; checked finite Galois correspondence with Gal(L/M) and reversed inclusion, the characteristic-zero criterion, and the generic S_n versus specific-polynomial subgroup distinction."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There is no executable source code. Compared Mermaid flowchart text and node/arrow relationships with the Japanese source; Hugo generated the page, but no Mermaid renderer was run."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Audited all article links. The seven unique Korean routes for Galois, Galois theory, Legendre, Cauchy, Abel, Liouville, and groups/rings/fields were generated in the targeted Hugo build. Site-wide navigation and external URLs were outside this check."
+        }
+      },
+      "summary": "Full AI sentence-by-sentence comparison of the Korean translation with the Japanese source across all 44 Markdown body blocks. Corrected historical wording, checked mathematical terminology and scope, compared diagram structure, and verified all linked article routes in a targeted Hugo build.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Korean editor has signed off.",
+        "Historical claims outside corrected passages were checked for translation fidelity but not all independently re-researched.",
+        "The Mermaid diagram was compared structurally but not rendered by a Mermaid renderer.",
+        "No full-site build or deployed-page review was performed; site-wide navigation and external links were outside the targeted route check."
+      ],
+      "sources": [
+        {
+          "title": "MacTutor History of Mathematics: Évariste Galois biography",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Galois/"
+        },
+        {
+          "title": "T. Rothman, “Genius and Biographers: The Fictionalization of Évariste Galois,” American Mathematical Monthly 89 (1982)",
+          "url": "https://bpb-us-e1.wpmucdn.com/sites.tufts.edu/dist/8/3572/files/2015/11/rothman.pdf"
+        },
+        {
+          "title": "MIT lecture notes on Galois theory and solvable groups",
+          "url": "https://math.mit.edu/classes/18.095/2015IAP/lecture10/lect_notes.pdf"
+        },
+        {
+          "title": "MIT notes: Number Fields and Galois Theory",
+          "url": "https://math.mit.edu/research/highschool/primes/circle/documents/2021/Choe_Rastogi.pdf"
+        }
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/galois-bio-ko-content --destination .tmp/galois-bio-ko-review/public --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "generatedReviewedRoutes": [
+          "/ko/p/galois/",
+          "/ko/p/galois-theory/",
+          "/ko/p/legendre/",
+          "/ko/p/cauchy/",
+          "/ko/p/abel/",
+          "/ko/p/liouville/",
+          "/ko/p/groups-rings-and-fields/"
+        ],
+        "renderedChecks": "All seven unique linked Korean article routes were generated. Rendered Galois HTML contains the corrected inclusion-reversing correspondence, named duel participant, and revised 1831 manuscript chronology.",
+        "warnings": [
+          "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
+          "Site-wide routes were outside the targeted bundle. The Mermaid diagram was not independently rendered; no full-site or deployed-page review was performed."
+        ]
+      }
+    },
+    "post/galois/index.pt.md": {
+      "source": "post/galois/index.md",
+      "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
+      "translationHash": "b8ae49ecda5bb25e23f9dfe1be058244fcb828503b914540c7a067df6b29802c",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Completed a sentence-by-sentence comparison of all 44 Markdown body blocks with the Japanese source. Corrected the exam and father-death chronology, Academy submission and review history, duel participants and uncertainty, the manuscript-margin legend, and final-words anecdote."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Portuguese mathematical and historical terminology throughout, including corpos, grupos, correspondência de Galois, corpo de decomposição, extensões finitas, solvabilidade por radicais, and polinômios gerais."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all mathematical explanations and formulas with the source; checked finite Galois correspondence with Gal(L/M) and reversed inclusion, the characteristic-zero criterion, and generic S_n versus specific-polynomial subgroups."
+        },
+        "code": {
+          "status": "checked",
+          "note": "The article contains no executable source code. Compared the Mermaid flowchart text, nodes, and arrow relationships with the source; Hugo generated the page, but the diagram was not independently rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Audited all article links. The seven unique Portuguese routes for Galois, Galois theory, Legendre, Cauchy, Abel, Liouville, and groups/rings/fields were generated in the targeted Hugo build. Site-wide navigation and external URLs were outside this check."
+        }
+      },
+      "summary": "Full AI sentence-by-sentence comparison of the Portuguese translation with the Japanese source across all 44 Markdown body blocks. Corrected historical wording, checked mathematical terminology and scope, compared diagram structure, and verified all linked article routes in a targeted Hugo build.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Portuguese editor has signed off.",
+        "Historical claims outside corrected passages were checked for translation fidelity but not all independently re-researched.",
+        "The Mermaid diagram was compared structurally but not rendered by a Mermaid renderer.",
+        "No full-site build or deployed-page review was performed; site-wide navigation and external links were outside the targeted route check."
+      ],
+      "sources": [
+        {
+          "title": "MacTutor History of Mathematics: Évariste Galois biography",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Galois/"
+        },
+        {
+          "title": "T. Rothman, “Genius and Biographers: The Fictionalization of Évariste Galois,” American Mathematical Monthly 89 (1982)",
+          "url": "https://bpb-us-e1.wpmucdn.com/sites.tufts.edu/dist/8/3572/files/2015/11/rothman.pdf"
+        },
+        {
+          "title": "MIT lecture notes on Galois theory and solvable groups",
+          "url": "https://math.mit.edu/classes/18.095/2015IAP/lecture10/lect_notes.pdf"
+        },
+        {
+          "title": "MIT notes: Number Fields and Galois Theory",
+          "url": "https://math.mit.edu/research/highschool/primes/circle/documents/2021/Choe_Rastogi.pdf"
+        }
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/galois-bio-pt-content --destination .tmp/galois-bio-pt-review/public --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "generatedReviewedRoutes": [
+          "/pt/p/galois/",
+          "/pt/p/galois-theory/",
+          "/pt/p/legendre/",
+          "/pt/p/cauchy/",
+          "/pt/p/abel/",
+          "/pt/p/liouville/",
+          "/pt/p/groups-rings-and-fields/"
+        ],
+        "renderedChecks": "All seven unique linked Portuguese article routes were generated. Rendered Galois HTML includes the revised submission chronology, named duel participant, and finite inclusion-reversing correspondence with Gal(L/M).",
+        "warnings": [
+          "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese site UI strings.",
+          "Site-wide routes were outside the targeted bundle. The Mermaid diagram was not independently rendered; no full-site or deployed-page review was performed."
+        ]
+      }
+    },
+    "post/galois/index.ru.md": {
+      "source": "post/galois/index.md",
+      "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
+      "translationHash": "b255f45e1cd9cf552b23e8b9c5c6a1bafdca5b63f0b53e0a9b3788b50a961b72",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Completed a sentence-by-sentence comparison of all 44 Markdown body blocks with the Japanese source. Corrected the exam chronology and father-death context, Academy submission and review history, duel participants and uncertainty, manuscript-margin legend, and final-words anecdote."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Russian mathematical and historical terminology throughout, including fields, groups, Galois correspondence, splitting fields, finite Galois extensions, radical solvability, and general polynomials."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all mathematical explanations and formulas with the source; checked finite Galois correspondence with Gal(L/M) and reversed inclusion, the characteristic-zero criterion, and the generic S_n versus specific-polynomial subgroup distinction."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There is no executable source code. Compared Mermaid diagram text, nodes, and arrow relationships with the Japanese source; Hugo generated the page, but the diagram was not independently rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Audited all article links. The seven unique Russian routes for Galois, Galois theory, Legendre, Cauchy, Abel, Liouville, and groups/rings/fields were generated in the targeted Hugo build. Site-wide navigation and external URLs were outside this check."
+        }
+      },
+      "summary": "Full AI sentence-by-sentence comparison of the Russian translation with the Japanese source across all 44 Markdown body blocks. Corrected historical wording, checked mathematical terminology and scope, compared diagram structure, and verified all linked article routes in a targeted Hugo build.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Russian editor has signed off.",
+        "Historical claims outside corrected passages were checked for translation fidelity but not all independently re-researched.",
+        "The Mermaid diagram was compared structurally but not rendered by a Mermaid renderer.",
+        "No full-site build or deployed-page review was performed; site-wide navigation and external links were outside the targeted route check."
+      ],
+      "sources": [
+        {
+          "title": "MacTutor History of Mathematics: Évariste Galois biography",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Galois/"
+        },
+        {
+          "title": "T. Rothman, “Genius and Biographers: The Fictionalization of Évariste Galois,” American Mathematical Monthly 89 (1982)",
+          "url": "https://bpb-us-e1.wpmucdn.com/sites.tufts.edu/dist/8/3572/files/2015/11/rothman.pdf"
+        },
+        {
+          "title": "MIT lecture notes on Galois theory and solvable groups",
+          "url": "https://math.mit.edu/classes/18.095/2015IAP/lecture10/lect_notes.pdf"
+        },
+        {
+          "title": "MIT notes: Number Fields and Galois Theory",
+          "url": "https://math.mit.edu/research/highschool/primes/circle/documents/2021/Choe_Rastogi.pdf"
+        }
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/galois-bio-ru-content --destination .tmp/galois-bio-ru-review/public --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "generatedReviewedRoutes": [
+          "/ru/p/galois/",
+          "/ru/p/galois-theory/",
+          "/ru/p/legendre/",
+          "/ru/p/cauchy/",
+          "/ru/p/abel/",
+          "/ru/p/liouville/",
+          "/ru/p/groups-rings-and-fields/"
+        ],
+        "renderedChecks": "All seven unique linked Russian article routes were generated. Rendered Galois HTML contains the complete Legendre passage, the corrected duel participant, finite inclusion-reversing correspondence, and revised 1831 manuscript chronology.",
+        "warnings": [
+          "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
+          "Site-wide routes were outside the targeted bundle. The Mermaid diagram was not independently rendered; no full-site or deployed-page review was performed."
+        ]
+      }
+    },
+    "post/galois/index.zh-cn.md": {
+      "source": "post/galois/index.md",
+      "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
+      "translationHash": "aea3fb1370e168007eb61a546177dcd97ad0750d935dfb73b113d19e20814080",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Completed a sentence-by-sentence comparison of all 44 Markdown body blocks with the Japanese source. Corrected the exam chronology and family context, Academy submission and review history, duel participants and uncertainty, manuscript-margin legend, and final-words anecdote."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Simplified Chinese mathematical and historical terminology throughout, including 域, 群, 伽罗瓦对应, 分裂域, 有限伽罗瓦扩张, 根式可解性, and 一般多项式."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared mathematical explanations and formulas with the source; checked finite Galois correspondence with Gal(L/M) and reversed inclusion, the characteristic-zero criterion, and the generic S_n versus specific-polynomial subgroup distinction."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There is no executable source code. Compared Mermaid diagram text, nodes, and arrow relationships with the Japanese source; Hugo generated the page, but the diagram was not independently rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Audited all article links. The seven unique Simplified Chinese routes for Galois, Galois theory, Legendre, Cauchy, Abel, Liouville, and groups/rings/fields were generated in the targeted Hugo build. Site-wide navigation and external URLs were outside this check."
+        }
+      },
+      "summary": "Full AI sentence-by-sentence comparison of the Simplified Chinese translation with the Japanese source across all 44 Markdown body blocks. Corrected historical wording, checked mathematical terminology and scope, compared diagram structure, and verified all linked article routes in a targeted Hugo build.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Simplified Chinese editor has signed off.",
+        "Historical claims outside corrected passages were checked for translation fidelity but not all independently re-researched.",
+        "The Mermaid diagram was compared structurally but not rendered by a Mermaid renderer.",
+        "No full-site build or deployed-page review was performed; site-wide navigation and external links were outside the targeted route check."
+      ],
+      "sources": [
+        {
+          "title": "MacTutor History of Mathematics: Évariste Galois biography",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Galois/"
+        },
+        {
+          "title": "T. Rothman, “Genius and Biographers: The Fictionalization of Évariste Galois,” American Mathematical Monthly 89 (1982)",
+          "url": "https://bpb-us-e1.wpmucdn.com/sites.tufts.edu/dist/8/3572/files/2015/11/rothman.pdf"
+        },
+        {
+          "title": "MIT lecture notes on Galois theory and solvable groups",
+          "url": "https://math.mit.edu/classes/18.095/2015IAP/lecture10/lect_notes.pdf"
+        },
+        {
+          "title": "MIT notes: Number Fields and Galois Theory",
+          "url": "https://math.mit.edu/research/highschool/primes/circle/documents/2021/Choe_Rastogi.pdf"
+        }
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/galois-bio-zh-cn-content --destination .tmp/galois-bio-zh-cn-review/public --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "generatedReviewedRoutes": [
+          "/zh-cn/p/galois/",
+          "/zh-cn/p/galois-theory/",
+          "/zh-cn/p/legendre/",
+          "/zh-cn/p/cauchy/",
+          "/zh-cn/p/abel/",
+          "/zh-cn/p/liouville/",
+          "/zh-cn/p/groups-rings-and-fields/"
+        ],
+        "renderedChecks": "All seven unique linked Simplified Chinese article routes were generated. Rendered Galois HTML contains the reversed-inclusion correspondence, named duel participant, revised 1831 manuscript chronology, and linked Galois theory page.",
+        "warnings": [
+          "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
+          "Site-wide routes were outside the targeted bundle. The Mermaid diagram was not independently rendered; no full-site or deployed-page review was performed."
+        ]
+      }
+    },
+    "post/galois/index.zh-tw.md": {
+      "source": "post/galois/index.md",
+      "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
+      "translationHash": "7040fa1ac6619103165132909a1a12b222bc413432be5c07cd00a1a2815e72d7",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Completed a sentence-by-sentence comparison of all 44 Markdown body blocks with the Japanese source. Corrected the examination chronology and family context, Academy submission and review history, duel participants and uncertainty, manuscript-margin legend, and final-words anecdote."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Traditional Chinese mathematical and historical terminology throughout, including 域, 群, 伽羅瓦對應, 分裂域, 有限伽羅瓦擴張, 根式可解性, and 一般多項式."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared mathematical explanations and formulas with the source; checked finite Galois correspondence with Gal(L/M) and reversed inclusion, the characteristic-zero criterion, and the generic S_n versus specific-polynomial subgroup distinction."
+        },
+        "code": {
+          "status": "checked",
+          "note": "There is no executable source code. Compared Mermaid diagram text, nodes, and arrow relationships with the Japanese source; Hugo generated the page, but the diagram was not independently rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Audited all article links. The seven unique Traditional Chinese routes for Galois, Galois theory, Legendre, Cauchy, Abel, Liouville, and groups/rings/fields were generated in the targeted Hugo build. Site-wide navigation and external URLs were outside this check."
+        }
+      },
+      "summary": "Full AI sentence-by-sentence comparison of the Traditional Chinese translation with the Japanese source across all 44 Markdown body blocks. Corrected historical wording, checked mathematical terminology and scope, compared diagram structure, and verified all linked article routes in a targeted Hugo build.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Traditional Chinese editor has signed off.",
+        "Historical claims outside corrected passages were checked for translation fidelity but not all independently re-researched.",
+        "The Mermaid diagram was compared structurally but not rendered by a Mermaid renderer.",
+        "No full-site build or deployed-page review was performed; site-wide navigation and external links were outside the targeted route check."
+      ],
+      "sources": [
+        {
+          "title": "MacTutor History of Mathematics: Évariste Galois biography",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Galois/"
+        },
+        {
+          "title": "T. Rothman, “Genius and Biographers: The Fictionalization of Évariste Galois,” American Mathematical Monthly 89 (1982)",
+          "url": "https://bpb-us-e1.wpmucdn.com/sites.tufts.edu/dist/8/3572/files/2015/11/rothman.pdf"
+        },
+        {
+          "title": "MIT lecture notes on Galois theory and solvable groups",
+          "url": "https://math.mit.edu/classes/18.095/2015IAP/lecture10/lect_notes.pdf"
+        },
+        {
+          "title": "MIT notes: Number Fields and Galois Theory",
+          "url": "https://math.mit.edu/research/highschool/primes/circle/documents/2021/Choe_Rastogi.pdf"
+        }
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/galois-bio-zh-tw-content --destination .tmp/galois-bio-zh-tw-review/public --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "generatedReviewedRoutes": [
+          "/zh-tw/p/galois/",
+          "/zh-tw/p/galois-theory/",
+          "/zh-tw/p/legendre/",
+          "/zh-tw/p/cauchy/",
+          "/zh-tw/p/abel/",
+          "/zh-tw/p/liouville/",
+          "/zh-tw/p/groups-rings-and-fields/"
+        ],
+        "renderedChecks": "All seven unique linked Traditional Chinese article routes were generated. Rendered Galois HTML contains the inclusion-reversing correspondence, named duel participant, revised 1831 manuscript chronology, and linked Galois theory page.",
+        "warnings": [
+          "Article-only build warns about absent search/archive/JSON home layouts and untranslated Portuguese UI strings.",
+          "Site-wide routes were outside the targeted bundle. The Mermaid diagram was not independently rendered; no full-site or deployed-page review was performed."
+        ]
+      }
+    }
+  }
+}

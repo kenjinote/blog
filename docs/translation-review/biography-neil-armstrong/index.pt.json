@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-neil-armstrong/index.pt.md": {
+      "source": "post/biography-neil-armstrong/index.md",
+      "sourceHash": "81868c4611125f744776cc0129e2a48b86f49c0aa3eca2ab7b31e434fe8cce50",
+      "translationHash": "4f6421c1d06620460aef033683ff63131541b43edf9eef110d9da7ac53df7828",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Portuguese edition with the Japanese source. Checked flight training and Navy service, NACA/X-15 work, Gemini VIII emergency, Apollo 11 landing and time zones, quote transcript, fuel and heart rate, later service, and team contribution, chronology, and target-language terminology."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Verified names, NASA/NACA, flight-test and orbital docking terms, spacecraft, lunar geography, control systems, and investigation commissions."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or calculations occur. Checked ages, years, 78 combat missions, about 30 seconds of fuel, heart-rate figures, teaching dates, and about 400,000 Apollo participants."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Checked the single Mermaid timeline's milestones and order against the prose; client-side visual rendering was not inspected."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed an unrelated Gemini support-page link from five translations. Confirmed there are no Markdown links in the source or translations; review sources are listed in source-notes.md."
+        }
+      },
+      "summary": "Proofread the full Portuguese translation against the corrected Japanese source; corrected date/time, quotation, flight-license age, Gemini VIII and Apollo 11 details, fuel and heart-rate figures, post-NASA roles, Apollo workforce attribution, and metadata.",
+      "limitations": [
+        "Reviewer is AI; independent native-speaker or aerospace-history review is not claimed.",
+        "This review applies only to the exact source and translation SHA-256 hashes recorded here.",
+        "NASA sources listed in source-notes.md support the corrections; this is not an exhaustive academic fact-check.",
+        "Mermaid source was checked and staged Hugo build passed, but client-side diagram appearance was not inspected.",
+        "Publication and public-page verification remain pending."
+      ]
+    }
+  }
+}

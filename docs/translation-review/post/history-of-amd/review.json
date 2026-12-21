@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/history-of-amd/index.ar.md": {
+      "source": "post/history-of-amd/index.md",
+      "sourceHash": "959e3bec01edb4c11733ff43fdbe5a6a9213d4595bbba84e6bf63bb672add5d3",
+      "translationHash": "facbbe8711d1a70f2d47dd63d26b1c3c85c180a9997d5c3dbc7eb582ac70499a",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の1969年創業からRyzen、Xilinxまでの沿革を照合。契約の範囲、K5/K6の由来、Zen設計の時期、IPC比較の条件と業界全体の優位性について断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "セカンドソース、AMD64、内蔵メモリコントローラ、チップレット、IPC、EPYCとInstinctを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "IPCの比率を定義と照合し、AMDの52%値を特定条件のZen対Excavator比較と明記。13版の数式描画を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。K7/K8、製造分離、Zen、チップレットなどの年表図を修正し13版で描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "SEC提出書類、AMDのZenとXilinx情報、サイト内NVIDIA史の6 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "AMD沿革の法的・技術的説明を修正し、IPC比較の条件とZen以降の年表を明確化。会社発表とSEC資料への参照を各言語に追加した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と半導体産業史の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-amd/index.de.md": {
+      "source": "post/history-of-amd/index.md",
+      "sourceHash": "959e3bec01edb4c11733ff43fdbe5a6a9213d4595bbba84e6bf63bb672add5d3",
+      "translationHash": "1ec989e310d48f7dab317d0892dea939ece0b4b3255f6670c6715014098cdf28",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の1969年創業からRyzen、Xilinxまでの沿革を照合。契約の範囲、K5/K6の由来、Zen設計の時期、IPC比較の条件と業界全体の優位性について断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "セカンドソース、AMD64、内蔵メモリコントローラ、チップレット、IPC、EPYCとInstinctを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "IPCの比率を定義と照合し、AMDの52%値を特定条件のZen対Excavator比較と明記。13版の数式描画を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。K7/K8、製造分離、Zen、チップレットなどの年表図を修正し13版で描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "SEC提出書類、AMDのZenとXilinx情報、サイト内NVIDIA史の6 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "AMD沿革の法的・技術的説明を修正し、IPC比較の条件とZen以降の年表を明確化。会社発表とSEC資料への参照を各言語に追加した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と半導体産業史の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-amd/index.en.md": {
+      "source": "post/history-of-amd/index.md",
+      "sourceHash": "959e3bec01edb4c11733ff43fdbe5a6a9213d4595bbba84e6bf63bb672add5d3",
+      "translationHash": "a4d797edd6d61ed07260b75c594a4165bb0138f0583dd70cd29e8cfe6b64d838",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の1969年創業からRyzen、Xilinxまでの沿革を照合。契約の範囲、K5/K6の由来、Zen設計の時期、IPC比較の条件と業界全体の優位性について断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "セカンドソース、AMD64、内蔵メモリコントローラ、チップレット、IPC、EPYCとInstinctを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "IPCの比率を定義と照合し、AMDの52%値を特定条件のZen対Excavator比較と明記。13版の数式描画を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。K7/K8、製造分離、Zen、チップレットなどの年表図を修正し13版で描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "SEC提出書類、AMDのZenとXilinx情報、サイト内NVIDIA史の6 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "AMD沿革の法的・技術的説明を修正し、IPC比較の条件とZen以降の年表を明確化。会社発表とSEC資料への参照を各言語に追加した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と半導体産業史の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-amd/index.es.md": {
+      "source": "post/history-of-amd/index.md",
+      "sourceHash": "959e3bec01edb4c11733ff43fdbe5a6a9213d4595bbba84e6bf63bb672add5d3",
+      "translationHash": "788a539e7ead52683f89ad37eadd1f0d62953138c6cb9543987cb627f24b50b7",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の1969年創業からRyzen、Xilinxまでの沿革を照合。契約の範囲、K5/K6の由来、Zen設計の時期、IPC比較の条件と業界全体の優位性について断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "セカンドソース、AMD64、内蔵メモリコントローラ、チップレット、IPC、EPYCとInstinctを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "IPCの比率を定義と照合し、AMDの52%値を特定条件のZen対Excavator比較と明記。13版の数式描画を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。K7/K8、製造分離、Zen、チップレットなどの年表図を修正し13版で描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "SEC提出書類、AMDのZenとXilinx情報、サイト内NVIDIA史の6 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "AMD沿革の法的・技術的説明を修正し、IPC比較の条件とZen以降の年表を明確化。会社発表とSEC資料への参照を各言語に追加した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と半導体産業史の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-amd/index.fr.md": {
+      "source": "post/history-of-amd/index.md",
+      "sourceHash": "959e3bec01edb4c11733ff43fdbe5a6a9213d4595bbba84e6bf63bb672add5d3",
+      "translationHash": "58e23637077e5d43d30f88d491ac14886c36196c5f6a385eff3e8892cf76d8ca",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の1969年創業からRyzen、Xilinxまでの沿革を照合。契約の範囲、K5/K6の由来、Zen設計の時期、IPC比較の条件と業界全体の優位性について断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "セカンドソース、AMD64、内蔵メモリコントローラ、チップレット、IPC、EPYCとInstinctを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "IPCの比率を定義と照合し、AMDの52%値を特定条件のZen対Excavator比較と明記。13版の数式描画を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。K7/K8、製造分離、Zen、チップレットなどの年表図を修正し13版で描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "SEC提出書類、AMDのZenとXilinx情報、サイト内NVIDIA史の6 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "AMD沿革の法的・技術的説明を修正し、IPC比較の条件とZen以降の年表を明確化。会社発表とSEC資料への参照を各言語に追加した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と半導体産業史の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-amd/index.hi.md": {
+      "source": "post/history-of-amd/index.md",
+      "sourceHash": "959e3bec01edb4c11733ff43fdbe5a6a9213d4595bbba84e6bf63bb672add5d3",
+      "translationHash": "aa493d83f9ec9c0a05db81feedaa4b4a214395f2d8bf72a6d1ee34b39f58a95f",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の1969年創業からRyzen、Xilinxまでの沿革を照合。契約の範囲、K5/K6の由来、Zen設計の時期、IPC比較の条件と業界全体の優位性について断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "セカンドソース、AMD64、内蔵メモリコントローラ、チップレット、IPC、EPYCとInstinctを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "IPCの比率を定義と照合し、AMDの52%値を特定条件のZen対Excavator比較と明記。13版の数式描画を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。K7/K8、製造分離、Zen、チップレットなどの年表図を修正し13版で描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "SEC提出書類、AMDのZenとXilinx情報、サイト内NVIDIA史の6 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "AMD沿革の法的・技術的説明を修正し、IPC比較の条件とZen以降の年表を明確化。会社発表とSEC資料への参照を各言語に追加した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と半導体産業史の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-amd/index.id.md": {
+      "source": "post/history-of-amd/index.md",
+      "sourceHash": "959e3bec01edb4c11733ff43fdbe5a6a9213d4595bbba84e6bf63bb672add5d3",
+      "translationHash": "adcededf35363b629bb96bf1bc202cbd84361d130bfc0d0e2575f3d84f14f823",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の1969年創業からRyzen、Xilinxまでの沿革を照合。契約の範囲、K5/K6の由来、Zen設計の時期、IPC比較の条件と業界全体の優位性について断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "セカンドソース、AMD64、内蔵メモリコントローラ、チップレット、IPC、EPYCとInstinctを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "IPCの比率を定義と照合し、AMDの52%値を特定条件のZen対Excavator比較と明記。13版の数式描画を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。K7/K8、製造分離、Zen、チップレットなどの年表図を修正し13版で描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "SEC提出書類、AMDのZenとXilinx情報、サイト内NVIDIA史の6 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "AMD沿革の法的・技術的説明を修正し、IPC比較の条件とZen以降の年表を明確化。会社発表とSEC資料への参照を各言語に追加した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と半導体産業史の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-amd/index.ko.md": {
+      "source": "post/history-of-amd/index.md",
+      "sourceHash": "959e3bec01edb4c11733ff43fdbe5a6a9213d4595bbba84e6bf63bb672add5d3",
+      "translationHash": "4454a843b47f59dc7dd36a5326b18feade91f2dc5e675457bdccc7d0f02315c4",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の1969年創業からRyzen、Xilinxまでの沿革を照合。契約の範囲、K5/K6の由来、Zen設計の時期、IPC比較の条件と業界全体の優位性について断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "セカンドソース、AMD64、内蔵メモリコントローラ、チップレット、IPC、EPYCとInstinctを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "IPCの比率を定義と照合し、AMDの52%値を特定条件のZen対Excavator比較と明記。13版の数式描画を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。K7/K8、製造分離、Zen、チップレットなどの年表図を修正し13版で描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "SEC提出書類、AMDのZenとXilinx情報、サイト内NVIDIA史の6 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "AMD沿革の法的・技術的説明を修正し、IPC比較の条件とZen以降の年表を明確化。会社発表とSEC資料への参照を各言語に追加した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と半導体産業史の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-amd/index.pt.md": {
+      "source": "post/history-of-amd/index.md",
+      "sourceHash": "959e3bec01edb4c11733ff43fdbe5a6a9213d4595bbba84e6bf63bb672add5d3",
+      "translationHash": "9db5629674d97aa912c41bf2eb66807395fe3ce35e229ccba5d7d9f237806c4e",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の1969年創業からRyzen、Xilinxまでの沿革を照合。契約の範囲、K5/K6の由来、Zen設計の時期、IPC比較の条件と業界全体の優位性について断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "セカンドソース、AMD64、内蔵メモリコントローラ、チップレット、IPC、EPYCとInstinctを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "IPCの比率を定義と照合し、AMDの52%値を特定条件のZen対Excavator比較と明記。13版の数式描画を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。K7/K8、製造分離、Zen、チップレットなどの年表図を修正し13版で描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "SEC提出書類、AMDのZenとXilinx情報、サイト内NVIDIA史の6 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "AMD沿革の法的・技術的説明を修正し、IPC比較の条件とZen以降の年表を明確化。会社発表とSEC資料への参照を各言語に追加した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と半導体産業史の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-amd/index.ru.md": {
+      "source": "post/history-of-amd/index.md",
+      "sourceHash": "959e3bec01edb4c11733ff43fdbe5a6a9213d4595bbba84e6bf63bb672add5d3",
+      "translationHash": "89bd60c7d56d7835bd5228901447df6514e998f3ed8e5b55f1212ba190893780",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の1969年創業からRyzen、Xilinxまでの沿革を照合。契約の範囲、K5/K6の由来、Zen設計の時期、IPC比較の条件と業界全体の優位性について断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "セカンドソース、AMD64、内蔵メモリコントローラ、チップレット、IPC、EPYCとInstinctを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "IPCの比率を定義と照合し、AMDの52%値を特定条件のZen対Excavator比較と明記。13版の数式描画を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。K7/K8、製造分離、Zen、チップレットなどの年表図を修正し13版で描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "SEC提出書類、AMDのZenとXilinx情報、サイト内NVIDIA史の6 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "AMD沿革の法的・技術的説明を修正し、IPC比較の条件とZen以降の年表を明確化。会社発表とSEC資料への参照を各言語に追加した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と半導体産業史の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-amd/index.zh-cn.md": {
+      "source": "post/history-of-amd/index.md",
+      "sourceHash": "959e3bec01edb4c11733ff43fdbe5a6a9213d4595bbba84e6bf63bb672add5d3",
+      "translationHash": "ee04dfbe72f095a7df4cb7cc012d0092ea339bc64c0abe2c1e2066cebc2b9576",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の1969年創業からRyzen、Xilinxまでの沿革を照合。契約の範囲、K5/K6の由来、Zen設計の時期、IPC比較の条件と業界全体の優位性について断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "セカンドソース、AMD64、内蔵メモリコントローラ、チップレット、IPC、EPYCとInstinctを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "IPCの比率を定義と照合し、AMDの52%値を特定条件のZen対Excavator比較と明記。13版の数式描画を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。K7/K8、製造分離、Zen、チップレットなどの年表図を修正し13版で描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "SEC提出書類、AMDのZenとXilinx情報、サイト内NVIDIA史の6 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "AMD沿革の法的・技術的説明を修正し、IPC比較の条件とZen以降の年表を明確化。会社発表とSEC資料への参照を各言語に追加した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と半導体産業史の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-amd/index.zh-tw.md": {
+      "source": "post/history-of-amd/index.md",
+      "sourceHash": "959e3bec01edb4c11733ff43fdbe5a6a9213d4595bbba84e6bf63bb672add5d3",
+      "translationHash": "e1eed7dee9bb6df000eecf46195b768e11b1f5f7d58a653d4d8b2ee547ff2d47",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の1969年創業からRyzen、Xilinxまでの沿革を照合。契約の範囲、K5/K6の由来、Zen設計の時期、IPC比較の条件と業界全体の優位性について断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "セカンドソース、AMD64、内蔵メモリコントローラ、チップレット、IPC、EPYCとInstinctを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "IPCの比率を定義と照合し、AMDの52%値を特定条件のZen対Excavator比較と明記。13版の数式描画を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。K7/K8、製造分離、Zen、チップレットなどの年表図を修正し13版で描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "SEC提出書類、AMDのZenとXilinx情報、サイト内NVIDIA史の6 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "AMD沿革の法的・技術的説明を修正し、IPC比較の条件とZen以降の年表を明確化。会社発表とSEC資料への参照を各言語に追加した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と半導体産業史の専門家による独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    }
+  }
+}

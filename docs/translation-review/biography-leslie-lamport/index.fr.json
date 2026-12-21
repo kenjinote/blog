@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-leslie-lamport/index.fr.md": {
+      "source": "post/biography-leslie-lamport/index.md",
+      "sourceHash": "6ee4f6b4fcebf393c93a8549dce6d9effc88f58b41df6e582d28db142b314f64",
+      "translationHash": "ce9371fe4d4942895c693dfdfeefb2471756e12b8dbb2d0d5bf690340ec70f6a",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full French edition and diagrams with Japanese; repaired a sentence fragment and preserved the chronology and technical explanations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked horloge logique, happens-before, proposer/accepteur/apprenant, quorum, tolérance aux pannes byzantines, LaTeX and TLA+."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "N >= 3f + 1 is preserved with consistent meanings for N and f."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Translated Japanese labels in all three Mermaid diagrams into French; preserved graph relationships and technical protocol terms."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The only Markdown target in both editions is the local portrait image Leslie_Lamport.jpg, which exists; no article hyperlinks appear."
+        }
+      },
+      "summary": "Reviewed the complete French translation against Japanese; corrected the opening fragment and localized Japanese labels remaining in its three diagrams.",
+      "limitations": [
+        "AI-only review; no independent French native-speaker or distributed-systems specialist review.",
+        "Public rendering and external verification remain pending."
+      ]
+    }
+  }
+}

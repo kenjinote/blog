@@ -1,0 +1,446 @@
+{
+  "version": 1,
+  "article": "AI agent communication protocols",
+  "reviewedAt": "2026-11-25",
+  "scope": "Completed full comparisons of all twelve available translations against the Japanese source: Arabic, German, English, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese. Each record applies only to its named language and exact source/translation hashes.",
+  "reviews": {
+    "post/ai-agent-communication-protocols/index.ar.md": {
+      "source": "post/ai-agent-communication-protocols/index.md",
+      "sourceHash": "948c24382250bb712152e4cb44483399d566b7db45ee64825155dd72b792c1b8",
+      "translationHash": "6ff0f974e6dce4e048a65632661f47b2d27a5d19fd34e55b5bb35ffdbb8eab9b",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Arabic edition with the Japanese source across all five numbered sections, conclusion, terminology, two diagrams, inline protocol terms, and link scope.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the title, all five numbered sections and conclusion, including KQML/FIPA-ACL, REST/gRPC, AutoGen/CrewAI/LangGraph, current MAS challenges, and proposed protocol outlook, with the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Arabic equivalents and preserved technical names for KQML, FIPA-ACL, performatives, Contract Net Protocol, REST/gRPC, AutoGen, CrewAI, LangGraph, MCP, and Fetch.ai AEA."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or calculations occur in the source or Arabic translation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams’ nodes and directed edges with the source. Inline protocol tokens were checked; there are no executable code samples."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The Japanese source and Arabic translation contain no hyperlinks or external references."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native Arabic-language reviewer has confirmed idiom or technical terminology.",
+        "This record covers the Arabic edition only; eleven other available translations remain unreviewed against this source revision.",
+        "Claims about current frameworks and future protocol standardization were checked for translation fidelity, not independently fact-checked against current documentation."
+      ]
+    },
+    "post/ai-agent-communication-protocols/index.de.md": {
+      "source": "post/ai-agent-communication-protocols/index.md",
+      "sourceHash": "948c24382250bb712152e4cb44483399d566b7db45ee64825155dd72b792c1b8",
+      "translationHash": "120a6d03526c272ee4999dcbbe6f8b7cc35331510b16e8ef1fc93acb16978d21",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete German edition with the Japanese source across all five numbered sections, conclusion, terminology, two diagrams, inline protocol terms, and link scope.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, all numbered sections and conclusion, including KQML/FIPA-ACL, REST/gRPC, AutoGen/CrewAI/LangGraph, current MAS challenges, and proposed standardization outlook."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked German terms and retained technical names for KQML, FIPA-ACL performatives, Contract Net Protocol, microservices, REST/gRPC, AutoGen, CrewAI, LangGraph, MCP, and Fetch.ai AEA."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or calculations occur in the source or German translation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams’ nodes and directed edges with the source. Checked inline protocol tokens; no executable code samples occur."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The Japanese source and German translation contain no hyperlinks or external references."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native German-language reviewer has confirmed idiom or technical terminology.",
+        "This record covers the German edition only. Along with the separately recorded Arabic edition, it is one of two language reviews completed; ten available translations remain unreviewed.",
+        "Claims about current frameworks and future protocol standardization were checked for translation fidelity, not independently fact-checked against current documentation."
+      ]
+    },
+    "post/ai-agent-communication-protocols/index.en.md": {
+      "source": "post/ai-agent-communication-protocols/index.md",
+      "sourceHash": "948c24382250bb712152e4cb44483399d566b7db45ee64825155dd72b792c1b8",
+      "translationHash": "f543a2b3bc31ce05732bce246ac8b1e9208e5b5db8c2d0580fa4fa92a30f37ce",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete English edition with the Japanese source across all five numbered sections, conclusion, terminology, two diagrams, inline protocol terms, and link scope.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, all numbered sections and conclusion, including KQML/FIPA-ACL, REST/gRPC, AutoGen/CrewAI/LangGraph, MAS communication challenges, and protocol outlook."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked technical names and English renderings for KQML performatives, FIPA-ACL, Contract Net Protocol, REST/gRPC, AutoGen, CrewAI, LangGraph, MCP, and Fetch.ai AEA."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or calculations occur in the source or English translation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams’ nodes and directed edges with the source. Checked inline protocol tokens; no executable code samples occur."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The Japanese source and English translation contain no hyperlinks or external references."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native English-language reviewer has confirmed idiom or technical terminology.",
+        "This record covers the English edition only. Alongside the Arabic and German editions, three of twelve available translations have been reviewed; nine remain unreviewed.",
+        "Claims about current frameworks and future protocol standardization were checked for translation fidelity, not independently fact-checked against current documentation."
+      ]
+    },
+    "post/ai-agent-communication-protocols/index.es.md": {
+      "source": "post/ai-agent-communication-protocols/index.md",
+      "sourceHash": "948c24382250bb712152e4cb44483399d566b7db45ee64825155dd72b792c1b8",
+      "translationHash": "3cff65e3a6d4902e5cbd11afd28d2fd92fb3d270da966f801ba0d64cd26fdbf6",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Spanish edition with the Japanese source across all five numbered sections, conclusion, terminology, two diagrams, inline protocol terms, and link scope.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete title, sections, conclusion, CNP example, microservices transition, AutoGen/CrewAI/LangGraph, MAS challenges, and proposed standards outlook."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Spanish equivalents and preserved terms for KQML performatives, FIPA-ACL, Contract Net Protocol, REST/gRPC, AutoGen, CrewAI, LangGraph, MCP, and Fetch.ai AEA."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or calculations occur in the source or Spanish translation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams’ nodes and directed edges with the source. Inline protocol tokens were checked; no executable code samples occur."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The Japanese source and Spanish translation contain no hyperlinks or external references."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native Spanish-language reviewer has confirmed idiom or technical terminology.",
+        "This record covers the Spanish edition only. Alongside Arabic, German, and English, four of twelve translations are reviewed; eight remain unreviewed.",
+        "Claims about current frameworks and future protocol standardization were checked for translation fidelity, not independently fact-checked against current documentation."
+      ]
+    },
+    "post/ai-agent-communication-protocols/index.fr.md": {
+      "source": "post/ai-agent-communication-protocols/index.md",
+      "sourceHash": "948c24382250bb712152e4cb44483399d566b7db45ee64825155dd72b792c1b8",
+      "translationHash": "910eac96e6442ed4095191aa9e6df479b8366f15d3b667c05b52f363aacf0e32",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete French edition with the Japanese source across all five numbered sections, conclusion, terminology, two diagrams, inline protocol terms, and link scope.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete title, sections, conclusion, CNP example, microservices transition, AutoGen/CrewAI/LangGraph, MAS challenges, and proposed protocol outlook."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked French terms and preserved technical names for KQML performatives, FIPA-ACL, Contract Net Protocol, REST/gRPC, AutoGen, CrewAI, LangGraph, MCP, and Fetch.ai AEA."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or calculations occur in the source or French translation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams’ nodes and directed edges with the source. Inline protocol tokens were checked; no executable code samples occur."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The Japanese source and French translation contain no hyperlinks or external references."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native French-language reviewer has confirmed idiom or technical terminology.",
+        "This record covers the French edition only. Alongside Arabic, German, English, and Spanish, five of twelve translations are reviewed; seven remain unreviewed.",
+        "Claims about current frameworks and future protocol standardization were checked for translation fidelity, not independently fact-checked against current documentation."
+      ]
+    },
+    "post/ai-agent-communication-protocols/index.hi.md": {
+      "source": "post/ai-agent-communication-protocols/index.md",
+      "sourceHash": "948c24382250bb712152e4cb44483399d566b7db45ee64825155dd72b792c1b8",
+      "translationHash": "14eb22dfd6a9bd53e657b9bb22b3367e7f8406a11c316e842daaa6a1fcfbf1b4",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Hindi edition with the Japanese source across all five numbered sections, conclusion, terminology, two diagrams, inline protocol terms, and link scope.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, all numbered sections and conclusion, KQML/FIPA-ACL, REST/gRPC, AutoGen/CrewAI/LangGraph, modern MAS challenges, and standardization outlook with the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Hindi equivalents and preserved terms for KQML performatives, FIPA-ACL, Contract Net Protocol, microservices, REST/gRPC, AutoGen, CrewAI, LangGraph, MCP, and Fetch.ai AEA."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or calculations occur in the source or Hindi translation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams’ nodes and directed edges with the source. Checked inline protocol tokens; no executable code samples occur."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The Japanese source and Hindi translation contain no hyperlinks or external references."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native Hindi-language reviewer has confirmed idiom or technical terminology.",
+        "This record covers the Hindi edition only. Alongside Arabic, German, English, Spanish, and French, six of twelve translations are reviewed; six remain unreviewed.",
+        "Claims about current frameworks and future protocol standardization were checked for translation fidelity, not independently fact-checked against current documentation."
+      ]
+    },
+    "post/ai-agent-communication-protocols/index.id.md": {
+      "source": "post/ai-agent-communication-protocols/index.md",
+      "sourceHash": "948c24382250bb712152e4cb44483399d566b7db45ee64825155dd72b792c1b8",
+      "translationHash": "0e2267433fb5b566783686d8c6267128ab210a5bb6bde8f5d73e10ab756683dc",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Indonesian edition with the Japanese source across all five numbered sections, conclusion, terminology, two diagrams, inline protocol terms, and link scope.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, all sections and conclusion, KQML/FIPA-ACL, REST/gRPC, AutoGen/CrewAI/LangGraph, MAS communication challenges, and standardization outlook with the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Indonesian terms and preserved names for KQML performatives, FIPA-ACL, Contract Net Protocol, REST/gRPC, AutoGen, CrewAI, LangGraph, MCP, and Fetch.ai AEA."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or calculations occur in the source or Indonesian translation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams’ nodes and directed edges with the source. Checked inline protocol tokens; no executable code samples occur."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The Japanese source and Indonesian translation contain no hyperlinks or external references."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native Indonesian-language reviewer has confirmed idiom or technical terminology.",
+        "This record covers the Indonesian edition only. Alongside Arabic, German, English, Spanish, French, and Hindi, seven of twelve translations are reviewed; five remain unreviewed.",
+        "Claims about current frameworks and future protocol standardization were checked for translation fidelity, not independently fact-checked against current documentation."
+      ]
+    },
+    "post/ai-agent-communication-protocols/index.ko.md": {
+      "source": "post/ai-agent-communication-protocols/index.md",
+      "sourceHash": "948c24382250bb712152e4cb44483399d566b7db45ee64825155dd72b792c1b8",
+      "translationHash": "884543e3bfea69bfbffc06465d86505d04e943cf13c1da40def85906661da113",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Korean edition with the Japanese source across all five numbered sections, conclusion, terminology, two diagrams, inline protocol terms, and link scope. Clarified the description of modern agents in section 3.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, all sections and conclusion, KQML/FIPA-ACL, REST/gRPC, AutoGen/CrewAI/LangGraph, MAS challenges, and the standardization outlook with the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Korean terms and preserved names for KQML performatives, FIPA-ACL, Contract Net Protocol, REST/gRPC, AutoGen, CrewAI, LangGraph, MCP, and Fetch.ai AEA."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or calculations occur in the source or Korean translation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams’ nodes and directed edges with the source. Checked inline protocol tokens; no executable code samples occur."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The Japanese source and Korean translation contain no hyperlinks or external references."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native Korean-language reviewer has confirmed idiom or technical terminology.",
+        "This record covers the Korean edition only. Alongside Arabic, German, English, Spanish, French, Hindi, and Indonesian, eight of twelve translations are reviewed; four remain unreviewed.",
+        "Claims about current frameworks and future protocol standardization were checked for translation fidelity, not independently fact-checked against current documentation."
+      ]
+    },
+    "post/ai-agent-communication-protocols/index.pt.md": {
+      "source": "post/ai-agent-communication-protocols/index.md",
+      "sourceHash": "948c24382250bb712152e4cb44483399d566b7db45ee64825155dd72b792c1b8",
+      "translationHash": "6030195345d3b1eecefef464c225951e79e96464f2234c38965bdfa5ae9430f6",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Portuguese edition with the Japanese source across all five numbered sections, conclusion, terminology, two diagrams, inline protocol terms, and link scope. Clarified that modern agents are no longer limited to fixed algorithms.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, all sections and conclusion, KQML/FIPA-ACL, REST/gRPC, AutoGen/CrewAI/LangGraph, MAS challenges, and the standardization outlook with the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Portuguese terms and preserved names for KQML performatives, FIPA-ACL, Contract Net Protocol, REST/gRPC, AutoGen, CrewAI, LangGraph, MCP, and Fetch.ai AEA."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or calculations occur in the source or Portuguese translation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams’ nodes and directed edges with the source. Checked inline protocol tokens; no executable code samples occur."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The Japanese source and Portuguese translation contain no hyperlinks or external references."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native Portuguese-language reviewer has confirmed idiom or technical terminology.",
+        "This record covers the Portuguese edition only. Alongside Arabic, German, English, Spanish, French, Hindi, Indonesian, and Korean, nine of twelve translations are reviewed; three remain unreviewed.",
+        "Claims about current frameworks and future protocol standardization were checked for translation fidelity, not independently fact-checked against current documentation."
+      ]
+    },
+    "post/ai-agent-communication-protocols/index.ru.md": {
+      "source": "post/ai-agent-communication-protocols/index.md",
+      "sourceHash": "948c24382250bb712152e4cb44483399d566b7db45ee64825155dd72b792c1b8",
+      "translationHash": "26a2a004cf71aa0fa3dbf681eab04ee6f88555152c637c2c9e2d89cb38643ed1",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Russian edition with the Japanese source across all five numbered sections, conclusion, terminology, two diagrams, inline protocol terms, and link scope. Clarified that modern agents are no longer limited to fixed algorithms.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, all sections and conclusion, KQML/FIPA-ACL, REST/gRPC, AutoGen/CrewAI/LangGraph, MAS challenges, and the standardization outlook with the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Russian terms and preserved names for KQML performatives, FIPA-ACL, Contract Net Protocol, REST/gRPC, AutoGen, CrewAI, LangGraph, MCP, and Fetch.ai AEA."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or calculations occur in the source or Russian translation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams’ nodes and directed edges with the source. Checked inline protocol tokens; no executable code samples occur."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The Japanese source and Russian translation contain no hyperlinks or external references."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native Russian-language reviewer has confirmed idiom or technical terminology.",
+        "This record covers the Russian edition only. Alongside Arabic, German, English, Spanish, French, Hindi, Indonesian, Korean, and Portuguese, ten of twelve translations are reviewed; two remain unreviewed.",
+        "Claims about current frameworks and future protocol standardization were checked for translation fidelity, not independently fact-checked against current documentation."
+      ]
+    },
+    "post/ai-agent-communication-protocols/index.zh-cn.md": {
+      "source": "post/ai-agent-communication-protocols/index.md",
+      "sourceHash": "948c24382250bb712152e4cb44483399d566b7db45ee64825155dd72b792c1b8",
+      "translationHash": "7186e5b364d14c7bc6f3537bc3d117b55832fdca9b19a8d744e4e23d73c6f0bc",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Simplified Chinese edition with the Japanese source across all five numbered sections, conclusion, terminology, two diagrams, inline protocol terms, and link scope. Clarified that modern agents are no longer limited to fixed algorithms.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, all sections and conclusion, KQML/FIPA-ACL, REST/gRPC, AutoGen/CrewAI/LangGraph, MAS challenges, and the standardization outlook with the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Simplified Chinese terms and preserved names for KQML performatives, FIPA-ACL, Contract Net Protocol, REST/gRPC, AutoGen, CrewAI, LangGraph, MCP, and Fetch.ai AEA."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or calculations occur in the source or Simplified Chinese translation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams’ nodes and directed edges with the source. Checked inline protocol tokens; no executable code samples occur."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The Japanese source and Simplified Chinese translation contain no hyperlinks or external references."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native Simplified Chinese-language reviewer has confirmed idiom or technical terminology.",
+        "This record covers the Simplified Chinese edition only. Alongside Arabic, German, English, Spanish, French, Hindi, Indonesian, Korean, Portuguese, and Russian, eleven of twelve translations are reviewed; Traditional Chinese remains unreviewed.",
+        "Claims about current frameworks and future protocol standardization were checked for translation fidelity, not independently fact-checked against current documentation."
+      ]
+    },
+    "post/ai-agent-communication-protocols/index.zh-tw.md": {
+      "source": "post/ai-agent-communication-protocols/index.md",
+      "sourceHash": "948c24382250bb712152e4cb44483399d566b7db45ee64825155dd72b792c1b8",
+      "translationHash": "0599914da767363d961e506b1224d19d1d20926d9afcfff0f0dec80ece7bdaa8",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Traditional Chinese edition with the Japanese source across all five numbered sections, conclusion, terminology, two diagrams, inline protocol terms, and link scope.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, all sections and conclusion, KQML/FIPA-ACL, REST/gRPC, AutoGen/CrewAI/LangGraph, modern MAS challenges, and the standardization outlook with the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Traditional Chinese terms and preserved names for KQML performatives, FIPA-ACL, Contract Net Protocol, REST/gRPC, AutoGen, CrewAI, LangGraph, MCP, and Fetch.ai AEA."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or calculations occur in the source or Traditional Chinese translation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams’ nodes and directed edges with the source. Checked inline protocol tokens; no executable code samples occur."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The Japanese source and Traditional Chinese translation contain no hyperlinks or external references."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native Traditional Chinese-language reviewer has confirmed idiom or technical terminology.",
+        "This record covers the Traditional Chinese edition only; the other eleven available translations have separate records against this source revision.",
+        "Claims about current frameworks and future protocol standardization were checked for translation fidelity, not independently fact-checked against current documentation."
+      ]
+    }
+  },
+  "findings": [
+    "Korean: clarified that modern agents are no longer limited to fixed algorithms, matching the Japanese source.",
+    "Portuguese: clarified that modern agents are not limited to fixed algorithms, matching the Japanese source.",
+    "Russian: clarified that modern agents are no longer limited to fixed algorithms, matching the Japanese source.",
+    "Simplified Chinese: clarified that modern agents are not limited to fixed algorithms, matching the Japanese source."
+  ]
+}

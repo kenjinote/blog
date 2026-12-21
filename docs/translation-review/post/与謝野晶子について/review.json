@@ -1,0 +1,461 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/与謝野晶子について/index.ar.md": {
+      "source": "post/与謝野晶子について/index.md",
+      "sourceHash": "72fa0ccc7602123c15b80156db8ff5bb261f8efed6102055873bc835b8d45a55",
+      "translationHash": "24cb023a4a48a1b3eb3dcf6d1231db6d9be4d6f13c8b1438de8edf174a2c18cc",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared biography, works, chronology, institutional role, and poem interpretation with the Japanese source; corrected name and Bunka Gakuin claims and added nuance about the poem’s reception."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Yosano Akiko, Shiyō (志よう), Hō (鳳), tanka, Bunka Gakuin, Myōjō, and Russo-Japanese War terms checked; translated poem excerpts are clearly marked as provisional, not published literary translations."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added National Diet Library portrait, Yosano Akiko Club biography, Sakai tourism history page, and Ritsumeikan scholarly study of the poem’s controversy. All four source links are identical and in the same order across editions."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Corrected Akiko Yosano’s birth name to Shiyō (志よう; née Hō/鳳), removed the inaccurate claim that she helped establish a women’s university, and reframed “Kimi Shinitamō Koto Nakare” as a war-era poem that sparked debate and is often read as anti-war, while noting interpretive complexity. Added context that translated verse excerpts are provisional renderings, and added authoritative biographical, local-history, and scholarly references.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker or literary translation review.",
+        "Verse excerpts in non-Japanese editions are provisional explanatory translations, not published literary translations.",
+        "Interpretation of the poem remains debated; the article summarizes this without claiming a single definitive reading.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/与謝野晶子について/index.de.md": {
+      "source": "post/与謝野晶子について/index.md",
+      "sourceHash": "72fa0ccc7602123c15b80156db8ff5bb261f8efed6102055873bc835b8d45a55",
+      "translationHash": "46ad5693e9b1fcef7e1c5a0d88d5737993f8e1510968ec46fa418bb5441926a9",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared biography, works, chronology, institutional role, and poem interpretation with the Japanese source; corrected name and Bunka Gakuin claims and added nuance about the poem’s reception."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Yosano Akiko, Shiyō (志よう), Hō (鳳), tanka, Bunka Gakuin, Myōjō, and Russo-Japanese War terms checked; translated poem excerpts are clearly marked as provisional, not published literary translations."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added National Diet Library portrait, Yosano Akiko Club biography, Sakai tourism history page, and Ritsumeikan scholarly study of the poem’s controversy. All four source links are identical and in the same order across editions."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Corrected Akiko Yosano’s birth name to Shiyō (志よう; née Hō/鳳), removed the inaccurate claim that she helped establish a women’s university, and reframed “Kimi Shinitamō Koto Nakare” as a war-era poem that sparked debate and is often read as anti-war, while noting interpretive complexity. Added context that translated verse excerpts are provisional renderings, and added authoritative biographical, local-history, and scholarly references.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker or literary translation review.",
+        "Verse excerpts in non-Japanese editions are provisional explanatory translations, not published literary translations.",
+        "Interpretation of the poem remains debated; the article summarizes this without claiming a single definitive reading.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/与謝野晶子について/index.en.md": {
+      "source": "post/与謝野晶子について/index.md",
+      "sourceHash": "72fa0ccc7602123c15b80156db8ff5bb261f8efed6102055873bc835b8d45a55",
+      "translationHash": "50bbe9bbf710bb8d4a78be84b58d20bf83d8ba6f5ff373bb99a2ab8d198c16b6",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared biography, works, chronology, institutional role, and poem interpretation with the Japanese source; corrected name and Bunka Gakuin claims and added nuance about the poem’s reception."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Yosano Akiko, Shiyō (志よう), Hō (鳳), tanka, Bunka Gakuin, Myōjō, and Russo-Japanese War terms checked; translated poem excerpts are clearly marked as provisional, not published literary translations."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added National Diet Library portrait, Yosano Akiko Club biography, Sakai tourism history page, and Ritsumeikan scholarly study of the poem’s controversy. All four source links are identical and in the same order across editions."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Corrected Akiko Yosano’s birth name to Shiyō (志よう; née Hō/鳳), removed the inaccurate claim that she helped establish a women’s university, and reframed “Kimi Shinitamō Koto Nakare” as a war-era poem that sparked debate and is often read as anti-war, while noting interpretive complexity. Added context that translated verse excerpts are provisional renderings, and added authoritative biographical, local-history, and scholarly references.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker or literary translation review.",
+        "Verse excerpts in non-Japanese editions are provisional explanatory translations, not published literary translations.",
+        "Interpretation of the poem remains debated; the article summarizes this without claiming a single definitive reading.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/与謝野晶子について/index.es.md": {
+      "source": "post/与謝野晶子について/index.md",
+      "sourceHash": "72fa0ccc7602123c15b80156db8ff5bb261f8efed6102055873bc835b8d45a55",
+      "translationHash": "abb1ec0de9516bc008446fc5ca268faac17f673ed685fef9bec58966833c1cb6",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared biography, works, chronology, institutional role, and poem interpretation with the Japanese source; corrected name and Bunka Gakuin claims and added nuance about the poem’s reception."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Yosano Akiko, Shiyō (志よう), Hō (鳳), tanka, Bunka Gakuin, Myōjō, and Russo-Japanese War terms checked; translated poem excerpts are clearly marked as provisional, not published literary translations."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added National Diet Library portrait, Yosano Akiko Club biography, Sakai tourism history page, and Ritsumeikan scholarly study of the poem’s controversy. All four source links are identical and in the same order across editions."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Corrected Akiko Yosano’s birth name to Shiyō (志よう; née Hō/鳳), removed the inaccurate claim that she helped establish a women’s university, and reframed “Kimi Shinitamō Koto Nakare” as a war-era poem that sparked debate and is often read as anti-war, while noting interpretive complexity. Added context that translated verse excerpts are provisional renderings, and added authoritative biographical, local-history, and scholarly references.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker or literary translation review.",
+        "Verse excerpts in non-Japanese editions are provisional explanatory translations, not published literary translations.",
+        "Interpretation of the poem remains debated; the article summarizes this without claiming a single definitive reading.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/与謝野晶子について/index.fr.md": {
+      "source": "post/与謝野晶子について/index.md",
+      "sourceHash": "72fa0ccc7602123c15b80156db8ff5bb261f8efed6102055873bc835b8d45a55",
+      "translationHash": "32dd3f5d716d2b1cb321c5b85b89cf253672368e530ecb84ce1fd925714705b7",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared biography, works, chronology, institutional role, and poem interpretation with the Japanese source; corrected name and Bunka Gakuin claims and added nuance about the poem’s reception."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Yosano Akiko, Shiyō (志よう), Hō (鳳), tanka, Bunka Gakuin, Myōjō, and Russo-Japanese War terms checked; translated poem excerpts are clearly marked as provisional, not published literary translations."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added National Diet Library portrait, Yosano Akiko Club biography, Sakai tourism history page, and Ritsumeikan scholarly study of the poem’s controversy. All four source links are identical and in the same order across editions."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Corrected Akiko Yosano’s birth name to Shiyō (志よう; née Hō/鳳), removed the inaccurate claim that she helped establish a women’s university, and reframed “Kimi Shinitamō Koto Nakare” as a war-era poem that sparked debate and is often read as anti-war, while noting interpretive complexity. Added context that translated verse excerpts are provisional renderings, and added authoritative biographical, local-history, and scholarly references.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker or literary translation review.",
+        "Verse excerpts in non-Japanese editions are provisional explanatory translations, not published literary translations.",
+        "Interpretation of the poem remains debated; the article summarizes this without claiming a single definitive reading.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/与謝野晶子について/index.hi.md": {
+      "source": "post/与謝野晶子について/index.md",
+      "sourceHash": "72fa0ccc7602123c15b80156db8ff5bb261f8efed6102055873bc835b8d45a55",
+      "translationHash": "b36d0533bb17e44c253cb510bd89aaf7a15b86906a973073053d951b140f87e4",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared biography, works, chronology, institutional role, and poem interpretation with the Japanese source; corrected name and Bunka Gakuin claims and added nuance about the poem’s reception."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Yosano Akiko, Shiyō (志よう), Hō (鳳), tanka, Bunka Gakuin, Myōjō, and Russo-Japanese War terms checked; translated poem excerpts are clearly marked as provisional, not published literary translations."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added National Diet Library portrait, Yosano Akiko Club biography, Sakai tourism history page, and Ritsumeikan scholarly study of the poem’s controversy. All four source links are identical and in the same order across editions."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Corrected Akiko Yosano’s birth name to Shiyō (志よう; née Hō/鳳), removed the inaccurate claim that she helped establish a women’s university, and reframed “Kimi Shinitamō Koto Nakare” as a war-era poem that sparked debate and is often read as anti-war, while noting interpretive complexity. Added context that translated verse excerpts are provisional renderings, and added authoritative biographical, local-history, and scholarly references.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker or literary translation review.",
+        "Verse excerpts in non-Japanese editions are provisional explanatory translations, not published literary translations.",
+        "Interpretation of the poem remains debated; the article summarizes this without claiming a single definitive reading.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/与謝野晶子について/index.id.md": {
+      "source": "post/与謝野晶子について/index.md",
+      "sourceHash": "72fa0ccc7602123c15b80156db8ff5bb261f8efed6102055873bc835b8d45a55",
+      "translationHash": "8590a5cb10bd182b12aeeedae97c870f5b55fd773a48979f7fd6fcdb6b59ee16",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared biography, works, chronology, institutional role, and poem interpretation with the Japanese source; corrected name and Bunka Gakuin claims and added nuance about the poem’s reception."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Yosano Akiko, Shiyō (志よう), Hō (鳳), tanka, Bunka Gakuin, Myōjō, and Russo-Japanese War terms checked; translated poem excerpts are clearly marked as provisional, not published literary translations."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added National Diet Library portrait, Yosano Akiko Club biography, Sakai tourism history page, and Ritsumeikan scholarly study of the poem’s controversy. All four source links are identical and in the same order across editions."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Corrected Akiko Yosano’s birth name to Shiyō (志よう; née Hō/鳳), removed the inaccurate claim that she helped establish a women’s university, and reframed “Kimi Shinitamō Koto Nakare” as a war-era poem that sparked debate and is often read as anti-war, while noting interpretive complexity. Added context that translated verse excerpts are provisional renderings, and added authoritative biographical, local-history, and scholarly references.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker or literary translation review.",
+        "Verse excerpts in non-Japanese editions are provisional explanatory translations, not published literary translations.",
+        "Interpretation of the poem remains debated; the article summarizes this without claiming a single definitive reading.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/与謝野晶子について/index.ko.md": {
+      "source": "post/与謝野晶子について/index.md",
+      "sourceHash": "72fa0ccc7602123c15b80156db8ff5bb261f8efed6102055873bc835b8d45a55",
+      "translationHash": "601a3d59be38bb0579217f3f28b6989393de80bf6fc424b5d3473c807e94fa40",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared biography, works, chronology, institutional role, and poem interpretation with the Japanese source; corrected name and Bunka Gakuin claims and added nuance about the poem’s reception."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Yosano Akiko, Shiyō (志よう), Hō (鳳), tanka, Bunka Gakuin, Myōjō, and Russo-Japanese War terms checked; translated poem excerpts are clearly marked as provisional, not published literary translations."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added National Diet Library portrait, Yosano Akiko Club biography, Sakai tourism history page, and Ritsumeikan scholarly study of the poem’s controversy. All four source links are identical and in the same order across editions."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Corrected Akiko Yosano’s birth name to Shiyō (志よう; née Hō/鳳), removed the inaccurate claim that she helped establish a women’s university, and reframed “Kimi Shinitamō Koto Nakare” as a war-era poem that sparked debate and is often read as anti-war, while noting interpretive complexity. Added context that translated verse excerpts are provisional renderings, and added authoritative biographical, local-history, and scholarly references.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker or literary translation review.",
+        "Verse excerpts in non-Japanese editions are provisional explanatory translations, not published literary translations.",
+        "Interpretation of the poem remains debated; the article summarizes this without claiming a single definitive reading.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/与謝野晶子について/index.pt.md": {
+      "source": "post/与謝野晶子について/index.md",
+      "sourceHash": "72fa0ccc7602123c15b80156db8ff5bb261f8efed6102055873bc835b8d45a55",
+      "translationHash": "c544aadb1aa37f8f18b47dd76df3abec291f9f49a287516d2d64a71683fd2b94",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared biography, works, chronology, institutional role, and poem interpretation with the Japanese source; corrected name and Bunka Gakuin claims and added nuance about the poem’s reception."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Yosano Akiko, Shiyō (志よう), Hō (鳳), tanka, Bunka Gakuin, Myōjō, and Russo-Japanese War terms checked; translated poem excerpts are clearly marked as provisional, not published literary translations."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added National Diet Library portrait, Yosano Akiko Club biography, Sakai tourism history page, and Ritsumeikan scholarly study of the poem’s controversy. All four source links are identical and in the same order across editions."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Corrected Akiko Yosano’s birth name to Shiyō (志よう; née Hō/鳳), removed the inaccurate claim that she helped establish a women’s university, and reframed “Kimi Shinitamō Koto Nakare” as a war-era poem that sparked debate and is often read as anti-war, while noting interpretive complexity. Added context that translated verse excerpts are provisional renderings, and added authoritative biographical, local-history, and scholarly references.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker or literary translation review.",
+        "Verse excerpts in non-Japanese editions are provisional explanatory translations, not published literary translations.",
+        "Interpretation of the poem remains debated; the article summarizes this without claiming a single definitive reading.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/与謝野晶子について/index.ru.md": {
+      "source": "post/与謝野晶子について/index.md",
+      "sourceHash": "72fa0ccc7602123c15b80156db8ff5bb261f8efed6102055873bc835b8d45a55",
+      "translationHash": "4b04d90c7f3bc0f0fc55464ed9356b3efff4654ec83ad48de96c49167a2e3c0a",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared biography, works, chronology, institutional role, and poem interpretation with the Japanese source; corrected name and Bunka Gakuin claims and added nuance about the poem’s reception."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Yosano Akiko, Shiyō (志よう), Hō (鳳), tanka, Bunka Gakuin, Myōjō, and Russo-Japanese War terms checked; translated poem excerpts are clearly marked as provisional, not published literary translations."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added National Diet Library portrait, Yosano Akiko Club biography, Sakai tourism history page, and Ritsumeikan scholarly study of the poem’s controversy. All four source links are identical and in the same order across editions."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Corrected Akiko Yosano’s birth name to Shiyō (志よう; née Hō/鳳), removed the inaccurate claim that she helped establish a women’s university, and reframed “Kimi Shinitamō Koto Nakare” as a war-era poem that sparked debate and is often read as anti-war, while noting interpretive complexity. Added context that translated verse excerpts are provisional renderings, and added authoritative biographical, local-history, and scholarly references.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker or literary translation review.",
+        "Verse excerpts in non-Japanese editions are provisional explanatory translations, not published literary translations.",
+        "Interpretation of the poem remains debated; the article summarizes this without claiming a single definitive reading.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/与謝野晶子について/index.zh-cn.md": {
+      "source": "post/与謝野晶子について/index.md",
+      "sourceHash": "72fa0ccc7602123c15b80156db8ff5bb261f8efed6102055873bc835b8d45a55",
+      "translationHash": "492e8260346cf995192cbac172bf9ab1541b4092ad65572ccd57554f0cc8206a",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared biography, works, chronology, institutional role, and poem interpretation with the Japanese source; corrected name and Bunka Gakuin claims and added nuance about the poem’s reception."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Yosano Akiko, Shiyō (志よう), Hō (鳳), tanka, Bunka Gakuin, Myōjō, and Russo-Japanese War terms checked; translated poem excerpts are clearly marked as provisional, not published literary translations."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added National Diet Library portrait, Yosano Akiko Club biography, Sakai tourism history page, and Ritsumeikan scholarly study of the poem’s controversy. All four source links are identical and in the same order across editions."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Corrected Akiko Yosano’s birth name to Shiyō (志よう; née Hō/鳳), removed the inaccurate claim that she helped establish a women’s university, and reframed “Kimi Shinitamō Koto Nakare” as a war-era poem that sparked debate and is often read as anti-war, while noting interpretive complexity. Added context that translated verse excerpts are provisional renderings, and added authoritative biographical, local-history, and scholarly references.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker or literary translation review.",
+        "Verse excerpts in non-Japanese editions are provisional explanatory translations, not published literary translations.",
+        "Interpretation of the poem remains debated; the article summarizes this without claiming a single definitive reading.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/与謝野晶子について/index.zh-tw.md": {
+      "source": "post/与謝野晶子について/index.md",
+      "sourceHash": "72fa0ccc7602123c15b80156db8ff5bb261f8efed6102055873bc835b8d45a55",
+      "translationHash": "6d494619e380889bebe8730550ebc7be73821c78c50eb3fb5ca81530d26f1d19",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared biography, works, chronology, institutional role, and poem interpretation with the Japanese source; corrected name and Bunka Gakuin claims and added nuance about the poem’s reception."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Yosano Akiko, Shiyō (志よう), Hō (鳳), tanka, Bunka Gakuin, Myōjō, and Russo-Japanese War terms checked; translated poem excerpts are clearly marked as provisional, not published literary translations."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added National Diet Library portrait, Yosano Akiko Club biography, Sakai tourism history page, and Ritsumeikan scholarly study of the poem’s controversy. All four source links are identical and in the same order across editions."
+        }
+      },
+      "summary": "Compared the Japanese source with all 12 available translations. Corrected Akiko Yosano’s birth name to Shiyō (志よう; née Hō/鳳), removed the inaccurate claim that she helped establish a women’s university, and reframed “Kimi Shinitamō Koto Nakare” as a war-era poem that sparked debate and is often read as anti-war, while noting interpretive complexity. Added context that translated verse excerpts are provisional renderings, and added authoritative biographical, local-history, and scholarly references.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker or literary translation review.",
+        "Verse excerpts in non-Japanese editions are provisional explanatory translations, not published literary translations.",
+        "Interpretation of the poem remains debated; the article summarizes this without claiming a single definitive reading.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    }
+  }
+}

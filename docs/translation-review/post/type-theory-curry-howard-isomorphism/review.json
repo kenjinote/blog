@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/type-theory-curry-howard-isomorphism/index.ar.md": {
+      "source": "post/type-theory-curry-howard-isomorphism/index.md",
+      "sourceHash": "6767a12916fb7be367e6c0c0c51f8cebdba780f9bbe19447b79f258a5c4d7903",
+      "translationHash": "06a0deb82e6e196622280bbb3878a6bec25c056b7ac662f774d414777c34d477",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の章構成、主要な主張、例を照合。一般プログラムのコンパイルと証明の違い、1969年の草稿と1980年の刊行、検証の保証範囲を修正。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "BHK、含意の導入と除去、依存積・和、宇宙、経路帰納法、単価性、LeanのPropを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "β簡約の変数捕獲、強正規化とChurch–Rosser、ソートの置換条件、Type階層、Jと単価性の適用範囲を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Lean 4.22.0で全13版の2例を実行。リスト結合の証明を帰納法と明示的な書換えに修正し、26件すべて成功。Coqの例は掲載なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia、Lean公式文書、HoTT Bookを参照し、LeanとHoTT BookへのHTTPSリンクを追加。13版のローカル数式描画をEdgeで確認。"
+        }
+      },
+      "summary": "Leanのリスト結合証明を修正。対応の適用範囲、正規化、宇宙、経路帰納法と単価性の説明を明確化。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/type-theory-curry-howard-isomorphism/index.de.md": {
+      "source": "post/type-theory-curry-howard-isomorphism/index.md",
+      "sourceHash": "6767a12916fb7be367e6c0c0c51f8cebdba780f9bbe19447b79f258a5c4d7903",
+      "translationHash": "f14ded8ea9aef2ed9eda670447ba31cb973cd0c57afcfe71b8a206358ebaab6e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の章構成、主要な主張、例を照合。一般プログラムのコンパイルと証明の違い、1969年の草稿と1980年の刊行、検証の保証範囲を修正。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "BHK、含意の導入と除去、依存積・和、宇宙、経路帰納法、単価性、LeanのPropを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "β簡約の変数捕獲、強正規化とChurch–Rosser、ソートの置換条件、Type階層、Jと単価性の適用範囲を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Lean 4.22.0で全13版の2例を実行。リスト結合の証明を帰納法と明示的な書換えに修正し、26件すべて成功。Coqの例は掲載なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia、Lean公式文書、HoTT Bookを参照し、LeanとHoTT BookへのHTTPSリンクを追加。13版のローカル数式描画をEdgeで確認。"
+        }
+      },
+      "summary": "Leanのリスト結合証明を修正。対応の適用範囲、正規化、宇宙、経路帰納法と単価性の説明を明確化。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/type-theory-curry-howard-isomorphism/index.en.md": {
+      "source": "post/type-theory-curry-howard-isomorphism/index.md",
+      "sourceHash": "6767a12916fb7be367e6c0c0c51f8cebdba780f9bbe19447b79f258a5c4d7903",
+      "translationHash": "2e08205e811f14fd17f347eb1758f7192696c17919ca33f2a710a794cc41a077",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の章構成、主要な主張、例を照合。一般プログラムのコンパイルと証明の違い、1969年の草稿と1980年の刊行、検証の保証範囲を修正。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "BHK、含意の導入と除去、依存積・和、宇宙、経路帰納法、単価性、LeanのPropを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "β簡約の変数捕獲、強正規化とChurch–Rosser、ソートの置換条件、Type階層、Jと単価性の適用範囲を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Lean 4.22.0で全13版の2例を実行。リスト結合の証明を帰納法と明示的な書換えに修正し、26件すべて成功。Coqの例は掲載なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia、Lean公式文書、HoTT Bookを参照し、LeanとHoTT BookへのHTTPSリンクを追加。13版のローカル数式描画をEdgeで確認。"
+        }
+      },
+      "summary": "Leanのリスト結合証明を修正。対応の適用範囲、正規化、宇宙、経路帰納法と単価性の説明を明確化。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/type-theory-curry-howard-isomorphism/index.es.md": {
+      "source": "post/type-theory-curry-howard-isomorphism/index.md",
+      "sourceHash": "6767a12916fb7be367e6c0c0c51f8cebdba780f9bbe19447b79f258a5c4d7903",
+      "translationHash": "2984ca118f35d58f2c2e802cccebe675641ec9f9d34d2a5088559d2cfd9e7a10",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の章構成、主要な主張、例を照合。一般プログラムのコンパイルと証明の違い、1969年の草稿と1980年の刊行、検証の保証範囲を修正。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "BHK、含意の導入と除去、依存積・和、宇宙、経路帰納法、単価性、LeanのPropを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "β簡約の変数捕獲、強正規化とChurch–Rosser、ソートの置換条件、Type階層、Jと単価性の適用範囲を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Lean 4.22.0で全13版の2例を実行。リスト結合の証明を帰納法と明示的な書換えに修正し、26件すべて成功。Coqの例は掲載なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia、Lean公式文書、HoTT Bookを参照し、LeanとHoTT BookへのHTTPSリンクを追加。13版のローカル数式描画をEdgeで確認。"
+        }
+      },
+      "summary": "Leanのリスト結合証明を修正。対応の適用範囲、正規化、宇宙、経路帰納法と単価性の説明を明確化。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/type-theory-curry-howard-isomorphism/index.fr.md": {
+      "source": "post/type-theory-curry-howard-isomorphism/index.md",
+      "sourceHash": "6767a12916fb7be367e6c0c0c51f8cebdba780f9bbe19447b79f258a5c4d7903",
+      "translationHash": "c01afc69eaeef7f52204696b335e4fb556670c12922e682fc3b1e7443052bdb0",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の章構成、主要な主張、例を照合。一般プログラムのコンパイルと証明の違い、1969年の草稿と1980年の刊行、検証の保証範囲を修正。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "BHK、含意の導入と除去、依存積・和、宇宙、経路帰納法、単価性、LeanのPropを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "β簡約の変数捕獲、強正規化とChurch–Rosser、ソートの置換条件、Type階層、Jと単価性の適用範囲を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Lean 4.22.0で全13版の2例を実行。リスト結合の証明を帰納法と明示的な書換えに修正し、26件すべて成功。Coqの例は掲載なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia、Lean公式文書、HoTT Bookを参照し、LeanとHoTT BookへのHTTPSリンクを追加。13版のローカル数式描画をEdgeで確認。"
+        }
+      },
+      "summary": "Leanのリスト結合証明を修正。対応の適用範囲、正規化、宇宙、経路帰納法と単価性の説明を明確化。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/type-theory-curry-howard-isomorphism/index.hi.md": {
+      "source": "post/type-theory-curry-howard-isomorphism/index.md",
+      "sourceHash": "6767a12916fb7be367e6c0c0c51f8cebdba780f9bbe19447b79f258a5c4d7903",
+      "translationHash": "589910f29814844dd4963b33df8ea3f3c91b7e79d767604a2d06323b22645a1e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の章構成、主要な主張、例を照合。一般プログラムのコンパイルと証明の違い、1969年の草稿と1980年の刊行、検証の保証範囲を修正。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "BHK、含意の導入と除去、依存積・和、宇宙、経路帰納法、単価性、LeanのPropを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "β簡約の変数捕獲、強正規化とChurch–Rosser、ソートの置換条件、Type階層、Jと単価性の適用範囲を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Lean 4.22.0で全13版の2例を実行。リスト結合の証明を帰納法と明示的な書換えに修正し、26件すべて成功。Coqの例は掲載なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia、Lean公式文書、HoTT Bookを参照し、LeanとHoTT BookへのHTTPSリンクを追加。13版のローカル数式描画をEdgeで確認。"
+        }
+      },
+      "summary": "Leanのリスト結合証明を修正。対応の適用範囲、正規化、宇宙、経路帰納法と単価性の説明を明確化。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/type-theory-curry-howard-isomorphism/index.id.md": {
+      "source": "post/type-theory-curry-howard-isomorphism/index.md",
+      "sourceHash": "6767a12916fb7be367e6c0c0c51f8cebdba780f9bbe19447b79f258a5c4d7903",
+      "translationHash": "e564506f9cd051a08cda5b45bfeff2efec39dc4f890b8c3963c4594ebc44bd32",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の章構成、主要な主張、例を照合。一般プログラムのコンパイルと証明の違い、1969年の草稿と1980年の刊行、検証の保証範囲を修正。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "BHK、含意の導入と除去、依存積・和、宇宙、経路帰納法、単価性、LeanのPropを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "β簡約の変数捕獲、強正規化とChurch–Rosser、ソートの置換条件、Type階層、Jと単価性の適用範囲を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Lean 4.22.0で全13版の2例を実行。リスト結合の証明を帰納法と明示的な書換えに修正し、26件すべて成功。Coqの例は掲載なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia、Lean公式文書、HoTT Bookを参照し、LeanとHoTT BookへのHTTPSリンクを追加。13版のローカル数式描画をEdgeで確認。"
+        }
+      },
+      "summary": "Leanのリスト結合証明を修正。対応の適用範囲、正規化、宇宙、経路帰納法と単価性の説明を明確化。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/type-theory-curry-howard-isomorphism/index.ko.md": {
+      "source": "post/type-theory-curry-howard-isomorphism/index.md",
+      "sourceHash": "6767a12916fb7be367e6c0c0c51f8cebdba780f9bbe19447b79f258a5c4d7903",
+      "translationHash": "30dc4a31fc09416083fe51fddd956c3370137973d7d0caf4a69001f1ef7f69fe",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の章構成、主要な主張、例を照合。一般プログラムのコンパイルと証明の違い、1969年の草稿と1980年の刊行、検証の保証範囲を修正。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "BHK、含意の導入と除去、依存積・和、宇宙、経路帰納法、単価性、LeanのPropを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "β簡約の変数捕獲、強正規化とChurch–Rosser、ソートの置換条件、Type階層、Jと単価性の適用範囲を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Lean 4.22.0で全13版の2例を実行。リスト結合の証明を帰納法と明示的な書換えに修正し、26件すべて成功。Coqの例は掲載なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia、Lean公式文書、HoTT Bookを参照し、LeanとHoTT BookへのHTTPSリンクを追加。13版のローカル数式描画をEdgeで確認。"
+        }
+      },
+      "summary": "Leanのリスト結合証明を修正。対応の適用範囲、正規化、宇宙、経路帰納法と単価性の説明を明確化。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/type-theory-curry-howard-isomorphism/index.pt.md": {
+      "source": "post/type-theory-curry-howard-isomorphism/index.md",
+      "sourceHash": "6767a12916fb7be367e6c0c0c51f8cebdba780f9bbe19447b79f258a5c4d7903",
+      "translationHash": "5adbb856b58c88e19ca46c38d99bd755c619620103fd028fffaf8164db998eac",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の章構成、主要な主張、例を照合。一般プログラムのコンパイルと証明の違い、1969年の草稿と1980年の刊行、検証の保証範囲を修正。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "BHK、含意の導入と除去、依存積・和、宇宙、経路帰納法、単価性、LeanのPropを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "β簡約の変数捕獲、強正規化とChurch–Rosser、ソートの置換条件、Type階層、Jと単価性の適用範囲を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Lean 4.22.0で全13版の2例を実行。リスト結合の証明を帰納法と明示的な書換えに修正し、26件すべて成功。Coqの例は掲載なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia、Lean公式文書、HoTT Bookを参照し、LeanとHoTT BookへのHTTPSリンクを追加。13版のローカル数式描画をEdgeで確認。"
+        }
+      },
+      "summary": "Leanのリスト結合証明を修正。対応の適用範囲、正規化、宇宙、経路帰納法と単価性の説明を明確化。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/type-theory-curry-howard-isomorphism/index.ru.md": {
+      "source": "post/type-theory-curry-howard-isomorphism/index.md",
+      "sourceHash": "6767a12916fb7be367e6c0c0c51f8cebdba780f9bbe19447b79f258a5c4d7903",
+      "translationHash": "d96285fc04374046d0ba27415b6378cf9ec65677f1a26b7fa17bc3de11ecaa10",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の章構成、主要な主張、例を照合。一般プログラムのコンパイルと証明の違い、1969年の草稿と1980年の刊行、検証の保証範囲を修正。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "BHK、含意の導入と除去、依存積・和、宇宙、経路帰納法、単価性、LeanのPropを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "β簡約の変数捕獲、強正規化とChurch–Rosser、ソートの置換条件、Type階層、Jと単価性の適用範囲を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Lean 4.22.0で全13版の2例を実行。リスト結合の証明を帰納法と明示的な書換えに修正し、26件すべて成功。Coqの例は掲載なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia、Lean公式文書、HoTT Bookを参照し、LeanとHoTT BookへのHTTPSリンクを追加。13版のローカル数式描画をEdgeで確認。"
+        }
+      },
+      "summary": "Leanのリスト結合証明を修正。対応の適用範囲、正規化、宇宙、経路帰納法と単価性の説明を明確化。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/type-theory-curry-howard-isomorphism/index.zh-cn.md": {
+      "source": "post/type-theory-curry-howard-isomorphism/index.md",
+      "sourceHash": "6767a12916fb7be367e6c0c0c51f8cebdba780f9bbe19447b79f258a5c4d7903",
+      "translationHash": "f2c8ed6d073f4c8122f0ea379aa30b846ae312b409f8adc703c38c6f16d3ccae",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の章構成、主要な主張、例を照合。一般プログラムのコンパイルと証明の違い、1969年の草稿と1980年の刊行、検証の保証範囲を修正。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "BHK、含意の導入と除去、依存積・和、宇宙、経路帰納法、単価性、LeanのPropを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "β簡約の変数捕獲、強正規化とChurch–Rosser、ソートの置換条件、Type階層、Jと単価性の適用範囲を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Lean 4.22.0で全13版の2例を実行。リスト結合の証明を帰納法と明示的な書換えに修正し、26件すべて成功。Coqの例は掲載なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia、Lean公式文書、HoTT Bookを参照し、LeanとHoTT BookへのHTTPSリンクを追加。13版のローカル数式描画をEdgeで確認。"
+        }
+      },
+      "summary": "Leanのリスト結合証明を修正。対応の適用範囲、正規化、宇宙、経路帰納法と単価性の説明を明確化。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/type-theory-curry-howard-isomorphism/index.zh-tw.md": {
+      "source": "post/type-theory-curry-howard-isomorphism/index.md",
+      "sourceHash": "6767a12916fb7be367e6c0c0c51f8cebdba780f9bbe19447b79f258a5c4d7903",
+      "translationHash": "606036520299758282cbd97dc793fafe0282fffe0b374885923e176d480ea702",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の章構成、主要な主張、例を照合。一般プログラムのコンパイルと証明の違い、1969年の草稿と1980年の刊行、検証の保証範囲を修正。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "BHK、含意の導入と除去、依存積・和、宇宙、経路帰納法、単価性、LeanのPropを照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "β簡約の変数捕獲、強正規化とChurch–Rosser、ソートの置換条件、Type階層、Jと単価性の適用範囲を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "Lean 4.22.0で全13版の2例を実行。リスト結合の証明を帰納法と明示的な書換えに修正し、26件すべて成功。Coqの例は掲載なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia、Lean公式文書、HoTT Bookを参照し、LeanとHoTT BookへのHTTPSリンクを追加。13版のローカル数式描画をEdgeで確認。"
+        }
+      },
+      "summary": "Leanのリスト結合証明を修正。対応の適用範囲、正規化、宇宙、経路帰納法と単価性の説明を明確化。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    }
+  }
+}

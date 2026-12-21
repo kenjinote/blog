@@ -1,6 +1,5 @@
 ---
 title: "Carl Friedrich Gauss: Life and Achievements of the Prince of Mathematicians"
-date: "2026-09-24T19:44:38+09:00"
 description: "A detailed explanation of the life, astonishing episodes, and immense contributions to modern science of Carl Friedrich Gauss, known as the 'Prince of Mathematicians'."
 slug: "gauss"
 date: 2026-09-20T19:10:00+09:00
@@ -92,7 +91,7 @@ Gauss's talents were not limited to pure mathematics; he also achieved phenomena
 
 On January 1, 1801, Italian astronomer Giuseppe Piazzi discovered a new celestial body (later called the dwarf planet Ceres). However, after a few days of observation, the celestial body hid behind the sun and was lost sight of. Astronomers of the time attempted to predict its subsequent orbit from just a few days of observation data, but all failed.
 
-This is where Gauss came in. He calculated the orbit of Ceres using a new mathematical technique he had secretly built up for some time, the **"[Method of Least Squares](https://kenji.blog/en/p/method-of-least-squares/)"**. The method of least squares is a technique for estimating the most probable parameters to minimize the errors contained in observation data.
+Gauss calculated Ceres’s orbit from a small set of observations, and his prediction helped lead to its rediscovery later in 1801. Least squares was also involved in refining the orbit, but the specific procedure used in the first calculation was not identical to the method Gauss later published. Gauss himself wrote that he substantially changed the method after its first application. It is therefore too simple to say that he calculated the orbit using only the fully developed form of least squares known today ([Gauss’s account of his orbit method](https://mathshistory.st-andrews.ac.uk/Extras/Gauss_preface/), [NASA history of small-body research](https://www.nasa.gov/wp-content/uploads/2025/07/a-history-of-near-earth-object-research-sp-4235.pdf#page=29)).
 
 Assuming the observed value is $y_i$ and the theoretical value is $f(x_i, \boldsymbol{\theta})$, we find the parameter $\boldsymbol{\theta}$ that minimizes the sum of squared errors $S$.
 
@@ -105,7 +104,7 @@ The predicted position calculated by Gauss differed greatly from the predictions
 ```mermaid
 flowchart TD
     A["Jan 1801: Discovery of Ceres by Piazzi"] --> B["Ceres hides behind the sun and is lost"]
-    B --> C["Orbit calculation using the 'Method of Least Squares' by Gauss"]
+    B --> C["Orbit calculation and refinement"]
     C --> D["Successful re-observation at the position specified by Gauss"]
     D --> E["1807: Appointed Director of the Göttingen Observatory"]
 ```

@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-immanuel-kant/index.es.md": {
+      "source": "post/biography-immanuel-kant/index.md",
+      "sourceHash": "c1a5cbdffe476c231d96788b38ccfa677de1e8f2a24578efe21598f621d9e798",
+      "translationHash": "567e5377a8aa7ddf0fa083e1853a2c185fa65c43174592d41442e97fb91ab5c7",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections against the Japanese source; checked biography, departure for rural tutoring, dates of major works, critical philosophy, and bounded influence claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terms for critical philosophy, appearance/thing in itself, categorical imperative, aesthetic judgment, teleology, and federation of states."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or quantitative derivations; dates and publication chronology were checked against sources."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code samples or executable instructions are present; removed the unsupported diagram."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All four references match the Japanese edition and support the stated subjects; future availability is not guaranteed."
+        }
+      },
+      "summary": "Reviewed and revised the complete edition against Japanese. Corrected Kant’s biography and chronology, explained the limits of the Copernican-turn analogy and thing-in-itself, aligned the categorical-imperative summary, and removed unsupported direct-institutional influence claims. Four references match.",
+      "limitations": [
+        "AI-only review; no independent human or native-speaker review.",
+        "No visual or post-publication production-page review."
+      ]
+    }
+  }
+}

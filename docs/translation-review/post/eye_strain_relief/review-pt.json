@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/eye_strain_relief/index.pt.md": {
+      "reviewKind": "ai",
+      "source": "post/eye_strain_relief/index.md",
+      "sourceHash": "853c55acea4fffa4e974c1c228e0b47d241f329714cde38a0780db6ff5964c0c",
+      "translationHash": "106f066f5fd9d6a178987c7fcb0cfb3e9b2c17bd35d51fb3327ce956c0f1dd2a",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "A tradução em português foi comparada seção por seção com o original japonês revisado. Sintomas e fatores, luz azul, aberração cromática, foco de perto, PWM, taxa de atualização, contraste, gerenciamento de cores, ajustes noturnos, iluminação, E-Ink, postura, pausas e conclusão foram conferidos; afirmações sem suporte sobre causa e benefícios à saúde foram corrigidas."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Os termos fadiga ocular digital/CVS, aberração cromática, demanda de acomodação, PWM/modulação temporal, perfil ICC, E-Ink e regra 20-20-20 foram revisados com os títulos e subtítulos; formulações que prometiam efeitos foram suavizadas."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Relação de Planck-Einstein para energia de fótons, aproximação de dispersão de Cauchy, estimativa A≈1/d, modelo de ciclo de trabalho PWM, tanθ=h/d e o cálculo de 60cm/15° foram conferidos. A equação de lente delgada inadequada para descrever o olho e Weber-Fechner foram removidas."
+        },
+        "code": {
+          "status": "checked",
+          "note": "O exemplo opcional de lembrete em Tkinter foi revisado e alterado para after/mainloop não bloqueante. Os três diagramas Mermaid de fatores, ajustes de cor e iluminação foram comparados com o original."
+        },
+        "links": {
+          "status": "checked",
+          "note": "A existência do artigo interno Cauchy em português foi confirmada. Cinco fontes AAO, Cochrane, European Commission SCHEER, OSHA e AOA foram verificadas quanto ao destino e à correspondência temática. A acessibilidade de todos os URLs externos e o clique no HTML gerado não foram testados."
+        }
+      },
+      "summary": "A revisão integral com o original japonês corrigiu afirmações sem suporte de que luz azul causa dano oxidativo à retina, aberração cromática desloca o foco para antes da retina, o músculo ciliar sofre espasmos, PWM de baixa frequência causa náusea e taxas altas reduzem a fadiga ocular. O gráfico inventado de percentuais de causas e o espectro de emissão foram substituídos. Explicações sobre cor, uso noturno, ScreenBar/E-Ink, postura, pausas e o exemplo Python foram atualizados; cinco referências foram adicionadas.",
+      "limitations": [
+        "A revisão foi feita pelo Codex (AI); não houve edição por um falante nativo de português.",
+        "Acessibilidade completa dos URLs externos, HTML renderizado, build, publicação e verificação pós-publicação ainda estão pendentes."
+      ]
+    }
+  }
+}

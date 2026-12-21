@@ -37,7 +37,7 @@ graph TD
 作為樹狀結構中搜尋的基礎，有深度優先搜尋（DFS）與廣度優先搜尋（BFS）。
 
 ## 2. 深度優先搜尋（DFS: Depth-First Search）
-深度優先搜尋是從某個節點出發，盡可能深地前進，當到達死胡同時，則返回前一個節點繼續進行搜尋的演算法。藉由使用遞迴函式，可以非常簡單地進行實作。有時也會利用稱為堆疊（[Stack](https://kenji.blog/zh-tw/p/c-language-pointers-memory-management-stack-heap/)）的資料結構。
+深度優先搜尋是從某個節點出發，盡可能深地前進，當到達死胡同時，則返回前一個節點繼續進行搜尋的演算法。藉由使用遞迴函式，可以非常簡單地進行實作。有時也會利用稱為堆疊（Stack）的資料結構。
 
 ### 樹狀結構中 DFS 的 Python 實作範例
 
@@ -111,6 +111,8 @@ graph LR
 ## 5. Dijkstra 演算法（Dijkstra's Algorithm）
 Dijkstra 演算法是在權重圖中，求取從某個起點到其他所有頂點之最短路徑的演算法。不過，邊的權重必須為非負數（0 以上）。
 
+想了解演算法的提出者，可閱讀[艾茲赫爾·戴克斯特拉](https://kenji.blog/zh-tw/p/biography-edsger-dijkstra/)的介紹。
+
 優先佇列可加快反覆選取目前最小距離節點的過程。處理權重為 $w(u,v)$ 的邊 $(u,v)$ 時，鬆弛操作會以 $d(v) = \min(d(v), d(u) + w(u,v))$ 更新暫定距離。最短距離確定後，從可達頂點出發的每條邊都滿足 $d(v) \le d(u) + w(u,v)$。
 
 ### Dijkstra 演算法的 Python 實作範例
@@ -166,3 +168,5 @@ DFS 優先深入，適用於走訪與回溯；BFS 逐層搜尋，可在無權重
 樹與圖用來表示階層關係及網路。依問題選擇走訪方式，並確認邊權重等前提，可作為建構大型應用的基礎。
 
 參考：Python 文件中的 [deque](https://docs.python.org/3/library/collections.html#collections.deque) 與 [heapq 優先佇列](https://docs.python.org/3/library/heapq.html#priority-queue-implementation-notes)。
+
+更完整的入門內容可參閱相關的[搜尋演算法](https://kenji.blog/zh-tw/p/search-algorithms-linear-binary-hash-table-principles/)指南。

@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/brouncker/index.en.md": {
+      "source": "post/brouncker/index.md",
+      "sourceHash": "55c45ba6fbb2c34fbcb8002603a7e99a7fe3847434fb7d0952e65ee729e1665c",
+      "translationHash": "8d093988335edb6c4a8ef36b018cfce3760fe574419885d8776a598925ba9ff9",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article’s translated sections with the Japanese source. Corrected the publication date for Arithmetica Infinitorum, separated Brouncker’s undocumented 17th-century method from the later regular-continued-fraction algorithm, and removed the unsupported attribution of n=61 to Fermat and of the later solution theory to Brouncker."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed the locale’s terms for Wallis’s product, generalized continued fraction, Pell equation, nonsquare parameter, regular continued fraction, and hyperbola quadrature. The review is by AI and is not a native-speaker terminology sign-off."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked all 4 display-math blocks in this translation: Wallis product for π/2, Brouncker continued fraction for 4/π, Pell equation x²−ny²=1, n=2 least solution (3,2), and n=61 least positive solution (1766319049, 226153980). Verified equation values and that the n=2 continued-fraction illustration is labeled as a modern method."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected both Mermaid source blocks; fences are balanced and the Pell challenge diagram no longer labels Brouncker’s method as the modern algorithm. There are no executable code examples. Browser rendering of Mermaid remains unchecked."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 28 internal article links in this locale against the repository content paths; no missing targets were found. Added primary/authoritative and scholarly references (MacTutor, Royal Society catalogue, e-rara scan, Cretney thesis, Lenstra AMS article, Strick overview). External endpoints were not individually probed, and live URL checks remain pending until publication."
+        }
+      },
+      "summary": "Reviewed the full en translation (15 Markdown headings, 4 display equations, two Mermaid blocks) against the Japanese original, corrected historical claims and terminology, checked the mathematical examples and internal links, and added references. This record covers only the text present in this translation file.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language human editor has confirmed idiom, register, or terminology.",
+        "Browser-based Mermaid rendering and the final full-site build after this edit have not been completed in this review turn.",
+        "External reference endpoints were not all independently probed; public post-publication verification is pending because this workspace change has not been published."
+      ]
+    },
+    "post/brouncker/index.ar.md": {
+      "source": "post/brouncker/index.md",
+      "sourceHash": "55c45ba6fbb2c34fbcb8002603a7e99a7fe3847434fb7d0952e65ee729e1665c",
+      "translationHash": "f9dbf7112801a30eaf2cf5badabc4144254418fafacb4605c9e5da124f8ac814",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article’s translated sections with the Japanese source. Corrected the publication date for Arithmetica Infinitorum, separated Brouncker’s undocumented 17th-century method from the later regular-continued-fraction algorithm, and removed the unsupported attribution of n=61 to Fermat and of the later solution theory to Brouncker."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed the locale’s terms for Wallis’s product, generalized continued fraction, Pell equation, nonsquare parameter, regular continued fraction, and hyperbola quadrature. The review is by AI and is not a native-speaker terminology sign-off."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked all 4 display-math blocks in this translation: Wallis product for π/2, Brouncker continued fraction for 4/π, Pell equation x²−ny²=1, n=2 least solution (3,2), and n=61 least positive solution (1766319049, 226153980). Verified equation values and that the n=2 continued-fraction illustration is labeled as a modern method."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected both Mermaid source blocks; fences are balanced and the Pell challenge diagram no longer labels Brouncker’s method as the modern algorithm. There are no executable code examples. Browser rendering of Mermaid remains unchecked."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 12 internal article links in this locale against the repository content paths; no missing targets were found. Added primary/authoritative and scholarly references (MacTutor, Royal Society catalogue, e-rara scan, Cretney thesis, Lenstra AMS article, Strick overview). External endpoints were not individually probed, and live URL checks remain pending until publication."
+        }
+      },
+      "summary": "Reviewed the full ar translation (15 Markdown headings, 4 display equations, two Mermaid blocks) against the Japanese original, corrected historical claims and terminology, checked the mathematical examples and internal links, and added references. This record covers only the text present in this translation file.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language human editor has confirmed idiom, register, or terminology.",
+        "Browser-based Mermaid rendering and the final full-site build after this edit have not been completed in this review turn.",
+        "External reference endpoints were not all independently probed; public post-publication verification is pending because this workspace change has not been published."
+      ]
+    },
+    "post/brouncker/index.de.md": {
+      "source": "post/brouncker/index.md",
+      "sourceHash": "55c45ba6fbb2c34fbcb8002603a7e99a7fe3847434fb7d0952e65ee729e1665c",
+      "translationHash": "ab45f1e13362fc9075ccb36f43fdf9a5b363d38e19568833ae84f2c902416ba8",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article’s translated sections with the Japanese source. Corrected the publication date for Arithmetica Infinitorum, separated Brouncker’s undocumented 17th-century method from the later regular-continued-fraction algorithm, and removed the unsupported attribution of n=61 to Fermat and of the later solution theory to Brouncker."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed the locale’s terms for Wallis’s product, generalized continued fraction, Pell equation, nonsquare parameter, regular continued fraction, and hyperbola quadrature. The review is by AI and is not a native-speaker terminology sign-off."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked all 4 display-math blocks in this translation: Wallis product for π/2, Brouncker continued fraction for 4/π, Pell equation x²−ny²=1, n=2 least solution (3,2), and n=61 least positive solution (1766319049, 226153980). Verified equation values and that the n=2 continued-fraction illustration is labeled as a modern method."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected both Mermaid source blocks; fences are balanced and the Pell challenge diagram no longer labels Brouncker’s method as the modern algorithm. There are no executable code examples. Browser rendering of Mermaid remains unchecked."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 24 internal article links in this locale against the repository content paths; no missing targets were found. Added primary/authoritative and scholarly references (MacTutor, Royal Society catalogue, e-rara scan, Cretney thesis, Lenstra AMS article, Strick overview). External endpoints were not individually probed, and live URL checks remain pending until publication."
+        }
+      },
+      "summary": "Reviewed the full de translation (15 Markdown headings, 4 display equations, two Mermaid blocks) against the Japanese original, corrected historical claims and terminology, checked the mathematical examples and internal links, and added references. This record covers only the text present in this translation file.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language human editor has confirmed idiom, register, or terminology.",
+        "Browser-based Mermaid rendering and the final full-site build after this edit have not been completed in this review turn.",
+        "External reference endpoints were not all independently probed; public post-publication verification is pending because this workspace change has not been published."
+      ]
+    },
+    "post/brouncker/index.es.md": {
+      "source": "post/brouncker/index.md",
+      "sourceHash": "55c45ba6fbb2c34fbcb8002603a7e99a7fe3847434fb7d0952e65ee729e1665c",
+      "translationHash": "afc41190d9f24b2c2643d5ff8b123921fcfb8e2e27bca2a1ce8d420e2aec5ebd",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article’s translated sections with the Japanese source. Corrected the publication date for Arithmetica Infinitorum, separated Brouncker’s undocumented 17th-century method from the later regular-continued-fraction algorithm, and removed the unsupported attribution of n=61 to Fermat and of the later solution theory to Brouncker."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed the locale’s terms for Wallis’s product, generalized continued fraction, Pell equation, nonsquare parameter, regular continued fraction, and hyperbola quadrature. The review is by AI and is not a native-speaker terminology sign-off."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked all 4 display-math blocks in this translation: Wallis product for π/2, Brouncker continued fraction for 4/π, Pell equation x²−ny²=1, n=2 least solution (3,2), and n=61 least positive solution (1766319049, 226153980). Verified equation values and that the n=2 continued-fraction illustration is labeled as a modern method."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected both Mermaid source blocks; fences are balanced and the Pell challenge diagram no longer labels Brouncker’s method as the modern algorithm. There are no executable code examples. Browser rendering of Mermaid remains unchecked."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 27 internal article links in this locale against the repository content paths; no missing targets were found. Added primary/authoritative and scholarly references (MacTutor, Royal Society catalogue, e-rara scan, Cretney thesis, Lenstra AMS article, Strick overview). External endpoints were not individually probed, and live URL checks remain pending until publication."
+        }
+      },
+      "summary": "Reviewed the full es translation (15 Markdown headings, 4 display equations, two Mermaid blocks) against the Japanese original, corrected historical claims and terminology, checked the mathematical examples and internal links, and added references. This record covers only the text present in this translation file.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language human editor has confirmed idiom, register, or terminology.",
+        "Browser-based Mermaid rendering and the final full-site build after this edit have not been completed in this review turn.",
+        "External reference endpoints were not all independently probed; public post-publication verification is pending because this workspace change has not been published."
+      ]
+    },
+    "post/brouncker/index.fr.md": {
+      "source": "post/brouncker/index.md",
+      "sourceHash": "55c45ba6fbb2c34fbcb8002603a7e99a7fe3847434fb7d0952e65ee729e1665c",
+      "translationHash": "a4eccaef122d1e353da67156b81e32187dfed3308565799fd9696187f0586ff4",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article’s translated sections with the Japanese source. Corrected the publication date for Arithmetica Infinitorum, separated Brouncker’s undocumented 17th-century method from the later regular-continued-fraction algorithm, and removed the unsupported attribution of n=61 to Fermat and of the later solution theory to Brouncker."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed the locale’s terms for Wallis’s product, generalized continued fraction, Pell equation, nonsquare parameter, regular continued fraction, and hyperbola quadrature. The review is by AI and is not a native-speaker terminology sign-off."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked all 4 display-math blocks in this translation: Wallis product for π/2, Brouncker continued fraction for 4/π, Pell equation x²−ny²=1, n=2 least solution (3,2), and n=61 least positive solution (1766319049, 226153980). Verified equation values and that the n=2 continued-fraction illustration is labeled as a modern method."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected both Mermaid source blocks; fences are balanced and the Pell challenge diagram no longer labels Brouncker’s method as the modern algorithm. There are no executable code examples. Browser rendering of Mermaid remains unchecked."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 27 internal article links in this locale against the repository content paths; no missing targets were found. Added primary/authoritative and scholarly references (MacTutor, Royal Society catalogue, e-rara scan, Cretney thesis, Lenstra AMS article, Strick overview). External endpoints were not individually probed, and live URL checks remain pending until publication."
+        }
+      },
+      "summary": "Reviewed the full fr translation (15 Markdown headings, 4 display equations, two Mermaid blocks) against the Japanese original, corrected historical claims and terminology, checked the mathematical examples and internal links, and added references. This record covers only the text present in this translation file.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language human editor has confirmed idiom, register, or terminology.",
+        "Browser-based Mermaid rendering and the final full-site build after this edit have not been completed in this review turn.",
+        "External reference endpoints were not all independently probed; public post-publication verification is pending because this workspace change has not been published."
+      ]
+    },
+    "post/brouncker/index.hi.md": {
+      "source": "post/brouncker/index.md",
+      "sourceHash": "55c45ba6fbb2c34fbcb8002603a7e99a7fe3847434fb7d0952e65ee729e1665c",
+      "translationHash": "1a4dfc589504837238cf27ad0f0b1cf30dd6aad628ec00a8dbab5eed2fb3b9a4",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article’s translated sections with the Japanese source. Corrected the publication date for Arithmetica Infinitorum, separated Brouncker’s undocumented 17th-century method from the later regular-continued-fraction algorithm, and removed the unsupported attribution of n=61 to Fermat and of the later solution theory to Brouncker."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed the locale’s terms for Wallis’s product, generalized continued fraction, Pell equation, nonsquare parameter, regular continued fraction, and hyperbola quadrature. The review is by AI and is not a native-speaker terminology sign-off."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked all 4 display-math blocks in this translation: Wallis product for π/2, Brouncker continued fraction for 4/π, Pell equation x²−ny²=1, n=2 least solution (3,2), and n=61 least positive solution (1766319049, 226153980). Verified equation values and that the n=2 continued-fraction illustration is labeled as a modern method."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected both Mermaid source blocks; fences are balanced and the Pell challenge diagram no longer labels Brouncker’s method as the modern algorithm. There are no executable code examples. Browser rendering of Mermaid remains unchecked."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 7 internal article links in this locale against the repository content paths; no missing targets were found. Added primary/authoritative and scholarly references (MacTutor, Royal Society catalogue, e-rara scan, Cretney thesis, Lenstra AMS article, Strick overview). External endpoints were not individually probed, and live URL checks remain pending until publication."
+        }
+      },
+      "summary": "Reviewed the full hi translation (15 Markdown headings, 4 display equations, two Mermaid blocks) against the Japanese original, corrected historical claims and terminology, checked the mathematical examples and internal links, and added references. This record covers only the text present in this translation file.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language human editor has confirmed idiom, register, or terminology.",
+        "Browser-based Mermaid rendering and the final full-site build after this edit have not been completed in this review turn.",
+        "External reference endpoints were not all independently probed; public post-publication verification is pending because this workspace change has not been published."
+      ]
+    },
+    "post/brouncker/index.id.md": {
+      "source": "post/brouncker/index.md",
+      "sourceHash": "55c45ba6fbb2c34fbcb8002603a7e99a7fe3847434fb7d0952e65ee729e1665c",
+      "translationHash": "9caa0b03dc93a1a66721e2dcd738c64f8dabafe3b2470b36dbd88b39b6139cac",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article’s translated sections with the Japanese source. Corrected the publication date for Arithmetica Infinitorum, separated Brouncker’s undocumented 17th-century method from the later regular-continued-fraction algorithm, and removed the unsupported attribution of n=61 to Fermat and of the later solution theory to Brouncker."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed the locale’s terms for Wallis’s product, generalized continued fraction, Pell equation, nonsquare parameter, regular continued fraction, and hyperbola quadrature. The review is by AI and is not a native-speaker terminology sign-off."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked all 4 display-math blocks in this translation: Wallis product for π/2, Brouncker continued fraction for 4/π, Pell equation x²−ny²=1, n=2 least solution (3,2), and n=61 least positive solution (1766319049, 226153980). Verified equation values and that the n=2 continued-fraction illustration is labeled as a modern method."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected both Mermaid source blocks; fences are balanced and the Pell challenge diagram no longer labels Brouncker’s method as the modern algorithm. There are no executable code examples. Browser rendering of Mermaid remains unchecked."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 28 internal article links in this locale against the repository content paths; no missing targets were found. Added primary/authoritative and scholarly references (MacTutor, Royal Society catalogue, e-rara scan, Cretney thesis, Lenstra AMS article, Strick overview). External endpoints were not individually probed, and live URL checks remain pending until publication."
+        }
+      },
+      "summary": "Reviewed the full id translation (15 Markdown headings, 4 display equations, two Mermaid blocks) against the Japanese original, corrected historical claims and terminology, checked the mathematical examples and internal links, and added references. This record covers only the text present in this translation file.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language human editor has confirmed idiom, register, or terminology.",
+        "Browser-based Mermaid rendering and the final full-site build after this edit have not been completed in this review turn.",
+        "External reference endpoints were not all independently probed; public post-publication verification is pending because this workspace change has not been published."
+      ]
+    },
+    "post/brouncker/index.ko.md": {
+      "source": "post/brouncker/index.md",
+      "sourceHash": "55c45ba6fbb2c34fbcb8002603a7e99a7fe3847434fb7d0952e65ee729e1665c",
+      "translationHash": "2041d6ae1772ad9f755a6a1347e3cdc730acf970ef233b61ccdd166ab4543331",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article’s translated sections with the Japanese source. Corrected the publication date for Arithmetica Infinitorum, separated Brouncker’s undocumented 17th-century method from the later regular-continued-fraction algorithm, and removed the unsupported attribution of n=61 to Fermat and of the later solution theory to Brouncker."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed the locale’s terms for Wallis’s product, generalized continued fraction, Pell equation, nonsquare parameter, regular continued fraction, and hyperbola quadrature. The review is by AI and is not a native-speaker terminology sign-off."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked all 4 display-math blocks in this translation: Wallis product for π/2, Brouncker continued fraction for 4/π, Pell equation x²−ny²=1, n=2 least solution (3,2), and n=61 least positive solution (1766319049, 226153980). Verified equation values and that the n=2 continued-fraction illustration is labeled as a modern method."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected both Mermaid source blocks; fences are balanced and the Pell challenge diagram no longer labels Brouncker’s method as the modern algorithm. There are no executable code examples. Browser rendering of Mermaid remains unchecked."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 13 internal article links in this locale against the repository content paths; no missing targets were found. Added primary/authoritative and scholarly references (MacTutor, Royal Society catalogue, e-rara scan, Cretney thesis, Lenstra AMS article, Strick overview). External endpoints were not individually probed, and live URL checks remain pending until publication."
+        }
+      },
+      "summary": "Reviewed the full ko translation (15 Markdown headings, 4 display equations, two Mermaid blocks) against the Japanese original, corrected historical claims and terminology, checked the mathematical examples and internal links, and added references. This record covers only the text present in this translation file.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language human editor has confirmed idiom, register, or terminology.",
+        "Browser-based Mermaid rendering and the final full-site build after this edit have not been completed in this review turn.",
+        "External reference endpoints were not all independently probed; public post-publication verification is pending because this workspace change has not been published."
+      ]
+    },
+    "post/brouncker/index.pt.md": {
+      "source": "post/brouncker/index.md",
+      "sourceHash": "55c45ba6fbb2c34fbcb8002603a7e99a7fe3847434fb7d0952e65ee729e1665c",
+      "translationHash": "69c0d524099b53ef7044157930020930122626abfb32d92b786a9cebc8e71d0f",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article’s translated sections with the Japanese source. Corrected the publication date for Arithmetica Infinitorum, separated Brouncker’s undocumented 17th-century method from the later regular-continued-fraction algorithm, and removed the unsupported attribution of n=61 to Fermat and of the later solution theory to Brouncker."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed the locale’s terms for Wallis’s product, generalized continued fraction, Pell equation, nonsquare parameter, regular continued fraction, and hyperbola quadrature. The review is by AI and is not a native-speaker terminology sign-off."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked all 4 display-math blocks in this translation: Wallis product for π/2, Brouncker continued fraction for 4/π, Pell equation x²−ny²=1, n=2 least solution (3,2), and n=61 least positive solution (1766319049, 226153980). Verified equation values and that the n=2 continued-fraction illustration is labeled as a modern method."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected both Mermaid source blocks; fences are balanced and the Pell challenge diagram no longer labels Brouncker’s method as the modern algorithm. There are no executable code examples. Browser rendering of Mermaid remains unchecked."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 28 internal article links in this locale against the repository content paths; no missing targets were found. Added primary/authoritative and scholarly references (MacTutor, Royal Society catalogue, e-rara scan, Cretney thesis, Lenstra AMS article, Strick overview). External endpoints were not individually probed, and live URL checks remain pending until publication."
+        }
+      },
+      "summary": "Reviewed the full pt translation (15 Markdown headings, 4 display equations, two Mermaid blocks) against the Japanese original, corrected historical claims and terminology, checked the mathematical examples and internal links, and added references. This record covers only the text present in this translation file.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language human editor has confirmed idiom, register, or terminology.",
+        "Browser-based Mermaid rendering and the final full-site build after this edit have not been completed in this review turn.",
+        "External reference endpoints were not all independently probed; public post-publication verification is pending because this workspace change has not been published."
+      ]
+    },
+    "post/brouncker/index.ru.md": {
+      "source": "post/brouncker/index.md",
+      "sourceHash": "55c45ba6fbb2c34fbcb8002603a7e99a7fe3847434fb7d0952e65ee729e1665c",
+      "translationHash": "6076cb7a64b931c63cc3d926b32eae834db25c654877ecad67603c715b8f3f59",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article’s translated sections with the Japanese source. Corrected the publication date for Arithmetica Infinitorum, separated Brouncker’s undocumented 17th-century method from the later regular-continued-fraction algorithm, and removed the unsupported attribution of n=61 to Fermat and of the later solution theory to Brouncker."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed the locale’s terms for Wallis’s product, generalized continued fraction, Pell equation, nonsquare parameter, regular continued fraction, and hyperbola quadrature. The review is by AI and is not a native-speaker terminology sign-off."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked all 4 display-math blocks in this translation: Wallis product for π/2, Brouncker continued fraction for 4/π, Pell equation x²−ny²=1, n=2 least solution (3,2), and n=61 least positive solution (1766319049, 226153980). Verified equation values and that the n=2 continued-fraction illustration is labeled as a modern method."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected both Mermaid source blocks; fences are balanced and the Pell challenge diagram no longer labels Brouncker’s method as the modern algorithm. There are no executable code examples. Browser rendering of Mermaid remains unchecked."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 5 internal article links in this locale against the repository content paths; no missing targets were found. Added primary/authoritative and scholarly references (MacTutor, Royal Society catalogue, e-rara scan, Cretney thesis, Lenstra AMS article, Strick overview). External endpoints were not individually probed, and live URL checks remain pending until publication."
+        }
+      },
+      "summary": "Reviewed the full ru translation (15 Markdown headings, 4 display equations, two Mermaid blocks) against the Japanese original, corrected historical claims and terminology, checked the mathematical examples and internal links, and added references. This record covers only the text present in this translation file.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language human editor has confirmed idiom, register, or terminology.",
+        "Browser-based Mermaid rendering and the final full-site build after this edit have not been completed in this review turn.",
+        "External reference endpoints were not all independently probed; public post-publication verification is pending because this workspace change has not been published."
+      ]
+    },
+    "post/brouncker/index.zh-cn.md": {
+      "source": "post/brouncker/index.md",
+      "sourceHash": "55c45ba6fbb2c34fbcb8002603a7e99a7fe3847434fb7d0952e65ee729e1665c",
+      "translationHash": "364ae3904cdae9e738dae29d6bca3bd4359b5fe67e7683211b50e5454a0f7c0d",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article’s translated sections with the Japanese source. Corrected the publication date for Arithmetica Infinitorum, separated Brouncker’s undocumented 17th-century method from the later regular-continued-fraction algorithm, and removed the unsupported attribution of n=61 to Fermat and of the later solution theory to Brouncker."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed the locale’s terms for Wallis’s product, generalized continued fraction, Pell equation, nonsquare parameter, regular continued fraction, and hyperbola quadrature. The review is by AI and is not a native-speaker terminology sign-off."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked all 4 display-math blocks in this translation: Wallis product for π/2, Brouncker continued fraction for 4/π, Pell equation x²−ny²=1, n=2 least solution (3,2), and n=61 least positive solution (1766319049, 226153980). Verified equation values and that the n=2 continued-fraction illustration is labeled as a modern method."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected both Mermaid source blocks; fences are balanced and the Pell challenge diagram no longer labels Brouncker’s method as the modern algorithm. There are no executable code examples. Browser rendering of Mermaid remains unchecked."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 13 internal article links in this locale against the repository content paths; no missing targets were found. Added primary/authoritative and scholarly references (MacTutor, Royal Society catalogue, e-rara scan, Cretney thesis, Lenstra AMS article, Strick overview). External endpoints were not individually probed, and live URL checks remain pending until publication."
+        }
+      },
+      "summary": "Reviewed the full zh-cn translation (15 Markdown headings, 4 display equations, two Mermaid blocks) against the Japanese original, corrected historical claims and terminology, checked the mathematical examples and internal links, and added references. This record covers only the text present in this translation file.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language human editor has confirmed idiom, register, or terminology.",
+        "Browser-based Mermaid rendering and the final full-site build after this edit have not been completed in this review turn.",
+        "External reference endpoints were not all independently probed; public post-publication verification is pending because this workspace change has not been published."
+      ]
+    },
+    "post/brouncker/index.zh-tw.md": {
+      "source": "post/brouncker/index.md",
+      "sourceHash": "55c45ba6fbb2c34fbcb8002603a7e99a7fe3847434fb7d0952e65ee729e1665c",
+      "translationHash": "ce5d13c1730f126f8dad194bef319a3854fb76b184256b3a9a317becf0d8dde6",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article’s translated sections with the Japanese source. Corrected the publication date for Arithmetica Infinitorum, separated Brouncker’s undocumented 17th-century method from the later regular-continued-fraction algorithm, and removed the unsupported attribution of n=61 to Fermat and of the later solution theory to Brouncker."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed the locale’s terms for Wallis’s product, generalized continued fraction, Pell equation, nonsquare parameter, regular continued fraction, and hyperbola quadrature. The review is by AI and is not a native-speaker terminology sign-off."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked all 4 display-math blocks in this translation: Wallis product for π/2, Brouncker continued fraction for 4/π, Pell equation x²−ny²=1, n=2 least solution (3,2), and n=61 least positive solution (1766319049, 226153980). Verified equation values and that the n=2 continued-fraction illustration is labeled as a modern method."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected both Mermaid source blocks; fences are balanced and the Pell challenge diagram no longer labels Brouncker’s method as the modern algorithm. There are no executable code examples. Browser rendering of Mermaid remains unchecked."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked 13 internal article links in this locale against the repository content paths; no missing targets were found. Added primary/authoritative and scholarly references (MacTutor, Royal Society catalogue, e-rara scan, Cretney thesis, Lenstra AMS article, Strick overview). External endpoints were not individually probed, and live URL checks remain pending until publication."
+        }
+      },
+      "summary": "Reviewed the full zh-tw translation (15 Markdown headings, 4 display equations, two Mermaid blocks) against the Japanese original, corrected historical claims and terminology, checked the mathematical examples and internal links, and added references. This record covers only the text present in this translation file.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language human editor has confirmed idiom, register, or terminology.",
+        "Browser-based Mermaid rendering and the final full-site build after this edit have not been completed in this review turn.",
+        "External reference endpoints were not all independently probed; public post-publication verification is pending because this workspace change has not been published."
+      ]
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-buckminster-fuller/index.fr.md": {
+      "source": "post/biography-buckminster-fuller/index.md",
+      "sourceHash": "03158341760a6ce5d63027a1b0667e44e2622ce1878565cf5690c30b4f75c9fc",
+      "translationHash": "1305d62255a83a822654e89d34f1894a7cebeb549af873610a72bd3b71f12b69",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared this complete locale edition with the complete Japanese source: metadata, opening, all seven sections, biographical claims, qualifications, and conclusion. Corrected overstatements about Fuller’s role, the projects, and later sustainability ideas."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked names and localized forms for R. Buckminster Fuller, Walther Bauersfeld, Dymaxion House/Car/Map, ephemeralization, Synergetics, and geodesic domes against the Japanese source and cited references."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the dates and chronology (including 1922, 1927, 1945–46, 1946, 1951, 1953, 1954, 1967, and 1969), the icosahedral map description, and qualifications about distortion and structural performance. No equations or calculations occur."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or code examples occur in this edition. The portrait and seven-section article structure were present in the staged rendered bundle."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked inline citations and destinations for Fuller Institute biography, patents, Design Science, Synergetics, Dymaxion House and Spaceship Earth resources, Smithsonian dome history and conservation, MoMA's Dymaxion dwelling record, the publisher bibliography, and the UNT catalog. On 2026-11-26, redirected HEAD returned 200 for five of eight distinct URLs; the Smithsonian Magazine page, Smithsonian conservation record, and MoMA page returned 403 to automation. Indexed records were consulted; these are access limitations, not identified broken links. See source notes."
+        }
+      },
+      "summary": "AI proofreading of the complete fr edition against the complete Japanese source. Corrected historical attribution and qualifications concerning Spaceship Earth, ephemeralization, geodesic domes, Dymaxion designs, and sustainability lineage. The reduced Hugo bundle and multilingual checks passed.",
+      "limitations": [
+        "The reviewer is Codex (AI); no independent native-speaker copyedit is claimed.",
+        "Evidence covers only the exact Japanese source and locale hashes recorded here. Later edits make this record stale.",
+        "Validation used a reduced build containing this article bundle and repository tags, not a full-site build or post-deployment verification."
+      ]
+    }
+  }
+}

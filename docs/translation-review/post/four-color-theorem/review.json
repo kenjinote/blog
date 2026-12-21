@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/four-color-theorem/index.ar.md": {
+      "source": "post/four-color-theorem/index.md",
+      "sourceHash": "c774894b51c59f7578832ea2c3a2f6999962ec1db3a02e6bb47411935df8bf8a",
+      "translationHash": "295dbad6fc9f13341248baed087a928a09ce3eccca1e313471d9d0ce31e5c26e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の地図彩色、歴史、ケンプの論証の欠陥、計算機支援証明の説明を照合。領域の連結性と隣接条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "不可避集合と可約配置を区別。配置の個数と集合の個数の混同、ヒーウッドの反例という見出し、形式化の保証範囲を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ループのない有限平面グラフの彩色、連結平面グラフのオイラー式を確認。K4と三角形で V-E+F=2 を検算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaidの隣接図と数式を13版でEdge描画確認。ロシア語版の重複結論を除去。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Robertsonらの1997年論文とGonthierの形式証明を参照し、全版に追加。38件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "不可避集合の数と配置の数、可約性の意味、Coqによる検査の保証範囲を修正。地図の条件とグラフ彩色の応用範囲を明記し、重複したロシア語結論を除去。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "翻訳は日本語原文より要約された構成。主要な説明と修正点を照合。13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/four-color-theorem/index.de.md": {
+      "source": "post/four-color-theorem/index.md",
+      "sourceHash": "c774894b51c59f7578832ea2c3a2f6999962ec1db3a02e6bb47411935df8bf8a",
+      "translationHash": "fea43a5b9ac20e885794b8fdd81bfbf96b4d039c833f0b934a015c9ece9b32cb",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の地図彩色、歴史、ケンプの論証の欠陥、計算機支援証明の説明を照合。領域の連結性と隣接条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "不可避集合と可約配置を区別。配置の個数と集合の個数の混同、ヒーウッドの反例という見出し、形式化の保証範囲を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ループのない有限平面グラフの彩色、連結平面グラフのオイラー式を確認。K4と三角形で V-E+F=2 を検算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaidの隣接図と数式を13版でEdge描画確認。ロシア語版の重複結論を除去。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Robertsonらの1997年論文とGonthierの形式証明を参照し、全版に追加。38件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "不可避集合の数と配置の数、可約性の意味、Coqによる検査の保証範囲を修正。地図の条件とグラフ彩色の応用範囲を明記し、重複したロシア語結論を除去。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "翻訳は日本語原文より要約された構成。主要な説明と修正点を照合。13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/four-color-theorem/index.en.md": {
+      "source": "post/four-color-theorem/index.md",
+      "sourceHash": "c774894b51c59f7578832ea2c3a2f6999962ec1db3a02e6bb47411935df8bf8a",
+      "translationHash": "3f250805d44ac4a7b9604aa7ac58ec07651b2498743e790f2fd6933c1cec203f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の地図彩色、歴史、ケンプの論証の欠陥、計算機支援証明の説明を照合。領域の連結性と隣接条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "不可避集合と可約配置を区別。配置の個数と集合の個数の混同、ヒーウッドの反例という見出し、形式化の保証範囲を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ループのない有限平面グラフの彩色、連結平面グラフのオイラー式を確認。K4と三角形で V-E+F=2 を検算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaidの隣接図と数式を13版でEdge描画確認。ロシア語版の重複結論を除去。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Robertsonらの1997年論文とGonthierの形式証明を参照し、全版に追加。38件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "不可避集合の数と配置の数、可約性の意味、Coqによる検査の保証範囲を修正。地図の条件とグラフ彩色の応用範囲を明記し、重複したロシア語結論を除去。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "翻訳は日本語原文より要約された構成。主要な説明と修正点を照合。13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/four-color-theorem/index.es.md": {
+      "source": "post/four-color-theorem/index.md",
+      "sourceHash": "c774894b51c59f7578832ea2c3a2f6999962ec1db3a02e6bb47411935df8bf8a",
+      "translationHash": "82b0d7f0b601cbde62918f11889d35fd2963e70498404976fcfa1efdb9455342",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の地図彩色、歴史、ケンプの論証の欠陥、計算機支援証明の説明を照合。領域の連結性と隣接条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "不可避集合と可約配置を区別。配置の個数と集合の個数の混同、ヒーウッドの反例という見出し、形式化の保証範囲を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ループのない有限平面グラフの彩色、連結平面グラフのオイラー式を確認。K4と三角形で V-E+F=2 を検算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaidの隣接図と数式を13版でEdge描画確認。ロシア語版の重複結論を除去。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Robertsonらの1997年論文とGonthierの形式証明を参照し、全版に追加。38件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "不可避集合の数と配置の数、可約性の意味、Coqによる検査の保証範囲を修正。地図の条件とグラフ彩色の応用範囲を明記し、重複したロシア語結論を除去。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "翻訳は日本語原文より要約された構成。主要な説明と修正点を照合。13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/four-color-theorem/index.fr.md": {
+      "source": "post/four-color-theorem/index.md",
+      "sourceHash": "c774894b51c59f7578832ea2c3a2f6999962ec1db3a02e6bb47411935df8bf8a",
+      "translationHash": "c990d65070cf4c9ac57b642e3254fa2efdc8bf8a49cfc94fc5e0793600fc81db",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の地図彩色、歴史、ケンプの論証の欠陥、計算機支援証明の説明を照合。領域の連結性と隣接条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "不可避集合と可約配置を区別。配置の個数と集合の個数の混同、ヒーウッドの反例という見出し、形式化の保証範囲を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ループのない有限平面グラフの彩色、連結平面グラフのオイラー式を確認。K4と三角形で V-E+F=2 を検算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaidの隣接図と数式を13版でEdge描画確認。ロシア語版の重複結論を除去。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Robertsonらの1997年論文とGonthierの形式証明を参照し、全版に追加。38件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "不可避集合の数と配置の数、可約性の意味、Coqによる検査の保証範囲を修正。地図の条件とグラフ彩色の応用範囲を明記し、重複したロシア語結論を除去。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "翻訳は日本語原文より要約された構成。主要な説明と修正点を照合。13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/four-color-theorem/index.hi.md": {
+      "source": "post/four-color-theorem/index.md",
+      "sourceHash": "c774894b51c59f7578832ea2c3a2f6999962ec1db3a02e6bb47411935df8bf8a",
+      "translationHash": "bf50ce61a04db3553f977a185d48e6df5bcdc6208ca6afe44a8d21df63834769",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の地図彩色、歴史、ケンプの論証の欠陥、計算機支援証明の説明を照合。領域の連結性と隣接条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "不可避集合と可約配置を区別。配置の個数と集合の個数の混同、ヒーウッドの反例という見出し、形式化の保証範囲を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ループのない有限平面グラフの彩色、連結平面グラフのオイラー式を確認。K4と三角形で V-E+F=2 を検算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaidの隣接図と数式を13版でEdge描画確認。ロシア語版の重複結論を除去。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Robertsonらの1997年論文とGonthierの形式証明を参照し、全版に追加。38件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "不可避集合の数と配置の数、可約性の意味、Coqによる検査の保証範囲を修正。地図の条件とグラフ彩色の応用範囲を明記し、重複したロシア語結論を除去。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "翻訳は日本語原文より要約された構成。主要な説明と修正点を照合。13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/four-color-theorem/index.id.md": {
+      "source": "post/four-color-theorem/index.md",
+      "sourceHash": "c774894b51c59f7578832ea2c3a2f6999962ec1db3a02e6bb47411935df8bf8a",
+      "translationHash": "49e759d39a24056744f2463a10028677fdc7129d6a242920f805e4a33963a216",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の地図彩色、歴史、ケンプの論証の欠陥、計算機支援証明の説明を照合。領域の連結性と隣接条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "不可避集合と可約配置を区別。配置の個数と集合の個数の混同、ヒーウッドの反例という見出し、形式化の保証範囲を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ループのない有限平面グラフの彩色、連結平面グラフのオイラー式を確認。K4と三角形で V-E+F=2 を検算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaidの隣接図と数式を13版でEdge描画確認。ロシア語版の重複結論を除去。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Robertsonらの1997年論文とGonthierの形式証明を参照し、全版に追加。38件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "不可避集合の数と配置の数、可約性の意味、Coqによる検査の保証範囲を修正。地図の条件とグラフ彩色の応用範囲を明記し、重複したロシア語結論を除去。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "翻訳は日本語原文より要約された構成。主要な説明と修正点を照合。13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/four-color-theorem/index.ko.md": {
+      "source": "post/four-color-theorem/index.md",
+      "sourceHash": "c774894b51c59f7578832ea2c3a2f6999962ec1db3a02e6bb47411935df8bf8a",
+      "translationHash": "0bd61654b6f2c4ed7c3dbc4a34107f47d912788abd228f3946e6560a21573e43",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の地図彩色、歴史、ケンプの論証の欠陥、計算機支援証明の説明を照合。領域の連結性と隣接条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "不可避集合と可約配置を区別。配置の個数と集合の個数の混同、ヒーウッドの反例という見出し、形式化の保証範囲を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ループのない有限平面グラフの彩色、連結平面グラフのオイラー式を確認。K4と三角形で V-E+F=2 を検算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaidの隣接図と数式を13版でEdge描画確認。ロシア語版の重複結論を除去。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Robertsonらの1997年論文とGonthierの形式証明を参照し、全版に追加。38件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "不可避集合の数と配置の数、可約性の意味、Coqによる検査の保証範囲を修正。地図の条件とグラフ彩色の応用範囲を明記し、重複したロシア語結論を除去。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "翻訳は日本語原文より要約された構成。主要な説明と修正点を照合。13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/four-color-theorem/index.pt.md": {
+      "source": "post/four-color-theorem/index.md",
+      "sourceHash": "c774894b51c59f7578832ea2c3a2f6999962ec1db3a02e6bb47411935df8bf8a",
+      "translationHash": "3f55fb23f7d5aef7fead09c5f4f812adc5886030ed8fc97341e434a66a827632",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の地図彩色、歴史、ケンプの論証の欠陥、計算機支援証明の説明を照合。領域の連結性と隣接条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "不可避集合と可約配置を区別。配置の個数と集合の個数の混同、ヒーウッドの反例という見出し、形式化の保証範囲を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ループのない有限平面グラフの彩色、連結平面グラフのオイラー式を確認。K4と三角形で V-E+F=2 を検算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaidの隣接図と数式を13版でEdge描画確認。ロシア語版の重複結論を除去。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Robertsonらの1997年論文とGonthierの形式証明を参照し、全版に追加。38件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "不可避集合の数と配置の数、可約性の意味、Coqによる検査の保証範囲を修正。地図の条件とグラフ彩色の応用範囲を明記し、重複したロシア語結論を除去。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "翻訳は日本語原文より要約された構成。主要な説明と修正点を照合。13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/four-color-theorem/index.ru.md": {
+      "source": "post/four-color-theorem/index.md",
+      "sourceHash": "c774894b51c59f7578832ea2c3a2f6999962ec1db3a02e6bb47411935df8bf8a",
+      "translationHash": "f3d1c5c44168d44920d11febfe7af5dd8470c9ad8c46204b42277b1786c7fb34",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の地図彩色、歴史、ケンプの論証の欠陥、計算機支援証明の説明を照合。領域の連結性と隣接条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "不可避集合と可約配置を区別。配置の個数と集合の個数の混同、ヒーウッドの反例という見出し、形式化の保証範囲を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ループのない有限平面グラフの彩色、連結平面グラフのオイラー式を確認。K4と三角形で V-E+F=2 を検算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaidの隣接図と数式を13版でEdge描画確認。ロシア語版の重複結論を除去。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Robertsonらの1997年論文とGonthierの形式証明を参照し、全版に追加。38件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "不可避集合の数と配置の数、可約性の意味、Coqによる検査の保証範囲を修正。地図の条件とグラフ彩色の応用範囲を明記し、重複したロシア語結論を除去。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "翻訳は日本語原文より要約された構成。主要な説明と修正点を照合。13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/four-color-theorem/index.zh-cn.md": {
+      "source": "post/four-color-theorem/index.md",
+      "sourceHash": "c774894b51c59f7578832ea2c3a2f6999962ec1db3a02e6bb47411935df8bf8a",
+      "translationHash": "8c4612a84560edbc6298d8b5b1e875138fa68657efdccb75b3d6640d7b5d005c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の地図彩色、歴史、ケンプの論証の欠陥、計算機支援証明の説明を照合。領域の連結性と隣接条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "不可避集合と可約配置を区別。配置の個数と集合の個数の混同、ヒーウッドの反例という見出し、形式化の保証範囲を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ループのない有限平面グラフの彩色、連結平面グラフのオイラー式を確認。K4と三角形で V-E+F=2 を検算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaidの隣接図と数式を13版でEdge描画確認。ロシア語版の重複結論を除去。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Robertsonらの1997年論文とGonthierの形式証明を参照し、全版に追加。38件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "不可避集合の数と配置の数、可約性の意味、Coqによる検査の保証範囲を修正。地図の条件とグラフ彩色の応用範囲を明記し、重複したロシア語結論を除去。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "翻訳は日本語原文より要約された構成。主要な説明と修正点を照合。13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    },
+    "post/four-color-theorem/index.zh-tw.md": {
+      "source": "post/four-color-theorem/index.md",
+      "sourceHash": "c774894b51c59f7578832ea2c3a2f6999962ec1db3a02e6bb47411935df8bf8a",
+      "translationHash": "b9b471a883b2f53b8f4e3ad4bf745267d843b2aa076033c94efcf9abd6bfd129",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の地図彩色、歴史、ケンプの論証の欠陥、計算機支援証明の説明を照合。領域の連結性と隣接条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "不可避集合と可約配置を区別。配置の個数と集合の個数の混同、ヒーウッドの反例という見出し、形式化の保証範囲を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "ループのない有限平面グラフの彩色、連結平面グラフのオイラー式を確認。K4と三角形で V-E+F=2 を検算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Mermaidの隣接図と数式を13版でEdge描画確認。ロシア語版の重複結論を除去。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Robertsonらの1997年論文とGonthierの形式証明を参照し、全版に追加。38件のサイト内パスが既存全体ビルドに存在することを確認。"
+        }
+      },
+      "summary": "不可避集合の数と配置の数、可約性の意味、Coqによる検査の保証範囲を修正。地図の条件とグラフ彩色の応用範囲を明記し、重複したロシア語結論を除去。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "翻訳は日本語原文より要約された構成。主要な説明と修正点を照合。13版をローカルで描画確認。公開後確認は未実施。"
+      ]
+    }
+  }
+}

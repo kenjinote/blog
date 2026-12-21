@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-mark-zuckerberg/index.pt.md": {
+      "source": "post/biography-mark-zuckerberg/index.md",
+      "sourceHash": "569de48a96bff656273f4a587555528e514d98d539f7e3d922bf01f93c8da815",
+      "translationHash": "83f1b530976beea5eddd641e356a5e9044f195ae2afc44ba5763e0006756fa7b",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full article in each language with Japanese: biography, chronology, ZuckNet description, TheFacebook launch, corporate renaming, quotations, criticism, legacy and the complete conceptual Mermaid timeline."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked ZuckNet, TheFacebook, Hacker Way, Move Fast and Break Things, Facebook/Meta, Instagram, WhatsApp, Cambridge Analytica, privacy, misinformation, algorithmic polarization and metaverse terminology."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, formulas, mathematical derivations or quantitative calculations occur."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains a conceptual Mermaid timeline and no executable code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified the image asset exists and both Meta-history cross-links in the Japanese source and each translation resolve to existing language-specific pages with matching slugs. Removed unrelated Arabic Windows-path and French Hegel links."
+        }
+      },
+      "summary": "Reviewed the entire translation, diagram, image and localized links against the Japanese source. Removed the conflicting date field in every edition, completed truncated English/German/Spanish/Hindi/Indonesian/Portuguese descriptions, restored both Meta-history links across translations, removed misleading Arabic and French cross-links, and corrected Indonesian and Spanish wording.",
+      "limitations": [
+        "AI-only translation review; no native-speaker or professional translator independently reviewed the language versions.",
+        "Biographical and social-impact claims in the Japanese source were reviewed for translation fidelity, not independently fact-checked.",
+        "Public rendering and post-publication route verification remain pending; the isolated Hugo staging build passed."
+      ]
+    }
+  }
+}

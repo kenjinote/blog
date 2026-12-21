@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/history-of-p2p/index.ar.md": {
+      "source": "post/history-of-p2p/index.md",
+      "sourceHash": "c2b52277dedb1639e4d7decc6281c495d209a1a6a0650cff7084f2573a100a88",
+      "translationHash": "d340740eed36ff98c80a8e2e193733fd7ffc32c9c5e784d3775b658aa48eb3d3",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で中央索引、非構造化検索、DHT、拡張性、Bitcoin、運用上の課題を照合。P2Pの無停止や無条件の耐改変性という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Napster、初期Gnutella、KademliaのXOR距離、PoW、Web3を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。DHTのキー空間上の距離と物理経路を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のDHT模式図を位置記録の例として整理し、Edgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Kademlia論文、Bitcoin論文、BEP 5を追加。既存関連記事リンクを保持。"
+        }
+      },
+      "summary": "P2Pの構成と拡張性、DHTの探索、Bitcoinの合意条件を整理し、耐障害性の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-p2p/index.de.md": {
+      "source": "post/history-of-p2p/index.md",
+      "sourceHash": "c2b52277dedb1639e4d7decc6281c495d209a1a6a0650cff7084f2573a100a88",
+      "translationHash": "57f779781b7b2285a1754a2c98f433f3957b5f01af1e1768b195f53e07c5ab92",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で中央索引、非構造化検索、DHT、拡張性、Bitcoin、運用上の課題を照合。P2Pの無停止や無条件の耐改変性という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Napster、初期Gnutella、KademliaのXOR距離、PoW、Web3を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。DHTのキー空間上の距離と物理経路を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のDHT模式図を位置記録の例として整理し、Edgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Kademlia論文、Bitcoin論文、BEP 5を追加。既存関連記事リンクを保持。"
+        }
+      },
+      "summary": "P2Pの構成と拡張性、DHTの探索、Bitcoinの合意条件を整理し、耐障害性の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-p2p/index.en.md": {
+      "source": "post/history-of-p2p/index.md",
+      "sourceHash": "c2b52277dedb1639e4d7decc6281c495d209a1a6a0650cff7084f2573a100a88",
+      "translationHash": "e085ba0ac2184d5a7f113156eea5ae53488d8a11f024c25125f1eb5b65b90094",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で中央索引、非構造化検索、DHT、拡張性、Bitcoin、運用上の課題を照合。P2Pの無停止や無条件の耐改変性という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Napster、初期Gnutella、KademliaのXOR距離、PoW、Web3を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。DHTのキー空間上の距離と物理経路を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のDHT模式図を位置記録の例として整理し、Edgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Kademlia論文、Bitcoin論文、BEP 5を追加。既存関連記事リンクを保持。"
+        }
+      },
+      "summary": "P2Pの構成と拡張性、DHTの探索、Bitcoinの合意条件を整理し、耐障害性の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-p2p/index.es.md": {
+      "source": "post/history-of-p2p/index.md",
+      "sourceHash": "c2b52277dedb1639e4d7decc6281c495d209a1a6a0650cff7084f2573a100a88",
+      "translationHash": "4928237e235fb0d5e8382a619b6c5e75fd827fef3f96fc05884491d339ad5e64",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で中央索引、非構造化検索、DHT、拡張性、Bitcoin、運用上の課題を照合。P2Pの無停止や無条件の耐改変性という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Napster、初期Gnutella、KademliaのXOR距離、PoW、Web3を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。DHTのキー空間上の距離と物理経路を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のDHT模式図を位置記録の例として整理し、Edgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Kademlia論文、Bitcoin論文、BEP 5を追加。既存関連記事リンクを保持。"
+        }
+      },
+      "summary": "P2Pの構成と拡張性、DHTの探索、Bitcoinの合意条件を整理し、耐障害性の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-p2p/index.fr.md": {
+      "source": "post/history-of-p2p/index.md",
+      "sourceHash": "c2b52277dedb1639e4d7decc6281c495d209a1a6a0650cff7084f2573a100a88",
+      "translationHash": "0e3674ee39bfb11e7268368f55dfae0341f7af0b954814082b776b414aefa63a",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で中央索引、非構造化検索、DHT、拡張性、Bitcoin、運用上の課題を照合。P2Pの無停止や無条件の耐改変性という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Napster、初期Gnutella、KademliaのXOR距離、PoW、Web3を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。DHTのキー空間上の距離と物理経路を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のDHT模式図を位置記録の例として整理し、Edgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Kademlia論文、Bitcoin論文、BEP 5を追加。既存関連記事リンクを保持。"
+        }
+      },
+      "summary": "P2Pの構成と拡張性、DHTの探索、Bitcoinの合意条件を整理し、耐障害性の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-p2p/index.hi.md": {
+      "source": "post/history-of-p2p/index.md",
+      "sourceHash": "c2b52277dedb1639e4d7decc6281c495d209a1a6a0650cff7084f2573a100a88",
+      "translationHash": "437f9330b1ecb719c8f11ef45ec657a9db902f46d68998ac4aa0ea551412674f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で中央索引、非構造化検索、DHT、拡張性、Bitcoin、運用上の課題を照合。P2Pの無停止や無条件の耐改変性という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Napster、初期Gnutella、KademliaのXOR距離、PoW、Web3を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。DHTのキー空間上の距離と物理経路を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のDHT模式図を位置記録の例として整理し、Edgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Kademlia論文、Bitcoin論文、BEP 5を追加。既存関連記事リンクを保持。"
+        }
+      },
+      "summary": "P2Pの構成と拡張性、DHTの探索、Bitcoinの合意条件を整理し、耐障害性の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-p2p/index.id.md": {
+      "source": "post/history-of-p2p/index.md",
+      "sourceHash": "c2b52277dedb1639e4d7decc6281c495d209a1a6a0650cff7084f2573a100a88",
+      "translationHash": "95f1628995cd26544296c9323ecb0d8b9f79b096b72367f1408bf0eb8f565628",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で中央索引、非構造化検索、DHT、拡張性、Bitcoin、運用上の課題を照合。P2Pの無停止や無条件の耐改変性という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Napster、初期Gnutella、KademliaのXOR距離、PoW、Web3を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。DHTのキー空間上の距離と物理経路を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のDHT模式図を位置記録の例として整理し、Edgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Kademlia論文、Bitcoin論文、BEP 5を追加。既存関連記事リンクを保持。"
+        }
+      },
+      "summary": "P2Pの構成と拡張性、DHTの探索、Bitcoinの合意条件を整理し、耐障害性の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-p2p/index.ko.md": {
+      "source": "post/history-of-p2p/index.md",
+      "sourceHash": "c2b52277dedb1639e4d7decc6281c495d209a1a6a0650cff7084f2573a100a88",
+      "translationHash": "1b5edad91be6feb38c7ff4a72da5cd632ff76e0b349d9f99ab6662d85e266b98",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で中央索引、非構造化検索、DHT、拡張性、Bitcoin、運用上の課題を照合。P2Pの無停止や無条件の耐改変性という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Napster、初期Gnutella、KademliaのXOR距離、PoW、Web3を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。DHTのキー空間上の距離と物理経路を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のDHT模式図を位置記録の例として整理し、Edgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Kademlia論文、Bitcoin論文、BEP 5を追加。既存関連記事リンクを保持。"
+        }
+      },
+      "summary": "P2Pの構成と拡張性、DHTの探索、Bitcoinの合意条件を整理し、耐障害性の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-p2p/index.pt.md": {
+      "source": "post/history-of-p2p/index.md",
+      "sourceHash": "c2b52277dedb1639e4d7decc6281c495d209a1a6a0650cff7084f2573a100a88",
+      "translationHash": "4c929b888fb153afc011e248aa96acd2753626c14471c1ac42139268837fbe59",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で中央索引、非構造化検索、DHT、拡張性、Bitcoin、運用上の課題を照合。P2Pの無停止や無条件の耐改変性という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Napster、初期Gnutella、KademliaのXOR距離、PoW、Web3を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。DHTのキー空間上の距離と物理経路を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のDHT模式図を位置記録の例として整理し、Edgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Kademlia論文、Bitcoin論文、BEP 5を追加。既存関連記事リンクを保持。"
+        }
+      },
+      "summary": "P2Pの構成と拡張性、DHTの探索、Bitcoinの合意条件を整理し、耐障害性の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-p2p/index.ru.md": {
+      "source": "post/history-of-p2p/index.md",
+      "sourceHash": "c2b52277dedb1639e4d7decc6281c495d209a1a6a0650cff7084f2573a100a88",
+      "translationHash": "b4a200bffa2a0e5e3fd956bc24072d04895b8b63f2c4e65fcee9a8311d506d71",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で中央索引、非構造化検索、DHT、拡張性、Bitcoin、運用上の課題を照合。P2Pの無停止や無条件の耐改変性という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Napster、初期Gnutella、KademliaのXOR距離、PoW、Web3を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。DHTのキー空間上の距離と物理経路を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のDHT模式図を位置記録の例として整理し、Edgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Kademlia論文、Bitcoin論文、BEP 5を追加。既存関連記事リンクを保持。"
+        }
+      },
+      "summary": "P2Pの構成と拡張性、DHTの探索、Bitcoinの合意条件を整理し、耐障害性の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-p2p/index.zh-cn.md": {
+      "source": "post/history-of-p2p/index.md",
+      "sourceHash": "c2b52277dedb1639e4d7decc6281c495d209a1a6a0650cff7084f2573a100a88",
+      "translationHash": "2c49a864ee5c355b61a89b01dd01bb444c2fbdf98310ccaf1a71520599802720",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で中央索引、非構造化検索、DHT、拡張性、Bitcoin、運用上の課題を照合。P2Pの無停止や無条件の耐改変性という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Napster、初期Gnutella、KademliaのXOR距離、PoW、Web3を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。DHTのキー空間上の距離と物理経路を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のDHT模式図を位置記録の例として整理し、Edgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Kademlia論文、Bitcoin論文、BEP 5を追加。既存関連記事リンクを保持。"
+        }
+      },
+      "summary": "P2Pの構成と拡張性、DHTの探索、Bitcoinの合意条件を整理し、耐障害性の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-p2p/index.zh-tw.md": {
+      "source": "post/history-of-p2p/index.md",
+      "sourceHash": "c2b52277dedb1639e4d7decc6281c495d209a1a6a0650cff7084f2573a100a88",
+      "translationHash": "7cd7c69e2715847f7df726ee96e14c678ed60d66cb0c8bebaf84d0a86623ac9b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で中央索引、非構造化検索、DHT、拡張性、Bitcoin、運用上の課題を照合。P2Pの無停止や無条件の耐改変性という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Napster、初期Gnutella、KademliaのXOR距離、PoW、Web3を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。DHTのキー空間上の距離と物理経路を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のDHT模式図を位置記録の例として整理し、Edgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Kademlia論文、Bitcoin論文、BEP 5を追加。既存関連記事リンクを保持。"
+        }
+      },
+      "summary": "P2Pの構成と拡張性、DHTの探索、Bitcoinの合意条件を整理し、耐障害性の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    }
+  }
+}

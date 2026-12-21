@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/markov-chain/index.ar.md": {
+      "source": "post/markov-chain/index.md",
+      "sourceHash": "881813e0b46298e37f1bc0c01ed977c8c0f510153618d1c8bf929318e2eed363",
+      "translationHash": "3c83474ef8f0d5da6578693d541df30d92c08082d26f9b052ad20c8df147ae76",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。マルコフ性を確率分布の条件付き独立として説明し、時間一様性、定常分布の存在と収束の違いを補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版の推移確率、定常分布、既約性、非周期性、PageRank、nグラムを資料と照合。ニューラル言語モデルとの違いと金融予測の限界を明示。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "条件付き確率の式、行和、πP=π、非負条件を照合。天気行列の行和と π=(4/7,3/7) の不変性を有理数で再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid の晴れ・雨の4辺と確率を行列と照合。Edge で13版の図と数式を描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Cornell の連鎖資料、PageRank 論文、Stanford の nグラム資料と既存リンクを確認。接続がタイムアウトした Stanford の PageRank ページを HTTP 200 の論文に交換。"
+        }
+      },
+      "summary": "確率的な遷移と収束条件を明確化。PageRank のジャンプ、nグラムと現代の言語モデルの違い、金融モデルの限界を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edge で13版の数式と図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaid はリポジトリ内のバンドルで描画。公開 CDN の動作、全サイトビルド、公開、公開後確認は未確認。"
+      ]
+    },
+    "post/markov-chain/index.de.md": {
+      "source": "post/markov-chain/index.md",
+      "sourceHash": "881813e0b46298e37f1bc0c01ed977c8c0f510153618d1c8bf929318e2eed363",
+      "translationHash": "7619e2ca593c8faa32ea6e102d7b5136dfe19f7196fe58c4fc29959fa5149eed",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。マルコフ性を確率分布の条件付き独立として説明し、時間一様性、定常分布の存在と収束の違いを補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版の推移確率、定常分布、既約性、非周期性、PageRank、nグラムを資料と照合。ニューラル言語モデルとの違いと金融予測の限界を明示。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "条件付き確率の式、行和、πP=π、非負条件を照合。天気行列の行和と π=(4/7,3/7) の不変性を有理数で再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid の晴れ・雨の4辺と確率を行列と照合。Edge で13版の図と数式を描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Cornell の連鎖資料、PageRank 論文、Stanford の nグラム資料と既存リンクを確認。接続がタイムアウトした Stanford の PageRank ページを HTTP 200 の論文に交換。"
+        }
+      },
+      "summary": "確率的な遷移と収束条件を明確化。PageRank のジャンプ、nグラムと現代の言語モデルの違い、金融モデルの限界を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edge で13版の数式と図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaid はリポジトリ内のバンドルで描画。公開 CDN の動作、全サイトビルド、公開、公開後確認は未確認。"
+      ]
+    },
+    "post/markov-chain/index.en.md": {
+      "source": "post/markov-chain/index.md",
+      "sourceHash": "881813e0b46298e37f1bc0c01ed977c8c0f510153618d1c8bf929318e2eed363",
+      "translationHash": "2a9ecae20d91a749b39076a23b7f6f87ca6455b8ce2e4e82fceb415bb2b0714a",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。マルコフ性を確率分布の条件付き独立として説明し、時間一様性、定常分布の存在と収束の違いを補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版の推移確率、定常分布、既約性、非周期性、PageRank、nグラムを資料と照合。ニューラル言語モデルとの違いと金融予測の限界を明示。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "条件付き確率の式、行和、πP=π、非負条件を照合。天気行列の行和と π=(4/7,3/7) の不変性を有理数で再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid の晴れ・雨の4辺と確率を行列と照合。Edge で13版の図と数式を描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Cornell の連鎖資料、PageRank 論文、Stanford の nグラム資料と既存リンクを確認。接続がタイムアウトした Stanford の PageRank ページを HTTP 200 の論文に交換。"
+        }
+      },
+      "summary": "確率的な遷移と収束条件を明確化。PageRank のジャンプ、nグラムと現代の言語モデルの違い、金融モデルの限界を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edge で13版の数式と図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaid はリポジトリ内のバンドルで描画。公開 CDN の動作、全サイトビルド、公開、公開後確認は未確認。"
+      ]
+    },
+    "post/markov-chain/index.es.md": {
+      "source": "post/markov-chain/index.md",
+      "sourceHash": "881813e0b46298e37f1bc0c01ed977c8c0f510153618d1c8bf929318e2eed363",
+      "translationHash": "e3f161577c2da61631c204f2cece6fef593a6e959ba821fc4adb88ad0d184eb2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。マルコフ性を確率分布の条件付き独立として説明し、時間一様性、定常分布の存在と収束の違いを補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版の推移確率、定常分布、既約性、非周期性、PageRank、nグラムを資料と照合。ニューラル言語モデルとの違いと金融予測の限界を明示。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "条件付き確率の式、行和、πP=π、非負条件を照合。天気行列の行和と π=(4/7,3/7) の不変性を有理数で再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid の晴れ・雨の4辺と確率を行列と照合。Edge で13版の図と数式を描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Cornell の連鎖資料、PageRank 論文、Stanford の nグラム資料と既存リンクを確認。接続がタイムアウトした Stanford の PageRank ページを HTTP 200 の論文に交換。"
+        }
+      },
+      "summary": "確率的な遷移と収束条件を明確化。PageRank のジャンプ、nグラムと現代の言語モデルの違い、金融モデルの限界を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edge で13版の数式と図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaid はリポジトリ内のバンドルで描画。公開 CDN の動作、全サイトビルド、公開、公開後確認は未確認。"
+      ]
+    },
+    "post/markov-chain/index.fr.md": {
+      "source": "post/markov-chain/index.md",
+      "sourceHash": "881813e0b46298e37f1bc0c01ed977c8c0f510153618d1c8bf929318e2eed363",
+      "translationHash": "c093da9f515ebe2c54870f84ef08acf3c1b9180b89da6b02efdb98de81722a43",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。マルコフ性を確率分布の条件付き独立として説明し、時間一様性、定常分布の存在と収束の違いを補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版の推移確率、定常分布、既約性、非周期性、PageRank、nグラムを資料と照合。ニューラル言語モデルとの違いと金融予測の限界を明示。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "条件付き確率の式、行和、πP=π、非負条件を照合。天気行列の行和と π=(4/7,3/7) の不変性を有理数で再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid の晴れ・雨の4辺と確率を行列と照合。Edge で13版の図と数式を描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Cornell の連鎖資料、PageRank 論文、Stanford の nグラム資料と既存リンクを確認。接続がタイムアウトした Stanford の PageRank ページを HTTP 200 の論文に交換。"
+        }
+      },
+      "summary": "確率的な遷移と収束条件を明確化。PageRank のジャンプ、nグラムと現代の言語モデルの違い、金融モデルの限界を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edge で13版の数式と図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaid はリポジトリ内のバンドルで描画。公開 CDN の動作、全サイトビルド、公開、公開後確認は未確認。"
+      ]
+    },
+    "post/markov-chain/index.hi.md": {
+      "source": "post/markov-chain/index.md",
+      "sourceHash": "881813e0b46298e37f1bc0c01ed977c8c0f510153618d1c8bf929318e2eed363",
+      "translationHash": "d322cc90aa773a6d8cbdf7a5e1ccaaff2f2eeb2861fa45297f0b23b5620d2858",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。マルコフ性を確率分布の条件付き独立として説明し、時間一様性、定常分布の存在と収束の違いを補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版の推移確率、定常分布、既約性、非周期性、PageRank、nグラムを資料と照合。ニューラル言語モデルとの違いと金融予測の限界を明示。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "条件付き確率の式、行和、πP=π、非負条件を照合。天気行列の行和と π=(4/7,3/7) の不変性を有理数で再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid の晴れ・雨の4辺と確率を行列と照合。Edge で13版の図と数式を描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Cornell の連鎖資料、PageRank 論文、Stanford の nグラム資料と既存リンクを確認。接続がタイムアウトした Stanford の PageRank ページを HTTP 200 の論文に交換。"
+        }
+      },
+      "summary": "確率的な遷移と収束条件を明確化。PageRank のジャンプ、nグラムと現代の言語モデルの違い、金融モデルの限界を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edge で13版の数式と図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaid はリポジトリ内のバンドルで描画。公開 CDN の動作、全サイトビルド、公開、公開後確認は未確認。"
+      ]
+    },
+    "post/markov-chain/index.id.md": {
+      "source": "post/markov-chain/index.md",
+      "sourceHash": "881813e0b46298e37f1bc0c01ed977c8c0f510153618d1c8bf929318e2eed363",
+      "translationHash": "ac2ea52779bdf2355da99559aa8c8cc79aaee2c3f675df682948687a1ba1508d",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。マルコフ性を確率分布の条件付き独立として説明し、時間一様性、定常分布の存在と収束の違いを補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版の推移確率、定常分布、既約性、非周期性、PageRank、nグラムを資料と照合。ニューラル言語モデルとの違いと金融予測の限界を明示。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "条件付き確率の式、行和、πP=π、非負条件を照合。天気行列の行和と π=(4/7,3/7) の不変性を有理数で再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid の晴れ・雨の4辺と確率を行列と照合。Edge で13版の図と数式を描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Cornell の連鎖資料、PageRank 論文、Stanford の nグラム資料と既存リンクを確認。接続がタイムアウトした Stanford の PageRank ページを HTTP 200 の論文に交換。"
+        }
+      },
+      "summary": "確率的な遷移と収束条件を明確化。PageRank のジャンプ、nグラムと現代の言語モデルの違い、金融モデルの限界を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edge で13版の数式と図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaid はリポジトリ内のバンドルで描画。公開 CDN の動作、全サイトビルド、公開、公開後確認は未確認。"
+      ]
+    },
+    "post/markov-chain/index.ko.md": {
+      "source": "post/markov-chain/index.md",
+      "sourceHash": "881813e0b46298e37f1bc0c01ed977c8c0f510153618d1c8bf929318e2eed363",
+      "translationHash": "d5b0e1c167387e8b53d797edc3df74dff47bc0b6189b353b7039f78d23e1e814",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。マルコフ性を確率分布の条件付き独立として説明し、時間一様性、定常分布の存在と収束の違いを補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版の推移確率、定常分布、既約性、非周期性、PageRank、nグラムを資料と照合。ニューラル言語モデルとの違いと金融予測の限界を明示。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "条件付き確率の式、行和、πP=π、非負条件を照合。天気行列の行和と π=(4/7,3/7) の不変性を有理数で再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid の晴れ・雨の4辺と確率を行列と照合。Edge で13版の図と数式を描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Cornell の連鎖資料、PageRank 論文、Stanford の nグラム資料と既存リンクを確認。接続がタイムアウトした Stanford の PageRank ページを HTTP 200 の論文に交換。"
+        }
+      },
+      "summary": "確率的な遷移と収束条件を明確化。PageRank のジャンプ、nグラムと現代の言語モデルの違い、金融モデルの限界を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edge で13版の数式と図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaid はリポジトリ内のバンドルで描画。公開 CDN の動作、全サイトビルド、公開、公開後確認は未確認。"
+      ]
+    },
+    "post/markov-chain/index.pt.md": {
+      "source": "post/markov-chain/index.md",
+      "sourceHash": "881813e0b46298e37f1bc0c01ed977c8c0f510153618d1c8bf929318e2eed363",
+      "translationHash": "2d1e2a6c33e822f30a77ed98f2ef1869bab5882d64307befe105521c8985eee5",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。マルコフ性を確率分布の条件付き独立として説明し、時間一様性、定常分布の存在と収束の違いを補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版の推移確率、定常分布、既約性、非周期性、PageRank、nグラムを資料と照合。ニューラル言語モデルとの違いと金融予測の限界を明示。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "条件付き確率の式、行和、πP=π、非負条件を照合。天気行列の行和と π=(4/7,3/7) の不変性を有理数で再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid の晴れ・雨の4辺と確率を行列と照合。Edge で13版の図と数式を描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Cornell の連鎖資料、PageRank 論文、Stanford の nグラム資料と既存リンクを確認。接続がタイムアウトした Stanford の PageRank ページを HTTP 200 の論文に交換。"
+        }
+      },
+      "summary": "確率的な遷移と収束条件を明確化。PageRank のジャンプ、nグラムと現代の言語モデルの違い、金融モデルの限界を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edge で13版の数式と図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaid はリポジトリ内のバンドルで描画。公開 CDN の動作、全サイトビルド、公開、公開後確認は未確認。"
+      ]
+    },
+    "post/markov-chain/index.ru.md": {
+      "source": "post/markov-chain/index.md",
+      "sourceHash": "881813e0b46298e37f1bc0c01ed977c8c0f510153618d1c8bf929318e2eed363",
+      "translationHash": "cea3192411feae5ab3364113b3b2459362ff11c289b51a69f7a2d91bea3205c3",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。マルコフ性を確率分布の条件付き独立として説明し、時間一様性、定常分布の存在と収束の違いを補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版の推移確率、定常分布、既約性、非周期性、PageRank、nグラムを資料と照合。ニューラル言語モデルとの違いと金融予測の限界を明示。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "条件付き確率の式、行和、πP=π、非負条件を照合。天気行列の行和と π=(4/7,3/7) の不変性を有理数で再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid の晴れ・雨の4辺と確率を行列と照合。Edge で13版の図と数式を描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Cornell の連鎖資料、PageRank 論文、Stanford の nグラム資料と既存リンクを確認。接続がタイムアウトした Stanford の PageRank ページを HTTP 200 の論文に交換。"
+        }
+      },
+      "summary": "確率的な遷移と収束条件を明確化。PageRank のジャンプ、nグラムと現代の言語モデルの違い、金融モデルの限界を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edge で13版の数式と図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaid はリポジトリ内のバンドルで描画。公開 CDN の動作、全サイトビルド、公開、公開後確認は未確認。"
+      ]
+    },
+    "post/markov-chain/index.zh-cn.md": {
+      "source": "post/markov-chain/index.md",
+      "sourceHash": "881813e0b46298e37f1bc0c01ed977c8c0f510153618d1c8bf929318e2eed363",
+      "translationHash": "4253ca0768e1a2b8e88dc8e85d4a9288c55db9153beacb25e80324efde85ddf4",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。マルコフ性を確率分布の条件付き独立として説明し、時間一様性、定常分布の存在と収束の違いを補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版の推移確率、定常分布、既約性、非周期性、PageRank、nグラムを資料と照合。ニューラル言語モデルとの違いと金融予測の限界を明示。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "条件付き確率の式、行和、πP=π、非負条件を照合。天気行列の行和と π=(4/7,3/7) の不変性を有理数で再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid の晴れ・雨の4辺と確率を行列と照合。Edge で13版の図と数式を描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Cornell の連鎖資料、PageRank 論文、Stanford の nグラム資料と既存リンクを確認。接続がタイムアウトした Stanford の PageRank ページを HTTP 200 の論文に交換。"
+        }
+      },
+      "summary": "確率的な遷移と収束条件を明確化。PageRank のジャンプ、nグラムと現代の言語モデルの違い、金融モデルの限界を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edge で13版の数式と図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaid はリポジトリ内のバンドルで描画。公開 CDN の動作、全サイトビルド、公開、公開後確認は未確認。"
+      ]
+    },
+    "post/markov-chain/index.zh-tw.md": {
+      "source": "post/markov-chain/index.md",
+      "sourceHash": "881813e0b46298e37f1bc0c01ed977c8c0f510153618d1c8bf929318e2eed363",
+      "translationHash": "5ffe2ea631df34ba25905ab53a76fb4c31f7d4f7fba1c062dc72e248ddba13c2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。マルコフ性を確率分布の条件付き独立として説明し、時間一様性、定常分布の存在と収束の違いを補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版の推移確率、定常分布、既約性、非周期性、PageRank、nグラムを資料と照合。ニューラル言語モデルとの違いと金融予測の限界を明示。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "条件付き確率の式、行和、πP=π、非負条件を照合。天気行列の行和と π=(4/7,3/7) の不変性を有理数で再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid の晴れ・雨の4辺と確率を行列と照合。Edge で13版の図と数式を描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Cornell の連鎖資料、PageRank 論文、Stanford の nグラム資料と既存リンクを確認。接続がタイムアウトした Stanford の PageRank ページを HTTP 200 の論文に交換。"
+        }
+      },
+      "summary": "確率的な遷移と収束条件を明確化。PageRank のジャンプ、nグラムと現代の言語モデルの違い、金融モデルの限界を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edge で13版の数式と図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaid はリポジトリ内のバンドルで描画。公開 CDN の動作、全サイトビルド、公開、公開後確認は未確認。"
+      ]
+    }
+  }
+}

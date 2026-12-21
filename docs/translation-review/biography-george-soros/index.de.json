@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-george-soros/index.de.md": {
+      "source": "post/biography-george-soros/index.md",
+      "sourceHash": "1ec86f6155439215f620a9af15130bf622ca733407a5e24a45aa59348b892a47",
+      "translationHash": "856367836e53ae59c1b88e29f47646902565493b42f01ba1b69cd2da877184cf",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full translation with the Japanese source: family history and chronology; Popper as intellectual influence, not personal tutor; fund timeline; Soros’s account of reflexivity; position-size and profit estimates during the 1992 ERM exit; the nickname versus actual bank failure; and multi-causal philanthropy/political reception."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked names, institutions, London School of Economics, open society, fallibility, reflexivity, economic fundamentals, ERM, short/large market position, philanthropy, civil society, and antisemitic conspiracy claims."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or calculations. Checked the stated dates and reported position/profit amounts as numerical claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Compared the Mermaid timeline nodes and edges with the article chronology; the rendered diagram was not separately visually inspected."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified the five bibliography URLs match the Japanese source and appear once in all thirteen editions: https://www.georgesoros.com/2017/06/01/remarks-delivered-at-the-brussels-economic-forum/, https://www.opensocietyfoundations.org/who-we-are/our-history, https://www.imf.org/external/pubs/ft/history/2012/pdf/c4.pdf, https://www.georgesoros.com/wp-content/uploads/2017/10/soros_on_soros-chap-2-2017_10_05.pdf, https://politifact.com/article/2024/may/02/fact-checking-claims-that-george-soros-is-paying-s/. Persistent live availability was not tested."
+        }
+      },
+      "summary": "Reviewed the full translation against the Japanese revision; corrected heroic and conspiratorial framing, aligned the financial and philanthropic chronology, and preserved distinctions between sourced claims, Soros’s own framework, and disputed interpretations.",
+      "limitations": [
+        "Reviewer is AI; independent native-speaker proofreading is not claimed.",
+        "This review applies only to the exact source and translation SHA-256 hashes recorded here.",
+        "The Mermaid source chart was checked, but rendered appearance was not inspected visually.",
+        "Hugo staged render and public-page verification remain outstanding.",
+        "Bibliography URL parity was verified; persistent live HTTP availability was not established."
+      ]
+    }
+  }
+}

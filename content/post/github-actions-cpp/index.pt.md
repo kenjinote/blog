@@ -1,6 +1,5 @@
 ---
 title: 'Construindo um Pipeline CI/CD para Projetos C++ usando GitHub Actions'
-date: "2026-09-24T19:44:38+09:00"
 slug: 'github-actions-cpp-cicd-pipeline'
 date: '2026-09-12T18:00:00+09:00'
 image: "eyecatch.jpg"
@@ -151,8 +150,8 @@ O recurso mais poderoso para projetos C++ é a "Estratégia de Matriz" (Matrix S
 ```mermaid
 graph TD
     A["Acionar Workflow"] --> B["Avaliação de Job em Matriz"]
-    B --> C["Ubuntu 22.04 (GCC 12)"]
-    B --> D["Ubuntu 22.04 (Clang 15)"]
+    B --> C["Ubuntu (GCC)"]
+    B --> D["Ubuntu (Clang)"]
     B --> E["Windows Server 2022 (MSVC)"]
     B --> F["macOS 14 (Apple Clang)"]
 ```
@@ -200,11 +199,11 @@ $$ S(N) = \frac{1}{(1 - P) + \frac{P}{N}} $$
 No processo de build do C++, a compilação de cada unidade de tradução (Translation Unit: arquivos `.cpp`) do código-fonte é totalmente independente e pode ser paralelizada. Por outro lado, a configuração do CMake e a fase de vinculação (linkagem) do binário final geralmente são executadas em série (não podem ser paralelizadas).
 
 Suponha que, de todo o tempo de build do projeto, 80% seja a fase de compilação ($P = 0.8$) e 20% seja a fase serial ($1 - P = 0.2$).
-Os runners padrão do [GitHub Actions](https://kenji.blog/pt/p/cicd-pipeline-github-actions-best-practices/) (Linux) fornecem 2 núcleos (threads). Portanto, para $N = 2$:
+A quantidade de CPUs dos runners hospedados pelo GitHub varia conforme a visibilidade do repositório, o plano e o rótulo do runner. O cálculo abaixo usa $N = 2$ como exemplo; consulte as [especificações oficiais dos runners](https://docs.github.com/en/actions/reference/runners/github-hosted-runners) para o runner escolhido.
 
 $$ S(2) = \frac{1}{0.2 + \frac{0.8}{2}} = \frac{1}{0.2 + 0.4} = \frac{1}{0.6} \approx 1.67 $$
 
-Usando apenas 2 núcleos, obtemos uma melhoria de velocidade de cerca de 1,67 vezes. Para alcançar isso, é essencial especificar a opção `--parallel` no comando de build do CMake.
+Neste modelo, $S(2) \approx 1,67$ é um valor teórico idealizado. O ganho real depende de E/S, memória, dependências e eficiência do paralelismo. Ajuste a quantidade de tarefas de `--parallel` do CMake aos recursos disponíveis no runner escolhido.
 
 ```yaml
     - name: "Build Project"
@@ -274,7 +273,7 @@ Definimos um job separado no [GitHub Actions](https://kenji.blog/pt/p/cicd-pipel
     name: "Test Coverage Analysis"
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
     
     - name: "Install lcov"
       run: sudo apt-get update && sudo apt-get install -y lcov
@@ -294,7 +293,7 @@ Definimos um job separado no [GitHub Actions](https://kenji.blog/pt/p/cicd-pipel
         lcov --remove coverage.info '/usr/*' '*_deps/*' '*tests/*' --output-file coverage.info
         
     - name: "Upload Coverage to Codecov"
-      uses: codecov/codecov-action@v3
+      uses: codecov/codecov-action@v7
       with:
         files: build/coverage.info
 ```
@@ -315,7 +314,7 @@ Nesta etapa, usaremos o `CPack`, a ferramenta de empacotamento incluída no CMak
 
     - name: "Upload Release Assets"
       if: startsWith(github.ref, 'refs/tags/v')
-      uses: softprops/action-gh-release@v1
+      uses: softprops/action-gh-release@v3
       with:
         files: |
           build/*.tar.gz
@@ -326,7 +325,7 @@ Nesta etapa, usaremos o `CPack`, a ferramenta de empacotamento incluída no CMak
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 ```
 
-Com essa configuração, ao executar `git tag v1.0.0` e `git push origin v1.0.0`, um arquivo ZIP para usuários do Windows e um Tarball para usuários Linux/macOS serão automaticamente disponibilizados na página de lançamento, sem intervenção manual. Esse recurso é extremamente poderoso na entrega de software aos usuários.
+Neste desenho, o push de uma tag reúne os artefatos de build em um job de lançamento dedicado e os publica na página de releases. Criar uma release exige a permissão `contents: write`. Em produção, conceda essa permissão apenas ao job de lançamento e limite os jobs de build e teste a `contents: read`.
 
 ## 9. Arquivo [Workflow](https://kenji.blog/pt/p/cicd-pipeline-github-actions-best-practices/) YAML Completo
 
@@ -342,10 +341,29 @@ on:
   pull_request:
     branches: [ "main" ]
 
+permissions:
+  contents: read
+
 env:
   BUILD_TYPE: Release
 
 jobs:
+  static-analysis:
+    name: "Static Analysis (Clang-Tidy)"
+    runs-on: ubuntu-latest
+    steps:
+    - name: "Checkout Repository"
+      uses: actions/checkout@v7
+
+    - name: "Install clang-tidy"
+      run: sudo apt-get update && sudo apt-get install -y clang-tidy
+
+    - name: "Configure CMake for clang-tidy"
+      run: cmake -B build -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DCMAKE_CXX_COMPILER=clang++
+
+    - name: "Run clang-tidy"
+      run: find src tests -name '*.cpp' -print0 | xargs -0 clang-tidy -p build
+
   build-and-test:
     name: "Build [${{ matrix.os }} | ${{ matrix.compiler }}]"
     runs-on: ${{ matrix.os }}
@@ -372,7 +390,7 @@ jobs:
 
     steps:
     - name: "Checkout Repository"
-      uses: actions/checkout@v4
+      uses: actions/checkout@v7
 
     - name: "Configure CMake"
       env:
@@ -381,6 +399,7 @@ jobs:
       run: >
         cmake -B build
         -DCMAKE_BUILD_TYPE=${{ env.BUILD_TYPE }}
+        -DCPACK_PACKAGE_FILE_NAME=MyCppProject-${{ matrix.os }}-${{ matrix.compiler }}-${{ env.BUILD_TYPE }}
         -DENABLE_SANITIZERS=${{ matrix.os == 'ubuntu-latest' && 'ON' || 'OFF' }}
 
     - name: "Build Project"
@@ -398,13 +417,37 @@ jobs:
       working-directory: build
       run: cpack -C ${{ env.BUILD_TYPE }}
 
-    - name: "Create GitHub Release and Upload Assets"
+    - name: "Upload Release Packages"
       if: startsWith(github.ref, 'refs/tags/v')
-      uses: softprops/action-gh-release@v1
+      uses: actions/upload-artifact@v7
       with:
-        files: |
+        name: release-${{ matrix.os }}-${{ matrix.compiler }}
+        path: |
           build/*.tar.gz
           build/*.zip
+        if-no-files-found: error
+
+  release:
+    name: "Create GitHub Release"
+    runs-on: ubuntu-latest
+    needs: [build-and-test, static-analysis]
+    if: startsWith(github.ref, 'refs/tags/v')
+    permissions:
+      actions: read
+      contents: write
+    steps:
+    - name: "Download Release Packages"
+      uses: actions/download-artifact@v8
+      with:
+        pattern: release-*
+        path: release-assets
+
+    - name: "Create Release and Upload Assets"
+      uses: softprops/action-gh-release@v3
+      with:
+        files: |
+          release-assets/**/*.tar.gz
+          release-assets/**/*.zip
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
@@ -414,33 +457,32 @@ jobs:
     if: github.event_name == 'pull_request' || github.ref == 'refs/heads/main'
     steps:
     - name: "Checkout Repository"
-      uses: actions/checkout@v4
-      
+      uses: actions/checkout@v7
+
     - name: "Install lcov"
       run: sudo apt-get update && sudo apt-get install -y lcov
-      
+
     - name: "Configure CMake for Coverage"
       run: cmake -B build -DCMAKE_BUILD_TYPE=Debug -DENABLE_COVERAGE=ON
-      
+
     - name: "Build Project"
       run: cmake --build build --parallel 2
-      
+
     - name: "Run Tests"
       working-directory: build
       run: ctest --output-on-failure
-      
+
     - name: "Generate lcov Report"
       working-directory: build
       run: |
         lcov --capture --directory . --output-file coverage.info
         lcov --remove coverage.info '/usr/*' '*_deps/*' '*tests/*' --output-file coverage.info
-        
+
     - name: "Upload Coverage to Codecov"
-      uses: codecov/codecov-action@v3
+      uses: codecov/codecov-action@v7
       with:
         files: build/coverage.info
-        fail_ci_if_error: false
-```
+        fail_ci_if_error: false```
 
 ## 10. Para um [CI/CD](https://kenji.blog/pt/p/cicd-pipeline-github-actions-best-practices/) ainda mais Avançado (Análise Estática e Formatação)
 

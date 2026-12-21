@@ -1,0 +1,560 @@
+{
+  "version": 1,
+  "article": "post/fibonacci/index.md",
+  "reviewer": "Codex (AI)",
+  "reviewedAt": "2026-12-15",
+  "reviews": {
+    "post/fibonacci/index.ar.md": {
+      "source": "post/fibonacci/index.md",
+      "sourceHash": "c6747337f8e0f9c626cb96f00ff69307d8ee1c5bcb02988cfa8248ef431bdfda",
+      "translationHash": "f1119f9689c48788da7ad1cfcec75f374df9fae690c9f6ca4fd435f702f1745c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Arabic edition with the Japanese source across eight substantive sections and the conclusion. It retains the distinction between Leonardo’s presentation and earlier Indian mathematics, the transmission history, idealized rabbit assumptions, qualified botanical examples, and limits on art, shell, finance, and algorithm claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Arabic terms for place-value notation, Hindu-Arabic numerals, recurrence, golden ratio/angle, phyllotaxis, amortized complexity, and Fibonacci heap/search. The names and technical distinctions are consistent within this edition; native editorial review remains advisable."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified F0=0, F1=1, Fn=Fn-1+Fn-2 for n>=2; consecutive-term ratio limit phi=(1+sqrt(5))/2; and Binet formula with psi=(1-sqrt(5))/2. All three display equations are balanced and identical in meaning across editions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked both Mermaid flowcharts: the first presents Indian-origin place-value notation and gradual transmission; the second qualifies plant patterns and biological variation. No executable code examples occur in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the same seven bibliography URLs in all thirteen editions. They cover Liber Abaci, Fibonacci biography, earlier sequence history, phyllotaxis, the nautilus-shell claim, and the original Fibonacci-heap paper. URL parity was checked in source and generated HTML; this check does not certify every remote server response."
+        }
+      },
+      "summary": "Full source-to-translation review of the revised edition. Corrected historical attribution and popular golden-ratio overclaims, preserved mathematical definitions, aligned diagrams and references, and generated the locale page with Hugo.",
+      "limitations": [
+        "AI review is not native-speaker proofreading or specialist editorial sign-off for this language.",
+        "Generated HTML was structurally inspected, but browser-executed KaTeX/Mermaid visual rendering could not be inspected because the available Windows automation kernel failed to initialize.",
+        "This is local-source evidence only; publication and public-site parity have not been verified."
+      ],
+      "sources": [
+        "https://old.maa.org/press/periodicals/convergence/mathematical-treasure-liber-abaci-of-leonardo-of-pisa",
+        "https://library.ethz.ch/en/collections-and-archives/platforms/virtual-exhibitions/fibonacci-un-ponte-sul-mediterraneo/fibonacci-as-mathematician.html",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Fibonacci/",
+        "https://blogs.nature.com/blog/fibonaccis-mathematical-legacy/",
+        "https://www.nature.com/articles/srep15358",
+        "https://link.springer.com/article/10.1007/s00004-018-0419-3",
+        "https://doi.org/10.1145/28869.28874"
+      ],
+      "renderedPage": "Hugo 0.139.0 isolated article build, generated 2026-12-15. HTML structure, three display-equation delimiters, two Mermaid blocks and all seven bibliography URLs checked."
+    },
+    "post/fibonacci/index.de.md": {
+      "source": "post/fibonacci/index.md",
+      "sourceHash": "c6747337f8e0f9c626cb96f00ff69307d8ee1c5bcb02988cfa8248ef431bdfda",
+      "translationHash": "dbe3b34def976057d48b74d50bebdb3e6a77abfe21411a348bcd03a52084f8ab",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete German edition with the Japanese source across eight substantive sections and the conclusion. It retains the distinction between Leonardo’s presentation and earlier Indian mathematics, the transmission history, idealized rabbit assumptions, qualified botanical examples, and limits on art, shell, finance, and algorithm claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked German terms for place-value notation, Hindu-Arabic numerals, recurrence, golden ratio/angle, phyllotaxis, amortized complexity, and Fibonacci heap/search. The names and technical distinctions are consistent within this edition; native editorial review remains advisable."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified F0=0, F1=1, Fn=Fn-1+Fn-2 for n>=2; consecutive-term ratio limit phi=(1+sqrt(5))/2; and Binet formula with psi=(1-sqrt(5))/2. All three display equations are balanced and identical in meaning across editions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked both Mermaid flowcharts: the first presents Indian-origin place-value notation and gradual transmission; the second qualifies plant patterns and biological variation. No executable code examples occur in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the same seven bibliography URLs in all thirteen editions. They cover Liber Abaci, Fibonacci biography, earlier sequence history, phyllotaxis, the nautilus-shell claim, and the original Fibonacci-heap paper. URL parity was checked in source and generated HTML; this check does not certify every remote server response."
+        }
+      },
+      "summary": "Full source-to-translation review of the revised edition. Corrected historical attribution and popular golden-ratio overclaims, preserved mathematical definitions, aligned diagrams and references, and generated the locale page with Hugo.",
+      "limitations": [
+        "AI review is not native-speaker proofreading or specialist editorial sign-off for this language.",
+        "Generated HTML was structurally inspected, but browser-executed KaTeX/Mermaid visual rendering could not be inspected because the available Windows automation kernel failed to initialize.",
+        "This is local-source evidence only; publication and public-site parity have not been verified."
+      ],
+      "sources": [
+        "https://old.maa.org/press/periodicals/convergence/mathematical-treasure-liber-abaci-of-leonardo-of-pisa",
+        "https://library.ethz.ch/en/collections-and-archives/platforms/virtual-exhibitions/fibonacci-un-ponte-sul-mediterraneo/fibonacci-as-mathematician.html",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Fibonacci/",
+        "https://blogs.nature.com/blog/fibonaccis-mathematical-legacy/",
+        "https://www.nature.com/articles/srep15358",
+        "https://link.springer.com/article/10.1007/s00004-018-0419-3",
+        "https://doi.org/10.1145/28869.28874"
+      ],
+      "renderedPage": "Hugo 0.139.0 isolated article build, generated 2026-12-15. HTML structure, three display-equation delimiters, two Mermaid blocks and all seven bibliography URLs checked."
+    },
+    "post/fibonacci/index.en.md": {
+      "source": "post/fibonacci/index.md",
+      "sourceHash": "c6747337f8e0f9c626cb96f00ff69307d8ee1c5bcb02988cfa8248ef431bdfda",
+      "translationHash": "25b07991877498f0de526f07f1fc2a65dddd3a1165531bc8137f9a6498181214",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete English edition with the Japanese source across eight substantive sections and the conclusion. It retains the distinction between Leonardo’s presentation and earlier Indian mathematics, the transmission history, idealized rabbit assumptions, qualified botanical examples, and limits on art, shell, finance, and algorithm claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked English terms for place-value notation, Hindu-Arabic numerals, recurrence, golden ratio/angle, phyllotaxis, amortized complexity, and Fibonacci heap/search. The names and technical distinctions are consistent within this edition; native editorial review remains advisable."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified F0=0, F1=1, Fn=Fn-1+Fn-2 for n>=2; consecutive-term ratio limit phi=(1+sqrt(5))/2; and Binet formula with psi=(1-sqrt(5))/2. All three display equations are balanced and identical in meaning across editions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked both Mermaid flowcharts: the first presents Indian-origin place-value notation and gradual transmission; the second qualifies plant patterns and biological variation. No executable code examples occur in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the same seven bibliography URLs in all thirteen editions. They cover Liber Abaci, Fibonacci biography, earlier sequence history, phyllotaxis, the nautilus-shell claim, and the original Fibonacci-heap paper. URL parity was checked in source and generated HTML; this check does not certify every remote server response."
+        }
+      },
+      "summary": "Full source-to-translation review of the revised edition. Corrected historical attribution and popular golden-ratio overclaims, preserved mathematical definitions, aligned diagrams and references, and generated the locale page with Hugo.",
+      "limitations": [
+        "AI review is not native-speaker proofreading or specialist editorial sign-off for this language.",
+        "Generated HTML was structurally inspected, but browser-executed KaTeX/Mermaid visual rendering could not be inspected because the available Windows automation kernel failed to initialize.",
+        "This is local-source evidence only; publication and public-site parity have not been verified."
+      ],
+      "sources": [
+        "https://old.maa.org/press/periodicals/convergence/mathematical-treasure-liber-abaci-of-leonardo-of-pisa",
+        "https://library.ethz.ch/en/collections-and-archives/platforms/virtual-exhibitions/fibonacci-un-ponte-sul-mediterraneo/fibonacci-as-mathematician.html",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Fibonacci/",
+        "https://blogs.nature.com/blog/fibonaccis-mathematical-legacy/",
+        "https://www.nature.com/articles/srep15358",
+        "https://link.springer.com/article/10.1007/s00004-018-0419-3",
+        "https://doi.org/10.1145/28869.28874"
+      ],
+      "renderedPage": "Hugo 0.139.0 isolated article build, generated 2026-12-15. HTML structure, three display-equation delimiters, two Mermaid blocks and all seven bibliography URLs checked."
+    },
+    "post/fibonacci/index.es.md": {
+      "source": "post/fibonacci/index.md",
+      "sourceHash": "c6747337f8e0f9c626cb96f00ff69307d8ee1c5bcb02988cfa8248ef431bdfda",
+      "translationHash": "3d695cbed40c2e432c3f535a03fdc4cf4982175ccecafc36308de3109b224112",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Spanish edition with the Japanese source across eight substantive sections and the conclusion. It retains the distinction between Leonardo’s presentation and earlier Indian mathematics, the transmission history, idealized rabbit assumptions, qualified botanical examples, and limits on art, shell, finance, and algorithm claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Spanish terms for place-value notation, Hindu-Arabic numerals, recurrence, golden ratio/angle, phyllotaxis, amortized complexity, and Fibonacci heap/search. The names and technical distinctions are consistent within this edition; native editorial review remains advisable."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified F0=0, F1=1, Fn=Fn-1+Fn-2 for n>=2; consecutive-term ratio limit phi=(1+sqrt(5))/2; and Binet formula with psi=(1-sqrt(5))/2. All three display equations are balanced and identical in meaning across editions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked both Mermaid flowcharts: the first presents Indian-origin place-value notation and gradual transmission; the second qualifies plant patterns and biological variation. No executable code examples occur in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the same seven bibliography URLs in all thirteen editions. They cover Liber Abaci, Fibonacci biography, earlier sequence history, phyllotaxis, the nautilus-shell claim, and the original Fibonacci-heap paper. URL parity was checked in source and generated HTML; this check does not certify every remote server response."
+        }
+      },
+      "summary": "Full source-to-translation review of the revised edition. Corrected historical attribution and popular golden-ratio overclaims, preserved mathematical definitions, aligned diagrams and references, and generated the locale page with Hugo.",
+      "limitations": [
+        "AI review is not native-speaker proofreading or specialist editorial sign-off for this language.",
+        "Generated HTML was structurally inspected, but browser-executed KaTeX/Mermaid visual rendering could not be inspected because the available Windows automation kernel failed to initialize.",
+        "This is local-source evidence only; publication and public-site parity have not been verified."
+      ],
+      "sources": [
+        "https://old.maa.org/press/periodicals/convergence/mathematical-treasure-liber-abaci-of-leonardo-of-pisa",
+        "https://library.ethz.ch/en/collections-and-archives/platforms/virtual-exhibitions/fibonacci-un-ponte-sul-mediterraneo/fibonacci-as-mathematician.html",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Fibonacci/",
+        "https://blogs.nature.com/blog/fibonaccis-mathematical-legacy/",
+        "https://www.nature.com/articles/srep15358",
+        "https://link.springer.com/article/10.1007/s00004-018-0419-3",
+        "https://doi.org/10.1145/28869.28874"
+      ],
+      "renderedPage": "Hugo 0.139.0 isolated article build, generated 2026-12-15. HTML structure, three display-equation delimiters, two Mermaid blocks and all seven bibliography URLs checked."
+    },
+    "post/fibonacci/index.fr.md": {
+      "source": "post/fibonacci/index.md",
+      "sourceHash": "c6747337f8e0f9c626cb96f00ff69307d8ee1c5bcb02988cfa8248ef431bdfda",
+      "translationHash": "4071f8b1c4ccfe34608d77462d5f65753fcf6a96962fb41fc3d2a62c7b811b8a",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete French edition with the Japanese source across eight substantive sections and the conclusion. It retains the distinction between Leonardo’s presentation and earlier Indian mathematics, the transmission history, idealized rabbit assumptions, qualified botanical examples, and limits on art, shell, finance, and algorithm claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked French terms for place-value notation, Hindu-Arabic numerals, recurrence, golden ratio/angle, phyllotaxis, amortized complexity, and Fibonacci heap/search. The names and technical distinctions are consistent within this edition; native editorial review remains advisable."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified F0=0, F1=1, Fn=Fn-1+Fn-2 for n>=2; consecutive-term ratio limit phi=(1+sqrt(5))/2; and Binet formula with psi=(1-sqrt(5))/2. All three display equations are balanced and identical in meaning across editions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked both Mermaid flowcharts: the first presents Indian-origin place-value notation and gradual transmission; the second qualifies plant patterns and biological variation. No executable code examples occur in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the same seven bibliography URLs in all thirteen editions. They cover Liber Abaci, Fibonacci biography, earlier sequence history, phyllotaxis, the nautilus-shell claim, and the original Fibonacci-heap paper. URL parity was checked in source and generated HTML; this check does not certify every remote server response."
+        }
+      },
+      "summary": "Full source-to-translation review of the revised edition. Corrected historical attribution and popular golden-ratio overclaims, preserved mathematical definitions, aligned diagrams and references, and generated the locale page with Hugo.",
+      "limitations": [
+        "AI review is not native-speaker proofreading or specialist editorial sign-off for this language.",
+        "Generated HTML was structurally inspected, but browser-executed KaTeX/Mermaid visual rendering could not be inspected because the available Windows automation kernel failed to initialize.",
+        "This is local-source evidence only; publication and public-site parity have not been verified."
+      ],
+      "sources": [
+        "https://old.maa.org/press/periodicals/convergence/mathematical-treasure-liber-abaci-of-leonardo-of-pisa",
+        "https://library.ethz.ch/en/collections-and-archives/platforms/virtual-exhibitions/fibonacci-un-ponte-sul-mediterraneo/fibonacci-as-mathematician.html",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Fibonacci/",
+        "https://blogs.nature.com/blog/fibonaccis-mathematical-legacy/",
+        "https://www.nature.com/articles/srep15358",
+        "https://link.springer.com/article/10.1007/s00004-018-0419-3",
+        "https://doi.org/10.1145/28869.28874"
+      ],
+      "renderedPage": "Hugo 0.139.0 isolated article build, generated 2026-12-15. HTML structure, three display-equation delimiters, two Mermaid blocks and all seven bibliography URLs checked."
+    },
+    "post/fibonacci/index.hi.md": {
+      "source": "post/fibonacci/index.md",
+      "sourceHash": "c6747337f8e0f9c626cb96f00ff69307d8ee1c5bcb02988cfa8248ef431bdfda",
+      "translationHash": "661d6dfd1786a142000d4463ba64b7ae072add6f7e9c9a30080d2c02bddb6c4a",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Hindi edition with the Japanese source across eight substantive sections and the conclusion. It retains the distinction between Leonardo’s presentation and earlier Indian mathematics, the transmission history, idealized rabbit assumptions, qualified botanical examples, and limits on art, shell, finance, and algorithm claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Hindi terms for place-value notation, Hindu-Arabic numerals, recurrence, golden ratio/angle, phyllotaxis, amortized complexity, and Fibonacci heap/search. The names and technical distinctions are consistent within this edition; native editorial review remains advisable."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified F0=0, F1=1, Fn=Fn-1+Fn-2 for n>=2; consecutive-term ratio limit phi=(1+sqrt(5))/2; and Binet formula with psi=(1-sqrt(5))/2. All three display equations are balanced and identical in meaning across editions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked both Mermaid flowcharts: the first presents Indian-origin place-value notation and gradual transmission; the second qualifies plant patterns and biological variation. No executable code examples occur in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the same seven bibliography URLs in all thirteen editions. They cover Liber Abaci, Fibonacci biography, earlier sequence history, phyllotaxis, the nautilus-shell claim, and the original Fibonacci-heap paper. URL parity was checked in source and generated HTML; this check does not certify every remote server response."
+        }
+      },
+      "summary": "Full source-to-translation review of the revised edition. Corrected historical attribution and popular golden-ratio overclaims, preserved mathematical definitions, aligned diagrams and references, and generated the locale page with Hugo.",
+      "limitations": [
+        "AI review is not native-speaker proofreading or specialist editorial sign-off for this language.",
+        "Generated HTML was structurally inspected, but browser-executed KaTeX/Mermaid visual rendering could not be inspected because the available Windows automation kernel failed to initialize.",
+        "This is local-source evidence only; publication and public-site parity have not been verified."
+      ],
+      "sources": [
+        "https://old.maa.org/press/periodicals/convergence/mathematical-treasure-liber-abaci-of-leonardo-of-pisa",
+        "https://library.ethz.ch/en/collections-and-archives/platforms/virtual-exhibitions/fibonacci-un-ponte-sul-mediterraneo/fibonacci-as-mathematician.html",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Fibonacci/",
+        "https://blogs.nature.com/blog/fibonaccis-mathematical-legacy/",
+        "https://www.nature.com/articles/srep15358",
+        "https://link.springer.com/article/10.1007/s00004-018-0419-3",
+        "https://doi.org/10.1145/28869.28874"
+      ],
+      "renderedPage": "Hugo 0.139.0 isolated article build, generated 2026-12-15. HTML structure, three display-equation delimiters, two Mermaid blocks and all seven bibliography URLs checked."
+    },
+    "post/fibonacci/index.id.md": {
+      "source": "post/fibonacci/index.md",
+      "sourceHash": "c6747337f8e0f9c626cb96f00ff69307d8ee1c5bcb02988cfa8248ef431bdfda",
+      "translationHash": "a44fee784323e116055541cf058db1dfefc3eadad3f5b8935bda98ce4567f2d5",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Indonesian edition with the Japanese source across eight substantive sections and the conclusion. It retains the distinction between Leonardo’s presentation and earlier Indian mathematics, the transmission history, idealized rabbit assumptions, qualified botanical examples, and limits on art, shell, finance, and algorithm claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Indonesian terms for place-value notation, Hindu-Arabic numerals, recurrence, golden ratio/angle, phyllotaxis, amortized complexity, and Fibonacci heap/search. The names and technical distinctions are consistent within this edition; native editorial review remains advisable."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified F0=0, F1=1, Fn=Fn-1+Fn-2 for n>=2; consecutive-term ratio limit phi=(1+sqrt(5))/2; and Binet formula with psi=(1-sqrt(5))/2. All three display equations are balanced and identical in meaning across editions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked both Mermaid flowcharts: the first presents Indian-origin place-value notation and gradual transmission; the second qualifies plant patterns and biological variation. No executable code examples occur in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the same seven bibliography URLs in all thirteen editions. They cover Liber Abaci, Fibonacci biography, earlier sequence history, phyllotaxis, the nautilus-shell claim, and the original Fibonacci-heap paper. URL parity was checked in source and generated HTML; this check does not certify every remote server response."
+        }
+      },
+      "summary": "Full source-to-translation review of the revised edition. Corrected historical attribution and popular golden-ratio overclaims, preserved mathematical definitions, aligned diagrams and references, and generated the locale page with Hugo.",
+      "limitations": [
+        "AI review is not native-speaker proofreading or specialist editorial sign-off for this language.",
+        "Generated HTML was structurally inspected, but browser-executed KaTeX/Mermaid visual rendering could not be inspected because the available Windows automation kernel failed to initialize.",
+        "This is local-source evidence only; publication and public-site parity have not been verified."
+      ],
+      "sources": [
+        "https://old.maa.org/press/periodicals/convergence/mathematical-treasure-liber-abaci-of-leonardo-of-pisa",
+        "https://library.ethz.ch/en/collections-and-archives/platforms/virtual-exhibitions/fibonacci-un-ponte-sul-mediterraneo/fibonacci-as-mathematician.html",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Fibonacci/",
+        "https://blogs.nature.com/blog/fibonaccis-mathematical-legacy/",
+        "https://www.nature.com/articles/srep15358",
+        "https://link.springer.com/article/10.1007/s00004-018-0419-3",
+        "https://doi.org/10.1145/28869.28874"
+      ],
+      "renderedPage": "Hugo 0.139.0 isolated article build, generated 2026-12-15. HTML structure, three display-equation delimiters, two Mermaid blocks and all seven bibliography URLs checked."
+    },
+    "post/fibonacci/index.ko.md": {
+      "source": "post/fibonacci/index.md",
+      "sourceHash": "c6747337f8e0f9c626cb96f00ff69307d8ee1c5bcb02988cfa8248ef431bdfda",
+      "translationHash": "d28331a3655f16abfe0d21e80226019bb62b69121ee7c2109e11453d200c9610",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Korean edition with the Japanese source across eight substantive sections and the conclusion. It retains the distinction between Leonardo’s presentation and earlier Indian mathematics, the transmission history, idealized rabbit assumptions, qualified botanical examples, and limits on art, shell, finance, and algorithm claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Korean terms for place-value notation, Hindu-Arabic numerals, recurrence, golden ratio/angle, phyllotaxis, amortized complexity, and Fibonacci heap/search. The names and technical distinctions are consistent within this edition; native editorial review remains advisable."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified F0=0, F1=1, Fn=Fn-1+Fn-2 for n>=2; consecutive-term ratio limit phi=(1+sqrt(5))/2; and Binet formula with psi=(1-sqrt(5))/2. All three display equations are balanced and identical in meaning across editions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked both Mermaid flowcharts: the first presents Indian-origin place-value notation and gradual transmission; the second qualifies plant patterns and biological variation. No executable code examples occur in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the same seven bibliography URLs in all thirteen editions. They cover Liber Abaci, Fibonacci biography, earlier sequence history, phyllotaxis, the nautilus-shell claim, and the original Fibonacci-heap paper. URL parity was checked in source and generated HTML; this check does not certify every remote server response."
+        }
+      },
+      "summary": "Full source-to-translation review of the revised edition. Corrected historical attribution and popular golden-ratio overclaims, preserved mathematical definitions, aligned diagrams and references, and generated the locale page with Hugo.",
+      "limitations": [
+        "AI review is not native-speaker proofreading or specialist editorial sign-off for this language.",
+        "Generated HTML was structurally inspected, but browser-executed KaTeX/Mermaid visual rendering could not be inspected because the available Windows automation kernel failed to initialize.",
+        "This is local-source evidence only; publication and public-site parity have not been verified."
+      ],
+      "sources": [
+        "https://old.maa.org/press/periodicals/convergence/mathematical-treasure-liber-abaci-of-leonardo-of-pisa",
+        "https://library.ethz.ch/en/collections-and-archives/platforms/virtual-exhibitions/fibonacci-un-ponte-sul-mediterraneo/fibonacci-as-mathematician.html",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Fibonacci/",
+        "https://blogs.nature.com/blog/fibonaccis-mathematical-legacy/",
+        "https://www.nature.com/articles/srep15358",
+        "https://link.springer.com/article/10.1007/s00004-018-0419-3",
+        "https://doi.org/10.1145/28869.28874"
+      ],
+      "renderedPage": "Hugo 0.139.0 isolated article build, generated 2026-12-15. HTML structure, three display-equation delimiters, two Mermaid blocks and all seven bibliography URLs checked."
+    },
+    "post/fibonacci/index.pt.md": {
+      "source": "post/fibonacci/index.md",
+      "sourceHash": "c6747337f8e0f9c626cb96f00ff69307d8ee1c5bcb02988cfa8248ef431bdfda",
+      "translationHash": "91740f56eb7684c97b19fa5313ea107a1896f95f625b80c82ec30528d3897c8a",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Portuguese edition with the Japanese source across eight substantive sections and the conclusion. It retains the distinction between Leonardo’s presentation and earlier Indian mathematics, the transmission history, idealized rabbit assumptions, qualified botanical examples, and limits on art, shell, finance, and algorithm claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Portuguese terms for place-value notation, Hindu-Arabic numerals, recurrence, golden ratio/angle, phyllotaxis, amortized complexity, and Fibonacci heap/search. The names and technical distinctions are consistent within this edition; native editorial review remains advisable."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified F0=0, F1=1, Fn=Fn-1+Fn-2 for n>=2; consecutive-term ratio limit phi=(1+sqrt(5))/2; and Binet formula with psi=(1-sqrt(5))/2. All three display equations are balanced and identical in meaning across editions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked both Mermaid flowcharts: the first presents Indian-origin place-value notation and gradual transmission; the second qualifies plant patterns and biological variation. No executable code examples occur in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the same seven bibliography URLs in all thirteen editions. They cover Liber Abaci, Fibonacci biography, earlier sequence history, phyllotaxis, the nautilus-shell claim, and the original Fibonacci-heap paper. URL parity was checked in source and generated HTML; this check does not certify every remote server response."
+        }
+      },
+      "summary": "Full source-to-translation review of the revised edition. Corrected historical attribution and popular golden-ratio overclaims, preserved mathematical definitions, aligned diagrams and references, and generated the locale page with Hugo.",
+      "limitations": [
+        "AI review is not native-speaker proofreading or specialist editorial sign-off for this language.",
+        "Generated HTML was structurally inspected, but browser-executed KaTeX/Mermaid visual rendering could not be inspected because the available Windows automation kernel failed to initialize.",
+        "This is local-source evidence only; publication and public-site parity have not been verified."
+      ],
+      "sources": [
+        "https://old.maa.org/press/periodicals/convergence/mathematical-treasure-liber-abaci-of-leonardo-of-pisa",
+        "https://library.ethz.ch/en/collections-and-archives/platforms/virtual-exhibitions/fibonacci-un-ponte-sul-mediterraneo/fibonacci-as-mathematician.html",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Fibonacci/",
+        "https://blogs.nature.com/blog/fibonaccis-mathematical-legacy/",
+        "https://www.nature.com/articles/srep15358",
+        "https://link.springer.com/article/10.1007/s00004-018-0419-3",
+        "https://doi.org/10.1145/28869.28874"
+      ],
+      "renderedPage": "Hugo 0.139.0 isolated article build, generated 2026-12-15. HTML structure, three display-equation delimiters, two Mermaid blocks and all seven bibliography URLs checked."
+    },
+    "post/fibonacci/index.ru.md": {
+      "source": "post/fibonacci/index.md",
+      "sourceHash": "c6747337f8e0f9c626cb96f00ff69307d8ee1c5bcb02988cfa8248ef431bdfda",
+      "translationHash": "1ad33811796327e705644655f0e36ae318cbf24c73d159aaae24b5bdce386a52",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Russian edition with the Japanese source across eight substantive sections and the conclusion. It retains the distinction between Leonardo’s presentation and earlier Indian mathematics, the transmission history, idealized rabbit assumptions, qualified botanical examples, and limits on art, shell, finance, and algorithm claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Russian terms for place-value notation, Hindu-Arabic numerals, recurrence, golden ratio/angle, phyllotaxis, amortized complexity, and Fibonacci heap/search. The names and technical distinctions are consistent within this edition; native editorial review remains advisable."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified F0=0, F1=1, Fn=Fn-1+Fn-2 for n>=2; consecutive-term ratio limit phi=(1+sqrt(5))/2; and Binet formula with psi=(1-sqrt(5))/2. All three display equations are balanced and identical in meaning across editions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked both Mermaid flowcharts: the first presents Indian-origin place-value notation and gradual transmission; the second qualifies plant patterns and biological variation. No executable code examples occur in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the same seven bibliography URLs in all thirteen editions. They cover Liber Abaci, Fibonacci biography, earlier sequence history, phyllotaxis, the nautilus-shell claim, and the original Fibonacci-heap paper. URL parity was checked in source and generated HTML; this check does not certify every remote server response."
+        }
+      },
+      "summary": "Full source-to-translation review of the revised edition. Corrected historical attribution and popular golden-ratio overclaims, preserved mathematical definitions, aligned diagrams and references, and generated the locale page with Hugo.",
+      "limitations": [
+        "AI review is not native-speaker proofreading or specialist editorial sign-off for this language.",
+        "Generated HTML was structurally inspected, but browser-executed KaTeX/Mermaid visual rendering could not be inspected because the available Windows automation kernel failed to initialize.",
+        "This is local-source evidence only; publication and public-site parity have not been verified."
+      ],
+      "sources": [
+        "https://old.maa.org/press/periodicals/convergence/mathematical-treasure-liber-abaci-of-leonardo-of-pisa",
+        "https://library.ethz.ch/en/collections-and-archives/platforms/virtual-exhibitions/fibonacci-un-ponte-sul-mediterraneo/fibonacci-as-mathematician.html",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Fibonacci/",
+        "https://blogs.nature.com/blog/fibonaccis-mathematical-legacy/",
+        "https://www.nature.com/articles/srep15358",
+        "https://link.springer.com/article/10.1007/s00004-018-0419-3",
+        "https://doi.org/10.1145/28869.28874"
+      ],
+      "renderedPage": "Hugo 0.139.0 isolated article build, generated 2026-12-15. HTML structure, three display-equation delimiters, two Mermaid blocks and all seven bibliography URLs checked."
+    },
+    "post/fibonacci/index.zh-cn.md": {
+      "source": "post/fibonacci/index.md",
+      "sourceHash": "c6747337f8e0f9c626cb96f00ff69307d8ee1c5bcb02988cfa8248ef431bdfda",
+      "translationHash": "0dd1db3464421dfb3cdaa8d4af23bac01c03c4057aa3b422f22eafcdfe99a7c8",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Simplified Chinese edition with the Japanese source across eight substantive sections and the conclusion. It retains the distinction between Leonardo’s presentation and earlier Indian mathematics, the transmission history, idealized rabbit assumptions, qualified botanical examples, and limits on art, shell, finance, and algorithm claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Simplified Chinese terms for place-value notation, Hindu-Arabic numerals, recurrence, golden ratio/angle, phyllotaxis, amortized complexity, and Fibonacci heap/search. The names and technical distinctions are consistent within this edition; native editorial review remains advisable."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified F0=0, F1=1, Fn=Fn-1+Fn-2 for n>=2; consecutive-term ratio limit phi=(1+sqrt(5))/2; and Binet formula with psi=(1-sqrt(5))/2. All three display equations are balanced and identical in meaning across editions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked both Mermaid flowcharts: the first presents Indian-origin place-value notation and gradual transmission; the second qualifies plant patterns and biological variation. No executable code examples occur in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the same seven bibliography URLs in all thirteen editions. They cover Liber Abaci, Fibonacci biography, earlier sequence history, phyllotaxis, the nautilus-shell claim, and the original Fibonacci-heap paper. URL parity was checked in source and generated HTML; this check does not certify every remote server response."
+        }
+      },
+      "summary": "Full source-to-translation review of the revised edition. Corrected historical attribution and popular golden-ratio overclaims, preserved mathematical definitions, aligned diagrams and references, and generated the locale page with Hugo.",
+      "limitations": [
+        "AI review is not native-speaker proofreading or specialist editorial sign-off for this language.",
+        "Generated HTML was structurally inspected, but browser-executed KaTeX/Mermaid visual rendering could not be inspected because the available Windows automation kernel failed to initialize.",
+        "This is local-source evidence only; publication and public-site parity have not been verified."
+      ],
+      "sources": [
+        "https://old.maa.org/press/periodicals/convergence/mathematical-treasure-liber-abaci-of-leonardo-of-pisa",
+        "https://library.ethz.ch/en/collections-and-archives/platforms/virtual-exhibitions/fibonacci-un-ponte-sul-mediterraneo/fibonacci-as-mathematician.html",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Fibonacci/",
+        "https://blogs.nature.com/blog/fibonaccis-mathematical-legacy/",
+        "https://www.nature.com/articles/srep15358",
+        "https://link.springer.com/article/10.1007/s00004-018-0419-3",
+        "https://doi.org/10.1145/28869.28874"
+      ],
+      "renderedPage": "Hugo 0.139.0 isolated article build, generated 2026-12-15. HTML structure, three display-equation delimiters, two Mermaid blocks and all seven bibliography URLs checked."
+    },
+    "post/fibonacci/index.zh-tw.md": {
+      "source": "post/fibonacci/index.md",
+      "sourceHash": "c6747337f8e0f9c626cb96f00ff69307d8ee1c5bcb02988cfa8248ef431bdfda",
+      "translationHash": "03289aa4a768100523dd36ae3c24152692ca617089244d763256f99fb0827c15",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Traditional Chinese edition with the Japanese source across eight substantive sections and the conclusion. It retains the distinction between Leonardo’s presentation and earlier Indian mathematics, the transmission history, idealized rabbit assumptions, qualified botanical examples, and limits on art, shell, finance, and algorithm claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Traditional Chinese terms for place-value notation, Hindu-Arabic numerals, recurrence, golden ratio/angle, phyllotaxis, amortized complexity, and Fibonacci heap/search. The names and technical distinctions are consistent within this edition; native editorial review remains advisable."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified F0=0, F1=1, Fn=Fn-1+Fn-2 for n>=2; consecutive-term ratio limit phi=(1+sqrt(5))/2; and Binet formula with psi=(1-sqrt(5))/2. All three display equations are balanced and identical in meaning across editions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked both Mermaid flowcharts: the first presents Indian-origin place-value notation and gradual transmission; the second qualifies plant patterns and biological variation. No executable code examples occur in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the same seven bibliography URLs in all thirteen editions. They cover Liber Abaci, Fibonacci biography, earlier sequence history, phyllotaxis, the nautilus-shell claim, and the original Fibonacci-heap paper. URL parity was checked in source and generated HTML; this check does not certify every remote server response."
+        }
+      },
+      "summary": "Full source-to-translation review of the revised edition. Corrected historical attribution and popular golden-ratio overclaims, preserved mathematical definitions, aligned diagrams and references, and generated the locale page with Hugo.",
+      "limitations": [
+        "AI review is not native-speaker proofreading or specialist editorial sign-off for this language.",
+        "Generated HTML was structurally inspected, but browser-executed KaTeX/Mermaid visual rendering could not be inspected because the available Windows automation kernel failed to initialize.",
+        "This is local-source evidence only; publication and public-site parity have not been verified."
+      ],
+      "sources": [
+        "https://old.maa.org/press/periodicals/convergence/mathematical-treasure-liber-abaci-of-leonardo-of-pisa",
+        "https://library.ethz.ch/en/collections-and-archives/platforms/virtual-exhibitions/fibonacci-un-ponte-sul-mediterraneo/fibonacci-as-mathematician.html",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Fibonacci/",
+        "https://blogs.nature.com/blog/fibonaccis-mathematical-legacy/",
+        "https://www.nature.com/articles/srep15358",
+        "https://link.springer.com/article/10.1007/s00004-018-0419-3",
+        "https://doi.org/10.1145/28869.28874"
+      ],
+      "renderedPage": "Hugo 0.139.0 isolated article build, generated 2026-12-15. HTML structure, three display-equation delimiters, two Mermaid blocks and all seven bibliography URLs checked."
+    }
+  }
+}

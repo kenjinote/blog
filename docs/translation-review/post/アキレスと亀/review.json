@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/アキレスと亀/index.ar.md": {
+      "source": "post/アキレスと亀/index.md",
+      "sourceHash": "5074695f091eefefdc718954fe7f7357b185a7c262fab25d1cb9b7153757c41a",
+      "translationHash": "b8878f72f54fc4af5792404821936eb8d32f0edc8078105b4838fa34f24773f8",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で追いつきの議論と無限分割を照合。ゼノンの意図を断定する記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "等比級数、部分和の極限、相対速度の関係を確認。古代の無限概念と微積分への直接的因果の断定を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "8つの表示数式と速度差を確認。10/(10−1)=10/9秒と等比級数の和が一致。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の2つの図と数式をブラウザで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "歴史的説明の参考にStanford Encyclopedia of Philosophyを各版に追加。"
+        }
+      },
+      "summary": "無限個の区間と総時間の区別を明記し、ゼノンの意図や微積分の成立に関する断定を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/アキレスと亀/index.de.md": {
+      "source": "post/アキレスと亀/index.md",
+      "sourceHash": "5074695f091eefefdc718954fe7f7357b185a7c262fab25d1cb9b7153757c41a",
+      "translationHash": "d965753252f0e2167cc095b62763fb4cf446f4cd27fbe9fa19ad63fadb6ece18",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で追いつきの議論と無限分割を照合。ゼノンの意図を断定する記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "等比級数、部分和の極限、相対速度の関係を確認。古代の無限概念と微積分への直接的因果の断定を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "8つの表示数式と速度差を確認。10/(10−1)=10/9秒と等比級数の和が一致。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の2つの図と数式をブラウザで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "歴史的説明の参考にStanford Encyclopedia of Philosophyを各版に追加。"
+        }
+      },
+      "summary": "無限個の区間と総時間の区別を明記し、ゼノンの意図や微積分の成立に関する断定を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/アキレスと亀/index.en.md": {
+      "source": "post/アキレスと亀/index.md",
+      "sourceHash": "5074695f091eefefdc718954fe7f7357b185a7c262fab25d1cb9b7153757c41a",
+      "translationHash": "a30f7cca091332358b56c1be54899759232a8a9aba5c505cf957057b61aad1f6",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で追いつきの議論と無限分割を照合。ゼノンの意図を断定する記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "等比級数、部分和の極限、相対速度の関係を確認。古代の無限概念と微積分への直接的因果の断定を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "8つの表示数式と速度差を確認。10/(10−1)=10/9秒と等比級数の和が一致。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の2つの図と数式をブラウザで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "歴史的説明の参考にStanford Encyclopedia of Philosophyを各版に追加。"
+        }
+      },
+      "summary": "無限個の区間と総時間の区別を明記し、ゼノンの意図や微積分の成立に関する断定を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/アキレスと亀/index.es.md": {
+      "source": "post/アキレスと亀/index.md",
+      "sourceHash": "5074695f091eefefdc718954fe7f7357b185a7c262fab25d1cb9b7153757c41a",
+      "translationHash": "dbba070e7f10bdd37d496b8d586dd0fc7a8664f40ca42fd1e310229cd454bef3",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で追いつきの議論と無限分割を照合。ゼノンの意図を断定する記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "等比級数、部分和の極限、相対速度の関係を確認。古代の無限概念と微積分への直接的因果の断定を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "8つの表示数式と速度差を確認。10/(10−1)=10/9秒と等比級数の和が一致。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の2つの図と数式をブラウザで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "歴史的説明の参考にStanford Encyclopedia of Philosophyを各版に追加。"
+        }
+      },
+      "summary": "無限個の区間と総時間の区別を明記し、ゼノンの意図や微積分の成立に関する断定を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/アキレスと亀/index.fr.md": {
+      "source": "post/アキレスと亀/index.md",
+      "sourceHash": "5074695f091eefefdc718954fe7f7357b185a7c262fab25d1cb9b7153757c41a",
+      "translationHash": "fa6e74a8265c742dbe331f39a1f610fb23d0e20fb0f9d173923408b1e5a914f9",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で追いつきの議論と無限分割を照合。ゼノンの意図を断定する記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "等比級数、部分和の極限、相対速度の関係を確認。古代の無限概念と微積分への直接的因果の断定を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "8つの表示数式と速度差を確認。10/(10−1)=10/9秒と等比級数の和が一致。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の2つの図と数式をブラウザで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "歴史的説明の参考にStanford Encyclopedia of Philosophyを各版に追加。"
+        }
+      },
+      "summary": "無限個の区間と総時間の区別を明記し、ゼノンの意図や微積分の成立に関する断定を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/アキレスと亀/index.hi.md": {
+      "source": "post/アキレスと亀/index.md",
+      "sourceHash": "5074695f091eefefdc718954fe7f7357b185a7c262fab25d1cb9b7153757c41a",
+      "translationHash": "bbf50a19a8a316717f6713bc1ab4352330d5a79e6888a77054a1bbffedb5b444",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で追いつきの議論と無限分割を照合。ゼノンの意図を断定する記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "等比級数、部分和の極限、相対速度の関係を確認。古代の無限概念と微積分への直接的因果の断定を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "8つの表示数式と速度差を確認。10/(10−1)=10/9秒と等比級数の和が一致。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の2つの図と数式をブラウザで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "歴史的説明の参考にStanford Encyclopedia of Philosophyを各版に追加。"
+        }
+      },
+      "summary": "無限個の区間と総時間の区別を明記し、ゼノンの意図や微積分の成立に関する断定を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/アキレスと亀/index.id.md": {
+      "source": "post/アキレスと亀/index.md",
+      "sourceHash": "5074695f091eefefdc718954fe7f7357b185a7c262fab25d1cb9b7153757c41a",
+      "translationHash": "39751c91467e221938377a5ba72cfb5fa2ca242cf0e3fe6ae7820bb9aa5be3e5",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で追いつきの議論と無限分割を照合。ゼノンの意図を断定する記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "等比級数、部分和の極限、相対速度の関係を確認。古代の無限概念と微積分への直接的因果の断定を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "8つの表示数式と速度差を確認。10/(10−1)=10/9秒と等比級数の和が一致。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の2つの図と数式をブラウザで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "歴史的説明の参考にStanford Encyclopedia of Philosophyを各版に追加。"
+        }
+      },
+      "summary": "無限個の区間と総時間の区別を明記し、ゼノンの意図や微積分の成立に関する断定を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/アキレスと亀/index.ko.md": {
+      "source": "post/アキレスと亀/index.md",
+      "sourceHash": "5074695f091eefefdc718954fe7f7357b185a7c262fab25d1cb9b7153757c41a",
+      "translationHash": "1b4737b687683f2a6ee22853b6e8b9f21887d23aaf9291593f6485701082957e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で追いつきの議論と無限分割を照合。ゼノンの意図を断定する記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "等比級数、部分和の極限、相対速度の関係を確認。古代の無限概念と微積分への直接的因果の断定を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "8つの表示数式と速度差を確認。10/(10−1)=10/9秒と等比級数の和が一致。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の2つの図と数式をブラウザで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "歴史的説明の参考にStanford Encyclopedia of Philosophyを各版に追加。"
+        }
+      },
+      "summary": "無限個の区間と総時間の区別を明記し、ゼノンの意図や微積分の成立に関する断定を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/アキレスと亀/index.pt.md": {
+      "source": "post/アキレスと亀/index.md",
+      "sourceHash": "5074695f091eefefdc718954fe7f7357b185a7c262fab25d1cb9b7153757c41a",
+      "translationHash": "991b910da567e100036c02b12e4132398c0e96bd11380dafda82817e6cec4d96",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で追いつきの議論と無限分割を照合。ゼノンの意図を断定する記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "等比級数、部分和の極限、相対速度の関係を確認。古代の無限概念と微積分への直接的因果の断定を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "8つの表示数式と速度差を確認。10/(10−1)=10/9秒と等比級数の和が一致。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の2つの図と数式をブラウザで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "歴史的説明の参考にStanford Encyclopedia of Philosophyを各版に追加。"
+        }
+      },
+      "summary": "無限個の区間と総時間の区別を明記し、ゼノンの意図や微積分の成立に関する断定を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/アキレスと亀/index.ru.md": {
+      "source": "post/アキレスと亀/index.md",
+      "sourceHash": "5074695f091eefefdc718954fe7f7357b185a7c262fab25d1cb9b7153757c41a",
+      "translationHash": "c82f393007b805533eb869aba75cc88fe12c6339e29cd085c7464331dccf2d48",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で追いつきの議論と無限分割を照合。ゼノンの意図を断定する記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "等比級数、部分和の極限、相対速度の関係を確認。古代の無限概念と微積分への直接的因果の断定を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "8つの表示数式と速度差を確認。10/(10−1)=10/9秒と等比級数の和が一致。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の2つの図と数式をブラウザで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "歴史的説明の参考にStanford Encyclopedia of Philosophyを各版に追加。"
+        }
+      },
+      "summary": "無限個の区間と総時間の区別を明記し、ゼノンの意図や微積分の成立に関する断定を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/アキレスと亀/index.zh-cn.md": {
+      "source": "post/アキレスと亀/index.md",
+      "sourceHash": "5074695f091eefefdc718954fe7f7357b185a7c262fab25d1cb9b7153757c41a",
+      "translationHash": "3651b14d77ca59d252d3a195d78a588f4619e86e4906ea96f7ccd524dafd04c1",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で追いつきの議論と無限分割を照合。ゼノンの意図を断定する記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "等比級数、部分和の極限、相対速度の関係を確認。古代の無限概念と微積分への直接的因果の断定を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "8つの表示数式と速度差を確認。10/(10−1)=10/9秒と等比級数の和が一致。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の2つの図と数式をブラウザで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "歴史的説明の参考にStanford Encyclopedia of Philosophyを各版に追加。"
+        }
+      },
+      "summary": "無限個の区間と総時間の区別を明記し、ゼノンの意図や微積分の成立に関する断定を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/アキレスと亀/index.zh-tw.md": {
+      "source": "post/アキレスと亀/index.md",
+      "sourceHash": "5074695f091eefefdc718954fe7f7357b185a7c262fab25d1cb9b7153757c41a",
+      "translationHash": "f5a8bcbc8d9f0334642be4e19d5d670d6f1eb9d76c7528668eb9d480685cf23f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で追いつきの議論と無限分割を照合。ゼノンの意図を断定する記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "等比級数、部分和の極限、相対速度の関係を確認。古代の無限概念と微積分への直接的因果の断定を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "8つの表示数式と速度差を確認。10/(10−1)=10/9秒と等比級数の和が一致。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版の2つの図と数式をブラウザで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "歴史的説明の参考にStanford Encyclopedia of Philosophyを各版に追加。"
+        }
+      },
+      "summary": "無限個の区間と総時間の区別を明記し、ゼノンの意図や微積分の成立に関する断定を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    }
+  }
+}

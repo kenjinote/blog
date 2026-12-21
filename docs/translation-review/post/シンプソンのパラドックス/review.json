@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/シンプソンのパラドックス/index.ar.md": {
+      "source": "post/シンプソンのパラドックス/index.md",
+      "sourceHash": "5c421ff9303721d497409139b7f46a5b3759c087af3db6740f105e2cdaf3718d",
+      "translationHash": "df639ede5d3eb26a2118ea17e83443bc9e8ac34dc0cb02ffd0d94201963450c2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で架空の病院例、群別と全体の逆転、因果解釈の限界を照合。矛盾する導入と技量の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "シンプソンのパラドックス、重み付き平均、層別の意味を照合。Berkeleyの学科別結果を過度に一般化しない表現に修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "成功数と人数から各率、全体、等重み平均を再計算。870/900、414/1000の丸めを修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版のMermaid図と数式のローカル表示を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Berkeley研究のPubMed書誌と原論文の要旨を照合。接種に関する未出典の全世代断定を一般的な注意に修正。"
+        }
+      },
+      "summary": "架空例の率と重みを正し、観察データの因果解釈とBerkeley事例を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版の数式と図をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/シンプソンのパラドックス/index.de.md": {
+      "source": "post/シンプソンのパラドックス/index.md",
+      "sourceHash": "5c421ff9303721d497409139b7f46a5b3759c087af3db6740f105e2cdaf3718d",
+      "translationHash": "4a0fd6a7072a2ff14720b0ed77964ac8098f1b453a136f020ae453eedf0c37d2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で架空の病院例、群別と全体の逆転、因果解釈の限界を照合。矛盾する導入と技量の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "シンプソンのパラドックス、重み付き平均、層別の意味を照合。Berkeleyの学科別結果を過度に一般化しない表現に修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "成功数と人数から各率、全体、等重み平均を再計算。870/900、414/1000の丸めを修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版のMermaid図と数式のローカル表示を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Berkeley研究のPubMed書誌と原論文の要旨を照合。接種に関する未出典の全世代断定を一般的な注意に修正。"
+        }
+      },
+      "summary": "架空例の率と重みを正し、観察データの因果解釈とBerkeley事例を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版の数式と図をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/シンプソンのパラドックス/index.en.md": {
+      "source": "post/シンプソンのパラドックス/index.md",
+      "sourceHash": "5c421ff9303721d497409139b7f46a5b3759c087af3db6740f105e2cdaf3718d",
+      "translationHash": "4ce2af40d570e6f227adb89a4e7f9bd9e4916f8e8f62cbf4127e1668c90c42cc",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で架空の病院例、群別と全体の逆転、因果解釈の限界を照合。矛盾する導入と技量の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "シンプソンのパラドックス、重み付き平均、層別の意味を照合。Berkeleyの学科別結果を過度に一般化しない表現に修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "成功数と人数から各率、全体、等重み平均を再計算。870/900、414/1000の丸めを修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版のMermaid図と数式のローカル表示を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Berkeley研究のPubMed書誌と原論文の要旨を照合。接種に関する未出典の全世代断定を一般的な注意に修正。"
+        }
+      },
+      "summary": "架空例の率と重みを正し、観察データの因果解釈とBerkeley事例を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版の数式と図をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/シンプソンのパラドックス/index.es.md": {
+      "source": "post/シンプソンのパラドックス/index.md",
+      "sourceHash": "5c421ff9303721d497409139b7f46a5b3759c087af3db6740f105e2cdaf3718d",
+      "translationHash": "d6c0b19369283286dd7933d9f0dc330d19f7846f30ad8601b130937441b4c6f9",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で架空の病院例、群別と全体の逆転、因果解釈の限界を照合。矛盾する導入と技量の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "シンプソンのパラドックス、重み付き平均、層別の意味を照合。Berkeleyの学科別結果を過度に一般化しない表現に修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "成功数と人数から各率、全体、等重み平均を再計算。870/900、414/1000の丸めを修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版のMermaid図と数式のローカル表示を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Berkeley研究のPubMed書誌と原論文の要旨を照合。接種に関する未出典の全世代断定を一般的な注意に修正。"
+        }
+      },
+      "summary": "架空例の率と重みを正し、観察データの因果解釈とBerkeley事例を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版の数式と図をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/シンプソンのパラドックス/index.fr.md": {
+      "source": "post/シンプソンのパラドックス/index.md",
+      "sourceHash": "5c421ff9303721d497409139b7f46a5b3759c087af3db6740f105e2cdaf3718d",
+      "translationHash": "9cbb722ad942fbcfb68350aacbba1deedf15bc687a1703f9bae67c48aaade17b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で架空の病院例、群別と全体の逆転、因果解釈の限界を照合。矛盾する導入と技量の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "シンプソンのパラドックス、重み付き平均、層別の意味を照合。Berkeleyの学科別結果を過度に一般化しない表現に修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "成功数と人数から各率、全体、等重み平均を再計算。870/900、414/1000の丸めを修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版のMermaid図と数式のローカル表示を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Berkeley研究のPubMed書誌と原論文の要旨を照合。接種に関する未出典の全世代断定を一般的な注意に修正。"
+        }
+      },
+      "summary": "架空例の率と重みを正し、観察データの因果解釈とBerkeley事例を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版の数式と図をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/シンプソンのパラドックス/index.hi.md": {
+      "source": "post/シンプソンのパラドックス/index.md",
+      "sourceHash": "5c421ff9303721d497409139b7f46a5b3759c087af3db6740f105e2cdaf3718d",
+      "translationHash": "2e7d322a3650174912b01bd5d7cc086272e9c19ce8ed2b0f6e7a0c794faa2508",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で架空の病院例、群別と全体の逆転、因果解釈の限界を照合。矛盾する導入と技量の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "シンプソンのパラドックス、重み付き平均、層別の意味を照合。Berkeleyの学科別結果を過度に一般化しない表現に修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "成功数と人数から各率、全体、等重み平均を再計算。870/900、414/1000の丸めを修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版のMermaid図と数式のローカル表示を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Berkeley研究のPubMed書誌と原論文の要旨を照合。接種に関する未出典の全世代断定を一般的な注意に修正。"
+        }
+      },
+      "summary": "架空例の率と重みを正し、観察データの因果解釈とBerkeley事例を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版の数式と図をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/シンプソンのパラドックス/index.id.md": {
+      "source": "post/シンプソンのパラドックス/index.md",
+      "sourceHash": "5c421ff9303721d497409139b7f46a5b3759c087af3db6740f105e2cdaf3718d",
+      "translationHash": "2ba2b74867a3a0a0b3aaf0a741b516150f1457db7a0e03f0959a6fb637cd83ee",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で架空の病院例、群別と全体の逆転、因果解釈の限界を照合。矛盾する導入と技量の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "シンプソンのパラドックス、重み付き平均、層別の意味を照合。Berkeleyの学科別結果を過度に一般化しない表現に修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "成功数と人数から各率、全体、等重み平均を再計算。870/900、414/1000の丸めを修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版のMermaid図と数式のローカル表示を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Berkeley研究のPubMed書誌と原論文の要旨を照合。接種に関する未出典の全世代断定を一般的な注意に修正。"
+        }
+      },
+      "summary": "架空例の率と重みを正し、観察データの因果解釈とBerkeley事例を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版の数式と図をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/シンプソンのパラドックス/index.ko.md": {
+      "source": "post/シンプソンのパラドックス/index.md",
+      "sourceHash": "5c421ff9303721d497409139b7f46a5b3759c087af3db6740f105e2cdaf3718d",
+      "translationHash": "aab9054e0607dfe4f0fe7ad7b084f10b608c86cd39c8430f1cb24d616fb2c746",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で架空の病院例、群別と全体の逆転、因果解釈の限界を照合。矛盾する導入と技量の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "シンプソンのパラドックス、重み付き平均、層別の意味を照合。Berkeleyの学科別結果を過度に一般化しない表現に修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "成功数と人数から各率、全体、等重み平均を再計算。870/900、414/1000の丸めを修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版のMermaid図と数式のローカル表示を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Berkeley研究のPubMed書誌と原論文の要旨を照合。接種に関する未出典の全世代断定を一般的な注意に修正。"
+        }
+      },
+      "summary": "架空例の率と重みを正し、観察データの因果解釈とBerkeley事例を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版の数式と図をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/シンプソンのパラドックス/index.pt.md": {
+      "source": "post/シンプソンのパラドックス/index.md",
+      "sourceHash": "5c421ff9303721d497409139b7f46a5b3759c087af3db6740f105e2cdaf3718d",
+      "translationHash": "91abdabb94ef2616b0b243c5e8fa8efa3f46f72582c7cf3e27eb17d5a2c3f4a1",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で架空の病院例、群別と全体の逆転、因果解釈の限界を照合。矛盾する導入と技量の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "シンプソンのパラドックス、重み付き平均、層別の意味を照合。Berkeleyの学科別結果を過度に一般化しない表現に修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "成功数と人数から各率、全体、等重み平均を再計算。870/900、414/1000の丸めを修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版のMermaid図と数式のローカル表示を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Berkeley研究のPubMed書誌と原論文の要旨を照合。接種に関する未出典の全世代断定を一般的な注意に修正。"
+        }
+      },
+      "summary": "架空例の率と重みを正し、観察データの因果解釈とBerkeley事例を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版の数式と図をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/シンプソンのパラドックス/index.ru.md": {
+      "source": "post/シンプソンのパラドックス/index.md",
+      "sourceHash": "5c421ff9303721d497409139b7f46a5b3759c087af3db6740f105e2cdaf3718d",
+      "translationHash": "fde08d374b5bddf03c00801631f39637935dd6056352aa3030fca0068e37a236",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で架空の病院例、群別と全体の逆転、因果解釈の限界を照合。矛盾する導入と技量の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "シンプソンのパラドックス、重み付き平均、層別の意味を照合。Berkeleyの学科別結果を過度に一般化しない表現に修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "成功数と人数から各率、全体、等重み平均を再計算。870/900、414/1000の丸めを修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版のMermaid図と数式のローカル表示を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Berkeley研究のPubMed書誌と原論文の要旨を照合。接種に関する未出典の全世代断定を一般的な注意に修正。"
+        }
+      },
+      "summary": "架空例の率と重みを正し、観察データの因果解釈とBerkeley事例を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版の数式と図をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/シンプソンのパラドックス/index.zh-cn.md": {
+      "source": "post/シンプソンのパラドックス/index.md",
+      "sourceHash": "5c421ff9303721d497409139b7f46a5b3759c087af3db6740f105e2cdaf3718d",
+      "translationHash": "736173a1263644900b89d2b251b788b92716a28f064e6368abdb4965f613f41b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で架空の病院例、群別と全体の逆転、因果解釈の限界を照合。矛盾する導入と技量の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "シンプソンのパラドックス、重み付き平均、層別の意味を照合。Berkeleyの学科別結果を過度に一般化しない表現に修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "成功数と人数から各率、全体、等重み平均を再計算。870/900、414/1000の丸めを修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版のMermaid図と数式のローカル表示を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Berkeley研究のPubMed書誌と原論文の要旨を照合。接種に関する未出典の全世代断定を一般的な注意に修正。"
+        }
+      },
+      "summary": "架空例の率と重みを正し、観察データの因果解釈とBerkeley事例を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版の数式と図をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/シンプソンのパラドックス/index.zh-tw.md": {
+      "source": "post/シンプソンのパラドックス/index.md",
+      "sourceHash": "5c421ff9303721d497409139b7f46a5b3759c087af3db6740f105e2cdaf3718d",
+      "translationHash": "d015ce7a2933b1993da78dff2d60f45326ce357b0b51f44b1b25f849933449a5",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で架空の病院例、群別と全体の逆転、因果解釈の限界を照合。矛盾する導入と技量の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "シンプソンのパラドックス、重み付き平均、層別の意味を照合。Berkeleyの学科別結果を過度に一般化しない表現に修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "成功数と人数から各率、全体、等重み平均を再計算。870/900、414/1000の丸めを修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。13版のMermaid図と数式のローカル表示を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Berkeley研究のPubMed書誌と原論文の要旨を照合。接種に関する未出典の全世代断定を一般的な注意に修正。"
+        }
+      },
+      "summary": "架空例の率と重みを正し、観察データの因果解釈とBerkeley事例を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者の確認は未実施。",
+        "13版の数式と図をローカルで確認。公開後確認は未実施。"
+      ]
+    }
+  }
+}

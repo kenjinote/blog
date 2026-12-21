@@ -1,6 +1,6 @@
 ---
-title: "A História do Google: Evolução de Motor de Busca a Empresa 'AI-First'"
-description: "A história do Google, do PageRank ao Transformer"
+title: "A história do Google: de mecanismo de busca a empresa AI first"
+description: "A trajetória do Google, do PageRank à era dos Transformers"
 slug: "history-of-google"
 date: "2026-09-23T00:00:00+09:00"
 image: "eyecatch.jpg"
@@ -13,28 +13,84 @@ tags:
     - "search-engine"
     - "ai"
     - "android"
-    - "android"
 ---
-## 1. O Nascimento do Google: Algoritmo PageRank
-Foi fundada em 1998 por Larry Page e Sergey Brin.
 
-```mermaid
-graph TD
-    A["Site A"] --> B["Site B"]
-    C["Site C"] --> B
-    D["Site D"] --> A
-    B --> E["Site E"]
-```
+## Introdução: a evolução do Google
 
-## 2. Estabelecimento do Modelo de Publicidade (AdWords)
-O pilar de receita do Google tornou-se a publicidade vinculada à pesquisa 'AdWords' (atualmente Google Ads).
+O Google começou como um [projeto de busca na Web](/pt/p/how-search-engines-work/). Depois, expandiu-se para publicidade e produtos como Android, Google Maps e YouTube; mais recentemente, também trabalha com aprendizado de máquina e pesquisa em IA.
 
-## 3. Dispositivos Móveis e Android
-Adquiriu a empresa Android em 2005 e a lançou como um sistema operacional móvel de código aberto.
+Este artigo acompanha a história do Google desde o projeto de pesquisa de Larry Page e Sergey Brin em Stanford até seus principais produtos, mudanças organizacionais e desenvolvimentos técnicos.
 
-## 4. Rumo a uma Empresa AI-First
-Sob a liderança do CEO Sundar Pichai, a empresa mudou o rumo de 'Mobile-First' para 'AI-First'. O artigo sobre o modelo Transformer (2017) tornou-se a base da revolução da IA generativa moderna, incluindo o ChatGPT.
+## 1. Da pesquisa em Stanford ao PageRank (1995–1998)
 
-$$
-\text{Atenção}(Q, K, V) = \text{softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)V
-$$
+Segundo a história oficial do Google, Larry Page estava considerando fazer pós-graduação em Stanford em 1995, e Sergey Brin, estudante da universidade, foi encarregado de lhe mostrar o campus. No ano seguinte, os dois começaram a trabalhar juntos em maneiras de organizar as informações da Web.
+
+Em 1996, eles criaram um rastreador para examinar a estrutura de links da Web e o chamaram de BackRub. A pesquisa sobre as conexões entre páginas levou a um protótipo inicial do [Google Search](/pt/p/how-search-engines-work/).
+
+O PageRank aplicou aos links da Web a ideia das citações acadêmicas. Ele considerava a importância das páginas que apontavam para outra página e quantos links saíam delas, em vez de apenas contar links recebidos. No artigo de 1998, Page e Brin descreveram um protótipo do Google que combinava a estrutura de links com o texto das páginas para ordenar resultados, buscando resultados mais satisfatórios que os dos sistemas existentes.
+
+A Google Inc. foi fundada em 1998. Seu nome é um jogo com “googol”, o número 1 seguido por 100 zeros. O primeiro escritório da empresa foi uma garagem em Menlo Park, Califórnia, que pertencia a Susan Wojcicki.
+
+
+## 2. Publicidade on-line e IPO: do AdWords à abertura de capital (2000–2004)
+
+
+No primeiro trimestre de 2000, o Google iniciou seu primeiro programa de publicidade: anúncios de texto relacionados às consultas de pesquisa, cobrados por impressão. Em outubro daquele ano, lançou o AdWords, um serviço de autoatendimento para anunciantes que também cobrava inicialmente por impressão.
+
+O Google introduziu o custo por clique (CPC) no primeiro trimestre de 2002. De 2004 até o primeiro trimestre de 2005, o CPC foi o único modelo de cobrança do AdWords. Os métodos de classificação dos anúncios, incluindo fatores de qualidade e relevância, continuaram mudando depois.
+
+O Google abriu o capital em agosto de 2004. O prospecto final definiu o preço de oferta em US$ 85 por ação e indicou GOOG como símbolo de negociação na Nasdaq.
+
+
+## 3. Expansão de produtos: Gmail, Google Maps e YouTube (2004–2007)
+
+
+Além da Busca, o Google desenvolveu produtos de e-mail, mapas e compartilhamento de vídeos.
+
+* **Gmail (2004):** O Gmail foi lançado ao público em 1º de abril de 2004, com 1 GB de armazenamento e busca nas mensagens.
+* **Google Maps (2005):** A versão para computador do Google Maps foi lançada em 8 de fevereiro de 2005. O Street View foi acrescentado em 2007.
+* **Aquisição do YouTube (2006):** Em 9 de outubro de 2006, o Google concordou em adquirir o YouTube por US$ 1,65 bilhão em ações do Google. A transação foi concluída em novembro, e o YouTube continuou operando com sua própria marca.
+
+
+## 4. Liderança na transição móvel: Android e Google Chrome (2007–década de 2010)
+
+Do fim dos anos 2000 à década de 2010, o uso de smartphones cresceu e os serviços de internet passaram a ser usados cada vez mais em dispositivos móveis. A Apple apresentou o iPhone em 2007; ele foi um dos produtos que influenciaram essa mudança.
+
+
+O Google adquiriu a Android Inc. em 2005. Em 2007, o Google e a Open Handset Alliance anunciaram o Android como uma plataforma móvel aberta. O código-fonte do Android foi publicado em outubro de 2008, e o primeiro telefone Android, o T-Mobile G1, começou a ser vendido no mesmo mês.
+
+Em setembro de 2008, o Google lançou o Chrome em versão beta para Windows e publicou o código-fonte do projeto Chromium. O Chrome incluía o mecanismo JavaScript V8.
+
+## 5. Alphabet e a transição para Sundar Pichai (2015)
+
+Além da busca e da publicidade, o Google desenvolvia um projeto de carros autônomos (mais tarde chamado Waymo), pesquisas sobre longevidade na Calico, produtos de casa inteligente da Nest e o Project Loon, que testava acesso à internet por balões. A criação da Alphabet reuniu essas atividades diversas sob uma nova estrutura de holding.
+
+Em 2015, Larry Page e Sergey Brin anunciaram a criação da Alphabet, uma holding. O Google tornou-se sua maior subsidiária e concentrou-se nos negócios principais: Busca, publicidade, YouTube e Android.
+
+Sundar Pichai, que havia liderado a área de produtos do Google, tornou-se CEO do Google na reorganização de 2015. Em dezembro de 2019, Larry Page deixou o cargo de CEO da Alphabet e Sergey Brin deixou o de presidente. Pichai passou a ser CEO do Google e da Alphabet; Page e Brin continuaram envolvidos como membros do conselho, acionistas e cofundadores.
+
+## 6. A virada para “AI first” e a revolução do deep learning
+
+Em outubro de 2016, Pichai descreveu em uma publicação do blog do Google a mudança “de mobile first para AI first” como uma nova direção para a computação.
+
+Essa mudança ocorreu em meio ao rápido avanço do deep learning. O Google ampliou seu trabalho em IA, em parte, ao adquirir em 2014 a DeepMind, empresa sediada no Reino Unido.
+
+Em março de 2016, o AlphaGo, da DeepMind, derrotou o jogador profissional de Go Lee Sedol em uma série de cinco partidas, vencendo por 4 a 1. O resultado atraiu ampla atenção para a pesquisa em IA e suas capacidades.
+
+O Google também levou IA a produtos existentes. Em novembro de 2016, anunciou seu sistema de tradução automática neural (GNMT) no Google Tradutor para oito pares de idiomas entre inglês e francês, alemão, espanhol, português, chinês, japonês, coreano e turco. A empresa informou que as traduções desses pares ficaram mais fluentes. O Google Assistente foi apresentado em maio e a caixa inteligente Google Home foi anunciada em outubro, ampliando a interação por voz com os serviços.
+
+## 7. Transformers e a disputa pela IA generativa (2017–2025)
+
+Em 2017, pesquisadores do Google propuseram a arquitetura Transformer no artigo “Attention Is All You Need”. Ela se baseia em mecanismos de atenção, em vez de camadas recorrentes ou convolucionais; o artigo avaliou a arquitetura em tarefas de tradução automática. Depois, grupos de pesquisa e empresas desenvolveram diversos modelos baseados em Transformers.
+
+A OpenAI apresentou o ChatGPT como uma prévia de pesquisa em novembro de 2022; o sistema de conversação foi ajustado a partir de um modelo da série GPT-3.5. O Google anunciou o Bard como um serviço experimental de conversação em fevereiro de 2023 e começou a liberar o acesso nos Estados Unidos e no Reino Unido em março. Em fevereiro de 2024, Bard passou a se chamar Gemini.
+
+O Google começou a disponibilizar AI Overviews na Busca nos Estados Unidos em 2024. Em 2025, anunciou a expansão com Gemini 2.0 e o modo experimental AI Mode. Esses recursos foram liberados em etapas, e a disponibilidade e os requisitos variam conforme a região e o período. A integração da IA generativa à busca e a concorrência entre fornecedores continuam mudando.
+
+## Conclusão: Google e a próxima era da tecnologia
+
+A história do Google vai da [busca na Web](/pt/p/how-search-engines-work/) e da publicidade a produtos como Android e YouTube, e depois ao trabalho com aprendizado de máquina e IA generativa. Sua trajetória reflete mudanças em áreas como busca, computação móvel e IA.
+
+PageRank, Android e o artigo sobre Transformer representam etapas diferentes dessa história. A arquitetura Transformer influenciou pesquisas posteriores sobre IA generativa, mas esses avanços também se apoiam no trabalho de muitos pesquisadores e organizações.
+
+A pesquisa em IA e os produtos de IA generativa continuam evoluindo. O rumo futuro do Google dependerá do trabalho que desenvolver daqui em diante.

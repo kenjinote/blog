@@ -1,0 +1,446 @@
+{
+  "version": 1,
+  "article": "AI Agent Architecture Design",
+  "reviewedAt": "2026-11-25",
+  "source": "post/ai-agent-architecture-design/index.md",
+  "sourceHash": "821fe5dd4ee14a4a71e4cf28ae86e6ce0c0df22f6183732d3f2fdf232dcf169f",
+  "scope": "Compared the complete Japanese source and all twelve available translations across seven numbered sections, conclusion, agent terminology, ReAct/Plan-and-Solve, memory/RAG, Reflection/Reflexion, multi-agent patterns and framework names. Verified all 21 headings, the three Mermaid diagrams’ nodes and directed edges, context-window examples (128K and 1M), DAG terminology, and link scope. Corrected confirmed Hindi and Traditional Chinese wording issues.",
+  "findings": [
+    "Traditional Chinese: corrected the subject of the Memory Router sentence from code to the agent explicitly calling the knowledge-search tool.",
+    "Hindi: corrected an accidental Chinese full stop to the Hindi danda and standardized Episodic Memory transliteration."
+  ],
+  "reviews": {
+    "post/ai-agent-architecture-design/index.ar.md": {
+      "source": "post/ai-agent-architecture-design/index.md",
+      "sourceHash": "821fe5dd4ee14a4a71e4cf28ae86e6ce0c0df22f6183732d3f2fdf232dcf169f",
+      "translationHash": "0037226d98943fd236c1454b78e3e3c24b5f0cb32032f21bfcd97a2613a7dc4a",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete ar edition with the Japanese source across all sections, diagrams, key terminology and link scope. Checked agent components, ReAct, planning/replanning, memory/RAG, Reflection/Reflexion, multi-agent roles, LangGraph/AutoGen and future directions in Arabic against the Japanese source.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven numbered sections and conclusion, including named patterns, components, examples and caveats, with the complete Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked agent components, ReAct, planning/replanning, memory/RAG, Reflection/Reflexion, multi-agent roles, LangGraph/AutoGen and future directions in Arabic against the Japanese source."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or calculations occur; the 128K and 1M context-window examples and DAG term were checked for preservation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the node and directed-edge structures of all three Mermaid diagrams with the Japanese source. No executable code samples occur."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The Japanese source and all twelve translations contain no hyperlinks or external references."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or terminology.",
+        "This record covers only this language edition and the exact source and translation hashes listed.",
+        "The source claims about agent patterns, research, and named frameworks were checked for translation fidelity, not independently fact-checked or reviewed against current framework documentation."
+      ]
+    },
+    "post/ai-agent-architecture-design/index.de.md": {
+      "source": "post/ai-agent-architecture-design/index.md",
+      "sourceHash": "821fe5dd4ee14a4a71e4cf28ae86e6ce0c0df22f6183732d3f2fdf232dcf169f",
+      "translationHash": "2fb69b7d84c5bc03bc00d3ad119ac3164d6eed37bb17c58fc1d286b8757d3667",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete de edition with the Japanese source across all sections, diagrams, key terminology and link scope. Checked agent components, ReAct, planning/replanning, memory/RAG, Reflection/Reflexion, multi-agent roles, LangGraph/AutoGen and future directions in German against the Japanese source.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven numbered sections and conclusion, including named patterns, components, examples and caveats, with the complete Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked agent components, ReAct, planning/replanning, memory/RAG, Reflection/Reflexion, multi-agent roles, LangGraph/AutoGen and future directions in German against the Japanese source."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or calculations occur; the 128K and 1M context-window examples and DAG term were checked for preservation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the node and directed-edge structures of all three Mermaid diagrams with the Japanese source. No executable code samples occur."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The Japanese source and all twelve translations contain no hyperlinks or external references."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or terminology.",
+        "This record covers only this language edition and the exact source and translation hashes listed.",
+        "The source claims about agent patterns, research, and named frameworks were checked for translation fidelity, not independently fact-checked or reviewed against current framework documentation."
+      ]
+    },
+    "post/ai-agent-architecture-design/index.en.md": {
+      "source": "post/ai-agent-architecture-design/index.md",
+      "sourceHash": "821fe5dd4ee14a4a71e4cf28ae86e6ce0c0df22f6183732d3f2fdf232dcf169f",
+      "translationHash": "75245f6672d56c940e1dc189f641e0465d727a63e1ed062bbb0e229b206cbfb8",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete en edition with the Japanese source across all sections, diagrams, key terminology and link scope. Checked the complete English edition against the Japanese source, including ReAct, planning/replanning, memory/RAG, Reflection/Reflexion, multi-agent roles, and LangGraph/AutoGen.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven numbered sections and conclusion, including named patterns, components, examples and caveats, with the complete Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the complete English edition against the Japanese source, including ReAct, planning/replanning, memory/RAG, Reflection/Reflexion, multi-agent roles, and LangGraph/AutoGen."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or calculations occur; the 128K and 1M context-window examples and DAG term were checked for preservation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the node and directed-edge structures of all three Mermaid diagrams with the Japanese source. No executable code samples occur."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The Japanese source and all twelve translations contain no hyperlinks or external references."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or terminology.",
+        "This record covers only this language edition and the exact source and translation hashes listed.",
+        "The source claims about agent patterns, research, and named frameworks were checked for translation fidelity, not independently fact-checked or reviewed against current framework documentation."
+      ]
+    },
+    "post/ai-agent-architecture-design/index.es.md": {
+      "source": "post/ai-agent-architecture-design/index.md",
+      "sourceHash": "821fe5dd4ee14a4a71e4cf28ae86e6ce0c0df22f6183732d3f2fdf232dcf169f",
+      "translationHash": "21e13d64b7795ddbf841847cfdc22767ae93dca03b382be7c2770eb6c69c34dd",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete es edition with the Japanese source across all sections, diagrams, key terminology and link scope. Checked agent components, ReAct, planning/replanning, memory/RAG, Reflection/Reflexion, multi-agent roles, LangGraph/AutoGen and future directions in Spanish against the Japanese source.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven numbered sections and conclusion, including named patterns, components, examples and caveats, with the complete Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked agent components, ReAct, planning/replanning, memory/RAG, Reflection/Reflexion, multi-agent roles, LangGraph/AutoGen and future directions in Spanish against the Japanese source."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or calculations occur; the 128K and 1M context-window examples and DAG term were checked for preservation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the node and directed-edge structures of all three Mermaid diagrams with the Japanese source. No executable code samples occur."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The Japanese source and all twelve translations contain no hyperlinks or external references."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or terminology.",
+        "This record covers only this language edition and the exact source and translation hashes listed.",
+        "The source claims about agent patterns, research, and named frameworks were checked for translation fidelity, not independently fact-checked or reviewed against current framework documentation."
+      ]
+    },
+    "post/ai-agent-architecture-design/index.fr.md": {
+      "source": "post/ai-agent-architecture-design/index.md",
+      "sourceHash": "821fe5dd4ee14a4a71e4cf28ae86e6ce0c0df22f6183732d3f2fdf232dcf169f",
+      "translationHash": "1d2e56a4826150421376194f4b7e124376cf5540ad3193c649c6a352427cbaec",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete fr edition with the Japanese source across all sections, diagrams, key terminology and link scope. Checked agent components, ReAct, planning/replanning, memory/RAG, Reflection/Reflexion, multi-agent roles, LangGraph/AutoGen and future directions in French against the Japanese source.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven numbered sections and conclusion, including named patterns, components, examples and caveats, with the complete Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked agent components, ReAct, planning/replanning, memory/RAG, Reflection/Reflexion, multi-agent roles, LangGraph/AutoGen and future directions in French against the Japanese source."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or calculations occur; the 128K and 1M context-window examples and DAG term were checked for preservation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the node and directed-edge structures of all three Mermaid diagrams with the Japanese source. No executable code samples occur."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The Japanese source and all twelve translations contain no hyperlinks or external references."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or terminology.",
+        "This record covers only this language edition and the exact source and translation hashes listed.",
+        "The source claims about agent patterns, research, and named frameworks were checked for translation fidelity, not independently fact-checked or reviewed against current framework documentation."
+      ]
+    },
+    "post/ai-agent-architecture-design/index.hi.md": {
+      "source": "post/ai-agent-architecture-design/index.md",
+      "sourceHash": "821fe5dd4ee14a4a71e4cf28ae86e6ce0c0df22f6183732d3f2fdf232dcf169f",
+      "translationHash": "77d29270fd5b00d9c485a79d58024bc3b3f34f352f9b2ac6141a91c7d0e1d05c",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete hi edition with the Japanese source across all sections, diagrams, key terminology and link scope. Checked the Hindi edition’s agent, ReAct, planning, memory/RAG, Reflection/Reflexion, and multi-agent terminology; corrected nonstandard Episodic Memory transliteration and punctuation.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven numbered sections and conclusion, including named patterns, components, examples and caveats, with the complete Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the Hindi edition’s agent, ReAct, planning, memory/RAG, Reflection/Reflexion, and multi-agent terminology; corrected nonstandard Episodic Memory transliteration and punctuation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or calculations occur; the 128K and 1M context-window examples and DAG term were checked for preservation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the node and directed-edge structures of all three Mermaid diagrams with the Japanese source. No executable code samples occur."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The Japanese source and all twelve translations contain no hyperlinks or external references."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or terminology.",
+        "This record covers only this language edition and the exact source and translation hashes listed.",
+        "The source claims about agent patterns, research, and named frameworks were checked for translation fidelity, not independently fact-checked or reviewed against current framework documentation."
+      ]
+    },
+    "post/ai-agent-architecture-design/index.id.md": {
+      "source": "post/ai-agent-architecture-design/index.md",
+      "sourceHash": "821fe5dd4ee14a4a71e4cf28ae86e6ce0c0df22f6183732d3f2fdf232dcf169f",
+      "translationHash": "50a0277de9666c4d731b888c3818817d2c4211aab76939cfd8643c42b350d753",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete id edition with the Japanese source across all sections, diagrams, key terminology and link scope. Checked agent components, ReAct, planning/replanning, memory/RAG, Reflection/Reflexion, multi-agent roles, LangGraph/AutoGen and future directions in Indonesian against the Japanese source.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven numbered sections and conclusion, including named patterns, components, examples and caveats, with the complete Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked agent components, ReAct, planning/replanning, memory/RAG, Reflection/Reflexion, multi-agent roles, LangGraph/AutoGen and future directions in Indonesian against the Japanese source."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or calculations occur; the 128K and 1M context-window examples and DAG term were checked for preservation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the node and directed-edge structures of all three Mermaid diagrams with the Japanese source. No executable code samples occur."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The Japanese source and all twelve translations contain no hyperlinks or external references."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or terminology.",
+        "This record covers only this language edition and the exact source and translation hashes listed.",
+        "The source claims about agent patterns, research, and named frameworks were checked for translation fidelity, not independently fact-checked or reviewed against current framework documentation."
+      ]
+    },
+    "post/ai-agent-architecture-design/index.ko.md": {
+      "source": "post/ai-agent-architecture-design/index.md",
+      "sourceHash": "821fe5dd4ee14a4a71e4cf28ae86e6ce0c0df22f6183732d3f2fdf232dcf169f",
+      "translationHash": "01e1e187667b60c2587a98ac2ad9c378f4ab48decc115bcf893e566caff06383",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete ko edition with the Japanese source across all sections, diagrams, key terminology and link scope. Checked agent components, ReAct, planning/replanning, memory/RAG, Reflection/Reflexion, multi-agent roles, LangGraph/AutoGen and future directions in Korean against the Japanese source.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven numbered sections and conclusion, including named patterns, components, examples and caveats, with the complete Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked agent components, ReAct, planning/replanning, memory/RAG, Reflection/Reflexion, multi-agent roles, LangGraph/AutoGen and future directions in Korean against the Japanese source."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or calculations occur; the 128K and 1M context-window examples and DAG term were checked for preservation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the node and directed-edge structures of all three Mermaid diagrams with the Japanese source. No executable code samples occur."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The Japanese source and all twelve translations contain no hyperlinks or external references."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or terminology.",
+        "This record covers only this language edition and the exact source and translation hashes listed.",
+        "The source claims about agent patterns, research, and named frameworks were checked for translation fidelity, not independently fact-checked or reviewed against current framework documentation."
+      ]
+    },
+    "post/ai-agent-architecture-design/index.pt.md": {
+      "source": "post/ai-agent-architecture-design/index.md",
+      "sourceHash": "821fe5dd4ee14a4a71e4cf28ae86e6ce0c0df22f6183732d3f2fdf232dcf169f",
+      "translationHash": "1380c3f58a00a6aabee3c888ac60d06e5deae5ca4b37c5264d19d9ba867143c5",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete pt edition with the Japanese source across all sections, diagrams, key terminology and link scope. Checked agent components, ReAct, planning/replanning, memory/RAG, Reflection/Reflexion, multi-agent roles, LangGraph/AutoGen and future directions in Portuguese against the Japanese source.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven numbered sections and conclusion, including named patterns, components, examples and caveats, with the complete Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked agent components, ReAct, planning/replanning, memory/RAG, Reflection/Reflexion, multi-agent roles, LangGraph/AutoGen and future directions in Portuguese against the Japanese source."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or calculations occur; the 128K and 1M context-window examples and DAG term were checked for preservation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the node and directed-edge structures of all three Mermaid diagrams with the Japanese source. No executable code samples occur."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The Japanese source and all twelve translations contain no hyperlinks or external references."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or terminology.",
+        "This record covers only this language edition and the exact source and translation hashes listed.",
+        "The source claims about agent patterns, research, and named frameworks were checked for translation fidelity, not independently fact-checked or reviewed against current framework documentation."
+      ]
+    },
+    "post/ai-agent-architecture-design/index.ru.md": {
+      "source": "post/ai-agent-architecture-design/index.md",
+      "sourceHash": "821fe5dd4ee14a4a71e4cf28ae86e6ce0c0df22f6183732d3f2fdf232dcf169f",
+      "translationHash": "ba06a6d1aca4b5467477ba1b71dce06ee6cf69f1f47a06a78011fff6919a6104",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete ru edition with the Japanese source across all sections, diagrams, key terminology and link scope. Checked agent components, ReAct, planning/replanning, memory/RAG, Reflection/Reflexion, multi-agent roles, LangGraph/AutoGen and future directions in Russian against the Japanese source.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven numbered sections and conclusion, including named patterns, components, examples and caveats, with the complete Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked agent components, ReAct, planning/replanning, memory/RAG, Reflection/Reflexion, multi-agent roles, LangGraph/AutoGen and future directions in Russian against the Japanese source."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or calculations occur; the 128K and 1M context-window examples and DAG term were checked for preservation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the node and directed-edge structures of all three Mermaid diagrams with the Japanese source. No executable code samples occur."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The Japanese source and all twelve translations contain no hyperlinks or external references."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or terminology.",
+        "This record covers only this language edition and the exact source and translation hashes listed.",
+        "The source claims about agent patterns, research, and named frameworks were checked for translation fidelity, not independently fact-checked or reviewed against current framework documentation."
+      ]
+    },
+    "post/ai-agent-architecture-design/index.zh-cn.md": {
+      "source": "post/ai-agent-architecture-design/index.md",
+      "sourceHash": "821fe5dd4ee14a4a71e4cf28ae86e6ce0c0df22f6183732d3f2fdf232dcf169f",
+      "translationHash": "6c43ea32ef9dce60bea2587d43f9699e2cde53af1ce15750579baab982bcb9e7",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete zh-cn edition with the Japanese source across all sections, diagrams, key terminology and link scope. Checked agent components, ReAct, planning/replanning, memory/RAG, Reflection/Reflexion, multi-agent roles, LangGraph/AutoGen and future directions in Simplified Chinese against the Japanese source.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven numbered sections and conclusion, including named patterns, components, examples and caveats, with the complete Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked agent components, ReAct, planning/replanning, memory/RAG, Reflection/Reflexion, multi-agent roles, LangGraph/AutoGen and future directions in Simplified Chinese against the Japanese source."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or calculations occur; the 128K and 1M context-window examples and DAG term were checked for preservation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the node and directed-edge structures of all three Mermaid diagrams with the Japanese source. No executable code samples occur."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The Japanese source and all twelve translations contain no hyperlinks or external references."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or terminology.",
+        "This record covers only this language edition and the exact source and translation hashes listed.",
+        "The source claims about agent patterns, research, and named frameworks were checked for translation fidelity, not independently fact-checked or reviewed against current framework documentation."
+      ]
+    },
+    "post/ai-agent-architecture-design/index.zh-tw.md": {
+      "source": "post/ai-agent-architecture-design/index.md",
+      "sourceHash": "821fe5dd4ee14a4a71e4cf28ae86e6ce0c0df22f6183732d3f2fdf232dcf169f",
+      "translationHash": "ca59bc445105bb10c6306e5b0977da5cf85735004760e0ab1fcb0b60df720e56",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete zh-tw edition with the Japanese source across all sections, diagrams, key terminology and link scope. Checked the Traditional Chinese edition against the Japanese source, including ReAct, planning, memory/RAG, Reflection/Reflexion, multi-agent roles, and LangGraph/AutoGen; corrected the actor calling the memory-search tool.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven numbered sections and conclusion, including named patterns, components, examples and caveats, with the complete Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the Traditional Chinese edition against the Japanese source, including ReAct, planning, memory/RAG, Reflection/Reflexion, multi-agent roles, and LangGraph/AutoGen; corrected the actor calling the memory-search tool."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or calculations occur; the 128K and 1M context-window examples and DAG term were checked for preservation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the node and directed-edge structures of all three Mermaid diagrams with the Japanese source. No executable code samples occur."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The Japanese source and all twelve translations contain no hyperlinks or external references."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native-language reviewer has confirmed idiom or terminology.",
+        "This record covers only this language edition and the exact source and translation hashes listed.",
+        "The source claims about agent patterns, research, and named frameworks were checked for translation fidelity, not independently fact-checked or reviewed against current framework documentation."
+      ]
+    }
+  }
+}

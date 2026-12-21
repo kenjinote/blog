@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "article": "post/extended-mind-thesis-clark-chalmers-active-externalism-cognitive-science/index.ja.md",
+  "reviews": {
+    "post/extended-mind-thesis-clark-chalmers-active-externalism-cognitive-science/index.en.md": {
+      "reviewKind": "ai",
+      "source": "post/extended-mind-thesis-clark-chalmers-active-externalism-cognitive-science/index.ja.md",
+      "sourceHash": "a4aa9cbb6283086abe054e590cf91bfd1b5832bc4d3a4123aa0e3e97d40cc01c",
+      "translationHash": "d21fe626befb5ff31e34e60e0564c9bb8600e1e05c23a782a8206a6fdabd0af1",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "全文を日本語原文と節ごとに照合。4E認知、オットーの4特徴と境界事例、認知科学上の反論と後続理論、認知的オフローディング、法倫理、結論の対応を確認し、欠けていた4E表・境界比較表・Maguire研究・Ward研究・AI協働・結論を追記。理論的主張を確立事実と混同する表現も修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Active/Passive Externalism、4E、epistemic actions、Parity Principle、dispositional belief、HEC/HEMC、scaffolding、cognitive offloading等の用法を文脈照合。Ottoの情報受容は通常の信頼を示し、常に正しい意味ではないと限定。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "H2O/XYZ表記、Tetris回転時間の単位・限定、自由エネルギーの数式と説明、数式の出典範囲を確認。自由エネルギー式は1998年論文由来ではないと明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行可能コードは含まれない。2つのMermaid図の構文・ラベル・因果の流れを原文と照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "参考資料リンクと本文中の著者・主張の対応を照合。新設の4E概説はStanford Encyclopedia of Philosophyを、Maguireの研究はPubMed/PNAS書誌情報を確認。全外部URLの到達性を個別に検証したわけではなく、生成HTML上のリンク確認は未実施。"
+        }
+      },
+      "summary": "英語全文と日本語原文を照合し、翻訳の節落ちと過度な断定を修正。4E枠組み、Otto事例の境界比較、空間ナビゲーション研究、検索後の知識帰属、LLM協働、結論を補い、引用資料を追加した。",
+      "limitations": [
+        "校閲者はCodex (AI)。英語母語話者による編集確認は未実施。",
+        "すべての参考リンクの到達性確認、生成ページのリンク・数式・Mermaid描画、ビルド、公開、公開後確認は未完了。"
+      ]
+    }
+  }
+}

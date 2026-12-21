@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-stephen-covey/index.ar.md": {
+      "source": "post/biography-stephen-covey/index.md",
+      "sourceHash": "14a48b32d798e7bfea9f59eab816ef65b92dc95dcfc943fb3ea371c3bc5f055e",
+      "translationHash": "b59061197ac74d974be25c274bd54fffa988f0b0bc5e42320e606599a0a399db",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all Japanese sections with every extant translation: identity, education, BYU career, book date and scope, the attributed character/personality distinction, habit groupings, merger, death, and qualified influence statements. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Stephen Richards/R. Covey, University of Utah, Harvard Business School, Brigham Young University (BYU), Covey Leadership Center, Franklin Quest/FranklinCovey, Character Ethic, Personality Ethic, inside-out, private victory, public victory, and renewal across locales."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical expressions or quantitative derivations occur in the revised source or translations. Historical numbers are dates/ages and were checked against cited biographical sources."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code, configuration, or Mermaid diagram remains in the revised source or translations."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The article source and translations have no inline Markdown links. Research references are maintained in the review evidence, not presented as article links."
+        }
+      },
+      "summary": "全言語で履歴事項と本の枠組みを照合し、根拠のないスポーツ障害の逸話、無日付の販売数、普遍的・不可欠とする断定を除去。人格倫理／個性倫理の対比をコヴィー自身の枠組みとして明示し、図の因果表現も削除。 Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "Reviewer is AI (Codex); no independent native-speaker, professional editor, or subject-matter expert review is claimed.",
+        "This record applies only to the exact Japanese source and 12 translation hashes stored here.",
+        "Biographical facts were checked against BYU, company filings, and the cited Los Angeles Times obituary; this is not an exhaustive assessment of Covey's ideas or their effects.",
+        "The Japanese text is the source. Translation nuance and local book-title conventions warrant native-speaker review before claiming publication-ready localization.",
+        "The Thai translation is absent and remains unreviewed.",
+        "The reduced Hugo build is a local preview only. No production deployment or post-publication page check was performed."
+      ]
+    }
+  }
+}

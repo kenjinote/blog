@@ -1,6 +1,5 @@
 ---
 title: "Webセキュリティの基礎と最新動向：XSS, CSRFからCORS, CSPまで"
-date: "2026-09-24T19:44:38+09:00"
 description: "Webアプリケーションを脅威から守るためのセキュリティ対策。古典的なXSSやCSRFから、現代の必須技術であるCORS、CSP、SameSite Cookieまでを網羅的に解説します。"
 slug: "web-security-basics-cors-csp"
 date: 2026-09-20T17:10:00+09:00
@@ -18,7 +17,7 @@ tags:
 # はじめに
 Webアプリケーションは進化を続け、単なるドキュメントビューアから、高度な業務システムやエンターテイメントプラットフォームへと変貌を遂げました。それに伴い、Webアプリケーションが扱うデータはますます機密性の高いものとなり、サイバー攻撃の標的となりやすくなっています。
 
-本記事では、Webセキュリティの基礎である[XSS](https://kenji.blog/p/web-application-vulnerability-owasp-top-10/)やCSRFといった古典的かつ現在でも猛威を振るう[脆弱性](https://kenji.blog/p/web-application-vulnerability-owasp-top-10/)から、現代のWeb開発において必須となるCORS、CSP、そしてSameSite Cookieといった最新の防御機構まで、網羅的かつ詳細に解説します。さらに、これらの技術がどのように連携して堅牢なWebアプリケーションを構築するのか、具体的なコード例やMermaid図表を用いてわかりやすく説明します。
+本記事では、XSSやCSRFの仕組みと対策、CORSによるブラウザー上のクロスオリジン応答共有、CSPによるリソース制御、SameSite Cookieの役割を説明します。これらは別々の目的を持つ仕組みであり、CORSは認可やCSRF対策の代わりにはなりません。コード例と図を使い、各対策の適用範囲と限界も示します。
 
 ---
 
@@ -35,11 +34,11 @@ Webアプリケーションの歴史の中で古くから存在し、現在で�
 XSSは主に以下の3つに分類されます。
 
 1.  **Reflected XSS（反射型XSS）**
-    攻撃者が用意した悪意のあるリンクをユーザーにクリックさせることで、リクエストに含まれるスクリプトがそのままサーバーからレスポンスとして「反射」され、ブラウザ上で実行される手法です。
+    攻撃者が用意したリンクなどを通じて入力を送らせ、アプリケーションがその値を適切にエンコードせずHTMLへ反映したとき、ブラウザー上でコードが実行される手法です。単にスクリプトを含むリクエストを送っただけで成立するわけではありません。
 2.  **Stored XSS（蓄積型XSS）**
-    掲示板やコメント欄など、ユーザーが入力したデータがデータベースに保存される機能において、悪意のあるスクリプトを投稿し、そのページを閲覧したすべてのユーザーにスクリプトを実行させる手法です。被害の規模が非常に大きくなる傾向があります。
+    掲示板やコメント欄などに保存された入力が、後で不適切にHTMLとして出力されることで、閲覧者のブラウザー上でコードが実行される手法です。影響範囲は閲覧者や機能、出力方法によって異なります。
 3.  **DOM-based XSS**
-    サーバー側の処理を経由せず、クライアント側のJavaScriptがURLや入力値を安全に処理せずにDOMに書き込むことで発生する脆弱性です。
+    クライアント側のJavaScriptがURLなどの入力を危険なDOM操作先へ安全でない形で渡すことで発生する脆弱性です。サーバー応答を介さずに成立する場合もあります。
 
 ### 1.1.2 XSSの攻撃フロー（Stored XSSの例）
 
@@ -57,7 +56,8 @@ sequenceDiagram
     Victim->>Server: コメント一覧ページをリクエスト
     Server-->>Victim: 悪意のあるスクリプトを含むHTMLをレスポンス
     Note over Victim: ブラウザがスクリプトを実行
-    Victim->>Attacker: セッションCookieを送信（窃取）
+    Note over Victim: 注入されたコードが同一オリジンの権限で動作<br>HttpOnly Cookieの値を直接読めるとは限らない
+    Victim->>Attacker: 読み取り可能なページ情報や操作結果を送信する場合がある
 ```
 
 ### 1.1.3 [XSS](https://kenji.blog/p/web-application-vulnerability-owasp-top-10/)の具体的なコード例と防御策
@@ -72,11 +72,11 @@ app.get('/search', (req, res) => {
 });
 ```
 
-攻撃者が `?q=<script>alert('XSS')</script>` というURLでアクセスした場合、スクリプトが実行されてしまいます。
+この値を送るだけでスクリプトが実行されるわけではありません。アプリケーションがユーザーの値を、出力先の文脈に合ったエンコードをせずHTMLへ挿入した場合にXSSが成立します。
 
 **防御策：エスケープ処理**
 
-[XSS](https://kenji.blog/p/web-application-vulnerability-owasp-top-10/)を防ぐための基本は、ユーザー入力をHTMLとして解釈されないように無害化（エスケープ）することです。特に `<`, `>`, `&`, `"`, `'` の5つの特殊文字をHTMLエンティティに変換します。
+[XSS](https://kenji.blog/p/web-application-vulnerability-owasp-top-10/)対策では、ユーザー入力を出力先の文脈に合わせてエンコードします。HTML本文のテキストとして出力する場合は、`<`, `>`, `&`, `"`, `'` をHTMLエンティティへ変換し、HTMLとして解釈されないようにします。
 
 ```javascript
 function escapeHTML(str) {
@@ -98,13 +98,13 @@ app.get('/search', (req, res) => {
 });
 ```
 
-現在では、ReactやVue.jsといったモダンなフロントエンドフレームワークがデフォルトでエスケープ処理を行ってくれるため、開発者が意識しなくてもある程度の[XSS](https://kenji.blog/p/web-application-vulnerability-owasp-top-10/)対策が施されています。しかし、 `dangerouslySetInnerHTML` （React）や `v-html` （Vue.js）を使用する際は依然として注意が必要です。
+この関数は、この例のように値をHTML本文のテキストとして出力する場合に限った例です。HTML属性、JavaScript、CSS、URLなど別の文脈にはそれぞれ適切な処理が必要で、入力の検証やHTMLサニタイズとも区別してください。ReactやVue.jsは通常のテンプレート出力をエスケープしますが、 `dangerouslySetInnerHTML` （React）や `v-html` （Vue.js）などの危険な出力先、DOM操作、依存ライブラリの問題までは自動で解決しません。
 
 ---
 
 ## 1.2 クロスサイトリクエストフォージェリ ([CSRF](https://kenji.blog/p/web-application-vulnerability-owasp-top-10/))
 
-クロスサイトリクエストフォージェリ（CSRF）は、ユーザーが[認証](https://kenji.blog/p/oauth2-oidc-authentication-authorization-difference/)済みのWebサイトに対して、攻撃者が用意した罠サイトを経由して、ユーザーの意図しないリクエスト（送金、パスワード変更、退会など）を強制的に送信させる攻撃です。
+クロスサイトリクエストフォージェリ（CSRF）は、ブラウザーがCookieなどの認証情報を自動で付ける仕組みを悪用し、利用者の意図しない状態変更リクエストを信頼されたサイトへ送らせる攻撃です。成立条件は認証方式とサイトの実装に依存します。
 
 ### 1.2.1 CSRFの攻撃フロー
 
@@ -119,10 +119,11 @@ sequenceDiagram
     Victim->>AttackerSite: 罠サイトを訪問
     Note over AttackerSite: 不正な送金リクエストを自動送信する<br>スクリプトやフォームが埋め込まれている
     AttackerSite->>BankServer: 送金リクエスト (VictimのCookieが自動で付与される)
-    BankServer-->>AttackerSite: 送金完了 (正当なリクエストと誤認)
+    BankServer-->>Victim: 送金処理の応答
+    Note over AttackerSite: SOPにより罠サイトはクロスオリジン応答を読み取れない
 ```
 
-ブラウザの仕様上、特定ドメインに対するリクエストには、そのドメインに関連付けられたCookieが自動的に送信されます。[CSRF](https://kenji.blog/p/web-application-vulnerability-owasp-top-10/)はこの仕組みを悪用したものです。
+Cookieを使う認証では、ブラウザーが対象サイト向けのCookieをリクエストへ自動で付けることがあります。[CSRF](https://kenji.blog/p/web-application-vulnerability-owasp-top-10/)はこの性質を悪用します。状態変更操作では、フレームワークの保護機能や予測困難なCSRFトークンを使い、サーバー側で検証してください。
 
 ### 1.2.2 CSRFの防御策
 
@@ -143,27 +144,27 @@ CSRFを防ぐためには、リクエストが本当にユーザーの意図し�
 
 **2. SameSite Cookie属性の活用**
 
-後述する **SameSite** 属性をCookieに設定することで、クロスサイトからのリクエストにCookieを付与しないように制御でき、[CSRF](https://kenji.blog/p/web-application-vulnerability-owasp-top-10/)対策として非常に有効です。
+**SameSite** 属性は一部のクロスサイト要求におけるCookie送信を制限する補助策です。CSRFトークンやサーバー側の検証を置き換えるものではありません。
 
 ---
 
 # 2. 現代のWebセキュリティを支える防御機構
 
-Webアプリケーションが複雑化し、APIベースのSPA（Single Page Application）が主流となるにつれ、古典的な対策だけでは限界が見えてきました。そこで、ブラウザレベルでセキュリティを担保するための新たな規格が次々と登場しました。ここでは、現代のWebセキュリティの要となる **CORS** 、 **CSP** 、そして **SameSite Cookie** について詳細に解説します。
+Webアプリケーションが複雑化し、APIベースのSPA（Single Page Application）が広く使われる中、ブラウザーが応答の共有やリソース読み込みを制御する仕組みも重要です。ここでは **CORS**、**CSP**、**SameSite Cookie** の役割と、これらだけでは防げない攻撃も説明します。
 
 ## 2.1 オリジン間リソース共有 (CORS)
 
-Webには古くから **同一オリジンポリシー（Same-Origin Policy: SOP）** という強力なセキュリティモデルが存在します。SOPは、「あるオリジン（スキーム、ホスト、ポートの組み合わせ）から読み込まれたドキュメントやスクリプトが、他のオリジンのリソースにアクセスすることを制限する」というものです。これにより、悪意のあるサイトからのデータの読み取りを防いでいます。
+Webには古くから **同一オリジンポリシー（Same-Origin Policy: SOP）** という強力なセキュリティモデルが存在します。SOPは、あるオリジンの文書やスクリプトが別オリジンの応答を読み取ることなどを制限するモデルです。フォーム送信など一部のクロスオリジン要求そのものを一律に防ぐものではありません。
 
-しかし、現代のWebでは、フロントエンド（例： `https://frontend.example.com` ）とバックエンドAPI（例： `https://api.example.com` ）のオリジンが異なる構成が一般的です。SOPの下では、フロントエンドからAPIへのAjaxリクエストがブ[ロック](https://kenji.blog/p/rdbms-transaction-acid-isolation-level-lock/)されてしまいます。
+しかし、現代のWebでは、フロントエンド（例： `https://frontend.example.com` ）とバックエンドAPI（例： `https://api.example.com` ）のオリジンが異なる構成が一般的です。SOPにより、APIが許可を返さない場合、フロントエンドのスクリプトはAPIの応答を読み取れません。ただし、リクエスト自体が送信される場合があります。
 
-この制限を安全に緩和し、許可されたオリジン間でのリソース共有を実現する仕組みが **CORS（Cross-Origin Resource Sharing）** です。
+サーバーが許可したオリジンのブラウザーコードに応答を共有する仕組みが **CORS（Cross-Origin Resource Sharing）** です。CORSはサーバー側の認可機構ではなく、単純リクエストの送信自体を一律に止めるものでもありません。
 
 ### 2.1.1 プリフライトリクエスト (Preflight Request) の仕組み
 
-CORSでは、サーバーのデータに影響を与える可能性のあるリクエスト（例： `POST`, `PUT`, `DELETE` や、カスタムヘッダーを含むリクエスト）を送信する前に、ブラウザが自動的に **プリフライトリクエスト** を送信し、サーバーが実際のリクエストを受け入れる準備ができているかを確認します。
+一定の条件を満たさないクロスオリジンリクエストでは、ブラウザーが実際のリクエストに先立って **プリフライトリクエスト** を送ります。PUTやDELETE、許可リスト外のヘッダー、 `application/json` などが例です。POSTでも、フォーム形式などの単純リクエスト条件を満たせばプリフライトなしで送信される場合があります。プリフライトがない単純リクエストもあるため、CORSをCSRF対策として扱ってはいけません。
 
-プリフライトリクエストは `OPTIONS` メソッドを使用し、以下のヘッダーを含みます。
+プリフライトリクエストは `OPTIONS` メソッドを使用し、通常は次のヘッダーを含みます。
 - `Origin`: リクエスト元のオリジン
 - `Access-Control-Request-Method`: 実際のリクエストで使用するメソッド
 - `Access-Control-Request-Headers`: 実際のリクエストで使用するカスタムヘッダー
@@ -174,8 +175,8 @@ sequenceDiagram
     participant API as APIサーバー (api.example.com)
 
     Note over Browser: POSTリクエストを準備<br>(Content-Type: application/json)
-    Browser->>API: [Preflight] OPTIONS /data<br>Origin: https://frontend.example.com<br>Access-Control-Request-Method: POST
-    API-->>Browser: 200 OK<br>Access-Control-Allow-Origin: https://frontend.example.com<br>Access-Control-Allow-Methods: POST, GET, OPTIONS
+    Browser->>API: [Preflight] OPTIONS /data<br>Origin: https://frontend.example.com<br>Access-Control-Request-Method: POST<br>Access-Control-Request-Headers: Content-Type
+    API-->>Browser: 200 OK<br>Access-Control-Allow-Origin: https://frontend.example.com<br>Access-Control-Allow-Methods: POST, GET, OPTIONS<br>Access-Control-Allow-Headers: Content-Type
     Note over Browser: Preflight検証成功
     Browser->>API: [Actual Request] POST /data
     API-->>Browser: 200 OK (データ)
@@ -185,28 +186,28 @@ sequenceDiagram
 
 **適切な `Access-Control-Allow-Origin` の設定**
 
-`Access-Control-Allow-Origin: *` と設定すれば、すべてのオリジンからのアクセスを許可できますが、[認証](https://kenji.blog/p/oauth2-oidc-authentication-authorization-difference/)情報（Cookieなど）を伴うリクエスト（ `withCredentials: true` ）では `*` は使用できません。セキュリティ上も、許可するオリジンを明示的に指定することが推奨されます。
+`Access-Control-Allow-Origin: *` は、資格情報を伴わないリクエストについて、すべてのオリジンへの応答共有を許可します。Cookieなどを伴うリクエスト（XHRの `withCredentials: true` など）ではワイルドカードを使えず、サーバーは許可した正確なオリジンを返し、`Access-Control-Allow-Credentials: true` も指定する必要があります。許可するオリジンは適切に制限してください。
 
 **プリフライトのキャッシュによるパフォーマンス向上**
 
-プリフライトリクエストは通信のオーバーヘッドとなり、アプリケーションのパフォーマンスを低下させる原因となります。これを防ぐために、 `Access-Control-Max-Age` ヘッダーを使用してプリフライトの結果をブラウザにキャッシュさせることが重要です。
+プリフライトリクエストは通信のオーバーヘッドになります。 `Access-Control-Max-Age` ヘッダーでキャッシュ時間を指定できますが、ブラウザーごとに上限があり、指定値がそのまま使われるとは限りません。
 
 ```http
 Access-Control-Max-Age: 86400
 ```
-（単位は秒。この例では24時間キャッシュ）
+（単位は秒。実際のキャッシュ時間はブラウザー側の上限にも左右されます。）
 
 **パフォーマンスの比較（数式モデル）**
 
-リクエストにかかる時間を $T$ 、ネットワークのレイテンシを $L$ 、サーバーの処理時間を $S$ とします。
+単純化のため、片道のネットワーク遅延を $L$、往復遅延を $2L$、サーバー処理時間を $S$ とします。接続確立、キャッシュ上限、並列化などは含めない概算です。
 
 通常の同一オリジンリクエスト：
 $$ T_{normal} = 2L + S $$
 
 キャッシュされていないCORSリクエスト（プリフライトあり）：
-$$ T_{cors\_unached} = 4L + S_{options} + S_{actual} $$
+$$ T_{cors\_uncached} = 4L + S_{options} + S_{actual} $$
 
-キャッシュされたCORSリクエストの所要時間は大幅に短縮され、ほぼ通常のアクセスと同等になります。
+プリフライトがキャッシュされている場合の単純化した所要時間の見積もりは、次のとおりです。
 
 $$
 \begin{aligned}
@@ -215,13 +216,13 @@ T_{cors\_cached} &= 2L + S_{actual} \\\\
 \end{aligned}
 $$
 
-このように、プリフライトをキャッシュすることで、レイテンシ $2L$ とOPTIONS処理時間 $S_{options}$ を削減でき、劇的な速度改善が見込めます。
+このモデルでは、プリフライトのキャッシュによりOPTIONSの往復と処理時間を省けます。実際の短縮幅は接続状態、ブラウザーのキャッシュ上限、ネットワーク条件によって異なります。
 
 ---
 
 ## 2.2 コンテンツセキュリティポリシー (CSP)
 
-**コンテンツセキュリティポリシー（Content Security Policy: CSP）** は、[XSS](https://kenji.blog/p/web-application-vulnerability-owasp-top-10/)やデータインジェクション攻撃を根本から防ぐための強力な多層防御メカニズムです。Webページが読み込むことができるリソース（スクリプト、画像、スタイルシートなど）の出所（オリジン）をサーバー側でホワイトリストとして厳格に定義します。
+**コンテンツセキュリティポリシー（Content Security Policy: CSP）** は、ブラウザーが読み込んだり実行したりできるリソースを制限する多層防御の一つです。CSPはXSSの影響を抑えられる場合がありますが、文脈に応じた出力エンコードや安全なDOM API、HTMLサニタイズの代わりにはなりません。
 
 ### 2.2.1 CSPの基本構文
 
@@ -231,20 +232,20 @@ CSPは、HTTPレスポンスヘッダー `Content-Security-Policy` を通じて�
 Content-Security-Policy: default-src 'self'; script-src 'self' https://trusted.cdn.com; img-src *;
 ```
 
-- `default-src 'self'`: すべてのリソースのデフォルトの読み込み元を自身のオリジンのみに制限。
+- `default-src 'self'`: 個別の取得先ディレクティブがない種類のリソースについて、既定の読み込み元を自身のオリジンに制限。
 - `script-src 'self' https://trusted.cdn.com`: JavaScriptの読み込みを自身のオリジンと指定したCDNからのみ許可。
 - `img-src *`: 画像はどこからでも読み込み可能。
 
-### 2.2.2 インラインスクリプトの禁止による[XSS](https://kenji.blog/p/web-application-vulnerability-owasp-top-10/)根絶
+### 2.2.2 インラインスクリプト制限による[XSS](https://kenji.blog/p/web-application-vulnerability-owasp-top-10/)の影響低減
 
-CSPの最大の特徴は、デフォルトで **インラインスクリプト（ `<script>...</script>` ）の実行や `eval()` の使用を禁止** することです。これにより、攻撃者がHTML内に悪意のあるスクリプトを注入（Stored [XSS](https://kenji.blog/p/web-application-vulnerability-owasp-top-10/)やReflected XSS）しても、ブラウザはCSP違反として実行をブ[ロック](https://kenji.blog/p/rdbms-transaction-acid-isolation-level-lock/)します。
+`script-src`（未設定なら `default-src`）でインラインスクリプトやイベントハンドラーを制限できます。nonceやhashは個別の `<script>` 要素の許可に使い、イベント属性は削除して `addEventListener` へ移すのが基本です。例のポリシーはインライン実行を許可しません。設定ミスや許可済みスクリプトの侵害は残り得るため、CSPはXSSを根絶する保証にはなりません。
 
 ```mermaid
 flowchart TD
     A["ユーザーがページにアクセス"] --> B["サーバーがCSPヘッダー付きでレスポンス"]
     B --> C{"HTML内にインライン<br>スクリプトが存在するか?"}
     C -- "Yes" --> D{"CSPで許可<br>(nonce/hash)されているか?"}
-    D -- "No" --> E["ブラウザがスクリプトの実行をブロック<br>(XSS攻撃を防御)"]
+    D -- "No" --> E["ブラウザーがこの実行をブロック<br>(XSSの影響を抑える)"]
     D -- "Yes" --> F["スクリプト実行"]
     C -- "No" --> G["外部スクリプトの読み込み判定へ"]
 ```
@@ -255,59 +256,60 @@ flowchart TD
 
 **1. Nonce（ノンス）の利用**
 
-サーバーがリクエストごとに一意でランダムな文字列（nonce）を生成し、CSPヘッダーと `<script>` タグの属性に指定します。両者が一致した場合のみ実行が許可されます。
+サーバーがリクエストごとに暗号学的に安全で予測困難なnonceを新しく生成し、CSPヘッダーと許可する `<script>` タグの属性に指定します。再利用や予測可能な値は安全なnonceになりません。
 
 HTTPヘッダー:
 ```http
-Content-Security-Policy: script-src 'nonce-r4nd0mStr1ng';
+Content-Security-Policy: script-src 'nonce-{fresh-random-value}';
 ```
 
 HTML:
 ```html
-<script nonce="r4nd0mStr1ng">
+<script nonce="{fresh-random-value}">
     console.log("このスクリプトは実行されます");
 </script>
 <script>
-    alert("攻撃者のスクリプトはブロックされます");
+    alert("nonceのないインラインスクリプトはポリシーで拒否されます");
 </script>
 ```
 
 **2. Hash（ハッシュ）の利用**
 
-スクリプトの内容のハッシュ値（SHA-256など）を計算し、CSPヘッダーに指定します。
+スクリプト本文の正確なバイト列からハッシュ値（SHA-256など）を計算し、CSPヘッダーに指定します。表示例の値は形式を示すプレースホルダーであり、そのまま使えるハッシュではありません。
 
 HTTPヘッダー:
 ```http
-Content-Security-Policy: script-src 'sha256-B2yPHKaXnvFWtRChIbabYmUBFZdVfKKXHbWtWidDVF8=';
+Content-Security-Policy: script-src 'sha256-{base64-hash-of-exact-script-bytes}';
 ```
 
 ### 2.2.4 CSP違反のレポート機能
 
-CSPには、ポリシー違反が発生した際にブラウザから指定したエンドポイントへレポートを送信させる機能があります。これにより、管理者は未知の[XSS](https://kenji.blog/p/web-application-vulnerability-owasp-top-10/)の試みや設定ミスに気づくことができます。
+CSP違反時にブラウザーから設定したエンドポイントへレポートを送信させる機能があります。違反や設定ミスの可能性を把握する助けになりますが、それだけでXSSの試行があったと断定はできません。
 
 ```http
-Content-Security-Policy: default-src 'self'; report-uri /csp-violation-report-endpoint/
+Reporting-Endpoints: csp-endpoint="https://example.com/csp-reports"
+Content-Security-Policy: default-src 'self'; report-to csp-endpoint
 ```
-※近年では `report-uri` は非推奨となり、より強力な `Report-To` ヘッダーの使用が推奨されています。
+現在の仕様では `report-uri` は非推奨ですが、互換性のため残す実装もあります。新しい構成では `Reporting-Endpoints` ヘッダーで送信先を宣言し、CSPの `report-to` ディレクティブで名前を指定します。旧 `Report-To` ヘッダーを新規構成の推奨として扱わないでください。
 
 ---
 
 ## 2.3 SameSite Cookie による[CSRF](https://kenji.blog/p/web-application-vulnerability-owasp-top-10/)防御
 
-CookieはWebアプリケーションにおいてユーザーのセッション管理に不可欠ですが、クロスサイトリクエスト時に自動で送信される仕様がCSRFの温床となっていました。この問題を解決するのが、Cookieの **SameSite属性** です。
+Cookieを使う認証では、クロスサイトリクエストにCookieが自動送信されることがCSRFの一因になります。Cookieの **SameSite属性** はクロスサイト送信を制限する補助策ですが、CSRFトークンなどの適切な対策を置き換えるものではありません。
 
 ### 2.3.1 SameSite属性の3つのモード
 
 SameSite属性には以下の3つの値を設定できます。
 
 1.  **Strict**
-    最も厳格な設定です。リクエストが同一サイト（トップレベルドメインと一つ下のドメインが一致）からの場合のみCookieが送信されます。外部サイトからのリンクをクリックして遷移した場合でもCookieは送信されません。高いセキュリティを誇りますが、外部からのリンクアクセス時にログイン状態が引き継がれないなど、利便性を損なう場合があります。
+    クロスサイトリクエストにはCookieを送信しません。ここでの「サイト」はオリジンと同じではなく、スキームと登録可能ドメインを基準に判定されるため、同じサイト内の別オリジンからのリクエストには送信される場合があります。外部リンクからの移動でログイン状態が引き継がれないなど、利便性を損なうことがあります。
 
 2.  **Lax**
-    現在のブラウザのデフォルト値です。基本的にはクロスサイトリクエストでCookieは送信されませんが、トップレベルのナビゲーション（リンクのクリックによる画面遷移）であり、かつ安全なHTTPメソッド（GETなど）を使用している場合に限りCookieが送信されます。利便性とセキュリティのバランスが取れた設定です。
+    クロスサイトのサブリクエストや危険なメソッドでは通常Cookieを送りませんが、安全なメソッドを使うトップレベルナビゲーション（リンク先への移動など）では送信します。属性を省略したCookieをLax相当として扱うかはブラウザーにより異なり、省略時の一部実装には短時間の例外もあります。明示的なSameSite設定を行ってください。
 
 3.  **None**
-    従来の挙動と同じく、クロスサイトリクエストでも常にCookieを送信します。この設定を使用する場合は、必ず `Secure` 属性（HTTPSでのみCookieを送信）を付与する必要があります。
+    クロスサイトコンテキストでもCookie送信を許可します。現行ブラウザーでは `Secure` 属性が必要です。
 
 ```http
 Set-Cookie: session_id=abc123xyz; SameSite=Strict; Secure; HttpOnly
@@ -315,17 +317,17 @@ Set-Cookie: session_id=abc123xyz; SameSite=Strict; Secure; HttpOnly
 
 ### 2.3.2 SameSite = Lax の保護メカニズム
 
-以下の表は、別ドメインのサイト（罠サイト）から銀行サイトへリクエストを送信した場合のCookieの挙動（SameSite=Lax設定時）を示しています。
+以下は、別サイトからのリクエストに対する、明示的な `SameSite=Lax` 設定の典型的な挙動です。ブラウザー実装や同一サイト内の別オリジンからの要求では結果が異なる場合があります。
 
 | ユーザーの操作（罠サイト上） | HTTPメソッド | リクエストの種類 | Cookieの送信 | [CSRF](https://kenji.blog/p/web-application-vulnerability-owasp-top-10/)への影響 |
 | :--- | :--- | :--- | :--- | :--- |
-| リンク (`<a>`) のクリック | GET | トップレベルナビゲーション | **送信される** | GETは状態を変更しないため安全 |
-| フォーム (`<form>`) の送信 | GET | トップレベルナビゲーション | **送信される** | GETは状態を変更しないため安全 |
-| フォーム (`<form>`) の送信 | POST | トップレベルナビゲーション | **ブ[ロック](https://kenji.blog/p/rdbms-transaction-acid-isolation-level-lock/)** | **[CSRF](https://kenji.blog/p/web-application-vulnerability-owasp-top-10/)攻撃を防止** |
-| 非同期通信 (fetch, XHR) | GET/POST | サブリクエスト | **ブ[ロック](https://kenji.blog/p/rdbms-transaction-acid-isolation-level-lock/)** | **CSRF攻撃を防止** |
-| 画像の読み込み (`<img>`) | GET | サブリクエスト | **ブ[ロック](https://kenji.blog/p/rdbms-transaction-acid-isolation-level-lock/)** | 安全 |
+| リンク (`<a>`) のクリック | GET | トップレベルナビゲーション | **送信される** | GETで状態を変更する設計は避ける |
+| フォーム (`<form>`) の送信 | GET | トップレベルナビゲーション | **送信される** | GETで状態を変更する設計は避ける |
+| フォーム (`<form>`) の送信 | POST | トップレベルナビゲーション | **通常は送信されない** | CSRFリスクを下げるが、単独の防御ではない |
+| 非同期通信 (fetch, XHR) | GET/POST | クロスサイトのサブリクエスト | **通常は送信されない** | 同一サイト内の別オリジンなどは別途考慮する |
+| 画像の読み込み (`<img>`) | GET | クロスサイトのサブリクエスト | **通常は送信されない** | 状態変更にGETを使わない |
 
-このように、 `SameSite=Lax` が設定されている（あるいはブラウザのデフォルトとして機能している）だけで、POSTメソッドを用いた古典的な[CSRF](https://kenji.blog/p/web-application-vulnerability-owasp-top-10/)攻撃は無効化されます。しかし、完全な防御のためには、従来のCSRFトークンとの併用が推奨されます。
+`SameSite=Lax` は一部のクロスサイトPOSTを抑止しますが、CSRF全般を無効化しません。GETで状態を変更しないこと、CSRFトークンやフレームワークの保護機能を使うこと、信頼できないサブドメインを含む同一サイト内の脅威も考慮することが必要です。
 
 ---
 
@@ -335,13 +337,13 @@ Set-Cookie: session_id=abc123xyz; SameSite=Strict; Secure; HttpOnly
 
 ## 3.1 セキュリティ vs 利便性
 
-たとえば、Cookieの SameSite 属性を `Strict` に設定すれば[CSRF](https://kenji.blog/p/web-application-vulnerability-owasp-top-10/)に対して非常に強力ですが、ユーザーがプロモーションメールのリンクをクリックして自社サイトにアクセスした際に、未ログイン状態として扱われてしまい、UX（ユーザーエクスペリエンス）を損なう可能性があります。アプリケーションの特性に合わせて `Lax` を選択し、重要な操作にはワンタイムパスワードや再[認証](https://kenji.blog/p/oauth2-oidc-authentication-authorization-difference/)を要求するなどのバランスが求められます。
+たとえば、Cookieの SameSite 属性を `Strict` に設定すると、外部サイトからの一部のCookie送信を抑え、CSRFリスクを下げられます。ただし、同一サイト内の別オリジンなど、すべての脅威を防ぐものではありません。また、ユーザーがプロモーションメールのリンクをクリックして自社サイトにアクセスした際に、未ログイン状態として扱われ、UX（ユーザーエクスペリエンス）を損なう可能性があります。アプリケーションの特性に合わせて `Lax` を選択し、重要な操作にはワンタイムパスワードや再[認証](https://kenji.blog/p/oauth2-oidc-authentication-authorization-difference/)を要求するなどのバランスが求められます。
 
 ## 3.2 セキュリティ vs パフォーマンス
 
-CSPの導入はセキュリティを劇的に向上させますが、厳密なポリシーを構築・維持するための運用コストがかかります。また、リクエストごとのNonceの生成や、CORSにおけるプリフライトリクエストは、わずかですがサーバーの計算資源とネットワーク帯域を消費します。
+CSPは適切に設定すれば追加の防御層になりますが、効果はポリシーと適用範囲に依存し、厳密なポリシーを構築・維持するには運用コストがかかります。また、リクエストごとのNonceの生成やCORSのプリフライトリクエストは、サーバーの計算資源とネットワーク帯域を少量消費することがあります。
 
-前述の通り、CORSにおいては適切なキャッシュ期間（ `Access-Control-Max-Age` ）を設定することで、パフォーマンスの低下を最小限に抑えることが不可欠です。
+CORSでは、適切な `Access-Control-Max-Age` を指定すると、ブラウザーがプリフライト結果を再利用し、繰り返し発生する通信を減らせます。ただし、実際のキャッシュ期間にはブラウザーごとの上限があり、効果は通信環境などにも左右されます。
 
 ---
 
@@ -350,12 +352,12 @@ CSPの導入はセキュリティを劇的に向上させますが、厳密な�
 本記事では、Webアプリケーションを脅威から守るための基礎知識から最新技術までを解説しました。
 
 *   **[XSS](https://kenji.blog/p/web-application-vulnerability-owasp-top-10/)とCSRF**: 古典的でありながら、現在も致命的な被害をもたらす[脆弱性](https://kenji.blog/p/web-application-vulnerability-owasp-top-10/)。適切なエスケープとトークンによる防御が基本。
-*   **CORS**: 複雑化する現代のWebアーキテクチャにおいて、安全なオリジン間通信を実現するための仕組み。
-*   **CSP**: インラインスクリプトの排除などを通じて、XSSなどのインジェクション攻撃をブラウザレベルで封じ込める強力なポリシー。
-*   **SameSite Cookie**: CSRFに対するブラウザ標準の防壁。サードパーティCookieの廃止に向けた動きの中で、ますます重要性が高まっている。
+*   **CORS**: ブラウザーがスクリプトに共有できるオリジン間レスポンスを制御する仕組み。認可機構ではなく、単純リクエストの送信自体を防ぐものでもありません。
+*   **CSP**: XSSの影響を抑える多層防御。文脈に応じた出力エンコードや安全なDOM APIと併用する。
+*   **SameSite Cookie**: クロスサイトでのCookie送信を制限する補助策。CSRFトークンやサーバー側検証の代わりにはならない。
 
 Webセキュリティの世界は常にいたちごっこです。ブラウザベンダーが強力な防御機構（CSPやSameSite）を提供しても、攻撃者は新たなバイパス手法（DOM ClobberingやCSS Injectionなど）を編み出してきます。
 
 開発者は「銀の弾丸」は存在しないことを認識し、入力値の検証（バリデーション）、出力時のエスケープ、適切なHTTPヘッダーの設定（CSP、CORS、HSTSなど）、そして継続的な脆弱性診断を組み合わせた **多層防御（Defense in Depth）** のアプローチを徹底する必要があります。
 
-最新の動向を追い続け、より安全で信頼されるWebアプリケーションを構築していきましょう。
+最新の仕様と実装状況を確認し、適切な出力処理、CSRF対策、CSP、アクセス制御を組み合わせてください。参照：[OWASP XSS Prevention](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html)、[OWASP CSRF Prevention](https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html)、[WHATWG Fetch Standard](https://fetch.spec.whatwg.org/)、[W3C Content Security Policy Level 3](https://www.w3.org/TR/CSP3/)、[MDN CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS)、[MDN Cookies](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies)。

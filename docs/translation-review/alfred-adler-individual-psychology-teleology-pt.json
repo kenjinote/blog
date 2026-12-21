@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/alfred-adler-individual-psychology-teleology/index.pt.md": {
+      "source": "post/alfred-adler-individual-psychology-teleology/index.md",
+      "sourceHash": "cc9ef755ac449833603ef374d85e49f69d520d5a91a8b2b7bd89f1c027aed092",
+      "translationHash": "a524d33927aeb72af9fcbf5edc3c6d7b9c994e33da8a8a0a182f71a8631a0034",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Comparei a edição portuguesa completa com o original japonês, incluindo os quadros e exemplos. Não encontrei defeitos de tradução verificáveis nesta revisão.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Comparei a introdução, os dez capítulos e suas subseções, narrativa histórica, exemplos, conceitos e conclusão. Verifiquei causalidade/teleologia, sentimento/complexo de inferioridade, estilo de vida, sentimento comunitário, tarefas da vida, separação de tarefas, encorajamento, constelação familiar, processo clínico e TCC. As listas que organizam a prosa original foram conferidas no contexto; os exemplos de 100 pontos, mais de 30 clínicas e 80% de conclusão foram preservados."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Verifiquei o uso de Psicologia Individual, teleologia/causalidade, inferioridade de órgão, sentimento e complexo de inferioridade, busca de superioridade, estilo de vida, sentimento comunitário, tarefas da vida, separação de tarefas, encorajamento, primeiras lembranças, constelação familiar e reorientação."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Não há equações ou modelos matemáticos em nenhuma versão. Datas, idades e exemplos quantitativos foram comparados: nascimento em 1870, estudo de inferioridade orgânica em 1907, cronologia de 1902/1910/1911/1912, exemplo de 100 pontos, mais de 30 clínicas e exemplo de 80% sem alteração numérica verificada."
+        },
+        "code": {
+          "status": "checked",
+          "note": "As quatro figuras Mermaid mantêm os nós e relações da fonte (7/4, 6/4, 6/6 e 4/2). Comparei o conteúdo e a ordem dos oito quadros de texto; o quadro 1 usa linhas adicionais para acomodar termos mais longos em português, sem alterar as categorias e relações. Não há código executável."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Nem o original japonês nem a edição portuguesa contém destinos de hiperlinks ou seção bibliográfica para comparar."
+        }
+      },
+      "limitations": [
+        "Revisão por Codex (IA); sem certificação de revisão humana ou de falante nativo de português.",
+        "O original contém afirmações históricas, psicológicas e científicas sem citações; esta revisão compara a tradução com o original, mas não verifica essas afirmações de forma independente.",
+        "Publicação e verificação pós-publicação seguem pendentes; oito outras traduções deste artigo e o restante da fila global não foram revisados."
+      ]
+    }
+  }
+}

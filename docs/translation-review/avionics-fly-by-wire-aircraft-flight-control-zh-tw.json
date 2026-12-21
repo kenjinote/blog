@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/avionics-fly-by-wire-aircraft-flight-control/index.zh-tw.md": {
+      "source": "post/avionics-fly-by-wire-aircraft-flight-control/index.md",
+      "sourceHash": "497e57c9128fa70c40102f508d454a578e16684e157f487991423eb99694a0d5",
+      "translationHash": "09eb29b770e5163b41bc2dc4499c279adbd072e58eca3f2608e74207f0f66f8c",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the complete Traditional Chinese translation against Japanese. The prose was converted from the reviewed Simplified Chinese revision using OpenCC Taiwan conversion, then Taiwan terminology was normalized. It carries the same factual corrections, equations, diagram and references as zh-cn.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Checked the full Traditional Chinese rendering against the Japanese source through the reviewed zh-cn text and verified the conversion preserved the corrected claims, qualifications and examples. A320-family and B777 details remain type-specific."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed Taiwan Traditional Chinese terminology and normalized aircraft/aviation terms, including 空中巴士 and 飛行員; checked FBW, 控制律, 冗餘, AFDX, C*, ADIRU/IRS, CAT III, IMA, eMCO and SiPO."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the converted C* equation, transfer function and PI-controller expression against the source and zh-cn; symbols are unchanged and models are described as explanatory."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Verified the Mermaid redundancy diagram is preserved with three sensor/computer channels, cross-channel links, monitoring and actuators. No executable code is present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified the five external references are unchanged and in context: FAA flight-control guidance, SAE ARINC 664 Part 7, NTSB A320 report, FAA CAT III RVR minima and EASA eMCO-SiPO research."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native Traditional Chinese editor or aviation specialist has proofread this revision.",
+        "The prose was converted from reviewed zh-cn using OpenCC s2twp and then terminology was checked; Taiwan-specific editorial phrasing may benefit from native review.",
+        "No deployment or public post-publication check has been performed."
+      ]
+    }
+  }
+}

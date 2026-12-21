@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/history-of-panasonic/index.ar.md": {
+      "source": "post/history-of-panasonic/index.md",
+      "sourceHash": "f1fc24d9d8c3ab437cc4d0da70330c6f258c6e49c242888c572ec9dd2bdfc226",
+      "translationHash": "807c26db983dc52c3ec6545be85da780eaec9a7ce06052937765b37f01993849",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、事業部制、ブランド、プラズマ撤退、Tesla・Sanyo・Blue Yonder、持株会社制の年代を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "2012年・2013年3月期の親会社株主帰属純損失を区別し、事業再編と税効果など複数の要因を明記。車載電池が唯一の事業との説明を避けた。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。772.2・754.3十億円と日本語の7,722・7,543億円の換算を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードと図はない。13版のローカルHTMLを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "11 URLのうち10件はHTTP 200。公式社史はcurlで403となったが、Web閲覧で社史本文と年代を確認。"
+        }
+      },
+      "summary": "プラズマ事業と連結純損失の区別、損失の会計年度、Teslaとの協業時期、家電も継続する事業構成を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。企業史・会計の専門家と母語話者の独立校閲は未実施。",
+        "主にPanasonicの資料を使用。公式社史はWeb閲覧で確認したが、curlでは403となり、閲覧環境に依存する可能性がある。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-panasonic/index.de.md": {
+      "source": "post/history-of-panasonic/index.md",
+      "sourceHash": "f1fc24d9d8c3ab437cc4d0da70330c6f258c6e49c242888c572ec9dd2bdfc226",
+      "translationHash": "3a23dc059bf9f3b4791a4904579734dc2d14ccbf6dd53dc83e01582a41857376",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、事業部制、ブランド、プラズマ撤退、Tesla・Sanyo・Blue Yonder、持株会社制の年代を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "2012年・2013年3月期の親会社株主帰属純損失を区別し、事業再編と税効果など複数の要因を明記。車載電池が唯一の事業との説明を避けた。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。772.2・754.3十億円と日本語の7,722・7,543億円の換算を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードと図はない。13版のローカルHTMLを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "11 URLのうち10件はHTTP 200。公式社史はcurlで403となったが、Web閲覧で社史本文と年代を確認。"
+        }
+      },
+      "summary": "プラズマ事業と連結純損失の区別、損失の会計年度、Teslaとの協業時期、家電も継続する事業構成を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。企業史・会計の専門家と母語話者の独立校閲は未実施。",
+        "主にPanasonicの資料を使用。公式社史はWeb閲覧で確認したが、curlでは403となり、閲覧環境に依存する可能性がある。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-panasonic/index.en.md": {
+      "source": "post/history-of-panasonic/index.md",
+      "sourceHash": "f1fc24d9d8c3ab437cc4d0da70330c6f258c6e49c242888c572ec9dd2bdfc226",
+      "translationHash": "6ed012f47e71e7413057533028f915c73c4c14cf2769424551bd6b72d49c503e",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、事業部制、ブランド、プラズマ撤退、Tesla・Sanyo・Blue Yonder、持株会社制の年代を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "2012年・2013年3月期の親会社株主帰属純損失を区別し、事業再編と税効果など複数の要因を明記。車載電池が唯一の事業との説明を避けた。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。772.2・754.3十億円と日本語の7,722・7,543億円の換算を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードと図はない。13版のローカルHTMLを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "11 URLのうち10件はHTTP 200。公式社史はcurlで403となったが、Web閲覧で社史本文と年代を確認。"
+        }
+      },
+      "summary": "プラズマ事業と連結純損失の区別、損失の会計年度、Teslaとの協業時期、家電も継続する事業構成を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。企業史・会計の専門家と母語話者の独立校閲は未実施。",
+        "主にPanasonicの資料を使用。公式社史はWeb閲覧で確認したが、curlでは403となり、閲覧環境に依存する可能性がある。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-panasonic/index.es.md": {
+      "source": "post/history-of-panasonic/index.md",
+      "sourceHash": "f1fc24d9d8c3ab437cc4d0da70330c6f258c6e49c242888c572ec9dd2bdfc226",
+      "translationHash": "5bb776bc6a3402a969623da16a61b5b97b33ae600359bfb2b3423ff3f2e93bd8",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、事業部制、ブランド、プラズマ撤退、Tesla・Sanyo・Blue Yonder、持株会社制の年代を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "2012年・2013年3月期の親会社株主帰属純損失を区別し、事業再編と税効果など複数の要因を明記。車載電池が唯一の事業との説明を避けた。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。772.2・754.3十億円と日本語の7,722・7,543億円の換算を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードと図はない。13版のローカルHTMLを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "11 URLのうち10件はHTTP 200。公式社史はcurlで403となったが、Web閲覧で社史本文と年代を確認。"
+        }
+      },
+      "summary": "プラズマ事業と連結純損失の区別、損失の会計年度、Teslaとの協業時期、家電も継続する事業構成を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。企業史・会計の専門家と母語話者の独立校閲は未実施。",
+        "主にPanasonicの資料を使用。公式社史はWeb閲覧で確認したが、curlでは403となり、閲覧環境に依存する可能性がある。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-panasonic/index.fr.md": {
+      "source": "post/history-of-panasonic/index.md",
+      "sourceHash": "f1fc24d9d8c3ab437cc4d0da70330c6f258c6e49c242888c572ec9dd2bdfc226",
+      "translationHash": "1e89ac36260fb5120cef11ac824f1993ace87952610ca36d91517d600752b3fe",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、事業部制、ブランド、プラズマ撤退、Tesla・Sanyo・Blue Yonder、持株会社制の年代を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "2012年・2013年3月期の親会社株主帰属純損失を区別し、事業再編と税効果など複数の要因を明記。車載電池が唯一の事業との説明を避けた。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。772.2・754.3十億円と日本語の7,722・7,543億円の換算を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードと図はない。13版のローカルHTMLを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "11 URLのうち10件はHTTP 200。公式社史はcurlで403となったが、Web閲覧で社史本文と年代を確認。"
+        }
+      },
+      "summary": "プラズマ事業と連結純損失の区別、損失の会計年度、Teslaとの協業時期、家電も継続する事業構成を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。企業史・会計の専門家と母語話者の独立校閲は未実施。",
+        "主にPanasonicの資料を使用。公式社史はWeb閲覧で確認したが、curlでは403となり、閲覧環境に依存する可能性がある。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-panasonic/index.hi.md": {
+      "source": "post/history-of-panasonic/index.md",
+      "sourceHash": "f1fc24d9d8c3ab437cc4d0da70330c6f258c6e49c242888c572ec9dd2bdfc226",
+      "translationHash": "a189f18aaad588a30d8cce05eccc7f1fa0f43b227ae698f9c9605aae6479eba9",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、事業部制、ブランド、プラズマ撤退、Tesla・Sanyo・Blue Yonder、持株会社制の年代を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "2012年・2013年3月期の親会社株主帰属純損失を区別し、事業再編と税効果など複数の要因を明記。車載電池が唯一の事業との説明を避けた。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。772.2・754.3十億円と日本語の7,722・7,543億円の換算を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードと図はない。13版のローカルHTMLを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "11 URLのうち10件はHTTP 200。公式社史はcurlで403となったが、Web閲覧で社史本文と年代を確認。"
+        }
+      },
+      "summary": "プラズマ事業と連結純損失の区別、損失の会計年度、Teslaとの協業時期、家電も継続する事業構成を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。企業史・会計の専門家と母語話者の独立校閲は未実施。",
+        "主にPanasonicの資料を使用。公式社史はWeb閲覧で確認したが、curlでは403となり、閲覧環境に依存する可能性がある。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-panasonic/index.id.md": {
+      "source": "post/history-of-panasonic/index.md",
+      "sourceHash": "f1fc24d9d8c3ab437cc4d0da70330c6f258c6e49c242888c572ec9dd2bdfc226",
+      "translationHash": "a9dccc9cd2f4689ce1b6018852c2e411262badcf52ec35723691a8c7d1e906bb",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、事業部制、ブランド、プラズマ撤退、Tesla・Sanyo・Blue Yonder、持株会社制の年代を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "2012年・2013年3月期の親会社株主帰属純損失を区別し、事業再編と税効果など複数の要因を明記。車載電池が唯一の事業との説明を避けた。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。772.2・754.3十億円と日本語の7,722・7,543億円の換算を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードと図はない。13版のローカルHTMLを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "11 URLのうち10件はHTTP 200。公式社史はcurlで403となったが、Web閲覧で社史本文と年代を確認。"
+        }
+      },
+      "summary": "プラズマ事業と連結純損失の区別、損失の会計年度、Teslaとの協業時期、家電も継続する事業構成を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。企業史・会計の専門家と母語話者の独立校閲は未実施。",
+        "主にPanasonicの資料を使用。公式社史はWeb閲覧で確認したが、curlでは403となり、閲覧環境に依存する可能性がある。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-panasonic/index.ko.md": {
+      "source": "post/history-of-panasonic/index.md",
+      "sourceHash": "f1fc24d9d8c3ab437cc4d0da70330c6f258c6e49c242888c572ec9dd2bdfc226",
+      "translationHash": "f68d347b9032bff4c98f2eb445d35d85fe12a1ffe395e655b9b2444df46e5183",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、事業部制、ブランド、プラズマ撤退、Tesla・Sanyo・Blue Yonder、持株会社制の年代を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "2012年・2013年3月期の親会社株主帰属純損失を区別し、事業再編と税効果など複数の要因を明記。車載電池が唯一の事業との説明を避けた。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。772.2・754.3十億円と日本語の7,722・7,543億円の換算を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードと図はない。13版のローカルHTMLを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "11 URLのうち10件はHTTP 200。公式社史はcurlで403となったが、Web閲覧で社史本文と年代を確認。"
+        }
+      },
+      "summary": "プラズマ事業と連結純損失の区別、損失の会計年度、Teslaとの協業時期、家電も継続する事業構成を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。企業史・会計の専門家と母語話者の独立校閲は未実施。",
+        "主にPanasonicの資料を使用。公式社史はWeb閲覧で確認したが、curlでは403となり、閲覧環境に依存する可能性がある。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-panasonic/index.pt.md": {
+      "source": "post/history-of-panasonic/index.md",
+      "sourceHash": "f1fc24d9d8c3ab437cc4d0da70330c6f258c6e49c242888c572ec9dd2bdfc226",
+      "translationHash": "9866743c2ba9d80cdc120d35cf39c0ee0d40e986e52f546016ad2c19ea3e3bc7",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、事業部制、ブランド、プラズマ撤退、Tesla・Sanyo・Blue Yonder、持株会社制の年代を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "2012年・2013年3月期の親会社株主帰属純損失を区別し、事業再編と税効果など複数の要因を明記。車載電池が唯一の事業との説明を避けた。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。772.2・754.3十億円と日本語の7,722・7,543億円の換算を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードと図はない。13版のローカルHTMLを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "11 URLのうち10件はHTTP 200。公式社史はcurlで403となったが、Web閲覧で社史本文と年代を確認。"
+        }
+      },
+      "summary": "プラズマ事業と連結純損失の区別、損失の会計年度、Teslaとの協業時期、家電も継続する事業構成を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。企業史・会計の専門家と母語話者の独立校閲は未実施。",
+        "主にPanasonicの資料を使用。公式社史はWeb閲覧で確認したが、curlでは403となり、閲覧環境に依存する可能性がある。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-panasonic/index.ru.md": {
+      "source": "post/history-of-panasonic/index.md",
+      "sourceHash": "f1fc24d9d8c3ab437cc4d0da70330c6f258c6e49c242888c572ec9dd2bdfc226",
+      "translationHash": "16d9f6dfa83a849148e60b90d41eee1e01108e257d351ad3546f6a6dc619695d",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、事業部制、ブランド、プラズマ撤退、Tesla・Sanyo・Blue Yonder、持株会社制の年代を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "2012年・2013年3月期の親会社株主帰属純損失を区別し、事業再編と税効果など複数の要因を明記。車載電池が唯一の事業との説明を避けた。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。772.2・754.3十億円と日本語の7,722・7,543億円の換算を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードと図はない。13版のローカルHTMLを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "11 URLのうち10件はHTTP 200。公式社史はcurlで403となったが、Web閲覧で社史本文と年代を確認。"
+        }
+      },
+      "summary": "プラズマ事業と連結純損失の区別、損失の会計年度、Teslaとの協業時期、家電も継続する事業構成を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。企業史・会計の専門家と母語話者の独立校閲は未実施。",
+        "主にPanasonicの資料を使用。公式社史はWeb閲覧で確認したが、curlでは403となり、閲覧環境に依存する可能性がある。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-panasonic/index.zh-cn.md": {
+      "source": "post/history-of-panasonic/index.md",
+      "sourceHash": "f1fc24d9d8c3ab437cc4d0da70330c6f258c6e49c242888c572ec9dd2bdfc226",
+      "translationHash": "98cb127fe92731349c593adcee00d94a76de09431595d7983a2a304832bc8121",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、事業部制、ブランド、プラズマ撤退、Tesla・Sanyo・Blue Yonder、持株会社制の年代を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "2012年・2013年3月期の親会社株主帰属純損失を区別し、事業再編と税効果など複数の要因を明記。車載電池が唯一の事業との説明を避けた。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。772.2・754.3十億円と日本語の7,722・7,543億円の換算を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードと図はない。13版のローカルHTMLを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "11 URLのうち10件はHTTP 200。公式社史はcurlで403となったが、Web閲覧で社史本文と年代を確認。"
+        }
+      },
+      "summary": "プラズマ事業と連結純損失の区別、損失の会計年度、Teslaとの協業時期、家電も継続する事業構成を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。企業史・会計の専門家と母語話者の独立校閲は未実施。",
+        "主にPanasonicの資料を使用。公式社史はWeb閲覧で確認したが、curlでは403となり、閲覧環境に依存する可能性がある。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-panasonic/index.zh-tw.md": {
+      "source": "post/history-of-panasonic/index.md",
+      "sourceHash": "f1fc24d9d8c3ab437cc4d0da70330c6f258c6e49c242888c572ec9dd2bdfc226",
+      "translationHash": "687e99c6f69f493bac20b611d81fb85754ea177066638768b4fa29d715d0f5a5",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で創業、事業部制、ブランド、プラズマ撤退、Tesla・Sanyo・Blue Yonder、持株会社制の年代を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "2012年・2013年3月期の親会社株主帰属純損失を区別し、事業再編と税効果など複数の要因を明記。車載電池が唯一の事業との説明を避けた。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。772.2・754.3十億円と日本語の7,722・7,543億円の換算を確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードと図はない。13版のローカルHTMLを検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "11 URLのうち10件はHTTP 200。公式社史はcurlで403となったが、Web閲覧で社史本文と年代を確認。"
+        }
+      },
+      "summary": "プラズマ事業と連結純損失の区別、損失の会計年度、Teslaとの協業時期、家電も継続する事業構成を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。企業史・会計の専門家と母語話者の独立校閲は未実施。",
+        "主にPanasonicの資料を使用。公式社史はWeb閲覧で確認したが、curlでは403となり、閲覧環境に依存する可能性がある。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    }
+  }
+}

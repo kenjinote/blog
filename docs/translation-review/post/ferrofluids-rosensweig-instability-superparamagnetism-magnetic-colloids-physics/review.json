@@ -1,0 +1,547 @@
+{
+  "version": 1,
+  "article": "post/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics",
+  "reviewDate": "2026-12-15",
+  "auditor": "Codex (AI)",
+  "reviewType": "full_scope_cross_edition_alignment",
+  "status": "ai_full_scope_alignment_reviewed",
+  "sourceEdition": {
+    "locale": "ja",
+    "path": "post/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics/index.ja.md",
+    "sha256Normalized": "a55a701697bb6480a385fe805b5ac866c683131f2302976ada151d228e251812"
+  },
+  "translationEditions": [
+    {
+      "locale": "ar",
+      "path": "post/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics/index.ar.md",
+      "sha256Normalized": "9b647efaf4efa7df2d40b0607edcbbf520d13139a5d10097eacf97693d62b988"
+    },
+    {
+      "locale": "de",
+      "path": "post/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics/index.de.md",
+      "sha256Normalized": "fdbeb23c99167b43df8d5f48334b80893e28dc85f411d761d902bb5a5c4d7b9e"
+    },
+    {
+      "locale": "en",
+      "path": "post/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics/index.en.md",
+      "sha256Normalized": "6ca60e53bac26489ca3c44303ca6cd30c90996e2f6b17e6e42267349cac64885"
+    },
+    {
+      "locale": "es",
+      "path": "post/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics/index.es.md",
+      "sha256Normalized": "3e0c96cb006331944490c40899d93ea46554cfb30de59406c609178091a39548"
+    },
+    {
+      "locale": "fr",
+      "path": "post/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics/index.fr.md",
+      "sha256Normalized": "1e75ec96b6f007edeba4f669c2d4720027215a528126fdecb7b0c0908ac1c6aa"
+    },
+    {
+      "locale": "hi",
+      "path": "post/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics/index.hi.md",
+      "sha256Normalized": "dc13a6e766edd15b5a9ddc73a30fadcf515604164fbbe4a70051becff4a9d513"
+    },
+    {
+      "locale": "id",
+      "path": "post/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics/index.id.md",
+      "sha256Normalized": "beb3cc09e4ad3e02dd465a414ac61256ea1dd6e5279a9d817837ba615bd66ddd"
+    },
+    {
+      "locale": "ko",
+      "path": "post/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics/index.ko.md",
+      "sha256Normalized": "dec626887998fb645040a95e219e2ffba9b502c95fa3590c260459fcc7a3eac9"
+    },
+    {
+      "locale": "pt",
+      "path": "post/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics/index.pt.md",
+      "sha256Normalized": "e6c34d85968312db41f4fe8a12ca24699fd1dec5c4c93f2f8ff5d342ebba6992"
+    },
+    {
+      "locale": "ru",
+      "path": "post/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics/index.ru.md",
+      "sha256Normalized": "45246656416fc5bd46cdd3cbc0832c370b29235ff4b7f9abaa2ced2365cee651"
+    },
+    {
+      "locale": "zh-cn",
+      "path": "post/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics/index.zh-cn.md",
+      "sha256Normalized": "c1d09c59ac88007d0266787dd1331f805be3624bf0529aace27808b4f76321d9"
+    },
+    {
+      "locale": "zh-tw",
+      "path": "post/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics/index.zh-tw.md",
+      "sha256Normalized": "339b38a51c2b84cf1added3c03d9750d97ed97f839f505abfa2b5bd59dfaffd4"
+    }
+  ],
+  "comparedContent": {
+    "sections": [
+      "1.1",
+      "1.2",
+      "1.3",
+      "2.1",
+      "2.2",
+      "2.3",
+      "3.1",
+      "3.2",
+      "3.3",
+      "4.1",
+      "4.2",
+      "4.3",
+      "4.4",
+      "5.1",
+      "5.2",
+      "5.3",
+      "5.4",
+      "5.5",
+      "6.1",
+      "6.2",
+      "6.3",
+      "7 conclusion",
+      "references"
+    ],
+    "scope": "Section-by-section comparison of Japanese source with all 12 extant translations for meaning and coverage, technical terminology, assumptions and qualifications, inline equations, definitions, units, numerical examples, conclusions, references and links; incorporated the focused corrections and evidence in progress.json.",
+    "links": "Compared the complete HTTP(S) URL sets across all 13 editions: 63 unique URLs per edition, with no locale-only missing or extra URL. This records URL parity, not a current health check for every destination.",
+    "diagrams": "Compared the three Mermaid diagrams in each edition for role, placement and technical claims; progress.json records the diagram moves and technical corrections.",
+    "code": "The editions contain no fenced executable code examples; inline notation and Mermaid source were checked as part of the section comparison."
+  },
+  "evidence": "docs/translation-review/post/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics/progress.json",
+  "limitations": [
+    "AI alignment review does not establish native-speaker idiom or style approval; no human language-editor sign-off is recorded.",
+    "Rendered pages were generated in the full-site build, but a full-height visual inspection of every locale and diagram remains pending.",
+    "The live English edition still differs from the reviewed local content in the previously recorded §5.1–§5.3 and §6.2 passages; publication and post-publication checks are pending.",
+    "No Thai article translation exists in this bundle; the review covers all 12 existing translations only."
+  ],
+  "reviews": {
+    "post/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics/index.ar.md": {
+      "source": "post/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics/index.ja.md",
+      "sourceHash": "a55a701697bb6480a385fe805b5ac866c683131f2302976ada151d228e251812",
+      "translationHash": "9b647efaf4efa7df2d40b0607edcbbf520d13139a5d10097eacf97693d62b988",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Japanese source against this edition section by section across all 21 numbered subsections, the conclusion, examples, caveats and stated scope; discrepancies and corrections are detailed in progress.json."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared localized technical terms for magnetic materials, ferrofluid physics, particle interactions, hydrodynamics, instability, and applications; verified definitions and qualifications against the Japanese source and review evidence."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked inline equations, definitions, units, derivations, numerical examples and assumptions against the source and prior calculations recorded in progress.json; corrected substantiated formula and value discrepancies."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code examples are present. Inline notation and the three Mermaid diagram sources in this edition were checked for consistency and technical meaning."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared this edition’s references with the complete set of 63 unique URLs in the Japanese source; the URL set matches. This is parity evidence, not a fresh reachability check of every target."
+        }
+      },
+      "summary": "Completed an AI section-by-section alignment review of this existing translation against the current Japanese source, including meaning, terminology, mathematics, examples, caveats, diagrams and reference parity. Corrected findings are listed in the article progress record.",
+      "limitations": [
+        "AI review does not establish native-speaker idiom or style approval; no human language-editor sign-off is recorded.",
+        "Full-height visual inspection of rendered pages and diagrams remains pending.",
+        "Known live English publication differences in §§5.1–5.3 and §6.2 remain pending publication and post-publication verification."
+      ]
+    },
+    "post/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics/index.de.md": {
+      "source": "post/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics/index.ja.md",
+      "sourceHash": "a55a701697bb6480a385fe805b5ac866c683131f2302976ada151d228e251812",
+      "translationHash": "fdbeb23c99167b43df8d5f48334b80893e28dc85f411d761d902bb5a5c4d7b9e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Japanese source against this edition section by section across all 21 numbered subsections, the conclusion, examples, caveats and stated scope; discrepancies and corrections are detailed in progress.json."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared localized technical terms for magnetic materials, ferrofluid physics, particle interactions, hydrodynamics, instability, and applications; verified definitions and qualifications against the Japanese source and review evidence."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked inline equations, definitions, units, derivations, numerical examples and assumptions against the source and prior calculations recorded in progress.json; corrected substantiated formula and value discrepancies."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code examples are present. Inline notation and the three Mermaid diagram sources in this edition were checked for consistency and technical meaning."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared this edition’s references with the complete set of 63 unique URLs in the Japanese source; the URL set matches. This is parity evidence, not a fresh reachability check of every target."
+        }
+      },
+      "summary": "Completed an AI section-by-section alignment review of this existing translation against the current Japanese source, including meaning, terminology, mathematics, examples, caveats, diagrams and reference parity. Corrected findings are listed in the article progress record.",
+      "limitations": [
+        "AI review does not establish native-speaker idiom or style approval; no human language-editor sign-off is recorded.",
+        "Full-height visual inspection of rendered pages and diagrams remains pending.",
+        "Known live English publication differences in §§5.1–5.3 and §6.2 remain pending publication and post-publication verification."
+      ]
+    },
+    "post/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics/index.en.md": {
+      "source": "post/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics/index.ja.md",
+      "sourceHash": "a55a701697bb6480a385fe805b5ac866c683131f2302976ada151d228e251812",
+      "translationHash": "6ca60e53bac26489ca3c44303ca6cd30c90996e2f6b17e6e42267349cac64885",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Japanese source against this edition section by section across all 21 numbered subsections, the conclusion, examples, caveats and stated scope; discrepancies and corrections are detailed in progress.json."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared localized technical terms for magnetic materials, ferrofluid physics, particle interactions, hydrodynamics, instability, and applications; verified definitions and qualifications against the Japanese source and review evidence."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked inline equations, definitions, units, derivations, numerical examples and assumptions against the source and prior calculations recorded in progress.json; corrected substantiated formula and value discrepancies."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code examples are present. Inline notation and the three Mermaid diagram sources in this edition were checked for consistency and technical meaning."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared this edition’s references with the complete set of 63 unique URLs in the Japanese source; the URL set matches. This is parity evidence, not a fresh reachability check of every target."
+        }
+      },
+      "summary": "Completed an AI section-by-section alignment review of this existing translation against the current Japanese source, including meaning, terminology, mathematics, examples, caveats, diagrams and reference parity. Corrected findings are listed in the article progress record.",
+      "limitations": [
+        "AI review does not establish native-speaker idiom or style approval; no human language-editor sign-off is recorded.",
+        "Full-height visual inspection of rendered pages and diagrams remains pending.",
+        "Known live English publication differences in §§5.1–5.3 and §6.2 remain pending publication and post-publication verification."
+      ]
+    },
+    "post/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics/index.es.md": {
+      "source": "post/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics/index.ja.md",
+      "sourceHash": "a55a701697bb6480a385fe805b5ac866c683131f2302976ada151d228e251812",
+      "translationHash": "3e0c96cb006331944490c40899d93ea46554cfb30de59406c609178091a39548",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Japanese source against this edition section by section across all 21 numbered subsections, the conclusion, examples, caveats and stated scope; discrepancies and corrections are detailed in progress.json."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared localized technical terms for magnetic materials, ferrofluid physics, particle interactions, hydrodynamics, instability, and applications; verified definitions and qualifications against the Japanese source and review evidence."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked inline equations, definitions, units, derivations, numerical examples and assumptions against the source and prior calculations recorded in progress.json; corrected substantiated formula and value discrepancies."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code examples are present. Inline notation and the three Mermaid diagram sources in this edition were checked for consistency and technical meaning."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared this edition’s references with the complete set of 63 unique URLs in the Japanese source; the URL set matches. This is parity evidence, not a fresh reachability check of every target."
+        }
+      },
+      "summary": "Completed an AI section-by-section alignment review of this existing translation against the current Japanese source, including meaning, terminology, mathematics, examples, caveats, diagrams and reference parity. Corrected findings are listed in the article progress record.",
+      "limitations": [
+        "AI review does not establish native-speaker idiom or style approval; no human language-editor sign-off is recorded.",
+        "Full-height visual inspection of rendered pages and diagrams remains pending.",
+        "Known live English publication differences in §§5.1–5.3 and §6.2 remain pending publication and post-publication verification."
+      ]
+    },
+    "post/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics/index.fr.md": {
+      "source": "post/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics/index.ja.md",
+      "sourceHash": "a55a701697bb6480a385fe805b5ac866c683131f2302976ada151d228e251812",
+      "translationHash": "1e75ec96b6f007edeba4f669c2d4720027215a528126fdecb7b0c0908ac1c6aa",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Japanese source against this edition section by section across all 21 numbered subsections, the conclusion, examples, caveats and stated scope; discrepancies and corrections are detailed in progress.json."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared localized technical terms for magnetic materials, ferrofluid physics, particle interactions, hydrodynamics, instability, and applications; verified definitions and qualifications against the Japanese source and review evidence."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked inline equations, definitions, units, derivations, numerical examples and assumptions against the source and prior calculations recorded in progress.json; corrected substantiated formula and value discrepancies."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code examples are present. Inline notation and the three Mermaid diagram sources in this edition were checked for consistency and technical meaning."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared this edition’s references with the complete set of 63 unique URLs in the Japanese source; the URL set matches. This is parity evidence, not a fresh reachability check of every target."
+        }
+      },
+      "summary": "Completed an AI section-by-section alignment review of this existing translation against the current Japanese source, including meaning, terminology, mathematics, examples, caveats, diagrams and reference parity. Corrected findings are listed in the article progress record.",
+      "limitations": [
+        "AI review does not establish native-speaker idiom or style approval; no human language-editor sign-off is recorded.",
+        "Full-height visual inspection of rendered pages and diagrams remains pending.",
+        "Known live English publication differences in §§5.1–5.3 and §6.2 remain pending publication and post-publication verification."
+      ]
+    },
+    "post/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics/index.hi.md": {
+      "source": "post/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics/index.ja.md",
+      "sourceHash": "a55a701697bb6480a385fe805b5ac866c683131f2302976ada151d228e251812",
+      "translationHash": "dc13a6e766edd15b5a9ddc73a30fadcf515604164fbbe4a70051becff4a9d513",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Japanese source against this edition section by section across all 21 numbered subsections, the conclusion, examples, caveats and stated scope; discrepancies and corrections are detailed in progress.json."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared localized technical terms for magnetic materials, ferrofluid physics, particle interactions, hydrodynamics, instability, and applications; verified definitions and qualifications against the Japanese source and review evidence."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked inline equations, definitions, units, derivations, numerical examples and assumptions against the source and prior calculations recorded in progress.json; corrected substantiated formula and value discrepancies."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code examples are present. Inline notation and the three Mermaid diagram sources in this edition were checked for consistency and technical meaning."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared this edition’s references with the complete set of 63 unique URLs in the Japanese source; the URL set matches. This is parity evidence, not a fresh reachability check of every target."
+        }
+      },
+      "summary": "Completed an AI section-by-section alignment review of this existing translation against the current Japanese source, including meaning, terminology, mathematics, examples, caveats, diagrams and reference parity. Corrected findings are listed in the article progress record.",
+      "limitations": [
+        "AI review does not establish native-speaker idiom or style approval; no human language-editor sign-off is recorded.",
+        "Full-height visual inspection of rendered pages and diagrams remains pending.",
+        "Known live English publication differences in §§5.1–5.3 and §6.2 remain pending publication and post-publication verification."
+      ]
+    },
+    "post/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics/index.id.md": {
+      "source": "post/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics/index.ja.md",
+      "sourceHash": "a55a701697bb6480a385fe805b5ac866c683131f2302976ada151d228e251812",
+      "translationHash": "beb3cc09e4ad3e02dd465a414ac61256ea1dd6e5279a9d817837ba615bd66ddd",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Japanese source against this edition section by section across all 21 numbered subsections, the conclusion, examples, caveats and stated scope; discrepancies and corrections are detailed in progress.json."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared localized technical terms for magnetic materials, ferrofluid physics, particle interactions, hydrodynamics, instability, and applications; verified definitions and qualifications against the Japanese source and review evidence."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked inline equations, definitions, units, derivations, numerical examples and assumptions against the source and prior calculations recorded in progress.json; corrected substantiated formula and value discrepancies."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code examples are present. Inline notation and the three Mermaid diagram sources in this edition were checked for consistency and technical meaning."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared this edition’s references with the complete set of 63 unique URLs in the Japanese source; the URL set matches. This is parity evidence, not a fresh reachability check of every target."
+        }
+      },
+      "summary": "Completed an AI section-by-section alignment review of this existing translation against the current Japanese source, including meaning, terminology, mathematics, examples, caveats, diagrams and reference parity. Corrected findings are listed in the article progress record.",
+      "limitations": [
+        "AI review does not establish native-speaker idiom or style approval; no human language-editor sign-off is recorded.",
+        "Full-height visual inspection of rendered pages and diagrams remains pending.",
+        "Known live English publication differences in §§5.1–5.3 and §6.2 remain pending publication and post-publication verification."
+      ]
+    },
+    "post/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics/index.ko.md": {
+      "source": "post/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics/index.ja.md",
+      "sourceHash": "a55a701697bb6480a385fe805b5ac866c683131f2302976ada151d228e251812",
+      "translationHash": "dec626887998fb645040a95e219e2ffba9b502c95fa3590c260459fcc7a3eac9",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Japanese source against this edition section by section across all 21 numbered subsections, the conclusion, examples, caveats and stated scope; discrepancies and corrections are detailed in progress.json."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared localized technical terms for magnetic materials, ferrofluid physics, particle interactions, hydrodynamics, instability, and applications; verified definitions and qualifications against the Japanese source and review evidence."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked inline equations, definitions, units, derivations, numerical examples and assumptions against the source and prior calculations recorded in progress.json; corrected substantiated formula and value discrepancies."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code examples are present. Inline notation and the three Mermaid diagram sources in this edition were checked for consistency and technical meaning."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared this edition’s references with the complete set of 63 unique URLs in the Japanese source; the URL set matches. This is parity evidence, not a fresh reachability check of every target."
+        }
+      },
+      "summary": "Completed an AI section-by-section alignment review of this existing translation against the current Japanese source, including meaning, terminology, mathematics, examples, caveats, diagrams and reference parity. Corrected findings are listed in the article progress record.",
+      "limitations": [
+        "AI review does not establish native-speaker idiom or style approval; no human language-editor sign-off is recorded.",
+        "Full-height visual inspection of rendered pages and diagrams remains pending.",
+        "Known live English publication differences in §§5.1–5.3 and §6.2 remain pending publication and post-publication verification."
+      ]
+    },
+    "post/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics/index.pt.md": {
+      "source": "post/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics/index.ja.md",
+      "sourceHash": "a55a701697bb6480a385fe805b5ac866c683131f2302976ada151d228e251812",
+      "translationHash": "e6c34d85968312db41f4fe8a12ca24699fd1dec5c4c93f2f8ff5d342ebba6992",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Japanese source against this edition section by section across all 21 numbered subsections, the conclusion, examples, caveats and stated scope; discrepancies and corrections are detailed in progress.json."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared localized technical terms for magnetic materials, ferrofluid physics, particle interactions, hydrodynamics, instability, and applications; verified definitions and qualifications against the Japanese source and review evidence."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked inline equations, definitions, units, derivations, numerical examples and assumptions against the source and prior calculations recorded in progress.json; corrected substantiated formula and value discrepancies."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code examples are present. Inline notation and the three Mermaid diagram sources in this edition were checked for consistency and technical meaning."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared this edition’s references with the complete set of 63 unique URLs in the Japanese source; the URL set matches. This is parity evidence, not a fresh reachability check of every target."
+        }
+      },
+      "summary": "Completed an AI section-by-section alignment review of this existing translation against the current Japanese source, including meaning, terminology, mathematics, examples, caveats, diagrams and reference parity. Corrected findings are listed in the article progress record.",
+      "limitations": [
+        "AI review does not establish native-speaker idiom or style approval; no human language-editor sign-off is recorded.",
+        "Full-height visual inspection of rendered pages and diagrams remains pending.",
+        "Known live English publication differences in §§5.1–5.3 and §6.2 remain pending publication and post-publication verification."
+      ]
+    },
+    "post/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics/index.ru.md": {
+      "source": "post/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics/index.ja.md",
+      "sourceHash": "a55a701697bb6480a385fe805b5ac866c683131f2302976ada151d228e251812",
+      "translationHash": "45246656416fc5bd46cdd3cbc0832c370b29235ff4b7f9abaa2ced2365cee651",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Japanese source against this edition section by section across all 21 numbered subsections, the conclusion, examples, caveats and stated scope; discrepancies and corrections are detailed in progress.json."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared localized technical terms for magnetic materials, ferrofluid physics, particle interactions, hydrodynamics, instability, and applications; verified definitions and qualifications against the Japanese source and review evidence."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked inline equations, definitions, units, derivations, numerical examples and assumptions against the source and prior calculations recorded in progress.json; corrected substantiated formula and value discrepancies."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code examples are present. Inline notation and the three Mermaid diagram sources in this edition were checked for consistency and technical meaning."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared this edition’s references with the complete set of 63 unique URLs in the Japanese source; the URL set matches. This is parity evidence, not a fresh reachability check of every target."
+        }
+      },
+      "summary": "Completed an AI section-by-section alignment review of this existing translation against the current Japanese source, including meaning, terminology, mathematics, examples, caveats, diagrams and reference parity. Corrected findings are listed in the article progress record.",
+      "limitations": [
+        "AI review does not establish native-speaker idiom or style approval; no human language-editor sign-off is recorded.",
+        "Full-height visual inspection of rendered pages and diagrams remains pending.",
+        "Known live English publication differences in §§5.1–5.3 and §6.2 remain pending publication and post-publication verification."
+      ]
+    },
+    "post/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics/index.zh-cn.md": {
+      "source": "post/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics/index.ja.md",
+      "sourceHash": "a55a701697bb6480a385fe805b5ac866c683131f2302976ada151d228e251812",
+      "translationHash": "c1d09c59ac88007d0266787dd1331f805be3624bf0529aace27808b4f76321d9",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Japanese source against this edition section by section across all 21 numbered subsections, the conclusion, examples, caveats and stated scope; discrepancies and corrections are detailed in progress.json."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared localized technical terms for magnetic materials, ferrofluid physics, particle interactions, hydrodynamics, instability, and applications; verified definitions and qualifications against the Japanese source and review evidence."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked inline equations, definitions, units, derivations, numerical examples and assumptions against the source and prior calculations recorded in progress.json; corrected substantiated formula and value discrepancies."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code examples are present. Inline notation and the three Mermaid diagram sources in this edition were checked for consistency and technical meaning."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared this edition’s references with the complete set of 63 unique URLs in the Japanese source; the URL set matches. This is parity evidence, not a fresh reachability check of every target."
+        }
+      },
+      "summary": "Completed an AI section-by-section alignment review of this existing translation against the current Japanese source, including meaning, terminology, mathematics, examples, caveats, diagrams and reference parity. Corrected findings are listed in the article progress record.",
+      "limitations": [
+        "AI review does not establish native-speaker idiom or style approval; no human language-editor sign-off is recorded.",
+        "Full-height visual inspection of rendered pages and diagrams remains pending.",
+        "Known live English publication differences in §§5.1–5.3 and §6.2 remain pending publication and post-publication verification."
+      ]
+    },
+    "post/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics/index.zh-tw.md": {
+      "source": "post/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics/index.ja.md",
+      "sourceHash": "a55a701697bb6480a385fe805b5ac866c683131f2302976ada151d228e251812",
+      "translationHash": "339b38a51c2b84cf1added3c03d9750d97ed97f839f505abfa2b5bd59dfaffd4",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Japanese source against this edition section by section across all 21 numbered subsections, the conclusion, examples, caveats and stated scope; discrepancies and corrections are detailed in progress.json."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared localized technical terms for magnetic materials, ferrofluid physics, particle interactions, hydrodynamics, instability, and applications; verified definitions and qualifications against the Japanese source and review evidence."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked inline equations, definitions, units, derivations, numerical examples and assumptions against the source and prior calculations recorded in progress.json; corrected substantiated formula and value discrepancies."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code examples are present. Inline notation and the three Mermaid diagram sources in this edition were checked for consistency and technical meaning."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared this edition’s references with the complete set of 63 unique URLs in the Japanese source; the URL set matches. This is parity evidence, not a fresh reachability check of every target."
+        }
+      },
+      "summary": "Completed an AI section-by-section alignment review of this existing translation against the current Japanese source, including meaning, terminology, mathematics, examples, caveats, diagrams and reference parity. Corrected findings are listed in the article progress record.",
+      "limitations": [
+        "AI review does not establish native-speaker idiom or style approval; no human language-editor sign-off is recorded.",
+        "Full-height visual inspection of rendered pages and diagrams remains pending.",
+        "Known live English publication differences in §§5.1–5.3 and §6.2 remain pending publication and post-publication verification."
+      ]
+    }
+  }
+}

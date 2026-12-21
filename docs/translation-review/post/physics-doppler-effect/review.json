@@ -1,0 +1,572 @@
+{
+  "version": 1,
+  "article": "post/physics-doppler-effect/index.md",
+  "reviewer": "Codex (AI)",
+  "reviewedAt": "2026-12-15",
+  "reviews": {
+    "post/physics-doppler-effect/index.en.md": {
+      "source": "post/physics-doppler-effect/index.md",
+      "sourceHash": "76c50e30d3bfde25f3c0e4b89d603fff41a76a6dbc212dc12c9bd57f732960dc",
+      "translationHash": "1dcbab93b753fdae11ee463244e1d130ca2ccd2817c4cc6ddd92f2374a839538",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven numbered sections and conclusion with the Japanese source: approach/recede example, sound versus light, single-radar radial component, ultrasound flow component, cosmological expansion and historical attribution are retained without identified omissions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the locale edition for consistent source/observer, medium, wavelength, radial velocity, redshift and Hubble–Lemaître terminology; specialized phrasing still needs native-language editorial review."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the acoustic equation and approach/recede sign convention, 440 Hz numerical example, relativistic light equations, redshift definition, scale-factor relation and absolute ultrasound shift equation with acute-angle convention."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked the one Mermaid wave-spacing diagram against the prose and source-motion direction. There are no executable code examples in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed all eight bibliography URLs are present and match the Japanese source; the references cover acoustic/light Doppler equations, radar, ultrasound, cosmological redshift, IAU naming history and Big Bang evidence."
+        }
+      },
+      "summary": "Reviewed the complete seven-section edition against the current Japanese source. Scientific statements were aligned to the linked OpenStax, NOAA/NWS, NCBI, NASA and IAU material; no translation defect remained in the checked scope.",
+      "limitations": [
+        "AI review is not native-speaker proofreading or specialist sign-off for this language.",
+        "This records source-to-translation editorial review and static Hugo output, not public-site publication parity.",
+        "Diagram and equation behavior was checked in generated HTML and theme initialization markup; final browser visual inspection at all viewport sizes remains outstanding."
+      ],
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect",
+        "https://openstax.org/books/university-physics-volume-3/pages/5-7-doppler-effect-for-light",
+        "https://forecast.weather.gov/glossary.php?word=doppler",
+        "https://www.ncbi.nlm.nih.gov/books/NBK459266/",
+        "https://science.nasa.gov/asset/webb/what-is-cosmological-redshift/",
+        "https://iauarchive.eso.org/news/pressreleases/detail/iau1812/",
+        "https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/big-bang-and-the-evolution-of-the-universe/",
+        "https://asd.gsfc.nasa.gov/archive/mather/faq/cosmology.html"
+      ],
+      "renderedPage": "Generated with Hugo 0.139.0 from an isolated content staging directory on 2026-12-15; generated output was inspected for article structure, equation delimiters, Mermaid block, bibliography and placeholders."
+    },
+    "post/physics-doppler-effect/index.de.md": {
+      "source": "post/physics-doppler-effect/index.md",
+      "sourceHash": "76c50e30d3bfde25f3c0e4b89d603fff41a76a6dbc212dc12c9bd57f732960dc",
+      "translationHash": "e369a04585b33107bcd8e7403756054c93df1b5c07ed79fe3d29915e04da4180",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven numbered sections and conclusion with the Japanese source: approach/recede example, sound versus light, single-radar radial component, ultrasound flow component, cosmological expansion and historical attribution are retained without identified omissions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the locale edition for consistent source/observer, medium, wavelength, radial velocity, redshift and Hubble–Lemaître terminology; specialized phrasing still needs native-language editorial review."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the acoustic equation and approach/recede sign convention, 440 Hz numerical example, relativistic light equations, redshift definition, scale-factor relation and absolute ultrasound shift equation with acute-angle convention."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked the one Mermaid wave-spacing diagram against the prose and source-motion direction. There are no executable code examples in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed all eight bibliography URLs are present and match the Japanese source; the references cover acoustic/light Doppler equations, radar, ultrasound, cosmological redshift, IAU naming history and Big Bang evidence."
+        }
+      },
+      "summary": "Reviewed the complete seven-section edition against the current Japanese source. Scientific statements were aligned to the linked OpenStax, NOAA/NWS, NCBI, NASA and IAU material; no translation defect remained in the checked scope.",
+      "limitations": [
+        "AI review is not native-speaker proofreading or specialist sign-off for this language.",
+        "This records source-to-translation editorial review and static Hugo output, not public-site publication parity.",
+        "Diagram and equation behavior was checked in generated HTML and theme initialization markup; final browser visual inspection at all viewport sizes remains outstanding."
+      ],
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect",
+        "https://openstax.org/books/university-physics-volume-3/pages/5-7-doppler-effect-for-light",
+        "https://forecast.weather.gov/glossary.php?word=doppler",
+        "https://www.ncbi.nlm.nih.gov/books/NBK459266/",
+        "https://science.nasa.gov/asset/webb/what-is-cosmological-redshift/",
+        "https://iauarchive.eso.org/news/pressreleases/detail/iau1812/",
+        "https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/big-bang-and-the-evolution-of-the-universe/",
+        "https://asd.gsfc.nasa.gov/archive/mather/faq/cosmology.html"
+      ],
+      "renderedPage": "Generated with Hugo 0.139.0 from an isolated content staging directory on 2026-12-15; generated output was inspected for article structure, equation delimiters, Mermaid block, bibliography and placeholders."
+    },
+    "post/physics-doppler-effect/index.es.md": {
+      "source": "post/physics-doppler-effect/index.md",
+      "sourceHash": "76c50e30d3bfde25f3c0e4b89d603fff41a76a6dbc212dc12c9bd57f732960dc",
+      "translationHash": "b4831a55517f05b5f9b6682a9d5f424a7702fbcf80c46bfd603f29d9ecb74326",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven numbered sections and conclusion with the Japanese source: approach/recede example, sound versus light, single-radar radial component, ultrasound flow component, cosmological expansion and historical attribution are retained without identified omissions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the locale edition for consistent source/observer, medium, wavelength, radial velocity, redshift and Hubble–Lemaître terminology; specialized phrasing still needs native-language editorial review."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the acoustic equation and approach/recede sign convention, 440 Hz numerical example, relativistic light equations, redshift definition, scale-factor relation and absolute ultrasound shift equation with acute-angle convention."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked the one Mermaid wave-spacing diagram against the prose and source-motion direction. There are no executable code examples in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed all eight bibliography URLs are present and match the Japanese source; the references cover acoustic/light Doppler equations, radar, ultrasound, cosmological redshift, IAU naming history and Big Bang evidence."
+        }
+      },
+      "summary": "Reviewed the complete seven-section edition against the current Japanese source. Scientific statements were aligned to the linked OpenStax, NOAA/NWS, NCBI, NASA and IAU material; no translation defect remained in the checked scope.",
+      "limitations": [
+        "AI review is not native-speaker proofreading or specialist sign-off for this language.",
+        "This records source-to-translation editorial review and static Hugo output, not public-site publication parity.",
+        "Diagram and equation behavior was checked in generated HTML and theme initialization markup; final browser visual inspection at all viewport sizes remains outstanding."
+      ],
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect",
+        "https://openstax.org/books/university-physics-volume-3/pages/5-7-doppler-effect-for-light",
+        "https://forecast.weather.gov/glossary.php?word=doppler",
+        "https://www.ncbi.nlm.nih.gov/books/NBK459266/",
+        "https://science.nasa.gov/asset/webb/what-is-cosmological-redshift/",
+        "https://iauarchive.eso.org/news/pressreleases/detail/iau1812/",
+        "https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/big-bang-and-the-evolution-of-the-universe/",
+        "https://asd.gsfc.nasa.gov/archive/mather/faq/cosmology.html"
+      ],
+      "renderedPage": "Generated with Hugo 0.139.0 from an isolated content staging directory on 2026-12-15; generated output was inspected for article structure, equation delimiters, Mermaid block, bibliography and placeholders."
+    },
+    "post/physics-doppler-effect/index.fr.md": {
+      "source": "post/physics-doppler-effect/index.md",
+      "sourceHash": "76c50e30d3bfde25f3c0e4b89d603fff41a76a6dbc212dc12c9bd57f732960dc",
+      "translationHash": "74f3bea55c9612f57400913126517b7d8ae64b747a2f196041de0187a5ff1641",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven numbered sections and conclusion with the Japanese source: approach/recede example, sound versus light, single-radar radial component, ultrasound flow component, cosmological expansion and historical attribution are retained without identified omissions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the locale edition for consistent source/observer, medium, wavelength, radial velocity, redshift and Hubble–Lemaître terminology; specialized phrasing still needs native-language editorial review."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the acoustic equation and approach/recede sign convention, 440 Hz numerical example, relativistic light equations, redshift definition, scale-factor relation and absolute ultrasound shift equation with acute-angle convention."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked the one Mermaid wave-spacing diagram against the prose and source-motion direction. There are no executable code examples in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed all eight bibliography URLs are present and match the Japanese source; the references cover acoustic/light Doppler equations, radar, ultrasound, cosmological redshift, IAU naming history and Big Bang evidence."
+        }
+      },
+      "summary": "Reviewed the complete seven-section edition against the current Japanese source. Scientific statements were aligned to the linked OpenStax, NOAA/NWS, NCBI, NASA and IAU material; no translation defect remained in the checked scope.",
+      "limitations": [
+        "AI review is not native-speaker proofreading or specialist sign-off for this language.",
+        "This records source-to-translation editorial review and static Hugo output, not public-site publication parity.",
+        "Diagram and equation behavior was checked in generated HTML and theme initialization markup; final browser visual inspection at all viewport sizes remains outstanding."
+      ],
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect",
+        "https://openstax.org/books/university-physics-volume-3/pages/5-7-doppler-effect-for-light",
+        "https://forecast.weather.gov/glossary.php?word=doppler",
+        "https://www.ncbi.nlm.nih.gov/books/NBK459266/",
+        "https://science.nasa.gov/asset/webb/what-is-cosmological-redshift/",
+        "https://iauarchive.eso.org/news/pressreleases/detail/iau1812/",
+        "https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/big-bang-and-the-evolution-of-the-universe/",
+        "https://asd.gsfc.nasa.gov/archive/mather/faq/cosmology.html"
+      ],
+      "renderedPage": "Generated with Hugo 0.139.0 from an isolated content staging directory on 2026-12-15; generated output was inspected for article structure, equation delimiters, Mermaid block, bibliography and placeholders."
+    },
+    "post/physics-doppler-effect/index.pt.md": {
+      "source": "post/physics-doppler-effect/index.md",
+      "sourceHash": "76c50e30d3bfde25f3c0e4b89d603fff41a76a6dbc212dc12c9bd57f732960dc",
+      "translationHash": "836546a71415e45c2195a97c5fb20fcb4cd5f797a99a2aeaeb682783d1903b1f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven numbered sections and conclusion with the Japanese source: approach/recede example, sound versus light, single-radar radial component, ultrasound flow component, cosmological expansion and historical attribution are retained without identified omissions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the locale edition for consistent source/observer, medium, wavelength, radial velocity, redshift and Hubble–Lemaître terminology; specialized phrasing still needs native-language editorial review."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the acoustic equation and approach/recede sign convention, 440 Hz numerical example, relativistic light equations, redshift definition, scale-factor relation and absolute ultrasound shift equation with acute-angle convention."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked the one Mermaid wave-spacing diagram against the prose and source-motion direction. There are no executable code examples in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed all eight bibliography URLs are present and match the Japanese source; the references cover acoustic/light Doppler equations, radar, ultrasound, cosmological redshift, IAU naming history and Big Bang evidence."
+        }
+      },
+      "summary": "Reviewed the complete seven-section edition against the current Japanese source. Scientific statements were aligned to the linked OpenStax, NOAA/NWS, NCBI, NASA and IAU material; no translation defect remained in the checked scope.",
+      "limitations": [
+        "AI review is not native-speaker proofreading or specialist sign-off for this language.",
+        "This records source-to-translation editorial review and static Hugo output, not public-site publication parity.",
+        "Diagram and equation behavior was checked in generated HTML and theme initialization markup; final browser visual inspection at all viewport sizes remains outstanding."
+      ],
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect",
+        "https://openstax.org/books/university-physics-volume-3/pages/5-7-doppler-effect-for-light",
+        "https://forecast.weather.gov/glossary.php?word=doppler",
+        "https://www.ncbi.nlm.nih.gov/books/NBK459266/",
+        "https://science.nasa.gov/asset/webb/what-is-cosmological-redshift/",
+        "https://iauarchive.eso.org/news/pressreleases/detail/iau1812/",
+        "https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/big-bang-and-the-evolution-of-the-universe/",
+        "https://asd.gsfc.nasa.gov/archive/mather/faq/cosmology.html"
+      ],
+      "renderedPage": "Generated with Hugo 0.139.0 from an isolated content staging directory on 2026-12-15; generated output was inspected for article structure, equation delimiters, Mermaid block, bibliography and placeholders."
+    },
+    "post/physics-doppler-effect/index.hi.md": {
+      "source": "post/physics-doppler-effect/index.md",
+      "sourceHash": "76c50e30d3bfde25f3c0e4b89d603fff41a76a6dbc212dc12c9bd57f732960dc",
+      "translationHash": "2b45af4cc936fbd8aa0896d88f33bccf055512c14e1eaafaad37ecbc34e18398",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven numbered sections and conclusion with the Japanese source: approach/recede example, sound versus light, single-radar radial component, ultrasound flow component, cosmological expansion and historical attribution are retained without identified omissions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the locale edition for consistent source/observer, medium, wavelength, radial velocity, redshift and Hubble–Lemaître terminology; specialized phrasing still needs native-language editorial review."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the acoustic equation and approach/recede sign convention, 440 Hz numerical example, relativistic light equations, redshift definition, scale-factor relation and absolute ultrasound shift equation with acute-angle convention."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked the one Mermaid wave-spacing diagram against the prose and source-motion direction. There are no executable code examples in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed all eight bibliography URLs are present and match the Japanese source; the references cover acoustic/light Doppler equations, radar, ultrasound, cosmological redshift, IAU naming history and Big Bang evidence."
+        }
+      },
+      "summary": "Reviewed the complete seven-section edition against the current Japanese source. Scientific statements were aligned to the linked OpenStax, NOAA/NWS, NCBI, NASA and IAU material; no translation defect remained in the checked scope.",
+      "limitations": [
+        "AI review is not native-speaker proofreading or specialist sign-off for this language.",
+        "This records source-to-translation editorial review and static Hugo output, not public-site publication parity.",
+        "Diagram and equation behavior was checked in generated HTML and theme initialization markup; final browser visual inspection at all viewport sizes remains outstanding."
+      ],
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect",
+        "https://openstax.org/books/university-physics-volume-3/pages/5-7-doppler-effect-for-light",
+        "https://forecast.weather.gov/glossary.php?word=doppler",
+        "https://www.ncbi.nlm.nih.gov/books/NBK459266/",
+        "https://science.nasa.gov/asset/webb/what-is-cosmological-redshift/",
+        "https://iauarchive.eso.org/news/pressreleases/detail/iau1812/",
+        "https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/big-bang-and-the-evolution-of-the-universe/",
+        "https://asd.gsfc.nasa.gov/archive/mather/faq/cosmology.html"
+      ],
+      "renderedPage": "Generated with Hugo 0.139.0 from an isolated content staging directory on 2026-12-15; generated output was inspected for article structure, equation delimiters, Mermaid block, bibliography and placeholders."
+    },
+    "post/physics-doppler-effect/index.id.md": {
+      "source": "post/physics-doppler-effect/index.md",
+      "sourceHash": "76c50e30d3bfde25f3c0e4b89d603fff41a76a6dbc212dc12c9bd57f732960dc",
+      "translationHash": "b3919d0d8bf026a9d6e3433c91287cbc3a43fc3c591601f0c14b792102a971c7",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven numbered sections and conclusion with the Japanese source: approach/recede example, sound versus light, single-radar radial component, ultrasound flow component, cosmological expansion and historical attribution are retained without identified omissions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the locale edition for consistent source/observer, medium, wavelength, radial velocity, redshift and Hubble–Lemaître terminology; specialized phrasing still needs native-language editorial review."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the acoustic equation and approach/recede sign convention, 440 Hz numerical example, relativistic light equations, redshift definition, scale-factor relation and absolute ultrasound shift equation with acute-angle convention."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked the one Mermaid wave-spacing diagram against the prose and source-motion direction. There are no executable code examples in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed all eight bibliography URLs are present and match the Japanese source; the references cover acoustic/light Doppler equations, radar, ultrasound, cosmological redshift, IAU naming history and Big Bang evidence."
+        }
+      },
+      "summary": "Reviewed the complete seven-section edition against the current Japanese source. Scientific statements were aligned to the linked OpenStax, NOAA/NWS, NCBI, NASA and IAU material; no translation defect remained in the checked scope.",
+      "limitations": [
+        "AI review is not native-speaker proofreading or specialist sign-off for this language.",
+        "This records source-to-translation editorial review and static Hugo output, not public-site publication parity.",
+        "Diagram and equation behavior was checked in generated HTML and theme initialization markup; final browser visual inspection at all viewport sizes remains outstanding."
+      ],
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect",
+        "https://openstax.org/books/university-physics-volume-3/pages/5-7-doppler-effect-for-light",
+        "https://forecast.weather.gov/glossary.php?word=doppler",
+        "https://www.ncbi.nlm.nih.gov/books/NBK459266/",
+        "https://science.nasa.gov/asset/webb/what-is-cosmological-redshift/",
+        "https://iauarchive.eso.org/news/pressreleases/detail/iau1812/",
+        "https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/big-bang-and-the-evolution-of-the-universe/",
+        "https://asd.gsfc.nasa.gov/archive/mather/faq/cosmology.html"
+      ],
+      "renderedPage": "Generated with Hugo 0.139.0 from an isolated content staging directory on 2026-12-15; generated output was inspected for article structure, equation delimiters, Mermaid block, bibliography and placeholders."
+    },
+    "post/physics-doppler-effect/index.ko.md": {
+      "source": "post/physics-doppler-effect/index.md",
+      "sourceHash": "76c50e30d3bfde25f3c0e4b89d603fff41a76a6dbc212dc12c9bd57f732960dc",
+      "translationHash": "685ead9b6aaee627d8d42ac2897b199971f36e144a3873128b10b706f33b6e26",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven numbered sections and conclusion with the Japanese source: approach/recede example, sound versus light, single-radar radial component, ultrasound flow component, cosmological expansion and historical attribution are retained without identified omissions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the locale edition for consistent source/observer, medium, wavelength, radial velocity, redshift and Hubble–Lemaître terminology; specialized phrasing still needs native-language editorial review."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the acoustic equation and approach/recede sign convention, 440 Hz numerical example, relativistic light equations, redshift definition, scale-factor relation and absolute ultrasound shift equation with acute-angle convention."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked the one Mermaid wave-spacing diagram against the prose and source-motion direction. There are no executable code examples in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed all eight bibliography URLs are present and match the Japanese source; the references cover acoustic/light Doppler equations, radar, ultrasound, cosmological redshift, IAU naming history and Big Bang evidence."
+        }
+      },
+      "summary": "Reviewed the complete seven-section edition against the current Japanese source. Scientific statements were aligned to the linked OpenStax, NOAA/NWS, NCBI, NASA and IAU material; no translation defect remained in the checked scope.",
+      "limitations": [
+        "AI review is not native-speaker proofreading or specialist sign-off for this language.",
+        "This records source-to-translation editorial review and static Hugo output, not public-site publication parity.",
+        "Diagram and equation behavior was checked in generated HTML and theme initialization markup; final browser visual inspection at all viewport sizes remains outstanding."
+      ],
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect",
+        "https://openstax.org/books/university-physics-volume-3/pages/5-7-doppler-effect-for-light",
+        "https://forecast.weather.gov/glossary.php?word=doppler",
+        "https://www.ncbi.nlm.nih.gov/books/NBK459266/",
+        "https://science.nasa.gov/asset/webb/what-is-cosmological-redshift/",
+        "https://iauarchive.eso.org/news/pressreleases/detail/iau1812/",
+        "https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/big-bang-and-the-evolution-of-the-universe/",
+        "https://asd.gsfc.nasa.gov/archive/mather/faq/cosmology.html"
+      ],
+      "renderedPage": "Generated with Hugo 0.139.0 from an isolated content staging directory on 2026-12-15; generated output was inspected for article structure, equation delimiters, Mermaid block, bibliography and placeholders."
+    },
+    "post/physics-doppler-effect/index.zh-cn.md": {
+      "source": "post/physics-doppler-effect/index.md",
+      "sourceHash": "76c50e30d3bfde25f3c0e4b89d603fff41a76a6dbc212dc12c9bd57f732960dc",
+      "translationHash": "c8a5511f4bb151f89e004e0e2a192063f2fc555005ce195c1e128776e08b9bda",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven numbered sections and conclusion with the Japanese source: approach/recede example, sound versus light, single-radar radial component, ultrasound flow component, cosmological expansion and historical attribution are retained without identified omissions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the locale edition for consistent source/observer, medium, wavelength, radial velocity, redshift and Hubble–Lemaître terminology; specialized phrasing still needs native-language editorial review."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the acoustic equation and approach/recede sign convention, 440 Hz numerical example, relativistic light equations, redshift definition, scale-factor relation and absolute ultrasound shift equation with acute-angle convention."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked the one Mermaid wave-spacing diagram against the prose and source-motion direction. There are no executable code examples in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed all eight bibliography URLs are present and match the Japanese source; the references cover acoustic/light Doppler equations, radar, ultrasound, cosmological redshift, IAU naming history and Big Bang evidence."
+        }
+      },
+      "summary": "Reviewed the complete seven-section edition against the current Japanese source. Scientific statements were aligned to the linked OpenStax, NOAA/NWS, NCBI, NASA and IAU material; no translation defect remained in the checked scope.",
+      "limitations": [
+        "AI review is not native-speaker proofreading or specialist sign-off for this language.",
+        "This records source-to-translation editorial review and static Hugo output, not public-site publication parity.",
+        "Diagram and equation behavior was checked in generated HTML and theme initialization markup; final browser visual inspection at all viewport sizes remains outstanding."
+      ],
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect",
+        "https://openstax.org/books/university-physics-volume-3/pages/5-7-doppler-effect-for-light",
+        "https://forecast.weather.gov/glossary.php?word=doppler",
+        "https://www.ncbi.nlm.nih.gov/books/NBK459266/",
+        "https://science.nasa.gov/asset/webb/what-is-cosmological-redshift/",
+        "https://iauarchive.eso.org/news/pressreleases/detail/iau1812/",
+        "https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/big-bang-and-the-evolution-of-the-universe/",
+        "https://asd.gsfc.nasa.gov/archive/mather/faq/cosmology.html"
+      ],
+      "renderedPage": "Generated with Hugo 0.139.0 from an isolated content staging directory on 2026-12-15; generated output was inspected for article structure, equation delimiters, Mermaid block, bibliography and placeholders."
+    },
+    "post/physics-doppler-effect/index.zh-tw.md": {
+      "source": "post/physics-doppler-effect/index.md",
+      "sourceHash": "76c50e30d3bfde25f3c0e4b89d603fff41a76a6dbc212dc12c9bd57f732960dc",
+      "translationHash": "67e226cc8ad351814117ee45ae3e86b53dfc7a79126127222f4b3a22b4d78e88",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven numbered sections and conclusion with the Japanese source: approach/recede example, sound versus light, single-radar radial component, ultrasound flow component, cosmological expansion and historical attribution are retained without identified omissions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the locale edition for consistent source/observer, medium, wavelength, radial velocity, redshift and Hubble–Lemaître terminology; specialized phrasing still needs native-language editorial review."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the acoustic equation and approach/recede sign convention, 440 Hz numerical example, relativistic light equations, redshift definition, scale-factor relation and absolute ultrasound shift equation with acute-angle convention."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked the one Mermaid wave-spacing diagram against the prose and source-motion direction. There are no executable code examples in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed all eight bibliography URLs are present and match the Japanese source; the references cover acoustic/light Doppler equations, radar, ultrasound, cosmological redshift, IAU naming history and Big Bang evidence."
+        }
+      },
+      "summary": "Reviewed the complete seven-section edition against the current Japanese source. Scientific statements were aligned to the linked OpenStax, NOAA/NWS, NCBI, NASA and IAU material; no translation defect remained in the checked scope.",
+      "limitations": [
+        "AI review is not native-speaker proofreading or specialist sign-off for this language.",
+        "This records source-to-translation editorial review and static Hugo output, not public-site publication parity.",
+        "Diagram and equation behavior was checked in generated HTML and theme initialization markup; final browser visual inspection at all viewport sizes remains outstanding."
+      ],
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect",
+        "https://openstax.org/books/university-physics-volume-3/pages/5-7-doppler-effect-for-light",
+        "https://forecast.weather.gov/glossary.php?word=doppler",
+        "https://www.ncbi.nlm.nih.gov/books/NBK459266/",
+        "https://science.nasa.gov/asset/webb/what-is-cosmological-redshift/",
+        "https://iauarchive.eso.org/news/pressreleases/detail/iau1812/",
+        "https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/big-bang-and-the-evolution-of-the-universe/",
+        "https://asd.gsfc.nasa.gov/archive/mather/faq/cosmology.html"
+      ],
+      "renderedPage": "Generated with Hugo 0.139.0 from an isolated content staging directory on 2026-12-15; generated output was inspected for article structure, equation delimiters, Mermaid block, bibliography and placeholders."
+    },
+    "post/physics-doppler-effect/index.ar.md": {
+      "source": "post/physics-doppler-effect/index.md",
+      "sourceHash": "76c50e30d3bfde25f3c0e4b89d603fff41a76a6dbc212dc12c9bd57f732960dc",
+      "translationHash": "567835d80351cacc4f4d0fc10aa5ef5acb3e361184051e1532aa71231ba33da3",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven numbered sections and conclusion with the Japanese source: approach/recede example, sound versus light, single-radar radial component, ultrasound flow component, cosmological expansion and historical attribution are retained without identified omissions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the locale edition for consistent source/observer, medium, wavelength, radial velocity, redshift and Hubble–Lemaître terminology; specialized phrasing still needs native-language editorial review."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the acoustic equation and approach/recede sign convention, 440 Hz numerical example, relativistic light equations, redshift definition, scale-factor relation and absolute ultrasound shift equation with acute-angle convention."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked the one Mermaid wave-spacing diagram against the prose and source-motion direction. There are no executable code examples in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed all eight bibliography URLs are present and match the Japanese source; the references cover acoustic/light Doppler equations, radar, ultrasound, cosmological redshift, IAU naming history and Big Bang evidence."
+        }
+      },
+      "summary": "Reviewed the complete seven-section edition against the current Japanese source. Scientific statements were aligned to the linked OpenStax, NOAA/NWS, NCBI, NASA and IAU material; no translation defect remained in the checked scope.",
+      "limitations": [
+        "AI review is not native-speaker proofreading or specialist sign-off for this language.",
+        "This records source-to-translation editorial review and static Hugo output, not public-site publication parity.",
+        "Diagram and equation behavior was checked in generated HTML and theme initialization markup; final browser visual inspection at all viewport sizes remains outstanding."
+      ],
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect",
+        "https://openstax.org/books/university-physics-volume-3/pages/5-7-doppler-effect-for-light",
+        "https://forecast.weather.gov/glossary.php?word=doppler",
+        "https://www.ncbi.nlm.nih.gov/books/NBK459266/",
+        "https://science.nasa.gov/asset/webb/what-is-cosmological-redshift/",
+        "https://iauarchive.eso.org/news/pressreleases/detail/iau1812/",
+        "https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/big-bang-and-the-evolution-of-the-universe/",
+        "https://asd.gsfc.nasa.gov/archive/mather/faq/cosmology.html"
+      ],
+      "renderedPage": "Generated with Hugo 0.139.0 from an isolated content staging directory on 2026-12-15; generated output was inspected for article structure, equation delimiters, Mermaid block, bibliography and placeholders."
+    },
+    "post/physics-doppler-effect/index.ru.md": {
+      "source": "post/physics-doppler-effect/index.md",
+      "sourceHash": "76c50e30d3bfde25f3c0e4b89d603fff41a76a6dbc212dc12c9bd57f732960dc",
+      "translationHash": "6f3f51a1406b60dc113b0ba8eee3477af35ee8203702018e65276589e6af332b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven numbered sections and conclusion with the Japanese source: approach/recede example, sound versus light, single-radar radial component, ultrasound flow component, cosmological expansion and historical attribution are retained without identified omissions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the locale edition for consistent source/observer, medium, wavelength, radial velocity, redshift and Hubble–Lemaître terminology; specialized phrasing still needs native-language editorial review."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the acoustic equation and approach/recede sign convention, 440 Hz numerical example, relativistic light equations, redshift definition, scale-factor relation and absolute ultrasound shift equation with acute-angle convention."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked the one Mermaid wave-spacing diagram against the prose and source-motion direction. There are no executable code examples in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed all eight bibliography URLs are present and match the Japanese source; the references cover acoustic/light Doppler equations, radar, ultrasound, cosmological redshift, IAU naming history and Big Bang evidence."
+        }
+      },
+      "summary": "Reviewed the complete seven-section edition against the current Japanese source. Scientific statements were aligned to the linked OpenStax, NOAA/NWS, NCBI, NASA and IAU material; no translation defect remained in the checked scope.",
+      "limitations": [
+        "AI review is not native-speaker proofreading or specialist sign-off for this language.",
+        "This records source-to-translation editorial review and static Hugo output, not public-site publication parity.",
+        "Diagram and equation behavior was checked in generated HTML and theme initialization markup; final browser visual inspection at all viewport sizes remains outstanding."
+      ],
+      "sources": [
+        "https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect",
+        "https://openstax.org/books/university-physics-volume-3/pages/5-7-doppler-effect-for-light",
+        "https://forecast.weather.gov/glossary.php?word=doppler",
+        "https://www.ncbi.nlm.nih.gov/books/NBK459266/",
+        "https://science.nasa.gov/asset/webb/what-is-cosmological-redshift/",
+        "https://iauarchive.eso.org/news/pressreleases/detail/iau1812/",
+        "https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/big-bang-and-the-evolution-of-the-universe/",
+        "https://asd.gsfc.nasa.gov/archive/mather/faq/cosmology.html"
+      ],
+      "renderedPage": "Generated with Hugo 0.139.0 from an isolated content staging directory on 2026-12-15; generated output was inspected for article structure, equation delimiters, Mermaid block, bibliography and placeholders."
+    }
+  }
+}

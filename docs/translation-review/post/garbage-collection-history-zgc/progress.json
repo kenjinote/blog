@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "article": "post/garbage-collection-history-zgc",
+  "updatedAt": "2026-12-19",
+  "status": "in_progress",
+  "editions": 14,
+  "source": "index.md",
+  "translations": 12,
+  "completed": [
+    "Corrected high-risk technical overclaims across source and 12 translations",
+    "Verified 2 C code bodies match source across all translations after comment removal",
+    "Confirmed nine primary-reference URLs appear across all 13 editions.",
+    "Confirmed no internal Markdown links occur in the 13 editions; the six listed external reference URLs were present in the prior generated pages.",
+    "Corrected section 3 in all 12 translations: removed unsupported quantified historical STW durations and the blanket claim that early collectors always stopped all application threads; retained the source’s collector/heap/application qualification.",
+    "Corrected section 3’s overbroad claim that Mark & Sweep underlies almost all advanced collectors; distinguished Go mark-sweep from V8 Major GC mark-compact and added primary references in all editions."
+  ],
+  "pending": [
+    "Complete full line-by-line prose and terminology review in every edition",
+    "Review rendered diagrams and browser/accessibility output",
+    "Obtain native-speaker review where available",
+    "Publish and check deployed pages",
+    "Rerun the isolated article build and render checks after the 2026-12-19 section 6/conclusion edits; prior HTML evidence is stale."
+  ]
+}

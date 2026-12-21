@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.fr.md": {
+      "source": "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ja.md",
+      "sourceHash": "2b8226675bf3882c8fb07bbc10bbb5d26ba38b3b45d0869106f85689fc64086b",
+      "translationHash": "78fe1a3bea20a180c73e6055f4b301c18cbc8073e8e0bd8d394a8699b4ce9f39",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete French edition with the Japanese source across meaning, terminology, mathematics, diagrams/code, references and links. Restored the procrastination example, Medea’s context and lament, and the central philosophical question; aligned the diagram with the general penalty condition.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete edition by corresponding content (French groups multiple source sections). Checked the strict three-part definition, Socratic/Medea/Ovid framing, Plato/Aristotle, Davidson, Watson/Holton/Rorty/Mele, discounting, neuroeconomic findings/limits, self-control strategies and conclusion. Restored the missing procrastination example, the context and translated lament from Medea, and the section roadmap."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked akrasia/faiblesse de la volonté/incontinence and continence, practical syllogism and Aristotelian states, Davidsonian conditional vs. all-out judgments, Watson’s valuation/motivation distinction, Holton’s resolution/reconsideration, exponential/hyperbolic discounting, pre-engagement and bundling."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the exponential value ratio and time cancellation, hyperbolic value/rate functions, beta-delta notation, crossing at t*=7 and the t=0/4/7/9/10 values. Independently recalculated all table values and the N=4, tau=10 bundle at t=9 (LL≈52.68, SS≈50.73). The prose C=15 example is source-supported; the diagram now uses V_SS(t)-C < V_LL(t)."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared Mermaid diagrams with the source: practical-syllogism graph 7 actual nodes/6 edges; self-control graph 9 actual nodes/8 edges. Labels and relationships correspond. No executable fenced code block occurs in either edition."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 32 bibliography rows exactly against the Japanese source, including all seven Markdown DOI labels and destination URLs. Publisher DOI landing-page content could not be independently retrieved because review-browser requests encountered redirects/403 responses."
+        }
+      },
+      "limitations": [
+        "AI review by Codex; no human/native-speaker certification.",
+        "Evidence applies to these exact source and translation hashes; subsequent edits make it stale.",
+        "Publisher DOI landing-page content was not independently fetched; bibliography parity and link targets were compared.",
+        "Public deployment/post-publication verification remain pending; other translations of this article and the site-wide queue remain incomplete."
+      ]
+    }
+  }
+}

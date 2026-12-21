@@ -1,6 +1,5 @@
 ---
 title: "Carl Friedrich Gauß: Leben und Leistungen des Fürsten der Mathematiker"
-date: "2026-09-24T19:44:38+09:00"
 description: "Eine detaillierte Erklärung des Lebens, erstaunlicher Episoden und der immensen Beiträge zur modernen Wissenschaft von Carl Friedrich Gauß, bekannt als der 'Fürst der Mathematiker'."
 slug: "gauss"
 date: 2026-09-20T19:10:00+09:00
@@ -92,7 +91,7 @@ Das Talent von Gauß beschränkte sich nicht auf die reine Mathematik; er erziel
 
 Am 1. Januar 1801 entdeckte der italienische Astronom Giuseppe Piazzi einen neuen Himmelskörper (später Zwergplanet Ceres genannt). Nach einigen Tagen der Beobachtung verschwand der Himmelskörper jedoch hinter der Sonne und geriet aus den Augen. Astronomen der Zeit versuchten, seine weitere Bahn aus nur wenigen Tagen Beobachtungsdaten vorherzusagen, scheiterten jedoch alle.
 
-Hier kam Gauß ins Spiel. Er berechnete die Bahn von Ceres mit einer neuen mathematischen Technik, die er seit einiger Zeit heimlich aufgebaut hatte, der **„[Methode der kleinsten Quadrate](https://kenji.blog/de/p/method-of-least-squares/)“**. Die [Methode der kleinsten Quadrate](https://kenji.blog/de/p/method-of-least-squares/) ist ein Verfahren zur Schätzung der wahrscheinlichsten Parameter, um die in den Beobachtungsdaten enthaltenen Fehler zu minimieren.
+Gauss berechnete die Ceresbahn aus einer kleinen Zahl von Beobachtungen; seine Vorhersage trug dazu bei, Ceres Ende 1801 wiederzufinden. Auch die Methode der kleinsten Quadrate spielte bei der Verbesserung der Bahn eine Rolle. Das konkrete Verfahren der ersten Berechnung war jedoch nicht identisch mit der Methode, die Gauss später veröffentlichte. Gauss schrieb selbst, dass er das Verfahren nach seiner ersten Anwendung grundlegend verändert habe. Daher wäre es zu vereinfachend zu behaupten, er habe die Bahn ausschließlich mit der heute bekannten, vollständig ausgearbeiteten Form der kleinsten Quadrate berechnet ([Gauss’ Bericht über seine Bahnberechnung](https://mathshistory.st-andrews.ac.uk/Extras/Gauss_preface/), [NASA-Geschichte der Erforschung kleiner Himmelskörper](https://www.nasa.gov/wp-content/uploads/2025/07/a-history-of-near-earth-object-research-sp-4235.pdf#page=29)).
 
 Unter der Annahme, dass der beobachtete Wert $y_i$ und der theoretische Wert $f(x_i, \boldsymbol{\theta})$ ist, finden wir den Parameter $\boldsymbol{\theta}$, der die Summe der quadratischen Fehler $S$ minimiert.
 
@@ -105,7 +104,7 @@ Die von Gauß berechnete vorhergesagte Position wich stark von den Vorhersagen a
 ```mermaid
 flowchart TD
     A["Januar 1801: Entdeckung von Ceres durch Piazzi"] --> B["Ceres verschwindet hinter der Sonne und ist verloren"]
-    B --> C["Bahnberechnung mit der 'Methode der kleinsten Quadrate' durch Gauß"]
+    B --> C["Berechnung und Verbesserung der Bahn"]
     C --> D["Erfolgreiche erneute Beobachtung an der von Gauß angegebenen Position"]
     D --> E["1807: Ernennung zum Direktor der Sternwarte Göttingen"]
 ```

@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/eye_strain_relief/index.zh-cn.md": {
+      "reviewKind": "ai",
+      "source": "post/eye_strain_relief/index.md",
+      "sourceHash": "853c55acea4fffa4e974c1c228e0b47d241f329714cde38a0780db6ff5964c0c",
+      "translationHash": "85b91f044600d3f59ce8c8984d361c147f6e13e1b1bc682d0a15cf7a2c3d0958",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "已按段落将简体中文全文与修订后的日文原文对照。检查了症状、相关因素、证据边界和建议，并删除缺乏依据的医学断言、虚构的原因占比图及对特定显示器或设置的效果承诺。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "已核对数字视疲劳、色差、调节需求、PWM与时间光调制、ICC配置文件、电子墨水屏及20-20-20规则等术语，章节结构与原文一致。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "已对照普朗克–爱因斯坦关系、柯西近似、A≈1/d估算、PWM占空比模型、tanθ=h/d及60厘米和15度的计算。删除不适合用于描述眼睛的薄透镜公式和多余的韦伯–费希纳公式。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "已检查Python tkinter示例：使用after和mainloop进行非阻塞的可选提醒。并核对了因素、色彩设置和照明三个Mermaid图与原文的对应关系。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "确认站内柯西文章的简体中文版本存在，并核对了AAO、Cochrane、欧盟委员会SCHEER、OSHA和AOA五个参考来源的目标及主题。未测试所有外部URL的完整网络可达性或生成HTML中的点击行为。"
+        }
+      },
+      "summary": "已依据修订后的日文原文重写简体中文全文。修正了蓝光导致视网膜损伤、蓝光焦点位于视网膜前、睫状肌痉挛、PWM导致恶心及高刷新率减轻视疲劳等缺乏依据的说法，删除虚构的原因和光谱图。更新了颜色、夜间设置、照明、电子墨水、姿势和休息相关内容，补充五项参考资料，并核对公式、代码和图表。",
+      "limitations": [
+        "校阅由Codex (AI)完成；尚无简体中文母语编辑的语言审校记录。",
+        "尚未全面检查外部URL可达性、生成HTML、构建、发布及发布后验证。"
+      ]
+    }
+  }
+}

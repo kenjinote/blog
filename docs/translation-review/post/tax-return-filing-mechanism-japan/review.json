@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/tax-return-filing-mechanism-japan/index.ar.md": {
+      "source": "post/tax-return-filing-mechanism-japan/index.md",
+      "sourceHash": "e1608bb91675e305b322f4f5cf201b9d841f6503ab1b77f9329e544919261fe1",
+      "translationHash": "cbc7e4a6a8cf82ddc8af95d769a4d227231360d96dde790bda3614ff943edfa6",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で源泉徴収、申告要否、青白申告、控除を照合。副業所得と住民税の扱いを補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "国税庁資料で2026年分の基礎控除と青色申告特別控除を確認。2027年分以後の改正確認を案内。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "課税所得650万円の税率別計算を追加。段階税率の境界と合計を数値テスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。青白申告の図を更新し13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "国税庁の源泉徴収史、2026年改正、青色申告、医療費、寄附金の資料を追加。"
+        }
+      },
+      "summary": "2026年の基礎控除、青色申告の追加要件、医療費控除の下限と選択適用、ふるさと納税の申告を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。税理士およびネイティブ言語編集者の確認は未実施。",
+        "制度は年分や個別事情により変わる。13版の図と数式をEdgeで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/tax-return-filing-mechanism-japan/index.de.md": {
+      "source": "post/tax-return-filing-mechanism-japan/index.md",
+      "sourceHash": "e1608bb91675e305b322f4f5cf201b9d841f6503ab1b77f9329e544919261fe1",
+      "translationHash": "0483c50b25e8ee1ff852d4f9973d4b06d64b8fc33003df916f25c3d06a6a41cc",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で源泉徴収、申告要否、青白申告、控除を照合。副業所得と住民税の扱いを補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "国税庁資料で2026年分の基礎控除と青色申告特別控除を確認。2027年分以後の改正確認を案内。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "課税所得650万円の税率別計算を追加。段階税率の境界と合計を数値テスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。青白申告の図を更新し13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "国税庁の源泉徴収史、2026年改正、青色申告、医療費、寄附金の資料を追加。"
+        }
+      },
+      "summary": "2026年の基礎控除、青色申告の追加要件、医療費控除の下限と選択適用、ふるさと納税の申告を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。税理士およびネイティブ言語編集者の確認は未実施。",
+        "制度は年分や個別事情により変わる。13版の図と数式をEdgeで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/tax-return-filing-mechanism-japan/index.en.md": {
+      "source": "post/tax-return-filing-mechanism-japan/index.md",
+      "sourceHash": "e1608bb91675e305b322f4f5cf201b9d841f6503ab1b77f9329e544919261fe1",
+      "translationHash": "e5e7cb971a979109d8e4c2e6ae499aa43e50904c2a0cd0bf276003b7f9c59cea",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で源泉徴収、申告要否、青白申告、控除を照合。副業所得と住民税の扱いを補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "国税庁資料で2026年分の基礎控除と青色申告特別控除を確認。2027年分以後の改正確認を案内。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "課税所得650万円の税率別計算を追加。段階税率の境界と合計を数値テスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。青白申告の図を更新し13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "国税庁の源泉徴収史、2026年改正、青色申告、医療費、寄附金の資料を追加。"
+        }
+      },
+      "summary": "2026年の基礎控除、青色申告の追加要件、医療費控除の下限と選択適用、ふるさと納税の申告を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。税理士およびネイティブ言語編集者の確認は未実施。",
+        "制度は年分や個別事情により変わる。13版の図と数式をEdgeで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/tax-return-filing-mechanism-japan/index.es.md": {
+      "source": "post/tax-return-filing-mechanism-japan/index.md",
+      "sourceHash": "e1608bb91675e305b322f4f5cf201b9d841f6503ab1b77f9329e544919261fe1",
+      "translationHash": "31a4af8aacd0a39d50e3b30110d4f8041612fbf5a6705ff59b5c135a492cd243",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で源泉徴収、申告要否、青白申告、控除を照合。副業所得と住民税の扱いを補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "国税庁資料で2026年分の基礎控除と青色申告特別控除を確認。2027年分以後の改正確認を案内。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "課税所得650万円の税率別計算を追加。段階税率の境界と合計を数値テスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。青白申告の図を更新し13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "国税庁の源泉徴収史、2026年改正、青色申告、医療費、寄附金の資料を追加。"
+        }
+      },
+      "summary": "2026年の基礎控除、青色申告の追加要件、医療費控除の下限と選択適用、ふるさと納税の申告を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。税理士およびネイティブ言語編集者の確認は未実施。",
+        "制度は年分や個別事情により変わる。13版の図と数式をEdgeで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/tax-return-filing-mechanism-japan/index.fr.md": {
+      "source": "post/tax-return-filing-mechanism-japan/index.md",
+      "sourceHash": "e1608bb91675e305b322f4f5cf201b9d841f6503ab1b77f9329e544919261fe1",
+      "translationHash": "fdae53fc4ba189fa8cea9222d94d63c0c1c65f5b991a02cadc8ccd1021110a7c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で源泉徴収、申告要否、青白申告、控除を照合。副業所得と住民税の扱いを補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "国税庁資料で2026年分の基礎控除と青色申告特別控除を確認。2027年分以後の改正確認を案内。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "課税所得650万円の税率別計算を追加。段階税率の境界と合計を数値テスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。青白申告の図を更新し13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "国税庁の源泉徴収史、2026年改正、青色申告、医療費、寄附金の資料を追加。"
+        }
+      },
+      "summary": "2026年の基礎控除、青色申告の追加要件、医療費控除の下限と選択適用、ふるさと納税の申告を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。税理士およびネイティブ言語編集者の確認は未実施。",
+        "制度は年分や個別事情により変わる。13版の図と数式をEdgeで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/tax-return-filing-mechanism-japan/index.hi.md": {
+      "source": "post/tax-return-filing-mechanism-japan/index.md",
+      "sourceHash": "e1608bb91675e305b322f4f5cf201b9d841f6503ab1b77f9329e544919261fe1",
+      "translationHash": "3187924fd4cb7a70db82114e274e3579b5d6b865e232ff3b113184b8b17f0b64",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で源泉徴収、申告要否、青白申告、控除を照合。副業所得と住民税の扱いを補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "国税庁資料で2026年分の基礎控除と青色申告特別控除を確認。2027年分以後の改正確認を案内。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "課税所得650万円の税率別計算を追加。段階税率の境界と合計を数値テスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。青白申告の図を更新し13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "国税庁の源泉徴収史、2026年改正、青色申告、医療費、寄附金の資料を追加。"
+        }
+      },
+      "summary": "2026年の基礎控除、青色申告の追加要件、医療費控除の下限と選択適用、ふるさと納税の申告を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。税理士およびネイティブ言語編集者の確認は未実施。",
+        "制度は年分や個別事情により変わる。13版の図と数式をEdgeで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/tax-return-filing-mechanism-japan/index.id.md": {
+      "source": "post/tax-return-filing-mechanism-japan/index.md",
+      "sourceHash": "e1608bb91675e305b322f4f5cf201b9d841f6503ab1b77f9329e544919261fe1",
+      "translationHash": "634c8b3465813417534dca1e835e61837a7a269815bd2604a1fdc10a923b9b77",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で源泉徴収、申告要否、青白申告、控除を照合。副業所得と住民税の扱いを補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "国税庁資料で2026年分の基礎控除と青色申告特別控除を確認。2027年分以後の改正確認を案内。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "課税所得650万円の税率別計算を追加。段階税率の境界と合計を数値テスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。青白申告の図を更新し13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "国税庁の源泉徴収史、2026年改正、青色申告、医療費、寄附金の資料を追加。"
+        }
+      },
+      "summary": "2026年の基礎控除、青色申告の追加要件、医療費控除の下限と選択適用、ふるさと納税の申告を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。税理士およびネイティブ言語編集者の確認は未実施。",
+        "制度は年分や個別事情により変わる。13版の図と数式をEdgeで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/tax-return-filing-mechanism-japan/index.ko.md": {
+      "source": "post/tax-return-filing-mechanism-japan/index.md",
+      "sourceHash": "e1608bb91675e305b322f4f5cf201b9d841f6503ab1b77f9329e544919261fe1",
+      "translationHash": "8413a6e8265ab82ce4b7d5e062ae0b1039921a608c7e5e3ded074570738330f0",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で源泉徴収、申告要否、青白申告、控除を照合。副業所得と住民税の扱いを補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "国税庁資料で2026年分の基礎控除と青色申告特別控除を確認。2027年分以後の改正確認を案内。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "課税所得650万円の税率別計算を追加。段階税率の境界と合計を数値テスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。青白申告の図を更新し13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "国税庁の源泉徴収史、2026年改正、青色申告、医療費、寄附金の資料を追加。"
+        }
+      },
+      "summary": "2026年の基礎控除、青色申告の追加要件、医療費控除の下限と選択適用、ふるさと納税の申告を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。税理士およびネイティブ言語編集者の確認は未実施。",
+        "制度は年分や個別事情により変わる。13版の図と数式をEdgeで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/tax-return-filing-mechanism-japan/index.pt.md": {
+      "source": "post/tax-return-filing-mechanism-japan/index.md",
+      "sourceHash": "e1608bb91675e305b322f4f5cf201b9d841f6503ab1b77f9329e544919261fe1",
+      "translationHash": "eae8547628ec3dc231c8dd2add8440cebe9c40d1e77e6d704a664513620a90ff",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で源泉徴収、申告要否、青白申告、控除を照合。副業所得と住民税の扱いを補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "国税庁資料で2026年分の基礎控除と青色申告特別控除を確認。2027年分以後の改正確認を案内。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "課税所得650万円の税率別計算を追加。段階税率の境界と合計を数値テスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。青白申告の図を更新し13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "国税庁の源泉徴収史、2026年改正、青色申告、医療費、寄附金の資料を追加。"
+        }
+      },
+      "summary": "2026年の基礎控除、青色申告の追加要件、医療費控除の下限と選択適用、ふるさと納税の申告を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。税理士およびネイティブ言語編集者の確認は未実施。",
+        "制度は年分や個別事情により変わる。13版の図と数式をEdgeで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/tax-return-filing-mechanism-japan/index.ru.md": {
+      "source": "post/tax-return-filing-mechanism-japan/index.md",
+      "sourceHash": "e1608bb91675e305b322f4f5cf201b9d841f6503ab1b77f9329e544919261fe1",
+      "translationHash": "23509c2c81637c7c8c9aa571c59ea81bdce5128f422b7f3e4815addb13c8d93d",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で源泉徴収、申告要否、青白申告、控除を照合。副業所得と住民税の扱いを補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "国税庁資料で2026年分の基礎控除と青色申告特別控除を確認。2027年分以後の改正確認を案内。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "課税所得650万円の税率別計算を追加。段階税率の境界と合計を数値テスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。青白申告の図を更新し13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "国税庁の源泉徴収史、2026年改正、青色申告、医療費、寄附金の資料を追加。"
+        }
+      },
+      "summary": "2026年の基礎控除、青色申告の追加要件、医療費控除の下限と選択適用、ふるさと納税の申告を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。税理士およびネイティブ言語編集者の確認は未実施。",
+        "制度は年分や個別事情により変わる。13版の図と数式をEdgeで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/tax-return-filing-mechanism-japan/index.zh-cn.md": {
+      "source": "post/tax-return-filing-mechanism-japan/index.md",
+      "sourceHash": "e1608bb91675e305b322f4f5cf201b9d841f6503ab1b77f9329e544919261fe1",
+      "translationHash": "5b50dec36656b1c3dcb74ba84f2db50369eea2dbe4c36bc8608be734496d90ac",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で源泉徴収、申告要否、青白申告、控除を照合。副業所得と住民税の扱いを補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "国税庁資料で2026年分の基礎控除と青色申告特別控除を確認。2027年分以後の改正確認を案内。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "課税所得650万円の税率別計算を追加。段階税率の境界と合計を数値テスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。青白申告の図を更新し13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "国税庁の源泉徴収史、2026年改正、青色申告、医療費、寄附金の資料を追加。"
+        }
+      },
+      "summary": "2026年の基礎控除、青色申告の追加要件、医療費控除の下限と選択適用、ふるさと納税の申告を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。税理士およびネイティブ言語編集者の確認は未実施。",
+        "制度は年分や個別事情により変わる。13版の図と数式をEdgeで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/tax-return-filing-mechanism-japan/index.zh-tw.md": {
+      "source": "post/tax-return-filing-mechanism-japan/index.md",
+      "sourceHash": "e1608bb91675e305b322f4f5cf201b9d841f6503ab1b77f9329e544919261fe1",
+      "translationHash": "df459415c773778b2dbcc9f783dc163508e17b4a8257f8b86b8bad81ef48104c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で源泉徴収、申告要否、青白申告、控除を照合。副業所得と住民税の扱いを補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "国税庁資料で2026年分の基礎控除と青色申告特別控除を確認。2027年分以後の改正確認を案内。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "課税所得650万円の税率別計算を追加。段階税率の境界と合計を数値テスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。青白申告の図を更新し13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "国税庁の源泉徴収史、2026年改正、青色申告、医療費、寄附金の資料を追加。"
+        }
+      },
+      "summary": "2026年の基礎控除、青色申告の追加要件、医療費控除の下限と選択適用、ふるさと納税の申告を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。税理士およびネイティブ言語編集者の確認は未実施。",
+        "制度は年分や個別事情により変わる。13版の図と数式をEdgeで確認。公開後確認は未実施。"
+      ]
+    }
+  }
+}

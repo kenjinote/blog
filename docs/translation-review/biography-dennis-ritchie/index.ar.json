@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-dennis-ritchie/index.ar.md": {
+      "source": "post/biography-dennis-ritchie/index.md",
+      "sourceHash": "c398a9d19ec73a418b4e41e8a6a10dfb07f4afc7272e292be053b91319d7127d",
+      "translationHash": "7adfb98734cb0059959a2a42d658b5699602a5bf2120ef93275761421776cf65",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Arabic edition with the revised Japanese source. Corrected the Harvard doctorate claim, UNIX's PDP-7/Space Travel origin and the collaborative roles, C's development range and portability claims, UNIX-philosophy attribution, OS lineage, awards and unsupported Steve Jobs comparison/quote."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Arabic transliteration and distinctions for Dennis Ritchie, Ken Thompson, Bell Labs, Multics, PDP-7, UNIX, C, B, kernel, BSD, Linux and Android."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or quantitative reasoning. Verified dates and degree/award chronology against historical references."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code. Reviewed the Mermaid diagram labels and lineage; no rendered diagram inspection claimed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added five references matching the Japanese source: Computer History Museum profile and Unix history, Ritchie's C-language history, dissertation record, and Brian Kernighan's memorial tribute."
+        }
+      },
+      "summary": "AI proofreading of the complete Arabic edition against the revised Japanese source. Corrected educational history, UNIX and C development, portability and later OS lineage; removed unsupported quote and comparison; fixed duplicate date metadata and added matching sources.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent Arabic native-speaker copyedit is claimed.",
+        "Evidence applies only to the exact Japanese source and Arabic translation hashes listed.",
+        "Eleven translations remain to be compared with this revised source. Article rendering and public deployment/live verification remain pending."
+      ]
+    }
+  }
+}

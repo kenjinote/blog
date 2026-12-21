@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/apportionment-paradoxes-alabama-paradox-hamilton-jefferson-fair-representation/index.ar.md": {
+      "source": "post/apportionment-paradoxes-alabama-paradox-hamilton-jefferson-fair-representation/index.ja.md",
+      "sourceHash": "831ced1f165a1bfdea82825d4ac962f9358b4dd21ccd5a3a3a9e776b59506d94",
+      "translationHash": "7550ab7e2e6f6fe03ccf950b200b1a2b26c4b5f96b1b94e105b33ee1d5409012",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Arabic article with the Japanese source. Restored the Hamilton allocation steps and 1850 Vinton history; the historical Alabama figures, full population and new-states paradox examples and tables; divisor-method explanations; Webster quota counterexamples; theorem outline and conclusion. Corrected the signpost boundary rule to state tie handling and translated the Hamilton formula annotations.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven chapters. Restored materially omitted explanatory sections and examples; verified the Alabama, population, new-state, Webster and theorem descriptions against the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent Arabic names for Hamilton/largest-remainder/Hare-Niemeyer, divisor/signpost/highest-averages methods, quota rule, seat/population monotonicity, and the Balinski-Young theorem."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked definitions, quota bounds, Hamilton remainder allocation, all five divisor signposts, priority relations, 3-state paradox values, Webster lower/upper quota examples, and theorem thresholds. Corrected strict signpost boundaries and explicit tie handling. Display equations are sometimes combined, but the source expressions and numeric values are represented."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams: the Arabic version contains the same two diagrams and preserves their concepts, node relationships, and flow; labels are Arabic."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither the Japanese source nor Arabic translation contains Markdown links or inline HTML anchors."
+        }
+      },
+      "limitations": [
+        "This review was performed by Codex (AI), not a human reviewer; an Arabic-native editor can still refine literary fluency and specialist terminology.",
+        "Historical and institutional claims were checked for fidelity to the supplied Japanese source, not independently fact-checked against external references.",
+        "This is the first of 12 translated locales reviewed for this article; 11 locales remain. No public deployment was performed."
+      ]
+    }
+  }
+}

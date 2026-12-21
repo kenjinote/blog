@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/audio-fingerprinting-shazam-constellation-map-blind-source-separation-ica-dsp/index.hi.md": {
+      "source": "post/audio-fingerprinting-shazam-constellation-map-blind-source-separation-ica-dsp/index.ja.md",
+      "sourceHash": "b8d33d4f10136948b6a6e9619ae5fd85d0ebdb64e17c4da29dc40fe3669a6ed5",
+      "translationHash": "4d8e70436fe5c5edab20e01d7a06a8b6ebdd8ae344a2b1ac08fd9e7f12b7497a",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the Hindi article against Japanese and restored the complete chapter structure, missing equations and diagrams, and full Python implementation. Corrected the cross-correlation operation estimate, STFT uncertainty conflation, absolute robustness and collision claims, O(1) retrieval claims, and guarantees of perfect ICA separation.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all chapters from perceptual hashing and constellation matching through PCA, ICA, frequency-domain mixtures, and modern fingerprints. Restored omitted technical sections and qualified claims that implied exact results in all conditions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Hindi technical wording and retained recognizable terms for STFT, Hann window, constellation map, anchor-target, inverted index, whitening, kurtosis, negentropy, FastICA, FD-ICA, IVA, and contrastive learning."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Audited 32 displayed equation blocks and inline variables for normalized correlation, STFT and uncertainty versus DFT spacing, local maxima, target zone and packed hash, time-offset voting, PCA whitening/rotation freedom, ICA contrasts/FastICA, and frequency-domain mixing."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Replaced the incomplete translation sample with the complete Japanese implementation. Static executable ASTs match after excluding docstrings; code was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and the comparison table. Neither body has Markdown hyperlinks."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native Hindi editor proofread the wording.",
+        "Historical and technical assertions were compared against the supplied Japanese source, not independently fact-checked against external primary sources.",
+        "Python was statically compared but not executed; demonstration output was not verified.",
+        "No deployment or post-publication verification was performed."
+      ]
+    }
+  }
+}

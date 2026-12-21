@@ -1,0 +1,468 @@
+{
+  "version": 1,
+  "slug": "crdt-local-first-software",
+  "reviewer": "Codex (AI)",
+  "reviewerKind": "ai",
+  "reviewedAt": "2026-12-01",
+  "source": "post/crdt-local-first-software/index.md",
+  "sourceHash": "38aaf4345f3daea6ed53d09c8a36815d39e95ac6ecb475011cd4e565481ccc1b",
+  "comparisonBase": {
+    "japanese": "post/crdt-local-first-software/index.md",
+    "japaneseHash": "38aaf4345f3daea6ed53d09c8a36815d39e95ac6ecb475011cd4e565481ccc1b",
+    "english": "post/crdt-local-first-software/index.en.md",
+    "englishHash": "b1db3a99aa1cd9973414dc39015d4b515d5541033a133b4677567913dd85642d"
+  },
+  "scope": [
+    "meaning",
+    "terminology",
+    "mathematics",
+    "code",
+    "links"
+  ],
+  "reviews": {
+    "post/crdt-local-first-software/index.ar.md": {
+      "translationHash": "dda303cb9ccfbd357b9dc46ee8b071067c72946b3ee12ba3efc62174f12df269",
+      "reviewedAt": "2026-12-01",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "全文を日本語原文および英語版と照合し、オフライン機能、プライバシー、競合統合、適用条件、結論の主張を確認。保証を超える断定や製品採用の未確認主張を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CRDT、CvRDT/CmRDT、OT、join-semilattice、因果順序、Lamport Clock、Vector Clock、Yjs、Automergeの用語と説明を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "CvRDTマージの交換・結合・冪等性、G-Counterのmaxマージ、Lamport Clockの因果順序の片方向性、Vector Clockの適用範囲を照合。半束の定義と配送・因果条件の誤りを修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "YjsとAutomergeの例、API呼び出し、コードフェンス、出力説明を全翻訳で照合。Yjs例は固定された出力候補ではなく両レプリカの同一性を比較する形に修正。コード実行とMermaid描画は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の参考資料URLを照合し、全13版で同じ5件の一次資料（Local-first、CRDT論文、Yjs、Automerge API/merge rules）を確認。URL到達性の網羅的な再確認は未実施。"
+        }
+      },
+      "summary": "日本語原文および英語版と全文を照合。ローカルファーストの保証範囲、CRDT/OTの前提、数学的用語、Yjs/Automergeの説明とコード、参照リンクの不正確な記述を確認・修正。",
+      "source": "post/crdt-local-first-software/index.md",
+      "sourceHash": "38aaf4345f3daea6ed53d09c8a36815d39e95ac6ecb475011cd4e565481ccc1b",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語の母語話者・専門家による独立校閲は未実施。",
+        "コード例とMermaid図は静的に確認したが、実行・描画していない。",
+        "サイトビルド、公開、公開後確認は未実施。",
+        "参考URLの到達性を全件再確認していない。"
+      ]
+    },
+    "post/crdt-local-first-software/index.de.md": {
+      "translationHash": "96f7da1d690d9c6239155521528e795bb90bbb323be65258729f136704096e0f",
+      "reviewedAt": "2026-12-01",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "全文を日本語原文および英語版と照合し、オフライン機能、プライバシー、競合統合、適用条件、結論の主張を確認。保証を超える断定や製品採用の未確認主張を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CRDT、CvRDT/CmRDT、OT、join-semilattice、因果順序、Lamport Clock、Vector Clock、Yjs、Automergeの用語と説明を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "CvRDTマージの交換・結合・冪等性、G-Counterのmaxマージ、Lamport Clockの因果順序の片方向性、Vector Clockの適用範囲を照合。半束の定義と配送・因果条件の誤りを修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "YjsとAutomergeの例、API呼び出し、コードフェンス、出力説明を全翻訳で照合。Yjs例は固定された出力候補ではなく両レプリカの同一性を比較する形に修正。コード実行とMermaid描画は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の参考資料URLを照合し、全13版で同じ5件の一次資料（Local-first、CRDT論文、Yjs、Automerge API/merge rules）を確認。URL到達性の網羅的な再確認は未実施。"
+        }
+      },
+      "summary": "日本語原文および英語版と全文を照合。ローカルファーストの保証範囲、CRDT/OTの前提、数学的用語、Yjs/Automergeの説明とコード、参照リンクの不正確な記述を確認・修正。",
+      "source": "post/crdt-local-first-software/index.md",
+      "sourceHash": "38aaf4345f3daea6ed53d09c8a36815d39e95ac6ecb475011cd4e565481ccc1b",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語の母語話者・専門家による独立校閲は未実施。",
+        "コード例とMermaid図は静的に確認したが、実行・描画していない。",
+        "サイトビルド、公開、公開後確認は未実施。",
+        "参考URLの到達性を全件再確認していない。"
+      ]
+    },
+    "post/crdt-local-first-software/index.en.md": {
+      "translationHash": "b1db3a99aa1cd9973414dc39015d4b515d5541033a133b4677567913dd85642d",
+      "reviewedAt": "2026-12-01",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "全文を日本語原文および英語版と照合し、オフライン機能、プライバシー、競合統合、適用条件、結論の主張を確認。保証を超える断定や製品採用の未確認主張を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CRDT、CvRDT/CmRDT、OT、join-semilattice、因果順序、Lamport Clock、Vector Clock、Yjs、Automergeの用語と説明を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "CvRDTマージの交換・結合・冪等性、G-Counterのmaxマージ、Lamport Clockの因果順序の片方向性、Vector Clockの適用範囲を照合。半束の定義と配送・因果条件の誤りを修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "YjsとAutomergeの例、API呼び出し、コードフェンス、出力説明を全翻訳で照合。Yjs例は固定された出力候補ではなく両レプリカの同一性を比較する形に修正。コード実行とMermaid描画は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の参考資料URLを照合し、全13版で同じ5件の一次資料（Local-first、CRDT論文、Yjs、Automerge API/merge rules）を確認。URL到達性の網羅的な再確認は未実施。"
+        }
+      },
+      "summary": "日本語原文および英語版と全文を照合。ローカルファーストの保証範囲、CRDT/OTの前提、数学的用語、Yjs/Automergeの説明とコード、参照リンクの不正確な記述を確認・修正。",
+      "source": "post/crdt-local-first-software/index.md",
+      "sourceHash": "38aaf4345f3daea6ed53d09c8a36815d39e95ac6ecb475011cd4e565481ccc1b",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語の母語話者・専門家による独立校閲は未実施。",
+        "コード例とMermaid図は静的に確認したが、実行・描画していない。",
+        "サイトビルド、公開、公開後確認は未実施。",
+        "参考URLの到達性を全件再確認していない。"
+      ]
+    },
+    "post/crdt-local-first-software/index.es.md": {
+      "translationHash": "d8a269f99c3f5235b3d6c4c18f3cfb07dcb90fff303e9a32c98c2907ca3ed61e",
+      "reviewedAt": "2026-12-01",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "全文を日本語原文および英語版と照合し、オフライン機能、プライバシー、競合統合、適用条件、結論の主張を確認。保証を超える断定や製品採用の未確認主張を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CRDT、CvRDT/CmRDT、OT、join-semilattice、因果順序、Lamport Clock、Vector Clock、Yjs、Automergeの用語と説明を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "CvRDTマージの交換・結合・冪等性、G-Counterのmaxマージ、Lamport Clockの因果順序の片方向性、Vector Clockの適用範囲を照合。半束の定義と配送・因果条件の誤りを修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "YjsとAutomergeの例、API呼び出し、コードフェンス、出力説明を全翻訳で照合。Yjs例は固定された出力候補ではなく両レプリカの同一性を比較する形に修正。コード実行とMermaid描画は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の参考資料URLを照合し、全13版で同じ5件の一次資料（Local-first、CRDT論文、Yjs、Automerge API/merge rules）を確認。URL到達性の網羅的な再確認は未実施。"
+        }
+      },
+      "summary": "日本語原文および英語版と全文を照合。ローカルファーストの保証範囲、CRDT/OTの前提、数学的用語、Yjs/Automergeの説明とコード、参照リンクの不正確な記述を確認・修正。",
+      "source": "post/crdt-local-first-software/index.md",
+      "sourceHash": "38aaf4345f3daea6ed53d09c8a36815d39e95ac6ecb475011cd4e565481ccc1b",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語の母語話者・専門家による独立校閲は未実施。",
+        "コード例とMermaid図は静的に確認したが、実行・描画していない。",
+        "サイトビルド、公開、公開後確認は未実施。",
+        "参考URLの到達性を全件再確認していない。"
+      ]
+    },
+    "post/crdt-local-first-software/index.fr.md": {
+      "translationHash": "830729ca63cd73677433c9e8c40fe73dbaf7b9669f30e5faca87a26d84cad64d",
+      "reviewedAt": "2026-12-01",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "全文を日本語原文および英語版と照合し、オフライン機能、プライバシー、競合統合、適用条件、結論の主張を確認。保証を超える断定や製品採用の未確認主張を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CRDT、CvRDT/CmRDT、OT、join-semilattice、因果順序、Lamport Clock、Vector Clock、Yjs、Automergeの用語と説明を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "CvRDTマージの交換・結合・冪等性、G-Counterのmaxマージ、Lamport Clockの因果順序の片方向性、Vector Clockの適用範囲を照合。半束の定義と配送・因果条件の誤りを修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "YjsとAutomergeの例、API呼び出し、コードフェンス、出力説明を全翻訳で照合。Yjs例は固定された出力候補ではなく両レプリカの同一性を比較する形に修正。コード実行とMermaid描画は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の参考資料URLを照合し、全13版で同じ5件の一次資料（Local-first、CRDT論文、Yjs、Automerge API/merge rules）を確認。URL到達性の網羅的な再確認は未実施。"
+        }
+      },
+      "summary": "日本語原文および英語版と全文を照合。ローカルファーストの保証範囲、CRDT/OTの前提、数学的用語、Yjs/Automergeの説明とコード、参照リンクの不正確な記述を確認・修正。",
+      "source": "post/crdt-local-first-software/index.md",
+      "sourceHash": "38aaf4345f3daea6ed53d09c8a36815d39e95ac6ecb475011cd4e565481ccc1b",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語の母語話者・専門家による独立校閲は未実施。",
+        "コード例とMermaid図は静的に確認したが、実行・描画していない。",
+        "サイトビルド、公開、公開後確認は未実施。",
+        "参考URLの到達性を全件再確認していない。"
+      ]
+    },
+    "post/crdt-local-first-software/index.hi.md": {
+      "translationHash": "0c1b0a92655dc4a276716afea0679a292daf45f4bcb1df868dcfd34da715c9c6",
+      "reviewedAt": "2026-12-01",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "全文を日本語原文および英語版と照合し、オフライン機能、プライバシー、競合統合、適用条件、結論の主張を確認。保証を超える断定や製品採用の未確認主張を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CRDT、CvRDT/CmRDT、OT、join-semilattice、因果順序、Lamport Clock、Vector Clock、Yjs、Automergeの用語と説明を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "CvRDTマージの交換・結合・冪等性、G-Counterのmaxマージ、Lamport Clockの因果順序の片方向性、Vector Clockの適用範囲を照合。半束の定義と配送・因果条件の誤りを修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "YjsとAutomergeの例、API呼び出し、コードフェンス、出力説明を全翻訳で照合。Yjs例は固定された出力候補ではなく両レプリカの同一性を比較する形に修正。コード実行とMermaid描画は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の参考資料URLを照合し、全13版で同じ5件の一次資料（Local-first、CRDT論文、Yjs、Automerge API/merge rules）を確認。URL到達性の網羅的な再確認は未実施。"
+        }
+      },
+      "summary": "日本語原文および英語版と全文を照合。ローカルファーストの保証範囲、CRDT/OTの前提、数学的用語、Yjs/Automergeの説明とコード、参照リンクの不正確な記述を確認・修正。",
+      "source": "post/crdt-local-first-software/index.md",
+      "sourceHash": "38aaf4345f3daea6ed53d09c8a36815d39e95ac6ecb475011cd4e565481ccc1b",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語の母語話者・専門家による独立校閲は未実施。",
+        "コード例とMermaid図は静的に確認したが、実行・描画していない。",
+        "サイトビルド、公開、公開後確認は未実施。",
+        "参考URLの到達性を全件再確認していない。"
+      ]
+    },
+    "post/crdt-local-first-software/index.id.md": {
+      "translationHash": "8784e8c9035abe7f26ee7816ee0d1c8a811d437656d5191dfbe9011029e230fd",
+      "reviewedAt": "2026-12-01",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "全文を日本語原文および英語版と照合し、オフライン機能、プライバシー、競合統合、適用条件、結論の主張を確認。保証を超える断定や製品採用の未確認主張を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CRDT、CvRDT/CmRDT、OT、join-semilattice、因果順序、Lamport Clock、Vector Clock、Yjs、Automergeの用語と説明を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "CvRDTマージの交換・結合・冪等性、G-Counterのmaxマージ、Lamport Clockの因果順序の片方向性、Vector Clockの適用範囲を照合。半束の定義と配送・因果条件の誤りを修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "YjsとAutomergeの例、API呼び出し、コードフェンス、出力説明を全翻訳で照合。Yjs例は固定された出力候補ではなく両レプリカの同一性を比較する形に修正。コード実行とMermaid描画は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の参考資料URLを照合し、全13版で同じ5件の一次資料（Local-first、CRDT論文、Yjs、Automerge API/merge rules）を確認。URL到達性の網羅的な再確認は未実施。"
+        }
+      },
+      "summary": "日本語原文および英語版と全文を照合。ローカルファーストの保証範囲、CRDT/OTの前提、数学的用語、Yjs/Automergeの説明とコード、参照リンクの不正確な記述を確認・修正。",
+      "source": "post/crdt-local-first-software/index.md",
+      "sourceHash": "38aaf4345f3daea6ed53d09c8a36815d39e95ac6ecb475011cd4e565481ccc1b",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語の母語話者・専門家による独立校閲は未実施。",
+        "コード例とMermaid図は静的に確認したが、実行・描画していない。",
+        "サイトビルド、公開、公開後確認は未実施。",
+        "参考URLの到達性を全件再確認していない。"
+      ]
+    },
+    "post/crdt-local-first-software/index.ko.md": {
+      "translationHash": "8e8bfb1c7fc691bc7294c454ca32a0b2de023d1b408ebba9ff84e64fb02b3eec",
+      "reviewedAt": "2026-12-01",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "全文を日本語原文および英語版と照合し、オフライン機能、プライバシー、競合統合、適用条件、結論の主張を確認。保証を超える断定や製品採用の未確認主張を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CRDT、CvRDT/CmRDT、OT、join-semilattice、因果順序、Lamport Clock、Vector Clock、Yjs、Automergeの用語と説明を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "CvRDTマージの交換・結合・冪等性、G-Counterのmaxマージ、Lamport Clockの因果順序の片方向性、Vector Clockの適用範囲を照合。半束の定義と配送・因果条件の誤りを修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "YjsとAutomergeの例、API呼び出し、コードフェンス、出力説明を全翻訳で照合。Yjs例は固定された出力候補ではなく両レプリカの同一性を比較する形に修正。コード実行とMermaid描画は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の参考資料URLを照合し、全13版で同じ5件の一次資料（Local-first、CRDT論文、Yjs、Automerge API/merge rules）を確認。URL到達性の網羅的な再確認は未実施。"
+        }
+      },
+      "summary": "日本語原文および英語版と全文を照合。ローカルファーストの保証範囲、CRDT/OTの前提、数学的用語、Yjs/Automergeの説明とコード、参照リンクの不正確な記述を確認・修正。",
+      "source": "post/crdt-local-first-software/index.md",
+      "sourceHash": "38aaf4345f3daea6ed53d09c8a36815d39e95ac6ecb475011cd4e565481ccc1b",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語の母語話者・専門家による独立校閲は未実施。",
+        "コード例とMermaid図は静的に確認したが、実行・描画していない。",
+        "サイトビルド、公開、公開後確認は未実施。",
+        "参考URLの到達性を全件再確認していない。"
+      ]
+    },
+    "post/crdt-local-first-software/index.pt.md": {
+      "translationHash": "be1b12ea30f7bed5efd5c79ac5190f2bec25233dfd7ab2f805e47405c457e6da",
+      "reviewedAt": "2026-12-01",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "全文を日本語原文および英語版と照合し、オフライン機能、プライバシー、競合統合、適用条件、結論の主張を確認。保証を超える断定や製品採用の未確認主張を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CRDT、CvRDT/CmRDT、OT、join-semilattice、因果順序、Lamport Clock、Vector Clock、Yjs、Automergeの用語と説明を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "CvRDTマージの交換・結合・冪等性、G-Counterのmaxマージ、Lamport Clockの因果順序の片方向性、Vector Clockの適用範囲を照合。半束の定義と配送・因果条件の誤りを修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "YjsとAutomergeの例、API呼び出し、コードフェンス、出力説明を全翻訳で照合。Yjs例は固定された出力候補ではなく両レプリカの同一性を比較する形に修正。コード実行とMermaid描画は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の参考資料URLを照合し、全13版で同じ5件の一次資料（Local-first、CRDT論文、Yjs、Automerge API/merge rules）を確認。URL到達性の網羅的な再確認は未実施。"
+        }
+      },
+      "summary": "日本語原文および英語版と全文を照合。ローカルファーストの保証範囲、CRDT/OTの前提、数学的用語、Yjs/Automergeの説明とコード、参照リンクの不正確な記述を確認・修正。",
+      "source": "post/crdt-local-first-software/index.md",
+      "sourceHash": "38aaf4345f3daea6ed53d09c8a36815d39e95ac6ecb475011cd4e565481ccc1b",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語の母語話者・専門家による独立校閲は未実施。",
+        "コード例とMermaid図は静的に確認したが、実行・描画していない。",
+        "サイトビルド、公開、公開後確認は未実施。",
+        "参考URLの到達性を全件再確認していない。"
+      ]
+    },
+    "post/crdt-local-first-software/index.ru.md": {
+      "translationHash": "311026f3000619577bd8e35314a8334e0258c854433ff11b1aa4ba6cad671413",
+      "reviewedAt": "2026-12-01",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "全文を日本語原文および英語版と照合し、オフライン機能、プライバシー、競合統合、適用条件、結論の主張を確認。保証を超える断定や製品採用の未確認主張を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CRDT、CvRDT/CmRDT、OT、join-semilattice、因果順序、Lamport Clock、Vector Clock、Yjs、Automergeの用語と説明を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "CvRDTマージの交換・結合・冪等性、G-Counterのmaxマージ、Lamport Clockの因果順序の片方向性、Vector Clockの適用範囲を照合。半束の定義と配送・因果条件の誤りを修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "YjsとAutomergeの例、API呼び出し、コードフェンス、出力説明を全翻訳で照合。Yjs例は固定された出力候補ではなく両レプリカの同一性を比較する形に修正。コード実行とMermaid描画は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の参考資料URLを照合し、全13版で同じ5件の一次資料（Local-first、CRDT論文、Yjs、Automerge API/merge rules）を確認。URL到達性の網羅的な再確認は未実施。"
+        }
+      },
+      "summary": "日本語原文および英語版と全文を照合。ローカルファーストの保証範囲、CRDT/OTの前提、数学的用語、Yjs/Automergeの説明とコード、参照リンクの不正確な記述を確認・修正。",
+      "source": "post/crdt-local-first-software/index.md",
+      "sourceHash": "38aaf4345f3daea6ed53d09c8a36815d39e95ac6ecb475011cd4e565481ccc1b",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語の母語話者・専門家による独立校閲は未実施。",
+        "コード例とMermaid図は静的に確認したが、実行・描画していない。",
+        "サイトビルド、公開、公開後確認は未実施。",
+        "参考URLの到達性を全件再確認していない。"
+      ]
+    },
+    "post/crdt-local-first-software/index.zh-cn.md": {
+      "translationHash": "ed37237726d7c27d91640e58bd7362f76fd50109bf45071f3ee1c9a45c6728ee",
+      "reviewedAt": "2026-12-01",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "全文を日本語原文および英語版と照合し、オフライン機能、プライバシー、競合統合、適用条件、結論の主張を確認。保証を超える断定や製品採用の未確認主張を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CRDT、CvRDT/CmRDT、OT、join-semilattice、因果順序、Lamport Clock、Vector Clock、Yjs、Automergeの用語と説明を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "CvRDTマージの交換・結合・冪等性、G-Counterのmaxマージ、Lamport Clockの因果順序の片方向性、Vector Clockの適用範囲を照合。半束の定義と配送・因果条件の誤りを修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "YjsとAutomergeの例、API呼び出し、コードフェンス、出力説明を全翻訳で照合。Yjs例は固定された出力候補ではなく両レプリカの同一性を比較する形に修正。コード実行とMermaid描画は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の参考資料URLを照合し、全13版で同じ5件の一次資料（Local-first、CRDT論文、Yjs、Automerge API/merge rules）を確認。URL到達性の網羅的な再確認は未実施。"
+        }
+      },
+      "summary": "日本語原文および英語版と全文を照合。ローカルファーストの保証範囲、CRDT/OTの前提、数学的用語、Yjs/Automergeの説明とコード、参照リンクの不正確な記述を確認・修正。",
+      "source": "post/crdt-local-first-software/index.md",
+      "sourceHash": "38aaf4345f3daea6ed53d09c8a36815d39e95ac6ecb475011cd4e565481ccc1b",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語の母語話者・専門家による独立校閲は未実施。",
+        "コード例とMermaid図は静的に確認したが、実行・描画していない。",
+        "サイトビルド、公開、公開後確認は未実施。",
+        "参考URLの到達性を全件再確認していない。"
+      ]
+    },
+    "post/crdt-local-first-software/index.zh-tw.md": {
+      "translationHash": "689a7627fb23272186459f0039ae683ea65ac556a6c87bba6d0821842821f9d6",
+      "reviewedAt": "2026-12-01",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "全文を日本語原文および英語版と照合し、オフライン機能、プライバシー、競合統合、適用条件、結論の主張を確認。保証を超える断定や製品採用の未確認主張を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CRDT、CvRDT/CmRDT、OT、join-semilattice、因果順序、Lamport Clock、Vector Clock、Yjs、Automergeの用語と説明を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "CvRDTマージの交換・結合・冪等性、G-Counterのmaxマージ、Lamport Clockの因果順序の片方向性、Vector Clockの適用範囲を照合。半束の定義と配送・因果条件の誤りを修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "YjsとAutomergeの例、API呼び出し、コードフェンス、出力説明を全翻訳で照合。Yjs例は固定された出力候補ではなく両レプリカの同一性を比較する形に修正。コード実行とMermaid描画は未実施。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の参考資料URLを照合し、全13版で同じ5件の一次資料（Local-first、CRDT論文、Yjs、Automerge API/merge rules）を確認。URL到達性の網羅的な再確認は未実施。"
+        }
+      },
+      "summary": "日本語原文および英語版と全文を照合。ローカルファーストの保証範囲、CRDT/OTの前提、数学的用語、Yjs/Automergeの説明とコード、参照リンクの不正確な記述を確認・修正。",
+      "source": "post/crdt-local-first-software/index.md",
+      "sourceHash": "38aaf4345f3daea6ed53d09c8a36815d39e95ac6ecb475011cd4e565481ccc1b",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語の母語話者・専門家による独立校閲は未実施。",
+        "コード例とMermaid図は静的に確認したが、実行・描画していない。",
+        "サイトビルド、公開、公開後確認は未実施。",
+        "参考URLの到達性を全件再確認していない。"
+      ]
+    }
+  }
+}

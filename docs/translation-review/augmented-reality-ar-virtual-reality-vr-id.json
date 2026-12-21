@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/augmented-reality-ar-virtual-reality-vr/index.id.md": {
+      "source": "post/augmented-reality-ar-virtual-reality-vr/index.md",
+      "sourceHash": "3f631f2ad3e44059a72cf26855e767056368b4c8b79e8560cbe44aa4d3f93108",
+      "translationHash": "71ef89d1cc52ee13b4e932c3b62a4b924f95ee58664d9f855fbb38a2766b4141",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the Indonesian introduction, four technical sections, both diagrams, and conclusion with the Japanese source. Corrected overclaims about stereo-rendering cost, latency, ATW/ASW, VI-SLAM and LiDAR, GPU scaling, foveal vision, gaze tracking, VRS, and performance guarantees. Section structure and diagram counts match.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Indonesian body against Japanese, including introduction, technical sections, diagrams, and conclusion. Preserved stereo depth, motion-to-photon and sickness, reprojection/frame synthesis, VI-SLAM, and foveated rendering while qualifying conditional behavior."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Indonesian terms for binocular disparity, stereo rendering, Motion-to-Photon, vestibular system, ATW, ASW, SLAM, VI-SLAM, IMU, LiDAR, foveated rendering, eye tracking, and VRS."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Neither version has displayed equations or derivations. Reviewed and qualified numerical claims including roughly 20 ms, 1–2 degrees, and claimed GPU savings."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Neither version contains executable code. Both Mermaid diagrams were compared for flow and labels under links."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and confirmed the source/translation each contain two. Neither article body contains Markdown hyperlinks."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native Indonesian editor proofread the prose.",
+        "Hardware and vendor behavior were compared with the Japanese source but not independently verified against current primary documentation.",
+        "Isolated Hugo output was checked; no deployment or post-publication verification was performed."
+      ]
+    }
+  }
+}

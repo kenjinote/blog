@@ -97,7 +97,7 @@ graph TD
     Proxy -- "6. Anwendungszugriff (bei Allow)" --> App
 ```
 
-Durch diesen Ablauf verschwindet das Konzept eines internen Netzwerks. Es entsteht eine Umgebung, in der die gesamte Kommunikation über das Internet verschlüsselt ist und für jede Anfrage eine Authentifizierung und Autorisierung durchgeführt wird.
+Dieser Ablauf behandelt den Netzwerkstandort nicht als Vertrauensgrundlage. Zugriffe auf geschützte Anwendungen werden authentifiziert und autorisiert, bevor der Proxy die Anfrage weiterleitet; der Kommunikationsweg wird verschlüsselt.
 
 ---
 
@@ -105,7 +105,7 @@ Durch diesen Ablauf verschwindet das Konzept eines internen Netzwerks. Es entste
 
 Der wahre Wert von Zero Trust und BeyondCorp liegt nicht nur in der Erhöhung der Sicherheit, sondern auch in der **Verbesserung von Flexibilität und Produktivität**.
 
-Im Perimeter-Verteidigungsmodell führten Versuche, die Sicherheit zu erhöhen, zu strengeren VPN-Einschränkungen, was den Komfort für die Benutzer verringerte. Im BeyondCorp-Modell können Benutzer jedoch von überall auf der Welt nahtlos und sicher auf interne Anwendungen zugreifen, solange sie eine Internetverbindung haben. Es gibt weder den Aufwand, einen VPN-Client zu starten, noch Netzwerkverzögerungen.
+Im Perimeter-Verteidigungsmodell führten strengere Sicherheitsanforderungen zu stärkeren VPN-Einschränkungen und geringerer Benutzerfreundlichkeit. Mit BeyondCorp können Benutzer über das Internet von verschiedenen Orten aus sicher auf interne Anwendungen zugreifen. Für diese Anwendungen ist kein VPN-Client nötig; Netzwerk- und Anwendungslatenzen bleiben jedoch bestehen.
 
 Darüber hinaus ermöglicht die "dynamische Zugriffskontrolle" die Anwendung flexibler, situationsabhängiger Sicherheitsrichtlinien.
 - **Szenario A:** Wenn der Zugriff über einen vom Unternehmen bereitgestellten PC (der alle Sicherheitsanforderungen erfüllt) erfolgt, wird der Zugriff auf stark vertrauliche Quellcode-Repositories gewährt.
@@ -115,7 +115,7 @@ Diese Fähigkeit, Berechtigungen je nach Kontext granular zu steuern, ist das Fu
 
 # Die Zukunft von Zero Trust: Der Standard für die Sicherheit der nächsten Generation
 
-Googles BeyondCorp begann als proprietäres System eines bestimmten Unternehmens, aber das Konzept wurde schnell zum Industriestandard. Das NIST (National Institute of Standards and Technology) hat Standardrichtlinien für Zero-Trust-Architekturen als "SP 800-207" veröffentlicht und verlangt deren Übernahme durch US-Regierungsbehörden.
+Googles BeyondCorp begann als internes System eines Unternehmens; seine Ideen werden inzwischen breit aufgegriffen. Das NIST veröffentlichte 2020 [SP 800-207](https://csrc.nist.gov/pubs/sp/800/207/final) mit Konzepten, Komponenten und Bereitstellungsmodellen für Zero-Trust-Architekturen. Die konkreten Umsetzungsvorgaben und Fristen für US-Bundesbehörden stammen aus dem OMB-Memorandum [M-22-09](https://www.whitehouse.gov/wp-content/uploads/2022/01/M-22-09.pdf) von 2022. Es verpflichtete die Behörden, bis zum Ende des Haushaltsjahres 2024 festgelegte Standards und Ziele zu erfüllen.
 
 In der Cloud-Native-Ära wird Infrastruktur als Code (Infrastructure as Code) definiert und Anwendungen werden als Microservices dezentralisiert. In dieser komplexen Umgebung ist es unmöglich, Systeme durch traditionelle Perimeter-Verteidigung vollständig zu schützen.
 

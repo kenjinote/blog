@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-coco-chanel/index.id.md": {
+      "source": "post/biography-coco-chanel/index.md",
+      "sourceHash": "3e4d35f3257313ea3cacff2a2e45e23d673df6c734b5ebb55bea93a34f1fd5fc",
+      "translationHash": "df9626f79a6d8ecd3fbfa45af64b349d77c6c667a48843769b85a666c2b5d2a2",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Indonesian edition with the revised Japanese source. Corrected mother’s death and age, Aubazine chronology, uncertain nickname and aesthetic-origin claims, 1909/1910 shop chronology, Beaux’s perfume authorship, the LBD context, wartime events and uncertainty, and comeback dates."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Indonesian wording and names for Saumur, Aubazine, café-concert, Rue Cambon, jersey, Ernest Beaux, N°5, gaun hitam, haute couture and setelan Chanel."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No formulas or mathematical claims occur; checked dates and age."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code occurs. Mermaid timeline content was checked against the revised chronology, but SVG render was not inspected."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed all eight source links shared with Japanese: Met Museum, CHANEL biography and timeline, V&A history and exhibition, Independent wartime report and Cambridge University Press study. No internal article links occur."
+        }
+      },
+      "summary": "AI proofreading of the complete Indonesian translation against the revised Japanese source. Replaced overclaiming, corrected chronology and perfume attribution, qualified wartime record, updated Mermaid diagram and added references.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent Indonesian native-speaker copyedit is claimed.",
+        "Evidence applies only to the exact source and Indonesian translation hashes recorded here.",
+        "Five translations remain unreviewed. Hugo rendering and public deployment/live verification are pending."
+      ]
+    }
+  }
+}

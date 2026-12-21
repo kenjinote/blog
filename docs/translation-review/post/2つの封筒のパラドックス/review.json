@@ -1,0 +1,521 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/2つの封筒のパラドックス/index.en.md": {
+      "source": "post/2つの封筒のパラドックス/index.md",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "ddfa92c7410d730faf52017272f67828cc533640604bca83a19fb86b5573d870",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all nine English sections with Japanese. Conditional-probability models, finite/infinite mean distinction, discrete and continuous counterexamples, and decision-theory qualifications agree. Eleven other translations remain unreviewed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked prior distribution, conditional expectation, support, integrability, positive/negative parts, continuous density, and switching-ratio terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Recalculated q(x), the 12,500-yen conditional expectation, the zero unconditional gain, geometric normalization/infinite mean, 2/5 posterior and 11x/10 conditional mean, both-infinite signed parts, and the density change-of-variables factor."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks. The two Mermaid diagrams were inspected against surrounding claims and checked in generated HTML; no browser visual rendering."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Oxford-hosted Broome PDF for the discrete/continuous examples, MIT course PDF for total expectation, Berkeley course page, and localized English internal Bayes and St. Petersburg links. Deployed links remain unchecked."
+        }
+      },
+      "summary": "Full-scope AI review of all nine en sections against the Japanese source. Meaning and technical terminology were compared throughout; all display mathematics and conditional-probability calculations were checked; diagrams and references were checked against the text. The Hindi edition's singular/plural density wording was corrected during its review. All 12 existing translations now have section-by-section records. Native-speaker, visual, full-site, and deployed-page checks remain open.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking language editor has signed off.",
+        "The two Mermaid diagrams were checked against the article text and generated HTML, but not visually reviewed in a browser or with assistive technology.",
+        "The article-only build passed; full-site integration build and deployment checks remain pending."
+      ],
+      "referencesChecked": [
+        "John Broome, “The Two-Envelope Paradox,” Analysis 55(1), 1995, pp. 6–11 (Oxford/JSTOR archive): https://users.ox.ac.uk/~sfop0060/pdf/Two%20envelope%20paradox.pdf",
+        "MIT 6.436J/15.085J, Fundamentals of Probability, Recitation 3, total expectation theorem: https://ocw.mit.edu/courses/6-436j-fundamentals-of-probability-fall-2018/c1ab69cb198badcebee42d5880784439_MIT6_436JF18_rec3.pdf",
+        "Will Fithian, Measure Theory Basics: https://www.stat.berkeley.edu/~wfithian/courses/stat210a/measure-theory-basics.html",
+        "Internal English Bayes theorem page: https://kenji.blog/en/p/bayes-theorem/",
+        "Internal English St. Petersburg paradox page: https://kenji.blog/en/p/st-petersburg-paradox/"
+      ]
+    },
+    "post/2つの封筒のパラドックス/index.zh-cn.md": {
+      "source": "post/2つの封筒のパラドックス/index.md",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "91423e62eb767c9a3140c041b7e004791bf8988c417855b61be3193743880ceb",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all nine Simplified Chinese sections with Japanese. The discrete/continuous conditional-probability models, finite/infinite mean distinction, and decision caveats agree. All 12 existing translations have now been compared."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terminology for 先验分布、条件期望、支持集、可积性、正负部、连续密度和交换比率 throughout."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Recalculated q(x), 12,500-yen conditional expectation, zero unconditional gain, geometric prior normalization/infinite mean, 2/5 posterior and 11x/10 conditional expectation, infinite positive/negative parts, and continuous change-of-variables factor."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks. The two Mermaid diagrams were checked against the text and generated HTML; no browser visual rendering."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked Broome’s Oxford-hosted paper for the discrete and continuous examples, MIT recitation for total expectation, Berkeley measure-theory page, and localized Chinese Bayes/St. Petersburg internal links. Deployed links remain unchecked."
+        }
+      },
+      "summary": "Full-scope AI review of all nine zh-cn sections against the Japanese source. Meaning and technical terminology were compared throughout; all display mathematics and conditional-probability calculations were checked; diagrams and references were checked against the text. The Hindi edition's singular/plural density wording was corrected during its review. All 12 existing translations now have section-by-section records. Native-speaker, visual, full-site, and deployed-page checks remain open.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking language editor has signed off.",
+        "The two Mermaid diagrams were checked against the article text and generated HTML, but not visually reviewed in a browser or with assistive technology.",
+        "The article-only build passed; full-site integration build and deployment checks remain pending."
+      ],
+      "referencesChecked": [
+        "John Broome, “The Two-Envelope Paradox,” Analysis 55(1), 1995, pp. 6–11: https://users.ox.ac.uk/~sfop0060/pdf/Two%20envelope%20paradox.pdf",
+        "MIT 6.436J/15.085J, Recitation 3, total expectation: https://ocw.mit.edu/courses/6-436j-fundamentals-of-probability-fall-2018/c1ab69cb198badcebee42d5880784439_MIT6_436JF18_rec3.pdf",
+        "Will Fithian, Measure Theory Basics: https://www.stat.berkeley.edu/~wfithian/courses/stat210a/measure-theory-basics.html",
+        "Internal Simplified Chinese Bayes theorem: https://kenji.blog/zh-cn/p/bayes-theorem/",
+        "Internal Simplified Chinese St. Petersburg paradox: https://kenji.blog/zh-cn/p/st-petersburg-paradox/"
+      ]
+    },
+    "post/2つの封筒のパラドックス/index.zh-tw.md": {
+      "source": "post/2つの封筒のパラドックス/index.md",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "b8592684364f320823f7f2d1d9b1492437786067e89c147a0d1f607a4184a6c6",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all nine Traditional Chinese sections with Japanese. Conditional-probability models, finite/infinite mean distinction, continuous-density example, and decision caveats agree. All 12 existing translations have now been compared."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Taiwan Traditional Chinese usage for 事前分配、條件期望值、支持集、可積分、正部/負部、連續密度 and 交換比率."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Recalculated q(x), 12,500-yen conditional expectation, zero unconditional gain, normalized geometric prior/infinite mean, 2/5 posterior and 11x/10 result, infinite positive/negative parts, and density change-of-variables factor."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks. Both Mermaid diagrams were checked against the text and generated HTML; no browser visual rendering."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked Broome’s Oxford-hosted article, MIT recitation on total expectation, Berkeley measure-theory page, and the live localized Traditional Chinese Bayes and St. Petersburg internal links. Deployed article links remain unchecked."
+        }
+      },
+      "summary": "Full-scope AI review of all nine zh-tw sections against the Japanese source. Meaning and technical terminology were compared throughout; all display mathematics and conditional-probability calculations were checked; diagrams and references were checked against the text. The Hindi edition's singular/plural density wording was corrected during its review. All 12 existing translations now have section-by-section records. Native-speaker, visual, full-site, and deployed-page checks remain open.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking language editor has signed off.",
+        "The two Mermaid diagrams were checked against the article text and generated HTML, but not visually reviewed in a browser or with assistive technology.",
+        "The article-only build passed; full-site integration build and deployment checks remain pending."
+      ],
+      "referencesChecked": [
+        "John Broome, “The Two-Envelope Paradox,” Analysis 55(1), 1995, pp. 6–11: https://users.ox.ac.uk/~sfop0060/pdf/Two%20envelope%20paradox.pdf",
+        "MIT 6.436J/15.085J, Recitation 3, total expectation: https://ocw.mit.edu/courses/6-436j-fundamentals-of-probability-fall-2018/c1ab69cb198badcebee42d5880784439_MIT6_436JF18_rec3.pdf",
+        "Will Fithian, Measure Theory Basics: https://www.stat.berkeley.edu/~wfithian/courses/stat210a/measure-theory-basics.html",
+        "Internal Traditional Chinese Bayes theorem: https://kenji.blog/zh-tw/p/bayes-theorem/",
+        "Internal Traditional Chinese St. Petersburg paradox: https://kenji.blog/zh-tw/p/st-petersburg-paradox/"
+      ]
+    },
+    "post/2つの封筒のパラドックス/index.fr.md": {
+      "source": "post/2つの封筒のパラドックス/index.md",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "5b647de1a4fa97eb51cc13dd6f5178f32f6ee4ad5b2b141d23f76b022d950b54",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all nine French sections with Japanese. The conditional-probability models, finite/infinite expectation distinction, continuous example, and decision caveats agree. All 12 existing translations have now been compared."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked French use of loi a priori, espérance conditionnelle, support, intégrabilité, parties positive/négative, densité continue, and rapport d’échange."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Recalculated q(x), conditional expectation 12,500 yen, zero unconditional gain, normalized geometric prior/infinite mean, 2/5 posterior and 11x/10 result, infinite signed parts, and density change-of-variables factor."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code. Both Mermaid diagrams were checked against the prose and generated HTML; no browser visual rendering."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked Broome’s Oxford-hosted article, MIT recitation on total expectation, Berkeley measure-theory page, and live localized French Bayes/St. Petersburg internal links. Deployed article links remain unchecked."
+        }
+      },
+      "summary": "Full-scope AI review of all nine fr sections against the Japanese source. Meaning and technical terminology were compared throughout; all display mathematics and conditional-probability calculations were checked; diagrams and references were checked against the text. The Hindi edition's singular/plural density wording was corrected during its review. All 12 existing translations now have section-by-section records. Native-speaker, visual, full-site, and deployed-page checks remain open.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking language editor has signed off.",
+        "The two Mermaid diagrams were checked against the article text and generated HTML, but not visually reviewed in a browser or with assistive technology.",
+        "The article-only build passed; full-site integration build and deployment checks remain pending."
+      ],
+      "referencesChecked": [
+        "John Broome, “The Two-Envelope Paradox,” Analysis 55(1), 1995, pp. 6–11: https://users.ox.ac.uk/~sfop0060/pdf/Two%20envelope%20paradox.pdf",
+        "MIT 6.436J/15.085J, Recitation 3, total expectation: https://ocw.mit.edu/courses/6-436j-fundamentals-of-probability-fall-2018/c1ab69cb198badcebee42d5880784439_MIT6_436JF18_rec3.pdf",
+        "Will Fithian, Measure Theory Basics: https://www.stat.berkeley.edu/~wfithian/courses/stat210a/measure-theory-basics.html",
+        "Internal French Bayes theorem: https://kenji.blog/fr/p/bayes-theorem/",
+        "Internal French St. Petersburg paradox: https://kenji.blog/fr/p/st-petersburg-paradox/"
+      ]
+    },
+    "post/2つの封筒のパラドックス/index.es.md": {
+      "source": "post/2つの封筒のパラドックス/index.md",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "4b113e688b49d2f21fa5d9253ef01f22119b3f8540c43e77bd1b83ab02446a9f",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all nine Spanish sections with Japanese. The conditional-probability models, finite/infinite expectation distinction, continuous example, and decision caveats agree. All 12 existing translations have now been compared."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Spanish terminology for distribución a priori, esperanza condicional, soporte, integrabilidad, partes positiva/negativa, densidad continua, and cociente de intercambio."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Recalculated q(x), conditional expectation 12,500 yen, zero unconditional gain, normalized geometric prior/infinite mean, 2/5 posterior and 11x/10 result, infinite signed parts, and density change-of-variables factor."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code. Both Mermaid diagrams checked against the article and generated HTML; no browser visual rendering."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked Broome’s Oxford-hosted article, MIT recitation on total expectation, Berkeley measure-theory page, and live localized Spanish Bayes/St. Petersburg internal links. Deployed links remain unchecked."
+        }
+      },
+      "summary": "Full-scope AI review of all nine es sections against the Japanese source. Meaning and technical terminology were compared throughout; all display mathematics and conditional-probability calculations were checked; diagrams and references were checked against the text. The Hindi edition's singular/plural density wording was corrected during its review. All 12 existing translations now have section-by-section records. Native-speaker, visual, full-site, and deployed-page checks remain open.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking language editor has signed off.",
+        "The two Mermaid diagrams were checked against the article text and generated HTML, but not visually reviewed in a browser or with assistive technology.",
+        "The article-only build passed; full-site integration build and deployment checks remain pending."
+      ],
+      "referencesChecked": [
+        "John Broome, “The Two-Envelope Paradox,” Analysis 55(1), 1995, pp. 6–11: https://users.ox.ac.uk/~sfop0060/pdf/Two%20envelope%20paradox.pdf",
+        "MIT 6.436J/15.085J, Recitation 3, total expectation: https://ocw.mit.edu/courses/6-436j-fundamentals-of-probability-fall-2018/c1ab69cb198badcebee42d5880784439_MIT6_436JF18_rec3.pdf",
+        "Will Fithian, Measure Theory Basics: https://www.stat.berkeley.edu/~wfithian/courses/stat210a/measure-theory-basics.html",
+        "Internal Spanish Bayes theorem: https://kenji.blog/es/p/bayes-theorem/",
+        "Internal Spanish St. Petersburg paradox: https://kenji.blog/es/p/st-petersburg-paradox/"
+      ]
+    },
+    "post/2つの封筒のパラドックス/index.ko.md": {
+      "source": "post/2つの封筒のパラドックス/index.md",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "ba1726107e4f185cfd7938b4945b3b7383e875817d65cfcd99421afcda93d3ad",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all nine Korean sections with Japanese. The conditional-probability models, finite/infinite expectation distinction, continuous example, and decision caveats agree. All 12 existing translations have now been compared."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Korean terminology for 사전 분포, 조건부 기댓값, 지지집합, 적분 가능성, 양/음 부분, 연속 밀도, and 교환 비율."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Recalculated q(x), 12,500-yen conditional expectation, zero unconditional gain, normalized geometric prior/infinite mean, 2/5 posterior and 11x/10 result, infinite signed parts, and continuous change-of-variables factor."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks. Both Mermaid diagrams checked against the article and generated HTML; no browser visual rendering."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked Broome’s Oxford-hosted article, MIT total-expectation recitation, Berkeley measure-theory page, and live localized Korean Bayes/St. Petersburg internal links. Deployed article links remain unchecked."
+        }
+      },
+      "summary": "Full-scope AI review of all nine ko sections against the Japanese source. Meaning and technical terminology were compared throughout; all display mathematics and conditional-probability calculations were checked; diagrams and references were checked against the text. The Hindi edition's singular/plural density wording was corrected during its review. All 12 existing translations now have section-by-section records. Native-speaker, visual, full-site, and deployed-page checks remain open.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking language editor has signed off.",
+        "The two Mermaid diagrams were checked against the article text and generated HTML, but not visually reviewed in a browser or with assistive technology.",
+        "The article-only build passed; full-site integration build and deployment checks remain pending."
+      ],
+      "referencesChecked": [
+        "John Broome, “The Two-Envelope Paradox,” Analysis 55(1), 1995, pp. 6–11: https://users.ox.ac.uk/~sfop0060/pdf/Two%20envelope%20paradox.pdf",
+        "MIT 6.436J/15.085J, Recitation 3, total expectation: https://ocw.mit.edu/courses/6-436j-fundamentals-of-probability-fall-2018/c1ab69cb198badcebee42d5880784439_MIT6_436JF18_rec3.pdf",
+        "Will Fithian, Measure Theory Basics: https://www.stat.berkeley.edu/~wfithian/courses/stat210a/measure-theory-basics.html",
+        "Internal Korean Bayes theorem: https://kenji.blog/ko/p/bayes-theorem/",
+        "Internal Korean St. Petersburg paradox: https://kenji.blog/ko/p/st-petersburg-paradox/"
+      ]
+    },
+    "post/2つの封筒のパラドックス/index.de.md": {
+      "source": "post/2つの封筒のパラドックス/index.md",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "61694e2a7ec98a53e72fc6bb4df631c2ec004d7f6293b4a9695715182b5faf97",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all nine German sections with Japanese. The conditional-probability models, finite/infinite expectation distinction, continuous example, and decision caveats agree. Five other translations remain unreviewed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked German usage for A-priori-Verteilung, bedingter Erwartungswert, Träger, Integrierbarkeit, positive/negative parts, stetige Dichte, and Tauschverhältnis."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Recalculated q(x), conditional expectation 12,500 yen, zero unconditional gain, normalized geometric prior/infinite mean, 2/5 posterior and 11x/10 result, infinite signed parts, and continuous change-of-variables factor."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks. Both Mermaid diagrams checked against text and generated HTML; no browser visual rendering."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked Broome’s Oxford-hosted article, MIT total-expectation recitation, Berkeley measure-theory page, and live localized German Bayes/St. Petersburg internal links. Deployed article links remain unchecked."
+        }
+      },
+      "summary": "Full-scope AI review of all nine de sections against the Japanese source. Meaning and technical terminology were compared throughout; all display mathematics and conditional-probability calculations were checked; diagrams and references were checked against the text. The Hindi edition's singular/plural density wording was corrected during its review. All 12 existing translations now have section-by-section records. Native-speaker, visual, full-site, and deployed-page checks remain open.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking language editor has signed off.",
+        "The two Mermaid diagrams were checked against the article text and generated HTML, but not visually reviewed in a browser or with assistive technology.",
+        "The article-only build passed; full-site integration build and deployment checks remain pending."
+      ],
+      "referencesChecked": [
+        "John Broome, “The Two-Envelope Paradox,” Analysis 55(1), 1995, pp. 6–11: https://users.ox.ac.uk/~sfop0060/pdf/Two%20envelope%20paradox.pdf",
+        "MIT 6.436J/15.085J, Recitation 3, total expectation: https://ocw.mit.edu/courses/6-436j-fundamentals-of-probability-fall-2018/c1ab69cb198badcebee42d5880784439_MIT6_436JF18_rec3.pdf",
+        "Will Fithian, Measure Theory Basics: https://www.stat.berkeley.edu/~wfithian/courses/stat210a/measure-theory-basics.html",
+        "Internal German Bayes theorem: https://kenji.blog/de/p/bayes-theorem/",
+        "Internal German St. Petersburg paradox: https://kenji.blog/de/p/st-petersburg-paradox/"
+      ]
+    },
+    "post/2つの封筒のパラドックス/index.ru.md": {
+      "source": "post/2つの封筒のパラドックス/index.md",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "b67640ffe895321915ee7a50ac96b59eda6df23bf38613ca70f98e4666e5c973",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all nine Russian sections with Japanese. Conditional-probability models, finite/infinite expectation distinction, continuous example, and decision caveats agree. Four other translations remain unreviewed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Russian terminology for априорное распределение, условное математическое ожидание, носитель, интегрируемость, положительную/отрицательную части, плотность and отношение обмена."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Recalculated q(x), 12,500-yen conditional expectation, zero unconditional gain, normalized geometric prior/infinite mean, 2/5 posterior and 11x/10 result, infinite signed parts, and density change-of-variables factor."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks. Both Mermaid diagrams checked against prose and generated HTML; no browser visual rendering."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked Broome’s Oxford-hosted paper, MIT recitation on total expectation, Berkeley measure-theory page, and live localized Russian Bayes/St. Petersburg internal links. Deployed article links remain unchecked."
+        }
+      },
+      "summary": "Full-scope AI review of all nine ru sections against the Japanese source. Meaning and technical terminology were compared throughout; all display mathematics and conditional-probability calculations were checked; diagrams and references were checked against the text. The Hindi edition's singular/plural density wording was corrected during its review. All 12 existing translations now have section-by-section records. Native-speaker, visual, full-site, and deployed-page checks remain open.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking language editor has signed off.",
+        "The two Mermaid diagrams were checked against the article text and generated HTML, but not visually reviewed in a browser or with assistive technology.",
+        "The article-only build passed; full-site integration build and deployment checks remain pending."
+      ],
+      "referencesChecked": [
+        "John Broome, “The Two-Envelope Paradox,” Analysis 55(1), 1995, pp. 6–11: https://users.ox.ac.uk/~sfop0060/pdf/Two%20envelope%20paradox.pdf",
+        "MIT 6.436J/15.085J, Recitation 3, total expectation: https://ocw.mit.edu/courses/6-436j-fundamentals-of-probability-fall-2018/c1ab69cb198badcebee42d5880784439_MIT6_436JF18_rec3.pdf",
+        "Will Fithian, Measure Theory Basics: https://www.stat.berkeley.edu/~wfithian/courses/stat210a/measure-theory-basics.html",
+        "Internal Russian Bayes theorem: https://kenji.blog/ru/p/bayes-theorem/",
+        "Internal Russian St. Petersburg paradox: https://kenji.blog/ru/p/st-petersburg-paradox/"
+      ]
+    },
+    "post/2つの封筒のパラドックス/index.pt.md": {
+      "source": "post/2つの封筒のパラドックス/index.md",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "0dab21bf3e06c3f56045d2aa331c0f5c15de61606ed14d29074a9ba1527d52b0",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all nine Portuguese sections with Japanese. Conditional-probability models, finite/infinite expectation distinction, continuous example, and decision caveats agree. Three other translations remain unreviewed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Portuguese terminology for distribuição a priori, esperança condicional, suporte, integrabilidade, parte positiva/negativa, densidade contínua, and razão de troca."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Recalculated q(x), conditional expectation 12,500 yen, zero unconditional gain, normalized geometric prior/infinite mean, 2/5 posterior and 11x/10 result, infinite signed parts, and continuous change-of-variables factor."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks. Both Mermaid diagrams checked against prose and generated HTML; no browser visual rendering."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked Broome’s Oxford-hosted article, MIT total-expectation recitation, Berkeley measure-theory page, and live localized Portuguese Bayes/St. Petersburg internal links. Deployed article links remain unchecked."
+        }
+      },
+      "summary": "Full-scope AI review of all nine pt sections against the Japanese source. Meaning and technical terminology were compared throughout; all display mathematics and conditional-probability calculations were checked; diagrams and references were checked against the text. The Hindi edition's singular/plural density wording was corrected during its review. All 12 existing translations now have section-by-section records. Native-speaker, visual, full-site, and deployed-page checks remain open.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking language editor has signed off.",
+        "The two Mermaid diagrams were checked against the article text and generated HTML, but not visually reviewed in a browser or with assistive technology.",
+        "The article-only build passed; full-site integration build and deployment checks remain pending."
+      ],
+      "referencesChecked": [
+        "John Broome, “The Two-Envelope Paradox,” Analysis 55(1), 1995, pp. 6–11: https://users.ox.ac.uk/~sfop0060/pdf/Two%20envelope%20paradox.pdf",
+        "MIT 6.436J/15.085J, Recitation 3, total expectation: https://ocw.mit.edu/courses/6-436j-fundamentals-of-probability-fall-2018/c1ab69cb198badcebee42d5880784439_MIT6_436JF18_rec3.pdf",
+        "Will Fithian, Measure Theory Basics: https://www.stat.berkeley.edu/~wfithian/courses/stat210a/measure-theory-basics.html",
+        "Internal Portuguese Bayes theorem: https://kenji.blog/pt/p/bayes-theorem/",
+        "Internal Portuguese St. Petersburg paradox: https://kenji.blog/pt/p/st-petersburg-paradox/"
+      ]
+    },
+    "post/2つの封筒のパラドックス/index.id.md": {
+      "source": "post/2つの封筒のパラドックス/index.md",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "922416e6e3dbe0e09670e192f539e41586f49a3991f9ad968cff7bbafbea35ef",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all nine Indonesian sections with Japanese. Conditional-probability models, finite/infinite expectation distinction, continuous example, and decision caveats agree. Arabic was still pending at this review."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Indonesian terminology for distribusi prior, nilai harapan bersyarat, support, integrabilitas, bagian positif/negatif, densitas kontinu, and rasio pertukaran."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Recalculated q(x), 12,500-yen conditional expectation, zero unconditional gain, normalized geometric prior/infinite mean, 2/5 posterior and 11x/10 result, infinite signed parts, and continuous change-of-variables factor."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks. Both Mermaid diagrams checked against the article and generated HTML; no browser visual rendering."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked Broome’s Oxford-hosted article, MIT total-expectation recitation, Berkeley measure-theory page, and live localized Indonesian Bayes/St. Petersburg internal links. Deployed article links remain unchecked."
+        }
+      },
+      "summary": "Full-scope AI review of all nine id sections against the Japanese source. Meaning and technical terminology were compared throughout; all display mathematics and conditional-probability calculations were checked; diagrams and references were checked against the text. The Hindi edition's singular/plural density wording was corrected during its review. All 12 existing translations now have section-by-section records. Native-speaker, visual, full-site, and deployed-page checks remain open.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking language editor has signed off.",
+        "The two Mermaid diagrams were checked against the article text and generated HTML, but not visually reviewed in a browser or with assistive technology.",
+        "The article-only build passed; full-site integration build and deployment checks remain pending."
+      ],
+      "referencesChecked": [
+        "John Broome, “The Two-Envelope Paradox,” Analysis 55(1), 1995, pp. 6–11: https://users.ox.ac.uk/~sfop0060/pdf/Two%20envelope%20paradox.pdf",
+        "MIT 6.436J/15.085J, Recitation 3, total expectation: https://ocw.mit.edu/courses/6-436j-fundamentals-of-probability-fall-2018/c1ab69cb198badcebee42d5880784439_MIT6_436JF18_rec3.pdf",
+        "Will Fithian, Measure Theory Basics: https://www.stat.berkeley.edu/~wfithian/courses/stat210a/measure-theory-basics.html",
+        "Internal Indonesian Bayes theorem: https://kenji.blog/id/p/bayes-theorem/",
+        "Internal Indonesian St. Petersburg paradox: https://kenji.blog/id/p/st-petersburg-paradox/"
+      ]
+    },
+    "post/2つの封筒のパラドックス/index.hi.md": {
+      "source": "post/2つの封筒のパラドックス/index.md",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "c8d5a871a46b7c8096bed89cea2d7cd13af04af1a9f87abf226d45742e2ab0ab",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all nine Hindi sections with Japanese. The finite/infinite expectation distinction, conditional-probability models, continuous example, and decision caveats agree. Arabic remains unreviewed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Hindi terms for पूर्व वितरण (prior), सशर्त प्रायिकता (conditional probability), प्रत्याशा (expectation), समाकलनीय (integrable), धन/ऋण भाग (positive/negative parts), and प्रायिकता घनत्व (probability density). Corrected one plural reference to match the singular density."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Recalculated q(x), 12,500-yen conditional expectation, zero unconditional gain, normalized geometric prior/infinite mean, 2/5 posterior and 11x/10 result, infinite signed parts, and continuous change-of-variables factor."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks. Both Mermaid diagrams checked against the article and generated HTML; no browser visual rendering."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked Broome's Oxford-hosted paper, MIT total-expectation recitation, Berkeley measure-theory page, and live Hindi Bayes/St. Petersburg internal routes (HTTP 200). Deployed article page remains unchecked."
+        }
+      },
+      "summary": "Full-scope AI review of all nine hi sections against the Japanese source. Meaning and technical terminology were compared throughout; all display mathematics and conditional-probability calculations were checked; diagrams and references were checked against the text. The Hindi edition's singular/plural density wording was corrected during its review. All 12 existing translations now have section-by-section records. Native-speaker, visual, full-site, and deployed-page checks remain open.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking language editor has signed off.",
+        "The two Mermaid diagrams were checked against the article text and generated HTML, but not visually reviewed in a browser or with assistive technology.",
+        "The article-only build passed; full-site integration build and deployment checks remain pending."
+      ],
+      "referencesChecked": [
+        "John Broome, “The Two-Envelope Paradox,” Analysis 55(1), 1995, pp. 6–11: https://users.ox.ac.uk/~sfop0060/pdf/Two%20envelope%20paradox.pdf",
+        "MIT 6.436J/15.085J, Recitation 3, total expectation: https://ocw.mit.edu/courses/6-436j-fundamentals-of-probability-fall-2018/c1ab69cb198badcebee42d5880784439_MIT6_436JF18_rec3.pdf",
+        "Will Fithian, Measure Theory Basics: https://www.stat.berkeley.edu/~wfithian/courses/stat210a/measure-theory-basics.html",
+        "Internal Hindi Bayes theorem: https://kenji.blog/hi/p/bayes-theorem/",
+        "Internal Hindi St. Petersburg paradox: https://kenji.blog/hi/p/st-petersburg-paradox/"
+      ]
+    },
+    "post/2つの封筒のパラドックス/index.ar.md": {
+      "source": "post/2つの封筒のパラドックス/index.md",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "5d84aeba571b1e874dff4784622f290aec078799fb4e1bf328ae8e5c1e7029f0",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all nine Arabic sections with Japanese. Conditional-probability models, finite/infinite expectation distinction, continuous example, and decision caveats agree."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Arabic terms for التوزيع المسبق (prior distribution), الاحتمال الشرطي (conditional probability), القيمة المتوقعة (expectation), قابل للتكامل (integrable), الجزأين الموجب والسالب (positive/negative parts), and الكثافة (density)."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Recalculated q(x), 12,500-yen conditional expectation, zero unconditional gain, normalized geometric prior/infinite mean, 2/5 posterior and 11x/10 result, infinite signed parts, and continuous change-of-variables factor."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks. Both Mermaid diagrams checked against prose and generated HTML; no browser visual rendering."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked Broome's Oxford-hosted paper, MIT total-expectation recitation, Berkeley measure-theory page, and live Arabic Bayes/St. Petersburg internal routes (HTTP 200). Deployed article page remains unchecked."
+        }
+      },
+      "summary": "Full-scope AI review of all nine ar sections against the Japanese source. Meaning and technical terminology were compared throughout; all display mathematics and conditional-probability calculations were checked; diagrams and references were checked against the text. The Hindi edition's singular/plural density wording was corrected during its review. All 12 existing translations now have section-by-section records. Native-speaker, visual, full-site, and deployed-page checks remain open.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking language editor has signed off.",
+        "The two Mermaid diagrams were checked against the article text and generated HTML, but not visually reviewed in a browser or with assistive technology.",
+        "The article-only build passed; full-site integration build and deployment checks remain pending."
+      ],
+      "referencesChecked": [
+        "John Broome, “The Two-Envelope Paradox,” Analysis 55(1), 1995, pp. 6–11: https://users.ox.ac.uk/~sfop0060/pdf/Two%20envelope%20paradox.pdf",
+        "MIT 6.436J/15.085J, Recitation 3, total expectation: https://ocw.mit.edu/courses/6-436j-fundamentals-of-probability-fall-2018/c1ab69cb198badcebee42d5880784439_MIT6_436JF18_rec3.pdf",
+        "Will Fithian, Measure Theory Basics: https://www.stat.berkeley.edu/~wfithian/courses/stat210a/measure-theory-basics.html",
+        "Internal Arabic Bayes theorem: https://kenji.blog/ar/p/bayes-theorem/",
+        "Internal Arabic St. Petersburg paradox: https://kenji.blog/ar/p/st-petersburg-paradox/"
+      ]
+    }
+  }
+}

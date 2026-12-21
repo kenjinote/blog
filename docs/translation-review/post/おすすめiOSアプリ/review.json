@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/おすすめiOSアプリ/index.ar.md": {
+      "source": "post/おすすめiOSアプリ/index.md",
+      "sourceHash": "0aa02311f8991b10c96f6211f4c630b81301113ba92cf7afee82a6b0a67d6a77",
+      "translationHash": "1e228cd85fba99575c0fafcb3b4eda5553bd43ac40d1c6b6e8a628e3950e5f38",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared app list with Japanese source and added localized note that App Store availability, pricing, and names vary by region."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "App names and Apple App Store naming checked; Facebook, YouTube, and Dropbox branding capitalization normalized."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified 20 App Store numeric IDs via Apple iTunes lookup API for Japan; 16 were present in US lookup. Replaced /jp/ URLs with country-neutral apps.apple.com/app/id<ID> routes; all editions share the same ID order."
+        }
+      },
+      "summary": "Compared the Japanese article and 12 translations. Replaced Japan-pinned App Store URLs with country-neutral Apple App Store links in all 20 entries; normalized brand casing and added a note that availability, price, and names can vary by region. Checked all 20 numeric app IDs in Apple’s Japan lookup, which returned all 20; the US storefront lookup returned 16, confirming regional availability differences.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "App distribution varies by country; a listing may be unavailable in some storefronts.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/おすすめiOSアプリ/index.de.md": {
+      "source": "post/おすすめiOSアプリ/index.md",
+      "sourceHash": "0aa02311f8991b10c96f6211f4c630b81301113ba92cf7afee82a6b0a67d6a77",
+      "translationHash": "c1744c2d9da9ba550832fa21ee7bd05a0c2746a3c34b5a3c98b70ee9f5691009",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared app list with Japanese source and added localized note that App Store availability, pricing, and names vary by region."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "App names and Apple App Store naming checked; Facebook, YouTube, and Dropbox branding capitalization normalized."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified 20 App Store numeric IDs via Apple iTunes lookup API for Japan; 16 were present in US lookup. Replaced /jp/ URLs with country-neutral apps.apple.com/app/id<ID> routes; all editions share the same ID order."
+        }
+      },
+      "summary": "Compared the Japanese article and 12 translations. Replaced Japan-pinned App Store URLs with country-neutral Apple App Store links in all 20 entries; normalized brand casing and added a note that availability, price, and names can vary by region. Checked all 20 numeric app IDs in Apple’s Japan lookup, which returned all 20; the US storefront lookup returned 16, confirming regional availability differences.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "App distribution varies by country; a listing may be unavailable in some storefronts.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/おすすめiOSアプリ/index.en.md": {
+      "source": "post/おすすめiOSアプリ/index.md",
+      "sourceHash": "0aa02311f8991b10c96f6211f4c630b81301113ba92cf7afee82a6b0a67d6a77",
+      "translationHash": "a14d8b9137ca3100058701801a9f6d6f3e312e37d1ff81f0ca91220925ea1dec",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared app list with Japanese source and added localized note that App Store availability, pricing, and names vary by region."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "App names and Apple App Store naming checked; Facebook, YouTube, and Dropbox branding capitalization normalized."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified 20 App Store numeric IDs via Apple iTunes lookup API for Japan; 16 were present in US lookup. Replaced /jp/ URLs with country-neutral apps.apple.com/app/id<ID> routes; all editions share the same ID order."
+        }
+      },
+      "summary": "Compared the Japanese article and 12 translations. Replaced Japan-pinned App Store URLs with country-neutral Apple App Store links in all 20 entries; normalized brand casing and added a note that availability, price, and names can vary by region. Checked all 20 numeric app IDs in Apple’s Japan lookup, which returned all 20; the US storefront lookup returned 16, confirming regional availability differences.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "App distribution varies by country; a listing may be unavailable in some storefronts.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/おすすめiOSアプリ/index.es.md": {
+      "source": "post/おすすめiOSアプリ/index.md",
+      "sourceHash": "0aa02311f8991b10c96f6211f4c630b81301113ba92cf7afee82a6b0a67d6a77",
+      "translationHash": "67a6a237a260fe46360e5d7b57121a5108e62aecc0532650241d4e3152e64fd9",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared app list with Japanese source and added localized note that App Store availability, pricing, and names vary by region."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "App names and Apple App Store naming checked; Facebook, YouTube, and Dropbox branding capitalization normalized."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified 20 App Store numeric IDs via Apple iTunes lookup API for Japan; 16 were present in US lookup. Replaced /jp/ URLs with country-neutral apps.apple.com/app/id<ID> routes; all editions share the same ID order."
+        }
+      },
+      "summary": "Compared the Japanese article and 12 translations. Replaced Japan-pinned App Store URLs with country-neutral Apple App Store links in all 20 entries; normalized brand casing and added a note that availability, price, and names can vary by region. Checked all 20 numeric app IDs in Apple’s Japan lookup, which returned all 20; the US storefront lookup returned 16, confirming regional availability differences.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "App distribution varies by country; a listing may be unavailable in some storefronts.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/おすすめiOSアプリ/index.fr.md": {
+      "source": "post/おすすめiOSアプリ/index.md",
+      "sourceHash": "0aa02311f8991b10c96f6211f4c630b81301113ba92cf7afee82a6b0a67d6a77",
+      "translationHash": "ce8325c101b10544d6786b61eccdd2b06bc2313e838ad904d3c7e1d52a65b6af",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared app list with Japanese source and added localized note that App Store availability, pricing, and names vary by region."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "App names and Apple App Store naming checked; Facebook, YouTube, and Dropbox branding capitalization normalized."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified 20 App Store numeric IDs via Apple iTunes lookup API for Japan; 16 were present in US lookup. Replaced /jp/ URLs with country-neutral apps.apple.com/app/id<ID> routes; all editions share the same ID order."
+        }
+      },
+      "summary": "Compared the Japanese article and 12 translations. Replaced Japan-pinned App Store URLs with country-neutral Apple App Store links in all 20 entries; normalized brand casing and added a note that availability, price, and names can vary by region. Checked all 20 numeric app IDs in Apple’s Japan lookup, which returned all 20; the US storefront lookup returned 16, confirming regional availability differences.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "App distribution varies by country; a listing may be unavailable in some storefronts.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/おすすめiOSアプリ/index.hi.md": {
+      "source": "post/おすすめiOSアプリ/index.md",
+      "sourceHash": "0aa02311f8991b10c96f6211f4c630b81301113ba92cf7afee82a6b0a67d6a77",
+      "translationHash": "d4720829f4326b3cd2b8d7d390e372a3100e15a2026251f5ab6d5924ce60ede3",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared app list with Japanese source and added localized note that App Store availability, pricing, and names vary by region."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "App names and Apple App Store naming checked; Facebook, YouTube, and Dropbox branding capitalization normalized."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified 20 App Store numeric IDs via Apple iTunes lookup API for Japan; 16 were present in US lookup. Replaced /jp/ URLs with country-neutral apps.apple.com/app/id<ID> routes; all editions share the same ID order."
+        }
+      },
+      "summary": "Compared the Japanese article and 12 translations. Replaced Japan-pinned App Store URLs with country-neutral Apple App Store links in all 20 entries; normalized brand casing and added a note that availability, price, and names can vary by region. Checked all 20 numeric app IDs in Apple’s Japan lookup, which returned all 20; the US storefront lookup returned 16, confirming regional availability differences.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "App distribution varies by country; a listing may be unavailable in some storefronts.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/おすすめiOSアプリ/index.id.md": {
+      "source": "post/おすすめiOSアプリ/index.md",
+      "sourceHash": "0aa02311f8991b10c96f6211f4c630b81301113ba92cf7afee82a6b0a67d6a77",
+      "translationHash": "a976616fe64ba088135d90dcaba12a9d8736966ab75ae2f9c7c28f33a94c63dc",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared app list with Japanese source and added localized note that App Store availability, pricing, and names vary by region."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "App names and Apple App Store naming checked; Facebook, YouTube, and Dropbox branding capitalization normalized."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified 20 App Store numeric IDs via Apple iTunes lookup API for Japan; 16 were present in US lookup. Replaced /jp/ URLs with country-neutral apps.apple.com/app/id<ID> routes; all editions share the same ID order."
+        }
+      },
+      "summary": "Compared the Japanese article and 12 translations. Replaced Japan-pinned App Store URLs with country-neutral Apple App Store links in all 20 entries; normalized brand casing and added a note that availability, price, and names can vary by region. Checked all 20 numeric app IDs in Apple’s Japan lookup, which returned all 20; the US storefront lookup returned 16, confirming regional availability differences.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "App distribution varies by country; a listing may be unavailable in some storefronts.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/おすすめiOSアプリ/index.ko.md": {
+      "source": "post/おすすめiOSアプリ/index.md",
+      "sourceHash": "0aa02311f8991b10c96f6211f4c630b81301113ba92cf7afee82a6b0a67d6a77",
+      "translationHash": "8ca88ac7447c097ca70cd70b31c1d302ee515a92354b910465f41806140338c2",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared app list with Japanese source and added localized note that App Store availability, pricing, and names vary by region."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "App names and Apple App Store naming checked; Facebook, YouTube, and Dropbox branding capitalization normalized."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified 20 App Store numeric IDs via Apple iTunes lookup API for Japan; 16 were present in US lookup. Replaced /jp/ URLs with country-neutral apps.apple.com/app/id<ID> routes; all editions share the same ID order."
+        }
+      },
+      "summary": "Compared the Japanese article and 12 translations. Replaced Japan-pinned App Store URLs with country-neutral Apple App Store links in all 20 entries; normalized brand casing and added a note that availability, price, and names can vary by region. Checked all 20 numeric app IDs in Apple’s Japan lookup, which returned all 20; the US storefront lookup returned 16, confirming regional availability differences.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "App distribution varies by country; a listing may be unavailable in some storefronts.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/おすすめiOSアプリ/index.pt.md": {
+      "source": "post/おすすめiOSアプリ/index.md",
+      "sourceHash": "0aa02311f8991b10c96f6211f4c630b81301113ba92cf7afee82a6b0a67d6a77",
+      "translationHash": "1503eb49b44fd531f726dd85e0091d6635173ecff635fe1cbb29961a01c454dd",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared app list with Japanese source and added localized note that App Store availability, pricing, and names vary by region."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "App names and Apple App Store naming checked; Facebook, YouTube, and Dropbox branding capitalization normalized."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified 20 App Store numeric IDs via Apple iTunes lookup API for Japan; 16 were present in US lookup. Replaced /jp/ URLs with country-neutral apps.apple.com/app/id<ID> routes; all editions share the same ID order."
+        }
+      },
+      "summary": "Compared the Japanese article and 12 translations. Replaced Japan-pinned App Store URLs with country-neutral Apple App Store links in all 20 entries; normalized brand casing and added a note that availability, price, and names can vary by region. Checked all 20 numeric app IDs in Apple’s Japan lookup, which returned all 20; the US storefront lookup returned 16, confirming regional availability differences.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "App distribution varies by country; a listing may be unavailable in some storefronts.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/おすすめiOSアプリ/index.ru.md": {
+      "source": "post/おすすめiOSアプリ/index.md",
+      "sourceHash": "0aa02311f8991b10c96f6211f4c630b81301113ba92cf7afee82a6b0a67d6a77",
+      "translationHash": "85ea56e31b831c7b9fda31adba2cdd6308f62eb49b851a62f8b033225eb0f0ba",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared app list with Japanese source and added localized note that App Store availability, pricing, and names vary by region."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "App names and Apple App Store naming checked; Facebook, YouTube, and Dropbox branding capitalization normalized."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified 20 App Store numeric IDs via Apple iTunes lookup API for Japan; 16 were present in US lookup. Replaced /jp/ URLs with country-neutral apps.apple.com/app/id<ID> routes; all editions share the same ID order."
+        }
+      },
+      "summary": "Compared the Japanese article and 12 translations. Replaced Japan-pinned App Store URLs with country-neutral Apple App Store links in all 20 entries; normalized brand casing and added a note that availability, price, and names can vary by region. Checked all 20 numeric app IDs in Apple’s Japan lookup, which returned all 20; the US storefront lookup returned 16, confirming regional availability differences.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "App distribution varies by country; a listing may be unavailable in some storefronts.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/おすすめiOSアプリ/index.zh-cn.md": {
+      "source": "post/おすすめiOSアプリ/index.md",
+      "sourceHash": "0aa02311f8991b10c96f6211f4c630b81301113ba92cf7afee82a6b0a67d6a77",
+      "translationHash": "4b03b796876f8c61852b2ac3afe3f694b94d9fc23acf071a2debd57bb0fbed98",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared app list with Japanese source and added localized note that App Store availability, pricing, and names vary by region."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "App names and Apple App Store naming checked; Facebook, YouTube, and Dropbox branding capitalization normalized."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified 20 App Store numeric IDs via Apple iTunes lookup API for Japan; 16 were present in US lookup. Replaced /jp/ URLs with country-neutral apps.apple.com/app/id<ID> routes; all editions share the same ID order."
+        }
+      },
+      "summary": "Compared the Japanese article and 12 translations. Replaced Japan-pinned App Store URLs with country-neutral Apple App Store links in all 20 entries; normalized brand casing and added a note that availability, price, and names can vary by region. Checked all 20 numeric app IDs in Apple’s Japan lookup, which returned all 20; the US storefront lookup returned 16, confirming regional availability differences.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "App distribution varies by country; a listing may be unavailable in some storefronts.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/おすすめiOSアプリ/index.zh-tw.md": {
+      "source": "post/おすすめiOSアプリ/index.md",
+      "sourceHash": "0aa02311f8991b10c96f6211f4c630b81301113ba92cf7afee82a6b0a67d6a77",
+      "translationHash": "a743dc6b27ba6a33af5377ad289657df6f2ae56f93066ee7efb752ee1b4e1556",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared app list with Japanese source and added localized note that App Store availability, pricing, and names vary by region."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "App names and Apple App Store naming checked; Facebook, YouTube, and Dropbox branding capitalization normalized."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical content."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified 20 App Store numeric IDs via Apple iTunes lookup API for Japan; 16 were present in US lookup. Replaced /jp/ URLs with country-neutral apps.apple.com/app/id<ID> routes; all editions share the same ID order."
+        }
+      },
+      "summary": "Compared the Japanese article and 12 translations. Replaced Japan-pinned App Store URLs with country-neutral Apple App Store links in all 20 entries; normalized brand casing and added a note that availability, price, and names can vary by region. Checked all 20 numeric app IDs in Apple’s Japan lookup, which returned all 20; the US storefront lookup returned 16, confirming regional availability differences.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "App distribution varies by country; a listing may be unavailable in some storefronts.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/audio-fingerprinting-shazam-constellation-map-blind-source-separation-ica-dsp/index.zh-cn.md": {
+      "source": "post/audio-fingerprinting-shazam-constellation-map-blind-source-separation-ica-dsp/index.ja.md",
+      "sourceHash": "b8d33d4f10136948b6a6e9619ae5fd85d0ebdb64e17c4da29dc40fe3669a6ed5",
+      "translationHash": "b42e627c7e5e8547e4ae1df80f77d735945b8c8748e0ea160a81dc4943585ffb",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the complete Simplified Chinese Shazam and blind-source-separation article against the Japanese source. Restored and aligned the section outline, omitted material and conclusion; corrected the normalized cross-correlation, separated RMS uncertainty from discrete STFT window/bin spacing, restored equations and explanatory content for hashing, offset voting, PCA whitening, ICA, and FastICA; corrected MD5 output width and clarified posting-list-dependent retrieval work. Compared the table and both Mermaid diagrams, checked the complete displayed-equation inventory, and statically compared the Python implementation.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all chapters and conclusion for claim flow, examples, assumptions and omissions. Restored the missing compression benefit, collision/survival explanation, BSS/PCA/ICA/FD-ICA discussion, neural-fingerprint overview, implementation preface and summary. No sentence or section was marked complete without source comparison."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked and normalized Chinese technical terms for SHA-256/MD5 avalanche effect, normalized cross-correlation, STFT/Hann window, constellation peaks, anchor/target zone, fan-out, inverted index, temporal offset, BSS, PCA whitening, ICA, kurtosis, negentropy, FastICA, FD-ICA, permutation ambiguity, CQT and contrastive learning."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared equations and variables throughout. Source and translation each have 32 displayed-math blocks; reviewed normalized correlation, STFT/power, RMS uncertainty versus discrete bin spacing, local maxima, 30-bit hash packing and shift invariance, survival probability, offset histogram, mixing covariance, PCA whitening/rotation, ICA contrasts, FastICA updates and frequency-domain mixture. Some equivalent equations are grouped differently; corrected MD5 width and clarified the units/meaning of time-frequency quantities."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the complete Python fence with the Japanese source. After stripping translated docstrings, executable Python ASTs are identical. Code comments/docstrings are Chinese. Code was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared link/reference locations; neither article body contains Markdown hyperlinks. Checked the comparison table and both Mermaid diagrams for stage labels, hash fields and offset meaning; adjusted overclaims about constant-time lookup and perfect separation."
+        }
+      },
+      "limitations": [
+        "AI-only proofreading; no native Simplified Chinese editor reviewed the wording.",
+        "Technical/historical claims in the Japanese source were not independently fact-checked against external primary sources.",
+        "Python implementation was statically compared but not executed; synthetic example outputs were not validated.",
+        "No public deployment or post-publication verification was performed."
+      ]
+    }
+  }
+}

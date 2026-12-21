@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-nikolai-lobachevsky/index.zh-tw.md": {
+      "source": "post/biography-nikolai-lobachevsky/index.md",
+      "sourceHash": "2c053ddc16b196a9e75f51323a57d9c3083a0cbe9cde6adb92dbe4f86a855c56",
+      "translationHash": "d45463869324f518d4404a09b612253b28f58d9721e0b79998eac5827a6dd0a6",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete localized edition with the revised Japanese source, including page metadata, title, section order, biographical claims, chronology, Gauss/Bolyai discussion, physical-space caveats, and legacy claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized names and academic ranks, Euclidean parallel postulate, hyperbolic and non-Euclidean geometry, Riemannian and pseudo-Riemannian geometry, and Pangeometry against the Japanese source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the statement about non-intersecting lines through an exterior point in hyperbolic geometry and distinguished it from the Euclidean parallel postulate. No equations or numerical calculations occur."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Reviewed both Mermaid diagrams for labels, syntax, and whether edges imply an unsupported direct causal path. Browser visual rendering was not inspected."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked Markdown links in this edition. No article Markdown links occur in the localized file; the Japanese source has one link to the existing Euclid article bundle."
+        }
+      },
+      "summary": "全文を日本語原文と照合し、生涯と役職の年次、1826年の報告と1829–1830年の公刊、平行線の説明、ガウスとボーヤイ、観測と引用の留保、晩年、後世への影響、および2つのMermaid図を確認・修正。",
+      "limitations": [
+        "Reviewer is AI; independent native-speaker or mathematical-history expert review is not claimed.",
+        "This record applies only to the exact source and translation SHA-256 hashes recorded here.",
+        "The historical account was checked against the sources listed in source-notes.md; it is not exhaustive archival research.",
+        "Mermaid source was inspected, but browser-rendered diagram appearance was not visually certified.",
+        "Publication and public-page verification remain pending. The Thai edition is absent and remains unreviewed."
+      ]
+    }
+  }
+}

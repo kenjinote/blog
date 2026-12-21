@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-henry-ford/index.zh-tw.md": {
+      "source": "post/biography-henry-ford/index.md",
+      "sourceHash": "90c4a52aada15468f5c09e156e5ec33560413d898eaa019ab40934d7eee0cb26",
+      "translationHash": "a6fa2d5e6ed72fd81695b9d165dc032ffd88b6533933080ead737838d2a8ca79",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every section with the Japanese source; checked dates, attribution, price range, pay-plan scope, apology context, and harms."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terms for Model T, moving assembly line, pay plan/profit sharing, antisemitism, and newspaper title in context."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or derivations; historical prices, hours, wages, and dates were checked against cited sources."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code samples or executable instructions are present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All five reference URLs match the Japanese edition and correspond to the cited subjects; future availability is not guaranteed."
+        }
+      },
+      "summary": "Reviewed and revised the complete edition against the Japanese source. Corrected attribution of the 1913 process, conditional scope of the 1914 pay plan, Model T price history, antisemitic publication and 1927 apology. All five references match.",
+      "limitations": [
+        "AI-only review; no independent human or native-speaker review.",
+        "Visual review and production-page verification have not been performed."
+      ]
+    }
+  }
+}

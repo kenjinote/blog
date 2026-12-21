@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/emperor-of-japan-history-tenno-symbolic-system/index.pt.md": {
+      "source": "post/emperor-of-japan-history-tenno-symbolic-system/index.md",
+      "sourceHash": "6323c795c463b4523917384e90bf687a8a384230a5e6f71207a8808efdfadbaf",
+      "translationHash": "06af4764fd06d379d916f3522e699c9f42e5ce65e2b08889c4bbc4cbeb723a06",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Portuguese prose, frontmatter, tables and quotations with the Japanese source. Removed unsupported additions about Guinness formal recognition, Uchimura’s motive/public humiliation, British training, unanimous decisions, injuries, and religious bans; corrected 8 empresses across 10 reigns, Jito’s relationship, and the one-million-scale guerrilla estimate."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked personal names, constitutional and religious terms, regnal terminology and claims throughout. Corrected “patriarchs” to Imperial House elders, court/academic status of Minobe’s theory, Kikuchi’s role, the serf/population mistranslation, and the priestly-duty wording in the abdication section."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared dates, durations and counts throughout, including approximately 1,500 years, eight million deities, eight women in ten reigns, one-million-scale guerrilla uprising, 126 imperial reigns, and approximately 200 years. No formula is present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked all 12 fenced blocks, including seven Mermaid diagrams with matching edge topology and five fixed-width outlines/comparative tables. Portuguese labels make the fixed-width comparison table wrap to more lines than the Japanese version; all five comparison rows and their values were checked. Both versions have 42 headings and Markdown tables with matching row counts (10 and 5, including headers). No executable code is present."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither the Japanese source nor Portuguese translation contains external URLs or internal Markdown link targets."
+        }
+      },
+      "summary": "Full Portuguese source-to-translation review completed against the exact revisions recorded here. Corrected verified unsupported claims, quantity mismatches, count omissions and terminology; checked the complete article, dates, diagrams, tables and link targets.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Portuguese-language editor has not verified idiom and register.",
+        "Historical assertions and quotations were compared against the Japanese source but not independently verified against cited primary or secondary references.",
+        "Four other translations of this article remain unreviewed.",
+        "The site has not been published; post-publication verification remains pending."
+      ]
+    }
+  }
+}

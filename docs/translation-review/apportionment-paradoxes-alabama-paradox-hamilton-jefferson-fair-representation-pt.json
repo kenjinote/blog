@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/apportionment-paradoxes-alabama-paradox-hamilton-jefferson-fair-representation/index.pt.md": {
+      "source": "post/apportionment-paradoxes-alabama-paradox-hamilton-jefferson-fair-representation/index.ja.md",
+      "sourceHash": "831ced1f165a1bfdea82825d4ac962f9358b4dd21ccd5a3a3a9e776b59506d94",
+      "translationHash": "7b5b07c0bc9b5d65410b034b3e87d6747b720d763f3b759ca6a0e245b4fb4901",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Portuguese article with the Japanese source. Restored missing historical and numerical explanations, table material, the theorem argument, and the Arrow comparison; corrected mathematical notation and unsupported or overbroad wording.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven chapters; restored the historical Alabama table, separate population and new-state paradox explanations and tables, the theorem argument, Arrow comparison, and conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Portuguese terminology for exact/lower/upper quota, Hamilton/largest remainder, divisor/signpost/highest-averages methods, house and population monotonicity, consistency, and theorem names."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all five tables and numerical examples, including Alabama 299-to-300, the three-state population example, new-state quotas, and Webster quota violations. Corrected strict signpost boundaries, tie description, priority/divisor presentation, and theorem conditions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams with the Japanese source; translated labels and preserved the main node and dependency structure. No executable code blocks occur in either article."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither article contains Markdown links or HTML anchors."
+        }
+      },
+      "limitations": [
+        "AI review by Codex; this is not human proofreading. Native Portuguese and mathematical specialist review may improve phrasing and terminology.",
+        "Historical and institutional claims were compared with the supplied Japanese source, not independently fact-checked against external references.",
+        "This is locale 6 of 12 for this article; 6 locales remain. Publication verification is pending and no deployment was performed."
+      ]
+    }
+  }
+}

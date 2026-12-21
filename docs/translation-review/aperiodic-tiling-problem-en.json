@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/aperiodic-tiling-problem/index.en.md": {
+      "source": "post/aperiodic-tiling-problem/index.md",
+      "sourceHash": "c1c0d5df4b65aa5ee652bf3c69c492e6a62f2a498c12186d5cbe859646322c53",
+      "translationHash": "da9307d30015244c01b003a663ed4b8b8260f3f777dd90515688fa5d0ff152ec",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the English translation with every source section and the Mermaid diagram. Coverage is complete; added an explicit statement that every tiling with The Hat is aperiodic, matching the source’s proof claim.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the history from Wang tiles through Penrose tilings and quasicrystals to the Einstein problem. Verified the kite-and-dart pair, local isomorphism/golden ratio, tenfold diffraction in an Al-Mn alloy, 13-sided Hat proof, Spectre without mirror images, and materials potential."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked tiling/tessellation, aperiodic/periodic tilings, Wang tiles, Penrose tiles, quasicrystals, diffraction symmetry, monotile and Einstein problem."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Neither source nor translation contains displayed mathematical equations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the sole Mermaid diagram: same six nodes, five directed edges and relationships; labels translated."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither source nor translation contains Markdown links."
+        }
+      },
+      "limitations": [
+        "This is an AI review by Codex, not human mathematical or editorial review.",
+        "Historical and scientific claims were checked for fidelity to the Japanese source, not independently verified against external references.",
+        "This is the fourth of 12 locales reviewed for this article; eight remain and no public deployment was performed."
+      ]
+    }
+  }
+}

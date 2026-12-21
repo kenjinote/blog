@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/基準値の錯誤/index.ar.md": {
+      "source": "post/基準値の錯誤/index.md",
+      "sourceHash": "6a981da251a0c0b4fa75a5038c228b1ffdcaeac0091f928dfc710fbdc8fa38ab",
+      "translationHash": "40133f37463ff0a59c310cf3c3d6d7b037a8e2af58a59d6caeef9d2caf6713e1",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。仮想集団、検査前確率、個人リスクの違いを明示。断定的な社会例を日常の例に修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で有病率、感度、特異度、真陽性、偽陽性、陽性後確率を資料と照合。感度と特異度を別々に定義。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "有病率1/10000、感度・特異度99%で期待人数を有理数で検算。99/(99+9999)=99/10098≒0.980392%。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid の人数と分岐確率を再計算し、Edge で13版の図と数式を描画。英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "診断検査の資料と既存のベイズの定理へのリンクを照合。14 URL が HTTP 200。"
+        }
+      },
+      "summary": "陽性後確率の仮定と期待人数を明示し、感度・特異度を区別。計算、図、社会例を修正し、診断資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。医療専門家とネイティブ言語編集者の確認は未実施。",
+        "仮想例は個人の診断に使用できません。実際の検査結果は医療専門家による評価が必要です。",
+        "Edge で13版の図と数式を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "公開 CDN の動作、全サイトビルドの最終結果、公開、公開後確認は未確認。"
+      ]
+    },
+    "post/基準値の錯誤/index.de.md": {
+      "source": "post/基準値の錯誤/index.md",
+      "sourceHash": "6a981da251a0c0b4fa75a5038c228b1ffdcaeac0091f928dfc710fbdc8fa38ab",
+      "translationHash": "ddcb04c02dc998d677f28f04dbe0646ffb9ee6576d1b39d40166064a1584cbae",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。仮想集団、検査前確率、個人リスクの違いを明示。断定的な社会例を日常の例に修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で有病率、感度、特異度、真陽性、偽陽性、陽性後確率を資料と照合。感度と特異度を別々に定義。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "有病率1/10000、感度・特異度99%で期待人数を有理数で検算。99/(99+9999)=99/10098≒0.980392%。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid の人数と分岐確率を再計算し、Edge で13版の図と数式を描画。英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "診断検査の資料と既存のベイズの定理へのリンクを照合。14 URL が HTTP 200。"
+        }
+      },
+      "summary": "陽性後確率の仮定と期待人数を明示し、感度・特異度を区別。計算、図、社会例を修正し、診断資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。医療専門家とネイティブ言語編集者の確認は未実施。",
+        "仮想例は個人の診断に使用できません。実際の検査結果は医療専門家による評価が必要です。",
+        "Edge で13版の図と数式を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "公開 CDN の動作、全サイトビルドの最終結果、公開、公開後確認は未確認。"
+      ]
+    },
+    "post/基準値の錯誤/index.en.md": {
+      "source": "post/基準値の錯誤/index.md",
+      "sourceHash": "6a981da251a0c0b4fa75a5038c228b1ffdcaeac0091f928dfc710fbdc8fa38ab",
+      "translationHash": "b304a27f37a61eb439a642b183b93fcf9f2e36476d4d37f7f12df11b5fc57e4f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。仮想集団、検査前確率、個人リスクの違いを明示。断定的な社会例を日常の例に修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で有病率、感度、特異度、真陽性、偽陽性、陽性後確率を資料と照合。感度と特異度を別々に定義。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "有病率1/10000、感度・特異度99%で期待人数を有理数で検算。99/(99+9999)=99/10098≒0.980392%。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid の人数と分岐確率を再計算し、Edge で13版の図と数式を描画。英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "診断検査の資料と既存のベイズの定理へのリンクを照合。14 URL が HTTP 200。"
+        }
+      },
+      "summary": "陽性後確率の仮定と期待人数を明示し、感度・特異度を区別。計算、図、社会例を修正し、診断資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。医療専門家とネイティブ言語編集者の確認は未実施。",
+        "仮想例は個人の診断に使用できません。実際の検査結果は医療専門家による評価が必要です。",
+        "Edge で13版の図と数式を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "公開 CDN の動作、全サイトビルドの最終結果、公開、公開後確認は未確認。"
+      ]
+    },
+    "post/基準値の錯誤/index.es.md": {
+      "source": "post/基準値の錯誤/index.md",
+      "sourceHash": "6a981da251a0c0b4fa75a5038c228b1ffdcaeac0091f928dfc710fbdc8fa38ab",
+      "translationHash": "2cfbe82cfa6f3cda7db4f59abb7ea110570bf88651be13079af2181f2ab90dc4",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。仮想集団、検査前確率、個人リスクの違いを明示。断定的な社会例を日常の例に修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で有病率、感度、特異度、真陽性、偽陽性、陽性後確率を資料と照合。感度と特異度を別々に定義。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "有病率1/10000、感度・特異度99%で期待人数を有理数で検算。99/(99+9999)=99/10098≒0.980392%。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid の人数と分岐確率を再計算し、Edge で13版の図と数式を描画。英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "診断検査の資料と既存のベイズの定理へのリンクを照合。14 URL が HTTP 200。"
+        }
+      },
+      "summary": "陽性後確率の仮定と期待人数を明示し、感度・特異度を区別。計算、図、社会例を修正し、診断資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。医療専門家とネイティブ言語編集者の確認は未実施。",
+        "仮想例は個人の診断に使用できません。実際の検査結果は医療専門家による評価が必要です。",
+        "Edge で13版の図と数式を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "公開 CDN の動作、全サイトビルドの最終結果、公開、公開後確認は未確認。"
+      ]
+    },
+    "post/基準値の錯誤/index.fr.md": {
+      "source": "post/基準値の錯誤/index.md",
+      "sourceHash": "6a981da251a0c0b4fa75a5038c228b1ffdcaeac0091f928dfc710fbdc8fa38ab",
+      "translationHash": "04b9b4f5c7aa0d9a09873ce74d1d93f323c09d53e30c9feb5cac8078a03e8fe8",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。仮想集団、検査前確率、個人リスクの違いを明示。断定的な社会例を日常の例に修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で有病率、感度、特異度、真陽性、偽陽性、陽性後確率を資料と照合。感度と特異度を別々に定義。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "有病率1/10000、感度・特異度99%で期待人数を有理数で検算。99/(99+9999)=99/10098≒0.980392%。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid の人数と分岐確率を再計算し、Edge で13版の図と数式を描画。英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "診断検査の資料と既存のベイズの定理へのリンクを照合。14 URL が HTTP 200。"
+        }
+      },
+      "summary": "陽性後確率の仮定と期待人数を明示し、感度・特異度を区別。計算、図、社会例を修正し、診断資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。医療専門家とネイティブ言語編集者の確認は未実施。",
+        "仮想例は個人の診断に使用できません。実際の検査結果は医療専門家による評価が必要です。",
+        "Edge で13版の図と数式を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "公開 CDN の動作、全サイトビルドの最終結果、公開、公開後確認は未確認。"
+      ]
+    },
+    "post/基準値の錯誤/index.hi.md": {
+      "source": "post/基準値の錯誤/index.md",
+      "sourceHash": "6a981da251a0c0b4fa75a5038c228b1ffdcaeac0091f928dfc710fbdc8fa38ab",
+      "translationHash": "1e3ad7e0e7d0690bfbfe0e8b4fad956b5e485c1be1cc912f0f0e309f1ddb0eb9",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。仮想集団、検査前確率、個人リスクの違いを明示。断定的な社会例を日常の例に修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で有病率、感度、特異度、真陽性、偽陽性、陽性後確率を資料と照合。感度と特異度を別々に定義。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "有病率1/10000、感度・特異度99%で期待人数を有理数で検算。99/(99+9999)=99/10098≒0.980392%。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid の人数と分岐確率を再計算し、Edge で13版の図と数式を描画。英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "診断検査の資料と既存のベイズの定理へのリンクを照合。14 URL が HTTP 200。"
+        }
+      },
+      "summary": "陽性後確率の仮定と期待人数を明示し、感度・特異度を区別。計算、図、社会例を修正し、診断資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。医療専門家とネイティブ言語編集者の確認は未実施。",
+        "仮想例は個人の診断に使用できません。実際の検査結果は医療専門家による評価が必要です。",
+        "Edge で13版の図と数式を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "公開 CDN の動作、全サイトビルドの最終結果、公開、公開後確認は未確認。"
+      ]
+    },
+    "post/基準値の錯誤/index.id.md": {
+      "source": "post/基準値の錯誤/index.md",
+      "sourceHash": "6a981da251a0c0b4fa75a5038c228b1ffdcaeac0091f928dfc710fbdc8fa38ab",
+      "translationHash": "734b7e94711a5de49ea104b035366a3e9db362defbd980f7c162964c648f2050",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。仮想集団、検査前確率、個人リスクの違いを明示。断定的な社会例を日常の例に修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で有病率、感度、特異度、真陽性、偽陽性、陽性後確率を資料と照合。感度と特異度を別々に定義。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "有病率1/10000、感度・特異度99%で期待人数を有理数で検算。99/(99+9999)=99/10098≒0.980392%。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid の人数と分岐確率を再計算し、Edge で13版の図と数式を描画。英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "診断検査の資料と既存のベイズの定理へのリンクを照合。14 URL が HTTP 200。"
+        }
+      },
+      "summary": "陽性後確率の仮定と期待人数を明示し、感度・特異度を区別。計算、図、社会例を修正し、診断資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。医療専門家とネイティブ言語編集者の確認は未実施。",
+        "仮想例は個人の診断に使用できません。実際の検査結果は医療専門家による評価が必要です。",
+        "Edge で13版の図と数式を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "公開 CDN の動作、全サイトビルドの最終結果、公開、公開後確認は未確認。"
+      ]
+    },
+    "post/基準値の錯誤/index.ko.md": {
+      "source": "post/基準値の錯誤/index.md",
+      "sourceHash": "6a981da251a0c0b4fa75a5038c228b1ffdcaeac0091f928dfc710fbdc8fa38ab",
+      "translationHash": "609e45013ba94ab501cfc3e380aa53f6f503c5cfab9afbf8f728647aab4d04a6",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。仮想集団、検査前確率、個人リスクの違いを明示。断定的な社会例を日常の例に修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で有病率、感度、特異度、真陽性、偽陽性、陽性後確率を資料と照合。感度と特異度を別々に定義。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "有病率1/10000、感度・特異度99%で期待人数を有理数で検算。99/(99+9999)=99/10098≒0.980392%。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid の人数と分岐確率を再計算し、Edge で13版の図と数式を描画。英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "診断検査の資料と既存のベイズの定理へのリンクを照合。14 URL が HTTP 200。"
+        }
+      },
+      "summary": "陽性後確率の仮定と期待人数を明示し、感度・特異度を区別。計算、図、社会例を修正し、診断資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。医療専門家とネイティブ言語編集者の確認は未実施。",
+        "仮想例は個人の診断に使用できません。実際の検査結果は医療専門家による評価が必要です。",
+        "Edge で13版の図と数式を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "公開 CDN の動作、全サイトビルドの最終結果、公開、公開後確認は未確認。"
+      ]
+    },
+    "post/基準値の錯誤/index.pt.md": {
+      "source": "post/基準値の錯誤/index.md",
+      "sourceHash": "6a981da251a0c0b4fa75a5038c228b1ffdcaeac0091f928dfc710fbdc8fa38ab",
+      "translationHash": "5e0b0bf743fcc2fec4daefe3bd6a42186552feb90d8d4999f246c593d700a738",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。仮想集団、検査前確率、個人リスクの違いを明示。断定的な社会例を日常の例に修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で有病率、感度、特異度、真陽性、偽陽性、陽性後確率を資料と照合。感度と特異度を別々に定義。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "有病率1/10000、感度・特異度99%で期待人数を有理数で検算。99/(99+9999)=99/10098≒0.980392%。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid の人数と分岐確率を再計算し、Edge で13版の図と数式を描画。英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "診断検査の資料と既存のベイズの定理へのリンクを照合。14 URL が HTTP 200。"
+        }
+      },
+      "summary": "陽性後確率の仮定と期待人数を明示し、感度・特異度を区別。計算、図、社会例を修正し、診断資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。医療専門家とネイティブ言語編集者の確認は未実施。",
+        "仮想例は個人の診断に使用できません。実際の検査結果は医療専門家による評価が必要です。",
+        "Edge で13版の図と数式を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "公開 CDN の動作、全サイトビルドの最終結果、公開、公開後確認は未確認。"
+      ]
+    },
+    "post/基準値の錯誤/index.ru.md": {
+      "source": "post/基準値の錯誤/index.md",
+      "sourceHash": "6a981da251a0c0b4fa75a5038c228b1ffdcaeac0091f928dfc710fbdc8fa38ab",
+      "translationHash": "5318830ccdf181e3067897d333f95b483464b1045fbcafefb9f0b1908330d1b4",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。仮想集団、検査前確率、個人リスクの違いを明示。断定的な社会例を日常の例に修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で有病率、感度、特異度、真陽性、偽陽性、陽性後確率を資料と照合。感度と特異度を別々に定義。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "有病率1/10000、感度・特異度99%で期待人数を有理数で検算。99/(99+9999)=99/10098≒0.980392%。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid の人数と分岐確率を再計算し、Edge で13版の図と数式を描画。英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "診断検査の資料と既存のベイズの定理へのリンクを照合。14 URL が HTTP 200。"
+        }
+      },
+      "summary": "陽性後確率の仮定と期待人数を明示し、感度・特異度を区別。計算、図、社会例を修正し、診断資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。医療専門家とネイティブ言語編集者の確認は未実施。",
+        "仮想例は個人の診断に使用できません。実際の検査結果は医療専門家による評価が必要です。",
+        "Edge で13版の図と数式を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "公開 CDN の動作、全サイトビルドの最終結果、公開、公開後確認は未確認。"
+      ]
+    },
+    "post/基準値の錯誤/index.zh-cn.md": {
+      "source": "post/基準値の錯誤/index.md",
+      "sourceHash": "6a981da251a0c0b4fa75a5038c228b1ffdcaeac0091f928dfc710fbdc8fa38ab",
+      "translationHash": "2548eba21775c549fb96be46c36e96aa0a8705cb32292508762c13b3da937e41",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。仮想集団、検査前確率、個人リスクの違いを明示。断定的な社会例を日常の例に修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で有病率、感度、特異度、真陽性、偽陽性、陽性後確率を資料と照合。感度と特異度を別々に定義。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "有病率1/10000、感度・特異度99%で期待人数を有理数で検算。99/(99+9999)=99/10098≒0.980392%。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid の人数と分岐確率を再計算し、Edge で13版の図と数式を描画。英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "診断検査の資料と既存のベイズの定理へのリンクを照合。14 URL が HTTP 200。"
+        }
+      },
+      "summary": "陽性後確率の仮定と期待人数を明示し、感度・特異度を区別。計算、図、社会例を修正し、診断資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。医療専門家とネイティブ言語編集者の確認は未実施。",
+        "仮想例は個人の診断に使用できません。実際の検査結果は医療専門家による評価が必要です。",
+        "Edge で13版の図と数式を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "公開 CDN の動作、全サイトビルドの最終結果、公開、公開後確認は未確認。"
+      ]
+    },
+    "post/基準値の錯誤/index.zh-tw.md": {
+      "source": "post/基準値の錯誤/index.md",
+      "sourceHash": "6a981da251a0c0b4fa75a5038c228b1ffdcaeac0091f928dfc710fbdc8fa38ab",
+      "translationHash": "a5bf8d08e6840cbb90e599171bc815ef393760297384f38a5ad88a73c41807ee",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。仮想集団、検査前確率、個人リスクの違いを明示。断定的な社会例を日常の例に修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で有病率、感度、特異度、真陽性、偽陽性、陽性後確率を資料と照合。感度と特異度を別々に定義。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "有病率1/10000、感度・特異度99%で期待人数を有理数で検算。99/(99+9999)=99/10098≒0.980392%。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid の人数と分岐確率を再計算し、Edge で13版の図と数式を描画。英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "診断検査の資料と既存のベイズの定理へのリンクを照合。14 URL が HTTP 200。"
+        }
+      },
+      "summary": "陽性後確率の仮定と期待人数を明示し、感度・特異度を区別。計算、図、社会例を修正し、診断資料を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。医療専門家とネイティブ言語編集者の確認は未実施。",
+        "仮想例は個人の診断に使用できません。実際の検査結果は医療専門家による評価が必要です。",
+        "Edge で13版の図と数式を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "公開 CDN の動作、全サイトビルドの最終結果、公開、公開後確認は未確認。"
+      ]
+    }
+  }
+}

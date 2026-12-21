@@ -1,0 +1,465 @@
+{
+  "version": 1,
+  "article": "post/biography-alan-turing",
+  "sourceLocale": "default",
+  "reviewedAt": "2026-11-26",
+  "reviewer": "Codex (AI)",
+  "reviews": {
+    "post/biography-alan-turing/index.ar.md": {
+      "source": "post/biography-alan-turing/index.md",
+      "sourceHash": "2358b324977bd1645c8c038149fd9a907e17d6b5876efcaccdfeb9d5ca4d1da6",
+      "translationHash": "c2f5987e7a234120df19813e5f5297090bad20bbf8402c7bec5d1cd521855575",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete locale file with the Japanese source: front matter, title and description, all seven H2 sections and their subsections, historical claims, explanations, quotations, and conclusions. Revised overconfident or contradictory framing about Enigma settings and wartime impact, the Bombe and collaborative work, the Turing Test, computability and universal machines, postwar computer work, reaction-diffusion, conviction and hormone treatment, death details, pardon history, and later recognition. Checked the Morcom passage against Andrew Hodges’s biography and the major historical changes against the cited institutional or primary sources."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms and their context for computability and the Entscheidungsproblem, Turing machine and universal machine, Enigma, Bombe, crib, Hut 8, ACE, imitation game, morphogen/reaction-diffusion, gross indecency, probation, pardon, and the Turing Award. Proper names, dates, units, and named institutions were compared across locales."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, quantitative derivations, or worked calculations occur in this article. Numerical historical claims were checked as factual statements and qualified where they were not established measurements."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Compared both Mermaid diagrams with the source for node/edge meaning; Hugo rendered the staged article pages."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 16 Markdown destinations with the Japanese source after normalizing locale prefixes. All external destinations use HTTPS. The linked von Neumann bundle exists in the repository for the listed locales. The staged build did not include that separate article bundle, so cross-article HTTP resolution and live availability were not claimed."
+        }
+      },
+      "summary": "AI proofreading of the ar Alan Turing edition against the Japanese source across the complete article. Corrected unsupported or overstated historical framing, aligned terminology and link destinations, and validated rendered output in a staged Hugo build.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence covers only the exact Japanese source and locale hashes recorded here; subsequent edits invalidate these records.",
+        "Historical corrections were checked against the cited primary or institutional sources listed in the source notes. Childhood anecdotes and every biographical detail were not independently re-investigated against archival records.",
+        "The staged build used a reduced content set. Its multilingual verifier passed, but unrelated theme warnings appeared for missing Search/Archives layouts and Portuguese theme strings.",
+        "This review does not complete the sitewide queue, the full-site build, publication, or post-deployment confirmation."
+      ]
+    },
+    "post/biography-alan-turing/index.de.md": {
+      "source": "post/biography-alan-turing/index.md",
+      "sourceHash": "2358b324977bd1645c8c038149fd9a907e17d6b5876efcaccdfeb9d5ca4d1da6",
+      "translationHash": "36d64318c19d472cb443a5b5fa755b187dcb714bc7b7a562fc5b4c558519a869",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete locale file with the Japanese source: front matter, title and description, all seven H2 sections and their subsections, historical claims, explanations, quotations, and conclusions. Revised overconfident or contradictory framing about Enigma settings and wartime impact, the Bombe and collaborative work, the Turing Test, computability and universal machines, postwar computer work, reaction-diffusion, conviction and hormone treatment, death details, pardon history, and later recognition. Checked the Morcom passage against Andrew Hodges’s biography and the major historical changes against the cited institutional or primary sources."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms and their context for computability and the Entscheidungsproblem, Turing machine and universal machine, Enigma, Bombe, crib, Hut 8, ACE, imitation game, morphogen/reaction-diffusion, gross indecency, probation, pardon, and the Turing Award. Proper names, dates, units, and named institutions were compared across locales."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, quantitative derivations, or worked calculations occur in this article. Numerical historical claims were checked as factual statements and qualified where they were not established measurements."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Compared both Mermaid diagrams with the source for node/edge meaning; Hugo rendered the staged article pages."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 16 Markdown destinations with the Japanese source after normalizing locale prefixes. All external destinations use HTTPS. The linked von Neumann bundle exists in the repository for the listed locales. The staged build did not include that separate article bundle, so cross-article HTTP resolution and live availability were not claimed."
+        }
+      },
+      "summary": "AI proofreading of the de Alan Turing edition against the Japanese source across the complete article. Corrected unsupported or overstated historical framing, aligned terminology and link destinations, and validated rendered output in a staged Hugo build.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence covers only the exact Japanese source and locale hashes recorded here; subsequent edits invalidate these records.",
+        "Historical corrections were checked against the cited primary or institutional sources listed in the source notes. Childhood anecdotes and every biographical detail were not independently re-investigated against archival records.",
+        "The staged build used a reduced content set. Its multilingual verifier passed, but unrelated theme warnings appeared for missing Search/Archives layouts and Portuguese theme strings.",
+        "This review does not complete the sitewide queue, the full-site build, publication, or post-deployment confirmation."
+      ]
+    },
+    "post/biography-alan-turing/index.en.md": {
+      "source": "post/biography-alan-turing/index.md",
+      "sourceHash": "2358b324977bd1645c8c038149fd9a907e17d6b5876efcaccdfeb9d5ca4d1da6",
+      "translationHash": "c5275dab6fca7afefe4f1e0e813fb03430e2685f44115ea9fb68b8db17f80da7",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete locale file with the Japanese source: front matter, title and description, all seven H2 sections and their subsections, historical claims, explanations, quotations, and conclusions. Revised overconfident or contradictory framing about Enigma settings and wartime impact, the Bombe and collaborative work, the Turing Test, computability and universal machines, postwar computer work, reaction-diffusion, conviction and hormone treatment, death details, pardon history, and later recognition. Checked the Morcom passage against Andrew Hodges’s biography and the major historical changes against the cited institutional or primary sources."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms and their context for computability and the Entscheidungsproblem, Turing machine and universal machine, Enigma, Bombe, crib, Hut 8, ACE, imitation game, morphogen/reaction-diffusion, gross indecency, probation, pardon, and the Turing Award. Proper names, dates, units, and named institutions were compared across locales."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, quantitative derivations, or worked calculations occur in this article. Numerical historical claims were checked as factual statements and qualified where they were not established measurements."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Compared both Mermaid diagrams with the source for node/edge meaning; Hugo rendered the staged article pages."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 16 Markdown destinations with the Japanese source after normalizing locale prefixes. All external destinations use HTTPS. The linked von Neumann bundle exists in the repository for the listed locales. The staged build did not include that separate article bundle, so cross-article HTTP resolution and live availability were not claimed."
+        }
+      },
+      "summary": "AI proofreading of the en Alan Turing edition against the Japanese source across the complete article. Corrected unsupported or overstated historical framing, aligned terminology and link destinations, and validated rendered output in a staged Hugo build.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence covers only the exact Japanese source and locale hashes recorded here; subsequent edits invalidate these records.",
+        "Historical corrections were checked against the cited primary or institutional sources listed in the source notes. Childhood anecdotes and every biographical detail were not independently re-investigated against archival records.",
+        "The staged build used a reduced content set. Its multilingual verifier passed, but unrelated theme warnings appeared for missing Search/Archives layouts and Portuguese theme strings.",
+        "This review does not complete the sitewide queue, the full-site build, publication, or post-deployment confirmation."
+      ]
+    },
+    "post/biography-alan-turing/index.es.md": {
+      "source": "post/biography-alan-turing/index.md",
+      "sourceHash": "2358b324977bd1645c8c038149fd9a907e17d6b5876efcaccdfeb9d5ca4d1da6",
+      "translationHash": "3542692f9a970b2f729f5ad6091353fc541620392159f3c62342af775fb743e7",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete locale file with the Japanese source: front matter, title and description, all seven H2 sections and their subsections, historical claims, explanations, quotations, and conclusions. Revised overconfident or contradictory framing about Enigma settings and wartime impact, the Bombe and collaborative work, the Turing Test, computability and universal machines, postwar computer work, reaction-diffusion, conviction and hormone treatment, death details, pardon history, and later recognition. Checked the Morcom passage against Andrew Hodges’s biography and the major historical changes against the cited institutional or primary sources."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms and their context for computability and the Entscheidungsproblem, Turing machine and universal machine, Enigma, Bombe, crib, Hut 8, ACE, imitation game, morphogen/reaction-diffusion, gross indecency, probation, pardon, and the Turing Award. Proper names, dates, units, and named institutions were compared across locales."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, quantitative derivations, or worked calculations occur in this article. Numerical historical claims were checked as factual statements and qualified where they were not established measurements."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Compared both Mermaid diagrams with the source for node/edge meaning; Hugo rendered the staged article pages."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 16 Markdown destinations with the Japanese source after normalizing locale prefixes. All external destinations use HTTPS. The linked von Neumann bundle exists in the repository for the listed locales. The staged build did not include that separate article bundle, so cross-article HTTP resolution and live availability were not claimed."
+        }
+      },
+      "summary": "AI proofreading of the es Alan Turing edition against the Japanese source across the complete article. Corrected unsupported or overstated historical framing, aligned terminology and link destinations, and validated rendered output in a staged Hugo build.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence covers only the exact Japanese source and locale hashes recorded here; subsequent edits invalidate these records.",
+        "Historical corrections were checked against the cited primary or institutional sources listed in the source notes. Childhood anecdotes and every biographical detail were not independently re-investigated against archival records.",
+        "The staged build used a reduced content set. Its multilingual verifier passed, but unrelated theme warnings appeared for missing Search/Archives layouts and Portuguese theme strings.",
+        "This review does not complete the sitewide queue, the full-site build, publication, or post-deployment confirmation."
+      ]
+    },
+    "post/biography-alan-turing/index.fr.md": {
+      "source": "post/biography-alan-turing/index.md",
+      "sourceHash": "2358b324977bd1645c8c038149fd9a907e17d6b5876efcaccdfeb9d5ca4d1da6",
+      "translationHash": "da47938875adec1466c08cdf325f5fd7033177fcdc459e991c2267661f2a5514",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete locale file with the Japanese source: front matter, title and description, all seven H2 sections and their subsections, historical claims, explanations, quotations, and conclusions. Revised overconfident or contradictory framing about Enigma settings and wartime impact, the Bombe and collaborative work, the Turing Test, computability and universal machines, postwar computer work, reaction-diffusion, conviction and hormone treatment, death details, pardon history, and later recognition. Checked the Morcom passage against Andrew Hodges’s biography and the major historical changes against the cited institutional or primary sources."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms and their context for computability and the Entscheidungsproblem, Turing machine and universal machine, Enigma, Bombe, crib, Hut 8, ACE, imitation game, morphogen/reaction-diffusion, gross indecency, probation, pardon, and the Turing Award. Proper names, dates, units, and named institutions were compared across locales."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, quantitative derivations, or worked calculations occur in this article. Numerical historical claims were checked as factual statements and qualified where they were not established measurements."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Compared both Mermaid diagrams with the source for node/edge meaning; Hugo rendered the staged article pages."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 16 Markdown destinations with the Japanese source after normalizing locale prefixes. All external destinations use HTTPS. The linked von Neumann bundle exists in the repository for the listed locales. The staged build did not include that separate article bundle, so cross-article HTTP resolution and live availability were not claimed."
+        }
+      },
+      "summary": "AI proofreading of the fr Alan Turing edition against the Japanese source across the complete article. Corrected unsupported or overstated historical framing, aligned terminology and link destinations, and validated rendered output in a staged Hugo build.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence covers only the exact Japanese source and locale hashes recorded here; subsequent edits invalidate these records.",
+        "Historical corrections were checked against the cited primary or institutional sources listed in the source notes. Childhood anecdotes and every biographical detail were not independently re-investigated against archival records.",
+        "The staged build used a reduced content set. Its multilingual verifier passed, but unrelated theme warnings appeared for missing Search/Archives layouts and Portuguese theme strings.",
+        "This review does not complete the sitewide queue, the full-site build, publication, or post-deployment confirmation."
+      ]
+    },
+    "post/biography-alan-turing/index.hi.md": {
+      "source": "post/biography-alan-turing/index.md",
+      "sourceHash": "2358b324977bd1645c8c038149fd9a907e17d6b5876efcaccdfeb9d5ca4d1da6",
+      "translationHash": "fa32c2dfd75f381efe57da153976e2605d787fc8a753c21a64121a980a40859d",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete locale file with the Japanese source: front matter, title and description, all seven H2 sections and their subsections, historical claims, explanations, quotations, and conclusions. Revised overconfident or contradictory framing about Enigma settings and wartime impact, the Bombe and collaborative work, the Turing Test, computability and universal machines, postwar computer work, reaction-diffusion, conviction and hormone treatment, death details, pardon history, and later recognition. Checked the Morcom passage against Andrew Hodges’s biography and the major historical changes against the cited institutional or primary sources."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms and their context for computability and the Entscheidungsproblem, Turing machine and universal machine, Enigma, Bombe, crib, Hut 8, ACE, imitation game, morphogen/reaction-diffusion, gross indecency, probation, pardon, and the Turing Award. Proper names, dates, units, and named institutions were compared across locales."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, quantitative derivations, or worked calculations occur in this article. Numerical historical claims were checked as factual statements and qualified where they were not established measurements."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Compared both Mermaid diagrams with the source for node/edge meaning; Hugo rendered the staged article pages."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 16 Markdown destinations with the Japanese source after normalizing locale prefixes. All external destinations use HTTPS. The linked von Neumann bundle exists in the repository for the listed locales. The staged build did not include that separate article bundle, so cross-article HTTP resolution and live availability were not claimed."
+        }
+      },
+      "summary": "AI proofreading of the hi Alan Turing edition against the Japanese source across the complete article. Corrected unsupported or overstated historical framing, aligned terminology and link destinations, and validated rendered output in a staged Hugo build.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence covers only the exact Japanese source and locale hashes recorded here; subsequent edits invalidate these records.",
+        "Historical corrections were checked against the cited primary or institutional sources listed in the source notes. Childhood anecdotes and every biographical detail were not independently re-investigated against archival records.",
+        "The staged build used a reduced content set. Its multilingual verifier passed, but unrelated theme warnings appeared for missing Search/Archives layouts and Portuguese theme strings.",
+        "This review does not complete the sitewide queue, the full-site build, publication, or post-deployment confirmation."
+      ]
+    },
+    "post/biography-alan-turing/index.id.md": {
+      "source": "post/biography-alan-turing/index.md",
+      "sourceHash": "2358b324977bd1645c8c038149fd9a907e17d6b5876efcaccdfeb9d5ca4d1da6",
+      "translationHash": "7996f99b563026c086ea4bbb9e9674d5c844b93a154652fef1c88475b19aa8a0",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete locale file with the Japanese source: front matter, title and description, all seven H2 sections and their subsections, historical claims, explanations, quotations, and conclusions. Revised overconfident or contradictory framing about Enigma settings and wartime impact, the Bombe and collaborative work, the Turing Test, computability and universal machines, postwar computer work, reaction-diffusion, conviction and hormone treatment, death details, pardon history, and later recognition. Checked the Morcom passage against Andrew Hodges’s biography and the major historical changes against the cited institutional or primary sources."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms and their context for computability and the Entscheidungsproblem, Turing machine and universal machine, Enigma, Bombe, crib, Hut 8, ACE, imitation game, morphogen/reaction-diffusion, gross indecency, probation, pardon, and the Turing Award. Proper names, dates, units, and named institutions were compared across locales."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, quantitative derivations, or worked calculations occur in this article. Numerical historical claims were checked as factual statements and qualified where they were not established measurements."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Compared both Mermaid diagrams with the source for node/edge meaning; Hugo rendered the staged article pages."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 16 Markdown destinations with the Japanese source after normalizing locale prefixes. All external destinations use HTTPS. The linked von Neumann bundle exists in the repository for the listed locales. The staged build did not include that separate article bundle, so cross-article HTTP resolution and live availability were not claimed."
+        }
+      },
+      "summary": "AI proofreading of the id Alan Turing edition against the Japanese source across the complete article. Corrected unsupported or overstated historical framing, aligned terminology and link destinations, and validated rendered output in a staged Hugo build.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence covers only the exact Japanese source and locale hashes recorded here; subsequent edits invalidate these records.",
+        "Historical corrections were checked against the cited primary or institutional sources listed in the source notes. Childhood anecdotes and every biographical detail were not independently re-investigated against archival records.",
+        "The staged build used a reduced content set. Its multilingual verifier passed, but unrelated theme warnings appeared for missing Search/Archives layouts and Portuguese theme strings.",
+        "This review does not complete the sitewide queue, the full-site build, publication, or post-deployment confirmation."
+      ]
+    },
+    "post/biography-alan-turing/index.ko.md": {
+      "source": "post/biography-alan-turing/index.md",
+      "sourceHash": "2358b324977bd1645c8c038149fd9a907e17d6b5876efcaccdfeb9d5ca4d1da6",
+      "translationHash": "60103e7e79cc8d53c8a2b8d481d31ed8660bfff438951dc8e7dbc6b2391c1a90",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete locale file with the Japanese source: front matter, title and description, all seven H2 sections and their subsections, historical claims, explanations, quotations, and conclusions. Revised overconfident or contradictory framing about Enigma settings and wartime impact, the Bombe and collaborative work, the Turing Test, computability and universal machines, postwar computer work, reaction-diffusion, conviction and hormone treatment, death details, pardon history, and later recognition. Checked the Morcom passage against Andrew Hodges’s biography and the major historical changes against the cited institutional or primary sources."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms and their context for computability and the Entscheidungsproblem, Turing machine and universal machine, Enigma, Bombe, crib, Hut 8, ACE, imitation game, morphogen/reaction-diffusion, gross indecency, probation, pardon, and the Turing Award. Proper names, dates, units, and named institutions were compared across locales."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, quantitative derivations, or worked calculations occur in this article. Numerical historical claims were checked as factual statements and qualified where they were not established measurements."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Compared both Mermaid diagrams with the source for node/edge meaning; Hugo rendered the staged article pages."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 16 Markdown destinations with the Japanese source after normalizing locale prefixes. All external destinations use HTTPS. The linked von Neumann bundle exists in the repository for the listed locales. The staged build did not include that separate article bundle, so cross-article HTTP resolution and live availability were not claimed."
+        }
+      },
+      "summary": "AI proofreading of the ko Alan Turing edition against the Japanese source across the complete article. Corrected unsupported or overstated historical framing, aligned terminology and link destinations, and validated rendered output in a staged Hugo build.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence covers only the exact Japanese source and locale hashes recorded here; subsequent edits invalidate these records.",
+        "Historical corrections were checked against the cited primary or institutional sources listed in the source notes. Childhood anecdotes and every biographical detail were not independently re-investigated against archival records.",
+        "The staged build used a reduced content set. Its multilingual verifier passed, but unrelated theme warnings appeared for missing Search/Archives layouts and Portuguese theme strings.",
+        "This review does not complete the sitewide queue, the full-site build, publication, or post-deployment confirmation."
+      ]
+    },
+    "post/biography-alan-turing/index.pt.md": {
+      "source": "post/biography-alan-turing/index.md",
+      "sourceHash": "2358b324977bd1645c8c038149fd9a907e17d6b5876efcaccdfeb9d5ca4d1da6",
+      "translationHash": "effe6d873891fe5c9caf48a0a71bd0f25619c950365eae4de370a870467a3a0d",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete locale file with the Japanese source: front matter, title and description, all seven H2 sections and their subsections, historical claims, explanations, quotations, and conclusions. Revised overconfident or contradictory framing about Enigma settings and wartime impact, the Bombe and collaborative work, the Turing Test, computability and universal machines, postwar computer work, reaction-diffusion, conviction and hormone treatment, death details, pardon history, and later recognition. Checked the Morcom passage against Andrew Hodges’s biography and the major historical changes against the cited institutional or primary sources."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms and their context for computability and the Entscheidungsproblem, Turing machine and universal machine, Enigma, Bombe, crib, Hut 8, ACE, imitation game, morphogen/reaction-diffusion, gross indecency, probation, pardon, and the Turing Award. Proper names, dates, units, and named institutions were compared across locales."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, quantitative derivations, or worked calculations occur in this article. Numerical historical claims were checked as factual statements and qualified where they were not established measurements."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Compared both Mermaid diagrams with the source for node/edge meaning; Hugo rendered the staged article pages."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 16 Markdown destinations with the Japanese source after normalizing locale prefixes. All external destinations use HTTPS. The linked von Neumann bundle exists in the repository for the listed locales. The staged build did not include that separate article bundle, so cross-article HTTP resolution and live availability were not claimed."
+        }
+      },
+      "summary": "AI proofreading of the pt Alan Turing edition against the Japanese source across the complete article. Corrected unsupported or overstated historical framing, aligned terminology and link destinations, and validated rendered output in a staged Hugo build.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence covers only the exact Japanese source and locale hashes recorded here; subsequent edits invalidate these records.",
+        "Historical corrections were checked against the cited primary or institutional sources listed in the source notes. Childhood anecdotes and every biographical detail were not independently re-investigated against archival records.",
+        "The staged build used a reduced content set. Its multilingual verifier passed, but unrelated theme warnings appeared for missing Search/Archives layouts and Portuguese theme strings.",
+        "This review does not complete the sitewide queue, the full-site build, publication, or post-deployment confirmation."
+      ]
+    },
+    "post/biography-alan-turing/index.ru.md": {
+      "source": "post/biography-alan-turing/index.md",
+      "sourceHash": "2358b324977bd1645c8c038149fd9a907e17d6b5876efcaccdfeb9d5ca4d1da6",
+      "translationHash": "b2d98ef83fb45070ece8bcfd0927e1789c7b9a65e1e43fc335cfebda7609b5d9",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete locale file with the Japanese source: front matter, title and description, all seven H2 sections and their subsections, historical claims, explanations, quotations, and conclusions. Revised overconfident or contradictory framing about Enigma settings and wartime impact, the Bombe and collaborative work, the Turing Test, computability and universal machines, postwar computer work, reaction-diffusion, conviction and hormone treatment, death details, pardon history, and later recognition. Checked the Morcom passage against Andrew Hodges’s biography and the major historical changes against the cited institutional or primary sources."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms and their context for computability and the Entscheidungsproblem, Turing machine and universal machine, Enigma, Bombe, crib, Hut 8, ACE, imitation game, morphogen/reaction-diffusion, gross indecency, probation, pardon, and the Turing Award. Proper names, dates, units, and named institutions were compared across locales."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, quantitative derivations, or worked calculations occur in this article. Numerical historical claims were checked as factual statements and qualified where they were not established measurements."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Compared both Mermaid diagrams with the source for node/edge meaning; Hugo rendered the staged article pages."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 16 Markdown destinations with the Japanese source after normalizing locale prefixes. All external destinations use HTTPS. The linked von Neumann bundle exists in the repository for the listed locales. The staged build did not include that separate article bundle, so cross-article HTTP resolution and live availability were not claimed."
+        }
+      },
+      "summary": "AI proofreading of the ru Alan Turing edition against the Japanese source across the complete article. Corrected unsupported or overstated historical framing, aligned terminology and link destinations, and validated rendered output in a staged Hugo build.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence covers only the exact Japanese source and locale hashes recorded here; subsequent edits invalidate these records.",
+        "Historical corrections were checked against the cited primary or institutional sources listed in the source notes. Childhood anecdotes and every biographical detail were not independently re-investigated against archival records.",
+        "The staged build used a reduced content set. Its multilingual verifier passed, but unrelated theme warnings appeared for missing Search/Archives layouts and Portuguese theme strings.",
+        "This review does not complete the sitewide queue, the full-site build, publication, or post-deployment confirmation."
+      ]
+    },
+    "post/biography-alan-turing/index.zh-cn.md": {
+      "source": "post/biography-alan-turing/index.md",
+      "sourceHash": "2358b324977bd1645c8c038149fd9a907e17d6b5876efcaccdfeb9d5ca4d1da6",
+      "translationHash": "565da45a6525d0410102e3993ff943a50f809981fc581d127b5a3bbc28da38ba",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete locale file with the Japanese source: front matter, title and description, all seven H2 sections and their subsections, historical claims, explanations, quotations, and conclusions. Revised overconfident or contradictory framing about Enigma settings and wartime impact, the Bombe and collaborative work, the Turing Test, computability and universal machines, postwar computer work, reaction-diffusion, conviction and hormone treatment, death details, pardon history, and later recognition. Checked the Morcom passage against Andrew Hodges’s biography and the major historical changes against the cited institutional or primary sources."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms and their context for computability and the Entscheidungsproblem, Turing machine and universal machine, Enigma, Bombe, crib, Hut 8, ACE, imitation game, morphogen/reaction-diffusion, gross indecency, probation, pardon, and the Turing Award. Proper names, dates, units, and named institutions were compared across locales."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, quantitative derivations, or worked calculations occur in this article. Numerical historical claims were checked as factual statements and qualified where they were not established measurements."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Compared both Mermaid diagrams with the source for node/edge meaning; Hugo rendered the staged article pages."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 16 Markdown destinations with the Japanese source after normalizing locale prefixes. All external destinations use HTTPS. The linked von Neumann bundle exists in the repository for the listed locales. The staged build did not include that separate article bundle, so cross-article HTTP resolution and live availability were not claimed."
+        }
+      },
+      "summary": "AI proofreading of the zh-cn Alan Turing edition against the Japanese source across the complete article. Corrected unsupported or overstated historical framing, aligned terminology and link destinations, and validated rendered output in a staged Hugo build.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence covers only the exact Japanese source and locale hashes recorded here; subsequent edits invalidate these records.",
+        "Historical corrections were checked against the cited primary or institutional sources listed in the source notes. Childhood anecdotes and every biographical detail were not independently re-investigated against archival records.",
+        "The staged build used a reduced content set. Its multilingual verifier passed, but unrelated theme warnings appeared for missing Search/Archives layouts and Portuguese theme strings.",
+        "This review does not complete the sitewide queue, the full-site build, publication, or post-deployment confirmation."
+      ]
+    },
+    "post/biography-alan-turing/index.zh-tw.md": {
+      "source": "post/biography-alan-turing/index.md",
+      "sourceHash": "2358b324977bd1645c8c038149fd9a907e17d6b5876efcaccdfeb9d5ca4d1da6",
+      "translationHash": "db49a140562a011fa3d2a102036223ea84795ca023b58a08d878f708ce3d6b60",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete locale file with the Japanese source: front matter, title and description, all seven H2 sections and their subsections, historical claims, explanations, quotations, and conclusions. Revised overconfident or contradictory framing about Enigma settings and wartime impact, the Bombe and collaborative work, the Turing Test, computability and universal machines, postwar computer work, reaction-diffusion, conviction and hormone treatment, death details, pardon history, and later recognition. Checked the Morcom passage against Andrew Hodges’s biography and the major historical changes against the cited institutional or primary sources."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms and their context for computability and the Entscheidungsproblem, Turing machine and universal machine, Enigma, Bombe, crib, Hut 8, ACE, imitation game, morphogen/reaction-diffusion, gross indecency, probation, pardon, and the Turing Award. Proper names, dates, units, and named institutions were compared across locales."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, quantitative derivations, or worked calculations occur in this article. Numerical historical claims were checked as factual statements and qualified where they were not established measurements."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Compared both Mermaid diagrams with the source for node/edge meaning; Hugo rendered the staged article pages."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 16 Markdown destinations with the Japanese source after normalizing locale prefixes. All external destinations use HTTPS. The linked von Neumann bundle exists in the repository for the listed locales. The staged build did not include that separate article bundle, so cross-article HTTP resolution and live availability were not claimed."
+        }
+      },
+      "summary": "AI proofreading of the zh-tw Alan Turing edition against the Japanese source across the complete article. Corrected unsupported or overstated historical framing, aligned terminology and link destinations, and validated rendered output in a staged Hugo build.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence covers only the exact Japanese source and locale hashes recorded here; subsequent edits invalidate these records.",
+        "Historical corrections were checked against the cited primary or institutional sources listed in the source notes. Childhood anecdotes and every biographical detail were not independently re-investigated against archival records.",
+        "The staged build used a reduced content set. Its multilingual verifier passed, but unrelated theme warnings appeared for missing Search/Archives layouts and Portuguese theme strings.",
+        "This review does not complete the sitewide queue, the full-site build, publication, or post-deployment confirmation."
+      ]
+    }
+  }
+}

@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/hugoでKaTeX(LaTeX風数式表示)を有効にする方法/index.ar.md": {
+      "source": "post/hugoでKaTeX(LaTeX風数式表示)を有効にする方法/index.md",
+      "sourceHash": "1cf38ee7d7db0d5717989d531f7c993d00a72dbe65f81f96736de4c460f24e4c",
+      "translationHash": "f2b34a309b21dde632d6a657a696f076fa90959c6f1eb6f3d5e6a35819e4c858",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared with Japanese source; clarified supported TeX subset, ignored code/pre blocks, and delimiter ordering."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "KaTeX, TeX/LaTeX, delimiter, display/inline rendering, Hugo partial, front matter terminology reviewed. No independent native-speaker review."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified example f(x)=x^2+x+41 and Euler identity e^(iπ)=-1 are unchanged in all editions; implementation details checked against KaTeX docs."
+        },
+        "code": {
+          "status": "checked",
+          "note": "All three implementation snippets, delimiters and braces match across all 13 editions; CDN version 0.19.1 and SRI values match official Auto-render docs. Commands/config not executed in a separate Hugo consumer project."
+        },
+        "links": {
+          "status": "checked",
+          "note": "PaperModX setup guide and KaTeX Auto-render/Supplied Functions official references checked; removed legacy 2017 tutorial reference which demonstrated obsolete KaTeX 0.7.1."
+        }
+      },
+      "summary": "Compared Japanese source with all 12 available translations. Updated pinned KaTeX CDN references and SRI hashes to the current official Auto-render example (v0.19.1); documented supported-function subset, default skipping of code/pre blocks, and the required $$ before $ delimiter order. Checked formulas, all implementation snippets, feature flag, terminology, and shared reference URLs. Isolated production Hugo build generated each locale page.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Configuration was rendered in isolated site pages but not installed and exercised in a separate Hugo project.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/hugoでKaTeX(LaTeX風数式表示)を有効にする方法/index.de.md": {
+      "source": "post/hugoでKaTeX(LaTeX風数式表示)を有効にする方法/index.md",
+      "sourceHash": "1cf38ee7d7db0d5717989d531f7c993d00a72dbe65f81f96736de4c460f24e4c",
+      "translationHash": "87b36cb37f3d91cae8ad9f443c678ea7ce57a9f843c8ade21b265e604b28a590",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared with Japanese source; clarified supported TeX subset, ignored code/pre blocks, and delimiter ordering."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "KaTeX, TeX/LaTeX, delimiter, display/inline rendering, Hugo partial, front matter terminology reviewed. No independent native-speaker review."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified example f(x)=x^2+x+41 and Euler identity e^(iπ)=-1 are unchanged in all editions; implementation details checked against KaTeX docs."
+        },
+        "code": {
+          "status": "checked",
+          "note": "All three implementation snippets, delimiters and braces match across all 13 editions; CDN version 0.19.1 and SRI values match official Auto-render docs. Commands/config not executed in a separate Hugo consumer project."
+        },
+        "links": {
+          "status": "checked",
+          "note": "PaperModX setup guide and KaTeX Auto-render/Supplied Functions official references checked; removed legacy 2017 tutorial reference which demonstrated obsolete KaTeX 0.7.1."
+        }
+      },
+      "summary": "Compared Japanese source with all 12 available translations. Updated pinned KaTeX CDN references and SRI hashes to the current official Auto-render example (v0.19.1); documented supported-function subset, default skipping of code/pre blocks, and the required $$ before $ delimiter order. Checked formulas, all implementation snippets, feature flag, terminology, and shared reference URLs. Isolated production Hugo build generated each locale page.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Configuration was rendered in isolated site pages but not installed and exercised in a separate Hugo project.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/hugoでKaTeX(LaTeX風数式表示)を有効にする方法/index.en.md": {
+      "source": "post/hugoでKaTeX(LaTeX風数式表示)を有効にする方法/index.md",
+      "sourceHash": "1cf38ee7d7db0d5717989d531f7c993d00a72dbe65f81f96736de4c460f24e4c",
+      "translationHash": "5a0a97e54ce065eeba7101ccb2d63d81ebdfa52c27143408fc179aec23903a41",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared with Japanese source; clarified supported TeX subset, ignored code/pre blocks, and delimiter ordering."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "KaTeX, TeX/LaTeX, delimiter, display/inline rendering, Hugo partial, front matter terminology reviewed. No independent native-speaker review."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified example f(x)=x^2+x+41 and Euler identity e^(iπ)=-1 are unchanged in all editions; implementation details checked against KaTeX docs."
+        },
+        "code": {
+          "status": "checked",
+          "note": "All three implementation snippets, delimiters and braces match across all 13 editions; CDN version 0.19.1 and SRI values match official Auto-render docs. Commands/config not executed in a separate Hugo consumer project."
+        },
+        "links": {
+          "status": "checked",
+          "note": "PaperModX setup guide and KaTeX Auto-render/Supplied Functions official references checked; removed legacy 2017 tutorial reference which demonstrated obsolete KaTeX 0.7.1."
+        }
+      },
+      "summary": "Compared Japanese source with all 12 available translations. Updated pinned KaTeX CDN references and SRI hashes to the current official Auto-render example (v0.19.1); documented supported-function subset, default skipping of code/pre blocks, and the required $$ before $ delimiter order. Checked formulas, all implementation snippets, feature flag, terminology, and shared reference URLs. Isolated production Hugo build generated each locale page.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Configuration was rendered in isolated site pages but not installed and exercised in a separate Hugo project.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/hugoでKaTeX(LaTeX風数式表示)を有効にする方法/index.es.md": {
+      "source": "post/hugoでKaTeX(LaTeX風数式表示)を有効にする方法/index.md",
+      "sourceHash": "1cf38ee7d7db0d5717989d531f7c993d00a72dbe65f81f96736de4c460f24e4c",
+      "translationHash": "5c3ba58cf5be67c25d2742a64a49302133d1e24979ff46a25f142d940525bbe6",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared with Japanese source; clarified supported TeX subset, ignored code/pre blocks, and delimiter ordering."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "KaTeX, TeX/LaTeX, delimiter, display/inline rendering, Hugo partial, front matter terminology reviewed. No independent native-speaker review."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified example f(x)=x^2+x+41 and Euler identity e^(iπ)=-1 are unchanged in all editions; implementation details checked against KaTeX docs."
+        },
+        "code": {
+          "status": "checked",
+          "note": "All three implementation snippets, delimiters and braces match across all 13 editions; CDN version 0.19.1 and SRI values match official Auto-render docs. Commands/config not executed in a separate Hugo consumer project."
+        },
+        "links": {
+          "status": "checked",
+          "note": "PaperModX setup guide and KaTeX Auto-render/Supplied Functions official references checked; removed legacy 2017 tutorial reference which demonstrated obsolete KaTeX 0.7.1."
+        }
+      },
+      "summary": "Compared Japanese source with all 12 available translations. Updated pinned KaTeX CDN references and SRI hashes to the current official Auto-render example (v0.19.1); documented supported-function subset, default skipping of code/pre blocks, and the required $$ before $ delimiter order. Checked formulas, all implementation snippets, feature flag, terminology, and shared reference URLs. Isolated production Hugo build generated each locale page.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Configuration was rendered in isolated site pages but not installed and exercised in a separate Hugo project.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/hugoでKaTeX(LaTeX風数式表示)を有効にする方法/index.fr.md": {
+      "source": "post/hugoでKaTeX(LaTeX風数式表示)を有効にする方法/index.md",
+      "sourceHash": "1cf38ee7d7db0d5717989d531f7c993d00a72dbe65f81f96736de4c460f24e4c",
+      "translationHash": "84bb6d642b88b023d588aa1792ebe2b62cebd494253d06e06c8af86d5f11f5e8",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared with Japanese source; clarified supported TeX subset, ignored code/pre blocks, and delimiter ordering."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "KaTeX, TeX/LaTeX, delimiter, display/inline rendering, Hugo partial, front matter terminology reviewed. No independent native-speaker review."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified example f(x)=x^2+x+41 and Euler identity e^(iπ)=-1 are unchanged in all editions; implementation details checked against KaTeX docs."
+        },
+        "code": {
+          "status": "checked",
+          "note": "All three implementation snippets, delimiters and braces match across all 13 editions; CDN version 0.19.1 and SRI values match official Auto-render docs. Commands/config not executed in a separate Hugo consumer project."
+        },
+        "links": {
+          "status": "checked",
+          "note": "PaperModX setup guide and KaTeX Auto-render/Supplied Functions official references checked; removed legacy 2017 tutorial reference which demonstrated obsolete KaTeX 0.7.1."
+        }
+      },
+      "summary": "Compared Japanese source with all 12 available translations. Updated pinned KaTeX CDN references and SRI hashes to the current official Auto-render example (v0.19.1); documented supported-function subset, default skipping of code/pre blocks, and the required $$ before $ delimiter order. Checked formulas, all implementation snippets, feature flag, terminology, and shared reference URLs. Isolated production Hugo build generated each locale page.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Configuration was rendered in isolated site pages but not installed and exercised in a separate Hugo project.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/hugoでKaTeX(LaTeX風数式表示)を有効にする方法/index.hi.md": {
+      "source": "post/hugoでKaTeX(LaTeX風数式表示)を有効にする方法/index.md",
+      "sourceHash": "1cf38ee7d7db0d5717989d531f7c993d00a72dbe65f81f96736de4c460f24e4c",
+      "translationHash": "ba330a1985ae53e57e62e74d53c722359cfafb948283c335029041f7588bfd4a",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared with Japanese source; clarified supported TeX subset, ignored code/pre blocks, and delimiter ordering."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "KaTeX, TeX/LaTeX, delimiter, display/inline rendering, Hugo partial, front matter terminology reviewed. No independent native-speaker review."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified example f(x)=x^2+x+41 and Euler identity e^(iπ)=-1 are unchanged in all editions; implementation details checked against KaTeX docs."
+        },
+        "code": {
+          "status": "checked",
+          "note": "All three implementation snippets, delimiters and braces match across all 13 editions; CDN version 0.19.1 and SRI values match official Auto-render docs. Commands/config not executed in a separate Hugo consumer project."
+        },
+        "links": {
+          "status": "checked",
+          "note": "PaperModX setup guide and KaTeX Auto-render/Supplied Functions official references checked; removed legacy 2017 tutorial reference which demonstrated obsolete KaTeX 0.7.1."
+        }
+      },
+      "summary": "Compared Japanese source with all 12 available translations. Updated pinned KaTeX CDN references and SRI hashes to the current official Auto-render example (v0.19.1); documented supported-function subset, default skipping of code/pre blocks, and the required $$ before $ delimiter order. Checked formulas, all implementation snippets, feature flag, terminology, and shared reference URLs. Isolated production Hugo build generated each locale page.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Configuration was rendered in isolated site pages but not installed and exercised in a separate Hugo project.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/hugoでKaTeX(LaTeX風数式表示)を有効にする方法/index.id.md": {
+      "source": "post/hugoでKaTeX(LaTeX風数式表示)を有効にする方法/index.md",
+      "sourceHash": "1cf38ee7d7db0d5717989d531f7c993d00a72dbe65f81f96736de4c460f24e4c",
+      "translationHash": "842a1db8f63660a7041c55893b96fc4ae2c9a72267a74a2ffcaf65896d03cb05",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared with Japanese source; clarified supported TeX subset, ignored code/pre blocks, and delimiter ordering."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "KaTeX, TeX/LaTeX, delimiter, display/inline rendering, Hugo partial, front matter terminology reviewed. No independent native-speaker review."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified example f(x)=x^2+x+41 and Euler identity e^(iπ)=-1 are unchanged in all editions; implementation details checked against KaTeX docs."
+        },
+        "code": {
+          "status": "checked",
+          "note": "All three implementation snippets, delimiters and braces match across all 13 editions; CDN version 0.19.1 and SRI values match official Auto-render docs. Commands/config not executed in a separate Hugo consumer project."
+        },
+        "links": {
+          "status": "checked",
+          "note": "PaperModX setup guide and KaTeX Auto-render/Supplied Functions official references checked; removed legacy 2017 tutorial reference which demonstrated obsolete KaTeX 0.7.1."
+        }
+      },
+      "summary": "Compared Japanese source with all 12 available translations. Updated pinned KaTeX CDN references and SRI hashes to the current official Auto-render example (v0.19.1); documented supported-function subset, default skipping of code/pre blocks, and the required $$ before $ delimiter order. Checked formulas, all implementation snippets, feature flag, terminology, and shared reference URLs. Isolated production Hugo build generated each locale page.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Configuration was rendered in isolated site pages but not installed and exercised in a separate Hugo project.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/hugoでKaTeX(LaTeX風数式表示)を有効にする方法/index.ko.md": {
+      "source": "post/hugoでKaTeX(LaTeX風数式表示)を有効にする方法/index.md",
+      "sourceHash": "1cf38ee7d7db0d5717989d531f7c993d00a72dbe65f81f96736de4c460f24e4c",
+      "translationHash": "28230badb0f7489ed2e2930cfbefb71a5c2e93018e83fd73d9cef6717f4ddf9a",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared with Japanese source; clarified supported TeX subset, ignored code/pre blocks, and delimiter ordering."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "KaTeX, TeX/LaTeX, delimiter, display/inline rendering, Hugo partial, front matter terminology reviewed. No independent native-speaker review."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified example f(x)=x^2+x+41 and Euler identity e^(iπ)=-1 are unchanged in all editions; implementation details checked against KaTeX docs."
+        },
+        "code": {
+          "status": "checked",
+          "note": "All three implementation snippets, delimiters and braces match across all 13 editions; CDN version 0.19.1 and SRI values match official Auto-render docs. Commands/config not executed in a separate Hugo consumer project."
+        },
+        "links": {
+          "status": "checked",
+          "note": "PaperModX setup guide and KaTeX Auto-render/Supplied Functions official references checked; removed legacy 2017 tutorial reference which demonstrated obsolete KaTeX 0.7.1."
+        }
+      },
+      "summary": "Compared Japanese source with all 12 available translations. Updated pinned KaTeX CDN references and SRI hashes to the current official Auto-render example (v0.19.1); documented supported-function subset, default skipping of code/pre blocks, and the required $$ before $ delimiter order. Checked formulas, all implementation snippets, feature flag, terminology, and shared reference URLs. Isolated production Hugo build generated each locale page.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Configuration was rendered in isolated site pages but not installed and exercised in a separate Hugo project.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/hugoでKaTeX(LaTeX風数式表示)を有効にする方法/index.pt.md": {
+      "source": "post/hugoでKaTeX(LaTeX風数式表示)を有効にする方法/index.md",
+      "sourceHash": "1cf38ee7d7db0d5717989d531f7c993d00a72dbe65f81f96736de4c460f24e4c",
+      "translationHash": "87f47c6aa49f43f1f44b3bf6043ba389f5784d2920c27215e280dda4e362301f",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared with Japanese source; clarified supported TeX subset, ignored code/pre blocks, and delimiter ordering."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "KaTeX, TeX/LaTeX, delimiter, display/inline rendering, Hugo partial, front matter terminology reviewed. No independent native-speaker review."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified example f(x)=x^2+x+41 and Euler identity e^(iπ)=-1 are unchanged in all editions; implementation details checked against KaTeX docs."
+        },
+        "code": {
+          "status": "checked",
+          "note": "All three implementation snippets, delimiters and braces match across all 13 editions; CDN version 0.19.1 and SRI values match official Auto-render docs. Commands/config not executed in a separate Hugo consumer project."
+        },
+        "links": {
+          "status": "checked",
+          "note": "PaperModX setup guide and KaTeX Auto-render/Supplied Functions official references checked; removed legacy 2017 tutorial reference which demonstrated obsolete KaTeX 0.7.1."
+        }
+      },
+      "summary": "Compared Japanese source with all 12 available translations. Updated pinned KaTeX CDN references and SRI hashes to the current official Auto-render example (v0.19.1); documented supported-function subset, default skipping of code/pre blocks, and the required $$ before $ delimiter order. Checked formulas, all implementation snippets, feature flag, terminology, and shared reference URLs. Isolated production Hugo build generated each locale page.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Configuration was rendered in isolated site pages but not installed and exercised in a separate Hugo project.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/hugoでKaTeX(LaTeX風数式表示)を有効にする方法/index.ru.md": {
+      "source": "post/hugoでKaTeX(LaTeX風数式表示)を有効にする方法/index.md",
+      "sourceHash": "1cf38ee7d7db0d5717989d531f7c993d00a72dbe65f81f96736de4c460f24e4c",
+      "translationHash": "9fe91c71e169b1657d913f98acd1c770e4513b64d6c09f183d3731f15ece8c3c",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared with Japanese source; clarified supported TeX subset, ignored code/pre blocks, and delimiter ordering."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "KaTeX, TeX/LaTeX, delimiter, display/inline rendering, Hugo partial, front matter terminology reviewed. No independent native-speaker review."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified example f(x)=x^2+x+41 and Euler identity e^(iπ)=-1 are unchanged in all editions; implementation details checked against KaTeX docs."
+        },
+        "code": {
+          "status": "checked",
+          "note": "All three implementation snippets, delimiters and braces match across all 13 editions; CDN version 0.19.1 and SRI values match official Auto-render docs. Commands/config not executed in a separate Hugo consumer project."
+        },
+        "links": {
+          "status": "checked",
+          "note": "PaperModX setup guide and KaTeX Auto-render/Supplied Functions official references checked; removed legacy 2017 tutorial reference which demonstrated obsolete KaTeX 0.7.1."
+        }
+      },
+      "summary": "Compared Japanese source with all 12 available translations. Updated pinned KaTeX CDN references and SRI hashes to the current official Auto-render example (v0.19.1); documented supported-function subset, default skipping of code/pre blocks, and the required $$ before $ delimiter order. Checked formulas, all implementation snippets, feature flag, terminology, and shared reference URLs. Isolated production Hugo build generated each locale page.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Configuration was rendered in isolated site pages but not installed and exercised in a separate Hugo project.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/hugoでKaTeX(LaTeX風数式表示)を有効にする方法/index.zh-cn.md": {
+      "source": "post/hugoでKaTeX(LaTeX風数式表示)を有効にする方法/index.md",
+      "sourceHash": "1cf38ee7d7db0d5717989d531f7c993d00a72dbe65f81f96736de4c460f24e4c",
+      "translationHash": "faf9ccaf37600e4d992a06926496b7c2d697703564b522173b6f56f2a64cf7d3",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared with Japanese source; clarified supported TeX subset, ignored code/pre blocks, and delimiter ordering."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "KaTeX, TeX/LaTeX, delimiter, display/inline rendering, Hugo partial, front matter terminology reviewed. No independent native-speaker review."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified example f(x)=x^2+x+41 and Euler identity e^(iπ)=-1 are unchanged in all editions; implementation details checked against KaTeX docs."
+        },
+        "code": {
+          "status": "checked",
+          "note": "All three implementation snippets, delimiters and braces match across all 13 editions; CDN version 0.19.1 and SRI values match official Auto-render docs. Commands/config not executed in a separate Hugo consumer project."
+        },
+        "links": {
+          "status": "checked",
+          "note": "PaperModX setup guide and KaTeX Auto-render/Supplied Functions official references checked; removed legacy 2017 tutorial reference which demonstrated obsolete KaTeX 0.7.1."
+        }
+      },
+      "summary": "Compared Japanese source with all 12 available translations. Updated pinned KaTeX CDN references and SRI hashes to the current official Auto-render example (v0.19.1); documented supported-function subset, default skipping of code/pre blocks, and the required $$ before $ delimiter order. Checked formulas, all implementation snippets, feature flag, terminology, and shared reference URLs. Isolated production Hugo build generated each locale page.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Configuration was rendered in isolated site pages but not installed and exercised in a separate Hugo project.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    },
+    "post/hugoでKaTeX(LaTeX風数式表示)を有効にする方法/index.zh-tw.md": {
+      "source": "post/hugoでKaTeX(LaTeX風数式表示)を有効にする方法/index.md",
+      "sourceHash": "1cf38ee7d7db0d5717989d531f7c993d00a72dbe65f81f96736de4c460f24e4c",
+      "translationHash": "0991ec999f03362865e1e6e9a89cb25c643b9cd07d70aad67083e8f057dd0576",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared with Japanese source; clarified supported TeX subset, ignored code/pre blocks, and delimiter ordering."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "KaTeX, TeX/LaTeX, delimiter, display/inline rendering, Hugo partial, front matter terminology reviewed. No independent native-speaker review."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified example f(x)=x^2+x+41 and Euler identity e^(iπ)=-1 are unchanged in all editions; implementation details checked against KaTeX docs."
+        },
+        "code": {
+          "status": "checked",
+          "note": "All three implementation snippets, delimiters and braces match across all 13 editions; CDN version 0.19.1 and SRI values match official Auto-render docs. Commands/config not executed in a separate Hugo consumer project."
+        },
+        "links": {
+          "status": "checked",
+          "note": "PaperModX setup guide and KaTeX Auto-render/Supplied Functions official references checked; removed legacy 2017 tutorial reference which demonstrated obsolete KaTeX 0.7.1."
+        }
+      },
+      "summary": "Compared Japanese source with all 12 available translations. Updated pinned KaTeX CDN references and SRI hashes to the current official Auto-render example (v0.19.1); documented supported-function subset, default skipping of code/pre blocks, and the required $$ before $ delimiter order. Checked formulas, all implementation snippets, feature flag, terminology, and shared reference URLs. Isolated production Hugo build generated each locale page.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker review.",
+        "Configuration was rendered in isolated site pages but not installed and exercised in a separate Hugo project.",
+        "Thai translation unavailable and not reviewed.",
+        "Publication and post-publication verification have not been performed."
+      ]
+    }
+  }
+}

@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/network-dns/index.ar.md": {
+      "source": "post/network-dns/index.md",
+      "sourceHash": "239b2814579ee9a5efb90b9b9fc8cd65b2e38af1c68b5d2c14d2e543f62489aa",
+      "translationHash": "cc3ab423edeb54c6c385551045a6dc3ef50633df89512d07c31efcd1a586e43f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の名前、委任、再帰解決、TTL、DNSSECと暗号化転送を照合。全ラベルがゾーンという説明とキャッシュ率の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "権威サーバー、再帰リゾルバー、A、AAAA、CNAME、NS、TTL、DoH、DoTをRFCと照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。ルートの13識別子と複数の実体を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。問い合わせと委任のMermaidシーケンス図を13版でEdge描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 1034・1035・4033、ルート運用者、JPRS、暗号化DNSの資料を追加。"
+        }
+      },
+      "summary": "DNSラベルとゾーンの違い、リゾルバーの委任追跡、ルート識別子と実体、DNSSECと暗号化転送の役割を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/network-dns/index.de.md": {
+      "source": "post/network-dns/index.md",
+      "sourceHash": "239b2814579ee9a5efb90b9b9fc8cd65b2e38af1c68b5d2c14d2e543f62489aa",
+      "translationHash": "5e072e48cb46bdea9f3ed07f451a75bf5c710abdb7f29408ffd5725f18269c01",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の名前、委任、再帰解決、TTL、DNSSECと暗号化転送を照合。全ラベルがゾーンという説明とキャッシュ率の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "権威サーバー、再帰リゾルバー、A、AAAA、CNAME、NS、TTL、DoH、DoTをRFCと照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。ルートの13識別子と複数の実体を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。問い合わせと委任のMermaidシーケンス図を13版でEdge描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 1034・1035・4033、ルート運用者、JPRS、暗号化DNSの資料を追加。"
+        }
+      },
+      "summary": "DNSラベルとゾーンの違い、リゾルバーの委任追跡、ルート識別子と実体、DNSSECと暗号化転送の役割を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/network-dns/index.en.md": {
+      "source": "post/network-dns/index.md",
+      "sourceHash": "239b2814579ee9a5efb90b9b9fc8cd65b2e38af1c68b5d2c14d2e543f62489aa",
+      "translationHash": "2ff3aac80dabbfb5c306fd72a1747537147451b1a254266d24feb37e85d143b2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の名前、委任、再帰解決、TTL、DNSSECと暗号化転送を照合。全ラベルがゾーンという説明とキャッシュ率の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "権威サーバー、再帰リゾルバー、A、AAAA、CNAME、NS、TTL、DoH、DoTをRFCと照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。ルートの13識別子と複数の実体を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。問い合わせと委任のMermaidシーケンス図を13版でEdge描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 1034・1035・4033、ルート運用者、JPRS、暗号化DNSの資料を追加。"
+        }
+      },
+      "summary": "DNSラベルとゾーンの違い、リゾルバーの委任追跡、ルート識別子と実体、DNSSECと暗号化転送の役割を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/network-dns/index.es.md": {
+      "source": "post/network-dns/index.md",
+      "sourceHash": "239b2814579ee9a5efb90b9b9fc8cd65b2e38af1c68b5d2c14d2e543f62489aa",
+      "translationHash": "a4bf45222d6adb141d8d1ba948b609b38060cf94422f5b0a8b5c59d87e40767c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の名前、委任、再帰解決、TTL、DNSSECと暗号化転送を照合。全ラベルがゾーンという説明とキャッシュ率の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "権威サーバー、再帰リゾルバー、A、AAAA、CNAME、NS、TTL、DoH、DoTをRFCと照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。ルートの13識別子と複数の実体を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。問い合わせと委任のMermaidシーケンス図を13版でEdge描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 1034・1035・4033、ルート運用者、JPRS、暗号化DNSの資料を追加。"
+        }
+      },
+      "summary": "DNSラベルとゾーンの違い、リゾルバーの委任追跡、ルート識別子と実体、DNSSECと暗号化転送の役割を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/network-dns/index.fr.md": {
+      "source": "post/network-dns/index.md",
+      "sourceHash": "239b2814579ee9a5efb90b9b9fc8cd65b2e38af1c68b5d2c14d2e543f62489aa",
+      "translationHash": "8512f283744d95495eb0201585ed40708d16f3ddd0852e6e7e14a26af98e65bd",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の名前、委任、再帰解決、TTL、DNSSECと暗号化転送を照合。全ラベルがゾーンという説明とキャッシュ率の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "権威サーバー、再帰リゾルバー、A、AAAA、CNAME、NS、TTL、DoH、DoTをRFCと照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。ルートの13識別子と複数の実体を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。問い合わせと委任のMermaidシーケンス図を13版でEdge描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 1034・1035・4033、ルート運用者、JPRS、暗号化DNSの資料を追加。"
+        }
+      },
+      "summary": "DNSラベルとゾーンの違い、リゾルバーの委任追跡、ルート識別子と実体、DNSSECと暗号化転送の役割を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/network-dns/index.hi.md": {
+      "source": "post/network-dns/index.md",
+      "sourceHash": "239b2814579ee9a5efb90b9b9fc8cd65b2e38af1c68b5d2c14d2e543f62489aa",
+      "translationHash": "9406752e1338527b7e430d9341a713872a8941d4453a1e5ce8baf48f9226ab3e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の名前、委任、再帰解決、TTL、DNSSECと暗号化転送を照合。全ラベルがゾーンという説明とキャッシュ率の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "権威サーバー、再帰リゾルバー、A、AAAA、CNAME、NS、TTL、DoH、DoTをRFCと照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。ルートの13識別子と複数の実体を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。問い合わせと委任のMermaidシーケンス図を13版でEdge描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 1034・1035・4033、ルート運用者、JPRS、暗号化DNSの資料を追加。"
+        }
+      },
+      "summary": "DNSラベルとゾーンの違い、リゾルバーの委任追跡、ルート識別子と実体、DNSSECと暗号化転送の役割を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/network-dns/index.id.md": {
+      "source": "post/network-dns/index.md",
+      "sourceHash": "239b2814579ee9a5efb90b9b9fc8cd65b2e38af1c68b5d2c14d2e543f62489aa",
+      "translationHash": "300be05bb64545f12aa361d0671cf15f644bdefb412fecdc36e6213f2eadefc1",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の名前、委任、再帰解決、TTL、DNSSECと暗号化転送を照合。全ラベルがゾーンという説明とキャッシュ率の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "権威サーバー、再帰リゾルバー、A、AAAA、CNAME、NS、TTL、DoH、DoTをRFCと照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。ルートの13識別子と複数の実体を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。問い合わせと委任のMermaidシーケンス図を13版でEdge描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 1034・1035・4033、ルート運用者、JPRS、暗号化DNSの資料を追加。"
+        }
+      },
+      "summary": "DNSラベルとゾーンの違い、リゾルバーの委任追跡、ルート識別子と実体、DNSSECと暗号化転送の役割を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/network-dns/index.ko.md": {
+      "source": "post/network-dns/index.md",
+      "sourceHash": "239b2814579ee9a5efb90b9b9fc8cd65b2e38af1c68b5d2c14d2e543f62489aa",
+      "translationHash": "366d81c8ebc11274e95cc62fa890e662426b0b43abf8303f6f7f02cbebc67460",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の名前、委任、再帰解決、TTL、DNSSECと暗号化転送を照合。全ラベルがゾーンという説明とキャッシュ率の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "権威サーバー、再帰リゾルバー、A、AAAA、CNAME、NS、TTL、DoH、DoTをRFCと照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。ルートの13識別子と複数の実体を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。問い合わせと委任のMermaidシーケンス図を13版でEdge描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 1034・1035・4033、ルート運用者、JPRS、暗号化DNSの資料を追加。"
+        }
+      },
+      "summary": "DNSラベルとゾーンの違い、リゾルバーの委任追跡、ルート識別子と実体、DNSSECと暗号化転送の役割を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/network-dns/index.pt.md": {
+      "source": "post/network-dns/index.md",
+      "sourceHash": "239b2814579ee9a5efb90b9b9fc8cd65b2e38af1c68b5d2c14d2e543f62489aa",
+      "translationHash": "2b03922c1fe22d251f04afb4dccce3e74c5e4e4cbd2bb08b66fc341131262888",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の名前、委任、再帰解決、TTL、DNSSECと暗号化転送を照合。全ラベルがゾーンという説明とキャッシュ率の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "権威サーバー、再帰リゾルバー、A、AAAA、CNAME、NS、TTL、DoH、DoTをRFCと照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。ルートの13識別子と複数の実体を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。問い合わせと委任のMermaidシーケンス図を13版でEdge描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 1034・1035・4033、ルート運用者、JPRS、暗号化DNSの資料を追加。"
+        }
+      },
+      "summary": "DNSラベルとゾーンの違い、リゾルバーの委任追跡、ルート識別子と実体、DNSSECと暗号化転送の役割を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/network-dns/index.ru.md": {
+      "source": "post/network-dns/index.md",
+      "sourceHash": "239b2814579ee9a5efb90b9b9fc8cd65b2e38af1c68b5d2c14d2e543f62489aa",
+      "translationHash": "a994a4d689566697c374ce9d6d4dc8efca2dabc244dee4de71eec5f9aeaedb81",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の名前、委任、再帰解決、TTL、DNSSECと暗号化転送を照合。全ラベルがゾーンという説明とキャッシュ率の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "権威サーバー、再帰リゾルバー、A、AAAA、CNAME、NS、TTL、DoH、DoTをRFCと照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。ルートの13識別子と複数の実体を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。問い合わせと委任のMermaidシーケンス図を13版でEdge描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 1034・1035・4033、ルート運用者、JPRS、暗号化DNSの資料を追加。"
+        }
+      },
+      "summary": "DNSラベルとゾーンの違い、リゾルバーの委任追跡、ルート識別子と実体、DNSSECと暗号化転送の役割を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/network-dns/index.zh-cn.md": {
+      "source": "post/network-dns/index.md",
+      "sourceHash": "239b2814579ee9a5efb90b9b9fc8cd65b2e38af1c68b5d2c14d2e543f62489aa",
+      "translationHash": "af72a50f2566a10861ad221bc27cf02a4a8e2c10a24cef00cfa8d7fff51dee0c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の名前、委任、再帰解決、TTL、DNSSECと暗号化転送を照合。全ラベルがゾーンという説明とキャッシュ率の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "権威サーバー、再帰リゾルバー、A、AAAA、CNAME、NS、TTL、DoH、DoTをRFCと照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。ルートの13識別子と複数の実体を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。問い合わせと委任のMermaidシーケンス図を13版でEdge描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 1034・1035・4033、ルート運用者、JPRS、暗号化DNSの資料を追加。"
+        }
+      },
+      "summary": "DNSラベルとゾーンの違い、リゾルバーの委任追跡、ルート識別子と実体、DNSSECと暗号化転送の役割を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/network-dns/index.zh-tw.md": {
+      "source": "post/network-dns/index.md",
+      "sourceHash": "239b2814579ee9a5efb90b9b9fc8cd65b2e38af1c68b5d2c14d2e543f62489aa",
+      "translationHash": "25cd4c1aec34523fcc7eb87c9db57f28fc8cbd4e6a81a04829ec21684e9fc9b9",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の名前、委任、再帰解決、TTL、DNSSECと暗号化転送を照合。全ラベルがゾーンという説明とキャッシュ率の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "権威サーバー、再帰リゾルバー、A、AAAA、CNAME、NS、TTL、DoH、DoTをRFCと照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。ルートの13識別子と複数の実体を区別。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。問い合わせと委任のMermaidシーケンス図を13版でEdge描画確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 1034・1035・4033、ルート運用者、JPRS、暗号化DNSの資料を追加。"
+        }
+      },
+      "summary": "DNSラベルとゾーンの違い、リゾルバーの委任追跡、ルート識別子と実体、DNSSECと暗号化転送の役割を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    }
+  }
+}

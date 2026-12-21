@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/audio-fingerprinting-shazam-constellation-map-blind-source-separation-ica-dsp/index.es.md": {
+      "source": "post/audio-fingerprinting-shazam-constellation-map-blind-source-separation-ica-dsp/index.ja.md",
+      "sourceHash": "b8d33d4f10136948b6a6e9619ae5fd85d0ebdb64e17c4da29dc40fe3669a6ed5",
+      "translationHash": "3dc5347e20aad56aaae8305d4b4b5bc49f113255af420be9ba4f34b7ed27c6b6",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the complete Spanish Shazam and blind-source-separation article against the Japanese source. Restored the missing sections, equations, modern-method overview and conclusion; corrected the normalized correlation, uncertainty distinction, collision counts, posting-list complexity and overstatements. Replaced the incomplete Python version with the full implementation and checked the table and both diagrams.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the article from chapter 1 through the conclusion, including key numerical examples, assumptions and source flow. Restored missing chapters 8–10 and summary, added omitted sections in chapters 1–5, and adjusted claims about EQ robustness, retrieval complexity and perfect separation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed Spanish wording for efecto avalancha, correlación cruzada normalizada, STFT, ventana de Hann, mapa de constelaciones, emparejamiento ancla-objetivo, índice invertido, coherencia temporal, BSS, blanqueamiento PCA, ICA, curtosis, negentropía, FastICA, FD-ICA, ambigüedad de permutación, CQT and aprendizaje contrastivo."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the complete displayed-equation inventory (32 blocks in source and translation) and key variables, units and relationships: normalized correlation, STFT/power, RMS uncertainty versus discrete bin spacing, local peaks, hash packing/invariance, offset voting, covariance/whitening, rotational degrees, ICA measures/contrasts, FastICA normalization and frequency-domain mixing."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the full Python implementation against Japanese. After removing docstrings, the executable AST is identical; comments and docstrings are Spanish. The code was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared link and reference locations; neither article has Markdown hyperlinks in its body. Compared both Mermaid diagrams and all rows of the feature-comparison table; updated search-cost and separation-result labels for consistency with the article."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native Spanish editor proofread the text.",
+        "Historical and technical assertions in the Japanese source were not independently fact-checked using external primary sources.",
+        "The Python code was statically compared but not run; example outputs were not verified.",
+        "No deployment or post-publication verification was performed."
+      ]
+    }
+  }
+}

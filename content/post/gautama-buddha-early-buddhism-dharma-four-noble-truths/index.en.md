@@ -438,30 +438,29 @@ CBT posits that external events do not directly cause psychic distress; rather, 
 Buddhist Vipassanā meditation (Right Mindfulness / *sati*) is an applied cognitive discipline that uncouples the First Arrow (raw sensory input) from the Second Arrow (subconscious narrative, egoistic bias, and emotional spiraling).
 
 ### 7.2 Mindfulness (MBSR) and Cognitive Neuroscience
-In 1979 at the University of Massachusetts Medical Center, Dr. Jon Kabat-Zinn stripped the meditative practice of *sati* of its Asian religious and sectarian trappings, creating an evidence-based medical protocol: **Mindfulness-Based Stress Reduction (MBSR)**.
+In 1979, Jon Kabat-Zinn developed Mindfulness-Based Stress Reduction (MBSR) at the University of Massachusetts Medical Center. MBSR is an eight-week clinical program that uses mindfulness practices and yoga. It has historical connections with Buddhist sati, but the modern program is not identical to an ancient Buddhist practice ([UMass Memorial Health history](https://www.ummhealth.org/services-treatments/center-mindfulness/about-center-mindfulness)).
 
 Kabat-Zinn defined mindfulness as:
 **"The awareness that arises from paying attention on purpose, in the present moment, and non-judgmentally."**
 
 ```
-[Contemporary Mindfulness Meditation and Alteration of Neural Circuits]
+[How to read research on the DMN and mindfulness]
 
-[Default Mode Network (DMN) Hyperactivity]
-- Activation of medial Prefrontal Cortex (mPFC) and Posterior Cingulate Cortex (PCC)
-- Compulsive looping of past regrets, future anxieties, and rumination on self-identity
-- Consumes 60–80% of total brain metabolic energy; primary engine of anxiety and depression
+[Default Mode Network (DMN)]
+- One brain network involved in processes such as rest and introspection.
+- Its activity varies with task and context; activity is not inherently pathological.
+- The estimate that 60–80% of brain energy supports intrinsic neural activity refers to the brain as a whole, not the DMN alone ([Raichle & Snyder, 2007](https://people.uncw.edu/tothj/PSY595/Raichle-A%20default%20mode%20of%20brain%20function-Ni-2007.pdf#page=5)).
   ↓
-[Mindfulness Practice (Sati / Breath Concentration & Somatosensory Awareness)]
-- Activation of task-positive networks (Dorsolateral Prefrontal Cortex, Insula)
-- Significant downregulation and decoupling of DMN activity (cooling cranial overheating)
+[Mindfulness intervention studies]
+- Some studies report changes in connectivity or activity patterns in networks that include the DMN after training.
+- Findings vary by method and intervention; they do not show that mindfulness simply “switches off” the DMN ([meta-analysis of 12 studies](https://www.nature.com/articles/s41598-022-15195-6)).
   ↓
-[Neuroplastic Structural Remodeling (Neuroplasticity)]
-- Volumetric reduction and downscaled reactivity of the Amygdala (alarm system for fear/stress)
-- Increased gray matter density in the Hippocampus and Prefrontal Cortex
-- Dramatic elevation in emotional self-regulation, cognitive stamina, and subjective well-being
+[Studies of brain structure]
+- A small study reported changes in gray-matter density in some regions after MBSR.
+- Individual studies do not establish permanent changes or effects that apply to everyone ([Hölzel et al., 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3004979/)).
 ```
 
-Modern functional magnetic resonance imaging (fMRI) studies demonstrate that Vipassanā meditation, mastered by the Buddha beneath the Bodhi tree twenty-five centuries ago, directly downregulates the brain's ego-generating network (the DMN), dampens the amygdala's fear reactivity, and physically rewires prefrontal circuits responsible for emotional equanimity.
+Neuroimaging studies report changes in brain-network connectivity and some structural measures associated with mindfulness training. The number, size, and methods of these studies limit the conclusions: their findings cannot be generalized as uniform suppression of the DMN or amygdala, or as a literal rewiring of brain circuits. Nor do studies of modern MBSR scientifically establish that the Buddha practiced the same method about 2,500 years ago. (Sources: [DMN and intrinsic brain activity](https://people.uncw.edu/tothj/PSY595/Raichle-A%20default%20mode%20of%20brain%20function-Ni-2007.pdf#page=5), [meta-analysis of mindfulness training](https://www.nature.com/articles/s41598-022-15195-6), [study of brain structure after MBSR](https://pmc.ncbi.nlm.nih.gov/articles/PMC3004979/))
 
 ### 7.3 Resonance with Phenomenology and Enactivism: Varela and Derrida
 In modern philosophy, Buddhist Dependent Origination and Non-Self resonate profoundly with late 20th-century paradigms.

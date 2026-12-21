@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/プロタゴラスのパラドックス/index.ar.md": {
+      "source": "post/プロタゴラスのパラドックス/index.md",
+      "sourceHash": "01b3e817721da64ab884aae62f813bfc312a87635d55fe60bd41fee926c17747",
+      "translationHash": "46fb0bb5c5185de62c22e294f2512802c9f8c679791d0fbe1f68fde0fec22bcf",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。アウルス・ゲッリウスの『アッティカの夜』第5巻第10章では裁判官が判断を延期したことを明示。訴訟時点と判決後の条件成立を区別し、二段階の解決は仮説であることを明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でプロタゴラス、エウアトロス、授業料の半額、初回勝訴、判決と契約条件の対応を照合。ゲッリウスを法律家とする説明を修正し、法的な逆説と形式論理を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はなし。図の条件記号と支払いの時点を本文と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid図のP/E、J、Cと支払いの符号を全版で本文と照合。Edgeで13版の図の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ゲッリウス第5巻第10章とStanford Encyclopedia of Philosophyの自己言及項目を参照。13版の関連記事39 URLはHTTPS HEADで200。"
+        }
+      },
+      "summary": "全版でゲッリウスの記述と後世の解釈を区別。訴訟時と判決後の条件を整理し、図と用語を統一。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    },
+    "post/プロタゴラスのパラドックス/index.de.md": {
+      "source": "post/プロタゴラスのパラドックス/index.md",
+      "sourceHash": "01b3e817721da64ab884aae62f813bfc312a87635d55fe60bd41fee926c17747",
+      "translationHash": "da03a6d1f4ea5aac92062dad446918897e900ac2a6fb3f11f01916522250efa4",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。アウルス・ゲッリウスの『アッティカの夜』第5巻第10章では裁判官が判断を延期したことを明示。訴訟時点と判決後の条件成立を区別し、二段階の解決は仮説であることを明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でプロタゴラス、エウアトロス、授業料の半額、初回勝訴、判決と契約条件の対応を照合。ゲッリウスを法律家とする説明を修正し、法的な逆説と形式論理を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はなし。図の条件記号と支払いの時点を本文と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid図のP/E、J、Cと支払いの符号を全版で本文と照合。Edgeで13版の図の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ゲッリウス第5巻第10章とStanford Encyclopedia of Philosophyの自己言及項目を参照。13版の関連記事39 URLはHTTPS HEADで200。"
+        }
+      },
+      "summary": "全版でゲッリウスの記述と後世の解釈を区別。訴訟時と判決後の条件を整理し、図と用語を統一。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    },
+    "post/プロタゴラスのパラドックス/index.en.md": {
+      "source": "post/プロタゴラスのパラドックス/index.md",
+      "sourceHash": "01b3e817721da64ab884aae62f813bfc312a87635d55fe60bd41fee926c17747",
+      "translationHash": "f69b9f4c495bf934524e77a0f12db6373b2cc76dae1bca0edd97ad1f116f276b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。アウルス・ゲッリウスの『アッティカの夜』第5巻第10章では裁判官が判断を延期したことを明示。訴訟時点と判決後の条件成立を区別し、二段階の解決は仮説であることを明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でプロタゴラス、エウアトロス、授業料の半額、初回勝訴、判決と契約条件の対応を照合。ゲッリウスを法律家とする説明を修正し、法的な逆説と形式論理を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はなし。図の条件記号と支払いの時点を本文と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid図のP/E、J、Cと支払いの符号を全版で本文と照合。Edgeで13版の図の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ゲッリウス第5巻第10章とStanford Encyclopedia of Philosophyの自己言及項目を参照。13版の関連記事39 URLはHTTPS HEADで200。"
+        }
+      },
+      "summary": "全版でゲッリウスの記述と後世の解釈を区別。訴訟時と判決後の条件を整理し、図と用語を統一。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    },
+    "post/プロタゴラスのパラドックス/index.es.md": {
+      "source": "post/プロタゴラスのパラドックス/index.md",
+      "sourceHash": "01b3e817721da64ab884aae62f813bfc312a87635d55fe60bd41fee926c17747",
+      "translationHash": "c7e09e35a976966c59c7cd9a17bc57be499675a582f1122f0ae9308684cc1355",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。アウルス・ゲッリウスの『アッティカの夜』第5巻第10章では裁判官が判断を延期したことを明示。訴訟時点と判決後の条件成立を区別し、二段階の解決は仮説であることを明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でプロタゴラス、エウアトロス、授業料の半額、初回勝訴、判決と契約条件の対応を照合。ゲッリウスを法律家とする説明を修正し、法的な逆説と形式論理を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はなし。図の条件記号と支払いの時点を本文と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid図のP/E、J、Cと支払いの符号を全版で本文と照合。Edgeで13版の図の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ゲッリウス第5巻第10章とStanford Encyclopedia of Philosophyの自己言及項目を参照。13版の関連記事39 URLはHTTPS HEADで200。"
+        }
+      },
+      "summary": "全版でゲッリウスの記述と後世の解釈を区別。訴訟時と判決後の条件を整理し、図と用語を統一。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    },
+    "post/プロタゴラスのパラドックス/index.fr.md": {
+      "source": "post/プロタゴラスのパラドックス/index.md",
+      "sourceHash": "01b3e817721da64ab884aae62f813bfc312a87635d55fe60bd41fee926c17747",
+      "translationHash": "4668fb86f5c651064b7860658181bbe3c778584a4dcd8e2d053c2feaab750cf2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。アウルス・ゲッリウスの『アッティカの夜』第5巻第10章では裁判官が判断を延期したことを明示。訴訟時点と判決後の条件成立を区別し、二段階の解決は仮説であることを明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でプロタゴラス、エウアトロス、授業料の半額、初回勝訴、判決と契約条件の対応を照合。ゲッリウスを法律家とする説明を修正し、法的な逆説と形式論理を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はなし。図の条件記号と支払いの時点を本文と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid図のP/E、J、Cと支払いの符号を全版で本文と照合。Edgeで13版の図の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ゲッリウス第5巻第10章とStanford Encyclopedia of Philosophyの自己言及項目を参照。13版の関連記事39 URLはHTTPS HEADで200。"
+        }
+      },
+      "summary": "全版でゲッリウスの記述と後世の解釈を区別。訴訟時と判決後の条件を整理し、図と用語を統一。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    },
+    "post/プロタゴラスのパラドックス/index.hi.md": {
+      "source": "post/プロタゴラスのパラドックス/index.md",
+      "sourceHash": "01b3e817721da64ab884aae62f813bfc312a87635d55fe60bd41fee926c17747",
+      "translationHash": "a0ee5480654560361595140c047f9c9ae37a6e8f62a08b83dc1b776d04dcdc13",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。アウルス・ゲッリウスの『アッティカの夜』第5巻第10章では裁判官が判断を延期したことを明示。訴訟時点と判決後の条件成立を区別し、二段階の解決は仮説であることを明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でプロタゴラス、エウアトロス、授業料の半額、初回勝訴、判決と契約条件の対応を照合。ゲッリウスを法律家とする説明を修正し、法的な逆説と形式論理を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はなし。図の条件記号と支払いの時点を本文と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid図のP/E、J、Cと支払いの符号を全版で本文と照合。Edgeで13版の図の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ゲッリウス第5巻第10章とStanford Encyclopedia of Philosophyの自己言及項目を参照。13版の関連記事39 URLはHTTPS HEADで200。"
+        }
+      },
+      "summary": "全版でゲッリウスの記述と後世の解釈を区別。訴訟時と判決後の条件を整理し、図と用語を統一。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    },
+    "post/プロタゴラスのパラドックス/index.id.md": {
+      "source": "post/プロタゴラスのパラドックス/index.md",
+      "sourceHash": "01b3e817721da64ab884aae62f813bfc312a87635d55fe60bd41fee926c17747",
+      "translationHash": "3c0afe4a7baa440c50c5e45602323b068368b9dd46fc5a5d0b43c0a762a47b94",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。アウルス・ゲッリウスの『アッティカの夜』第5巻第10章では裁判官が判断を延期したことを明示。訴訟時点と判決後の条件成立を区別し、二段階の解決は仮説であることを明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でプロタゴラス、エウアトロス、授業料の半額、初回勝訴、判決と契約条件の対応を照合。ゲッリウスを法律家とする説明を修正し、法的な逆説と形式論理を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はなし。図の条件記号と支払いの時点を本文と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid図のP/E、J、Cと支払いの符号を全版で本文と照合。Edgeで13版の図の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ゲッリウス第5巻第10章とStanford Encyclopedia of Philosophyの自己言及項目を参照。13版の関連記事39 URLはHTTPS HEADで200。"
+        }
+      },
+      "summary": "全版でゲッリウスの記述と後世の解釈を区別。訴訟時と判決後の条件を整理し、図と用語を統一。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    },
+    "post/プロタゴラスのパラドックス/index.ko.md": {
+      "source": "post/プロタゴラスのパラドックス/index.md",
+      "sourceHash": "01b3e817721da64ab884aae62f813bfc312a87635d55fe60bd41fee926c17747",
+      "translationHash": "ee7627054665b04bc6f3c7d5653fa34142ed20b7ff7b707a6a36830662371200",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。アウルス・ゲッリウスの『アッティカの夜』第5巻第10章では裁判官が判断を延期したことを明示。訴訟時点と判決後の条件成立を区別し、二段階の解決は仮説であることを明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でプロタゴラス、エウアトロス、授業料の半額、初回勝訴、判決と契約条件の対応を照合。ゲッリウスを法律家とする説明を修正し、法的な逆説と形式論理を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はなし。図の条件記号と支払いの時点を本文と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid図のP/E、J、Cと支払いの符号を全版で本文と照合。Edgeで13版の図の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ゲッリウス第5巻第10章とStanford Encyclopedia of Philosophyの自己言及項目を参照。13版の関連記事39 URLはHTTPS HEADで200。"
+        }
+      },
+      "summary": "全版でゲッリウスの記述と後世の解釈を区別。訴訟時と判決後の条件を整理し、図と用語を統一。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    },
+    "post/プロタゴラスのパラドックス/index.pt.md": {
+      "source": "post/プロタゴラスのパラドックス/index.md",
+      "sourceHash": "01b3e817721da64ab884aae62f813bfc312a87635d55fe60bd41fee926c17747",
+      "translationHash": "f938878907d73541033ba0ace409ccb604e1c4646eec9863bf1d776cee83189b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。アウルス・ゲッリウスの『アッティカの夜』第5巻第10章では裁判官が判断を延期したことを明示。訴訟時点と判決後の条件成立を区別し、二段階の解決は仮説であることを明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でプロタゴラス、エウアトロス、授業料の半額、初回勝訴、判決と契約条件の対応を照合。ゲッリウスを法律家とする説明を修正し、法的な逆説と形式論理を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はなし。図の条件記号と支払いの時点を本文と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid図のP/E、J、Cと支払いの符号を全版で本文と照合。Edgeで13版の図の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ゲッリウス第5巻第10章とStanford Encyclopedia of Philosophyの自己言及項目を参照。13版の関連記事39 URLはHTTPS HEADで200。"
+        }
+      },
+      "summary": "全版でゲッリウスの記述と後世の解釈を区別。訴訟時と判決後の条件を整理し、図と用語を統一。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    },
+    "post/プロタゴラスのパラドックス/index.ru.md": {
+      "source": "post/プロタゴラスのパラドックス/index.md",
+      "sourceHash": "01b3e817721da64ab884aae62f813bfc312a87635d55fe60bd41fee926c17747",
+      "translationHash": "9981a28c8bd002e9bfa129f5dc32c4230b2e09eae512dc3156c36ba56f006120",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。アウルス・ゲッリウスの『アッティカの夜』第5巻第10章では裁判官が判断を延期したことを明示。訴訟時点と判決後の条件成立を区別し、二段階の解決は仮説であることを明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でプロタゴラス、エウアトロス、授業料の半額、初回勝訴、判決と契約条件の対応を照合。ゲッリウスを法律家とする説明を修正し、法的な逆説と形式論理を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はなし。図の条件記号と支払いの時点を本文と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid図のP/E、J、Cと支払いの符号を全版で本文と照合。Edgeで13版の図の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ゲッリウス第5巻第10章とStanford Encyclopedia of Philosophyの自己言及項目を参照。13版の関連記事39 URLはHTTPS HEADで200。"
+        }
+      },
+      "summary": "全版でゲッリウスの記述と後世の解釈を区別。訴訟時と判決後の条件を整理し、図と用語を統一。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    },
+    "post/プロタゴラスのパラドックス/index.zh-cn.md": {
+      "source": "post/プロタゴラスのパラドックス/index.md",
+      "sourceHash": "01b3e817721da64ab884aae62f813bfc312a87635d55fe60bd41fee926c17747",
+      "translationHash": "00ab51296b5fcd51865175306e279927c1b0444a888ecdf97bf150c2297f747b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。アウルス・ゲッリウスの『アッティカの夜』第5巻第10章では裁判官が判断を延期したことを明示。訴訟時点と判決後の条件成立を区別し、二段階の解決は仮説であることを明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でプロタゴラス、エウアトロス、授業料の半額、初回勝訴、判決と契約条件の対応を照合。ゲッリウスを法律家とする説明を修正し、法的な逆説と形式論理を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はなし。図の条件記号と支払いの時点を本文と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid図のP/E、J、Cと支払いの符号を全版で本文と照合。Edgeで13版の図の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ゲッリウス第5巻第10章とStanford Encyclopedia of Philosophyの自己言及項目を参照。13版の関連記事39 URLはHTTPS HEADで200。"
+        }
+      },
+      "summary": "全版でゲッリウスの記述と後世の解釈を区別。訴訟時と判決後の条件を整理し、図と用語を統一。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    },
+    "post/プロタゴラスのパラドックス/index.zh-tw.md": {
+      "source": "post/プロタゴラスのパラドックス/index.md",
+      "sourceHash": "01b3e817721da64ab884aae62f813bfc312a87635d55fe60bd41fee926c17747",
+      "translationHash": "62e37a62094e52aa90fcf068b08b4fdbdb9fcab2f3be82d97249987380a47999",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。アウルス・ゲッリウスの『アッティカの夜』第5巻第10章では裁判官が判断を延期したことを明示。訴訟時点と判決後の条件成立を区別し、二段階の解決は仮説であることを明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版でプロタゴラス、エウアトロス、授業料の半額、初回勝訴、判決と契約条件の対応を照合。ゲッリウスを法律家とする説明を修正し、法的な逆説と形式論理を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式や数学的導出はなし。図の条件記号と支払いの時点を本文と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid図のP/E、J、Cと支払いの符号を全版で本文と照合。Edgeで13版の図の描画を確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ゲッリウス第5巻第10章とStanford Encyclopedia of Philosophyの自己言及項目を参照。13版の関連記事39 URLはHTTPS HEADで200。"
+        }
+      },
+      "summary": "全版でゲッリウスの記述と後世の解釈を区別。訴訟時と判決後の条件を整理し、図と用語を統一。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。公開CDNの動作、全サイトビルド、公開、公開後確認は未確認。",
+        "Hugoは既存のポルトガル語テーマ翻訳文字列7件について警告を出した。"
+      ]
+    }
+  }
+}

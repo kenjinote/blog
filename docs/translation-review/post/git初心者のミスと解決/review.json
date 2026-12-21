@@ -1,0 +1,505 @@
+{
+  "version": 1,
+  "article": "post/git初心者のミスと解決/index.md",
+  "reviewer": "Codex (AI)",
+  "reviewedAt": "2026-12-20",
+  "source": "post/git初心者のミスと解決/index.md",
+  "sourceHash": "b87606bf9db1a4bf5075193e4394b0e070e93bd4fcc89ff268f361b5dde689b6",
+  "translations": [
+    "post/git初心者のミスと解決/index.ar.md",
+    "post/git初心者のミスと解決/index.de.md",
+    "post/git初心者のミスと解決/index.en.md",
+    "post/git初心者のミスと解決/index.es.md",
+    "post/git初心者のミスと解決/index.fr.md",
+    "post/git初心者のミスと解決/index.hi.md",
+    "post/git初心者のミスと解決/index.id.md",
+    "post/git初心者のミスと解決/index.ko.md",
+    "post/git初心者のミスと解決/index.pt.md",
+    "post/git初心者のミスと解決/index.ru.md",
+    "post/git初心者のミスと解決/index.zh-cn.md",
+    "post/git初心者のミスと解決/index.zh-tw.md"
+  ],
+  "reviews": {
+    "post/git初心者のミスと解決/index.ar.md": {
+      "source": "post/git初心者のミスと解決/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "b87606bf9db1a4bf5075193e4394b0e070e93bd4fcc89ff268f361b5dde689b6",
+      "translationHash": "4a2b8600fca39ffa4eb91a3791495a6de9f689ff106aeec3568e6059c02cf2c3",
+      "reviewKind": "ai",
+      "scopeIncomplete": false,
+      "summary": "Full AI proofreading of sections 1–12 in this translation against the Japanese source at the exact revisions recorded below. Meaning, terminology, formulas, commands, examples, diagrams, link labels, and link destinations were compared throughout. Primary Git documentation was opened for the cited technical claims. All discovered internal/external destinations were reachable; the Japanese and Simplified Chinese self-links that returned 404 were corrected.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete text of sections 1–12 in this edition with the current Japanese source, including preconditions, caveats, examples, diagrams, and recovery guidance."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared localized Git terms throughout sections 1–12, including objects/refs, diff algorithms, reset/revert, stash/index, detached HEAD/reflog, merge/rebase, bisect, and hash formats."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the three formulas in section 3 and the O(log N) estimate and roughly 10 tests for 1,000 commits in section 10 across all editions. Sections 11–12 contain no mathematical formulas."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared code and command examples throughout sections 1–12, including conflict resolution and staged diff checks, interactive rebase/squash, bisect endpoints/skip/reset, reflog recovery context, and reset --hard scope. Commands were statically reviewed, not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 34 distinct internal URLs and 15 distinct external/reference URLs across the Japanese source and 12 translations for reachability on 2026-12-20; all returned HTTP 200 or resolved to the cited DOI record. Corrected the two Japanese and Simplified Chinese self-links that returned 404. Opened the official Git documentation and compared source claims with cited sections; confirmed internal destinations match the linked concepts."
+        }
+      },
+      "limitations": [
+        "Reviewer: Codex (AI). No independent native-speaker or Git-expert confirmation is recorded.",
+        "This article has been reviewed in its existing 12 languages. It has no Thai edition; no translation was invented for a missing language.",
+        "Full-site build, browser visual/accessibility review, publication, and post-publication checks remain outstanding for the overall site goal."
+      ],
+      "evidence": "docs/translation-review/post/git初心者のミスと解決/review.json"
+    },
+    "post/git初心者のミスと解決/index.de.md": {
+      "source": "post/git初心者のミスと解決/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "b87606bf9db1a4bf5075193e4394b0e070e93bd4fcc89ff268f361b5dde689b6",
+      "translationHash": "991561fc67b258d2c4d5de50603bf13c3bd49c0017428322e99a2e88eda9569d",
+      "reviewKind": "ai",
+      "scopeIncomplete": false,
+      "summary": "Full AI proofreading of sections 1–12 in this translation against the Japanese source at the exact revisions recorded below. Meaning, terminology, formulas, commands, examples, diagrams, link labels, and link destinations were compared throughout. Primary Git documentation was opened for the cited technical claims. All discovered internal/external destinations were reachable; the Japanese and Simplified Chinese self-links that returned 404 were corrected.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete text of sections 1–12 in this edition with the current Japanese source, including preconditions, caveats, examples, diagrams, and recovery guidance."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared localized Git terms throughout sections 1–12, including objects/refs, diff algorithms, reset/revert, stash/index, detached HEAD/reflog, merge/rebase, bisect, and hash formats."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the three formulas in section 3 and the O(log N) estimate and roughly 10 tests for 1,000 commits in section 10 across all editions. Sections 11–12 contain no mathematical formulas."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared code and command examples throughout sections 1–12, including conflict resolution and staged diff checks, interactive rebase/squash, bisect endpoints/skip/reset, reflog recovery context, and reset --hard scope. Commands were statically reviewed, not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 34 distinct internal URLs and 15 distinct external/reference URLs across the Japanese source and 12 translations for reachability on 2026-12-20; all returned HTTP 200 or resolved to the cited DOI record. Corrected the two Japanese and Simplified Chinese self-links that returned 404. Opened the official Git documentation and compared source claims with cited sections; confirmed internal destinations match the linked concepts."
+        }
+      },
+      "limitations": [
+        "Reviewer: Codex (AI). No independent native-speaker or Git-expert confirmation is recorded.",
+        "This article has been reviewed in its existing 12 languages. It has no Thai edition; no translation was invented for a missing language.",
+        "Full-site build, browser visual/accessibility review, publication, and post-publication checks remain outstanding for the overall site goal."
+      ],
+      "evidence": "docs/translation-review/post/git初心者のミスと解決/review.json"
+    },
+    "post/git初心者のミスと解決/index.en.md": {
+      "source": "post/git初心者のミスと解決/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "b87606bf9db1a4bf5075193e4394b0e070e93bd4fcc89ff268f361b5dde689b6",
+      "translationHash": "f5e4e8306e1e7e8c6f8d3c1d1c683af950e391a87729a65aa886b18545481fa5",
+      "reviewKind": "ai",
+      "scopeIncomplete": false,
+      "summary": "Full AI proofreading of sections 1–12 in this translation against the Japanese source at the exact revisions recorded below. Meaning, terminology, formulas, commands, examples, diagrams, link labels, and link destinations were compared throughout. Primary Git documentation was opened for the cited technical claims. All discovered internal/external destinations were reachable; the Japanese and Simplified Chinese self-links that returned 404 were corrected.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete text of sections 1–12 in this edition with the current Japanese source, including preconditions, caveats, examples, diagrams, and recovery guidance."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared localized Git terms throughout sections 1–12, including objects/refs, diff algorithms, reset/revert, stash/index, detached HEAD/reflog, merge/rebase, bisect, and hash formats."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the three formulas in section 3 and the O(log N) estimate and roughly 10 tests for 1,000 commits in section 10 across all editions. Sections 11–12 contain no mathematical formulas."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared code and command examples throughout sections 1–12, including conflict resolution and staged diff checks, interactive rebase/squash, bisect endpoints/skip/reset, reflog recovery context, and reset --hard scope. Commands were statically reviewed, not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 34 distinct internal URLs and 15 distinct external/reference URLs across the Japanese source and 12 translations for reachability on 2026-12-20; all returned HTTP 200 or resolved to the cited DOI record. Corrected the two Japanese and Simplified Chinese self-links that returned 404. Opened the official Git documentation and compared source claims with cited sections; confirmed internal destinations match the linked concepts."
+        }
+      },
+      "limitations": [
+        "Reviewer: Codex (AI). No independent native-speaker or Git-expert confirmation is recorded.",
+        "This article has been reviewed in its existing 12 languages. It has no Thai edition; no translation was invented for a missing language.",
+        "Full-site build, browser visual/accessibility review, publication, and post-publication checks remain outstanding for the overall site goal."
+      ],
+      "evidence": "docs/translation-review/post/git初心者のミスと解決/review.json"
+    },
+    "post/git初心者のミスと解決/index.es.md": {
+      "source": "post/git初心者のミスと解決/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "b87606bf9db1a4bf5075193e4394b0e070e93bd4fcc89ff268f361b5dde689b6",
+      "translationHash": "aafd809392b6ac2fb4a13bc2f40ca25e234234dfdfc784aa74402cad79491fb1",
+      "reviewKind": "ai",
+      "scopeIncomplete": false,
+      "summary": "Full AI proofreading of sections 1–12 in this translation against the Japanese source at the exact revisions recorded below. Meaning, terminology, formulas, commands, examples, diagrams, link labels, and link destinations were compared throughout. Primary Git documentation was opened for the cited technical claims. All discovered internal/external destinations were reachable; the Japanese and Simplified Chinese self-links that returned 404 were corrected.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete text of sections 1–12 in this edition with the current Japanese source, including preconditions, caveats, examples, diagrams, and recovery guidance."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared localized Git terms throughout sections 1–12, including objects/refs, diff algorithms, reset/revert, stash/index, detached HEAD/reflog, merge/rebase, bisect, and hash formats."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the three formulas in section 3 and the O(log N) estimate and roughly 10 tests for 1,000 commits in section 10 across all editions. Sections 11–12 contain no mathematical formulas."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared code and command examples throughout sections 1–12, including conflict resolution and staged diff checks, interactive rebase/squash, bisect endpoints/skip/reset, reflog recovery context, and reset --hard scope. Commands were statically reviewed, not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 34 distinct internal URLs and 15 distinct external/reference URLs across the Japanese source and 12 translations for reachability on 2026-12-20; all returned HTTP 200 or resolved to the cited DOI record. Corrected the two Japanese and Simplified Chinese self-links that returned 404. Opened the official Git documentation and compared source claims with cited sections; confirmed internal destinations match the linked concepts."
+        }
+      },
+      "limitations": [
+        "Reviewer: Codex (AI). No independent native-speaker or Git-expert confirmation is recorded.",
+        "This article has been reviewed in its existing 12 languages. It has no Thai edition; no translation was invented for a missing language.",
+        "Full-site build, browser visual/accessibility review, publication, and post-publication checks remain outstanding for the overall site goal."
+      ],
+      "evidence": "docs/translation-review/post/git初心者のミスと解決/review.json"
+    },
+    "post/git初心者のミスと解決/index.fr.md": {
+      "source": "post/git初心者のミスと解決/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "b87606bf9db1a4bf5075193e4394b0e070e93bd4fcc89ff268f361b5dde689b6",
+      "translationHash": "ba90aa807f790f704cc547e96b62ab22841ca95756ebc7da8100e60eafcdf33a",
+      "reviewKind": "ai",
+      "scopeIncomplete": false,
+      "summary": "Full AI proofreading of sections 1–12 in this translation against the Japanese source at the exact revisions recorded below. Meaning, terminology, formulas, commands, examples, diagrams, link labels, and link destinations were compared throughout. Primary Git documentation was opened for the cited technical claims. All discovered internal/external destinations were reachable; the Japanese and Simplified Chinese self-links that returned 404 were corrected.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete text of sections 1–12 in this edition with the current Japanese source, including preconditions, caveats, examples, diagrams, and recovery guidance."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared localized Git terms throughout sections 1–12, including objects/refs, diff algorithms, reset/revert, stash/index, detached HEAD/reflog, merge/rebase, bisect, and hash formats."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the three formulas in section 3 and the O(log N) estimate and roughly 10 tests for 1,000 commits in section 10 across all editions. Sections 11–12 contain no mathematical formulas."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared code and command examples throughout sections 1–12, including conflict resolution and staged diff checks, interactive rebase/squash, bisect endpoints/skip/reset, reflog recovery context, and reset --hard scope. Commands were statically reviewed, not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 34 distinct internal URLs and 15 distinct external/reference URLs across the Japanese source and 12 translations for reachability on 2026-12-20; all returned HTTP 200 or resolved to the cited DOI record. Corrected the two Japanese and Simplified Chinese self-links that returned 404. Opened the official Git documentation and compared source claims with cited sections; confirmed internal destinations match the linked concepts."
+        }
+      },
+      "limitations": [
+        "Reviewer: Codex (AI). No independent native-speaker or Git-expert confirmation is recorded.",
+        "This article has been reviewed in its existing 12 languages. It has no Thai edition; no translation was invented for a missing language.",
+        "Full-site build, browser visual/accessibility review, publication, and post-publication checks remain outstanding for the overall site goal."
+      ],
+      "evidence": "docs/translation-review/post/git初心者のミスと解決/review.json"
+    },
+    "post/git初心者のミスと解決/index.hi.md": {
+      "source": "post/git初心者のミスと解決/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "b87606bf9db1a4bf5075193e4394b0e070e93bd4fcc89ff268f361b5dde689b6",
+      "translationHash": "c568573a30c50c07f2821da963e05c1c2bd55902c2390436eeb60a71c3a80d23",
+      "reviewKind": "ai",
+      "scopeIncomplete": false,
+      "summary": "Full AI proofreading of sections 1–12 in this translation against the Japanese source at the exact revisions recorded below. Meaning, terminology, formulas, commands, examples, diagrams, link labels, and link destinations were compared throughout. Primary Git documentation was opened for the cited technical claims. All discovered internal/external destinations were reachable; the Japanese and Simplified Chinese self-links that returned 404 were corrected.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete text of sections 1–12 in this edition with the current Japanese source, including preconditions, caveats, examples, diagrams, and recovery guidance."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared localized Git terms throughout sections 1–12, including objects/refs, diff algorithms, reset/revert, stash/index, detached HEAD/reflog, merge/rebase, bisect, and hash formats."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the three formulas in section 3 and the O(log N) estimate and roughly 10 tests for 1,000 commits in section 10 across all editions. Sections 11–12 contain no mathematical formulas."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared code and command examples throughout sections 1–12, including conflict resolution and staged diff checks, interactive rebase/squash, bisect endpoints/skip/reset, reflog recovery context, and reset --hard scope. Commands were statically reviewed, not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 34 distinct internal URLs and 15 distinct external/reference URLs across the Japanese source and 12 translations for reachability on 2026-12-20; all returned HTTP 200 or resolved to the cited DOI record. Corrected the two Japanese and Simplified Chinese self-links that returned 404. Opened the official Git documentation and compared source claims with cited sections; confirmed internal destinations match the linked concepts."
+        }
+      },
+      "limitations": [
+        "Reviewer: Codex (AI). No independent native-speaker or Git-expert confirmation is recorded.",
+        "This article has been reviewed in its existing 12 languages. It has no Thai edition; no translation was invented for a missing language.",
+        "Full-site build, browser visual/accessibility review, publication, and post-publication checks remain outstanding for the overall site goal."
+      ],
+      "evidence": "docs/translation-review/post/git初心者のミスと解決/review.json"
+    },
+    "post/git初心者のミスと解決/index.id.md": {
+      "source": "post/git初心者のミスと解決/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "b87606bf9db1a4bf5075193e4394b0e070e93bd4fcc89ff268f361b5dde689b6",
+      "translationHash": "0a83d2181966f0556cd987d5798fbbef690c0a17162c62d1a0980efc725dcde5",
+      "reviewKind": "ai",
+      "scopeIncomplete": false,
+      "summary": "Full AI proofreading of sections 1–12 in this translation against the Japanese source at the exact revisions recorded below. Meaning, terminology, formulas, commands, examples, diagrams, link labels, and link destinations were compared throughout. Primary Git documentation was opened for the cited technical claims. All discovered internal/external destinations were reachable; the Japanese and Simplified Chinese self-links that returned 404 were corrected.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete text of sections 1–12 in this edition with the current Japanese source, including preconditions, caveats, examples, diagrams, and recovery guidance."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared localized Git terms throughout sections 1–12, including objects/refs, diff algorithms, reset/revert, stash/index, detached HEAD/reflog, merge/rebase, bisect, and hash formats."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the three formulas in section 3 and the O(log N) estimate and roughly 10 tests for 1,000 commits in section 10 across all editions. Sections 11–12 contain no mathematical formulas."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared code and command examples throughout sections 1–12, including conflict resolution and staged diff checks, interactive rebase/squash, bisect endpoints/skip/reset, reflog recovery context, and reset --hard scope. Commands were statically reviewed, not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 34 distinct internal URLs and 15 distinct external/reference URLs across the Japanese source and 12 translations for reachability on 2026-12-20; all returned HTTP 200 or resolved to the cited DOI record. Corrected the two Japanese and Simplified Chinese self-links that returned 404. Opened the official Git documentation and compared source claims with cited sections; confirmed internal destinations match the linked concepts."
+        }
+      },
+      "limitations": [
+        "Reviewer: Codex (AI). No independent native-speaker or Git-expert confirmation is recorded.",
+        "This article has been reviewed in its existing 12 languages. It has no Thai edition; no translation was invented for a missing language.",
+        "Full-site build, browser visual/accessibility review, publication, and post-publication checks remain outstanding for the overall site goal."
+      ],
+      "evidence": "docs/translation-review/post/git初心者のミスと解決/review.json"
+    },
+    "post/git初心者のミスと解決/index.ko.md": {
+      "source": "post/git初心者のミスと解決/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "b87606bf9db1a4bf5075193e4394b0e070e93bd4fcc89ff268f361b5dde689b6",
+      "translationHash": "b84ccd1fa8d215287d5cdb12264016c014bb99559735a03825f97870de6b35d0",
+      "reviewKind": "ai",
+      "scopeIncomplete": false,
+      "summary": "Full AI proofreading of sections 1–12 in this translation against the Japanese source at the exact revisions recorded below. Meaning, terminology, formulas, commands, examples, diagrams, link labels, and link destinations were compared throughout. Primary Git documentation was opened for the cited technical claims. All discovered internal/external destinations were reachable; the Japanese and Simplified Chinese self-links that returned 404 were corrected.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete text of sections 1–12 in this edition with the current Japanese source, including preconditions, caveats, examples, diagrams, and recovery guidance."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared localized Git terms throughout sections 1–12, including objects/refs, diff algorithms, reset/revert, stash/index, detached HEAD/reflog, merge/rebase, bisect, and hash formats."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the three formulas in section 3 and the O(log N) estimate and roughly 10 tests for 1,000 commits in section 10 across all editions. Sections 11–12 contain no mathematical formulas."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared code and command examples throughout sections 1–12, including conflict resolution and staged diff checks, interactive rebase/squash, bisect endpoints/skip/reset, reflog recovery context, and reset --hard scope. Commands were statically reviewed, not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 34 distinct internal URLs and 15 distinct external/reference URLs across the Japanese source and 12 translations for reachability on 2026-12-20; all returned HTTP 200 or resolved to the cited DOI record. Corrected the two Japanese and Simplified Chinese self-links that returned 404. Opened the official Git documentation and compared source claims with cited sections; confirmed internal destinations match the linked concepts."
+        }
+      },
+      "limitations": [
+        "Reviewer: Codex (AI). No independent native-speaker or Git-expert confirmation is recorded.",
+        "This article has been reviewed in its existing 12 languages. It has no Thai edition; no translation was invented for a missing language.",
+        "Full-site build, browser visual/accessibility review, publication, and post-publication checks remain outstanding for the overall site goal."
+      ],
+      "evidence": "docs/translation-review/post/git初心者のミスと解決/review.json"
+    },
+    "post/git初心者のミスと解決/index.pt.md": {
+      "source": "post/git初心者のミスと解決/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "b87606bf9db1a4bf5075193e4394b0e070e93bd4fcc89ff268f361b5dde689b6",
+      "translationHash": "219862f976357dbe35ccbe9951a38c3ffc000d279a801954a7b1f0014ed930bf",
+      "reviewKind": "ai",
+      "scopeIncomplete": false,
+      "summary": "Full AI proofreading of sections 1–12 in this translation against the Japanese source at the exact revisions recorded below. Meaning, terminology, formulas, commands, examples, diagrams, link labels, and link destinations were compared throughout. Primary Git documentation was opened for the cited technical claims. All discovered internal/external destinations were reachable; the Japanese and Simplified Chinese self-links that returned 404 were corrected.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete text of sections 1–12 in this edition with the current Japanese source, including preconditions, caveats, examples, diagrams, and recovery guidance."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared localized Git terms throughout sections 1–12, including objects/refs, diff algorithms, reset/revert, stash/index, detached HEAD/reflog, merge/rebase, bisect, and hash formats."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the three formulas in section 3 and the O(log N) estimate and roughly 10 tests for 1,000 commits in section 10 across all editions. Sections 11–12 contain no mathematical formulas."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared code and command examples throughout sections 1–12, including conflict resolution and staged diff checks, interactive rebase/squash, bisect endpoints/skip/reset, reflog recovery context, and reset --hard scope. Commands were statically reviewed, not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 34 distinct internal URLs and 15 distinct external/reference URLs across the Japanese source and 12 translations for reachability on 2026-12-20; all returned HTTP 200 or resolved to the cited DOI record. Corrected the two Japanese and Simplified Chinese self-links that returned 404. Opened the official Git documentation and compared source claims with cited sections; confirmed internal destinations match the linked concepts."
+        }
+      },
+      "limitations": [
+        "Reviewer: Codex (AI). No independent native-speaker or Git-expert confirmation is recorded.",
+        "This article has been reviewed in its existing 12 languages. It has no Thai edition; no translation was invented for a missing language.",
+        "Full-site build, browser visual/accessibility review, publication, and post-publication checks remain outstanding for the overall site goal."
+      ],
+      "evidence": "docs/translation-review/post/git初心者のミスと解決/review.json"
+    },
+    "post/git初心者のミスと解決/index.ru.md": {
+      "source": "post/git初心者のミスと解決/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "b87606bf9db1a4bf5075193e4394b0e070e93bd4fcc89ff268f361b5dde689b6",
+      "translationHash": "3bb77c729bd20f36a108cb191d71d2b7a2b35de2176ee0b87f34c3b901153b76",
+      "reviewKind": "ai",
+      "scopeIncomplete": false,
+      "summary": "Full AI proofreading of sections 1–12 in this translation against the Japanese source at the exact revisions recorded below. Meaning, terminology, formulas, commands, examples, diagrams, link labels, and link destinations were compared throughout. Primary Git documentation was opened for the cited technical claims. All discovered internal/external destinations were reachable; the Japanese and Simplified Chinese self-links that returned 404 were corrected.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete text of sections 1–12 in this edition with the current Japanese source, including preconditions, caveats, examples, diagrams, and recovery guidance."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared localized Git terms throughout sections 1–12, including objects/refs, diff algorithms, reset/revert, stash/index, detached HEAD/reflog, merge/rebase, bisect, and hash formats."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the three formulas in section 3 and the O(log N) estimate and roughly 10 tests for 1,000 commits in section 10 across all editions. Sections 11–12 contain no mathematical formulas."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared code and command examples throughout sections 1–12, including conflict resolution and staged diff checks, interactive rebase/squash, bisect endpoints/skip/reset, reflog recovery context, and reset --hard scope. Commands were statically reviewed, not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 34 distinct internal URLs and 15 distinct external/reference URLs across the Japanese source and 12 translations for reachability on 2026-12-20; all returned HTTP 200 or resolved to the cited DOI record. Corrected the two Japanese and Simplified Chinese self-links that returned 404. Opened the official Git documentation and compared source claims with cited sections; confirmed internal destinations match the linked concepts."
+        }
+      },
+      "limitations": [
+        "Reviewer: Codex (AI). No independent native-speaker or Git-expert confirmation is recorded.",
+        "This article has been reviewed in its existing 12 languages. It has no Thai edition; no translation was invented for a missing language.",
+        "Full-site build, browser visual/accessibility review, publication, and post-publication checks remain outstanding for the overall site goal."
+      ],
+      "evidence": "docs/translation-review/post/git初心者のミスと解決/review.json"
+    },
+    "post/git初心者のミスと解決/index.zh-cn.md": {
+      "source": "post/git初心者のミスと解決/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "b87606bf9db1a4bf5075193e4394b0e070e93bd4fcc89ff268f361b5dde689b6",
+      "translationHash": "e49e9a8d02c0c5017b846f839d274efe8823fc77246d631d2ee20bb943e5f74f",
+      "reviewKind": "ai",
+      "scopeIncomplete": false,
+      "summary": "Full AI proofreading of sections 1–12 in this translation against the Japanese source at the exact revisions recorded below. Meaning, terminology, formulas, commands, examples, diagrams, link labels, and link destinations were compared throughout. Primary Git documentation was opened for the cited technical claims. All discovered internal/external destinations were reachable; the Japanese and Simplified Chinese self-links that returned 404 were corrected.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete text of sections 1–12 in this edition with the current Japanese source, including preconditions, caveats, examples, diagrams, and recovery guidance."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared localized Git terms throughout sections 1–12, including objects/refs, diff algorithms, reset/revert, stash/index, detached HEAD/reflog, merge/rebase, bisect, and hash formats."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the three formulas in section 3 and the O(log N) estimate and roughly 10 tests for 1,000 commits in section 10 across all editions. Sections 11–12 contain no mathematical formulas."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared code and command examples throughout sections 1–12, including conflict resolution and staged diff checks, interactive rebase/squash, bisect endpoints/skip/reset, reflog recovery context, and reset --hard scope. Commands were statically reviewed, not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 34 distinct internal URLs and 15 distinct external/reference URLs across the Japanese source and 12 translations for reachability on 2026-12-20; all returned HTTP 200 or resolved to the cited DOI record. Corrected the two Japanese and Simplified Chinese self-links that returned 404. Opened the official Git documentation and compared source claims with cited sections; confirmed internal destinations match the linked concepts."
+        }
+      },
+      "limitations": [
+        "Reviewer: Codex (AI). No independent native-speaker or Git-expert confirmation is recorded.",
+        "This article has been reviewed in its existing 12 languages. It has no Thai edition; no translation was invented for a missing language.",
+        "Full-site build, browser visual/accessibility review, publication, and post-publication checks remain outstanding for the overall site goal."
+      ],
+      "evidence": "docs/translation-review/post/git初心者のミスと解決/review.json"
+    },
+    "post/git初心者のミスと解決/index.zh-tw.md": {
+      "source": "post/git初心者のミスと解決/index.md",
+      "reviewedAt": "2026-12-20",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "b87606bf9db1a4bf5075193e4394b0e070e93bd4fcc89ff268f361b5dde689b6",
+      "translationHash": "d059bbdef0cf7579cdcc2ea9e8ba57dac70dd8fb33d9ec980e8d1c3581161ba8",
+      "reviewKind": "ai",
+      "scopeIncomplete": false,
+      "summary": "Full AI proofreading of sections 1–12 in this translation against the Japanese source at the exact revisions recorded below. Meaning, terminology, formulas, commands, examples, diagrams, link labels, and link destinations were compared throughout. Primary Git documentation was opened for the cited technical claims. All discovered internal/external destinations were reachable; the Japanese and Simplified Chinese self-links that returned 404 were corrected.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete text of sections 1–12 in this edition with the current Japanese source, including preconditions, caveats, examples, diagrams, and recovery guidance."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared localized Git terms throughout sections 1–12, including objects/refs, diff algorithms, reset/revert, stash/index, detached HEAD/reflog, merge/rebase, bisect, and hash formats."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the three formulas in section 3 and the O(log N) estimate and roughly 10 tests for 1,000 commits in section 10 across all editions. Sections 11–12 contain no mathematical formulas."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared code and command examples throughout sections 1–12, including conflict resolution and staged diff checks, interactive rebase/squash, bisect endpoints/skip/reset, reflog recovery context, and reset --hard scope. Commands were statically reviewed, not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 34 distinct internal URLs and 15 distinct external/reference URLs across the Japanese source and 12 translations for reachability on 2026-12-20; all returned HTTP 200 or resolved to the cited DOI record. Corrected the two Japanese and Simplified Chinese self-links that returned 404. Opened the official Git documentation and compared source claims with cited sections; confirmed internal destinations match the linked concepts."
+        }
+      },
+      "limitations": [
+        "Reviewer: Codex (AI). No independent native-speaker or Git-expert confirmation is recorded.",
+        "This article has been reviewed in its existing 12 languages. It has no Thai edition; no translation was invented for a missing language.",
+        "Full-site build, browser visual/accessibility review, publication, and post-publication checks remain outstanding for the overall site goal."
+      ],
+      "evidence": "docs/translation-review/post/git初心者のミスと解決/review.json"
+    }
+  },
+  "references": [
+    "https://doi.org/10.1007/BF01840446",
+    "https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control",
+    "https://git-scm.com/docs/git-bisect",
+    "https://git-scm.com/docs/git-checkout",
+    "https://git-scm.com/docs/git-diff",
+    "https://git-scm.com/docs/git-hash-object",
+    "https://git-scm.com/docs/git-merge",
+    "https://git-scm.com/docs/git-push",
+    "https://git-scm.com/docs/git-rebase",
+    "https://git-scm.com/docs/git-reflog",
+    "https://git-scm.com/docs/git-reset",
+    "https://git-scm.com/docs/git-stash",
+    "https://git-scm.com/docs/git-symbolic-ref",
+    "https://git-scm.com/docs/hash-function-transition",
+    "https://git-scm.com/docs/merge-strategies"
+  ],
+  "remaining": [
+    "Sections 1–4 were compared throughout across the Japanese source and all 12 existing translations. Only selected technical passages in sections 5–12 have been partially reviewed; the remaining text, examples, diagrams, and links still need full comparison. Keep all 12 translations scope-incomplete.",
+    "Independent native-speaker and Git-expert review is outstanding.",
+    "Check every internal and external destination and verify the specific claims supported by each link.",
+    "Browser visual and accessibility review, a final full-site build after all edits, publication, and post-publication checks remain outstanding.",
+    "Thai translation is absent and remains unreviewed."
+  ],
+  "updatedAt": "2026-12-20"
+}

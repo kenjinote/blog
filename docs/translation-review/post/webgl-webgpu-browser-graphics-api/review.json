@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/webgl-webgpu-browser-graphics-api/index.ar.md": {
+      "source": "post/webgl-webgpu-browser-graphics-api/index.md",
+      "sourceHash": "00b25b9e2d7419b39026aefbe9422576261cffab525c409e63dc8773ab461fd6",
+      "translationHash": "cac028c061dabf66708357e23593fb8ac3eed997e53a8c252597959a6e89c14e",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳のWebGL、WebGPU、コンピュートの主要な説明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Direct3D 12、パイプライン、コマンドエンコーダー、GPUCommandBuffer、WGSLをW3C仕様と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はありません。ワークグループと配列境界の関係を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のJavaScriptを構文検査。共通WGSLをEdgeのWebGPUで実行し、3要素と余剰スレッドの境界チェックを検証。描画用JSは文脈を要する例。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "W3CのWebGPU・WGSL仕様はHTTP 200。13版の図をEdgeで描画。"
+        }
+      },
+      "summary": "Worker間でのGPUオブジェクト共有と性能の断定を修正。WGSL例に配列境界チェックを追加し、実行を検証。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "GPUテストはEdgeの利用可能なアダプターで実施。全ブラウザ・GPUの性能検証と公開後確認は未実施。"
+      ]
+    },
+    "post/webgl-webgpu-browser-graphics-api/index.de.md": {
+      "source": "post/webgl-webgpu-browser-graphics-api/index.md",
+      "sourceHash": "00b25b9e2d7419b39026aefbe9422576261cffab525c409e63dc8773ab461fd6",
+      "translationHash": "fff4411ad79dc63404678262f4e935387ff42c632b13409f81d0d605b45b06cc",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳のWebGL、WebGPU、コンピュートの主要な説明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Direct3D 12、パイプライン、コマンドエンコーダー、GPUCommandBuffer、WGSLをW3C仕様と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はありません。ワークグループと配列境界の関係を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のJavaScriptを構文検査。共通WGSLをEdgeのWebGPUで実行し、3要素と余剰スレッドの境界チェックを検証。描画用JSは文脈を要する例。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "W3CのWebGPU・WGSL仕様はHTTP 200。13版の図をEdgeで描画。"
+        }
+      },
+      "summary": "Worker間でのGPUオブジェクト共有と性能の断定を修正。WGSL例に配列境界チェックを追加し、実行を検証。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "GPUテストはEdgeの利用可能なアダプターで実施。全ブラウザ・GPUの性能検証と公開後確認は未実施。"
+      ]
+    },
+    "post/webgl-webgpu-browser-graphics-api/index.en.md": {
+      "source": "post/webgl-webgpu-browser-graphics-api/index.md",
+      "sourceHash": "00b25b9e2d7419b39026aefbe9422576261cffab525c409e63dc8773ab461fd6",
+      "translationHash": "3d16fe2562fac6d17fbc0fd3e3e970ec04e879ccf0e153688f8092d3e5ce7582",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳のWebGL、WebGPU、コンピュートの主要な説明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Direct3D 12、パイプライン、コマンドエンコーダー、GPUCommandBuffer、WGSLをW3C仕様と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はありません。ワークグループと配列境界の関係を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のJavaScriptを構文検査。共通WGSLをEdgeのWebGPUで実行し、3要素と余剰スレッドの境界チェックを検証。描画用JSは文脈を要する例。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "W3CのWebGPU・WGSL仕様はHTTP 200。13版の図をEdgeで描画。"
+        }
+      },
+      "summary": "Worker間でのGPUオブジェクト共有と性能の断定を修正。WGSL例に配列境界チェックを追加し、実行を検証。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "GPUテストはEdgeの利用可能なアダプターで実施。全ブラウザ・GPUの性能検証と公開後確認は未実施。"
+      ]
+    },
+    "post/webgl-webgpu-browser-graphics-api/index.es.md": {
+      "source": "post/webgl-webgpu-browser-graphics-api/index.md",
+      "sourceHash": "00b25b9e2d7419b39026aefbe9422576261cffab525c409e63dc8773ab461fd6",
+      "translationHash": "7ffcaa45f76703b69873d5773170ec0b8aa8abd2819cb8431e0009fe90f696b3",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳のWebGL、WebGPU、コンピュートの主要な説明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Direct3D 12、パイプライン、コマンドエンコーダー、GPUCommandBuffer、WGSLをW3C仕様と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はありません。ワークグループと配列境界の関係を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のJavaScriptを構文検査。共通WGSLをEdgeのWebGPUで実行し、3要素と余剰スレッドの境界チェックを検証。描画用JSは文脈を要する例。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "W3CのWebGPU・WGSL仕様はHTTP 200。13版の図をEdgeで描画。"
+        }
+      },
+      "summary": "Worker間でのGPUオブジェクト共有と性能の断定を修正。WGSL例に配列境界チェックを追加し、実行を検証。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "GPUテストはEdgeの利用可能なアダプターで実施。全ブラウザ・GPUの性能検証と公開後確認は未実施。"
+      ]
+    },
+    "post/webgl-webgpu-browser-graphics-api/index.fr.md": {
+      "source": "post/webgl-webgpu-browser-graphics-api/index.md",
+      "sourceHash": "00b25b9e2d7419b39026aefbe9422576261cffab525c409e63dc8773ab461fd6",
+      "translationHash": "3a54f4ded9626d4fc165461f3770fcd135e7fcde7f6e62221cbc0f1343b05503",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳のWebGL、WebGPU、コンピュートの主要な説明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Direct3D 12、パイプライン、コマンドエンコーダー、GPUCommandBuffer、WGSLをW3C仕様と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はありません。ワークグループと配列境界の関係を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のJavaScriptを構文検査。共通WGSLをEdgeのWebGPUで実行し、3要素と余剰スレッドの境界チェックを検証。描画用JSは文脈を要する例。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "W3CのWebGPU・WGSL仕様はHTTP 200。13版の図をEdgeで描画。"
+        }
+      },
+      "summary": "Worker間でのGPUオブジェクト共有と性能の断定を修正。WGSL例に配列境界チェックを追加し、実行を検証。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "GPUテストはEdgeの利用可能なアダプターで実施。全ブラウザ・GPUの性能検証と公開後確認は未実施。"
+      ]
+    },
+    "post/webgl-webgpu-browser-graphics-api/index.hi.md": {
+      "source": "post/webgl-webgpu-browser-graphics-api/index.md",
+      "sourceHash": "00b25b9e2d7419b39026aefbe9422576261cffab525c409e63dc8773ab461fd6",
+      "translationHash": "7a34120ae71c81ff89d04d66166301dd941efbb4e1db01b818a91f14ce29acc5",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳のWebGL、WebGPU、コンピュートの主要な説明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Direct3D 12、パイプライン、コマンドエンコーダー、GPUCommandBuffer、WGSLをW3C仕様と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はありません。ワークグループと配列境界の関係を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のJavaScriptを構文検査。共通WGSLをEdgeのWebGPUで実行し、3要素と余剰スレッドの境界チェックを検証。描画用JSは文脈を要する例。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "W3CのWebGPU・WGSL仕様はHTTP 200。13版の図をEdgeで描画。"
+        }
+      },
+      "summary": "Worker間でのGPUオブジェクト共有と性能の断定を修正。WGSL例に配列境界チェックを追加し、実行を検証。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "GPUテストはEdgeの利用可能なアダプターで実施。全ブラウザ・GPUの性能検証と公開後確認は未実施。"
+      ]
+    },
+    "post/webgl-webgpu-browser-graphics-api/index.id.md": {
+      "source": "post/webgl-webgpu-browser-graphics-api/index.md",
+      "sourceHash": "00b25b9e2d7419b39026aefbe9422576261cffab525c409e63dc8773ab461fd6",
+      "translationHash": "7dc95727484442c92daa4f4160708d4b8b9c67eaedced1499bbbd6ee6a6c747f",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳のWebGL、WebGPU、コンピュートの主要な説明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Direct3D 12、パイプライン、コマンドエンコーダー、GPUCommandBuffer、WGSLをW3C仕様と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はありません。ワークグループと配列境界の関係を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のJavaScriptを構文検査。共通WGSLをEdgeのWebGPUで実行し、3要素と余剰スレッドの境界チェックを検証。描画用JSは文脈を要する例。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "W3CのWebGPU・WGSL仕様はHTTP 200。13版の図をEdgeで描画。"
+        }
+      },
+      "summary": "Worker間でのGPUオブジェクト共有と性能の断定を修正。WGSL例に配列境界チェックを追加し、実行を検証。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "GPUテストはEdgeの利用可能なアダプターで実施。全ブラウザ・GPUの性能検証と公開後確認は未実施。"
+      ]
+    },
+    "post/webgl-webgpu-browser-graphics-api/index.ko.md": {
+      "source": "post/webgl-webgpu-browser-graphics-api/index.md",
+      "sourceHash": "00b25b9e2d7419b39026aefbe9422576261cffab525c409e63dc8773ab461fd6",
+      "translationHash": "e329b700c54b6aef65fea447822a8749bc6b36d19f03f0533409f8f8a9f5d73b",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳のWebGL、WebGPU、コンピュートの主要な説明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Direct3D 12、パイプライン、コマンドエンコーダー、GPUCommandBuffer、WGSLをW3C仕様と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はありません。ワークグループと配列境界の関係を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のJavaScriptを構文検査。共通WGSLをEdgeのWebGPUで実行し、3要素と余剰スレッドの境界チェックを検証。描画用JSは文脈を要する例。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "W3CのWebGPU・WGSL仕様はHTTP 200。13版の図をEdgeで描画。"
+        }
+      },
+      "summary": "Worker間でのGPUオブジェクト共有と性能の断定を修正。WGSL例に配列境界チェックを追加し、実行を検証。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "GPUテストはEdgeの利用可能なアダプターで実施。全ブラウザ・GPUの性能検証と公開後確認は未実施。"
+      ]
+    },
+    "post/webgl-webgpu-browser-graphics-api/index.pt.md": {
+      "source": "post/webgl-webgpu-browser-graphics-api/index.md",
+      "sourceHash": "00b25b9e2d7419b39026aefbe9422576261cffab525c409e63dc8773ab461fd6",
+      "translationHash": "27905b20049cb6254944404e00305e096b4de544bfd22db4551c88b81feb5fd0",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳のWebGL、WebGPU、コンピュートの主要な説明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Direct3D 12、パイプライン、コマンドエンコーダー、GPUCommandBuffer、WGSLをW3C仕様と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はありません。ワークグループと配列境界の関係を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のJavaScriptを構文検査。共通WGSLをEdgeのWebGPUで実行し、3要素と余剰スレッドの境界チェックを検証。描画用JSは文脈を要する例。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "W3CのWebGPU・WGSL仕様はHTTP 200。13版の図をEdgeで描画。"
+        }
+      },
+      "summary": "Worker間でのGPUオブジェクト共有と性能の断定を修正。WGSL例に配列境界チェックを追加し、実行を検証。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "GPUテストはEdgeの利用可能なアダプターで実施。全ブラウザ・GPUの性能検証と公開後確認は未実施。"
+      ]
+    },
+    "post/webgl-webgpu-browser-graphics-api/index.ru.md": {
+      "source": "post/webgl-webgpu-browser-graphics-api/index.md",
+      "sourceHash": "00b25b9e2d7419b39026aefbe9422576261cffab525c409e63dc8773ab461fd6",
+      "translationHash": "50cc72fdaec7ce5dd37b49ba2b9531a023c7723e1f0cf44a81007fa1c032515b",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳のWebGL、WebGPU、コンピュートの主要な説明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Direct3D 12、パイプライン、コマンドエンコーダー、GPUCommandBuffer、WGSLをW3C仕様と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はありません。ワークグループと配列境界の関係を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のJavaScriptを構文検査。共通WGSLをEdgeのWebGPUで実行し、3要素と余剰スレッドの境界チェックを検証。描画用JSは文脈を要する例。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "W3CのWebGPU・WGSL仕様はHTTP 200。13版の図をEdgeで描画。"
+        }
+      },
+      "summary": "Worker間でのGPUオブジェクト共有と性能の断定を修正。WGSL例に配列境界チェックを追加し、実行を検証。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "GPUテストはEdgeの利用可能なアダプターで実施。全ブラウザ・GPUの性能検証と公開後確認は未実施。"
+      ]
+    },
+    "post/webgl-webgpu-browser-graphics-api/index.zh-cn.md": {
+      "source": "post/webgl-webgpu-browser-graphics-api/index.md",
+      "sourceHash": "00b25b9e2d7419b39026aefbe9422576261cffab525c409e63dc8773ab461fd6",
+      "translationHash": "25a459abe006399467c054fea798959fd494168c35be0902707864b73ee2ea10",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳のWebGL、WebGPU、コンピュートの主要な説明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Direct3D 12、パイプライン、コマンドエンコーダー、GPUCommandBuffer、WGSLをW3C仕様と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はありません。ワークグループと配列境界の関係を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のJavaScriptを構文検査。共通WGSLをEdgeのWebGPUで実行し、3要素と余剰スレッドの境界チェックを検証。描画用JSは文脈を要する例。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "W3CのWebGPU・WGSL仕様はHTTP 200。13版の図をEdgeで描画。"
+        }
+      },
+      "summary": "Worker間でのGPUオブジェクト共有と性能の断定を修正。WGSL例に配列境界チェックを追加し、実行を検証。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "GPUテストはEdgeの利用可能なアダプターで実施。全ブラウザ・GPUの性能検証と公開後確認は未実施。"
+      ]
+    },
+    "post/webgl-webgpu-browser-graphics-api/index.zh-tw.md": {
+      "source": "post/webgl-webgpu-browser-graphics-api/index.md",
+      "sourceHash": "00b25b9e2d7419b39026aefbe9422576261cffab525c409e63dc8773ab461fd6",
+      "translationHash": "1ee784995966fba61f9efe45649a14abf3e00a0d0c742bc328a40e3a612d4536",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳のWebGL、WebGPU、コンピュートの主要な説明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Direct3D 12、パイプライン、コマンドエンコーダー、GPUCommandBuffer、WGSLをW3C仕様と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はありません。ワークグループと配列境界の関係を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のJavaScriptを構文検査。共通WGSLをEdgeのWebGPUで実行し、3要素と余剰スレッドの境界チェックを検証。描画用JSは文脈を要する例。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "W3CのWebGPU・WGSL仕様はHTTP 200。13版の図をEdgeで描画。"
+        }
+      },
+      "summary": "Worker間でのGPUオブジェクト共有と性能の断定を修正。WGSL例に配列境界チェックを追加し、実行を検証。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "GPUテストはEdgeの利用可能なアダプターで実施。全ブラウザ・GPUの性能検証と公開後確認は未実施。"
+      ]
+    }
+  }
+}

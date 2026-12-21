@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/arrows-impossibility-theorem/index.es.md": {
+      "source": "post/arrows-impossibility-theorem/index.md",
+      "sourceHash": "805d0da79e557003f3d113bb79a744aa62f82c293e938cf505f3d294f901882c",
+      "translationHash": "b103387323466d27ed795eb42f50c0e2acf85dbbc67c091946dd033c6442f326",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the Spanish translation against the Japanese source, including all four conditions, Condorcet cycle, Borda arithmetic, formal statements, diagrams, and local links. Corrected the voter threshold, description, non-dictatorship wording, preference-acceptability term, and missing localized theorem links. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete introduction, six second-level sections, seven subsections, examples, and conclusion; no sections were missing. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Spanish terminology for dominio no restringido, unanimidad/Pareto, independencia de alternativas irrelevantes, no dictadura, paradoja de Condorcet, and método de Borda."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the displayed Arrow conditions, social-preference notation, two-voter minimum, all profile-ranking examples, and Borda score calculations; the arithmetic and theorem conclusion match the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all three Mermaid diagrams for fairness conditions, the Condorcet cycle, and the theorem's logical consequence. No executable code occurs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all seven Spanish-route Markdown links; restored the missing localized links in the formal section and conclusion."
+        }
+      },
+      "limitations": [
+        "AI review by Codex, not human proofreading; a native Spanish editor may refine regional style and specialist terms.",
+        "The voter threshold was checked against the formal theorem in the source and a formal proof for two individuals and three alternatives; other historical claims were compared with the supplied Japanese text, not independently fact-checked.",
+        "This is locale 4 of 12 for the article; 8 locales remain. Publication verification is pending; no deployment was performed."
+      ]
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/auction-theory-game-theory-vickrey-mechanism-design-guide/index.zh-tw.md": {
+      "source": "post/auction-theory-game-theory-vickrey-mechanism-design-guide/index.ja.md",
+      "sourceHash": "f787af42e90bc8a8fdc3028e6be33ca87bdedb6bfae0cc5e5733b42a07581d87",
+      "translationHash": "447a4647550409cc6e38cee2d0a19e8d2b41f6a5fa3c2531d2dc837ed5b73427",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the complete Traditional Chinese translation against the Japanese source and localized it for Taiwan. Rebuilt the shortened article from the complete Simplified Chinese counterpart, corrected Mainland-specific terminology, and fixed the mistranslation of a local television frequency band as a movie clip.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven main sections, 17 subsections, seven sub-subsections, examples, historical cases, and conclusion; the full source structure is represented."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Traditional Chinese usage for 賽局理論、弱優勢策略、收益等價定理、贏者的詛咒、VCG/克拉克樞軸規則、SMRA、GSP and Header Bidding; normalized Taiwan vocabulary and proper names."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the Vickrey payoff and deviations, VCG allocation and payment, revenue-equivalence conditions, first-price equilibrium derivation, winner’s-curse signal adjustment, and GSP equations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all nine Mermaid diagrams and their Traditional Chinese labels; no executable code occurs in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Japanese source and Traditional Chinese translation contain no Markdown links in the article body."
+        }
+      },
+      "limitations": [
+        "AI review by Codex, not human proofreading; OpenCC conversion from the Simplified Chinese version was followed by terminology localization and content review. A native Taiwanese editor may refine style and specialist terminology.",
+        "The translation was checked against the supplied Japanese source. Historical and empirical claims were not independently fact-checked.",
+        "This is locale 7 of 12 for the article; 5 locales remain. Publication verification is pending; no deployment was performed."
+      ]
+    }
+  }
+}

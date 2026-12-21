@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-leslie-lamport/index.pt.md": {
+      "source": "post/biography-leslie-lamport/index.md",
+      "sourceHash": "6ee4f6b4fcebf393c93a8549dce6d9effc88f58b41df6e582d28db142b314f64",
+      "translationHash": "816787f6cfe2b827330ddd502979b26adda7c98c7bc325cffb6beec87e7b112e",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Portuguese edition and all three diagrams with Japanese; technical chronology and consensus/fault model remain consistent."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Relógio de Lamport, happens-before, proposer/acceptor/learner, quorum, Byzantine fault tolerance, LaTeX and TLA+ terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "The Portuguese expression N >= 3f + 1 matches the source; N is total node count and f is traitor count."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Translated Japanese labels left in all three Mermaid diagrams into Portuguese; preserved protocol names and graph relations."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The sole Markdown target in both editions is the local portrait image Leslie_Lamport.jpg, which exists; no article hyperlinks appear."
+        }
+      },
+      "summary": "Reviewed the entire Portuguese edition against Japanese; localized Japanese diagram labels and normalized the threshold notation while preserving its meaning.",
+      "limitations": [
+        "AI-only review; no independent Portuguese native-speaker or distributed-systems specialist review.",
+        "Public rendering and external verification remain pending."
+      ]
+    }
+  }
+}

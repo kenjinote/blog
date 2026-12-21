@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/http3-and-quic-protocol/index.ar.md": {
+      "source": "post/http3-and-quic-protocol/index.md",
+      "sourceHash": "4ddc092eaa994d98b2a3e3f259749ee6b3c0cb8408b0c1fcc52ef85463c238a1",
+      "translationHash": "62202cc81bb2567a79a346ccfc1f1c309d3efe45415ce6a7b3c7437ccf2b343f",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でHTTP/2のTCP順序待ち、QUICのストリーム、TLS、接続移行、HTTP/3とQPACK、導入時のフォールバックを照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RFC 9000、9001、9114、9204に照合。QUIC接続IDの可視性と複数ID、経路検証、共有輻輳制御、0-RTTのリプレイリスクを明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。RTTの概算は新規接続と再開を区別し、損失や追加往復を除く条件を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。4つのMermaid図をTCP順序待ち、QUICストリーム、ハンドシェイク、経路検証の説明と照合し13版をローカル描画確認。図のラベルは英語。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC Editorの4仕様へのHTTPSリンクがHTTP 200を返すことを確認。"
+        }
+      },
+      "summary": "TCPの廃止、QUIC接続IDの暗号化、ストリーム間の完全な独立、0-RTTの無条件の高速化という誤解を招く説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネットワーク技術者と母語話者の独立校閲は未実施。",
+        "RTTと経路移行は概略。実装ごとの性能測定、実ネットワークでの相互接続試験は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/http3-and-quic-protocol/index.de.md": {
+      "source": "post/http3-and-quic-protocol/index.md",
+      "sourceHash": "4ddc092eaa994d98b2a3e3f259749ee6b3c0cb8408b0c1fcc52ef85463c238a1",
+      "translationHash": "5994ccec96d9dfe19af72ac4c31b968dd96274a665ee7eccd9a6bf44c2121e55",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でHTTP/2のTCP順序待ち、QUICのストリーム、TLS、接続移行、HTTP/3とQPACK、導入時のフォールバックを照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RFC 9000、9001、9114、9204に照合。QUIC接続IDの可視性と複数ID、経路検証、共有輻輳制御、0-RTTのリプレイリスクを明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。RTTの概算は新規接続と再開を区別し、損失や追加往復を除く条件を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。4つのMermaid図をTCP順序待ち、QUICストリーム、ハンドシェイク、経路検証の説明と照合し13版をローカル描画確認。図のラベルは英語。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC Editorの4仕様へのHTTPSリンクがHTTP 200を返すことを確認。"
+        }
+      },
+      "summary": "TCPの廃止、QUIC接続IDの暗号化、ストリーム間の完全な独立、0-RTTの無条件の高速化という誤解を招く説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネットワーク技術者と母語話者の独立校閲は未実施。",
+        "RTTと経路移行は概略。実装ごとの性能測定、実ネットワークでの相互接続試験は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/http3-and-quic-protocol/index.en.md": {
+      "source": "post/http3-and-quic-protocol/index.md",
+      "sourceHash": "4ddc092eaa994d98b2a3e3f259749ee6b3c0cb8408b0c1fcc52ef85463c238a1",
+      "translationHash": "a3a9adc78f2a99c49416bfabca75989b8ea9aa8063732000b2eea5d9672344be",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でHTTP/2のTCP順序待ち、QUICのストリーム、TLS、接続移行、HTTP/3とQPACK、導入時のフォールバックを照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RFC 9000、9001、9114、9204に照合。QUIC接続IDの可視性と複数ID、経路検証、共有輻輳制御、0-RTTのリプレイリスクを明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。RTTの概算は新規接続と再開を区別し、損失や追加往復を除く条件を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。4つのMermaid図をTCP順序待ち、QUICストリーム、ハンドシェイク、経路検証の説明と照合し13版をローカル描画確認。図のラベルは英語。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC Editorの4仕様へのHTTPSリンクがHTTP 200を返すことを確認。"
+        }
+      },
+      "summary": "TCPの廃止、QUIC接続IDの暗号化、ストリーム間の完全な独立、0-RTTの無条件の高速化という誤解を招く説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネットワーク技術者と母語話者の独立校閲は未実施。",
+        "RTTと経路移行は概略。実装ごとの性能測定、実ネットワークでの相互接続試験は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/http3-and-quic-protocol/index.es.md": {
+      "source": "post/http3-and-quic-protocol/index.md",
+      "sourceHash": "4ddc092eaa994d98b2a3e3f259749ee6b3c0cb8408b0c1fcc52ef85463c238a1",
+      "translationHash": "14940e3bb4c89bc9caaf3ec89e7c68d1682716d1d82fa66f6b1c297e37898eef",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でHTTP/2のTCP順序待ち、QUICのストリーム、TLS、接続移行、HTTP/3とQPACK、導入時のフォールバックを照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RFC 9000、9001、9114、9204に照合。QUIC接続IDの可視性と複数ID、経路検証、共有輻輳制御、0-RTTのリプレイリスクを明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。RTTの概算は新規接続と再開を区別し、損失や追加往復を除く条件を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。4つのMermaid図をTCP順序待ち、QUICストリーム、ハンドシェイク、経路検証の説明と照合し13版をローカル描画確認。図のラベルは英語。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC Editorの4仕様へのHTTPSリンクがHTTP 200を返すことを確認。"
+        }
+      },
+      "summary": "TCPの廃止、QUIC接続IDの暗号化、ストリーム間の完全な独立、0-RTTの無条件の高速化という誤解を招く説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネットワーク技術者と母語話者の独立校閲は未実施。",
+        "RTTと経路移行は概略。実装ごとの性能測定、実ネットワークでの相互接続試験は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/http3-and-quic-protocol/index.fr.md": {
+      "source": "post/http3-and-quic-protocol/index.md",
+      "sourceHash": "4ddc092eaa994d98b2a3e3f259749ee6b3c0cb8408b0c1fcc52ef85463c238a1",
+      "translationHash": "d62d6430292cf283d341ef8af5862a2fcdd3009662b692b3a1d2d392b34f1f92",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でHTTP/2のTCP順序待ち、QUICのストリーム、TLS、接続移行、HTTP/3とQPACK、導入時のフォールバックを照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RFC 9000、9001、9114、9204に照合。QUIC接続IDの可視性と複数ID、経路検証、共有輻輳制御、0-RTTのリプレイリスクを明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。RTTの概算は新規接続と再開を区別し、損失や追加往復を除く条件を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。4つのMermaid図をTCP順序待ち、QUICストリーム、ハンドシェイク、経路検証の説明と照合し13版をローカル描画確認。図のラベルは英語。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC Editorの4仕様へのHTTPSリンクがHTTP 200を返すことを確認。"
+        }
+      },
+      "summary": "TCPの廃止、QUIC接続IDの暗号化、ストリーム間の完全な独立、0-RTTの無条件の高速化という誤解を招く説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネットワーク技術者と母語話者の独立校閲は未実施。",
+        "RTTと経路移行は概略。実装ごとの性能測定、実ネットワークでの相互接続試験は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/http3-and-quic-protocol/index.hi.md": {
+      "source": "post/http3-and-quic-protocol/index.md",
+      "sourceHash": "4ddc092eaa994d98b2a3e3f259749ee6b3c0cb8408b0c1fcc52ef85463c238a1",
+      "translationHash": "3b244339d9a5f86bf845e82cf2059090d441ad152286614f7138491c863696c3",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でHTTP/2のTCP順序待ち、QUICのストリーム、TLS、接続移行、HTTP/3とQPACK、導入時のフォールバックを照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RFC 9000、9001、9114、9204に照合。QUIC接続IDの可視性と複数ID、経路検証、共有輻輳制御、0-RTTのリプレイリスクを明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。RTTの概算は新規接続と再開を区別し、損失や追加往復を除く条件を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。4つのMermaid図をTCP順序待ち、QUICストリーム、ハンドシェイク、経路検証の説明と照合し13版をローカル描画確認。図のラベルは英語。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC Editorの4仕様へのHTTPSリンクがHTTP 200を返すことを確認。"
+        }
+      },
+      "summary": "TCPの廃止、QUIC接続IDの暗号化、ストリーム間の完全な独立、0-RTTの無条件の高速化という誤解を招く説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネットワーク技術者と母語話者の独立校閲は未実施。",
+        "RTTと経路移行は概略。実装ごとの性能測定、実ネットワークでの相互接続試験は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/http3-and-quic-protocol/index.id.md": {
+      "source": "post/http3-and-quic-protocol/index.md",
+      "sourceHash": "4ddc092eaa994d98b2a3e3f259749ee6b3c0cb8408b0c1fcc52ef85463c238a1",
+      "translationHash": "8a2e249e1dca4ed674fa01dc36d7832f63ed3d0ad2785649618911862bade6e8",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でHTTP/2のTCP順序待ち、QUICのストリーム、TLS、接続移行、HTTP/3とQPACK、導入時のフォールバックを照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RFC 9000、9001、9114、9204に照合。QUIC接続IDの可視性と複数ID、経路検証、共有輻輳制御、0-RTTのリプレイリスクを明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。RTTの概算は新規接続と再開を区別し、損失や追加往復を除く条件を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。4つのMermaid図をTCP順序待ち、QUICストリーム、ハンドシェイク、経路検証の説明と照合し13版をローカル描画確認。図のラベルは英語。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC Editorの4仕様へのHTTPSリンクがHTTP 200を返すことを確認。"
+        }
+      },
+      "summary": "TCPの廃止、QUIC接続IDの暗号化、ストリーム間の完全な独立、0-RTTの無条件の高速化という誤解を招く説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネットワーク技術者と母語話者の独立校閲は未実施。",
+        "RTTと経路移行は概略。実装ごとの性能測定、実ネットワークでの相互接続試験は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/http3-and-quic-protocol/index.ko.md": {
+      "source": "post/http3-and-quic-protocol/index.md",
+      "sourceHash": "4ddc092eaa994d98b2a3e3f259749ee6b3c0cb8408b0c1fcc52ef85463c238a1",
+      "translationHash": "f6052ffe3ff800b2dd1b799384959d558369b41df9adc3d864714a55d65b11d9",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でHTTP/2のTCP順序待ち、QUICのストリーム、TLS、接続移行、HTTP/3とQPACK、導入時のフォールバックを照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RFC 9000、9001、9114、9204に照合。QUIC接続IDの可視性と複数ID、経路検証、共有輻輳制御、0-RTTのリプレイリスクを明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。RTTの概算は新規接続と再開を区別し、損失や追加往復を除く条件を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。4つのMermaid図をTCP順序待ち、QUICストリーム、ハンドシェイク、経路検証の説明と照合し13版をローカル描画確認。図のラベルは英語。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC Editorの4仕様へのHTTPSリンクがHTTP 200を返すことを確認。"
+        }
+      },
+      "summary": "TCPの廃止、QUIC接続IDの暗号化、ストリーム間の完全な独立、0-RTTの無条件の高速化という誤解を招く説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネットワーク技術者と母語話者の独立校閲は未実施。",
+        "RTTと経路移行は概略。実装ごとの性能測定、実ネットワークでの相互接続試験は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/http3-and-quic-protocol/index.pt.md": {
+      "source": "post/http3-and-quic-protocol/index.md",
+      "sourceHash": "4ddc092eaa994d98b2a3e3f259749ee6b3c0cb8408b0c1fcc52ef85463c238a1",
+      "translationHash": "b0ce2ac239dc857cac810b67e5e1a89096ca374a1a3a9804aa2cedd175e468dc",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でHTTP/2のTCP順序待ち、QUICのストリーム、TLS、接続移行、HTTP/3とQPACK、導入時のフォールバックを照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RFC 9000、9001、9114、9204に照合。QUIC接続IDの可視性と複数ID、経路検証、共有輻輳制御、0-RTTのリプレイリスクを明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。RTTの概算は新規接続と再開を区別し、損失や追加往復を除く条件を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。4つのMermaid図をTCP順序待ち、QUICストリーム、ハンドシェイク、経路検証の説明と照合し13版をローカル描画確認。図のラベルは英語。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC Editorの4仕様へのHTTPSリンクがHTTP 200を返すことを確認。"
+        }
+      },
+      "summary": "TCPの廃止、QUIC接続IDの暗号化、ストリーム間の完全な独立、0-RTTの無条件の高速化という誤解を招く説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネットワーク技術者と母語話者の独立校閲は未実施。",
+        "RTTと経路移行は概略。実装ごとの性能測定、実ネットワークでの相互接続試験は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/http3-and-quic-protocol/index.ru.md": {
+      "source": "post/http3-and-quic-protocol/index.md",
+      "sourceHash": "4ddc092eaa994d98b2a3e3f259749ee6b3c0cb8408b0c1fcc52ef85463c238a1",
+      "translationHash": "dadea01242374d506a7e63e038871aee427d50ce879a0abc88b1ae4d40c178cf",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でHTTP/2のTCP順序待ち、QUICのストリーム、TLS、接続移行、HTTP/3とQPACK、導入時のフォールバックを照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RFC 9000、9001、9114、9204に照合。QUIC接続IDの可視性と複数ID、経路検証、共有輻輳制御、0-RTTのリプレイリスクを明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。RTTの概算は新規接続と再開を区別し、損失や追加往復を除く条件を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。4つのMermaid図をTCP順序待ち、QUICストリーム、ハンドシェイク、経路検証の説明と照合し13版をローカル描画確認。図のラベルは英語。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC Editorの4仕様へのHTTPSリンクがHTTP 200を返すことを確認。"
+        }
+      },
+      "summary": "TCPの廃止、QUIC接続IDの暗号化、ストリーム間の完全な独立、0-RTTの無条件の高速化という誤解を招く説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネットワーク技術者と母語話者の独立校閲は未実施。",
+        "RTTと経路移行は概略。実装ごとの性能測定、実ネットワークでの相互接続試験は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/http3-and-quic-protocol/index.zh-cn.md": {
+      "source": "post/http3-and-quic-protocol/index.md",
+      "sourceHash": "4ddc092eaa994d98b2a3e3f259749ee6b3c0cb8408b0c1fcc52ef85463c238a1",
+      "translationHash": "9be7d5264c6c75d9a83ab2eb434f9bbcda8a5091d3b89891436aeed8106b9b59",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でHTTP/2のTCP順序待ち、QUICのストリーム、TLS、接続移行、HTTP/3とQPACK、導入時のフォールバックを照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RFC 9000、9001、9114、9204に照合。QUIC接続IDの可視性と複数ID、経路検証、共有輻輳制御、0-RTTのリプレイリスクを明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。RTTの概算は新規接続と再開を区別し、損失や追加往復を除く条件を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。4つのMermaid図をTCP順序待ち、QUICストリーム、ハンドシェイク、経路検証の説明と照合し13版をローカル描画確認。図のラベルは英語。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC Editorの4仕様へのHTTPSリンクがHTTP 200を返すことを確認。"
+        }
+      },
+      "summary": "TCPの廃止、QUIC接続IDの暗号化、ストリーム間の完全な独立、0-RTTの無条件の高速化という誤解を招く説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネットワーク技術者と母語話者の独立校閲は未実施。",
+        "RTTと経路移行は概略。実装ごとの性能測定、実ネットワークでの相互接続試験は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/http3-and-quic-protocol/index.zh-tw.md": {
+      "source": "post/http3-and-quic-protocol/index.md",
+      "sourceHash": "4ddc092eaa994d98b2a3e3f259749ee6b3c0cb8408b0c1fcc52ef85463c238a1",
+      "translationHash": "f4878df0379f43c68d9765965a607b4fc9ec7919da6597d461dbb446900f03af",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でHTTP/2のTCP順序待ち、QUICのストリーム、TLS、接続移行、HTTP/3とQPACK、導入時のフォールバックを照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "RFC 9000、9001、9114、9204に照合。QUIC接続IDの可視性と複数ID、経路検証、共有輻輳制御、0-RTTのリプレイリスクを明記。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。RTTの概算は新規接続と再開を区別し、損失や追加往復を除く条件を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。4つのMermaid図をTCP順序待ち、QUICストリーム、ハンドシェイク、経路検証の説明と照合し13版をローカル描画確認。図のラベルは英語。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC Editorの4仕様へのHTTPSリンクがHTTP 200を返すことを確認。"
+        }
+      },
+      "summary": "TCPの廃止、QUIC接続IDの暗号化、ストリーム間の完全な独立、0-RTTの無条件の高速化という誤解を招く説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネットワーク技術者と母語話者の独立校閲は未実施。",
+        "RTTと経路移行は概略。実装ごとの性能測定、実ネットワークでの相互接続試験は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    }
+  }
+}

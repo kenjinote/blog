@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/audio-fingerprinting-shazam-constellation-map-blind-source-separation-ica-dsp/index.ko.md": {
+      "source": "post/audio-fingerprinting-shazam-constellation-map-blind-source-separation-ica-dsp/index.ja.md",
+      "sourceHash": "b8d33d4f10136948b6a6e9619ae5fd85d0ebdb64e17c4da29dc40fe3669a6ed5",
+      "translationHash": "134fd631d8863c714fe5c7cf668cafe804b105f49023d138f74596c3e44f80ec",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the Korean Shazam and blind-source-separation article against Japanese. Restored the missing sections and conclusion, aligned key equations and technical explanations, corrected terminology and overstatements in the retrieval/separation diagrams and table, and replaced the incomplete implementation with the source-matched Python code.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Reviewed all chapters and the conclusion, including hash failure modes, STFT trade-offs, peak extraction, anchor-target hashes, offset voting, BSS/PCA/ICA, convolutional mixtures, scale-invariant and neural fingerprints, and the implementation. Added omitted 8 kHz rationale, cover-version comparison, and CQT/contrastive-learning details."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Korean terms for 지각 해시, 정규화 상호상관, Hann 창, 성좌도, 앵커-타깃, 역인덱스, 시간 오프셋, 맹목 음원 분리, 백색화, 초가우스성, 첨도, 네겐트로피, FastICA, FD-ICA, 순열 문제, 정Q 변환 and 대조 학습."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Audited all displayed equations (32 blocks in source and translation) and units/variables for normalized correlation, STFT and power, RMS uncertainty versus discrete bin spacing, local peaks, hash packing and shift invariance, survival probability and offset histogram, source covariance/PCA whitening/rotation freedom, ICA measures and FastICA updates, and frequency-domain mixture."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the complete Python implementation with Japanese. Executable ASTs match after excluding translated docstrings; comments and docstrings are Korean. Code was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Neither article body contains Markdown hyperlinks. Compared both Mermaid diagrams and every row of the feature table; clarified posting-list-dependent lookup cost and framed separation outputs as estimates rather than guaranteed perfect recovery."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native Korean editor proofread the wording.",
+        "Technical and historical assertions in the Japanese source were not independently fact-checked against external primary sources.",
+        "Python was statically compared but not executed; synthetic example outputs were not verified.",
+        "No deployment or post-publication verification was performed."
+      ]
+    }
+  }
+}

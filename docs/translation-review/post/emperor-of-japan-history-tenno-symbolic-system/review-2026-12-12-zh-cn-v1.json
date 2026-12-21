@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/emperor-of-japan-history-tenno-symbolic-system/index.zh-cn.md": {
+      "source": "post/emperor-of-japan-history-tenno-symbolic-system/index.md",
+      "sourceHash": "6323c795c463b4523917384e90bf687a8a384230a5e6f71207a8808efdfadbaf",
+      "translationHash": "474b7ef07b27e02db0374a2643f60525f5a10f5d341d4717032716c2ac5a6c8e",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all Simplified Chinese article prose, frontmatter, quotations and sections with the Japanese source. Corrected the added official Guinness certification, the overly “1,500 years or more” duration, the whole-society denunciation addition in the Uchimura incident, and the overbroad “history universally believes” framing of the projected casualties."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked names, historical and constitutional concepts, ritual terminology, article headings and quoted text. Confirmed succession counts use the Chinese imperial “代” count and checked the Uchimura, Jito, and imperial abdication descriptions."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared dates, counts and durations including approximately 1,500 years, eight million deities, 8 women across 10 reigns, the one-million-scale estimate, 126 reigns and 202 years. No formula is present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all 12 fenced blocks: seven Mermaid diagrams preserve the source edge topology and five fixed-width structures preserve line counts and were reviewed. Both files have 42 headings and Markdown tables with matching row counts (10 and 5, including headers). No executable code is present."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither the Japanese source nor Simplified Chinese translation contains external URLs or internal Markdown link targets."
+        }
+      },
+      "summary": "Full Simplified Chinese source-to-translation review completed against the exact revisions recorded here. Corrected verified claim and wording discrepancies; checked all prose, dates, quantities, diagrams, tables and links.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Simplified Chinese-language editor has not verified idiom and register.",
+        "Historical assertions and quotations were compared against the Japanese source but not independently verified against cited primary or secondary references.",
+        "One other translation of this article remains unreviewed.",
+        "The site has not been published; post-publication verification remains pending."
+      ]
+    }
+  }
+}

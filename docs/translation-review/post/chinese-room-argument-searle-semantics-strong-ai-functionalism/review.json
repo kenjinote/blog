@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/chinese-room-argument-searle-semantics-strong-ai-functionalism/index.ar.md": {
+      "source": "post/chinese-room-argument-searle-semantics-strong-ai-functionalism/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "04bdd9257aef78d5186be753619d4ec956a06c7ecd26b8f08712a2a13fb3a583",
+      "translationHash": "455b753e5d7d500c1c0d4a73160d5763e32355ac6a522164ba09546ee83867d7",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Arabic introduction and all ten numbered chapters against the Japanese source. Added missing historical context, reply arguments, symbol grounding, world-model discussion, biological naturalism, formal limits, and conclusion; corrected claims that overrepresented the Octopus paper and the mathematical interpretation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent Arabic terms for syntax, semantics, intentionality, symbol grounding, functionalism, biological naturalism, and strong/weak AI across prose and diagrams."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all seven display-math blocks, inline notation, the autoregressive loss and softmax distribution, cosine similarity, Turing-machine tuple/transition, and the fixed-run interpretation equation. Delimiters are balanced."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Translated and compared all eight Mermaid diagrams, including Chinese Room flow, objections, water-pipe analogy, LLM and Octopus diagrams, grounding, and Othello-GPT. Hugo output contains the diagram content."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the three source references in both versions: Searle (1980), Bender and Koller (ACL 2020), and Li et al. (Othello-GPT, 2022). Targets match."
+        }
+      },
+      "summary": "AI cross-review of the complete Arabic article against the specified Japanese source revision; identified and corrected omissions, overclaims, the Othello probe description, and the formal equation. Arabic coverage now matches the source chapter/subchapter, diagram, display-math, and reference counts.",
+      "limitations": [
+        "Reviewer is an AI; an Arabic-native editor has not confirmed fluency, register, or terminology nuance.",
+        "The cited papers were checked as primary references, but broad philosophical and scientific claims in the source have not received independent subject-matter peer review.",
+        "A full Hugo build succeeded before the final prose/table-only additions; the generated Arabic page showed lang=\"ar\" dir=\"rtl\" and the diagrams/math. The final small prose additions have not been rebuilt, and Mermaid rendering/visual layout has not been browser-tested.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    },
+    "post/chinese-room-argument-searle-semantics-strong-ai-functionalism/index.de.md": {
+      "source": "post/chinese-room-argument-searle-semantics-strong-ai-functionalism/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "04bdd9257aef78d5186be753619d4ec956a06c7ecd26b8f08712a2a13fb3a583",
+      "translationHash": "2f316f9a408d1e43f562bffa46e8f2f20dadb4c0f70b389bfd72bfda13dad34c",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete German article with the Japanese source across the introduction and all ten numbered chapters. Restored omitted chapters on the history, syntax/semantics, intentionality, LLMs, grounding, world models, biological naturalism, formal limits, and conclusion; qualified the Octopus Test as a philosophical argument rather than a mathematical proof."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked German use of Syntax, Semantik, Intentionalität, Symbol Grounding, starke/schwache KI, Funktionalismus, biologischer Naturalismus, and nonlinear probes across prose, equations, and diagrams."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the seven display-math blocks: Searle premises and conclusions, autoregressive objective, softmax distribution, cosine similarity, Turing-machine tuple, and the fixed-run interpretation equation. Inline notation and delimiters are balanced."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Translated and compared all eight Mermaid diagrams for structure and labels, including the room, objection map, water-pipe analogy, transformer, octopus, grounding, and Othello-GPT."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the three references in German against the Japanese source: Searle paper, Bender and Koller ACL paper, and Li et al. Othello-GPT study. Destinations match."
+        }
+      },
+      "summary": "AI cross-review of the German translation against the recorded Japanese source revision. Corrected missing coverage, the overclaim about the Octopus Test, and the Othello-GPT probe description; matched chapter, subchapter, diagram, equation, and reference coverage.",
+      "limitations": [
+        "Reviewer is an AI; a German-native editor has not confirmed idiom, register, or terminology nuance.",
+        "Source citations were checked, but broader philosophical and scientific claims have not received independent subject-matter peer review.",
+        "The translated Mermaid source and equations were statically compared but not visually rendered in a browser. The full Hugo build was performed before these German edits and must be repeated after the article-wide translation pass.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    },
+    "post/chinese-room-argument-searle-semantics-strong-ai-functionalism/index.en.md": {
+      "source": "post/chinese-room-argument-searle-semantics-strong-ai-functionalism/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "04bdd9257aef78d5186be753619d4ec956a06c7ecd26b8f08712a2a13fb3a583",
+      "translationHash": "dbcb3e1992d484cf0dfda3dcf5b66c351a0d8c74a1ee80057cae5c091b2050ce",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the English introduction and all ten chapters with the Japanese source. Reconciled chapter coverage and the formal-interpretation section; corrected the PSSH summary, attributed contested philosophical conclusions, and removed unverified theorem claims and fabricated verbatim quotations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked syntax/semantics, intentionality, Strong/Weak AI, symbol grounding, functionalism, biological naturalism, and nonlinear-probe terminology across prose, equations, and diagrams."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all seven display-math blocks with the Japanese source: Searle premises/conclusions, autoregressive objective, softmax distribution, cosine similarity, Turing-machine tuple, and interpretation-invariant run. Corrected the softmax explanation and removed the unsupported non-computability theorem."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all ten Mermaid diagrams, including the eight source-aligned diagrams and two additional illustrations. Corrected the Othello move-sequence/probe labels and qualified diagrams that illustrated contested emergence claims."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked primary references to Searle, Newell and Simon, Bender and Koller, Harnad, Li et al., and Bender et al. Link targets are present and attached to the claims they support."
+        }
+      },
+      "summary": "AI cross-review of the English article against the recorded Japanese source revision. Corrected claims that presented the Octopus thought experiment as proof, Othello-GPT as a linear-probe result, and operational invariance as a theorem about non-computability; added primary references and restored source-aligned coverage.",
+      "limitations": [
+        "Reviewer is an AI; an English-native editor has not confirmed idiom, register, or terminology nuance.",
+        "The referenced primary papers were consulted for the disputed claims, but broader philosophical conclusions have not received independent subject-matter peer review.",
+        "The ten Mermaid blocks and equations were statically reviewed. A full Hugo build passed earlier in the task, before this final English edit pass; the final revision has not yet been rebuilt, and diagrams/math have not been visually checked in a browser.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes its reviewed hash and invalidates this record."
+      ]
+    },
+    "post/chinese-room-argument-searle-semantics-strong-ai-functionalism/index.es.md": {
+      "source": "post/chinese-room-argument-searle-semantics-strong-ai-functionalism/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "04bdd9257aef78d5186be753619d4ec956a06c7ecd26b8f08712a2a13fb3a583",
+      "translationHash": "1850de6756f0147091dde3e47adeb16c2f34b18323615014e11b853e745c4fd6",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Spanish introduction and all ten numbered chapters and 23 subsections with the Japanese source. Restored missing historical context, the four canonical replies, grounding, biological naturalism, formal limits and conclusion; qualified disputed philosophical claims and the Octopus thought experiment."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent Spanish terms for sintaxis, semántica, intencionalidad, anclaje de símbolos, IA fuerte/débil, funcionalismo, naturalismo biológico, probes/sondas and modelado autoregresivo."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all seven display equations and adjacent explanations: Searle premises, autoregressive objective, softmax distribution, form/meaning relation, cosine similarity, Turing-machine tuple and fixed-run interpretation equation. Notation and delimiters are balanced; the interpretation equation is explicitly limited to an operational point."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all eight Mermaid diagrams for their intended structure and labels: room procedure, syntax/semantics, objections, hydraulic analogy, Transformer, Octopus, symbol grounding and Othello-GPT. Source is statically checked; browser rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked six included reference links and their surrounding claims: Searle, Newell and Simon, Bender et al. on stochastic parrots, Bender and Koller (ACL 2020), Harnad, and Li et al. (Othello-GPT)."
+        }
+      },
+      "summary": "AI cross-review of the complete Spanish article against the specified Japanese source revision. Expanded the previously abbreviated translation to source-aligned chapter/subchapter coverage; added diagrams, equations and primary references; corrected overstatements about what the Octopus thought experiment and Othello-GPT establish.",
+      "limitations": [
+        "Reviewer is an AI; a Spanish-native editor has not confirmed idiom, register, or terminology nuance.",
+        "Primary references were checked for the claims noted above, but broader philosophical and scientific claims have not received independent subject-matter peer review.",
+        "The eight Mermaid blocks and seven display equations were statically reviewed. The full Hugo build predates this Spanish revision; this exact revision has not been built or browser-rendered.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    },
+    "post/chinese-room-argument-searle-semantics-strong-ai-functionalism/index.fr.md": {
+      "source": "post/chinese-room-argument-searle-semantics-strong-ai-functionalism/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "04bdd9257aef78d5186be753619d4ec956a06c7ecd26b8f08712a2a13fb3a583",
+      "translationHash": "f7e30d849dc1c3c2861b484ace73f5191927841c36324db9a0819e228940b932",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the French introduction and all ten numbered chapters and 23 subsections with the Japanese source. Expanded the abbreviated version to cover historical context, the four canonical replies, grounding, biological naturalism, formal limits and conclusion; qualified contested philosophical claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent French terms for syntax, sémantique, intentionnalité, ancrage des symboles, IA forte/faible, fonctionnalisme, naturalisme biologique, sonde non linéaire and modélisation autorégressive."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all seven display equations and their explanations: Searle premises, autoregressive objective, softmax distribution, form/meaning relation, cosine similarity, Turing-machine tuple and fixed-run interpretation equation. Notation/delimiters are balanced and the equation is explicitly limited to an operational claim."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all eight Mermaid diagrams structurally and checked translated labels for the room, syntax/semantics, objections, hydraulic analogy, Transformer, Octopus, symbol grounding and Othello-GPT. Static source review only; browser rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the six reference links and associated claims: Searle, Newell and Simon, Bender et al. on stochastic parrots, Bender and Koller (ACL 2020), Harnad, and Li et al. (Othello-GPT)."
+        }
+      },
+      "summary": "AI cross-review of the complete French article against the specified Japanese source revision. Expanded the previously abbreviated translation to source-aligned chapter/subchapter coverage, added diagrams, equations and references, and corrected overstatements about the Octopus thought experiment and Othello-GPT.",
+      "limitations": [
+        "Reviewer is an AI; a French-native editor has not confirmed idiom, register or terminology nuance.",
+        "Primary references were checked for the claims noted above, but broader philosophical and scientific claims have not received independent subject-matter peer review.",
+        "The eight Mermaid blocks and seven display equations were statically reviewed. The full Hugo build predates this French revision; this exact revision has not been built or browser-rendered.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    },
+    "post/chinese-room-argument-searle-semantics-strong-ai-functionalism/index.hi.md": {
+      "source": "post/chinese-room-argument-searle-semantics-strong-ai-functionalism/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "04bdd9257aef78d5186be753619d4ec956a06c7ecd26b8f08712a2a13fb3a583",
+      "translationHash": "3a9a7bd0097e130aeb07dfa021d9753e5042430beeb1469afce5a01841081956",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Hindi introduction and all ten numbered chapters and 23 subsections with the Japanese source. Expanded the abbreviated version to cover historical context, the four classic replies, symbol grounding, biological naturalism, formal limits and conclusion; qualified contested claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent Hindi renderings for syntax, semantics, intentionality, symbol grounding, Strong/Weak AI, computational functionalism, biological naturalism, nonlinear probe and autoregressive modeling, retaining common technical English terms where useful."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all seven display equations and explanations: Searle premises, autoregressive objective, softmax distribution, form/meaning relation, cosine similarity, Turing-machine tuple and fixed-run interpretation equation. Notation is consistent and the final equation is limited to an operational claim."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all eight Mermaid diagrams for structure and translated labels: room, syntax/semantics, objections, hydraulic analogy, Transformer, Octopus, grounding and Othello-GPT. Statically checked only; no browser rendering."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked six reference links and the claims around them: Searle, Newell and Simon, Bender et al. on stochastic parrots, Bender and Koller (ACL 2020), Harnad, and Li et al. (Othello-GPT)."
+        }
+      },
+      "summary": "AI cross-review of the complete Hindi article against the specified Japanese source revision. Expanded the abbreviated translation to source-aligned chapter/subchapter coverage, added diagrams, equations and primary references, and corrected overstatements about the Octopus thought experiment and Othello-GPT.",
+      "limitations": [
+        "Reviewer is an AI; a Hindi-native editor has not confirmed fluency, register, script conventions or technical terminology nuance.",
+        "Primary references were checked for the claims noted above, but broader philosophical and scientific claims have not received independent subject-matter peer review.",
+        "The eight Mermaid blocks and seven display equations were statically reviewed. The full Hugo build predates this Hindi revision; this exact revision has not been built or browser-rendered.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    },
+    "post/chinese-room-argument-searle-semantics-strong-ai-functionalism/index.id.md": {
+      "source": "post/chinese-room-argument-searle-semantics-strong-ai-functionalism/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "04bdd9257aef78d5186be753619d4ec956a06c7ecd26b8f08712a2a13fb3a583",
+      "translationHash": "6c5b53958b1fbcd3a8a38d55ff6d2f8ed186ae6f8de1094cc0ab2976b838683d",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Indonesian introduction and all ten chapters and 23 subsections with the Japanese source. Expanded the abbreviated translation to restore historical context, four classic replies, grounding, biological naturalism, formal limits and conclusion; qualified contested claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Indonesian terms for sintaksis, semantik, intensionalitas, penambatan simbol, AI Kuat/Lemah, fungsionalisme komputasional, naturalisme biologis, probe nonlinier and pemodelan autoregresif."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all seven display equations and explanations: Searle premises, autoregressive objective, softmax, form/meaning relation, cosine similarity, Turing-machine tuple and fixed-run interpretation equation. Notation is consistent and the last equation is explicitly limited to an operational point."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all eight Mermaid diagrams for structure and translated labels: room, syntax/semantics, objections, hydraulic analogy, Transformer, Octopus, grounding and Othello-GPT. Static source review only; browser rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked six reference links and adjacent claims: Searle, Newell and Simon, Bender et al. on stochastic parrots, Bender and Koller (ACL 2020), Harnad, and Li et al. (Othello-GPT)."
+        }
+      },
+      "summary": "AI cross-review of the complete Indonesian article against the specified Japanese source revision. Expanded the abbreviated version to source-aligned chapter/subchapter coverage, added diagrams, equations and primary references, and corrected overstatements about the Octopus thought experiment and Othello-GPT.",
+      "limitations": [
+        "Reviewer is an AI; an Indonesian-native editor has not confirmed idiom, register, or terminology nuance.",
+        "Primary references were checked for the claims noted above, but broader philosophical and scientific claims have not received independent subject-matter peer review.",
+        "The eight Mermaid blocks and seven display equations were statically reviewed. The full Hugo build predates this Indonesian revision; this exact revision has not been built or browser-rendered.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    },
+    "post/chinese-room-argument-searle-semantics-strong-ai-functionalism/index.ko.md": {
+      "source": "post/chinese-room-argument-searle-semantics-strong-ai-functionalism/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "04bdd9257aef78d5186be753619d4ec956a06c7ecd26b8f08712a2a13fb3a583",
+      "translationHash": "25fb8d7bf7fdc9eb41102837668aa362544968bf24ab8e5aff6229af15f37981",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Korean introduction and all ten chapters and 23 subsections with the Japanese source. Expanded the earlier version to restore historical context, four replies, symbol grounding, biological naturalism, formal limits and conclusion; qualified contested claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Korean use of 통사론, 의미론, 지향성, 기호 접지, 약한/강한 AI, 계산적 기능주의, 생물학적 자연주의, 비선형 프로브 and 자기회귀 모델링."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared seven display equations and explanations: Searle premises, autoregressive objective, softmax, form/meaning relation, cosine similarity, Turing-machine tuple and fixed-run interpretation equation. Notation is balanced and the interpretation equation is appropriately qualified."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all eight Mermaid diagrams structurally and checked Korean labels for the room, syntax/semantics, objections, hydraulic analogy, Transformer, Octopus, grounding and Othello-GPT. Static source review only; no browser rendering."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked six references and their adjacent claims: Searle, Newell and Simon, Bender et al. on stochastic parrots, Bender and Koller (ACL 2020), Harnad, and Li et al. (Othello-GPT)."
+        }
+      },
+      "summary": "AI cross-review of the complete Korean article against the specified Japanese source revision. Restored source-aligned chapter/subchapter coverage, diagrams, equations and primary references; corrected overstatements and the description of Othello-GPT evidence.",
+      "limitations": [
+        "Reviewer is an AI; a Korean-native editor has not confirmed fluency, register, spacing conventions or technical terminology nuance.",
+        "Primary references were checked for the claims noted above, but broader philosophical and scientific claims have not received independent subject-matter peer review.",
+        "The eight Mermaid blocks and seven display equations were statically reviewed. The full Hugo build predates this Korean revision; this exact revision has not been built or browser-rendered.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    },
+    "post/chinese-room-argument-searle-semantics-strong-ai-functionalism/index.pt.md": {
+      "source": "post/chinese-room-argument-searle-semantics-strong-ai-functionalism/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "04bdd9257aef78d5186be753619d4ec956a06c7ecd26b8f08712a2a13fb3a583",
+      "translationHash": "0a92451361a4904d4f0366efb486818203be56c17735b1efc998c210c2153f1d",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Portuguese introduction and all ten chapters and 23 subsections with the Japanese source. Expanded the abbreviated translation to restore historical context, canonical replies, grounding, biological naturalism, formal limits and conclusion; qualified contested claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent Portuguese terms for sintaxe, semântica, intencionalidade, aterramento de símbolos, IA fraca/forte, funcionalismo computacional, naturalismo biológico, sonda não linear and modelagem autorregressiva."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all seven display equations and adjacent explanations: Searle premises, autoregressive objective, softmax, form/meaning relation, cosine similarity, Turing-machine tuple and fixed-run interpretation equation. Notation is consistent and the final equation is expressly limited to an operational point."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all eight Mermaid diagrams for structure and Portuguese labels: room, syntax/semantics, objections, hydraulic analogy, Transformer, Octopus, grounding and Othello-GPT. Static source review only; no browser rendering."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked six reference links and adjacent claims: Searle, Newell and Simon, Bender et al. on stochastic parrots, Bender and Koller (ACL 2020), Harnad, and Li et al. (Othello-GPT)."
+        }
+      },
+      "summary": "AI cross-review of the complete Portuguese article against the specified Japanese source revision. Expanded the abbreviated translation to source-aligned chapter/subchapter coverage, added diagrams, equations and primary references, and corrected overstatements about the Octopus thought experiment and Othello-GPT.",
+      "limitations": [
+        "Reviewer is an AI; a Brazilian or Portuguese native editor has not confirmed regional idiom, register or terminology nuance.",
+        "Primary references were checked for the claims noted above, but broader philosophical and scientific claims have not received independent subject-matter peer review.",
+        "The eight Mermaid blocks and seven display equations were statically reviewed. The full Hugo build predates this Portuguese revision; this exact revision has not been built or browser-rendered.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    },
+    "post/chinese-room-argument-searle-semantics-strong-ai-functionalism/index.ru.md": {
+      "source": "post/chinese-room-argument-searle-semantics-strong-ai-functionalism/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "04bdd9257aef78d5186be753619d4ec956a06c7ecd26b8f08712a2a13fb3a583",
+      "translationHash": "3942d4ae6c7a8cc3c793302c313c7abfc432ebbc472ab829fcdeeaff2f263f43",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Russian introduction and all ten chapters and 23 subsections with the Japanese source. Expanded the abbreviated version to restore historical context, four classic objections, grounding, biological naturalism, formal limits and conclusion; qualified disputed claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Russian terminology for синтаксис, семантика, интенциональность, заземление символов, слабый/сильный ИИ, биологический натурализм, нелинейный зонд and авторегрессионная модель."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all seven display equations and explanations: Searle premises, autoregressive objective, softmax, form/meaning relation, cosine similarity, Turing-machine tuple and fixed-run interpretation equation. Notation is consistent and the final equation is limited to an operational claim."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared eight Mermaid diagrams for structure and translated labels: room, syntax/semantics, objections, hydraulic analogy, Transformer, Octopus, grounding and Othello-GPT. Static source review only; no browser rendering."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked six references and adjacent claims: Searle, Newell and Simon, Bender et al. on stochastic parrots, Bender and Koller (ACL 2020), Harnad, and Li et al. (Othello-GPT)."
+        }
+      },
+      "summary": "AI cross-review of the complete Russian article against the specified Japanese source revision. Expanded the abbreviated translation to source-aligned chapter/subchapter coverage, added diagrams, equations and primary references, and corrected overstatements about the Octopus thought experiment and Othello-GPT.",
+      "limitations": [
+        "Reviewer is an AI; a Russian-native editor has not confirmed idiom, register or terminology nuance.",
+        "Primary references were checked for the claims noted above, but broader philosophical and scientific claims have not received independent subject-matter peer review.",
+        "The eight Mermaid blocks and seven display equations were statically reviewed. The full Hugo build predates this Russian revision; this exact revision has not been built or browser-rendered.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    },
+    "post/chinese-room-argument-searle-semantics-strong-ai-functionalism/index.zh-cn.md": {
+      "source": "post/chinese-room-argument-searle-semantics-strong-ai-functionalism/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "04bdd9257aef78d5186be753619d4ec956a06c7ecd26b8f08712a2a13fb3a583",
+      "translationHash": "774db0dd7e63d8fc9cf66ebfbc2824a81a388fae4afcdcd0abcad917f88cb047",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Chinese introduction and all ten chapters and 23 subsections with the Japanese source. Expanded the prior abbreviated versions to restore historical context, canonical replies, grounding, biological naturalism, formal limits and conclusion; qualified disputed claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent Chinese terminology for syntax, semantics, intentionality, symbol grounding, Strong/Weak AI, computational functionalism, biological naturalism, nonlinear probes and autoregressive modeling."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared seven display equations and surrounding explanations: Searle premises, autoregressive objective, softmax, form/meaning relation, cosine similarity, Turing-machine tuple and fixed-run interpretation equation. Notation is balanced and the interpretation equation is expressly limited to an operational point."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all eight Mermaid diagrams for structure and labels: room, syntax/semantics, objections, hydraulic analogy, Transformer, Octopus, grounding and Othello-GPT. Statically reviewed; not browser-rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked six references and adjacent claims: Searle, Newell and Simon, Bender et al. on stochastic parrots, Bender and Koller (ACL 2020), Harnad, and Li et al. (Othello-GPT)."
+        }
+      },
+      "summary": "AI cross-review of the complete Simplified Chinese article against the specified Japanese source revision. Expanded the earlier abbreviated version to source-aligned chapter/subchapter coverage, added diagrams, equations and primary references, and corrected overstatements about the Octopus thought experiment and Othello-GPT.",
+      "limitations": [
+        "Reviewer is an AI; a native Simplified Chinese editor has not confirmed idiom, register or terminology nuance.",
+        "Primary references were checked for the claims noted above, but broader philosophical and scientific claims have not received independent subject-matter peer review.",
+        "The eight Mermaid blocks and seven display equations were statically reviewed. The full Hugo build predates this revision; the exact revision has not been built or browser-rendered.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    },
+    "post/chinese-room-argument-searle-semantics-strong-ai-functionalism/index.zh-tw.md": {
+      "source": "post/chinese-room-argument-searle-semantics-strong-ai-functionalism/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "04bdd9257aef78d5186be753619d4ec956a06c7ecd26b8f08712a2a13fb3a583",
+      "translationHash": "1026be5ecc3705c8b6252237b406b92d669195404ebb41e1a91411fd4b2cbec1",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Chinese introduction and all ten chapters and 23 subsections with the Japanese source. Expanded the prior abbreviated versions to restore historical context, canonical replies, grounding, biological naturalism, formal limits and conclusion; qualified disputed claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent Chinese terminology for syntax, semantics, intentionality, symbol grounding, Strong/Weak AI, computational functionalism, biological naturalism, nonlinear probes and autoregressive modeling."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared seven display equations and surrounding explanations: Searle premises, autoregressive objective, softmax, form/meaning relation, cosine similarity, Turing-machine tuple and fixed-run interpretation equation. Notation is balanced and the interpretation equation is expressly limited to an operational point."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all eight Mermaid diagrams for structure and labels: room, syntax/semantics, objections, hydraulic analogy, Transformer, Octopus, grounding and Othello-GPT. Statically reviewed; not browser-rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked six references and adjacent claims: Searle, Newell and Simon, Bender et al. on stochastic parrots, Bender and Koller (ACL 2020), Harnad, and Li et al. (Othello-GPT)."
+        }
+      },
+      "summary": "AI cross-review of the complete Traditional Chinese (Taiwan) article against the specified Japanese source revision. Converted the completed Simplified Chinese revision with OpenCC s2twp, then checked the converted prose, terminology, diagrams, equations and references; corrected a phrase conversion and qualified disputed claims.",
+      "limitations": [
+        "Reviewer is an AI; a Taiwan-native Traditional Chinese editor has not confirmed regional idiom, register or terminology nuance.",
+        "Primary references were checked for the claims noted above, but broader philosophical and scientific claims have not received independent subject-matter peer review.",
+        "The eight Mermaid blocks and seven display equations were statically reviewed. The full Hugo build predates this revision; the exact revision has not been built or browser-rendered.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    }
+  }
+}

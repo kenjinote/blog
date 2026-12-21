@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/automata-formal-language-theory/index.zh-tw.md": {
+      "source": "post/automata-formal-language-theory/index.md",
+      "sourceHash": "ef7154e92e886c82e2a2da81888d1ffa660483d52b602dba8065c2dc969fe782",
+      "translationHash": "5ced2c923dad8582b3e937c91f158fb86fd3f1636b56b43a45a3ef51680098fc",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Corrected Type-0 recognizability and hierarchy claims, compiler semantic-analysis boundaries, natural-language grammar claims, Turing-machine scope, halting/static-analysis limits, regex implementation claims, left-recursive BNF guidance, syntax-highlighting claims, and compiler stages. Added relevant translated cross-references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete translation against Japanese, including definitions, hierarchy, automata, grammars, examples, computability, security, and conclusion; corrected the documented technical overclaims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terminology for regular and context-free languages, DFA/NFA, PDA, CSL/LBA, recursively enumerable languages, Turing machines, LL/LR parsing, backtracking, and ReDoS."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Both displayed equations were compared with Japanese and retained. Checked the a^n b^n and a^n b^n c^n examples and their domains."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared three Mermaid diagrams, two Python examples, and one BNF block with Japanese. Both Python examples executed: DFA accepted 001010, 11101, 101 and rejected 1001, 010; PDA accepted aaabbb and ab and rejected aabbb and a."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all local internal links; every translated target exists. Added relevant locale cross-references to programming languages, stack, Turing machine, C, ReDoS, and service topics."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native editor proofread this translation.",
+        "The article is an explanatory overview and does not cite a source for every theory claim.",
+        "The current full-site Hugo build was stopped after memory use reached about 4.8 GB; no fresh published-site or post-publication verification was performed."
+      ]
+    }
+  }
+}

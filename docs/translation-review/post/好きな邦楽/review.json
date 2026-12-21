@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/好きな邦楽/index.ar.md": {
+      "source": "post/好きな邦楽/index.md",
+      "sourceHash": "70d620cc33b55723c46e307a836026b5fae7ba7f67f86dab22d81777faf5330f",
+      "translationHash": "04a5b79ca39fcb2df6154fe62369e18ebed966270fd7702ceee3c5c09805c6c4",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と32件の曲名・アーティスト表記、掲載順を照合。32のYouTube IDが翻訳版で一致し、Pellicule用Apple Music iframeも同一であることを比較。曲の歌詞本文は掲載していない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "曲名、アーティスト名、作品のローマ字表記・翻訳表記を確認。翻訳版のタイトル・説明と記事の日本音楽プレイリストという内容が一致。独立したネイティブ校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例なし。YouTubeショートコードとApple Music iframeは埋め込みであり、コード例としては扱わずリンクとして照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "32個のYouTube IDとApple Musicの埋め込み先URLが原文と翻訳全てで一致することを機械比較。URLの到達性、動画・音源のタイトルとの正確な一致は個々に確認していない。"
+        }
+      },
+      "summary": "日本の音楽プレイリストを原文と照合。曲目の順序とアーティスト・曲名、全動画ID、およびApple Music埋め込みが12翻訳で対応していることを確認。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "全埋め込みURLの版間一致を確認したが、各動画・音源の再生可否やタイトル一致は個別に確認していない。",
+        "本記事と現存12翻訳のみを対象とする。Thai翻訳、公開、公開後確認は未完了。"
+      ]
+    },
+    "post/好きな邦楽/index.de.md": {
+      "source": "post/好きな邦楽/index.md",
+      "sourceHash": "70d620cc33b55723c46e307a836026b5fae7ba7f67f86dab22d81777faf5330f",
+      "translationHash": "e083bd4b952dde953b66bca29b34ae87e1095091b545c292b676d85276cee0af",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と32件の曲名・アーティスト表記、掲載順を照合。32のYouTube IDが翻訳版で一致し、Pellicule用Apple Music iframeも同一であることを比較。曲の歌詞本文は掲載していない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "曲名、アーティスト名、作品のローマ字表記・翻訳表記を確認。翻訳版のタイトル・説明と記事の日本音楽プレイリストという内容が一致。独立したネイティブ校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例なし。YouTubeショートコードとApple Music iframeは埋め込みであり、コード例としては扱わずリンクとして照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "32個のYouTube IDとApple Musicの埋め込み先URLが原文と翻訳全てで一致することを機械比較。URLの到達性、動画・音源のタイトルとの正確な一致は個々に確認していない。"
+        }
+      },
+      "summary": "日本の音楽プレイリストを原文と照合。曲目の順序とアーティスト・曲名、全動画ID、およびApple Music埋め込みが12翻訳で対応していることを確認。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "全埋め込みURLの版間一致を確認したが、各動画・音源の再生可否やタイトル一致は個別に確認していない。",
+        "本記事と現存12翻訳のみを対象とする。Thai翻訳、公開、公開後確認は未完了。"
+      ]
+    },
+    "post/好きな邦楽/index.en.md": {
+      "source": "post/好きな邦楽/index.md",
+      "sourceHash": "70d620cc33b55723c46e307a836026b5fae7ba7f67f86dab22d81777faf5330f",
+      "translationHash": "055a8f5239e348256db4eb654436c2e574ab6c6e92d9b9937622395230b5305a",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と32件の曲名・アーティスト表記、掲載順を照合。32のYouTube IDが翻訳版で一致し、Pellicule用Apple Music iframeも同一であることを比較。曲の歌詞本文は掲載していない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "曲名、アーティスト名、作品のローマ字表記・翻訳表記を確認。翻訳版のタイトル・説明と記事の日本音楽プレイリストという内容が一致。独立したネイティブ校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例なし。YouTubeショートコードとApple Music iframeは埋め込みであり、コード例としては扱わずリンクとして照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "32個のYouTube IDとApple Musicの埋め込み先URLが原文と翻訳全てで一致することを機械比較。URLの到達性、動画・音源のタイトルとの正確な一致は個々に確認していない。"
+        }
+      },
+      "summary": "日本の音楽プレイリストを原文と照合。曲目の順序とアーティスト・曲名、全動画ID、およびApple Music埋め込みが12翻訳で対応していることを確認。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "全埋め込みURLの版間一致を確認したが、各動画・音源の再生可否やタイトル一致は個別に確認していない。",
+        "本記事と現存12翻訳のみを対象とする。Thai翻訳、公開、公開後確認は未完了。"
+      ]
+    },
+    "post/好きな邦楽/index.es.md": {
+      "source": "post/好きな邦楽/index.md",
+      "sourceHash": "70d620cc33b55723c46e307a836026b5fae7ba7f67f86dab22d81777faf5330f",
+      "translationHash": "9c4cb63c407da1911c463975f41bae9290789a3f2177d1b150363e6f74e44c5b",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と32件の曲名・アーティスト表記、掲載順を照合。32のYouTube IDが翻訳版で一致し、Pellicule用Apple Music iframeも同一であることを比較。曲の歌詞本文は掲載していない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "曲名、アーティスト名、作品のローマ字表記・翻訳表記を確認。翻訳版のタイトル・説明と記事の日本音楽プレイリストという内容が一致。独立したネイティブ校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例なし。YouTubeショートコードとApple Music iframeは埋め込みであり、コード例としては扱わずリンクとして照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "32個のYouTube IDとApple Musicの埋め込み先URLが原文と翻訳全てで一致することを機械比較。URLの到達性、動画・音源のタイトルとの正確な一致は個々に確認していない。"
+        }
+      },
+      "summary": "日本の音楽プレイリストを原文と照合。曲目の順序とアーティスト・曲名、全動画ID、およびApple Music埋め込みが12翻訳で対応していることを確認。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "全埋め込みURLの版間一致を確認したが、各動画・音源の再生可否やタイトル一致は個別に確認していない。",
+        "本記事と現存12翻訳のみを対象とする。Thai翻訳、公開、公開後確認は未完了。"
+      ]
+    },
+    "post/好きな邦楽/index.fr.md": {
+      "source": "post/好きな邦楽/index.md",
+      "sourceHash": "70d620cc33b55723c46e307a836026b5fae7ba7f67f86dab22d81777faf5330f",
+      "translationHash": "e4207cb3193b50abd1d8bc1dcbd4c5d78a7e2e0126a752d31882d21f459e2da6",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と32件の曲名・アーティスト表記、掲載順を照合。32のYouTube IDが翻訳版で一致し、Pellicule用Apple Music iframeも同一であることを比較。曲の歌詞本文は掲載していない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "曲名、アーティスト名、作品のローマ字表記・翻訳表記を確認。翻訳版のタイトル・説明と記事の日本音楽プレイリストという内容が一致。独立したネイティブ校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例なし。YouTubeショートコードとApple Music iframeは埋め込みであり、コード例としては扱わずリンクとして照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "32個のYouTube IDとApple Musicの埋め込み先URLが原文と翻訳全てで一致することを機械比較。URLの到達性、動画・音源のタイトルとの正確な一致は個々に確認していない。"
+        }
+      },
+      "summary": "日本の音楽プレイリストを原文と照合。曲目の順序とアーティスト・曲名、全動画ID、およびApple Music埋め込みが12翻訳で対応していることを確認。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "全埋め込みURLの版間一致を確認したが、各動画・音源の再生可否やタイトル一致は個別に確認していない。",
+        "本記事と現存12翻訳のみを対象とする。Thai翻訳、公開、公開後確認は未完了。"
+      ]
+    },
+    "post/好きな邦楽/index.hi.md": {
+      "source": "post/好きな邦楽/index.md",
+      "sourceHash": "70d620cc33b55723c46e307a836026b5fae7ba7f67f86dab22d81777faf5330f",
+      "translationHash": "91d6141fddad7fd6475d2ed211609fb4704efd402a0784067b7471c6c08d8b78",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と32件の曲名・アーティスト表記、掲載順を照合。32のYouTube IDが翻訳版で一致し、Pellicule用Apple Music iframeも同一であることを比較。曲の歌詞本文は掲載していない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "曲名、アーティスト名、作品のローマ字表記・翻訳表記を確認。翻訳版のタイトル・説明と記事の日本音楽プレイリストという内容が一致。独立したネイティブ校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例なし。YouTubeショートコードとApple Music iframeは埋め込みであり、コード例としては扱わずリンクとして照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "32個のYouTube IDとApple Musicの埋め込み先URLが原文と翻訳全てで一致することを機械比較。URLの到達性、動画・音源のタイトルとの正確な一致は個々に確認していない。"
+        }
+      },
+      "summary": "日本の音楽プレイリストを原文と照合。曲目の順序とアーティスト・曲名、全動画ID、およびApple Music埋め込みが12翻訳で対応していることを確認。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "全埋め込みURLの版間一致を確認したが、各動画・音源の再生可否やタイトル一致は個別に確認していない。",
+        "本記事と現存12翻訳のみを対象とする。Thai翻訳、公開、公開後確認は未完了。"
+      ]
+    },
+    "post/好きな邦楽/index.id.md": {
+      "source": "post/好きな邦楽/index.md",
+      "sourceHash": "70d620cc33b55723c46e307a836026b5fae7ba7f67f86dab22d81777faf5330f",
+      "translationHash": "11676b304f59e9ad5db81fe89ecef4910e065c83fa3de7de7ac9191a46d16e6a",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と32件の曲名・アーティスト表記、掲載順を照合。32のYouTube IDが翻訳版で一致し、Pellicule用Apple Music iframeも同一であることを比較。曲の歌詞本文は掲載していない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "曲名、アーティスト名、作品のローマ字表記・翻訳表記を確認。翻訳版のタイトル・説明と記事の日本音楽プレイリストという内容が一致。独立したネイティブ校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例なし。YouTubeショートコードとApple Music iframeは埋め込みであり、コード例としては扱わずリンクとして照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "32個のYouTube IDとApple Musicの埋め込み先URLが原文と翻訳全てで一致することを機械比較。URLの到達性、動画・音源のタイトルとの正確な一致は個々に確認していない。"
+        }
+      },
+      "summary": "日本の音楽プレイリストを原文と照合。曲目の順序とアーティスト・曲名、全動画ID、およびApple Music埋め込みが12翻訳で対応していることを確認。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "全埋め込みURLの版間一致を確認したが、各動画・音源の再生可否やタイトル一致は個別に確認していない。",
+        "本記事と現存12翻訳のみを対象とする。Thai翻訳、公開、公開後確認は未完了。"
+      ]
+    },
+    "post/好きな邦楽/index.ko.md": {
+      "source": "post/好きな邦楽/index.md",
+      "sourceHash": "70d620cc33b55723c46e307a836026b5fae7ba7f67f86dab22d81777faf5330f",
+      "translationHash": "c9a773446e1e83d50bf7bf0b442a0e6725f3c127f3f1aea090602ca373b1bd39",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と32件の曲名・アーティスト表記、掲載順を照合。32のYouTube IDが翻訳版で一致し、Pellicule用Apple Music iframeも同一であることを比較。曲の歌詞本文は掲載していない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "曲名、アーティスト名、作品のローマ字表記・翻訳表記を確認。翻訳版のタイトル・説明と記事の日本音楽プレイリストという内容が一致。独立したネイティブ校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例なし。YouTubeショートコードとApple Music iframeは埋め込みであり、コード例としては扱わずリンクとして照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "32個のYouTube IDとApple Musicの埋め込み先URLが原文と翻訳全てで一致することを機械比較。URLの到達性、動画・音源のタイトルとの正確な一致は個々に確認していない。"
+        }
+      },
+      "summary": "日本の音楽プレイリストを原文と照合。曲目の順序とアーティスト・曲名、全動画ID、およびApple Music埋め込みが12翻訳で対応していることを確認。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "全埋め込みURLの版間一致を確認したが、各動画・音源の再生可否やタイトル一致は個別に確認していない。",
+        "本記事と現存12翻訳のみを対象とする。Thai翻訳、公開、公開後確認は未完了。"
+      ]
+    },
+    "post/好きな邦楽/index.pt.md": {
+      "source": "post/好きな邦楽/index.md",
+      "sourceHash": "70d620cc33b55723c46e307a836026b5fae7ba7f67f86dab22d81777faf5330f",
+      "translationHash": "f9e19a9fa4280eca1f2212a2c855b92fb37b0a02456cd109d8aae726a0cc2d4a",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と32件の曲名・アーティスト表記、掲載順を照合。32のYouTube IDが翻訳版で一致し、Pellicule用Apple Music iframeも同一であることを比較。曲の歌詞本文は掲載していない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "曲名、アーティスト名、作品のローマ字表記・翻訳表記を確認。翻訳版のタイトル・説明と記事の日本音楽プレイリストという内容が一致。独立したネイティブ校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例なし。YouTubeショートコードとApple Music iframeは埋め込みであり、コード例としては扱わずリンクとして照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "32個のYouTube IDとApple Musicの埋め込み先URLが原文と翻訳全てで一致することを機械比較。URLの到達性、動画・音源のタイトルとの正確な一致は個々に確認していない。"
+        }
+      },
+      "summary": "日本の音楽プレイリストを原文と照合。曲目の順序とアーティスト・曲名、全動画ID、およびApple Music埋め込みが12翻訳で対応していることを確認。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "全埋め込みURLの版間一致を確認したが、各動画・音源の再生可否やタイトル一致は個別に確認していない。",
+        "本記事と現存12翻訳のみを対象とする。Thai翻訳、公開、公開後確認は未完了。"
+      ]
+    },
+    "post/好きな邦楽/index.ru.md": {
+      "source": "post/好きな邦楽/index.md",
+      "sourceHash": "70d620cc33b55723c46e307a836026b5fae7ba7f67f86dab22d81777faf5330f",
+      "translationHash": "ae88da37b99f0ab7ec0f124e9b4ecded5c6359d1bd5a22d386ff1e1c642e4b1c",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と32件の曲名・アーティスト表記、掲載順を照合。32のYouTube IDが翻訳版で一致し、Pellicule用Apple Music iframeも同一であることを比較。曲の歌詞本文は掲載していない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "曲名、アーティスト名、作品のローマ字表記・翻訳表記を確認。翻訳版のタイトル・説明と記事の日本音楽プレイリストという内容が一致。独立したネイティブ校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例なし。YouTubeショートコードとApple Music iframeは埋め込みであり、コード例としては扱わずリンクとして照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "32個のYouTube IDとApple Musicの埋め込み先URLが原文と翻訳全てで一致することを機械比較。URLの到達性、動画・音源のタイトルとの正確な一致は個々に確認していない。"
+        }
+      },
+      "summary": "日本の音楽プレイリストを原文と照合。曲目の順序とアーティスト・曲名、全動画ID、およびApple Music埋め込みが12翻訳で対応していることを確認。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "全埋め込みURLの版間一致を確認したが、各動画・音源の再生可否やタイトル一致は個別に確認していない。",
+        "本記事と現存12翻訳のみを対象とする。Thai翻訳、公開、公開後確認は未完了。"
+      ]
+    },
+    "post/好きな邦楽/index.zh-cn.md": {
+      "source": "post/好きな邦楽/index.md",
+      "sourceHash": "70d620cc33b55723c46e307a836026b5fae7ba7f67f86dab22d81777faf5330f",
+      "translationHash": "607223690877ca09060c1b2e683ae6e827d1bc70f545db47d6d7e8925604dd4a",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と32件の曲名・アーティスト表記、掲載順を照合。32のYouTube IDが翻訳版で一致し、Pellicule用Apple Music iframeも同一であることを比較。曲の歌詞本文は掲載していない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "曲名、アーティスト名、作品のローマ字表記・翻訳表記を確認。翻訳版のタイトル・説明と記事の日本音楽プレイリストという内容が一致。独立したネイティブ校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例なし。YouTubeショートコードとApple Music iframeは埋め込みであり、コード例としては扱わずリンクとして照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "32個のYouTube IDとApple Musicの埋め込み先URLが原文と翻訳全てで一致することを機械比較。URLの到達性、動画・音源のタイトルとの正確な一致は個々に確認していない。"
+        }
+      },
+      "summary": "日本の音楽プレイリストを原文と照合。曲目の順序とアーティスト・曲名、全動画ID、およびApple Music埋め込みが12翻訳で対応していることを確認。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "全埋め込みURLの版間一致を確認したが、各動画・音源の再生可否やタイトル一致は個別に確認していない。",
+        "本記事と現存12翻訳のみを対象とする。Thai翻訳、公開、公開後確認は未完了。"
+      ]
+    },
+    "post/好きな邦楽/index.zh-tw.md": {
+      "source": "post/好きな邦楽/index.md",
+      "sourceHash": "70d620cc33b55723c46e307a836026b5fae7ba7f67f86dab22d81777faf5330f",
+      "translationHash": "75080681f911b0c23ffd94ba9de59b7ddf897a810bac48ec0429ea9c7e0dc18f",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と32件の曲名・アーティスト表記、掲載順を照合。32のYouTube IDが翻訳版で一致し、Pellicule用Apple Music iframeも同一であることを比較。曲の歌詞本文は掲載していない。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "曲名、アーティスト名、作品のローマ字表記・翻訳表記を確認。翻訳版のタイトル・説明と記事の日本音楽プレイリストという内容が一致。独立したネイティブ校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式・数学的主張なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "コード例なし。YouTubeショートコードとApple Music iframeは埋め込みであり、コード例としては扱わずリンクとして照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "32個のYouTube IDとApple Musicの埋め込み先URLが原文と翻訳全てで一致することを機械比較。URLの到達性、動画・音源のタイトルとの正確な一致は個々に確認していない。"
+        }
+      },
+      "summary": "日本の音楽プレイリストを原文と照合。曲目の順序とアーティスト・曲名、全動画ID、およびApple Music埋め込みが12翻訳で対応していることを確認。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "全埋め込みURLの版間一致を確認したが、各動画・音源の再生可否やタイトル一致は個別に確認していない。",
+        "本記事と現存12翻訳のみを対象とする。Thai翻訳、公開、公開後確認は未完了。"
+      ]
+    }
+  }
+}

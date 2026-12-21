@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-leslie-lamport/index.ar.md": {
+      "source": "post/biography-leslie-lamport/index.md",
+      "sourceHash": "6ee4f6b4fcebf393c93a8549dce6d9effc88f58b41df6e582d28db142b314f64",
+      "translationHash": "9cf37fe43f5baab48752f497afab9cdd4bb789fac40a7406681c25cbb3cc437b",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Arabic article and three Mermaid diagrams against Japanese; biography, chronology, distributed-systems concepts and conclusion are preserved."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Lamport clock, happens-before, Paxos roles, Byzantine Generals Problem, LaTeX and TLA+ terms; Arabic labels map consistently to the source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the threshold N >= 3f + 1 is identical in both editions; N denotes total nodes/generals and f denotes traitors."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The three Mermaid diagrams are explanatory; no executable code listings appear."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The sole Markdown target in both editions is the local portrait image Leslie_Lamport.jpg; the file exists. No article hyperlinks appear."
+        }
+      },
+      "summary": "Reviewed the full Arabic edition against Japanese, checked formula and diagram equivalence, and verified the portrait asset target; no confirmed translation defect requiring an edit was found.",
+      "limitations": [
+        "AI-only review; no independent Arabic native-speaker or distributed-systems specialist review.",
+        "Public rendering and external verification remain pending."
+      ]
+    }
+  }
+}

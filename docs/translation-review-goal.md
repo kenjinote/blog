@@ -19,12 +19,12 @@ kenji.blog の全記事・全翻訳言語を対象に、優先指定の3記事�
 
 ## 順序
 
-1. `central-limit-theorem`（中心極限定理）×12翻訳言語
-2. `cross-site-scripting-xss-csrf-security`（XSSとCSRF）×12翻訳言語
-3. `history-of-unicode-encoding`（Unicodeの歴史）×12翻訳言語
+1. `central-limit-theorem`（中心極限定理）×12基本翻訳言語（Thai版も現存するため追加対象）
+2. `cross-site-scripting-xss-csrf-security`（XSSとCSRF）×12基本翻訳言語（Thai版も現存するため追加対象）
+3. `history-of-unicode-encoding`（Unicodeの歴史）×12基本翻訳言語（Thai版も現存するため追加対象）
 4. その他の記事を、更新追随が必要なもの・誤記の影響が大きいものから順に処理
 
-各言語は en、zh-cn、es、ko、pt、zh-tw、hi、fr、de、ar、ru、id。対象一覧の生成・構文や数式の自動比較は補助検査として扱い、本文を読んだ意味照合とは分ける。
+基本対象言語は en、zh-cn、es、ko、pt、zh-tw、hi、fr、de、ar、ru、id。現在、優先3記事には th 版も存在するため計13言語として扱う。対象一覧の生成・構文や数式の自動比較は補助検査として扱い、本文を読んだ意味照合とは分ける。
 
 ## 現在の進捗
 
@@ -33,7 +33,7 @@ kenji.blog の全記事・全翻訳言語を対象に、優先指定の3記事�
 - 優先記事の36翻訳について、2026-10-24のAI校閲として根拠と原文・翻訳のハッシュを記録。人による確認は0件。
 - 中心極限定理は全13版のPython例を実行し、数式とコード構造も照合。セキュリティ記事のCSP・HTML例は全13版で一致。Unicodeのバイト列は実際の変換で確認。
 - 根拠: `docs/translation-review/batch-001.json`、`batch-002.json`。各バッチの `*-validation.json` に補助検査を保存。
-- 全記事の編集キュー13,032行のうち、AI校閲済み468、未校閲12,564。未確認の翻訳を校閲済みにはしない。
+- 2026-12-10の直近台帳検査: AI校閲済みとして現行の翻訳4,952件、翻訳ファイルが存在しない行1,081件、未校閲8,085件。存在しない翻訳と未校閲の既存翻訳を区別して処理し、未確認を校閲済みにしない。
 - 大数の法則は原文と12翻訳すべての本文全体を校閲し、バッチ003に記録。全13版のコード実行・数式比較・ローカルビルドを通過。
 - 大数の法則の12翻訳を含む公開CI（run 40000689502）は成功。バッチ001〜003の48翻訳と日本語原文4記事の計52公開ページで、更新本文・canonical・言語・hreflang・サイドバーを確認済み（`publication-002-003.json`）。
 - コーシーは原文と12翻訳すべての本文全体を校閲し、バッチ004に記録。積分定理・積分公式・シュワルツの不等式の条件、歴史年表、各言語の数学用語と誤リンクを訂正。全13版の数式・年表・リンク・ローカルビルドを検査済み。公開CI run 40003002739 は成功し、バッチ001〜004の60翻訳と原文5記事の計65公開URLで修正本文・canonical・言語・hreflang・サイドバーを確認済み（`publication-004.json`）。
@@ -972,3 +972,569 @@ kenji.blog の全記事・全翻訳言語を対象に、優先指定の3記事�
 
 
 - 2026-11-23 Batch081: reveal.js記事の日本語原文＋12翻訳を全文照合。公式Basic SetupのZIP手順は現行でも有効と確認した上で、HTMLスライド構造、fragment、Markdown、外部MarkdownとFull Setupに必要なローカルサーバー、PDF出力、発表者ビュー・ノートの手順を追加。第三者Qiita参照を6件の公式ガイドへ置換し、メディア利用権と非公開ノートへの注意を全言語に翻訳。原公開日2023-04-06を復元し重複dateを除いて、13版にlastmodを記録。スペイン語・ヒンディー語のSEO説明文の引用符がmeta要素を壊す問題を発見・修正。Hugo・多言語・検索・HTTPSのCI検査が成功。公開確認run 45191143542／commit `531a18bf7` 成功。13 URLすべてでHTTP 200、canonical、lang/RTL、タイトル・description、14 hreflang、6公式リンク、コード例、日付、旧Qiitaリンク除去を確認。証跡`docs/translation-review/batch-081.json`、ローカライズ文`docs/translation-review/batch-081-sections.json`、再生成`scripts/rewrite_reveal_review.py`、公開検査`docs/translation-review/verify_batch_081_live.py`、公開レシート`docs/translation-review/publication-081.json`。AI校閲のみで人・ネイティブ話者確認なし。台帳current 948、未確認12,084。全記事goal継続。
+
+- 2026-11-26 継続作業: Belousov–Zhabotinsky反応記事のSection 6ゲル節を日本語原文＋12翻訳で再照合。Yoshida et al. (1996) 初報と後続レビューの記述に基づき、初報の触媒をビニル置換ビピリジン配位子を持つ重合可能なRu(vmbpy)(bpy)₂として明確化し、未修飾Ru(bpy)₃との混同を修正。酸化還元状態・ゲルの膨潤収縮、反応条件、空間伝播の報告、研究段階の応用という範囲を13版で調整。各Section 6小節の引用URL集合、数式・コード区切り、制御文字を静的確認し、進捗JSONの版ハッシュ・サイズ・見出し数を更新。これは節単位の部分確認で、記事・言語の全文校閲完了ではない。公開HTML確認・人手／ネイティブ話者確認は未実施。全記事goal継続。
+
+- 2026-11-30 継続作業（computer-boot-process...）: アラビア語短縮稿を原文の全主要節（電源、Reset Vector、UEFI、ESP、SMP、initramfs、PID 1/画面、TPM、Fast Startup、ARM、参考資料）を含む長文ドラフトへ拡張。原文・翻訳のSHA-256と構造統計を記事別progress.jsonに更新した。アラビア語版は見出し27、Markdownリンク10、Mermaid等のコードブロック2で、原文との図・リンク・用語・本文の全行照合は未完了のため台帳未更新。zh-cnの画面表示節から重複段落を除去。起動記事の全言語レビュー・静的検査・公開は未完了。
+
+- 2026-11-30 継続作業（起動プロセス記事）: ドイツ語短縮稿を全主要節を持つ長文ドラフトへ置換し、Reset Vector、UEFI/PI、Secure Boot、ESP、ExitBootServices() C例、SMP、initramfs、PID 1/表示、TPM/PCR式、Windows Fast Startup、ARMと公式資料を追加。原文結論に残っていた「数千のドライバ並行」「固定FAT32」「数千プロセス」等の根拠のない起動手順を削り、典型的なUEFI x86 Linux例として限定。zh-cnの旧GPT必須記述、zh-tw/EN/中文図のAP起動断定と仮想アドレス幅断定も修正。記事全体の逐語・図・コード・リンク照合は継続中で、review ledger該当記録0件、全翻訳未校閲。progress.jsonの版ハッシュ・構造統計を再計算。
+
+- 2026-11-30 継続作業（図・実装断定の横断突合）: ar/de両稿へ不足していた電源、PI、ESP、kernel、userspace、ARM/TPMのMermaid図を補い、原文同様9図へ整合。zh-cnのGPT全面必須の旧記述とESP図ラベル、en/zh-twのAP起動・仮想アドレス幅の図/本文の断定を修正。ja結論の過剰な件数・処理順断定も削除。AI校閲台帳には起動記事0件のまま、progress.jsonは更新。
+
+- 2026-11-30 継続作業（ブートローダー節）: ar/de両稿を原文4.2に再照合し、メニュー選択、OS別ローダー（Windowsのwinload.efi）、Linuxカーネル、任意のinitramfs、カーネル引数、最新UEFIメモリマップとExitBootServices()の引継ぎを追加。C呼出例とランタイムサービス／メモリ領域の注意を記載。図は全長版6言語で日本語原文と同じ9件、フェンス均衡を静的確認。翻訳台帳は起動記事0件、未校閲。
+
+- 2026-11-30 継続作業（TPM/高速起動）: ar/de 7.1をPCR Extend式・選択中PCRバンクのハッシュ・イベントログの再生・測定値変化に対するポリシー依存の回復・TPM鍵解除条件まで拡充。7.2はWindows Fast Startupのユーザーセッション終了、hiberfil.sysへのカーネル保存、ACPI S4、次回復元とデバイス再初期化、Restart時の完全起動を明記し、Microsoft公式リンクを追加。原文との全行照合および公開確認は未完了、台帳未更新。
+
+- 2026-11-30 継続作業（コード例）: 日本語原文にUEFIの gBS->ExitBootServices(ImageHandle, MapKey); C例を追加し、既存EN/zhの例を原文根拠に整合。ar/deにも同例と関連説明を配置。JA・EN・中文・AR・DEの版情報をprogress.jsonで更新。es/fr/hi/id/ko/pt/ruの短縮稿は同例を含め未完成で、校閲台帳には未登録。
+
+- 2026-11-30 継続作業（スペイン語）: 短縮稿を原文8章の全主要内容を含む全文草稿へ拡張。電源とReset Vector、UEFI/PI・Secure Boot、GPT/ESPの適用範囲、GRUB/Windows別ローダー、ExitBootServices C呼出、SMP/initramfs、PID 1/表示、TPM式・PCRバンク・イベントログ・鍵ポリシー、Windows Fast Startup/ACPI S4、ARM、公式参照を追加。9 Mermaid図、フェンス均衡を構造確認。意味・用語・コード・全リンクの逐語照合は未完、台帳未登録。
+
+- 2026-11-30 継続作業（フランス語）: 短縮稿を全章ドラフトへ拡張。電源、Reset Vector、UEFI/PI/Secure Boot、ESP、GRUBとWindows OS Loader、ExitBootServices C呼出、仮想メモリ、SMP、initramfs、PID 1/GUI、Measured Boot/PCR式、Fast Startup/ACPI S4、ARM、公式参照を収録。Mermaid 9図・コードフェンス均衡を静的確認。本文とリンクの全行照合前のため台帳未登録。
+
+- 2026-11-30 継続作業（ヒンディー語）: 旧短縮稿を日本語8章に対応する全文草稿へ置換。電源/リセット、UEFI・PI・Secure Boot、ESP、Windows/Linuxローダー、ExitBootServices C例、仮想記憶・SMP・initramfs、PID 1/GUI、TPM/PCR数式、Fast Startup/ACPI S4、ARM、公式資料を収録し、旧1MB・UEFI=OS・全AP一斉起動の断定を除去。9 Mermaid図・フェンス均衡を構造確認。意味と全リンクの全文照合は未完、台帳未登録。
+
+- 2026-11-30 継続作業（インドネシア語）: 短縮稿を全章ドラフトへ拡張し、電源・Reset Vector・UEFI/PI/Secure Boot・ESP・OS別ローダー・ExitBootServices C例・仮想記憶/SMP/initramfs・PID 1/GUI・TPM/PCR式とイベントログ・Fast Startup/S4・ARM・公式参照を含めた。旧1MB/全AP一斉起動などの断定を除去し、Mermaid 9件とフェンス均衡を確認。全行照合は継続中、台帳未登録。
+
+- 2026-11-30 継続作業（ポルトガル語）: 短縮稿を全主要節に拡張。電源/reset vector/UEFI PIとSecure Boot/ESP/OS別ブートローダー/ExitBootServices C例/メモリ・SMP・initramfs/PID 1・GUI/TPM式とPCRバンク/Fast Startup・S4/ARM/公式参照を追加。過剰な旧断定を削除し、Mermaid 9図・フェンス均衡を確認。逐語照合と台帳記録は未実施。
+
+- 2026-11-30 継続作業（韓国語）: 旧短縮稿を全章ドラフトに拡張し、電源・リセット・UEFI/PI/Secure Boot・ESP・GRUB/Windowsローダー・ExitBootServices C例・仮想メモリ/SMP/initramfs・PID 1/GUI・TPM/PCR式と検証・Fast Startup/S4・ARM・公式参照を追加。旧1MB制限やUEFI=OS、全AP一斉起動の断定を除去し、9図とフェンスを構造確認。全行校閲前のため台帳未登録。
+
+- 2026-11-30 継続作業（ロシア語）: 短縮稿を全主要節の長文ドラフトへ拡張。電源、reset vector、UEFI/PI/Secure Boot、ESP、Linux/Windowsローダー、ExitBootServices C例、仮想メモリ/SMP/initramfs、PID 1/GUI、TPM/PCR式、Windows Fast Startup/S4、ARM、公式参照を追加。Mermaid 9図とコードフェンスを確認。既存の9翻訳すべてに全章草稿があるが、本文・用語・図・コード・リンクの全行照合は未完で、台帳は未更新。
+
+- 2026-11-30 継続作業（アラビア語・ESP/カーネル節）: 日本語原文に対する部分照合で、Secure BootのPK/KEK/db/dbx鍵階層、NVRAMブート選択肢、x86-64のリムーバブルメディア既定パスとWindows/UbuntuのESPパス、MBRの説明を追加。Linux x86起動プロトコル、startup_64/start_kernel、IDT、Buddy/SLUB、デバイス列挙/initramfsの例を図に反映し、仮想アドレス幅とxAPICのINIT/SIPI説明を補った。UEFI 2.11公式Boot Manager文書で鍵変数とアーキテクチャ別フォールバック名を確認。アラビア語全節の照合・リンク/図/コードの完全確認は継続中で、翻訳台帳は未登録。progress.jsonの版情報を更新。
+
+- 2026-11-30 継続作業（アラビア語・ユーザー空間/描画節）: PID 1のinit責務、systemd-udevd/NetworkManager/PipeWireの設定依存例、LinuxのGDM/LightDM/SDDMとWindowsのLogonUI経路を翻訳へ反映。Linux DRM/KMSとバッファー、画面出力経路の機器依存も補足。日本語とアラビア語の参照URL集合は一致し、アラビア語草稿は9図・均衡したコードフェンスを維持。全記事照合ではなく部分作業のため、台帳は未変更で、この起動記事の台帳項目もない。全節・意味/用語/数式/コード/リンクの確認を続ける。
+
+- 2026-11-30 継続作業（アラビア語・Reset Vector/MBR/ExitBootServices）: Intel公式SDMでCSセレクタ、隠しCSベース、EIPから0xFFFFFFF0を導く状態を確認し、アラビア語本文へ値と計算を追加。UEFI公式仕様のLBA 0形式で、論理ブロックは512 byteより大きい場合があることを確認し、日本語原文とアラビア語訳の「先頭セクターが512 byte」と読める説明を修正。MBRの先頭512 byte構造と論理ブロックサイズを区別した。アラビア語には実アーキテクチャ別EFIパスの単一バックスラッシュ表記、Runtime ServicesとBoot Servicesの区別も反映。参照ページを照合し、Boot Servicesの公式HTMLは403だったが検索でUEFI公式ページを確認。記事全体の翻訳校閲は未完、台帳未登録。
+
+- 2026-11-30 継続作業（アラビア語・UEFI資料と引継ぎ条件）: ExitBootServicesのMapKeyが直前のGetMemoryMap()由来であること、キー不整合時の再取得、初回失敗後のBoot Services制限をUEFI 2.11公式仕様で確認して日本語原文とアラビア語に追記。GPT形式とRuntime Servicesの公式仕様リンクを両版に追加し、MBR/ESP図の512 byte・FAT32の適用範囲を明確化。英語版など他言語へこの最新版をまだ反映・再照合していないため、翻訳台帳は未登録。
+
+- 2026-11-30 継続作業（ドイツ語のソース同期）: 最新日本語版に対しドイツ語のReset Vector節をIntel SDMのCS/EIP計算へ追随。MBRのLBA 0と先頭512 byte、可変の論理ブロックサイズを翻訳し、ESP図とx86-64のUEFIパスを明示。ExitBootServicesのMapKey再取得・再試行条件、初回呼び出し後の制約、Boot/Runtime Servicesの区別、GPT/Runtime Services/Secure Bootリンクを追加。日本語とドイツ語で参照URL集合一致、ドイツ語も9図と均衡したフェンスを維持。全節照合は未完のため台帳未登録。
+
+- 2026-11-30 継続作業（英語版のソース同期）: LBA 0のMBR先頭512 byte構造と可変論理ブロックサイズを明記し、ESP図のFAT32表記を「PCで一般的」に修正。ExitBootServicesのMapKey再取得・再試行と初回呼び出し後の制限、Runtime Servicesの継続条件を追加。Secure Boot/GPT/Runtime Servicesの公式参照を日本語版に同期し、URL集合一致を確認。英語版の全節意味・用語・図・コード再照合は未完で台帳未登録。
+
+- 2026-11-30 継続作業（簡体字版のソース同期）: LBA 0のMBRと可変論理ブロックサイズを4.1節へ追記。ExitBootServicesの最新MapKey再取得・再試行、初回失敗後のBoot Services制限、Runtime Servicesとの区別を追加。4.2節をLinux GRUBとWindows OS Loaderの別経路が分かる形に整理し、Secure Boot節見出しを復元。GPT/Runtime Services/Secure Boot参照を同期し、Reset Vectorの中国語用語も修正。全節の校閲は未完、台帳未登録。
+
+- 2026-11-30 継続作業（繁体字版のソース同期）: MBRのLBA 0、先頭512位元組と論理区塊サイズの区別を追加。Linux GRUBとWindows OS Loaderを分けて説明し、ExitBootServicesのMapKey再取得・再試行、Runtime Servicesとの区別を明記。Secure Boot節見出しの過大なRootkit断定を除去し、GPT/Runtime Services/Secure Boot資料を同期。全節の校閲は未完で台帳未登録。
+
+- 2026-11-30 継続作業（スペイン語版の複数節再照合）: 2章へReset VectorのCS/EIP導出とA20/実アドレスモード説明を追記。Secure Boot鍵階層、MBR LBA 0/512 byte、x86-64 ESPパス、FAT32の一般性を追記。Linux/Windows別ブート責務、ExitBootServicesのMapKey再試行・Runtime Services、Linux x86初期化図、SIPIベクタ、DRM/KMS・LogonUI経路を原文に同期。公式GPT/Runtime Servicesリンクを追加。スペイン語の全段落/用語/参照校閲は継続、台帳未登録。
+
+- 2026-11-30 継続作業（フランス語版の複数節再照合）: Reset Vectorの実アドレス計算、A20/ページング、CS/EIP状態を追加。Secure Boot鍵階層、MBR LBA 0/512 byteとEFIパス、UEFIのMapKey再試行・Boot/Runtime Services、Linux x86カーネル図・SIPI補足、PID 1・DRM/KMS・Windows LogonUI経路を更新。GPT/Runtime Services/Secure Bootリンクを同期。フランス語全体の照合は未完、台帳未登録。
+
+- 2026-11-30 継続作業（ヒンディー語版の複数節再照合）: 実アドレス式/A20/Reset VectorのCS・EIP導出、Secure Boot鍵、MBR LBA0と可変ブロック、ESPのNVRAM経路とx86-64ファイルパスを反映。ExitBootServices MapKey再試行とBoot/Runtime Services、Linux x86起動図、SIPIベクタ、PID 1・DRM/KMS・LogonUI経路を追加。GPT/Runtime Services/Secure Boot参照を同期。全記事照合は継続、台帳未登録。
+
+- 2026-11-30 継続作業（インドネシア語版の複数節再照合）: 実アドレスモード/A20とCS/EIPからのReset Vector計算、Secure Boot鍵階層、MBR LBA 0/512 byteとNVRAM起動パスを反映。ExitBootServicesのMapKey再取得・再試行とRuntime Services、Linux x86カーネル図/SIPI、PID 1・DRM/KMS・Windows LogonUI経路を追加。GPT/Runtime Services/Secure Boot参照を同期。全節校閲は未完、台帳未登録。
+
+- 2026-11-30 継続作業（ポルトガル語版の複数節ソース同期）: Reset VectorのCS/EIP導出とリセット後状態、Secure Boot鍵階層、MBR LBA 0/先頭512 byte、NVRAM登録とx86-64既定EFIパス、ExitBootServicesのMapKey再取得・再試行とBoot/Runtime Servicesの区別、Linux x86起動図/SIPIベクタ、DRM/KMS・Windows LogonUIの説明を追記。GPT/Runtime Services公式参照を同期。統計を更新。全体の意味・用語・数式・コード・リンク照合は未完のため台帳未登録。
+
+- 2026-11-30 継続作業（韓国語版の原文同期）: Reset VectorのCS/EIP導出と初期モード、Secure Boot鍵階層、MBRのLBA 0/先頭512 byte、NVRAM登録とx86-64 EFIパス、ExitBootServicesのMapKey再取得・再試行、Runtime Servicesとの区別、Linux x86起動図/SIPI、DRM/KMS・Windows LogonUIを反映。GPT/Runtime Services公式参照を同期。参照URL集合一致を確認。全文校閲は未完、台帳未登録。
+
+- 2026-11-30 継続作業（ロシア語版の原文同期）: Reset VectorのCS/EIP導出と初期状態、Secure Boot鍵階層、MBRのLBA 0/先頭512 byte、NVRAM起動エントリとx86-64 EFI既定パス、ExitBootServicesのMapKey再取得・再試行、Runtime Servicesとの区別、Linux x86起動図/SIPI、DRM/KMS・Windows LogonUIを反映。GPT/Runtime Services公式参照を同期。参照URL集合一致を確認。全文校閲は未完、台帳未登録。
+
+- 2026-11-30 継続作業（英語版の全体初回照合・部分修正）: 序論から8章・参考資料まで初回意味照合。英語版の電源電圧/物理損傷の過剰断定を日本語原文とともに安全なPWR_OK説明へ修正。ブートストラップの意味、PI段階図、Linux x86カーネル入口とDevice Tree混入、ページング、Linux/Windowsのユーザー空間/GUI経路、graphical.targetとVRAMの断定を修正。Secure Boot参照先がBoot Manager章になっていた誤りを発見し、公式UEFI 2.11第32章へ全既存ロケールを修正。公式仕様で参照先を確認し、現存ロケール全てのURL集合一致を確認。進捗JSONに英語版の部分照合範囲・修正・残課題と版ハッシュを記録。二巡目の用語/コード/数式校閲、リンクの個別検証、ビルド/公開後確認は未完了、台帳未登録。
+
+- 2026-11-30 継続作業（簡体字・繁体字の電源説明修正）: 原文から外れ、電圧変動でCPU/トランジスタ破損とする未裏付けの断定を削除し、PSUの規定出力条件・PWR_OK・プラットフォーム側のリセット解除に統一。対象翻訳と進捗ハッシュを更新。両中国語版も引き続き全文未校閲。
+
+- 2026-11-30 英語版の校閲完了記録: 現行原文/英語版の改行正規化SHA-256は review.json と translation_reviews.json に記録。意味・用語・5式・UEFI C例・9 Mermaid図・15参照URLを照合し、修正後にAI校閲として台帳登録。UEFI参照の403取得制限、図のブラウザ描画、コード実行、サイトビルド・公開後確認は制約/残課題に記録。英語以外のロケールは未校閲。
+
+- 2026-11-30 简体字版校阅完成记录: 完成与当前日文原文的全文对照；修正自举词源误译、启动顺序一律化、SIPI向量、x86内核流程、systemd服务范围及重复显示说明。复核5个公式、UEFI C调用、9张Mermaid图和15个唯一参照URL。Codex (AI)及当前版哈希已写入review.json与translation_reviews.json；图表渲染、网站构建、发布后检查仍待完成。
+
+- 2026-11-30 繁體字版校閱完成記錄: 完成與當前日文原文的全文對照；修正自舉詞源誤譯、啟動順序一律化、SIPI向量、x86核心流程、systemd服務範圍及重複顯示說明。複核5個公式、UEFI C呼叫、9張Mermaid圖和15個唯一參照URL。Codex (AI)及當前版雜湊已寫入review.json與translation_reviews.json；圖表渲染、網站建置、發布後檢查仍待完成。
+
+- Completed the Spanish article review against the recorded Japanese source revision: meaning, terminology, reset-vector arithmetic, EFI paths, PCR Extend, ExitBootServices C call, nine Mermaid diagrams, and all 15 reference URLs. Corrected the Linux x86 flow diagram to qualify the entry point, device discovery, and root/initramfs handoff. Spanish evidence and ledger hashes are recorded; eight existing locales remain unreviewed, Thai is absent, and build/publication/post-publication checks remain pending.
+
+- Completed the French article review against the recorded Japanese source revision: meaning, terminology, reset-vector arithmetic, EFI paths, PCR Extend, ExitBootServices C call, nine Mermaid diagrams, and all 15 reference URLs. Corrected the Linux x86 flow diagram to qualify its entry point, device discovery, and root/initramfs handoff. French AI evidence and version hashes are recorded; seven existing locales remain unreviewed, Thai is absent, and build/publication/post-publication checks remain pending.
+
+- Completed the Portuguese article review against the recorded Japanese source revision: meaning, terminology, reset-vector arithmetic, EFI paths, PCR Extend, ExitBootServices C call, nine Mermaid diagrams, and all 15 reference URLs. Restored PID 1 orphan-process/service responsibilities and separated Windows LogonUI from the Linux display-manager path. Portuguese AI evidence and version hashes are recorded; six existing locales remain unreviewed, Thai is absent, and build/publication/post-publication checks remain pending.
+
+- Completed the Korean article review against the recorded Japanese source revision: meaning, terminology, reset-vector arithmetic, EFI paths, PCR Extend, ExitBootServices C call, nine Mermaid diagrams, and all 15 reference URLs. Replaced the sensational microsecond title, restored PID 1 responsibilities, and separated Windows LogonUI from the Linux display-manager path. Korean AI evidence and version hashes are recorded; five existing locales remain unreviewed, Thai is absent, and build/publication/post-publication checks remain pending.
+
+- Completed the Russian article review against the recorded Japanese source revision: meaning, terminology, reset-vector arithmetic, EFI paths, PCR Extend, ExitBootServices C call, nine Mermaid diagrams, and all 15 reference URLs. Clarified Runtime Services continuity, restored PID 1 responsibilities, and separated Windows LogonUI from the Linux display-manager path. Russian AI evidence and version hashes are recorded; four existing locales remain unreviewed, Thai is absent, and build/publication/post-publication checks remain pending.
+
+- Completed the Indonesian article review against the recorded Japanese source revision: meaning, terminology, reset-vector arithmetic, EFI paths, PCR Extend, ExitBootServices C call, nine Mermaid diagrams, and all 15 reference URLs. Corrected the Linux x86 flow diagram to scope startup_64, ACPI/PCIe discovery, and initramfs/root handoff appropriately. Indonesian AI evidence and version hashes are recorded; three existing locales remain unreviewed, Thai is absent, and build/publication/post-publication checks remain pending.
+
+- Completed the German article review against the recorded Japanese source revision: meaning, terminology, reset-vector and real-address math, EFI paths, PCR Extend, ExitBootServices C call, nine Mermaid diagrams, and all 15 reference URLs. Restored Secure Boot key definitions/policy, PID 1 responsibilities, and the separate Windows LogonUI route; revised the title to be descriptive. German AI evidence and version hashes are recorded; two existing locales remain unreviewed, Thai is absent, and build/publication/post-publication checks remain pending.
+
+- Completed the Hindi article review against the recorded Japanese source revision: meaning, terminology, reset-vector arithmetic, EFI paths, PCR Extend, ExitBootServices C call, nine Mermaid diagrams, and all 15 reference URLs. Revised the overly grand title and corrected the Linux x86 kernel flow to qualify its entry point, device discovery, and initramfs/root handoff. Hindi AI evidence and version hashes are recorded; Arabic is the only extant locale still unreviewed in this article, Thai is absent, and build/publication/post-publication checks remain pending.
+
+- Completed full source-to-translation review for all 12 extant locales of the computer boot-process article at the recorded Japanese revision. Arabic was the final locale; the AI evidence records meaning, terminology, mathematical expressions, code/diagrams and links. Thai is absent, so translation completeness remains pending. Site build, publication and post-publication verification also remain pending.
+- 2026-11-30 継続作業（コンクリート記事の原文・アラビア語・ドイツ語）: 原文のパンテオン寸法、C3Aと硫酸塩、鉄筋不動態の固定pH/皮膜組成、RC設計式の前提、中性化近似、腐食生成物圧、PCE/UHPCの性能、セメント排出とSCMの一般化を修正。原文に一次研究・IEA・FHWA・PCAの4参考資料を追加。アラビア語・ドイツ語は28見出し、8 Mermaid図、11数式、4リンクを原文と照合し、Codex (AI)として現行版ハッシュ・意味/用語/数式/コード/リンク範囲・限界をreview.jsonと翻訳台帳に記録。翻訳完了は保留（タイ語欠落、他の10ロケール未確認）。ビルド・公開・公開後確認は未実施。
+- 2026-11-30 継続作業（コンクリート記事・英語版）: 英語版の7章を原文と照合。全11式、8図、4参考リンクを確認。塩化物反応・乳酸カルシウム酸化式の誤り、Pantheon/海水/鉄筋不動態/UHPC/SCM/CO2固定の過剰断定、序論の消費量・水中養生断定などを修正し、Codex (AI)として台帳記録。コンクリート記事で原文と一致するAI校閲済みロケールは英語・ドイツ語・アラビア語の3/12。残る9ロケールは未校閲、タイ語は未作成。公開前ビルド/公開/公開後確認は未実施。
+- 2026-11-30 継続作業（コンクリート記事・スペイン語/フランス語）: 両短縮稿に欠けた出典側の章・節を補い、概要・表・11式・8図・4参考URLを対応。Roman concreteの海洋耐久、自己修復、鉄筋不動態、腐食反応、凍結融解、UHPC、セメント排出の誇張/誤りを除去。両言語をCodex (AI)として現行ハッシュと照合範囲を記録。校閲済み5/12、他7ロケールは未確認、タイ語欠落。公開前ビルド/公開/公開後確認は未実施。
+- 2026-11-30 継続作業（コンクリート記事・ポルトガル語）: 省略されていた原文の節・段落・数式・表・参考資料を補い、ローマン・コンクリート、水和、鉄筋不動態、腐食閾値、UHPC、セメント排出の誇張と誤りを修正。11式・8 Mermaid図・4参考リンクを照合し、Codex (AI)・現行ハッシュ・確認範囲・限界を証拠と翻訳台帳に記録。校閲済み6/12、残る6ロケールは未確認、タイ語欠落。ビルド・公開・公開後確認は未実施。
+- 2026-11-30 継続作業（コンクリート記事・ヒンディー語）: 原文で省略されていた各章の節・段落・式・参考資料を補い、消費量・養生・ローマン・コンクリート・不動態化・腐食・UHPC・排出量の断定を修正。11式・8 Mermaid図・4参考URLを照合し、AI校閲者・版ハッシュ・範囲・限界を記録。校閲済み7/12、残る5ロケールは未確認、タイ語欠落。サイトビルド・公開・公開後確認は未実施。
+- 2026-11-30 継続作業（コンクリート記事・インドネシア語）: 省略されていた原文の節を補い、Roman concrete・養生・不動態化・腐食数値・UHPC・排出量比率の過剰断定を修正。11式・8図・4参考リンクを確認し、w/c表記と原文W/Cの対応も記録。Codex (AI)・現行ハッシュ・確認範囲・限界を台帳に記録。校閲済み8/12、残る4ロケールは未確認、タイ語欠落。ビルド・公開・公開後確認は未実施。
+- 2026-11-30 継続作業（コンクリート記事・韓国語）: 省略節を復元し、消費量・養生・ローマンコンクリート・不動態・腐食・UHPC・排出量比率の過剰断定を修正。11式・8図・4参考リンクを照合。AI校閲者、版ハッシュ、対象範囲と未実施の表示検証・公開後確認を記録。校閲済み9/12、残る3ロケールは未確認、タイ語欠落。
+- 2026-11-30 継続作業（コンクリート記事・ロシア語）: 省略節を補い、ローマンコンクリート、硬化、鉄筋不動態・腐食、UHPC、セメント排出に関する誇張を修正。11式・8図・4参考リンクを照合し、Codex (AI)の現行版ハッシュ・範囲・限界を記録。校閲済み10/12、残る中国語2ロケールは未確認、タイ語欠落。サイトビルド・公開・公開後確認は未実施。
+- 2026-11-30 継続作業（コンクリート記事・簡体字中国語）: 省略された章節・数式・図・参考資料を補い、ローマンコンクリート、養生、不動態、腐食、UHPC、排出量の断定を修正。11式・8図・4参考URLを照合し、Codex (AI)・現行版ハッシュ・確認範囲・限界を記録。校閲済み11/12、繁体字1ロケールは未確認、タイ語欠落。ビルド・公開・公開後確認は未実施。
+- 2026-11-30 継続作業（コンクリート記事・繁体字中国語）: 省略節を補い、消費量、養護、ローマンコンクリート、鋼筋鈍化、腐食、UHPC、排出量の断定を修正。11式・8図・4参考URLを照合し、Codex (AI)・現行版ハッシュ・確認範囲・限界を記録。現存12/12ロケールを校閲済み、タイ語版は欠落。サイトビルド・公開・公開後確認は未実施。
+
+### C2PA記事の全体校閲開始（2026-11-30）
+
+- 次の未確認記事 `post/content-credentials-c2pa-explained` を選定。日本語原文にあったC2PAの保証範囲、Merkle Treeの一般化、Trust List、カメラ実装、採用状況などの不正確・古い断定を、公式C2PA 2.5仕様とCAI公式説明に基づいて修正し、参考資料を追加。
+- 英語版は本文全体、用語、Mermaid図、参考リンクを原文と照合・修正。`Codex (AI)` による2026-11-30の記録を追加。数式は該当なし。人間・ネイティブ話者の確認、図のレンダリング、ビルド、公開後確認は未実施。
+- 英語以外の11翻訳は新しい原文版に対して未確認のまま。タイ語版は存在しない。進捗と版ハッシュ: `docs/translation-review/post/content-credentials-c2pa-explained/progress.json`、根拠: `docs/translation-review/post/content-credentials-c2pa-explained/review.json`。
+- 全体台帳検査時点: current 4,626 / missing 1,081 / unreviewed 8,411。
+
+- 追記: C2PA記事の英語・簡体字・繁体字を2026-11-30に原文全体まで照合し、確認できた内容を修正。新しい原文版に対する現行レビュー3件を台帳へ記録。残り9言語は未確認。現在の全体台帳は current 4,628 / missing 1,081 / unreviewed 8,409。記事ビルド・公開・公開後確認は未完了。
+
+- 追記: C2PA記事のスペイン語・フランス語・韓国語を2026-11-30に日本語原文の改訂版と全文照合し、根拠のない断定を修正。AI校閲としてハッシュと範囲を台帳に記録。この記事は現存12言語中6言語がcurrent、6言語が未確認。全体台帳は current 4,631 / missing 1,081 / unreviewed 8,406。記事ビルド・公開・公開後確認は未完了。
+
+- 追記: `post/content-credentials-c2pa-explained` の日本語原文と現存12翻訳を2026-11-30に全文照合し、確認できた技術的な誤りと過度の断定を修正。全12件を `Codex (AI)` として新原文ハッシュに記録。公式C2PA 2.5仕様とCAIの出典を追加。台帳は current 4,637 / missing 1,081 / unreviewed 8,400。サイト全体ビルドは実行が完了せず、記事HTML・公開後確認は未完了として残す。
+
+- 2026-11-30 continued full-site review: corrected the Japanese source and English translation for `post/context-switch-async-await-os` after checking Linux TLB/PCID and epoll documentation, the Rust Reference, and Go documentation. Recorded one current English AI review with exact source/translation hashes and scope in `docs/translation-review/post/context-switch-async-await-os/`. The other 11 extant translations remain unreviewed; Thai is absent. Site build, publication, and post-publication verification remain pending.
+
+- Continued on 2026-11-30: reconciled the Japanese source and English review evidence with the clarified source revision; corrected and fully compared the Simplified Chinese translation. Recorded current AI review hashes and scope for English and Simplified Chinese in `docs/translation-review/post/context-switch-async-await-os/`. Ten extant translations remain unreviewed for this article; Thai is absent. Site build and post-publication verification remain pending.
+
+- Continued full-site translation review on 2026-11-30: corrected and compared the complete Spanish version of `post/context-switch-async-await-os` against the current Japanese source; updated English/Simplified Chinese records to the same source hash. Scope and exact revision hashes are in the article review evidence. Nine extant translations remain unreviewed; Thai is absent. Site build and post-publication verification remain pending.
+
+- Continued full-site translation review on 2026-11-30: corrected and compared the complete Korean version of `post/context-switch-async-await-os` against the current Japanese source. Recorded AI reviewer, exact hashes, scope, and limitations. Eight extant translations remain unreviewed; Thai is absent. Site build and post-publication verification remain pending.
+
+- Continued full-site translation review on 2026-11-30: corrected and compared the complete Portuguese version of `post/context-switch-async-await-os` against the current Japanese source; recorded reviewer kind, exact hashes, scope, and limitations. Seven extant translations remain unreviewed; Thai is absent. Site build and post-publication verification remain pending.
+
+- Continued full-site translation review on 2026-11-30: corrected and compared the complete Traditional Chinese version of `post/context-switch-async-await-os` against the current Japanese source; recorded AI reviewer, exact hashes, scope, and limitations. Six extant translations remain unreviewed; Thai is absent. Site build and post-publication verification remain pending.
+
+- Continued full-site translation review on 2026-11-30: corrected and compared the complete Hindi version of `post/context-switch-async-await-os` against the current Japanese source; fixed a mixed-script typo and recorded AI reviewer, exact hashes, scope, and limitations. Four extant translations remain unreviewed; Thai is absent. Site build and post-publication verification remain pending.
+
+- Continued full-site translation review on 2026-11-30: corrected and compared the complete French version of `post/context-switch-async-await-os` against the current Japanese source; recorded AI reviewer, exact hashes, scope, and limitations. Three other extant translations remain unreviewed; Thai is absent. Site build and post-publication verification remain pending.
+
+- Continued full-site translation review on 2026-11-30: corrected and compared the complete German version of `post/context-switch-async-await-os` against the current Japanese source; recorded AI reviewer, exact hashes, scope, and limitations. Two extant translations remain unreviewed; Thai is absent. Site build and post-publication verification remain pending.
+
+- Continued full-site translation review on 2026-11-30: corrected and compared the complete Arabic version of `post/context-switch-async-await-os` against the current Japanese source; recorded AI reviewer, exact hashes, scope, and limitations. Two extant translations remain unreviewed; Thai is absent. Site build and post-publication verification remain pending.
+
+- Continued full-site translation review on 2026-11-30: corrected and compared the complete Indonesian version of `post/context-switch-async-await-os` against the current Japanese source; recorded AI reviewer, exact hashes, scope, and limitations. One extant translation (Russian) remains unreviewed; Thai is absent. Site build and post-publication verification remain pending.
+
+- Continued full-site translation review on 2026-11-30: corrected and compared the complete Russian version of `post/context-switch-async-await-os` against the current Japanese source; recorded AI reviewer, exact hashes, scope, and limitations. All 12 extant translations for this article are now current; Thai is absent. Site build and post-publication verification remain pending.
+
+- Continued full-site translation review on 2026-11-30: revised the CI/CD article to qualify container parity, hosted versus self-hosted runners, GitOps reconciliation, and rollback behavior. Compared and corrected all 12 extant translations, recorded exact AI review evidence and hashes, and added five primary references. Thai is absent; site build and post-publication verification remain pending.
+- Continued full-site translation review on 2026-11-30: corrected the Japanese source and all 12 existing translations for `post/continuum-hypothesis`; reviewed historical claims, ZFC schemas, relative consistency, forcing, philosophical framing, equations, diagrams, and links. Added three primary references. Recorded exact revision hashes and AI review scope in `docs/translation-review/post/continuum-hypothesis/`. Thai is absent. Article build, publication, and post-publication verification remain pending. Ledger after this article: current 4,673 / missing 1,081 / unreviewed 8,364.
+
+- Continued full-site translation review on 2026-11-30: compared the complete Japanese `post/coupon-collector-problem` source with all 12 existing translations. Verified equations, calculations, Python snippets, localized assets, and localized internal links; fixed two unrelated internal links in German. Recorded AI reviewer, exact revision hashes, checks, and limitations under `docs/translation-review/post/coupon-collector-problem/`. Thai is absent. Ledger: current 4,685 / missing 1,081 / unreviewed 8,352. Site build, publication, and post-publication verification remain pending.
+
+- Continued on 2026-11-30 with `post/covid19-mrna-vaccine-science-mechanisms-future`: primary-source research exposed unsupported or outdated medical claims and no citations. Corrected major claims in the Japanese source and Arabic translation, added authoritative references, and saved exact in-progress hashes and remaining scope in `docs/translation-review/post/covid19-mrna-vaccine-science-mechanisms-future/progress.json`. This article is deliberately not recorded as reviewed; the molecular-design sections and 11 other extant translations remain. Thai is absent.
+
+- Continued on 2026-12-01 with post/database-transaction-isolation-levels-mvcc: completed the remaining Simplified and Traditional Chinese reviews, corrected overclaims about SQL-92, SI/vendor semantics, MVCC visibility, PostgreSQL VACUUM, InnoDB undo history, lock behavior, and SSI; added primary/official references. Recorded exact current source and all 12 translation hashes, AI reviewer/date, per-dimension checks, and limitations. Isolated Hugo build passed for JA plus all 12 locales; generated pages contained SQL and references. Browser review, full-site build (known TOC slice-bounds failure), deployment, and post-publication verification remain pending. Ledger: current 4,889 / missing 1,081 / unreviewed 8,148.
+
+- Continued on 2026-12-01 with `post/deadlock-coffman-conditions-resource-allocation-graph-bankers-algorithm-livelock`: corrected overclaims and unsupported anecdotal/numeric claims in the Japanese source and full English translation, clarified product-specific deadlock detection/recovery, Banker’s algorithm assumptions, starvation/livelock behavior, RCU, and retries; added foundational and official references. Recorded an English-only AI review with exact source/translation hashes. A structural survey found 11 other extant locales are substantially abridged (five top-level sections versus 30 in English); those locales remain explicitly unreviewed and require expansion and full comparison. Article build/browser/deployment/post-publication checks remain pending. Ledger: current 4,890 / missing 1,081 / unreviewed 8,147.
+
+- Continued on 2026-12-01 with the Simplified Chinese version of `post/deadlock-coffman-conditions-resource-allocation-graph-bankers-algorithm-livelock`: expanded the article to cover resource-prevention tradeoffs, Banker safety/request checks and OS limits, database detection/recovery, Wait-Die/Wound-Wait, Ostrich tradeoffs, livelock/starvation, design guidance, and references. Corrected absolute guarantees and CPU claims. Isolated Hugo build and generated-page checks passed; ten other translations remain structurally abridged and unreviewed. Browser/full-site/publication checks remain pending. Ledger: current 4,891 / missing 1,081 / unreviewed 8,146.
+
+- Continued on 2026-12-01 with the Taiwan Traditional Chinese version of the deadlock article: localized the reviewed Simplified Chinese content using OpenCC `s2twp`, adapted Taiwan technical vocabulary, and checked the full translation against the source. Isolated Hugo output checks passed for both Chinese locales, including math, diagrams, code, examples, and references. Nine translations remain abridged and unreviewed; browser/full-site/publication checks remain pending. Ledger: current 4,892 / missing 1,081 / unreviewed 8,145.
+
+- Continued on 2026-12-01 with the Spanish deadlock translation: corrected overclaims on the Coffman conditions, unsafe states, database-specific behavior, timestamp protocols, starvation, and CPU use; added prevention tradeoffs, Banker request/safety steps, WFG victim recovery, livelock code/backoff, design guidance, and references. Isolated Hugo build and generated-page checks passed; eight translations remain abridged and unreviewed. Full-site/browser/publication checks remain pending. Ledger: current 4,893 / missing 1,081 / unreviewed 8,144.
+
+- Continued on 2026-12-01 with the French deadlock translation: corrected overclaims and expanded prevention tradeoffs, Banker safety/request checks, DB detection and victim recovery, Wait-Die/Wound-Wait, Ostrich tradeoffs, livelock/starvation, practical guidance, and references. Isolated Hugo build and generated-page checks passed. Seven translations remain abridged and unreviewed; full-site/browser/publication checks remain pending. Ledger: current 4,894 / missing 1,081 / unreviewed 8,143.
+
+- Continued on 2026-12-01 with the German deadlock translation: corrected overclaims, added prevention tradeoffs, lock-order code, Banker safety/request procedure and OS limits, database detection/recovery, Wait-Die/Wound-Wait, livelock/starvation, practical guidance, and references. Isolated Hugo build and generated-page checks passed. Six translations remain abridged and unreviewed; full-site/browser/publication checks remain pending. Ledger: current 4,895 / missing 1,081 / unreviewed 8,142.
+- Continued on 2026-12-01 with the Korean deadlock translation: corrected overclaims and expanded prevention, Banker safety/request logic, database-specific detection/recovery, timestamp protocols, livelock/starvation, practical guidance, and references. Isolated Hugo build and generated-page checks passed. Five translations remain abridged/unreviewed; full-site/browser/publication checks pending. Ledger current 4,896 / missing 1,081 / unreviewed 8,141.
+- Continued on 2026-12-01 with the Arabic deadlock translation: corrected overclaims on Coffman conditions, database behavior, timestamp schemes, Ostrich policy, and CPU use; added prevention tradeoffs, Banker request/safety steps, lock examples, recovery guidance, livelock/backoff, practical advice, and references. Isolated Hugo build and generated-page checks passed. Four translations remain abridged/unreviewed; full-site/browser/publication checks pending. Ledger current 4,897 / missing 1,081 / unreviewed 8,140.
+- Continued on 2026-12-01 with the Hindi deadlock translation: corrected overclaims on Coffman conditions, database behavior, timestamp schemes, Ostrich policy, and CPU use; added prevention tradeoffs, Banker request/safety steps, lock examples, recovery guidance, livelock/backoff, practical advice, and references. Isolated Hugo build and generated-page checks passed. Three translations remain abridged/unreviewed; full-site/browser/publication checks pending. Ledger current 4,898 / missing 1,081 / unreviewed 8,139.
+- Continued on 2026-12-01 with the Indonesian deadlock translation: corrected overclaims on Coffman conditions, database behavior, timestamp schemes, Ostrich policy, CPU use, and a stray foreign-language term; added prevention tradeoffs, Banker request/safety steps, lock examples, recovery guidance, livelock/backoff, practical advice, and references. Isolated Hugo build and generated-page checks passed. Two translations remain abridged/unreviewed; full-site/browser/publication checks pending. Ledger current 4,899 / missing 1,081 / unreviewed 8,138.
+- Continued on 2026-12-01 with the Portuguese deadlock translation: corrected overclaims on Coffman conditions, database behavior, timestamp schemes, Ostrich policy, and CPU use; added prevention tradeoffs, Banker request/safety steps, lock examples, recovery guidance, livelock/backoff, practical advice, and references. Isolated Hugo build and generated-page checks passed. Russian remains abridged/unreviewed; full-site/browser/publication checks pending. Ledger current 4,900 / missing 1,081 / unreviewed 8,137.
+- Continued on 2026-12-01 with the Russian deadlock translation: corrected overclaims on Coffman conditions, database behavior, timestamp schemes, Ostrich policy, and CPU use; added prevention tradeoffs, Banker request/safety steps, lock examples, recovery guidance, livelock/backoff, practical advice, and references. Isolated Hugo build and generated-page checks passed. All 12 available translations for this article are now reviewed; no Thai translation file exists. Browser/full-site/publication checks remain pending. Ledger current 4,901 / missing 1,081 / unreviewed 8,136.
+- Next queue item identified: `post/decompilation-reverse-engineering-control-flow-recovery-type-inference`. All 12 available translation files lack current review records; Japanese/English sources have eight major sections. Translation review has not started.
+
+- 2026-12-01再開。優先記事の次項目 `decompilation-reverse-engineering-control-flow-recovery-type-inference` について、日本語原文と英語版を全体照合し、逆アセンブルの決定不能性、SSA、型推論、DREAM、定数除算、難読化、LLMの断定を訂正。ドイツ語版は短縮稿を全体翻訳に置き換え、確認した誤りを修正して参考資料を追加。各言語のHugo単独ビルドとHTML内容（数式・Mermaid・コード・参考リンク）を確認。AI校閲記録は記事別台帳に保存し、台帳検査はcurrent 4,903 / missing 1,081 / unreviewed 8,134。この記事は英語・ドイツ語のみ確認済み。残り10翻訳、記事ブラウザー確認、全サイト検査と公開後確認は未完了。
+
+- 2026-12-01続行。逆コンパイル記事の簡体字・繁体字中国語版は原文の約7節だけの短縮稿だったため、全段階・制約・参考資料を補って全文を照合。繁体字版はOpenCC s2twpで地域変換後、用語と技術内容を確認。4言語（英・独・簡体・繁体）で個別Hugoビルドを実行し、生成HTMLの数式サポート・Mermaid・コード・文献を確認。残り8言語と公開確認は未完了。
+
+- 2026-12-01続行。スペイン語版も短縮稿を全節を含む内容へ拡張し、日本語原文と英語版を照合。断定過剰な型推論・コード/データ識別・DREAM・難読化・LLMの記述を修正し、参考資料を追加。スペイン語版の単独HugoビルドとHTML内容を確認。現在この優先記事の5/12翻訳を記録済み。
+
+- 2026-12-01続行。フランス語版の短縮稿を全文へ拡張し、日本語原文・英語版と照合して決定不能性、型推論、CFG、DREAM、定数除算、VM保護、LLMの誤断定を訂正。参考資料を追加し、フランス語単独Hugoビルドと生成HTMLを確認。この優先記事の6/12翻訳を記録済み。
+
+- 2026-12-01続行。ポルトガル語版を全文へ拡張し、日本語原文と英語版に照合。用語と過剰断定を直して文献を追加し、単独Hugoビルドと生成HTMLを確認。この優先記事では7/12翻訳のAI校閲と版ハッシュを記録済み。
+
+- 現在の累計（2026-12-01）：台帳検査 current 4,908 / missing 1,081 / unreviewed 8,129。逆コンパイル記事は英語・ドイツ語・スペイン語・フランス語・ポルトガル語・簡体字・繁体字の7/12翻訳を全文照合済み。アラビア語、ヒンディー語、インドネシア語、韓国語、ロシア語の5翻訳と、記事ブラウザー確認、全サイト検査、公開・公開後確認が残る。
+
+- 2026-12-01続行。アラビア語版を全節に拡張し、日本語原文・英語版と照合。Riceの定理、コード/データ識別、型推定、DREAM、定数除算、仮想化、LLMの記述を修正し、参考資料を追加。単独Hugoビルドと生成HTMLを確認。この優先記事は8/12翻訳を記録済み。
+
+- 2026-12-01続行。韓国語版を全文へ拡張し、原文・英語版との照合で技術的断定を訂正、文献を追加。韓国語の単独Hugoビルドと生成HTMLを確認。この優先記事は9/12翻訳を記録済み。
+
+- 2026-12-01続行。インドネシア語版を短縮稿から全文に拡張し、日本語原文と英語版を照合。技術的な断定を修正し参考文献を追加、単独HugoビルドとHTMLを確認。この優先記事では10/12翻訳を記録済み。
+
+- 2026-12-01続行。ヒンディー語版を全節に拡張し、日本語原文・英語版と照合。技術的断定を修正し参考資料を追加。単独Hugoビルドと生成HTMLを確認。この優先記事は11/12翻訳を記録済み。
+
+- 2026-12-01続行。ロシア語版を全文に拡張し原文・英語版と照合、確認した技術的な過剰断定を修正して参考資料を追加。単独Hugoビルドと生成HTMLを確認。優先記事の利用可能な12翻訳すべての意味・用語・数式・コード・リンク校閲を終えた。全言語の記事ブラウザー確認・全サイト検査・公開後確認は未完了。
+
+- 現在の全体台帳（2026-12-01）：current 4,913 / missing 1,081 / unreviewed 8,124。
+
+- 2026-12-02続行。`post/deep-learning-neural-network-mechanism` の日本語原文と利用可能な12翻訳を全節で照合。AIの「世界認識」やTransformerの「完全理解」と読める導入・見出しを修正し、用語・ReLU式・計算上の説明・Mermaid・参考文献を確認。独立Hugoビルドは13ロケールで成功し、日本語・アラビア語のブラウザー表示、Mermaid、アイキャッチ画像を確認。校閲者・日付・各版SHA-256・範囲・制約を `docs/translation-review/post/deep-learning-neural-network-mechanism/review.json` と記事別 `progress.json` に保存。公開と公開後確認は未実施。次の未完了項目は `post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/index.ja.md` (ar)。
+
+- 2026-12-02続行。次の記事 `post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide` の原文に、1977年の熱水域発見と1979年のブラックスモーカー観測の混同、生命起源・エンケラドス活動・固有種割合・発電実証の断定を確認。NOAA、NASA、ISA、査読論文、2026年の実海域実証資料を参照して原文の該当箇所と参考資料を修正し、アラビア語は冒頭と第1〜3節を修正。第4節以降のアラビア語欠落と他11翻訳の大幅な短縮、原文残部の科学的確認が未完了のため、**校閲記録は発行せず全翻訳を未校閲のまま維持**。13ロケールの独立Hugoビルドは成功。記事別進捗: `docs/translation-review/post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide/progress.json`。全体台帳は直近検査 current 4,925 / missing 1,081 / unreviewed 8,112（この未完記事の記録数は増やしていない）。
+
+- 2026-12-02再開。`post/deep-sea-hydrothermal-vent-ecosystem-chemosynthesis-guide` の日本語原文を確認し、SMS鉱床の金属説明、KOD1の採取地、酵素性能と圧力適応の断定を修正。アラビア語版は12節を照合して修正・記録し、旧7節の英語版は全12節へ置換して照合・記録。式9件と文献URL16件は原文と一致。Hugoで13ロケールの記事ページ生成を確認。この記事は利用可能な12翻訳のうち2件をAI校閲記録済み。残り10翻訳、全サイト検査、ブラウザー視覚確認、公開後確認は未完了。全体台帳 current 4,926 / missing 1,081 / unreviewed 8,111（再検査前）。
+
+- 2026-12-02続行。深海熱水記事の英語旧稿（7節）を全12節の翻訳へ置換し、簡体字旧稿（5節）も全12節に拡張。アラビア語・英語・簡体字について意味、用語、式、図、文献URLを照合し、修正後の版ハッシュと範囲・制約をAI校閲台帳に記録。式9件と参考URL16件が日本語原文と一致し、Hugoで利用可能な13ロケールの記事HTML生成を確認。この記事の記録済み翻訳は3/12、他9翻訳は未校閲。全体台帳 current 4,928 / missing 1,081 / unreviewed 8,109。全サイト・ブラウザー視覚・公開後確認は未完了。
+
+- 2026-12-02続行。深海熱水記事のロシア語旧稿を全12節に拡張し、意味・用語・図・数式9件・参考URL16件を日本語原文と照合。独立Hugoビルドで13ロケールの記事HTMLを生成し、日本語・ロシア語ページのタイトル・参考資料・図12件を確認。全12翻訳のAI校閲記録を完了（タイ語版は不存在）。残る全サイトの記事校閲・ブラウザー確認・公開後確認は未完了。全体台帳 current 4,937 / missing 1,081 / unreviewed 8,100。次の未確認記事は `post/deepfake_literacy`。
+- 2026-12-02続行。優先記事の最後 `post/deepfake_literacy` の日本語原文と利用可能な12翻訳を全体照合。GANと拡散モデルの断定、DCT式の正規化注記・1%領域マスク・L1特徴量名、rPPGコードのBGR/判定限界、C2PA来歴と署名の保証範囲を修正し、ロシア語・アラビア語の未終端コード例と不足していた処理も復元。数式4件、Mermaid3図、Python2例、共通参考資料4件を確認。隔離Hugo出力で13ロケールの記事HTMLを生成し、数式・図・参考資料、各記事ページの内部リンク44件が出力先にあることを確認。全サイト生成は長時間化したため記事HTMLの検証後に停止（全サイトビルド完了とは扱わない）。12翻訳のAI校閲者・日付・版ハッシュ・確認範囲・制約を証跡とともに台帳登録し、台帳検査は current 4,949 / missing 1,081 / unreviewed 8,088。人間による言語校閲、ブラウザー視覚確認、公開と公開後確認、残る全記事の校閲が未完了。次の未確認記事は `post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos`。
+
+- 2026-12-02再開。次の記事 `post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos` の日本語原文・英語版を対象に部分確認を開始。ポパーの反証可能性基準を疑似科学全体に一般化する誤り、結論内で「単一基準はない」としながら決定的境界を断定する矛盾、Kitzmiller判決の法的効果の誤記を確認し、日英双方を修正。SEPと米政府公開の判決本文を参考文献に追加した。日英とも記事全体の校閲は未完了、他11翻訳は章立てが大幅に短い。確認済み翻訳として台帳登録は行わず、記事別 `progress.json` に部分作業と残課題を記録。Hugo・ブラウザー・公開確認は未実施。
+
+- 2026-12-02続行。線引き問題記事の日英部分確認を進め、論理実証主義の有意味性基準と科学/疑似科学の区別、カルナップの特定の確証関数における全称命題の確率、ポパーの帰納批判と真理近似性の形式的欠陥、1919年日食観測の3データ群、登録レポートの限界、ラカトシュの比較枠組みを修正。Kitzmiller判決と結論の境界断定も先の再開で修正済み。SEP3項目、GovInfo判決、王立協会史料を参考文献に追加。日英とも見出しはH2=11/H3=19、図2件、文献番号連続を確認したが、数式・全節・リンクの完全照合は未完了。短縮稿の他11翻訳も未着手で、校閲台帳にcurrent記録は追加していない。記事別進捗のハッシュ・残課題を更新。
+
+- 2026-12-02続行。日英の数式を対照し、ベイズ式の背景知識 $B$ 表記を日本語版に揃え、ポパー/ラカトシュの方法論を尤度比最大化と完全同一視する断定、および事前確率を無条件に小さいとする説明を修正。日英それぞれの参考URLは5件で、見出し11/19、Mermaid 2件を確認。日本語側に欠けていたEllis–SilkのNature論文を文献一覧に追加。全式・図・全節・11翻訳の確認、記事ビルド、公開確認は未完了。校閲台帳は未更新（current 4,949 / missing 1,081 / unreviewed 8,088）。
+
+- 2026-12-02続行。ベイズ式の全記号の説明を確認し、背景知識 $B$ の条件付けを日英で統一。リスクある予測とベイズ尤度比の関係を同一視せず、事前オッズへの依存を説明するよう修正。日本語版の物理学論争節に引用されていたEllis–Silk論文を文献へ追加。数式は日英の構造を比較中で、全式の意味照合は未完了。記事校閲台帳・Hugo出力は未更新。
+
+- 2026-12-02続行。線引き問題記事の日英の再現性・弦理論節を出典に照らして修正。Open Science Collaborationの心理学3誌100研究の結果を対象群に限定し、統計的有意差36%、追試チームの主観評価39%、平均効果量約半分を別指標として記載。Begley–EllisのAmgen 6/53も試行された前臨床腫瘍学研究の事例として限定し、全がん研究への一般化を避けた。弦理論のランドスケープ・マルチバースは模型依存の論争であること、批判者の評価と合意事項を区別し、LHC未検出を弦理論全体の反証と同一視しないよう日英を修正。参考文献にOpen Science CollaborationとBegley–EllisのDOIを追加。記事別進捗ファイルの版ハッシュを更新したが、日英全文校閲は未完了で台帳未登録。他11翻訳も未校閲。Hugo出力・サイト全体・ブラウザー・公開後確認は未実施。
+
+- 2026-12-02続行。線引き問題記事の日英を追加校閲。2015年の再現性プロジェクトの複数評価指標（有意差36%、追試チームの主観評価39%、平均効果量約半分）を正確に区別し、研究対象の3誌100件に結論を限定。Amgen事例も報告された試行対象に限定。追試不一致を個別研究の誤り・不正の証明とみなさず、分析柔軟性と選択的報告の制度的懸念として記載。HARKingを探索的分析自体と混同しないよう修正。ポパーの1919年回想を英訳で日本語原文に揃えた。日英は引き続き部分確認で、記事全体・式・図・リンクの照合および他11翻訳は未完了。進捗ファイルの版ハッシュを再更新し、校閲台帳には登録していない。
+
+- 2026-12-02再開。`post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos` の日英6.1–6.3、比較表の一部、8.1–8.2を追加校閲。ファイヤアーベント/ガリレオの塔の議論・金星位相、ラウダンの線引き批判と家族的類似性、30C高希釈の範囲、p-hacking/HARKing/出版バイアス、McLean裁判後のLaudan–Ruse論争を一次資料・公的資料に照らして修正。日英参考文献と記事別部分進捗に記録し、版SHA-256を更新。全日英本文、比較表・8.3・数式/図/全リンクの校閲は未完了。他11翻訳は未着手で台帳には登録せず、`translationsReviewed=[]` を維持。
+- 2026-12-02再開・続行。線引き問題記事の日英比較表を修正し、Popperの補助前提、Kuhnの通常科学、Lakatosの暫定的な歴史比較、複数基準モデルを過度に単純化しない説明へ変更。弦理論節のEllis–Silk論考を原文に沿って穏当化し、結論で全体論・補助仮説の説明を断定しすぎないよう修正。Feynman講演の一次資料を参考文献に追加。版SHA-256を部分進捗に更新。全体校閲は未完了、日英の未読箇所と他11翻訳は残り、台帳は未更新。
+- 2026-12-02再開・スペイン語版へ着手。現存112行の抄訳を全体確認し、1919年日食とポパーの回想、デュエム・クワインの論理、海王星・水星の歴史、クーン/ラカトシュ/ラウダンの要約を修正。\forall/\negの数式破損を修復し、根拠の不明なポパー確証式を除去してベイズの事後オッズ式を修正。Mermaid図をスペイン語化し、出典を追加。数式制御文字とMarkdown差分チェックを通過。記事は依然抄訳で、日英原文にある大半の節・結論が欠落し、スペイン語版は未校閲のまま。校閲台帳には登録せず。スペイン語版SHA-256: 89c42714ba7f055ef8177995d3e1870cb46577cb77576a41be3c3d3b04276d26。
+- 2026-12-02再開。線引き問題記事のアラビア語・ドイツ語・フランス語・ヒンディー語・インドネシア語・韓国語・ポルトガル語・ロシア語・簡体字中国語・繁体字中国語で、壊れたLaTeX制御文字に加え、表のModus Tollens式の改行分断を各1件修復。エスケープ検査、ドル数式区切り数、10ファイルの `git diff --check` を確認し、各版SHA-256とAI修復者・日付・機械修復のみの範囲を記事別進捗に記録。これは意味・用語・全節の校閲ではなく、10翻訳はいずれも未校閲のまま。記事別台帳は未登録。
+
+- 2026-12-02続行。線引き問題記事の8.1節を日英対照し、本文が説明するLaudanへのRuseの応答に対して、日本語参考文献がRuseの別論文 “Creation Science Is Not Science” を誤って指していることをSAGEの書誌情報で確認。正しい “Response to the Commentary: Pro Judice” （1982, 7(41), 19–23, DOI 10.1177/016224398200700403）へ修正。AI確認者、日付、日英の版SHA-256、限定した確認範囲、根拠URLを記事別進捗に記録。記事全体・翻訳全体は未校閲で、台帳登録なし。
+
+- 2026-12-02続行。線引き問題記事の日英参考文献にある外部URL 21件を全件確認。直接HEADで2xx応答した12件に加え、TLS期限・自動アクセス制限で直接確認できなかった9件を、博物館・学術誌・出版社・公的機関のページで確認し、到達不能と断定できるリンクは見つからなかった。直接検査の制約と確認範囲、日英版ハッシュを記事別進捗に記録。本文中の全主張、内部リンク、全サイトのリンク検査は未完了。
+
+- 2026-12-02続行。線引き問題記事の1.1–1.2節を日英対照し、ベーコンの帰納法を単純列挙に還元する説明、ヒュームの論証があらゆる確率的支持を決着させるかのような断定、厳格な検証可能性基準を科学/疑似科学の完成した線引き基準と同一視する表現を修正。ベーコンの方法は自然史の組織化・段階的公理化・反例排除を含むこと、ヒュームの議論の射程に解釈差があること、厳格な検証主義と後の諸案を分けて記述。日英にStanford Encyclopedia of PhilosophyのBacon・induction problem・logical empiricism項目を追加。節確認のAI担当・日付・版SHA-256・範囲・出典を進捗に記録。重複した日本語語句も再読で修正。日英外部参考URLは合計23件で、新規3 URLを含む直接応答と前回制限URLの一次/機関ページを確認。記事全体と翻訳全体の照合は未完了、台帳未登録。
+
+- 2026-12-02続行。線引き問題記事2.2節を日英対照。日本語の「帰納の問題を回避し科学の合理性を救った」という結論先取りを削り、演繹論理の形式的非対称性と、前提・観察の実践的確立は別の方法論課題であるとの説明に英語版と揃えた。英語版のModus Tollens後の結論記号をTから定義済みの前提全体T*へ修正。Hと補助仮説を分離する論理式との整合、文面、差分検査を確認。AI校閲者・日付・正確な日英ハッシュ・限定範囲を進捗記録に追記。記事・翻訳全体は未完了で台帳未登録。
+
+- 2026-12-02続行。線引き問題記事2.1節を日英全体で対照。日本語の論理実証主義に対する袋小路という断定を除き、Popperが述べた「official opposition」はNeurathが呼んだと回想した表現に統一。Freud/Adlerの川の子どもの逸話をPopperの回顧的な方法論例として再構成し、心理学全体や現在の臨床研究への包括的判定ではない旨を明記。節末の日英差を解消し、反証可能性を経験科学の方法論的基準として説明。SEP Popper項目とPopper一次著作に基づくAI校閲の担当・日付・版SHA-256・確認範囲・限界を進捗に記録。日英記事全体および他翻訳は未完了で台帳未登録。
+
+- 2026-12-02続行。線引き問題記事3.1節を日英照合。Duhemの主張が元来は物理学の理論テストを対象としたことと、Quineがこれを知識体系全般へ拡張したことを明確化。「必要なら補助前提を変えて中心仮説を維持できる」という論理的可能性と、すべての変更が合理的・科学的に妥当だという主張を区別し、単独の決定実験への限界を実験の無効性と混同しない説明に修正。SEPのDuhem/科学理論の決定不全項目を追加し、日英参考文献を連番に更新。AI校閲者・日付・版SHA-256・範囲・限界を進捗記録に保存。日英外部参照25URLを確認。記事全体・他言語の意味照合は未完了で、翻訳台帳には未登録。
+
+- 2026-12-02続行。線引き問題記事3.2節の日英全文を史実・用語・訳文対応・Mermaid図まで照合。APSの海王星観測史、ValluriらのMNRAS史料分析、1894年Nature同時代資料で、1846年9月23日の発見、Mercury残差約38/約43秒角/世紀、Hallの指数2.00000016を確認。日本語の海王星支持説明の重複を削除し、ラカトシュの前進/退行判断は単独の補助仮説ではなく研究プログラムの時間的展開と新規予測の経験的裏付けを評価する旨、日英図を修正。「新規予測なし＝疑似科学」という機械的分類を除いた。AI校閲者・日付・日英版SHA-256・範囲・根拠・残課題を記事別進捗へ記録。日英の他節と10翻訳、サイト生成HTML・公開確認は未完了。校閲台帳未登録。
+
+- 2026-12-02続行。線引き問題記事4.1節を日英対照し、ポパーの規約主義的戦略、補助仮説の評価規則、アド・ホック性を原著とSEPに照合。補助仮説を単純な許可/禁止の二種類に分ける誤解、すべての例外を禁止する断定、単独例から分野全体を疑似科学と結論づける表現を修正。新体系は再検査すること、一般則として検査可能性を下げず高める修正を受け入れること、測定不能な一度きりの測定を誤りとする例外などを追加。日英の例を揃え、4.2導入もポパーが各アノマリーで即時棄却を命じたかのような誇張を修正。SEP「Prediction versus Accommodation」を文献38に追加。版SHA-256と範囲・証拠・限界を進捗に記録し、差分検査を通過。記事全体・他翻訳・公開検証は未完了、翻訳台帳未登録。
+
+- 2026-12-02続行。線引き問題記事4.2節の日英をSEP「Thomas Kuhn」とKuhnの『科学革命の構造』に基づき照合。パラダイムの広義（disciplinary matrix）/狭義（exemplars）、通常科学のパズル解き、アノマリーから危機・革命への条件、共約不可能性を確認。日本語が「中立的尺度で比較不可能」と断定していたため、比較自体は可能だが固定した中立的算法で理論選択が一意に決まるわけではない、と英語版およびSEPに合わせて修正。アノマリーが毎回危機を生むかのような表現も条件付きに調整し、SEP出典を文献39に追加。校閲者・日付・日英SHA-256・範囲・制約を進捗に記録。参考文献URL記録を現行27URLへ更新し、新規SEPページを閲覧確認。全記事・他翻訳・公開後確認は未完了、台帳未登録。
+
+- 2026-12-02続行。線引き問題記事4.3節の日英全文を、Kuhnの1965年コロキアム論文（1970年刊）とPopperの応答、SEP項目で照合。英語版の「Popperは占星術師もパズル解きに従事すると主張した」は一次資料に反し、削除。Kuhnは占星術を科学から除外する結論ではPopperに賛成し、理由（失敗予測の扱いと累積的パズル解きの有無）で異なると記述している。日本語の根拠が確認できない直接引用も、両者の判定はしばしば一致するが理由・過程が異なるという正確な要約に置換。Kuhn自身の留保（パズル解きは必要条件ではなく厳密な十分条件でもない）を日英両方に追加し、会議録中のKuhn/Popper論文を文献40–41に追加。AI校閲者・日付・日英SHA-256・確認範囲・残課題を進捗ファイルに記録。翻訳台帳未登録、他言語と記事全体の確認・公開検証は未完了。
+
+- 2026-12-02続行。線引き問題記事5.1節の日英をSEP「Imre Lakatos」「Thomas Kuhn」とラカトシュの1970年論文に照合。ラカトシュをポパー/クーンの単純な統合者と断定する表現と、クーンと素朴反証主義が静的な孤立理論観を共有していたという英語版の誤説明を削除。MSRPを、ポパーの反証主義を批判的に改訂し、理論系列の歴史的発展を方法論評価に取り入れた提案として整理。伝記の順序を修正し、1956年のハンガリー出国後にケンブリッジで研究、1960年にLSEのポパー学科の助手となったことを日英で統一。既存の文献37にあるSEP Lakatos項目を利用し、重複追加を回避。版ハッシュ・範囲・根拠・限界を進捗記録へ保存。参考URL確認を28URLに更新。記事全体・他翻訳・公開後確認は未完了、翻訳台帳未登録。
+- 2026-12-02続行。線引き問題記事5.2節の日英全文をラカトシュの1970年論文と1978年の方法論書に照合。ハード・コアを本質的に反証不能とする誤解、経験的検査が防御帯だけに向かうという単純化、ニュートンの研究が記述されたT1〜T4の固定手順を計画的に進んだとする未確認の歴史説明を修正。方法論上の暫定的な中核保持、補助仮説との組合せの検査、部分的に明示された積極的ヒューリスティックとして日英を揃えた。既存の文献6を使い重複文献は追加せず、校閲者・日付・日英版SHA-256・確認範囲・未確認範囲を記事別進捗へ記録。記事全体・他11翻訳は未校閲で台帳登録なし。サイト検査・公開後確認も未完了。
+- 2026-12-02続行。線引き問題記事5.3節の日英をラカトシュの1970年論文と既存の海王星史料に照合。理論的前進（新しい経験的内容）と経験的前進（その一部の裏付け）を区別し、一度のアド・ホック修正や失敗から科学/疑似科学を機械的に判定できないことを明記。ル・ヴェリエの予測について、海王星の見かけの位置は観測位置に近かった一方、軌道要素はすべて正確ではなかったと限定。英語版にあった学派全体を退行的と断定する列挙を削除し、評価が暫定的な歴史比較であると日英を統一。AI校閲者・日付・版SHA-256・範囲・残課題を記録。記事と他11翻訳の全校閲、ビルド、公開・公開後確認は未完了。
+- 2026-12-02続行。線引き問題記事6.2節の日英をLaudanの1983年一次論文とRuseの応答に照合。必要十分条件を求める線引きと「科学」ラベルを知識の信頼性の保証とみなすことへの批判、反証可能でも誤りうる主張を区別。英語版冒頭の「FeyerabendがLaudanに道を開いた」という因果関係を裏付けのない説明として削り、中立な導入に日英を揃えた。AI校閲者・日英SHA-256・確認範囲・制約を記事別進捗へ記録。翻訳校閲・全体検査・公開後確認は未完了。
+- 2026-12-02続行。線引き問題記事6.3節の日英、ベイズ式、クラスタ例、図を確認。日本語の理論/経験スコア例が分野全体を固定評価するように読めた箇所を、特定主張の評価とモデルの例示に限定し英語版と整合。Mermaid図が5.1節で退けたクーンとラカトシュの「統合」を因果矢印で再導入し、ファイヤアーベントとラウダンを同時代と読ませていたため、両図を因果を断定しない概念マップへ変更し各年を分けて記載。ベイズ事後式とH/E/B記号の説明は日英で一致、尤度比と反証主義の同一視はしていないことを確認。AI校閲者・日英SHA-256・範囲・制約を記録。翻訳校閲、記事全体・公開後確認は未完了。
+- 2026-12-02続行。線引き問題記事2.3節をポパー『探求の論理』、TichýとMillerの1974年論文、Popper『Objective Knowledge』改訂版の該当箇所に照合。日英に別々にあった降雨・占星術・重力レンズの例を整理し、反証可能性は論理的性質であり予測が外れる確率ではないこと、経験的内容の比較は潜在的反証者の単純な個数ではないこと、確証は検査実績の暫定評価であることを説明。真理近似性では、偽理論同士の比較に形式的欠陥があるという範囲に限定し、一次文献3件を日英文献表へ追加。修正後の版SHA-256、確認範囲・残課題を記事別進捗に記録。翻訳台帳はcurrent 0のまま。残る記事内容・全翻訳・サイト・公開後確認は未完了。
+- 2026-12-02続行。線引き問題記事の序論を日英照合し、ポパーが用語を「造語した」とする未確認の帰属と、科学を名乗る人々の動機を一律に断定する表現を削除。証拠の量と強さを区別し、海王星の予測成功とバルカン探索の不成功を対照例として本文の歴史叙述に揃えた。記事の構成案も日英一致を確認。AI校閲者・日英SHA-256・範囲・制約を記事別進捗に記録。全記事と全翻訳の確認、公開後検証は未完了。
+- 2026-12-02続行。線引き問題記事7章の比較表を日英照合。5枠組みの評価単位、基準、アノマリーへの応答、疑似科学の扱い、限界を各本文節と照らし、クーンのパズル解きを記述概念として、反証を前提の連言への課題として、ラカトシュを理論系列の歴史比較として保持していることを確認。単一の自動判定や共通スコアに見せない表現も確認し、現状維持。日英ハッシュ・確認範囲・限界を記事別進捗へ保存。記事全体・翻訳・公開検査は未完了。
+- 2026-12-02続行。8.1節を日英照合し、1982年のMcLean裁判がインテリジェント・デザインを扱ったという日本語版の誤りを修正。同裁判はアーカンソー州の創造科学法を対象とする。日英とも、裁判所が個別の法律・学区方針を憲法上判断したことと、哲学的な科学の定義を分けた。Overton判事の5特徴、Laudanの判決論拠への批判と結論への賛同、Ruseの応答、Kitzmiller判決の個別事案性を確認。一次判決への文献リンクを両版に追加。SHA-256・範囲・未完事項を記録。翻訳は未校閲のまま。
+- 2026-12-02続行。8.2節の日英をOpen Science Collaboration (2015) とBegley–Ellis (2012) の一次報告に照合。心理学3誌100研究の有意差97%/36%、平均効果量約半分、主観評価39%を区別し、前臨床腫瘍学のAmgen試行6/53は試行対象に限定。p-hacking、HARKing、出版バイアス、事前登録、Registered Reportsの説明と限界を確認。英語版だけの「詐欺師」表現と、引用対象から裏付けられない分野列挙を削除し、日英とも二つの限定された報告を扱う導入へ整合。進捗台帳の版SHA-256・範囲・制約を更新。翻訳と記事全体の確認、公開後確認は未完了。
+- 2026-12-02続行。8.3節の日英をDawidの非経験的理論評価論とEllis–Silkの2014年論考に照合。弦理論ランドスケープと模型依存のマルチバース、観測可能性への批判と合意の区別、LHC結果の制約範囲、NAA/UEC/MIAの主張者と限界が明確であることを確認。結論は日英で書き直し、「必要十分条件は存在しない」という日本語の断定を「単一の普遍的基準への合意がない」に修正。科学が必然的に真理へ漸近するとの日本語版だけの強い主張を削除し、個別主張の評価と制度的な誤り訂正に両版を揃えた。Feynman卒業式講演の短い引用と既存一次資料参照を確認。版ハッシュ・範囲・残課題を台帳記録。全記事・全翻訳・公開確認は未完了。
+- 2026-12-02続行。McLean判決本文の該当箇所を再照合し、裁判所がRuseの証言を「全面採用」したとする日本語と「重く依拠」とする英語を修正。判決はRuseその他の科学証人の証言を引用し、5特徴を掲げているという範囲に日英を限定。一次判決記録・日英ハッシュ・範囲を更新。
+- 2026-12-02続行。線引き問題記事のスペイン語版を日本語原文・英語版と照合し、序論と第1章（1.1–1.2）、第2章（2.1–2.3）を現行内容に合わせて拡張。ベーコン/ヒューム、ウィーン学団、ポパーの回想、日食データの留保、反証の論理、基礎言明・確証・真理近似性を翻訳し、数式を照合。第3章以降と参考文献は旧短縮稿で未完のため、スペイン語版は校閲済み翻訳として登録せず、版ハッシュ・確認範囲・残課題を進捗に記録。
+- 2026-12-02続行。スペイン語版の3.1節を日英原文と照合して全体へ拡張。Duhemの物理学上の主張とQuineの知識全体への拡張を区別し、惑星位置予測に含まれる補助仮説・初期条件、連言式から選言が導かれる数式、方法論的判断の必要性を翻訳。3.2節以降は短縮稿のままのためスペイン語を校閲済みにせず、版ハッシュ・範囲・残課題を記録。
+- 2026-12-02続行。3.2節の日英を再照合し、英語版だけに残っていたESP実験を使う戯画的なたとえを削除。海王星とバルカンの証拠上の違い、独立検証と新しい予測の有無で補助仮説を評価するという日本語版の論旨に揃えた。スペイン語版3.2節を全面翻訳し、天王星/海王星・水星/バルカン、38/43秒角の区別、1915年の説明、Mermaid図を照合。スペイン語は第4章以降と文献が未完のため未校閲。進捗ハッシュを更新。
+
+- 2026-12-02続行。スペイン語版第4章を日本語・英語の現行4.1〜4.3節に合わせて要約から本文へ拡張。ポパーの補助仮説と改訂後の再検査、クーンの通常科学・パラダイム・アノマリー・危機・共約不可能性の限定、占星術とパズル解きの歴史的議論およびクーン自身の留保を照合。SHA-256と確認範囲を進捗台帳へ記録。第5章以降と完全な参考文献・リンク確認は未完了のため、スペイン語翻訳は未校閲扱いを維持。
+
+- 2026-12-02続行。スペイン語版第5章の5.1〜5.3節を現行日英版に合わせて要約から本文へ拡張。研究プログラムの歴史的評価、ハード・コア/防御帯/両ヒューリスティック、理論的・経験的進歩、海王星例の限界を照合。SHA-256と確認範囲・根拠・未確認範囲を進捗へ記録。第6章以降と完全な文献表が未完了のため翻訳台帳には未登録。
+
+- 2026-12-02続行。スペイン語版第6章6.1〜6.3節を現行日英版と照合して拡張。ガリレオ史の留保、ラウダンの限定された批判、複数基準・家族的類似性、ホメオパシー高希釈例の条件、Pigliucciの例示図式、背景知識Bを含むベイズ式と解釈、Mermaid概念図を反映。SHA-256・範囲・根拠・残課題を記録。第7・8章と全文献は未完了、スペイン語翻訳は未登録。
+
+- 2026-12-02続行。スペイン語版第7章の5アプローチ比較表を現行日英表に基づき翻訳。評価単位、中心基準、アノマリー対応、疑似科学の説明、各枠組みの限界を照合し、確定的な一律チェックリストに見えない留保を維持。SHA-256・範囲・残課題を記録。第8章・結論・参考文献は未完了、翻訳台帳未登録。
+
+- 2026-12-02続行。スペイン語版第8章8.1〜8.3節と結論を現行日英版に照合して翻訳。McLean/Kitzmiller判決の事案限定、再現研究の標本限定、統計的有意差・主観評価・効果量の区別、分析柔軟性の条件付き説明、弦理論ランドスケープと模型依存のマルチバース、LHC制約の範囲、Dawid各論証の提案性、結論とFeynman引用を保持。版ハッシュ・範囲・根拠・残課題を記録。スペイン語文献表は短縮版のままなので未校閲、台帳未登録。
+
+- 2026-12-02続行。スペイン語版の短縮文献表を英語版と同じ45件へ差し替え、日本語・英語・スペイン語の31個の固有URL集合が一致することを確認。見出し構成も日英西ともH2 11件/H3 19件、スペイン語の数式区切りは偶数、Mermaidフェンス2組。URL到達性や本文引用との個別対応は未確認であり、構造確認を翻訳完了とは扱わない。SHA-256と範囲を記録。
+
+- 2026-12-02続行。文献45件・31固有URLを日英西で比較しURL集合の一致を確認。HEAD確認では19件が200、9件は403（アクセス制限のため到達性不明）、3件は実行環境のTLS証明書エラーで判定不能。確実な死活不良URLはこの確認では特定せず、12件は追加のブラウザ確認が必要と記録。記事進捗の古い「スペイン語要約」記述を修正し、スペイン語は本文・文献表が揃ったが翻訳台帳登録は未了、レビュー数0のまま維持。記事全体の最終監査、他言語、ビルド・公開・公開後確認は未完了。
+
+- 2026-12-10再開。線引き問題記事のスペイン語版は、本文・数式・Mermaid図・45文献の照合を終え、AI校閲として翻訳台帳に登録。12 URLは403/TLSエラーで接続状態不明と制限に明記。記事全体としては英語を含む他11翻訳、出力確認・公開後確認が残るため進捗は継続中。
+
+- 2026-12-10。優先1の中心極限定理について既存のレビュー証拠を現行原文・翻訳13版と照合し、全てのsourceHash/translationHashが一致、意味・用語・数式・Python・Mermaid・リンク各チェックとAI制限記載が揃うことを確認。en〜id等の12定義言語に加え、存在するthも対象に含む13件がすでに台帳でcurrentだった。CLIで既存証拠を再検証して記録を同期し、記事別進捗を13/13に整えた。確認日は既存記録の2026-11-27（thは11-28）を維持。サイト生成・全体リンク検査・公開・公開後確認は未完了。
+
+- 2026-12-10確認: 優先1〜3の各記事は、現存するen/zh-cn/es/ko/pt/zh-tw/hi/fr/de/ar/ru/id/thの13翻訳すべてでreview.json・台帳のAI校閲記録と現在ハッシュが一致。translation_reviews.py checkも通過。3記事別progress.jsonを13/13として揃えた。公開・公開後確認は未実施。
+
+- 2026-12-10。線引き問題記事の英語版について、2026-12-02付の序論〜結論・参考文献の節別照合記録が全範囲を覆い、現行JA/ENハッシュと一致することを再確認。45参考文献・31URL（19件200、9件403、3件TLS判定不能）と2図を含むAI翻訳校閲証拠へ統合し、英語を台帳登録。翻訳校閲は英西2/12、他10言語、サイト出力・公開・公開後確認が残る。
+
+- 2026-12-10。線引き問題記事の簡体字版を現行日英版に照合し、序論・第1〜3章（1.1〜3.2）を要約から本文へ拡張。帰納の正当化、検証可能性と線引きの違い、理論と補助仮説の連言、1919年日食3組の扱い、海王星の位置予測と未確認のバルカンの証拠差を修正。数式とMermaid図を翻訳。現在ハッシュ・範囲・未確認範囲を進捗へ記録。第4〜8章、結論、45文献は未完了のため台帳未登録。
+
+- 2026-12-10続行。線引き問題記事の簡体字版を日本語原文・校閲済み英語版と全体照合し、未収録だった第4〜8章・結論・参考文献45件を追加。序論〜8.3、比較表、9組の表示数式、Mermaid図2件、31固有URLを確認し、日英西とH2=11/H3=19/H4=2・URL集合が一致。現行版ハッシュを `docs/translation-review/post/demarcation-problem-science-pseudoscience-popper-falsifiability-lakatos/review.json` と台帳に記録し、`translation_reviews.py check` は current 4,954 / missing 1,081 / unreviewed 8,083 で成功。この記事のAI校閲は英語・スペイン語・簡体字の3/12、残り9翻訳、引用先と12件の外部URL到達性、ビルド・公開・公開後確認が未完了。直前の簡体字「第4〜8章等は未完了・未登録」という履歴はこの記録で更新された。
+
+- 2026-12-10続行。線引き問題記事の繁體中文（台灣）版を全体化し、校閱済みの簡體中文を翻譯基底としてOpenCC轉換した後、日本語・英語版と意味・用語を照合。典範、程序、解釋連結、再現性危機など地域用語を手直しし、序論〜8.3・比較表・結論・45文献・9組の表示数式・Mermaid 2図・31固有URLを確認。現行版をAIレビューとして台帳登録。この記事は英語・スペイン語・簡体字・繁体字の4/12、他8言語、外部リンク到達性、サイト出力・公開・公開後確認が未完了。台帳検査 current 4,954 / missing 1,081 / unreviewed 8,083。独立した台湾華語話者による校閱は未実施。
+
+- 2026-12-10続行。線引き問題記事の韓国語旧稿は3章構成で、ポパーの「反証後は中核理論を直ちに棄却」という過大な説明、ラカトスをポパーとクーンの単純な統合とする説明、科学と疑似科学を確定的に分類する表現が残っていたため、現行日英の本文全体へ拡張・修正。序論〜8.3、比較表、結論、45文献を照合し、数式9組、Mermaid2図、H2/H3/H4=11/19/2、31固有URL集合を確認。英語3.2節の重複段落も削除して版ハッシュとレビュー台帳を更新。韓国語をAIレビューとして登録。記事は5/12言語、他7言語と引用先・12 URL到達性の追跡、サイト出力・公開・公開後確認が残る。全体台帳 current 4,954 / missing 1,081 / unreviewed 8,083。
+
+- 2026-12-10続行。線引き問題記事のポルトガル語版を現行日本語原文・英語版と全体照合し、序論〜8.3・比較表・結論・45参考文献を確認。9組の表示数式、Mermaid図2点、H2/H3/H4=11/19/2、31固有URL集合の一致を確認し、壊れていたMermaidフェンスを修復。AI校閲者・日付・原文/翻訳ハッシュ・確認範囲・制限をレビュー証拠と台帳へ記録。この記事は6/12言語、残り6言語。独立したポルトガル語話者の確認、引用先の個別対応・12件の外部URL到達性、ビルド・公開・公開後確認が未完了。
+
+- 2026-12-10続行。線引き問題記事のドイツ語序論だけを現行日英原文と照合。17歳のポパーが1919年日食観測を直接体験したとする旧稿の誤った因果的逸話を除き、科学/疑似科学の実務的な線引き、海王星とバルカンの対照、複数基準の論旨を現行序論に合わせて修正。AI担当・原文/翻訳の現行ハッシュ・確認範囲と残課題を部分記録に追加。第1〜3章も短縮稿で、第4〜8章・結論・文献が欠落しているため、ドイツ語は未校閲のまま台帳に登録していない。
+
+- 2026-12-10続行。線引き問題記事のドイツ語全訳候補を作業用に生成。原文と章見出し、Mermaid 2図、数式、31 URL集合、45参考文献を構造上対応させ、序論と第1章は日英原文に基づき手校閲。候補の残り（第2〜8章・結論・用語・ドイツ語圏向け表現・図ラベル）は機械翻訳主体で未確認のため公開本文へ反映せず、校閲台帳にも登録しない。候補ハッシュと範囲・残課題を記事別進捗へ記録。
+
+- 2026-12-10続行。線引き問題記事のドイツ語作業候補について、序論・第1〜3章（1.1〜3.2）を日英の現行版に基づいて手校閲。1919年の測定結果の留保、ポパーの反証可能性・論理式、基礎言明/確証/真理近似性の用語、デュエム=クワイン連言と選言、海王星・バルカンの数値を整理し、第3章Mermaid図を独語化。候補は全11H2/19H3、数式区切り偶数、図2点、URL集合31件。第4〜8章・結論と全体言語校閲が残るため候補は公開本文に反映せず、ドイツ語は台帳未登録。現行日英原文・候補ハッシュと制限を記事進捗へ追記。
+
+- 2026-12-10続行。ドイツ語全訳候補の第4・5章も日英現行版に照らして手校閲。クーンの通常科学・パラダイム・理論負荷性・共約不可能性と、ラカトシュのハードコア/保護帯/負・正のヒューリスティック、理論的/経験的進歩性、判定の暫定性を修正。候補は11 H2/19 H3、図2件、31 URL、参考文献45件、数式区切りは偶数。第6〜8章・結論等が未校閲のため公開本文へ未反映・台帳未登録。原文・候補の現行ハッシュ、範囲、残課題を記事別進捗に更新。
+
+- 2026-12-10続行。線引き問題記事のドイツ語版を全体化し、序論〜8.3・比較表・結論を現行の校閲済み英語版（同じ日本語原文ハッシュに結び付いたAIレビューあり）に照合して全節を手校閲。誤訳だった30 °C表記を30C希釈へ訂正し、ポパーの論理、Kuhn/Lakatos、判決、複製研究の母数・指標、物理学上の留保を整理。Mermaid図2点を独語化。H2/H3=11/19、表示数式9組、参考文献45件、固有URL31件の日英日集合一致を確認。AIレビュー証拠と現在ハッシュを台帳用review.jsonへ記録し、ドイツ語本文に反映。人の独語校閲、12 URLの到達性/引用と主張の個別監査、サイトビルド・公開・公開後確認は未完了。この記事は7/12言語でAIレビュー記録が現行、残り5言語。
+
+- 2026-12-10台帳同期後の検査。翻訳レビューCLIは current 4,956 / missing 1,081 / unreviewed 8,081。ドイツ語本文末尾の余分な空行を整えたため、本文・証拠・台帳・進捗の翻訳ハッシュとevidenceHashを同期し直した。
+
+- 2026-12-10続行。線引き問題記事のフランス語候補は全体構造（H2/H3=11/19、表示数式9組、Mermaid図2点、参考文献45件、固有URL31件）を日英版と照合。序論・第1章を手校閲し、第2〜3章の一部の論理説明・単位・タグも修正。2図を仏語化し、後半を含め検出した複数の機械翻訳由来の語句を訂正。候補ハッシュと確認範囲・制限をprogress.jsonへ記録。第2〜8章・結論の意味/用語/文体の全体校閲、参考文献表示、引用とURLの到達性が未確認のため、候補は公開本文へ反映せず台帳未登録。人の仏語校閲、ビルド・公開・公開後確認も未完了。
+
+- 2026-12-10続行。線引き問題記事のフランス語版を全体照合し、機械翻訳由来の語句・式ラベル・章タイトルを修正。30C希釈を摂氏表記から訂正し、Duhem-Quineの推論、Popper/Kuhn/Lakatosの限定、Laudanの判決論、再現性指標、弦理論の留保、結論の研究者バイアスと制度的訂正を現行日英版に合わせた。序論〜8.3・比較表・結論、Mermaid図2点、表示数式9件、参考文献45件、日英仏で31固有URL集合一致を確認。AIレビュー者・日付・原文/翻訳版ハッシュ・範囲・制限をreview.jsonと台帳に記録。CLI検査 current 4,957 / missing 1,081 / unreviewed 8,080。仏語ネイティブによる校閲、12件の外部URL到達性と引用の妥当性、生成サイトの確認・公開・公開後確認は未完了。線引き問題記事は8/12言語がcurrent、残り4言語。
+
+- 2026-12-10続行。線引き問題記事のロシア語全体候補を現行英語版から生成し、HTML強調タグを保持する方式へ切り替えて空タグと英語段落の混入を解消。H2/H3=11/19、表示数式9件、Mermaid図2点、文献45件、固有URL31件の構造・URL集合を確認。序論・第1〜3章と、ホメオパシー30C、判決説明、複製研究/HARKing、結論などの意味を部分修正。候補ハッシュ・範囲・制限をprogress.jsonへ記録。第4〜8章等の意味・用語・ロシア語全体校閲が未完了のため、公開本文に反映せず台帳未登録。ネイティブ校閲、ビルド・公開・公開後確認も未完了。
+
+- 2026-12-10再開。優先記事は9/12言語が現行レビュー済み。ロシア語を本文・証跡・台帳間で同期し、CLI検査は current 4,958 / missing 1,081 / unreviewed 8,079。インドネシア語は英語版から全章候補を作成し、見出し32件・表示数式9組・Mermaid 2図・参考文献45件・URL31件の構造を照合、確認できた用語誤訳を一部修正した。全体の意味・用語校閲は未完了のため候補のまま保存し、本文反映・校閲台帳登録はしていない。アラビア語・ヒンディー語と全サイトの残り翻訳、ビルド・公開・公開後確認が未完了。
+
+- 2026-12-10続行。インドネシア語候補の第4〜5章を英語版と照合し、クーンのパラダイム/通約不可能性、パズル解決の必要十分条件、ラカトシュのハードコア/保護帯/ヒューリスティックの誤訳を修正。候補ハッシュと範囲を記事進捗へ更新。第6〜8章・結論を含む全体意味校閲は未完了、公開本文・台帳へ未反映。
+
+- 2026-12-10続行。インドネシア語候補の第6〜8章・結論と比較表を原文照合し、ファイエアーベント/ラウダン、ベイズ節、Overton判決、再現危機、物理学の主要な誤訳を修正。構造再検査で日英の見出し32件、表示数式9組、図2点の辺構造、参考文献45件、31 URL集合が一致。全文の意味・用語校閲は未完了のため候補のまま、本文/台帳には未反映。
+
+- 2026-12-10続行。インドネシア語候補の序論〜第3章を追加照合し、帰納の問題、検証可能性/確認可能性、Popperの反証可能性、書名・論理式・Duhem–Quineの推論を修正。候補は全章で一部の誤訳を修正した段階にとどまり、全文の自然さ・意味照合は未完了。現行英語原文/候補のハッシュ、範囲・制限を記事別進捗に記録。
+
+- 2026-12-10続行。インドネシア語候補第1〜3章を追加校閲。ポパーの潜在的反証者集合が空でないという要件を、機械訳で逆転していた「空である」から修正。1919年日食の光偏向・ニュートンの粒子説用語と単位、書名、科学/疑似科学の用語を修正し、候補slugが公開URLと異なっていた点も復元。候補はなお全面レビュー未了でライブ反映・台帳登録なし。
+
+- 2026-12-10続行。英語版第3.1節にあった論理式の誤記を日本語原文に合わせて修正し、英文レビュー証跡と台帳ハッシュを同期。インドネシア語候補でも、初期条件の否定記号、Duhem–Quineの前提集合、惑星軌道の歴史説明と単位を修正。候補は未完成・未台帳登録のまま。構造再検査で見出し32、数式9組、Mermaid辺構造一致、文献45、URL31集合一致、slug一致を確認。
+
+- 2026-12-11続行。インドネシア語候補3.1–3.2、4.1、6.1–6.3を日英で追加照合。補助仮説/初期条件の論理、海王星・水星の数値と単位、ポパー用語、ガリレオ事例、ラウダンの批判、Bayes factorとposterior oddsの訳を修正。全体レビューは未完了なのでライブ本文/台帳には未反映。構造・数式・Mermaid・参考文献・URL・公開slugを再検査し、候補ハッシュを進捗へ更新。
+
+- 2026-12-11続行。インドネシア語候補4.1、6.2–6.3、8.1–8.3を追加照合し、補助仮説の例、ラウダンの批判、家族的類似性/クラスター基準、Bayesの事後オッズ、裁判条項の訳語、再現危機、マルチバースの表現を修正。構造と参照集合を再確認。全意味レビュー未完了のため候補のまま。
+
+- 2026-12-11続行。インドネシア語候補4.2–4.3と5.1–5.3を追加照合し、クーンの通常科学・共約不可能性・パズル解決条件、ラカトシュのハードコア/保護帯/ヒューリスティック/問題移行の訳を整えた。候補全体の意味・用語レビューはまだ完了していない。候補ハッシュと確認範囲を更新。
+
+- 2026-12-11続行。インドネシア語候補の第1章・第2章・第7章・結論を日本語原文および英語版と再照合し、帰納の問題、ポパーの事例と反証可能性、クーンの通常科学、Duhem–Quine表現、反証となる観察と研究慣行の説明を修正。候補ハッシュを更新し、未校閲・未公開の状態と残作業をprogress.jsonに維持。
+
+- 2026-12-11続行。インドネシア語候補の第3章を英語版と追加照合。初期・境界条件、天王星の異常、近日点移動の訳語を整え、相対論的寄与とバルカン仮説の位置付けを明確化。式・図・URLを保持し、候補ハッシュを再記録。
+
+- 2026-12-11続行。インドネシア語候補の第4〜5章を英語版と意味照合。クーンの歴史的説明・共約不可能性、ラカトシュのハードコア、肯定的ヒューリスティック、進歩的問題移行、海王星の事例の訳を修正。全節の校閲は未完了であり、候補のまま維持。
+
+- 2026-12-11続行。第6章のラウダンの証拠上の根拠への批判、検査に失敗した主張の意味、複数基準モデルとベイズ事後説明の訳を明確化。数式とMermaid構造は変更せず、候補ハッシュを更新。
+
+- 2026-12-11続行。第8章を英語版と再照合し、再現率の36%・39%・効果量が別々の指標だと明確化し、multiverseの未翻訳表現を修正。候補ハッシュを再記録し、全記事の校閲完了前として維持。
+
+- 2026-12-11記録。線引き問題記事のインドネシア語全訳を日本語原文・校閲済み英語版とAI照合し、確認箇所を修正して本文へ反映。45参考文献・31 URL一致、32見出し、数式9組、Mermaid図2件を確認。Codex (AI)・確認日・正確な版ハッシュ・確認範囲・未確認URL等の制限をreview.jsonと中央台帳へ記録。translation_reviews.py check: current 4,959 / missing 1,081 / unreviewed 8,078。アラビア語・ヒンディー語とビルド・公開・公開後確認は未完了。
+
+- 2026-12-11続行。対象優先記事のアラビア語版・ヒンディー語版を棚卸し。英語版32見出しに対し各4見出しのみ（AR 17,642 bytes、HI 27,514 bytes）で、大幅に省略されているため、校閲だけでなく全訳の補完が必要。両言語は未確認・未登録のまま。優先記事はインドネシア語を含め10/12確認済み。
+
+- 2026-12-11続行。アラビア語版の現状は4見出しで全訳の要件を満たさず、内容にも1919年のポパーと日食、反証の論理、ネプチューン発見・水星近日点に関する過剰断定を確認。未公開の候補を作成し、日食観測・補助仮説・38/43秒角・観測者の説明を修正。未完了としてprogress.jsonに記録し、台帳には追加していない。
+
+- 2026-12-11続行。ヒンディー語版は4見出しで全訳を欠き、日食をポパーが直接経験したとの誤記、単独反例による絶対的棄却、出典にないポパーの数式、Kitzmiller判決を複数基準の標準とする誤記を確認。未公開候補で該当箇所を修正し、未完了・未登録として記録。
+
+- 2026-12-11続行。ヒンディー語候補でクーンの通常科学を「異常を無視する」としない表現にし、ラカトシュの進歩的／退行的プログラムを機械的な科学／疑似科学判定から切り離した。ラウダン後の複数基準モデルを一案として記述し、AI候補ハッシュをprogress.jsonと同期。アラビア語・ヒンディー語とも全訳補完・全体校閲は継続中。
+
+- 2026-12-11続行。アラビア語・ヒンディー語の未公開候補に第4章を全訳追加。ポパーの方法論的規則、補助仮説、クーンの通常科学・パラダイム・占星術論の留保を原文に沿って記述。ヒンディー語候補で重複した第4章を除去。両候補のハッシュと未完了範囲を進捗台帳に更新。
+
+- 2026-12-11続行。アラビア語・ヒンディー語の候補に第5章を追加。研究プログラムの歴史的評価、ハードコアと保護帯、否定的／肯定的ヒューリスティック、進歩的／退行的な問題移行を両言語で訳し、機械的な分類にならない原文の留保を保持。両候補の版ハッシュと未完了範囲を更新。
+
+- 2026-12-11続行。アラビア語・ヒンディー語候補に第6章と第7章の比較表を追加。ファイアーベント、ラウダン、複数基準モデル、30C希釈例、ベイズ評価の留保を翻訳。完全校閲前の候補として維持し、版ハッシュ、未訳箇所、未検査項目をprogress.jsonに記録。
+
+- 2026-12-12続行。優先記事に続き `design-patterns-modern-practices` の日本語原文と12言語を全文照合。GoF複雑度の根拠のない式、Strategy/Command・Visitor/ADT・Singleton/DIの過度な一般化、Monadと副作用の説明、GoF Decoratorと`@`言語機能の混同を修正。Kotlin Flowのスコープ不備とRustの関数外`let`を直し、数式・コード・内部リンク・図を照合。13言語ページの分離Hugoビルドとcanonical/hreflangを検査し、AI校閲者・日付・版ハッシュ・範囲・制限を記録。台帳検査: current 4,997 / missing 1,081 / unreviewed 8,040。ネイティブ校閲、全体ビルド・公開・公開後確認は未完了。次は優先キューの `diagonalization-and-jordan-normal-form`。
+
+- 2026-12-12続行。`diagonalization-and-jordan-normal-form` の原文と全翻訳を棚卸し。英語・スペイン語・簡体字中国語は全章が揃うことを確認して全文校閲し、残る9言語は複数章・数式が省略された短縮版と確認したため台帳に登録せず。基底体の条件、最小多項式とJordanブロック、SVDの実数/複素数の違い、Markov/PageRankの説明、制御系でのJordan鎖の結合、SciPy複素Schur分解の説明を原文と完全版へ修正。Python AST構文検査と13言語ページの分離ビルド、canonical/hreflang、コード・図・内部リンクを確認。英・西・簡体字のみAI校閲者・日付・版ハッシュ・制限を記録。他9言語の全訳補完と校閲、全体ビルド・公開・公開後確認は未完了。
+
+- 2026-12-12続行。数理記事のドイツ語・フランス語・ポルトガル語版に欠けていた節・数式・例を補い、原文と全章照合。対角化例、Jordan鎖と指数関数、最小多項式、SVD、Markov過程、量子力学・制御系を整え、Schurコードの説明を修正。Python AST構文検査と更新版の13言語分離ビルド、canonical/hreflang・図・コードを確認。ドイツ語・フランス語・ポルトガル語のAI確認日・版ハッシュ・範囲・制限を台帳に記録。数理記事は6/12翻訳を確認済み、残るar/hi/id/ko/ru/zh-twは不完全のため未校閲・未登録。全体台帳: current 5,003 / missing 1,081 / unreviewed 8,034。
+
+- 2026-12-12続行。`diagonalization-and-jordan-normal-form` のアラビア語・ヒンディー語・インドネシア語・韓国語・ロシア語・繁體中文の短縮版を補完して原文と照合し、全12翻訳のAI校閲を完了。数式・用語・Python例・同一言語内部リンクを確認し、AI校閲者、確認日、照合版ハッシュ、範囲、制限を各言語の証跡と中央台帳に記録。全サイトHugo v0.139ビルド成功（一時出力、13記事ページのlang/canonical/14固有hreflang/図/コード確認）。JSONホームレイアウトとポルトガル語テーマUI文字列の警告あり。台帳check: current 5,009 / missing 1,081 / unreviewed 8,028。公開・公開後確認、ネイティブ校閲、外部リンク応答確認、コード実行は未完了。次の未校閲記事は `diophantus`。
+
+- 2026-12-12続行。次キューの `diophantus` を史料と照合。生没年の推定、約130問という数え方、未知数の記号、ヒュパティア注釈の帰属、アラビア語訳、84歳の墓碑銘、フェルマー最終定理の証明・出版年を確認。日本語原文と英語版を修正し、各版の候補ハッシュと未確認範囲を `docs/translation-review/post/diophantus/progress.json` に記録。残る11翻訳は未校閲のまま。全訳反映・照合、台帳記録、検査は継続中。
+- 2026-12-12続行。`diophantus` の日本語原文と12翻訳を全章照合。生没年「200–284」の不確実性、アレクサンドリア図書館利用・バビロニア影響の未確証、約130問の対象、ディオファントス記号と現代例の区別、ヒュパティア注釈の帰属、アラビア語訳の伝承を修正。後世の『ギリシャ詞華集』14.126の詩を実際の墓碑・生涯の証拠とせず、息子誕生前の5年を式と説明に明記して84の算術を一致させた。フェルマー最終定理の1993年発表・ワイルズとテイラーの修正・1995年出版、線形ディオファントス方程式の係数条件も全言語で確認。全13版で見出し構成・式・Mermaid図を確認し、投稿内部リンク167件の欠落なし。全体Hugo v0.139 extended build成功（594,893ms、一時出力）；13言語のlang/canonical 1件/固有hreflang14件/Mermaid 2件を確認。JSONホームレイアウトとポルトガル語テーマ文字列の既存警告あり。AI校閲証跡・版ハッシュを保存し、全12翻訳を台帳に登録。台帳check: current 5,021 / missing 1,081 / unreviewed 8,016。ネイティブ校閲、全外部リンク応答確認、公開・公開後確認は未完了。
+
+- 2026-12-12続行。`docker-container-architecture-usage` の日本語原文と12翻訳を全7節・5小節で照合し、歴史的コンテナ輸送、VM/コンテナの隔離、namespaces/cgroups、イメージレイヤーと永続化、Docker Engine/OCI/Kubernetesの説明を修正。1956年の58台の出典を米連邦準備制度の論文に追加し、リソース制約にDocker公式資料を追加。両Mermaid図を全13版で確認・翻訳し、分離Hugo v0.139 extended build成功（13ページ、canonical 1件・固有hreflang14件・Mermaid 2件・新規引用出力を検査）。AI校閲者・確認日・各版SHA-256・範囲・制限を証跡と中央台帳へ登録。`translation_reviews.py check`: current 5,045 / missing 1,081 / unreviewed 7,992。ネイティブ校閲、全外部リンク検査、全体ビルド・公開・公開後確認は未完了。次の優先キューは `docker-container-namespace-cgroups-layers`。
+
+- 2026-12-12続行。次の `docker-container-namespace-cgroups-layers` を開始。原文・英語版を通読し、フランス語版も確認中にコードフェンス破損5件と欠落数式を見つけて修復。VM隔離の絶対視、コンテナの「ミリ秒起動」、namespaceを6種に限定する説明、cgroupsのネット帯域制御、OverlayFSを常用前提にする説明、Dockerfile各命令のレイヤー化、distrolessの安全性、Kubernetesが整数計画を解くとの記述を原文・英語・フランス語で修正。Docker、Linux、Kubernetesの一次資料を追加し、二値変数を含む配置モデルとDockerネットワーク図も修正。記事のみのHugo分離ビルド成功（13ページのcanonical 1件・固有hreflang14件・Mermaid5件を確認）。他9言語は未校閲であり、どの翻訳も中央台帳へ記録せず。`docs/translation-review/post/docker-container-namespace-cgroups-layers/progress.json` に部分作業と残課題を記録。全体台帳件数はこの段階では据え置き。
+
+- 2026-12-12続行。`docker-container-namespace-cgroups-layers` の日本語原文と全12翻訳を全文照合。VM/コンテナの隔離境界、namespaces、cgroups v1 `blkio` / v2 `io`、OverlayFS/backend、Dockerfileレイヤー、Dockerネットワーク、distroless、Kubernetesスケジューラーの説明を修正。仏語のスケジューラー誤説明、アラビア語・ロシア語のcopy-up逆矢印、複数言語のbackend固有保存先例、全訳の結論重複を修正。13版の数式・コード・5図のトポロジーを照合し、15リンクの集合を一致させ、6件の言語別内部リンクがすべて存在することを確認。Hugo v0.139.0 isolated build成功（724ms）、13ページのlang/canonical 1件/固有hreflang14件/Mermaid5件を確認。AI校閲者・確認日・原文/訳文SHA-256・照合範囲・限界を記録し12翻訳を台帳登録。`translation_reviews.py check`: current 5,057 / missing 1,081 / unreviewed 7,980。ネイティブ校閲、外部URL全面確認、全体ビルド・公開・公開後確認は未完了。次の未校閲記事は `dockerローカル開発環境構築`。
+
+- 2026-12-12続行。`dockerローカル開発環境構築` の日本語原文と12翻訳を校閲。再現性の完全一致・冪等性・cgroups/OOM・UnionFS/ストレージバックエンド・メモリ容量式・イメージサイズと安全性の過剰断定、volumeの性能/削除、`.env`補間と秘密情報、ローカル遅延、Dockerfileレイヤー/キャッシュ、pruneによる削除、UID/GIDのOS差を修正・限定。全言語でVS Code表記と導入/結論を整え、`.dockerignore`例を追加し、危険な`docker system prune -a --volumes`例を確認後の対象別クリーンアップに置換。ヒンディー語の無関係な内部リンクを修正。6表示数式、10フェンス（8コード・2 Mermaid）、Compose YAML/Dev Container JSON、図のトポロジーを照合。記事内83内部投稿リンクは全て翻訳ページが実在。Docker公式6 URLを開いて確認。Hugo v0.139.0 extended の記事限定ビルド成功、13言語ページのlang/canonical1/固有hreflang14/Mermaid2を確認。孤立ビルド警告15件（検索・アーカイブ・JSON homeレイアウトとポルトガル語テーマUI文字列）が残る。Codex (AI)、2026-12-12、原文/各訳のSHA-256、確認範囲・未検査事項を`docs/translation-review/post/dockerローカル開発環境構築/review.json`と`progress.json`に記録し12翻訳を台帳登録。`translation_reviews.py check`: current 5,069 / missing 1,081 / unreviewed 7,968。Docker/Compose未導入のためコンテナ起動・コマンド実行は未確認。ネイティブ校閲、その他外部URL全面確認、サイト全体ビルド・公開・公開後確認も未完了。次に台帳状態を確認する記事は`central-limit-theorem`。
+
+- 2026-12-12続行。`central-limit-theorem` をキューで再確認。原文と13翻訳（英・アラビア・独・西・仏・ヒンディー・インドネシア・韓国・葡・露・簡体字・繁體中文・タイ語）のレビュー証跡と台帳記録がすでに存在し、現行版ハッシュ13件が一致、`translation_reviews.py check`でもcurrentとして検証されたため重複校閲は行わず。progress.jsonがin_progressなのは生成検査・公開後確認が全体未完了であることを示す。次の未校閲優先記事は`domain-driven-design-ddd-ubiquitous-language`。
+
+
+- 2026-12-12続行。`domain-driven-design-ddd-ubiquitous-language` の日本語原文と12翻訳（ar/de/en/es/fr/hi/id/ko/pt/ru/zh-cn/zh-tw）を全文照合。Evansの出典にない直接引用をパラフレーズへ変更し、共通語彙が誤解をなくす、用語をコード識別子へ逐語反映する、全体モデルは必ず失敗する、DB設計とTransaction Scriptは罠である、コンテキスト境界が高凝集・低結合なマイクロサービスを保証する等の断定を全訳で修正。顧客退会時に契約終了するコード例は業務仮定と明記。DDD Reference、Microsoft Learn、Martin Fowlerの根拠を追加。13版でH2/H3=7/2、TypeScript一致、MermaidのA→B/B→C/B→D構造一致を確認。Hugo v0.139.0 extended isolated build成功、13ページ全てlang/canonical1/hreflang14を確認。警告15件は検索・アーカイブ・JSON homeレイアウトとポルトガル語テーマ文字列の既存項目。Codex (AI)、2026-12-12、原文/翻訳SHA-256、確認範囲/限界を記事別review.jsonとprogress.jsonに記録し12訳を中央台帳へ登録。`translation_reviews.py check`: current 5,081 / missing 1,081 / unreviewed 7,956。人による各言語ネイティブ校閲、全外部URLと見出しフラグメントの全面検査、Mermaidのブラウザ描画、全体本番ビルド、公開・公開後確認は未完了。 次の未確認候補: `doomsday-argument`（言語 `en`、priority 3、unreviewed）。
+
+
+- 2026-12-12続行。優先キューの次記事 `doomsday-argument` を開始。日本語・英語の全8節を通読し、全13版の見出し・数式・コードフェンス数を比較した。仏語版は5 H2/5 H3・数式4件で、他版の8節・数式群に対応しない独自短縮稿。葡語版は第5〜7節などに意味をなさない機械翻訳文が大量にあり、再構成が必要と判明。原文では約99%のベイズ例とゴットの95%区間が実際の滅亡予測のように断定され、SIAの説明、出生数・種の年代に留保不足、2024年閉鎖済みのFuture of Humanity Instituteを現存機関のように記載。PRB、Smithsonian、NatureのGott論文、Nick Bostrom FAQ、FHI公式閉鎖告知を調査。日英基準稿の修正を着手したが、翻訳・図表・式・リンクの全体照合と証跡登録は未完了。現時点で台帳登録なし。記事進捗 `docs/translation-review/post/doomsday-argument/progress.json` に確認範囲と残課題を記録。
+
+- 2026-12-12続行。`doomsday-argument`の日英基準稿を修正。Copernican Principleと観測者選択仮定を分離し、壺の例の事前確率依存、有限Bayesモデルの99%値、SSA/SIAの前提、Gottデルタt法の95%区間の条件を明記。人口総出生数のPRB 2022概算約1,170億人、SmithsonianによるHomo sapiens少なくとも約30万年に更新し、残存期間を約7,692〜1,170万年へ再計算。ベルリンの壁の回顧例を校正の証拠とする表現を弱め、デルタt図の誤った2.5%区分、Homo sapiens限定と滅亡の混同、SIAの「可能な観測者」説明を修正。Oxford FHIの現存表記を削除。日英各H2=9/H3=2、数式14件（delimiter28）、Mermaid3図を確認。計算検算: 0.990099、8/39〜8×39=0.205〜312年、300,000/39〜39×300,000=7,692〜11,700,000年。`git diff --check`通過。翻訳は全て未校閲で台帳未登録。仏語版は独自短縮構成、葡語版は複数節の壊れた機械翻訳のため全面再構成が必要。
+
+- 2026-12-12続行。`doomsday-argument`の仏語・葡語版を9節構成へ再構成。旧仏語は異なる短縮記事（4数式）、旧葡語は複数節に意味をなさない訳文があった。両訳にベイズ式、デルタt式、SSA/SIA、参照クラス、前提・出典ノートを追加し、14表示数式・Mermaid 5フェンスの構造を日英稿と一致させた。日英仏葡は各H2/H3=9/2、式14件、図5点。仏葡の語義/リンク最終照合は未完了のため台帳未登録。原文の最新SHA-256と残課題を記事progress.jsonへ同期。
+
+- 2026-12-12続行。日英仏葡の9節・14式・図構造を確認後、独語版の前提・出典ノートと主要断定の修正に着手。多言語一括置換ではスペイン語の人口段落に構文差を検出したため停止し、スペイン語および残り7言語を未校閲のまま保持。ドイツ語も最終照合前なので全12訳を未記録。記事progress.jsonの原文ハッシュを同期、進捗と範囲を追記。
+
+- 2026-12-12続行。`doomsday-argument`の独語・西語ドラフトを構造確認（各H2/H3=9/2、表示数式14件、Mermaid 5点）。アラビア語版は導入・観測選択の前提・有限モデルの99%の条件・Gottデルタtの式と図・適用範囲・結論を再構成し、旧20万年/強い滅亡予測を除去。式14件・Mermaid 5点・H2/H3=9/2、出典URLとdiff whitespaceを確認。アラビア語も含め、全文の言語校閲・式/リンクの照合が未完了のため、12翻訳すべて未記録。記事progressに編集範囲と残課題を追記。
+
+- 2026-12-12続行。簡体字版の導入・Copernican Principleと観測者選択仮定・出生数・99%の条件付き解釈・delta-t導出と図・前提/出典・結論を再構成。構造はH2/H3=9/2、表示数式14件、Mermaid 5点に一致し、記事単位のdiff whitespace検査通過。訳文全体の校閲、数式・リンク照合は未完了。簡体字版を含め12翻訳すべて台帳未登録のまま。
+
+- 2026-12-12続行。残りのアラビア語・ヒンディー語・インドネシア語・韓国語・ロシア語・簡体字・繁体字の草稿を、観測者選択の前提、SSA/SIAの適用範囲、条件付きdelta-t区間、出生数/年代、結論について修正。全言語の題名・説明の予測断定を抑え、壺のLeslie帰属と参照クラス図の誤解を招く滅亡確率ラベルを除去。全13版のH2/H3=9/2、表示数式14、Mermaid5を再計数し、記事単位のdiff whitespace検査通過。これらは編集途中の草稿であり、全12翻訳は全文の言語・数式・図・リンク監査が終わるまで未校閲・台帳未登録。
+
+- 2026-12-12。更新`doomsday-argument/progress.json`：12/12翻訳AI校閲済み・記録済みに同期。Hugo isolated build後に`check_multilingual.py`と`check_https_urls.py`が成功。ネイティブ校閲・ブラウザ視認・外部リンク全件crawl・サイト全体build・公開・公開後確認は未完了。
+
+- 2026-12-12。dotnetコマンドで.gitignoreを生成するの原文を現行.NET 10 LTS基準へ改訂し、.NET 6終了・SDK別テンプレート・既存ファイル保護を追記。SDK 10.0.401で生成・上書き防止挙動を一時領域で確認。12翻訳を校閲してAI・確認日・正規化SHA-256・範囲/制限をreview.jsonと中央台帳へ記録。隔離Hugo buildで13言語HTMLのcanonical/hreflang対応を確認。台帳check: 5,105 current / 1,081 missing / 7,932 unreviewed。全サイト検査・公開・公開後確認は未完了。
+
+- 2026-12-12。double-slit-experiment-ultimate-guideの原文と12翻訳を全面改訂。確率振幅と単一イベント/統計分布、経路情報と装置・環境の相関、意識と測定の区別、解釈論、量子消しゴムの事後選別・反縞・過去への信号不可を整理。Youngの歴史的装置とTonomuraの電子バイプリズムも明記。参考資料4件を確認。隔離Hugo本番build成功、13版HTMLのcanonical/hreflang対応を確認。12件のAI記録をレビュー証跡と台帳へ追加。
+
+- 2026-12-12。dslr-vs-mirrorless-camera-mechanismの原文・12翻訳を改訂。OVF/EVF、ライブビューを含むAF、フランジ距離とレンズ互換性、動画/電池の比較を機種差に即した記述へ修正。Nikon/Canon資料3件を確認。隔離Hugo本番buildで13言語ページのcanonical/hreflangと翻訳URL解決を検査。AIレビュー12件と版ハッシュを記録。
+
+- 2026-12-12。dune-worldbuilding-ecology-spice-feudal-politics-mythology-guideの日本語原文と12翻訳を共通8節へ改訂。作中の生態/物理と現実科学、希少資源と地政学、救世主批評、文化参照と先住民表象、後半作の解釈を区別。Leiden、Herbert interview、Cambridge、UCの4資料を確認。隔離Hugo buildで13版HTMLのcanonical/hreflang・ルートを検査。AI記録12件と版ハッシュを登録。
+
+- 2026-12-12。`dynamic-programming-bellman-equation`の原文と12翻訳を改訂。ナップサック再帰の容量条件/基底値、決定論的・確率的Bellman式、固定方策と最適性、価値反復とQ学習を区別。3参考資料を確認し、13版を隔離Hugo build、canonical/hreflang検査。AIレビュー12件を証跡と台帳に記録。
+
+- 2026-12-12。`dynamic-programming-dp-introduction-knapsack-fibonacci`の原文と12翻訳を校閲・修正。矛盾したナップサック設定、Fibonacciの計算量説明、翻訳の重複節、英語LaTeX破損、ドイツ語の切れた内部リンクを修正。編集距離の境界条件・Fibonacci空間最適化・参考資料を整備。13版Pythonコードと代表出力、数式、内部リンク、隔離Hugo HTMLを検査。AIレビュー12件を記録。台帳: 5,165 current / 1,081 missing / 7,872 unreviewed。ネイティブ校閲・サイト全体build・公開/公開後確認は未完了。
+
+- 2026-12-12。`earth-composition-structure`の日本語原文・12翻訳を校閲・修正。地球全体組成のモデル依存性、地球分化の単純化、核の軽元素・内核成長速度、地磁気圏と生命の関係、マントル対流の単独原因化、sial/simaの現代分類扱いを見直し、断定を修正。共通参考文献6件を追加。13版で見出し8/6、図1点、URL同一性を確認。隔離Hugo build成功、13ページでcanonical/hreflangを検査。Codex (AI)の12件を証跡/台帳へ記録。台帳: 5,177 current / 1,081 missing / 7,860 unreviewed。ネイティブ校閲、図の視覚確認、外部URL網羅検査、全体build、公開と公開後確認は未完了。
+
+- 2026-12-12。`earth-composition-structure`の12翻訳を校閲・修正し、AI証跡を記録。地球組成モデルの不確かさ、核の推定、磁気圏と生命、マントル対流・地殻分類の断定を修正。13版共通の参考文献6件、Hugo HTMLを確認。台帳 5,177 current / 1,081 missing / 7,860 unreviewed。
+- 2026-12-12。`ebpf-linux-kernel-observability`の12翻訳を校閲。Verifierの保証範囲、JIT/Maps/tracepointの条件、XDPの各モード、Ciliumとiptables/Envoyの適用範囲、Windows実装の互換性を明記。bpftraceの誤記`args->filename`を公式例の`args.filename`へ修正。参考8件を追加し13ページ隔離build/canonical/hreflangを確認。AI証跡を台帳へ記録。台帳 5,189 current / 1,081 missing / 7,848 unreviewed。
+
+- 2026-12-12。`edge-computing-iot-architecture`の原文・12翻訳を校閲。車載データ量/遅延の一般化、GDPR越境移転を全面禁止とする説明、無線通信と演算の固定電力比較、Fog/Edge定義、TinyML電力・音声ウェイクワードの端末内処理、クラウド+エッジを唯一の完成形とする断定を修正または全言語の補足で明確化。RFC 9556、NIST、EDPB、ITU-T、Arm、AWSの資料6件を追加。隔離Hugo buildと13ページcanonical/hreflang検査成功。AI証跡12件を台帳へ登録。台帳 5,201 current / 1,081 missing / 7,836 unreviewed。
+
+- 2026-12-12。`eigenvalues-and-eigenvectors`の原文と12翻訳を全体照合し、対角化の必要条件、PageRankの調整済み確率遷移行列、縮退/連続スペクトルを含む量子測定、構造振動の一般化固有値問題を明確化。翻訳の対角化用語（アラビア語）、異文字混入（ヒンディー語）、固有ベクトルの列配置（繁体字中国語）を修正。全13版の20表示数式を一致確認しPython例13件実行、内部リンクと6参考URL、隔離Hugoのcanonical/hreflangを検査。AI記録12件を証跡・台帳に登録。台帳 5,213 current / 1,081 missing / 7,824 unreviewed。ネイティブ校閲、図の視認、全体build、公開・公開後確認は未完了。
+
+- 2026-12-12。`electric-train-mechanism`の原文と12翻訳を照合。架線電圧・車上変換方式、電動機/インバータ制御、SiC採用範囲、歯車/継手、回生電力の受電条件、摩擦・空気ブレーキの車両差を修正し、誤解を招く「保守不要」「回生電力は常に再利用」「遅れ込め制御は一般的」等を修正または明確に限定。共通参考資料6件を追加。記事単位Hugo buildで13ページ、canonical/hreflang対応を確認。AI校閲証跡12件を台帳に登録。台帳 5,225 current / 1,081 missing / 7,812 unreviewed。ネイティブ校閲、図の視認、全体build、公開と公開後確認は未完了。
+
+- 2026-12-12。`electron-microscopy-tem-sem-imaging-physics`の校閲を再開。可視光の回折限界の数値誤り、電子波長から実効分解能を直結させる説明、HAADFの純粋なZコントラスト扱い、0.04 nm性能・Cryo-EM 1.5 ÅとX線解析の比較の一般化を修正。日本語・英語はSEM/TEMコントラスト、CTF前提、試料条件も修正。12翻訳は主要な性能断定とHAADF節を更新し、共通参考URL6件を追加。18表示数式、隔離Hugo buildで13ページ・canonical/hreflangを確認。スペイン語本文には意味が崩れた箇所が多く、全12翻訳の比較も未完了のためAI校閲証跡・台帳には未記録。記事はin_progress。
+
+- 2026-12-12。`electron-microscopy-tem-sem-imaging-physics`のスペイン語版を日本語原文と全文照合。意味が崩れた多数の文と欠落/重複見出しを導入から結論まで再構成し、章節・技術的留保を維持。表示数式18件が順序・文字列で一致、実行可能コードなし、共通参考URL6件一致を確認。記事限定Hugo生成で13ページ、各canonical1件・重複なしhreflang14件・参考URL6件を検査。スペイン語1件のみCodex (AI)、2026-12-12として証跡と台帳へ登録。台帳 5,226 current / 1,081 missing / 7,811 unreviewed。残る同記事11翻訳とサイト内の他記事は未確認。ネイティブ校閲、外部URLライブ検査、全サイトbuild、公開と公開後確認は未完了。
+
+- 2026-12-12。`electron-microscopy-tem-sem-imaging-physics`の英語版を日本語原文と全文照合。誇張したタイトル/導入と実用分解能に関する一般化を修正し、Scherzer定理の適用範囲、SEMのSE/BSE信号、EDS定量の条件、TEM/HAADF、収差補正とCryo-EMを明確化。欠けていた4.2/4.3/5.1見出しを補完。18表示数式・共通参考URL6件を照合。記事限定Hugo build成功、13ページcanonical/hreflangを確認。英語1件をCodex (AI)・2026-12-12として翻訳版ハッシュとともに証跡/台帳へ記録。台帳 5,227 current / 1,081 missing / 7,810 unreviewed。残る同記事10翻訳とサイト内の他記事は未確認。ネイティブ校閲、図の視覚確認、外部URLライブ検査、全体build、公開と公開後確認は未完了。
+
+- 2026-12-12。`electron-microscopy-tem-sem-imaging-physics`のフランス語版を日本語原文と照合。誇張したタイトル/導入を修正し、Abbe/Rayleighの基準差、光学/電子の解像度限界、Scherzer定理、SEMの相互作用領域/SE/BSE/EDS、TEM/HAADF、Cryo-EMの条件を補正。欠落していた5.1と第6章見出しを復元。18表示数式はフランス語の小数点コンマを正規化して一致、参照URL6件一致。記事限定Hugo build成功、13ページcanonical/hreflang確認。仏語1件をCodex (AI)・2026-12-12として記録。台帳 5,228 current / 1,081 missing / 7,809 unreviewed。残る同記事9翻訳とサイト内の他記事は未確認。
+
+- 2026-12-12。`electron-microscopy-tem-sem-imaging-physics`の簡体字中国語版を原文と全文照合。タイトル/導入/結語の単一原子・光学限界超越の誇張を修正し、Abbe/Rayleigh、Scherzer、SEMのSE/BSE/EDS、TEMの明暗視野、CTF、HAADF、収差補正、Cryo-EMの条件を補正。欠落していた5.1と第6章見出しを復元。18表示数式・6参考URL一致。記事限定Hugo buildで13言語HTMLのcanonical/hreflangを検査。簡体字中国語1件をCodex (AI)・2026-12-12で記録。台帳 5,230 current / 1,081 missing / 7,807 unreviewed。優先記事の残り7翻訳、サイト内他記事、ネイティブ校閲、図/外部URL/全体build、公開・公開後確認は未完了。
+
+- 2026-12-12。`electron-microscopy-tem-sem-imaging-physics`の繁体字中国語版とアラビア語版を追加校閲。両版の誇張したメタデータ/導入・結語を修正し、Abbe/Rayleigh基準、Scherzer定理、SEM信号、TEM明暗視野、CTF/HAADF、収差補正とCryo-EMの条件を整理。欠けていた5.1節と第6章見出しも復元。両版とも数式18件・参考URL6件一致、記事限定Hugo buildで13ページcanonical/hreflang検査。各言語1件ずつCodex (AI)・2026-12-12で版ハッシュ付き証跡/台帳へ登録。台帳 5,232 current / 1,081 missing / 7,805 unreviewed。優先記事は7/12翻訳が現行。
+
+- 2026-12-12。`electron-microscopy-tem-sem-imaging-physics`のアラビア語・韓国語版を追加校閲。両版のメタデータ/導入の単一原子性能主張を修正し、Scherzer定理の前提、SEM信号、TEM明暗視野、HRTEM/HAADF、収差補正とCryo-EMの適用条件を整備。欠けていた5.1節と第6章見出しを復元。各版18数式・6参考URL一致、隔離Hugo buildで13ページcanonical/hreflang検査。各1言語版をCodex (AI)・2026-12-12で版ハッシュ付き証跡・台帳へ登録。台帳 5,233 current / 1,081 missing / 7,804 unreviewed。優先記事8/12翻訳が現行。
+
+- 2026-12-12。`electron-microscopy-tem-sem-imaging-physics`のヒンディー語・ポルトガル語・ロシア語版を日本語原文と全文照合。誇張した単一原子性能表現とScherzer定理の範囲、SEMの相互作用領域/SE/BSE/EDS信号の条件、TEM明視野・暗視野、HRTEM/CTFによる原子位置解釈を修正。重複していた5.1節を整理して不足見出しを復元。各版18表示数式（ロシア語は[nм]の単位表記を正規化）、参照URL6件、コード有無を照合。記事限定production build成功、13版canonical/hreflang検査と144ページmultilingual checker成功。AI校閲証跡・版ハッシュを3件台帳へ登録。台帳: {"current": 5237, "missing": 1081, "unreviewed": 7800}。優先記事3件と当該記事12翻訳のAI校閲は完了。ネイティブ校閲・図/ライブURL確認・他記事・全体build・公開/公開後確認は未完了。
+
+- 2026-12-12に `elevator-safety-engineering-traction-control-skyscraper-guide` の校閲を再開。日本語原文と英語版を部分修正し、オーチス実演の年を1854年に統一、落下防止・ロープ安全率・緩衝器・トラクション・行先階予約・高速機能などの未裏付け断定を削減。根拠URLと限定範囲、現行SHA-256を `docs/translation-review/post/elevator-safety-engineering-traction-control-skyscraper-guide/progress.json` に保存。記事限定Hugo production/minified build成功。現存13言語ページでhtml lang、canonical各1件、重複のないhreflang 14件を確認。これは翻訳本文の全文照合完了を意味しないため、翻訳台帳は全12言語とも `unreviewed` のまま。アラビア語版を全26見出し・5表示数式・8コードフェンス・参考URL11件まで全文校閲し、AI証跡・台帳へ登録。未校閲は残る11翻訳。短縮版は6言語（es/fr/hi/id/pt/ru）、Thai翻訳は未存在。独立したネイティブ校閲、公開、公開後確認は未実施。全サイトHugoビルドは6GB超のメモリを使い続けたため中断し、記事限定ビルドで代替。
+- 2026-12-12: `elevator-safety-engineering-traction-control-skyscraper-guide` のドイツ語版も全26見出し・表示数式5件・コードフェンス8件・参考URL11件を日本語原文と全文照合し、誇張や数値・条件の誤りを修正。Codex (AI) の版ハッシュ付き証跡・台帳へ記録。記事限定production Hugo build成功、13言語ページのHTML言語・canonical・hreflangを確認。この記事は残り10翻訳（短縮版6、完全版未照合4）とThai版欠落。全体台帳はcurrent 5,239 / missing 1,081 / unreviewed 7,798。全記事校閲goalは継続中。
+
+- 2026-12-12。`elevator-safety-engineering-traction-control-skyscraper-guide`の韓国語版を原文全26見出しと全文照合して改稿。オーチス実演年、過剰な安全保証、固定安全率・過速度・減速度、AI配車の一般化、圧力制御・振動性能、MULTI/宇宙エレベーターの実現性を修正。表示数式5件、コードフェンス8件、参考URL11件を確認し、AI校閲者・日付・版ハッシュ・確認範囲・制限を証跡へ記録。記事限定Hugo production build成功、13言語HTMLのlang/canonical/hreflangを確認。アラビア語・ドイツ語・韓国語の3/12翻訳を記録、残り9翻訳、タイ語版は未存在。台帳: current 5,240 / missing 1,081 / unreviewed 7,797。公開・公開後確認と他記事の校閲は未完了。
+
+- 2026-12-12。`elevator-safety-engineering-traction-control-skyscraper-guide`英語版を日本語原文と全文照合。カウンターウェイトとモーター負荷、回生運転、過速度保護、群管理、高速機の空力/圧力制御、MRLと宇宙エレベーターの断定を修正し、設備依存の条件を明確化。26見出し、表示数式5件、コードフェンス8件、参考URL11件を照合。記事限定production Hugo buildで13ページのlang/canonical/hreflangを確認し、英語HTMLで11 URLを検証。Codex (AI) の証跡と版ハッシュを記録。翻訳12版中4版を校閲済み、未校閲8版、Thai版なし。公開・公開後確認は未完了。
+
+- 2026-12-12。`elevator-safety-engineering-traction-control-skyscraper-guide`スペイン語版を原文全体と照合し、13見出しの短縮訳を全26見出しへ拡充。1854年の実演、安全装置の限界、トラクション/安全率、群管理、高速運転、MRL/MULTI、宇宙エレベーターの過剰な断定を修正。表示数式5件・コードフェンス8件・参考URL11件を照合。記事限定production Hugo buildで13ページのlang/canonical/hreflangとスペイン語HTML内の11 URLを確認。Codex (AI)の版ハッシュ付き証跡を台帳へ登録。翻訳12版中5版を記録、未校閲7版、Thai版なし。公開・公開後確認は未完了。
+
+- 2026-12-12。`elevator-safety-engineering-traction-control-skyscraper-guide`フランス語版を日本語原文と全体照合し、13見出しの短縮訳を26見出しの全章構成へ改稿。1854年の実演、安全装置の適用条件、懸架・トラクション、群管理、高速移動、MRL/MULTI、宇宙エレベーターに関する断定を整理。数式5件、コードフェンス8件、参考URL11件を確認。記事限定production Hugo buildで13言語ページのlang/canonical/hreflangとフランス語HTML内URLを検査。Codex (AI)証跡と版ハッシュを台帳へ記録。翻訳12版中6版を記録、未校閲6版、Thai版なし。台帳 current 5,243 / missing 1,081 / unreviewed 7,794。公開・公開後確認は未完了。
+
+- 2026-12-12。`elevator-safety-engineering-traction-control-skyscraper-guide`のヒンディー語短縮版を原文と全文照合し、26見出しの完全構成へ拡張。オーチス実演年、絶対安全、単一ロープ保証、固定された安全値、群管理AI/改善率、圧力・振動の一律性能、MULTI/宇宙エレベーターの誇張を修正。数式5件・コードフェンス8件・参照URL11件を確認。記事限定Hugo production build成功、13言語ページのlang/canonical/hreflangとヒンディー語HTML内URLを確認。AI証跡・版ハッシュを台帳へ登録。翻訳12版中7版を記録、未校閲5版、Thai版なし。台帳 current 5,244 / missing 1,081 / unreviewed 7,793。公開・公開後確認は未完了。
+
+- 2026-12-12。`elevator-safety-engineering-traction-control-skyscraper-guide`のインドネシア語短縮版を原文と全体照合して改稿。26見出し構成に復元し、オーチス実演年、絶対的な安全保証、単一ロープ保証、固定の速度/減速度、群管理の効果率、圧力・制振制御、MULTI/宇宙エレベーターの誇張を修正。数式5件、コードフェンス8件、参考URL11件を確認。記事限定Hugo production build成功、13言語ページのlang/canonical/hreflangとインドネシア語ページ内URLを検査。AI証跡と版ハッシュを記録。翻訳12版中8版を記録済み、未校閲4版、Thai版なし。台帳 current 5,245 / missing 1,081 / unreviewed 7,792。公開と公開後確認は未完了。
+
+- 2026-12-12。`elevator-safety-engineering-traction-control-skyscraper-guide`のポルトガル語短縮版を原文と全文照合し、全26節へ拡張。誤った安全断定、1853年の誤記、固定の性能値を修正。数式5件・コードフェンス8件・URL11件を確認。記事限定Hugo production build成功、13言語HTMLのlang/canonical/hreflangとポルトガル語ページ内URLを検査。AI校閲証跡と版ハッシュを記録。翻訳12版中9版を記録済み、未校閲3版、Thai版なし。公開と公開後確認は未完了。
+
+- 2026-12-12。`elevator-safety-engineering-traction-control-skyscraper-guide`のロシア語短縮版を原文と全文照合し、全26節へ拡張。1853年の誤記、絶対安全保証、固定された性能値・速度の一般化などを修正。数式5件・コードフェンス8件・URL11件を確認。記事限定Hugo production build成功、13言語HTMLのlang/canonical/hreflangとロシア語HTML内URLを検査。AI校閲証跡・版ハッシュを記録。翻訳12版中10版を記録済み、未校閲2版、Thai版なし。台帳 current 5,247 / missing 1,081 / unreviewed 7,790。公開と公開後確認は未完了。
+
+- 2026-12-12。`elevator-safety-engineering-traction-control-skyscraper-guide`の中国語簡体字・繁体字版を日本語原文と全節照合して改稿。双方の26見出し・数式5件・コードフェンス8件・参考URL11件を確認。繁体字版は簡体字確定稿からOpenCC変換後、技術語と内容を確認。記事限定Hugo production build成功、13言語HTMLのlang/canonical/hreflangと両中国語HTMLのURLを検査。AI校閲証跡・版ハッシュを登録。同記事の存在する12翻訳はすべてAI校閲記録済み、Thai版なし。台帳 current 5,249 / missing 1,081 / unreviewed 7,788。公開と公開後確認は未完了。他の記事は引き続き未確認。
+
+- 2026-12-12。`ハノイの塔`記事の存在する12翻訳を日本語原文と全文照合。各版の4節、Pythonコードと7手の出力、2^n−1、64枚で約1.84×10^19手・約5849億年を確認。コードは実行せず静的に確認。スペイン語の桁区切りを明確化し、繁体字版の「河內塔」表記を統一。各翻訳のAI校閲証跡と版ハッシュを登録。Thai版なし。台帳の最新集計は次回チェッカーで確定する。
+- 2026-12-12。`ハノイの塔`の記事限定Hugo production build成功。13言語の記事ページでhtml lang、canonical各1件、13件のhreflangを確認。台帳 current 5,261 / missing 1,081 / unreviewed 7,776。
+- 補足訂正：`ハノイの塔`の13言語記事ページでは、x-defaultを含む14件の一意なhreflangを確認。
+
+- 2026-12-12。`snoopy-peanuts-quotes-philosophy`の12翻訳を原文と全文照合。全5節、人物名、引用の文脈、作品解釈、Mermaid図を確認。新聞アーカイブ再掲載紙面で引用の存在を照合。数式・定量計算は記事にないことを記録し、ハノイの塔記事の数値や修正を混入しないよう証跡を訂正。AI校閲証跡と各版ハッシュを記録。Thai版なし。
+
+- 2026-12-12。`アインシュタインの名言`記事の日本語原文と12翻訳を改稿。アインシュタインへの裏付けのない帰属を外し、2016年南ア国会議事録に近い表現があることと起源未確定を明記。AAP FactCheckの検証は関連する九九の逸話であり、本稿の正確な文言の初出を特定していないと区別。両参照URLを全言語へ追加。記事限定Hugo build成功、13言語HTMLの2リンク・lang・canonical・hreflang確認。AI校閲証跡と版ハッシュを登録。
+
+- 2026-12-20再開。`git初心者のミスと解決`の導入節（第1節）を日本語原文と既存12翻訳で全文照合し、13版を更新。根拠のない「最大の理由」、固定の1万文字量、読後の感情を保証する表現を除き、作業ツリー・インデックス・ブランチ参照の状態モデルを補足。Git公式のバージョン管理説明に基づき、完全なクローンに履歴が含まれることを明記した。原文と全翻訳の版ハッシュ・AI校閲根拠を更新。第1節だけの確認であり、第2〜12節の全文照合・記事全体の校閲完了とは扱わず、12翻訳すべて `scopeIncomplete` を維持。13版の段落・公式リンク・旧文字数主張の検査通過。`scripts/translation_reviews.py check` は current 8,345 / missing 1,081 / scope_incomplete 324 / unreviewed 4,368。
+
+- 2026-12-20続行。`git初心者のミスと解決`の第3節（Diff・ハッシュ）を日本語と既存12翻訳で全文照合。Myersの通常diff既定動作、Patience Diffの一意行アンカーとLIS部分計算量、SHA-1誕生日近似における約50%衝突確率の定義、`git merge -Xdiff-algorithm=histogram`の範囲を明確化し、英語見出しのリンク後の複数形、仏語の一致、葡語の語義も修正。Myers原論文およびGit公式diff/merge/hash-transition資料を確認。13版の3数式と公式参照リンクを検査。原文・翻訳ハッシュとAI証跡を同期。第1・3節以外は一部の技術箇所のみの確認のため12翻訳ともscope-incompleteを維持。
+
+- 2026-12-20補足。第3節のMyers計算量の一次根拠として原論文DOI `https://doi.org/10.1007/BF01840446` を全13版に追加。原文・12翻訳の最終ハッシュと証跡を再同期。
+
+- 2026-12-20復旧記録。ローカル置換の範囲指定を誤ったため、`git初心者のミスと解決`の第2〜4節を13版ともコミット済みベースラインから復元。第1節と第5節以降の現在内容は保持。第2〜4節に関する未コミット修正と直近の校閲主張を無効化し、再確認が必要と台帳・証跡に明記。全12翻訳はscope-incompleteのまま。
+
+- 2026-12-20復旧後の再校閲。`git初心者のミスと解決`第2〜4節を13版で再構成・再照合。Blob/Tree/Commit/Tag、hash header、loose/packfile、SHA-1/SHA-256、packed refs/detached HEAD、Myers/Patience/Histogram、衝突確率、誤ブランチ復旧の前提と`reset --keep`中断条件を修正。Git公式資料とMyers原論文を確認し、section 1–4の版ハッシュ・証跡を再同期。12翻訳はsection 5–12の全文照合が残るためscope-incompleteを維持。
+
+- 2026-12-20続行。git初心者のミスと解決の第5節を、日本語原文と存在する12翻訳の計13版で全文照合・修正。git revert HEADが最新コミットを対象とする前提、clean working tree、競合時の--continue/--abortを明記。共有ブランチでの通常手順はgit revertとし、履歴書き換え例は自分専用で権限のあるブランチに限定。未コミット変更をcommitしてからresetすると対象がずれる問題を直し、ブランチ名・HEADとfetch後のremote OIDを確認して、明示的な--force-with-lease=<ref>:<expected>で更新する手順に変更。git reset --softで変更がstageに残ることも明記。ドイツ語版にあった無関係な内部リンクを除去し、履歴改ざんを連想させる見出しを各言語で中立的な表現に修正。Git公式revert/push文書を確認。13版のrevert/force-pushコマンド、前提、競合手順、引用リンク、図の存在を静的検査し全件通過。AI校閲証跡と正規化SHA-256を更新し、12翻訳すべてscopeIncomplete: trueを維持。第6〜12節の全文照合、全リンクの個別検査、独立したネイティブ話者/Git専門家確認、全体ビルド・公開・公開後確認は未完了。
+- 2026-12-20続行。git初心者のミスと解決の第6節・第7節も、日本語原文と存在する12翻訳の計13版で全文照合・修正。第6節は未追跡ファイルを含めるstash push -u、最新mainのfetchとfast-forward-only更新、index状態の保持とstash pop --index、競合時にstashが残り手動dropが必要な点、-aがignored filesを作業ツリーから除く点をGit公式文書に基づいて明記。ドイツ語版の無関係な内部リンクを除去。第7節はDetached HEADでbranch refが進まないこと、移動後にcommitがbranchから到達不能になること、即時削除ではなく将来GCされる可能性、reflogでの探索・branch復旧、既定の有効期限と非バックアップ性を明記。Mermaid図を detached commits の実態に合わせて全13版で統一し、reflog復旧例を追加。英語・ドイツ語版の無関係な内部リンクを除去。Git公式stash/checkout/reflog文書を確認。第5〜7節の主要コマンド、公式リンク、Mermaid、旧内部リンク残存を13版で静的検査し全件通過。変更後の版ハッシュとAI証跡を更新。第8〜12節の全文照合、全リンク個別確認、独立したネイティブ話者/Git専門家確認、全体ビルド・公開・公開後確認は未完了。
+- 2026-12-20続行。`git初心者のミスと解決`の第8〜12節を、日本語原文と存在する12翻訳の計13版で全文照合。第8節ではfast-forward/分岐履歴のmerge差、rebase後の新ID・既存merge commitの扱い、ours/theirsの注意、diff→add→diff --cachedの競合解消例を統一し、全版で重複していたdiffコマンドを除去。第9節では未共有ブランチ・作業ツリー保護、squash後の第二エディタと新IDを確認。第10節ではO(log N)の単一境界・再現性の前提、flaky/修正後再発の注意、未追跡ファイルを含むgit stash push -u、git bisect skip、skip時に候補が残り得る点を補足。第11節ではreflog既定期限と`git reset --hard`が追跡ファイルのstage済み/未stage変更を破棄する範囲を明確化。第12節ではSHA-1/SHA-256の説明を照合。Git公式merge/rebase/checkout/bisect/reflog/reset/hash-function-transition文書を確認。13版の主要コマンド・数式・公式リンクの静的検査とgit diff --check通過。source/translation SHA-256とAI証跡を同期し、`python scripts/translation_reviews.py check` はcurrent 8,345 / missing 1,081 / scope_incomplete 324 / unreviewed 4,368。本文全節の意味・用語・数式・コード比較は完了したが、全リンクの遷移先と主張の個別監査、独立したネイティブ話者/Git専門家確認、全サイト検査、公開・公開後確認が残るため12翻訳すべてscopeIncompleteを維持。Thai版なし。
+- 2026-12-20リンク監査。`git初心者のミスと解決`の日本語原文と12翻訳から内部URL34件・外部/参照URL15件を抽出し到達性を確認（HTTP 200、Myers DOIはSpringer論文へ解決）。日本語・簡体字中国語の自己リンク2件が404だったため、実slug `git-beginners-mistakes-and-solutions` に修正。全URLの到達性は確認済みだが、リンク先本文と全主張の対応監査、公開ビルド・公開後確認は残る。修正後の版ハッシュ・AI証跡を同期。台帳チェッカー current 8,345 / missing 1,081 / scope_incomplete 324 / unreviewed 4,368。
+- 2026-12-20記事完了。`git初心者のミスと解決`は原文と存在する12翻訳の全12節を意味・用語・数式・コード・図・リンクについてAI全文校閲し、全版の版ハッシュを記録。内部34 URL・外部15参照URLは到達確認済み、原文/簡体字の404自己リンクを修正。台帳の該当12翻訳は reviewer=Codex (AI), scopeIncomplete=false として current に更新。チェッカー current 8,357 / missing 1,081 / scope_incomplete 312 / unreviewed 4,368。AIレビュー完了であり、人間のネイティブ確認とは区別して記録。サイト全体の翻訳校閲・build・公開・公開後確認は継続。
+
+- 2026-12-20続行。自由意志の記事の外部根拠を3件追加監査。SEP「Compatibilism」はフィッシャーの理由応答性・指導的コントロールと決定論の両立、他行為可能性を責任の必要条件としない点を支持するが、本文中でsemicompatibilismを直接定義していないため一次資料確認を残した。Soon et al. (2008) の一次論文は前頭極の7秒先行予測とBOLD応答を含めた約10秒、図の50%チャンス水準を確認。55〜60%の正確な範囲は図の全点を読み取れていないため要確認。Maoz et al. (2019) は実寄付を伴う熟慮条件と任意選択を比較し、解析対象18人、6分析の結果と例外を確認。熟慮選択一般への過剰一般化を避けた原文の限定は維持。根拠証跡を記事レビューJSONへ追記し、未確認の17参照先と上記2つの限定確認を残項目に明記。12翻訳は全体校閲未完了のためscopeIncompleteを維持。
+- 2026-12-20続行。自由意志の記事第1節の半両立論注記について、SEP「Arguments for Incompatibilism」が半両立論者を明示し、道徳的責任と決定論の両立可能性を他行為可能性の両立可能性から区別していることを確認。既存のCompatibilism参照に加えて直接出典を日本語原文・既存12翻訳の該当注記へ追加。根拠メタデータと13版の正規化SHA-256を再同期し、sourceAuditを13/20件へ更新。残る本文校閲、他参照先の監査、人間/専門家確認、全体build・公開後確認は未完了。
+- 2026-12-20続行。自由意志記事の残る7出典（脳の原子数推定、スピノザ書簡58、ラプラス、Libet、Schurger、Saigle、Caruso）を引用対象の主張と照合し、証跡に出典別の所見・制限を追記。全20外部参照URLを証跡のreferences一覧に同期。PMC 2ページとLaplace PDFは直接閲覧制限があり、Soonの55〜60%は図の全点確認が残るため、該当4件は限定監査として残す。記事全体の翻訳校閲・独立校閲・視覚確認・全体build/公開確認は未完了。
+- 2026-12-20補足。自由意志記事の残るSEP 8項目（因果的決定論、道徳的責任、自由意志、責任懐疑論、他行為可能性、Bell、Kochen–Specker、非両立論的諸理論）も本文の引用主張と照合し、記事証跡を20/20参照URLの個別所見で構成。20件すべてを無条件に確認済みとはせず、直接資料に追加確認が必要な4件を明記。
+- 2026-12-20訂正。自由意志記事第5節のSaigle et al. (2018) 引用URLが、当該論文を引用するArmstrong et al. のレビューを指していたため、Saigle・Dubljević・Racineによる原論文DOI 10.1080/21507740.2018.1425756 に13版すべてで修正。原論文の著者・題名・DOI・48研究レビューと方法/結果のばらつきを照合。脳の原子数推定も引用されたPMC本文の全文検索結果で照合。版ハッシュ・台帳証跡を更新。全記事校閲は継続中。
+- 2026-12-20追記。引用されたLaplace PDFの該当ページは全文テキスト抽出で一次資料本文を確認し、1902年英訳の読みやすい転記とも照合したため、内容根拠は検証済みへ更新。自由意志記事で数値範囲の一次図確認が残るのはSoon et al. Fig. 2。Computer Useの初期化をリセット後に再試行したが、kernel assetsのパス欠落エラーで失敗。ブラウザ視覚・アクセシビリティ確認は未完了のまま記録。
+- 2026-12-20追記。引用されたLaplace PDFの該当ページは全文テキスト抽出で一次資料本文を確認し、1902年英訳の読みやすい転記とも照合したため、内容根拠は検証済みへ更新。自由意志記事で数値範囲の一次図確認が残るのはSoon et al. Fig. 2。Computer Useの初期化をリセット後に再試行したが、kernel assetsのパス欠落エラーで失敗。ブラウザ視覚・アクセシビリティ確認は未完了のまま記録。
+- 2026-12-20記事校閲完了（AI）。自由意志記事の6節を原文・既存12翻訳で全文照合し、数式・分類表・図・用語・参照を確認。20外部参照先すべての主張対応監査を記録。Soon et al. Fig. 2を一次論文PDFで確認し、チャンス水準50%と約55〜60%の弱い集団予測を照合。半両立論注記に直接SEP出典を13版へ追加し、Saigle et al. 論文の誤リンクを全13版で正しい原著DOIへ修正。翻訳版ハッシュとAI証跡を同期し、該当12翻訳をcurrentに更新。Hugo全体build exit 0、check_multilingualは50,306ページ、check_https_urlsはHTML 92,445・XML 58・検索ファイル13件を検査し通過。ネイティブ話者/専門家校閲、ブラウザ視覚確認、公開・公開後確認、Thai版不在は別途未完了として記録。全ブログ校閲は継続。
+- 2026-12-20続行。次の未完了記事「ニーチェ」の英語版第4章で日本語原文にない無出典の例（Goethe, Beethoven, Shakespeareを「最高の力への意志」の体現者とする文）を確認し削除。ENの版ハッシュ・AI証跡を更新し、第4章と他11翻訳は未完了のまま維持。
+- 2026-12-20続行。「ニーチェ」日本語原文と12翻訳の第4章を比較し、力への意志を「暴力は最下位、自己支配は最高位」とする根拠の薄い固定階層と図を原文から除去。力への意志の複数の競合解釈と、抵抗克服を重視する読みが一つの有力な立場であることを明記。存在論的解釈とパースペクティヴィズムもSEPの議論に合わせて限定し、視点の複数性を全解釈の同等性と混同しないよう全12翻訳を修正。独語の§13不正確な直引用を言い換え、露語の重複文を削除。各版の章内3参照先を証跡に同期。レビュー日2026-12-20、Codex (AI)、原文・翻訳・証跡の版ハッシュを台帳に同期。`translation_reviews.py check`: current 8,369 / missing 1,081 / scope_incomplete 300 / unreviewed 4,368。記事の残りの章、図の視覚確認、記事外リンク監査、全体build・公開後確認は未完了のため12版はscopeIncompleteを維持。
+- 2026-12-20続行。「ニーチェ」第5章も日本語原文と12翻訳を比較。『この人を見よ』の記述をニーチェ自身の回想・自己評価として限定し、『悦ばしい知識』§341は宇宙論的教説か実存的思考実験か学説上の解釈が分かれると追記。「この一節が来世や歴史目的を論駁する」「運命愛が唯一の必然的回答」とする断定を削除。英語版の§341長文引用を22語の短い引用と要約に変更。SEP §6.3と『この人を見よ』§§1,10のリンク先を確認し、証跡/各翻訳版ハッシュを再同期。`translation_reviews.py check`: current 8,369 / missing 1,081 / scope_incomplete 300 / unreviewed 4,368。全サイトメモリ内Hugo buildはHugoプロセスが約12GBのメモリを使用したため中断し、ビルド検証は保留。記事の他章、全記事校閲、最終build・公開後確認は未完了。12版をscopeIncompleteのまま維持。
+- 2026-12-20続行。「ニーチェ」第6章を日本語原文と12翻訳で照合。超人を一義的に定義した人間類型として断定せず、解釈が議論される作中の文学的・哲学的な人物像として限定。駱駝を単なる盲従、獅子を新価値の創造者とする誤読を修正し、一次本文に沿って「駱駝が重荷を引き受ける／獅子は『汝なすべし』に抵抗して自由を得るがまだ創造できない／幼子は無垢・忘却・遊戯・聖なる肯定と創造に関わる」と記述。三変化を万人共通の発達法則や必ず超人に至る段階とする表現を削除。Gutenberg一次本文とSEP伝記項目の関連箇所を確認し、章内リンク・AI証跡・12版ハッシュを同期。`translation_reviews.py check`: current 8,369 / missing 1,081 / scope_incomplete 300 / unreviewed 4,368。第7章以降、記事全体と全ブログの校閲、最終build・公開後確認は未完了。12版はscopeIncompleteを維持。
+
+- 2026-12-20続行。「ニーチェ」第7章を日本語原文と12翻訳で章全体照合。『悲劇の誕生』のアポロン的／ディオニュソス的芸術衝動を初期の悲劇論に範囲限定し、「哲学全体の鍵」とする広い断定を修正。根源的一者の形而上学的読解は研究者間で議論があること、悲劇に関する記述はニーチェの論争的系譜学であることを明記。観客が一様にカタルシスを得たとの断定を削除し、晩年の「哲学者ディオニュソスの弟子」は『この人を見よ』の自己記述として出典を付けた。全13版に『悲劇の誕生』・SEP Nietzsche’s Aesthetics・『この人を見よ』への章内リンクを追加し、原文・翻訳・AI証跡のハッシュを同期。数式・コードは第7章に該当なし。12翻訳のscopeIncompleteは維持。記事の他章、外部参照の全件監査、図の視覚確認、ネイティブ話者／専門家校閲、全体build・公開後確認は未完了。
+
+- 2026-12-20続行。「ニーチェ」第8章を日本語原文と12翻訳で章全体照合。『人間的な、あまりに人間的な』の刊行過程、『曙光』の慣習道徳、『悦ばしき知識』の永劫回帰とペシミズム、『ツァラトゥストラ』第4部の初出、『善悪の彼岸』の力への意志の解釈、『道徳の系譜』とフーコーの具体的関係を修正・限定。『偶像の黄昏』1888年執筆／1889年刊、『アンチクリスト』1888年執筆／1895年刊、『この人を見よ』1888年執筆／1908年刊を区別。論争的なキリスト教批判と自伝的自己解釈をニーチェ自身の立場として明示。SEP 2項目、Cambridge、Project Gutenberg 2本文の章内参照を追加し、原文・翻訳・AI証跡ハッシュを同期。数式・コードは第8章に該当なし。12翻訳のscopeIncompleteを維持。残章、記事外リンク・図の視覚確認、ネイティブ話者／専門家校閲、全体build・公開後確認は未完了。
+
+- 2026-12-20続行。「ニーチェ」第9章を日本語原文と12翻訳で章全体照合。『権力への意志』は本人が完成・出版した著作ではなく、死後の遺稿編集物とし「偽書」の断定を削除。ナチスの選択的利用とエリーザベトの関与を記録しつつ、ニーチェ自身も政治的反ユダヤ主義を批判した一方、反ユダヤ的偏見を含む表現があるという複雑さを反映。「超人」をナチ人種主義と同一視せず、純粋な倫理理想に還元もしないと限定。ヤスパース（1934年執筆・1936年刊）、ハイデガー（1936年開始、後に解釈変化）、カウフマン、コッリ／モンティナーリの異なる寄与を整理。ドゥルーズ・フーコー・デリダを各自の解釈として記述。SEP、Nietzsche Source、Princeton、Klassik Stiftung、Oxford、Cambridge、Jaspers財団の参照を全13版に追加し、版ハッシュ・AI証跡を同期。数式・コードは第9章に該当なし。12翻訳のscopeIncompleteを維持。第10章、全体の外部リンク・図確認、ネイティブ話者／専門家校閲、全体build・公開後確認は未完了。
+
+- 2026-12-20校正記録。繁體中文記事の第10章注記を結語の前へ移す際に章順が崩れたため、作業を止めて第7章本文を再配置し、第7〜10章・結語の順、各章の出典、本文長を再確認。繁體中文の校閲済み第7章内容と第10章注記を復元し、該当版の翻訳ハッシュ・証跡ハッシュを再同期。記事の他章本文も保持されていることを見出し・本文長で検査。
+
+- 2026-12-20続行。「ニーチェ」第10章を日本語原文と12翻訳で章全体照合。ポスト真実・誤情報との関連を現代的な類比として扱い、ニーチェの予言・正当化とする断定を削除。「事実はなく解釈のみ」は未刊行ノート由来とし、『道徳の系譜』III.12の複数視点と客観性の議論を追加。特定利用者を根拠なくルサンチマンと診断する説明を削除。超人と技術拡張の関係を学説上議論のある類比として示し、ニーチェが現代AI・寿命延長について特定の結論を出すとの推測を削除。Mermaid図を政策判断ではなく論点整理に変更。SEP、Inquiry、Journal of Philosophy of Education、Eikasíaへの参照を13版に同期。日本語・英語図の構文フェンスを静的点検。12翻訳の版ハッシュ・AI証跡を同期しscopeIncompleteを維持。全記事の他章確認、全出典監査、図のブラウザ描画、ネイティブ話者／専門家校閲、全体build・公開後確認は未完了。
+
+- 2026-12-20続行。ニーチェ記事の英語版末尾と日本語原文を照合し、日本語に対応箇所のない追加結論（比喩的な「無限の空の下」「永遠にもう一度」等）を削除して、第10章10.3節を対応する結語として残した。導入Mermaid図の未定義ノードDへの矢印と重複する近道矢印も削除。英語版の翻訳ハッシュとAI証跡ハッシュを同期し、scopeIncomplete=trueを維持。	ranslation_reviews.py check は current 8,369 / missing 1,081 / scope_incomplete 300 / unreviewed 4,368。サイト全体ビルド・図のブラウザ描画・公開後確認・他記事と他言語の完全校閲は未完了。
+
+- 2026-12-20続行。「ニーチェ」第10章2節を英・独・西・仏・露・葡・アラビア・ヒンディー・インドネシア・韓国語版で日本語原文と照合。AIや寿命延長をニーチェが末人の勝利と見なしただろうと推測する記述を除き、技術拡張と自己超克・価値創造の関係を議論のある類比として問いの形に整理。英語・独語では不足していた結語も原文に合わせた。各改訂版のハッシュとAI証跡を同期し、scopeIncomplete=trueを維持。簡体字・繁体字など残る翻訳、記事全体、全ブログ、最終サイトbuild・公開後確認は未完了。
+
+- 2026-12-20続行。簡体字・繁体字版の結語も日本語原文の第10.3節に揃え、原文にない独立した一般論の結びを対応する結語へ置換。露語版の冒頭経歴文にあった末尾空白を除去し版ハッシュを再同期。英・独・西・仏・露・葡・阿・希・尼・韓の第10.2節の推測表現を修正したAI証跡を更新。対象12翻訳すべての全体校閲は未完了で、scopeIncomplete=trueを維持。
+
+- 2026-12-20続行。スペイン・フランス・ロシア・アラビア・ヒンディー・インドネシア・韓国・ポルトガル語版にも日本語原文第10.3節の結語を追加し、AI／生命工学の政策回答を直接与えないこと、原文の論争的文脈と現代的類比の限界を確認する文章を反映。各翻訳・証跡ハッシュを同期しscopeIncompleteを維持。12言語すべての校閲完了ではなく、ニーチェ記事の他章・他記事・公開後確認も残る。
+
+- 2026-12-20続行。ニーチェ第1章1.4節のトリノ崩壊と死後編集史を一次・学術資料で再確認。馬の逸話は原因の確定事実でなく逸話として留保し、『権力への意志』は本人が完成・刊行した本ではなく死後のノート選集と明記。妹の編集関与とナチスによる選択的利用を単純な一因論にしないよう日本語原文を修正。独語・英語・簡体字・繁体字版を直接改訂、残る8版は当該の未確認断定がない短縮版と照合。12翻訳のsourceHash/translationHash/AI証跡を同期しscopeIncompleteを維持。
+
+- 2026-12-20続行。第1章1.3節のルー・フォン・ザロメとの関係を修正。恋愛関係に発展しなかったというSEPの記述と、ザロメの出来事を『ツァラトゥストラ』の決定的原因とする根拠はないというCambridgeの伝記研究に沿い、日本語・英語の悲恋／著作形成因果を除去。残る10版は当該断定を含まない短縮版と照合。全12版のsourceHash等を同期し、scopeIncompleteを維持。
+
+- 2026-12-20続行。第2章の神の死・ニヒリズム・末人を、未刊ノート由来の文言、解釈の幅、現代社会との類比の限界が分かる形に修正。第3章はニーチェの貴族／奴隷道徳、ルサンチマン、悪しき良心、禁欲主義的司祭を中立な実証史ではなく、論争的な系譜学的解釈として明示し、一次テキスト・SEP・研究論文を追加。英語版を章単位で改訂し、仏・露・韓語の強い断定も弱めた。他10版は第2・3章の全文比較が残るためscopeIncomplete維持。原文sourceHashと各訳ハッシュを再同期。
+
+- 2026-12-20続行。第2章の英語以外の11訳も、日本語原文に合わせ、価値基盤の喪失とニヒリズムの関係を単純な必然として断定しない表現へ修正。「末人」は文学的造形であり、現代消費社会との比較は類比であって予言ではないと注記。第3章では仏・露・韓語の「実証済みの歴史」と読める表現を修正。全12版のハッシュとAI証跡を同期、scopeIncomplete維持。	ranslation_reviews.py checkで台帳整合確認中。
+
+- 2026-12-20続行。第3章の独・西・仏・露・阿・希・尼・韓・葡版に、主人／奴隷道徳の対比はニーチェの論争的な系譜学的図式であり、歴史集団の普遍分類ではないと追記。訳ハッシュとAI証跡を同期。全翻訳の全章照合は残るためscopeIncomplete維持。
+
+- 2026-12-20検証。python scripts/translation_reviews.py check 通過: current 8,369 / missing 1,081 / scope_incomplete 300 / unreviewed 4,368。既存の未確認状況を確認したもので、全体完了の判定ではない。
+
+- 2026-12-20続行。ニーチェ記事第1章を再確認し、日本語原文の「博士論文提出を免除」と読める記述を、ライプツィヒ大学が既発表研究を評価して試験なしに博士号を授与し博士論文は提出されなかった、という区別に修正。『悲劇の誕生』批判後もバーゼルの教授としての評価が直ちに失墜したという誇張を改め、第1回バイロイト音楽祭（1876年）の『指環』上演と『パルジファル』の構想（1877年以後）・初演（1882年）を分離。SEP、ライプツィヒ大学文書館、Cambridgeの研究・年表で照合。独語版第1章を1.1–1.4節に拡充し、家族・学歴・博士号、ショーペンハウアーとヴァーグナー、バイロイト、ルー・フォン・ザロメ、放浪期、トリノ崩壊と死後編集史を対応させた。独語版証跡と版ハッシュを更新。残る11翻訳は原文の更新後の第1章との照合・証跡更新が必要であり、全訳・全記事の校閲は未完了。
+
+- 2026-12-20続行。第1章を英・西・仏・露・阿・希・尼・韓・葡・簡体字・繁体字の11訳でも全節照合。短縮・誤記のあった各版を1.1–1.4節に再構成し、博士号と学位授与の説明、教授としての評価への過大表現、1876年の『指環』上演と『パルジファル』の制作・初演年、ザロメを『ツァラトゥストラ』の決定因とする因果、馬の逸話を原因と断定する表現、死後編集史の単純化を修正。12訳のAI証跡・sourceHash・translationHashを同期し、全件scopeIncomplete=trueを維持。全記事の未確認章、全体統合・視覚・公開後確認は残る。
+
+- 2026-12-20続行。ニーチェ記事第2章を日本語原文と全12訳で比較。英語以外で大幅に短縮・欠落していた「神の死」の意味の範囲、未刊ノートにおける能動／受動ニヒリズムの位置づけ、末人の原典描写を各言語に補完。プラトン・カント・ヘーゲル・科学を同一体系とニーチェが見なしたかのような説明を避け、未刊ノートの区別は解釈上の論点、現代消費社会との比較は類比、末人は文学的造形と明記。一次テキスト（『ツァラトゥストラ』）とSEPを参照し、12言語のAI証跡と版ハッシュを同期、scopeIncomplete=trueを維持。第3章以降、他記事、ネイティブ校閲、公開後確認は未完了。
+
+- 2026-12-20続行。第3章を日本語原文と全12訳で全節照合。道徳の系譜は中立な実証史や全社会に共通する分類ではなくニーチェの論争的な解釈であること、主人道徳の「良い／悪い」と奴隷道徳の「善／悪」の価値形成順序、ルサンチマンの反応的な価値転倒、「悪しき良心」と禁欲的司祭による苦痛の意味づけを反映。訳で欠けていた節とローカライズしたMermaid図を補い、一次テキスト・SEP・研究論文を証跡に追加。12言語のAI証跡と版ハッシュを同期し、scopeIncomplete=trueを維持。第4章以降、他記事、ネイティブ校閲、Mermaid視覚確認、公開後確認は未完了。
+
+- 2026-12-20続行。第4章を日本語原文と12訳で比較し、英語版に揃えて独・西・仏・露・阿・希・尼・韓・葡・簡体字・繁体字版を3節構成に拡充。ショーペンハウアーの「生への意志」と『善悪の彼岸』§13、力への意志の心理学的／形而上学的／価値論的解釈、暴力と自己形成を固定順位にしない留保、存在論解釈の論争、遠近法主義、未刊ノート由来の「事実ではなく解釈」、複数視点に基づく客観性を照合。SEPと§13原典を参照。12言語のAI証跡・版ハッシュを同期、scopeIncomplete=trueを維持。第5章以降と全体の公開後確認は継続。
+
+- 2026-12-20続行。第5章を原文と12訳で照合し、短縮版を三節構成に揃えた。1881年8月の着想は『この人を見よ』にあるニーチェの後年の回想・自己評価で、独立記録ではないことを保持。『悦ばしい知識』§341は仮定的な思考実験であり、宇宙論的反復の証明や来世・歴史目的の否定を単独で導かないと明記。*Amor fati* は関連する生の肯定表現で、唯一必然の答えではないと照合。一次テキスト§1・§10とSEPを参照。12訳のAI証跡・版ハッシュを同期し、scopeIncomplete=trueを維持。第6章以降と全体の公開後確認は継続。
+
+- 2026-12-20続行。第6章は12訳に三変身の意味と局所化した図があることを再確認。第7章仏語の重複表現と第8章ヒンディー語の英語混入を修正し、両言語の版ハッシュ・証跡を同期。記事全体の校閲、ネイティブ確認、Mermaidの視覚・アクセシビリティ確認、公開後確認は未完了。
+
+- 2026-12-20続行。ニーチェ記事第4章を日本語原文と全12翻訳で照合。第13節の「生への意志」と自己保存批判の関係が曖昧／欠落していた英語版を段落単位で改訂し、独・西・仏・露・阿・希・尼・韓・葡・簡体字・繁体字にもショーペンハウアーの「生への意志」から成熟期の自己保存批判への連続を明示。力への意志の複数解釈、暴力との固定序列、遠近法主義、「事実ではなく解釈」の未刊ノート由来、客観性の説明も照合。Project Gutenberg §13とSEP §6.1/6.2で主張を確認。第4章に限るAI校閲追記・版ハッシュ同期後も全12件scopeIncompleteを維持。Hugo再buildなし、ネイティブ校閲・全記事照合・全体build/公開後確認は未完了。
+
+- 2026-12-20続行。ニーチェ記事第5章を原文と12翻訳で照合。英語以外の訳に省略されていた『この人を見よ』の後年の自己回想（1881年8月・シルヴァプラーナ湖畔）を補い、それが独立した同時代記録ではないことを明記。運命愛を永劫回帰から必然的に導かない留保、および宇宙論的／実存的解釈の論争は維持。一次資料§1とSEP §6.3を照合し、全12版のハッシュと証跡を更新。scopeIncomplete維持、章編集後のHugo renderは未実施。
+
+- 2026-12-20続行。ニーチェ第6章を原文と12翻訳で照合し、原文にだけあった駱駝・獅子・幼子のMermaid図を全翻訳に追加。3節点・2矢印・コードフェンスを静的検査し、Hugo v0.139.0で記事スライスをbuild。日本語記事と12翻訳の出力HTMLで図の数と言語別ラベルを確認。zh-tw版で第6章末に紛れ込んで第7章と重複していた「解釈範囲」注記を削除し、第7章側の該当説明を保持。台帳・証跡ハッシュを同期、scopeIncomplete維持。部分buildの警告、全サイトbuild、ブラウザでの視覚確認、ネイティブ校閲、全記事校閲、公開後確認は未完了。
+
+- 2026-12-20続行。ニーチェ第7章の原文と12翻訳を対照し、アポロン的／ディオニュソス的衝動、悲劇での結合、ソクラテス主義批判がニーチェ自身の論争的説明である点、晩年の自己記述だけでは単純な思想連続性を証明しない点を確認。Project Gutenbergの一次資料とSEP美学項目を照合。大意に反する不備はこの範囲で見つからず、訳の詳しさの差は残課題として証跡に明記。台帳同期、scopeIncomplete維持。
+
+- 2026-12-20続行。ニーチェ第8章の書誌事項を原文・12翻訳で照合。『人間的な、あまりに人間的な』の後続部分（1879/1880）と1886年の合本刊行が英語以外で省略されていたため補足し、『悦ばしき知識』の題名とプロヴァンスのトルバドゥール詩歌の関係も、ローデ宛書簡を扱う歴史批判版の注釈へリンクして全訳に追加。排他的な単一起源とは断定しない形に修正。全12版のsource/translation/evidence hashを同期、scopeIncomplete維持。
+
+- 2026-12-20続行。ニーチェ第9章を原文・12翻訳と照合。『権力への意志』が本人の完成・刊行書ではなく死後のノート編纂であること、反ユダヤ主義への批判と偏見を併記すること、ナチスの利用を妹一人の編集に還元しないことを確認。Nietzsche Sourceの遺稿版説明とSEP受容史で主張を照合。Klassik StiftungのPDFは今回ツールから取得できず、同資料の細部は未監査と記録。日本語の丁寧体混在を常体へ修正し、12版のハッシュと証跡を同期。scopeIncomplete維持。
+
+- 2026-12-20続行。第10章を原文・12翻訳で照合。原文のAI／遺伝技術／能力拡張に関するMermaid図が10翻訳で欠落し、英語図にもEノードへ至る2矢印が欠けていたため、全訳へ5節点・6辺の図を追加し英語のC→E/D→Eを補完。簡体字・繁体字版に欠けていた問いの段落も追記。記事スライスのHugo build exit 0、日本語と12翻訳のHTMLで図・ローカライズしたラベル・全辺、章8の出典リンクを確認。buildの一時出力は未清掃。全体build・ブラウザ視覚検査・公開確認は未完了。ハッシュとAI証跡を更新しscopeIncomplete維持。
+
+- 2026-12-20続行。ニーチェ記事第9章を簡体字・繁体字の両版で原文の三節構成に拡充。遺稿編纂とナチスによる政治的利用、反ユダヤ主義への批判と著作中の偏見の併存、超人概念の論争、ヤスパース／ハイデガーの受容史、戦後のカウフマンと批判版の異なる役割、リクール／ドゥルーズ／フーコー／デリダの読みを照合して補足。デリダの『Éperons』を『散播』と誤解させる訳を修正。第9章の8出典URLが日本語原文と両版で一致することを確認。Hugo v0.139.0のスライスbuildはexit 0、両中文HTMLで3小節と書名を確認。Klassik StiftungのPDFは閲覧ツールで取得できず、記事全体・ネイティブ校閲・視覚確認・公開後確認は未完了。AI証跡・source/translation/evidence hashを更新しscopeIncompleteを維持。
+
+- 2026-12-20続行。第8章の簡体字・繁体字版を日本語原文に沿った8小節に拡充。各作品の刊行史、習俗道徳、永劫回帰の解釈上の論争、第四部の刊行、力への意志の解釈範囲、『道徳の系譜』三論文、金槌の診断比喩、『反基督』の論争性、『この人を見よ』の自己演出を確認して補足。原文と両版で6件の出典URLが一致。Hugo v0.139.0のスライスbuildはexit 0、両中文HTMLで8小節と第9章の3小節を確認。AI証跡・版ハッシュを更新しscopeIncompleteを維持。ニーチェ記事全体、他記事、視覚・アクセシビリティ、公開後確認は未完了。
+- 2026-12-20続行。第8章韓国語版も原文に沿った8小節へ拡充。『人間的な、あまりに人間的な』の移行・刊行史、『曙光』の習俗道徳、『悦ばしき知識』の該当節と題名の留保、『ツァラトゥストラ』第4部、『善悪の彼岸』と力への意志の解釈範囲、『道徳の系譜』三論文、『偶像の黄昏』の金槌比喩、『この人を見よ』の修辞的自己提示を補足。6件の出典URLは原文と一致。スライスbuild exit 0、韓国語HTMLで8小節と用語・刊行年を確認。台帳・証跡ハッシュを更新しscopeIncomplete維持。記事全体、ネイティブ確認、視覚・公開後確認は未完了。
+- 2026-12-20続行。第8章スペイン語版を8小節構成に拡充し、各著作の刊行史・主要論点・解釈上の限界を原文と照合。習俗道徳、永劫回帰をめぐる学説差、第四部の刊行、力への意志の存在論化への留保、『道徳の系譜』三論文、金槌の診断比喩、『反基督』の論争性、自伝的自己演出を反映。原文と6件の出典URLが一致。Hugoスライスbuild exit 0、スペイン語HTMLで8小節、用語・刊行年を確認。AI証跡と版ハッシュを更新、scopeIncomplete維持。
+- 2026-12-20続行。第8章仏語版を原文の8小節に再構成し、各書の刊行経緯、道徳の慣習性、永劫回帰の解釈差、第四部の出版、力への意志と民主主義批判の留保、三論文の構造、金槌の診断比喩、『反キリスト』の論争性、『この人を見よ』の自己提示を補足。原文と6件のURLが一致。Hugoスライスbuild exit 0、仏語HTMLで節見出し・用語・年を確認。AI証跡・ハッシュ更新、記事全体はscopeIncomplete。
+- 2026-12-20続行。第8章独語版も8小節に拡充。慣習の道徳性、著作ごとの刊行経緯、価値評価とルサンチマン、思想上の留保を原文に照合。6件の出典URL一致、Hugoスライスbuild exit 0、独語HTMLで節・用語・刊行年を確認。AI証跡とハッシュを同期し、scopeIncompleteを維持。
+- 2026-12-20続行。第8章アラビア語版を8小節に拡充し、各作品の刊行史・解釈上の留保・道徳用語を原文と照合。6件の出典URL一致。Hugoスライスbuild exit 0、アラビア語HTMLで8小節と用語・年を確認。台帳・AI証跡・ハッシュを更新、scopeIncomplete維持。
+- 2026-12-20続行。第8章ヒンディー語版を8小節に拡充。「習俗の道徳性」、永劫回帰の形而上学的／実存的解釈、力への意志の一枚岩な存在論化を避ける留保、作品の刊行経緯、三論文構成、金槌の診断比喩、自伝的修辞を照合。6件のURL一致、Hugoスライスbuild exit 0、ヒンディー語HTMLで見出し・用語・年を確認。AI証跡・ハッシュ同期、scopeIncomplete維持。
+- 2026-12-20続行。第8章ポルトガル語版を8小節に拡充し、作品ごとの出版・思想上の要点を原文と照合。習俗道徳、永劫回帰の解釈差、善／悪の原語区別、三論文構成、金槌の診断比喩、キリスト教論争の位置づけ、自伝的自己提示を反映。6件の出典URL一致、Hugoスライスbuild exit 0、葡語HTMLで8小節・用語・刊行年を確認。証跡・ハッシュを更新、scopeIncomplete維持。
+- 2026-12-20続行。第8章英語版を原文の8小節に整理・拡充し、真理の意志、慣習道徳、著作ごとの出版履歴、三論文の構成と善／悪の語彙、金槌の診断比喩、自伝的修辞を照合。6件のURL一致。Hugoスライスbuild exit 0、英語HTMLで8小節・用語・刊行年を確認。AI証跡とハッシュを更新、scopeIncomplete維持。
+- 2026-12-20続行。第8章ロシア語版を原文の8小節に拡充。慣習道徳、刊行年代、題名の背景、永劫回帰の解釈論争、善／悪の語彙差と三論文、金槌の診断比喩、自伝的自己提示を照合。6件のURL一致、Hugoスライスbuild exit 0、露語HTMLで8小節・用語・刊行年を確認。AI証跡とハッシュを更新、scopeIncomplete維持。
+- 2026-12-20続行。第8章インドネシア語版を日本語原文と照合し、8小節、出版時期、解釈上の留保、善／悪の原語区別を確認。6件のURL一致。Hugoスライスbuild exit 0、生成HTMLで8小節・用語・刊行年を確認。AI証跡・版ハッシュを更新しscopeIncomplete維持。
+- 2026-12-20続行。ニーチェ第9章の独語・韓国語版を原文の3節に再構成。遺稿編集とナチスによる選択的利用、反ユダヤ主義をめぐる複雑な史料、ヤスパース／ハイデガーの戦前からの受容、カウフマンと批判版の異なる役割、フランス思想家各自の解釈を照合。8件のURL一致、Hugo部分build成功、両言語HTMLの節・用語を確認。証跡と版ハッシュを同期、scopeIncomplete維持。
+- 2026-12-20続行。第9章のスペイン語・フランス語版を原文の3節に拡充し、遺稿編集、政治的利用、複雑な反ユダヤ主義の記録、戦前からの受容、批判版、リクール／ドゥルーズ／フーコー／デリダの異なる読みを照合。8件のURL一致、Hugo部分build成功、生成HTMLの見出し・用語確認。証跡とハッシュを同期、scopeIncomplete維持。
+- 2026-12-20続行。第9章の葡語・尼語版を原文の3節に拡充し、編纂史、ナチスの政治的利用、ニーチェ自身の複雑な反ユダヤ主義記録、ヤスパース／ハイデガー、戦後校訂版、フランス思想家の個別解釈を照合。8 URL一致、Hugo部分build成功、両HTMLで節・用語確認。AI証跡・版ハッシュ同期、scopeIncomplete維持。
+- 2026-12-20続行。第9章アラビア語・ヒンディー語・ロシア語版も3節に拡充。ナチスによる利用を単独の編集者に還元せず、反ユダヤ主義をめぐるニーチェ自身の複雑な記録、戦前のヤスパース／ハイデガー、戦後校訂版、仏語圏思想家の独立した解釈を照合。英語版の第9章証跡も明示更新。全12翻訳の3節見出し・8 URLの一致を確認、Hugo部分build成功、台帳check通過。全てscopeIncomplete維持。
+- 2026-12-20続行。ニーチェ第10章を全12翻訳で全文照合し、全版を10.1〜10.3の構成に統一。未刊ノート由来の「事実はなく解釈のみ」、遠近法主義と『道徳の系譜』III.12の客観性、根拠のないルサンチマン診断を避ける留保、超人と技術強化の非同一性、AI・延命への自動的回答はない点を確認・補足。全版のMermaid 1図・5節点・6辺と4 URLを静的照合。Hugo部分build exit 0、生成HTMLの見出しと図ソースを確認。証跡・ハッシュ同期、記事scopeIncomplete維持。
+- 2026-12-20続行。第10章の見出し欠落を全12翻訳で補い、10.1〜10.3を原文どおり明示。根拠のない動機診断を避ける留保を各言語の第10章注記内に配置し直した。全版で4 URL・Mermaid 6辺を確認、Hugo部分build exit 0。原文／翻訳ハッシュ、AI校閲証跡を更新しscopeIncomplete維持。
+- 2026-12-20続行。第6章簡体字・繁体字版を2節構成に拡充。『ツァラトゥストラ』の詩的形式と序説、超人の解釈上の留保、動物と超人の綱、駱駝・獅子・幼子の寓話と各段階の限界を原文と照合。2節、3 URL出現、Mermaid 2辺、Hugo HTMLを確認。証跡・版ハッシュ更新、scopeIncomplete維持。
+- 2026-12-20続行。第6章を全12翻訳で全文照合。短縮されていた10版を原文の二節へ拡充し、30歳・10年の隠遁・市場での演説、橋／移行／没落の比喩、超人の解釈上の争点、駱駝の重荷と孤独、獅子の自由と価値創造の限界、幼子の聖なる肯定を反映。全12版で3 URL出現、3節点・2辺のMermaid図を確認。Hugo部分build exit 0、HTMLで見出しを確認。証跡・ハッシュ同期、記事scopeIncomplete維持。
+- 2026-12-20続行。第7章の簡体字・繁体字版を2節に整理し、「原初的一者」とショーペンハウアー的形而上学の解釈差、悲劇論とソクラテス主義批判がニーチェ自身の論争的説明である点、晩年の「ディオニュソスの弟子」が単純な思想連続性の証明ではない点を照合。3リンク一致、Hugo HTMLで見出し確認、AI証跡とハッシュ更新。
+
+- 2026-12-20続行。ニーチェ記事の導入部を日本語原文・全12翻訳で照合。『偶像の黄昏』のハンマー比喩、『この人を見よ』の「運命／ダイナマイト」という修辞的自己記述、真理・遠近法主義・形而上学をめぐる議論、現代応用を予言や支持と区別する留保を確認。全13版の参照URL 3件とMermaid 6節点・5辺を静的照合。全12件のAI証跡・ハッシュを同期しscopeIncompleteを維持。次に記事スライスのHTMLを確認する。
+
+- 2026-12-20続行。ニーチェ第7章を全12翻訳で日本語原文と照合。全版に二節を保ち、アポロン的／ディオニュソス的衝動と形而上学的読みの論争、悲劇的統合、エウリピデス／ソクラテス主義批判がニーチェ自身の論争的系譜であること、晩年の自己記述を単純な思想連続性の証拠にしない留保を確認。12言語のAI証跡・版ハッシュを更新しscopeIncompleteを維持。

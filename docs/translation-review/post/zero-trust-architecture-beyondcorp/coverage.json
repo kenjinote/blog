@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "article": "post/zero-trust-architecture-beyondcorp",
+  "source": "post/zero-trust-architecture-beyondcorp/index.md",
+  "reviewedAt": "2026-12-19",
+  "reviewer": "Codex (AI)",
+  "languages": [
+    "en",
+    "zh-cn",
+    "es",
+    "ko",
+    "pt",
+    "zh-tw",
+    "hi",
+    "fr",
+    "de",
+    "ar",
+    "ru",
+    "id"
+  ],
+  "scope": "Three corrected passages in each translation: standards/policy attribution; access-flow and encryption wording; VPN and latency claims. This does not certify a complete translation review.",
+  "structure": {
+    "sourceHeadingLines": 14,
+    "sourceMermaidDiagrams": 1,
+    "translations": {
+      "en": {
+        "headingLines": 14,
+        "mermaidDiagrams": 1
+      },
+      "zh-cn": {
+        "headingLines": 14,
+        "mermaidDiagrams": 1
+      },
+      "es": {
+        "headingLines": 14,
+        "mermaidDiagrams": 1
+      },
+      "ko": {
+        "headingLines": 14,
+        "mermaidDiagrams": 1
+      },
+      "pt": {
+        "headingLines": 14,
+        "mermaidDiagrams": 1
+      },
+      "zh-tw": {
+        "headingLines": 14,
+        "mermaidDiagrams": 1
+      },
+      "hi": {
+        "headingLines": 14,
+        "mermaidDiagrams": 1
+      },
+      "fr": {
+        "headingLines": 14,
+        "mermaidDiagrams": 1
+      },
+      "de": {
+        "headingLines": 14,
+        "mermaidDiagrams": 1
+      },
+      "ar": {
+        "headingLines": 14,
+        "mermaidDiagrams": 1
+      },
+      "ru": {
+        "headingLines": 14,
+        "mermaidDiagrams": 1
+      },
+      "id": {
+        "headingLines": 14,
+        "mermaidDiagrams": 1
+      }
+    }
+  },
+  "findings": [
+    "NIST SP 800-207 is described as NIST zero-trust architecture guidance; the specific U.S. federal agency requirements and end-FY2024 deadline are attributed to OMB M-22-09.",
+    "Removed claims that every internet communication is encrypted and that BeyondCorp has no network latency.",
+    "Full sentence-by-sentence review, native-language sign-off, full production build, accessibility and deployed-page checks remain outstanding."
+  ]
+}

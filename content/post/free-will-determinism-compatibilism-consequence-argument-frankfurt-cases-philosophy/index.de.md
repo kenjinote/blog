@@ -20,19 +20,25 @@ draft: false
 
 Wenn Sie jetzt auf dieser Seite weiterscrollen oder nach Ihrer Kaffeetasse greifen, erleben Sie möglicherweise das <strong>Urheberschaftsgefühl (Sense of Agency)</strong>: den Eindruck, dass Ihre Handlung von Ihnen abhängt und Alternativen offenstehen. Dieses Erleben spielt in Debatten über Lob, Tadel und moralische Verantwortung eine Rolle und wird in manchen philosophischen Rechtfertigungen von Strafe herangezogen. Die Behauptung, jede Verurteilung setze eine metaphysische Möglichkeit voraus, anders zu handeln, ist jedoch eine philosophische Position und keine allgemeine Beschreibung jeder Rechtsordnung.
 
-Betrachten wir den Menschen jedoch durch das Prisma der Naturwissenschaften, prallt dieses Selbstbild frontal auf die kausale Architektur des physikalischen Universums. Die Kontraktion Ihrer Muskelfasern wird durch Aktionspotentiale motorischer Neuronen ausgelöst, diese wiederum durch die Ausschüttung von Neurotransmittern an Synapsen im präfrontalen Kortex und in den Basalganglien – Prozesse, die streng den Differentialgleichungen der Elektrodynamik, Thermodynamik und Quantenmechanik gehorchen. Schon 1674 verglich <strong>Baruch de Spinoza</strong> (Brief 58) das menschliche Freiheitsgefühl mit einem <strong>fliegenden Stein</strong>, der nach einem äußeren Wurf plötzlich Bewusstsein erlangt: Da der Stein sich seiner eigenen Bewegung bewusst ist, aber die äußeren Ursachen seines Wurfs nicht kennt, hält er sich für vollkommen frei.
+Betrachten wir den Menschen jedoch durch das Prisma der Naturwissenschaften, prallt dieses Selbstbild frontal auf die kausale Architektur des physikalischen Universums. Die Kontraktion Ihrer Muskelfasern wird durch Aktionspotentiale motorischer Neuronen ausgelöst, diese wiederum durch die Ausschüttung von Neurotransmittern an Synapsen im präfrontalen Kortex und in den Basalganglien – Prozesse, die streng den Differentialgleichungen der Elektrodynamik, Thermodynamik und Quantenmechanik gehorchen. Schon 1674 verglich <strong>Für das durchschnittliche menschliche Gehirn wird die Atomzahl auf etwa $10^{26}$ geschätzt ([Schätzung der Atomzahl eines durchschnittlichen menschlichen Gehirns](https://pmc.ncbi.nlm.nih.gov/articles/PMC8017709/)). Baruch de Spinoza</strong> (Brief 58) das menschliche Freiheitsgefühl mit einem <strong>fliegenden Stein</strong>, der nach einem äußeren Wurf plötzlich Bewusstsein erlangt: Da der Stein sich seiner eigenen Bewegung bewusst ist, aber die äußeren Ursachen seines Wurfs nicht kennt, hält er sich für vollkommen frei. (Primärtext: [Spinozas Brief 58 (englische Übersetzung)](https://www.earlymoderntexts.com/assets/pdfs/spinoza1661part3.pdf).)
 
 ### Der Laplacesche Dämon und die modale Formalisierung des Determinismus
 
 1814 formulierte der französische Mathematiker und Astronom <strong>Pierre-Simon Laplace</strong> in seinem *Essai philosophique sur les probabilités* das klassische Gedankenexperiment des <strong>Laplaceschen Dämons</strong>: Eine Intelligenz, die zu einem gegebenen Zeitpunkt alle Kräfte der Natur und die Positionen aller Teilchen kennte, könnte mit einer einzigen Formel sowohl die Bewegungen der größten Himmelskörper als auch die des kleinsten Atoms berechnen; Zukunft und Vergangenheit lägen gleichermaßen offen vor ihren Augen.
 
-In der modernen analytischen Metaphysik wird der <strong>kausale Determinismus</strong> mithilfe der Modallogik exakt definiert. Sei $P_0$ eine wahre Proposition, die den gesamten mikrophysikalischen Zustand des Universums zu einem Zeitpunkt $t_0$ in der fernen Vergangenheit (etwa vor einer Milliarde Jahren) vollständig beschreibt, sei $L$ die Konjunktion aller wahren fundamentalen Naturgesetze und sei $P$ eine wahre Proposition über eine menschliche Handlung zum gegenwärtigen Zeitpunkt $t$ (z. B. *„Sie heben zum Zeitpunkt $t$ Ihre rechte Hand“*). Der Determinismus besagt dann:
+In der modernen analytischen Metaphysik wird der <strong>kausale Determinismus</strong> mithilfe der Modallogik exakt definiert. Sei $P_0$ eine wahre Proposition, die den gesamten mikrophysikalischen Zustand des Universums zu einem Zeitpunkt $t_0$ in der fernen Vergangenheit (etwa vor einer Milliarde Jahren) vollständig beschreibt, sei $L$ die Konjunktion aller wahren fundamentalen Naturgesetze und sei $P$ eine wahre Proposition über eine menschliche Handlung zu einem späteren Zeitpunkt $t$ (z. B. *„Sie heben zum Zeitpunkt $t$ Ihre rechte Hand“*). Der Determinismus besagt dann:
 
 $$\Box \bigl( (P_0 \land L) \to P \bigr)$$
 
-wobei $\Box$ für metaphysische Notwendigkeit (*„in allen möglichen Welten wahr“*) steht. In jeder möglichen Welt, die dieselbe Vergangenheit $P_0$ und dieselben Naturgesetze $L$ teilt wie unsere Welt, tritt unausweichlich dieselbe Handlung $P$ ein.
+wobei $\Box$ für metaphysische Notwendigkeit (*„in allen möglichen Welten wahr“*) steht. In jeder möglichen Welt, die dieselbe Vergangenheit $P_0$ und dieselben Naturgesetze $L$ teilt wie unsere Welt, tritt unausweichlich dieselbe Handlung $P$ ein. Zur üblichen Definition und ihrer Implikationsformulierung siehe den Eintrag der Stanford Encyclopedia of Philosophy zum [Kausaldeterminismus](https://plato.stanford.edu/entries/determinism-causal/).
 
 ### Hauptpositionen in der Debatte über Willensfreiheit
+
+Diese Formulierung führt zum klassischen Trilemma des freien Willens: Die folgenden drei Thesen wirken jeweils plausibel, können aber nicht alle zugleich wahr sein.
+1. <strong>These des kausalen Determinismus</strong>: Alle Ereignisse, einschließlich menschlicher Entscheidungen und Körperbewegungen, werden kausal durch den vergangenen Zustand $P_0$ und die Naturgesetze $L$ bestimmt.
+2. <strong>Inkompatibilistische These</strong>: Wenn alle Ereignisse durch Vergangenheit und Naturgesetze festgelegt sind, können Menschen weder anders handeln noch letztlich Urheber ihrer Handlungen sein; daher besitzen sie keinen freien Willen.
+3. <strong>These der moralischen Verantwortung</strong>: Menschen haben für zumindest einige Handlungen einen freien Willen und sind deshalb moralisch verantwortlich, also lobens- oder tadelnswert und gegebenenfalls strafwürdig.
+Je nachdem, welche dieser Thesen man bejaht oder verwirft, unterscheidet die Debatte zwischen den beiden Lagern Inkompatibilismus und Kompatibilismus sowie mehreren wichtigen Positionen.
 
 ```mermaid
 flowchart TD
@@ -41,7 +47,7 @@ flowchart TD
     Q1 -->|"Ja (Kompatibilismus)"| COMP["Weicher Determinismus / Kompatibilismus<br/>Hobbes, Hume, Frankfurt, Strawson, Fischer, Dennett"]
 
     Q2 -->|"Ja, freier Wille existiert & Determinismus ist falsch"| LIB["Libertarismus (Libertarianism)<br/>Chisholm, Kane, O'Connor"]
-    Q2 -->|"Nein, freier Wille & letzte Verantwortung sind unmöglich"| HARD["Harter Inkompatibilismus (bei wahrem Determinismus: harter Determinismus)<br/>Spinoza, Pereboom, Galen Strawson"]
+    Q2 -->|"Nein, freier Wille & letzte Verantwortung sind unmöglich"| HARD["Harter Inkompatibilismus (bei wahrem Determinismus: harter Determinismus)<br/>Pereboom, Galen Strawson"]
 
     LIB --> LIB1["Ereigniskausaler Libertarismus<br/>(Robert Kane: Self-Forming Actions / SFAs)"]
     LIB --> LIB2["Akteurskausaler Libertarismus<br/>(Chisholm & O'Connor: Substanzkausalität durch das Selbst)"]
@@ -53,10 +59,14 @@ flowchart TD
 
 | Philosophische Position | Mit Determinismus vereinbar? | Existiert freier Wille? | Existiert letzte moralische Verantwortung? | Kernbedingung für Freiheit / Autonomie | Hauptvertreter |
 | :--- | :---: | :---: | :---: | :--- | :--- |
-| <strong>Inkompatibilistischer Skeptizismus</strong><br/>(Hard Incompatibilism) | Nein | Nein | Nein (Vergeltungsstrafe ist ungerechtfertigt) | Indeterminismus allein reicht demnach nicht für die nötige Kontrolle; Selbstursprünglichkeit ist ein Argumentationsstrang, nicht die Definition der Position. | Baruch de Spinoza, Derk Pereboom, Galen Strawson |
+| <strong>Inkompatibilistischer Skeptizismus</strong><br/>(Hard Incompatibilism) | Nein | Nein | Nein (Vergeltungsstrafe ist ungerechtfertigt) | Indeterminismus allein reicht demnach nicht für die nötige Kontrolle; Selbstursprünglichkeit ist ein Argumentationsstrang, nicht die Definition der Position. | Baruch de Derk Pereboom, Galen Strawson |
 | <strong>Libertarismus</strong><br/>(Libertarianism) | Nein | Ja | Ja | Indeterministisches Andershandelnkönnen & letzte Urheberschaft | Roderick Chisholm, Robert Kane, Timothy O'Connor |
 | <strong>Klassischer Kompatibilismus</strong><br/>(Classical Compatibilism) | Ja | Ja | Ja | Abwesenheit äußeren physischen Zwangs; Handeln gemäß eigenen Wünschen | Thomas Hobbes, John Locke, David Hume |
-| <strong>Moderner / Semikompatibilismus</strong><br/>(Contemporary / Semicompatibilism) | Ja | Ja | Ja (basiert auf der *aktualen Kausalsequenz*) | Einklang von Wünschen 1. Stufe und Volitionen 2. Stufe (Frankfurt); Gründe-Responsivität (Fischer) | Harry Frankfurt, P.F. Strawson, John Martin Fischer, Daniel Dennett |
+| <strong>Zeitgenössischer Kompatibilismus</strong> | Ja | Ja | Ja (basiert auf der *aktualen Kausalsequenz*) | Einklang von Wünschen 1. Stufe und Volitionen 2. Stufe (Frankfurt); Gründe-Responsivität (Fischer) | Harry Frankfurt, P.F. Strawson, John Martin Fischer, Daniel Dennett |
+
+Spinoza gilt als historischer Skeptiker des freien Willens und starker Necessitarist; seine Position ist jedoch eine wichtige Abweichung von der modernen Debatte. Deshalb wird er hier nicht als unmittelbarer Vertreter des zeitgenössischen harten Inkompatibilismus aufgeführt ([Stanford Encyclopedia of Philosophy, „Free Will“](https://plato.stanford.edu/entries/freewill/)).
+
+Begrifflicher Hinweis: Fischers <strong>Semikompatibilismus</strong> ist die engere These, dass moralische Verantwortung mit Determinismus vereinbar sein kann. Sie setzt nicht voraus, dass auch die Fähigkeit, anders zu handeln – oder Willensfreiheit in diesem Sinn – mit Determinismus vereinbar ist. Daher entscheidet sie für sich genommen nicht die Tabellenfrage „Existiert freier Wille?“. Siehe den Eintrag der Stanford Encyclopedia of Philosophy zum <a href="https://plato.stanford.edu/entries/compatibilism/">Kompatibilismus</a>.
 
 Harter Determinismus und harter Inkompatibilismus sind zu unterscheiden: Der harte Determinist bejaht den tatsächlichen Determinismus und hält ihn für unvereinbar mit Willensfreiheit. Der harte Inkompatibilist verneint die einschlägige Willensfreiheit bzw. letzte Verantwortung sowohl unter Determinismus als auch unter Indeterminismus. Die Positionen hängen zusammen und überschneiden sich, sind aber keine Synonyme. (Siehe die Einträge der [Stanford Encyclopedia zu Inkompatibilismus](https://plato.stanford.edu/entries/incompatibilism-arguments/) und [Kompatibilismus](https://plato.stanford.edu/entries/compatibilism/).)
 
@@ -112,11 +122,11 @@ Der Einwand des Glücksarguments lautet: Wenn eine indeterministische Entscheidu
 
 Libertarier verweisen etwa auf Robert Kanes <strong>Self-Forming Actions (SFAs)</strong>: In manchen Konfliktsituationen soll eine unbestimmte Willensanstrengung an der Wahl mitwirken, ohne sie festzulegen. Kane änderte seine frühere Erklärung gleichzeitiger doppelter Anstrengungen 2024 zu zeitlich aufeinanderfolgenden Anstrengungen. Ob dies den Einwand des Zufalls entkräftet, bleibt umstritten ([SEP](https://plato.stanford.edu/entries/incompatibilism-theories/)). Andere vertreten die <strong>Akteurskausalität</strong> von Chisholm und O’Connor ($S \xrightarrow{\text{agent-causes}} A$).
 
-Doch <strong>Galen Strawson</strong> bewies 1994 mit seinem <strong>Basisargument (The Basic Argument)</strong>, dass letzte moralische Verantwortung unabhängig von Determinismus oder Indeterminismus <strong>logisch unmöglich</strong> ist:
+Doch <strong>Galen Strawson</strong> argumentierte 1994 mit seinem <strong>Basisargument (The Basic Argument)</strong>, dass letztgültige moralische Verantwortung unabhängig von Determinismus oder Indeterminismus unmöglich sei, sofern seine umstrittenen Prämissen zutreffen. Das Argument wurde kritisiert und verteidigt:
 1. Man tut, was man tut ($A$), aufgrund dessen, wie man geistig und charakterlich beschaffen ist ($M_1$).
 2. Um für $A$ letztverantwortlich zu sein, müsste man für seine eigene Beschaffenheit $M_1$ letztverantwortlich sein.
 3. Dazu hätte man $M_1$ in der Vergangenheit absichtlich wählen müssen – was bereits frühere Bewertungsprinzipien $M_0$ voraussetzt, für die man wiederum $M_{-1}$ gebraucht hätte (*infinitiver Regress*: $A \leftarrow M_1 \leftarrow M_0 \leftarrow M_{-1} \leftarrow \cdots$).
-4. Da der Mensch endlich ist, endet jede Kette bei den ungewählten Genen und der frühkindlichen Umwelt $M_{\text{init}}$. Nichts kann <strong>*Causa Sui</strong>* (Ursache seiner selbst) sein!
+4. Strawson zufolge führt die Frage, wie wir geworden sind, zu Bedingungen, die wir nicht gewählt haben, etwa Vererbung und frühe Erfahrungen. Spätere selbstformende Handlungen können den Charakter ändern, setzen aber ebenfalls frühere Bedingungen voraus. Daraus folgt nicht ohne weitere Argumente, dass jede Form von Verantwortung entfällt. Nichts kann <strong>*Causa Sui</strong>* (Ursache seiner selbst) sein.
 
 ---
 
@@ -126,9 +136,16 @@ Doch <strong>Galen Strawson</strong> bewies 1994 mit seinem <strong>Basisargumen
 
 Hobbes und Hume unterscheiden Freiheit von äußerem Zwang; Hume zufolge schließen kausale Notwendigkeit und Handeln nach dem eigenen Willen einander nicht aus. Er verbindet die Zurechnung einer Handlung mit ihren regelmäßigen Beziehungen zu Motiven und Charakter. Wie seine Notwendigkeitslehre genau Verantwortung begründet, wird unterschiedlich interpretiert; sie ist keine allgemein anerkannte These, dass Determinismus allein für Verantwortung genügt. Siehe <a href="https://plato.stanford.edu/entries/hume-freewill/">SEP: Hume on Free Will</a>.
 
+Die Positionen von Hobbes und Hume sind nicht identisch. Auch John Lockes Beispiel eines Mannes, der unwissentlich in einem verschlossenen Zimmer sitzt, wurde für die spätere Debatte über alternative Handlungsmöglichkeiten wichtig. In der ersten Hälfte des 20. Jahrhunderts diskutierten G. E. Moore und A. J. Ayer konditionale Analysen: Vereinfacht bedeutet die Aussage, ein Akteur $S$ hätte anders als $A$ handeln können, dass er die andere Handlung hätte ausführen können, wenn er sie gewählt hätte. Das ist keine allgemein anerkannte Einheitsdefinition.
+
+Gegen solche Analysen wurden Einwände erhoben: Eine Person kann die Bedingung „Wenn sie anders gewählt hätte, hätte sie anders handeln können“ erfüllen und dennoch wegen eines Zwangs außerstande sein, diese Wahl überhaupt zu bilden. Die Beispiele von Austin und Lehrer zeigen, dass ein einfacher Konditionalsatz Fähigkeiten nicht immer erfasst. Auch das Fehlen äußerer Hindernisse erklärt möglicherweise nicht, wie innere Zwänge die Bildung und Kontrolle von Wünschen beeinflussen. Siehe <a href="https://plato.stanford.edu/entries/compatibilism/">SEP: Compatibilism</a>.
+
 ### Harry Frankfurts Herausforderung des Prinzips der alternativen Möglichkeiten (PAP, 1969)
 
 Das <strong>Prinzip der alternativen Möglichkeiten (PAP)</strong> fand in der Philosophiegeschichte breite, aber keine universelle Zustimmung. In den Debatten über Willensfreiheit und Determinismus wurde es bis etwa zur Mitte des 20. Jahrhunderts häufig von beiden Seiten vorausgesetzt. Harry Frankfurt stellte das Prinzip 1969 in seinem Aufsatz *„Alternate Possibilities and Moral Responsibility“* infrage (<a href="https://plato.stanford.edu/entries/alternative-possibilities/">SEP: Geschichte und Debatte des PAP</a>):
+
+Die folgende Darstellung ist eine schematische Variante zur Erläuterung des Arguments, keine wortgetreue Rekonstruktion von Frankfurts Originalfall. Der Neurochip und die neurologischen Anzeichen sind Annahmen dieses Gedankenexperiments.
+
 
 $$\mathbf{PAP}: \quad \text{Ein Akteur } S \text{ ist für Handlung } A \text{ nur dann moralisch verantwortlich, wenn er auch anders hätte handeln können } (\Diamond \neg A).$$
 
@@ -143,13 +160,28 @@ flowchart TD
     START -->|"Aktuale Kausalsequenz (Actual Sequence):<br/>Jones zeigt freiwilliges Vorzeichen ¬T"| ACT["Blacks Chip bleibt zu 100 % inaktiv (Null Eingriff)"]
     START -.->|"Kontrafaktische Sequenz:<br/>Hätte Jones Vorzeichen T für Kandidat Y gezeigt"| CF["Chip aktiviert sich sofort und erzwingt Wahl von X"]
 
-    ACT --> VOTE_ACT["Jones wählt Kandidat X aus eigenen bejahten Gründen<br/>(Einklang von Wünschen 1. & 2. Stufe)"]
+    ACT --> VOTE_ACT["Jones stimmt für Kandidat X aus eigenen Gründen und nach eigener Abwägung"]
     CF -.-> VOTE_CF["Jones wird vom Chip gezwungen, X zu wählen"]
 
     VOTE_ACT --> RESP["Frankfurts beabsichtigter Schluss: Verantwortung könnte trotz fehlender Alternativen bestehen.<br/>Ob das Beispiel PAP widerlegt, bleibt umstritten."]
 ```
 
-Frankfurts Fall soll zeigen, dass Jones womöglich verantwortlich ist, obwohl er nicht anders handeln konnte, weil der Chip in der <strong>aktualen Kausalsequenz</strong> nicht eingriff. Ob das PAP damit widerlegt ist, bleibt umstritten. <strong>John Martin Fischers Semikompatibilismus</strong> unterscheidet zwischen *regulativer Kontrolle* (anders handeln können) und *Steuerungskontrolle (Guidance Control)*.
+Der Fall wirft zwei Fragen auf. <strong>Hätte Jones für jemand anderen als $X$ stimmen können?</strong> Der Annahme zufolge würde Black eingreifen und ihn zu einer Stimme für $X$ zwingen, falls Jones $Y$ wählen wollte; ob solche Fälle alle relevanten Alternativen ausschließen, bleibt umstritten. <strong>Ist Jones moralisch dafür verantwortlich, für $X$ gestimmt zu haben?</strong> Frankfurts vorgeschlagene Antwort lautet ja: Der Chip griff nicht ein, und Jones handelte aus eigenen Gründen nach eigener Abwägung. Sowohl diese Intuition als auch der Erfolg des Falls beim Ausschluss von Alternativen sind umstritten.
+
+Frankfurt-Fälle lenken die Aufmerksamkeit darauf, wie eine Handlung tatsächlich zustande kam. Sie entscheiden jedoch weder allein die Debatte über Determinismus noch begründen sie eine allgemeine Verantwortungstheorie, die ausschließlich auf der aktualen Kausalsequenz beruht.
+
+### Die Dilemma-Verteidigung und ihre Antworten
+
+Die mit Robert Kane, David Widerker und Carl Ginet verbundene <strong>Dilemma-Verteidigung</strong> fragt, ob ein Frankfurt-Fall zugleich Jones’ Verantwortung und das Fehlen alternativer Handlungsmöglichkeiten sichern kann:
+
+* Bestimmt das vorherige Anzeichen Jones’ Wahl kausal, können Inkompatibilisten seine Verantwortung bestreiten; sie vorauszusetzen würde die strittige Frage bereits entscheiden.
+* Bestimmt das Anzeichen die Wahl nicht, scheint Jones eine echte Alternative zu behalten. Das ist der zweite Arm des Dilemmas; er hängt nicht von der Behauptung ab, der Apparat könne im letzten Moment nicht rechtzeitig eingreifen.
+
+Die <strong>Blockierungsfälle</strong> von Mele und Robb sowie Hunts <strong>Pufferfälle</strong> versuchen, Alternativen ohne ein kausal hinreichendes Vorzeichen auszuschließen. Ein Einwand lautet, dass bereits die Blockierung die Wahl kausal festlegen und so den ersten Arm des Dilemmas wieder aufgreifen könnte.
+
+Derk Perebooms <strong>Steuerhinterziehungsfall</strong> bietet eine Antwort vom Typ der Pufferfälle. Joe besitzt libertarische Freiheit und erwägt einen illegalen Steuerabzug. Ein starker moralischer Grund könnte ihn umstimmen; ob ein solcher Grund auftritt, ist jedoch nicht festgelegt, und sein Auftreten garantiert für sich genommen nicht, dass Joe die Steuer zahlt. Blacks Gerät soll eingreifen, wenn es einen moralischen Grund bestimmter Stärke erkennt. Im tatsächlichen Ablauf tritt kein solcher Grund auf, Joe hinterzieht Steuern und das Gerät bleibt inaktiv. Der Fall soll zeigen, dass Verantwortung bestehen könnte, obwohl das Gerät die Alternative verhindert hätte. Umstritten bleibt, ob er Alternativen ausschließt, ohne ihr Fehlen kausal festzulegen, und ob er das Verantwortungsurteil stützt.
+
+Fischers <strong>Semikompatibilismus</strong> betrifft die Vereinbarkeit moralischer Verantwortung mit Determinismus, nicht die Vereinbarkeit jeder Freiheitsauffassung mit Determinismus. Er unterscheidet <strong>regulative Kontrolle</strong> (anders handeln zu können) von <strong>Steuerungskontrolle</strong> durch den für Gründe empfänglichen Mechanismus des Akteurs. Diese Unterscheidung richtet den Blick auf den tatsächlichen Handlungsprozess, löst aber nicht für sich alle Einwände gegen Frankfurt-Fälle. Siehe <a href="https://plato.stanford.edu/entries/alternative-possibilities/">SEP: alternative Möglichkeiten, Dilemma und Antworten</a>.
 
 
 <strong>Einordnung:</strong> Frankfurt-Fälle wurden als Gegenbeispiele zum PAP vorgeschlagen. Ob sie alternative Handlungsmöglichkeiten tatsächlich ausschließen und ob unter diesen Bedingungen Verantwortung besteht, ist umstritten. Allein daraus folgt weder, dass das PAP widerlegt ist, noch dass Verantwortung nur von der tatsächlichen Kausalsequenz abhängt. Die <a href="https://plato.stanford.edu/entries/alternative-possibilities/">Stanford Encyclopedia of Philosophy</a> stellt Einwände und Antworten dar.
@@ -171,10 +203,10 @@ Frankfurts Fall soll zeigen, dass Jones womöglich verantwortlich ist, obwohl er
    Bei Maoz et al. (2019) war die RP-Amplitude in der kleinen Stichprobe bei überlegten Spendenentscheidungen statistisch nicht von null zu unterscheiden, während sie bei willkürlichen Entscheidungen auftrat. Das zeigt einen Aufgabenunterschied, nicht das Fehlen eines RP bei allen bedeutsamen Entscheidungen ([Studie](https://elifesciences.org/articles/39787)). Schurger et al. schlugen ein stochastisches Akkumulatormodell vor, nach dem bewegungssynchronisiertes Mitteln eine vorausgehende Welle sichtbar machen kann. Es ist eine einflussreiche Alternative, aber kein Beweis, dass das RP bloß Rauschen ist oder bewusste Absicht stets mit dem Schwellenübertritt zusammenfällt ([Schurger et al.](https://pubmed.ncbi.nlm.nih.gov/22869750/)).
 ---
 
-## 6. Fazit: Strafrechtsreform und menschliche Autonomie nach dem Laplaceschen Dämon
+## 6. Fazit: Strafjustiz und menschliche Autonomie
 
 Was aus der Debatte über Willensfreiheit folgt, hängt davon ab, was mit Freiheit und Verantwortung gemeint ist. Das Konsequenzargument fragt, ob man bei wahrem Determinismus anders handeln kann; Glücksargumente problematisieren indeterministische Entscheidungsmodelle; Galen Strawsons Basic Argument richtet sich auf ultimative moralische Verantwortung. Es handelt sich um verschiedene, jeweils umstrittene Argumente. Sie entscheiden nicht die Unmöglichkeit jeder Auffassung von Freiheit oder Verantwortung ([SEP: Free Will](https://plato.stanford.edu/entries/freewill/); [SEP: Skepticism About Moral Responsibility](https://plato.stanford.edu/entries/skepticism-moral-responsibility/)).
 
-Verantwortungsskeptiker wie Derk Pereboom und Gregg Caruso wenden ein, dass Vergeltungsstrafe nicht allein damit begründet werden kann, Täter verdienten es zu leiden. Carusos Public-Health-Quarantäne-Modell ist ein normativer Alternativvorschlag, der Schutzmaßnahmen, Rehabilitation und Veränderungen relevanter sozialer Bedingungen berücksichtigt. Die Quarantäne-Analogie dient der Diskussion schützender Eingriffe; sie setzt Menschen nicht mit Krankheitserregern gleich. Reichweite und Sicherungen des Modells bleiben umstritten ([Caruso, *Rejecting Retributivism*, Kap. 6](https://www.cambridge.org/core/books/rejecting-retributivism/public-healthquarantine-model-i/0A8BD1B267B9B5A8616D21ED33418600)).
+Verantwortungsskeptiker wie Derk Pereboom und Gregg Caruso wenden ein, dass Vergeltungsstrafe nicht allein damit begründet werden kann, Täter verdienten es zu leiden. Carusos Public-Health-Quarantäne-Modell ist ein normativer Alternativvorschlag, der Schutzmaßnahmen, Rehabilitation und Veränderungen relevanter sozialer Bedingungen berücksichtigt. Die Quarantäne-Analogie dient der Diskussion schützender Eingriffe; sie setzt Menschen nicht mit Krankheitserregern gleich. Reichweite und Sicherungen des Modells bleiben umstritten ([Caruso, *Rejecting Retributivism*, Kap. 6](https://www.cambridge.org/core/books/rejecting-retributivism/public-healthquarantine-model-i/0A8BD1B267B9B5A8616D21ED33418600); [SEP: Moralische Verantwortung](https://plato.stanford.edu/entries/moral-responsibility/)).
 
-Kompatibilisten vertreten unterschiedliche Erklärungen dafür, wie Freiheit und Verantwortung auch bei wahrem Determinismus möglich sein könnten. Frankfurts, Fischers und Ravizzas sowie Strawsons Ansätze sind verschiedene Vorschläge; keiner hat die Debatte entschieden. Überlegen kann Teil der Kausalkette einer Handlung sein. Ob das die erforderlichen Bedingungen für Freiheit oder Verantwortung erfüllt, ist weiterhin offen.
+Kompatibilisten vertreten unterschiedliche Erklärungen dafür, wie Freiheit und Verantwortung auch bei wahrem Determinismus möglich sein könnten. Frankfurts, Fischers und Ravizzas sowie Strawsons Ansätze sind verschiedene Vorschläge; keiner hat die Debatte entschieden. Überlegen kann Teil der Kausalkette einer Handlung sein. Ob das die erforderlichen Bedingungen für Freiheit oder Verantwortung erfüllt, ist weiterhin offen. Die Erklärung menschlichen Handelns innerhalb der physikalischen Ordnung und die normative Frage, wie Menschen behandelt werden und wie die Gesellschaft reagieren sollte, hängen zusammen, sind aber zu unterscheiden.

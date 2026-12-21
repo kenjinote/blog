@@ -20,7 +20,7 @@ Artikel ini menelusuri sejarah manajemen memori dalam ilmu komputer, menjelajahi
 
 ## 1. Era Kekacauan: Manajemen Memori Manual dan Keterbatasannya
 
-Di era sebelum pengumpulan sampah ada (dan bahkan sekarang di area di mana bahasa seperti C, C++, dan Rust aktif), manajemen memori adalah tanggung jawab penuh pemrogram. Ini adalah proses di mana program mengalokasikan memori dari OS ketika dibutuhkan, dan secara eksplisit mengembalikannya ke OS ketika tidak lagi dibutuhkan.
+Dalam lingkungan tanpa tracing garbage collection seperti C dan C++, pemrogram mengelola alokasi memori dan masa hidup objek secara eksplisit. Rust memakai pendekatan berbeda: kompiler memeriksa aturan ownership dan borrowing.
 
 ### Dunia `malloc` dan `free`
 
@@ -102,9 +102,7 @@ graph TD;
 1. **Pembebasan Deterministik:** Karena memori dibebaskan segera setelah referensi mencapai nol, siklus hidup sumber daya mudah diprediksi.
 2. **Distribusi Waktu Henti (Pause Time):** Karena beban pembebasan memori didistribusikan ke seluruh eksekusi program, waktu henti yang sangat besar seperti "Stop-The-World (STW)" (dibahas nanti) lebih kecil kemungkinannya terjadi.
 
-**Kekurangan:**
-1. **Overhead Pembaruan Penghitung:** Operasi penambahan dan pengurangan harus dieksekusi setiap kali penugasan pointer terjadi. Dalam lingkungan multi-utas, pembaruan penghitung ini harus dilakukan dengan operasi atomik (seperti kunci), yang merupakan hambatan kinerja (bottleneck) besar.
-2. **Kelemahan Fatal dari Referensi Melingkar (Circular Reference):** Ini adalah kelemahan terbesarnya. Jika Objek A mereferensikan Objek B, dan Objek B mereferensikan Objek A, bahkan jika A dan B tidak lagi dapat diakses dari mana saja dalam program, karena mereka saling mereferensikan satu sama lain, hitungan tidak akan pernah mencapai `0`, dan itu menjadi kebocoran memori permanen.
+1. **Overhead Pembaruan Penghitung:** Menambahkan atau melepas referensi memerlukan pembaruan penghitung. Jika objek dibagikan oleh beberapa utas, operasi atomik atau sinkronisasi lain mungkin diperlukan dan biayanya dapat memengaruhi kinerja.
 
 Untuk menyelesaikan referensi melingkar, pengembang harus secara eksplisit menggunakan "Referensi Lemah (Weak Reference)", tetapi bagaimanapun, ini tidak sepenuhnya otomatis karena "pengembang harus sadar akan ketergantungan memori."
 
@@ -114,7 +112,7 @@ Untuk menyelesaikan referensi melingkar, pengembang harus secara eksplisit mengg
 
 "Tracing Garbage Collection" adalah hal yang secara fundamental memecahkan masalah referensi melingkar dan mewujudkan manajemen memori otomatis sejati, dan algoritma perwakilannya adalah "Mark and Sweep".
 
-Algoritma revolusioner ini, yang diciptakan oleh John McCarthy untuk bahasa LISP, menjadi dasar bagi hampir semua GC tingkat lanjut saat ini, seperti Java (JVM), Go, dan mesin V8 (JavaScript).
+Makalah John McCarthy tentang LISP yang terbit pada 1960 menjelaskan sistem awal untuk pengelolaan memori otomatis. Mark & Sweep adalah salah satu algoritma GC tracing: algoritma ini menandai objek yang dapat dijangkau dan membebaskan memori yang tidak ditandai. GC modern menggunakan beragam algoritma; misalnya, Go menggunakan Mark & Sweep, sedangkan Major GC pada V8 menggunakan Mark-Compact.
 
 ### Konsep Keterjangkauan (Reachability)
 
@@ -149,8 +147,7 @@ graph TD;
 
 Mark and Sweep tampak seperti cara yang sempurna untuk memecahkan referensi melingkar, tetapi itu harus dibayar mahal.
 
-Harga pertama adalah **Stop-The-World (STW)**.
-Jika utas aplikasi (disebut mutator) mengubah hubungan referensi objek selama proses penandaan, ada risiko objek yang hidup akan terlewatkan. Oleh karena itu, pada GC awal, perlu menghentikan sementara semua utas aplikasi di antara proses mark dan sweep. Semakin besar ukuran heap, waktu henti ini berkisar dari hitungan detik hingga puluhan menit, yang berakibat fatal dalam sistem yang membutuhkan real-time.
+Biaya pertama adalah **Stop-The-World (STW)**. Jika thread aplikasi (mutator) mengubah referensi antarobjek selama proses penandaan, GC dapat melewatkan objek yang masih hidup. Karena itu, implementasi Stop-The-World yang sederhana menghentikan thread aplikasi selama GC untuk menjaga konsistensi. Lama jeda bergantung pada GC, heap, dan aplikasi; jeda dapat cukup panjang pada heap besar.
 
 Harga kedua adalah **Fragmentasi Memori**.
 Tempat di mana sampah dikumpulkan di fase sweep tersebar di seluruh heap seperti keju berlubang. Meskipun jumlah total ruang kosong cukup, sebuah blok memori besar yang berkelanjutan tidak dapat dialokasikan, yang mengakibatkan OutOfMemoryError.
@@ -182,9 +179,8 @@ Berdasarkan hipotesis ini, GC Generasional secara logis membagi memori heap.
    Minor GC hanya mengeksekusi mark and copy di dalam area Young. Objek yang selamat dipindahkan ke ruang Survivor, dan hanya objek yang bertahan dari beberapa Minor GC di sana (mencapai batas usia) yang akan dipromosikan (Promotion) ke area Old sebagai "objek berumur panjang".
    Karena banyak objek berumur pendek, hanya sedikit objek yang selamat di area Young, yang memungkinkan proses penyalinan selesai dengan sangat cepat dan waktu STW tetap sangat pendek.
 
-2. **Generasi Tua (Old Generation / Tenured):**
-   Ini adalah area di mana objek yang bertahan hidup dalam jangka panjang ditempatkan. Ketika area Old penuh, **Major GC (Full GC)** yang menargetkan keseluruhan heap terjadi.
-   Full GC membutuhkan waktu, tetapi karena objek yang berumur pendek telah dihapus selama Minor GC di area Young, frekuensi dari Full GC itu sendiri dapat dikurangi secara drastis.
+2. **Generasi Old (Old Generation / Tenured):**
+   Area untuk objek yang berumur panjang. Pada GC generasional klasik, pengumpulan generasi Old atau seluruh heap bergantung pada tingkat penggunaan, ruang kosong, dan kondisi khusus kolektor. Aturan “Old penuh lalu Full GC” adalah penyederhanaan; arti dan pemicu Major GC serta Full GC berbeda-beda menurut kolektor. Full GC dapat memakan waktu dan frekuensi sebenarnya bergantung pada aplikasi serta kolektor.
 
 ```mermaid
 graph TD;
@@ -205,7 +201,7 @@ graph TD;
 
 Untuk mewujudkan GC Generasional, ada tantangan teknis lain. "Jika objek di area Old mereferensikan objek di area Young, bagaimana kita bisa dengan aman mengeksekusi GC hanya pada area Young (Minor GC)?" Jika kita hanya menelusuri dari GC root, kita harus memindai seluruh area Old.
 
-Untuk mengatasi ini, diperkenalkanlah struktur data yang disebut "Card Table". Area Old dibagi menjadi halaman (kartu) kecil, dan ketika sebuah referensi ditulis dari Old ke Young, kode khusus yang disebut Write Barrier disisipkan untuk menandai kartu tersebut sebagai "Dirty" (kotor). Selama Minor GC, selain GC root, hanya kartu Dirty ini yang dipindai, sehingga sepenuhnya menghilangkan biaya memindai seluruh area Old.
+Untuk mengatasinya, diperkenalkan struktur data bernama Card Table. Generasi Old dibagi menjadi kartu-kartu kecil. Write Barrier menandai kartu sebagai Dirty saat referensi dari Old ke Young ditulis. Minor GC memeriksa kartu-kartu Dirty tersebut bersama GC Roots, sehingga kebutuhan memindai seluruh generasi Old setiap kali berkurang.
 
 Dengan munculnya GC Generasional (seperti CMS: Concurrent Mark Sweep), Java mendapatkan pangsa pasar yang luar biasa di sektor enterprise.
 
@@ -234,35 +230,38 @@ Selama GC, daripada mengkompaksi seluruh heap sekaligus, G1GC secara aktif **"me
 
 Lebih lanjut, G1GC memiliki fitur soft real-time yang mencoba mematuhi "target waktu henti (misalnya, 200 milidetik)" yang ditentukan pengguna. Berdasarkan data statistik dari GC masa lalu, ia secara heuristik menghitung "berapa banyak region yang dapat diklaim kembali (disalin) kali ini jika berada dalam waktu 200 milidetik" dan secara dinamis menentukan jumlah region yang akan direklamasi (CSet: Collection Set).
 
-Ini memungkinkan pengoperasian dengan STW singkat yang dapat diprediksi bahkan dengan ukuran heap mencapai puluhan GB.
+---
+
+
+
+G1GC memungkinkan penetapan target jeda, tetapi tidak menjaminnya. Durasi sebenarnya bergantung pada faktor seperti root set, collection set, dan kondisi heap.
 
 ---
 
 ## 6. Puncak GC Modern: ZGC dan Shenandoah yang Membuka Dunia Skala Milidetik
 
-Meskipun kebangkitan G1GC sebagian besar memperbaiki masalah heap yang sangat besar, masalah fundamental dari "semakin besar ukuran heap, semakin lama waktu STW" (terutama untuk merelokasi objek dan memperbarui pointer selama kompaksi) tidak sepenuhnya terpecahkan.
+G1GC meningkatkan pengumpulan pada heap besar dengan memilih region dan menyediakan target jeda, tetapi tidak menghapus jeda, dan durasinya tidak bertambah secara sederhana sebanding dengan ukuran heap. Jeda aktual bergantung pada pekerjaan GC, kumpulan root, dan beban aplikasi. ZGC dan Shenandoah dirancang untuk menjalankan lebih banyak pekerjaan secara konkuren agar jeda tetap singkat.
 
-Untuk memenuhi persyaratan ketat yang menyatakan bahwa **"waktu henti lebih dari beberapa milidetik tidak dapat ditoleransi dalam keadaan apa pun"**—seperti untuk sistem keuangan, perdagangan frekuensi tinggi (HFT), dan server game real-time berskala besar—arsitektur GC paling pamungkas telah lahir untuk menekan STW menjadi kurang dari 1 milidetik (sub-milidetik) bahkan untuk heap berukuran beberapa terabyte (TB). Itulah **ZGC (Z Garbage Collector)** dan **Shenandoah GC**.
+ZGC dan Shenandoah adalah GC berlatensi rendah yang menjalankan sebagian besar pekerjaannya secara konkuren dengan aplikasi. Panduan Oracle untuk JDK 24 menyatakan ZGC tidak menghentikan thread aplikasi lebih dari satu milidetik. Panduan Shenandoah dari OpenJDK menjelaskan bahwa jeda terutama dipengaruhi pemindaian dan pembaruan kumpulan root. Ini adalah karakteristik kinerja, bukan jaminan tenggat waktu real-time yang ketat.
 
-### Keajaiban Concurrent Relocation (Relokasi Konkuren)
+### Relokasi konkuren (Concurrent Relocation)
 
-Penyebab terbesar terjadinya STW pada GC tradisional adalah "memindahkan objek (kompaksi)". Setelah menyalin sebuah objek ke area memori baru, aplikasi harus dihentikan saat memperbarui jutaan pointer yang menunjuk pada objek tersebut. Jika aplikasi tidak dihentikan dan mengakses alamat memori yang lama, data tersebut akan hancur.
+Pada GC pemadat yang menghentikan aplikasi, pemindahan objek mengharuskan referensi diperbarui agar aplikasi tidak menggunakan alamat lama. Thread aplikasi dijeda selama pekerjaan ini; jika tidak, thread dapat mengakses objek melalui alamat sebelumnya.
 
-ZGC dan Shenandoah telah mencapai kehebatan luar biasa yang ajaib, yaitu **melakukan bahkan "pemindahan objek dan pembaruan pointer" secara konkuren tanpa menghentikan utas aplikasi**.
+ZGC dan Shenandoah menjalankan sebagian besar relokasi objek dan pembaruan referensi secara konkuren dengan aplikasi. Ini menjaga jeda tetap singkat, tetapi tidak menghilangkannya: jeda singkat masih dapat diperlukan untuk persiapan, pemindaian dan pembaruan root, serta koordinasi antarthread.
 
 ### Teknologi Inti ZGC: Colored Pointers dan Load Barrier
 
-ZGC, yang dipimpin oleh Oracle, menggunakan teknologi revolusioner yang disebut **Colored Pointers** yang sepenuhnya memanfaatkan karakteristik arsitektur 64-bit.
+ZGC, yang dipimpin oleh Oracle, menggunakan teknologi revolusioner yang disebut **Colored Pointers** yang sepenuhnya memanfaatkan karakteristik arsitektur 64-bit. Mulai JDK 24, ZGC adalah GC generasional; mode non-generasionalnya dihapus (JEP 490).
 
-Dari ruang pointer 64-bit, hanya 44 bit bagian bawah (maksimum 16TB) yang benar-benar digunakan sebagai alamat memori. ZGC menggunakan beberapa bit atas yang tersisa sebagai "metadata (warna)".
-Bit warna ini mencatat status seperti, "Apakah pointer ini sudah ditandai?" dan "Apakah objek yang ditunjuk oleh pointer ini sedang dipindahkan (Relocated)?"
+Pada konfigurasi 64-bit yang didukung, skema colored pointer ZGC memakai 44 bit untuk alamat sehingga ruang alamat hingga 16 TB dapat digunakan. Rentang yang tersedia bergantung pada JVM dan platform. Diagram ini disederhanakan.
 
 ```
 [ Unused ] [ Marked0 ] [ Marked1 ] [ Remapped ] [ Finalizable ] [   Object Address (44 bits)   ]
    ...          1           0           0              0        1010101010101010...
 ```
 
-Selain itu, setiap kali aplikasi memuat (load) referensi ke suatu objek, sebuah perintah assembly kecil secara dinamis disisipkan yang disebut **Load Barrier**.
+Saat referensi objek dimuat, kode JIT/kompiler menerapkan load barrier untuk memeriksa metadata pointer. Barrier memakai instruksi mesin; bukan instruksi assembly kecil yang disisipkan secara dinamis pada setiap pembacaan di kode sumber.
 
 **Cara kerja Load Barrier:**
 1. Utas aplikasi memuat (load) sebuah pointer.
@@ -271,7 +270,7 @@ Selain itu, setiap kali aplikasi memuat (load) referensi ke suatu objek, sebuah 
 4. Merujuk ke "Forwarding Table" (tabel penerusan) yang dikelola oleh ZGC dan mendapatkan alamat baru yang benar.
 5. Memperbarui pointer itu sendiri ke alamat baru (Self-Healing) dan mengembalikan objek dari alamat baru tersebut ke aplikasi.
 
-Dengan mekanisme Self-Healing ini, bahkan saat utas GC sibuk memindahkan objek di belakang layar, utas aplikasi selalu dapat dengan aman mengakses "objek terbaru yang benar". STW sangat dibatasi untuk fase-fase tertentu seperti "pemindaian GC root" (biasanya kurang dari 1 milidetik), dan waktu hentinya tetap sama terlepas dari apakah ukuran heap 10MB atau 16TB.
+Mekanisme pemulihan mandiri ini memungkinkan thread aplikasi mengakses objek yang benar saat thread GC memindahkan objek. Panduan Oracle menyatakan jeda ZGC tidak bergantung pada ukuran heap, tetapi itu tidak berarti jedanya sama untuk setiap ukuran; pemrosesan root dan beban kerja tetap berpengaruh. Panduan Shenandoah OpenJDK juga menyebut pemindaian dan pembaruan root sebagai penentu utama jeda.
 
 ### Teknologi Inti Shenandoah: Brooks Pointers
 
@@ -288,11 +287,10 @@ Setiap kali aplikasi membaca atau menulis pada sebuah objek, hal itu akan selalu
 
 Dimulai dengan era kekacauan dari `malloc/free` di bahasa C, Mark and Sweep yang lahir dari LISP, GC Generasional yang menopang dunia enterprise, G1GC yang mengendalikan heap berukuran besar, dan ZGC serta Shenandoah yang mencapai kelambatan (latensi) sangat rendah.
 
-Sejarah pengumpulan sampah (garbage collection) pada dasarnya adalah sejarah tantangan umat manusia mengenai "bagaimana mengatasi kompleksitas perangkat lunak".
-Saat ini, dengan penggabungan evolusi perangkat keras (seperti prediksi percabangan CPU dan optimalisasi cache line) dan algoritma perangkat lunak, "GC full concurrent (sepenuhnya konkuren) yang tidak menghentikan aplikasi", yang dulunya dianggap mustahil, kini telah menjadi kenyataan.
+Sejarah garbage collection juga mencerminkan upaya mengelola kompleksitas perangkat lunak. GC modern memanfaatkan kemajuan perangkat keras dan algoritma untuk menjalankan sebagian besar pekerjaan secara konkuren dan menjaga jeda tetap singkat. Jeda singkat masih dapat terjadi untuk pemrosesan root dan koordinasi, sehingga tidak tepat menyebut GC modern sepenuhnya konkuren dan tanpa jeda.
 
 Pendekatan lain seperti manajemen memori statis melalui "model kepemilikan waktu kompilasi (compile-time ownership model)" yang terlihat di bahasa Rust juga mendapatkan tempat, namun di dalam aplikasi berskala besar yang menangani grafik objek kompleks dan dinamis, pengumpulan sampah akan terus menjadi infrastruktur penting.
 Tidak ada salahnya sesekali merenungkan algoritma GC yang bekerja diam-diam namun dengan keterampilan tingkat tinggi di balik layar, mengelola memori secara konstan.
 
 ---
-*Reference: The Garbage Collection Handbook, OpenJDK Wiki, various JEPs (JEP 333, JEP 189)*
+*References: [McCarthy's 1960 Lisp paper](https://www-formal.stanford.edu/jmc/recursive/), [Go GC guide](https://go.dev/doc/gc-guide), [V8 GC article](https://v8.dev/blog/trash-talk), [Oracle JDK 24 ZGC guide](https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html), [OpenJDK Shenandoah performance guidelines](https://wiki.openjdk.org/display/shenandoah/Main), [JEP 333](https://openjdk.org/jeps/333), [JEP 189](https://openjdk.org/jeps/189), [JEP 439](https://openjdk.org/jeps/439), and [JEP 490](https://openjdk.org/jeps/490).*

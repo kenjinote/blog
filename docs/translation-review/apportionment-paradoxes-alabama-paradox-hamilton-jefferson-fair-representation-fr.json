@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/apportionment-paradoxes-alabama-paradox-hamilton-jefferson-fair-representation/index.fr.md": {
+      "source": "post/apportionment-paradoxes-alabama-paradox-hamilton-jefferson-fair-representation/index.ja.md",
+      "sourceHash": "831ced1f165a1bfdea82825d4ac962f9358b4dd21ccd5a3a3a9e776b59506d94",
+      "translationHash": "03db4ec27931ef3517068e63145e714122eb67239f6e76423d7f35aff5253494",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete French article with the Japanese source. Restored Hamilton steps and Vinton history, the historical Alabama table, separate population/new-state examples and tables, the theorem proof diagram, and Arrow comparison. Corrected the broad monotonicity claim, strict signpost bounds/ties, priority presentation, and theorem assumptions.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven chapters and restored the missing algorithm, historical and numerical material, separate paradox explanations, theorem reasoning, and concluding trade-offs."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked French terminology for quota, largest remainder, divisor/signpost/highest-averages methods, house and demographic monotonicity, consistency, and theorem names."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all five tables and numerical examples. Corrected strict signpost boundaries and tie handling; separated the divisor interval from priority values; checked the quota counterexamples and theorem hypotheses."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams against the source logic. No executable code blocks occur in either article."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither source nor translation contains Markdown links or HTML anchors."
+        }
+      },
+      "limitations": [
+        "AI review by Codex, not human proofreading; a native French editor and apportionment specialist may refine wording and terminology.",
+        "Historical claims were checked against the supplied Japanese source, not independently fact-checked against outside references.",
+        "This is locale 9 of 12 for this article; 3 locales remain. Publication verification is pending; no deployment was performed."
+      ]
+    }
+  }
+}

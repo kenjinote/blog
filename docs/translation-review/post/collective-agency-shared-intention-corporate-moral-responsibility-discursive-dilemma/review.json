@@ -1,0 +1,447 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/collective-agency-shared-intention-corporate-moral-responsibility-discursive-dilemma/index.ar.md": {
+      "source": "post/collective-agency-shared-intention-corporate-moral-responsibility-discursive-dilemma/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "af05a9666103d35efa8c000a65d5c6786ea7e5453f40be16870cf627da62d0ab",
+      "translationHash": "c71c37293c3af329fdeab261ca62c6632a5634ab517c26fbd3b325e383da8398",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the 13 numbered sections and the conclusion with the Japanese source. Corrected the major alignment error in section 5: restored individual responsibility for institutional design and role performance; grouped Matthias’s AI responsibility gap with Elish’s moral crumple zones as in the source; restored Young’s five-axis comparison of backward-looking liability and forward-looking social connection. Added the 18-item source bibliography."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Arabic terminology for methodological individualism, We-intentions, shared planning, joint commitment, the discursive dilemma, judgment aggregation, CID structure, complicity, responsibility gap, moral crumple zones, and Young’s social connection model."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the source’s two display equations (We-intention decomposition and R iff P and Q) and the Arabic article’s four displayed expressions. The Arabic version includes two additional explanatory formulas for Bratman-style shared planning and aggregation/accountability; reviewed their roles in context."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared Mermaid diagrams statically: Arabic has 3 and Japanese has 2, with one additional explanatory diagram. No executable code. Diagram rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Japanese article has no external URLs. Added and checked four unique primary-source links in the Arabic bibliography for Kutz, Matthias, Elish, and Young; verified their bibliographic identity and relevance."
+        }
+      },
+      "summary": "AI-proofread the Arabic article against the current Japanese source. Fixed the missing individual design/role-responsibility discussion and the shifted section alignment; restored the comparison table, conclusion focus, and all 18 key references. This review applies only to the exact source and translation hashes recorded here.",
+      "limitations": [
+        "Reviewer was Codex (AI), not a native Arabic-speaking philosophy editor.",
+        "Philosophical attribution was checked against the listed primary publications; this was not an independent review of every argument in the article.",
+        "No Hugo build, browser rendering, deployment, or post-publication check was performed.",
+        "Mermaid diagrams were checked statically and not rendered."
+      ]
+    },
+    "post/collective-agency-shared-intention-corporate-moral-responsibility-discursive-dilemma/index.de.md": {
+      "source": "post/collective-agency-shared-intention-corporate-moral-responsibility-discursive-dilemma/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "af05a9666103d35efa8c000a65d5c6786ea7e5453f40be16870cf627da62d0ab",
+      "translationHash": "b450cf0dce4245b2a97d6ad6b9ee8875fb640b7778818f85025e7014516cbd31",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the German text section by section with the Japanese source (13 numbered subsections, conclusion, and references). Reworked section 1 to restore membership continuity, procedural emergence, and responsibility evaporation; restored individual design/role responsibility, a concise Herald of Free Enterprise case, the backward/forward responsibility table and the source-aligned institutional-conscience conclusion. The German text remains an editorially concise adaptation in several passages."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked methodological individualism, collective agency, We-intention, shared intention, meshing subplans, joint commitment, discursive dilemma, premise/conclusion-based procedures, judgment aggregation, CID structure, problem of many hands, responsibility gap, moral crumple zones, meaningful human control, complicity, and Young’s social connection model. Corrected Searle’s relation from “causes” to “by means of”."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all displayed equations and the 3-member judgment matrix. The Japanese source has 2 display equations; German has 4, adding Bratman’s planning condition and C(x) iff E(x) and K(x). Confirmed the votes (P 2/3, Q 2/3, R 1/3) and added an explanation of the inconsistent proposition-wise majority set."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared Mermaid blocks statically: the source has 2 and German has 3, with an additional explanatory diagram. No executable code. Mermaid rendering was not run."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Japanese source has no external URLs. Checked the German primary links for the UK formal investigation and Law Commission account of the ferry case, and the DOI links for Matthias, Elish, and Santoni de Sio & van den Hoven (Meaningful Human Control). Bibliographic identity of remaining print references was matched against the source list, not independently revalidated."
+        }
+      },
+      "summary": "Compared and corrected the German translation against the current Japanese source. Restored major omitted arguments and structural elements, corrected the Searle formula wording, clarified the aggregation contradiction, summarized the official ferry case, added source-aligned individual and institutional responsibility discussions, completed the comparison table and bibliography, and added checked primary-source links. Review is limited to the exact file revisions whose hashes are recorded here.",
+      "limitations": [
+        "The reviewer was Codex (AI); no native German-speaking philosophy editor independently reviewed the article.",
+        "Several long source passages, including the ferry narrative and some theoretical derivations, remain concise German summaries rather than sentence-for-sentence translations.",
+        "Only the five external primary-source links identified in the links note were directly checked; remaining print-reference metadata was matched to the Japanese article but not independently verified.",
+        "Mermaid diagrams were checked statically but not rendered. No Hugo build, browser rendering, deployment, or post-publication check was performed."
+      ]
+    },
+    "post/collective-agency-shared-intention-corporate-moral-responsibility-discursive-dilemma/index.en.md": {
+      "source": "post/collective-agency-shared-intention-corporate-moral-responsibility-discursive-dilemma/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "af05a9666103d35efa8c000a65d5c6786ea7e5453f40be16870cf627da62d0ab",
+      "translationHash": "54fafb6d8380b46e5d8081ba50470d7ead7bcad29d74c41c812187c690785221",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete English article with all sections of the Japanese source: introduction, 13 numbered subsections, conclusion, and references. Confirmed the section flow, worked aggregation example, ferry case, individual and corporate responsibility, AI discussion, Young comparison table, and conclusion. English is an expanded adaptation with some arguments and examples not present in the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked methodological individualism, collective agency, shared intention, We-intention, meshing subplans, joint commitment, doctrinal paradox, discursive dilemma, judgment aggregation, premise-based procedure, CID structure, mens rea/actus reus, complicity, responsibility gap, moral crumple zones, meaningful human control, and social connection model. Clarified anonymity is stronger than non-dictatorship and corrected the tracing condition to follow a human in the design/operation chain."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the source’s two display equations and judgment matrix against the English version’s three display equations and matrix. Checked the R iff (P and Q) truth assignments and majority counts; theorem wording now states that the four axioms cannot all hold, and names the full range of possible axiom trade-offs rather than presenting premise-based aggregation as the only option."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the two Mermaid diagrams with the source. No executable code. Diagram source was inspected but not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Japanese article has no external URLs. Added and checked six unique primary or official links: Elish DOI, the UK ferry inquiry report, the Law Commission report, Matthias DOI, Santoni de Sio and van den Hoven DOI, and the Corporate Manslaughter and Corporate Homicide Act 2007. The statute description was corrected to distinguish the new offence from the Identification Doctrine for other offences. Remaining print reference details were matched to the article text but not independently verified."
+        }
+      },
+      "summary": "Proofread the English translation against the current Japanese source and corrected theory and factual overstatements found during comparison: distinguished anonymity from non-dictatorship, made the judgment-aggregation theorem’s trade-offs precise, qualified claims about deployed AI model weight updates, corrected the Meaningful Human Control tracing condition, and revised the scope of the UK 2007 Act. Checked the remaining section structure, equations, tables, diagrams, and added primary links. This review is tied to the recorded file hashes.",
+      "limitations": [
+        "The reviewer was Codex (AI); no specialist moral philosopher or native English-language editor independently reviewed the article.",
+        "The English article expands the Japanese source and includes arguments and examples that were not separately peer-reviewed as part of translation comparison.",
+        "Only the six primary or official URLs named in the links note were directly checked; remaining print-reference metadata was not independently verified.",
+        "Mermaid diagrams were not rendered. No Hugo build, browser rendering, deployment, or post-publication check was performed."
+      ]
+    },
+    "post/collective-agency-shared-intention-corporate-moral-responsibility-discursive-dilemma/index.es.md": {
+      "source": "post/collective-agency-shared-intention-corporate-moral-responsibility-discursive-dilemma/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "af05a9666103d35efa8c000a65d5c6786ea7e5453f40be16870cf627da62d0ab",
+      "translationHash": "78423a8cbab0442de1d161fc96cf598ee75895f33a3ffdf54b9a24d1a3da0d33",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Spanish article against the Japanese source, including 13 numbered subsections, conclusion, and references. Rewrote section 1 to restore the three arguments for non-reduction; restored the individual design/role-responsibility discussion, a concise official ferry case, the five-axis backward/forward responsibility table, source-aligned conclusion, and bibliography. Several source passages remain concise Spanish summaries."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked individualism, collective agency, We-intention, shared intention, meshing subplans, joint commitment, discursive dilemma, judgment aggregation, premise-based procedure, CID structure, mens rea/actus reus, complicity, responsibility gap, moral crumple zones, Meaningful Human Control, and Young’s social connection model. Changed Searle’s formula from “causes” to “by means of” and clarified the tracking/tracing concepts."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the two source display equations with the four Spanish display equations (including Bratman’s planning condition and C(x) iff E(x) and K(x)). Checked the 3-person P/Q/R truth table and 2/3, 2/3, 1/3 majority counts; clarified the impossibility theorem does not uniquely force premise-based aggregation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid code statically: Japanese has 2 diagrams and Spanish has 3, with one additional explanatory diagram. No executable code. Rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Japanese source contains no external URLs. Added and checked six unique primary or official destinations: the UK ferry investigation report, Law Commission report, Matthias DOI, Elish DOI, Santoni de Sio and van den Hoven DOI, and Corporate Manslaughter and Corporate Homicide Act 2007. The corrected statutory description distinguishes the offence from the Identification Doctrine’s scope in other offences."
+        }
+      },
+      "summary": "Proofread the Spanish translation against the current Japanese source. Corrected the Searle means relation, clarified the aggregation theorem’s actual options, qualified claims about runtime model-weight updates, and restored key omitted source arguments, individual responsibility, the ferry case, Young’s comparison table, conclusion, and references. The recorded review applies to the exact revisions identified by these hashes.",
+      "limitations": [
+        "The reviewer was Codex (AI); no native Spanish-speaking philosophy editor independently reviewed the article.",
+        "Some lengthy philosophical passages and the ferry case are summarized rather than translated sentence by sentence.",
+        "The six primary or official links named in the links note were directly checked; remaining printed-reference metadata was matched to the source article but not independently verified.",
+        "Mermaid diagrams were checked statically but not rendered. No Hugo build, browser rendering, deployment, or post-publication check was performed."
+      ]
+    },
+    "post/collective-agency-shared-intention-corporate-moral-responsibility-discursive-dilemma/index.fr.md": {
+      "source": "post/collective-agency-shared-intention-corporate-moral-responsibility-discursive-dilemma/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "af05a9666103d35efa8c000a65d5c6786ea7e5453f40be16870cf627da62d0ab",
+      "translationHash": "9df456edbcbe6451bde0df23154b6982fa67ee6fb1b2b7dd219ccedfef008660",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full French article with the Japanese source, including 13 numbered subsections, conclusion, and references. Restored the three non-reduction arguments, individual design/role responsibility, a concise official ferry case, the five-axis backward/forward responsibility table, a source-aligned conclusion, and key references. Some long source discussions remain concise French summaries."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked individualism, collective agency, We-intention, shared intention, meshing subplans, joint commitment, discursive dilemma, judgment aggregation, premise-based procedure, CID structure, mens rea/actus reus, complicity, responsibility gap, moral crumple zones, Meaningful Human Control, and Young’s social connection model. Corrected Searle’s “causes” relation to “by means of” and clarified tracking/tracing."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the Japanese source’s 2 display equations with French’s 4, including the explanatory Bratman condition and C(x) iff E(x) and K(x). Checked the committee matrix and its P/Q/R majority counts; clarified the impossibility theorem allows several axiom trade-offs."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared Mermaid blocks statically: Japanese has 2 diagrams and French has 3, including one additional explanatory diagram. No executable code. Rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Japanese source has no external URLs. Added and checked six unique official or primary destinations: the UK ferry investigation report, Law Commission report, Matthias DOI, Elish DOI, Santoni de Sio and van den Hoven DOI, and the Corporate Manslaughter and Corporate Homicide Act 2007. The legal description was narrowed to the scope of the statutory offence."
+        }
+      },
+      "summary": "Proofread the French translation against the exact Japanese source revision. Corrected the Searle relation and aggregation-theorem explanation, qualified statements about deployed model weight updates, and restored major omitted arguments, individual responsibility, the ferry case, Young comparison table, source-aligned conclusion, and bibliography. The ledger record applies only to the hashes stored here.",
+      "limitations": [
+        "The reviewer was Codex (AI); no native French-speaking philosophy editor independently reviewed the article.",
+        "Some lengthy philosophical passages and the ferry case are summarized rather than translated sentence by sentence.",
+        "The six primary or official links named in the links note were checked; remaining print-reference metadata was matched to the source article but not independently revalidated.",
+        "Mermaid diagrams were inspected statically but not rendered. No Hugo build, browser rendering, deployment, or post-publication check was performed."
+      ]
+    },
+    "post/collective-agency-shared-intention-corporate-moral-responsibility-discursive-dilemma/index.hi.md": {
+      "source": "post/collective-agency-shared-intention-corporate-moral-responsibility-discursive-dilemma/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "af05a9666103d35efa8c000a65d5c6786ea7e5453f40be16870cf627da62d0ab",
+      "translationHash": "c490f4172a311b3169e68fcaec46e3040b18f5387d43a716d57abf213657c196",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Hindi article with the Japanese source, including 13 numbered subsections, conclusion, and references. Restored the non-reduction arguments, individual design/role responsibility, a concise official ferry case, the five-axis backward/forward responsibility comparison, a source-aligned institutional-conscience conclusion, and key references."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked methodological individualism, collective agency, We-intention, shared intention, meshing subplans, joint commitment, discursive dilemma, judgment aggregation, premise-based procedure, CID structure, mens rea/actus reus, complicity, responsibility gap, moral crumple zones, Meaningful Human Control, and the social connection model. Corrected Searle’s formula relation to “by means of”."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the Japanese source’s 2 display equations with Hindi’s 4, including the Bratman planning expression and C(x) iff E(x) and K(x). Checked the committee’s P/Q/R votes and majority counts; clarified that the impossibility theorem permits multiple axiom trade-offs."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared Mermaid blocks statically: the source has 2 diagrams and Hindi has 3, one additional explanatory diagram. No executable code. Diagram rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Japanese source contains no external URLs. Added and checked six unique primary or official destinations: UK ferry inquiry, Law Commission report, Matthias DOI, Elish DOI, Santoni de Sio and van den Hoven DOI, and the Corporate Manslaughter and Corporate Homicide Act 2007. The statutory summary distinguishes the offence from the Identification Doctrine’s scope in other offences."
+        }
+      },
+      "summary": "Proofread the Hindi translation against the current Japanese source. Corrected Searle’s means relation, clarified the judgment aggregation theorem, qualified claims about model weights changing during deployment, restored missing responsibility arguments, the ferry case, Young’s comparison table, the source-aligned conclusion, and references. This record applies only to the exact file revisions identified by the stored hashes.",
+      "limitations": [
+        "The reviewer was Codex (AI); no native Hindi-speaking philosophy editor independently reviewed the article.",
+        "Some long philosophical passages and the ferry case are summarized rather than translated sentence by sentence.",
+        "The six primary or official links named above were checked; remaining printed-reference metadata was matched to the source article but not independently revalidated.",
+        "Mermaid diagrams were inspected statically but not rendered. No Hugo build, browser rendering, deployment, or post-publication check was performed."
+      ]
+    },
+    "post/collective-agency-shared-intention-corporate-moral-responsibility-discursive-dilemma/index.id.md": {
+      "source": "post/collective-agency-shared-intention-corporate-moral-responsibility-discursive-dilemma/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "af05a9666103d35efa8c000a65d5c6786ea7e5453f40be16870cf627da62d0ab",
+      "translationHash": "33921e6daa3c3a41f8099d831c759d23c73456e7db68f918231e3ab883dc53b0",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Indonesian article against the Japanese source, including the 13 numbered subsections, conclusion, and references. Restored the non-reduction arguments, personal design/role responsibility, an official ferry case summary, the five-axis backward/forward responsibility comparison, source-aligned conclusion, and key references. Corrected a stray Cyrillic fragment in the Indonesian conclusion of section 3."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked individualism, collective agency, We-intention, shared intention, meshing subplans, joint commitment, discursive dilemma, judgment aggregation, premise-based procedure, CID structure, mens rea/actus reus, complicity, responsibility gap, moral crumple zones, Meaningful Human Control, and social connection model. Corrected Searle’s “causes” relation to “by means of”."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the source’s 2 displayed equations with Indonesian’s 4, including the Bratman planning expression and C(x) iff E(x) and K(x). Checked P/Q/R assignments and majority counts; clarified the impossibility theorem allows several axiom trade-offs."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid diagrams statically: Japanese has 2 and Indonesian has 3, including one additional explanatory diagram. No executable code. Rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Japanese source has no external URLs. Added and checked six unique official or primary links: UK ferry inquiry, Law Commission report, Matthias DOI, Elish DOI, Santoni de Sio and van den Hoven DOI, and Corporate Manslaughter and Corporate Homicide Act 2007."
+        }
+      },
+      "summary": "Proofread the Indonesian translation against the current Japanese source. Corrected the Searle formula wording, theorem explanation, inaccurate generalization about models updating weights during deployment, missing individual and collective responsibility points, the ferry case, comparison table, conclusion, references, and a stray non-Indonesian text fragment. This review is tied to the exact file revisions identified by the recorded hashes.",
+      "limitations": [
+        "The reviewer was Codex (AI); no native Indonesian-speaking philosophy editor independently reviewed the article.",
+        "Some long theoretical passages and the ferry narrative are concise summaries rather than sentence-for-sentence translations.",
+        "The six primary or official links named above were checked; remaining printed-reference metadata was matched to the source article but not independently revalidated.",
+        "Mermaid diagrams were inspected statically but not rendered. No Hugo build, browser rendering, deployment, or post-publication check was performed."
+      ]
+    },
+    "post/collective-agency-shared-intention-corporate-moral-responsibility-discursive-dilemma/index.ko.md": {
+      "source": "post/collective-agency-shared-intention-corporate-moral-responsibility-discursive-dilemma/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "af05a9666103d35efa8c000a65d5c6786ea7e5453f40be16870cf627da62d0ab",
+      "translationHash": "d931c4fac2738aeedc3dbccf3df1fd9ed7f869ef27ef6299534897e7fffa3f75",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Korean article with the Japanese source, including the introduction, 13 numbered subsections, conclusion, and references. Restored the three non-reduction arguments, personal design/role responsibility, an official ferry case summary, the five-axis backward/forward responsibility table, and a source-aligned conclusion and bibliography."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked methodological individualism, collective agency, We-intention, shared intention, meshing subplans, joint commitment, discursive dilemma, judgment aggregation, premise-based procedure, CID structure, mens rea/actus reus, complicity, responsibility gap, moral crumple zones, Meaningful Human Control, and Young’s social connection model. Corrected Searle’s relation from “causes” to “by means of”."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the source’s 2 displayed equations with Korean’s 4, including the Bratman planning expression and C(x) iff E(x) and K(x). Checked the P/Q/R truth assignments and majority counts; clarified that the impossibility theorem allows several axiom trade-offs."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared Mermaid blocks statically: the Japanese source has 2 diagrams and Korean has 3, including one additional explanatory diagram. No executable code. Rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Japanese source has no external URLs. Added and checked six unique primary or official destinations: UK ferry inquiry report, Law Commission report, Matthias DOI, Elish DOI, Santoni de Sio and van den Hoven DOI, and the Corporate Manslaughter and Corporate Homicide Act 2007."
+        }
+      },
+      "summary": "Proofread the Korean translation against the current Japanese source. Corrected the Searle formula wording, clarified the aggregation theorem, qualified the runtime weight-update claim, and restored missing arguments on organizational continuity, personal responsibility, the ferry case, Young’s comparison model, conclusion, and references. This review is limited to the exact file revisions identified by the stored hashes.",
+      "limitations": [
+        "The reviewer was Codex (AI); no native Korean-speaking philosophy editor independently reviewed the article.",
+        "Some lengthy philosophical passages and the ferry case are concise summaries rather than sentence-for-sentence translations.",
+        "The six primary or official URLs described above were checked; remaining printed-reference metadata was matched to the source article but not independently revalidated.",
+        "Mermaid diagrams were inspected statically but not rendered. No Hugo build, browser rendering, deployment, or post-publication check was performed."
+      ]
+    },
+    "post/collective-agency-shared-intention-corporate-moral-responsibility-discursive-dilemma/index.pt.md": {
+      "source": "post/collective-agency-shared-intention-corporate-moral-responsibility-discursive-dilemma/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "af05a9666103d35efa8c000a65d5c6786ea7e5453f40be16870cf627da62d0ab",
+      "translationHash": "2e6669b0d1e668ab6639cc2e379da3753afe5aec0c6a8c233ff97607a4e328c7",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Portuguese article with the Japanese source, including introduction, 13 numbered subsections, conclusion, and references. Restored the three arguments for non-reduction, personal design/role responsibility, an official ferry case summary, Young’s five-axis comparison, a source-aligned conclusion, and key references."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked methodological individualism, collective agency, We-intention, shared intention, meshing subplans, joint commitment, discursive dilemma, judgment aggregation, premise-based procedure, CID structure, mens rea/actus reus, complicity, responsibility gap, moral crumple zones, Meaningful Human Control, and Young’s social connection model. Corrected Searle’s relation from “causes” to “by means of”."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the source’s 2 display equations with Portuguese’s 4, including the Bratman planning expression and C(x) iff E(x) and K(x). Checked P/Q/R truth assignments and majority counts; clarified the theorem’s multiple possible axiom trade-offs."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared Mermaid blocks statically: the source has 2 diagrams and Portuguese has 3, including one additional explanatory diagram. No executable code. Rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Japanese source contains no external URLs. Added and checked six unique primary or official destinations: UK ferry inquiry report, Law Commission report, Matthias DOI, Elish DOI, Santoni de Sio and van den Hoven DOI, and the Corporate Manslaughter and Corporate Homicide Act 2007."
+        }
+      },
+      "summary": "Proofread the Portuguese translation against the current Japanese source. Corrected Searle’s formula, clarified the judgment aggregation theorem, qualified claims that deployed models update weights during operation, and restored personal responsibility, the ferry case, Young comparison table, source-aligned conclusion, and bibliography. This review applies only to the exact file revisions identified by the stored hashes.",
+      "limitations": [
+        "The reviewer was Codex (AI); no native Portuguese-speaking philosophy editor independently reviewed the article.",
+        "Some long philosophical passages and the ferry narrative remain concise summaries rather than sentence-for-sentence translations.",
+        "The six primary or official links identified above were checked; remaining printed-reference metadata was matched to the source article but not independently revalidated.",
+        "Mermaid diagrams were inspected statically but not rendered. No Hugo build, browser rendering, deployment, or post-publication check was performed."
+      ]
+    },
+    "post/collective-agency-shared-intention-corporate-moral-responsibility-discursive-dilemma/index.ru.md": {
+      "source": "post/collective-agency-shared-intention-corporate-moral-responsibility-discursive-dilemma/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "af05a9666103d35efa8c000a65d5c6786ea7e5453f40be16870cf627da62d0ab",
+      "translationHash": "6c669337049852d06cc7d32b9aacaf56060c65f288d0942f8b1d55cafd9ae883",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the entire Russian article with the Japanese source, including the introduction, 13 numbered subsections, conclusion, and references. Restored the three arguments for non-reduction, individual design/role responsibility, an official ferry case summary, the five-axis backward/forward responsibility comparison, and a source-aligned conclusion and bibliography."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked methodological individualism, collective agency, We-intention, shared intention, meshing subplans, joint commitment, discursive dilemma, judgment aggregation, premise-based procedure, CID structure, mens rea/actus reus, complicity, responsibility gap, moral crumple zones, Meaningful Human Control, and social connection model. Corrected Searle’s relation from “causes” to “by means of”."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the source’s 2 display equations with Russian’s 4, including the Bratman planning expression and C(x) iff E(x) and K(x). Checked the P/Q/R assignments and majority counts; clarified that the theorem allows several axiom trade-offs."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared Mermaid diagrams statically: source has 2 and Russian has 3, including one additional explanatory diagram. No executable code. Rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Japanese source has no external URLs. Added and checked six unique primary or official destinations: UK ferry inquiry report, Law Commission report, Matthias DOI, Elish DOI, Santoni de Sio and van den Hoven DOI, and the Corporate Manslaughter and Corporate Homicide Act 2007."
+        }
+      },
+      "summary": "Proofread the Russian translation against the current Japanese source. Corrected Searle’s relation, clarified the judgment aggregation theorem, qualified the claim about model weights changing during operation, and restored important source arguments, personal responsibility, the ferry case, Young’s comparison, conclusion, and references. This record is tied to the exact hashes stored here.",
+      "limitations": [
+        "The reviewer was Codex (AI); no native Russian-speaking philosophy editor independently reviewed the article.",
+        "Some lengthy theoretical passages and the ferry narrative are concise summaries rather than sentence-for-sentence translations.",
+        "The six primary or official links described above were checked; remaining printed-reference metadata was matched to the source article but not independently revalidated.",
+        "Mermaid diagrams were inspected statically but not rendered. No Hugo build, browser rendering, deployment, or post-publication check was performed."
+      ]
+    },
+    "post/collective-agency-shared-intention-corporate-moral-responsibility-discursive-dilemma/index.zh-cn.md": {
+      "source": "post/collective-agency-shared-intention-corporate-moral-responsibility-discursive-dilemma/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "af05a9666103d35efa8c000a65d5c6786ea7e5453f40be16870cf627da62d0ab",
+      "translationHash": "3af188d938816047a4c9cfa818f43c6db742e4065564a1eca032ddf5ecf64f7a",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Chinese article against the Japanese source, including introduction, all numbered sections, conclusion and references. Added the omitted explanation of membership continuity, procedural emergence and responsibility dissipation; restored individual design/role responsibility, MHC, the backward/forward responsibility comparison, and missing source references. Replaced categorical claims about runtime model learning and the theorem’s required procedure with qualified source-aligned wording. Several passages remain concise Chinese summaries rather than sentence-for-sentence translations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Chinese terms and English labels for methodological individualism, group agency, We-intention, shared intention, joint commitment, discursive dilemma, judgment aggregation, premise-based procedure, CID structure, mens rea/actus reus, responsibility gap, moral crumple zone, Meaningful Human Control, and Young’s social connection model. Corrected the mixed-script Young name and aligned the Searle formula with the source’s “by means of” relation."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the Japanese source’s two display equations with the four displayed formulas in Chinese, including the We-intention relation, Bratman planning conditions, collective-judgment aggregation function, and C(x) iff E(x) and K(x). Checked the P/Q/R matrix and majority counts; clarified that premise-based aggregation is one possible response, not a unique requirement of the impossibility theorem."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected Mermaid blocks statically: Japanese source has 2 diagrams and Chinese has 3, including one additional explanatory diagram. No executable code is present. Diagram rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Japanese source has no external URLs. Checked all four unique Chinese destinations with HTTP HEAD: the Elish DOI, Matthias DOI, Santoni de Sio and van den Hoven DOI, and the official Herald of Free Enterprise inquiry report; each returned HTTP 200."
+        }
+      },
+      "summary": "AI-proofread the Chinese article against the current Japanese source and corrected the confirmed meaning, terminology, mathematical framing and bibliography issues listed above. This review applies only to the exact source and translation hashes stored here.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Chinese-speaking philosophy editor has not independently reviewed the article.",
+        "Some passages are concise Chinese summaries and are not sentence-for-sentence translations; this review checked their claims and coverage against the source.",
+        "Mermaid diagrams were inspected statically but not rendered. No Hugo build, browser rendering, deployment or post-publication check was performed."
+      ]
+    },
+    "post/collective-agency-shared-intention-corporate-moral-responsibility-discursive-dilemma/index.zh-tw.md": {
+      "source": "post/collective-agency-shared-intention-corporate-moral-responsibility-discursive-dilemma/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "af05a9666103d35efa8c000a65d5c6786ea7e5453f40be16870cf627da62d0ab",
+      "translationHash": "43b38c68a703b40375927b908d275706b69bf4da34f0bce39a19a3c7974a43dd",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Traditional Chinese article against the Japanese source, including introduction, numbered sections, conclusion and references. Added the omitted membership-continuity, procedural-emergence and responsibility-dissipation discussion; restored personal design/role responsibility, MHC, Young’s backward/forward responsibility comparison, and the source bibliography. Qualified claims about runtime model learning and the theorem’s procedure choice. Some passages remain concise summaries rather than sentence-for-sentence translations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Traditional Chinese terminology and English labels for methodological individualism, group agency, We-intention, shared intention, joint commitment, discursive dilemma, judgment aggregation, premise-based procedure, CID structure, mens rea/actus reus, responsibility gap, moral crumple zone, Meaningful Human Control and Young’s social connection model. Corrected Searle’s “by means of” relation and clarified anonymity versus nondictatorship."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the Japanese source’s two display equations with four displayed expressions in Traditional Chinese, including the We-intention relation, Bratman planning conditions, judgment aggregation function, and C(x) iff E(x) and K(x). Checked the P/Q/R matrix and majority counts; clarified that premise-based aggregation is one possible response rather than a unique theorem prescription."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected Mermaid blocks statically: Japanese source has 2 diagrams and Traditional Chinese has 3, including one additional explanatory diagram. No executable code is present. Diagram rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Japanese source has no external URLs. Checked the four unique destinations used in this Traditional Chinese bibliography: Elish DOI, Matthias DOI, Santoni de Sio and van den Hoven DOI, and the official Herald of Free Enterprise inquiry report; all four were previously confirmed to return HTTP 200 and the destinations match the cited works."
+        }
+      },
+      "summary": "AI-proofread the Traditional Chinese article against the current Japanese source and corrected the confirmed meaning, terminology, mathematical framing and bibliography issues listed above. This review applies only to the exact source and translation hashes stored here.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Traditional Chinese-speaking philosophy editor has not independently reviewed the article.",
+        "Some passages are concise Traditional Chinese summaries and are not sentence-for-sentence translations; this review checked their claims and coverage against the source.",
+        "Mermaid diagrams were inspected statically but not rendered. No Hugo build, browser rendering, deployment or post-publication check was performed."
+      ]
+    }
+  }
+}

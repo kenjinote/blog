@@ -1,6 +1,5 @@
 ---
 title: '使用GitHub Actions构建C++项目的CI/CD流水线'
-date: "2026-09-24T19:44:38+09:00"
 slug: 'github-actions-cpp-cicd-pipeline'
 date: '2026-09-12T18:00:00+09:00'
 image: "eyecatch.jpg"
@@ -151,8 +150,8 @@ GitHub Actions由 `.github/workflows/` 目录下的YAML文件配置。
 ```mermaid
 graph TD
     A["触发工作流"] --> B["评估矩阵作业"]
-    B --> C["Ubuntu 22.04 (GCC 12)"]
-    B --> D["Ubuntu 22.04 (Clang 15)"]
+    B --> C["Ubuntu (GCC)"]
+    B --> D["Ubuntu (Clang)"]
     B --> E["Windows Server 2022 (MSVC)"]
     B --> F["macOS 14 (Apple Clang)"]
 ```
@@ -200,11 +199,11 @@ $$ S(N) = \frac{1}{(1 - P) + \frac{P}{N}} $$
 在C++的构建过程中，源代码中各个翻译单元（Translation Unit，即 `.cpp` 文件）的编译是完全独立的，因此可以并行化。另一方面，CMake的配置（Configuration）以及最终的二进制链接阶段，基本上是串行执行的（不可并行化）。
 
 假设项目的整体构建时间中，80%为编译阶段（$P = 0.8$），20%为串行阶段（$1 - P = 0.2$）。
-[GitHub Actions](https://kenji.blog/zh-cn/p/cicd-pipeline-github-actions-best-practices/)的标准运行器（Linux）提供2个核心（线程）。因此当 $N = 2$ 时：
+GitHub 托管运行器的 CPU 数量会因仓库公开状态、套餐和运行器标签而异。以下计算以 $N = 2$ 为例；实际选择的运行器规格请查阅[官方运行器说明](https://docs.github.com/en/actions/reference/runners/github-hosted-runners)。
 
 $$ S(2) = \frac{1}{0.2 + \frac{0.8}{2}} = \frac{1}{0.2 + 0.4} = \frac{1}{0.6} \approx 1.67 $$
 
-仅仅使用2个核心，就能获得约1.67倍的速度提升。为了实现这一点，必须在CMake的构建命令中指定 `--parallel` 选项。
+在此模型中，$S(2) \approx 1.67$ 是理想化的理论值。实际提速取决于 I/O、内存、依赖关系和并行效率。请根据所选运行器的可用资源调整 CMake `--parallel` 的任务数。
 
 ```yaml
     - name: "Build Project"
@@ -274,7 +273,7 @@ endif()
     name: "Test Coverage Analysis"
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
     
     - name: "Install lcov"
       run: sudo apt-get update && sudo apt-get install -y lcov
@@ -294,7 +293,7 @@ endif()
         lcov --remove coverage.info '/usr/*' '*_deps/*' '*tests/*' --output-file coverage.info
         
     - name: "Upload Coverage to Codecov"
-      uses: codecov/codecov-action@v3
+      uses: codecov/codecov-action@v7
       with:
         files: build/coverage.info
 ```
@@ -314,7 +313,7 @@ endif()
 
     - name: "Upload Release Assets"
       if: startsWith(github.ref, 'refs/tags/v')
-      uses: softprops/action-gh-release@v1
+      uses: softprops/action-gh-release@v3
       with:
         files: |
           build/*.tar.gz
@@ -325,7 +324,7 @@ endif()
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 ```
 
-通过此配置，只需执行 `git tag v1.0.0` 和 `git push origin v1.0.0`，面向Windows用户的ZIP文件以及面向Linux/macOS用户的Tarball，就会在无需手动干预的情况下，自动发布到Release页面。这在向用户交付软件时是一项极为强大的功能。
+在此设计中，推送标签后会将构建产物汇集到专用的发布作业，再发布到Release页面。创建Release需要 `contents: write` 权限。实际使用时，请仅向发布作业授予此权限，并将构建和测试作业限制为 `contents: read`。
 
 ## 9. 完整的 [Workflow](https://kenji.blog/zh-cn/p/cicd-pipeline-github-actions-best-practices/) YAML 文件
 
@@ -341,10 +340,29 @@ on:
   pull_request:
     branches: [ "main" ]
 
+permissions:
+  contents: read
+
 env:
   BUILD_TYPE: Release
 
 jobs:
+  static-analysis:
+    name: "Static Analysis (Clang-Tidy)"
+    runs-on: ubuntu-latest
+    steps:
+    - name: "Checkout Repository"
+      uses: actions/checkout@v7
+
+    - name: "Install clang-tidy"
+      run: sudo apt-get update && sudo apt-get install -y clang-tidy
+
+    - name: "Configure CMake for clang-tidy"
+      run: cmake -B build -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DCMAKE_CXX_COMPILER=clang++
+
+    - name: "Run clang-tidy"
+      run: find src tests -name '*.cpp' -print0 | xargs -0 clang-tidy -p build
+
   build-and-test:
     name: "Build [${{ matrix.os }} | ${{ matrix.compiler }}]"
     runs-on: ${{ matrix.os }}
@@ -371,7 +389,7 @@ jobs:
 
     steps:
     - name: "Checkout Repository"
-      uses: actions/checkout@v4
+      uses: actions/checkout@v7
 
     - name: "Configure CMake"
       env:
@@ -380,6 +398,7 @@ jobs:
       run: >
         cmake -B build
         -DCMAKE_BUILD_TYPE=${{ env.BUILD_TYPE }}
+        -DCPACK_PACKAGE_FILE_NAME=MyCppProject-${{ matrix.os }}-${{ matrix.compiler }}-${{ env.BUILD_TYPE }}
         -DENABLE_SANITIZERS=${{ matrix.os == 'ubuntu-latest' && 'ON' || 'OFF' }}
 
     - name: "Build Project"
@@ -397,13 +416,37 @@ jobs:
       working-directory: build
       run: cpack -C ${{ env.BUILD_TYPE }}
 
-    - name: "Create GitHub Release and Upload Assets"
+    - name: "Upload Release Packages"
       if: startsWith(github.ref, 'refs/tags/v')
-      uses: softprops/action-gh-release@v1
+      uses: actions/upload-artifact@v7
       with:
-        files: |
+        name: release-${{ matrix.os }}-${{ matrix.compiler }}
+        path: |
           build/*.tar.gz
           build/*.zip
+        if-no-files-found: error
+
+  release:
+    name: "Create GitHub Release"
+    runs-on: ubuntu-latest
+    needs: [build-and-test, static-analysis]
+    if: startsWith(github.ref, 'refs/tags/v')
+    permissions:
+      actions: read
+      contents: write
+    steps:
+    - name: "Download Release Packages"
+      uses: actions/download-artifact@v8
+      with:
+        pattern: release-*
+        path: release-assets
+
+    - name: "Create Release and Upload Assets"
+      uses: softprops/action-gh-release@v3
+      with:
+        files: |
+          release-assets/**/*.tar.gz
+          release-assets/**/*.zip
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
@@ -413,33 +456,32 @@ jobs:
     if: github.event_name == 'pull_request' || github.ref == 'refs/heads/main'
     steps:
     - name: "Checkout Repository"
-      uses: actions/checkout@v4
-      
+      uses: actions/checkout@v7
+
     - name: "Install lcov"
       run: sudo apt-get update && sudo apt-get install -y lcov
-      
+
     - name: "Configure CMake for Coverage"
       run: cmake -B build -DCMAKE_BUILD_TYPE=Debug -DENABLE_COVERAGE=ON
-      
+
     - name: "Build Project"
       run: cmake --build build --parallel 2
-      
+
     - name: "Run Tests"
       working-directory: build
       run: ctest --output-on-failure
-      
+
     - name: "Generate lcov Report"
       working-directory: build
       run: |
         lcov --capture --directory . --output-file coverage.info
         lcov --remove coverage.info '/usr/*' '*_deps/*' '*tests/*' --output-file coverage.info
-        
+
     - name: "Upload Coverage to Codecov"
-      uses: codecov/codecov-action@v3
+      uses: codecov/codecov-action@v7
       with:
         files: build/coverage.info
-        fail_ci_if_error: false
-```
+        fail_ci_if_error: false```
 
 ## 10. 迈向更高级的[CI/CD](https://kenji.blog/zh-cn/p/cicd-pipeline-github-actions-best-practices/)（静态分析与格式化）
 

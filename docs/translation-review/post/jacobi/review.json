@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/jacobi/index.ar.md": {
+      "source": "post/jacobi/index.md",
+      "sourceHash": "5155ece5b47d127afde58257e14178ec0e8756cdce9ecfa79f6a6f03e45bb060",
+      "translationHash": "712d1551aac691ea9c6472f1d4579495531cb8d7da6168cb7c09c392d18a817f",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で生涯・教職・楕円関数・Abelとの関係・四平方和・手紙の宛先・政治と健康史を照合し、誤った帰属と未裏付けの因果や給与停止の記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ヤコビアン、ハミルトン–ヤコビ法、theta3、四平方和の表現を13版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "正方写像のn×nヤコビアン、ハミルトン–ヤコビ方程式、theta3の収束領域、順序・符号込みのr4公式を照合。13版ブラウザ描画エラーなし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。各版のMermaid図1点を検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13版の内部リンク、MacTutor・Deutsche Biographie・NIST DLMFを確認。MacTutor引用集はHTTP 200。MAAページはHTTP 521。全13ローカルページHTTP 200。"
+        }
+      },
+      "summary": "ヤコビアンの次元不整合、手紙の宛先、糖尿病や政治・給与に関する未裏付け記述を修正。数式の適用条件、theta3の収束域、四平方和の数え方を明記し、13版に出典を追記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者・数学史または数理解析の専門家による独立校閲は未実施。",
+        "多言語E5類似度は補助指標で、翻訳同等性を証明しない。",
+        "MAAの原文引用ページは直接アクセス時にHTTP 521。MacTutor引用集と伝記資料、NIST DLMFで照合。",
+        "全13版のローカルHugo/Edge描画を確認。公開後確認は未実施。"
+      ]
+    },
+    "post/jacobi/index.de.md": {
+      "source": "post/jacobi/index.md",
+      "sourceHash": "5155ece5b47d127afde58257e14178ec0e8756cdce9ecfa79f6a6f03e45bb060",
+      "translationHash": "372b37047ac7a464ad7bc22a7c4c47a7775f13d3c603f567594acb18dc755904",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で生涯・教職・楕円関数・Abelとの関係・四平方和・手紙の宛先・政治と健康史を照合し、誤った帰属と未裏付けの因果や給与停止の記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ヤコビアン、ハミルトン–ヤコビ法、theta3、四平方和の表現を13版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "正方写像のn×nヤコビアン、ハミルトン–ヤコビ方程式、theta3の収束領域、順序・符号込みのr4公式を照合。13版ブラウザ描画エラーなし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。各版のMermaid図1点を検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13版の内部リンク、MacTutor・Deutsche Biographie・NIST DLMFを確認。MacTutor引用集はHTTP 200。MAAページはHTTP 521。全13ローカルページHTTP 200。"
+        }
+      },
+      "summary": "ヤコビアンの次元不整合、手紙の宛先、糖尿病や政治・給与に関する未裏付け記述を修正。数式の適用条件、theta3の収束域、四平方和の数え方を明記し、13版に出典を追記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者・数学史または数理解析の専門家による独立校閲は未実施。",
+        "多言語E5類似度は補助指標で、翻訳同等性を証明しない。",
+        "MAAの原文引用ページは直接アクセス時にHTTP 521。MacTutor引用集と伝記資料、NIST DLMFで照合。",
+        "全13版のローカルHugo/Edge描画を確認。公開後確認は未実施。"
+      ]
+    },
+    "post/jacobi/index.en.md": {
+      "source": "post/jacobi/index.md",
+      "sourceHash": "5155ece5b47d127afde58257e14178ec0e8756cdce9ecfa79f6a6f03e45bb060",
+      "translationHash": "1c695e0b3024b641c3c4923693bbd9e87867a313f287442381816970ad95b62a",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で生涯・教職・楕円関数・Abelとの関係・四平方和・手紙の宛先・政治と健康史を照合し、誤った帰属と未裏付けの因果や給与停止の記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ヤコビアン、ハミルトン–ヤコビ法、theta3、四平方和の表現を13版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "正方写像のn×nヤコビアン、ハミルトン–ヤコビ方程式、theta3の収束領域、順序・符号込みのr4公式を照合。13版ブラウザ描画エラーなし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。各版のMermaid図1点を検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13版の内部リンク、MacTutor・Deutsche Biographie・NIST DLMFを確認。MacTutor引用集はHTTP 200。MAAページはHTTP 521。全13ローカルページHTTP 200。"
+        }
+      },
+      "summary": "ヤコビアンの次元不整合、手紙の宛先、糖尿病や政治・給与に関する未裏付け記述を修正。数式の適用条件、theta3の収束域、四平方和の数え方を明記し、13版に出典を追記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者・数学史または数理解析の専門家による独立校閲は未実施。",
+        "多言語E5類似度は補助指標で、翻訳同等性を証明しない。",
+        "MAAの原文引用ページは直接アクセス時にHTTP 521。MacTutor引用集と伝記資料、NIST DLMFで照合。",
+        "全13版のローカルHugo/Edge描画を確認。公開後確認は未実施。"
+      ]
+    },
+    "post/jacobi/index.es.md": {
+      "source": "post/jacobi/index.md",
+      "sourceHash": "5155ece5b47d127afde58257e14178ec0e8756cdce9ecfa79f6a6f03e45bb060",
+      "translationHash": "0e51f85696a8e004b7b59ab66b7d7143d13ed024072d9c8c1fba2f1e793cc8a9",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で生涯・教職・楕円関数・Abelとの関係・四平方和・手紙の宛先・政治と健康史を照合し、誤った帰属と未裏付けの因果や給与停止の記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ヤコビアン、ハミルトン–ヤコビ法、theta3、四平方和の表現を13版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "正方写像のn×nヤコビアン、ハミルトン–ヤコビ方程式、theta3の収束領域、順序・符号込みのr4公式を照合。13版ブラウザ描画エラーなし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。各版のMermaid図1点を検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13版の内部リンク、MacTutor・Deutsche Biographie・NIST DLMFを確認。MacTutor引用集はHTTP 200。MAAページはHTTP 521。全13ローカルページHTTP 200。"
+        }
+      },
+      "summary": "ヤコビアンの次元不整合、手紙の宛先、糖尿病や政治・給与に関する未裏付け記述を修正。数式の適用条件、theta3の収束域、四平方和の数え方を明記し、13版に出典を追記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者・数学史または数理解析の専門家による独立校閲は未実施。",
+        "多言語E5類似度は補助指標で、翻訳同等性を証明しない。",
+        "MAAの原文引用ページは直接アクセス時にHTTP 521。MacTutor引用集と伝記資料、NIST DLMFで照合。",
+        "全13版のローカルHugo/Edge描画を確認。公開後確認は未実施。"
+      ]
+    },
+    "post/jacobi/index.fr.md": {
+      "source": "post/jacobi/index.md",
+      "sourceHash": "5155ece5b47d127afde58257e14178ec0e8756cdce9ecfa79f6a6f03e45bb060",
+      "translationHash": "dad2da6e50c6a1e32e52641b0445220e71e684b0e08823f7e04ff80167d0e81c",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で生涯・教職・楕円関数・Abelとの関係・四平方和・手紙の宛先・政治と健康史を照合し、誤った帰属と未裏付けの因果や給与停止の記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ヤコビアン、ハミルトン–ヤコビ法、theta3、四平方和の表現を13版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "正方写像のn×nヤコビアン、ハミルトン–ヤコビ方程式、theta3の収束領域、順序・符号込みのr4公式を照合。13版ブラウザ描画エラーなし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。各版のMermaid図1点を検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13版の内部リンク、MacTutor・Deutsche Biographie・NIST DLMFを確認。MacTutor引用集はHTTP 200。MAAページはHTTP 521。全13ローカルページHTTP 200。"
+        }
+      },
+      "summary": "ヤコビアンの次元不整合、手紙の宛先、糖尿病や政治・給与に関する未裏付け記述を修正。数式の適用条件、theta3の収束域、四平方和の数え方を明記し、13版に出典を追記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者・数学史または数理解析の専門家による独立校閲は未実施。",
+        "多言語E5類似度は補助指標で、翻訳同等性を証明しない。",
+        "MAAの原文引用ページは直接アクセス時にHTTP 521。MacTutor引用集と伝記資料、NIST DLMFで照合。",
+        "全13版のローカルHugo/Edge描画を確認。公開後確認は未実施。"
+      ]
+    },
+    "post/jacobi/index.hi.md": {
+      "source": "post/jacobi/index.md",
+      "sourceHash": "5155ece5b47d127afde58257e14178ec0e8756cdce9ecfa79f6a6f03e45bb060",
+      "translationHash": "fd3944b796b264846a9cad08a1523871802c0b438605e96a26fda0fbefca4b60",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で生涯・教職・楕円関数・Abelとの関係・四平方和・手紙の宛先・政治と健康史を照合し、誤った帰属と未裏付けの因果や給与停止の記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ヤコビアン、ハミルトン–ヤコビ法、theta3、四平方和の表現を13版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "正方写像のn×nヤコビアン、ハミルトン–ヤコビ方程式、theta3の収束領域、順序・符号込みのr4公式を照合。13版ブラウザ描画エラーなし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。各版のMermaid図1点を検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13版の内部リンク、MacTutor・Deutsche Biographie・NIST DLMFを確認。MacTutor引用集はHTTP 200。MAAページはHTTP 521。全13ローカルページHTTP 200。"
+        }
+      },
+      "summary": "ヤコビアンの次元不整合、手紙の宛先、糖尿病や政治・給与に関する未裏付け記述を修正。数式の適用条件、theta3の収束域、四平方和の数え方を明記し、13版に出典を追記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者・数学史または数理解析の専門家による独立校閲は未実施。",
+        "多言語E5類似度は補助指標で、翻訳同等性を証明しない。",
+        "MAAの原文引用ページは直接アクセス時にHTTP 521。MacTutor引用集と伝記資料、NIST DLMFで照合。",
+        "全13版のローカルHugo/Edge描画を確認。公開後確認は未実施。"
+      ]
+    },
+    "post/jacobi/index.id.md": {
+      "source": "post/jacobi/index.md",
+      "sourceHash": "5155ece5b47d127afde58257e14178ec0e8756cdce9ecfa79f6a6f03e45bb060",
+      "translationHash": "8369763a6960a4c40eefe46d9e1d17edf9d530396a97b0638a59e637558dcd90",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で生涯・教職・楕円関数・Abelとの関係・四平方和・手紙の宛先・政治と健康史を照合し、誤った帰属と未裏付けの因果や給与停止の記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ヤコビアン、ハミルトン–ヤコビ法、theta3、四平方和の表現を13版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "正方写像のn×nヤコビアン、ハミルトン–ヤコビ方程式、theta3の収束領域、順序・符号込みのr4公式を照合。13版ブラウザ描画エラーなし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。各版のMermaid図1点を検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13版の内部リンク、MacTutor・Deutsche Biographie・NIST DLMFを確認。MacTutor引用集はHTTP 200。MAAページはHTTP 521。全13ローカルページHTTP 200。"
+        }
+      },
+      "summary": "ヤコビアンの次元不整合、手紙の宛先、糖尿病や政治・給与に関する未裏付け記述を修正。数式の適用条件、theta3の収束域、四平方和の数え方を明記し、13版に出典を追記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者・数学史または数理解析の専門家による独立校閲は未実施。",
+        "多言語E5類似度は補助指標で、翻訳同等性を証明しない。",
+        "MAAの原文引用ページは直接アクセス時にHTTP 521。MacTutor引用集と伝記資料、NIST DLMFで照合。",
+        "全13版のローカルHugo/Edge描画を確認。公開後確認は未実施。"
+      ]
+    },
+    "post/jacobi/index.ko.md": {
+      "source": "post/jacobi/index.md",
+      "sourceHash": "5155ece5b47d127afde58257e14178ec0e8756cdce9ecfa79f6a6f03e45bb060",
+      "translationHash": "b4802ff74a0616bcb51780e8f1890e2a2503004a0c4cf541488f6e6e5163ffb1",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で生涯・教職・楕円関数・Abelとの関係・四平方和・手紙の宛先・政治と健康史を照合し、誤った帰属と未裏付けの因果や給与停止の記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ヤコビアン、ハミルトン–ヤコビ法、theta3、四平方和の表現を13版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "正方写像のn×nヤコビアン、ハミルトン–ヤコビ方程式、theta3の収束領域、順序・符号込みのr4公式を照合。13版ブラウザ描画エラーなし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。各版のMermaid図1点を検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13版の内部リンク、MacTutor・Deutsche Biographie・NIST DLMFを確認。MacTutor引用集はHTTP 200。MAAページはHTTP 521。全13ローカルページHTTP 200。"
+        }
+      },
+      "summary": "ヤコビアンの次元不整合、手紙の宛先、糖尿病や政治・給与に関する未裏付け記述を修正。数式の適用条件、theta3の収束域、四平方和の数え方を明記し、13版に出典を追記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者・数学史または数理解析の専門家による独立校閲は未実施。",
+        "多言語E5類似度は補助指標で、翻訳同等性を証明しない。",
+        "MAAの原文引用ページは直接アクセス時にHTTP 521。MacTutor引用集と伝記資料、NIST DLMFで照合。",
+        "全13版のローカルHugo/Edge描画を確認。公開後確認は未実施。"
+      ]
+    },
+    "post/jacobi/index.pt.md": {
+      "source": "post/jacobi/index.md",
+      "sourceHash": "5155ece5b47d127afde58257e14178ec0e8756cdce9ecfa79f6a6f03e45bb060",
+      "translationHash": "5c838fe7a24e966052b9e50393970ce07cbb4bae82b2f9dd2110b6259fbe9893",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で生涯・教職・楕円関数・Abelとの関係・四平方和・手紙の宛先・政治と健康史を照合し、誤った帰属と未裏付けの因果や給与停止の記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ヤコビアン、ハミルトン–ヤコビ法、theta3、四平方和の表現を13版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "正方写像のn×nヤコビアン、ハミルトン–ヤコビ方程式、theta3の収束領域、順序・符号込みのr4公式を照合。13版ブラウザ描画エラーなし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。各版のMermaid図1点を検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13版の内部リンク、MacTutor・Deutsche Biographie・NIST DLMFを確認。MacTutor引用集はHTTP 200。MAAページはHTTP 521。全13ローカルページHTTP 200。"
+        }
+      },
+      "summary": "ヤコビアンの次元不整合、手紙の宛先、糖尿病や政治・給与に関する未裏付け記述を修正。数式の適用条件、theta3の収束域、四平方和の数え方を明記し、13版に出典を追記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者・数学史または数理解析の専門家による独立校閲は未実施。",
+        "多言語E5類似度は補助指標で、翻訳同等性を証明しない。",
+        "MAAの原文引用ページは直接アクセス時にHTTP 521。MacTutor引用集と伝記資料、NIST DLMFで照合。",
+        "全13版のローカルHugo/Edge描画を確認。公開後確認は未実施。"
+      ]
+    },
+    "post/jacobi/index.ru.md": {
+      "source": "post/jacobi/index.md",
+      "sourceHash": "5155ece5b47d127afde58257e14178ec0e8756cdce9ecfa79f6a6f03e45bb060",
+      "translationHash": "d2a7a2bd34bab4995340de8e1e562b4fe031125ddf73ed38c28a319089ab4481",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で生涯・教職・楕円関数・Abelとの関係・四平方和・手紙の宛先・政治と健康史を照合し、誤った帰属と未裏付けの因果や給与停止の記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ヤコビアン、ハミルトン–ヤコビ法、theta3、四平方和の表現を13版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "正方写像のn×nヤコビアン、ハミルトン–ヤコビ方程式、theta3の収束領域、順序・符号込みのr4公式を照合。13版ブラウザ描画エラーなし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。各版のMermaid図1点を検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13版の内部リンク、MacTutor・Deutsche Biographie・NIST DLMFを確認。MacTutor引用集はHTTP 200。MAAページはHTTP 521。全13ローカルページHTTP 200。"
+        }
+      },
+      "summary": "ヤコビアンの次元不整合、手紙の宛先、糖尿病や政治・給与に関する未裏付け記述を修正。数式の適用条件、theta3の収束域、四平方和の数え方を明記し、13版に出典を追記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者・数学史または数理解析の専門家による独立校閲は未実施。",
+        "多言語E5類似度は補助指標で、翻訳同等性を証明しない。",
+        "MAAの原文引用ページは直接アクセス時にHTTP 521。MacTutor引用集と伝記資料、NIST DLMFで照合。",
+        "全13版のローカルHugo/Edge描画を確認。公開後確認は未実施。"
+      ]
+    },
+    "post/jacobi/index.zh-cn.md": {
+      "source": "post/jacobi/index.md",
+      "sourceHash": "5155ece5b47d127afde58257e14178ec0e8756cdce9ecfa79f6a6f03e45bb060",
+      "translationHash": "fa520d51ff74fec42000cb4d6007b7de699b17273bdd2942f8a5fad2481f0795",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で生涯・教職・楕円関数・Abelとの関係・四平方和・手紙の宛先・政治と健康史を照合し、誤った帰属と未裏付けの因果や給与停止の記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ヤコビアン、ハミルトン–ヤコビ法、theta3、四平方和の表現を13版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "正方写像のn×nヤコビアン、ハミルトン–ヤコビ方程式、theta3の収束領域、順序・符号込みのr4公式を照合。13版ブラウザ描画エラーなし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。各版のMermaid図1点を検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13版の内部リンク、MacTutor・Deutsche Biographie・NIST DLMFを確認。MacTutor引用集はHTTP 200。MAAページはHTTP 521。全13ローカルページHTTP 200。"
+        }
+      },
+      "summary": "ヤコビアンの次元不整合、手紙の宛先、糖尿病や政治・給与に関する未裏付け記述を修正。数式の適用条件、theta3の収束域、四平方和の数え方を明記し、13版に出典を追記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者・数学史または数理解析の専門家による独立校閲は未実施。",
+        "多言語E5類似度は補助指標で、翻訳同等性を証明しない。",
+        "MAAの原文引用ページは直接アクセス時にHTTP 521。MacTutor引用集と伝記資料、NIST DLMFで照合。",
+        "全13版のローカルHugo/Edge描画を確認。公開後確認は未実施。"
+      ]
+    },
+    "post/jacobi/index.zh-tw.md": {
+      "source": "post/jacobi/index.md",
+      "sourceHash": "5155ece5b47d127afde58257e14178ec0e8756cdce9ecfa79f6a6f03e45bb060",
+      "translationHash": "7ca648b3afd6b8004730215ce87debb1279c5032908b865bdd0aaf03171eb6d5",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で生涯・教職・楕円関数・Abelとの関係・四平方和・手紙の宛先・政治と健康史を照合し、誤った帰属と未裏付けの因果や給与停止の記述を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ヤコビアン、ハミルトン–ヤコビ法、theta3、四平方和の表現を13版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "正方写像のn×nヤコビアン、ハミルトン–ヤコビ方程式、theta3の収束領域、順序・符号込みのr4公式を照合。13版ブラウザ描画エラーなし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。各版のMermaid図1点を検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "13版の内部リンク、MacTutor・Deutsche Biographie・NIST DLMFを確認。MacTutor引用集はHTTP 200。MAAページはHTTP 521。全13ローカルページHTTP 200。"
+        }
+      },
+      "summary": "ヤコビアンの次元不整合、手紙の宛先、糖尿病や政治・給与に関する未裏付け記述を修正。数式の適用条件、theta3の収束域、四平方和の数え方を明記し、13版に出典を追記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者・数学史または数理解析の専門家による独立校閲は未実施。",
+        "多言語E5類似度は補助指標で、翻訳同等性を証明しない。",
+        "MAAの原文引用ページは直接アクセス時にHTTP 521。MacTutor引用集と伝記資料、NIST DLMFで照合。",
+        "全13版のローカルHugo/Edge描画を確認。公開後確認は未実施。"
+      ]
+    }
+  }
+}

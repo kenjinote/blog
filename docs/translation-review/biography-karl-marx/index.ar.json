@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-karl-marx/index.ar.md": {
+      "source": "post/biography-karl-marx/index.md",
+      "sourceHash": "5b866f7c8b7b94d72067bcb1d0d073b332a218307fe65abadeb7012f915e06dc",
+      "translationHash": "a8638c811c8d3451df5fddb49c32f2b6cd38b35efd79449ec890833ef3f01df4",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Arabic edition against the rewritten Japanese source; aligned biography, migration sequence, coauthorship/publication history, theory qualifications, and later political influence."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Arabic rendering of historical materialism, class, surplus value, exile, Communist Manifesto, Capital, and Principate/party history terms where used."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical derivations occur in this article."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or code samples occur in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all five reference URLs with the Japanese source; targets match, and the unrelated Windows link from the previous Arabic edition was removed."
+        }
+      },
+      "summary": "Rewrote the Arabic edition to match the corrected Japanese source, removed the unrelated prior internal link, and aligned claims about family background, exile, coauthorship, publication chronology, theory, and later regimes.",
+      "limitations": [
+        "AI-only review; no independent Arabic native-speaker or historian proofreading.",
+        "Public rendered pages and remote link availability have not been checked after publication."
+      ]
+    }
+  }
+}

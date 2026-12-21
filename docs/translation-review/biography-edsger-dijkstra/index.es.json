@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-edsger-dijkstra/index.es.md": {
+      "source": "post/biography-edsger-dijkstra/index.md",
+      "sourceHash": "2ae3d2a7be4f490cd892ce76bd0283ecd5c413efc5772c57163ee86c638e9812",
+      "translationHash": "a977c9df7c6ca9d2338c435860686235132638d8c8f4b5c128a40f4b72cd36ce",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete es edition against the revised Japanese source. Corrected the conflation of the shortest-path discovery with the later café anecdote, paper and editor-assigned GOTO title, nuanced Dijkstra’s role in structured programming, synchronized THE/semaphore/dining-philosophers chronology, EWD archive scope, quote context, and career dates."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Dijkstra’s name, Leiden, Mathematical Centre, Eindhoven, THE, ALGOL 60, graph vertices/positive edge lengths, GOTO, semaphores, P/V operations, concurrency, deadlock, starvation, EWD and ACM Turing Award."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Reviewed the shortest-path description in the context of graphs with positive edge lengths and distinguished it from the spanning-tree problem. No equations or complexity proof are included."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code. Mermaid labels and conceptual relationships were reviewed as source; a separately rendered diagram was not inspected."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the eight bibliography URLs against the Japanese source: UT Austin memorial and EWD archive, original 1959 graph paper, 1968 GOTO letter, THE-system paper, EWD 123, EWD 310, and EWD 268."
+        }
+      },
+      "summary": "AI proofreading of the complete es translation against the revised Japanese source. Corrected historical anecdotes, algorithm and publication chronology, concurrency concepts, career timeline, program-correctness quote context, bibliography and duplicate date metadata.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent es native-speaker copyedit is claimed.",
+        "Evidence applies only to the exact Japanese source and translation hashes listed.",
+        "Rendered-page inspection and public deployment/live verification remain pending; Mermaid source was reviewed but not separately rendered for visual inspection."
+      ]
+    }
+  }
+}

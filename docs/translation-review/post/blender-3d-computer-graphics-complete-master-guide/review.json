@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/blender-3d-computer-graphics-complete-master-guide/index.ar.md": {
+      "source": "post/blender-3d-computer-graphics-complete-master-guide/index.md",
+      "sourceHash": "45df82c9dea268b46e87e0e1b3f618a7952136488d1d8702d8bb1bb8a643c179",
+      "translationHash": "fd4e99bcdfce5b1203c43ee607d94e33b661a931906b2016e46aa4a3fa72e342",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でモデリング、材質、リギング、ノード、照明、合成、シミュレーションの説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Fカーブ、三点照明、Geometry Nodes、レンダーパスをBlender公式文書と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はなし。メビウスの帯の面接続と境界をPythonテストで確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例が一致することを確認。Blender 5.3.1のbpyで実行し、1152頂点・1024面、メッシュ検証エラーなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Blender公式マニュアルとPython Mesh APIへの参照を確認。"
+        }
+      },
+      "summary": "アニメーション、照明、ノードとシミュレーションの説明を補い、既存シーンを消さないPython例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "bpy 5.3.1でメッシュ生成を実行。全バージョンのUI操作とレンダリングは未検証。公開後確認は未実施。"
+      ]
+    },
+    "post/blender-3d-computer-graphics-complete-master-guide/index.de.md": {
+      "source": "post/blender-3d-computer-graphics-complete-master-guide/index.md",
+      "sourceHash": "45df82c9dea268b46e87e0e1b3f618a7952136488d1d8702d8bb1bb8a643c179",
+      "translationHash": "b5830bad0c39b7ce78377db723d7d2fbbf5cdb793447129da0886ff8e3b94d68",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でモデリング、材質、リギング、ノード、照明、合成、シミュレーションの説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Fカーブ、三点照明、Geometry Nodes、レンダーパスをBlender公式文書と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はなし。メビウスの帯の面接続と境界をPythonテストで確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例が一致することを確認。Blender 5.3.1のbpyで実行し、1152頂点・1024面、メッシュ検証エラーなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Blender公式マニュアルとPython Mesh APIへの参照を確認。"
+        }
+      },
+      "summary": "アニメーション、照明、ノードとシミュレーションの説明を補い、既存シーンを消さないPython例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "bpy 5.3.1でメッシュ生成を実行。全バージョンのUI操作とレンダリングは未検証。公開後確認は未実施。"
+      ]
+    },
+    "post/blender-3d-computer-graphics-complete-master-guide/index.en.md": {
+      "source": "post/blender-3d-computer-graphics-complete-master-guide/index.md",
+      "sourceHash": "45df82c9dea268b46e87e0e1b3f618a7952136488d1d8702d8bb1bb8a643c179",
+      "translationHash": "c191b045bab3d47aee30ab8e53106ee0700c319881e82ab753167d12a634cf76",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でモデリング、材質、リギング、ノード、照明、合成、シミュレーションの説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Fカーブ、三点照明、Geometry Nodes、レンダーパスをBlender公式文書と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はなし。メビウスの帯の面接続と境界をPythonテストで確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例が一致することを確認。Blender 5.3.1のbpyで実行し、1152頂点・1024面、メッシュ検証エラーなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Blender公式マニュアルとPython Mesh APIへの参照を確認。"
+        }
+      },
+      "summary": "アニメーション、照明、ノードとシミュレーションの説明を補い、既存シーンを消さないPython例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "bpy 5.3.1でメッシュ生成を実行。全バージョンのUI操作とレンダリングは未検証。公開後確認は未実施。"
+      ]
+    },
+    "post/blender-3d-computer-graphics-complete-master-guide/index.es.md": {
+      "source": "post/blender-3d-computer-graphics-complete-master-guide/index.md",
+      "sourceHash": "45df82c9dea268b46e87e0e1b3f618a7952136488d1d8702d8bb1bb8a643c179",
+      "translationHash": "40626bfd0e1a23e8286ab88cc356349fd9050b28ce3b10f19d0dc05e9e6554f2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でモデリング、材質、リギング、ノード、照明、合成、シミュレーションの説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Fカーブ、三点照明、Geometry Nodes、レンダーパスをBlender公式文書と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はなし。メビウスの帯の面接続と境界をPythonテストで確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例が一致することを確認。Blender 5.3.1のbpyで実行し、1152頂点・1024面、メッシュ検証エラーなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Blender公式マニュアルとPython Mesh APIへの参照を確認。"
+        }
+      },
+      "summary": "アニメーション、照明、ノードとシミュレーションの説明を補い、既存シーンを消さないPython例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "bpy 5.3.1でメッシュ生成を実行。全バージョンのUI操作とレンダリングは未検証。公開後確認は未実施。"
+      ]
+    },
+    "post/blender-3d-computer-graphics-complete-master-guide/index.fr.md": {
+      "source": "post/blender-3d-computer-graphics-complete-master-guide/index.md",
+      "sourceHash": "45df82c9dea268b46e87e0e1b3f618a7952136488d1d8702d8bb1bb8a643c179",
+      "translationHash": "cd71cdca6cd83d255d3432b7320bb968d8d57243ff2e440e170270c8b299fe59",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でモデリング、材質、リギング、ノード、照明、合成、シミュレーションの説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Fカーブ、三点照明、Geometry Nodes、レンダーパスをBlender公式文書と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はなし。メビウスの帯の面接続と境界をPythonテストで確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例が一致することを確認。Blender 5.3.1のbpyで実行し、1152頂点・1024面、メッシュ検証エラーなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Blender公式マニュアルとPython Mesh APIへの参照を確認。"
+        }
+      },
+      "summary": "アニメーション、照明、ノードとシミュレーションの説明を補い、既存シーンを消さないPython例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "bpy 5.3.1でメッシュ生成を実行。全バージョンのUI操作とレンダリングは未検証。公開後確認は未実施。"
+      ]
+    },
+    "post/blender-3d-computer-graphics-complete-master-guide/index.hi.md": {
+      "source": "post/blender-3d-computer-graphics-complete-master-guide/index.md",
+      "sourceHash": "45df82c9dea268b46e87e0e1b3f618a7952136488d1d8702d8bb1bb8a643c179",
+      "translationHash": "2f492dfe25b26cab672b502a09401f01a01488189a357fc735f3bfd0ded353bf",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でモデリング、材質、リギング、ノード、照明、合成、シミュレーションの説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Fカーブ、三点照明、Geometry Nodes、レンダーパスをBlender公式文書と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はなし。メビウスの帯の面接続と境界をPythonテストで確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例が一致することを確認。Blender 5.3.1のbpyで実行し、1152頂点・1024面、メッシュ検証エラーなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Blender公式マニュアルとPython Mesh APIへの参照を確認。"
+        }
+      },
+      "summary": "アニメーション、照明、ノードとシミュレーションの説明を補い、既存シーンを消さないPython例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "bpy 5.3.1でメッシュ生成を実行。全バージョンのUI操作とレンダリングは未検証。公開後確認は未実施。"
+      ]
+    },
+    "post/blender-3d-computer-graphics-complete-master-guide/index.id.md": {
+      "source": "post/blender-3d-computer-graphics-complete-master-guide/index.md",
+      "sourceHash": "45df82c9dea268b46e87e0e1b3f618a7952136488d1d8702d8bb1bb8a643c179",
+      "translationHash": "d1f4c6e31c80c2bd18bb5694d56c85919aaa441429f688d8d9abfa5de7265a83",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でモデリング、材質、リギング、ノード、照明、合成、シミュレーションの説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Fカーブ、三点照明、Geometry Nodes、レンダーパスをBlender公式文書と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はなし。メビウスの帯の面接続と境界をPythonテストで確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例が一致することを確認。Blender 5.3.1のbpyで実行し、1152頂点・1024面、メッシュ検証エラーなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Blender公式マニュアルとPython Mesh APIへの参照を確認。"
+        }
+      },
+      "summary": "アニメーション、照明、ノードとシミュレーションの説明を補い、既存シーンを消さないPython例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "bpy 5.3.1でメッシュ生成を実行。全バージョンのUI操作とレンダリングは未検証。公開後確認は未実施。"
+      ]
+    },
+    "post/blender-3d-computer-graphics-complete-master-guide/index.ko.md": {
+      "source": "post/blender-3d-computer-graphics-complete-master-guide/index.md",
+      "sourceHash": "45df82c9dea268b46e87e0e1b3f618a7952136488d1d8702d8bb1bb8a643c179",
+      "translationHash": "8d55443357156e9216a79ff2cf8e049459af3d2c49d6ff1abec7bbc612c94a6c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でモデリング、材質、リギング、ノード、照明、合成、シミュレーションの説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Fカーブ、三点照明、Geometry Nodes、レンダーパスをBlender公式文書と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はなし。メビウスの帯の面接続と境界をPythonテストで確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例が一致することを確認。Blender 5.3.1のbpyで実行し、1152頂点・1024面、メッシュ検証エラーなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Blender公式マニュアルとPython Mesh APIへの参照を確認。"
+        }
+      },
+      "summary": "アニメーション、照明、ノードとシミュレーションの説明を補い、既存シーンを消さないPython例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "bpy 5.3.1でメッシュ生成を実行。全バージョンのUI操作とレンダリングは未検証。公開後確認は未実施。"
+      ]
+    },
+    "post/blender-3d-computer-graphics-complete-master-guide/index.pt.md": {
+      "source": "post/blender-3d-computer-graphics-complete-master-guide/index.md",
+      "sourceHash": "45df82c9dea268b46e87e0e1b3f618a7952136488d1d8702d8bb1bb8a643c179",
+      "translationHash": "d82638a096075a06d818a1f3333c90f16a3b16fc690665af7fb7053d76f61d14",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でモデリング、材質、リギング、ノード、照明、合成、シミュレーションの説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Fカーブ、三点照明、Geometry Nodes、レンダーパスをBlender公式文書と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はなし。メビウスの帯の面接続と境界をPythonテストで確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例が一致することを確認。Blender 5.3.1のbpyで実行し、1152頂点・1024面、メッシュ検証エラーなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Blender公式マニュアルとPython Mesh APIへの参照を確認。"
+        }
+      },
+      "summary": "アニメーション、照明、ノードとシミュレーションの説明を補い、既存シーンを消さないPython例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "bpy 5.3.1でメッシュ生成を実行。全バージョンのUI操作とレンダリングは未検証。公開後確認は未実施。"
+      ]
+    },
+    "post/blender-3d-computer-graphics-complete-master-guide/index.ru.md": {
+      "source": "post/blender-3d-computer-graphics-complete-master-guide/index.md",
+      "sourceHash": "45df82c9dea268b46e87e0e1b3f618a7952136488d1d8702d8bb1bb8a643c179",
+      "translationHash": "6df1bf865cec775f34437366478f6cb6f726b4f220d3b0a6cfa70806ea71aa50",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でモデリング、材質、リギング、ノード、照明、合成、シミュレーションの説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Fカーブ、三点照明、Geometry Nodes、レンダーパスをBlender公式文書と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はなし。メビウスの帯の面接続と境界をPythonテストで確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例が一致することを確認。Blender 5.3.1のbpyで実行し、1152頂点・1024面、メッシュ検証エラーなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Blender公式マニュアルとPython Mesh APIへの参照を確認。"
+        }
+      },
+      "summary": "アニメーション、照明、ノードとシミュレーションの説明を補い、既存シーンを消さないPython例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "bpy 5.3.1でメッシュ生成を実行。全バージョンのUI操作とレンダリングは未検証。公開後確認は未実施。"
+      ]
+    },
+    "post/blender-3d-computer-graphics-complete-master-guide/index.zh-cn.md": {
+      "source": "post/blender-3d-computer-graphics-complete-master-guide/index.md",
+      "sourceHash": "45df82c9dea268b46e87e0e1b3f618a7952136488d1d8702d8bb1bb8a643c179",
+      "translationHash": "23946e611b6d4a8dfba4007236b8ad6ba570ec325417f00ad1dcfcb16e31e1d5",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でモデリング、材質、リギング、ノード、照明、合成、シミュレーションの説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Fカーブ、三点照明、Geometry Nodes、レンダーパスをBlender公式文書と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はなし。メビウスの帯の面接続と境界をPythonテストで確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例が一致することを確認。Blender 5.3.1のbpyで実行し、1152頂点・1024面、メッシュ検証エラーなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Blender公式マニュアルとPython Mesh APIへの参照を確認。"
+        }
+      },
+      "summary": "アニメーション、照明、ノードとシミュレーションの説明を補い、既存シーンを消さないPython例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "bpy 5.3.1でメッシュ生成を実行。全バージョンのUI操作とレンダリングは未検証。公開後確認は未実施。"
+      ]
+    },
+    "post/blender-3d-computer-graphics-complete-master-guide/index.zh-tw.md": {
+      "source": "post/blender-3d-computer-graphics-complete-master-guide/index.md",
+      "sourceHash": "45df82c9dea268b46e87e0e1b3f618a7952136488d1d8702d8bb1bb8a643c179",
+      "translationHash": "697130b4f79d75e4e3a24b5c6d09765f286385741fa9c6a543419d2cf6bd5387",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でモデリング、材質、リギング、ノード、照明、合成、シミュレーションの説明を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Fカーブ、三点照明、Geometry Nodes、レンダーパスをBlender公式文書と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はなし。メビウスの帯の面接続と境界をPythonテストで確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例が一致することを確認。Blender 5.3.1のbpyで実行し、1152頂点・1024面、メッシュ検証エラーなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Blender公式マニュアルとPython Mesh APIへの参照を確認。"
+        }
+      },
+      "summary": "アニメーション、照明、ノードとシミュレーションの説明を補い、既存シーンを消さないPython例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "bpy 5.3.1でメッシュ生成を実行。全バージョンのUI操作とレンダリングは未検証。公開後確認は未実施。"
+      ]
+    }
+  }
+}

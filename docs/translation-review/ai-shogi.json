@@ -1,0 +1,446 @@
+{
+  "version": 1,
+  "article": "Board games and AI: Shogi",
+  "reviewedAt": "2026-11-25",
+  "source": "post/ai-shogi/index.md",
+  "sourceHash": "db47d2610a24f4f71177ce13b9125b993645f4fecca05464c66558917c7dbf34",
+  "scope": "Full comparison of all twelve available translated editions with the Japanese source, including rules, strategic phases, AI history, present-day shogi practice, mathematics, Mermaid diagram, terminology, and internal link. Individual records are tied to exact source and translation hashes.",
+  "findings": [
+    "Removed unsupported average branching-factor figures, detailed Bonanza training counts and KPP/KKP claims, tournament scores and engine details, MCTS claims, and unsourced references.",
+    "Restored headings that had been lost during editing, aligned conclusions and AI-practice descriptions to the source, and restored the internal search-algorithms link in each translation."
+  ],
+  "reviews": {
+    "post/ai-shogi/index.en.md": {
+      "source": "post/ai-shogi/index.md",
+      "sourceHash": "5185c8b5fe4010d796c58434663598b86de1ace2d70075accf8e076b9dc364e3",
+      "translationHash": "ec141ecca032e26db4c0bfc4089937c19f3fb8f79cc7a7d0aab6aa0969f4ffd2",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the full English edition with the Japanese source across all five sections, terminology, complexity estimates, the phase diagram, and the internal search-algorithms link. Corrected unsupported details, removed source-free references, and restored missing subsection headings. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections on rules, shogi strategy, AI milestones, changes in professional and amateur study, and future applications against the Japanese source. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked shogi and drop-rule terminology, static/ranging rook, castles, tesuji, speed calculation, tsumi/hisshi, evaluation functions, Minimax, alpha-beta pruning, machine learning, and reinforcement learning."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked state-space estimates 10^71 and 10^47, game-tree estimates 10^226 and 10^123, and removed unsupported branching-factor figures."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid phase diagram: five nodes, four sequential transitions, and the repetition-draw return edge. No executable code samples occur."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Restored and checked the single internal link to the search-algorithms article in each edition."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native English reviewer has confirmed idiom or specialized shogi terminology.",
+        "This entry covers only the English edition and the exact source and translation hashes listed; 11 other translations were not yet recorded as reviewed at entry time.",
+        "Claims in the Japanese source were checked for translation fidelity, not independently fact-checked against tournament archives or research papers."
+      ]
+    },
+    "post/ai-shogi/index.ar.md": {
+      "source": "post/ai-shogi/index.md",
+      "sourceHash": "5185c8b5fe4010d796c58434663598b86de1ace2d70075accf8e076b9dc364e3",
+      "translationHash": "543fe3667c75b5d8e3abe42db68c54fe3b1c57aa10ce0844c2fe7c191a58d7ac",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the full Arabic edition with the Japanese source across all five sections, terminology, complexity estimates, the phase diagram, and the internal search-algorithms link. Corrected unsupported details, removed source-free references, and restored missing subsection headings. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections on rules, shogi strategy, AI milestones, changes in professional and amateur study, and future applications against the Japanese source. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked shogi and drop-rule terminology, static/ranging rook, castles, tesuji, speed calculation, tsumi/hisshi, evaluation functions, Minimax, alpha-beta pruning, machine learning, and reinforcement learning."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked state-space estimates 10^71 and 10^47, game-tree estimates 10^226 and 10^123, and removed unsupported branching-factor figures."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid phase diagram: five nodes, four sequential transitions, and the repetition-draw return edge. No executable code samples occur."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Restored and checked the single internal link to the search-algorithms article in each edition."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native Arabic reviewer has confirmed idiom or specialized shogi terminology.",
+        "This entry covers only the Arabic edition and the exact source and translation hashes listed; 10 other translations were not yet recorded as reviewed at entry time.",
+        "Claims in the Japanese source were checked for translation fidelity, not independently fact-checked against tournament archives or research papers."
+      ]
+    },
+    "post/ai-shogi/index.de.md": {
+      "source": "post/ai-shogi/index.md",
+      "sourceHash": "5185c8b5fe4010d796c58434663598b86de1ace2d70075accf8e076b9dc364e3",
+      "translationHash": "4cf5f29394b98a290ba5894b582dcfc8cf1b60d1273289cc396d7683a64852b9",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the full German edition with the Japanese source across all five sections, terminology, complexity estimates, the phase diagram, and the internal search-algorithms link. Corrected unsupported details, removed source-free references, and restored missing subsection headings. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections on rules, shogi strategy, AI milestones, changes in professional and amateur study, and future applications against the Japanese source. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked shogi and drop-rule terminology, static/ranging rook, castles, tesuji, speed calculation, tsumi/hisshi, evaluation functions, Minimax, alpha-beta pruning, machine learning, and reinforcement learning."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked state-space estimates 10^71 and 10^47, game-tree estimates 10^226 and 10^123, and removed unsupported branching-factor figures."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid phase diagram: five nodes, four sequential transitions, and the repetition-draw return edge. No executable code samples occur."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Restored and checked the single internal link to the search-algorithms article in each edition."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native German reviewer has confirmed idiom or specialized shogi terminology.",
+        "This entry covers only the German edition and the exact source and translation hashes listed; 9 other translations were not yet recorded as reviewed at entry time.",
+        "Claims in the Japanese source were checked for translation fidelity, not independently fact-checked against tournament archives or research papers."
+      ]
+    },
+    "post/ai-shogi/index.es.md": {
+      "source": "post/ai-shogi/index.md",
+      "sourceHash": "5185c8b5fe4010d796c58434663598b86de1ace2d70075accf8e076b9dc364e3",
+      "translationHash": "d72c0e01cacd7f4a4a275960ed4a109882d2e3c77fccab6070f6a686307d6ff0",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the full Spanish edition with the Japanese source across all five sections, terminology, complexity estimates, the phase diagram, and the internal search-algorithms link. Corrected unsupported details, removed source-free references, and restored missing subsection headings. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections on rules, shogi strategy, AI milestones, changes in professional and amateur study, and future applications against the Japanese source. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked shogi and drop-rule terminology, static/ranging rook, castles, tesuji, speed calculation, tsumi/hisshi, evaluation functions, Minimax, alpha-beta pruning, machine learning, and reinforcement learning."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked state-space estimates 10^71 and 10^47, game-tree estimates 10^226 and 10^123, and removed unsupported branching-factor figures."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid phase diagram: five nodes, four sequential transitions, and the repetition-draw return edge. No executable code samples occur."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Restored and checked the single internal link to the search-algorithms article in each edition."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native Spanish reviewer has confirmed idiom or specialized shogi terminology.",
+        "This entry covers only the Spanish edition and the exact source and translation hashes listed; 8 other translations were not yet recorded as reviewed at entry time.",
+        "Claims in the Japanese source were checked for translation fidelity, not independently fact-checked against tournament archives or research papers."
+      ]
+    },
+    "post/ai-shogi/index.fr.md": {
+      "source": "post/ai-shogi/index.md",
+      "sourceHash": "5185c8b5fe4010d796c58434663598b86de1ace2d70075accf8e076b9dc364e3",
+      "translationHash": "e81d35cdb071c7f8f9e4e97d9a972761e48785bff8fc5929c5024825d11b99f5",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the full French edition with the Japanese source across all five sections, terminology, complexity estimates, the phase diagram, and the internal search-algorithms link. Corrected unsupported details, removed source-free references, and restored missing subsection headings. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections on rules, shogi strategy, AI milestones, changes in professional and amateur study, and future applications against the Japanese source. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked shogi and drop-rule terminology, static/ranging rook, castles, tesuji, speed calculation, tsumi/hisshi, evaluation functions, Minimax, alpha-beta pruning, machine learning, and reinforcement learning."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked state-space estimates 10^71 and 10^47, game-tree estimates 10^226 and 10^123, and removed unsupported branching-factor figures."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid phase diagram: five nodes, four sequential transitions, and the repetition-draw return edge. No executable code samples occur."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Restored and checked the single internal link to the search-algorithms article in each edition."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native French reviewer has confirmed idiom or specialized shogi terminology.",
+        "This entry covers only the French edition and the exact source and translation hashes listed; 7 other translations were not yet recorded as reviewed at entry time.",
+        "Claims in the Japanese source were checked for translation fidelity, not independently fact-checked against tournament archives or research papers."
+      ]
+    },
+    "post/ai-shogi/index.hi.md": {
+      "source": "post/ai-shogi/index.md",
+      "sourceHash": "5185c8b5fe4010d796c58434663598b86de1ace2d70075accf8e076b9dc364e3",
+      "translationHash": "3e5b3047d0dfccc6e08cd7c688abd9dd7a2f087852c9e7e866c29bb989568a61",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the full Hindi edition with the Japanese source across all five sections, terminology, complexity estimates, the phase diagram, and the internal search-algorithms link. Corrected unsupported details, removed source-free references, and restored missing subsection headings. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections on rules, shogi strategy, AI milestones, changes in professional and amateur study, and future applications against the Japanese source. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked shogi and drop-rule terminology, static/ranging rook, castles, tesuji, speed calculation, tsumi/hisshi, evaluation functions, Minimax, alpha-beta pruning, machine learning, and reinforcement learning."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked state-space estimates 10^71 and 10^47, game-tree estimates 10^226 and 10^123, and removed unsupported branching-factor figures."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid phase diagram: five nodes, four sequential transitions, and the repetition-draw return edge. No executable code samples occur."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Restored and checked the single internal link to the search-algorithms article in each edition."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native Hindi reviewer has confirmed idiom or specialized shogi terminology.",
+        "This entry covers only the Hindi edition and the exact source and translation hashes listed; 6 other translations were not yet recorded as reviewed at entry time.",
+        "Claims in the Japanese source were checked for translation fidelity, not independently fact-checked against tournament archives or research papers."
+      ]
+    },
+    "post/ai-shogi/index.id.md": {
+      "source": "post/ai-shogi/index.md",
+      "sourceHash": "5185c8b5fe4010d796c58434663598b86de1ace2d70075accf8e076b9dc364e3",
+      "translationHash": "9a61d555d430817170049d0acf58cc5585e31c5ddfcd67424206aeef8c629f0d",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the full Indonesian edition with the Japanese source across all five sections, terminology, complexity estimates, the phase diagram, and the internal search-algorithms link. Corrected unsupported details, removed source-free references, and restored missing subsection headings. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections on rules, shogi strategy, AI milestones, changes in professional and amateur study, and future applications against the Japanese source. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked shogi and drop-rule terminology, static/ranging rook, castles, tesuji, speed calculation, tsumi/hisshi, evaluation functions, Minimax, alpha-beta pruning, machine learning, and reinforcement learning."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked state-space estimates 10^71 and 10^47, game-tree estimates 10^226 and 10^123, and removed unsupported branching-factor figures."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid phase diagram: five nodes, four sequential transitions, and the repetition-draw return edge. No executable code samples occur."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Restored and checked the single internal link to the search-algorithms article in each edition."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native Indonesian reviewer has confirmed idiom or specialized shogi terminology.",
+        "This entry covers only the Indonesian edition and the exact source and translation hashes listed; 5 other translations were not yet recorded as reviewed at entry time.",
+        "Claims in the Japanese source were checked for translation fidelity, not independently fact-checked against tournament archives or research papers."
+      ]
+    },
+    "post/ai-shogi/index.ko.md": {
+      "source": "post/ai-shogi/index.md",
+      "sourceHash": "5185c8b5fe4010d796c58434663598b86de1ace2d70075accf8e076b9dc364e3",
+      "translationHash": "3c63705dbd2a6929736568f6ac38e5e666de199e66f6c3217d4cbb982553c590",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the full Korean edition with the Japanese source across all five sections, terminology, complexity estimates, the phase diagram, and the internal search-algorithms link. Corrected unsupported details, removed source-free references, and restored missing subsection headings. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections on rules, shogi strategy, AI milestones, changes in professional and amateur study, and future applications against the Japanese source. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked shogi and drop-rule terminology, static/ranging rook, castles, tesuji, speed calculation, tsumi/hisshi, evaluation functions, Minimax, alpha-beta pruning, machine learning, and reinforcement learning."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked state-space estimates 10^71 and 10^47, game-tree estimates 10^226 and 10^123, and removed unsupported branching-factor figures."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid phase diagram: five nodes, four sequential transitions, and the repetition-draw return edge. No executable code samples occur."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Restored and checked the single internal link to the search-algorithms article in each edition."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native Korean reviewer has confirmed idiom or specialized shogi terminology.",
+        "This entry covers only the Korean edition and the exact source and translation hashes listed; 4 other translations were not yet recorded as reviewed at entry time.",
+        "Claims in the Japanese source were checked for translation fidelity, not independently fact-checked against tournament archives or research papers."
+      ]
+    },
+    "post/ai-shogi/index.pt.md": {
+      "source": "post/ai-shogi/index.md",
+      "sourceHash": "5185c8b5fe4010d796c58434663598b86de1ace2d70075accf8e076b9dc364e3",
+      "translationHash": "3f2562a2453195db4974bf1cee29a89a2198cfcc753ff8f22d3807ae50f96144",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the full Portuguese edition with the Japanese source across all five sections, terminology, complexity estimates, the phase diagram, and the internal search-algorithms link. Corrected unsupported details, removed source-free references, and restored missing subsection headings. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections on rules, shogi strategy, AI milestones, changes in professional and amateur study, and future applications against the Japanese source. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked shogi and drop-rule terminology, static/ranging rook, castles, tesuji, speed calculation, tsumi/hisshi, evaluation functions, Minimax, alpha-beta pruning, machine learning, and reinforcement learning."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked state-space estimates 10^71 and 10^47, game-tree estimates 10^226 and 10^123, and removed unsupported branching-factor figures."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid phase diagram: five nodes, four sequential transitions, and the repetition-draw return edge. No executable code samples occur."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Restored and checked the single internal link to the search-algorithms article in each edition."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native Portuguese reviewer has confirmed idiom or specialized shogi terminology.",
+        "This entry covers only the Portuguese edition and the exact source and translation hashes listed; 3 other translations were not yet recorded as reviewed at entry time.",
+        "Claims in the Japanese source were checked for translation fidelity, not independently fact-checked against tournament archives or research papers."
+      ]
+    },
+    "post/ai-shogi/index.ru.md": {
+      "source": "post/ai-shogi/index.md",
+      "sourceHash": "5185c8b5fe4010d796c58434663598b86de1ace2d70075accf8e076b9dc364e3",
+      "translationHash": "a812976e9f3f706a3f2d15114a5842c9026158eb06490679534260f47aaa130a",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the full Russian edition with the Japanese source across all five sections, terminology, complexity estimates, the phase diagram, and the internal search-algorithms link. Corrected unsupported details, removed source-free references, and restored missing subsection headings. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections on rules, shogi strategy, AI milestones, changes in professional and amateur study, and future applications against the Japanese source. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked shogi and drop-rule terminology, static/ranging rook, castles, tesuji, speed calculation, tsumi/hisshi, evaluation functions, Minimax, alpha-beta pruning, machine learning, and reinforcement learning."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked state-space estimates 10^71 and 10^47, game-tree estimates 10^226 and 10^123, and removed unsupported branching-factor figures."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid phase diagram: five nodes, four sequential transitions, and the repetition-draw return edge. No executable code samples occur."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Restored and checked the single internal link to the search-algorithms article in each edition."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native Russian reviewer has confirmed idiom or specialized shogi terminology.",
+        "This entry covers only the Russian edition and the exact source and translation hashes listed; 2 other translations were not yet recorded as reviewed at entry time.",
+        "Claims in the Japanese source were checked for translation fidelity, not independently fact-checked against tournament archives or research papers."
+      ]
+    },
+    "post/ai-shogi/index.zh-cn.md": {
+      "source": "post/ai-shogi/index.md",
+      "sourceHash": "5185c8b5fe4010d796c58434663598b86de1ace2d70075accf8e076b9dc364e3",
+      "translationHash": "9111448f41b108fb9a82133d29c7fa4e429b0b2bbf792d558b6be4a5c1d8339e",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the full Simplified Chinese edition with the Japanese source across all five sections, terminology, complexity estimates, the phase diagram, and the internal search-algorithms link. Corrected unsupported details, removed source-free references, and restored missing subsection headings. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections on rules, shogi strategy, AI milestones, changes in professional and amateur study, and future applications against the Japanese source. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked shogi and drop-rule terminology, static/ranging rook, castles, tesuji, speed calculation, tsumi/hisshi, evaluation functions, Minimax, alpha-beta pruning, machine learning, and reinforcement learning."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked state-space estimates 10^71 and 10^47, game-tree estimates 10^226 and 10^123, and removed unsupported branching-factor figures."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid phase diagram: five nodes, four sequential transitions, and the repetition-draw return edge. No executable code samples occur."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Restored and checked the single internal link to the search-algorithms article in each edition."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native Simplified Chinese reviewer has confirmed idiom or specialized shogi terminology.",
+        "This entry covers only the Simplified Chinese edition and the exact source and translation hashes listed; 1 other translations were not yet recorded as reviewed at entry time.",
+        "Claims in the Japanese source were checked for translation fidelity, not independently fact-checked against tournament archives or research papers."
+      ]
+    },
+    "post/ai-shogi/index.zh-tw.md": {
+      "source": "post/ai-shogi/index.md",
+      "sourceHash": "5185c8b5fe4010d796c58434663598b86de1ace2d70075accf8e076b9dc364e3",
+      "translationHash": "58def30399d2506dbf5d2a5de06bf48d20d0634e70694283dd17c6ada9b1428c",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the full Traditional Chinese edition with the Japanese source across all five sections, terminology, complexity estimates, the phase diagram, and the internal search-algorithms link. Corrected unsupported details, removed source-free references, and restored missing subsection headings. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections on rules, shogi strategy, AI milestones, changes in professional and amateur study, and future applications against the Japanese source. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked shogi and drop-rule terminology, static/ranging rook, castles, tesuji, speed calculation, tsumi/hisshi, evaluation functions, Minimax, alpha-beta pruning, machine learning, and reinforcement learning."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked state-space estimates 10^71 and 10^47, game-tree estimates 10^226 and 10^123, and removed unsupported branching-factor figures."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the Mermaid phase diagram: five nodes, four sequential transitions, and the repetition-draw return edge. No executable code samples occur."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Restored and checked the single internal link to the search-algorithms article in each edition."
+        }
+      },
+      "limitations": [
+        "Review performed by Codex (AI); no human editor or native Traditional Chinese reviewer has confirmed idiom or specialized shogi terminology.",
+        "This entry covers only the Traditional Chinese edition and the exact source and translation hashes listed; 0 other translations were not yet recorded as reviewed at entry time.",
+        "Claims in the Japanese source were checked for translation fidelity, not independently fact-checked against tournament archives or research papers."
+      ]
+    }
+  }
+}

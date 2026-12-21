@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/auction-theory-game-theory-vickrey-mechanism-design-guide/index.ko.md": {
+      "source": "post/auction-theory-game-theory-vickrey-mechanism-design-guide/index.ja.md",
+      "sourceHash": "f787af42e90bc8a8fdc3028e6be33ca87bdedb6bfae0cc5e5733b42a07581d87",
+      "translationHash": "58933cbe2e8cb67648ed62bffb04c4d53c89cf01cb0b7ec81a06e9d3f572f683",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the complete Korean translation against the Japanese source. Restored the full article structure and missing strategic-equivalence, private/common-value, VCG, equilibrium-derivation, New Zealand, SMRA, GSP, header-bidding, and frontier sections; standardized dominant-strategy terminology.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven main sections, 17 subsections, seven sub-subsections, examples, historical cases, and conclusion; no source section is omitted."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Korean terms for 독립 사적가치, 공통가치, 약우월전략, 유인합치성, 수익동등정리, VCG/클라크 피벗 규칙, 승자의 저주, SMRA, GSP and 헤더 비딩."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the Vickrey payoff and deviations, VCG allocation/payment, revenue-equivalence assumptions, first-price expected utility and symmetric equilibrium derivation, winner’s-curse conditional expectation, and GSP pricing equation."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all nine Mermaid diagrams and their Korean labels; no executable code occurs in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Japanese source and Korean translation contain no Markdown links in the article body."
+        }
+      },
+      "limitations": [
+        "AI review by Codex, not human proofreading; a native Korean editor may refine style and specialist terminology.",
+        "The translation was checked against the supplied Japanese source. Historical and empirical claims were not independently fact-checked.",
+        "This is locale 5 of 12 for the article; 7 locales remain. Publication verification is pending; no deployment was performed."
+      ]
+    }
+  }
+}

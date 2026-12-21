@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/euv-lithography-semiconductor/index.en.md": {
+      "source": "post/euv-lithography-semiconductor/index.md",
+      "sourceHash": "1212ae83dc3ae3b6f160f3c260137ee0bf4e7ce38364d95c056d6b91d0ea77ef",
+      "translationHash": "5ed19233190c90cce330314173aa764773c39dbe621d4da049ad52fbfa96c3ed",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared every section with the Japanese source, including exposure history, EUV wavelength and layer-specific exposure scope, tin-droplet plasma, mirror losses, supply-chain and export discussion, High-NA details and the Mermaid flow. Corrected idiom and qualified factual claims.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every section with the Japanese source, including exposure history, EUV wavelength and layer-specific exposure scope, tin-droplet plasma, mirror losses, supply-chain and export discussion, High-NA details and the Mermaid flow. Corrected idiom and qualified factual claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked English use of EUV lithography, photoresist, immersion lithography, multiple patterning, tin droplets/plasma, multilayer mirrors and numerical aperture."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Checked wavelength, droplet rate, mirror-loss and NA values; no equations or derivations."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code; compared the Mermaid process diagram and its rendering in the previously recorded English build."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No inline links or bibliography in source/translation. Key technical values and High-NA shipment claim were checked against ASML primary material."
+        }
+      },
+      "limitations": [
+        "AI proofreading only; no native-language editor sign-off.",
+        "Compared complete article coverage and material claims; edits address identified meaning, factual-scope and fluency issues, but stylistic choices were not checked word-for-word.",
+        "No full-site build, deployment, or live post-publication verification has been performed."
+      ]
+    },
+    "post/euv-lithography-semiconductor/index.zh-cn.md": {
+      "source": "post/euv-lithography-semiconductor/index.md",
+      "sourceHash": "1212ae83dc3ae3b6f160f3c260137ee0bf4e7ce38364d95c056d6b91d0ea77ef",
+      "translationHash": "5a6ddef1ff029383173a3e174042d0faf170aa8dba730170c5f1fd96cfb1cc2c",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared all sections with the Japanese source, including wavelength history, layer-specific exposure, tin-plasma generation, multilayer mirrors, ASML supply chain, export discussion, High-NA and the Mermaid flow. Qualified absorption and node-generation wording.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections with the Japanese source, including wavelength history, layer-specific exposure, tin-plasma generation, multilayer mirrors, ASML supply chain, export discussion, High-NA and the Mermaid flow. Qualified absorption and node-generation wording."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Simplified Chinese terms for 极紫外线, 光刻, 光刻胶, 多重图形化, 锡液滴, 等离子体, 多层膜反射镜 and 数值孔径."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Checked wavelength, droplet-rate, mirror-loss and NA values; no equations or derivations."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code; compared the Mermaid process diagram and its section order."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No inline links or bibliography. Checked key EUV and High-NA claims against ASML primary material cited during this review."
+        }
+      },
+      "limitations": [
+        "AI proofreading only; no native-language editor sign-off.",
+        "Compared complete article coverage and material claims; edits address identified meaning, factual-scope and fluency issues, but stylistic choices were not checked word-for-word.",
+        "No full-site build, deployment, or live post-publication verification has been performed."
+      ]
+    },
+    "post/euv-lithography-semiconductor/index.es.md": {
+      "source": "post/euv-lithography-semiconductor/index.md",
+      "sourceHash": "1212ae83dc3ae3b6f160f3c260137ee0bf4e7ce38364d95c056d6b91d0ea77ef",
+      "translationHash": "69a85bf631a6b4b68adbf2bd302c5b2940dc4816d714e7c3006e5645d08c7cb6",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Spanish edition with the source, including Moore’s-law wording, lithography sequence, layer-specific exposure, tin-plasma process, mirror losses, supply-chain/export discussion, High-NA and Mermaid flow. Reworked awkward phrasing and qualified scope.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Spanish edition with the source, including Moore’s-law wording, lithography sequence, layer-specific exposure, tin-plasma process, mirror losses, supply-chain/export discussion, High-NA and Mermaid flow. Reworked awkward phrasing and qualified scope."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked litografía, oblea, fotorresistencia, patrón múltiple, gotas de estaño/plasma, espejos multicapa, apertura numérica and rendimiento."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Checked wavelength, laser rate, mirror loss and NA values; no equations or derivations."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code; compared the Mermaid process diagram and sequence."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No inline links or bibliography. Checked named companies and technical values against the source and ASML primary material."
+        }
+      },
+      "limitations": [
+        "AI proofreading only; no native-language editor sign-off.",
+        "Compared complete article coverage and material claims; edits address identified meaning, factual-scope and fluency issues, but stylistic choices were not checked word-for-word.",
+        "No full-site build, deployment, or live post-publication verification has been performed."
+      ]
+    },
+    "post/euv-lithography-semiconductor/index.ko.md": {
+      "source": "post/euv-lithography-semiconductor/index.md",
+      "sourceHash": "1212ae83dc3ae3b6f160f3c260137ee0bf4e7ce38364d95c056d6b91d0ea77ef",
+      "translationHash": "098a8e0e54cf0faf6ae22f5e737b4b47e94d57ec1431d6ce8b89f2ec914b0fad",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Korean edition, including lithography history, wavelength, exposure scope, plasma sequence, mirrors, ASML ecosystem, export discussion, High-NA and Mermaid flow. Corrected terminology and qualified exposure and process-generation claims.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Korean edition, including lithography history, wavelength, exposure scope, plasma sequence, mirrors, ASML ecosystem, export discussion, High-NA and Mermaid flow. Corrected terminology and qualified exposure and process-generation claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Korean technical terms for 극자외선, 노광, 액침 리소그래피, 멀티 패터닝, 주석 액적, 다층막 거울 and 개구수."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Checked translated wavelength, droplet-frequency, mirror-loss and NA values; no equations or derivations."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code; compared the Mermaid flow."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No inline links or bibliography. Checked named companies and technical claims against the source and ASML primary material."
+        }
+      },
+      "limitations": [
+        "AI proofreading only; no native-language editor sign-off.",
+        "Compared complete article coverage and material claims; edits address identified meaning, factual-scope and fluency issues, but stylistic choices were not checked word-for-word.",
+        "No full-site build, deployment, or live post-publication verification has been performed."
+      ]
+    },
+    "post/euv-lithography-semiconductor/index.pt.md": {
+      "source": "post/euv-lithography-semiconductor/index.md",
+      "sourceHash": "1212ae83dc3ae3b6f160f3c260137ee0bf4e7ce38364d95c056d6b91d0ea77ef",
+      "translationHash": "2dca004c1b5f66d34b8083a19a6dd02a25636f31fd72e6a214328ff434b2c904",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Portuguese edition, including Moore’s law, lithography history, exposure scope, EUV absorption, plasma generation, mirrors, supply chain, export discussion, product examples, High-NA and Mermaid flow. Repaired grammar and meaning errors.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Portuguese edition, including Moore’s law, lithography history, exposure scope, EUV absorption, plasma generation, mirrors, supply chain, export discussion, product examples, High-NA and Mermaid flow. Repaired grammar and meaning errors."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked litografia, wafer, fotorresiste, padrão múltiplo, plasma, espelhos multicamadas, abertura numérica and rendimento."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Checked wavelength, laser rate, mirror-loss, price-as-stated and NA values; no equations or derivations."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code; compared the Mermaid process flow."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No inline links or bibliography. Checked technical claims against the source and ASML primary material."
+        }
+      },
+      "limitations": [
+        "AI proofreading only; no native-language editor sign-off.",
+        "Compared complete article coverage and material claims; edits address identified meaning, factual-scope and fluency issues, but stylistic choices were not checked word-for-word.",
+        "No full-site build, deployment, or live post-publication verification has been performed."
+      ]
+    },
+    "post/euv-lithography-semiconductor/index.zh-tw.md": {
+      "source": "post/euv-lithography-semiconductor/index.md",
+      "sourceHash": "1212ae83dc3ae3b6f160f3c260137ee0bf4e7ce38364d95c056d6b91d0ea77ef",
+      "translationHash": "b38a67063e416ea33743e267f77350abd13a24e3651906fcaf1adf6c3652b54b",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared all Traditional Chinese sections with the source, including exposure history and scope, wavelength, plasma process, mirrors, supply chain, export discussion, High-NA and Mermaid flow. Corrected overbroad exposure/absorption claims and generation-label wording.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all Traditional Chinese sections with the source, including exposure history and scope, wavelength, plasma process, mirrors, supply chain, export discussion, High-NA and Mermaid flow. Corrected overbroad exposure/absorption claims and generation-label wording."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked 極紫外光, 微影, 光阻劑, 多重圖案化, 錫液滴, 電漿, 多層膜反射鏡 and 數值孔徑."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Checked wavelength, droplet rate, mirror loss and NA values; no equations or derivations."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code; compared the Mermaid sequence."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No inline links or bibliography. Checked technical names and claims against the source and ASML primary material."
+        }
+      },
+      "limitations": [
+        "AI proofreading only; no native-language editor sign-off.",
+        "Compared complete article coverage and material claims; edits address identified meaning, factual-scope and fluency issues, but stylistic choices were not checked word-for-word.",
+        "No full-site build, deployment, or live post-publication verification has been performed."
+      ]
+    },
+    "post/euv-lithography-semiconductor/index.hi.md": {
+      "source": "post/euv-lithography-semiconductor/index.md",
+      "sourceHash": "1212ae83dc3ae3b6f160f3c260137ee0bf4e7ce38364d95c056d6b91d0ea77ef",
+      "translationHash": "dee07776de6d0407f4ac94aba2ef210c1a611ae9fdbf788b7e6a8dc6c72a1a03",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared every Hindi section with the source, including lithography history, exposure scope, wavelength, plasma process, mirrors, supply chain, export discussion, High-NA and Mermaid flow. Corrected overbroad claims and clarified generation names.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every Hindi section with the source, including lithography history, exposure scope, wavelength, plasma process, mirrors, supply chain, export discussion, High-NA and Mermaid flow. Corrected overbroad claims and clarified generation names."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked लिथोग्राफी, वेफर, फोटोरेसिस्ट, मल्टीपल पैटर्निंग, टिन की बूंद, प्लाज्मा, मल्टीलेयर मिरर, न्यूमेरिकल अपर्चर and यील्ड."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Checked wavelength, repetition rate, mirror loss and NA values; no equations or derivations."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code; compared the Mermaid process flow."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No inline links or bibliography. Checked named organizations and claims against the source and ASML primary material."
+        }
+      },
+      "limitations": [
+        "AI proofreading only; no native-language editor sign-off.",
+        "Compared complete article coverage and material claims; edits address identified meaning, factual-scope and fluency issues, but stylistic choices were not checked word-for-word.",
+        "No full-site build, deployment, or live post-publication verification has been performed."
+      ]
+    },
+    "post/euv-lithography-semiconductor/index.fr.md": {
+      "source": "post/euv-lithography-semiconductor/index.md",
+      "sourceHash": "1212ae83dc3ae3b6f160f3c260137ee0bf4e7ce38364d95c056d6b91d0ea77ef",
+      "translationHash": "8aa07d369652b2a49ab3c147699cc15109508f6c4fea83cbf6224845d51ea0ce",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete French edition, including Moore’s law, exposure history and scope, EUV absorption, plasma sequence, mirror losses, supply chain, export controls, High-NA and Mermaid flow. Corrected single-exposure scope and node-size overstatement.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete French edition, including Moore’s law, exposure history and scope, EUV absorption, plasma sequence, mirror losses, supply chain, export controls, High-NA and Mermaid flow. Corrected single-exposure scope and node-size overstatement."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked lithographie, tranche/wafer, résine photosensible, multi-patterning, gouttelettes d’étain, plasma, miroir multicouche and ouverture numérique."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Checked wavelength, droplet rate, mirror loss and NA values; no equations or derivations."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code; compared the Mermaid diagram."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No inline links or bibliography. Checked named organizations and technical claims against the source and ASML primary material."
+        }
+      },
+      "limitations": [
+        "AI proofreading only; no native-language editor sign-off.",
+        "Compared complete article coverage and material claims; edits address identified meaning, factual-scope and fluency issues, but stylistic choices were not checked word-for-word.",
+        "No full-site build, deployment, or live post-publication verification has been performed."
+      ]
+    },
+    "post/euv-lithography-semiconductor/index.de.md": {
+      "source": "post/euv-lithography-semiconductor/index.md",
+      "sourceHash": "1212ae83dc3ae3b6f160f3c260137ee0bf4e7ce38364d95c056d6b91d0ea77ef",
+      "translationHash": "da704ddfbefa9506c2c91a97d7d69738323c884e0a950c4a85ba8ee292db8f5d",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete German edition, including exposure history and scope, EUV absorption, plasma generation, mirror losses, supply chain, export restrictions, High-NA and Mermaid flow. Clarified layer-specific patterning and process-generation labels.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete German edition, including exposure history and scope, EUV absorption, plasma generation, mirror losses, supply chain, export restrictions, High-NA and Mermaid flow. Clarified layer-specific patterning and process-generation labels."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Lithografie, Wafer, Fotolack, Multi-Patterning, Zinntröpfchen/Plasma, Mehrschichtspiegel and numerische Apertur."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Checked wavelength, repetition rate, mirror loss and NA values; no equations or derivations."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code; compared the Mermaid flow."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No inline links or bibliography. Checked technical names and claims against the source and ASML primary material."
+        }
+      },
+      "limitations": [
+        "AI proofreading only; no native-language editor sign-off.",
+        "Compared complete article coverage and material claims; edits address identified meaning, factual-scope and fluency issues, but stylistic choices were not checked word-for-word.",
+        "No full-site build, deployment, or live post-publication verification has been performed."
+      ]
+    },
+    "post/euv-lithography-semiconductor/index.ar.md": {
+      "source": "post/euv-lithography-semiconductor/index.md",
+      "sourceHash": "1212ae83dc3ae3b6f160f3c260137ee0bf4e7ce38364d95c056d6b91d0ea77ef",
+      "translationHash": "d87bb790b96753c3324df6af4d42f85f8138b9ad39c73e162636ca4473754189",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared every Arabic section with the source, including exposure history and scope, wavelength, tin plasma, mirrors, export discussion, High-NA and Mermaid flow. Corrected overbroad absorption and single-exposure claims and clarified node naming.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every Arabic section with the source, including exposure history and scope, wavelength, tin plasma, mirrors, export discussion, High-NA and Mermaid flow. Corrected overbroad absorption and single-exposure claims and clarified node naming."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Arabic technical terms for EUV lithography, immersion lithography, multiple patterning, tin droplets, plasma, multilayer mirrors and numerical aperture."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Checked wavelength, repetition rate, mirror loss and NA values; no equations or derivations."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code; compared the Mermaid process sequence."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No inline links or bibliography. Checked technical names and material claims against the source and ASML primary material."
+        }
+      },
+      "limitations": [
+        "AI proofreading only; no native-language editor sign-off.",
+        "Compared complete article coverage and material claims; edits address identified meaning, factual-scope and fluency issues, but stylistic choices were not checked word-for-word.",
+        "No full-site build, deployment, or live post-publication verification has been performed."
+      ]
+    },
+    "post/euv-lithography-semiconductor/index.ru.md": {
+      "source": "post/euv-lithography-semiconductor/index.md",
+      "sourceHash": "1212ae83dc3ae3b6f160f3c260137ee0bf4e7ce38364d95c056d6b91d0ea77ef",
+      "translationHash": "56ba9f8d0caeba78cdf638d45e6dfd2494e17b22963a717779b991356aeeccd8",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared every Russian section with the source, including lithography history, layer-specific patterning, wavelength, plasma, mirrors, ASML ecosystem, export discussion, High-NA and Mermaid flow. Corrected scope and technical-generation wording.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every Russian section with the source, including lithography history, layer-specific patterning, wavelength, plasma, mirrors, ASML ecosystem, export discussion, High-NA and Mermaid flow. Corrected scope and technical-generation wording."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked EUV/литография, иммерсионная литография, многократное формирование рисунка, капли олова, плазма, многослойные зеркала and числовая апертура."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Checked all translated figures and units; no equations or derivations."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code; compared the Mermaid process diagram."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No inline links or bibliography. Checked named organizations and claims against the source and ASML primary material."
+        }
+      },
+      "limitations": [
+        "AI proofreading only; no native-language editor sign-off.",
+        "Compared complete article coverage and material claims; edits address identified meaning, factual-scope and fluency issues, but stylistic choices were not checked word-for-word.",
+        "No full-site build, deployment, or live post-publication verification has been performed."
+      ]
+    },
+    "post/euv-lithography-semiconductor/index.id.md": {
+      "source": "post/euv-lithography-semiconductor/index.md",
+      "sourceHash": "1212ae83dc3ae3b6f160f3c260137ee0bf4e7ce38364d95c056d6b91d0ea77ef",
+      "translationHash": "c8cec6a0c9cf4d22a8821dd461dfdcc137868cf4030d463667376f34cbd1c3d9",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared every Indonesian section with the source, including lithography history, exposure scope, wavelength, plasma, mirrors, supply chain, export discussion, High-NA and Mermaid flow. Corrected terminology, meaning and overbroad claims.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every Indonesian section with the source, including lithography history, exposure scope, wavelength, plasma, mirrors, supply chain, export discussion, High-NA and Mermaid flow. Corrected terminology, meaning and overbroad claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked litografi imersi, wafer, photoresist, multi-patterning, tetesan timah, plasma, cermin berlapis-lapis and apertura numerik."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Checked all values and units; no equations or derivations."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code; compared the Mermaid process sequence."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No inline links or bibliography. Checked named organizations and technical claims against the source and ASML primary material."
+        }
+      },
+      "limitations": [
+        "AI proofreading only; no native-language editor sign-off.",
+        "Compared complete article coverage and material claims; edits address identified meaning, factual-scope and fluency issues, but stylistic choices were not checked word-for-word.",
+        "No full-site build, deployment, or live post-publication verification has been performed."
+      ]
+    }
+  }
+}

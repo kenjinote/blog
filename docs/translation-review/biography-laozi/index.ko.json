@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-laozi/index.ko.md": {
+      "source": "post/biography-laozi/index.md",
+      "sourceHash": "d21b6dc5ff2b9730d7c9aff8071a0fbc7c2ef76a0ee167db16193d797ec34528",
+      "translationHash": "aac4b6a3236e76b5b2d2a234caf8212d7f05ee8dc8a258b390176c6f190eea6b",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the entire Korean edition and its Mermaid diagram with Japanese, including the legendary account, historical uncertainty and the later distinction between Daoist philosophy and religious Daoism; meaning is preserved."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed 도/타오, 무위, 자연, 도가/도교, 도덕경 and religious title terminology against the Japanese source; no material mistranslation was found."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical derivations appear."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The Mermaid diagram is conceptual; no executable code appears."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither edition contains inline links; no destinations require comparison."
+        }
+      },
+      "summary": "Reviewed the full Korean edition against Japanese; no verified translation defect requiring an edit was found. The conflicting duplicate date was removed from the source and all translations as a bundle-wide correction.",
+      "limitations": [
+        "AI-only review; no independent Korean native-speaker or Daoist-studies specialist review.",
+        "Public rendering and external verification remain pending."
+      ]
+    }
+  }
+}

@@ -3,8 +3,8 @@
   "article": "post/tree-graph-data-structures-search-dfs-bfs-dijkstra",
   "source": "post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.md",
   "sourceHash": "3c322562c0e0b0bf233a1a4f5037c83c2b502329f803a198ded5ac23bbad0eb6",
-  "status": "full_scope_ai_review_integrated_unpublished",
-  "updatedAt": "2026-12-16",
+  "status": "ai_review_current_with_link_fixes_pending_deployment",
+  "updatedAt": "2026-12-19",
   "reviewer": "Codex (AI)",
   "translationsAvailable": [
     "content/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.en.md",
@@ -49,12 +49,27 @@
     "content/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/index.zh-tw.md"
   ],
   "reviewedTranslationCount": 12,
-  "remaining": [],
+  "remaining": [
+    "No native-language editor or algorithm specialist has signed off.",
+    "Full production build and accessibility/browser review remain outstanding.",
+    "The localized link correction is not deployed; live translated pages still contain the old C-memory Stack href. Verify the corrected links after deployment."
+  ],
   "reviewEvidence": "docs/translation-review/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/review.json",
   "partialWork": {
     "scopeNote": "The Japanese source and all 12 available translations were read in full, compared, corrected where verified issues were found, and recorded against exact normalized hashes.",
-    "findings": "Removed repeated filler and duplicate Dijkstra sections, restored missing comparisons/conclusions, corrected tree/graph and traversal caveats, clarified Dijkstra mathematics and complexity, hardened and synchronized code, and added Python standard-library references.",
-    "renderCheck": "Production build, publication, and post-publication verification remain outstanding."
+    "findings": "Removed repeated filler and duplicate Dijkstra sections, restored missing comparisons/conclusions, corrected tree/graph and traversal caveats, clarified Dijkstra mathematics and complexity, hardened and synchronized code, and added Python standard-library references. On 2026-12-19, removed the unrelated Stack link from all twelve translations and added localized links to the Dijkstra biography and search-algorithms guide; all 24 target routes returned HTTP 200 and the rendered article-slice pages contain the correct links.",
+    "renderCheck": "An article-slice build generated all 13 locale pages successfully. The local render has the intended localized links, unique hreflang entries and no duplicate IDs; the live pages still show the previous links, so post-deployment verification remains pending."
   },
-  "buildEvidence": "docs/translation-review/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/render-2026-12-16.json"
+  "buildEvidence": "docs/translation-review/post/tree-graph-data-structures-search-dfs-bfs-dijkstra/render-2026-12-19.json",
+  "reviewedAt": "2026-12-19",
+  "linkAudit": {
+    "date": "2026-12-19",
+    "finding": "All twelve translations linked the Stack ADT term to an unrelated C memory-management article and omitted the source internal references to Dijkstra biography and the general search-algorithms guide. Removed the unrelated links and restored both relevant references in each locale.",
+    "localizedDestinationRoutesChecked": 24,
+    "http200": 24,
+    "liveArticleRoutesChecked": 13,
+    "liveArticleRoutesHttp200": 13,
+    "liveTranslationsStillContainOldStackHref": 12,
+    "correctionDeploymentVerified": false
+  }
 }

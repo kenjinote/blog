@@ -24,11 +24,11 @@ Coloque uma bússola na palma da sua mão e verá a agulha estabilizar-se com pr
 
 Contudo, este facto encerra um enigma físico de primeira grandeza: <strong>como pode o interior da Terra sustentar um campo magnético?</strong>
 
-Os manuais escolares ilustram por vezes a Terra com uma grande barra magnética no seu centro. No entanto, o calor sobe rapidamente com a profundidade: a 2.900 km, no limite do núcleo, as temperaturas atingem <strong>4.000 a 5.000 Kelvin</strong>, rivalizando com a superfície do Sol.
+Os manuais escolares por vezes representam um enorme íman de barra no interior da Terra. Na realidade, a temperatura aumenta com a profundidade e estima-se que, perto do centro, seja de cerca de <strong>5.000–6.000 °C (aproximadamente 5.300–6.300 K)</strong>, comparável à da superfície do Sol. ([NASA](https://science.nasa.gov/svs/a-guide-to-cosmic-temperatures/))
 
 Na física da matéria condensada, todos os materiais ferromagnéticos perdem a sua magnetização espontânea ao atingir a <strong>temperatura de Curie ($T_C$)</strong>, que no ferro é de apenas <strong>770 °C</strong>. Acima deste patamar, a agitação térmica aniquila a ordem dos spins atómicos, tornando o metal paramagnético.
 
-Com temperaturas superiores a 1.000 °C logo a algumas dezenas de quilómetros da superfície, <strong>mais de 99 % da Terra é quente demais para conter ímanes permanentes</strong>.
+O campo principal é gerado pelo geodínamo no núcleo externo líquido e condutor. As rochas magnetizadas da litosfera também produzem anomalias locais; a profundidade até à qual conservam a magnetização varia conforme o fluxo térmico e os minerais presentes.
 
 Como consegue o planeta gerar o seu campo magnético e por que razão os polos <strong>se inverteram centenas de vezes</strong> na história geológica?
 
@@ -57,9 +57,9 @@ flowchart TD
 
 ## 1. O fim do íman permanente: Gilbert e o limite de Curie
 
-Em 1600, <strong>William Gilbert</strong> publicou *De Magnete*, provando com uma esfera de magnetite (*terrella*) que a própria Terra atua como um íman esférico.
+Em 1600, <strong>William Gilbert</strong> publicou *De Magnete*, e usou uma esfera de magnetite (*terrella*) para apoiar a ideia de que a própria Terra atua como um grande íman.
 
-Em 1895, <strong>Pierre Curie</strong> revelou que acima de 770 °C o ferro perde as propriedades magnéticas. O geomagnetismo não resulta de rochas estáticas, mas sim de <strong>correntes elétricas dinâmicas colossais no núcleo profundo</strong>.
+Em 1895, <strong>Pierre Curie</strong> mostrou que o ferro perde a magnetização espontânea acima de 770 °C. O campo principal é gerado pelo movimento do metal condutor no núcleo externo; as rochas magnetizadas da crosta também contribuem para anomalias locais.
 
 ---
 

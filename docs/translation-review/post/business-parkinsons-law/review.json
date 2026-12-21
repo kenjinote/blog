@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/business-parkinsons-law/index.ar.md": {
+      "source": "post/business-parkinsons-law/index.md",
+      "sourceHash": "fff501e0a09e116fbba7688cf35b1fff325f534801804bf6b8eec30026012153",
+      "translationHash": "d77cf124874346d106a21370dfe8a14e359a2585d5fb27136cf90aac894d3bfa",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete ar article with the Japanese source: Parkinson’s first and second laws, historical account, psychological mechanisms, business examples, law of triviality, proposed time and budget practices, diagrams’ explanatory text, and conclusion. Добавлена локальная навигация к статьям о принципе Парето и атомной электростанции; исправлено значение «60%» на оценку «60 из 100 баллов». Findings: Added localized Pareto and nuclear power plant links; changed an incorrect 60% claim to a score of 60 out of 100, matching the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent rendering of Parkinson’s Law, Law of Triviality/bike-shedding, Pareto 80:20, timeboxing, Pomodoro, feature creep, lifestyle creep, and zero-based budgeting. Corrected the noted terminology issue where applicable."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No formal equations are present. Compared 1955/1958, 1-hour meetings vs. 5/15-minute agenda examples, 80:20 proportions, Pomodoro 25+5 minutes, task estimates of 5/15/30 minutes, financial magnitude descriptions, and the 60-point score (60 out of 100 in translations that spell out the denominator)."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the Japanese source: diagram 1 has 5 nodes and 4 directed edges; diagram 2 has 6 nodes and 4 directed edges. Topology aligns; diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Validated all localized Pareto and nuclear-power article routes against generated public HTML files; all destinations resolve. Japanese source links use the root routes and were corrected to include the full nuclear-power-plant anchor. The English translation has one additional Zuckerberg biography link, also resolving."
+        }
+      },
+      "summary": "Complete static AI proofreading of the ar article against the Japanese source. Added localized Pareto and nuclear power plant links; changed an incorrect 60% claim to a score of 60 out of 100, matching the source. Checked quantitative claims, terminology, all 20 headings, the two Mermaid structures, and internal link destinations.",
+      "limitations": [
+        "AI proofreading; no native-language editor or Parkinson/time-management subject expert has confirmed the result.",
+        "Static repository review only: no Hugo rebuild, rendered Mermaid check, deployment, or live published-page check was performed."
+      ]
+    },
+    "post/business-parkinsons-law/index.de.md": {
+      "source": "post/business-parkinsons-law/index.md",
+      "sourceHash": "fff501e0a09e116fbba7688cf35b1fff325f534801804bf6b8eec30026012153",
+      "translationHash": "c272269b662032bb0a7a8a919c5febada5d4ea4943c02f82e38df646b1ec412c",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete de article with the Japanese source: Parkinson’s first and second laws, historical account, psychological mechanisms, business examples, law of triviality, proposed time and budget practices, diagrams’ explanatory text, and conclusion. Добавлены локальные ссылки; исправлено «60 %» на «60 из 100 баллов» и восстановлена полная форма существительного в ссылке Atomkraftwerks. Findings: Added localized internal links; changed 60% to 60 out of 100 points and corrected the linked noun form Atomkraftwerks."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent rendering of Parkinson’s Law, Law of Triviality/bike-shedding, Pareto 80:20, timeboxing, Pomodoro, feature creep, lifestyle creep, and zero-based budgeting. Corrected the noted terminology issue where applicable."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No formal equations are present. Compared 1955/1958, 1-hour meetings vs. 5/15-minute agenda examples, 80:20 proportions, Pomodoro 25+5 minutes, task estimates of 5/15/30 minutes, financial magnitude descriptions, and the 60-point score (60 out of 100 in translations that spell out the denominator)."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the Japanese source: diagram 1 has 5 nodes and 4 directed edges; diagram 2 has 6 nodes and 4 directed edges. Topology aligns; diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Validated all localized Pareto and nuclear-power article routes against generated public HTML files; all destinations resolve. Japanese source links use the root routes and were corrected to include the full nuclear-power-plant anchor. The English translation has one additional Zuckerberg biography link, also resolving."
+        }
+      },
+      "summary": "Complete static AI proofreading of the de article against the Japanese source. Added localized internal links; changed 60% to 60 out of 100 points and corrected the linked noun form Atomkraftwerks. Checked quantitative claims, terminology, all 20 headings, the two Mermaid structures, and internal link destinations.",
+      "limitations": [
+        "AI proofreading; no native-language editor or Parkinson/time-management subject expert has confirmed the result.",
+        "Static repository review only: no Hugo rebuild, rendered Mermaid check, deployment, or live published-page check was performed."
+      ]
+    },
+    "post/business-parkinsons-law/index.en.md": {
+      "source": "post/business-parkinsons-law/index.md",
+      "sourceHash": "fff501e0a09e116fbba7688cf35b1fff325f534801804bf6b8eec30026012153",
+      "translationHash": "5eae3e29ca13ede7969e164446464e1316f9d2df695d5c43f377d15cf314b1fb",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete en article with the Japanese source: Parkinson’s first and second laws, historical account, psychological mechanisms, business examples, law of triviality, proposed time and budget practices, diagrams’ explanatory text, and conclusion. Добавлены локальные ссылки на статьи по Парето и атомной электростанции; дополнительная ссылка на биографию Цукерберга проверена. Findings: Added localized internal links. The additional Zuckerberg biography link was checked and resolves."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent rendering of Parkinson’s Law, Law of Triviality/bike-shedding, Pareto 80:20, timeboxing, Pomodoro, feature creep, lifestyle creep, and zero-based budgeting. Corrected the noted terminology issue where applicable."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No formal equations are present. Compared 1955/1958, 1-hour meetings vs. 5/15-minute agenda examples, 80:20 proportions, Pomodoro 25+5 minutes, task estimates of 5/15/30 minutes, financial magnitude descriptions, and the 60-point score (60 out of 100 in translations that spell out the denominator)."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the Japanese source: diagram 1 has 5 nodes and 4 directed edges; diagram 2 has 6 nodes and 4 directed edges. Topology aligns; diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Validated all localized Pareto and nuclear-power article routes against generated public HTML files; all destinations resolve. Japanese source links use the root routes and were corrected to include the full nuclear-power-plant anchor. The English translation has one additional Zuckerberg biography link, also resolving."
+        }
+      },
+      "summary": "Complete static AI proofreading of the en article against the Japanese source. Added localized internal links. The additional Zuckerberg biography link was checked and resolves. Checked quantitative claims, terminology, all 20 headings, the two Mermaid structures, and internal link destinations.",
+      "limitations": [
+        "AI proofreading; no native-language editor or Parkinson/time-management subject expert has confirmed the result.",
+        "Static repository review only: no Hugo rebuild, rendered Mermaid check, deployment, or live published-page check was performed."
+      ]
+    },
+    "post/business-parkinsons-law/index.es.md": {
+      "source": "post/business-parkinsons-law/index.md",
+      "sourceHash": "fff501e0a09e116fbba7688cf35b1fff325f534801804bf6b8eec30026012153",
+      "translationHash": "489ddb5c08060bd517d718d28a2779b86531297444b43ea7e9764a25643c8390",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete es article with the Japanese source: Parkinson’s first and second laws, historical account, psychological mechanisms, business examples, law of triviality, proposed time and budget practices, diagrams’ explanatory text, and conclusion. Добавлены отсутствовавшие локальные ссылки; существенных смысловых расхождений не обнаружено. Findings: Added the missing localized internal links; no other material meaning discrepancies were found."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent rendering of Parkinson’s Law, Law of Triviality/bike-shedding, Pareto 80:20, timeboxing, Pomodoro, feature creep, lifestyle creep, and zero-based budgeting. Corrected the noted terminology issue where applicable."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No formal equations are present. Compared 1955/1958, 1-hour meetings vs. 5/15-minute agenda examples, 80:20 proportions, Pomodoro 25+5 minutes, task estimates of 5/15/30 minutes, financial magnitude descriptions, and the 60-point score (60 out of 100 in translations that spell out the denominator)."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the Japanese source: diagram 1 has 5 nodes and 4 directed edges; diagram 2 has 6 nodes and 4 directed edges. Topology aligns; diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Validated all localized Pareto and nuclear-power article routes against generated public HTML files; all destinations resolve. Japanese source links use the root routes and were corrected to include the full nuclear-power-plant anchor. The English translation has one additional Zuckerberg biography link, also resolving."
+        }
+      },
+      "summary": "Complete static AI proofreading of the es article against the Japanese source. Added the missing localized internal links; no other material meaning discrepancies were found. Checked quantitative claims, terminology, all 20 headings, the two Mermaid structures, and internal link destinations.",
+      "limitations": [
+        "AI proofreading; no native-language editor or Parkinson/time-management subject expert has confirmed the result.",
+        "Static repository review only: no Hugo rebuild, rendered Mermaid check, deployment, or live published-page check was performed."
+      ]
+    },
+    "post/business-parkinsons-law/index.fr.md": {
+      "source": "post/business-parkinsons-law/index.md",
+      "sourceHash": "fff501e0a09e116fbba7688cf35b1fff325f534801804bf6b8eec30026012153",
+      "translationHash": "541a84df9cbbbfd80f3c00650204ef4e38225fe20b09826b5a6a206ae5e20e2e",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete fr article with the Japanese source: Parkinson’s first and second laws, historical account, psychological mechanisms, business examples, law of triviality, proposed time and budget practices, diagrams’ explanatory text, and conclusion. Добавлены локальные ссылки; исправлена оценка «60 %» на «60 points sur 100», формулировка срока и пропуск пробела в «au lieu». Findings: Added localized internal links; changed 60% to 60 points out of 100 and corrected the deadline wording to match the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent rendering of Parkinson’s Law, Law of Triviality/bike-shedding, Pareto 80:20, timeboxing, Pomodoro, feature creep, lifestyle creep, and zero-based budgeting. Corrected the noted terminology issue where applicable."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No formal equations are present. Compared 1955/1958, 1-hour meetings vs. 5/15-minute agenda examples, 80:20 proportions, Pomodoro 25+5 minutes, task estimates of 5/15/30 minutes, financial magnitude descriptions, and the 60-point score (60 out of 100 in translations that spell out the denominator)."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the Japanese source: diagram 1 has 5 nodes and 4 directed edges; diagram 2 has 6 nodes and 4 directed edges. Topology aligns; diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Validated all localized Pareto and nuclear-power article routes against generated public HTML files; all destinations resolve. Japanese source links use the root routes and were corrected to include the full nuclear-power-plant anchor. The English translation has one additional Zuckerberg biography link, also resolving."
+        }
+      },
+      "summary": "Complete static AI proofreading of the fr article against the Japanese source. Added localized internal links; changed 60% to 60 points out of 100 and corrected the deadline wording to match the source. Checked quantitative claims, terminology, all 20 headings, the two Mermaid structures, and internal link destinations.",
+      "limitations": [
+        "AI proofreading; no native-language editor or Parkinson/time-management subject expert has confirmed the result.",
+        "Static repository review only: no Hugo rebuild, rendered Mermaid check, deployment, or live published-page check was performed."
+      ]
+    },
+    "post/business-parkinsons-law/index.hi.md": {
+      "source": "post/business-parkinsons-law/index.md",
+      "sourceHash": "fff501e0a09e116fbba7688cf35b1fff325f534801804bf6b8eec30026012153",
+      "translationHash": "3cdec3bf5a79a1c0f3262328ca88919079d9887975b41270922d6ccf40a9a322",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete hi article with the Japanese source: Parkinson’s first and second laws, historical account, psychological mechanisms, business examples, law of triviality, proposed time and budget practices, diagrams’ explanatory text, and conclusion. Добавлены локальные ссылки; исправлено «60% काम» на оценку 60 баллов из 100. Findings: Added localized internal links; corrected “60% of the work” to a score of 60 out of 100."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent rendering of Parkinson’s Law, Law of Triviality/bike-shedding, Pareto 80:20, timeboxing, Pomodoro, feature creep, lifestyle creep, and zero-based budgeting. Corrected the noted terminology issue where applicable."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No formal equations are present. Compared 1955/1958, 1-hour meetings vs. 5/15-minute agenda examples, 80:20 proportions, Pomodoro 25+5 minutes, task estimates of 5/15/30 minutes, financial magnitude descriptions, and the 60-point score (60 out of 100 in translations that spell out the denominator)."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the Japanese source: diagram 1 has 5 nodes and 4 directed edges; diagram 2 has 6 nodes and 4 directed edges. Topology aligns; diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Validated all localized Pareto and nuclear-power article routes against generated public HTML files; all destinations resolve. Japanese source links use the root routes and were corrected to include the full nuclear-power-plant anchor. The English translation has one additional Zuckerberg biography link, also resolving."
+        }
+      },
+      "summary": "Complete static AI proofreading of the hi article against the Japanese source. Added localized internal links; corrected “60% of the work” to a score of 60 out of 100. Checked quantitative claims, terminology, all 20 headings, the two Mermaid structures, and internal link destinations.",
+      "limitations": [
+        "AI proofreading; no native-language editor or Parkinson/time-management subject expert has confirmed the result.",
+        "Static repository review only: no Hugo rebuild, rendered Mermaid check, deployment, or live published-page check was performed."
+      ]
+    },
+    "post/business-parkinsons-law/index.id.md": {
+      "source": "post/business-parkinsons-law/index.md",
+      "sourceHash": "fff501e0a09e116fbba7688cf35b1fff325f534801804bf6b8eec30026012153",
+      "translationHash": "d82397dcfb6909965e36395e8aca5b8268f4d11a18fdd2103677c18073fad9c5",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete id article with the Japanese source: Parkinson’s first and second laws, historical account, psychological mechanisms, business examples, law of triviality, proposed time and budget practices, diagrams’ explanatory text, and conclusion. Добавлены локальные ссылки; исправлен перевод Law of Triviality с ошибочного «Hukum Keabangan» на «Hukum Trivialitas». Findings: Added localized internal links; replaced the mistranslation “Hukum Keabangan” with “Hukum Trivialitas” for Law of Triviality."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent rendering of Parkinson’s Law, Law of Triviality/bike-shedding, Pareto 80:20, timeboxing, Pomodoro, feature creep, lifestyle creep, and zero-based budgeting. Corrected the noted terminology issue where applicable."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No formal equations are present. Compared 1955/1958, 1-hour meetings vs. 5/15-minute agenda examples, 80:20 proportions, Pomodoro 25+5 minutes, task estimates of 5/15/30 minutes, financial magnitude descriptions, and the 60-point score (60 out of 100 in translations that spell out the denominator)."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the Japanese source: diagram 1 has 5 nodes and 4 directed edges; diagram 2 has 6 nodes and 4 directed edges. Topology aligns; diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Validated all localized Pareto and nuclear-power article routes against generated public HTML files; all destinations resolve. Japanese source links use the root routes and were corrected to include the full nuclear-power-plant anchor. The English translation has one additional Zuckerberg biography link, also resolving."
+        }
+      },
+      "summary": "Complete static AI proofreading of the id article against the Japanese source. Added localized internal links; replaced the mistranslation “Hukum Keabangan” with “Hukum Trivialitas” for Law of Triviality. Checked quantitative claims, terminology, all 20 headings, the two Mermaid structures, and internal link destinations.",
+      "limitations": [
+        "AI proofreading; no native-language editor or Parkinson/time-management subject expert has confirmed the result.",
+        "Static repository review only: no Hugo rebuild, rendered Mermaid check, deployment, or live published-page check was performed."
+      ]
+    },
+    "post/business-parkinsons-law/index.ko.md": {
+      "source": "post/business-parkinsons-law/index.md",
+      "sourceHash": "fff501e0a09e116fbba7688cf35b1fff325f534801804bf6b8eec30026012153",
+      "translationHash": "83562ba631551b6495c92ac2066ab3202a195638bb382815c6bf57570866a021",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete ko article with the Japanese source: Parkinson’s first and second laws, historical account, psychological mechanisms, business examples, law of triviality, proposed time and budget practices, diagrams’ explanatory text, and conclusion. Добавлены локальные ссылки; исправлена битая Markdown-ссылка на закон Парето и уточнено название «사소함의 법칙». Findings: Added localized internal links; repaired the malformed Pareto Markdown link and corrected the Law of Triviality name to “사소함의 법칙”."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent rendering of Parkinson’s Law, Law of Triviality/bike-shedding, Pareto 80:20, timeboxing, Pomodoro, feature creep, lifestyle creep, and zero-based budgeting. Corrected the noted terminology issue where applicable."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No formal equations are present. Compared 1955/1958, 1-hour meetings vs. 5/15-minute agenda examples, 80:20 proportions, Pomodoro 25+5 minutes, task estimates of 5/15/30 minutes, financial magnitude descriptions, and the 60-point score (60 out of 100 in translations that spell out the denominator)."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the Japanese source: diagram 1 has 5 nodes and 4 directed edges; diagram 2 has 6 nodes and 4 directed edges. Topology aligns; diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Validated all localized Pareto and nuclear-power article routes against generated public HTML files; all destinations resolve. Japanese source links use the root routes and were corrected to include the full nuclear-power-plant anchor. The English translation has one additional Zuckerberg biography link, also resolving."
+        }
+      },
+      "summary": "Complete static AI proofreading of the ko article against the Japanese source. Added localized internal links; repaired the malformed Pareto Markdown link and corrected the Law of Triviality name to “사소함의 법칙”. Checked quantitative claims, terminology, all 20 headings, the two Mermaid structures, and internal link destinations.",
+      "limitations": [
+        "AI proofreading; no native-language editor or Parkinson/time-management subject expert has confirmed the result.",
+        "Static repository review only: no Hugo rebuild, rendered Mermaid check, deployment, or live published-page check was performed."
+      ]
+    },
+    "post/business-parkinsons-law/index.pt.md": {
+      "source": "post/business-parkinsons-law/index.md",
+      "sourceHash": "fff501e0a09e116fbba7688cf35b1fff325f534801804bf6b8eec30026012153",
+      "translationHash": "82da6e546861ef961203a62d629afb034b8fa23f3b2fe1c80637258cc651ba8a",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete pt article with the Japanese source: Parkinson’s first and second laws, historical account, psychological mechanisms, business examples, law of triviality, proposed time and budget practices, diagrams’ explanatory text, and conclusion. Добавлены локальные ссылки; исправлена орфография «compulsóriamente» на «compulsoriamente». Findings: Added localized internal links and corrected the misspelling “compulsóriamente” to “compulsoriamente”."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent rendering of Parkinson’s Law, Law of Triviality/bike-shedding, Pareto 80:20, timeboxing, Pomodoro, feature creep, lifestyle creep, and zero-based budgeting. Corrected the noted terminology issue where applicable."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No formal equations are present. Compared 1955/1958, 1-hour meetings vs. 5/15-minute agenda examples, 80:20 proportions, Pomodoro 25+5 minutes, task estimates of 5/15/30 minutes, financial magnitude descriptions, and the 60-point score (60 out of 100 in translations that spell out the denominator)."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the Japanese source: diagram 1 has 5 nodes and 4 directed edges; diagram 2 has 6 nodes and 4 directed edges. Topology aligns; diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Validated all localized Pareto and nuclear-power article routes against generated public HTML files; all destinations resolve. Japanese source links use the root routes and were corrected to include the full nuclear-power-plant anchor. The English translation has one additional Zuckerberg biography link, also resolving."
+        }
+      },
+      "summary": "Complete static AI proofreading of the pt article against the Japanese source. Added localized internal links and corrected the misspelling “compulsóriamente” to “compulsoriamente”. Checked quantitative claims, terminology, all 20 headings, the two Mermaid structures, and internal link destinations.",
+      "limitations": [
+        "AI proofreading; no native-language editor or Parkinson/time-management subject expert has confirmed the result.",
+        "Static repository review only: no Hugo rebuild, rendered Mermaid check, deployment, or live published-page check was performed."
+      ]
+    },
+    "post/business-parkinsons-law/index.ru.md": {
+      "source": "post/business-parkinsons-law/index.md",
+      "sourceHash": "fff501e0a09e116fbba7688cf35b1fff325f534801804bf6b8eec30026012153",
+      "translationHash": "bcb908195a14b3be5309e7fd38f443f7930ca15eae644e3442547fb60fda2f08",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete ru article with the Japanese source: Parkinson’s first and second laws, historical account, psychological mechanisms, business examples, law of triviality, proposed time and budget practices, diagrams’ explanatory text, and conclusion. Добавлены локальные ссылки; оценка 60 баллов из 100 передана корректно. Findings: Added localized internal links; the 60-point score is correctly specified as out of 100."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent rendering of Parkinson’s Law, Law of Triviality/bike-shedding, Pareto 80:20, timeboxing, Pomodoro, feature creep, lifestyle creep, and zero-based budgeting. Corrected the noted terminology issue where applicable."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No formal equations are present. Compared 1955/1958, 1-hour meetings vs. 5/15-minute agenda examples, 80:20 proportions, Pomodoro 25+5 minutes, task estimates of 5/15/30 minutes, financial magnitude descriptions, and the 60-point score (60 out of 100 in translations that spell out the denominator)."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the Japanese source: diagram 1 has 5 nodes and 4 directed edges; diagram 2 has 6 nodes and 4 directed edges. Topology aligns; diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Validated all localized Pareto and nuclear-power article routes against generated public HTML files; all destinations resolve. Japanese source links use the root routes and were corrected to include the full nuclear-power-plant anchor. The English translation has one additional Zuckerberg biography link, also resolving."
+        }
+      },
+      "summary": "Complete static AI proofreading of the ru article against the Japanese source. Added localized internal links; the 60-point score is correctly specified as out of 100. Checked quantitative claims, terminology, all 20 headings, the two Mermaid structures, and internal link destinations.",
+      "limitations": [
+        "AI proofreading; no native-language editor or Parkinson/time-management subject expert has confirmed the result.",
+        "Static repository review only: no Hugo rebuild, rendered Mermaid check, deployment, or live published-page check was performed."
+      ]
+    },
+    "post/business-parkinsons-law/index.zh-cn.md": {
+      "source": "post/business-parkinsons-law/index.md",
+      "sourceHash": "fff501e0a09e116fbba7688cf35b1fff325f534801804bf6b8eec30026012153",
+      "translationHash": "e8ba8f54382c2429582dd7076de5d68037d77ac90131bff426d9b9660e8fc869",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete zh-cn article with the Japanese source: Parkinson’s first and second laws, historical account, psychological mechanisms, business examples, law of triviality, proposed time and budget practices, diagrams’ explanatory text, and conclusion. Добавлены локальные ссылки; исправлено ошибочное слово «概率» (вероятность) на «概念» (понятие). Findings: Added localized internal links and corrected “概率” (probability) to “概念” (concept) in the Law of Triviality introduction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent rendering of Parkinson’s Law, Law of Triviality/bike-shedding, Pareto 80:20, timeboxing, Pomodoro, feature creep, lifestyle creep, and zero-based budgeting. Corrected the noted terminology issue where applicable."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No formal equations are present. Compared 1955/1958, 1-hour meetings vs. 5/15-minute agenda examples, 80:20 proportions, Pomodoro 25+5 minutes, task estimates of 5/15/30 minutes, financial magnitude descriptions, and the 60-point score (60 out of 100 in translations that spell out the denominator)."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the Japanese source: diagram 1 has 5 nodes and 4 directed edges; diagram 2 has 6 nodes and 4 directed edges. Topology aligns; diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Validated all localized Pareto and nuclear-power article routes against generated public HTML files; all destinations resolve. Japanese source links use the root routes and were corrected to include the full nuclear-power-plant anchor. The English translation has one additional Zuckerberg biography link, also resolving."
+        }
+      },
+      "summary": "Complete static AI proofreading of the zh-cn article against the Japanese source. Added localized internal links and corrected “概率” (probability) to “概念” (concept) in the Law of Triviality introduction. Checked quantitative claims, terminology, all 20 headings, the two Mermaid structures, and internal link destinations.",
+      "limitations": [
+        "AI proofreading; no native-language editor or Parkinson/time-management subject expert has confirmed the result.",
+        "Static repository review only: no Hugo rebuild, rendered Mermaid check, deployment, or live published-page check was performed."
+      ]
+    },
+    "post/business-parkinsons-law/index.zh-tw.md": {
+      "source": "post/business-parkinsons-law/index.md",
+      "sourceHash": "fff501e0a09e116fbba7688cf35b1fff325f534801804bf6b8eec30026012153",
+      "translationHash": "321afefef9b64fb37bdd0d900266f304e1a42beb030d494204484033bfa5dfe4",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete zh-tw article with the Japanese source: Parkinson’s first and second laws, historical account, psychological mechanisms, business examples, law of triviality, proposed time and budget practices, diagrams’ explanatory text, and conclusion. Добавлены локальные ссылки; существенных смысловых расхождений не обнаружено. Findings: Added localized internal links; no other material meaning discrepancies were found."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent rendering of Parkinson’s Law, Law of Triviality/bike-shedding, Pareto 80:20, timeboxing, Pomodoro, feature creep, lifestyle creep, and zero-based budgeting. Corrected the noted terminology issue where applicable."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No formal equations are present. Compared 1955/1958, 1-hour meetings vs. 5/15-minute agenda examples, 80:20 proportions, Pomodoro 25+5 minutes, task estimates of 5/15/30 minutes, financial magnitude descriptions, and the 60-point score (60 out of 100 in translations that spell out the denominator)."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the Japanese source: diagram 1 has 5 nodes and 4 directed edges; diagram 2 has 6 nodes and 4 directed edges. Topology aligns; diagrams were not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Validated all localized Pareto and nuclear-power article routes against generated public HTML files; all destinations resolve. Japanese source links use the root routes and were corrected to include the full nuclear-power-plant anchor. The English translation has one additional Zuckerberg biography link, also resolving."
+        }
+      },
+      "summary": "Complete static AI proofreading of the zh-tw article against the Japanese source. Added localized internal links; no other material meaning discrepancies were found. Checked quantitative claims, terminology, all 20 headings, the two Mermaid structures, and internal link destinations.",
+      "limitations": [
+        "AI proofreading; no native-language editor or Parkinson/time-management subject expert has confirmed the result.",
+        "Static repository review only: no Hugo rebuild, rendered Mermaid check, deployment, or live published-page check was performed."
+      ]
+    }
+  }
+}

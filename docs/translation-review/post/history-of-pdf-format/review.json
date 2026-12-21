@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/history-of-pdf-format/index.ar.md": {
+      "source": "post/history-of-pdf-format/index.md",
+      "sourceHash": "bfd88dfc6833d4e6c0aa04f84534587eea8826af716e6b418012b5ebdcaca180",
+      "translationHash": "599b042224021fb66bc81f3b157706132b8272b7cd08ba31f43872432c034635",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のPostScript、Camelot、Acrobat、DTP、PDFの構造と標準化を照合。固定表示と環境差の説明を調整。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "フォント埋め込み、ベクターとラスタ、ページツリー、相互参照表とストリーム、PDF/A・X・UAを区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。年、規格番号、PDF版番号を各版で照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。Mermaid図の各言語ラベルと構文を確認し、13版をHugoとEdgeで描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Adobe、Computer History Museum、米国議会図書館の参考資料7 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "増分更新後の署名検証、証明書の信頼、閲覧権限の限界、PDF/A・X・UAの適用範囲を修正。PostScriptとPDFの構造の違いを明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とPDF規格の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-pdf-format/index.de.md": {
+      "source": "post/history-of-pdf-format/index.md",
+      "sourceHash": "bfd88dfc6833d4e6c0aa04f84534587eea8826af716e6b418012b5ebdcaca180",
+      "translationHash": "ca4d3725c605862a44f71769fc7c753abeccd5a3889770cf2b907cffd099b91b",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のPostScript、Camelot、Acrobat、DTP、PDFの構造と標準化を照合。固定表示と環境差の説明を調整。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "フォント埋め込み、ベクターとラスタ、ページツリー、相互参照表とストリーム、PDF/A・X・UAを区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。年、規格番号、PDF版番号を各版で照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。Mermaid図の各言語ラベルと構文を確認し、13版をHugoとEdgeで描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Adobe、Computer History Museum、米国議会図書館の参考資料7 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "増分更新後の署名検証、証明書の信頼、閲覧権限の限界、PDF/A・X・UAの適用範囲を修正。PostScriptとPDFの構造の違いを明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とPDF規格の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-pdf-format/index.en.md": {
+      "source": "post/history-of-pdf-format/index.md",
+      "sourceHash": "bfd88dfc6833d4e6c0aa04f84534587eea8826af716e6b418012b5ebdcaca180",
+      "translationHash": "44b78c23f9fd9a4636bcdfa42d221667d779b2b373e3e2952ebc27f2a20ad7b6",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のPostScript、Camelot、Acrobat、DTP、PDFの構造と標準化を照合。固定表示と環境差の説明を調整。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "フォント埋め込み、ベクターとラスタ、ページツリー、相互参照表とストリーム、PDF/A・X・UAを区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。年、規格番号、PDF版番号を各版で照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。Mermaid図の各言語ラベルと構文を確認し、13版をHugoとEdgeで描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Adobe、Computer History Museum、米国議会図書館の参考資料7 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "増分更新後の署名検証、証明書の信頼、閲覧権限の限界、PDF/A・X・UAの適用範囲を修正。PostScriptとPDFの構造の違いを明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とPDF規格の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-pdf-format/index.es.md": {
+      "source": "post/history-of-pdf-format/index.md",
+      "sourceHash": "bfd88dfc6833d4e6c0aa04f84534587eea8826af716e6b418012b5ebdcaca180",
+      "translationHash": "6f6819417d5c7bd73d2a6b7b04bead6e22fec7a4898b4114bfff947978105ada",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のPostScript、Camelot、Acrobat、DTP、PDFの構造と標準化を照合。固定表示と環境差の説明を調整。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "フォント埋め込み、ベクターとラスタ、ページツリー、相互参照表とストリーム、PDF/A・X・UAを区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。年、規格番号、PDF版番号を各版で照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。Mermaid図の各言語ラベルと構文を確認し、13版をHugoとEdgeで描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Adobe、Computer History Museum、米国議会図書館の参考資料7 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "増分更新後の署名検証、証明書の信頼、閲覧権限の限界、PDF/A・X・UAの適用範囲を修正。PostScriptとPDFの構造の違いを明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とPDF規格の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-pdf-format/index.fr.md": {
+      "source": "post/history-of-pdf-format/index.md",
+      "sourceHash": "bfd88dfc6833d4e6c0aa04f84534587eea8826af716e6b418012b5ebdcaca180",
+      "translationHash": "f02ba5ff5014e959e510b51f2c201279d620ca961e9c605ea7ad582babe4fc7f",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のPostScript、Camelot、Acrobat、DTP、PDFの構造と標準化を照合。固定表示と環境差の説明を調整。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "フォント埋め込み、ベクターとラスタ、ページツリー、相互参照表とストリーム、PDF/A・X・UAを区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。年、規格番号、PDF版番号を各版で照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。Mermaid図の各言語ラベルと構文を確認し、13版をHugoとEdgeで描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Adobe、Computer History Museum、米国議会図書館の参考資料7 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "増分更新後の署名検証、証明書の信頼、閲覧権限の限界、PDF/A・X・UAの適用範囲を修正。PostScriptとPDFの構造の違いを明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とPDF規格の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-pdf-format/index.hi.md": {
+      "source": "post/history-of-pdf-format/index.md",
+      "sourceHash": "bfd88dfc6833d4e6c0aa04f84534587eea8826af716e6b418012b5ebdcaca180",
+      "translationHash": "9ab06300205b5be4109d1b46a445515fe79f34dbd89c249454d0f3be4954ed82",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のPostScript、Camelot、Acrobat、DTP、PDFの構造と標準化を照合。固定表示と環境差の説明を調整。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "フォント埋め込み、ベクターとラスタ、ページツリー、相互参照表とストリーム、PDF/A・X・UAを区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。年、規格番号、PDF版番号を各版で照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。Mermaid図の各言語ラベルと構文を確認し、13版をHugoとEdgeで描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Adobe、Computer History Museum、米国議会図書館の参考資料7 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "増分更新後の署名検証、証明書の信頼、閲覧権限の限界、PDF/A・X・UAの適用範囲を修正。PostScriptとPDFの構造の違いを明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とPDF規格の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-pdf-format/index.id.md": {
+      "source": "post/history-of-pdf-format/index.md",
+      "sourceHash": "bfd88dfc6833d4e6c0aa04f84534587eea8826af716e6b418012b5ebdcaca180",
+      "translationHash": "2f09efeb7049adb4b5aba78b98f252e35e9a401ebcb87ddd70ef065b094e1b3b",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のPostScript、Camelot、Acrobat、DTP、PDFの構造と標準化を照合。固定表示と環境差の説明を調整。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "フォント埋め込み、ベクターとラスタ、ページツリー、相互参照表とストリーム、PDF/A・X・UAを区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。年、規格番号、PDF版番号を各版で照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。Mermaid図の各言語ラベルと構文を確認し、13版をHugoとEdgeで描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Adobe、Computer History Museum、米国議会図書館の参考資料7 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "増分更新後の署名検証、証明書の信頼、閲覧権限の限界、PDF/A・X・UAの適用範囲を修正。PostScriptとPDFの構造の違いを明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とPDF規格の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-pdf-format/index.ko.md": {
+      "source": "post/history-of-pdf-format/index.md",
+      "sourceHash": "bfd88dfc6833d4e6c0aa04f84534587eea8826af716e6b418012b5ebdcaca180",
+      "translationHash": "9c9248ff673a2b1095bd16ea64d7255302a72bcf39c11c8b5e57e8e29ca0f850",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のPostScript、Camelot、Acrobat、DTP、PDFの構造と標準化を照合。固定表示と環境差の説明を調整。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "フォント埋め込み、ベクターとラスタ、ページツリー、相互参照表とストリーム、PDF/A・X・UAを区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。年、規格番号、PDF版番号を各版で照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。Mermaid図の各言語ラベルと構文を確認し、13版をHugoとEdgeで描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Adobe、Computer History Museum、米国議会図書館の参考資料7 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "増分更新後の署名検証、証明書の信頼、閲覧権限の限界、PDF/A・X・UAの適用範囲を修正。PostScriptとPDFの構造の違いを明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とPDF規格の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-pdf-format/index.pt.md": {
+      "source": "post/history-of-pdf-format/index.md",
+      "sourceHash": "bfd88dfc6833d4e6c0aa04f84534587eea8826af716e6b418012b5ebdcaca180",
+      "translationHash": "f47dc511a0d70aaae43c45b9a82cdea603b472f57646a1783745e17a515be09e",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のPostScript、Camelot、Acrobat、DTP、PDFの構造と標準化を照合。固定表示と環境差の説明を調整。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "フォント埋め込み、ベクターとラスタ、ページツリー、相互参照表とストリーム、PDF/A・X・UAを区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。年、規格番号、PDF版番号を各版で照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。Mermaid図の各言語ラベルと構文を確認し、13版をHugoとEdgeで描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Adobe、Computer History Museum、米国議会図書館の参考資料7 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "増分更新後の署名検証、証明書の信頼、閲覧権限の限界、PDF/A・X・UAの適用範囲を修正。PostScriptとPDFの構造の違いを明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とPDF規格の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-pdf-format/index.ru.md": {
+      "source": "post/history-of-pdf-format/index.md",
+      "sourceHash": "bfd88dfc6833d4e6c0aa04f84534587eea8826af716e6b418012b5ebdcaca180",
+      "translationHash": "e8fd1bd8294131af2ecdf155b16b8d062c3ba124965202a62bde83b423a6b9c6",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のPostScript、Camelot、Acrobat、DTP、PDFの構造と標準化を照合。固定表示と環境差の説明を調整。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "フォント埋め込み、ベクターとラスタ、ページツリー、相互参照表とストリーム、PDF/A・X・UAを区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。年、規格番号、PDF版番号を各版で照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。Mermaid図の各言語ラベルと構文を確認し、13版をHugoとEdgeで描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Adobe、Computer History Museum、米国議会図書館の参考資料7 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "増分更新後の署名検証、証明書の信頼、閲覧権限の限界、PDF/A・X・UAの適用範囲を修正。PostScriptとPDFの構造の違いを明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とPDF規格の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-pdf-format/index.zh-cn.md": {
+      "source": "post/history-of-pdf-format/index.md",
+      "sourceHash": "bfd88dfc6833d4e6c0aa04f84534587eea8826af716e6b418012b5ebdcaca180",
+      "translationHash": "9a5246eeb814c3d69e83da1a10b31ec419489ae2c740fe00559a29d8c70af9be",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のPostScript、Camelot、Acrobat、DTP、PDFの構造と標準化を照合。固定表示と環境差の説明を調整。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "フォント埋め込み、ベクターとラスタ、ページツリー、相互参照表とストリーム、PDF/A・X・UAを区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。年、規格番号、PDF版番号を各版で照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。Mermaid図の各言語ラベルと構文を確認し、13版をHugoとEdgeで描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Adobe、Computer History Museum、米国議会図書館の参考資料7 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "増分更新後の署名検証、証明書の信頼、閲覧権限の限界、PDF/A・X・UAの適用範囲を修正。PostScriptとPDFの構造の違いを明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とPDF規格の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/history-of-pdf-format/index.zh-tw.md": {
+      "source": "post/history-of-pdf-format/index.md",
+      "sourceHash": "bfd88dfc6833d4e6c0aa04f84534587eea8826af716e6b418012b5ebdcaca180",
+      "translationHash": "cbc430cf54c9dfcf770969086102ee72609f23f297b15b0351b5fad89b204c19",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のPostScript、Camelot、Acrobat、DTP、PDFの構造と標準化を照合。固定表示と環境差の説明を調整。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "フォント埋め込み、ベクターとラスタ、ページツリー、相互参照表とストリーム、PDF/A・X・UAを区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。年、規格番号、PDF版番号を各版で照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。Mermaid図の各言語ラベルと構文を確認し、13版をHugoとEdgeで描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Adobe、Computer History Museum、米国議会図書館の参考資料7 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "増分更新後の署名検証、証明書の信頼、閲覧権限の限界、PDF/A・X・UAの適用範囲を修正。PostScriptとPDFの構造の違いを明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とPDF規格の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    }
+  }
+}

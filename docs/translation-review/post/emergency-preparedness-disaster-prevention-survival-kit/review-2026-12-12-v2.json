@@ -1,0 +1,190 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/emergency-preparedness-disaster-prevention-survival-kit/index.en.md": {
+      "source": "post/emergency-preparedness-disaster-prevention-survival-kit/index.md",
+      "sourceHash": "3a34a8be937296173d300425a7f3fa3fe4ddb5e02edd998d8ce3129fb4b3fb30",
+      "translationHash": "17704918ec37cb0c65a21c5221c446c233d4cfcd9f6dec4cb3131c69fcaa701d",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Re-reviewed the complete English translation against the current Japanese source by section. Confirmed all safety qualifications and the corrected neutral headings for earthquake mechanisms and volcanic ash. The earlier source-to-English comparison remains applicable to the unchanged body text."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked earthquake mechanisms and shaking, ash exposure, evacuation, water treatment, shelter sanitation, the Sphere Handbook and TKB48, LFP, MPPT, and communications terms."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked 111 volcanoes and the approximate 10,000-year definition, three-day/preferably-one-week supplies, 3 L/person/day and 3 L × 4 × 7 = 84 L (42 two-liter bottles), filter thresholds 0.3 μm/1 μm, one-/three-minute boiling above 2,000 m, Sphere toilet figures 1:50, 1:20 and 3:1, TKB48 (48 hours), and pet supplies (5 days, preferably 7 or more)."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No fenced or executable code appears in the source or translation. The water-supply arithmetic was checked under mathematics."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 32 unique external URL targets with the Japanese source; the sets match exactly. Checked their placement with factual claims. Live availability was not independently probed."
+        }
+      },
+      "summary": "Full en source-to-translation review completed for the exact hashes recorded here. No unresolved meaning, terminology, numerical, code, or link-target mismatch remains after the documented corrections.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language human editor has confirmed idiom or register.",
+        "All 32 unique URL targets were compared with the Japanese source, but live URL availability was not independently probed.",
+        "Other translations remain subject to review.",
+        "The site has not been published as part of this task, so post-publication verification remains pending."
+      ]
+    },
+    "post/emergency-preparedness-disaster-prevention-survival-kit/index.zh-cn.md": {
+      "source": "post/emergency-preparedness-disaster-prevention-survival-kit/index.md",
+      "sourceHash": "3a34a8be937296173d300425a7f3fa3fe4ddb5e02edd998d8ce3129fb4b3fb30",
+      "translationHash": "158b9d043af80d717e5b7efc52cfe75212a4c6f8ec906e6cee03e641526694fc",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Re-reviewed the complete Simplified Chinese translation against the current Japanese source by section, including the corrected earthquake and ashfall headings and the product-specific filter-use limitation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked earthquake mechanisms, volcanic ash, evacuation, water-treatment, shelter, Sphere Handbook/TKB48, LFP, MPPT, and communications terminology in Simplified Chinese."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked 111 volcanoes and the approximate 10,000-year definition, three-day/preferably-one-week supplies, 3 L/person/day and 3 L × 4 × 7 = 84 L (42 two-liter bottles), filter thresholds 0.3 μm/1 μm, one-/three-minute boiling above 2,000 m, Sphere toilet figures 1:50, 1:20 and 3:1, TKB48 (48 hours), and pet supplies (5 days, preferably 7 or more)."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No fenced or executable code appears in the source or translation. The water-supply arithmetic was checked under mathematics."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 32 unique external URL targets with the Japanese source; the sets match exactly. Checked their placement with factual claims. Live availability was not independently probed."
+        }
+      },
+      "summary": "Full zh-cn source-to-translation review completed for the exact hashes recorded here. No unresolved meaning, terminology, numerical, code, or link-target mismatch remains after the documented corrections.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language human editor has confirmed idiom or register.",
+        "All 32 unique URL targets were compared with the Japanese source, but live URL availability was not independently probed.",
+        "Other translations remain subject to review.",
+        "The site has not been published as part of this task, so post-publication verification remains pending."
+      ]
+    },
+    "post/emergency-preparedness-disaster-prevention-survival-kit/index.es.md": {
+      "source": "post/emergency-preparedness-disaster-prevention-survival-kit/index.md",
+      "sourceHash": "3a34a8be937296173d300425a7f3fa3fe4ddb5e02edd998d8ce3129fb4b3fb30",
+      "translationHash": "b3771f606302ba07e618b6ed23eb6bfc05861e139abadafb5b63ee1ef1b4259c",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Spanish article with the Japanese source by section. Corrected an added “intense” qualification in the fumarolic-activity definition, clarified that the toilet guidance means avoiding toilet use, restored the product-specific filter-use limitation, and replaced an overclaiming volcanic-ash heading."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Spanish terms for earthquake mechanisms, ashfall, evacuation, emergency water and food, shelter sanitation, the Manual Esfera/TKB48, LFP batteries, MPPT, and communications."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked 111 volcanoes and the approximate 10,000-year definition, three-day/preferably-one-week supplies, 3 L/person/day and 3 L × 4 × 7 = 84 L (42 two-liter bottles), filter thresholds 0.3 μm/1 μm, one-/three-minute boiling above 2,000 m, Sphere toilet figures 1:50, 1:20 and 3:1, TKB48 (48 hours), and pet supplies (5 days, preferably 7 or more)."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No fenced or executable code appears in the source or translation. The water-supply arithmetic was checked under mathematics."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 32 unique external URL targets with the Japanese source; the sets match exactly. Checked their placement with factual claims. Live availability was not independently probed."
+        }
+      },
+      "summary": "Full es source-to-translation review completed for the exact hashes recorded here. No unresolved meaning, terminology, numerical, code, or link-target mismatch remains after the documented corrections.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language human editor has confirmed idiom or register.",
+        "All 32 unique URL targets were compared with the Japanese source, but live URL availability was not independently probed.",
+        "Other translations remain subject to review.",
+        "The site has not been published as part of this task, so post-publication verification remains pending."
+      ]
+    },
+    "post/emergency-preparedness-disaster-prevention-survival-kit/index.ko.md": {
+      "source": "post/emergency-preparedness-disaster-prevention-survival-kit/index.md",
+      "sourceHash": "3a34a8be937296173d300425a7f3fa3fe4ddb5e02edd998d8ce3129fb4b3fb30",
+      "translationHash": "13db63faccc7f50dbe234ee077ebe4515cf49e19936f13dbe70b475181722605",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Korean translation with the Japanese source section by section. Corrected the stale phase-based introduction, the mistranslation of ash accumulation as snowfall, and the ambiguous food-preparation water quantity."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked earthquake mechanisms, volcanic ash and accumulation, evacuation, emergency water/food, sanitation and shelter, Sphere/TKB48, LFP, MPPT, and communication terms in Korean."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the 111 active-volcano count and approximate 10,000-year definition; three-day/preferably-one-week supply guidance; 3 L/person/day; 3 L × 4 × 7 = 84 L and 42 two-liter bottles; 0.3 μm/1 μm filter thresholds; 1/3-minute boiling above 2,000 m; Sphere 1:50, 1:20 and 3:1; TKB48/48 hours; and 5/7-day pet supplies."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No fenced or executable code is present. The only arithmetic formula was checked under mathematics."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All 32 unique external URL targets match the Japanese source exactly; checked their placement with the relevant claims. Live availability was not independently probed."
+        }
+      },
+      "summary": "Full Korean source-to-translation review completed for the exact recorded hashes. No unresolved meaning, terminology, numerical, code, or link-target mismatch remains after the documented corrections.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language human editor has confirmed idiom or register.",
+        "All 32 URL targets were compared, but live availability was not independently probed.",
+        "Other translations remain subject to review.",
+        "The site has not been published, so post-publication verification remains pending."
+      ]
+    },
+    "post/emergency-preparedness-disaster-prevention-survival-kit/index.pt.md": {
+      "source": "post/emergency-preparedness-disaster-prevention-survival-kit/index.md",
+      "sourceHash": "3a34a8be937296173d300425a7f3fa3fe4ddb5e02edd998d8ce3129fb4b3fb30",
+      "translationHash": "f65ae94e96c1c41860de91dab4cf6dd9e23a96b8f913cb58ef99857045f7cd63",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Portuguese translation with the Japanese source by section. Corrected the over-specific “intense” fumarolic qualification and clarified a sentence about not restricting food or fluids to avoid using the toilet."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked earthquake mechanisms, volcanic ash, evacuation, emergency water and food, sanitation, Sphere/TKB48, LFP, MPPT, and communications terminology in Portuguese."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked 111 active volcanoes and the approximate 10,000-year definition; three-day/preferably-one-week supplies; 3 L/person/day; 3 L × 4 × 7 = 84 L and 42 two-liter bottles; 0.3 μm/1 μm filter thresholds; 1/3-minute boiling above 2,000 m; Sphere ratios 1:50, 1:20 and 3:1; TKB48/48 hours; and 5/7-day pet supplies."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No fenced or executable code is present. The water-supply arithmetic was checked under mathematics."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 32 unique external URL targets; the Portuguese translation has the exact same set as the Japanese source. Checked their placement against the factual claims; live availability was not independently probed."
+        }
+      },
+      "summary": "Full Portuguese source-to-translation review completed for the exact recorded hashes. No unresolved meaning, terminology, numerical, code, or link-target mismatch remains after the documented corrections.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language human editor has confirmed idiom or register.",
+        "Live URL availability was not independently probed.",
+        "Other translations remain subject to review.",
+        "The site has not been published, so post-publication verification remains pending."
+      ]
+    }
+  }
+}

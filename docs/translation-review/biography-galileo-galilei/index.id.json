@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-galileo-galilei/index.id.md": {
+      "source": "post/biography-galileo-galilei/index.md",
+      "sourceHash": "f9aedffa49e3e1ebe00561faa865c57f210674802d484e2f5c6e30a1a9020b6d",
+      "translationHash": "357bd1365bca9e4569597d56cfcb1ab0bfce34caa1fb200b79aa2d6f15c0d8fc",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete article with the Japanese source: chronology and appointments; telescopic observations and limits of the Venus-phase evidence; 1616 warning and 1633 trial, forced abjuration and house arrest; uncertainty of the Tower and E pur si muove stories; and the qualified 1992 account."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked names, institutions, astronomical systems (Ptolemaic, Tychonic, Copernican), planetary phases, natural philosophy, mathematical description, trial terminology, and titles of Galileo’s works."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or calculations. Checked years, ages, event sequence, and the count of four Galilean satellites as textual numerical claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Compared all Mermaid nodes and links with the article’s sections; rendered layout was not separately visually inspected."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified that these five URLs match the Japanese source and appear once in each of all thirteen editions: https://plato.stanford.edu/entries/galileo/, https://catalogue.museogalileo.it/biography/GalileoGalilei.html, https://www.museogalileo.it/en/galileo/life.html, https://galileo.library.rice.edu/bio/tov.html, https://press.vatican.va/holy_father/special_features/xxv_pontificate/en/eventi_1992_en.htm. Persistent live availability was not tested."
+        }
+      },
+      "summary": "Reviewed the complete translation against the Japanese revision. Removed unsupported heroic framing and aligned the limits of astronomical evidence, uncertainty around famous anecdotes, the 1633 legal outcome, and the qualified later church review.",
+      "limitations": [
+        "Reviewer is AI; independent native-speaker proofreading is not claimed.",
+        "This review applies only to the exact source and translation SHA-256 hashes recorded here.",
+        "Mermaid source was checked but rendered diagram appearance was not inspected visually.",
+        "The staged site render and public-page verification remain outstanding.",
+        "Bibliography URL parity was checked; persistent live HTTP availability was not established."
+      ]
+    }
+  }
+}

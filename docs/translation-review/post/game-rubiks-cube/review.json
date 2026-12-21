@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/game-rubiks-cube/index.ar.md": {
+      "source": "post/game-rubiks-cube/index.md",
+      "sourceHash": "797779ca6ce1fa89b609a17e91014e033e59fdc18d0e7b6cf278f47229a0c6a3",
+      "translationHash": "e7c9420320233be9cdc49df5ff8f43d412e06ada739a3dcf21521c69fd88f8bb",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。偶然解けないという断定、固定配色、競技時間の保証を修正。LBLとCFOPの範囲を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "中心、エッジ、コーナー、向きと置換、Cross・F2L・OLL・PLL、回転記号を全版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "8!×3^7×12!×2^10 を再計算して 43252003274489856000 を確認。20 は半回転を1手、26 は半回転を2手と数える指標に対応。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "scripts/check_cube_moves.py で面回転、左右の中段挿入、Sune と逆手順をシミュレーション。下段保持と Sune の上面向きを検査。13版の Mermaid を Edge で描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "cube20.org、WCA の記号、Stanford の解法、CubeTimer の OLL・PLL 資料を照合し、4 URL の HTTP 200 を確認。"
+        }
+      },
+      "summary": "回転記号と挿入例、Sune の持ち方を補足。状態数と神の数字の指標を明示し、競技時間や配色の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "回転はプログラムで検算。実物のキューブでの操作は未実施。本文は解法の概要で、全ケースの手順は外部ガイドを参照。",
+        "Edge で13版の図を確認。全ページの視覚・アクセシビリティ確認、公開 CDN の動作、全サイトビルド、公開、公開後確認は未完了。"
+      ]
+    },
+    "post/game-rubiks-cube/index.de.md": {
+      "source": "post/game-rubiks-cube/index.md",
+      "sourceHash": "797779ca6ce1fa89b609a17e91014e033e59fdc18d0e7b6cf278f47229a0c6a3",
+      "translationHash": "210a729a09dd3f37b65e14cbd03e6dea8cdc6eafe50b3b7f7a22a0558731597c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。偶然解けないという断定、固定配色、競技時間の保証を修正。LBLとCFOPの範囲を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "中心、エッジ、コーナー、向きと置換、Cross・F2L・OLL・PLL、回転記号を全版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "8!×3^7×12!×2^10 を再計算して 43252003274489856000 を確認。20 は半回転を1手、26 は半回転を2手と数える指標に対応。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "scripts/check_cube_moves.py で面回転、左右の中段挿入、Sune と逆手順をシミュレーション。下段保持と Sune の上面向きを検査。13版の Mermaid を Edge で描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "cube20.org、WCA の記号、Stanford の解法、CubeTimer の OLL・PLL 資料を照合し、4 URL の HTTP 200 を確認。"
+        }
+      },
+      "summary": "回転記号と挿入例、Sune の持ち方を補足。状態数と神の数字の指標を明示し、競技時間や配色の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "回転はプログラムで検算。実物のキューブでの操作は未実施。本文は解法の概要で、全ケースの手順は外部ガイドを参照。",
+        "Edge で13版の図を確認。全ページの視覚・アクセシビリティ確認、公開 CDN の動作、全サイトビルド、公開、公開後確認は未完了。"
+      ]
+    },
+    "post/game-rubiks-cube/index.en.md": {
+      "source": "post/game-rubiks-cube/index.md",
+      "sourceHash": "797779ca6ce1fa89b609a17e91014e033e59fdc18d0e7b6cf278f47229a0c6a3",
+      "translationHash": "de3e48f94a28aa900ff98a769ac883fddbc644b7453be9463d1ff6f4d1be35cb",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。偶然解けないという断定、固定配色、競技時間の保証を修正。LBLとCFOPの範囲を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "中心、エッジ、コーナー、向きと置換、Cross・F2L・OLL・PLL、回転記号を全版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "8!×3^7×12!×2^10 を再計算して 43252003274489856000 を確認。20 は半回転を1手、26 は半回転を2手と数える指標に対応。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "scripts/check_cube_moves.py で面回転、左右の中段挿入、Sune と逆手順をシミュレーション。下段保持と Sune の上面向きを検査。13版の Mermaid を Edge で描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "cube20.org、WCA の記号、Stanford の解法、CubeTimer の OLL・PLL 資料を照合し、4 URL の HTTP 200 を確認。"
+        }
+      },
+      "summary": "回転記号と挿入例、Sune の持ち方を補足。状態数と神の数字の指標を明示し、競技時間や配色の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "回転はプログラムで検算。実物のキューブでの操作は未実施。本文は解法の概要で、全ケースの手順は外部ガイドを参照。",
+        "Edge で13版の図を確認。全ページの視覚・アクセシビリティ確認、公開 CDN の動作、全サイトビルド、公開、公開後確認は未完了。"
+      ]
+    },
+    "post/game-rubiks-cube/index.es.md": {
+      "source": "post/game-rubiks-cube/index.md",
+      "sourceHash": "797779ca6ce1fa89b609a17e91014e033e59fdc18d0e7b6cf278f47229a0c6a3",
+      "translationHash": "f39d935f9d4eb884939f64aa5ed0b169baa9c2a6bdba7865cd5b7aefb5026129",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。偶然解けないという断定、固定配色、競技時間の保証を修正。LBLとCFOPの範囲を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "中心、エッジ、コーナー、向きと置換、Cross・F2L・OLL・PLL、回転記号を全版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "8!×3^7×12!×2^10 を再計算して 43252003274489856000 を確認。20 は半回転を1手、26 は半回転を2手と数える指標に対応。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "scripts/check_cube_moves.py で面回転、左右の中段挿入、Sune と逆手順をシミュレーション。下段保持と Sune の上面向きを検査。13版の Mermaid を Edge で描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "cube20.org、WCA の記号、Stanford の解法、CubeTimer の OLL・PLL 資料を照合し、4 URL の HTTP 200 を確認。"
+        }
+      },
+      "summary": "回転記号と挿入例、Sune の持ち方を補足。状態数と神の数字の指標を明示し、競技時間や配色の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "回転はプログラムで検算。実物のキューブでの操作は未実施。本文は解法の概要で、全ケースの手順は外部ガイドを参照。",
+        "Edge で13版の図を確認。全ページの視覚・アクセシビリティ確認、公開 CDN の動作、全サイトビルド、公開、公開後確認は未完了。"
+      ]
+    },
+    "post/game-rubiks-cube/index.fr.md": {
+      "source": "post/game-rubiks-cube/index.md",
+      "sourceHash": "797779ca6ce1fa89b609a17e91014e033e59fdc18d0e7b6cf278f47229a0c6a3",
+      "translationHash": "83d040c8820e84dcb93251e1051719efa0a9badcdb3afd8ae84eb73e2e1be3a4",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。偶然解けないという断定、固定配色、競技時間の保証を修正。LBLとCFOPの範囲を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "中心、エッジ、コーナー、向きと置換、Cross・F2L・OLL・PLL、回転記号を全版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "8!×3^7×12!×2^10 を再計算して 43252003274489856000 を確認。20 は半回転を1手、26 は半回転を2手と数える指標に対応。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "scripts/check_cube_moves.py で面回転、左右の中段挿入、Sune と逆手順をシミュレーション。下段保持と Sune の上面向きを検査。13版の Mermaid を Edge で描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "cube20.org、WCA の記号、Stanford の解法、CubeTimer の OLL・PLL 資料を照合し、4 URL の HTTP 200 を確認。"
+        }
+      },
+      "summary": "回転記号と挿入例、Sune の持ち方を補足。状態数と神の数字の指標を明示し、競技時間や配色の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "回転はプログラムで検算。実物のキューブでの操作は未実施。本文は解法の概要で、全ケースの手順は外部ガイドを参照。",
+        "Edge で13版の図を確認。全ページの視覚・アクセシビリティ確認、公開 CDN の動作、全サイトビルド、公開、公開後確認は未完了。"
+      ]
+    },
+    "post/game-rubiks-cube/index.hi.md": {
+      "source": "post/game-rubiks-cube/index.md",
+      "sourceHash": "797779ca6ce1fa89b609a17e91014e033e59fdc18d0e7b6cf278f47229a0c6a3",
+      "translationHash": "2b056be778e11a78476b2625fd48140a77f428f1f083957a51134375e2724fb7",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。偶然解けないという断定、固定配色、競技時間の保証を修正。LBLとCFOPの範囲を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "中心、エッジ、コーナー、向きと置換、Cross・F2L・OLL・PLL、回転記号を全版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "8!×3^7×12!×2^10 を再計算して 43252003274489856000 を確認。20 は半回転を1手、26 は半回転を2手と数える指標に対応。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "scripts/check_cube_moves.py で面回転、左右の中段挿入、Sune と逆手順をシミュレーション。下段保持と Sune の上面向きを検査。13版の Mermaid を Edge で描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "cube20.org、WCA の記号、Stanford の解法、CubeTimer の OLL・PLL 資料を照合し、4 URL の HTTP 200 を確認。"
+        }
+      },
+      "summary": "回転記号と挿入例、Sune の持ち方を補足。状態数と神の数字の指標を明示し、競技時間や配色の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "回転はプログラムで検算。実物のキューブでの操作は未実施。本文は解法の概要で、全ケースの手順は外部ガイドを参照。",
+        "Edge で13版の図を確認。全ページの視覚・アクセシビリティ確認、公開 CDN の動作、全サイトビルド、公開、公開後確認は未完了。"
+      ]
+    },
+    "post/game-rubiks-cube/index.id.md": {
+      "source": "post/game-rubiks-cube/index.md",
+      "sourceHash": "797779ca6ce1fa89b609a17e91014e033e59fdc18d0e7b6cf278f47229a0c6a3",
+      "translationHash": "7b310535d45df9fdb84d4ad7acbcd49141786bc70d48a3b3983abb78ba97a5a8",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。偶然解けないという断定、固定配色、競技時間の保証を修正。LBLとCFOPの範囲を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "中心、エッジ、コーナー、向きと置換、Cross・F2L・OLL・PLL、回転記号を全版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "8!×3^7×12!×2^10 を再計算して 43252003274489856000 を確認。20 は半回転を1手、26 は半回転を2手と数える指標に対応。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "scripts/check_cube_moves.py で面回転、左右の中段挿入、Sune と逆手順をシミュレーション。下段保持と Sune の上面向きを検査。13版の Mermaid を Edge で描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "cube20.org、WCA の記号、Stanford の解法、CubeTimer の OLL・PLL 資料を照合し、4 URL の HTTP 200 を確認。"
+        }
+      },
+      "summary": "回転記号と挿入例、Sune の持ち方を補足。状態数と神の数字の指標を明示し、競技時間や配色の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "回転はプログラムで検算。実物のキューブでの操作は未実施。本文は解法の概要で、全ケースの手順は外部ガイドを参照。",
+        "Edge で13版の図を確認。全ページの視覚・アクセシビリティ確認、公開 CDN の動作、全サイトビルド、公開、公開後確認は未完了。"
+      ]
+    },
+    "post/game-rubiks-cube/index.ko.md": {
+      "source": "post/game-rubiks-cube/index.md",
+      "sourceHash": "797779ca6ce1fa89b609a17e91014e033e59fdc18d0e7b6cf278f47229a0c6a3",
+      "translationHash": "357b254a26eac9ad80405a79dc2fbed559f0a4bad3ec1f58822456dc98fca115",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。偶然解けないという断定、固定配色、競技時間の保証を修正。LBLとCFOPの範囲を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "中心、エッジ、コーナー、向きと置換、Cross・F2L・OLL・PLL、回転記号を全版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "8!×3^7×12!×2^10 を再計算して 43252003274489856000 を確認。20 は半回転を1手、26 は半回転を2手と数える指標に対応。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "scripts/check_cube_moves.py で面回転、左右の中段挿入、Sune と逆手順をシミュレーション。下段保持と Sune の上面向きを検査。13版の Mermaid を Edge で描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "cube20.org、WCA の記号、Stanford の解法、CubeTimer の OLL・PLL 資料を照合し、4 URL の HTTP 200 を確認。"
+        }
+      },
+      "summary": "回転記号と挿入例、Sune の持ち方を補足。状態数と神の数字の指標を明示し、競技時間や配色の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "回転はプログラムで検算。実物のキューブでの操作は未実施。本文は解法の概要で、全ケースの手順は外部ガイドを参照。",
+        "Edge で13版の図を確認。全ページの視覚・アクセシビリティ確認、公開 CDN の動作、全サイトビルド、公開、公開後確認は未完了。"
+      ]
+    },
+    "post/game-rubiks-cube/index.pt.md": {
+      "source": "post/game-rubiks-cube/index.md",
+      "sourceHash": "797779ca6ce1fa89b609a17e91014e033e59fdc18d0e7b6cf278f47229a0c6a3",
+      "translationHash": "1e9a2011172b3a1198c8eab9e0cca2db95543ee12636d990dd9197842441d0f7",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。偶然解けないという断定、固定配色、競技時間の保証を修正。LBLとCFOPの範囲を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "中心、エッジ、コーナー、向きと置換、Cross・F2L・OLL・PLL、回転記号を全版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "8!×3^7×12!×2^10 を再計算して 43252003274489856000 を確認。20 は半回転を1手、26 は半回転を2手と数える指標に対応。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "scripts/check_cube_moves.py で面回転、左右の中段挿入、Sune と逆手順をシミュレーション。下段保持と Sune の上面向きを検査。13版の Mermaid を Edge で描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "cube20.org、WCA の記号、Stanford の解法、CubeTimer の OLL・PLL 資料を照合し、4 URL の HTTP 200 を確認。"
+        }
+      },
+      "summary": "回転記号と挿入例、Sune の持ち方を補足。状態数と神の数字の指標を明示し、競技時間や配色の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "回転はプログラムで検算。実物のキューブでの操作は未実施。本文は解法の概要で、全ケースの手順は外部ガイドを参照。",
+        "Edge で13版の図を確認。全ページの視覚・アクセシビリティ確認、公開 CDN の動作、全サイトビルド、公開、公開後確認は未完了。"
+      ]
+    },
+    "post/game-rubiks-cube/index.ru.md": {
+      "source": "post/game-rubiks-cube/index.md",
+      "sourceHash": "797779ca6ce1fa89b609a17e91014e033e59fdc18d0e7b6cf278f47229a0c6a3",
+      "translationHash": "07a74637954b590f3a16206fdb8be32c74c5043cbe7735fa7429fb9139421686",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。偶然解けないという断定、固定配色、競技時間の保証を修正。LBLとCFOPの範囲を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "中心、エッジ、コーナー、向きと置換、Cross・F2L・OLL・PLL、回転記号を全版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "8!×3^7×12!×2^10 を再計算して 43252003274489856000 を確認。20 は半回転を1手、26 は半回転を2手と数える指標に対応。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "scripts/check_cube_moves.py で面回転、左右の中段挿入、Sune と逆手順をシミュレーション。下段保持と Sune の上面向きを検査。13版の Mermaid を Edge で描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "cube20.org、WCA の記号、Stanford の解法、CubeTimer の OLL・PLL 資料を照合し、4 URL の HTTP 200 を確認。"
+        }
+      },
+      "summary": "回転記号と挿入例、Sune の持ち方を補足。状態数と神の数字の指標を明示し、競技時間や配色の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "回転はプログラムで検算。実物のキューブでの操作は未実施。本文は解法の概要で、全ケースの手順は外部ガイドを参照。",
+        "Edge で13版の図を確認。全ページの視覚・アクセシビリティ確認、公開 CDN の動作、全サイトビルド、公開、公開後確認は未完了。"
+      ]
+    },
+    "post/game-rubiks-cube/index.zh-cn.md": {
+      "source": "post/game-rubiks-cube/index.md",
+      "sourceHash": "797779ca6ce1fa89b609a17e91014e033e59fdc18d0e7b6cf278f47229a0c6a3",
+      "translationHash": "fc72fe2d36856a24ce088a0dd5a20c7d5864328f4744db9e0e5cd59bdcaeab4d",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。偶然解けないという断定、固定配色、競技時間の保証を修正。LBLとCFOPの範囲を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "中心、エッジ、コーナー、向きと置換、Cross・F2L・OLL・PLL、回転記号を全版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "8!×3^7×12!×2^10 を再計算して 43252003274489856000 を確認。20 は半回転を1手、26 は半回転を2手と数える指標に対応。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "scripts/check_cube_moves.py で面回転、左右の中段挿入、Sune と逆手順をシミュレーション。下段保持と Sune の上面向きを検査。13版の Mermaid を Edge で描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "cube20.org、WCA の記号、Stanford の解法、CubeTimer の OLL・PLL 資料を照合し、4 URL の HTTP 200 を確認。"
+        }
+      },
+      "summary": "回転記号と挿入例、Sune の持ち方を補足。状態数と神の数字の指標を明示し、競技時間や配色の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "回転はプログラムで検算。実物のキューブでの操作は未実施。本文は解法の概要で、全ケースの手順は外部ガイドを参照。",
+        "Edge で13版の図を確認。全ページの視覚・アクセシビリティ確認、公開 CDN の動作、全サイトビルド、公開、公開後確認は未完了。"
+      ]
+    },
+    "post/game-rubiks-cube/index.zh-tw.md": {
+      "source": "post/game-rubiks-cube/index.md",
+      "sourceHash": "797779ca6ce1fa89b609a17e91014e033e59fdc18d0e7b6cf278f47229a0c6a3",
+      "translationHash": "3f6e75cf89870c23aea037acd56658239d058924f6b6070b745c8ecd6288f82b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。偶然解けないという断定、固定配色、競技時間の保証を修正。LBLとCFOPの範囲を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "中心、エッジ、コーナー、向きと置換、Cross・F2L・OLL・PLL、回転記号を全版で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "8!×3^7×12!×2^10 を再計算して 43252003274489856000 を確認。20 は半回転を1手、26 は半回転を2手と数える指標に対応。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "scripts/check_cube_moves.py で面回転、左右の中段挿入、Sune と逆手順をシミュレーション。下段保持と Sune の上面向きを検査。13版の Mermaid を Edge で描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "cube20.org、WCA の記号、Stanford の解法、CubeTimer の OLL・PLL 資料を照合し、4 URL の HTTP 200 を確認。"
+        }
+      },
+      "summary": "回転記号と挿入例、Sune の持ち方を補足。状態数と神の数字の指標を明示し、競技時間や配色の断定を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "回転はプログラムで検算。実物のキューブでの操作は未実施。本文は解法の概要で、全ケースの手順は外部ガイドを参照。",
+        "Edge で13版の図を確認。全ページの視覚・アクセシビリティ確認、公開 CDN の動作、全サイトビルド、公開、公開後確認は未完了。"
+      ]
+    }
+  }
+}

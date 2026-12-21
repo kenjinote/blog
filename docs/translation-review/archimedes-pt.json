@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/archimedes/index.pt.md": {
+      "source": "post/archimedes/index.md",
+      "sourceHash": "0449602debb7255e979416381d469f337357bb841f92befd6c0f5e4a4d7dbf9a",
+      "translationHash": "2d5194a0971c20c2e931103ca0c5e21cb0ba57af3a432abbc39ea76da29a4307",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared all six Portuguese chapters against the Japanese source, including meaning, terminology, formulas, diagrams, and links. Corrected a false-friend crown phrase, an inaccurate “squeeze” description of exhaustion, awkward formula grammar, ambiguity about cylinder bases, and “guessed” to “estimated”; removed an untranslated English parenthetical and restored the localized first-mention link.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all six chapters and 12 subsections; biographical episodes, mathematical results, physics, engineering, and conclusion are present."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Portuguese terms for exhaustion method, sphere/cylinder geometry, parabolic segment, Archimedean solids, buoyancy, lever, and center of gravity."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared pi bounds, sphere/cylinder formulas, geometric-series formula, and numeric claims; both Mermaid diagrams and all equation blocks match the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams with source concepts. Neither article contains executable code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed untranslated English cross-link label, restored localized first-mention link, and verified Portuguese Archimedes, Newton, Leibniz, and Descartes links resolve to translated bundles."
+        }
+      },
+      "limitations": [
+        "AI review by Codex, not human proofreading. A native Portuguese editor and mathematics historian may refine wording and terminology.",
+        "Claims were compared with the supplied Japanese source, not independently fact-checked against outside references.",
+        "This is locale 9 of 12 for this article; 3 locales remain. No publication or deployment verification was performed."
+      ]
+    }
+  }
+}

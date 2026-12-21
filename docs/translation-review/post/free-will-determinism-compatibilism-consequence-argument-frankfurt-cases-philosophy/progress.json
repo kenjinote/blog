@@ -1,7 +1,7 @@
 {
   "article": "post/free-will-determinism-compatibilism-consequence-argument-frankfurt-cases-philosophy/index.ja.md",
   "status": "scope_incomplete",
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-19",
   "reviewer": "Codex (AI)",
   "reviewedScope": [
     "Section 1 opening: qualified the Sense of Agency/legal-punishment framing and corrected the Japanese human-brain atom-count sentence.",
@@ -18,35 +18,434 @@
     "Section 4 detailed PAP/Frankfurt Black/Jones passage: in JA/EN, clarified that the chip-and-signal scenario is a schematic variant rather than a verbatim reconstruction, separated it from Frankfurt’s hierarchical Mesh theory, and stated Frankfurt’s intended responsibility inference while retaining the dispute over excluding alternatives and responsibility. The corresponding detailed-passage alignment in the other 11 translations remains pending; their summaries/diagrams retain only the previously reviewed caveats.",
     "Section 5 philosophical pillars in JA/EN: distinguished Frankfurt’s hierarchical account of freedom of the will from a settled verdict on moral responsibility; separated Pereboom’s Four-Case Argument from related manipulation arguments; qualified Fischer–Ravizza’s regular receptivity, weak reactivity, and ownership conditions; narrowed Strawson’s claims about the reactive attitudes; and described Dennett’s determinism/fatalism distinction as a compatibilist argument. Cited current SEP overviews. Other translations have not yet been aligned to these detailed revisions.",
     "Section 5 theoretical summaries in all 13 editions: revised to present Frankfurt, Fischer–Ravizza, Strawson, and Dennett as distinct debated proposals; clarified that hierarchical desire alignment alone does not settle moral responsibility, described regular reasons-receptivity/weak reactivity plus historical ownership as Fischer–Ravizza’s proposed conditions, qualified Strawson’s argument about the reactive attitudes, and added the previously omitted Dennett summary in 11 translations. Added SEP links for compatibilism and moral responsibility. In five translations, removed duplicate introductory wording in the Libet citation.",
-    "Section 6 conclusion in all 13 editions: distinguished the Consequence, Luck, and Galen Strawson Basic arguments and attributed their disputed conclusions; narrowed the criminal-justice proposal to Pereboom/Caruso’s normative skeptical position and described Caruso’s public-health/quarantine model without equating people with pathogens; presented compatibilist accounts as distinct contested proposals; removed the AI heading because the section contains no AI discussion; added SEP and Cambridge references in all editions."
+    "Section 6 conclusion in all 13 editions: distinguished the Consequence, Luck, and Galen Strawson Basic arguments and attributed their disputed conclusions; narrowed the criminal-justice proposal to Pereboom/Caruso’s normative skeptical position and described Caruso’s public-health/quarantine model without equating people with pathogens; presented compatibilist accounts as distinct contested proposals; removed the AI heading because the section contains no AI discussion; added SEP and Cambridge references in all editions.",
+    "English edition: completed a full section 6 comparison and revised overconfident framing in sections 1, 2, and 5 about Laplace, compatibilism history, Strawson, and Libet. A Hugo 0.139 minified content-slice build generated all available locales. Whole-article and remaining-language audits, external-link verification, full-site integration, visual review, publication, and post-publication checks remain pending.",
+    "Section 4 Black/Jones case framing in all 11 translations: added a localized caveat that the neural-chip/sign setup is a schematic thought-experiment variant, not a literal reconstruction of Frankfurt’s 1969 case. Compared T/¬T actual and counterfactual diagram branches; Hugo 0.139 slice build generated all localized article pages and confirmed each caveat in rendered HTML. The rest of each translation and full visual rendering remain unaudited.",
+    "Second pass over section 4 Mermaid ACT nodes in all 11 translations found a false Mesh/first- and second-order desire attribution to the Black/Jones case. Replaced it with the source-aligned statement that Jones acts for his own reasons after deliberation; a Hugo slice build generated the localized articles and confirmed every corrected label in rendered HTML. Other section content and diagram visuals remain unaudited.",
+    "ZH-CN and ZH-TW section 4 openings were checked against the Japanese framing and revised to present compatibilism as a perspective/question rather than a settled claim that freedom and responsibility never conflict with physical causality. Both rendered locale pages were checked in a Hugo 0.139 content-slice build. Other section 4 content remains unaudited.",
+    "Section 4 Arabic follow-up: compared the classical conditional analysis and coercion objections, PAP framing/history, Black/Jones actual and counterfactual branches and responsibility questions, Dilemma Defense horns, blockage/buffer replies, Pereboom Tax Evasion case, and Fischer semicompatibilism with the current Japanese source; added SEP Compatibilism link. Arabic-only follow-up; the other 9 locales and rest of article remain incomplete.",
+    "Section 4 Simplified Chinese follow-up: compared classical compatibilism and conditional-analysis objections, Locke/Hume framing, PAP context, Black/Jones responsibility questions, Dilemma Defense horns, blockage/buffer responses, Pereboom Tax Evasion, and Fischer semicompatibilism with Japanese; added SEP Compatibilism reference. Other 9 locales and remaining article sections are incomplete.",
+    "Section 4 zh-cn follow-up: aligned classical compatibilism, conditional analysis and coercion objections, Locke/Hume framing, PAP, Black/Jones responsibility questions, Dilemma Defense horns, blockage/buffer cases, Pereboom Tax Evasion, and Fischer semicompatibilism. Added SEP Compatibilism reference. Remaining article sections are incomplete.",
+    "Section 4 zh-tw follow-up: aligned classical compatibilism, conditional analysis and coercion objections, Locke/Hume framing, PAP, Black/Jones responsibility questions, Dilemma Defense horns, blockage/buffer cases, Pereboom Tax Evasion, and Fischer semicompatibilism. Added SEP Compatibilism reference. Remaining article sections are incomplete.",
+    "Section 4 es follow-up: aligned classical compatibilism and conditional-analysis objections, Locke/Hume framing, PAP context, Black/Jones responsibility questions, Dilemma Defense horns, blockage/buffer replies, Pereboom Tax Evasion, and Fischer semicompatibilism with Japanese; added SEP Compatibilism link. Full article scope remains incomplete.",
+    "Section 4 fr follow-up: aligned classical compatibilism and conditional-analysis objections, Locke/Hume framing, PAP context, Black/Jones responsibility questions, Dilemma Defense horns, blockage/buffer replies, Pereboom Tax Evasion, and Fischer semicompatibilism with Japanese; added SEP Compatibilism link. Full article scope remains incomplete.",
+    "Section 4 hi follow-up: aligned classical compatibilism and conditional-analysis objections, Locke/Hume framing, PAP context, Black/Jones responsibility questions, Dilemma Defense horns, blockage/buffer cases, Pereboom Tax Evasion, and Fischer semicompatibilism with Japanese; added SEP Compatibilism link. Full article scope remains incomplete.",
+    "Section 4 id follow-up: aligned classical compatibilism and conditional-analysis objections, Locke/Hume framing, PAP context, Black/Jones responsibility questions, Dilemma Defense horns, blockage/buffer cases, Pereboom Tax Evasion, and Fischer semicompatibilism with Japanese; added SEP Compatibilism link. Full article scope remains incomplete.",
+    "Section 4 de follow-up completed: classical conditional analysis and coercion objections, Locke/Hume framing, PAP, Black/Jones questions, Dilemma Defense horns, blockage/buffer cases, Pereboom Tax Evasion, and Fischer semicompatibilism compared with Japanese.",
+    "Section 4 ko follow-up completed: classical conditional analysis and coercion objections, Locke/Hume framing, PAP, Black/Jones questions, Dilemma Defense horns, blockage/buffer cases, Pereboom Tax Evasion, and Fischer semicompatibilism compared with Japanese.",
+    "Section 4 pt follow-up completed: classical conditional analysis and coercion objections, Locke/Hume framing, PAP, Black/Jones questions, Dilemma Defense horns, blockage/buffer cases, Pereboom Tax Evasion, and Fischer semicompatibilism compared with Japanese.",
+    "Section 4 ru follow-up completed: classical conditional analysis and coercion objections, Locke/Hume framing, PAP, Black/Jones questions, Dilemma Defense horns, blockage/buffer cases, Pereboom Tax Evasion, and Fischer semicompatibilism compared with Japanese.",
+    "Section 4 detailed comparison completed across all 12 translations and Japanese: classical compatibilism/conditional-analysis objections, PAP history, Black/Jones actual and counterfactual sequences and responsibility questions, Dilemma Defense horns, blockage/buffer responses, Pereboom Tax Evasion, and semicompatibilism. Sitewide/article-wide completion remains pending.",
+    "Section 1 classification-table follow-up across Japanese and all 12 translations: relabeled the conflated “contemporary / semi-compatibilism” row as contemporary compatibilism; added a language-specific note that Fischer semicompatibilism concerns moral-responsibility compatibility with determinism and does not itself entail free-will/alternative-possibilities compatibility. Checked against SEP Compatibilism and verified all 13 rendered article pages and links in a Hugo 0.139 isolated slice build.",
+    "Section 1 Korean follow-up: removed the stray Japanese “における” from the modal-definition sentence and checked the corrected P₀ description in the rendered page.",
+    "Section 1 source-citation follow-up across all 13 editions: checked the Spinoza Letter 58 stone analogy and causal-determinism modal definition against the Japanese source; linked a full English translation of Letter 58 and the SEP Causal Determinism entry. A Hugo 0.139 isolated slice generated all 13 article pages, and both localized anchors were verified in each page.",
+    "Section 6 link parity across English and the other 11 editions: added the missing SEP overview of moral responsibility alongside Caruso’s chapter citation; checked the revised localized anchor text and destination.",
+    "Section 6 heading alignment: removed the unsupported Laplace-demon and criminal-justice-reform wording from the 11 localized headings; corrected Chinese Markdown link punctuation and verified all 12 translations link to the same four references as Japanese.",
+    "Section 6 full conclusion pass across Japanese and all 12 translations: restored the closing distinction between causal explanation of human action and the normative question of social response; checked meaning, terminology, and the four shared references.",
+    "Section 1: restored the missing three-proposition free-will trilemma exposition before the diagram in 11 translations and aligned terminology with Japanese.",
+    "Section 1 follow-up across all translations: aligned the estimated 10^26 brain-atom detail with Japanese and added the cited PMC source in all 12 language editions; removed neuron-count additions absent from the source in EN/KO/ZH.",
+    "Section 1 formalization across 8 translations: corrected the event described by $P$ to occur at a later/future time t, matching Japanese and preserving the remote-past/future structure of the definition.",
+    "Section 1 link parity: confirmed the same five external URLs in all 13 editions. SEP pages and the Spinoza Letter 58 translation open; the PMC atom-estimate page is indexed but direct automated access presented a CAPTCHA.",
+    "Section 2 mathematics: checked the seven-row formal derivation of the Consequence Argument across all 13 editions; each row has the same formula as Japanese.",
+    "Section 1 taxonomy follow-up (2026-12-19): compared Spinoza’s placement with the current Stanford Encyclopedia of Philosophy Free Will entry. Removed him from the contemporary hard-incompatibilist examples in the map and table across Japanese and all 12 translations, and added a localized caveat describing his strong necessitarianism and historical free-will skepticism as a departure from the modern debate. The same SEP URL is linked in all 13 editions. This targeted correction does not complete the article review.",
+    "Section 3 follow-up (2026-12-19): checked the Strawson Basic Argument framing against the Japanese source; corrected eleven translations that presented a contested argument as a proof, qualified the inference from regress to unchosen starting conditions, removed the unsupported neural-chaos account of Kane from Arabic, and reframed the Spanish/French quantum and rollback examples as thought experiments. The Traditional Chinese scope note is present. This pass did not restore the many omitted Section 3 details in the shorter editions; the article and all 12 translation reviews remain incomplete.",
+    "Section 3 full translation alignment in Spanish and French (2026-12-19): restored the quantum interpretation and Born-rule setup; Bell/Kochen–Specker limits; the hypothetical probability example; Rollback and Cross-World Luck cases; Kane’s SFAs and 2024 revision; agent-causation model and physical objections; Strawson’s seven-step Basic Argument with its premises and limits; Nietzsche’s causa-sui analogy; and section references. Checked the unique Section 3 URL set against Japanese, confirmed key notation and numbered steps in both editions, and verified the rendered pages. Native-speaker review remains pending; the other nine localized editions are still abbreviated."
   ],
   "pending": [
-    "Continue section 4 review: audit the remaining classical arguments, Locke example, and other Black/Jones claims across every existing edition, plus remaining equations, diagrams, and links.",
+    "Complete line-by-line meaning and terminology review of the remaining portions of sections 1–3 and 5 across all editions; audit all remaining equations, diagrams, and links. Sections 4 and 6 have completed targeted all-edition comparisons, while other review gates remain open.",
     "Native-speaker and subject-matter expert review.",
     "Browser visual/accessibility review of math and Mermaid rendering.",
-    "Full-site integration build, publication, and post-publication verification."
+    "Full-site integration build, publication, and post-publication verification.",
+    "The isolated article-slice build was rerun after the latest Section 1 edits and generated all 13 localized pages; full article review and full-site checks remain open.",
+    "Section 3 is materially abbreviated in 9 localized editions. Restore and compare the Japanese quantum interpretation/probability setup, rollback/cross-world case, full event-causal and agent-causal responses with objections, and the seven-step Basic Argument across all translations.",
+    "Restore and review the materially abbreviated Section 3 text in Arabic, German, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese; compare its quantum interpretation, probabilities, rollback case, libertarian replies, Strawson derivation, and references against Japanese."
   ],
   "limitations": [
-    "Partial AI review only: section 1 opening/position map, section 2 proof and selected replies, selected section 3 passages, section 4 selected PAP/Frankfurt claims, and section 5 neuroscience. The article is not fully reviewed and ledger entries remain scope-incomplete.",
-    "Other claims and arguments in section 3 were not all independently checked. The translated scope notes are AI drafts and await native-speaker review.",
-    "Hugo 0.139 minified article-slice build generated all 13 editions and all 13 rendered pages contained the section 3 SEP references. No full-site build, browser visual/accessibility inspection, deployment, or post-publication verification was completed.",
-    "Section 4 review is partial. The categorical PAP/Frankfurt claims and conclusion diagrams in the Japanese source, English edition, and 11 translated summaries were qualified; remaining section 4 arguments, equations, links, and details still require audit. Native-speaker and expert review is pending.",
-    "The dilemma-defense/Pereboom passage was directly audited only in Japanese and English, the editions containing the detailed exposition. Other editions are abbreviated and still need a full comparison of their own section 4 content. This AI review is not native-speaker or expert sign-off.",
-    "The classical compatibilism review covered the selected Hume summary in all 13 editions and the detailed conditional-analysis discussion in JA/EN only. Other historical claims and examples in section 4 remain unaudited; no native-speaker/expert sign-off has been obtained."
+    "Partial AI review only: selected passages in sections 1–3 and 5–6, plus a detailed cross-language comparison of the Section 4 topics listed in reviewedScope. The article remains incomplete and all ledger entries remain scope-incomplete.",
+    "Other claims and arguments in sections 1–4 were not all independently checked. The translated scope notes are AI drafts and await native-speaker review.",
+    "The isolated Hugo builds cover article slices only. Full-site integration, browser visual/accessibility inspection, deployment, and post-publication verification remain pending.",
+    "Some Section 4 arguments, examples, equations, links, and diagrams beyond the listed follow-up scope remain unaudited; no native-speaker or subject-matter-expert sign-off has been obtained."
   ],
-  "sourceHash": "3d2b547ae53d502cd64aa27e0098184a4cf4ab53ffb825b4f99a7f096656bdfc",
+  "sourceHash": "2362381b2eedead49409171bb07b83475777df2d560ac9f7a2d4846e60218e02",
   "translationHashes": {
-    "index.ar.md": "381ae80d94c40f9f19436c1b9c6744664fbdd129f297a5363464dab5dcf098da",
-    "index.de.md": "d9003716f08979c263aca47e672f877c46b2561a44a32634650708ff625f4c55",
-    "index.en.md": "87fefca747997868ece35da27980ec7ef1223bd57d079b700bd9109e04fa5a57",
-    "index.es.md": "85c562222503af80b696e780fe63483602fdc1c69aa6682d9d88337cbfc26097",
-    "index.fr.md": "0990e088676ce97c77554777617a3455e6f53a240a68178496115de61cd7dea5",
-    "index.hi.md": "a6f1ffe674be7556fc256104ad8e2d7747cc074afae8bd46a7393f6207109377",
-    "index.id.md": "9ffbf2c15898f3c4d04d5d9f458bcba97c5e92e4da952e6ae6ec601f10f84325",
-    "index.ko.md": "4e4c486ff137b0c7b211c7e3b3173a565f94decf8f797b445b35f6acc1a98322",
-    "index.pt.md": "dfcce6cee28fed5c007d64a00e248eec361c8da4e36f33f27b0023b0d857dfa3",
-    "index.ru.md": "3ebab1f180faf639a4eafcafa1220cd9b41a05f771d26c91ad45bd90b21a0d88",
-    "index.zh-cn.md": "b11a1f8a7c6a4d89019b94947076e3cf50c2e737286ff438eaa5ccbb4a6516eb",
-    "index.zh-tw.md": "c91efabbbbde499ca834b44e1af44b0784c1aa9076d433929dfb4ad065d4f18f"
-  }
+    "index.ar.md": "b6d2084ce9c89558a5e36fe6866d8e7f6f8a9ad60991dd6020ca61cb5bcdb63c",
+    "index.de.md": "6dba1d98efc51190cb93536acad07bb4c004d25a0bc907c237b3eeeec6aef06e",
+    "index.en.md": "7a1b5f7d2f6b7bde4cf532e4a7c271cd096f627a94cd446b74933a13f8f7c971",
+    "index.es.md": "8d55a1409b1e71f77b20f2c46ee6ac0fed0b67e2ffd027df9ca49f3480c389a1",
+    "index.fr.md": "15fe66ac2ae8270f865bb7fd38c6d21551f8420d6550c430f251bb9255922340",
+    "index.hi.md": "b3c7fcd66d4a34292340b54960679c446b780a9aca74f85bdb05ee03ca642ceb",
+    "index.id.md": "5dc6b4fe892161c2abbb4683a0e5d4f185c15f838378c26cec3ea10a3e9e3584",
+    "index.ko.md": "fac1603fa3eefb70d13fc217fc61abad1fc5402cbce78d592cac78154380fdf2",
+    "index.pt.md": "770ab44260b1f38273e487393a350a3743e1eccf71c1b5434b110e60f386f75d",
+    "index.ru.md": "cebe656de7fc2e2da02be9a0ad7a8aff6c1178182be09edfc8dd16866ac6d539",
+    "index.zh-cn.md": "a9b1940da568008db1664c15dfc35977d7e74ddde80afd05413a9ca534154e89",
+    "index.zh-tw.md": "73fd40c829763af7a84a789d8dab69947d00af89637214fc1a2dda370539dfc6"
+  },
+  "buildVerification": {
+    "date": "2026-12-19",
+    "command": "hugo --contentDir .review-build-freewill-taxonomy-20261219/content --destination .review-build-freewill-taxonomy-20261219/public --cleanDestinationDir --minify",
+    "exitCode": 0,
+    "generatedLocalizedArticlePages": 13,
+    "renderedLocaleChecks": {
+      "ar": {
+        "section1ClassificationTableExcludesSpinoza": true,
+        "sharedSEPLinksPresent": true
+      },
+      "de": {
+        "section1ClassificationTableExcludesSpinoza": true,
+        "sharedSEPLinksPresent": true
+      },
+      "en": {
+        "section1ClassificationTableExcludesSpinoza": true,
+        "sharedSEPLinksPresent": true
+      },
+      "es": {
+        "section1ClassificationTableExcludesSpinoza": true,
+        "sharedSEPLinksPresent": true,
+        "section3KeyArgumentsAndNotationPresent": true,
+        "section3UniqueURLSetMatchesJapanese": true
+      },
+      "fr": {
+        "section1ClassificationTableExcludesSpinoza": true,
+        "sharedSEPLinksPresent": true,
+        "section3KeyArgumentsAndNotationPresent": true,
+        "section3UniqueURLSetMatchesJapanese": true
+      },
+      "hi": {
+        "section1ClassificationTableExcludesSpinoza": true,
+        "sharedSEPLinksPresent": true
+      },
+      "id": {
+        "section1ClassificationTableExcludesSpinoza": true,
+        "sharedSEPLinksPresent": true
+      },
+      "ko": {
+        "section1ClassificationTableExcludesSpinoza": true,
+        "sharedSEPLinksPresent": true
+      },
+      "ja": {
+        "section1ClassificationTableExcludesSpinoza": true,
+        "sharedSEPLinksPresent": true
+      },
+      "pt": {
+        "section1ClassificationTableExcludesSpinoza": true,
+        "sharedSEPLinksPresent": true
+      },
+      "ru": {
+        "section1ClassificationTableExcludesSpinoza": true,
+        "sharedSEPLinksPresent": true
+      },
+      "zh-cn": {
+        "section1ClassificationTableExcludesSpinoza": true,
+        "sharedSEPLinksPresent": true
+      },
+      "zh-tw": {
+        "section1ClassificationTableExcludesSpinoza": true,
+        "sharedSEPLinksPresent": true
+      }
+    },
+    "warnings": [
+      "Isolated article-slice build omits search/archive/JSON-home layouts; existing Portuguese theme translation warnings remain.",
+      "No browser visual/accessibility, full-site integration, publication, or post-publication checks."
+    ],
+    "staleAfterContentEdits": false,
+    "staleReason": null
+  },
+  "buildVerificationHistory": [
+    {
+      "date": "2026-12-19",
+      "command": "hugo --contentDir .review-build-freewill-section1-table-20261219/content --destination .review-build-freewill-section1-table-20261219/public --cleanDestinationDir --minify",
+      "exitCode": 0,
+      "generatedLocalizedArticlePages": 13,
+      "renderedLocaleChecks": {
+        "ja": {
+          "noteMarker": "用語上の注意",
+          "tableLabel": "Contemporary Compatibilism",
+          "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
+          "passed": true
+        },
+        "en": {
+          "noteMarker": "Terminology note",
+          "tableLabel": "Contemporary Compatibilism",
+          "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
+          "passed": true
+        },
+        "ar": {
+          "noteMarker": "تنبيه اصطلاحي",
+          "tableLabel": "التوافقية المعاصرة",
+          "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
+          "passed": true
+        },
+        "de": {
+          "noteMarker": "Begrifflicher Hinweis",
+          "tableLabel": "Zeitgenössischer Kompatibilismus",
+          "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
+          "passed": true
+        },
+        "es": {
+          "noteMarker": "Nota terminológica",
+          "tableLabel": "Compatibilismo contemporáneo",
+          "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
+          "passed": true
+        },
+        "fr": {
+          "noteMarker": "Précision terminologique",
+          "tableLabel": "Compatibilisme contemporain",
+          "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
+          "passed": true
+        },
+        "hi": {
+          "noteMarker": "पारिभाषिक स्पष्टता",
+          "tableLabel": "समकालीन संगततावाद",
+          "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
+          "passed": true
+        },
+        "id": {
+          "noteMarker": "Catatan istilah",
+          "tableLabel": "Kompatibilisme Kontemporer",
+          "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
+          "passed": true
+        },
+        "ko": {
+          "noteMarker": "용어상 주의",
+          "tableLabel": "현대적 양립론",
+          "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
+          "passed": true
+        },
+        "pt": {
+          "noteMarker": "Nota terminológica",
+          "tableLabel": "Compatibilismo contemporâneo",
+          "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
+          "passed": true
+        },
+        "ru": {
+          "noteMarker": "Терминологическое уточнение",
+          "tableLabel": "Современный компатибилизм",
+          "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
+          "passed": true
+        },
+        "zh-cn": {
+          "noteMarker": "术语说明",
+          "tableLabel": "当代相容论",
+          "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
+          "passed": true
+        },
+        "zh-tw": {
+          "noteMarker": "術語說明",
+          "tableLabel": "當代相容論",
+          "sepCompatibilismUrl": "https://plato.stanford.edu/entries/compatibilism/",
+          "passed": true
+        }
+      },
+      "warnings": [
+        "Isolated article-slice build omits search/archive/JSON-home layouts; existing Portuguese theme translation warnings remain.",
+        "No browser visual/accessibility, full-site integration, publication, or post-publication checks."
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "command": "hugo --contentDir .review-build-freewill-section1-table-20261219/content --destination .review-build-freewill-section1-table-20261219/public --cleanDestinationDir --minify",
+      "exitCode": 0,
+      "generatedLocalizedArticlePages": 13,
+      "renderedLocaleChecks": {
+        "ko": {
+          "completeP0Description": "10억 년 전)에 우주 전체가 가졌던 완전한 미시물리적 상태",
+          "strayJapaneseTextAbsent": true,
+          "passed": true
+        }
+      },
+      "articleRoutesPresent": 13,
+      "warnings": [
+        "Isolated article-slice build omits search/archive/JSON-home layouts; existing Portuguese theme translation warnings remain.",
+        "No browser visual/accessibility, full-site integration, publication, or post-publication checks."
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "command": "hugo --contentDir .review-build-freewill-taxonomy-20261219/content --destination .review-build-freewill-taxonomy-20261219/public --cleanDestinationDir --minify",
+      "exitCode": 0,
+      "generatedLocalizedArticlePages": 13,
+      "renderedLocaleChecks": {
+        "ar": {
+          "classificationTableExcludesSpinoza": true,
+          "sepFreeWillLinkPresent": true
+        },
+        "de": {
+          "classificationTableExcludesSpinoza": true,
+          "sepFreeWillLinkPresent": true
+        },
+        "en": {
+          "classificationTableExcludesSpinoza": true,
+          "sepFreeWillLinkPresent": true
+        },
+        "es": {
+          "classificationTableExcludesSpinoza": true,
+          "sepFreeWillLinkPresent": true
+        },
+        "fr": {
+          "classificationTableExcludesSpinoza": true,
+          "sepFreeWillLinkPresent": true
+        },
+        "hi": {
+          "classificationTableExcludesSpinoza": true,
+          "sepFreeWillLinkPresent": true
+        },
+        "id": {
+          "classificationTableExcludesSpinoza": true,
+          "sepFreeWillLinkPresent": true
+        },
+        "ko": {
+          "classificationTableExcludesSpinoza": true,
+          "sepFreeWillLinkPresent": true
+        },
+        "ja": {
+          "classificationTableExcludesSpinoza": true,
+          "sepFreeWillLinkPresent": true
+        },
+        "pt": {
+          "classificationTableExcludesSpinoza": true,
+          "sepFreeWillLinkPresent": true
+        },
+        "ru": {
+          "classificationTableExcludesSpinoza": true,
+          "sepFreeWillLinkPresent": true
+        },
+        "zh-cn": {
+          "classificationTableExcludesSpinoza": true,
+          "sepFreeWillLinkPresent": true
+        },
+        "zh-tw": {
+          "classificationTableExcludesSpinoza": true,
+          "sepFreeWillLinkPresent": true
+        }
+      },
+      "scope": "verified the revised section 1 taxonomy row and shared SEP Free Will link in all 13 rendered article pages; this does not verify the remaining article content or whole-site integration."
+    },
+    {
+      "date": "2026-12-19",
+      "command": "hugo --contentDir .review-build-freewill-taxonomy-20261219/content --destination .review-build-freewill-taxonomy-20261219/public --cleanDestinationDir --minify",
+      "exitCode": 0,
+      "generatedLocalizedArticlePages": 13,
+      "renderedLocaleChecks": {
+        "ar": {
+          "section1ClassificationTableExcludesSpinoza": true,
+          "section1And3SEPLinksPresent": true
+        },
+        "de": {
+          "section1ClassificationTableExcludesSpinoza": true,
+          "section1And3SEPLinksPresent": true
+        },
+        "en": {
+          "section1ClassificationTableExcludesSpinoza": true,
+          "section1And3SEPLinksPresent": true
+        },
+        "es": {
+          "section1ClassificationTableExcludesSpinoza": true,
+          "section1And3SEPLinksPresent": true
+        },
+        "fr": {
+          "section1ClassificationTableExcludesSpinoza": true,
+          "section1And3SEPLinksPresent": true
+        },
+        "hi": {
+          "section1ClassificationTableExcludesSpinoza": true,
+          "section1And3SEPLinksPresent": true
+        },
+        "id": {
+          "section1ClassificationTableExcludesSpinoza": true,
+          "section1And3SEPLinksPresent": true
+        },
+        "ko": {
+          "section1ClassificationTableExcludesSpinoza": true,
+          "section1And3SEPLinksPresent": true
+        },
+        "ja": {
+          "section1ClassificationTableExcludesSpinoza": true,
+          "section1And3SEPLinksPresent": true
+        },
+        "pt": {
+          "section1ClassificationTableExcludesSpinoza": true,
+          "section1And3SEPLinksPresent": true
+        },
+        "ru": {
+          "section1ClassificationTableExcludesSpinoza": true,
+          "section1And3SEPLinksPresent": true
+        },
+        "zh-cn": {
+          "section1ClassificationTableExcludesSpinoza": true,
+          "section1And3SEPLinksPresent": true
+        },
+        "zh-tw": {
+          "section1ClassificationTableExcludesSpinoza": true,
+          "section1And3SEPLinksPresent": true
+        }
+      },
+      "scope": "verified the section 1 classification table and shared SEP links in all 13 rendered pages after the Section 3 edits; remaining content and site-wide checks are incomplete."
+    },
+    {
+      "date": "2026-12-19",
+      "command": "hugo --contentDir .review-build-freewill-taxonomy-20261219/content --destination .review-build-freewill-taxonomy-20261219/public --cleanDestinationDir --minify",
+      "exitCode": 0,
+      "generatedLocalizedArticlePages": 13,
+      "renderedLocaleChecks": {
+        "ar": {
+          "section1ClassificationTableExcludesSpinoza": true,
+          "sharedSEPLinksPresent": true
+        },
+        "de": {
+          "section1ClassificationTableExcludesSpinoza": true,
+          "sharedSEPLinksPresent": true
+        },
+        "en": {
+          "section1ClassificationTableExcludesSpinoza": true,
+          "sharedSEPLinksPresent": true
+        },
+        "es": {
+          "section1ClassificationTableExcludesSpinoza": true,
+          "sharedSEPLinksPresent": true,
+          "section3KeyArgumentsAndNotationPresent": true,
+          "section3UniqueURLSetMatchesJapanese": true
+        },
+        "fr": {
+          "section1ClassificationTableExcludesSpinoza": true,
+          "sharedSEPLinksPresent": true,
+          "section3KeyArgumentsAndNotationPresent": true,
+          "section3UniqueURLSetMatchesJapanese": true
+        },
+        "hi": {
+          "section1ClassificationTableExcludesSpinoza": true,
+          "sharedSEPLinksPresent": true
+        },
+        "id": {
+          "section1ClassificationTableExcludesSpinoza": true,
+          "sharedSEPLinksPresent": true
+        },
+        "ko": {
+          "section1ClassificationTableExcludesSpinoza": true,
+          "sharedSEPLinksPresent": true
+        },
+        "ja": {
+          "section1ClassificationTableExcludesSpinoza": true,
+          "sharedSEPLinksPresent": true
+        },
+        "pt": {
+          "section1ClassificationTableExcludesSpinoza": true,
+          "sharedSEPLinksPresent": true
+        },
+        "ru": {
+          "section1ClassificationTableExcludesSpinoza": true,
+          "sharedSEPLinksPresent": true
+        },
+        "zh-cn": {
+          "section1ClassificationTableExcludesSpinoza": true,
+          "sharedSEPLinksPresent": true
+        },
+        "zh-tw": {
+          "section1ClassificationTableExcludesSpinoza": true,
+          "sharedSEPLinksPresent": true
+        }
+      },
+      "scope": "all 13 article pages generated; Section 1 table/SEP links verified throughout; Spanish and French Section 3 notation, arguments, citations, and URL parity verified."
+    }
+  ]
 }

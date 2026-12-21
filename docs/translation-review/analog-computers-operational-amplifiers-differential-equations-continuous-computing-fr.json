@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/analog-computers-operational-amplifiers-differential-equations-continuous-computing/index.fr.md": {
+      "source": "post/analog-computers-operational-amplifiers-differential-equations-continuous-computing/index.ja.md",
+      "sourceHash": "1efc7e026408df4db6d2b2d8825ae8807522f5504846e8c52bfd1534bc8f3451",
+      "translationHash": "102255e0f27629def7f685743f0520b3df061e93f1b3ce0c21c6881f3f311edf",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "La traduction française a été comparée à l’original japonais. Les chapitres hybride Apollo, précision/bruit, calcul analogique moderne et conclusion ont été complétés.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Les huit chapitres et 20 titres ont été confrontés : calcul mécanique, AOP, méthode Bootstrap, mise à l’échelle, bruit et précision, ordinateurs hybrides Apollo, IA/calcul en mémoire/photonique/neuromorphique, conclusion. La version initiale résumait Apollo en une phrase et fusionnait les sujets modernes ; les sections manquantes et leurs explications centrales ont été ajoutées."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Vérification contextuelle de masse virtuelle, intégrateur, rétroaction Bootstrap, mise à l’échelle, bruits Johnson-Nyquist/de grenaille/flicker, dérive d’offset, ENOB, calculateur hybride, goulot de von Neumann, memristor crossbar, photonique, puce neuromorphique, Neural ODE et machine d’Ising. Les sigles techniques sont conservés avec leur contexte français."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Vérification des relations d’intégration mécanique, gain et masse virtuelle de l’AOP, sommateur/intégrateur, oscillateur amorti et conditions initiales, dérivée d’ordre maximal, identité quarter-square, bruit thermique/de grenaille, dérive, ENOB/SNR et coût de précision, MVM, loi d’Ohm et somme de Kirchhoff. L’original comporte 13 blocs d’équations display et le français 8 ; les autres relations sont présentées en ligne. Aucun coefficient ou rapport source manquant."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Les trois diagrammes Mermaid ont été comparés : machine mécanique, boucle Bootstrap, réseau crossbar ; formes 18/8/6, 8/1/7 et 8/4/3 (lignes/nœuds/arêtes). Le crossbar manquant a été ajouté. Aucun code exécutable."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "L’original japonais et la traduction française ne contiennent ni liens Markdown ni bibliographie."
+        }
+      },
+      "limitations": [
+        "Relecture effectuée par Codex comme IA ; elle ne remplace pas une révision humaine par un francophone natif ou un spécialiste du calcul analogique.",
+        "Les affirmations historiques et scientifiques non référencées ont été comparées à l’original, sans vérification externe indépendante.",
+        "La compilation Hugo et la validation multilingue ont réussi : 324 pages, hreflang uniques/réciproques et URL de barre latérale cohérentes. Aucune publication ni vérification publique n’a eu lieu ; trois langues de cet article et le reste du site restent à revoir."
+      ]
+    }
+  }
+}

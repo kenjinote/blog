@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-linus-torvalds/index.pt.md": {
+      "source": "post/biography-linus-torvalds/index.md",
+      "sourceHash": "df2bb3bb5a1bc2d93652d5bc675f953e5a70a7abe541568987ac541a8a33f0ea",
+      "translationHash": "d8eebb738cc058f7ebf51ca78c37744cdd300bcb45584769b802be814805c318",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all prose sections, chronology, named people and technologies, quotations, and the complete conceptual Mermaid diagram with Japanese."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Linux/Git and version-control terminology, MINIX, GPL, BitKeeper, pragmatism and translated autobiography title."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, formulas or derivations appear; mathematics is discussed as part of Torvalds’s background."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The single Mermaid diagram is conceptual; no executable code samples are included."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither the Japanese source nor this translation has Markdown links; the conceptual Mermaid diagram contains no hyperlinks."
+        }
+      },
+      "summary": "Reviewed the complete Portuguese article and conceptual diagram against Japanese. Replaced an awkward rendering of Git’s performance characteristic; no other verified translation defect was found.",
+      "limitations": [
+        "AI-only translation review; no independent native-speaker or Linux/Git history specialist review.",
+        "Technical claims in the Japanese source were compared for translation fidelity, not independently fact-checked.",
+        "Public rendering and external-link verification remain pending."
+      ]
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-konosuke-matsushita/index.de.md": {
+      "source": "post/biography-konosuke-matsushita/index.md",
+      "sourceHash": "9ee17ed1491e131955ca542421c7e2612e95d1c432195e9266763b2eb4d6320c",
+      "translationHash": "c6231f85d010818189d440112cb62e7c71453c98bef68c1bf3ef0fad9010dcbe",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections and the conceptual diagram against the Japanese source; chronology, product/company milestones, postwar purge appeal, and philosophy are preserved."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Improved German rendering of the Shōwa-era economic crisis, the socially oriented industrial mission, double socket product, and the book title."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical derivations appear."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The Mermaid diagram is conceptual; no executable code appears."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither edition contains inline links, so there are no translation targets to compare."
+        }
+      },
+      "summary": "Reviewed and edited German phrasing for historically meaningful terms and compared the complete edition to the Japanese source.",
+      "limitations": [
+        "AI-only review; no independent German native-speaker or Matsushita historian review.",
+        "Public rendering and external verification remain pending."
+      ]
+    }
+  }
+}

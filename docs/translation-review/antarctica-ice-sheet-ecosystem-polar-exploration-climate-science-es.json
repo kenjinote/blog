@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/antarctica-ice-sheet-ecosystem-polar-exploration-climate-science/index.es.md": {
+      "source": "post/antarctica-ice-sheet-ecosystem-polar-exploration-climate-science/index.ja.md",
+      "sourceHash": "ed08cf1a246b66542ca45190fd87a095ea7e2c74d13b90c85487c59a3300fd39",
+      "translationHash": "f044a0856e7bba80c191f65b10238a61e3a58ad059c761c2c98ca5c1e07150fc",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "La traducción española se completó y cotejó en sus nueve secciones. Se incorporaron los datos cuantitativos y temas ausentes, y se alinearon las ocho fórmulas y los siete diagramas con el original japonés.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Comparadas las nueve secciones y 26 títulos: estructura de las capas, flujo, MISI, Vostok, AABW, exploración, paleoclima, CDW/MICI y conclusión. Se completaron los capítulos ausentes, los datos de expedición y océano, y se presentaron las afirmaciones MICI como hipótesis debatidas."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Verificados EAIS/WAIS/APIS, ley de Glen, SIA, línea de apoyo, MISI/MICI, hielo de acreción, HSSW, AABW, CDW, VSMOW, ciclos de Milankovitch y Tratado Antártico."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Cotejadas las ocho ecuaciones mostradas y los valores del original: equivalentes de 52 m y 5,3 m, 40 MPa, 3.750 m, HSSW a −1,9 °C y >34,7 PSU, densidad AABW >27,88 kg/m³, descenso regional >30 %, registro EPICA/Dome Fuji y CO₂ de 180–280 ppm frente a >420 ppm."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Revisados los siete diagramas Mermaid y sus entidades, secuencias y relaciones para las capas, flujo, MISI, Vostok, AABW, expediciones y núcleos de hielo. No hay código ejecutable."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "El original japonés y la traducción española no contienen enlaces Markdown."
+        }
+      },
+      "limitations": [
+        "Revisión realizada por Codex como IA, sin revisión humana de un editor hispanohablante o especialista en glaciología.",
+        "Las afirmaciones científicas e históricas se cotejaron con el texto japonés, sin verificación independiente mediante fuentes externas.",
+        "El sitio no se ha publicado; seis idiomas de este artículo y la cola global siguen pendientes."
+      ]
+    }
+  }
+}

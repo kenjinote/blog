@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/liouville/index.ar.md": {
+      "source": "post/liouville/index.md",
+      "sourceHash": "000e814a5968d6b0d735a7bebb751687e6396325420659e3d0bb801939ca7e5b",
+      "translationHash": "ad0ca71ee85b393f4ef8191f21ef0afc4151e0ca5cd2e955c61bc272f7e17199",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で生涯、ガロア論文の刊行、超越数の発見時期を照合。1844年の結果と1851年の十進例を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "整関数、有界性、代数的無理数、スツルム＝リューヴィル問題を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "有界整関数の定理、階乗位置の十進展開、近似下界と固有値方程式を照合。近似下界の次数と定数を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。ガロア論文の図を年代に沿って修正し、13版で表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutorの伝記とEncyclopedia of Mathematicsの定理解説を参照。"
+        }
+      },
+      "summary": "幼少期とガロア論文の刊行経緯を修正し、超越数の発表時期と近似定理の下界を明記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/liouville/index.de.md": {
+      "source": "post/liouville/index.md",
+      "sourceHash": "000e814a5968d6b0d735a7bebb751687e6396325420659e3d0bb801939ca7e5b",
+      "translationHash": "1e4ea6d6e76eff3b9a9d001cb06652b9dd7679af2cc85dc486bbc710fe7c67aa",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で生涯、ガロア論文の刊行、超越数の発見時期を照合。1844年の結果と1851年の十進例を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "整関数、有界性、代数的無理数、スツルム＝リューヴィル問題を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "有界整関数の定理、階乗位置の十進展開、近似下界と固有値方程式を照合。近似下界の次数と定数を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。ガロア論文の図を年代に沿って修正し、13版で表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutorの伝記とEncyclopedia of Mathematicsの定理解説を参照。"
+        }
+      },
+      "summary": "幼少期とガロア論文の刊行経緯を修正し、超越数の発表時期と近似定理の下界を明記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/liouville/index.en.md": {
+      "source": "post/liouville/index.md",
+      "sourceHash": "000e814a5968d6b0d735a7bebb751687e6396325420659e3d0bb801939ca7e5b",
+      "translationHash": "991fa9353124b413ae84031a288b60374a9194acc50eb7647df442513bdc2981",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で生涯、ガロア論文の刊行、超越数の発見時期を照合。1844年の結果と1851年の十進例を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "整関数、有界性、代数的無理数、スツルム＝リューヴィル問題を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "有界整関数の定理、階乗位置の十進展開、近似下界と固有値方程式を照合。近似下界の次数と定数を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。ガロア論文の図を年代に沿って修正し、13版で表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutorの伝記とEncyclopedia of Mathematicsの定理解説を参照。"
+        }
+      },
+      "summary": "幼少期とガロア論文の刊行経緯を修正し、超越数の発表時期と近似定理の下界を明記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/liouville/index.es.md": {
+      "source": "post/liouville/index.md",
+      "sourceHash": "000e814a5968d6b0d735a7bebb751687e6396325420659e3d0bb801939ca7e5b",
+      "translationHash": "f906d97a285898061bcefc775a7e33c6f4448f2801f39fa84e4b563328450eea",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で生涯、ガロア論文の刊行、超越数の発見時期を照合。1844年の結果と1851年の十進例を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "整関数、有界性、代数的無理数、スツルム＝リューヴィル問題を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "有界整関数の定理、階乗位置の十進展開、近似下界と固有値方程式を照合。近似下界の次数と定数を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。ガロア論文の図を年代に沿って修正し、13版で表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutorの伝記とEncyclopedia of Mathematicsの定理解説を参照。"
+        }
+      },
+      "summary": "幼少期とガロア論文の刊行経緯を修正し、超越数の発表時期と近似定理の下界を明記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/liouville/index.fr.md": {
+      "source": "post/liouville/index.md",
+      "sourceHash": "000e814a5968d6b0d735a7bebb751687e6396325420659e3d0bb801939ca7e5b",
+      "translationHash": "03a5ca142a8065abebba4d876811f4bc12fc1f3520803552cf9827795c594172",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で生涯、ガロア論文の刊行、超越数の発見時期を照合。1844年の結果と1851年の十進例を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "整関数、有界性、代数的無理数、スツルム＝リューヴィル問題を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "有界整関数の定理、階乗位置の十進展開、近似下界と固有値方程式を照合。近似下界の次数と定数を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。ガロア論文の図を年代に沿って修正し、13版で表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutorの伝記とEncyclopedia of Mathematicsの定理解説を参照。"
+        }
+      },
+      "summary": "幼少期とガロア論文の刊行経緯を修正し、超越数の発表時期と近似定理の下界を明記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/liouville/index.hi.md": {
+      "source": "post/liouville/index.md",
+      "sourceHash": "000e814a5968d6b0d735a7bebb751687e6396325420659e3d0bb801939ca7e5b",
+      "translationHash": "c089cb99b9f0a8f0f73d659cef55babf294e23f94e927f12e201c6b583a21e05",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で生涯、ガロア論文の刊行、超越数の発見時期を照合。1844年の結果と1851年の十進例を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "整関数、有界性、代数的無理数、スツルム＝リューヴィル問題を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "有界整関数の定理、階乗位置の十進展開、近似下界と固有値方程式を照合。近似下界の次数と定数を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。ガロア論文の図を年代に沿って修正し、13版で表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutorの伝記とEncyclopedia of Mathematicsの定理解説を参照。"
+        }
+      },
+      "summary": "幼少期とガロア論文の刊行経緯を修正し、超越数の発表時期と近似定理の下界を明記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/liouville/index.id.md": {
+      "source": "post/liouville/index.md",
+      "sourceHash": "000e814a5968d6b0d735a7bebb751687e6396325420659e3d0bb801939ca7e5b",
+      "translationHash": "388482a5a1e5d1141d262f43f24b3abd2529e674973992019e60e8b8017c3fa5",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で生涯、ガロア論文の刊行、超越数の発見時期を照合。1844年の結果と1851年の十進例を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "整関数、有界性、代数的無理数、スツルム＝リューヴィル問題を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "有界整関数の定理、階乗位置の十進展開、近似下界と固有値方程式を照合。近似下界の次数と定数を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。ガロア論文の図を年代に沿って修正し、13版で表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutorの伝記とEncyclopedia of Mathematicsの定理解説を参照。"
+        }
+      },
+      "summary": "幼少期とガロア論文の刊行経緯を修正し、超越数の発表時期と近似定理の下界を明記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/liouville/index.ko.md": {
+      "source": "post/liouville/index.md",
+      "sourceHash": "000e814a5968d6b0d735a7bebb751687e6396325420659e3d0bb801939ca7e5b",
+      "translationHash": "44422c9afc40e557e530cbbc1913666047931c7020c4febf017e216218ed0ac1",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で生涯、ガロア論文の刊行、超越数の発見時期を照合。1844年の結果と1851年の十進例を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "整関数、有界性、代数的無理数、スツルム＝リューヴィル問題を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "有界整関数の定理、階乗位置の十進展開、近似下界と固有値方程式を照合。近似下界の次数と定数を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。ガロア論文の図を年代に沿って修正し、13版で表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutorの伝記とEncyclopedia of Mathematicsの定理解説を参照。"
+        }
+      },
+      "summary": "幼少期とガロア論文の刊行経緯を修正し、超越数の発表時期と近似定理の下界を明記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/liouville/index.pt.md": {
+      "source": "post/liouville/index.md",
+      "sourceHash": "000e814a5968d6b0d735a7bebb751687e6396325420659e3d0bb801939ca7e5b",
+      "translationHash": "0227c6b469ece13a06c3aa80e270ec339f8edd84e3104430321070c0f750efca",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で生涯、ガロア論文の刊行、超越数の発見時期を照合。1844年の結果と1851年の十進例を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "整関数、有界性、代数的無理数、スツルム＝リューヴィル問題を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "有界整関数の定理、階乗位置の十進展開、近似下界と固有値方程式を照合。近似下界の次数と定数を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。ガロア論文の図を年代に沿って修正し、13版で表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutorの伝記とEncyclopedia of Mathematicsの定理解説を参照。"
+        }
+      },
+      "summary": "幼少期とガロア論文の刊行経緯を修正し、超越数の発表時期と近似定理の下界を明記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/liouville/index.ru.md": {
+      "source": "post/liouville/index.md",
+      "sourceHash": "000e814a5968d6b0d735a7bebb751687e6396325420659e3d0bb801939ca7e5b",
+      "translationHash": "861669660f27740775e17563aa1be540289e298035add3f13e8d68924d69b735",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で生涯、ガロア論文の刊行、超越数の発見時期を照合。1844年の結果と1851年の十進例を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "整関数、有界性、代数的無理数、スツルム＝リューヴィル問題を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "有界整関数の定理、階乗位置の十進展開、近似下界と固有値方程式を照合。近似下界の次数と定数を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。ガロア論文の図を年代に沿って修正し、13版で表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutorの伝記とEncyclopedia of Mathematicsの定理解説を参照。"
+        }
+      },
+      "summary": "幼少期とガロア論文の刊行経緯を修正し、超越数の発表時期と近似定理の下界を明記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/liouville/index.zh-cn.md": {
+      "source": "post/liouville/index.md",
+      "sourceHash": "000e814a5968d6b0d735a7bebb751687e6396325420659e3d0bb801939ca7e5b",
+      "translationHash": "bf4816b3e15abfa5aeb6e7b826bd9185e0f3cb33bd55138915a2d61b3832787d",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で生涯、ガロア論文の刊行、超越数の発見時期を照合。1844年の結果と1851年の十進例を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "整関数、有界性、代数的無理数、スツルム＝リューヴィル問題を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "有界整関数の定理、階乗位置の十進展開、近似下界と固有値方程式を照合。近似下界の次数と定数を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。ガロア論文の図を年代に沿って修正し、13版で表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutorの伝記とEncyclopedia of Mathematicsの定理解説を参照。"
+        }
+      },
+      "summary": "幼少期とガロア論文の刊行経緯を修正し、超越数の発表時期と近似定理の下界を明記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/liouville/index.zh-tw.md": {
+      "source": "post/liouville/index.md",
+      "sourceHash": "000e814a5968d6b0d735a7bebb751687e6396325420659e3d0bb801939ca7e5b",
+      "translationHash": "dc8b0b51ae08ae3b1c390a6e0deda41e2dc515cf9a23abb8a309fd756314ad17",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で生涯、ガロア論文の刊行、超越数の発見時期を照合。1844年の結果と1851年の十進例を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "整関数、有界性、代数的無理数、スツルム＝リューヴィル問題を確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "有界整関数の定理、階乗位置の十進展開、近似下界と固有値方程式を照合。近似下界の次数と定数を追加。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。ガロア論文の図を年代に沿って修正し、13版で表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutorの伝記とEncyclopedia of Mathematicsの定理解説を参照。"
+        }
+      },
+      "summary": "幼少期とガロア論文の刊行経緯を修正し、超越数の発表時期と近似定理の下界を明記。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    }
+  }
+}

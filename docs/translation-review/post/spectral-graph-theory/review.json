@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/spectral-graph-theory/index.ar.md": {
+      "source": "post/spectral-graph-theory/index.md",
+      "sourceHash": "e154af74647eafa546bfe17cd067a89a7298b350545576b0d4ed1c9086f71a1a",
+      "translationHash": "d510e08b0008e9364635f76ef13e9342a44977c1bd385eb0b58c0875f71d67e4",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳のラプラシアン、連結性、分割、PageRankの主要な説明を照合。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "非正規化ラプラシアン、Fiedlerベクトル、辺境界、定常分布を区別し、定義の前提を明示。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "零固有値の重複度、熱拡散の減衰、Cheeger不等式の定義、出次数0の処理、0<d<1の条件を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のNetworkX・SciPy・Matplotlib例を実行。重みなしラプラシアンと頂点順序を明示。固有対の残差とPageRankの行き止まり処理を数値検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "20件のサイト内リンクが全体ビルドに存在することを確認。NetworkXとウォータールー大学の追加リンクはHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "固有値と分割の保証範囲、熱拡散、PageRankの行き止まり処理を明確化。Python例の重みと頂点順を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査。公開後確認は未実施。"
+      ]
+    },
+    "post/spectral-graph-theory/index.de.md": {
+      "source": "post/spectral-graph-theory/index.md",
+      "sourceHash": "e154af74647eafa546bfe17cd067a89a7298b350545576b0d4ed1c9086f71a1a",
+      "translationHash": "5db2aa553e53e6fb7ffc4b5717d7b25aa2f2669acd48e24a434ac63947525bff",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳のラプラシアン、連結性、分割、PageRankの主要な説明を照合。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "非正規化ラプラシアン、Fiedlerベクトル、辺境界、定常分布を区別し、定義の前提を明示。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "零固有値の重複度、熱拡散の減衰、Cheeger不等式の定義、出次数0の処理、0<d<1の条件を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のNetworkX・SciPy・Matplotlib例を実行。重みなしラプラシアンと頂点順序を明示。固有対の残差とPageRankの行き止まり処理を数値検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "20件のサイト内リンクが全体ビルドに存在することを確認。NetworkXとウォータールー大学の追加リンクはHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "固有値と分割の保証範囲、熱拡散、PageRankの行き止まり処理を明確化。Python例の重みと頂点順を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査。公開後確認は未実施。"
+      ]
+    },
+    "post/spectral-graph-theory/index.en.md": {
+      "source": "post/spectral-graph-theory/index.md",
+      "sourceHash": "e154af74647eafa546bfe17cd067a89a7298b350545576b0d4ed1c9086f71a1a",
+      "translationHash": "32d3262e919df9a5494eac4371a785c85f66bccb813f9485f68afa7759313fb2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳のラプラシアン、連結性、分割、PageRankの主要な説明を照合。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "非正規化ラプラシアン、Fiedlerベクトル、辺境界、定常分布を区別し、定義の前提を明示。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "零固有値の重複度、熱拡散の減衰、Cheeger不等式の定義、出次数0の処理、0<d<1の条件を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のNetworkX・SciPy・Matplotlib例を実行。重みなしラプラシアンと頂点順序を明示。固有対の残差とPageRankの行き止まり処理を数値検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "20件のサイト内リンクが全体ビルドに存在することを確認。NetworkXとウォータールー大学の追加リンクはHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "固有値と分割の保証範囲、熱拡散、PageRankの行き止まり処理を明確化。Python例の重みと頂点順を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査。公開後確認は未実施。"
+      ]
+    },
+    "post/spectral-graph-theory/index.es.md": {
+      "source": "post/spectral-graph-theory/index.md",
+      "sourceHash": "e154af74647eafa546bfe17cd067a89a7298b350545576b0d4ed1c9086f71a1a",
+      "translationHash": "d9a5a595df41059313c51ddb8e8720c148e01288743ffd682cb3f4c540d827ae",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳のラプラシアン、連結性、分割、PageRankの主要な説明を照合。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "非正規化ラプラシアン、Fiedlerベクトル、辺境界、定常分布を区別し、定義の前提を明示。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "零固有値の重複度、熱拡散の減衰、Cheeger不等式の定義、出次数0の処理、0<d<1の条件を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のNetworkX・SciPy・Matplotlib例を実行。重みなしラプラシアンと頂点順序を明示。固有対の残差とPageRankの行き止まり処理を数値検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "20件のサイト内リンクが全体ビルドに存在することを確認。NetworkXとウォータールー大学の追加リンクはHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "固有値と分割の保証範囲、熱拡散、PageRankの行き止まり処理を明確化。Python例の重みと頂点順を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査。公開後確認は未実施。"
+      ]
+    },
+    "post/spectral-graph-theory/index.fr.md": {
+      "source": "post/spectral-graph-theory/index.md",
+      "sourceHash": "e154af74647eafa546bfe17cd067a89a7298b350545576b0d4ed1c9086f71a1a",
+      "translationHash": "5a06bf4b2b28d0f6c3686fabcf3a6453e2f3dff80313a137a398f1a856dc4222",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳のラプラシアン、連結性、分割、PageRankの主要な説明を照合。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "非正規化ラプラシアン、Fiedlerベクトル、辺境界、定常分布を区別し、定義の前提を明示。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "零固有値の重複度、熱拡散の減衰、Cheeger不等式の定義、出次数0の処理、0<d<1の条件を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のNetworkX・SciPy・Matplotlib例を実行。重みなしラプラシアンと頂点順序を明示。固有対の残差とPageRankの行き止まり処理を数値検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "20件のサイト内リンクが全体ビルドに存在することを確認。NetworkXとウォータールー大学の追加リンクはHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "固有値と分割の保証範囲、熱拡散、PageRankの行き止まり処理を明確化。Python例の重みと頂点順を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査。公開後確認は未実施。"
+      ]
+    },
+    "post/spectral-graph-theory/index.hi.md": {
+      "source": "post/spectral-graph-theory/index.md",
+      "sourceHash": "e154af74647eafa546bfe17cd067a89a7298b350545576b0d4ed1c9086f71a1a",
+      "translationHash": "dd81b051984f81d31198fa0dfbbfeeb81d721d7b583dce1eff3f626326c0a116",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳のラプラシアン、連結性、分割、PageRankの主要な説明を照合。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "非正規化ラプラシアン、Fiedlerベクトル、辺境界、定常分布を区別し、定義の前提を明示。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "零固有値の重複度、熱拡散の減衰、Cheeger不等式の定義、出次数0の処理、0<d<1の条件を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のNetworkX・SciPy・Matplotlib例を実行。重みなしラプラシアンと頂点順序を明示。固有対の残差とPageRankの行き止まり処理を数値検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "20件のサイト内リンクが全体ビルドに存在することを確認。NetworkXとウォータールー大学の追加リンクはHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "固有値と分割の保証範囲、熱拡散、PageRankの行き止まり処理を明確化。Python例の重みと頂点順を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査。公開後確認は未実施。"
+      ]
+    },
+    "post/spectral-graph-theory/index.id.md": {
+      "source": "post/spectral-graph-theory/index.md",
+      "sourceHash": "e154af74647eafa546bfe17cd067a89a7298b350545576b0d4ed1c9086f71a1a",
+      "translationHash": "f541f45febe24a7e1e20e9962f3c7110ac63ece36f05770d2c2070d296ab45aa",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳のラプラシアン、連結性、分割、PageRankの主要な説明を照合。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "非正規化ラプラシアン、Fiedlerベクトル、辺境界、定常分布を区別し、定義の前提を明示。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "零固有値の重複度、熱拡散の減衰、Cheeger不等式の定義、出次数0の処理、0<d<1の条件を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のNetworkX・SciPy・Matplotlib例を実行。重みなしラプラシアンと頂点順序を明示。固有対の残差とPageRankの行き止まり処理を数値検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "20件のサイト内リンクが全体ビルドに存在することを確認。NetworkXとウォータールー大学の追加リンクはHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "固有値と分割の保証範囲、熱拡散、PageRankの行き止まり処理を明確化。Python例の重みと頂点順を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査。公開後確認は未実施。"
+      ]
+    },
+    "post/spectral-graph-theory/index.ko.md": {
+      "source": "post/spectral-graph-theory/index.md",
+      "sourceHash": "e154af74647eafa546bfe17cd067a89a7298b350545576b0d4ed1c9086f71a1a",
+      "translationHash": "1f9c962deae233fafd54c01f2cf41753a01fe62baf4c66b6e1ada98d3f7725af",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳のラプラシアン、連結性、分割、PageRankの主要な説明を照合。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "非正規化ラプラシアン、Fiedlerベクトル、辺境界、定常分布を区別し、定義の前提を明示。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "零固有値の重複度、熱拡散の減衰、Cheeger不等式の定義、出次数0の処理、0<d<1の条件を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のNetworkX・SciPy・Matplotlib例を実行。重みなしラプラシアンと頂点順序を明示。固有対の残差とPageRankの行き止まり処理を数値検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "20件のサイト内リンクが全体ビルドに存在することを確認。NetworkXとウォータールー大学の追加リンクはHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "固有値と分割の保証範囲、熱拡散、PageRankの行き止まり処理を明確化。Python例の重みと頂点順を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査。公開後確認は未実施。"
+      ]
+    },
+    "post/spectral-graph-theory/index.pt.md": {
+      "source": "post/spectral-graph-theory/index.md",
+      "sourceHash": "e154af74647eafa546bfe17cd067a89a7298b350545576b0d4ed1c9086f71a1a",
+      "translationHash": "903009651b43e095920bd91ad374a5c85b8c4ab53f5007b8736d1d9fb8d10c71",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳のラプラシアン、連結性、分割、PageRankの主要な説明を照合。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "非正規化ラプラシアン、Fiedlerベクトル、辺境界、定常分布を区別し、定義の前提を明示。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "零固有値の重複度、熱拡散の減衰、Cheeger不等式の定義、出次数0の処理、0<d<1の条件を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のNetworkX・SciPy・Matplotlib例を実行。重みなしラプラシアンと頂点順序を明示。固有対の残差とPageRankの行き止まり処理を数値検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "20件のサイト内リンクが全体ビルドに存在することを確認。NetworkXとウォータールー大学の追加リンクはHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "固有値と分割の保証範囲、熱拡散、PageRankの行き止まり処理を明確化。Python例の重みと頂点順を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査。公開後確認は未実施。"
+      ]
+    },
+    "post/spectral-graph-theory/index.ru.md": {
+      "source": "post/spectral-graph-theory/index.md",
+      "sourceHash": "e154af74647eafa546bfe17cd067a89a7298b350545576b0d4ed1c9086f71a1a",
+      "translationHash": "0d2e16967ddb59d25418fe970403d61c8c051c0b64652231f9dd096525ab0d66",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳のラプラシアン、連結性、分割、PageRankの主要な説明を照合。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "非正規化ラプラシアン、Fiedlerベクトル、辺境界、定常分布を区別し、定義の前提を明示。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "零固有値の重複度、熱拡散の減衰、Cheeger不等式の定義、出次数0の処理、0<d<1の条件を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のNetworkX・SciPy・Matplotlib例を実行。重みなしラプラシアンと頂点順序を明示。固有対の残差とPageRankの行き止まり処理を数値検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "20件のサイト内リンクが全体ビルドに存在することを確認。NetworkXとウォータールー大学の追加リンクはHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "固有値と分割の保証範囲、熱拡散、PageRankの行き止まり処理を明確化。Python例の重みと頂点順を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査。公開後確認は未実施。"
+      ]
+    },
+    "post/spectral-graph-theory/index.zh-cn.md": {
+      "source": "post/spectral-graph-theory/index.md",
+      "sourceHash": "e154af74647eafa546bfe17cd067a89a7298b350545576b0d4ed1c9086f71a1a",
+      "translationHash": "b1411893946e4f166c021532eea27db6e53f0ff32ee417f8f5f3e0072bbb0243",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳のラプラシアン、連結性、分割、PageRankの主要な説明を照合。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "非正規化ラプラシアン、Fiedlerベクトル、辺境界、定常分布を区別し、定義の前提を明示。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "零固有値の重複度、熱拡散の減衰、Cheeger不等式の定義、出次数0の処理、0<d<1の条件を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のNetworkX・SciPy・Matplotlib例を実行。重みなしラプラシアンと頂点順序を明示。固有対の残差とPageRankの行き止まり処理を数値検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "20件のサイト内リンクが全体ビルドに存在することを確認。NetworkXとウォータールー大学の追加リンクはHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "固有値と分割の保証範囲、熱拡散、PageRankの行き止まり処理を明確化。Python例の重みと頂点順を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査。公開後確認は未実施。"
+      ]
+    },
+    "post/spectral-graph-theory/index.zh-tw.md": {
+      "source": "post/spectral-graph-theory/index.md",
+      "sourceHash": "e154af74647eafa546bfe17cd067a89a7298b350545576b0d4ed1c9086f71a1a",
+      "translationHash": "dc3e710c2568a7b67bc852ec8ca3987bf843a29889ab708e7bd22e40e405e5f5",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳のラプラシアン、連結性、分割、PageRankの主要な説明を照合。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "非正規化ラプラシアン、Fiedlerベクトル、辺境界、定常分布を区別し、定義の前提を明示。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "零固有値の重複度、熱拡散の減衰、Cheeger不等式の定義、出次数0の処理、0<d<1の条件を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のNetworkX・SciPy・Matplotlib例を実行。重みなしラプラシアンと頂点順序を明示。固有対の残差とPageRankの行き止まり処理を数値検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "20件のサイト内リンクが全体ビルドに存在することを確認。NetworkXとウォータールー大学の追加リンクはHTTP 200。13版をEdgeで描画。"
+        }
+      },
+      "summary": "固有値と分割の保証範囲、熱拡散、PageRankの行き止まり処理を明確化。Python例の重みと頂点順を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査。公開後確認は未実施。"
+      ]
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-claude-shannon/index.id.md": {
+      "source": "post/biography-claude-shannon/index.md",
+      "sourceHash": "e6927b27678b25f14ebe367c051c7a79ea975cab9aeabf79f2b78d432de03ea0",
+      "translationHash": "a9582b8c4934a9d1d131a7420def3360bb7ef7143682be407575a83f065054b1",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Japanese source and all twelve existing translations. Corrected the thesis timeline, sole-genius framing, unsupported Turing conversation, WWII work, scope of the communication model, later career and unsupported claim about awareness of the internet; aligned all editions on core facts."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed localized names and consistent use of Boolean algebra, relays/switching circuits, information theory, bit, entropy, channel capacity, perfect secrecy, one-time pad, Theseus, and the named Shannon papers."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the entropy formula H(X)=-sum p(x) log2 p(x), discrete memoryless channel capacity C=max I(X;Y), the asymptotic block-error statement, and dates 1937, 1938, 1940, 1945, 1948, 1949, 1956, and 1958–1978. KaTeX output was present in all 13 rendered editions."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code examples occur. The two Mermaid diagrams in every edition were retained and rendered to SVG on all 13 article pages."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed seven distinct source links present in all 13 editions: MIT, the 1938 IEEE paper record, Shannon 1948 and 1949 papers, the Library of Congress finding aid, and the 1950 chess paper DOI. Recorded automated HTTP results in biography-claude-shannon-progress.json; IEEE/DOI publisher access controls may return 202/403 to automated requests, while bibliographic records were confirmed in web search/open. No internal article links were present."
+        }
+      },
+      "summary": "AI proofreading of the complete id edition against the complete Japanese source. Corrected the biography chronology, cryptography conditions, attribution of “bit,” mathematical statements, overgeneralized claims, terminology, references, and translated titles; checked the formulas and diagrams. A full-site Hugo build and multilingual audit passed.",
+      "limitations": [
+        "The reviewer is Codex (AI); no independent native-speaker copyedit is claimed.",
+        "This evidence covers only the exact source and translation hashes listed; later edits invalidate it.",
+        "Public deployment and post-publication/live verification have not been performed."
+      ]
+    }
+  }
+}

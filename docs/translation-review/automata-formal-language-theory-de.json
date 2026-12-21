@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/automata-formal-language-theory/index.de.md": {
+      "source": "post/automata-formal-language-theory/index.md",
+      "sourceHash": "ef7154e92e886c82e2a2da81888d1ffa660483d52b602dba8065c2dc969fe782",
+      "translationHash": "74c8a7d15b9bb0e1fa35c80901d40a3a42ad1425effb0f1ad38d751b86102a16",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the German article with Japanese and corrected overclaims about parsing complexity, Type-0 languages, semantic analysis, natural-language grammar, regex engines, Turing machines, static analysis and compiler phases. Fixed left-recursive BNF/LL guidance, syntax-highlighting claims, duplicate date metadata and unrelated state-management links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete German article against Japanese, including the language definitions, hierarchy, automata examples, grammar and parser, computation, software applications and conclusion. Corrected Type-0 decidability, semantic-analysis scope, natural-language claims, Turing-machine scope, regex engines, static analysis and compiler-stage overclaims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked German terms for formale Sprache, Kleene-Stern, DFA/NFA, kontextfreie Grammatik, Kellerautomat, CSL/LBA, rekursiv aufzählbar, Turingmaschine, Linksrekursion, Backtracking and ReDoS."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Both displayed equations exactly match Japanese; verified the stated a^n b^n and a^n b^n c^n example domains and clarified non-decidable Type-0 membership."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared two Python blocks, three Mermaid diagrams and one BNF grammar. Executed both Python examples in German; the DFA and PDA outputs matched all expected examples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 15 German internal links and confirmed each target article exists. Removed two misleading links that split the compound word Zustandsübergangsfunktion and pointed to state-management content; added relevant programming-language, Turing-machine, C and ReDoS references."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native German editor proofread the prose.",
+        "The article is an explanatory overview rather than a fully source-cited academic treatment; theory claims were checked against university course notes and a natural-language grammar survey.",
+        "Isolated Hugo output was checked; no deployment or post-publication verification was performed."
+      ]
+    }
+  }
+}

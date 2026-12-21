@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/brachistochrone-curve-cycloid-calculus-of-variations-euler-lagrange/index.en.md": {
+      "source": "post/brachistochrone-curve-cycloid-calculus-of-variations-euler-lagrange/index.ja.md",
+      "sourceHash": "fadb3f2ec69ea948b5fbde71d95fd6f1729d9184f2dde38556ba6a350190c678",
+      "translationHash": "79de642e5c0b7e9f3bc36fadf1e8fabe4ba4b36d3ce1de8b9f86b762f1218527",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every currently present localized passage and its summary claims against the Japanese source; corrected the time-comparison wording and qualified the Newton overnight account. Missing sections in abridged files are explicitly outside the claimed translation coverage."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the names and core terms for brachistochrone, cycloid, tautochrone, Snell law, Euler–Lagrange equation, Beltrami identity, and least action in the available text and diagrams."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked each displayed equation in the translation file. Recomputed the normalized A(0,0) to B(πR,2R) candidate path integrals and corrected path equations, arc lengths, slopes, coefficients, and relative time differences; the long Japanese and English articles were checked across their 55 and 25 displayed equations respectively."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all Mermaid code fences and localized the shared flowchart in the 11 compact translation files. No executable code samples occur. Browser rendering of the diagrams could not be checked because Playwright is not installed in this workspace."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added five historical/primary reading links to every language file and verified the generated pages contain them. Galileo, e-rara Huygens, Euler Archive, and MacTutor endpoints responded; the Newton Royal Society DOI metadata was verified through Crossref, while direct publisher access returned HTTP 403 in this environment."
+        }
+      },
+      "summary": "Reviewed the content present in this locale against the Japanese original, repaired known historical and mathematical discrepancies, standardized the four-curve comparison, translated the summary diagram, and added historical references. Scope is limited to existing localized text; omitted sections remain unreviewed.",
+      "limitations": [
+        "This is a scope-limited AI review of the text present in each locale file, not a claim that every translation is complete. The Japanese source has 31 article headings and 55 display equations; the English adaptation has 11 article headings and 25 display equations; each of the other 11 localized pages is an abridged summary with four article headings and three display equations. Omitted source sections have no translated text to review.",
+        "No native-speaker human review has been recorded; AI review is not equivalent to native-language editorial approval.",
+        "The revised article has passed a staged production Hugo build and multilingual reciprocity check. It has not been published, so live post-publication URL and rendering verification remains pending. Mermaid browser rendering also remains unverified because Playwright is unavailable."
+      ]
+    },
+    "post/brachistochrone-curve-cycloid-calculus-of-variations-euler-lagrange/index.ar.md": {
+      "source": "post/brachistochrone-curve-cycloid-calculus-of-variations-euler-lagrange/index.ja.md",
+      "sourceHash": "fadb3f2ec69ea948b5fbde71d95fd6f1729d9184f2dde38556ba6a350190c678",
+      "translationHash": "a0bd5b6dbe976f02d87e34e8eea62a797983a4374a0b1d0fe0189da35380dfd7",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every currently present localized passage and its summary claims against the Japanese source; corrected the time-comparison wording and qualified the Newton overnight account. Missing sections in abridged files are explicitly outside the claimed translation coverage."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the names and core terms for brachistochrone, cycloid, tautochrone, Snell law, Euler–Lagrange equation, Beltrami identity, and least action in the available text and diagrams."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked each displayed equation in the translation file. Recomputed the normalized A(0,0) to B(πR,2R) candidate path integrals and corrected path equations, arc lengths, slopes, coefficients, and relative time differences; the long Japanese and English articles were checked across their 55 and 25 displayed equations respectively."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all Mermaid code fences and localized the shared flowchart in the 11 compact translation files. No executable code samples occur. Browser rendering of the diagrams could not be checked because Playwright is not installed in this workspace."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added five historical/primary reading links to every language file and verified the generated pages contain them. Galileo, e-rara Huygens, Euler Archive, and MacTutor endpoints responded; the Newton Royal Society DOI metadata was verified through Crossref, while direct publisher access returned HTTP 403 in this environment."
+        }
+      },
+      "summary": "Reviewed the content present in this locale against the Japanese original, repaired known historical and mathematical discrepancies, standardized the four-curve comparison, translated the summary diagram, and added historical references. Scope is limited to existing localized text; omitted sections remain unreviewed.",
+      "limitations": [
+        "This is a scope-limited AI review of the text present in each locale file, not a claim that every translation is complete. The Japanese source has 31 article headings and 55 display equations; the English adaptation has 11 article headings and 25 display equations; each of the other 11 localized pages is an abridged summary with four article headings and three display equations. Omitted source sections have no translated text to review.",
+        "No native-speaker human review has been recorded; AI review is not equivalent to native-language editorial approval.",
+        "The revised article has passed a staged production Hugo build and multilingual reciprocity check. It has not been published, so live post-publication URL and rendering verification remains pending. Mermaid browser rendering also remains unverified because Playwright is unavailable."
+      ]
+    },
+    "post/brachistochrone-curve-cycloid-calculus-of-variations-euler-lagrange/index.de.md": {
+      "source": "post/brachistochrone-curve-cycloid-calculus-of-variations-euler-lagrange/index.ja.md",
+      "sourceHash": "fadb3f2ec69ea948b5fbde71d95fd6f1729d9184f2dde38556ba6a350190c678",
+      "translationHash": "b252c3eec833f70d00d08351351b7c5feac50e4ca7ef2aa2c049efc10dcd49cb",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every currently present localized passage and its summary claims against the Japanese source; corrected the time-comparison wording and qualified the Newton overnight account. Missing sections in abridged files are explicitly outside the claimed translation coverage."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the names and core terms for brachistochrone, cycloid, tautochrone, Snell law, Euler–Lagrange equation, Beltrami identity, and least action in the available text and diagrams."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked each displayed equation in the translation file. Recomputed the normalized A(0,0) to B(πR,2R) candidate path integrals and corrected path equations, arc lengths, slopes, coefficients, and relative time differences; the long Japanese and English articles were checked across their 55 and 25 displayed equations respectively."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all Mermaid code fences and localized the shared flowchart in the 11 compact translation files. No executable code samples occur. Browser rendering of the diagrams could not be checked because Playwright is not installed in this workspace."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added five historical/primary reading links to every language file and verified the generated pages contain them. Galileo, e-rara Huygens, Euler Archive, and MacTutor endpoints responded; the Newton Royal Society DOI metadata was verified through Crossref, while direct publisher access returned HTTP 403 in this environment."
+        }
+      },
+      "summary": "Reviewed the content present in this locale against the Japanese original, repaired known historical and mathematical discrepancies, standardized the four-curve comparison, translated the summary diagram, and added historical references. Scope is limited to existing localized text; omitted sections remain unreviewed.",
+      "limitations": [
+        "This is a scope-limited AI review of the text present in each locale file, not a claim that every translation is complete. The Japanese source has 31 article headings and 55 display equations; the English adaptation has 11 article headings and 25 display equations; each of the other 11 localized pages is an abridged summary with four article headings and three display equations. Omitted source sections have no translated text to review.",
+        "No native-speaker human review has been recorded; AI review is not equivalent to native-language editorial approval.",
+        "The revised article has passed a staged production Hugo build and multilingual reciprocity check. It has not been published, so live post-publication URL and rendering verification remains pending. Mermaid browser rendering also remains unverified because Playwright is unavailable."
+      ]
+    },
+    "post/brachistochrone-curve-cycloid-calculus-of-variations-euler-lagrange/index.es.md": {
+      "source": "post/brachistochrone-curve-cycloid-calculus-of-variations-euler-lagrange/index.ja.md",
+      "sourceHash": "fadb3f2ec69ea948b5fbde71d95fd6f1729d9184f2dde38556ba6a350190c678",
+      "translationHash": "ef6b0038d24110140d5a1f3a072295b1176ce28aa16a12e6bc4ef6564d84dc72",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every currently present localized passage and its summary claims against the Japanese source; corrected the time-comparison wording and qualified the Newton overnight account. Missing sections in abridged files are explicitly outside the claimed translation coverage."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the names and core terms for brachistochrone, cycloid, tautochrone, Snell law, Euler–Lagrange equation, Beltrami identity, and least action in the available text and diagrams."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked each displayed equation in the translation file. Recomputed the normalized A(0,0) to B(πR,2R) candidate path integrals and corrected path equations, arc lengths, slopes, coefficients, and relative time differences; the long Japanese and English articles were checked across their 55 and 25 displayed equations respectively."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all Mermaid code fences and localized the shared flowchart in the 11 compact translation files. No executable code samples occur. Browser rendering of the diagrams could not be checked because Playwright is not installed in this workspace."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added five historical/primary reading links to every language file and verified the generated pages contain them. Galileo, e-rara Huygens, Euler Archive, and MacTutor endpoints responded; the Newton Royal Society DOI metadata was verified through Crossref, while direct publisher access returned HTTP 403 in this environment."
+        }
+      },
+      "summary": "Reviewed the content present in this locale against the Japanese original, repaired known historical and mathematical discrepancies, standardized the four-curve comparison, translated the summary diagram, and added historical references. Scope is limited to existing localized text; omitted sections remain unreviewed.",
+      "limitations": [
+        "This is a scope-limited AI review of the text present in each locale file, not a claim that every translation is complete. The Japanese source has 31 article headings and 55 display equations; the English adaptation has 11 article headings and 25 display equations; each of the other 11 localized pages is an abridged summary with four article headings and three display equations. Omitted source sections have no translated text to review.",
+        "No native-speaker human review has been recorded; AI review is not equivalent to native-language editorial approval.",
+        "The revised article has passed a staged production Hugo build and multilingual reciprocity check. It has not been published, so live post-publication URL and rendering verification remains pending. Mermaid browser rendering also remains unverified because Playwright is unavailable."
+      ]
+    },
+    "post/brachistochrone-curve-cycloid-calculus-of-variations-euler-lagrange/index.fr.md": {
+      "source": "post/brachistochrone-curve-cycloid-calculus-of-variations-euler-lagrange/index.ja.md",
+      "sourceHash": "fadb3f2ec69ea948b5fbde71d95fd6f1729d9184f2dde38556ba6a350190c678",
+      "translationHash": "5529fe5b8228c7baf8aed3baa8910c56ceb63e37977ff607942a9f908643e1b7",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every currently present localized passage and its summary claims against the Japanese source; corrected the time-comparison wording and qualified the Newton overnight account. Missing sections in abridged files are explicitly outside the claimed translation coverage."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the names and core terms for brachistochrone, cycloid, tautochrone, Snell law, Euler–Lagrange equation, Beltrami identity, and least action in the available text and diagrams."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked each displayed equation in the translation file. Recomputed the normalized A(0,0) to B(πR,2R) candidate path integrals and corrected path equations, arc lengths, slopes, coefficients, and relative time differences; the long Japanese and English articles were checked across their 55 and 25 displayed equations respectively."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all Mermaid code fences and localized the shared flowchart in the 11 compact translation files. No executable code samples occur. Browser rendering of the diagrams could not be checked because Playwright is not installed in this workspace."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added five historical/primary reading links to every language file and verified the generated pages contain them. Galileo, e-rara Huygens, Euler Archive, and MacTutor endpoints responded; the Newton Royal Society DOI metadata was verified through Crossref, while direct publisher access returned HTTP 403 in this environment."
+        }
+      },
+      "summary": "Reviewed the content present in this locale against the Japanese original, repaired known historical and mathematical discrepancies, standardized the four-curve comparison, translated the summary diagram, and added historical references. Scope is limited to existing localized text; omitted sections remain unreviewed.",
+      "limitations": [
+        "This is a scope-limited AI review of the text present in each locale file, not a claim that every translation is complete. The Japanese source has 31 article headings and 55 display equations; the English adaptation has 11 article headings and 25 display equations; each of the other 11 localized pages is an abridged summary with four article headings and three display equations. Omitted source sections have no translated text to review.",
+        "No native-speaker human review has been recorded; AI review is not equivalent to native-language editorial approval.",
+        "The revised article has passed a staged production Hugo build and multilingual reciprocity check. It has not been published, so live post-publication URL and rendering verification remains pending. Mermaid browser rendering also remains unverified because Playwright is unavailable."
+      ]
+    },
+    "post/brachistochrone-curve-cycloid-calculus-of-variations-euler-lagrange/index.hi.md": {
+      "source": "post/brachistochrone-curve-cycloid-calculus-of-variations-euler-lagrange/index.ja.md",
+      "sourceHash": "fadb3f2ec69ea948b5fbde71d95fd6f1729d9184f2dde38556ba6a350190c678",
+      "translationHash": "be5afa6653d8c0e76cc8a5ca29e3acfcb3bdb25fa438c9b886f40ebe352a2ed1",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every currently present localized passage and its summary claims against the Japanese source; corrected the time-comparison wording and qualified the Newton overnight account. Missing sections in abridged files are explicitly outside the claimed translation coverage."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the names and core terms for brachistochrone, cycloid, tautochrone, Snell law, Euler–Lagrange equation, Beltrami identity, and least action in the available text and diagrams."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked each displayed equation in the translation file. Recomputed the normalized A(0,0) to B(πR,2R) candidate path integrals and corrected path equations, arc lengths, slopes, coefficients, and relative time differences; the long Japanese and English articles were checked across their 55 and 25 displayed equations respectively."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all Mermaid code fences and localized the shared flowchart in the 11 compact translation files. No executable code samples occur. Browser rendering of the diagrams could not be checked because Playwright is not installed in this workspace."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added five historical/primary reading links to every language file and verified the generated pages contain them. Galileo, e-rara Huygens, Euler Archive, and MacTutor endpoints responded; the Newton Royal Society DOI metadata was verified through Crossref, while direct publisher access returned HTTP 403 in this environment."
+        }
+      },
+      "summary": "Reviewed the content present in this locale against the Japanese original, repaired known historical and mathematical discrepancies, standardized the four-curve comparison, translated the summary diagram, and added historical references. Scope is limited to existing localized text; omitted sections remain unreviewed.",
+      "limitations": [
+        "This is a scope-limited AI review of the text present in each locale file, not a claim that every translation is complete. The Japanese source has 31 article headings and 55 display equations; the English adaptation has 11 article headings and 25 display equations; each of the other 11 localized pages is an abridged summary with four article headings and three display equations. Omitted source sections have no translated text to review.",
+        "No native-speaker human review has been recorded; AI review is not equivalent to native-language editorial approval.",
+        "The revised article has passed a staged production Hugo build and multilingual reciprocity check. It has not been published, so live post-publication URL and rendering verification remains pending. Mermaid browser rendering also remains unverified because Playwright is unavailable."
+      ]
+    },
+    "post/brachistochrone-curve-cycloid-calculus-of-variations-euler-lagrange/index.id.md": {
+      "source": "post/brachistochrone-curve-cycloid-calculus-of-variations-euler-lagrange/index.ja.md",
+      "sourceHash": "fadb3f2ec69ea948b5fbde71d95fd6f1729d9184f2dde38556ba6a350190c678",
+      "translationHash": "ec33b83dfbf173201df68bec150cc8ddf36f6c3630d49e84f234adc46a10e83e",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every currently present localized passage and its summary claims against the Japanese source; corrected the time-comparison wording and qualified the Newton overnight account. Missing sections in abridged files are explicitly outside the claimed translation coverage."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the names and core terms for brachistochrone, cycloid, tautochrone, Snell law, Euler–Lagrange equation, Beltrami identity, and least action in the available text and diagrams."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked each displayed equation in the translation file. Recomputed the normalized A(0,0) to B(πR,2R) candidate path integrals and corrected path equations, arc lengths, slopes, coefficients, and relative time differences; the long Japanese and English articles were checked across their 55 and 25 displayed equations respectively."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all Mermaid code fences and localized the shared flowchart in the 11 compact translation files. No executable code samples occur. Browser rendering of the diagrams could not be checked because Playwright is not installed in this workspace."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added five historical/primary reading links to every language file and verified the generated pages contain them. Galileo, e-rara Huygens, Euler Archive, and MacTutor endpoints responded; the Newton Royal Society DOI metadata was verified through Crossref, while direct publisher access returned HTTP 403 in this environment."
+        }
+      },
+      "summary": "Reviewed the content present in this locale against the Japanese original, repaired known historical and mathematical discrepancies, standardized the four-curve comparison, translated the summary diagram, and added historical references. Scope is limited to existing localized text; omitted sections remain unreviewed.",
+      "limitations": [
+        "This is a scope-limited AI review of the text present in each locale file, not a claim that every translation is complete. The Japanese source has 31 article headings and 55 display equations; the English adaptation has 11 article headings and 25 display equations; each of the other 11 localized pages is an abridged summary with four article headings and three display equations. Omitted source sections have no translated text to review.",
+        "No native-speaker human review has been recorded; AI review is not equivalent to native-language editorial approval.",
+        "The revised article has passed a staged production Hugo build and multilingual reciprocity check. It has not been published, so live post-publication URL and rendering verification remains pending. Mermaid browser rendering also remains unverified because Playwright is unavailable."
+      ]
+    },
+    "post/brachistochrone-curve-cycloid-calculus-of-variations-euler-lagrange/index.ko.md": {
+      "source": "post/brachistochrone-curve-cycloid-calculus-of-variations-euler-lagrange/index.ja.md",
+      "sourceHash": "fadb3f2ec69ea948b5fbde71d95fd6f1729d9184f2dde38556ba6a350190c678",
+      "translationHash": "54a42064c9705f3e61b22545b3d3b0a39c18b6914210d02bf00a1c6a8d66b052",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every currently present localized passage and its summary claims against the Japanese source; corrected the time-comparison wording and qualified the Newton overnight account. Missing sections in abridged files are explicitly outside the claimed translation coverage."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the names and core terms for brachistochrone, cycloid, tautochrone, Snell law, Euler–Lagrange equation, Beltrami identity, and least action in the available text and diagrams."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked each displayed equation in the translation file. Recomputed the normalized A(0,0) to B(πR,2R) candidate path integrals and corrected path equations, arc lengths, slopes, coefficients, and relative time differences; the long Japanese and English articles were checked across their 55 and 25 displayed equations respectively."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all Mermaid code fences and localized the shared flowchart in the 11 compact translation files. No executable code samples occur. Browser rendering of the diagrams could not be checked because Playwright is not installed in this workspace."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added five historical/primary reading links to every language file and verified the generated pages contain them. Galileo, e-rara Huygens, Euler Archive, and MacTutor endpoints responded; the Newton Royal Society DOI metadata was verified through Crossref, while direct publisher access returned HTTP 403 in this environment."
+        }
+      },
+      "summary": "Reviewed the content present in this locale against the Japanese original, repaired known historical and mathematical discrepancies, standardized the four-curve comparison, translated the summary diagram, and added historical references. Scope is limited to existing localized text; omitted sections remain unreviewed.",
+      "limitations": [
+        "This is a scope-limited AI review of the text present in each locale file, not a claim that every translation is complete. The Japanese source has 31 article headings and 55 display equations; the English adaptation has 11 article headings and 25 display equations; each of the other 11 localized pages is an abridged summary with four article headings and three display equations. Omitted source sections have no translated text to review.",
+        "No native-speaker human review has been recorded; AI review is not equivalent to native-language editorial approval.",
+        "The revised article has passed a staged production Hugo build and multilingual reciprocity check. It has not been published, so live post-publication URL and rendering verification remains pending. Mermaid browser rendering also remains unverified because Playwright is unavailable."
+      ]
+    },
+    "post/brachistochrone-curve-cycloid-calculus-of-variations-euler-lagrange/index.pt.md": {
+      "source": "post/brachistochrone-curve-cycloid-calculus-of-variations-euler-lagrange/index.ja.md",
+      "sourceHash": "fadb3f2ec69ea948b5fbde71d95fd6f1729d9184f2dde38556ba6a350190c678",
+      "translationHash": "03f8af7893b24583288381f8d3d3b3c5a81804add5d4c2baa5d315d832735567",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every currently present localized passage and its summary claims against the Japanese source; corrected the time-comparison wording and qualified the Newton overnight account. Missing sections in abridged files are explicitly outside the claimed translation coverage."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the names and core terms for brachistochrone, cycloid, tautochrone, Snell law, Euler–Lagrange equation, Beltrami identity, and least action in the available text and diagrams."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked each displayed equation in the translation file. Recomputed the normalized A(0,0) to B(πR,2R) candidate path integrals and corrected path equations, arc lengths, slopes, coefficients, and relative time differences; the long Japanese and English articles were checked across their 55 and 25 displayed equations respectively."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all Mermaid code fences and localized the shared flowchart in the 11 compact translation files. No executable code samples occur. Browser rendering of the diagrams could not be checked because Playwright is not installed in this workspace."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added five historical/primary reading links to every language file and verified the generated pages contain them. Galileo, e-rara Huygens, Euler Archive, and MacTutor endpoints responded; the Newton Royal Society DOI metadata was verified through Crossref, while direct publisher access returned HTTP 403 in this environment."
+        }
+      },
+      "summary": "Reviewed the content present in this locale against the Japanese original, repaired known historical and mathematical discrepancies, standardized the four-curve comparison, translated the summary diagram, and added historical references. Scope is limited to existing localized text; omitted sections remain unreviewed.",
+      "limitations": [
+        "This is a scope-limited AI review of the text present in each locale file, not a claim that every translation is complete. The Japanese source has 31 article headings and 55 display equations; the English adaptation has 11 article headings and 25 display equations; each of the other 11 localized pages is an abridged summary with four article headings and three display equations. Omitted source sections have no translated text to review.",
+        "No native-speaker human review has been recorded; AI review is not equivalent to native-language editorial approval.",
+        "The revised article has passed a staged production Hugo build and multilingual reciprocity check. It has not been published, so live post-publication URL and rendering verification remains pending. Mermaid browser rendering also remains unverified because Playwright is unavailable."
+      ]
+    },
+    "post/brachistochrone-curve-cycloid-calculus-of-variations-euler-lagrange/index.ru.md": {
+      "source": "post/brachistochrone-curve-cycloid-calculus-of-variations-euler-lagrange/index.ja.md",
+      "sourceHash": "fadb3f2ec69ea948b5fbde71d95fd6f1729d9184f2dde38556ba6a350190c678",
+      "translationHash": "6ab40bb23f4b6b60163d87e1bf7e6465b79463f2e16e89b0e4d689efe0dabca1",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every currently present localized passage and its summary claims against the Japanese source; corrected the time-comparison wording and qualified the Newton overnight account. Missing sections in abridged files are explicitly outside the claimed translation coverage."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the names and core terms for brachistochrone, cycloid, tautochrone, Snell law, Euler–Lagrange equation, Beltrami identity, and least action in the available text and diagrams."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked each displayed equation in the translation file. Recomputed the normalized A(0,0) to B(πR,2R) candidate path integrals and corrected path equations, arc lengths, slopes, coefficients, and relative time differences; the long Japanese and English articles were checked across their 55 and 25 displayed equations respectively."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all Mermaid code fences and localized the shared flowchart in the 11 compact translation files. No executable code samples occur. Browser rendering of the diagrams could not be checked because Playwright is not installed in this workspace."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added five historical/primary reading links to every language file and verified the generated pages contain them. Galileo, e-rara Huygens, Euler Archive, and MacTutor endpoints responded; the Newton Royal Society DOI metadata was verified through Crossref, while direct publisher access returned HTTP 403 in this environment."
+        }
+      },
+      "summary": "Reviewed the content present in this locale against the Japanese original, repaired known historical and mathematical discrepancies, standardized the four-curve comparison, translated the summary diagram, and added historical references. Scope is limited to existing localized text; omitted sections remain unreviewed.",
+      "limitations": [
+        "This is a scope-limited AI review of the text present in each locale file, not a claim that every translation is complete. The Japanese source has 31 article headings and 55 display equations; the English adaptation has 11 article headings and 25 display equations; each of the other 11 localized pages is an abridged summary with four article headings and three display equations. Omitted source sections have no translated text to review.",
+        "No native-speaker human review has been recorded; AI review is not equivalent to native-language editorial approval.",
+        "The revised article has passed a staged production Hugo build and multilingual reciprocity check. It has not been published, so live post-publication URL and rendering verification remains pending. Mermaid browser rendering also remains unverified because Playwright is unavailable."
+      ]
+    },
+    "post/brachistochrone-curve-cycloid-calculus-of-variations-euler-lagrange/index.zh-cn.md": {
+      "source": "post/brachistochrone-curve-cycloid-calculus-of-variations-euler-lagrange/index.ja.md",
+      "sourceHash": "fadb3f2ec69ea948b5fbde71d95fd6f1729d9184f2dde38556ba6a350190c678",
+      "translationHash": "055312206bb751fa685c32a4ce906e6bb932b16e949103888542a0024a5ef4a1",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every currently present localized passage and its summary claims against the Japanese source; corrected the time-comparison wording and qualified the Newton overnight account. Missing sections in abridged files are explicitly outside the claimed translation coverage."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the names and core terms for brachistochrone, cycloid, tautochrone, Snell law, Euler–Lagrange equation, Beltrami identity, and least action in the available text and diagrams."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked each displayed equation in the translation file. Recomputed the normalized A(0,0) to B(πR,2R) candidate path integrals and corrected path equations, arc lengths, slopes, coefficients, and relative time differences; the long Japanese and English articles were checked across their 55 and 25 displayed equations respectively."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all Mermaid code fences and localized the shared flowchart in the 11 compact translation files. No executable code samples occur. Browser rendering of the diagrams could not be checked because Playwright is not installed in this workspace."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added five historical/primary reading links to every language file and verified the generated pages contain them. Galileo, e-rara Huygens, Euler Archive, and MacTutor endpoints responded; the Newton Royal Society DOI metadata was verified through Crossref, while direct publisher access returned HTTP 403 in this environment."
+        }
+      },
+      "summary": "Reviewed the content present in this locale against the Japanese original, repaired known historical and mathematical discrepancies, standardized the four-curve comparison, translated the summary diagram, and added historical references. Scope is limited to existing localized text; omitted sections remain unreviewed.",
+      "limitations": [
+        "This is a scope-limited AI review of the text present in each locale file, not a claim that every translation is complete. The Japanese source has 31 article headings and 55 display equations; the English adaptation has 11 article headings and 25 display equations; each of the other 11 localized pages is an abridged summary with four article headings and three display equations. Omitted source sections have no translated text to review.",
+        "No native-speaker human review has been recorded; AI review is not equivalent to native-language editorial approval.",
+        "The revised article has passed a staged production Hugo build and multilingual reciprocity check. It has not been published, so live post-publication URL and rendering verification remains pending. Mermaid browser rendering also remains unverified because Playwright is unavailable."
+      ]
+    },
+    "post/brachistochrone-curve-cycloid-calculus-of-variations-euler-lagrange/index.zh-tw.md": {
+      "source": "post/brachistochrone-curve-cycloid-calculus-of-variations-euler-lagrange/index.ja.md",
+      "sourceHash": "fadb3f2ec69ea948b5fbde71d95fd6f1729d9184f2dde38556ba6a350190c678",
+      "translationHash": "cb1d108f4bf2c62fc97c3a064693bd058e50508445f742175d2f39cd28589e66",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every currently present localized passage and its summary claims against the Japanese source; corrected the time-comparison wording and qualified the Newton overnight account. Missing sections in abridged files are explicitly outside the claimed translation coverage."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the names and core terms for brachistochrone, cycloid, tautochrone, Snell law, Euler–Lagrange equation, Beltrami identity, and least action in the available text and diagrams."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked each displayed equation in the translation file. Recomputed the normalized A(0,0) to B(πR,2R) candidate path integrals and corrected path equations, arc lengths, slopes, coefficients, and relative time differences; the long Japanese and English articles were checked across their 55 and 25 displayed equations respectively."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all Mermaid code fences and localized the shared flowchart in the 11 compact translation files. No executable code samples occur. Browser rendering of the diagrams could not be checked because Playwright is not installed in this workspace."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added five historical/primary reading links to every language file and verified the generated pages contain them. Galileo, e-rara Huygens, Euler Archive, and MacTutor endpoints responded; the Newton Royal Society DOI metadata was verified through Crossref, while direct publisher access returned HTTP 403 in this environment."
+        }
+      },
+      "summary": "Reviewed the content present in this locale against the Japanese original, repaired known historical and mathematical discrepancies, standardized the four-curve comparison, translated the summary diagram, and added historical references. Scope is limited to existing localized text; omitted sections remain unreviewed.",
+      "limitations": [
+        "This is a scope-limited AI review of the text present in each locale file, not a claim that every translation is complete. The Japanese source has 31 article headings and 55 display equations; the English adaptation has 11 article headings and 25 display equations; each of the other 11 localized pages is an abridged summary with four article headings and three display equations. Omitted source sections have no translated text to review.",
+        "No native-speaker human review has been recorded; AI review is not equivalent to native-language editorial approval.",
+        "The revised article has passed a staged production Hugo build and multilingual reciprocity check. It has not been published, so live post-publication URL and rendering verification remains pending. Mermaid browser rendering also remains unverified because Playwright is unavailable."
+      ]
+    }
+  }
+}

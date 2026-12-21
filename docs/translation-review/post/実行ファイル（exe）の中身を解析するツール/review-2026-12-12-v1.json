@@ -1,0 +1,593 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/実行ファイル（exe）の中身を解析するツール/index.ar.md": {
+      "source": "post/実行ファイル（exe）の中身を解析するツール/index.md",
+      "sourceHash": "972c3ebc5a6809fe97deb2375b64b79fe4898b634db685f97403d6d711a49f09",
+      "translationHash": "0491fcfea2da6871028d2fb6144a8d3b05108bab72618151bc54be2ae33063b8",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full eight-tool guide and safety notes with the Japanese source. Corrected the scope of 7-Zip, Resource Hacker, the legacy Dependency Walker recommendation, IDA Free terms, and what decompilers can recover."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for PE files and resources, archive formats, DLL dependencies, disassembly, decompilation, debugging, and user-mode processes; standardized product names and links."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or quantitative claims requiring mathematical verification."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code samples or code blocks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Aligned eight tool headings and references across all translations. Checked the official tool and Microsoft guidance destinations and verified all 13 rendered routes include the resource links."
+        }
+      },
+      "summary": "Revised the complete translation to describe eight Windows executable-analysis tools accurately, clarify each tool’s scope and licensing caveats, and add safer-analysis guidance. Preserved the article images and localized route slugs.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "Feature and license details can change; users should confirm current official terms before use.",
+        "Isolated Hugo rendering and link presence validate output structure, not native-speaker fluency or future availability of external references.",
+        "The rest of the site review queue remains incomplete; publication and post-publication checks remain pending."
+      ],
+      "references": [
+        "https://www.7-zip.org/",
+        "https://www.angusj.com/resourcehacker/",
+        "https://www.heaventools.com/overview.htm",
+        "https://github.com/lucasg/Dependencies",
+        "https://learn.microsoft.com/en-us/cpp/windows/understanding-the-dependencies-of-a-visual-cpp-application?view=msvc-170",
+        "https://github.com/NationalSecurityAgency/ghidra",
+        "https://hex-rays.com/ida-free",
+        "https://github.com/x64dbg/x64dbg",
+        "https://github.com/icsharpcode/ILSpy",
+        "https://www.jetbrains.com/decompiler/"
+      ]
+    },
+    "post/実行ファイル（exe）の中身を解析するツール/index.de.md": {
+      "source": "post/実行ファイル（exe）の中身を解析するツール/index.md",
+      "sourceHash": "972c3ebc5a6809fe97deb2375b64b79fe4898b634db685f97403d6d711a49f09",
+      "translationHash": "74acc93325dddcea387d32e4932e35e8ef7777ee9f7bf8250e9942422f5803ea",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full eight-tool guide and safety notes with the Japanese source. Corrected the scope of 7-Zip, Resource Hacker, the legacy Dependency Walker recommendation, IDA Free terms, and what decompilers can recover."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for PE files and resources, archive formats, DLL dependencies, disassembly, decompilation, debugging, and user-mode processes; standardized product names and links."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or quantitative claims requiring mathematical verification."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code samples or code blocks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Aligned eight tool headings and references across all translations. Checked the official tool and Microsoft guidance destinations and verified all 13 rendered routes include the resource links."
+        }
+      },
+      "summary": "Revised the complete translation to describe eight Windows executable-analysis tools accurately, clarify each tool’s scope and licensing caveats, and add safer-analysis guidance. Preserved the article images and localized route slugs.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "Feature and license details can change; users should confirm current official terms before use.",
+        "Isolated Hugo rendering and link presence validate output structure, not native-speaker fluency or future availability of external references.",
+        "The rest of the site review queue remains incomplete; publication and post-publication checks remain pending."
+      ],
+      "references": [
+        "https://www.7-zip.org/",
+        "https://www.angusj.com/resourcehacker/",
+        "https://www.heaventools.com/overview.htm",
+        "https://github.com/lucasg/Dependencies",
+        "https://learn.microsoft.com/en-us/cpp/windows/understanding-the-dependencies-of-a-visual-cpp-application?view=msvc-170",
+        "https://github.com/NationalSecurityAgency/ghidra",
+        "https://hex-rays.com/ida-free",
+        "https://github.com/x64dbg/x64dbg",
+        "https://github.com/icsharpcode/ILSpy",
+        "https://www.jetbrains.com/decompiler/"
+      ]
+    },
+    "post/実行ファイル（exe）の中身を解析するツール/index.en.md": {
+      "source": "post/実行ファイル（exe）の中身を解析するツール/index.md",
+      "sourceHash": "972c3ebc5a6809fe97deb2375b64b79fe4898b634db685f97403d6d711a49f09",
+      "translationHash": "fb21b25e204d66764fc966609800d46c9acde87af20dfde52eb282d8df36df28",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full eight-tool guide and safety notes with the Japanese source. Corrected the scope of 7-Zip, Resource Hacker, the legacy Dependency Walker recommendation, IDA Free terms, and what decompilers can recover."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for PE files and resources, archive formats, DLL dependencies, disassembly, decompilation, debugging, and user-mode processes; standardized product names and links."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or quantitative claims requiring mathematical verification."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code samples or code blocks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Aligned eight tool headings and references across all translations. Checked the official tool and Microsoft guidance destinations and verified all 13 rendered routes include the resource links."
+        }
+      },
+      "summary": "Revised the complete translation to describe eight Windows executable-analysis tools accurately, clarify each tool’s scope and licensing caveats, and add safer-analysis guidance. Preserved the article images and localized route slugs.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "Feature and license details can change; users should confirm current official terms before use.",
+        "Isolated Hugo rendering and link presence validate output structure, not native-speaker fluency or future availability of external references.",
+        "The rest of the site review queue remains incomplete; publication and post-publication checks remain pending."
+      ],
+      "references": [
+        "https://www.7-zip.org/",
+        "https://www.angusj.com/resourcehacker/",
+        "https://www.heaventools.com/overview.htm",
+        "https://github.com/lucasg/Dependencies",
+        "https://learn.microsoft.com/en-us/cpp/windows/understanding-the-dependencies-of-a-visual-cpp-application?view=msvc-170",
+        "https://github.com/NationalSecurityAgency/ghidra",
+        "https://hex-rays.com/ida-free",
+        "https://github.com/x64dbg/x64dbg",
+        "https://github.com/icsharpcode/ILSpy",
+        "https://www.jetbrains.com/decompiler/"
+      ]
+    },
+    "post/実行ファイル（exe）の中身を解析するツール/index.es.md": {
+      "source": "post/実行ファイル（exe）の中身を解析するツール/index.md",
+      "sourceHash": "972c3ebc5a6809fe97deb2375b64b79fe4898b634db685f97403d6d711a49f09",
+      "translationHash": "5cd5897b7b0f978a90d22e55a12b339527d4c0a7c85ef7870ffaac47729c65fc",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full eight-tool guide and safety notes with the Japanese source. Corrected the scope of 7-Zip, Resource Hacker, the legacy Dependency Walker recommendation, IDA Free terms, and what decompilers can recover."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for PE files and resources, archive formats, DLL dependencies, disassembly, decompilation, debugging, and user-mode processes; standardized product names and links."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or quantitative claims requiring mathematical verification."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code samples or code blocks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Aligned eight tool headings and references across all translations. Checked the official tool and Microsoft guidance destinations and verified all 13 rendered routes include the resource links."
+        }
+      },
+      "summary": "Revised the complete translation to describe eight Windows executable-analysis tools accurately, clarify each tool’s scope and licensing caveats, and add safer-analysis guidance. Preserved the article images and localized route slugs.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "Feature and license details can change; users should confirm current official terms before use.",
+        "Isolated Hugo rendering and link presence validate output structure, not native-speaker fluency or future availability of external references.",
+        "The rest of the site review queue remains incomplete; publication and post-publication checks remain pending."
+      ],
+      "references": [
+        "https://www.7-zip.org/",
+        "https://www.angusj.com/resourcehacker/",
+        "https://www.heaventools.com/overview.htm",
+        "https://github.com/lucasg/Dependencies",
+        "https://learn.microsoft.com/en-us/cpp/windows/understanding-the-dependencies-of-a-visual-cpp-application?view=msvc-170",
+        "https://github.com/NationalSecurityAgency/ghidra",
+        "https://hex-rays.com/ida-free",
+        "https://github.com/x64dbg/x64dbg",
+        "https://github.com/icsharpcode/ILSpy",
+        "https://www.jetbrains.com/decompiler/"
+      ]
+    },
+    "post/実行ファイル（exe）の中身を解析するツール/index.fr.md": {
+      "source": "post/実行ファイル（exe）の中身を解析するツール/index.md",
+      "sourceHash": "972c3ebc5a6809fe97deb2375b64b79fe4898b634db685f97403d6d711a49f09",
+      "translationHash": "214f36bb6de02eb8613720faa3fdf901e5ec3eafc2840bad00bfceed68669bcd",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full eight-tool guide and safety notes with the Japanese source. Corrected the scope of 7-Zip, Resource Hacker, the legacy Dependency Walker recommendation, IDA Free terms, and what decompilers can recover."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for PE files and resources, archive formats, DLL dependencies, disassembly, decompilation, debugging, and user-mode processes; standardized product names and links."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or quantitative claims requiring mathematical verification."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code samples or code blocks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Aligned eight tool headings and references across all translations. Checked the official tool and Microsoft guidance destinations and verified all 13 rendered routes include the resource links."
+        }
+      },
+      "summary": "Revised the complete translation to describe eight Windows executable-analysis tools accurately, clarify each tool’s scope and licensing caveats, and add safer-analysis guidance. Preserved the article images and localized route slugs.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "Feature and license details can change; users should confirm current official terms before use.",
+        "Isolated Hugo rendering and link presence validate output structure, not native-speaker fluency or future availability of external references.",
+        "The rest of the site review queue remains incomplete; publication and post-publication checks remain pending."
+      ],
+      "references": [
+        "https://www.7-zip.org/",
+        "https://www.angusj.com/resourcehacker/",
+        "https://www.heaventools.com/overview.htm",
+        "https://github.com/lucasg/Dependencies",
+        "https://learn.microsoft.com/en-us/cpp/windows/understanding-the-dependencies-of-a-visual-cpp-application?view=msvc-170",
+        "https://github.com/NationalSecurityAgency/ghidra",
+        "https://hex-rays.com/ida-free",
+        "https://github.com/x64dbg/x64dbg",
+        "https://github.com/icsharpcode/ILSpy",
+        "https://www.jetbrains.com/decompiler/"
+      ]
+    },
+    "post/実行ファイル（exe）の中身を解析するツール/index.hi.md": {
+      "source": "post/実行ファイル（exe）の中身を解析するツール/index.md",
+      "sourceHash": "972c3ebc5a6809fe97deb2375b64b79fe4898b634db685f97403d6d711a49f09",
+      "translationHash": "5a090e3a4d38fd8c780cd159b27306e8b57d888e6fb165ec06fdaf271c769c28",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full eight-tool guide and safety notes with the Japanese source. Corrected the scope of 7-Zip, Resource Hacker, the legacy Dependency Walker recommendation, IDA Free terms, and what decompilers can recover."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for PE files and resources, archive formats, DLL dependencies, disassembly, decompilation, debugging, and user-mode processes; standardized product names and links."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or quantitative claims requiring mathematical verification."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code samples or code blocks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Aligned eight tool headings and references across all translations. Checked the official tool and Microsoft guidance destinations and verified all 13 rendered routes include the resource links."
+        }
+      },
+      "summary": "Revised the complete translation to describe eight Windows executable-analysis tools accurately, clarify each tool’s scope and licensing caveats, and add safer-analysis guidance. Preserved the article images and localized route slugs.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "Feature and license details can change; users should confirm current official terms before use.",
+        "Isolated Hugo rendering and link presence validate output structure, not native-speaker fluency or future availability of external references.",
+        "The rest of the site review queue remains incomplete; publication and post-publication checks remain pending."
+      ],
+      "references": [
+        "https://www.7-zip.org/",
+        "https://www.angusj.com/resourcehacker/",
+        "https://www.heaventools.com/overview.htm",
+        "https://github.com/lucasg/Dependencies",
+        "https://learn.microsoft.com/en-us/cpp/windows/understanding-the-dependencies-of-a-visual-cpp-application?view=msvc-170",
+        "https://github.com/NationalSecurityAgency/ghidra",
+        "https://hex-rays.com/ida-free",
+        "https://github.com/x64dbg/x64dbg",
+        "https://github.com/icsharpcode/ILSpy",
+        "https://www.jetbrains.com/decompiler/"
+      ]
+    },
+    "post/実行ファイル（exe）の中身を解析するツール/index.id.md": {
+      "source": "post/実行ファイル（exe）の中身を解析するツール/index.md",
+      "sourceHash": "972c3ebc5a6809fe97deb2375b64b79fe4898b634db685f97403d6d711a49f09",
+      "translationHash": "d645f539f59693d8bcbdb82ffec2fe59bc2d5443975609f7c371d7612971b458",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full eight-tool guide and safety notes with the Japanese source. Corrected the scope of 7-Zip, Resource Hacker, the legacy Dependency Walker recommendation, IDA Free terms, and what decompilers can recover."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for PE files and resources, archive formats, DLL dependencies, disassembly, decompilation, debugging, and user-mode processes; standardized product names and links."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or quantitative claims requiring mathematical verification."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code samples or code blocks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Aligned eight tool headings and references across all translations. Checked the official tool and Microsoft guidance destinations and verified all 13 rendered routes include the resource links."
+        }
+      },
+      "summary": "Revised the complete translation to describe eight Windows executable-analysis tools accurately, clarify each tool’s scope and licensing caveats, and add safer-analysis guidance. Preserved the article images and localized route slugs.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "Feature and license details can change; users should confirm current official terms before use.",
+        "Isolated Hugo rendering and link presence validate output structure, not native-speaker fluency or future availability of external references.",
+        "The rest of the site review queue remains incomplete; publication and post-publication checks remain pending."
+      ],
+      "references": [
+        "https://www.7-zip.org/",
+        "https://www.angusj.com/resourcehacker/",
+        "https://www.heaventools.com/overview.htm",
+        "https://github.com/lucasg/Dependencies",
+        "https://learn.microsoft.com/en-us/cpp/windows/understanding-the-dependencies-of-a-visual-cpp-application?view=msvc-170",
+        "https://github.com/NationalSecurityAgency/ghidra",
+        "https://hex-rays.com/ida-free",
+        "https://github.com/x64dbg/x64dbg",
+        "https://github.com/icsharpcode/ILSpy",
+        "https://www.jetbrains.com/decompiler/"
+      ]
+    },
+    "post/実行ファイル（exe）の中身を解析するツール/index.ko.md": {
+      "source": "post/実行ファイル（exe）の中身を解析するツール/index.md",
+      "sourceHash": "972c3ebc5a6809fe97deb2375b64b79fe4898b634db685f97403d6d711a49f09",
+      "translationHash": "7ea631b68e8e58fa4a75f9fb51027653ce166aa96d0f4203a83d11eabacfbab1",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full eight-tool guide and safety notes with the Japanese source. Corrected the scope of 7-Zip, Resource Hacker, the legacy Dependency Walker recommendation, IDA Free terms, and what decompilers can recover."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for PE files and resources, archive formats, DLL dependencies, disassembly, decompilation, debugging, and user-mode processes; standardized product names and links."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or quantitative claims requiring mathematical verification."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code samples or code blocks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Aligned eight tool headings and references across all translations. Checked the official tool and Microsoft guidance destinations and verified all 13 rendered routes include the resource links."
+        }
+      },
+      "summary": "Revised the complete translation to describe eight Windows executable-analysis tools accurately, clarify each tool’s scope and licensing caveats, and add safer-analysis guidance. Preserved the article images and localized route slugs.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "Feature and license details can change; users should confirm current official terms before use.",
+        "Isolated Hugo rendering and link presence validate output structure, not native-speaker fluency or future availability of external references.",
+        "The rest of the site review queue remains incomplete; publication and post-publication checks remain pending."
+      ],
+      "references": [
+        "https://www.7-zip.org/",
+        "https://www.angusj.com/resourcehacker/",
+        "https://www.heaventools.com/overview.htm",
+        "https://github.com/lucasg/Dependencies",
+        "https://learn.microsoft.com/en-us/cpp/windows/understanding-the-dependencies-of-a-visual-cpp-application?view=msvc-170",
+        "https://github.com/NationalSecurityAgency/ghidra",
+        "https://hex-rays.com/ida-free",
+        "https://github.com/x64dbg/x64dbg",
+        "https://github.com/icsharpcode/ILSpy",
+        "https://www.jetbrains.com/decompiler/"
+      ]
+    },
+    "post/実行ファイル（exe）の中身を解析するツール/index.pt.md": {
+      "source": "post/実行ファイル（exe）の中身を解析するツール/index.md",
+      "sourceHash": "972c3ebc5a6809fe97deb2375b64b79fe4898b634db685f97403d6d711a49f09",
+      "translationHash": "36c5e5ca44b6812d28d1deed203c00ebd9ab2c4609bc54bac105a80f92a015f4",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full eight-tool guide and safety notes with the Japanese source. Corrected the scope of 7-Zip, Resource Hacker, the legacy Dependency Walker recommendation, IDA Free terms, and what decompilers can recover."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for PE files and resources, archive formats, DLL dependencies, disassembly, decompilation, debugging, and user-mode processes; standardized product names and links."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or quantitative claims requiring mathematical verification."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code samples or code blocks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Aligned eight tool headings and references across all translations. Checked the official tool and Microsoft guidance destinations and verified all 13 rendered routes include the resource links."
+        }
+      },
+      "summary": "Revised the complete translation to describe eight Windows executable-analysis tools accurately, clarify each tool’s scope and licensing caveats, and add safer-analysis guidance. Preserved the article images and localized route slugs.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "Feature and license details can change; users should confirm current official terms before use.",
+        "Isolated Hugo rendering and link presence validate output structure, not native-speaker fluency or future availability of external references.",
+        "The rest of the site review queue remains incomplete; publication and post-publication checks remain pending."
+      ],
+      "references": [
+        "https://www.7-zip.org/",
+        "https://www.angusj.com/resourcehacker/",
+        "https://www.heaventools.com/overview.htm",
+        "https://github.com/lucasg/Dependencies",
+        "https://learn.microsoft.com/en-us/cpp/windows/understanding-the-dependencies-of-a-visual-cpp-application?view=msvc-170",
+        "https://github.com/NationalSecurityAgency/ghidra",
+        "https://hex-rays.com/ida-free",
+        "https://github.com/x64dbg/x64dbg",
+        "https://github.com/icsharpcode/ILSpy",
+        "https://www.jetbrains.com/decompiler/"
+      ]
+    },
+    "post/実行ファイル（exe）の中身を解析するツール/index.ru.md": {
+      "source": "post/実行ファイル（exe）の中身を解析するツール/index.md",
+      "sourceHash": "972c3ebc5a6809fe97deb2375b64b79fe4898b634db685f97403d6d711a49f09",
+      "translationHash": "440a9fbe571c15dd0807a59c708c2488619dc5dce98b0c75bb87317754ace3f2",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full eight-tool guide and safety notes with the Japanese source. Corrected the scope of 7-Zip, Resource Hacker, the legacy Dependency Walker recommendation, IDA Free terms, and what decompilers can recover."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for PE files and resources, archive formats, DLL dependencies, disassembly, decompilation, debugging, and user-mode processes; standardized product names and links."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or quantitative claims requiring mathematical verification."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code samples or code blocks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Aligned eight tool headings and references across all translations. Checked the official tool and Microsoft guidance destinations and verified all 13 rendered routes include the resource links."
+        }
+      },
+      "summary": "Revised the complete translation to describe eight Windows executable-analysis tools accurately, clarify each tool’s scope and licensing caveats, and add safer-analysis guidance. Preserved the article images and localized route slugs.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "Feature and license details can change; users should confirm current official terms before use.",
+        "Isolated Hugo rendering and link presence validate output structure, not native-speaker fluency or future availability of external references.",
+        "The rest of the site review queue remains incomplete; publication and post-publication checks remain pending."
+      ],
+      "references": [
+        "https://www.7-zip.org/",
+        "https://www.angusj.com/resourcehacker/",
+        "https://www.heaventools.com/overview.htm",
+        "https://github.com/lucasg/Dependencies",
+        "https://learn.microsoft.com/en-us/cpp/windows/understanding-the-dependencies-of-a-visual-cpp-application?view=msvc-170",
+        "https://github.com/NationalSecurityAgency/ghidra",
+        "https://hex-rays.com/ida-free",
+        "https://github.com/x64dbg/x64dbg",
+        "https://github.com/icsharpcode/ILSpy",
+        "https://www.jetbrains.com/decompiler/"
+      ]
+    },
+    "post/実行ファイル（exe）の中身を解析するツール/index.zh-cn.md": {
+      "source": "post/実行ファイル（exe）の中身を解析するツール/index.md",
+      "sourceHash": "972c3ebc5a6809fe97deb2375b64b79fe4898b634db685f97403d6d711a49f09",
+      "translationHash": "eabb880ab934877140ccfd7984a62bff5dcc378a26cfaae3725103460d8fabb0",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full eight-tool guide and safety notes with the Japanese source. Corrected the scope of 7-Zip, Resource Hacker, the legacy Dependency Walker recommendation, IDA Free terms, and what decompilers can recover."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for PE files and resources, archive formats, DLL dependencies, disassembly, decompilation, debugging, and user-mode processes; standardized product names and links."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or quantitative claims requiring mathematical verification."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code samples or code blocks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Aligned eight tool headings and references across all translations. Checked the official tool and Microsoft guidance destinations and verified all 13 rendered routes include the resource links."
+        }
+      },
+      "summary": "Revised the complete translation to describe eight Windows executable-analysis tools accurately, clarify each tool’s scope and licensing caveats, and add safer-analysis guidance. Preserved the article images and localized route slugs.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "Feature and license details can change; users should confirm current official terms before use.",
+        "Isolated Hugo rendering and link presence validate output structure, not native-speaker fluency or future availability of external references.",
+        "The rest of the site review queue remains incomplete; publication and post-publication checks remain pending."
+      ],
+      "references": [
+        "https://www.7-zip.org/",
+        "https://www.angusj.com/resourcehacker/",
+        "https://www.heaventools.com/overview.htm",
+        "https://github.com/lucasg/Dependencies",
+        "https://learn.microsoft.com/en-us/cpp/windows/understanding-the-dependencies-of-a-visual-cpp-application?view=msvc-170",
+        "https://github.com/NationalSecurityAgency/ghidra",
+        "https://hex-rays.com/ida-free",
+        "https://github.com/x64dbg/x64dbg",
+        "https://github.com/icsharpcode/ILSpy",
+        "https://www.jetbrains.com/decompiler/"
+      ]
+    },
+    "post/実行ファイル（exe）の中身を解析するツール/index.zh-tw.md": {
+      "source": "post/実行ファイル（exe）の中身を解析するツール/index.md",
+      "sourceHash": "972c3ebc5a6809fe97deb2375b64b79fe4898b634db685f97403d6d711a49f09",
+      "translationHash": "d849b0e469b195bcbaa89e7e75697a072d44c9595ba614b602b9962719853437",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full eight-tool guide and safety notes with the Japanese source. Corrected the scope of 7-Zip, Resource Hacker, the legacy Dependency Walker recommendation, IDA Free terms, and what decompilers can recover."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for PE files and resources, archive formats, DLL dependencies, disassembly, decompilation, debugging, and user-mode processes; standardized product names and links."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or quantitative claims requiring mathematical verification."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code samples or code blocks."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Aligned eight tool headings and references across all translations. Checked the official tool and Microsoft guidance destinations and verified all 13 rendered routes include the resource links."
+        }
+      },
+      "summary": "Revised the complete translation to describe eight Windows executable-analysis tools accurately, clarify each tool’s scope and licensing caveats, and add safer-analysis guidance. Preserved the article images and localized route slugs.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "Feature and license details can change; users should confirm current official terms before use.",
+        "Isolated Hugo rendering and link presence validate output structure, not native-speaker fluency or future availability of external references.",
+        "The rest of the site review queue remains incomplete; publication and post-publication checks remain pending."
+      ],
+      "references": [
+        "https://www.7-zip.org/",
+        "https://www.angusj.com/resourcehacker/",
+        "https://www.heaventools.com/overview.htm",
+        "https://github.com/lucasg/Dependencies",
+        "https://learn.microsoft.com/en-us/cpp/windows/understanding-the-dependencies-of-a-visual-cpp-application?view=msvc-170",
+        "https://github.com/NationalSecurityAgency/ghidra",
+        "https://hex-rays.com/ida-free",
+        "https://github.com/x64dbg/x64dbg",
+        "https://github.com/icsharpcode/ILSpy",
+        "https://www.jetbrains.com/decompiler/"
+      ]
+    }
+  }
+}

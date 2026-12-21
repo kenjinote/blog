@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/epistemology-of-disagreement-epistemic-peers-conciliationism-steadfastness/index.pt.md": {
+      "source": "post/epistemology-of-disagreement-epistemic-peers-conciliationism-steadfastness/index.ja.md",
+      "sourceHash": "67ef219f9bb8dbb36385e59fa31909102363b759fdc57a88e002d184a7a2fb19",
+      "translationHash": "19aebce60d61325fbb8a8cc30caf6b90bc9c4f736e4393140505a8486dd497c6",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared all seven Portuguese sections with the Japanese source, including the peer-disagreement examples, probability assumptions, equations, framework table, diagrams, citations and references. Qualified unsupported midpoint and confidence claims; stated the conditional-independence and prior assumptions; corrected the Total Evidence, Lackey, Schoenfield and Aumann descriptions; distinguished Aumann’s theorem from finite-round communication results; added the missing practical section and cited references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared claims and qualifications throughout sections 1–7; clarified that peer disagreement is evidence but does not by itself prove a specific agent erred, and that a 0.50 revision is not automatic."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Portuguese use of par epistêmico, evidência de primeira ordem e de ordem superior, Visão do Peso Igual, Princípio da Independência, Tese da Unicidade, permissivismo, prior comum and conhecimento comum."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked equal-weight formula and the symmetric-error Bayesian example, including common prior and conditional independence; checked Aumann equality proof condition P(C)>0 and distinguished the separate finite-round result. Math-enabled article template and renderer were present in the localized output."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code. Both Mermaid diagrams were compared and appeared in the Portuguese rendered page."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared citations against the source bibliography, added missing cited entries, and inspected the rendered DOI/publisher anchors including encoded Geanakoplos–Polemarchakis DOI."
+        }
+      },
+      "limitations": [
+        "AI proofreading only; no native Portuguese editor sign-off.",
+        "Portuguese is a concise localization rather than sentence-by-sentence translation; all seven sections and material claims were compared.",
+        "Article-only Hugo build for 13 locales and multilingual link validation; no full-site build, deployment, or live post-publication verification."
+      ]
+    },
+    "post/epistemology-of-disagreement-epistemic-peers-conciliationism-steadfastness/index.en.md": {
+      "source": "post/epistemology-of-disagreement-epistemic-peers-conciliationism-steadfastness/index.ja.md",
+      "sourceHash": "67ef219f9bb8dbb36385e59fa31909102363b759fdc57a88e002d184a7a2fb19",
+      "translationHash": "df93824dc24caa548f0ad54b28a4a595f9ac5fed4cdf9b3119d619f61dca58e2",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared all seven sections, equations, diagrams, framework table, citations and bibliography with the Japanese source. Corrected unsupported quantitative examples and overclaims, stated model assumptions, distinguished Aumann’s theorem from finite-round communication, and restored practical guidance and references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared localized text across all seven sections with the Japanese source and checked material claims, examples, equations, table, diagrams, citations and references; corrected substantive inaccuracies and omissions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology in context: epistemic peer, first-order/higher-order evidence, Equal Weight View, Independence Principle, Uniqueness, permissivism, common prior and common knowledge."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked Equal Weight calculation, common-prior symmetric-error assumptions, Aumann equality proof and positive-probability condition, and the distinct finite-round communication result."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code. Inspected both Mermaid diagrams in the localized article build."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared cited works and references with the source; inspected DOI/publisher links including the complete encoded Geanakoplos–Polemarchakis DOI."
+        }
+      },
+      "limitations": [
+        "AI proofreading only; no native-language editor sign-off.",
+        "Concise localization rather than sentence-by-sentence translation; section coverage and material claims were compared.",
+        "Article-only build and multilingual output validation; no full-site build, deployment, or live post-publication verification."
+      ]
+    },
+    "post/epistemology-of-disagreement-epistemic-peers-conciliationism-steadfastness/index.de.md": {
+      "source": "post/epistemology-of-disagreement-epistemic-peers-conciliationism-steadfastness/index.ja.md",
+      "sourceHash": "67ef219f9bb8dbb36385e59fa31909102363b759fdc57a88e002d184a7a2fb19",
+      "translationHash": "af504844698a4e5120ab8f4eaa04e3772c1bb38c85ed8d8c2e4e78151b4ea507",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the concise German edition across all seven sections, equations, diagrams, comparison table, citations and bibliography. Added missing practical guidance and references; qualified Bayesian and Aumann results and corrected claims about Uniqueness, Lackey and Schoenfield.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared localized text across all seven sections with the Japanese source and checked material claims, examples, equations, table, diagrams, citations and references; corrected substantive inaccuracies and omissions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology in context: epistemischer Peer, Erstordnungs-/höherstufige Evidenz, Gleichgewichtungsansicht, Unabhängigkeitsprinzip, Einzigkeit, Permissivismus, gemeinsamer Prior und gemeinsames Wissen."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked Equal Weight calculation, common-prior symmetric-error assumptions, Aumann equality proof and positive-probability condition, and the distinct finite-round communication result."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code. Inspected both Mermaid diagrams in the localized article build."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared cited works and references with the source; inspected DOI/publisher links including the complete encoded Geanakoplos–Polemarchakis DOI."
+        }
+      },
+      "limitations": [
+        "AI proofreading only; no native-language editor sign-off.",
+        "Concise localization rather than sentence-by-sentence translation; section coverage and material claims were compared.",
+        "Article-only build and multilingual output validation; no full-site build, deployment, or live post-publication verification."
+      ]
+    },
+    "post/epistemology-of-disagreement-epistemic-peers-conciliationism-steadfastness/index.es.md": {
+      "source": "post/epistemology-of-disagreement-epistemic-peers-conciliationism-steadfastness/index.ja.md",
+      "sourceHash": "67ef219f9bb8dbb36385e59fa31909102363b759fdc57a88e002d184a7a2fb19",
+      "translationHash": "5da0721d32715a3ab55fdd525ef73b40cb308d33a8da3e9e4faba89e7ef195e3",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the Spanish edition across all seven sections, examples, equations, diagrams, comparison table, citations and references. Corrected overclaims about the midpoint, Bayesian independence, Lackey, self-undermining and Aumann; restored practical guidance and bibliography.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared localized text across all seven sections with the Japanese source and checked material claims, examples, equations, table, diagrams, citations and references; corrected substantive inaccuracies and omissions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology in context: par epistémico, evidencia de primer orden/de orden superior, Visión del Peso Igual, Principio de Independencia, Unicidad, permisivismo, prior común y conocimiento común."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked Equal Weight calculation, common-prior symmetric-error assumptions, Aumann equality proof and positive-probability condition, and the distinct finite-round communication result."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code. Inspected both Mermaid diagrams in the localized article build."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared cited works and references with the source; inspected DOI/publisher links including the complete encoded Geanakoplos–Polemarchakis DOI."
+        }
+      },
+      "limitations": [
+        "AI proofreading only; no native-language editor sign-off.",
+        "Concise localization rather than sentence-by-sentence translation; section coverage and material claims were compared.",
+        "Article-only build and multilingual output validation; no full-site build, deployment, or live post-publication verification."
+      ]
+    },
+    "post/epistemology-of-disagreement-epistemic-peers-conciliationism-steadfastness/index.fr.md": {
+      "source": "post/epistemology-of-disagreement-epistemic-peers-conciliationism-steadfastness/index.ja.md",
+      "sourceHash": "67ef219f9bb8dbb36385e59fa31909102363b759fdc57a88e002d184a7a2fb19",
+      "translationHash": "644b5b79249c6fb77c7dcdca37bd782c3fa53a88b3693b7b085cb4867dfa22ea",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the French edition across all seven sections, key claims, equations, diagrams, framework comparison, citations and references. Qualified higher-order evidence and peer-disagreement claims, clarified Bayesian/Aumann assumptions, and supplied practical guidance and bibliography.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared localized text across all seven sections with the Japanese source and checked material claims, examples, equations, table, diagrams, citations and references; corrected substantive inaccuracies and omissions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology in context: pairs épistémiques, preuves de premier ordre et d’ordre supérieur, Equal Weight View, principe d’indépendance, unicité, permissivisme, prior commun et connaissance commune."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked Equal Weight calculation, common-prior symmetric-error assumptions, Aumann equality proof and positive-probability condition, and the distinct finite-round communication result."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code. Inspected both Mermaid diagrams in the localized article build."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared cited works and references with the source; inspected DOI/publisher links including the complete encoded Geanakoplos–Polemarchakis DOI."
+        }
+      },
+      "limitations": [
+        "AI proofreading only; no native-language editor sign-off.",
+        "Concise localization rather than sentence-by-sentence translation; section coverage and material claims were compared.",
+        "Article-only build and multilingual output validation; no full-site build, deployment, or live post-publication verification."
+      ]
+    },
+    "post/epistemology-of-disagreement-epistemic-peers-conciliationism-steadfastness/index.zh-cn.md": {
+      "source": "post/epistemology-of-disagreement-epistemic-peers-conciliationism-steadfastness/index.ja.md",
+      "sourceHash": "67ef219f9bb8dbb36385e59fa31909102363b759fdc57a88e002d184a7a2fb19",
+      "translationHash": "37e63328cda34209f3c6c944eb418c200ea7f5b032a4322b7d340840e820f9dc",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the Simplified Chinese edition across all seven sections, equations, diagrams, comparison table, citations and references. Corrected assumptions and overstatements about peerhood, Independence, Lackey/Schoenfield and Aumann; restored practical guidance and references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared localized text across all seven sections with the Japanese source and checked material claims, examples, equations, table, diagrams, citations and references; corrected substantive inaccuracies and omissions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology in context: 同侪、一阶/高阶证据、等权重观、独立性原则、唯一性、许可主义、共同先验、共同知识."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked Equal Weight calculation, common-prior symmetric-error assumptions, Aumann equality proof and positive-probability condition, and the distinct finite-round communication result."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code. Inspected both Mermaid diagrams in the localized article build."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared cited works and references with the source; inspected DOI/publisher links including the complete encoded Geanakoplos–Polemarchakis DOI."
+        }
+      },
+      "limitations": [
+        "AI proofreading only; no native-language editor sign-off.",
+        "Concise localization rather than sentence-by-sentence translation; section coverage and material claims were compared.",
+        "Article-only build and multilingual output validation; no full-site build, deployment, or live post-publication verification."
+      ]
+    },
+    "post/epistemology-of-disagreement-epistemic-peers-conciliationism-steadfastness/index.zh-tw.md": {
+      "source": "post/epistemology-of-disagreement-epistemic-peers-conciliationism-steadfastness/index.ja.md",
+      "sourceHash": "67ef219f9bb8dbb36385e59fa31909102363b759fdc57a88e002d184a7a2fb19",
+      "translationHash": "1ed95eb4ccb8e2a1daa5dc39800b9dc711168606fa011e0378109d0ff484d356",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the Traditional Chinese edition across all seven sections, equations, diagrams, comparison table, citations and references. Corrected assumptions and overstatements about peerhood, Independence, Lackey/Schoenfield and Aumann; restored practical guidance and references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared localized text across all seven sections with the Japanese source and checked material claims, examples, equations, table, diagrams, citations and references; corrected substantive inaccuracies and omissions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology in context: 同儕、一階/高階證據、等權重觀、獨立性原則、唯一性、許可主義、共同先驗、共同知識."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked Equal Weight calculation, common-prior symmetric-error assumptions, Aumann equality proof and positive-probability condition, and the distinct finite-round communication result."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code. Inspected both Mermaid diagrams in the localized article build."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared cited works and references with the source; inspected DOI/publisher links including the complete encoded Geanakoplos–Polemarchakis DOI."
+        }
+      },
+      "limitations": [
+        "AI proofreading only; no native-language editor sign-off.",
+        "Concise localization rather than sentence-by-sentence translation; section coverage and material claims were compared.",
+        "Article-only build and multilingual output validation; no full-site build, deployment, or live post-publication verification."
+      ]
+    },
+    "post/epistemology-of-disagreement-epistemic-peers-conciliationism-steadfastness/index.ko.md": {
+      "source": "post/epistemology-of-disagreement-epistemic-peers-conciliationism-steadfastness/index.ja.md",
+      "sourceHash": "67ef219f9bb8dbb36385e59fa31909102363b759fdc57a88e002d184a7a2fb19",
+      "translationHash": "6f57d10454496052e372e0f97eb5340e020df55abc4c14783dfd9a964ec06797",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the Korean edition across all seven sections, formulas, both Mermaid diagrams, comparison table, citations and references. Qualified midpoint claims and the self-undermining objection; corrected Independence, Lackey, common-prior/Uniqueness and Aumann claims; added practical guidance and bibliography.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared localized text across all seven sections with the Japanese source and checked material claims, examples, equations, table, diagrams, citations and references; corrected substantive inaccuracies and omissions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terminology in context: 인식적 동등자, 1차/고차 증거, 동등 가중치 견해, 독립성 원리, 유일성, 허용주의, 공통 사전확률, 공통 지식."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked Equal Weight calculation, common-prior symmetric-error assumptions, Aumann equality proof and positive-probability condition, and the distinct finite-round communication result."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code. Inspected both Mermaid diagrams in the localized article build."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared cited works and references with the source; inspected DOI/publisher links including the complete encoded Geanakoplos–Polemarchakis DOI."
+        }
+      },
+      "limitations": [
+        "AI proofreading only; no native-language editor sign-off.",
+        "Concise localization rather than sentence-by-sentence translation; section coverage and material claims were compared.",
+        "Article-only build and multilingual output validation; no full-site build, deployment, or live post-publication verification."
+      ]
+    },
+    "post/epistemology-of-disagreement-epistemic-peers-conciliationism-steadfastness/index.id.md": {
+      "source": "post/epistemology-of-disagreement-epistemic-peers-conciliationism-steadfastness/index.ja.md",
+      "sourceHash": "67ef219f9bb8dbb36385e59fa31909102363b759fdc57a88e002d184a7a2fb19",
+      "translationHash": "1c6cba10005cac9d34a73000214ff69ca3779707e8106ca3a0ea5189af8a721d",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the Indonesian edition with the Japanese source across seven sections, probability examples, equations, diagrams, comparison table, citations and references. Corrected categorical midpoint and error claims, stated Bayesian assumptions, qualified Total Evidence/Lackey/self-undermining claims, and corrected the Aumann theorem and distinct communication result. Added the missing practical section and cited references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven sections with the Japanese source; qualified unconditional midpoint, error and steadfastness claims, and distinguished the theorem from real-world disagreements."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Indonesian terms for rekan epistemik, bukti tingkat pertama/tingkat tinggi, Pandangan Bobot Setara, Prinsip Independensi, Tesis Keunikan, permisivisme, prior bersama and pengetahuan bersama."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked linear pooling and Bayesian symmetric-error calculation, explicitly conditional on common prior and conditional independence; checked Aumann theorem condition P(C)>0 and separate finite-round result."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code. Compared both Mermaid diagrams and confirmed they appear in the Indonesian rendered article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared article citations against references, added missing cited works, and inspected DOI anchors including the fully encoded Geanakoplos–Polemarchakis DOI."
+        }
+      },
+      "limitations": [
+        "AI proofreading only; no native Indonesian editor sign-off.",
+        "Concise localization rather than sentence-by-sentence translation; all seven sections and material claims were compared.",
+        "Article-only Hugo build for 13 locales and multilingual validation; no full-site build, deployment, or live post-publication verification."
+      ]
+    },
+    "post/epistemology-of-disagreement-epistemic-peers-conciliationism-steadfastness/index.ru.md": {
+      "source": "post/epistemology-of-disagreement-epistemic-peers-conciliationism-steadfastness/index.ja.md",
+      "sourceHash": "67ef219f9bb8dbb36385e59fa31909102363b759fdc57a88e002d184a7a2fb19",
+      "translationHash": "90e31bce742443a5fcb8be66a0f9abd2461c0c66f501a00fd82f3e47ff171595",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the Russian article with the Japanese source across seven sections, examples, equations, diagram claims, comparison table, citations and references. Removed unsupported 80%/fixed-midpoint claims; stated Bayesian assumptions; qualified Total Evidence, Lackey and self-defeat accounts; corrected Aumann assumptions and its distinction from finite-round communication. Added practical guidance and references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven Russian sections with the source; corrected unconditional midpoint, error and convergence claims, and limited theorem conclusions to their stated assumptions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Russian terminology for эпистемический ровня, свидетельства первого/высшего порядка, подход равного веса, принцип независимости, тезис единственности, пермиссивизм, общий prior and общее знание."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked equal-weight formula and symmetric-error Bayesian model with common prior and conditional independence; checked Aumann proof condition P(C)>0 and distinguished the finite-round communication theorem."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code. Compared both Mermaid diagrams and confirmed their presence in the Russian rendered page."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared in-text citations and bibliography, added missing cited works, and inspected DOI anchors including the percent-encoded Geanakoplos–Polemarchakis DOI."
+        }
+      },
+      "limitations": [
+        "AI proofreading only; no native Russian editor sign-off.",
+        "Concise localization rather than sentence-by-sentence translation; all seven sections and material claims were compared.",
+        "Article-only Hugo build for 13 locales and multilingual validation; no full-site build, deployment, or live post-publication verification."
+      ]
+    },
+    "post/epistemology-of-disagreement-epistemic-peers-conciliationism-steadfastness/index.hi.md": {
+      "source": "post/epistemology-of-disagreement-epistemic-peers-conciliationism-steadfastness/index.ja.md",
+      "sourceHash": "67ef219f9bb8dbb36385e59fa31909102363b759fdc57a88e002d184a7a2fb19",
+      "translationHash": "c767e20d0e0f291f37aa5629eb387c603cf78506ad3273a5d199abdc9a923a59",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the Hindi translation with the Japanese source across seven sections, examples, Bayesian formulas, diagrams, comparison table, citations and references. Qualified fixed-midpoint and error claims; stated conditional independence and prior assumptions; corrected Independence, Total Evidence, Lackey and self-defeat accounts; clarified Aumann’s theorem scope and separate communication result. Added practical guidance and references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven sections and material claims with the source; corrected the unsupported drug statistic, automatic midpoint, categorical error and steadfastness claims, and overstatement of theorem consequences."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Hindi terminology for ज्ञानमीमांसीय समकक्ष, प्रथम/उच्च-स्तरीय प्रमाण, समान भार दृष्टिकोण, स्वतंत्रता सिद्धांत, अद्वितीयता, अनुज्ञावाद, साझा prior and साझा ज्ञान."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked linear pooling and Bayesian symmetric-error derivation with common prior and conditional independence; checked Aumann equality condition P(C)>0 and distinguished the finite-round result."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code. Compared both Mermaid diagrams and confirmed their presence in the rendered Hindi article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared citations against the bibliography, added missing references, and inspected DOI links including the encoded Geanakoplos–Polemarchakis DOI."
+        }
+      },
+      "limitations": [
+        "AI proofreading only; no native Hindi editor sign-off.",
+        "Concise localization rather than sentence-by-sentence translation; all seven sections and material claims were compared.",
+        "Article-only Hugo build for 13 locales and multilingual validation; no full-site build, deployment, or live post-publication verification."
+      ]
+    },
+    "post/epistemology-of-disagreement-epistemic-peers-conciliationism-steadfastness/index.ar.md": {
+      "source": "post/epistemology-of-disagreement-epistemic-peers-conciliationism-steadfastness/index.ja.md",
+      "sourceHash": "67ef219f9bb8dbb36385e59fa31909102363b759fdc57a88e002d184a7a2fb19",
+      "translationHash": "61eb1854f418481f8f3c09e8fec02edba12a9501e4799a0a249784f0a7239e44",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the Arabic article with the Japanese source across seven sections, examples, equations, both Mermaid diagrams, comparison table, citations and bibliography. Corrected fixed-midpoint and unsupported drug-effect claims; stated Bayesian assumptions; qualified Independence, Total Evidence, Lackey and self-defeat accounts; clarified Aumann theorem assumptions and the distinct communication result. Added practical guidance and source-aligned references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven Arabic sections with the source and qualified categorical midpoint, error, certainty and convergence claims; theorem conclusions are limited to stated assumptions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Arabic terms for النظير المعرفي, أدلة الرتبة الأولى/العليا, رؤية الوزن المتساوي, مبدأ الاستقلالية, أطروحة التفرد, التسامح المعرفي, الاحتمال القبلي المشترك and المعرفة المشتركة."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked linear pooling and symmetric-error Bayesian derivation with common prior and conditional independence; checked Aumann equality proof condition P(C)>0 and distinguished the finite-round result."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code. Compared both Mermaid diagrams and confirmed their presence in the Arabic rendered article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared in-text citations against the bibliography, added missing cited references, and inspected DOI anchors including the encoded Geanakoplos–Polemarchakis DOI."
+        }
+      },
+      "limitations": [
+        "AI proofreading only; no native Arabic editor sign-off.",
+        "Concise localization rather than sentence-by-sentence translation; all seven sections and material claims were compared.",
+        "Article-only Hugo build for 13 locales and multilingual validation; no full-site build, deployment, or live post-publication verification."
+      ]
+    }
+  }
+}

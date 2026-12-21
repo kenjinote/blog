@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-nelson-mandela/index.de.md": {
+      "source": "post/biography-nelson-mandela/index.md",
+      "sourceHash": "edd8569df90febf14411898139835b5a566f46b3f8339e94f46a1fcab15abea2",
+      "translationHash": "654d3d5890dea0801d617f279ac054128c0a4c130b42b34bd5b6e473368a2d71",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete edition, including description, headings, prose, conclusion, and timeline, with the corrected Japanese source. Checked biographical claims, responsibility and agency, sentence grounds, chronology, the TRC and amnesty qualifications, and the quotation's meaning. Key chronology and biographical facts checked against the Nelson Mandela Foundation and UN; the Rivonia sentence against the Foundation sentencing record; TRC establishment and conditional amnesty against South African government/Justice sources; the 1993 award against Nobel sources; and the quoted passage against the Foundation-hosted autobiography. See source-notes.md."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locally rendered names and consistent references for ANC, ANC Youth League, Umkhonto we Sizwe (MK), Rivonia Trial, Robben Island, TRC, amnesty, and universal adult suffrage."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "There are no equations or calculations. Checked all dates, ages, terms of office, and imprisonment durations against the cited chronology."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code occurs. Checked the single Mermaid timeline's labels, sequence, dates, and relation to the prose; visual rendering was not inspected."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed that no article Markdown links are present. External fact-checking sources are documented in source-notes.md; they are not embedded as article links."
+        }
+      },
+      "summary": "Proofread the complete de edition against the Japanese source and corrected specific historical claims, legal context, wording, metadata, and Mermaid labels; see source-notes.md for corrections and cited sources.",
+      "limitations": [
+        "Reviewer is AI; independent native-speaker and South African history/legal expert review is not claimed.",
+        "This review applies only to the exact source and translation SHA-256 hashes recorded here.",
+        "The cited primary and institutional sources support the listed corrections; this is not an exhaustive academic fact-check.",
+        "The source and Mermaid text were checked; client-side diagram appearance was not visually inspected.",
+        "Publication and public-page verification remain pending; the Thai edition is absent and remains unreviewed."
+      ]
+    }
+  }
+}

@@ -104,6 +104,8 @@ $$
 f(x, n) \approx \frac{1}{\sqrt{2\pi n}} \exp\left( - \frac{x^2}{2n} \right)
 $$
 
+Strictly speaking, the central limit theorem describes convergence after centering and scaling. The formula above approximates the density of the unstandardized sum $S_n$, whose variance is $n$.
+
 This is precisely a direct manifestation of the [Central Limit Theorem](https://kenji.blog/en/p/central-limit-theorem/), which states that the sum of independent and identically distributed random variables converges to a normal distribution.
 
 ## Derivation of the Diffusion Equation (Heat Equation): From Discrete to Continuous
@@ -156,7 +158,7 @@ stateDiagram-v2
 
 The continuous version of a random walk is **Brownian Motion**.
 
-In 1827, botanist Robert Brown discovered that microscopic particles ejected from pollen in water moved irregularly. This phenomenon, which remained a mystery for a long time, was mathematically explained by Albert Einstein in 1905 as a "random walk caused by water molecules randomly colliding with the particles." Using the diffusion equation, Einstein derived that the mean squared displacement of the particles is proportional to time $\langle x^2 \rangle = 2Dt$.
+In 1827, botanist Robert Brown discovered that microscopic particles associated with pollen in water moved irregularly. This phenomenon, which remained a mystery for a long time, was mathematically explained by Albert Einstein in 1905 as a "random walk caused by water molecules randomly colliding with the particles." Using the diffusion equation, Einstein derived that the mean squared displacement of the particles is proportional to time $\langle x^2 \rangle = 2Dt$.
 
 Mathematically, the rigorous formulation of Brownian motion is called the **Wiener Process** $W(t)$. It satisfies the following properties:
 
@@ -169,8 +171,10 @@ Mathematically, the rigorous formulation of Brownian motion is called the **Wien
 
 When we expand the space to 2 dimensions (a plane) or 3 dimensions (solid space), a very interesting theorem emerges. This is **Pólya's recurrence theorem**, proven by George Pólya in 1921.
 
-When performing a random walk on an infinitely large lattice space, the probability of returning to the starting point (the origin) – the recurrence probability – differs depending on the dimensions.
+For the simple symmetric nearest-neighbor walk on the integer lattice $\mathbb{Z}^d$, where each of the $2d$ adjacent sites is chosen with equal probability, the probability of returning to the starting point (the origin) depends on the dimension.
 
+
+For the standard simple symmetric nearest-neighbor walk on the integer lattice $\mathbb{Z}^d$, where each of the $2d$ adjacent sites is chosen with equal probability, the return probability depends on the dimension:
 - **1D and 2D**: The recurrence probability is $1$ (100%). Given infinite time, it will certainly return to the origin.
 - **3D or higher**: The recurrence probability is less than $1$ (about $0.3405$ for 3D). There is a positive probability that it will never return to the origin.
 

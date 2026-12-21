@@ -1,0 +1,2837 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-19",
+  "auditor": "Codex (AI)",
+  "objective": "Audit every Japanese source article and every existing translation in every supported language; compare meaning, terminology, mathematics, code, links, and diagrams; fix verified defects; record exact versions, scope, and limitations; build, render, publish, and verify the published result before completing the sitewide goal.",
+  "scopeRule": {
+    "sourceSelection": "For each post bundle, use index.ja.md when present; otherwise use index.md. This matches scripts/translation_reviews.py.",
+    "translationLanguages": [
+      "en",
+      "de",
+      "es",
+      "fr",
+      "hi",
+      "id",
+      "ko",
+      "pt",
+      "ru",
+      "zh-cn",
+      "zh-tw",
+      "ar",
+      "th"
+    ],
+    "included": "Every existing translated Markdown file in a supported locale. Japanese source files are not counted as translations.",
+    "sourceArticles": 1086,
+    "existingTranslationFiles": 13037
+  },
+  "priorityArticles": [
+    {
+      "article": "post/central-limit-theorem",
+      "currentHashRecords": 13,
+      "translationFiles": 13,
+      "evidence": "docs/translation-review/post/central-limit-theorem/review.json",
+      "status": "Full-scope AI review evidence current against all file hashes; all 14 language versions rendered, browser checked, English page visually inspected; publication and post-publication checks remain pending."
+    },
+    {
+      "article": "post/cross-site-scripting-xss-csrf-security",
+      "currentHashRecords": 13,
+      "translationFiles": 13,
+      "evidence": [
+        "docs/translation-review/batch-084.json",
+        "docs/translation-review/post/cross-site-scripting-xss-csrf-security/review.json"
+      ],
+      "status": "Full-scope AI review evidence and current file hashes verified; all 14 language versions rendered and browser checked in the three-article slice; English page visually inspected; publication and post-publication checks remain pending."
+    },
+    {
+      "article": "post/history-of-unicode-encoding",
+      "currentHashRecords": 13,
+      "translationFiles": 13,
+      "evidence": "docs/translation-review/post/history-of-unicode-encoding/review.json",
+      "status": "Full-scope AI review evidence and current file hashes verified; all 14 language versions rendered and browser checked in the three-article slice; English page visually inspected; publication and post-publication checks remain pending."
+    }
+  ],
+  "repositoryLedgerSnapshot": {
+    "date": "2026-12-19",
+    "current": 8345,
+    "missing": 1081,
+    "scope_incomplete": 288,
+    "unreviewed": 4404,
+    "existingTranslationFiles": 13037,
+    "sourceArticles": 1086,
+    "ledgerRecords": 8633,
+    "command": "python scripts/translation_reviews.py check",
+    "result": "Validation passed after recomputing row-level evidence hashes for the 12 Gettier translation records. Counts reflect current workspace state. “missing” counts absent locale files, “unreviewed” counts existing translations without a review, and scope_incomplete records are not counted as current."
+  },
+  "activeArticle": "post/gettier-problem-epistemology-justified-true-belief-epistemic-luck",
+  "sitewideCompletionGates": [
+    "Finish content audit and corrections for every source article and every existing translation.",
+    "Complete source/translation edition hashes and truthful per-edition review evidence only after that edition is actually checked.",
+    "Run the site build and inspect rendered diagrams and pages.",
+    "Publish the reviewed changes and verify the deployed pages and links.",
+    "Only then mark the sitewide objective complete."
+  ],
+  "limitations": [
+    "The inventory snapshot does not constitute semantic proofreading of all articles.",
+    "AI review does not certify native-speaker idiom or terminology; no human language-editor sign-off is recorded here.",
+    "Build, rendered-page inspection, publication, and post-publication verification are not complete.",
+    "2026-12-16: Font-rendering article has partial edits and per-edition snapshot hashes only; it is deliberately not registered as a completed translation review. Full article and all-locale checks remain pending.",
+    "2026-12-19: Translation-ledger check passed with 8,345 current records, 288 scope-incomplete records, 4,404 existing translations unreviewed, and 1,081 expected locale files absent. These metadata counts do not certify semantic quality; Gettier remains an incomplete AI review and its native-language and publication checks are outstanding."
+  ],
+  "additionalPartialWork": {
+    "article": "post/fractal-dimension-hausdorff-measure",
+    "progress": "docs/translation-review/post/fractal-dimension-hausdorff-measure/progress.json",
+    "status": "content_audit_and_article_slice_render_visual_checks_complete_sitewide_pending",
+    "scope": "日本語原文と既存12翻訳の序論・全6章・結論・参考文献を全文照合し、確認できた科学的・翻訳・書誌上の不備を修正。8件の参考URLは全版で一致。版ごとのAI校閲範囲・ハッシュを記録し、既存12翻訳を翻訳台帳に登録。サイトビルド・描画確認・公開・公開後確認は未完了。 2026-12-14: reconciled the old next-step conflict against all 12 full-scope review records and exact current hashes; article-only Hugo build generated 13 pages; Edge confirmed HTTP 200 for each, 111–119 KaTeX nodes with zero errors, and first-viewport visual checks across all 13 locales. Full-height and sitewide checks remain pending.",
+    "evidence": "docs/translation-review/post/fractal-dimension-hausdorff-measure/review.json"
+  },
+  "articlesAwaitingSiteChecks": [
+    {
+      "article": "post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics",
+      "status": "Current full-scope AI review evidence and exact hashes verified for all 12 translations; 13 localized pages built and returned HTTP 200. Japanese desktop first-view and section 2.2 diagram visually checked; DOM check found 2 Mermaid SVGs and 488 KaTeX nodes with no KaTeX errors. Full-article/per-locale visual and accessibility review, full-site build, publication, and post-publication checks remain pending.",
+      "progress": "docs/translation-review/post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/progress.json",
+      "evidence": "docs/translation-review/post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/review.json",
+      "renderedEvidence": "docs/translation-review/post/finite-projective-planes-fano-plane-combinatorial-design-dobble-mathematics/progress.json"
+    },
+    {
+      "article": "post/海岸線のパラドックス",
+      "status": "Current AI review evidence for all 12 translations; article-only Hugo build and 13 localized route/math/Mermaid checks passed; every Mermaid diagram visually inspected. Full-height checks, full-site build, publication, and post-publication verification pending.",
+      "progress": "docs/translation-review/post/coastline-paradox/progress.json"
+    },
+    {
+      "article": "post/fractal-dimension-hausdorff-measure",
+      "status": "Full-scope AI review and current source/translation hashes verified; all 13 localized pages build and return HTTP 200, math renders without errors, first viewport visually checked; full-height and sitewide checks/publication pending.",
+      "progress": "docs/translation-review/post/fractal-dimension-hausdorff-measure/progress.json"
+    },
+    {
+      "article": "post/faltings",
+      "status": "Full-scope AI review records current for all 12 translations; article-only build and all 13 DOM/math/Mermaid checks passed; Japanese/English/Arabic viewport and diagram visually inspected. Full-height inspection, full-site build, publication and post-publication verification pending.",
+      "progress": "docs/translation-review/post/faltings/progress.json"
+    },
+    {
+      "article": "post/fair-division-cake-cutting-envy-free-proportionality-mathematics",
+      "status": "All 12 translations have current full-scope AI review evidence and the 13-edition article build succeeded. Full-height visual/accessibility review, sitewide build, publication and post-publication checks remain pending.",
+      "progress": "docs/translation-review/post/fair-division-cake-cutting-envy-free-proportionality-mathematics/progress.json"
+    },
+    {
+      "article": "post/biography-thomas-edison",
+      "status": "All 12 translations have current AI review records; 13 pages returned HTTP 200, generated structure/math/diagram/error checks passed, and all 13 full-height screenshots were visually inspected. Sitewide build, publication and post-publication verification remain pending.",
+      "progress": "docs/translation-review/post/biography-thomas-edison/progress.json"
+    },
+    {
+      "article": "post/physics-doppler-effect",
+      "status": "All 12 translation editions have current full-scope AI review evidence; the 13-edition isolated Hugo build and HTML structure checks passed. Native-speaker sign-off, responsive browser review, full-site integration build, publication and post-publication verification remain pending.",
+      "progress": "docs/translation-review/post/physics-doppler-effect/progress.json"
+    },
+    {
+      "article": "post/fibonacci",
+      "status": "All 12 translations have current AI review evidence and 13 isolated Hugo pages passed structural checks. Native-speaker sign-off, visual inspection, full-site build, publication and post-publication verification remain pending.",
+      "progress": "docs/translation-review/post/fibonacci/progress.json"
+    },
+    {
+      "article": "post/fermat",
+      "status": "Current full-scope AI records for all 12 translations and source/translation hashes verified. Linked-article staging build generated 234 localized article pages; 13 Fermat routes and 360 internal post routes extracted from the generated pages returned HTTP 200. Visual/accessibility and client-side diagram/formula checks remain pending; full-site build, publication and post-publication checks also pending.",
+      "progress": "docs/translation-review/post/fermat/progress.json",
+      "evidence": "docs/translation-review/post/fermat/review.json"
+    },
+    {
+      "article": "post/types-of-leather-products-guide",
+      "status": "All 12 translations have current full-scope AI evidence; all 13 editions built and passed static HTML structure/reference checks. Native-language, browser visual/accessibility, full-site build, publication and post-publication verification remain pending.",
+      "progress": "docs/translation-review/post/types-of-leather-products-guide/progress.json",
+      "evidence": "docs/translation-review/post/types-of-leather-products-guide/review.json"
+    },
+    {
+      "article": "post/optimal-transport-problem",
+      "status": "All 12 translations have current full-scope AI evidence; all 13 versions built and passed static checks for formula sources, Mermaid, structure, and references. Native-language, browser visual/accessibility, full-site build, publication and post-publication verification remain pending.",
+      "progress": "docs/translation-review/post/optimal-transport-problem/progress.json",
+      "evidence": "docs/translation-review/post/optimal-transport-problem/review.json"
+    },
+    {
+      "article": "post/technology-gps",
+      "status": "Current full-scope AI review evidence and hashes for all 12 translations; 13 localized pages built and passed structural HTML checks. Browser visual/accessibility, full-site build, publication and post-publication verification remain pending.",
+      "progress": "docs/translation-review/post/technology-gps/progress.json",
+      "evidence": "docs/translation-review/post/technology-gps/review.json"
+    },
+    {
+      "article": "post/history-of-visual-studio",
+      "status": "Current full-scope AI review evidence and hashes for all 12 translations; 13 localized pages built and passed structural HTML checks. Mermaid visual/accessibility, full-site build, publication and post-publication verification remain pending.",
+      "progress": "docs/translation-review/post/history-of-visual-studio/progress.json",
+      "evidence": "docs/translation-review/post/history-of-visual-studio/review.json"
+    },
+    {
+      "article": "post/history-of-iphone",
+      "status": "Current AI review evidence and source/translation hashes recorded for all 12 existing translations; 13 localized pages built. Browser visual/accessibility checks, full-site build, publication, and post-publication verification remain pending.",
+      "progress": "docs/translation-review/post/history-of-iphone/progress.json",
+      "evidence": "docs/translation-review/post/history-of-iphone/review.json",
+      "renderedEvidence": "docs/translation-review/post/history-of-iphone/progress.json"
+    },
+    {
+      "article": "post/砂山のパラドックス",
+      "status": "Full-scope AI review and hashes current for all 12 translations; 13 localized pages built and statically checked, with Mermaid source present. Browser visual/accessibility, full-site build, publication and post-publication checks remain pending.",
+      "progress": "docs/translation-review/post/砂山のパラドックス/progress.json",
+      "evidence": "docs/translation-review/post/砂山のパラドックス/review.json",
+      "renderedEvidence": "docs/translation-review/post/砂山のパラドックス/progress.json"
+    },
+    {
+      "article": "post/network-ssl-tls",
+      "status": "Full-scope AI review and hashes current for all 12 translations; 13 localized pages built and statically checked, with Mermaid source present. Browser visual/accessibility, full-site build, publication and post-publication checks remain pending.",
+      "progress": "docs/translation-review/post/network-ssl-tls/progress.json",
+      "evidence": "docs/translation-review/post/network-ssl-tls/review.json",
+      "renderedEvidence": "docs/translation-review/post/network-ssl-tls/progress.json"
+    },
+    {
+      "article": "post/双子のパラドックス",
+      "status": "AI校閲のみ。日本語・アラビア語初期画面と日本語の図を目視確認。全ページの視覚・アクセシビリティ確認、全サイトビルド、公開、公開後確認は未完了。",
+      "progress": "docs/translation-review/post/双子のパラドックス/progress.json",
+      "evidence": "docs/translation-review/post/双子のパラドックス/review.json"
+    },
+    {
+      "article": "post/友情のパラドックス",
+      "status": "AI校閲のみ。日本語・アラビア語初期画面と英語の図を目視確認。全ページの視覚・アクセシビリティ確認、全サイトビルド、公開、公開後確認は未完了。",
+      "progress": "docs/translation-review/post/友情のパラドックス/progress.json",
+      "evidence": "docs/translation-review/post/友情のパラドックス/review.json"
+    },
+    {
+      "article": "post/technology-cloud-computing",
+      "status": "AI校閲のみ。日本語の図とアラビア語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認、全サイトビルド、公開、公開後確認は未完了。",
+      "progress": "docs/translation-review/post/technology-cloud-computing/progress.json",
+      "evidence": "docs/translation-review/post/technology-cloud-computing/review.json"
+    },
+    {
+      "article": "post/game-chess-rules",
+      "status": "AI校閲のみ。日本語の初期画面と英語の図を目視確認。全ページの視覚・アクセシビリティ確認、全サイトビルド、公開、公開後確認は未完了。",
+      "progress": "docs/translation-review/post/game-chess-rules/progress.json",
+      "evidence": "docs/translation-review/post/game-chess-rules/review.json"
+    },
+    {
+      "article": "post/history-of-ipv4",
+      "status": "AI校閲のみ。アラビア語の初期画面と英語の図を目視確認。全ページの視覚・アクセシビリティ確認、全サイトビルド、公開、公開後確認は未完了。",
+      "progress": "docs/translation-review/post/history-of-ipv4/progress.json",
+      "evidence": "docs/translation-review/post/history-of-ipv4/review.json"
+    },
+    {
+      "article": "post/プロタゴラスのパラドックス",
+      "status": "AI校閲のみ。英語の図を目視確認。全ページの視覚・アクセシビリティ確認、全サイトビルド、公開、公開後確認は未完了。",
+      "progress": "docs/translation-review/post/プロタゴラスのパラドックス/progress.json",
+      "evidence": "docs/translation-review/post/プロタゴラスのパラドックス/review.json"
+    },
+    {
+      "article": "post/moving-sofa-problem",
+      "status": "AI校閲のみ。Baekの証明全体の独立検証、全ページの視覚・アクセシビリティ確認、全サイトビルド、公開、公開後確認は未完了。",
+      "progress": "docs/translation-review/post/moving-sofa-problem/progress.json",
+      "evidence": "docs/translation-review/post/moving-sofa-problem/review.json"
+    },
+    {
+      "article": "post/technology-iot",
+      "status": "AI校閲のみ。英語の図を目視確認。全ページの視覚・アクセシビリティ確認、全サイトビルド、公開、公開後確認は未完了。",
+      "progress": "docs/translation-review/post/technology-iot/progress.json",
+      "evidence": "docs/translation-review/post/technology-iot/review.json"
+    },
+    {
+      "article": "post/game-mahjong-rules",
+      "status": "AI校閲のみ。全ページの視覚・アクセシビリティ確認、全サイトビルド、公開、公開後確認は未完了。",
+      "progress": "docs/translation-review/post/game-mahjong-rules/progress.json",
+      "evidence": "docs/translation-review/post/game-mahjong-rules/review.json"
+    },
+    {
+      "article": "post/technology-quantum-computer",
+      "status": "AI校閲のみ。実機実験の再現、全ページの視覚・アクセシビリティ確認、全サイトビルド、公開、公開後確認は未完了。",
+      "progress": "docs/translation-review/post/technology-quantum-computer/progress.json",
+      "evidence": "docs/translation-review/post/technology-quantum-computer/review.json"
+    },
+    {
+      "article": "post/technology-deep-learning",
+      "status": "AI校閲のみ。実モデルの学習、全ページの視覚・アクセシビリティ確認、全サイトビルド、公開、公開後確認は未完了。",
+      "progress": "docs/translation-review/post/technology-deep-learning/progress.json",
+      "evidence": "docs/translation-review/post/technology-deep-learning/review.json"
+    },
+    {
+      "article": "post/ヘンペルのカラス",
+      "status": "AI校閲のみ。英語の図を目視確認。全ページの視覚・アクセシビリティ確認、DOI の公開環境での確認、全サイトビルド、公開、公開後確認は未完了。",
+      "progress": "docs/translation-review/post/ヘンペルのカラス/progress.json",
+      "evidence": "docs/translation-review/post/ヘンペルのカラス/review.json"
+    },
+    {
+      "article": "post/陰謀論にはまらないために何が必要か",
+      "status": "AI校閲のみ。英語初期画面を目視確認。全ページの視覚・アクセシビリティ確認、外部資料の公開環境でのリンク確認、全サイトビルド、公開、公開後確認は未完了。",
+      "progress": "docs/translation-review/post/陰謀論にはまらないために何が必要か/progress.json",
+      "evidence": "docs/translation-review/post/陰謀論にはまらないために何が必要か/review.json"
+    },
+    {
+      "article": "post/markov-chain",
+      "status": "AI校閲のみ。英語の図を目視確認。全ページの視覚・アクセシビリティ確認、全サイトビルド、公開、公開後確認は未完了。",
+      "progress": "docs/translation-review/post/markov-chain/progress.json",
+      "evidence": "docs/translation-review/post/markov-chain/review.json"
+    },
+    {
+      "article": "post/game-rubiks-cube",
+      "status": "AI校閲のみ。実物での操作、全ページの視覚・アクセシビリティ確認、全サイトビルド、公開、公開後確認は未完了。",
+      "progress": "docs/translation-review/post/game-rubiks-cube/progress.json",
+      "evidence": "docs/translation-review/post/game-rubiks-cube/review.json"
+    },
+    {
+      "article": "post/基準値の錯誤",
+      "status": "AI校閲のみ。医療専門家の確認、全ページの視覚・アクセシビリティ確認、公開、公開後確認は未完了。",
+      "progress": "docs/translation-review/post/基準値の錯誤/progress.json",
+      "evidence": "docs/translation-review/post/基準値の錯誤/review.json"
+    },
+    {
+      "article": "post/physics-rfid-nfc",
+      "status": "AI校閲のみ。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/physics-rfid-nfc/progress.json",
+      "evidence": "docs/translation-review/post/physics-rfid-nfc/review.json"
+    },
+    {
+      "article": "post/github-version-control-collaboration",
+      "status": "AI校閲のみ。GitHub Actionsの実行、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。",
+      "progress": "docs/translation-review/post/github-version-control-collaboration/progress.json",
+      "evidence": "docs/translation-review/post/github-version-control-collaboration/review.json"
+    },
+    {
+      "article": "post/game-poker-rules",
+      "status": "AI校閲のみ。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/game-poker-rules/progress.json",
+      "evidence": "docs/translation-review/post/game-poker-rules/review.json"
+    },
+    {
+      "article": "post/グレリング＝ネルソンのパラドックス",
+      "status": "AI校閲のみ。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/グレリング＝ネルソンのパラドックス/progress.json",
+      "evidence": "docs/translation-review/post/グレリング＝ネルソンのパラドックス/review.json"
+    },
+    {
+      "article": "post/graphql-vs-rest-api-design",
+      "status": "AI校閲のみ。実サーバーでの実行、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。",
+      "progress": "docs/translation-review/post/graphql-vs-rest-api-design/progress.json",
+      "evidence": "docs/translation-review/post/graphql-vs-rest-api-design/review.json"
+    },
+    {
+      "article": "post/ケプラー予想をわかりやすく解説",
+      "status": "AI校閲のみ。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/ケプラー予想をわかりやすく解説/progress.json",
+      "evidence": "docs/translation-review/post/ケプラー予想をわかりやすく解説/review.json"
+    },
+    {
+      "article": "post/ブラスのパラドックス",
+      "status": "AI校閲のみ。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/ブラスのパラドックス/progress.json",
+      "evidence": "docs/translation-review/post/ブラスのパラドックス/review.json"
+    },
+    {
+      "article": "post/history-of-video-game-consoles",
+      "status": "AI校閲のみ。英語の図と初期画面を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/history-of-video-game-consoles/progress.json",
+      "evidence": "docs/translation-review/post/history-of-video-game-consoles/review.json"
+    },
+    {
+      "article": "post/hironaka-heisuke",
+      "status": "AI校閲のみ。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/hironaka-heisuke/progress.json",
+      "evidence": "docs/translation-review/post/hironaka-heisuke/review.json"
+    },
+    {
+      "article": "post/singular-value-decomposition",
+      "status": "AI校閲のみ。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/singular-value-decomposition/progress.json",
+      "evidence": "docs/translation-review/post/singular-value-decomposition/review.json"
+    },
+    {
+      "article": "post/ローコードおよびノーコードの歴史",
+      "status": "AI校閲のみ。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/ローコードおよびノーコードの歴史/progress.json",
+      "evidence": "docs/translation-review/post/ローコードおよびノーコードの歴史/review.json"
+    },
+    {
+      "article": "post/physics-optical-fiber",
+      "status": "AI校閲のみ。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/physics-optical-fiber/progress.json",
+      "evidence": "docs/translation-review/post/physics-optical-fiber/review.json"
+    },
+    {
+      "article": "post/network-dns",
+      "status": "AI校閲のみ。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/network-dns/progress.json",
+      "evidence": "docs/translation-review/post/network-dns/review.json"
+    },
+    {
+      "article": "post/non-euclidean-geometry",
+      "status": "AI校閲のみ。英語の年代図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/non-euclidean-geometry/progress.json",
+      "evidence": "docs/translation-review/post/non-euclidean-geometry/review.json"
+    },
+    {
+      "article": "post/history-of-udp",
+      "status": "AI校閲のみ。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/history-of-udp/progress.json",
+      "evidence": "docs/translation-review/post/history-of-udp/review.json"
+    },
+    {
+      "article": "post/history-of-http",
+      "status": "AI校閲のみ。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/history-of-http/progress.json",
+      "evidence": "docs/translation-review/post/history-of-http/review.json"
+    },
+    {
+      "article": "post/physics-lithium-ion",
+      "status": "AI校閲のみ。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/physics-lithium-ion/progress.json",
+      "evidence": "docs/translation-review/post/physics-lithium-ion/review.json"
+    },
+    {
+      "article": "post/technology-credit-card",
+      "status": "AI校閲のみ。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/technology-credit-card/progress.json",
+      "evidence": "docs/translation-review/post/technology-credit-card/review.json"
+    },
+    {
+      "article": "post/double-slit-experiment-ultimate-guide",
+      "status": "AI校閲のみ。公開後確認とネイティブ校閲は未実施。",
+      "progress": "docs/translation-review/post/double-slit-experiment-ultimate-guide/progress.json",
+      "evidence": "docs/translation-review/post/double-slit-experiment-ultimate-guide/review.json"
+    },
+    {
+      "article": "post/black-hole-thermodynamics-information-paradox",
+      "status": "AI校閲のみ。導出の主要な関係を説明。公開後確認とネイティブ校閲は未実施。",
+      "progress": "docs/translation-review/post/black-hole-thermodynamics-information-paradox/progress.json",
+      "evidence": "docs/translation-review/post/black-hole-thermodynamics-information-paradox/review.json"
+    },
+    {
+      "article": "post/bird-flight-biomechanics-aerodynamics-avian-evolution",
+      "status": "AI校閲のみ。数式をEdgeで確認。公開後確認とネイティブ校閲は未実施。",
+      "progress": "docs/translation-review/post/bird-flight-biomechanics-aerodynamics-avian-evolution/progress.json",
+      "evidence": "docs/translation-review/post/bird-flight-biomechanics-aerodynamics-avian-evolution/review.json"
+    },
+    {
+      "article": "post/ballpoint-pen-history-engineering-ink-technology-brands",
+      "status": "AI校閲のみ。公開後確認とネイティブ校閲は未実施。",
+      "progress": "docs/translation-review/post/ballpoint-pen-history-engineering-ink-technology-brands/progress.json",
+      "evidence": "docs/translation-review/post/ballpoint-pen-history-engineering-ink-technology-brands/review.json"
+    },
+    {
+      "article": "post/bioluminescence-luciferin-luciferase-cold-light-quantum-yield-chemiluminescence",
+      "status": "AIによる概念校閲。実験手順は対象外。公開後確認とネイティブ校閲は未実施。",
+      "progress": "docs/translation-review/post/bioluminescence-luciferin-luciferase-cold-light-quantum-yield-chemiluminescence/progress.json",
+      "evidence": "docs/translation-review/post/bioluminescence-luciferin-luciferase-cold-light-quantum-yield-chemiluminescence/review.json"
+    },
+    {
+      "article": "post/macos-architecture-history",
+      "status": "AI校閲のみ。英語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/macos-architecture-history/progress.json",
+      "evidence": "docs/translation-review/post/macos-architecture-history/review.json"
+    },
+    {
+      "article": "post/si-prefixes-from-milli-to-mega",
+      "status": "AI校閲のみ。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/si-prefixes-from-milli-to-mega/progress.json",
+      "evidence": "docs/translation-review/post/si-prefixes-from-milli-to-mega/review.json"
+    },
+    {
+      "article": "post/ベリーのパラドックス",
+      "status": "AI校閲のみ。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/ベリーのパラドックス/progress.json",
+      "evidence": "docs/translation-review/post/ベリーのパラドックス/review.json"
+    },
+    {
+      "article": "post/mobius-strip-and-klein-bottle",
+      "status": "AI校閲のみ。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/mobius-strip-and-klein-bottle/progress.json",
+      "evidence": "docs/translation-review/post/mobius-strip-and-klein-bottle/review.json"
+    },
+    {
+      "article": "post/network-tcp-ip",
+      "status": "AI校閲のみ。英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/network-tcp-ip/progress.json",
+      "evidence": "docs/translation-review/post/network-tcp-ip/review.json"
+    },
+    {
+      "article": "post/network-bittorrent",
+      "status": "AI校閲のみ。英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/network-bittorrent/progress.json",
+      "evidence": "docs/translation-review/post/network-bittorrent/review.json"
+    },
+    {
+      "article": "post/history-of-p2p",
+      "status": "AI校閲のみ。英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/history-of-p2p/progress.json",
+      "evidence": "docs/translation-review/post/history-of-p2p/review.json"
+    },
+    {
+      "article": "post/history-of-https",
+      "status": "AI校閲のみ。英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/history-of-https/progress.json",
+      "evidence": "docs/translation-review/post/history-of-https/review.json"
+    },
+    {
+      "article": "post/laplace-transform",
+      "status": "AI校閲のみ。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/laplace-transform/progress.json",
+      "evidence": "docs/translation-review/post/laplace-transform/review.json"
+    },
+    {
+      "article": "post/webgpu-introduction-and-future",
+      "status": "AI校閲のみ。ソフトウェアGPUでサンプルを検査。実機性能、全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/webgpu-introduction-and-future/progress.json",
+      "evidence": "docs/translation-review/post/webgpu-introduction-and-future/review.json"
+    },
+    {
+      "article": "post/gamma-function",
+      "status": "AI校閲のみ。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/gamma-function/progress.json",
+      "evidence": "docs/translation-review/post/gamma-function/review.json"
+    },
+    {
+      "article": "post/twin-prime-conjecture",
+      "status": "AI校閲のみ。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/twin-prime-conjecture/progress.json",
+      "evidence": "docs/translation-review/post/twin-prime-conjecture/review.json"
+    },
+    {
+      "article": "post/system-architecture-security",
+      "status": "AI校閲のみ。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/system-architecture-security/progress.json",
+      "evidence": "docs/translation-review/post/system-architecture-security/review.json"
+    },
+    {
+      "article": "post/physics-wifi",
+      "status": "AI校閲のみ。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/physics-wifi/progress.json",
+      "evidence": "docs/translation-review/post/physics-wifi/review.json"
+    },
+    {
+      "article": "post/眠れる森の美女問題",
+      "status": "AI校閲のみ。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/眠れる森の美女問題/progress.json",
+      "evidence": "docs/translation-review/post/眠れる森の美女問題/review.json"
+    },
+    {
+      "article": "post/リシャールのパラドックス",
+      "status": "AI校閲のみ。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/リシャールのパラドックス/progress.json",
+      "evidence": "docs/translation-review/post/リシャールのパラドックス/review.json"
+    },
+    {
+      "article": "post/tax-return-filing-mechanism-japan",
+      "status": "AI校閲のみ。個別税務判断と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/tax-return-filing-mechanism-japan/progress.json",
+      "evidence": "docs/translation-review/post/tax-return-filing-mechanism-japan/review.json"
+    },
+    {
+      "article": "post/opengl-basics-and-history",
+      "status": "AI校閲のみ。macOS/Linux実行、全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/opengl-basics-and-history/progress.json",
+      "evidence": "docs/translation-review/post/opengl-basics-and-history/review.json"
+    },
+    {
+      "article": "post/jumbo-jet-aircraft-mechanism",
+      "status": "AI校閲のみ。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/jumbo-jet-aircraft-mechanism/progress.json",
+      "evidence": "docs/translation-review/post/jumbo-jet-aircraft-mechanism/review.json"
+    },
+    {
+      "article": "post/functional-programming-concepts-pure-functions-monads",
+      "status": "AI校閲のみ。Haskell実行と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/functional-programming-concepts-pure-functions-monads/progress.json",
+      "evidence": "docs/translation-review/post/functional-programming-concepts-pure-functions-monads/review.json"
+    },
+    {
+      "article": "post/technology-blockchain",
+      "status": "AI校閲のみ。公開後確認と専門家による確認は未実施。",
+      "progress": "docs/translation-review/post/technology-blockchain/progress.json",
+      "evidence": "docs/translation-review/post/technology-blockchain/review.json"
+    },
+    {
+      "article": "post/physics-bluetooth",
+      "status": "AI校閲のみ。公開後確認は未実施。",
+      "progress": "docs/translation-review/post/physics-bluetooth/progress.json",
+      "evidence": "docs/translation-review/post/physics-bluetooth/review.json"
+    },
+    {
+      "article": "post/goodharts-law-metrics",
+      "status": "AI校閲のみ。公開後確認は未実施。",
+      "progress": "docs/translation-review/post/goodharts-law-metrics/progress.json",
+      "evidence": "docs/translation-review/post/goodharts-law-metrics/review.json"
+    },
+    {
+      "article": "post/history-of-ipv6",
+      "status": "AI校閲のみ。公開後確認は未実施。",
+      "progress": "docs/translation-review/post/history-of-ipv6/progress.json",
+      "evidence": "docs/translation-review/post/history-of-ipv6/review.json"
+    },
+    {
+      "article": "post/how-touch-screens-work",
+      "status": "AI校閲のみ。公開後確認は未実施。",
+      "progress": "docs/translation-review/post/how-touch-screens-work/progress.json",
+      "evidence": "docs/translation-review/post/how-touch-screens-work/review.json"
+    },
+    {
+      "article": "post/secretary-problem",
+      "status": "AI校閲のみ。公開後確認は未実施。",
+      "progress": "docs/translation-review/post/secretary-problem/progress.json",
+      "evidence": "docs/translation-review/post/secretary-problem/review.json"
+    },
+    {
+      "article": "post/シンプソンのパラドックス",
+      "status": "AI校閲のみ。公開後確認は未実施。",
+      "progress": "docs/translation-review/post/シンプソンのパラドックス/progress.json",
+      "evidence": "docs/translation-review/post/シンプソンのパラドックス/review.json"
+    },
+    {
+      "article": "post/friedrich-engels-biography-philosophy",
+      "status": "AI校閲のみ。公開後確認は未実施。",
+      "progress": "docs/translation-review/post/friedrich-engels-biography-philosophy/progress.json",
+      "evidence": "docs/translation-review/post/friedrich-engels-biography-philosophy/review.json"
+    },
+    {
+      "article": "post/solid-state-battery-technology",
+      "status": "AI校閲のみ。公開後確認は未実施。",
+      "progress": "docs/translation-review/post/solid-state-battery-technology/progress.json",
+      "evidence": "docs/translation-review/post/solid-state-battery-technology/review.json"
+    },
+    {
+      "article": "post/tempered-glass-mechanism",
+      "status": "AI校閲のみ。公開後確認は未実施。",
+      "progress": "docs/translation-review/post/tempered-glass-mechanism/progress.json",
+      "evidence": "docs/translation-review/post/tempered-glass-mechanism/review.json"
+    },
+    {
+      "article": "post/バースデイパラドックス",
+      "status": "AI校閲のみ。公開後確認は未実施。",
+      "progress": "docs/translation-review/post/バースデイパラドックス/progress.json",
+      "evidence": "docs/translation-review/post/バースデイパラドックス/review.json"
+    },
+    {
+      "article": "post/method-of-least-squares",
+      "status": "AI校閲のみ。公開後確認は未実施。",
+      "progress": "docs/translation-review/post/method-of-least-squares/progress.json",
+      "evidence": "docs/translation-review/post/method-of-least-squares/review.json"
+    },
+    {
+      "article": "post/physics-noise-cancelling",
+      "status": "AI校閲のみ。公開後確認は未実施。",
+      "progress": "docs/translation-review/post/physics-noise-cancelling/progress.json",
+      "evidence": "docs/translation-review/post/physics-noise-cancelling/review.json"
+    },
+    {
+      "article": "post/geometric-meaning-of-determinant",
+      "status": "AI校閲のみ。公開後確認は未実施。",
+      "progress": "docs/translation-review/post/geometric-meaning-of-determinant/progress.json",
+      "evidence": "docs/translation-review/post/geometric-meaning-of-determinant/review.json"
+    },
+    {
+      "article": "post/ニューコムのパラドックス",
+      "status": "AI校閲のみ。公開後確認は未実施。",
+      "progress": "docs/translation-review/post/ニューコムのパラドックス/progress.json",
+      "evidence": "docs/translation-review/post/ニューコムのパラドックス/review.json"
+    },
+    {
+      "article": "post/theorema-egregium",
+      "status": "AI校閲のみ。公開後確認は未実施。",
+      "progress": "docs/translation-review/post/theorema-egregium/progress.json",
+      "evidence": "docs/translation-review/post/theorema-egregium/review.json"
+    },
+    {
+      "article": "post/アキレスと亀",
+      "status": "AI校閲のみ。公開後確認は未実施。",
+      "progress": "docs/translation-review/post/アキレスと亀/progress.json",
+      "evidence": "docs/translation-review/post/アキレスと亀/review.json"
+    },
+    {
+      "article": "post/抜き打ちテストのパラドックス",
+      "status": "AI校閲のみ。公開後確認は未実施。",
+      "progress": "docs/translation-review/post/抜き打ちテストのパラドックス/progress.json",
+      "evidence": "docs/translation-review/post/抜き打ちテストのパラドックス/review.json"
+    },
+    {
+      "article": "post/ヒルベルトの無限ホテルのパラドックス",
+      "status": "AI校閲のみ。公開後確認は未実施。",
+      "progress": "docs/translation-review/post/ヒルベルトの無限ホテルのパラドックス/progress.json",
+      "evidence": "docs/translation-review/post/ヒルベルトの無限ホテルのパラドックス/review.json"
+    },
+    {
+      "article": "post/prime-number-theorem",
+      "status": "AI校閲のみ。公開後確認は未実施。",
+      "progress": "docs/translation-review/post/prime-number-theorem/progress.json",
+      "evidence": "docs/translation-review/post/prime-number-theorem/review.json"
+    },
+    {
+      "article": "post/liouville",
+      "status": "AI校閲のみ。公開後確認は未実施。",
+      "progress": "docs/translation-review/post/liouville/progress.json",
+      "evidence": "docs/translation-review/post/liouville/review.json"
+    },
+    {
+      "article": "post/mapreduce-distributed-processing-paradigm",
+      "status": "AI校閲のみ。公開後確認は未実施。",
+      "progress": "docs/translation-review/post/mapreduce-distributed-processing-paradigm/progress.json",
+      "evidence": "docs/translation-review/post/mapreduce-distributed-processing-paradigm/review.json"
+    },
+    {
+      "article": "post/リーマン予想と素数の分布",
+      "status": "AI校閲のみ。公開後確認は未実施。",
+      "progress": "docs/translation-review/post/リーマン予想と素数の分布/progress.json",
+      "evidence": "docs/translation-review/post/リーマン予想と素数の分布/review.json"
+    },
+    {
+      "article": "post/lagrange",
+      "status": "AI校閲のみ。公開後確認は未実施。",
+      "progress": "docs/translation-review/post/lagrange/progress.json",
+      "evidence": "docs/translation-review/post/lagrange/review.json"
+    },
+    {
+      "article": "post/intermediate-and-mean-value-theorem",
+      "status": "AI校閲のみ。公開後確認は未実施。",
+      "progress": "docs/translation-review/post/intermediate-and-mean-value-theorem/progress.json",
+      "evidence": "docs/translation-review/post/intermediate-and-mean-value-theorem/review.json"
+    },
+    {
+      "article": "post/inclusion-exclusion-principle",
+      "status": "AI校閲のみ。公開後確認は未実施。",
+      "progress": "docs/translation-review/post/inclusion-exclusion-principle/progress.json",
+      "evidence": "docs/translation-review/post/inclusion-exclusion-principle/review.json"
+    },
+    {
+      "article": "post/generating-functions",
+      "status": "AI校閲のみ。公開後確認は未実施。",
+      "progress": "docs/translation-review/post/generating-functions/progress.json",
+      "evidence": "docs/translation-review/post/generating-functions/review.json"
+    },
+    {
+      "article": "post/コラッツ予想",
+      "status": "AI校閲のみ。2026年12月8日の新しい計算報告は独立再計算の完了を未確認。公開後確認は未実施。",
+      "progress": "docs/translation-review/post/コラッツ予想/progress.json",
+      "evidence": "docs/translation-review/post/コラッツ予想/review.json"
+    },
+    {
+      "article": "post/history-of-timekeeping-technology",
+      "status": "AI校閲のみ。公開後確認は未実施。",
+      "progress": "docs/translation-review/post/history-of-timekeeping-technology/progress.json",
+      "evidence": "docs/translation-review/post/history-of-timekeeping-technology/review.json"
+    },
+    {
+      "article": "post/four-color-theorem",
+      "status": "AI校閲のみ。翻訳は原文より要約された構成。公開後確認は未実施。",
+      "progress": "docs/translation-review/post/four-color-theorem/progress.json",
+      "evidence": "docs/translation-review/post/four-color-theorem/review.json"
+    },
+    {
+      "article": "post/ラッセルのパラドックス",
+      "status": "AI校閲のみ。公開後確認は未実施。",
+      "progress": "docs/translation-review/post/ラッセルのパラドックス/progress.json",
+      "evidence": "docs/translation-review/post/ラッセルのパラドックス/review.json"
+    },
+    {
+      "article": "post/fundamental-theorem-of-algebra",
+      "status": "AI校閲のみ。公開後確認は未実施。",
+      "progress": "docs/translation-review/post/fundamental-theorem-of-algebra/progress.json",
+      "evidence": "docs/translation-review/post/fundamental-theorem-of-algebra/review.json"
+    },
+    {
+      "article": "post/gram-schmidt-process",
+      "status": "AI校閲のみ。公開後確認は未実施。",
+      "progress": "docs/translation-review/post/gram-schmidt-process/progress.json",
+      "evidence": "docs/translation-review/post/gram-schmidt-process/review.json"
+    },
+    {
+      "article": "post/hairy-ball-theorem",
+      "status": "AI校閲のみ。公開後確認は未実施。",
+      "progress": "docs/translation-review/post/hairy-ball-theorem/progress.json",
+      "evidence": "docs/translation-review/post/hairy-ball-theorem/review.json"
+    },
+    {
+      "article": "post/paradox-ship-of-theseus",
+      "status": "AI校閲のみ。公開後確認は未実施。",
+      "progress": "docs/translation-review/post/paradox-ship-of-theseus/progress.json",
+      "evidence": "docs/translation-review/post/paradox-ship-of-theseus/review.json"
+    },
+    {
+      "article": "post/ship-of-theseus",
+      "status": "AI校閲のみ。公開後確認は未実施。",
+      "progress": "docs/translation-review/post/ship-of-theseus/progress.json",
+      "evidence": "docs/translation-review/post/ship-of-theseus/review.json"
+    },
+    {
+      "article": "post/paradox-galileos-paradox",
+      "status": "AI校閲のみ。公開後確認は未実施。",
+      "progress": "docs/translation-review/post/paradox-galileos-paradox/progress.json",
+      "evidence": "docs/translation-review/post/paradox-galileos-paradox/review.json"
+    },
+    {
+      "article": "post/poincare-conjecture",
+      "status": "AI校閲のみ。公開後確認は未実施。",
+      "progress": "docs/translation-review/post/poincare-conjecture/progress.json",
+      "evidence": "docs/translation-review/post/poincare-conjecture/review.json"
+    },
+    {
+      "article": "post/prime-number-theorem-overview",
+      "status": "AI校閲のみ。公開後確認は未実施。",
+      "progress": "docs/translation-review/post/prime-number-theorem-overview/progress.json",
+      "evidence": "docs/translation-review/post/prime-number-theorem-overview/review.json"
+    },
+    {
+      "article": "post/poincare",
+      "status": "AI校閲のみ。公開後確認は未実施。",
+      "progress": "docs/translation-review/post/poincare/progress.json",
+      "evidence": "docs/translation-review/post/poincare/review.json"
+    },
+    {
+      "article": "post/lambda-calculus-functional-programming",
+      "status": "AI校閲のみ。LispとHaskellの実行と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/lambda-calculus-functional-programming/progress.json",
+      "evidence": "docs/translation-review/post/lambda-calculus-functional-programming/review.json"
+    },
+    {
+      "article": "post/time-space-complexity-big-o-notation-examples",
+      "status": "AI校閲のみ。多言語類似度は補助検査。母語話者の校閲と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/time-space-complexity-big-o-notation-examples/progress.json",
+      "evidence": "docs/translation-review/post/time-space-complexity-big-o-notation-examples/review.json"
+    },
+    {
+      "article": "post/type-theory-curry-howard-isomorphism",
+      "status": "AI校閲のみ。Lean 4.22で26例を検査。母語話者の校閲と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/type-theory-curry-howard-isomorphism/progress.json",
+      "evidence": "docs/translation-review/post/type-theory-curry-howard-isomorphism/review.json"
+    },
+    {
+      "article": "post/graph-theory-bridges-of-konigsberg",
+      "status": "AI校閲のみ。NetworkX例を13版で実行。母語話者の校閲と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/graph-theory-bridges-of-konigsberg/progress.json",
+      "evidence": "docs/translation-review/post/graph-theory-bridges-of-konigsberg/review.json"
+    },
+    {
+      "article": "post/spectral-graph-theory",
+      "status": "AI校閲のみ。13版のPython例を実行。母語話者の校閲と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/spectral-graph-theory/progress.json",
+      "evidence": "docs/translation-review/post/spectral-graph-theory/review.json"
+    },
+    {
+      "article": "post/monte-carlo-and-las-vegas-algorithms",
+      "status": "AI校閲のみ。13版のPython例を実行。母語話者の校閲と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/monte-carlo-and-las-vegas-algorithms/progress.json",
+      "evidence": "docs/translation-review/post/monte-carlo-and-las-vegas-algorithms/review.json"
+    },
+    {
+      "article": "post/graph-theory-dijkstra-a-star",
+      "status": "AI校閲のみ。13版のPython例を実行。母語話者の校閲と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/graph-theory-dijkstra-a-star/progress.json",
+      "evidence": "docs/translation-review/post/graph-theory-dijkstra-a-star/review.json"
+    },
+    {
+      "article": "post/pi-calculation-history",
+      "status": "AI校閲のみ。13版のPython例を実行。母語話者の校閲と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/pi-calculation-history/progress.json",
+      "evidence": "docs/translation-review/post/pi-calculation-history/review.json"
+    },
+    {
+      "article": "post/ham-sandwich-theorem",
+      "status": "AI校閲のみ。13版の数式と図を描画検査。母語話者の校閲と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/ham-sandwich-theorem/progress.json",
+      "evidence": "docs/translation-review/post/ham-sandwich-theorem/review.json"
+    },
+    {
+      "article": "post/history-of-wasan-japanese-mathematics",
+      "status": "AI校閲のみ。13版の数式と図を描画検査。母語話者の校閲と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/history-of-wasan-japanese-mathematics/progress.json",
+      "evidence": "docs/translation-review/post/history-of-wasan-japanese-mathematics/review.json"
+    },
+    {
+      "article": "post/permutations-combinations-and-binomial-theorem",
+      "status": "AI校閲のみ。数式の照合と恒等式の検査を実施。母語話者の校閲と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/permutations-combinations-and-binomial-theorem/progress.json",
+      "evidence": "docs/translation-review/post/permutations-combinations-and-binomial-theorem/review.json"
+    },
+    {
+      "article": "post/four-color-theorem-computer-assisted-proof",
+      "status": "AI校閲のみ。基本恒等式と13版の数式を検査。母語話者の校閲と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/four-color-theorem-computer-assisted-proof/progress.json",
+      "evidence": "docs/translation-review/post/four-color-theorem-computer-assisted-proof/review.json"
+    },
+    {
+      "article": "post/picks-theorem",
+      "status": "AI校閲のみ。13版の計算と描画を検査。母語話者の校閲と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/picks-theorem/progress.json",
+      "evidence": "docs/translation-review/post/picks-theorem/review.json"
+    },
+    {
+      "article": "post/git_rebase_merge",
+      "status": "AI校閲のみ。13版の描画と一時リポジトリでの操作を検査。母語話者の校閲と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/git_rebase_merge/progress.json",
+      "evidence": "docs/translation-review/post/git_rebase_merge/review.json"
+    },
+    {
+      "article": "post/windows-os-history-architecture",
+      "status": "AI校閲のみ。13版の図を描画。旧OSの実機検証、母語話者の校閲、公開後確認は未実施。",
+      "progress": "docs/translation-review/post/windows-os-history-architecture/progress.json",
+      "evidence": "docs/translation-review/post/windows-os-history-architecture/review.json"
+    },
+    {
+      "article": "post/webgl-webgpu-browser-graphics-api",
+      "status": "AI校閲のみ。Edgeで13版を描画し、WGSL例をWebGPUで実行。母語話者の校閲と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/webgl-webgpu-browser-graphics-api/progress.json",
+      "evidence": "docs/translation-review/post/webgl-webgpu-browser-graphics-api/review.json"
+    },
+    {
+      "article": "post/incandescent-light-bulb-mechanism",
+      "status": "AI校閲のみ。13版の数式と図を描画し、数値例を検算。母語話者の校閲と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/incandescent-light-bulb-mechanism/progress.json",
+      "evidence": "docs/translation-review/post/incandescent-light-bulb-mechanism/review.json"
+    },
+    {
+      "article": "post/rubiks-cube-solution-algorithms",
+      "status": "AI校閲のみ。状態数と回転例を検査し、13版の数式を描画。母語話者の校閲と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/rubiks-cube-solution-algorithms/progress.json",
+      "evidence": "docs/translation-review/post/rubiks-cube-solution-algorithms/review.json"
+    },
+    {
+      "article": "post/groups-rings-and-fields",
+      "status": "AI校閲とローカルの13版の描画・リンク検査を実施。母語話者の校閲、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。",
+      "progress": "docs/translation-review/post/groups-rings-and-fields/progress.json",
+      "evidence": "docs/translation-review/post/groups-rings-and-fields/review.json"
+    },
+    {
+      "article": "post/line-messaging-app-history-features",
+      "status": "AI校閲とローカル描画を実施。母語話者校閲、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。",
+      "progress": "docs/translation-review/post/line-messaging-app-history-features/progress.json",
+      "evidence": "docs/translation-review/post/line-messaging-app-history-features/review.json"
+    },
+    {
+      "article": "post/history-of-cryptography-enigma-to-rsa",
+      "status": "AI校閲とローカル検査を実施。母語話者の校閲、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。",
+      "progress": "docs/translation-review/post/history-of-cryptography-enigma-to-rsa/progress.json",
+      "evidence": "docs/translation-review/post/history-of-cryptography-enigma-to-rsa/review.json"
+    },
+    {
+      "article": "post/nft-non-fungible-token-erc721",
+      "status": "AI校閲とローカル検査を実施。個別の法的判断、母語話者校閲、公開後確認は未実施。",
+      "progress": "docs/translation-review/post/nft-non-fungible-token-erc721/progress.json",
+      "evidence": "docs/translation-review/post/nft-non-fungible-token-erc721/review.json"
+    },
+    {
+      "article": "post/shinkansen-bullet-train-technology",
+      "status": "AI校閲とローカル検査を実施。独立校閲、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。",
+      "progress": "docs/translation-review/post/shinkansen-bullet-train-technology/progress.json",
+      "evidence": "docs/translation-review/post/shinkansen-bullet-train-technology/review.json"
+    },
+    {
+      "article": "post/history-of-investment-finance",
+      "status": "AI校閲とローカル検査を実施。独立校閲、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。",
+      "progress": "docs/translation-review/post/history-of-investment-finance/progress.json",
+      "evidence": "docs/translation-review/post/history-of-investment-finance/review.json"
+    },
+    {
+      "article": "post/kakeya-conjecture-explained",
+      "status": "AI校閲とローカル検査を実施。専門家の独立校閲、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。",
+      "progress": "docs/translation-review/post/kakeya-conjecture-explained/progress.json",
+      "evidence": "docs/translation-review/post/kakeya-conjecture-explained/review.json"
+    },
+    {
+      "article": "post/nisa-investment-tax-exemption-mechanism",
+      "status": "AI校閲とローカル検査を実施。専門家・母語話者の独立校閲、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。",
+      "progress": "docs/translation-review/post/nisa-investment-tax-exemption-mechanism/progress.json",
+      "evidence": "docs/translation-review/post/nisa-investment-tax-exemption-mechanism/review.json"
+    },
+    {
+      "article": "post/infrastructure-as-code-iac-terraform-ansible",
+      "status": "AI校閲とローカル検査を実施。母語話者・運用専門家の独立校閲、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。",
+      "progress": "docs/translation-review/post/infrastructure-as-code-iac-terraform-ansible/progress.json",
+      "evidence": "docs/translation-review/post/infrastructure-as-code-iac-terraform-ansible/review.json"
+    },
+    {
+      "article": "post/knot-theory-introduction",
+      "status": "AI校閲とローカル検査を実施。母語話者・専門家の独立校閲、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。",
+      "progress": "docs/translation-review/post/knot-theory-introduction/progress.json",
+      "evidence": "docs/translation-review/post/knot-theory-introduction/review.json"
+    },
+    {
+      "article": "post/バナッハ＝タルスキのパラドックス",
+      "status": "AI校閲とローカル検査を実施。数学専門家・母語話者の独立校閲、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。",
+      "progress": "docs/translation-review/post/バナッハ＝タルスキのパラドックス/progress.json",
+      "evidence": "docs/translation-review/post/バナッハ＝タルスキのパラドックス/review.json"
+    },
+    {
+      "article": "post/ntp-network-time-protocol-sync",
+      "status": "AI校閲とローカル検査を実施。専門家・母語話者の独立校閲、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。",
+      "progress": "docs/translation-review/post/ntp-network-time-protocol-sync/progress.json",
+      "evidence": "docs/translation-review/post/ntp-network-time-protocol-sync/review.json"
+    },
+    {
+      "article": "post/linux-kernel-history-architecture",
+      "status": "AI校閲とローカル検査を実施。専門家・母語話者の独立校閲、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。",
+      "progress": "docs/translation-review/post/linux-kernel-history-architecture/progress.json",
+      "evidence": "docs/translation-review/post/linux-kernel-history-architecture/review.json"
+    },
+    {
+      "article": "post/tech-3d-engine",
+      "status": "AI校閲とローカル検査を実施。専門家・母語話者の独立校閲、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。",
+      "progress": "docs/translation-review/post/tech-3d-engine/progress.json",
+      "evidence": "docs/translation-review/post/tech-3d-engine/review.json"
+    },
+    {
+      "article": "post/ios-architecture-history",
+      "status": "AI校閲とローカル検査を実施。Apple Supportの直接取得は429。専門家・母語話者の独立校閲と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/ios-architecture-history/progress.json",
+      "evidence": "docs/translation-review/post/ios-architecture-history/review.json"
+    },
+    {
+      "article": "post/zk-snarks-starks-zero-knowledge-proofs",
+      "status": "AI校閲とローカル検査を実施。暗号専門家・母語話者の独立校閲、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。",
+      "progress": "docs/translation-review/post/zk-snarks-starks-zero-knowledge-proofs/progress.json",
+      "evidence": "docs/translation-review/post/zk-snarks-starks-zero-knowledge-proofs/review.json"
+    },
+    {
+      "article": "post/how-ssd-nand-flash-work",
+      "status": "AI校閲とローカル検査を実施。専門家・母語話者の独立校閲、実機測定、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。",
+      "progress": "docs/translation-review/post/how-ssd-nand-flash-work/progress.json",
+      "evidence": "docs/translation-review/post/how-ssd-nand-flash-work/review.json"
+    },
+    {
+      "article": "post/history-of-macos",
+      "status": "AI校閲とローカル検査を実施。専門家・母語話者の独立校閲、macOS実機確認、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。",
+      "progress": "docs/translation-review/post/history-of-macos/progress.json",
+      "evidence": "docs/translation-review/post/history-of-macos/review.json"
+    },
+    {
+      "article": "post/jet-engine-turbofan-mechanism",
+      "status": "AI校閲とローカル検査を実施。専門家・母語話者の独立校閲、実機測定、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。",
+      "progress": "docs/translation-review/post/jet-engine-turbofan-mechanism/progress.json",
+      "evidence": "docs/translation-review/post/jet-engine-turbofan-mechanism/review.json"
+    },
+    {
+      "article": "post/philosophy-git-decentralized",
+      "status": "AI校閲とローカルGit・描画検査を実施。専門家・母語話者の独立校閲、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。",
+      "progress": "docs/translation-review/post/philosophy-git-decentralized/progress.json",
+      "evidence": "docs/translation-review/post/philosophy-git-decentralized/review.json"
+    },
+    {
+      "article": "post/real-estate-industry-mechanism",
+      "status": "AI校閲とローカル検査を実施。専門家・母語話者の独立校閲、個別法務判断、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。",
+      "progress": "docs/translation-review/post/real-estate-industry-mechanism/progress.json",
+      "evidence": "docs/translation-review/post/real-estate-industry-mechanism/review.json"
+    },
+    {
+      "article": "post/takagi-teiji",
+      "status": "AI校閲とローカル検査を実施。専門家・母語話者の独立校閲、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。",
+      "progress": "docs/translation-review/post/takagi-teiji/progress.json",
+      "evidence": "docs/translation-review/post/takagi-teiji/review.json"
+    },
+    {
+      "article": "post/history-of-ibm",
+      "status": "AI校閲とローカル検査を実施。専門家・母語話者の独立校閲、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。",
+      "progress": "docs/translation-review/post/history-of-ibm/progress.json",
+      "evidence": "docs/translation-review/post/history-of-ibm/review.json"
+    },
+    {
+      "article": "post/history-of-amazon",
+      "status": "AI校閲とローカル検査を実施。専門家・母語話者の独立校閲、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。",
+      "progress": "docs/translation-review/post/history-of-amazon/progress.json",
+      "evidence": "docs/translation-review/post/history-of-amazon/review.json"
+    },
+    {
+      "article": "post/http3-and-quic-protocol",
+      "status": "AI校閲とローカル検査を実施。専門家・母語話者の独立校閲、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。",
+      "progress": "docs/translation-review/post/http3-and-quic-protocol/progress.json",
+      "evidence": "docs/translation-review/post/http3-and-quic-protocol/review.json"
+    },
+    {
+      "article": "post/history-of-salesforce",
+      "status": "AI校閲とローカル検査を実施。専門家・母語話者の独立校閲、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。",
+      "progress": "docs/translation-review/post/history-of-salesforce/progress.json",
+      "evidence": "docs/translation-review/post/history-of-salesforce/review.json"
+    },
+    {
+      "article": "post/history-of-panasonic",
+      "status": "AI校閲とローカル検査を実施。専門家・母語話者の独立校閲、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。",
+      "progress": "docs/translation-review/post/history-of-panasonic/progress.json",
+      "evidence": "docs/translation-review/post/history-of-panasonic/review.json"
+    },
+    {
+      "article": "post/hash-function-collision-sha3-keccak",
+      "status": "AI校閲とローカル検査を実施。専門家・母語話者の独立校閲、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。",
+      "progress": "docs/translation-review/post/hash-function-collision-sha3-keccak/progress.json",
+      "evidence": "docs/translation-review/post/hash-function-collision-sha3-keccak/review.json"
+    },
+    {
+      "article": "post/ito-kiyosi",
+      "status": "AI校閲とローカル検査を実施。専門家・母語話者の独立校閲、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。",
+      "progress": "docs/translation-review/post/ito-kiyosi/progress.json",
+      "evidence": "docs/translation-review/post/ito-kiyosi/review.json"
+    },
+    {
+      "article": "post/kronecker",
+      "status": "AI校閲とローカル検査を実施。専門家・母語話者の独立校閲、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。",
+      "progress": "docs/translation-review/post/kronecker/progress.json",
+      "evidence": "docs/translation-review/post/kronecker/review.json"
+    },
+    {
+      "article": "post/how-email-works-smtp-imap-spf",
+      "status": "AI校閲とローカル検査を実施。専門家・母語話者の独立校閲、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。",
+      "progress": "docs/translation-review/post/how-email-works-smtp-imap-spf/progress.json",
+      "evidence": "docs/translation-review/post/how-email-works-smtp-imap-spf/review.json"
+    },
+    {
+      "article": "post/history-of-tcpip",
+      "status": "AI校閲とローカル検査を実施。専門家・母語話者の独立校閲、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。",
+      "progress": "docs/translation-review/post/history-of-tcpip/progress.json",
+      "evidence": "docs/translation-review/post/history-of-tcpip/review.json"
+    },
+    {
+      "article": "post/philosophy-haskell-monads",
+      "status": "AI校閲、GHCの例テストとローカル検査を実施。専門家・母語話者の独立校閲、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。",
+      "progress": "docs/translation-review/post/philosophy-haskell-monads/progress.json",
+      "evidence": "docs/translation-review/post/philosophy-haskell-monads/review.json"
+    },
+    {
+      "article": "post/history-of-linux",
+      "status": "AI校閲とローカル検査を実施。専門家・母語話者の独立校閲、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。",
+      "progress": "docs/translation-review/post/history-of-linux/progress.json",
+      "evidence": "docs/translation-review/post/history-of-linux/review.json"
+    },
+    {
+      "article": "post/maglev-linear-motor-car-mechanism",
+      "status": "AI校閲とローカル検査を実施。専門家・母語話者の独立校閲、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。",
+      "progress": "docs/translation-review/post/maglev-linear-motor-car-mechanism/progress.json",
+      "evidence": "docs/translation-review/post/maglev-linear-motor-car-mechanism/review.json"
+    },
+    {
+      "article": "post/history-of-map-projections",
+      "status": "AI校閲とローカル検査を実施。専門家・母語話者の独立校閲、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。",
+      "progress": "docs/translation-review/post/history-of-map-projections/progress.json",
+      "evidence": "docs/translation-review/post/history-of-map-projections/review.json"
+    },
+    {
+      "article": "post/paradox-schrodingers-cat",
+      "status": "AI校閲とローカル検査を実施。専門家・母語話者の独立校閲、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。",
+      "progress": "docs/translation-review/post/paradox-schrodingers-cat/progress.json",
+      "evidence": "docs/translation-review/post/paradox-schrodingers-cat/review.json"
+    },
+    {
+      "article": "post/history-of-apple",
+      "status": "AI校閲とローカル検査を実施。専門家・母語話者の独立校閲、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。",
+      "progress": "docs/translation-review/post/history-of-apple/progress.json",
+      "evidence": "docs/translation-review/post/history-of-apple/review.json"
+    },
+    {
+      "article": "post/history-deep-blue-kasparov",
+      "status": "AI校閲とローカル検査を実施。専門家・母語話者の独立校閲、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。",
+      "progress": "docs/translation-review/post/history-deep-blue-kasparov/progress.json",
+      "evidence": "docs/translation-review/post/history-deep-blue-kasparov/review.json"
+    },
+    {
+      "article": "post/history-of-pdf-format",
+      "status": "AI校閲とローカル検査を実施。専門家・母語話者の独立校閲、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。",
+      "progress": "docs/translation-review/post/history-of-pdf-format/progress.json",
+      "evidence": "docs/translation-review/post/history-of-pdf-format/review.json"
+    },
+    {
+      "article": "post/physics-relativity",
+      "status": "AI校閲とローカル検査を実施。専門家・母語話者の独立校閲、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。",
+      "progress": "docs/translation-review/post/physics-relativity/progress.json",
+      "evidence": "docs/translation-review/post/physics-relativity/review.json"
+    },
+    {
+      "article": "post/physics-superconductivity",
+      "status": "AI校閲とローカル検査を実施。専門家・母語話者の独立校閲、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。",
+      "progress": "docs/translation-review/post/physics-superconductivity/progress.json",
+      "evidence": "docs/translation-review/post/physics-superconductivity/review.json"
+    },
+    {
+      "article": "post/how-oled-displays-work",
+      "status": "AI校閲とローカル検査を実施。専門家・母語話者の独立校閲、全ページの視覚・アクセシビリティ確認、公開後確認は未実施。",
+      "progress": "docs/translation-review/post/how-oled-displays-work/progress.json",
+      "evidence": "docs/translation-review/post/how-oled-displays-work/review.json"
+    },
+    {
+      "article": "post/history-of-nec",
+      "status": "AI校閲とローカル検査を実施。NEC社史の自動HTTP検査は403。専門家・母語話者の独立校閲と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/history-of-nec/progress.json",
+      "evidence": "docs/translation-review/post/history-of-nec/review.json"
+    },
+    {
+      "article": "post/history-of-jpeg-compression",
+      "status": "AI校閲と13版のローカル検査を実施。専門家・母語話者の独立校閲と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/history-of-jpeg-compression/progress.json",
+      "evidence": "docs/translation-review/post/history-of-jpeg-compression/review.json"
+    },
+    {
+      "article": "post/physics-electromagnetic-induction",
+      "status": "AI校閲と13版のローカル検査を実施。専門家・母語話者の独立校閲と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/physics-electromagnetic-induction/progress.json",
+      "evidence": "docs/translation-review/post/physics-electromagnetic-induction/review.json"
+    },
+    {
+      "article": "post/philosophy-lisp-s-expressions",
+      "status": "AI校閲と13版のローカル検査を実施。母語話者の独立校閲と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/philosophy-lisp-s-expressions/progress.json",
+      "evidence": "docs/translation-review/post/philosophy-lisp-s-expressions/review.json"
+    },
+    {
+      "article": "post/thermography-infrared-camera-mechanism",
+      "status": "AI校閲と13版のローカル検査を実施。専門家・母語話者の独立校閲と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/thermography-infrared-camera-mechanism/progress.json",
+      "evidence": "docs/translation-review/post/thermography-infrared-camera-mechanism/review.json"
+    },
+    {
+      "article": "post/progressive-web-apps-pwa-service-worker",
+      "status": "AI校閲と13版のローカル描画を実施。コードは模擬APIで検査。実ブラウザ統合試験、母語話者の独立校閲、公開後確認は未実施。",
+      "progress": "docs/translation-review/post/progressive-web-apps-pwa-service-worker/progress.json",
+      "evidence": "docs/translation-review/post/progressive-web-apps-pwa-service-worker/review.json"
+    },
+    {
+      "article": "post/history-of-amd",
+      "status": "AI校閲と13版のローカル描画を実施。専門家・母語話者の独立校閲と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/history-of-amd/progress.json",
+      "evidence": "docs/translation-review/post/history-of-amd/review.json"
+    },
+    {
+      "article": "post/weil",
+      "status": "AI校閲と13版の数式・図のローカル検査を実施。専門家・母語話者の独立校閲と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/weil/progress.json",
+      "evidence": "docs/translation-review/post/weil/review.json"
+    },
+    {
+      "article": "post/progressive-web-apps-pwa-service-worker",
+      "status": "AI校閲、13版のローカル描画、Node VMとEdgeでの登録・オフライン取得試験を実施。専門家・母語話者の独立校閲と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/progressive-web-apps-pwa-service-worker/progress.json",
+      "evidence": "docs/translation-review/post/progressive-web-apps-pwa-service-worker/review.json"
+    },
+    {
+      "article": "post/fitchs-paradox-of-knowability-epistemic-logic-dummett-anti-realism-omniscience",
+      "status": "Codex (AI) が全13版を校閲し、Hugo/Edgeで各版の数式2個以上と図2点を検査。出版社への直接HTTP検査は一部アクセス制限で完了できず。専門家・母語話者の独立校閲と公開後確認は未実施。",
+      "progress": "docs/translation-review/post/fitchs-paradox-of-knowability-epistemic-logic-dummett-anti-realism-omniscience/progress.json",
+      "evidence": "docs/translation-review/post/fitchs-paradox-of-knowability-epistemic-logic-dummett-anti-realism-omniscience/review.json"
+    },
+    {
+      "article": "post/jacobi",
+      "status": "AI校閲。13版の数式と図のローカル確認済み。MAAページの521、独立した母語話者・専門家校閲、公開後確認は未完了。",
+      "progress": "docs/translation-review/post/jacobi/progress.json",
+      "evidence": "docs/translation-review/post/jacobi/review.json"
+    },
+    {
+      "article": "post/mersenne",
+      "status": "AI校閲のみ。全13記事版の隔離HugoビルドとEdge描画を確認。全サイト統合ビルド、専門家確認、公開後確認は未実施。翻訳類似度スクリーニングはtokenizers不足で実行できず。",
+      "progress": "docs/translation-review/post/mersenne/progress.json",
+      "evidence": "docs/translation-review/post/mersenne/review.json"
+    },
+    {
+      "article": "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields",
+      "status": "Current exact-hash AI reviews for all 12 translations; isolated 13-language Hugo build, Edge math/diagram rendering, link reachability, canonical/hreflang and internal-fragment checks passed. Full-site visual/build, publication and post-publication gates remain.",
+      "progress": "docs/translation-review/post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/progress.json",
+      "evidence": "docs/translation-review/post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/review.json"
+    }
+  ],
+  "sitewideBuild": {
+    "date": "2026-12-13",
+    "command": "hugo --destination D:\\Temp\\kenji-blog-sitewide-final-561962b18ab24fdfbec53a38cedeaab1 --cacheDir D:\\Temp\\kenji-hugo-cache-final-561962b18ab24fdfbec53a38cedeaab1 --printPathWarnings --printI18nWarnings",
+    "hugoVersion": "0.139.0",
+    "exitCode": 0,
+    "durationMs": 866208,
+    "pagesByLanguage": {
+      "ja": 3882,
+      "en": 3696,
+      "zh-cn": 3878,
+      "es": 3863,
+      "ko": 3902,
+      "pt": 3867,
+      "zh-tw": 3901,
+      "hi": 3954,
+      "fr": 3867,
+      "de": 3852,
+      "ar": 3954,
+      "ru": 3889,
+      "id": 3865
+    },
+    "warnings": [
+      "Hugo reported a missing JSON home layout for kind home.",
+      "Hugo reported unresolved Portuguese UI translations for menu, dark mode, not-found, search, footer, widgets, pagination, and article labels, even though i18n/pt.yaml exists; root cause not established.",
+      "Hugo reported many duplicate target paths, including maxwells-demon taxonomy pages and paginators, category pages, generated eyecatch image resources, and the hashed search script. These outputs need collision/source investigation."
+    ],
+    "activeArticleHtmlInspection": {
+      "article": "post/fair-division-cake-cutting-envy-free-proportionality-mathematics",
+      "localizedPagesFound": 13,
+      "sourceAndTranslationBodyH2Each": 9,
+      "updatedTheoremAndBarmanCitationPresentInAll13": true,
+      "mermaidCodeBlocks": {
+        "ja": 3,
+        "ar": 3,
+        "de": 1,
+        "en": 3,
+        "es": 0,
+        "fr": 0,
+        "hi": 3,
+        "id": 3,
+        "ko": 1,
+        "pt": 0,
+        "ru": 0,
+        "zh-cn": 2,
+        "zh-tw": 2
+      },
+      "replacementCharacters": 0,
+      "browserScreenshot": "Headless Edge capture returned a blank image; visual diagram/math confirmation remains pending."
+    },
+    "publication": "Not published. Content review for the site remains incomplete.",
+    "note": "The full-site build is baseline evidence only; it predates the December 13 Faltings revisions, Thai locale configuration, and Central Limit Theorem diagram updates. A fresh full-site build is still required."
+  },
+  "activeArticleTargetBuild": {
+    "date": "2026-12-16",
+    "article": "post/mersenne",
+    "hugoVersion": "v0.139.0 extended",
+    "exitCode": 0,
+    "articlePages": 13,
+    "cumulativeArticlePages": 2460,
+    "staticHtmlChecks": "13 routes returned HTTP 200 with correct language, 1 Mermaid SVGs, [23, 24, 25] KaTeX expressions, no render errors or duplicate IDs.",
+    "warnings": [
+      "Seven existing Portuguese theme translation strings are missing."
+    ],
+    "limitations": [
+      "AI校閲のみ。全13記事版の隔離HugoビルドとEdge描画を確認。全サイト統合ビルド、専門家確認、公開後確認は未実施。翻訳類似度スクリーニングはtokenizers不足で実行できず。",
+      "Mermaid rendering used the repository bundle. Public CDN behavior was not checked."
+    ],
+    "browserReport": "docs/translation-review/post/mersenne/browser-report.json"
+  },
+  "partialContentAuditArticles": [],
+  "priorityArticlesTargetBuild": {
+    "date": "2026-12-13",
+    "command": "hugo --baseURL http://127.0.0.1:8786/ --contentDir <temporary three-article content> --destination <temporary output> --disableKinds home,section,taxonomy,term,sitemap,RSS --ignoreCache",
+    "hugoVersion": "0.139.0",
+    "exitCode": 0,
+    "durationMs": 1276,
+    "priorityBundles": 3,
+    "languageCount": 14,
+    "localizedArticlePages": 42,
+    "browserChecks": {
+      "http200": 42,
+      "failedPages": 0,
+      "allPagesHaveRenderedMermaid": true,
+      "centralLimitTheoremKATEXCounts": "29–31 per locale",
+      "xssKATEXCounts": 0,
+      "unicodeKATEXCounts": 0
+    },
+    "visualCheck": "English full-page renders of all three articles inspected. Central Limit Theorem diagram labels shortened across all 14 editions to avoid mid-word wrapping; final English render inspected.",
+    "warnings": [
+      "Portuguese UI i18n keys remain unresolved."
+    ],
+    "publication": "Not published; the sitewide review is incomplete."
+  },
+  "additionalPartialArticleBuilds": [
+    {
+      "article": "post/faltings",
+      "date": "2026-12-13",
+      "hugoVersion": "0.139.0",
+      "exitCode": 0,
+      "durationMs": 836,
+      "localizedPages": 13,
+      "browserCheckedEditions": 13,
+      "visualCheck": "English full-page render inspected; all editions returned HTTP 200 and included seven body headings, one rendered Mermaid SVG, cover image, and eight KaTeX nodes.",
+      "status": "partial content audit only; not in full-review registry"
+    },
+    {
+      "article": "post/faltings",
+      "date": "2026-12-14",
+      "hugoVersion": "0.139.0",
+      "exitCode": 0,
+      "durationMs": 1546,
+      "localizedPages": 13,
+      "browserCheckedEditions": 0,
+      "visualCheck": "After proof-path graph update, source/translated graph text was present in all 13 generated HTML pages. No new visual inspection or client-side Mermaid rendering.",
+      "status": "isolated article-slice build only; whole-article review and sitewide build remain incomplete",
+      "mermaidSourceContainerCountByLocale": 1
+    },
+    {
+      "article": "post/海岸線のパラドックス",
+      "date": "2026-12-14",
+      "hugoVersion": "0.139.0",
+      "exitCode": 0,
+      "durationMs": 1694,
+      "localizedPages": 13,
+      "http200": 13,
+      "bodyH2CountByLocale": 4,
+      "replacementCharacterPages": 0,
+      "visualCheck": "English article screenshot inspected before PNG-to-JPEG optimization; optimized final JPEG inspected directly. No post-optimization browser screenshot.",
+      "status": "partial audit only; all-edition content audit, full site build, publication and post-publication checks remain incomplete"
+    },
+    {
+      "article": "post/fractal-dimension-hausdorff-measure",
+      "date": "2026-12-14",
+      "hugoVersion": "0.139.0",
+      "exitCode": 0,
+      "durationMs": 2193,
+      "localizedPages": 13,
+      "http200": 13,
+      "bodyH2CountByLocale": 9,
+      "replacementCharacterPages": 0,
+      "visualCheck": "No page-specific visual inspection.",
+      "status": "progress record conflict and Chapter 5–6/references verification remain open; full site build, publication and post-publication checks remain incomplete"
+    },
+    {
+      "article": "post/faltings",
+      "date": "2026-12-14",
+      "hugoVersion": "0.139.0",
+      "exitCode": 0,
+      "durationMs": 2397,
+      "localizedPages": 13,
+      "http200": 13,
+      "bodyH2CountByLocale": 7,
+      "doiCitationPages": 13,
+      "replacementCharacterPages": 0,
+      "visualCheck": "No new screenshot after the Section 3 edits; client-side math/Mermaid rendering remains pending.",
+      "warnings": [
+        "Isolated content slice lacks search, archives and home JSON layouts.",
+        "Portuguese UI translations unresolved."
+      ],
+      "status": "Section 3 audit and article-slice build only; full article and sitewide completion remain open.",
+      "mermaidSourceContainerCountByLocale": 1
+    },
+    {
+      "article": "post/faltings",
+      "date": "2026-12-14",
+      "hugoVersion": "0.139.0",
+      "exitCode": 0,
+      "durationMs": 2586,
+      "localizedPages": 13,
+      "http200": 13,
+      "bodyH2CountByLocale": 7,
+      "springerCitationPages": 13,
+      "replacementCharacterPages": 0,
+      "visualCheck": "No new screenshot; client-side diagrams and formulas not visually checked in this build.",
+      "warnings": [
+        "Isolated slice lacks search, archives and home JSON layouts.",
+        "Portuguese UI translation strings unresolved."
+      ],
+      "status": "Section 4 audit and article-slice build only; all-edition review and sitewide publication gates remain incomplete."
+    },
+    {
+      "article": "post/faltings",
+      "date": "2026-12-14",
+      "hugoVersion": "0.139.0",
+      "exitCode": 0,
+      "durationMs": 2698,
+      "localizedPages": 13,
+      "http200": 13,
+      "bodyH2CountByLocale": 7,
+      "comparisonFormulaPages": 13,
+      "doiCitationPages": 13,
+      "replacementCharacterPages": 0,
+      "visualCheck": "No screenshot from this build; browser math typesetting and page visuals remain pending.",
+      "warnings": [
+        "Isolated slice lacks search, archives and home JSON layouts.",
+        "Portuguese UI translations unresolved."
+      ],
+      "externalDOIAccess": "DOI redirected to AMS page; curl received HTTP 403 from this environment. Bibliographic metadata matched in CiNii and MathDoc.",
+      "status": "Section 5 audit and article-slice build only; whole article and sitewide completion remain open."
+    }
+  ],
+  "latestArticleSliceBuild": {
+    "date": "2026-12-14",
+    "article": "post/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics",
+    "command": "hugo --renderToMemory --quiet --contentDir content/post/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics --disableKinds=home,section,taxonomy,term,RSS,sitemap,robotsTXT,404",
+    "hugoVersion": "0.139.0+extended",
+    "exitCode": 0,
+    "scope": "Article-only in-memory render after the 15–25 kBT claim correction across 13 editions; full-site build and browser visual inspection remain pending."
+  },
+  "siteRootAssetFinding": {
+    "date": "2026-12-14",
+    "finding": "The isolated Hugo preview requested /favicon.ico and got 404; no favicon.ico/favicon.png exists under static/. Production was not checked. This is outside the article-edition review and remains an ancillary site-level issue."
+  },
+  "latestArticleUpdate": {
+    "date": "2026-12-15",
+    "article": "post/floyds-cycle-finding",
+    "section": "all 13 editions",
+    "scope": "Full-scope AI alignment review of the Japanese source and all 12 translated editions, with exact file hashes and explicit limitations.",
+    "verification": "Hugo generated all 13 localized article pages. Static checks found matching seven display equations and C++/Rust logic, five valid internal targets per locale, no duplicate IDs, missing viewport metadata, missing image alt text or replacement characters. Browser visual review and runtime code checks remain pending.",
+    "status": "review and edits staged on D:; not integrated or published"
+  },
+  "latestSitewideBuildAttempt": {
+    "date": "2026-12-16",
+    "status": "stopped_before_completion_due_to_resource_cost",
+    "reason": "A full-site Hugo build to an isolated destination ran for over 10 minutes, used approximately 9 GB RAM, and had not reached the active article page. Stopped it and used an article-only temporary content root for the needed 13-page build.",
+    "successfulFullBuild": false,
+    "publicationOrPostPublicationCheck": "not performed"
+  },
+  "completedAdditionalContentAudits": [
+    {
+      "article": "post/faltings",
+      "status": "full-scope AI content review registered for all 12 translations against current source hashes; article slice rendered in all 13 editions; publication and sitewide checks pending",
+      "progress": "docs/translation-review/post/faltings/progress.json",
+      "evidence": "docs/translation-review/post/faltings/review.json"
+    },
+    {
+      "article": "post/海岸線のパラドックス",
+      "status": "Current full-scope AI content review evidence registered for all 12 translations; all 13 localized article pages rendered and every Mermaid diagram visually inspected; full-site checks and publication pending.",
+      "progress": "docs/translation-review/post/coastline-paradox/progress.json",
+      "evidence": "docs/translation-review/post/coastline-paradox/review-*.json"
+    },
+    {
+      "article": "post/fair-division-cake-cutting-envy-free-proportionality-mathematics",
+      "status": "Current full-scope AI content review evidence registered for all 12 translations at exact hashes; 13 localized editions generated; full-site visual/build and publication gates remain pending.",
+      "progress": "docs/translation-review/post/fair-division-cake-cutting-envy-free-proportionality-mathematics/progress.json",
+      "evidence": "docs/translation-review/post/fair-division-cake-cutting-envy-free-proportionality-mathematics/review.json"
+    },
+    {
+      "article": "post/biography-thomas-edison",
+      "status": "All 12 current AI translation reviews validated; article-only Hugo build, 13 route/DOM checks and full-height visual inspection completed. Sitewide and publication checks remain pending.",
+      "progress": "docs/translation-review/post/biography-thomas-edison/progress.json",
+      "evidence": "data/translation_reviews.json"
+    },
+    {
+      "article": "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields",
+      "status": "Current exact-hash AI reviews for all 12 translations; isolated 13-language Hugo build, Edge math/diagram rendering, link reachability, canonical/hreflang and internal-fragment checks passed. Full-site visual/build, publication and post-publication gates remain.",
+      "progress": "docs/translation-review/post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/progress.json",
+      "evidence": "docs/translation-review/post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/review.json"
+    }
+  ],
+  "lastInterimBuild": {
+    "date": "2026-12-14",
+    "article": "post/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics",
+    "command": "hugo --renderToMemory --quiet --contentDir content/post/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics --disableKinds=home,section,taxonomy,term,RSS,sitemap,robotsTXT,404",
+    "hugoVersion": "0.139.0+extended",
+    "exitCode": 0,
+    "scope": "Article-only in-memory render after the 15–25 kBT claim correction across 13 editions; full-site build and browser visual inspection remain pending."
+  },
+  "latestLedgerCheck": {
+    "date": "2026-12-16",
+    "exitCode": 0,
+    "command": "python scripts/translation_reviews.py check",
+    "output": {
+      "current": 8285,
+      "missing": 1081,
+      "unreviewed": 4752
+    },
+    "scope": "Repository-wide metadata/evidence consistency after the all-edition seL4 effort-context addition in the active formal-verification article."
+  },
+  "latestArticleCorrection": {
+    "date": "2026-12-16",
+    "article": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers",
+    "section": "6 comparison table, model-checking row",
+    "correction": "Clarified that model checking automates exploration after a finite-state model and property are supplied; linked the official SPIN manual in all 13 editions. HTTP GET returned 206; targeted HTML contains the source link in every edition."
+  },
+  "latestPublishedArticleParityFinding": {
+    "date": "2026-12-14",
+    "article": "post/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics",
+    "url": "https://kenji.blog/en/p/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics/",
+    "observedLive": true,
+    "finding": "The published English §5.2–§5.3 is materially out of sync with the current local article. Live §5.2 line 302 states ψ̂1−ψ̂2=+M0η̂; with its second boundary equation this solves to ψ̂1=M0η̂/(2+χeff), but line 306 prints M0η̂/(1+χeff). Live lines 312 and 316 use χeff/(1+χeff) as the magnetic dispersion coefficient; live lines 326 and 335 propagate that coefficient into a threshold formula. Current local editions instead use the corrected boundary sign and derive the coefficient (1+χeff)/(2+χeff), with the corresponding threshold M_c²=(2/μ0)(1+1/(1+χeff))√(ρgσ). Live §5.1 diagram lines 277 and 285 also retain the old coefficient and threshold.",
+    "evidence": "Live page fetched 2026-12-14; §5.1–§5.3, browser lines 277, 285, 302, 306, 312, 316, 326, 335.",
+    "disposition": "Local source and all 12 existing translations were corrected previously; this finding records publication parity only. Do not treat local review or current public content as complete. After sitewide review, identify the deployed revision, publish the reviewed source if appropriate, then re-fetch and check this page and all locale routes.",
+    "publicationAuthorizedOrPerformed": false,
+    "scopeLimitation": "Only the live English article formula passage was inspected in this check; no other live locale or the rest of this page was certified."
+  },
+  "additionalPublishedArticleParityFindings": [
+    {
+      "date": "2026-12-14",
+      "article": "post/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics",
+      "url": "https://kenji.blog/en/p/ferrofluids-rosensweig-instability-superparamagnetism-magnetic-colloids-physics/",
+      "observedLive": true,
+      "finding": "Live English §6.2 remains substantially older than the current local article. It states that >95% of amplifier power becomes voice-coil heat and coil temperatures exceed 200 °C (line 366), asserts 5–10× thermal conductivity and that this triples continuous power handling (lines 369–370), and says axial movement is centered and rubbing is prevented (lines 371–372). Current local wording removes the universal percentage/temperature, distinguishes the manufacturer’s ~5× material thermal-conductivity statement from a cited system-level test, qualifies damping/centering by design, and says the restoring force can reduce but not eliminate coil-rub risk.",
+      "evidence": "Live page fetched 2026-12-14, lines 365–372. Current local editions: section 6.2 in all 13 localized files; exact hashes in the article progress record.",
+      "disposition": "Publication-parity item only; the local revisions have not been published. After the full site review, publish the reviewed source if appropriate and recheck the live English and all translated routes.",
+      "publicationAuthorizedOrPerformed": false,
+      "scopeLimitation": "This check inspected the live English §6.2 passage only; no other live locale or the complete page was certified."
+    },
+    {
+      "date": "2026-12-15",
+      "article": "post/central-limit-theorem",
+      "url": "https://kenji.blog/en/p/central-limit-theorem/",
+      "observedLive": true,
+      "httpStatus": 200,
+      "finding": "Direct HTTP GET on 2026-12-15 confirmed that the public English page still has older Appendix 3 wording: “Quadrupling the sample size halves the standard error” and that the sample mean “approaches μ”. The current local reviewed edition removes the redundant quadrupling sentence and explicitly says the law of large numbers gives convergence in probability to μ. The live page contains some newer assumptions/limitations, so this is a passage-level mismatch, not evidence the whole public page is stale.",
+      "evidence": "Direct GET status 200 on 2026-12-15; compared live Appendix 3 text against the current local English edition and its current review record.",
+      "localHashes": {
+        "sourceSha256Normalized": "f03bf3123be5e976397b20969b140718fbbac8b61e6ddcea73f5947dfaef3ded",
+        "translationSha256Normalized": "4afcf8d3ff9ff7bd5ae36d1717c70e1ea4455c069930229077fc4ca4d4be29ad"
+      },
+      "disposition": "Publication-parity finding only. Do not mark publication complete. Recheck all locales after an authorized publication.",
+      "publicationAuthorizedOrPerformed": false,
+      "scopeLimitation": "Only the live English page and Appendix 3 passage were checked; other locales and remaining routes were not certified."
+    }
+  ],
+  "latestSiteBuild": {
+    "date": "2026-12-15",
+    "command": "hugo --destination <unique temporary directory outside the repository> --minify",
+    "hugoVersion": "0.139.0+extended",
+    "exitCode": 0,
+    "durationMilliseconds": 740307,
+    "destination": "C:\\Users\\kenjinote\\AppData\\Local\\Temp\\kenji-sitewide-audit-20261215",
+    "pagesByLanguage": {
+      "ja": 3877,
+      "en": 3696,
+      "zh-cn": 3878,
+      "es": 3863,
+      "ko": 3902,
+      "pt": 3867,
+      "zh-tw": 3901,
+      "hi": 3954,
+      "fr": 3867,
+      "de": 3852,
+      "ar": 3954,
+      "ru": 3889,
+      "id": 3865,
+      "th": 37
+    },
+    "processedImages": {
+      "ja": 88053,
+      "otherLanguages": 0
+    },
+    "warnings": [
+      "No JSON home layout matched the configured JSON output for kind home.",
+      "17 Portuguese UI translation strings unresolved: toggleMenu, darkMode, notFound.*, search.*, footer.*, widget.*, list.*, and article.* labels."
+    ],
+    "warningDisposition": "The build completed successfully. Portuguese UI strings and the JSON home-layout warning remain open; the earlier Search/Archives warnings did not recur in this full build.",
+    "scopeLimitations": "Full static generation only. No full-site browser rendering/accessibility sweep, deployment, or post-publication verification. Build output is temporary and was not published."
+  },
+  "latestTargetedPageBuild": {
+    "date": "2026-12-16",
+    "command": "hugo --contentDir .tmp-formal-review-content-20261216/content --destination .tmp-formal-review-public-20261216b",
+    "exitCode": 0,
+    "durationMilliseconds": 1280,
+    "languages": 13,
+    "changedFiles": 13,
+    "result": "モデル検査を「完全自動」としていた表を、有限状態モデルと検査性質の指定後に探索が自動化されると13版で限定。SPIN公式マニュアルをリンクし、HTTP 206と生成HTML13版のリンク出力を確認。現行リンク台帳は38件。",
+    "warnings": [
+      "一時的な記事限定content rootによりsearch/archive/JSON home layouts不足の警告。",
+      "テーマの一部ポルトガル語翻訳キー不足の警告。"
+    ],
+    "scopeLimitations": "全サイトビルド、ブラウザ視覚確認、公開、公開後検証は未実施。母語話者レビュー未了。記事全体の校閲は継続中。"
+  },
+  "latestArticleReview": {
+    "date": "2026-12-16",
+    "article": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers",
+    "evidence": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/progress.json; docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/links-current-2026-12-16.json",
+    "scope": "第4.2節の論証・LaTeX表記を13版で確認・修正。第1.1節では数式を照合し、韓国語版の有限入力例外欠落、時間依存の「世界最速」、実行空間が必ず無限との過剰表現を修正。Dijkstra原典リンクをJA/ENに追加。記事のみのHugoビルドで13ページ生成しHTMLの数式表記・リンクを確認。 第4.1節では11短縮翻訳に欠けていたAriane 501の原因連鎖を調査委員会報告書に基づき追記。13ページの対象限定Hugoビルドと静的HTML確認で各版への反映を確認。 第2.1節のホーア三つ組を13版で確認し、部分/全正当性の区別に意味差がないことを確認。 第6節のJA/EN比較表で証明項の日本語とF* HTML表記を補正し、生成HTMLの表示を静的確認。 Java/Dafnyコード本体もコメントと空白を除いて13版で一致することを静的比較。 記事本文の外部リンクを13生成ページで各ソースと照合。全リンクが出力され、35件URL台帳にも過不足なし。 図2の数値抽象領域の誤訳（11翻訳で楕円体）とJA/ARの後不動点用語を修正。Hugoで13ページ再生成しHTML静的確認。 図1の有限状態モデル範囲を10翻訳で補足し、JAのR表記をR_exactへ統一。対象限定Hugoビルド後、生成HTML13版を確認。 第1.2節のRice定理の範囲を短縮11翻訳で明確化し、runtime eventの個別還元を説明。SEP出典を全13版に揃え、生成HTML13ページで各1リンク確認。 第1.3節図のKO版にあった到達可能状態とRice定理の誤った結び付けを修正。生成ページに正しい停止問題帰着の説明が反映されたことを確認。 第1.3節のZH-CN/zh-TWから over-approximation の「少し大きい」という過剰限定を削除し、生成HTMLで確認。 Hoare代入規則のQ[E/x]が束縛変数捕獲を避ける置換であることを全13版で明記。13生成ページのHTMLを確認。 第2.5節のSMT結果を11短縮版で照合し、unsat/sat、unknown/timeoutの意味差なし。EN/JAの否定VC例も確認。 第4.3節の八角形DBM計算量を一次資料と照合し、O(n^3)を有理数/実数制約、高精度整数処理の最悪O(n^4)を全13版に追記。生成HTML13版で出力確認。 生成HTML内の同一ページフラグメント273件を13版で検査し、未解決参照0・重複id 0を確認。 ドイツ語版はAWSの35段階結果を独立節3.5ではなく3.2に統合。一次論文のDynamoDB複製/グループメンバーシップ系における3件の不具合と一部35段階の反例という表と一致するため、節番号差を欠落と扱わないよう進捗記録を訂正。 36 URL inventoryと全13原稿のURL集合が一致し、全原稿リンクが各版の生成HTMLに出力。全言語版から13言語の記事切替先が記事限定ビルド内に存在することも確認。 JA/ENのAWS論文紹介が「2014年CACM掲載」と誤記していたため、2014年9月原稿と2015年4月掲載を区別し、Amazon Science公式書誌で確認・修正。 比較表の抽象解釈行を一次資料と照合し、完備束の「完備」が抜けていた8短縮版を補正。生成HTML13版すべてで各言語の表現を確認。 比較表行1のID版「航空交通の案内役」を「航空交通管制」に修正。行4のAR版がseL4を文書化された仕様としていたため、検証済み性質へ改め、他版と本文に整合。 比較表のSPARK Ada／航空交通管理の例をAdaCore公式ガイドで確認し、13版すべてでツール名にリンク。GET RangeはHTTP 206。 比較表のモデル検査行の「完全自動」を精密化し、有限状態モデルと検査対象の性質を与えた後の探索が自動であると13版に記載。SPIN公式マニュアルをリンク。",
+    "status": "partial_passage_review_integrated_unpublished_not_ledger_eligible",
+    "limitations": "AI校閲のみ。記事全体の段落校閲、母語話者確認、ブラウザでの数式/図描画、内部/外部リンク完全検査、全サイト統合ビルド、公開後確認は未了。全サイトHugoビルドは10分超・約9GBメモリ使用で記事生成前に中断。 ブラウザ描画確認はnode_replの初期化時にkernel assets path not foundで未実施。 リンク先クリック・内部遷移・アンカー・ブラウザ視覚確認は保留。 今回追加した短縮11翻訳の文言もAIドラフトで、ネイティブ話者レビュー未了。記事全体の校閲・視覚/リンク検査は継続中。 記事限定rootのため /author/ と各ロケール /privacy/ を含む全サイト共通ルートは今回検証外。実サイト欠損とは断定せず、全サイトビルド/公開版での確認が必要。 今回も対象記事の部分校閲。全文・ネイティブ話者・全サイト共通ルートの検査は未完了。 今回CUAでブラウザ一覧を読む試行もkernel assets path not found (OS error 3)で初期化前に失敗。視覚検査は未実施。 翻訳のネイティブ校閲は未実施。記事全体・表全行の校閲を継続中。 なお表の全行・全主張および記事全体の段落照合は継続中。 外部リンクに新規URLを1件加え、38件在庫へ更新。ブラウザ視覚確認と全サイト共有ルートの検査は保留。"
+  },
+  "previousArticleReview": {
+    "date": "2026-12-16",
+    "article": "post/mersenne",
+    "evidence": "docs/translation-review/post/mersenne/review.json",
+    "progress": "docs/translation-review/post/mersenne/progress.json",
+    "scope": "日本語原文 index.md と既存12翻訳の全章。人物史、修道会、書簡ネットワーク、メルセンヌ数・1644年リスト・Lucas–Lehmerの数理とコード、弦振動の式・歴史、デカルトの反論集、結論、図・内部外部リンクを照合。全13版の版ハッシュとローカル描画結果を記録。",
+    "status": "AI_full_scope_alignment_review_current_for_12_of_12_existing_translations_integrated_unpublished",
+    "limitations": "AI校閲のみ。全13記事版の隔離HugoビルドとEdge描画を確認。全サイト統合ビルド、専門家確認、公開後確認は未実施。翻訳類似度スクリーニングはtokenizers不足で実行できず。"
+  },
+  "activeArticleStatus": "partial_content_corrections_all_editions_full_translation_review_render_and_link_checks_pending_not_ledger_eligible",
+  "fibonacciSourceDraftProgress": "docs/translation-review/post/fibonacci/progress.json",
+  "recentArticleReviews": [
+    {
+      "date": "2026-12-16",
+      "article": "post/floating-point-arithmetic-ieee-754-precision-rounding-error-science",
+      "evidence": "docs/translation-review/post/floating-point-arithmetic-ieee-754-precision-rounding-error-science/review.json",
+      "progress": "docs/translation-review/post/floating-point-arithmetic-ieee-754-precision-rounding-error-science/progress.json",
+      "scope": "日本語原文と既存12翻訳の全版を照合。0.1+0.2のbinary64表現・丸め、浮動小数点誤差の分類、比較と金額表現、Kahan補償和、Patriot/Ariane/Vancouver/Pentiumの事例、コード・図・リンクを確認。全版ハッシュとローカル描画結果を記録。",
+      "status": "AI_full_scope_alignment_review_current_for_12_of_12_existing_translations_integrated_unpublished",
+      "limitations": "AI校閲のみ。母語話者・専門家の独立確認、全サイト統合ビルド、本番公開・公開後確認は未実施。"
+    },
+    {
+      "date": "2026-12-15",
+      "article": "post/floyds-cycle-finding",
+      "evidence": "docs/translation-review/post/floyds-cycle-finding/review.json",
+      "progress": "docs/translation-review/post/floyds-cycle-finding/progress.json",
+      "scope": "Full-scope AI review of Japanese source and 12 translations; corrected code, math bounds, Pollard rho explanation, Arabic arrows and German/Korean issues; added localized links and checked all 13 rendered page structures.",
+      "status": "AI_full_scope_alignment_review_current_for_12_of_12_existing_translations_staged_not_integrated",
+      "limitations": "Native editor sign-off, browser visual inspection, integration, publication and post-publication checks remain pending."
+    },
+    {
+      "date": "2026-12-15",
+      "article": "post/finance-fx-algo",
+      "evidence": "docs/translation-review/post/finance-fx-algo/review.json",
+      "progress": "docs/translation-review/post/finance-fx-algo/progress.json",
+      "scope": "Corrected the duplicated source metadata and stale Arabic edition; aligned all seven sections, conclusion, one diagram and nine bibliography URLs across the Japanese source and 12 translations. Recorded edition hashes and checks for meaning, terminology, mathematics applicability, diagram/code and references; isolated Hugo build generated and structurally checked all 13 editions.",
+      "status": "AI_full_scope_alignment_review_current_for_12_existing_translations",
+      "limitations": "Native-language/editor sign-off, browser visual review, publication and post-publication checks remain pending; sitewide audit remains incomplete."
+    },
+    {
+      "date": "2026-12-15",
+      "article": "post/fibonacci",
+      "evidence": "docs/translation-review/post/fibonacci/review.json",
+      "progress": "docs/translation-review/post/fibonacci/progress.json",
+      "scope": "Revised the Japanese source and aligned all eight substantive sections, conclusion, equations, two Mermaid diagrams, and seven bibliography URLs across all 12 existing translations. Recorded current normalized hashes and AI checks for meaning, terminology, mathematics, code/diagram scope and links. Generated all 13 localized pages with Hugo 0.139.0 and checked their HTML structure.",
+      "status": "AI_full_scope_alignment_review_current_for_12_existing_translations",
+      "limitations": "Native-editor sign-off, browser visual inspection, publication and post-publication checks remain pending; there are 6,972 existing translations still unreviewed."
+    },
+    {
+      "date": "2026-12-15",
+      "article": "post/kodaira-kunihiko",
+      "evidence": "docs/translation-review/post/kodaira-kunihiko/review.json",
+      "progress": "docs/translation-review/post/kodaira-kunihiko/progress.json",
+      "scope": "Compared the Japanese source with all 12 existing translations across meaning, terminology, mathematics, code and links. Corrected the embedding criterion and cohomology coefficients, Kodaira-dimension range and attribution, misleading pseudocode, unsupported quotation and overbroad biographical claims; added six aligned references; built and structurally checked all 13 localized pages.",
+      "status": "AI_full_scope_alignment_review_current_for_12_of_12_existing_translations_staged_not_integrated",
+      "limitations": "AI review only; native-language editor sign-off, browser visual/accessibility review, shared-workspace integration, full-site build, publication and post-publication checks remain pending."
+    },
+    {
+      "date": "2026-12-15",
+      "article": "post/msixに自己証明書をつけてインストールできるようにする",
+      "evidence": "docs/translation-review/post/msixに自己証明書をつけてインストールできるようにする/review.json",
+      "progress": "docs/translation-review/post/msixに自己証明書をつけてインストールできるようにする/progress.json",
+      "scope": "Compared the Japanese source with all 12 existing translations across meaning, terminology, mathematics applicability, PowerShell and links. Replaced unsafe Trusted Root guidance with TrustedPeople, matched certificate subject to package Publisher, removed hardcoded credentials/invalid comments, added signature verification and local installation guidance, and checked all 13 rendered pages.",
+      "status": "AI_full_scope_alignment_review_current_for_12_of_12_existing_translations_staged_not_integrated",
+      "limitations": "AI review only; PowerShell commands were not executed and no certificate store was modified; native-language sign-off, browser visual/accessibility review, integration, publication and post-publication checks remain pending."
+    },
+    {
+      "date": "2026-12-15",
+      "article": "post/入力フォームの必須マークについて",
+      "evidence": "docs/translation-review/post/入力フォームの必須マークについて/review.json",
+      "progress": "docs/translation-review/post/入力フォームの必須マークについて/progress.json",
+      "scope": "Compared the Japanese source with all 12 translations. Replaced stale third-party UI claims with current W3C WAI guidance, clarified visible labels and native required state, removed redundant aria-required from the example, and checked all 13 rendered article pages.",
+      "status": "AI_full_scope_alignment_review_current_for_12_of_12_existing_translations_staged_not_integrated",
+      "limitations": "AI review only; no native-language editor or assistive-technology sign-off; integration, publication and post-publication checks remain pending."
+    },
+    {
+      "date": "2026-12-15",
+      "article": "post/ハンロンの剃刀",
+      "evidence": "docs/translation-review/post/ハンロンの剃刀/review.json",
+      "progress": "docs/translation-review/post/ハンロンの剃刀/progress.json",
+      "scope": "Compared the Japanese source with all 12 translations. Corrected the quote gloss and overconfident origin claim, added the 1941/1980 provenance nuance, framed the razor as a limited heuristic that does not excuse harm, and statically checked all 13 pages.",
+      "status": "AI_full_scope_alignment_review_current_for_12_of_12_existing_translations_staged_not_integrated",
+      "limitations": "AI review only; native-language sign-off, browser/assistive-technology review, integration, publication and post-publication checks remain pending."
+    },
+    {
+      "date": "2026-12-16",
+      "article": "post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields",
+      "evidence": "docs/translation-review/post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/review.json",
+      "progress": "docs/translation-review/post/font-rendering-bezier-curves-hinting-subpixel-antialiasing-signed-distance-fields/progress.json",
+      "scope": "Current exact-hash AI reviews for all 12 translations; isolated 13-language Hugo build, Edge math/diagram rendering, link reachability, canonical/hreflang and internal-fragment checks passed. Full-site visual/build, publication and post-publication gates remain.",
+      "limitations": "AI校閲のみ。専門家・母語話者校閲と全サイト公開確認は未実施。"
+    }
+  ],
+  "nextArticleWork": {
+    "status": "active_article_continues",
+    "article": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers",
+    "reason": "Continue full article and sitewide audit. The model-checking comparison row now states that automation begins after the finite-state model and property are specified, sourced to the official SPIN manual in all 13 editions. The article remains partial; continue the remaining comparison-table and full-text review."
+  },
+  "latestPartialWork": {
+    "date": "2026-12-16",
+    "article": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers",
+    "evidence": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/progress.json",
+    "progress": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/progress.json",
+    "scope": "第4.2節のLaTeX数式168箇所、第1.1節の入力空間とテスト限界の意味・数値を全13版で部分校閲・修正。Dijkstra EWD268リンクを全版に揃え、記事のみHugoビルドで13ページ出力。 第4.1節の事故原因を一次資料に照合し、短縮版11言語に欠けていたSRIの範囲外BH変換・Operand Errorの原因を追記。Hugoで13ページを再生成して反映を確認。 第6節のJA/EN表で型Pの項の説明とF*表示崩れを修正し、生成出力を確認。 Java・Dafnyのコード本体が全13版で意味的に一致することをコメント除去後の静的比較で確認。 全13生成ページの本文リンクがソースと一致し、35 URL台帳に網羅されることを静的確認。 13言語の原稿でコード外の数式区切りを静的走査し、不一致0件（意味・描画検査とは別）。 数値抽象領域図2の11言語で「楕円体」となっていた誤訳を「凸多面体」へ修正、JA/ARの後不動点表現も補正。対象限定Hugoビルド後、生成HTML13版で反映を静的確認。 図1でも10翻訳に抜けていた有限状態Kripkeモデルの探索範囲を追記し、JAの到達可能集合記号をR_exactへ統一。記事限定Hugoビルド後、生成HTML 13版で反映を静的確認。 第1.2節でRice定理の適用対象と実行時イベントの区別が短縮11言語で不十分だったため補正し、出典を全13版に追加。対象Hugoビルド後、SEPリンクが各生成ページ本文に1回ずつ存在することを確認。 第1.3節図のKO版にあったRice定理への誤帰属を修正し、停止問題への個別帰着に基づく表現へ統一。対象Hugoビルド後に生成HTMLで確認。 第1.3節ZH-CN/zh-TWの過近似説明から未裏付けの「少し大きい」制約を削除。対象Hugoビルド後、両生成HTMLで旧語句なし・更新反映を確認。 Hoare代入公理/wpのQ[E/x]説明に捕獲回避置換の条件を全13版で明記。対象Hugoビルド成功後、生成HTML全13版に表示されることを確認。 第2.5節のSMT結果を短縮11翻訳で再照合。否定VCのunsat/sat意味、unknown/timeout可能性の逆転がないことを確認し修正なし。 第4.3節の八角形領域DBM計算量をMiné一次論文に照合し、有理数/実数制約のO(n^3)と高精度整数処理で最悪O(n^4)の但し書きを全13版に追加。記事限定Hugo生成HTML13ページで反映確認。 生成HTML13版の同一ページ内フラグメント273件を検査し、参照漏れ・重複idなし。 DE版ではAWS事例の節構成が他版と異なるが、3.2節の要約が一次論文表と一致することを確認し、節単位の欠落として記録しないよう台帳を訂正。 全13版の外部URL集合は現行35件inventoryと一致し、原稿URLは対応生成HTMLにすべて出力。13言語への記事切替先も生成ファイルで解決。 AWSのJA/EN記述から2014年CACM掲載という誤記を除き、原稿日付と2015年4月掲載を区別して公式書誌を追加。現行URL在庫36件は全13原稿と一致し、対象ページで本文リンク・同一ページアンカーを静的確認。 比較表の抽象解釈行において、完備束の概念が弱まっていた8翻訳に「完備」を補い、POPL 1977一次資料および生成HTML13版で確認。 比較表の行1 ID air-traffic-control訳と行4 AR seL4例示の意味ずれを訂正し、生成ページで旧表現なし・修正反映を確認。 比較表のSPARK AdaをAdaCore公式User’s Guideへ全13版でリンクし、HTTP 206と生成出力を確認。外部URL台帳を37件に更新。 モデル検査の自動化がユーザーのモデル/性質指定後であることを13版に明記し、SPIN公式マニュアルをリンク。URL台帳は38件へ更新。",
+    "status": "partial_content_corrections_integrated_unpublished",
+    "limitations": "AI校閲のみ。全文校閲・母語話者確認・ブラウザでの描画・全リンク/内部遷移検査・全サイト統合ビルド・公開後確認は未了。全サイトビルドは高メモリのため中断。"
+  },
+  "latestArticleFocusedBuild": {
+    "date": "2026-12-16",
+    "article": "post/mersenne",
+    "hugoVersion": "v0.139.0 extended",
+    "exitCode": 0,
+    "articlePages": 13,
+    "cumulativeArticlePages": 2460,
+    "staticHtmlChecks": "13 routes returned HTTP 200 with correct language, 1 Mermaid SVGs, [23, 24, 25] KaTeX expressions, no render errors or duplicate IDs.",
+    "warnings": [
+      "Seven existing Portuguese theme translation strings are missing."
+    ],
+    "limitations": [
+      "AI校閲のみ。全13記事版の隔離HugoビルドとEdge描画を確認。全サイト統合ビルド、専門家確認、公開後確認は未実施。翻訳類似度スクリーニングはtokenizers不足で実行できず。",
+      "Mermaid rendering used the repository bundle. Public CDN behavior was not checked."
+    ],
+    "browserReport": "docs/translation-review/post/mersenne/browser-report.json"
+  },
+  "lastResumedWork": {
+    "date": "2026-12-16",
+    "article": "post/floating-point-arithmetic-ieee-754-precision-rounding-error-science",
+    "scope": "Resumed the sitewide translation proofreading goal; corrected and recorded all 12 existing translations for this article, built and browser-checked 13 localized pages, then selected the next unreviewed queue article.",
+    "status": "integrated_in_shared_workspace_unpublished"
+  },
+  "activeArticleProgress": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/progress.json",
+  "latestFermatPageBuild": {
+    "date": "2026-12-15",
+    "article": "post/fermat",
+    "exitCode": 0,
+    "hugoVersion": "0.139.0+extended",
+    "localizedPages": 234,
+    "stagedLinkedArticleSlugs": 18,
+    "primaryRoutesHttp200": 13,
+    "internalPostRoutesHttp200": 360,
+    "checks": "17/5/0 HTML h2/h3/h4 counts per primary page; Mermaid source and KaTeX assets/TeX delimiters present; no replacement characters.",
+    "visualStatus": "pending_computer_use_kernel_failed_missing_asset_path",
+    "warnings": [
+      "Portuguese common-theme i18n strings missing."
+    ],
+    "limitations": [
+      "Article slice build only; not a full-site production build.",
+      "Client-side rendering, screenshot-based visual/accessibility inspection, publication, and post-publication checks remain pending."
+    ]
+  },
+  "stagedFirefighterCitationWork": {
+    "date": "2026-12-15",
+    "status": "integrated_in_shared_workspace_unpublished",
+    "article": "post/firefighter-profession-career-civil-service-exam-rescue-tactics",
+    "stagedContent": "D:/kenji-firefighter-edited-20261215/content/post/firefighter-profession-career-civil-service-exam-rescue-tactics",
+    "buildDestination": "D:/kenji-firefighter-article-audit-20261215-citations",
+    "buildExitCode": 0,
+    "localizedPages": 13,
+    "aliasOutputs": 1,
+    "checks": "11/24/2 rendered h2/h3/h4 per edition; all 13 editions have the same 21 external content-source URLs; 0 replacement-character pages.",
+    "pending": "Native-language sign-off, browser/accessibility checks, full-site build, publication and post-publication verification.",
+    "sourceCheck": {
+      "date": "2026-12-15",
+      "status": "focused_checks_passed_with_water-table-extraction_limitation",
+      "scope": "Verified WHO debriefing/PFA, CDC/NIOSH PPE and gear contamination, FDMA academy/rank/EMS/rescue/competition materials, MHLW treatment scope, NIST fire dynamics; CRC-derived water table supports the approximate value but its page body was not extractable."
+    },
+    "staticAccessibility": {
+      "pages": 13,
+      "missingViewportMeta": 0,
+      "duplicateIds": 0,
+      "imagesMissingAlt": 0,
+      "emptyContentLinks": 0,
+      "visualInspection": "pending_computer_use_runtime_initialization_failure"
+    }
+  },
+  "stagedFirefighterFullScopeAIReview": {
+    "date": "2026-12-15",
+    "status": "integrated_in_shared_workspace_unpublished",
+    "evidence": "docs/translation-review/post/firefighter-profession-career-civil-service-exam-rescue-tactics/review.json",
+    "translations": 12,
+    "ledgerRecordsAddedInStaging": 12,
+    "limitations": "AI review only; native-language sign-off, deployment and post-publication checks remain pending."
+  },
+  "stagedAdditionalArticleReviews": [
+    {
+      "article": "post/firefighter-profession-career-civil-service-exam-rescue-tactics",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/floyds-cycle-finding",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/euclidean-algorithm",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/central-limit-theorem",
+      "translations": 13,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/cross-site-scripting-xss-csrf-security",
+      "translations": 13,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/history-of-unicode-encoding",
+      "translations": 13,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/kodaira-kunihiko",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/msixに自己証明書をつけてインストールできるようにする",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/入力フォームの必須マークについて",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/ハンロンの剃刀",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/ガブリエルのラッパ",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/グッドマンのグルーのパラドックス",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/types-of-leather-products-guide",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/optimal-transport-problem",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/technology-gps",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/history-of-visual-studio",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/history-of-iphone",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/砂山のパラドックス",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/network-ssl-tls",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/双子のパラドックス",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/友情のパラドックス",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/technology-cloud-computing",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/game-chess-rules",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/history-of-ipv4",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/プロタゴラスのパラドックス",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/moving-sofa-problem",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/technology-iot",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/game-mahjong-rules",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/technology-quantum-computer",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/technology-deep-learning",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/ヘンペルのカラス",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/陰謀論にはまらないために何が必要か",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/markov-chain",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/game-rubiks-cube",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/基準値の錯誤",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/physics-rfid-nfc",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/github-version-control-collaboration",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/game-poker-rules",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/グレリング＝ネルソンのパラドックス",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/graphql-vs-rest-api-design",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/ケプラー予想をわかりやすく解説",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/ブラスのパラドックス",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/history-of-video-game-consoles",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/hironaka-heisuke",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/singular-value-decomposition",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/ローコードおよびノーコードの歴史",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/physics-optical-fiber",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/network-dns",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/non-euclidean-geometry",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/history-of-udp",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/history-of-http",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/physics-lithium-ion",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/technology-credit-card",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/double-slit-experiment-ultimate-guide",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/black-hole-thermodynamics-information-paradox",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/bird-flight-biomechanics-aerodynamics-avian-evolution",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/ballpoint-pen-history-engineering-ink-technology-brands",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/bioluminescence-luciferin-luciferase-cold-light-quantum-yield-chemiluminescence",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/macos-architecture-history",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/si-prefixes-from-milli-to-mega",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/ベリーのパラドックス",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/mobius-strip-and-klein-bottle",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/network-tcp-ip",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/network-bittorrent",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/history-of-p2p",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/history-of-https",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/laplace-transform",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/webgpu-introduction-and-future",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/gamma-function",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/twin-prime-conjecture",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/system-architecture-security",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/physics-wifi",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/眠れる森の美女問題",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/リシャールのパラドックス",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/tax-return-filing-mechanism-japan",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/opengl-basics-and-history",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/jumbo-jet-aircraft-mechanism",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/functional-programming-concepts-pure-functions-monads",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/technology-blockchain",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/physics-bluetooth",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/goodharts-law-metrics",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/history-of-ipv6",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/how-touch-screens-work",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/secretary-problem",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/シンプソンのパラドックス",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/friedrich-engels-biography-philosophy",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/solid-state-battery-technology",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/tempered-glass-mechanism",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/バースデイパラドックス",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/method-of-least-squares",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/physics-noise-cancelling",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/geometric-meaning-of-determinant",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/ニューコムのパラドックス",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/theorema-egregium",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/アキレスと亀",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/抜き打ちテストのパラドックス",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/ヒルベルトの無限ホテルのパラドックス",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/prime-number-theorem",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/liouville",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/mapreduce-distributed-processing-paradigm",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/リーマン予想と素数の分布",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/lagrange",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/intermediate-and-mean-value-theorem",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/inclusion-exclusion-principle",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/generating-functions",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/コラッツ予想",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/history-of-timekeeping-technology",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/four-color-theorem",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/ラッセルのパラドックス",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/fundamental-theorem-of-algebra",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/gram-schmidt-process",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/hairy-ball-theorem",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/paradox-ship-of-theseus",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/ship-of-theseus",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/paradox-galileos-paradox",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/poincare-conjecture",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/prime-number-theorem-overview",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/poincare",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/lambda-calculus-functional-programming",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/time-space-complexity-big-o-notation-examples",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/type-theory-curry-howard-isomorphism",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/graph-theory-bridges-of-konigsberg",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/spectral-graph-theory",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/monte-carlo-and-las-vegas-algorithms",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/graph-theory-dijkstra-a-star",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/pi-calculation-history",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/ham-sandwich-theorem",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/history-of-wasan-japanese-mathematics",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/permutations-combinations-and-binomial-theorem",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/four-color-theorem-computer-assisted-proof",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/picks-theorem",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/git_rebase_merge",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/windows-os-history-architecture",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/webgl-webgpu-browser-graphics-api",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/incandescent-light-bulb-mechanism",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/rubiks-cube-solution-algorithms",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/groups-rings-and-fields",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/line-messaging-app-history-features",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/history-of-cryptography-enigma-to-rsa",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/nft-non-fungible-token-erc721",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/shinkansen-bullet-train-technology",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/history-of-investment-finance",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/kakeya-conjecture-explained",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/nisa-investment-tax-exemption-mechanism",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/infrastructure-as-code-iac-terraform-ansible",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/knot-theory-introduction",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/バナッハ＝タルスキのパラドックス",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/ntp-network-time-protocol-sync",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/linux-kernel-history-architecture",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/tech-3d-engine",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/ios-architecture-history",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/zk-snarks-starks-zero-knowledge-proofs",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/how-ssd-nand-flash-work",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/history-of-macos",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/jet-engine-turbofan-mechanism",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/philosophy-git-decentralized",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/real-estate-industry-mechanism",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/takagi-teiji",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/history-of-ibm",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/history-of-amazon",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/http3-and-quic-protocol",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/history-of-salesforce",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/history-of-panasonic",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/hash-function-collision-sha3-keccak",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/ito-kiyosi",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/kronecker",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/how-email-works-smtp-imap-spf",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/history-of-tcpip",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/philosophy-haskell-monads",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/history-of-linux",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/maglev-linear-motor-car-mechanism",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/history-of-map-projections",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/paradox-schrodingers-cat",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/history-of-apple",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/history-deep-blue-kasparov",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/history-of-pdf-format",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/physics-relativity",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/physics-superconductivity",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/how-oled-displays-work",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/history-of-nec",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/history-of-jpeg-compression",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/physics-electromagnetic-induction",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/philosophy-lisp-s-expressions",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/thermography-infrared-camera-mechanism",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/progressive-web-apps-pwa-service-worker",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/history-of-amd",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/weil",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/progressive-web-apps-pwa-service-worker",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/fitchs-paradox-of-knowability-epistemic-logic-dummett-anti-realism-omniscience",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/jacobi",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    },
+    {
+      "article": "post/mersenne",
+      "translations": 12,
+      "status": "full_scope_ai_review_integrated_unpublished"
+    }
+  ],
+  "latestFullBuildVerification": {
+    "date": "2026-12-15",
+    "scope": "Snapshot copied before the console history and Hironaka reviews. Subsequent edits are outside this build.",
+    "hugo": {
+      "version": "v0.139.0 extended",
+      "exitCode": 0
+    },
+    "multilingual": {
+      "exitCode": 0,
+      "pages": 50313,
+      "checks": "Unique reciprocal hreflang and matching sidebar URLs"
+    },
+    "https": {
+      "exitCode": 0,
+      "html": 91644,
+      "xml": 58
+    },
+    "search": {
+      "exitCode": 0,
+      "indexedArticles": 14084,
+      "locales": 14,
+      "pagefindExitCode": 0
+    },
+    "sealedManifest": {
+      "exitCode": 0,
+      "publishedCandidateTranslations": 6449,
+      "unpublishedDrafts": 36,
+      "snapshotTranslations": 6485
+    },
+    "publication": "Not deployed. Live comparison remains pending.",
+    "limitations": [
+      "Snapshot predates recent article edits.",
+      "Hugo reported missing Portuguese theme translation strings."
+    ]
+  },
+  "latestFloatArticleReview": {
+    "date": "2026-12-16",
+    "article": "post/floating-point-arithmetic-ieee-754-precision-rounding-error-science",
+    "evidence": "docs/translation-review/post/floating-point-arithmetic-ieee-754-precision-rounding-error-science/review.json",
+    "progress": "docs/translation-review/post/floating-point-arithmetic-ieee-754-precision-rounding-error-science/progress.json",
+    "scope": "日本語原文と既存12翻訳の全版を照合。0.1+0.2のbinary64表現・丸め、浮動小数点誤差の分類、比較と金額表現、Kahan補償和、Patriot/Ariane/Vancouver/Pentiumの事例、コード・図・リンクを確認。全版ハッシュとローカル描画結果を記録。",
+    "status": "AI_full_scope_alignment_review_current_for_12_of_12_existing_translations_integrated_unpublished",
+    "limitations": "AI校閲のみ。母語話者・専門家の独立確認、全サイト統合ビルド、本番公開・公開後確認は未実施。"
+  },
+  "latestPartialArticleWork": {
+    "date": "2026-12-16",
+    "article": "post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers",
+    "evidence": "docs/translation-review/post/formal-verification-hoare-logic-model-checking-abstract-interpretation-smt-solvers/progress.json",
+    "scope": "Section 5 trust-boundary diagram/table corrected in all 13 editions; detailed JA/EN explanation and conclusion corrected; KO/zh-cn/zh-tw zero-bug and 100% hallucination-filtering claims removed; metadata descriptions across all 13 editions checked and four overclaims corrected. All 13 hashes refreshed. The article remains partial and not eligible for the translation ledger. The remaining generic “small kernel” claim in the detailed English conclusion was corrected to match the verified system-specific distinction; hashes refreshed. All 13 titles were checked and reframed around specified properties; Chinese safety/counterexample claims were scoped to the model. All article hashes refreshed. Added an accurate concise section 4.3 summary with research links to all 11 condensed translations; refreshed heading coverage and 13 hashes. Statically compared the Dafny binary-search code across all 13 editions and checked syntax/semantics against official docs; Dafny is unavailable locally, so compilation/proof verification remains pending. Verified the shared Dafny binary-search example with Dafny 4.11.0 and Z3 4.12.1 (2 verified, 0 errors); normalized code bodies are identical across all 13 editions. Temporary verification files are removed. Reviewed WP rules and loop correctness in all 13 editions; added standard wp rules to 11 concise translations, clarified missing termination obligation in EN and JA, and linked Dijkstra EWD 472. Refreshed all 13 hashes. Corrected a stray Russian word in the Hindi and Indonesian ranking-function sentences; a Cyrillic scan found no other unintended script leakage across non-Russian editions. Refreshed all 13 hashes. Localized the mistakenly Chinese EWD 472 citation labels in nine translated editions and reran cross-script checks; no other unexpected script leakage was found. Refreshed 13 hashes. Added 2.5 SMT and symbolic-execution summaries with official Z3/KLEE sources to all 11 condensed translations; refreshed 13 edition hashes. Added localized section 3.4 summaries in 11 condensed translations covering BDD size sensitivity, BMC depth limits, k-induction, IC3/PDR scope, and four research references. Refreshed all 13 edition hashes; article remains partial, without full-edition review, render, publication, or post-publication verification. Rechecked the Astrée/A340 result against the official project page and two Airbus-authored reports: 132,000-line primary flight-control C program, November 2003, 1 h 20 min on a 2.8 GHz 32-bit PC with 300 MB; the claim is limited to defined run-time errors for the analyzed program. Detailed JA/EN wording is scoped; the condensed translations vary in retained detail and remain under full comparison. Compared the section 5.2 CompCert/Csmith and seL4 case-study claims across all 13 editions; the short translations preserve the tested-component caveat, initial C-to-specification scope, toolchain assumptions, and configuration limits of later proofs. No correction was needed in this passage; this does not complete any full-edition review. Added five localized CompCert/Csmith/seL4 source links to each of the 11 condensed translation case-study paragraphs; refreshed all 13 edition hashes. Static citation presence/parity was verified, external HTTP reachability and rendered links remain pending. Opened all five new external citation targets successfully and verified one occurrence per target per translation case paragraph; other article links and rendered navigation remain pending. Tightened comparison-table rows 1 and 2 across all 13 editions to state specification/assumption scope for deductive verification and model-relative scope for counterexample traces, retaining state explosion as a model-checking limitation; refreshed all edition hashes. Checked comparison-table rows 3 and 4 in all 13 editions: abstract interpretation remains scoped to selected properties with possible false alarms, and proof-assistant trust architectures distinguish Coq/Rocq and Lean kernels from Isabelle/HOL LCF-style inference rules. Marked the JA/EN Halting-to-zero-division code as schematic Python-like pseudocode, clarifying omitted helper functions, embedded M/w, and arbitrary input; refreshed all 13 edition hashes. No execution of the intentionally incomplete illustrative snippet. Fixed the Japanese section 4.3 C example, which previously placed a while statement at file scope; wrapped the loop in main and added return 0. Refreshed all 13 edition hashes. Static inspection only; no compilation/test run. Rechecked the JA section 4.3 interval multiplication formula against Antoine Miné’s abstract-interpretation lecture notes; the equation was valid under the standard sign rules, including 0×(±∞)=0, so clarified this convention and added the source link in JA only. Recomputed SHA-256 for all 13 editions. Translation-wide and whole-article review, render, publication, and post-publication checks remain pending. Rechecked section 5.1 JA/EN against current official Rocq 9.3 CIC and Lean 4 kernel references; clarified their distinct core calculi and added source links. Refreshed all 13 current article edition hashes. Translation-wide/full-article review and article render/link checks remain pending. Section 5.1 was compared across all 13 editions: the 11 condensed translations now state the Coq/Rocq CIC versus Lean 4 Calculus of Constructions variant distinction with official references. Passage-level work only; full-edition and native editorial review, current render, and exhaustive link validation remain pending. Compared the AI/formal-verification conclusion across 13 editions; added localized limited-assurance summaries to the eight condensed editions that omitted it. All article edition hashes refreshed. AI-drafted prose is still awaiting native editorial review; no full-edition review is claimed. Compared the automata-theoretic LTL/Buchi section across 13 editions; added SPIN-scoped procedure summaries and the official SPIN link to AR/ES/FR/HI/ID/PT/RU. All 13 hashes refreshed; full translation review remains pending. Crawled all 31 unique current external URLs across 13 editions; 26 returned HTTP 200/206 and five Python TLS failures opened in browser. Replaced the one dead Alpern-Schneider paper URL with the Cornell-hosted original. Internal anchors and rendered navigation remain pending. Refreshed all 13 edition hashes. Completed the SPIN-source parity check: added the official SPIN LTL reference to DE/KO/zh-cn/zh-tw and normalized the EN Csmith URL. Refreshed the link crawl to 30 unique current URLs (25 HTTP 200/206, five separately browser-confirmed TLS exceptions, no HTTP errors); SPIN citation now occurs once in all 13 editions. Refreshed all 13 hashes. Completed an all-13-edition comparison of the Astrée/A340 result against the official project page and Airbus-authored report. The operational scope and reported metrics match; no correction was needed in this passage. Refreshed all 13 article edition hashes; full edition review remains pending. Compared section 4.3 interval/octagon/polyhedra summaries across all editions. Added the missing widening finite-convergence and precision caveat plus the original Cousot-Cousot 1977 source to the 11 condensed translations; verified against the primary paper and detailed JA/EN exposition. Refreshed all 13 hashes; native review and rendered math remain pending. Refreshed external-link crawl after adding the 1977 primary reference to the 11 concise section 4.3 summaries: 31 unique current URLs, 26 HTTP 200/206, five browser-confirmed TLS-verification exceptions, no HTTP errors. Compared the JA/EN weakest-precondition account with all 11 condensed translations; added localized definitions and skip/assignment/sequencing/branch rules, loop invariant obligations, termination-measure distinction, and EWD 472 citation. Added octagon DBM O(n^3) and convex-polyhedra exponential worst-case complexity caveat to the section 4.3 summaries. Refreshed all 13 hashes. Both additions are AI-drafted passage-level edits; native-language editorial and rendered math/link review remain pending. Ledger validation passed (current 8285, missing 1081, unreviewed 4752). Rechecked the Dafny binary-search specification/code in all 13 editions and section 3.1 safety/liveness formulas and fairness caveat; no correction was needed. JA/EN carry longer exposition than the condensed translations, and the work is still passage-level. Hashes refreshed; sitewide objective remains active. In the model-checking/AWS case study, found that German linked the AWS paper but omitted the reported DynamoDB result. Added the scoped finding of three bugs, some requiring 35-step traces. Verified that all 13 editions now contain the 35-step fact and one AWS-paper citation. Updated partial-review hashes; human-language and rendered checks remain pending. Rechecked section 4.1 timing and source-link parity across 13 editions; ESA contemporaneous source corroborates 37 seconds after ignition/about 30 seconds after lift-off. No correction needed in that timeline passage. Sitewide ledger validation passed (current 8285, missing 1081, unreviewed 4752). Rechecked the Astrée/A340 headline claim across all 13 editions: November 2003, 132,000-line primary A340 fly-by-wire C program, 1 h 20 min on 2.8 GHz 32-bit PC/300 MB, with the no-false-alarm claim limited to analyzed runtime-error properties and assumptions. No new discrepancy found. In section 5.1, corrected an overbroad Curry-Howard opening in the 11 condensed translations: Coq/Rocq and Lean 4 use dependent-type correspondence; Isabelle/HOL follows LCF-style inference. Verified all 11 revised openings state the distinction; refreshed all 13 hashes. Native-language and rendered checks remain pending. Focus-checked the AI-verification caveat across the 13 conclusions; all editions state that AI suggestions may be wrong and verification is limited to formalized properties/assumptions. Corrected 11 concise section-5 introductions to distinguish dependent-type Curry-Howard from Isabelle/HOL’s LCF-style architecture. Refreshed all 13 partial-review hashes. Translation ledger validation passed after these edits (current 8285, missing 1081, unreviewed 4752). All 13 partial-review hashes match the current files. Clarified the final comparison-table theorem-prover foundations in all 13 editions and checked four-row/six-column integrity; refreshed 13 hashes. Full tool/example source audit and rendered-table review remain pending. Continued comparison-table source audit: narrowed Project Everest from a potentially whole-TLS-1.3 claim to the officially documented TLS 1.3 record layer and linked the primary record-layer page in JA/EN; NASA attribution for IKOS was checked against NASA documentation. Refreshed all 13 hashes and reran the repository ledger validator (current 8285, missing 1081, unreviewed 4752). Full comparison-table validation, conclusion/references, full article comparison, rendering, and link checks remain pending. Continued source audit of deductive-verification applications. Across all 13 editions, clarified the distinct assurance cases: AWS AuthV2 was developed in Dafny and compiled to Java; Cedar proves properties of Dafny models and differentially tests its Rust production implementation. Added Amazon Science primary-source links for both examples, refreshed all edition hashes, and confirmed the links/hashes and one table row per edition; the ledger validator passed (current 8285, missing 1081, unreviewed 4752). Full conclusion/reference and article-wide reviews remain pending. Continued comparison-table review and conclusion/reference audit. Distinguished AWS AuthV2 (Dafny-verified replacement compiled to Java) from Cedar (proved Dafny model plus differential testing of Rust production implementation) in all 13 editions with Amazon Science links. JA/EN bibliographies had complementary omissions (Csmith vs. Z3); aligned both to 11 entries with DOI links. JA contained documented seL4 proof/project effort values absent in EN; added the scoped 20/25 person-year context and direct sources to EN after confirming the original paper and seL4 proof-statistics page. Hash integrity and identical JA/EN reference lists verified; ledger validator passed (current 8285, missing 1081, unreviewed 4752). Entire conclusion/citation coverage, condensed-edition equivalence, article-wide render, and link audit remain pending. Refreshed the external-link inventory after these additions: 35 current unique URLs are enumerated; newly added TLS-record, AuthV2, Cedar, and Springer/Z3 links returned HTTP 200/206 and were browser-opened. The Csmith DOI endpoint returned HTTP 403 from automated access, so its author-hosted Utah publication page is linked while DOI remains text; the author page returned HTTP 206. Fragment/internal/rendered navigation remains unchecked. Current-state checks: 13/13 recorded edition hashes match; JA and EN bibliography entries are identical at 11 each; external-link inventory matches 35 unique current raw URLs; git diff --check reported no whitespace errors; repository ledger validator passed with the same counts. Added a localized and project-scoped seL4 verification-effort comparison to the 11 concise editions, preserving about 20 person-years for proof effort versus about 25 for design/documentation/implementation/verification overall; each links the seL4 statistics source and explicitly says the figures are project-specific. Verified full-file presence of both figures and source URL in all 13 editions and confirmed stored hashes. The sentences in 11 languages are AI drafts pending native review; no full-edition audit is claimed.",
+    "sources": [
+      "https://perso.lip6.fr/Antoine.Mine/publi/article-mine-HOSC06.pdf",
+      "https://doi.org/10.1016/j.entcs.2018.03.004",
+      "https://arxiv.org/abs/cs/0703084",
+      "https://dafny.org/dafny/QuickReference",
+      "https://dafny.org/dafny/OnlineTutorial/Termination",
+      "https://dafny.org/dafny/DafnyRef/DafnyRef.html",
+      "https://github.com/Z3Prover/z3/releases/tag/z3-4.12.1",
+      "https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html",
+      "https://dafny.org/dafny/DafnyRef/out/DafnyRef.pdf#page=155",
+      "https://z3prover.github.io/papers/programmingz3",
+      "https://github.com/klee/klee/blob/master/docs/overview",
+      "https://www.usenix.org/legacy/events/osdi08/tech/full_papers/cadar/cadar_html/index.html",
+      "https://people.eecs.berkeley.edu/~russell/classes/cs289/f04/readings/Bryant%3A1986.pdf",
+      "https://ix.cs.uoregon.edu/~michal/Classes/04u/fsv/readings/Biere-BMC.pdf",
+      "https://www.di.ens.fr/~pouzet/cours/mpri/bib/sheeran-FMCAD00.pdf",
+      "https://theory.stanford.edu/~arbrad/papers/IC3.pdf",
+      "https://www.astree.ens.fr/",
+      "https://www.di.ens.fr/~delmas/papers/sas07.pdf",
+      "https://www.di.ens.fr/~delmas/papers/safecomp07.pdf",
+      "https://compcert.org/doc/",
+      "https://www.flux.utah.edu/paper/yang-pldi11/",
+      "https://sel4.systems/Research/pdfs/sel4-formal-verification-os-kernel.pdf",
+      "https://sel4.org/Verification/proofs.html",
+      "https://trustworthy.systems/projects/OLD/l4.verified/numbers",
+      "https://www.di.ens.fr/~rival/semverif-2014/sem-10-ia.pdf",
+      "https://rocq-prover.org/doc/V9.3.0/refman/language/cic.html",
+      "https://lean-lang.org/doc/reference/latest/Elaboration-and-Compilation/#the-kernel",
+      "https://spinroot.com/spin/Man/ltl.html",
+      "https://www.cs.cornell.edu/fbs/publications/DefLiveness.pdf",
+      "https://www.di.ens.fr/~cousot/COUSOTpapers/publications.www/CousotCousot-POPL-77-ACM-p238--252-1977.pdf",
+      "https://project-everest.github.io/record/",
+      "https://www.microsoft.com/en-us/research/project/project-everest-verified-secure-implementations-https-ecosystem/tools/",
+      "https://ntrs.nasa.gov/api/citations/20250003737/downloads/TC4_ARC_Accomplishments.pdf",
+      "https://www.amazon.science/publications/formally-verified-cloud-scale-authorization",
+      "https://www.amazon.science/blog/how-we-built-cedar-with-automated-reasoning-and-differential-testing",
+      "https://doi.org/10.1145/1993498.1993532",
+      "https://doi.org/10.1007/978-3-540-78800-3_24"
+    ]
+  },
+  "currentWork": {
+    "article": "post/gettier-problem-epistemology-justified-true-belief-epistemic-luck",
+    "progress": "docs/translation-review/post/gettier-problem-epistemology-justified-true-belief-epistemic-luck/progress.json",
+    "status": "scope_incomplete",
+    "nextAction": "Continue comparing omitted or abbreviated sections against the Japanese source in all 12 existing translations; complete the article-wide semantic, terminology, math/code/diagram and citation checks before changing the status.",
+    "lastContentChangeCommit": "a016526748cc408e9fb6c6eb889727cc883b15d2"
+  }
+}

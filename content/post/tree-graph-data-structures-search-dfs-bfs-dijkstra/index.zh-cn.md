@@ -37,7 +37,7 @@ graph TD
 作为树形结构中搜索的基础，主要有深度优先搜索（DFS）和广度优先搜索（BFS）。
 
 ## 2. 深度优先搜索（DFS: Depth-First Search）
-深度优先搜索是从某个节点出发，尽可能深地前进，遇到死胡同时则返回上一个节点继续搜索的算法。通过使用递归函数，可以非常简单地实现它。有时也会使用称为栈（[Stack](https://kenji.blog/zh-cn/p/c-language-pointers-memory-management-stack-heap/)）的数据结构。
+深度优先搜索是从某个节点出发，尽可能深地前进，遇到死胡同时则返回上一个节点继续搜索的算法。通过使用递归函数，可以非常简单地实现它。有时也会使用称为栈（Stack）的数据结构。
 
 ### 树形结构中DFS的Python实现示例
 
@@ -111,6 +111,8 @@ graph LR
 ## 5. Dijkstra算法（Dijkstra's Algorithm）
 Dijkstra算法是在带权图中，求从某一起点到其他所有顶点的最短路径的算法。不过，它要求边的权重必须是非负（大于等于0）。
 
+关于算法提出者的更多信息，可阅读[埃兹赫尔·戴克斯特拉](https://kenji.blog/zh-cn/p/biography-edsger-dijkstra/)的介绍。
+
 优先队列可加快反复选择当前最小距离节点的过程。处理权重为 $w(u,v)$ 的边 $(u,v)$ 时，松弛操作按 $d(v) = \min(d(v), d(u) + w(u,v))$ 更新暂定距离。最短距离确定后，从可达顶点出发的每条边都满足 $d(v) \le d(u) + w(u,v)$。
 
 ### Dijkstra算法的Python实现示例
@@ -166,3 +168,5 @@ DFS 优先深入，适用于遍历与回溯；BFS 按层搜索，可在无权图
 树和图用于表示层级关系与网络。根据问题选择遍历方式，并检查边权等前提，可为更大型的应用提供基础。
 
 参考：Python 文档中的 [deque](https://docs.python.org/3/library/collections.html#collections.deque) 和 [heapq 优先队列](https://docs.python.org/3/library/heapq.html#priority-queue-implementation-notes)。
+
+更全面的入门内容可参阅相关的[搜索算法](https://kenji.blog/zh-cn/p/search-algorithms-linear-binary-hash-table-principles/)指南。

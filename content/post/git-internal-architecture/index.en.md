@@ -22,7 +22,7 @@ Supporting this "snapshot" concept is Git's object model, which we will explain 
 
 ## An Overview of the Git Object Model
 
-At its core, Git is simply a Key-Value Store. All data is stored under the `.git/objects` directory, keyed by a SHA-1 hash (a 40-character hexadecimal string).
+Git stores objects in an object database keyed by object IDs. The default format is SHA-1 (40 hexadecimal digits); SHA-256 (64 digits) is also available, but SHA-1 and SHA-256 repositories are not currently interoperable ([Git hash-function transition](https://git-scm.com/docs/hash-function-transition)). Objects may be stored as compressed loose objects under `.git/objects` or grouped into packfiles ([repository layout](https://git-scm.com/docs/gitrepository-layout)). The 40-digit IDs and paths below assume the default SHA-1 format.
 
 There are three main types of data objects that Git primarily handles:
 
@@ -50,7 +50,7 @@ The diagram above shows the relationship between two commits. `Commit2` has `Com
 
 Blob stands for "Binary Large Object," and in Git, it is the unit for storing the file content itself. The crucial point here is that **Blobs do not have filenames**. Filenames and directory structures are managed by Tree objects, which we will discuss later.
 
-A Blob object's key (SHA-1 hash) is calculated from the file content itself and header information such as its size. This means that even if two files are in completely different directories, as long as their contents are exactly the same, they will be stored internally in Git as a single Blob object, saving disk space.
+A Blob object ID is calculated from the `blob <size>\0` header followed by the file-content bytes, using the repository’s hash format. Within the same format, files with identical contents can share one Blob regardless of their paths.
 
 In fact, using Git's low-level commands (Plumbing commands), you can calculate the Blob hash from a file.
 
@@ -70,7 +70,7 @@ A Tree object plays a role similar to a UNIX directory. A single Tree contains m
 
 - File mode (whether it's an executable, a regular file, a symbolic link, etc.)
 - Object type (blob or tree)
-- Object hash value (SHA-1)
+- Object ID (using the repository’s hash format)
 - Filename or directory name
 
 For example, the contents of a project's root tree might look like this:
@@ -106,22 +106,22 @@ committer John Doe <john@example.com> 1695628790 +0900
 Add hello.txt to the project
 ```
 
-As you can see, a Commit object is just text data. The SHA-1 hash of this text data itself is calculated, and that becomes the familiar "commit hash."
+A Commit object ID is calculated from the complete serialized object, including its headers and message, using the repository’s selected hash format. The SHA-1 output below assumes the default format.
 
-Because the commit hash is calculated from all information—not just the changes but also the parent's hash, creation time, message, etc.—if you try to alter the commit's content later, the hash value will change. This is the mechanism that guarantees Git's powerful data integrity.
+Changing a commit’s serialized contents will ordinarily change its object ID, and parent references carry that change through the history. This helps detect content changes, but the Author field does not prove the named person created the commit. Signature verification is a separate mechanism.
 
 ## Branches and HEAD: Just Pointers
 
 Once you understand Git's internal architecture, it becomes immediately clear why "branches," which are Git's most powerful feature, are so lightweight.
 
-A branch in Git is nothing more than a **pointer (a text file) pointing to a specific Commit object**. If you look inside the `.git/refs/heads/main` file, you'll see it merely contains the latest commit hash (a 40-character string).
+A Git branch is a reference (ref) naming a commit. When stored as a loose ref, `.git/refs/heads/main` is a small text file containing the commit ID; refs may also be stored in `packed-refs`. IDs are 40 digits in SHA-1 repositories and 64 in SHA-256 repositories ([repository layout](https://git-scm.com/docs/gitrepository-layout)).
 
 ```bash
 $ cat .git/refs/heads/main
 a3c2f1e809b4d5a92c30b2c14078970e28f307f9
 ```
 
-The operation of creating a new branch (`git branch feature`) simply involves creating a new file at `.git/refs/heads/feature` containing this 40-character string. Because there is absolutely no need to copy the entire file system, it completes instantly.
+Creating a branch (`git branch feature`) creates a small reference pointing to the current commit. It does not copy the working tree; Git may store the ref loose or in `packed-refs`.
 
 And it is `HEAD` that records the branch you are currently working on. The `.git/HEAD` file contains a reference to the currently checked-out branch.
 

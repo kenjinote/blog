@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-grace-hopper/index.hi.md": {
+      "source": "post/biography-grace-hopper/index.md",
+      "sourceHash": "fc4366e1095859c9154614a28005b3f9fb77a0aaf8596345df1b95f7d03d61bc",
+      "translationHash": "46b97040c508dd6cbd9676a5011a499e484afb37939a2f4ae1750aef9ea96f17",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full edition with the Japanese source. Corrected age at 1943 enlistment, service chronology and rank transition; avoided unsupported Manhattan Project attribution; qualified uncertain moth discovery date and individual finder; clarified committee authorship of COBOL and the paraphrased quotation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked WAVES, Mark I/II, A-0, compiler, routines/linking, FLOW-MATIC, CODASYL, COBOL, nanosecond, Naval Reserve and rank terminology across the editions."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical derivations. Checked the ages, years, distance, unit conversions and nanosecond explanation as factual numerical claims."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or code samples occur in this article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified that all 13 editions contain the same five bibliography URLs with corresponding source labels. Link presence and parity were checked; persistent availability and publication were not."
+        }
+      },
+      "summary": "Revised the edition to match the fact-checked Japanese source, including historical uncertainty, technical terminology, chronology and numeric claims; synchronized the five bibliography references.",
+      "limitations": [
+        "AI proofreading only; no independent human or native-speaker review is claimed.",
+        "External sources were consulted for the documented historical claims; this is not exhaustive archival research.",
+        "The staged Hugo render does not verify live publication, visual rendering of every locale, persistent URL availability, or post-publication pages.",
+        "No equations or executable code occur in this article."
+      ]
+    }
+  }
+}

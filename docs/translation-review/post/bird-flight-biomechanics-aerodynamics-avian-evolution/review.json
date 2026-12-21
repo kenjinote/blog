@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/bird-flight-biomechanics-aerodynamics-avian-evolution/index.ar.md": {
+      "source": "post/bird-flight-biomechanics-aerodynamics-avian-evolution/index.ja.md",
+      "sourceHash": "87fe3771d6b97312a5a837a1eef0b5f5e5026a7036eef986fb9b8bd88aeaebbb",
+      "translationHash": "aff348e805d82cd2a1ff563d3366caabebc40833e5862663b3b0e5b7d58ac4be",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で羽ばたき、滑空、呼吸、渡り、飛翔能力の喪失を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "翼面荷重、誘導抗力、小翼羽、アスペクト比の用語をNASAと鳥翼研究に照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "定常有限翼の誘導抗力、失速速度、協調水平旋回の近似式を照合。13版の数式をEdgeで確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "鳥類飛行の研究への参照を保持し、NASAと小翼羽の研究を追加。"
+        }
+      },
+      "summary": "翼面荷重、誘導抗力、失速と旋回の関係、小翼羽、飛翔能力の二次的な喪失を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "定常翼の式は近似。羽ばたき中の非定常流を完全には記述しない。公開後確認は未実施。"
+      ]
+    },
+    "post/bird-flight-biomechanics-aerodynamics-avian-evolution/index.de.md": {
+      "source": "post/bird-flight-biomechanics-aerodynamics-avian-evolution/index.ja.md",
+      "sourceHash": "87fe3771d6b97312a5a837a1eef0b5f5e5026a7036eef986fb9b8bd88aeaebbb",
+      "translationHash": "6696d5c833b9ae42ddfc2c565dc6eddf590f744c33e0e39858f58daa4ce8f4d0",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で羽ばたき、滑空、呼吸、渡り、飛翔能力の喪失を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "翼面荷重、誘導抗力、小翼羽、アスペクト比の用語をNASAと鳥翼研究に照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "定常有限翼の誘導抗力、失速速度、協調水平旋回の近似式を照合。13版の数式をEdgeで確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "鳥類飛行の研究への参照を保持し、NASAと小翼羽の研究を追加。"
+        }
+      },
+      "summary": "翼面荷重、誘導抗力、失速と旋回の関係、小翼羽、飛翔能力の二次的な喪失を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "定常翼の式は近似。羽ばたき中の非定常流を完全には記述しない。公開後確認は未実施。"
+      ]
+    },
+    "post/bird-flight-biomechanics-aerodynamics-avian-evolution/index.en.md": {
+      "source": "post/bird-flight-biomechanics-aerodynamics-avian-evolution/index.ja.md",
+      "sourceHash": "87fe3771d6b97312a5a837a1eef0b5f5e5026a7036eef986fb9b8bd88aeaebbb",
+      "translationHash": "392bc75b929af96e3fcf806aaa3fc9b2c5499d1df826fe2428a44936d404d502",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で羽ばたき、滑空、呼吸、渡り、飛翔能力の喪失を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "翼面荷重、誘導抗力、小翼羽、アスペクト比の用語をNASAと鳥翼研究に照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "定常有限翼の誘導抗力、失速速度、協調水平旋回の近似式を照合。13版の数式をEdgeで確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "鳥類飛行の研究への参照を保持し、NASAと小翼羽の研究を追加。"
+        }
+      },
+      "summary": "翼面荷重、誘導抗力、失速と旋回の関係、小翼羽、飛翔能力の二次的な喪失を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "定常翼の式は近似。羽ばたき中の非定常流を完全には記述しない。公開後確認は未実施。"
+      ]
+    },
+    "post/bird-flight-biomechanics-aerodynamics-avian-evolution/index.es.md": {
+      "source": "post/bird-flight-biomechanics-aerodynamics-avian-evolution/index.ja.md",
+      "sourceHash": "87fe3771d6b97312a5a837a1eef0b5f5e5026a7036eef986fb9b8bd88aeaebbb",
+      "translationHash": "46d7f6d168b0640f1d327f1350e91fd28ad3a87060e9689f30349e3c07f48dca",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で羽ばたき、滑空、呼吸、渡り、飛翔能力の喪失を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "翼面荷重、誘導抗力、小翼羽、アスペクト比の用語をNASAと鳥翼研究に照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "定常有限翼の誘導抗力、失速速度、協調水平旋回の近似式を照合。13版の数式をEdgeで確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "鳥類飛行の研究への参照を保持し、NASAと小翼羽の研究を追加。"
+        }
+      },
+      "summary": "翼面荷重、誘導抗力、失速と旋回の関係、小翼羽、飛翔能力の二次的な喪失を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "定常翼の式は近似。羽ばたき中の非定常流を完全には記述しない。公開後確認は未実施。"
+      ]
+    },
+    "post/bird-flight-biomechanics-aerodynamics-avian-evolution/index.fr.md": {
+      "source": "post/bird-flight-biomechanics-aerodynamics-avian-evolution/index.ja.md",
+      "sourceHash": "87fe3771d6b97312a5a837a1eef0b5f5e5026a7036eef986fb9b8bd88aeaebbb",
+      "translationHash": "784741e4697d9c5c195179f8894cb7019ef95ff4255f9d0677e679c8c13a544f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で羽ばたき、滑空、呼吸、渡り、飛翔能力の喪失を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "翼面荷重、誘導抗力、小翼羽、アスペクト比の用語をNASAと鳥翼研究に照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "定常有限翼の誘導抗力、失速速度、協調水平旋回の近似式を照合。13版の数式をEdgeで確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "鳥類飛行の研究への参照を保持し、NASAと小翼羽の研究を追加。"
+        }
+      },
+      "summary": "翼面荷重、誘導抗力、失速と旋回の関係、小翼羽、飛翔能力の二次的な喪失を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "定常翼の式は近似。羽ばたき中の非定常流を完全には記述しない。公開後確認は未実施。"
+      ]
+    },
+    "post/bird-flight-biomechanics-aerodynamics-avian-evolution/index.hi.md": {
+      "source": "post/bird-flight-biomechanics-aerodynamics-avian-evolution/index.ja.md",
+      "sourceHash": "87fe3771d6b97312a5a837a1eef0b5f5e5026a7036eef986fb9b8bd88aeaebbb",
+      "translationHash": "8b5d7f5aefb75ab7b30b195ddf8705dddb79027b8a2197d9ba10d7ecd8861b80",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で羽ばたき、滑空、呼吸、渡り、飛翔能力の喪失を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "翼面荷重、誘導抗力、小翼羽、アスペクト比の用語をNASAと鳥翼研究に照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "定常有限翼の誘導抗力、失速速度、協調水平旋回の近似式を照合。13版の数式をEdgeで確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "鳥類飛行の研究への参照を保持し、NASAと小翼羽の研究を追加。"
+        }
+      },
+      "summary": "翼面荷重、誘導抗力、失速と旋回の関係、小翼羽、飛翔能力の二次的な喪失を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "定常翼の式は近似。羽ばたき中の非定常流を完全には記述しない。公開後確認は未実施。"
+      ]
+    },
+    "post/bird-flight-biomechanics-aerodynamics-avian-evolution/index.id.md": {
+      "source": "post/bird-flight-biomechanics-aerodynamics-avian-evolution/index.ja.md",
+      "sourceHash": "87fe3771d6b97312a5a837a1eef0b5f5e5026a7036eef986fb9b8bd88aeaebbb",
+      "translationHash": "44b19d8b2d542c50a285ad9fbea5a3bb382686a1742085fc77a6732eb0c46bda",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で羽ばたき、滑空、呼吸、渡り、飛翔能力の喪失を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "翼面荷重、誘導抗力、小翼羽、アスペクト比の用語をNASAと鳥翼研究に照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "定常有限翼の誘導抗力、失速速度、協調水平旋回の近似式を照合。13版の数式をEdgeで確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "鳥類飛行の研究への参照を保持し、NASAと小翼羽の研究を追加。"
+        }
+      },
+      "summary": "翼面荷重、誘導抗力、失速と旋回の関係、小翼羽、飛翔能力の二次的な喪失を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "定常翼の式は近似。羽ばたき中の非定常流を完全には記述しない。公開後確認は未実施。"
+      ]
+    },
+    "post/bird-flight-biomechanics-aerodynamics-avian-evolution/index.ko.md": {
+      "source": "post/bird-flight-biomechanics-aerodynamics-avian-evolution/index.ja.md",
+      "sourceHash": "87fe3771d6b97312a5a837a1eef0b5f5e5026a7036eef986fb9b8bd88aeaebbb",
+      "translationHash": "e44018c8d098a0cda833981867e30fcfce878a2dc44f07af334990b4aeaaca80",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で羽ばたき、滑空、呼吸、渡り、飛翔能力の喪失を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "翼面荷重、誘導抗力、小翼羽、アスペクト比の用語をNASAと鳥翼研究に照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "定常有限翼の誘導抗力、失速速度、協調水平旋回の近似式を照合。13版の数式をEdgeで確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "鳥類飛行の研究への参照を保持し、NASAと小翼羽の研究を追加。"
+        }
+      },
+      "summary": "翼面荷重、誘導抗力、失速と旋回の関係、小翼羽、飛翔能力の二次的な喪失を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "定常翼の式は近似。羽ばたき中の非定常流を完全には記述しない。公開後確認は未実施。"
+      ]
+    },
+    "post/bird-flight-biomechanics-aerodynamics-avian-evolution/index.pt.md": {
+      "source": "post/bird-flight-biomechanics-aerodynamics-avian-evolution/index.ja.md",
+      "sourceHash": "87fe3771d6b97312a5a837a1eef0b5f5e5026a7036eef986fb9b8bd88aeaebbb",
+      "translationHash": "26e91a4c8ff11686285aaf02551ab306ef463b9dcc2b669e2d825f81be8843e4",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で羽ばたき、滑空、呼吸、渡り、飛翔能力の喪失を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "翼面荷重、誘導抗力、小翼羽、アスペクト比の用語をNASAと鳥翼研究に照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "定常有限翼の誘導抗力、失速速度、協調水平旋回の近似式を照合。13版の数式をEdgeで確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "鳥類飛行の研究への参照を保持し、NASAと小翼羽の研究を追加。"
+        }
+      },
+      "summary": "翼面荷重、誘導抗力、失速と旋回の関係、小翼羽、飛翔能力の二次的な喪失を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "定常翼の式は近似。羽ばたき中の非定常流を完全には記述しない。公開後確認は未実施。"
+      ]
+    },
+    "post/bird-flight-biomechanics-aerodynamics-avian-evolution/index.ru.md": {
+      "source": "post/bird-flight-biomechanics-aerodynamics-avian-evolution/index.ja.md",
+      "sourceHash": "87fe3771d6b97312a5a837a1eef0b5f5e5026a7036eef986fb9b8bd88aeaebbb",
+      "translationHash": "cde8a2559bb54ee8ee9f1fdfa28e43a448111311b4b921cf2b99f1907cf62a14",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で羽ばたき、滑空、呼吸、渡り、飛翔能力の喪失を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "翼面荷重、誘導抗力、小翼羽、アスペクト比の用語をNASAと鳥翼研究に照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "定常有限翼の誘導抗力、失速速度、協調水平旋回の近似式を照合。13版の数式をEdgeで確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "鳥類飛行の研究への参照を保持し、NASAと小翼羽の研究を追加。"
+        }
+      },
+      "summary": "翼面荷重、誘導抗力、失速と旋回の関係、小翼羽、飛翔能力の二次的な喪失を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "定常翼の式は近似。羽ばたき中の非定常流を完全には記述しない。公開後確認は未実施。"
+      ]
+    },
+    "post/bird-flight-biomechanics-aerodynamics-avian-evolution/index.zh-cn.md": {
+      "source": "post/bird-flight-biomechanics-aerodynamics-avian-evolution/index.ja.md",
+      "sourceHash": "87fe3771d6b97312a5a837a1eef0b5f5e5026a7036eef986fb9b8bd88aeaebbb",
+      "translationHash": "5e89a19500ae6b81336c4b1be3cbf5c124c2f623310051f0ab3fb2777deff6ad",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で羽ばたき、滑空、呼吸、渡り、飛翔能力の喪失を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "翼面荷重、誘導抗力、小翼羽、アスペクト比の用語をNASAと鳥翼研究に照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "定常有限翼の誘導抗力、失速速度、協調水平旋回の近似式を照合。13版の数式をEdgeで確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "鳥類飛行の研究への参照を保持し、NASAと小翼羽の研究を追加。"
+        }
+      },
+      "summary": "翼面荷重、誘導抗力、失速と旋回の関係、小翼羽、飛翔能力の二次的な喪失を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "定常翼の式は近似。羽ばたき中の非定常流を完全には記述しない。公開後確認は未実施。"
+      ]
+    },
+    "post/bird-flight-biomechanics-aerodynamics-avian-evolution/index.zh-tw.md": {
+      "source": "post/bird-flight-biomechanics-aerodynamics-avian-evolution/index.ja.md",
+      "sourceHash": "87fe3771d6b97312a5a837a1eef0b5f5e5026a7036eef986fb9b8bd88aeaebbb",
+      "translationHash": "dc67ae6585eda547f9db0e748c7b51b5ce92f885e79c6a990e9e055178e9e0a2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で羽ばたき、滑空、呼吸、渡り、飛翔能力の喪失を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "翼面荷重、誘導抗力、小翼羽、アスペクト比の用語をNASAと鳥翼研究に照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "定常有限翼の誘導抗力、失速速度、協調水平旋回の近似式を照合。13版の数式をEdgeで確認。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはなし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "鳥類飛行の研究への参照を保持し、NASAと小翼羽の研究を追加。"
+        }
+      },
+      "summary": "翼面荷重、誘導抗力、失速と旋回の関係、小翼羽、飛翔能力の二次的な喪失を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "定常翼の式は近似。羽ばたき中の非定常流を完全には記述しない。公開後確認は未実施。"
+      ]
+    }
+  }
+}

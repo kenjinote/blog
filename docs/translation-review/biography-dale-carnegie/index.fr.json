@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-dale-carnegie/index.fr.md": {
+      "source": "post/biography-dale-carnegie/index.md",
+      "sourceHash": "8973f989735a06e7fd9778c6304a1a55ef4fd9582c73f3a0795ec7b501159058",
+      "translationHash": "0ea29e9990459d22df4de47996a911a8f9f34e94723f7177f58222a90b41cb62",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete French edition with the revised Japanese source. Corrected debate/college and career chronology, YMCA course arrangement, unsupported assertions about course outcomes and current leadership trends, book-sales wording, and the distinction between practical advice and clinical treatment."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked French names and localized titles, YMCA and public-speaking terminology, and distinguished Carnegie's own course material from modern management concepts."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No formulas or mathematical reasoning. Checked dates, age, and the publisher-reported sales figure as a sourced claim."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code. Checked Mermaid chronology and revised its final influence label; no rendered diagram inspection claimed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked four bibliography links against the Japanese source: State Historical Society of Missouri, Missouri House of Representatives, Dale Carnegie organization, and Biography.com."
+        }
+      },
+      "summary": "AI proofreading of the complete French edition against the revised Japanese source. Corrected biographical chronology and unsupported claims, aligned book and course descriptions, removed duplicate date metadata, and added matching references.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent French native-speaker copyedit is claimed.",
+        "Evidence applies only to the exact Japanese source and French translation hashes listed.",
+        "Seven translations remain to be compared with this revised source. Article rendering and public deployment/live verification remain pending."
+      ]
+    }
+  }
+}

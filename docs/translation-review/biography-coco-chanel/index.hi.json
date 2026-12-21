@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-coco-chanel/index.hi.md": {
+      "source": "post/biography-coco-chanel/index.md",
+      "sourceHash": "3e4d35f3257313ea3cacff2a2e45e23d673df6c734b5ebb55bea93a34f1fd5fc",
+      "translationHash": "30078debdbeb929dff467315773e6f0731db9146b3376d91250b89d3e2273451",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Hindi translation with the revised Japanese source. Corrected the mother’s death and age, later Aubazine stay, uncertain nickname origin and aesthetic influence, 1909/1910 shop dates, Beaux’s authorship of N°5, the Vogue dress context, contested wartime record and 1953/1954 comeback."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Hindi transliterations and consistent terms for Saumur, Aubazine, café-concert, Rue Cambon, jersey, Ernest Beaux, N°5, black day dress and couture."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical claims occur; checked dates and ages."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code occurs. Mermaid timeline labels were checked against the corrected chronology; rendered SVG was not separately inspected."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the eight source references against the Japanese edition: Met Museum, CHANEL biography and chronology, CHANEL timeline, V&A article and exhibition, Independent wartime-history report, and Cambridge University Press study. No internal article links occur."
+        }
+      },
+      "summary": "AI proofreading of the complete Hindi translation against the revised Japanese source. Replaced exaggerated hero narrative, corrected facts and chronology, qualified disputed history, updated the diagram and added references.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent Hindi native-speaker copyedit is claimed.",
+        "Evidence applies only to the exact source and Hindi translation hashes recorded here.",
+        "Six translations remain unreviewed. Hugo rendering and public deployment/live verification remain pending."
+      ]
+    }
+  }
+}

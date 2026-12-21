@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/android-os-architecture-history/index.zh-cn.md": {
+      "source": "post/android-os-architecture-history/index.md",
+      "sourceHash": "ae186b600ff53f7662f6919829f2d65521f784310a81e1cc03b63c8ef4c8bdf4",
+      "translationHash": "148e7db6cc26396a3009f586d89cb289db8d2c98e744807274dcdfe9c0d767ee",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "已对照日文原文逐段校阅简体中文全文，并修正不自然表达及PGO术语译法。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "逐段核对11个标题及Android分层、Linux资源管理与沙盒、HAL、Dalvik/JIT、ART/AOT/PGO、AOSP和结语。信息和版本顺序均与原文相符。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "核对Linux内核、LMK、UID、应用沙盒、HAL、API、Dalvik、DEX、JIT、ART、AOT、PGO、AOSP、Apache License和GPL术语；将“配置导向编译”调整为“配置引导优化”。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "原文和译文均无数学公式；核对5层架构、Android 2.2/4.4/5.0/7.0、.dex及许可证版本等数字和版本。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "对照唯一的Mermaid架构图；层组件和七条有向关系对应，无可执行代码。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "两个内部链接均保留并使用/zh-cn/路径：Linux内核历史、垃圾回收。"
+        }
+      },
+      "limitations": [
+        "本次由Codex AI校阅，未经中文母语编辑或Android工程师人工审定。",
+        "技术和历史陈述只与日文原文核对，未独立查证。",
+        "Hugo生产构建和多语言检查通过，覆盖156页，hreflang唯一互惠、侧栏URL匹配。尚未公开部署或发布后确认；其他语言和全站文章仍在校阅队列。"
+      ]
+    }
+  }
+}

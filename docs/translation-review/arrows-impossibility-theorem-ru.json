@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/arrows-impossibility-theorem/index.ru.md": {
+      "source": "post/arrows-impossibility-theorem/index.md",
+      "sourceHash": "805d0da79e557003f3d113bb79a744aa62f82c293e938cf505f3d294f901882c",
+      "translationHash": "3b83d813be178fa2ed7154ba7e7d5d1a6193e64d23c9da05deab925d8a43602e",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the complete Russian translation against the Japanese source, including the four conditions, Condorcet and Borda examples, formulas, diagrams, and localized routes. Corrected the voter threshold, malformed premise notation, and preference acceptability terminology. Corrected the overview and premise from three or more voters to two or more, repaired malformed premise markers, and replaced the misleading tolerance term with acceptability. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction, all six second-level sections, seven subsections, worked examples, formal theorem, and conclusion; no source section is omitted. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the two-or-more-voter and three-or-more-alternative conditions, theorem statement, four formal conditions, Condorcet cycle, Borda point totals, and formulas with the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all three Mermaid diagrams and their localized labels; no executable code occurs in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked localized theorem routes and article links; removed any link that pointed to an unrelated article."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked общественная функция благосостояния, неограниченность области определения, единогласие/принцип Парето, независимость от посторонних альтернатив, отсутствие диктатора, парадокс Кондорсе, метод Борда, and приемлемость."
+        }
+      },
+      "limitations": [
+        "AI review by Codex, not human proofreading; a native speaker may refine style and specialist terminology.",
+        "Mathematical claims were checked against the supplied Japanese source; the two-voter threshold is consistent with the formal theorem. Other historical claims were not independently fact-checked.",
+        "This is locale 10 of 12 for the article; 2 locales remained at the time of this review. Publication verification is pending; no deployment was performed."
+      ]
+    }
+  }
+}

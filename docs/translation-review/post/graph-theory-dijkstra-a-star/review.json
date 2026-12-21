@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/graph-theory-dijkstra-a-star/index.ar.md": {
+      "source": "post/graph-theory-dijkstra-a-star/index.md",
+      "sourceHash": "0af68f476cfcf23aef927a40d12ec505c5d4071c50bf271233f9e2361c148f17",
+      "translationHash": "553cc5270de40397e3548ea40446d2e0ad765b2f2b8aa4eb4ee2fe2e30d6d166",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な説明、探索条件、図を照合。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "許容性、無矛盾性、緩和、再探索を区別。探索範囲の図は模式図であることを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "緩和式の組版、目標でのヒューリスティック値、無矛盾性の前提、遅延削除ヒープの計算量を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例を実行。負の重み、同順位の異種ノード、到達不能、再探索、乱択グラフを独立した最短距離計算と照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "35件の固有サイト内パスの存在を全体ビルドで確認。13版の数式と図をEdgeで描画。"
+        }
+      },
+      "summary": "A*の最適性条件と計算量を明確化。古いキュー項目や同順位のノードを安全に扱うコードに更新し、崩れた緩和式を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/graph-theory-dijkstra-a-star/index.de.md": {
+      "source": "post/graph-theory-dijkstra-a-star/index.md",
+      "sourceHash": "0af68f476cfcf23aef927a40d12ec505c5d4071c50bf271233f9e2361c148f17",
+      "translationHash": "7e17852a12e86190fa1d6d2d73f10ce5e2eeaddfda920f4f5c98d7ff79451fc9",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な説明、探索条件、図を照合。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "許容性、無矛盾性、緩和、再探索を区別。探索範囲の図は模式図であることを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "緩和式の組版、目標でのヒューリスティック値、無矛盾性の前提、遅延削除ヒープの計算量を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例を実行。負の重み、同順位の異種ノード、到達不能、再探索、乱択グラフを独立した最短距離計算と照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "35件の固有サイト内パスの存在を全体ビルドで確認。13版の数式と図をEdgeで描画。"
+        }
+      },
+      "summary": "A*の最適性条件と計算量を明確化。古いキュー項目や同順位のノードを安全に扱うコードに更新し、崩れた緩和式を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/graph-theory-dijkstra-a-star/index.en.md": {
+      "source": "post/graph-theory-dijkstra-a-star/index.md",
+      "sourceHash": "0af68f476cfcf23aef927a40d12ec505c5d4071c50bf271233f9e2361c148f17",
+      "translationHash": "e5eec65d77ca8d907ccda181f156d03b2b76cecb4071527df7da609ae8db9eaa",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な説明、探索条件、図を照合。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "許容性、無矛盾性、緩和、再探索を区別。探索範囲の図は模式図であることを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "緩和式の組版、目標でのヒューリスティック値、無矛盾性の前提、遅延削除ヒープの計算量を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例を実行。負の重み、同順位の異種ノード、到達不能、再探索、乱択グラフを独立した最短距離計算と照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "35件の固有サイト内パスの存在を全体ビルドで確認。13版の数式と図をEdgeで描画。"
+        }
+      },
+      "summary": "A*の最適性条件と計算量を明確化。古いキュー項目や同順位のノードを安全に扱うコードに更新し、崩れた緩和式を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/graph-theory-dijkstra-a-star/index.es.md": {
+      "source": "post/graph-theory-dijkstra-a-star/index.md",
+      "sourceHash": "0af68f476cfcf23aef927a40d12ec505c5d4071c50bf271233f9e2361c148f17",
+      "translationHash": "70d97e9d0bbad66c4ab993293cfd40881a1a784670253942c52a2b5b81b655b5",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な説明、探索条件、図を照合。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "許容性、無矛盾性、緩和、再探索を区別。探索範囲の図は模式図であることを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "緩和式の組版、目標でのヒューリスティック値、無矛盾性の前提、遅延削除ヒープの計算量を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例を実行。負の重み、同順位の異種ノード、到達不能、再探索、乱択グラフを独立した最短距離計算と照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "35件の固有サイト内パスの存在を全体ビルドで確認。13版の数式と図をEdgeで描画。"
+        }
+      },
+      "summary": "A*の最適性条件と計算量を明確化。古いキュー項目や同順位のノードを安全に扱うコードに更新し、崩れた緩和式を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/graph-theory-dijkstra-a-star/index.fr.md": {
+      "source": "post/graph-theory-dijkstra-a-star/index.md",
+      "sourceHash": "0af68f476cfcf23aef927a40d12ec505c5d4071c50bf271233f9e2361c148f17",
+      "translationHash": "0d50429180ecc994b796a5de100df550e21a870c58e911810e80a519cd003109",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な説明、探索条件、図を照合。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "許容性、無矛盾性、緩和、再探索を区別。探索範囲の図は模式図であることを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "緩和式の組版、目標でのヒューリスティック値、無矛盾性の前提、遅延削除ヒープの計算量を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例を実行。負の重み、同順位の異種ノード、到達不能、再探索、乱択グラフを独立した最短距離計算と照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "35件の固有サイト内パスの存在を全体ビルドで確認。13版の数式と図をEdgeで描画。"
+        }
+      },
+      "summary": "A*の最適性条件と計算量を明確化。古いキュー項目や同順位のノードを安全に扱うコードに更新し、崩れた緩和式を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/graph-theory-dijkstra-a-star/index.hi.md": {
+      "source": "post/graph-theory-dijkstra-a-star/index.md",
+      "sourceHash": "0af68f476cfcf23aef927a40d12ec505c5d4071c50bf271233f9e2361c148f17",
+      "translationHash": "4b2be5329d3c2b410db809c9ea837d97cd9889046cc5998d29347376079bda79",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な説明、探索条件、図を照合。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "許容性、無矛盾性、緩和、再探索を区別。探索範囲の図は模式図であることを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "緩和式の組版、目標でのヒューリスティック値、無矛盾性の前提、遅延削除ヒープの計算量を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例を実行。負の重み、同順位の異種ノード、到達不能、再探索、乱択グラフを独立した最短距離計算と照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "35件の固有サイト内パスの存在を全体ビルドで確認。13版の数式と図をEdgeで描画。"
+        }
+      },
+      "summary": "A*の最適性条件と計算量を明確化。古いキュー項目や同順位のノードを安全に扱うコードに更新し、崩れた緩和式を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/graph-theory-dijkstra-a-star/index.id.md": {
+      "source": "post/graph-theory-dijkstra-a-star/index.md",
+      "sourceHash": "0af68f476cfcf23aef927a40d12ec505c5d4071c50bf271233f9e2361c148f17",
+      "translationHash": "fe28b77ba0dbbc7a5564cda2fb3ea191ee5f6c65dfa3ac8fa98528b9fdf5f5d3",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な説明、探索条件、図を照合。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "許容性、無矛盾性、緩和、再探索を区別。探索範囲の図は模式図であることを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "緩和式の組版、目標でのヒューリスティック値、無矛盾性の前提、遅延削除ヒープの計算量を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例を実行。負の重み、同順位の異種ノード、到達不能、再探索、乱択グラフを独立した最短距離計算と照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "35件の固有サイト内パスの存在を全体ビルドで確認。13版の数式と図をEdgeで描画。"
+        }
+      },
+      "summary": "A*の最適性条件と計算量を明確化。古いキュー項目や同順位のノードを安全に扱うコードに更新し、崩れた緩和式を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/graph-theory-dijkstra-a-star/index.ko.md": {
+      "source": "post/graph-theory-dijkstra-a-star/index.md",
+      "sourceHash": "0af68f476cfcf23aef927a40d12ec505c5d4071c50bf271233f9e2361c148f17",
+      "translationHash": "4b64bed7be51cf182ec4624d9d90d87540f9d1a2c3434e6f1f2e06c33428debc",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な説明、探索条件、図を照合。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "許容性、無矛盾性、緩和、再探索を区別。探索範囲の図は模式図であることを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "緩和式の組版、目標でのヒューリスティック値、無矛盾性の前提、遅延削除ヒープの計算量を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例を実行。負の重み、同順位の異種ノード、到達不能、再探索、乱択グラフを独立した最短距離計算と照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "35件の固有サイト内パスの存在を全体ビルドで確認。13版の数式と図をEdgeで描画。"
+        }
+      },
+      "summary": "A*の最適性条件と計算量を明確化。古いキュー項目や同順位のノードを安全に扱うコードに更新し、崩れた緩和式を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/graph-theory-dijkstra-a-star/index.pt.md": {
+      "source": "post/graph-theory-dijkstra-a-star/index.md",
+      "sourceHash": "0af68f476cfcf23aef927a40d12ec505c5d4071c50bf271233f9e2361c148f17",
+      "translationHash": "622d4e6db464a583a3d7fc45910e2cbddfd48cfd267ff64f1875ff541902e3e7",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な説明、探索条件、図を照合。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "許容性、無矛盾性、緩和、再探索を区別。探索範囲の図は模式図であることを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "緩和式の組版、目標でのヒューリスティック値、無矛盾性の前提、遅延削除ヒープの計算量を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例を実行。負の重み、同順位の異種ノード、到達不能、再探索、乱択グラフを独立した最短距離計算と照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "35件の固有サイト内パスの存在を全体ビルドで確認。13版の数式と図をEdgeで描画。"
+        }
+      },
+      "summary": "A*の最適性条件と計算量を明確化。古いキュー項目や同順位のノードを安全に扱うコードに更新し、崩れた緩和式を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/graph-theory-dijkstra-a-star/index.ru.md": {
+      "source": "post/graph-theory-dijkstra-a-star/index.md",
+      "sourceHash": "0af68f476cfcf23aef927a40d12ec505c5d4071c50bf271233f9e2361c148f17",
+      "translationHash": "bd48b2834e5dfd61fe08b7cf9aea927f21ef1c6c9d122a4593e0c504bd55162c",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な説明、探索条件、図を照合。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "許容性、無矛盾性、緩和、再探索を区別。探索範囲の図は模式図であることを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "緩和式の組版、目標でのヒューリスティック値、無矛盾性の前提、遅延削除ヒープの計算量を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例を実行。負の重み、同順位の異種ノード、到達不能、再探索、乱択グラフを独立した最短距離計算と照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "35件の固有サイト内パスの存在を全体ビルドで確認。13版の数式と図をEdgeで描画。"
+        }
+      },
+      "summary": "A*の最適性条件と計算量を明確化。古いキュー項目や同順位のノードを安全に扱うコードに更新し、崩れた緩和式を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/graph-theory-dijkstra-a-star/index.zh-cn.md": {
+      "source": "post/graph-theory-dijkstra-a-star/index.md",
+      "sourceHash": "0af68f476cfcf23aef927a40d12ec505c5d4071c50bf271233f9e2361c148f17",
+      "translationHash": "2583442bae7edb2e7cd1507d4a164290e5d8bbba9e4aa3dc40c9966c77140b99",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な説明、探索条件、図を照合。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "許容性、無矛盾性、緩和、再探索を区別。探索範囲の図は模式図であることを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "緩和式の組版、目標でのヒューリスティック値、無矛盾性の前提、遅延削除ヒープの計算量を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例を実行。負の重み、同順位の異種ノード、到達不能、再探索、乱択グラフを独立した最短距離計算と照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "35件の固有サイト内パスの存在を全体ビルドで確認。13版の数式と図をEdgeで描画。"
+        }
+      },
+      "summary": "A*の最適性条件と計算量を明確化。古いキュー項目や同順位のノードを安全に扱うコードに更新し、崩れた緩和式を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/graph-theory-dijkstra-a-star/index.zh-tw.md": {
+      "source": "post/graph-theory-dijkstra-a-star/index.md",
+      "sourceHash": "0af68f476cfcf23aef927a40d12ec505c5d4071c50bf271233f9e2361c148f17",
+      "translationHash": "a56462ad4d32be854621050af12f86aee8d861de36b759b9a80adfd24e551603",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な説明、探索条件、図を照合。全翻訳の文章を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "許容性、無矛盾性、緩和、再探索を区別。探索範囲の図は模式図であることを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "緩和式の組版、目標でのヒューリスティック値、無矛盾性の前提、遅延削除ヒープの計算量を修正。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のPython例を実行。負の重み、同順位の異種ノード、到達不能、再探索、乱択グラフを独立した最短距離計算と照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "35件の固有サイト内パスの存在を全体ビルドで確認。13版の数式と図をEdgeで描画。"
+        }
+      },
+      "summary": "A*の最適性条件と計算量を明確化。古いキュー項目や同順位のノードを安全に扱うコードに更新し、崩れた緩和式を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    }
+  }
+}

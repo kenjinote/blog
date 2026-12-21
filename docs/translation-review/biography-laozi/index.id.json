@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-laozi/index.id.md": {
+      "source": "post/biography-laozi/index.md",
+      "sourceHash": "d21b6dc5ff2b9730d7c9aff8071a0fbc7c2ef76a0ee167db16193d797ec34528",
+      "translationHash": "757b2a5a306e6cab5e47dac0127ddaee4f31196ba924e8e97c9c4717261341f2",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Indonesian translation and diagram with Japanese, including Laozi’s uncertain historicity, the legendary pass account and later philosophical/religious influence; corrected “prefecture” to a neutral rendering of Ku County."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed Dao, Wu Wei, Zi Ran, Daodejing and the Daoist philosophical/religious distinction against the Japanese source."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical derivations appear."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The Mermaid diagram is conceptual; no executable code appears."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither edition contains inline links; no destinations require comparison."
+        }
+      },
+      "summary": "Reviewed the complete Indonesian edition against Japanese; corrected the administrative term for Laozi’s birthplace. The conflicting duplicate date was removed from all editions before review.",
+      "limitations": [
+        "AI-only review; no independent Indonesian native-speaker or Daoist-studies specialist review.",
+        "Public rendering and external verification remain pending."
+      ]
+    }
+  }
+}

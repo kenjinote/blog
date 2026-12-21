@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "article": "post/oauth2-and-openid-connect",
+  "updatedAt": "2026-12-19",
+  "reviewer": "Codex (AI)",
+  "status": "all_existing_translations_ai_reviewed_article_scope_incomplete",
+  "source": {
+    "file": "post/oauth2-and-openid-connect/index.md",
+    "hash": "d9077c0dd360db4e1a9335a6a1f346ccb24bf39232d0ad27b6d21da1a81ad26d",
+    "editions": 1
+  },
+  "structuralAudit": {
+    "method": "Compared the full Japanese article with all 12 existing language editions, checking all 17 heading lines, the one Mermaid flow, and section coverage.",
+    "sourceHeadingLines": 17,
+    "sourceMermaidDiagrams": 1,
+    "translationHeadingLines": {
+      "en": 17,
+      "zh-cn": 17,
+      "es": 17,
+      "ko": 17,
+      "pt": 17,
+      "zh-tw": 17,
+      "hi": 17,
+      "fr": 17,
+      "de": 17,
+      "ar": 17,
+      "ru": 17,
+      "id": 17
+    },
+    "translationMermaidDiagrams": {
+      "en": 1,
+      "zh-cn": 1,
+      "es": 1,
+      "ko": 1,
+      "pt": 1,
+      "zh-tw": 1,
+      "hi": 1,
+      "fr": 1,
+      "de": 1,
+      "ar": 1,
+      "ru": 1,
+      "id": 1
+    },
+    "findings": [
+      "All 12 translations have the same 17 heading lines and one Mermaid diagram as Japanese.",
+      "All 12 complete editions were compared with the Japanese source; the specific defects and corrections are listed in coverage.json."
+    ]
+  },
+  "corrections": [
+    "Replaced “safest and most common” with current authorization-code-plus-PKCE guidance; PKCE required for public clients and recommended for confidential clients.",
+    "Limited the no-browser-token claim to server-side confidential clients; clarified public-client behavior and that embedded client secrets are not secret.",
+    "Clarified that OAuth does not standardize authentication-event claims in access tokens; use OIDC ID Token claims when the application needs them.",
+    "Clarified ID Tokens are JWTs, JWT may use signed/MAC-protected JWS or encrypted JWE, three-part JWS versus five-part compact JWE, and Base64URL encoding is not encryption.",
+    "Expanded OIDC validation to issuer/client audience/algorithm/nonce requirements and documented the code-flow TLS validation option.",
+    "Clarified the passport analogy and corrected the Traditional Chinese translation of “password anti-pattern.”"
+  ],
+  "publicationGates": [
+    "Native-language editor review remains pending for all 12 translations.",
+    "Full-site production and accessibility checks remain pending.",
+    "Live links and deployed pages remain unchecked."
+  ]
+}

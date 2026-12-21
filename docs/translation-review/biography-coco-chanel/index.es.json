@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-coco-chanel/index.es.md": {
+      "source": "post/biography-coco-chanel/index.md",
+      "sourceHash": "3e4d35f3257313ea3cacff2a2e45e23d673df6c734b5ebb55bea93a34f1fd5fc",
+      "translationHash": "71cd293596ba490d327edaf79ae852d09cdd2cc9b61c7e854d35c502bff9abe4",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Spanish translation with the revised Japanese source. Corrected age and placement chronology, marked nickname and aesthetic-origin stories uncertain, distinguished the 1909 and 1910 shops, credited N°5 to Ernest Beaux, contextualized the 1926 Vogue dress, aligned the nuanced wartime record, and clarified the 1953/1954 return."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked names and consistent Spanish usage for Saumur, Aubazine, café-concert, Rue Cambon, jersey, Ernest Beaux, N°5, vestido negro, alta costura and traje Chanel."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No formulas or mathematical claims occur; checked the dates and age statements."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code occurs. The Mermaid timeline was checked against the corrected chronology; rendered SVG was not separately inspected."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed the eight references shared with the Japanese source: Met Museum, CHANEL biography and timeline, CHANEL Report to Society, V&A history and exhibition, Independent wartime-history report, and Cambridge University Press study. No internal article links occur."
+        }
+      },
+      "summary": "AI proofreading of the complete Spanish translation against the revised Japanese source. Removed unsupported hero narrative and corrected chronology, design attribution, contested wartime history, comeback dates and timeline; added references.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent native-speaker copyedit is claimed.",
+        "Evidence applies only to the exact source and Spanish translation hashes recorded here.",
+        "Eight translations remain unreviewed. Hugo rendering and public deployment/live verification remain pending."
+      ]
+    }
+  }
+}

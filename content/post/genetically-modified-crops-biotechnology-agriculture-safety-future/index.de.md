@@ -112,7 +112,7 @@ flowchart LR
 ## Kapitel 5: Lebensmittelsicherheit und wissenschaftlicher Konsens
 - **Substantielle Äquivalenz**: Der OECD/WHO/Codex-Prüfrahmen vergleicht GM-Sorten mit traditionellen isogenen Ausgangslinien.
 - **Toxikologische Prüfungen**: Akute Toxizitätstests, Bioinformatik-Abgleiche mit Allergen-Datenbanken, Pepsin-Verdauungstests (<2 Minuten Abbau) und Nährstoffprofilierungen.
-- **Wissenschaftlicher Konsens**: Akademien weltweit (US NAS, Royal Society, EFSA, WHO) bestätigen, dass zugelassene GM-Lebensmittel kein höheres Gesundheitsrisiko als konventionelle Produkte bergen. Widerlegung fehlerhafter Studien (Pusztai, Séralini).
+- **Einordnung häufig zitierter Studien**: Die Royal Society hielt die Pusztai-Kartoffelstudie für methodisch mangelhaft und nicht schlussfolgerungsfähig; die Séralini-Studie wurde 2013 wegen nicht schlüssiger Daten und unzuverlässiger Schlussfolgerungen zurückgezogen. Das belegt weder Betrug noch eine allgemeine Aussage über alle GM-Lebensmittel.
 
 ---
 

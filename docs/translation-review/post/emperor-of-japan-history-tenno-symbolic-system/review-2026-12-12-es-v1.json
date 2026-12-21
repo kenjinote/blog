@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/emperor-of-japan-history-tenno-symbolic-system/index.es.md": {
+      "source": "post/emperor-of-japan-history-tenno-symbolic-system/index.md",
+      "sourceHash": "6323c795c463b4523917384e90bf687a8a384230a5e6f71207a8808efdfadbaf",
+      "translationHash": "a257bd97fd213ffd962ad83e315ad779cab0c72e52e5e21b4cd05feddb11f141",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections with the Japanese source and corrected verified additions or shifts: Guinness “formal” status and over-1,500-year claim; Okimi’s title, Jitō’s relation to Tenmu, Kōmei’s edict, an unsupported “first autonomous regime,” the 3–3 vote and Manchuria detail, mainland-vs-continental wording, missing one-million guerrilla estimate, and added physical decline in the abdication passages. Removed unsupported specifics about clergy, a 150-year Sengoku period, servile bowing and polling data."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Japanese names, imperial titles, institutions, rituals, constitutional and succession terms, plus frontmatter. Corrected the 3.5 table header and the Spanish transliterations of Amenoshita Shiroshimesu Ōkimi; clarified Article 4 wording and removed the misleading “full sovereign powers” phrase."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared dates and quantities, including approximately 1,500 years, the 8/10 female-emperor count, 25 yen, several million potential casualties, one-million-scale guerrilla revolt, 126 reigns and approximately 200 years. Corrected 126 generations to 126 reigns and replaced absolute/perpetual phrasing with the source’s “only realistic solution” and long-term duration. No mathematical formula is present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all 12 fenced blocks. All seven Mermaid diagrams preserve the Japanese source’s flow and edge topology. Reviewed the five plain-text structures and comparative tables; no executable code is present."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither the Japanese source nor Spanish translation contains external URLs or internal Markdown link targets."
+        }
+      },
+      "summary": "Full Spanish source-to-translation proofreading completed for the exact revisions recorded here. Corrected verified factual, quantity, terminology and claim-strength discrepancies; checked the complete article, frontmatter, diagrams, tables and link targets.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Spanish editor has not verified idiom or register.",
+        "Historical claims and quotations were compared against the Japanese source but not independently verified against cited primary or secondary references.",
+        "Eight other translations of this article remain unreviewed.",
+        "The site has not been published; post-publication verification remains pending."
+      ]
+    }
+  }
+}

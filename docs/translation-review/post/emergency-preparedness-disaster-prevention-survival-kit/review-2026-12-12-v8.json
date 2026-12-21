@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/emergency-preparedness-disaster-prevention-survival-kit/index.ru.md": {
+      "source": "post/emergency-preparedness-disaster-prevention-survival-kit/index.md",
+      "sourceHash": "3a34a8be937296173d300425a7f3fa3fe4ddb5e02edd998d8ce3129fb4b3fb30",
+      "translationHash": "edac728a057f688b00554ac5c26cd6252ff6ed20ad78d139aaeef28aa75cbf5b",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Russian article with the Japanese source. Removed the unsupported 10–15-minute respirator claim, corrected Sphere guidance from “last phase” to medium/long term, and refined the population and communications headings."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Russian terms for evacuation, water treatment, first aid, shelter sanitation, Sphere/TKB48, LFP, MPPT, and backup communications; corrected colloquial “chronically ill” wording and radio terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked 111 volcanoes and approximately 10,000 years; three-day/preferably-one-week supplies; 3 L/person/day; 3 L × 4 × 7 = 84 L and 42 two-liter bottles; filter thresholds 0.3 μm/1 μm; boiling 1/3 minutes above 2,000 m; Sphere ratios 1:50, 1:20, 3:1; TKB48/48 hours; and 5/7-day pet supplies. Removed unsupported 10–15-minute claim."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No fenced or executable code is present. The water-supply arithmetic was checked under mathematics."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All 32 unique external URL targets match the Japanese source exactly; checked placement alongside related advice. Live availability was not independently probed."
+        }
+      },
+      "summary": "Full Russian source-to-translation review completed for the exact recorded hashes. Corrected the unsupported respirator duration, Sphere phase, and two terminology issues. No remaining source-to-translation discrepancy was identified in meaning, terminology, figures, code, or link targets.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language human editor has confirmed idiom or register.",
+        "Live URL availability was not independently probed.",
+        "One translation of this article remains subject to review.",
+        "The site has not been published, so post-publication verification remains pending."
+      ]
+    }
+  }
+}

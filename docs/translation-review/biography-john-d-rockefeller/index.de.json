@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-john-d-rockefeller/index.de.md": {
+      "source": "post/biography-john-d-rockefeller/index.md",
+      "sourceHash": "b532da17e2211970d6298b02396eb5a1796196325db2907eb2355315652184b5",
+      "translationHash": "5103605ed3c7c993a14934136d05f155fff32eff34affa498e38732f9db49cdc",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation with the Japanese source for family history, business chronology, antitrust ruling, and philanthropic institutions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked company and institution names, legal concepts, and the distinctions among Standard Oil Trust, the Institute, the Sanitary Commission, and the Foundation."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Neither edition contains equations or quantitative derivations; the judgment’s company count is prose and checked against the source."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Neither edition contains code samples."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All five references match the Japanese source and point to the Rockefeller Archive Center, Supreme Court opinion, University of Chicago Library, Rockefeller University, and Archive Center history."
+        }
+      },
+      "summary": "Revised and compared the full localized edition; corrected overstatements about the Trust, Supreme Court breakup, university founding, medical research, and hookworm campaign.",
+      "limitations": [
+        "AI-only review; no independent human or native-speaker proofreading.",
+        "Rendered public pages and external URL availability have not been verified after publication."
+      ]
+    }
+  }
+}

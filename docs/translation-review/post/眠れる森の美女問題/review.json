@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/眠れる森の美女問題/index.ar.md": {
+      "source": "post/眠れる森の美女問題/index.md",
+      "sourceHash": "e72b3310aa6861a9ac3ad1214ec9bf0822b49ad9ad924a23ba234340fe2e9424",
+      "translationHash": "f784e9088b3ab9d487b6640197e9a5f7aae1e816c5bc793843e979934c9605e0",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で実験の手順、1/2派と1/3派の主張を照合。100回の内訳を期待値として明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "自己位置情報、信念、頻度の区別をElga論文と議論の解説で確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "試行単位と目覚め単位を区別し、抽出規則を明示したベイズ計算を追加。分数によるテストで照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。実験手順のMermaid図を13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Elgaの2000年論文と議論の解説への参照を追加。"
+        }
+      },
+      "summary": "目覚めの独立性を仮定する誤説明を修正し、抽出方法に応じた1/2と1/3の違いを明示。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/眠れる森の美女問題/index.de.md": {
+      "source": "post/眠れる森の美女問題/index.md",
+      "sourceHash": "e72b3310aa6861a9ac3ad1214ec9bf0822b49ad9ad924a23ba234340fe2e9424",
+      "translationHash": "5d79d972f40e5cb37f72fc4d98dad9eaecfbdbc1bb4c27d1392a1bbe5a0d21b1",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で実験の手順、1/2派と1/3派の主張を照合。100回の内訳を期待値として明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "自己位置情報、信念、頻度の区別をElga論文と議論の解説で確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "試行単位と目覚め単位を区別し、抽出規則を明示したベイズ計算を追加。分数によるテストで照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。実験手順のMermaid図を13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Elgaの2000年論文と議論の解説への参照を追加。"
+        }
+      },
+      "summary": "目覚めの独立性を仮定する誤説明を修正し、抽出方法に応じた1/2と1/3の違いを明示。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/眠れる森の美女問題/index.en.md": {
+      "source": "post/眠れる森の美女問題/index.md",
+      "sourceHash": "e72b3310aa6861a9ac3ad1214ec9bf0822b49ad9ad924a23ba234340fe2e9424",
+      "translationHash": "67be32575d91740ea212e1f6071ddb188f45dcb465bc141f33b4d4bccc30aec7",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で実験の手順、1/2派と1/3派の主張を照合。100回の内訳を期待値として明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "自己位置情報、信念、頻度の区別をElga論文と議論の解説で確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "試行単位と目覚め単位を区別し、抽出規則を明示したベイズ計算を追加。分数によるテストで照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。実験手順のMermaid図を13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Elgaの2000年論文と議論の解説への参照を追加。"
+        }
+      },
+      "summary": "目覚めの独立性を仮定する誤説明を修正し、抽出方法に応じた1/2と1/3の違いを明示。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/眠れる森の美女問題/index.es.md": {
+      "source": "post/眠れる森の美女問題/index.md",
+      "sourceHash": "e72b3310aa6861a9ac3ad1214ec9bf0822b49ad9ad924a23ba234340fe2e9424",
+      "translationHash": "fb8ac391fe65b3a53d8feea30b0d1ba4fb59b34b1928fcb5bb9df99ab913539e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で実験の手順、1/2派と1/3派の主張を照合。100回の内訳を期待値として明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "自己位置情報、信念、頻度の区別をElga論文と議論の解説で確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "試行単位と目覚め単位を区別し、抽出規則を明示したベイズ計算を追加。分数によるテストで照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。実験手順のMermaid図を13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Elgaの2000年論文と議論の解説への参照を追加。"
+        }
+      },
+      "summary": "目覚めの独立性を仮定する誤説明を修正し、抽出方法に応じた1/2と1/3の違いを明示。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/眠れる森の美女問題/index.fr.md": {
+      "source": "post/眠れる森の美女問題/index.md",
+      "sourceHash": "e72b3310aa6861a9ac3ad1214ec9bf0822b49ad9ad924a23ba234340fe2e9424",
+      "translationHash": "aeebb277a18cac80286f1deebb58051dcebef1ee0f6d873c7bc1f4e613ba5481",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で実験の手順、1/2派と1/3派の主張を照合。100回の内訳を期待値として明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "自己位置情報、信念、頻度の区別をElga論文と議論の解説で確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "試行単位と目覚め単位を区別し、抽出規則を明示したベイズ計算を追加。分数によるテストで照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。実験手順のMermaid図を13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Elgaの2000年論文と議論の解説への参照を追加。"
+        }
+      },
+      "summary": "目覚めの独立性を仮定する誤説明を修正し、抽出方法に応じた1/2と1/3の違いを明示。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/眠れる森の美女問題/index.hi.md": {
+      "source": "post/眠れる森の美女問題/index.md",
+      "sourceHash": "e72b3310aa6861a9ac3ad1214ec9bf0822b49ad9ad924a23ba234340fe2e9424",
+      "translationHash": "57d5ba63fbbb14f18ac9cd168d218f33ab577e70b2ca699c42a11cc31f5be2c2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で実験の手順、1/2派と1/3派の主張を照合。100回の内訳を期待値として明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "自己位置情報、信念、頻度の区別をElga論文と議論の解説で確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "試行単位と目覚め単位を区別し、抽出規則を明示したベイズ計算を追加。分数によるテストで照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。実験手順のMermaid図を13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Elgaの2000年論文と議論の解説への参照を追加。"
+        }
+      },
+      "summary": "目覚めの独立性を仮定する誤説明を修正し、抽出方法に応じた1/2と1/3の違いを明示。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/眠れる森の美女問題/index.id.md": {
+      "source": "post/眠れる森の美女問題/index.md",
+      "sourceHash": "e72b3310aa6861a9ac3ad1214ec9bf0822b49ad9ad924a23ba234340fe2e9424",
+      "translationHash": "8d32b834676f3c524bddc550425d14b2280987cbd37c34b6d8d988ec83abcf0c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で実験の手順、1/2派と1/3派の主張を照合。100回の内訳を期待値として明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "自己位置情報、信念、頻度の区別をElga論文と議論の解説で確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "試行単位と目覚め単位を区別し、抽出規則を明示したベイズ計算を追加。分数によるテストで照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。実験手順のMermaid図を13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Elgaの2000年論文と議論の解説への参照を追加。"
+        }
+      },
+      "summary": "目覚めの独立性を仮定する誤説明を修正し、抽出方法に応じた1/2と1/3の違いを明示。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/眠れる森の美女問題/index.ko.md": {
+      "source": "post/眠れる森の美女問題/index.md",
+      "sourceHash": "e72b3310aa6861a9ac3ad1214ec9bf0822b49ad9ad924a23ba234340fe2e9424",
+      "translationHash": "0f9fed7c763ec0a59c7d90fa5543e80a7408ef1a9613415c4d0d0fa833084309",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で実験の手順、1/2派と1/3派の主張を照合。100回の内訳を期待値として明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "自己位置情報、信念、頻度の区別をElga論文と議論の解説で確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "試行単位と目覚め単位を区別し、抽出規則を明示したベイズ計算を追加。分数によるテストで照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。実験手順のMermaid図を13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Elgaの2000年論文と議論の解説への参照を追加。"
+        }
+      },
+      "summary": "目覚めの独立性を仮定する誤説明を修正し、抽出方法に応じた1/2と1/3の違いを明示。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/眠れる森の美女問題/index.pt.md": {
+      "source": "post/眠れる森の美女問題/index.md",
+      "sourceHash": "e72b3310aa6861a9ac3ad1214ec9bf0822b49ad9ad924a23ba234340fe2e9424",
+      "translationHash": "97aa824a7aceae4952aa22df1be0f8f28b6f25d821672e67bb4fdd703ff6d1a8",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で実験の手順、1/2派と1/3派の主張を照合。100回の内訳を期待値として明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "自己位置情報、信念、頻度の区別をElga論文と議論の解説で確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "試行単位と目覚め単位を区別し、抽出規則を明示したベイズ計算を追加。分数によるテストで照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。実験手順のMermaid図を13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Elgaの2000年論文と議論の解説への参照を追加。"
+        }
+      },
+      "summary": "目覚めの独立性を仮定する誤説明を修正し、抽出方法に応じた1/2と1/3の違いを明示。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/眠れる森の美女問題/index.ru.md": {
+      "source": "post/眠れる森の美女問題/index.md",
+      "sourceHash": "e72b3310aa6861a9ac3ad1214ec9bf0822b49ad9ad924a23ba234340fe2e9424",
+      "translationHash": "38ad013498ef48d6f831b293b52f94b1ff449647e2c71fa661ef1207cb9fe964",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で実験の手順、1/2派と1/3派の主張を照合。100回の内訳を期待値として明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "自己位置情報、信念、頻度の区別をElga論文と議論の解説で確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "試行単位と目覚め単位を区別し、抽出規則を明示したベイズ計算を追加。分数によるテストで照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。実験手順のMermaid図を13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Elgaの2000年論文と議論の解説への参照を追加。"
+        }
+      },
+      "summary": "目覚めの独立性を仮定する誤説明を修正し、抽出方法に応じた1/2と1/3の違いを明示。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/眠れる森の美女問題/index.zh-cn.md": {
+      "source": "post/眠れる森の美女問題/index.md",
+      "sourceHash": "e72b3310aa6861a9ac3ad1214ec9bf0822b49ad9ad924a23ba234340fe2e9424",
+      "translationHash": "14f490a2917f584de1768fc9627fe8d4073fb7cf326f234a6bca801df9e3a6c7",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で実験の手順、1/2派と1/3派の主張を照合。100回の内訳を期待値として明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "自己位置情報、信念、頻度の区別をElga論文と議論の解説で確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "試行単位と目覚め単位を区別し、抽出規則を明示したベイズ計算を追加。分数によるテストで照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。実験手順のMermaid図を13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Elgaの2000年論文と議論の解説への参照を追加。"
+        }
+      },
+      "summary": "目覚めの独立性を仮定する誤説明を修正し、抽出方法に応じた1/2と1/3の違いを明示。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/眠れる森の美女問題/index.zh-tw.md": {
+      "source": "post/眠れる森の美女問題/index.md",
+      "sourceHash": "e72b3310aa6861a9ac3ad1214ec9bf0822b49ad9ad924a23ba234340fe2e9424",
+      "translationHash": "5a4b7c4af8033e44213aea6ac7dd33e0ec1abb07f451d8d7a468526a762d6700",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で実験の手順、1/2派と1/3派の主張を照合。100回の内訳を期待値として明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "自己位置情報、信念、頻度の区別をElga論文と議論の解説で確認。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "試行単位と目覚め単位を区別し、抽出規則を明示したベイズ計算を追加。分数によるテストで照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。実験手順のMermaid図を13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Elgaの2000年論文と議論の解説への参照を追加。"
+        }
+      },
+      "summary": "目覚めの独立性を仮定する誤説明を修正し、抽出方法に応じた1/2と1/3の違いを明示。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    }
+  }
+}

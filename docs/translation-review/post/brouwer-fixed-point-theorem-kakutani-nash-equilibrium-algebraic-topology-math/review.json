@@ -1,0 +1,461 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/brouwer-fixed-point-theorem-kakutani-nash-equilibrium-algebraic-topology-math/index.ar.md": {
+      "source": "post/brouwer-fixed-point-theorem-kakutani-nash-equilibrium-algebraic-topology-math/index.ja.md",
+      "sourceHash": "4f277df49bb1c76cd48f8bae22814fb9cd437896c78572f12671174e17399483",
+      "translationHash": "ded06257d7d01893c05fa968d59798354cbfc62a4d81de6e178946c6c4c81e14",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Entire extant abridged text in this locale: all present sections, formulas, stated claims, diagrams, and links; omissions relative to Japanese/English full editions are explicitly disclosed and were not reviewed as translated material. Checked statements and examples against the Japanese source and full English edition where the locale was abridged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked fixed-point, retraction, homology, Sperner labeling, equilibrium, and price/excess-demand terminology in the text present; corrected overclaiming in the coffee-fluid and hairy-ball analogies."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked theorem hypotheses, counterexamples, displayed equations and their stated conclusions, Nash/Kakutani reasoning where present, and the qualified special-case market fixed-point argument. Added a positive scale parameter to the price map and clarified zero-price excess-supply goods."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code block is present; the two Mermaid diagrams were inspected as source, but browser rendering remains pending."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked local Markdown destinations and referenced media; no broken local targets were found. Bibliographic links point to primary-source records/papers for Brouwer, Nash, Arrow–Debreu, Sperner, and Scarf; browser use was not used to verify locale rendering."
+        }
+      },
+      "summary": "Corrected the mathematical analogies, theorem attribution/interpretation, market-equilibrium scope, price-adjustment scaling, and existence-versus-convergence wording where present. Added primary-source references. This locale was reviewed only to the extent of the exact current revision recorded by its SHA-256 hash.",
+      "limitations": [
+        "This is an AI review by Codex, not human linguistic or subject-matter sign-off.",
+        "The English file is a full-length companion edition, not line-for-line identical to Japanese; its display-equation count is larger. Both full texts were reviewed independently for mathematical claims and compared at the level of section coverage and core propositions.",
+        "Arabic, German, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese files are abridged adaptations (roughly 170–190 lines versus roughly 660 lines in Japanese and English); omitted proofs and sections were not reviewed as translated content. A reader-facing abridgment notice was added to each.",
+        "No Thai file exists for this bundle, so Thai cannot be marked reviewed.",
+        "Mermaid source was checked statically but not rendered in a browser. A full Hugo production build and public-site verification have not been performed; no deployment was made."
+      ]
+    },
+    "post/brouwer-fixed-point-theorem-kakutani-nash-equilibrium-algebraic-topology-math/index.de.md": {
+      "source": "post/brouwer-fixed-point-theorem-kakutani-nash-equilibrium-algebraic-topology-math/index.ja.md",
+      "sourceHash": "4f277df49bb1c76cd48f8bae22814fb9cd437896c78572f12671174e17399483",
+      "translationHash": "c77dd96a40bb09b43403c9919e62f9198e6f219ffcaa6759926c15c8784b6b8e",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Entire extant abridged text in this locale: all present sections, formulas, stated claims, diagrams, and links; omissions relative to Japanese/English full editions are explicitly disclosed and were not reviewed as translated material. Checked statements and examples against the Japanese source and full English edition where the locale was abridged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked fixed-point, retraction, homology, Sperner labeling, equilibrium, and price/excess-demand terminology in the text present; corrected overclaiming in the coffee-fluid and hairy-ball analogies."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked theorem hypotheses, counterexamples, displayed equations and their stated conclusions, Nash/Kakutani reasoning where present, and the qualified special-case market fixed-point argument. Added a positive scale parameter to the price map and clarified zero-price excess-supply goods."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code block is present; the two Mermaid diagrams were inspected as source, but browser rendering remains pending."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked local Markdown destinations and referenced media; no broken local targets were found. Bibliographic links point to primary-source records/papers for Brouwer, Nash, Arrow–Debreu, Sperner, and Scarf; browser use was not used to verify locale rendering."
+        }
+      },
+      "summary": "Corrected the mathematical analogies, theorem attribution/interpretation, market-equilibrium scope, price-adjustment scaling, and existence-versus-convergence wording where present. Added primary-source references. This locale was reviewed only to the extent of the exact current revision recorded by its SHA-256 hash.",
+      "limitations": [
+        "This is an AI review by Codex, not human linguistic or subject-matter sign-off.",
+        "The English file is a full-length companion edition, not line-for-line identical to Japanese; its display-equation count is larger. Both full texts were reviewed independently for mathematical claims and compared at the level of section coverage and core propositions.",
+        "Arabic, German, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese files are abridged adaptations (roughly 170–190 lines versus roughly 660 lines in Japanese and English); omitted proofs and sections were not reviewed as translated content. A reader-facing abridgment notice was added to each.",
+        "No Thai file exists for this bundle, so Thai cannot be marked reviewed.",
+        "Mermaid source was checked statically but not rendered in a browser. A full Hugo production build and public-site verification have not been performed; no deployment was made."
+      ]
+    },
+    "post/brouwer-fixed-point-theorem-kakutani-nash-equilibrium-algebraic-topology-math/index.en.md": {
+      "source": "post/brouwer-fixed-point-theorem-kakutani-nash-equilibrium-algebraic-topology-math/index.ja.md",
+      "sourceHash": "4f277df49bb1c76cd48f8bae22814fb9cd437896c78572f12671174e17399483",
+      "translationHash": "2d979c2cd5aefbb4e0b76d19df376177a74ac932ab52c43b14adb9685bba26de",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Full English text, all sections and formula blocks; comparison against Japanese source section structure and central theorem, proof, and application claims. Checked statements and examples against the Japanese source and full English edition where the locale was abridged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked fixed-point, retraction, homology, Sperner labeling, equilibrium, and price/excess-demand terminology in the text present; corrected overclaiming in the coffee-fluid and hairy-ball analogies."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked theorem hypotheses, counterexamples, displayed equations and their stated conclusions, Nash/Kakutani reasoning where present, and the qualified special-case market fixed-point argument. Added a positive scale parameter to the price map and clarified zero-price excess-supply goods."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code block is present; the two Mermaid diagrams were inspected as source, but browser rendering remains pending."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked local Markdown destinations and referenced media; no broken local targets were found. Bibliographic links point to primary-source records/papers for Brouwer, Nash, Arrow–Debreu, Sperner, and Scarf; browser use was not used to verify locale rendering."
+        }
+      },
+      "summary": "Corrected the mathematical analogies, theorem attribution/interpretation, market-equilibrium scope, price-adjustment scaling, and existence-versus-convergence wording where present. Added primary-source references. This locale was reviewed only to the extent of the exact current revision recorded by its SHA-256 hash.",
+      "limitations": [
+        "This is an AI review by Codex, not human linguistic or subject-matter sign-off.",
+        "The English file is a full-length companion edition, not line-for-line identical to Japanese; its display-equation count is larger. Both full texts were reviewed independently for mathematical claims and compared at the level of section coverage and core propositions.",
+        "Arabic, German, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese files are abridged adaptations (roughly 170–190 lines versus roughly 660 lines in Japanese and English); omitted proofs and sections were not reviewed as translated content. A reader-facing abridgment notice was added to each.",
+        "No Thai file exists for this bundle, so Thai cannot be marked reviewed.",
+        "Mermaid source was checked statically but not rendered in a browser. A full Hugo production build and public-site verification have not been performed; no deployment was made."
+      ]
+    },
+    "post/brouwer-fixed-point-theorem-kakutani-nash-equilibrium-algebraic-topology-math/index.es.md": {
+      "source": "post/brouwer-fixed-point-theorem-kakutani-nash-equilibrium-algebraic-topology-math/index.ja.md",
+      "sourceHash": "4f277df49bb1c76cd48f8bae22814fb9cd437896c78572f12671174e17399483",
+      "translationHash": "deb5675ba9ded33c8e86c8118f180fb372a25373a043a9bb845b08b5b12df48e",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Entire extant abridged text in this locale: all present sections, formulas, stated claims, diagrams, and links; omissions relative to Japanese/English full editions are explicitly disclosed and were not reviewed as translated material. Checked statements and examples against the Japanese source and full English edition where the locale was abridged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked fixed-point, retraction, homology, Sperner labeling, equilibrium, and price/excess-demand terminology in the text present; corrected overclaiming in the coffee-fluid and hairy-ball analogies."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked theorem hypotheses, counterexamples, displayed equations and their stated conclusions, Nash/Kakutani reasoning where present, and the qualified special-case market fixed-point argument. Added a positive scale parameter to the price map and clarified zero-price excess-supply goods."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code block is present; the two Mermaid diagrams were inspected as source, but browser rendering remains pending."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked local Markdown destinations and referenced media; no broken local targets were found. Bibliographic links point to primary-source records/papers for Brouwer, Nash, Arrow–Debreu, Sperner, and Scarf; browser use was not used to verify locale rendering."
+        }
+      },
+      "summary": "Corrected the mathematical analogies, theorem attribution/interpretation, market-equilibrium scope, price-adjustment scaling, and existence-versus-convergence wording where present. Added primary-source references. This locale was reviewed only to the extent of the exact current revision recorded by its SHA-256 hash.",
+      "limitations": [
+        "This is an AI review by Codex, not human linguistic or subject-matter sign-off.",
+        "The English file is a full-length companion edition, not line-for-line identical to Japanese; its display-equation count is larger. Both full texts were reviewed independently for mathematical claims and compared at the level of section coverage and core propositions.",
+        "Arabic, German, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese files are abridged adaptations (roughly 170–190 lines versus roughly 660 lines in Japanese and English); omitted proofs and sections were not reviewed as translated content. A reader-facing abridgment notice was added to each.",
+        "No Thai file exists for this bundle, so Thai cannot be marked reviewed.",
+        "Mermaid source was checked statically but not rendered in a browser. A full Hugo production build and public-site verification have not been performed; no deployment was made."
+      ]
+    },
+    "post/brouwer-fixed-point-theorem-kakutani-nash-equilibrium-algebraic-topology-math/index.fr.md": {
+      "source": "post/brouwer-fixed-point-theorem-kakutani-nash-equilibrium-algebraic-topology-math/index.ja.md",
+      "sourceHash": "4f277df49bb1c76cd48f8bae22814fb9cd437896c78572f12671174e17399483",
+      "translationHash": "9e2ead5a79dcc098cc034c8e65dcefce4d28249eed479e5115a66de6f86f5904",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Entire extant abridged text in this locale: all present sections, formulas, stated claims, diagrams, and links; omissions relative to Japanese/English full editions are explicitly disclosed and were not reviewed as translated material. Checked statements and examples against the Japanese source and full English edition where the locale was abridged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked fixed-point, retraction, homology, Sperner labeling, equilibrium, and price/excess-demand terminology in the text present; corrected overclaiming in the coffee-fluid and hairy-ball analogies."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked theorem hypotheses, counterexamples, displayed equations and their stated conclusions, Nash/Kakutani reasoning where present, and the qualified special-case market fixed-point argument. Added a positive scale parameter to the price map and clarified zero-price excess-supply goods."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code block is present; the two Mermaid diagrams were inspected as source, but browser rendering remains pending."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked local Markdown destinations and referenced media; no broken local targets were found. Bibliographic links point to primary-source records/papers for Brouwer, Nash, Arrow–Debreu, Sperner, and Scarf; browser use was not used to verify locale rendering."
+        }
+      },
+      "summary": "Corrected the mathematical analogies, theorem attribution/interpretation, market-equilibrium scope, price-adjustment scaling, and existence-versus-convergence wording where present. Added primary-source references. This locale was reviewed only to the extent of the exact current revision recorded by its SHA-256 hash.",
+      "limitations": [
+        "This is an AI review by Codex, not human linguistic or subject-matter sign-off.",
+        "The English file is a full-length companion edition, not line-for-line identical to Japanese; its display-equation count is larger. Both full texts were reviewed independently for mathematical claims and compared at the level of section coverage and core propositions.",
+        "Arabic, German, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese files are abridged adaptations (roughly 170–190 lines versus roughly 660 lines in Japanese and English); omitted proofs and sections were not reviewed as translated content. A reader-facing abridgment notice was added to each.",
+        "No Thai file exists for this bundle, so Thai cannot be marked reviewed.",
+        "Mermaid source was checked statically but not rendered in a browser. A full Hugo production build and public-site verification have not been performed; no deployment was made."
+      ]
+    },
+    "post/brouwer-fixed-point-theorem-kakutani-nash-equilibrium-algebraic-topology-math/index.hi.md": {
+      "source": "post/brouwer-fixed-point-theorem-kakutani-nash-equilibrium-algebraic-topology-math/index.ja.md",
+      "sourceHash": "4f277df49bb1c76cd48f8bae22814fb9cd437896c78572f12671174e17399483",
+      "translationHash": "37cec1e66d1a56128881098818c9ff222914b11c14c35d385de9c74b65f972cc",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Entire extant abridged text in this locale: all present sections, formulas, stated claims, diagrams, and links; omissions relative to Japanese/English full editions are explicitly disclosed and were not reviewed as translated material. Checked statements and examples against the Japanese source and full English edition where the locale was abridged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked fixed-point, retraction, homology, Sperner labeling, equilibrium, and price/excess-demand terminology in the text present; corrected overclaiming in the coffee-fluid and hairy-ball analogies."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked theorem hypotheses, counterexamples, displayed equations and their stated conclusions, Nash/Kakutani reasoning where present, and the qualified special-case market fixed-point argument. Added a positive scale parameter to the price map and clarified zero-price excess-supply goods."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code block is present; the two Mermaid diagrams were inspected as source, but browser rendering remains pending."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked local Markdown destinations and referenced media; no broken local targets were found. Bibliographic links point to primary-source records/papers for Brouwer, Nash, Arrow–Debreu, Sperner, and Scarf; browser use was not used to verify locale rendering."
+        }
+      },
+      "summary": "Corrected the mathematical analogies, theorem attribution/interpretation, market-equilibrium scope, price-adjustment scaling, and existence-versus-convergence wording where present. Added primary-source references. This locale was reviewed only to the extent of the exact current revision recorded by its SHA-256 hash.",
+      "limitations": [
+        "This is an AI review by Codex, not human linguistic or subject-matter sign-off.",
+        "The English file is a full-length companion edition, not line-for-line identical to Japanese; its display-equation count is larger. Both full texts were reviewed independently for mathematical claims and compared at the level of section coverage and core propositions.",
+        "Arabic, German, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese files are abridged adaptations (roughly 170–190 lines versus roughly 660 lines in Japanese and English); omitted proofs and sections were not reviewed as translated content. A reader-facing abridgment notice was added to each.",
+        "No Thai file exists for this bundle, so Thai cannot be marked reviewed.",
+        "Mermaid source was checked statically but not rendered in a browser. A full Hugo production build and public-site verification have not been performed; no deployment was made."
+      ]
+    },
+    "post/brouwer-fixed-point-theorem-kakutani-nash-equilibrium-algebraic-topology-math/index.id.md": {
+      "source": "post/brouwer-fixed-point-theorem-kakutani-nash-equilibrium-algebraic-topology-math/index.ja.md",
+      "sourceHash": "4f277df49bb1c76cd48f8bae22814fb9cd437896c78572f12671174e17399483",
+      "translationHash": "2c30d96cf20491a12d88f94363316f3ff0537485c4a9821447d5d5049cac2555",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Entire extant abridged text in this locale: all present sections, formulas, stated claims, diagrams, and links; omissions relative to Japanese/English full editions are explicitly disclosed and were not reviewed as translated material. Checked statements and examples against the Japanese source and full English edition where the locale was abridged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked fixed-point, retraction, homology, Sperner labeling, equilibrium, and price/excess-demand terminology in the text present; corrected overclaiming in the coffee-fluid and hairy-ball analogies."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked theorem hypotheses, counterexamples, displayed equations and their stated conclusions, Nash/Kakutani reasoning where present, and the qualified special-case market fixed-point argument. Added a positive scale parameter to the price map and clarified zero-price excess-supply goods."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code block is present; the two Mermaid diagrams were inspected as source, but browser rendering remains pending."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked local Markdown destinations and referenced media; no broken local targets were found. Bibliographic links point to primary-source records/papers for Brouwer, Nash, Arrow–Debreu, Sperner, and Scarf; browser use was not used to verify locale rendering."
+        }
+      },
+      "summary": "Corrected the mathematical analogies, theorem attribution/interpretation, market-equilibrium scope, price-adjustment scaling, and existence-versus-convergence wording where present. Added primary-source references. This locale was reviewed only to the extent of the exact current revision recorded by its SHA-256 hash.",
+      "limitations": [
+        "This is an AI review by Codex, not human linguistic or subject-matter sign-off.",
+        "The English file is a full-length companion edition, not line-for-line identical to Japanese; its display-equation count is larger. Both full texts were reviewed independently for mathematical claims and compared at the level of section coverage and core propositions.",
+        "Arabic, German, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese files are abridged adaptations (roughly 170–190 lines versus roughly 660 lines in Japanese and English); omitted proofs and sections were not reviewed as translated content. A reader-facing abridgment notice was added to each.",
+        "No Thai file exists for this bundle, so Thai cannot be marked reviewed.",
+        "Mermaid source was checked statically but not rendered in a browser. A full Hugo production build and public-site verification have not been performed; no deployment was made."
+      ]
+    },
+    "post/brouwer-fixed-point-theorem-kakutani-nash-equilibrium-algebraic-topology-math/index.ko.md": {
+      "source": "post/brouwer-fixed-point-theorem-kakutani-nash-equilibrium-algebraic-topology-math/index.ja.md",
+      "sourceHash": "4f277df49bb1c76cd48f8bae22814fb9cd437896c78572f12671174e17399483",
+      "translationHash": "63d8b7e8fa87ac0dce0baa40027daae2d1ed515835575a0873dc07c3662f1641",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Entire extant abridged text in this locale: all present sections, formulas, stated claims, diagrams, and links; omissions relative to Japanese/English full editions are explicitly disclosed and were not reviewed as translated material. Checked statements and examples against the Japanese source and full English edition where the locale was abridged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked fixed-point, retraction, homology, Sperner labeling, equilibrium, and price/excess-demand terminology in the text present; corrected overclaiming in the coffee-fluid and hairy-ball analogies."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked theorem hypotheses, counterexamples, displayed equations and their stated conclusions, Nash/Kakutani reasoning where present, and the qualified special-case market fixed-point argument. Added a positive scale parameter to the price map and clarified zero-price excess-supply goods."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code block is present; the two Mermaid diagrams were inspected as source, but browser rendering remains pending."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked local Markdown destinations and referenced media; no broken local targets were found. Bibliographic links point to primary-source records/papers for Brouwer, Nash, Arrow–Debreu, Sperner, and Scarf; browser use was not used to verify locale rendering."
+        }
+      },
+      "summary": "Corrected the mathematical analogies, theorem attribution/interpretation, market-equilibrium scope, price-adjustment scaling, and existence-versus-convergence wording where present. Added primary-source references. This locale was reviewed only to the extent of the exact current revision recorded by its SHA-256 hash.",
+      "limitations": [
+        "This is an AI review by Codex, not human linguistic or subject-matter sign-off.",
+        "The English file is a full-length companion edition, not line-for-line identical to Japanese; its display-equation count is larger. Both full texts were reviewed independently for mathematical claims and compared at the level of section coverage and core propositions.",
+        "Arabic, German, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese files are abridged adaptations (roughly 170–190 lines versus roughly 660 lines in Japanese and English); omitted proofs and sections were not reviewed as translated content. A reader-facing abridgment notice was added to each.",
+        "No Thai file exists for this bundle, so Thai cannot be marked reviewed.",
+        "Mermaid source was checked statically but not rendered in a browser. A full Hugo production build and public-site verification have not been performed; no deployment was made."
+      ]
+    },
+    "post/brouwer-fixed-point-theorem-kakutani-nash-equilibrium-algebraic-topology-math/index.pt.md": {
+      "source": "post/brouwer-fixed-point-theorem-kakutani-nash-equilibrium-algebraic-topology-math/index.ja.md",
+      "sourceHash": "4f277df49bb1c76cd48f8bae22814fb9cd437896c78572f12671174e17399483",
+      "translationHash": "208e7e57935659a905623624d685bb0951a3005647a75f291adee82759f6ef63",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Entire extant abridged text in this locale: all present sections, formulas, stated claims, diagrams, and links; omissions relative to Japanese/English full editions are explicitly disclosed and were not reviewed as translated material. Checked statements and examples against the Japanese source and full English edition where the locale was abridged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked fixed-point, retraction, homology, Sperner labeling, equilibrium, and price/excess-demand terminology in the text present; corrected overclaiming in the coffee-fluid and hairy-ball analogies."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked theorem hypotheses, counterexamples, displayed equations and their stated conclusions, Nash/Kakutani reasoning where present, and the qualified special-case market fixed-point argument. Added a positive scale parameter to the price map and clarified zero-price excess-supply goods."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code block is present; the two Mermaid diagrams were inspected as source, but browser rendering remains pending."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked local Markdown destinations and referenced media; no broken local targets were found. Bibliographic links point to primary-source records/papers for Brouwer, Nash, Arrow–Debreu, Sperner, and Scarf; browser use was not used to verify locale rendering."
+        }
+      },
+      "summary": "Corrected the mathematical analogies, theorem attribution/interpretation, market-equilibrium scope, price-adjustment scaling, and existence-versus-convergence wording where present. Added primary-source references. This locale was reviewed only to the extent of the exact current revision recorded by its SHA-256 hash.",
+      "limitations": [
+        "This is an AI review by Codex, not human linguistic or subject-matter sign-off.",
+        "The English file is a full-length companion edition, not line-for-line identical to Japanese; its display-equation count is larger. Both full texts were reviewed independently for mathematical claims and compared at the level of section coverage and core propositions.",
+        "Arabic, German, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese files are abridged adaptations (roughly 170–190 lines versus roughly 660 lines in Japanese and English); omitted proofs and sections were not reviewed as translated content. A reader-facing abridgment notice was added to each.",
+        "No Thai file exists for this bundle, so Thai cannot be marked reviewed.",
+        "Mermaid source was checked statically but not rendered in a browser. A full Hugo production build and public-site verification have not been performed; no deployment was made."
+      ]
+    },
+    "post/brouwer-fixed-point-theorem-kakutani-nash-equilibrium-algebraic-topology-math/index.ru.md": {
+      "source": "post/brouwer-fixed-point-theorem-kakutani-nash-equilibrium-algebraic-topology-math/index.ja.md",
+      "sourceHash": "4f277df49bb1c76cd48f8bae22814fb9cd437896c78572f12671174e17399483",
+      "translationHash": "2602c5b8baac30277b6ab3d21148755d366e7c7c852fde76743c0d0bb45ba904",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Entire extant abridged text in this locale: all present sections, formulas, stated claims, diagrams, and links; omissions relative to Japanese/English full editions are explicitly disclosed and were not reviewed as translated material. Checked statements and examples against the Japanese source and full English edition where the locale was abridged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked fixed-point, retraction, homology, Sperner labeling, equilibrium, and price/excess-demand terminology in the text present; corrected overclaiming in the coffee-fluid and hairy-ball analogies."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked theorem hypotheses, counterexamples, displayed equations and their stated conclusions, Nash/Kakutani reasoning where present, and the qualified special-case market fixed-point argument. Added a positive scale parameter to the price map and clarified zero-price excess-supply goods."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code block is present; the two Mermaid diagrams were inspected as source, but browser rendering remains pending."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked local Markdown destinations and referenced media; no broken local targets were found. Bibliographic links point to primary-source records/papers for Brouwer, Nash, Arrow–Debreu, Sperner, and Scarf; browser use was not used to verify locale rendering."
+        }
+      },
+      "summary": "Corrected the mathematical analogies, theorem attribution/interpretation, market-equilibrium scope, price-adjustment scaling, and existence-versus-convergence wording where present. Added primary-source references. This locale was reviewed only to the extent of the exact current revision recorded by its SHA-256 hash.",
+      "limitations": [
+        "This is an AI review by Codex, not human linguistic or subject-matter sign-off.",
+        "The English file is a full-length companion edition, not line-for-line identical to Japanese; its display-equation count is larger. Both full texts were reviewed independently for mathematical claims and compared at the level of section coverage and core propositions.",
+        "Arabic, German, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese files are abridged adaptations (roughly 170–190 lines versus roughly 660 lines in Japanese and English); omitted proofs and sections were not reviewed as translated content. A reader-facing abridgment notice was added to each.",
+        "No Thai file exists for this bundle, so Thai cannot be marked reviewed.",
+        "Mermaid source was checked statically but not rendered in a browser. A full Hugo production build and public-site verification have not been performed; no deployment was made."
+      ]
+    },
+    "post/brouwer-fixed-point-theorem-kakutani-nash-equilibrium-algebraic-topology-math/index.zh-cn.md": {
+      "source": "post/brouwer-fixed-point-theorem-kakutani-nash-equilibrium-algebraic-topology-math/index.ja.md",
+      "sourceHash": "4f277df49bb1c76cd48f8bae22814fb9cd437896c78572f12671174e17399483",
+      "translationHash": "affd72920eb96e9ab71bf2d05e84b4d9250e53f05e7c873a7a6c2709876c5f16",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Entire extant abridged text in this locale: all present sections, formulas, stated claims, diagrams, and links; omissions relative to Japanese/English full editions are explicitly disclosed and were not reviewed as translated material. Checked statements and examples against the Japanese source and full English edition where the locale was abridged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked fixed-point, retraction, homology, Sperner labeling, equilibrium, and price/excess-demand terminology in the text present; corrected overclaiming in the coffee-fluid and hairy-ball analogies."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked theorem hypotheses, counterexamples, displayed equations and their stated conclusions, Nash/Kakutani reasoning where present, and the qualified special-case market fixed-point argument. Added a positive scale parameter to the price map and clarified zero-price excess-supply goods."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code block is present; the two Mermaid diagrams were inspected as source, but browser rendering remains pending."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked local Markdown destinations and referenced media; no broken local targets were found. Bibliographic links point to primary-source records/papers for Brouwer, Nash, Arrow–Debreu, Sperner, and Scarf; browser use was not used to verify locale rendering."
+        }
+      },
+      "summary": "Corrected the mathematical analogies, theorem attribution/interpretation, market-equilibrium scope, price-adjustment scaling, and existence-versus-convergence wording where present. Added primary-source references. This locale was reviewed only to the extent of the exact current revision recorded by its SHA-256 hash.",
+      "limitations": [
+        "This is an AI review by Codex, not human linguistic or subject-matter sign-off.",
+        "The English file is a full-length companion edition, not line-for-line identical to Japanese; its display-equation count is larger. Both full texts were reviewed independently for mathematical claims and compared at the level of section coverage and core propositions.",
+        "Arabic, German, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese files are abridged adaptations (roughly 170–190 lines versus roughly 660 lines in Japanese and English); omitted proofs and sections were not reviewed as translated content. A reader-facing abridgment notice was added to each.",
+        "No Thai file exists for this bundle, so Thai cannot be marked reviewed.",
+        "Mermaid source was checked statically but not rendered in a browser. A full Hugo production build and public-site verification have not been performed; no deployment was made."
+      ]
+    },
+    "post/brouwer-fixed-point-theorem-kakutani-nash-equilibrium-algebraic-topology-math/index.zh-tw.md": {
+      "source": "post/brouwer-fixed-point-theorem-kakutani-nash-equilibrium-algebraic-topology-math/index.ja.md",
+      "sourceHash": "4f277df49bb1c76cd48f8bae22814fb9cd437896c78572f12671174e17399483",
+      "translationHash": "1254fa49a5d98bedb28cfeefb8d3225e790fe3a082bbf4f5d0b83bb341508ef0",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Entire extant abridged text in this locale: all present sections, formulas, stated claims, diagrams, and links; omissions relative to Japanese/English full editions are explicitly disclosed and were not reviewed as translated material. Checked statements and examples against the Japanese source and full English edition where the locale was abridged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked fixed-point, retraction, homology, Sperner labeling, equilibrium, and price/excess-demand terminology in the text present; corrected overclaiming in the coffee-fluid and hairy-ball analogies."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked theorem hypotheses, counterexamples, displayed equations and their stated conclusions, Nash/Kakutani reasoning where present, and the qualified special-case market fixed-point argument. Added a positive scale parameter to the price map and clarified zero-price excess-supply goods."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code block is present; the two Mermaid diagrams were inspected as source, but browser rendering remains pending."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked local Markdown destinations and referenced media; no broken local targets were found. Bibliographic links point to primary-source records/papers for Brouwer, Nash, Arrow–Debreu, Sperner, and Scarf; browser use was not used to verify locale rendering."
+        }
+      },
+      "summary": "Corrected the mathematical analogies, theorem attribution/interpretation, market-equilibrium scope, price-adjustment scaling, and existence-versus-convergence wording where present. Added primary-source references. This locale was reviewed only to the extent of the exact current revision recorded by its SHA-256 hash.",
+      "limitations": [
+        "This is an AI review by Codex, not human linguistic or subject-matter sign-off.",
+        "The English file is a full-length companion edition, not line-for-line identical to Japanese; its display-equation count is larger. Both full texts were reviewed independently for mathematical claims and compared at the level of section coverage and core propositions.",
+        "Arabic, German, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese files are abridged adaptations (roughly 170–190 lines versus roughly 660 lines in Japanese and English); omitted proofs and sections were not reviewed as translated content. A reader-facing abridgment notice was added to each.",
+        "No Thai file exists for this bundle, so Thai cannot be marked reviewed.",
+        "Mermaid source was checked statically but not rendered in a browser. A full Hugo production build and public-site verification have not been performed; no deployment was made."
+      ]
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/emperor-of-japan-history-tenno-symbolic-system/index.ko.md": {
+      "source": "post/emperor-of-japan-history-tenno-symbolic-system/index.md",
+      "sourceHash": "6323c795c463b4523917384e90bf687a8a384230a5e6f71207a8808efdfadbaf",
+      "translationHash": "9486a8b705cc53813088e6f8908f8b5142ec8d61b5ff4f36f993e69513ceb410",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all Korean prose with the Japanese source, including all seven sections, frontmatter, quoted passages and conclusion. Corrected the approximate 1,500-year statement, official-status addition, and the conclusion phrase that confused seasonal rites with a shrine."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked personal and place names, ritual and constitutional terminology, headings and tables. Corrected 대상제/대상궁, Kōshitsu-related terminology was not applicable in this locale, the 126-reign wording, Hozumi Yatsuka’s patriarchal theory term, the publication-ban term, mixed-script headings/title, Empress Emerita wording, and Korean name/spelling errors."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared dates, quantities and regnal counts throughout, including about 1,500 years, eight million deities, 8 women across 10 reigns, 100만-scale guerrilla estimate, 126 reigns, and around 200 years. No formula is present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all 12 fenced blocks. All seven Mermaid diagrams preserve source edge topology; five fixed-width outlines/tables were reviewed. Both versions have 42 headings and Markdown tables with matching row counts (10 and 5, including headers). No executable code is present."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither the Japanese source nor Korean translation contains external URLs or internal Markdown link targets."
+        }
+      },
+      "summary": "Full Korean source-to-translation review completed against the exact revisions recorded here. Corrected meaning, terminology, count, transcription and mixed-script discrepancies; checked the full article, diagrams, tables and link targets.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Korean-language editor has not verified idiom and register.",
+        "Historical assertions and quotations were compared against the Japanese source but not independently verified against cited primary or secondary references.",
+        "Five other translations of this article remain unreviewed.",
+        "The site has not been published; post-publication verification remains pending."
+      ]
+    }
+  }
+}

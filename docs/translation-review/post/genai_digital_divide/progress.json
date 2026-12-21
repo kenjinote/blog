@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "article": "post/genai_digital_divide",
+  "status": "scope_incomplete",
+  "reviewedAt": "2026-12-19",
+  "reviewer": "Codex (AI)",
+  "reviewedScope": "Section 3 only: empirical productivity findings, illustrative equation, and conclusions; Japanese source plus 12 translations.",
+  "pending": [
+    "Review all other sections, claims, figures, hardware estimates, and references against the source.",
+    "Arrange human/native-speaker checks.",
+    "Run full-site, live deployment, and browser/editor checks."
+  ],
+  "translationHashes": {
+    "post/genai_digital_divide/index.ar.md": "49520e3569dbc7ce4ae781fcb4e19716f0eae01991744a6cfb4d5cafa3d38c16",
+    "post/genai_digital_divide/index.de.md": "15302f33abc3bfd61df4a5f45896eb18b2cb2e73da9d1a6009faf3c58ee3e979",
+    "post/genai_digital_divide/index.en.md": "00d1167822842b75f600bef58a0dbf9b155efe82fa62837c5761f2ef828a7d32",
+    "post/genai_digital_divide/index.es.md": "f0f5cd05c4c29d4a50753e89af9d5252219c8c7d772d2f5cb54a44afb053b636",
+    "post/genai_digital_divide/index.fr.md": "9020c483ffd20fd7e9f5f880307aaa7e2ad995681a9c6f1935fac4ac2c482998",
+    "post/genai_digital_divide/index.hi.md": "a18b06909fef61aa312f46c37eee0e7d1c69ee96bc0ca6b099ce7a7a171a3527",
+    "post/genai_digital_divide/index.id.md": "6a1e74a1ec78bacca80313900e64dca1501daa34db71e22ffd2ad88fdac3e408",
+    "post/genai_digital_divide/index.ko.md": "c21595b3cfa58a82f3f1d3752fabae2f3ff9b11ef151d3b30093a418f6a5d7a8",
+    "post/genai_digital_divide/index.pt.md": "907aa301c9374a6f871c4185b54c050d772fe5bde060349be12a9ea645a257d2",
+    "post/genai_digital_divide/index.ru.md": "8222332404db7967616a57118fe89580bb573087ef6e4eff2d8b4387c8ce6b83",
+    "post/genai_digital_divide/index.zh-cn.md": "2cd716d3573b86deeb44057043f2e908ec5a9db681a75cdf5171136ff41ca6af",
+    "post/genai_digital_divide/index.zh-tw.md": "1bd520266ab27fb900bef4c1ffdd74b528aa13946e1cd0be4c27358a5e1f176a"
+  },
+  "sourceHash": "361cc1c7e78ea1e5427919997fa35166ed4984b26f0642bf8510dbbdcf9260e7",
+  "buildVerification": {
+    "tool": "Hugo 0.139.0 extended",
+    "result": "passed",
+    "scope": "Isolated article build; 12 translation routes rendered and each included both empirical-study citations as links."
+  }
+}

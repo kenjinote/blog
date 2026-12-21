@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/c-language-pointers-memory-management-stack-heap/index.ar.md": {
+      "source": "post/c-language-pointers-memory-management-stack-heap/index.md",
+      "sourceHash": "21340bb36734d6aa8c04feadb3fbb830e90180d62a5a5ad4d2734cc7692ad6ca",
+      "translationHash": "271e3376e3f3535289c3acc629d247e0098a688a81b9a733cb26bc903c4d16bc",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "照合対象の全本文・見出し・表を日本語原文と比較。章構成と主要説明を確認。韓国語版は日本語本文が残っていたため、本文全体を韓国語化してから再照合。原文自体の技術内容を独立に再検証したものではない。 Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ポインター、アドレス、スタック／ヒープ、間接参照、動的割り当て、メモリリーク、ダングリングポインター、関数ポインター、二重ポインターの用語を照合。仏語のDangling Pointerをwild pointer相当からpointeur pendantへ修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "全3個のディスプレイ数式を確認。2^32/2^64の値、バイト数、4 GB/16 EB表記、ポインター算術の式を比較し、翻訳間の定数・式の欠落なし。原文のGB/EB単位表記そのものの技術的適否は独立監査していない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "10個のコード／Mermaidブロックを確認（Mermaid 2個、C 8個）。各言語でブロック数・種類を確認し、Cコードはコメントと文字列リテラルを除く構造が原文と一致。コードは静的比較のみで実行していない。図のブラウザー描画確認はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "原文のRust記事とオブジェクト指向記事への内部リンクを各翻訳に対応づけ、全12言語でローカライズされた両リンクを整備。ヒンディー語には欠けていたRustリンクも追加。各リンク先は現行public出力に存在することを確認。変更した記事自体は再ビルド／公開していない。"
+        }
+      },
+      "summary": "記事全体を日本語原文と照合。特に韓国語本文の未翻訳を修正し、仏語のDangling Pointer用語・コード注釈を修正、全言語に対応する内部リンクを整備。構造・数式・コードを静的に確認した。 Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "レビュー担当はCodex (AI)。ネイティブ話者による校閲は未実施。",
+        "原文側の主張（配列名の説明、GB/EB単位など）について独立した専門的ファクトチェックは未実施。原文と異なる内容を翻訳だけに加えない方針で照合。",
+        "Cコードは実行しておらず、Mermaid図のブラウザー描画も確認していない。変更後の記事を再ビルドしていない。",
+        "変更は未公開。公開後の実URL・描画確認は未実施で、公開後に必要。"
+      ]
+    },
+    "post/c-language-pointers-memory-management-stack-heap/index.de.md": {
+      "source": "post/c-language-pointers-memory-management-stack-heap/index.md",
+      "sourceHash": "21340bb36734d6aa8c04feadb3fbb830e90180d62a5a5ad4d2734cc7692ad6ca",
+      "translationHash": "a2f32cf338b5413ed342f01214b8a3595d4d213ee50b525d0d5c3a19c15ff553",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "照合対象の全本文・見出し・表を日本語原文と比較。章構成と主要説明を確認。韓国語版は日本語本文が残っていたため、本文全体を韓国語化してから再照合。原文自体の技術内容を独立に再検証したものではない。 Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ポインター、アドレス、スタック／ヒープ、間接参照、動的割り当て、メモリリーク、ダングリングポインター、関数ポインター、二重ポインターの用語を照合。仏語のDangling Pointerをwild pointer相当からpointeur pendantへ修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "全3個のディスプレイ数式を確認。2^32/2^64の値、バイト数、4 GB/16 EB表記、ポインター算術の式を比較し、翻訳間の定数・式の欠落なし。原文のGB/EB単位表記そのものの技術的適否は独立監査していない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "10個のコード／Mermaidブロックを確認（Mermaid 2個、C 8個）。各言語でブロック数・種類を確認し、Cコードはコメントと文字列リテラルを除く構造が原文と一致。コードは静的比較のみで実行していない。図のブラウザー描画確認はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "原文のRust記事とオブジェクト指向記事への内部リンクを各翻訳に対応づけ、全12言語でローカライズされた両リンクを整備。ヒンディー語には欠けていたRustリンクも追加。各リンク先は現行public出力に存在することを確認。変更した記事自体は再ビルド／公開していない。"
+        }
+      },
+      "summary": "記事全体を日本語原文と照合。特に韓国語本文の未翻訳を修正し、仏語のDangling Pointer用語・コード注釈を修正、全言語に対応する内部リンクを整備。構造・数式・コードを静的に確認した。 Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "レビュー担当はCodex (AI)。ネイティブ話者による校閲は未実施。",
+        "原文側の主張（配列名の説明、GB/EB単位など）について独立した専門的ファクトチェックは未実施。原文と異なる内容を翻訳だけに加えない方針で照合。",
+        "Cコードは実行しておらず、Mermaid図のブラウザー描画も確認していない。変更後の記事を再ビルドしていない。",
+        "変更は未公開。公開後の実URL・描画確認は未実施で、公開後に必要。"
+      ]
+    },
+    "post/c-language-pointers-memory-management-stack-heap/index.en.md": {
+      "source": "post/c-language-pointers-memory-management-stack-heap/index.md",
+      "sourceHash": "21340bb36734d6aa8c04feadb3fbb830e90180d62a5a5ad4d2734cc7692ad6ca",
+      "translationHash": "f38cb7d160b93b6931bc8f0597fac9c41a7057ad25b677ad3fbd2c632a728519",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "照合対象の全本文・見出し・表を日本語原文と比較。章構成と主要説明を確認。韓国語版は日本語本文が残っていたため、本文全体を韓国語化してから再照合。原文自体の技術内容を独立に再検証したものではない。 Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ポインター、アドレス、スタック／ヒープ、間接参照、動的割り当て、メモリリーク、ダングリングポインター、関数ポインター、二重ポインターの用語を照合。仏語のDangling Pointerをwild pointer相当からpointeur pendantへ修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "全3個のディスプレイ数式を確認。2^32/2^64の値、バイト数、4 GB/16 EB表記、ポインター算術の式を比較し、翻訳間の定数・式の欠落なし。原文のGB/EB単位表記そのものの技術的適否は独立監査していない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "10個のコード／Mermaidブロックを確認（Mermaid 2個、C 8個）。各言語でブロック数・種類を確認し、Cコードはコメントと文字列リテラルを除く構造が原文と一致。コードは静的比較のみで実行していない。図のブラウザー描画確認はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "原文のRust記事とオブジェクト指向記事への内部リンクを各翻訳に対応づけ、全12言語でローカライズされた両リンクを整備。ヒンディー語には欠けていたRustリンクも追加。各リンク先は現行public出力に存在することを確認。変更した記事自体は再ビルド／公開していない。"
+        }
+      },
+      "summary": "記事全体を日本語原文と照合。特に韓国語本文の未翻訳を修正し、仏語のDangling Pointer用語・コード注釈を修正、全言語に対応する内部リンクを整備。構造・数式・コードを静的に確認した。 Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "レビュー担当はCodex (AI)。ネイティブ話者による校閲は未実施。",
+        "原文側の主張（配列名の説明、GB/EB単位など）について独立した専門的ファクトチェックは未実施。原文と異なる内容を翻訳だけに加えない方針で照合。",
+        "Cコードは実行しておらず、Mermaid図のブラウザー描画も確認していない。変更後の記事を再ビルドしていない。",
+        "変更は未公開。公開後の実URL・描画確認は未実施で、公開後に必要。"
+      ]
+    },
+    "post/c-language-pointers-memory-management-stack-heap/index.es.md": {
+      "source": "post/c-language-pointers-memory-management-stack-heap/index.md",
+      "sourceHash": "21340bb36734d6aa8c04feadb3fbb830e90180d62a5a5ad4d2734cc7692ad6ca",
+      "translationHash": "8e3b32f933b7141ffbed68029072b82d792aac9fe11dcadd99d67063b7b5efbe",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "照合対象の全本文・見出し・表を日本語原文と比較。章構成と主要説明を確認。韓国語版は日本語本文が残っていたため、本文全体を韓国語化してから再照合。原文自体の技術内容を独立に再検証したものではない。 Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ポインター、アドレス、スタック／ヒープ、間接参照、動的割り当て、メモリリーク、ダングリングポインター、関数ポインター、二重ポインターの用語を照合。仏語のDangling Pointerをwild pointer相当からpointeur pendantへ修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "全3個のディスプレイ数式を確認。2^32/2^64の値、バイト数、4 GB/16 EB表記、ポインター算術の式を比較し、翻訳間の定数・式の欠落なし。原文のGB/EB単位表記そのものの技術的適否は独立監査していない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "10個のコード／Mermaidブロックを確認（Mermaid 2個、C 8個）。各言語でブロック数・種類を確認し、Cコードはコメントと文字列リテラルを除く構造が原文と一致。コードは静的比較のみで実行していない。図のブラウザー描画確認はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "原文のRust記事とオブジェクト指向記事への内部リンクを各翻訳に対応づけ、全12言語でローカライズされた両リンクを整備。ヒンディー語には欠けていたRustリンクも追加。各リンク先は現行public出力に存在することを確認。変更した記事自体は再ビルド／公開していない。"
+        }
+      },
+      "summary": "記事全体を日本語原文と照合。特に韓国語本文の未翻訳を修正し、仏語のDangling Pointer用語・コード注釈を修正、全言語に対応する内部リンクを整備。構造・数式・コードを静的に確認した。 Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "レビュー担当はCodex (AI)。ネイティブ話者による校閲は未実施。",
+        "原文側の主張（配列名の説明、GB/EB単位など）について独立した専門的ファクトチェックは未実施。原文と異なる内容を翻訳だけに加えない方針で照合。",
+        "Cコードは実行しておらず、Mermaid図のブラウザー描画も確認していない。変更後の記事を再ビルドしていない。",
+        "変更は未公開。公開後の実URL・描画確認は未実施で、公開後に必要。"
+      ]
+    },
+    "post/c-language-pointers-memory-management-stack-heap/index.fr.md": {
+      "source": "post/c-language-pointers-memory-management-stack-heap/index.md",
+      "sourceHash": "21340bb36734d6aa8c04feadb3fbb830e90180d62a5a5ad4d2734cc7692ad6ca",
+      "translationHash": "4cef7135647f5ed2313eb9367701ba67e258dbd9fe79e2298a2979e12ae4bb9b",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "照合対象の全本文・見出し・表を日本語原文と比較。章構成と主要説明を確認。韓国語版は日本語本文が残っていたため、本文全体を韓国語化してから再照合。原文自体の技術内容を独立に再検証したものではない。 Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ポインター、アドレス、スタック／ヒープ、間接参照、動的割り当て、メモリリーク、ダングリングポインター、関数ポインター、二重ポインターの用語を照合。仏語のDangling Pointerをwild pointer相当からpointeur pendantへ修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "全3個のディスプレイ数式を確認。2^32/2^64の値、バイト数、4 GB/16 EB表記、ポインター算術の式を比較し、翻訳間の定数・式の欠落なし。原文のGB/EB単位表記そのものの技術的適否は独立監査していない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "10個のコード／Mermaidブロックを確認（Mermaid 2個、C 8個）。各言語でブロック数・種類を確認し、Cコードはコメントと文字列リテラルを除く構造が原文と一致。コードは静的比較のみで実行していない。図のブラウザー描画確認はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "原文のRust記事とオブジェクト指向記事への内部リンクを各翻訳に対応づけ、全12言語でローカライズされた両リンクを整備。ヒンディー語には欠けていたRustリンクも追加。各リンク先は現行public出力に存在することを確認。変更した記事自体は再ビルド／公開していない。"
+        }
+      },
+      "summary": "記事全体を日本語原文と照合。特に韓国語本文の未翻訳を修正し、仏語のDangling Pointer用語・コード注釈を修正、全言語に対応する内部リンクを整備。構造・数式・コードを静的に確認した。 Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "レビュー担当はCodex (AI)。ネイティブ話者による校閲は未実施。",
+        "原文側の主張（配列名の説明、GB/EB単位など）について独立した専門的ファクトチェックは未実施。原文と異なる内容を翻訳だけに加えない方針で照合。",
+        "Cコードは実行しておらず、Mermaid図のブラウザー描画も確認していない。変更後の記事を再ビルドしていない。",
+        "変更は未公開。公開後の実URL・描画確認は未実施で、公開後に必要。"
+      ]
+    },
+    "post/c-language-pointers-memory-management-stack-heap/index.hi.md": {
+      "source": "post/c-language-pointers-memory-management-stack-heap/index.md",
+      "sourceHash": "21340bb36734d6aa8c04feadb3fbb830e90180d62a5a5ad4d2734cc7692ad6ca",
+      "translationHash": "80972b0bc30f464e08183b4b156806806768915b7554a1eacd37b463b4471360",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "照合対象の全本文・見出し・表を日本語原文と比較。章構成と主要説明を確認。韓国語版は日本語本文が残っていたため、本文全体を韓国語化してから再照合。原文自体の技術内容を独立に再検証したものではない。 Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ポインター、アドレス、スタック／ヒープ、間接参照、動的割り当て、メモリリーク、ダングリングポインター、関数ポインター、二重ポインターの用語を照合。仏語のDangling Pointerをwild pointer相当からpointeur pendantへ修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "全3個のディスプレイ数式を確認。2^32/2^64の値、バイト数、4 GB/16 EB表記、ポインター算術の式を比較し、翻訳間の定数・式の欠落なし。原文のGB/EB単位表記そのものの技術的適否は独立監査していない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "10個のコード／Mermaidブロックを確認（Mermaid 2個、C 8個）。各言語でブロック数・種類を確認し、Cコードはコメントと文字列リテラルを除く構造が原文と一致。コードは静的比較のみで実行していない。図のブラウザー描画確認はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "原文のRust記事とオブジェクト指向記事への内部リンクを各翻訳に対応づけ、全12言語でローカライズされた両リンクを整備。ヒンディー語には欠けていたRustリンクも追加。各リンク先は現行public出力に存在することを確認。変更した記事自体は再ビルド／公開していない。"
+        }
+      },
+      "summary": "記事全体を日本語原文と照合。特に韓国語本文の未翻訳を修正し、仏語のDangling Pointer用語・コード注釈を修正、全言語に対応する内部リンクを整備。構造・数式・コードを静的に確認した。 Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "レビュー担当はCodex (AI)。ネイティブ話者による校閲は未実施。",
+        "原文側の主張（配列名の説明、GB/EB単位など）について独立した専門的ファクトチェックは未実施。原文と異なる内容を翻訳だけに加えない方針で照合。",
+        "Cコードは実行しておらず、Mermaid図のブラウザー描画も確認していない。変更後の記事を再ビルドしていない。",
+        "変更は未公開。公開後の実URL・描画確認は未実施で、公開後に必要。"
+      ]
+    },
+    "post/c-language-pointers-memory-management-stack-heap/index.id.md": {
+      "source": "post/c-language-pointers-memory-management-stack-heap/index.md",
+      "sourceHash": "21340bb36734d6aa8c04feadb3fbb830e90180d62a5a5ad4d2734cc7692ad6ca",
+      "translationHash": "e3d72a497af040822f0dba0ae57aa3837172ac3b6876168fe7fd86866dde86e2",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "照合対象の全本文・見出し・表を日本語原文と比較。章構成と主要説明を確認。韓国語版は日本語本文が残っていたため、本文全体を韓国語化してから再照合。原文自体の技術内容を独立に再検証したものではない。 Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ポインター、アドレス、スタック／ヒープ、間接参照、動的割り当て、メモリリーク、ダングリングポインター、関数ポインター、二重ポインターの用語を照合。仏語のDangling Pointerをwild pointer相当からpointeur pendantへ修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "全3個のディスプレイ数式を確認。2^32/2^64の値、バイト数、4 GB/16 EB表記、ポインター算術の式を比較し、翻訳間の定数・式の欠落なし。原文のGB/EB単位表記そのものの技術的適否は独立監査していない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "10個のコード／Mermaidブロックを確認（Mermaid 2個、C 8個）。各言語でブロック数・種類を確認し、Cコードはコメントと文字列リテラルを除く構造が原文と一致。コードは静的比較のみで実行していない。図のブラウザー描画確認はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "原文のRust記事とオブジェクト指向記事への内部リンクを各翻訳に対応づけ、全12言語でローカライズされた両リンクを整備。ヒンディー語には欠けていたRustリンクも追加。各リンク先は現行public出力に存在することを確認。変更した記事自体は再ビルド／公開していない。"
+        }
+      },
+      "summary": "記事全体を日本語原文と照合。特に韓国語本文の未翻訳を修正し、仏語のDangling Pointer用語・コード注釈を修正、全言語に対応する内部リンクを整備。構造・数式・コードを静的に確認した。 Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "レビュー担当はCodex (AI)。ネイティブ話者による校閲は未実施。",
+        "原文側の主張（配列名の説明、GB/EB単位など）について独立した専門的ファクトチェックは未実施。原文と異なる内容を翻訳だけに加えない方針で照合。",
+        "Cコードは実行しておらず、Mermaid図のブラウザー描画も確認していない。変更後の記事を再ビルドしていない。",
+        "変更は未公開。公開後の実URL・描画確認は未実施で、公開後に必要。"
+      ]
+    },
+    "post/c-language-pointers-memory-management-stack-heap/index.ko.md": {
+      "source": "post/c-language-pointers-memory-management-stack-heap/index.md",
+      "sourceHash": "21340bb36734d6aa8c04feadb3fbb830e90180d62a5a5ad4d2734cc7692ad6ca",
+      "translationHash": "2a4840f8b4877987d8b0eab9df372341d8e798810f6b42caa08565d981729deb",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "照合対象の全本文・見出し・表を日本語原文と比較。章構成と主要説明を確認。韓国語版は日本語本文が残っていたため、本文全体を韓国語化してから再照合。原文自体の技術内容を独立に再検証したものではない。 Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ポインター、アドレス、スタック／ヒープ、間接参照、動的割り当て、メモリリーク、ダングリングポインター、関数ポインター、二重ポインターの用語を照合。仏語のDangling Pointerをwild pointer相当からpointeur pendantへ修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "全3個のディスプレイ数式を確認。2^32/2^64の値、バイト数、4 GB/16 EB表記、ポインター算術の式を比較し、翻訳間の定数・式の欠落なし。原文のGB/EB単位表記そのものの技術的適否は独立監査していない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "10個のコード／Mermaidブロックを確認（Mermaid 2個、C 8個）。各言語でブロック数・種類を確認し、Cコードはコメントと文字列リテラルを除く構造が原文と一致。コードは静的比較のみで実行していない。図のブラウザー描画確認はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "原文のRust記事とオブジェクト指向記事への内部リンクを各翻訳に対応づけ、全12言語でローカライズされた両リンクを整備。ヒンディー語には欠けていたRustリンクも追加。各リンク先は現行public出力に存在することを確認。変更した記事自体は再ビルド／公開していない。"
+        }
+      },
+      "summary": "記事全体を日本語原文と照合。特に韓国語本文の未翻訳を修正し、仏語のDangling Pointer用語・コード注釈を修正、全言語に対応する内部リンクを整備。構造・数式・コードを静的に確認した。 Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "レビュー担当はCodex (AI)。ネイティブ話者による校閲は未実施。",
+        "原文側の主張（配列名の説明、GB/EB単位など）について独立した専門的ファクトチェックは未実施。原文と異なる内容を翻訳だけに加えない方針で照合。",
+        "Cコードは実行しておらず、Mermaid図のブラウザー描画も確認していない。変更後の記事を再ビルドしていない。",
+        "変更は未公開。公開後の実URL・描画確認は未実施で、公開後に必要。"
+      ]
+    },
+    "post/c-language-pointers-memory-management-stack-heap/index.pt.md": {
+      "source": "post/c-language-pointers-memory-management-stack-heap/index.md",
+      "sourceHash": "21340bb36734d6aa8c04feadb3fbb830e90180d62a5a5ad4d2734cc7692ad6ca",
+      "translationHash": "5450924c440ec1a63fd0b70ab4af1e3439262b4137baa9b902b152b50bc21d5b",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "照合対象の全本文・見出し・表を日本語原文と比較。章構成と主要説明を確認。韓国語版は日本語本文が残っていたため、本文全体を韓国語化してから再照合。原文自体の技術内容を独立に再検証したものではない。 Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ポインター、アドレス、スタック／ヒープ、間接参照、動的割り当て、メモリリーク、ダングリングポインター、関数ポインター、二重ポインターの用語を照合。仏語のDangling Pointerをwild pointer相当からpointeur pendantへ修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "全3個のディスプレイ数式を確認。2^32/2^64の値、バイト数、4 GB/16 EB表記、ポインター算術の式を比較し、翻訳間の定数・式の欠落なし。原文のGB/EB単位表記そのものの技術的適否は独立監査していない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "10個のコード／Mermaidブロックを確認（Mermaid 2個、C 8個）。各言語でブロック数・種類を確認し、Cコードはコメントと文字列リテラルを除く構造が原文と一致。コードは静的比較のみで実行していない。図のブラウザー描画確認はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "原文のRust記事とオブジェクト指向記事への内部リンクを各翻訳に対応づけ、全12言語でローカライズされた両リンクを整備。ヒンディー語には欠けていたRustリンクも追加。各リンク先は現行public出力に存在することを確認。変更した記事自体は再ビルド／公開していない。"
+        }
+      },
+      "summary": "記事全体を日本語原文と照合。特に韓国語本文の未翻訳を修正し、仏語のDangling Pointer用語・コード注釈を修正、全言語に対応する内部リンクを整備。構造・数式・コードを静的に確認した。 Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "レビュー担当はCodex (AI)。ネイティブ話者による校閲は未実施。",
+        "原文側の主張（配列名の説明、GB/EB単位など）について独立した専門的ファクトチェックは未実施。原文と異なる内容を翻訳だけに加えない方針で照合。",
+        "Cコードは実行しておらず、Mermaid図のブラウザー描画も確認していない。変更後の記事を再ビルドしていない。",
+        "変更は未公開。公開後の実URL・描画確認は未実施で、公開後に必要。"
+      ]
+    },
+    "post/c-language-pointers-memory-management-stack-heap/index.ru.md": {
+      "source": "post/c-language-pointers-memory-management-stack-heap/index.md",
+      "sourceHash": "21340bb36734d6aa8c04feadb3fbb830e90180d62a5a5ad4d2734cc7692ad6ca",
+      "translationHash": "269f703290ff74e306160975a417aebb9aa9e3650ef93d87ad88f75c41a4a40b",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "照合対象の全本文・見出し・表を日本語原文と比較。章構成と主要説明を確認。韓国語版は日本語本文が残っていたため、本文全体を韓国語化してから再照合。原文自体の技術内容を独立に再検証したものではない。 Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ポインター、アドレス、スタック／ヒープ、間接参照、動的割り当て、メモリリーク、ダングリングポインター、関数ポインター、二重ポインターの用語を照合。仏語のDangling Pointerをwild pointer相当からpointeur pendantへ修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "全3個のディスプレイ数式を確認。2^32/2^64の値、バイト数、4 GB/16 EB表記、ポインター算術の式を比較し、翻訳間の定数・式の欠落なし。原文のGB/EB単位表記そのものの技術的適否は独立監査していない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "10個のコード／Mermaidブロックを確認（Mermaid 2個、C 8個）。各言語でブロック数・種類を確認し、Cコードはコメントと文字列リテラルを除く構造が原文と一致。コードは静的比較のみで実行していない。図のブラウザー描画確認はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "原文のRust記事とオブジェクト指向記事への内部リンクを各翻訳に対応づけ、全12言語でローカライズされた両リンクを整備。ヒンディー語には欠けていたRustリンクも追加。各リンク先は現行public出力に存在することを確認。変更した記事自体は再ビルド／公開していない。"
+        }
+      },
+      "summary": "記事全体を日本語原文と照合。特に韓国語本文の未翻訳を修正し、仏語のDangling Pointer用語・コード注釈を修正、全言語に対応する内部リンクを整備。構造・数式・コードを静的に確認した。 Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "レビュー担当はCodex (AI)。ネイティブ話者による校閲は未実施。",
+        "原文側の主張（配列名の説明、GB/EB単位など）について独立した専門的ファクトチェックは未実施。原文と異なる内容を翻訳だけに加えない方針で照合。",
+        "Cコードは実行しておらず、Mermaid図のブラウザー描画も確認していない。変更後の記事を再ビルドしていない。",
+        "変更は未公開。公開後の実URL・描画確認は未実施で、公開後に必要。"
+      ]
+    },
+    "post/c-language-pointers-memory-management-stack-heap/index.zh-cn.md": {
+      "source": "post/c-language-pointers-memory-management-stack-heap/index.md",
+      "sourceHash": "21340bb36734d6aa8c04feadb3fbb830e90180d62a5a5ad4d2734cc7692ad6ca",
+      "translationHash": "4863d4cb2d385b4bf5ddb83ad625914ea5198fb93cbea91ea81ad1d6af83a5e1",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "照合対象の全本文・見出し・表を日本語原文と比較。章構成と主要説明を確認。韓国語版は日本語本文が残っていたため、本文全体を韓国語化してから再照合。原文自体の技術内容を独立に再検証したものではない。 Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ポインター、アドレス、スタック／ヒープ、間接参照、動的割り当て、メモリリーク、ダングリングポインター、関数ポインター、二重ポインターの用語を照合。仏語のDangling Pointerをwild pointer相当からpointeur pendantへ修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "全3個のディスプレイ数式を確認。2^32/2^64の値、バイト数、4 GB/16 EB表記、ポインター算術の式を比較し、翻訳間の定数・式の欠落なし。原文のGB/EB単位表記そのものの技術的適否は独立監査していない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "10個のコード／Mermaidブロックを確認（Mermaid 2個、C 8個）。各言語でブロック数・種類を確認し、Cコードはコメントと文字列リテラルを除く構造が原文と一致。コードは静的比較のみで実行していない。図のブラウザー描画確認はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "原文のRust記事とオブジェクト指向記事への内部リンクを各翻訳に対応づけ、全12言語でローカライズされた両リンクを整備。ヒンディー語には欠けていたRustリンクも追加。各リンク先は現行public出力に存在することを確認。変更した記事自体は再ビルド／公開していない。"
+        }
+      },
+      "summary": "記事全体を日本語原文と照合。特に韓国語本文の未翻訳を修正し、仏語のDangling Pointer用語・コード注釈を修正、全言語に対応する内部リンクを整備。構造・数式・コードを静的に確認した。 Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "レビュー担当はCodex (AI)。ネイティブ話者による校閲は未実施。",
+        "原文側の主張（配列名の説明、GB/EB単位など）について独立した専門的ファクトチェックは未実施。原文と異なる内容を翻訳だけに加えない方針で照合。",
+        "Cコードは実行しておらず、Mermaid図のブラウザー描画も確認していない。変更後の記事を再ビルドしていない。",
+        "変更は未公開。公開後の実URL・描画確認は未実施で、公開後に必要。"
+      ]
+    },
+    "post/c-language-pointers-memory-management-stack-heap/index.zh-tw.md": {
+      "source": "post/c-language-pointers-memory-management-stack-heap/index.md",
+      "sourceHash": "21340bb36734d6aa8c04feadb3fbb830e90180d62a5a5ad4d2734cc7692ad6ca",
+      "translationHash": "924fe049be3fd07b6393286629aa1083f822d3fa8343b6cabfdaecf243714611",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "照合対象の全本文・見出し・表を日本語原文と比較。章構成と主要説明を確認。韓国語版は日本語本文が残っていたため、本文全体を韓国語化してから再照合。原文自体の技術内容を独立に再検証したものではない。 Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ポインター、アドレス、スタック／ヒープ、間接参照、動的割り当て、メモリリーク、ダングリングポインター、関数ポインター、二重ポインターの用語を照合。仏語のDangling Pointerをwild pointer相当からpointeur pendantへ修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "全3個のディスプレイ数式を確認。2^32/2^64の値、バイト数、4 GB/16 EB表記、ポインター算術の式を比較し、翻訳間の定数・式の欠落なし。原文のGB/EB単位表記そのものの技術的適否は独立監査していない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "10個のコード／Mermaidブロックを確認（Mermaid 2個、C 8個）。各言語でブロック数・種類を確認し、Cコードはコメントと文字列リテラルを除く構造が原文と一致。コードは静的比較のみで実行していない。図のブラウザー描画確認はしていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "原文のRust記事とオブジェクト指向記事への内部リンクを各翻訳に対応づけ、全12言語でローカライズされた両リンクを整備。ヒンディー語には欠けていたRustリンクも追加。各リンク先は現行public出力に存在することを確認。変更した記事自体は再ビルド／公開していない。"
+        }
+      },
+      "summary": "記事全体を日本語原文と照合。特に韓国語本文の未翻訳を修正し、仏語のDangling Pointer用語・コード注釈を修正、全言語に対応する内部リンクを整備。構造・数式・コードを静的に確認した。 Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "レビュー担当はCodex (AI)。ネイティブ話者による校閲は未実施。",
+        "原文側の主張（配列名の説明、GB/EB単位など）について独立した専門的ファクトチェックは未実施。原文と異なる内容を翻訳だけに加えない方針で照合。",
+        "Cコードは実行しておらず、Mermaid図のブラウザー描画も確認していない。変更後の記事を再ビルドしていない。",
+        "変更は未公開。公開後の実URL・描画確認は未実施で、公開後に必要。"
+      ]
+    }
+  }
+}

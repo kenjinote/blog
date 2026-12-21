@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-confucius/index.ar.md": {
+      "source": "post/biography-confucius/index.md",
+      "sourceHash": "2af9bc153bcddf105bd25c600ad33bdd03f22234aadd9c373243b3a4504c04c1",
+      "translationHash": "7d48e67fca9bdc2c7e547535d1edc85e11fa425fca087c509d4ef2c43ac66b33",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the revised Arabic edition with the complete revised Japanese source. Corrected source uncertainty around the life dates, political offices, travel duration, student numbers and classical editing; revised the scope of ren/li/virtue-governance; corrected the Analects attribution and modern workplace analogies; qualified the Han-era status, exam history and East Asian influence."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Arabic transliteration and usage of Kong Qiu/Kongzi, Zhongni, Lu, Analects, ren, li, virtue governance, Han, Sui and Tang."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No formulas or quantitative reasoning; checked traditional dates and the qualified 77/3000 student figures."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code. The Mermaid concept map was revised to distinguish the source tradition from later reception and modern analogy; its generated SVG was not separately inspected."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed the five references added to both editions: Stanford Encyclopedia of Philosophy, two Columbia University Asia for Educators primary-source selections, Oxford Research Encyclopedia on early imperial Confucianism, and the U.S. Government Publishing Office report on Confucianism and exams. Removed an unneeded internal Steve Jobs link."
+        }
+      },
+      "summary": "AI proofreading of the complete Arabic edition against the revised Japanese source. Corrected overconfident biography, misattribution, exam history and claims of direct modern influence; added academic references and revised the diagram.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent Arabic native-speaker copyedit is claimed.",
+        "Evidence applies only to the exact Japanese source and Arabic translation hashes listed.",
+        "The other eleven translations require re-review because the Japanese source changed. Hugo rendering and public deployment/live verification remain pending."
+      ]
+    }
+  }
+}

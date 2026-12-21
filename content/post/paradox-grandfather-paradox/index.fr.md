@@ -102,7 +102,7 @@ Si un voyageur remonte le temps et appuie sur la gâchette pour abattre son gran
 - Le pistolet s'enraye.
 - Le tir dévie, ne faisant qu'érafler son épaule.
 - La personne que l'on croyait être le grand-père était en fait quelqu'un d'autre.
-- Le simple fait que le voyageur aille dans le passé était en fait une partie nécessaire de l'histoire pour sa propre naissance (boucle causale fermée = paradoxe de l'écrivain).
+- Le voyage du voyageur dans le passé faisait lui-même partie de l'histoire nécessaire à sa propre naissance (une boucle causale fermée, appelée paradoxe *bootstrap*).
 
 Selon le principe de Novikov, la distribution de probabilité de l'univers agit pour « rendre nulle la probabilité d'actions causant des paradoxes ». Ainsi, le voyageur n'a pas le « libre arbitre » de changer l'histoire, ou bien ses actions finissent par compléter l'histoire.
 
@@ -130,4 +130,4 @@ Le paradoxe du grand-père est une expérience de pensée qui remet en question 
 
 Comme l'a dit Einstein : « La distinction entre le passé, le présent et le futur n'est qu'une illusion obstinément persistante ». À la pointe de la physique moderne (théorie de l'univers-bloc), l'idée que tout le temps existe déjà simultanément dans le continuum espace-temps est influente.
 
-Ce qui ressort de la discussion autour de ce paradoxe n'est pas seulement la possibilité du voyage dans le temps, mais la beauté de la structure logique de cet univers dans lequel nous vivons, et la fragilité de la conscience humaine. Nous ne savons pas si une machine à voyager dans le temps sera un jour inventée. Cependant, le simple fait de réfléchir à ce paradoxe pourrait être une forme modeste de voyage dans le temps, libérant notre intellect des contraintes du temps.
+Ce qui ressort de la discussion autour de ce paradoxe n'est pas seulement la possibilité du voyage dans le temps, mais la beauté de la structure logique de cet univers dans lequel nous vivons, ainsi que la fragilité de la conscience humaine et du concept de causalité. Nous ne savons pas si une machine à voyager dans le temps sera un jour inventée. Cependant, le simple fait de réfléchir à ce paradoxe pourrait être une forme modeste de voyage dans le temps, libérant notre intellect des contraintes du temps.

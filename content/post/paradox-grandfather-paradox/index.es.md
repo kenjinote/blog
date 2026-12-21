@@ -102,7 +102,7 @@ Si un viajero del tiempo retrocede en el tiempo y aprieta el gatillo para dispar
 - El arma se atasca.
 - La puntería falla, solo rozándole el hombro.
 - La persona que se pensaba que era el abuelo era en realidad otra persona.
-- El acto mismo del viajero del tiempo de ir al pasado era en realidad una parte necesaria de la historia para su propio nacimiento (un bucle causal cerrado = paradoja de la predeterminación).
+- El propio viaje del viajero al pasado era en realidad una parte necesaria de la historia para que naciera (un bucle causal cerrado, conocido como paradoja *bootstrap*).
 
 Según el principio de Novikov, la distribución de probabilidad de todo el universo actúa para "hacer que la probabilidad de acciones que causen paradojas sea cero". Por lo tanto, el viajero del tiempo no tiene "libre albedrío" para cambiar la historia, o las acciones resultantes de su libre albedrío finalmente actúan para completar la historia.
 Kip Thorne y otros calcularon la "paradoja de la bola de billar", donde una bola de billar viaja al pasado a través de un agujero de gusano y choca consigo misma para desviar su trayectoria, demostrando que independientemente de las condiciones iniciales, siempre existe una "trayectoria consistente" (como una trayectoria que simplemente roza y entra exitosamente a la máquina del tiempo).

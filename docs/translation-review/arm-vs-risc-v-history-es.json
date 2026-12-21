@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/arm-vs-risc-v-history/index.es.md": {
+      "source": "post/arm-vs-risc-v-history/index.md",
+      "sourceHash": "8da192c755343d10ab5949795369a75b09554e4bd59a21ff8d4223a906d8ca7e",
+      "translationHash": "7363b00eee77ad761cfaf26660c479be82d8bdb461a6ae9d8a7c43f8463d49f4",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared all Spanish sections with the Japanese source, including ISA terminology, processor generations, business models, historical milestones, and diagrams. Rewrote the description for clarity and corrected the sentence about the 8086 becoming the IBM PC industry standard.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all eight main sections, 16 subsections, and 72 paragraph blocks; source topics and transitions are represented."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Spanish terms for ISA, CISC/RISC, fabless/IP licensing, ARM mobile ecosystem, Apple Silicon, GPU/AI, RISC-V, and geopolitical/regulatory issues."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Neither source nor translation contains formulas, derivations, or data tables; checked key historical milestones and processor names against the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams. ISA families and paid ARM licensing versus the open RISC-V specification flow match the source. No executable code occurs."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither source nor translation contains Markdown links or HTML anchors."
+        }
+      },
+      "limitations": [
+        "AI review by Codex, not human proofreading. A native Spanish technical editor may refine terminology and prose.",
+        "Historical and technical claims were compared with the supplied Japanese source, not independently fact-checked against external references.",
+        "This is locale 4 of 12 for this article; 8 locales remain. Publication verification is pending; no deployment was performed."
+      ]
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/audio-fingerprinting-shazam-constellation-map-blind-source-separation-ica-dsp/index.de.md": {
+      "source": "post/audio-fingerprinting-shazam-constellation-map-blind-source-separation-ica-dsp/index.ja.md",
+      "sourceHash": "b8d33d4f10136948b6a6e9619ae5fd85d0ebdb64e17c4da29dc40fe3669a6ed5",
+      "translationHash": "786df7c12b0dded1d6864947abb1a9beb074ffe429a93e023f001b8bb6a88bce",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed and rebuilt the German article against Japanese across all chapters. Restored the complete outline, equations, diagrams, comparison table, and Python implementation. Corrected overstatements about correlation cost, STFT uncertainty, robustness, collision rates, lookup complexity, and perfect separation.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections on acoustic fingerprints, temporal offset voting, BSS/PCA/ICA, convolutional mixtures, frequency permutation, and modern fingerprints. Restored missing content and qualified claims that overstated algorithmic guarantees."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked German technical wording for STFT, Hann-Fenster, Constellation Map, Anker-Ziel-Paare, invertierter Index, Whitening, Kurtosis, Negentropie, FastICA, FD-ICA, IVA, and kontrastives Lernen."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Audited all 32 displayed equations and inline variables for normalized correlation, STFT and uncertainty/resolution, local maxima, target-zone constraints, packed hash/time invariance, temporal voting, PCA whitening/rotation freedom, ICA contrasts and FastICA updates, and frequency-domain mixtures."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Replaced the incomplete German code with the complete Japanese implementation. Static executable Python ASTs match after excluding docstrings. Code was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and the feature-comparison table. Neither article body contains Markdown hyperlinks."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native German editor proofread the prose.",
+        "Technical and historical claims were checked against the Japanese source but not independently fact-checked against external primary sources.",
+        "Python was compared statically but not executed; demonstration output was not verified.",
+        "No deployment or post-publication verification was performed."
+      ]
+    }
+  }
+}

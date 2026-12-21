@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/antimatter-physics-cp-violation-asymmetry/index.ru.md": {
+      "source": "post/antimatter-physics-cp-violation-asymmetry/index.md",
+      "sourceHash": "77e7df8eee8e37de10b33bba45b15fa66f30b630fd7678280f1720283a4d6672",
+      "translationHash": "29d88058febc3d7f253540d89939c171c96fd00bec2e3b6217136edeef96080f",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the Russian article across all six chapters and conclusion. All 24 headings and 15 displayed equations are present; equations match exactly. Checked key meanings, terminology, historical dates, experiment descriptions, and quantitative claims. Corrected a Chapter 6 heading that incorrectly made Earth the falling object.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared Dirac/Klein–Gordon theory, particle discoveries, pair production/PET, C/P/CP/CPT, Sakharov conditions, CKM/Jarlskog, CERN/ALPHA-g and AMS-02. Corrected the gravity heading to describe antimatter free fall in Earth’s gravitational field."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Russian terms for позитрон, антипротон, антиводород, камера Вильсона, рождение/аннигиляция пар, барионная асимметрия, матрица CKM and инвариант Джарльског."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "All 15 displayed equations were compared textually with the Japanese source and match exactly, including Dirac/gamma-matrix relations, pair-annihilation reaction, CKM matrix and Jarlskog invariant."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Neither source nor translation contains Mermaid diagrams or executable code."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither the Japanese source nor Russian translation contains Markdown links."
+        }
+      },
+      "limitations": [
+        "This is an AI review by Codex, not human editorial or particle-physics review.",
+        "Scientific and historical claims were compared with the Japanese source, not independently checked against external references. The Russian article contains supplementary explanatory material.",
+        "The article has not been publicly deployed; one other locale for this article and the wider review queue remain open."
+      ]
+    }
+  }
+}

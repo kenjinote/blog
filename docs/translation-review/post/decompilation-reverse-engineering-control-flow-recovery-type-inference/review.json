@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/decompilation-reverse-engineering-control-flow-recovery-type-inference/index.en.md": {
+      "source": "post/decompilation-reverse-engineering-control-flow-recovery-type-inference/index.ja.md",
+      "sourceHash": "6a650f53d0c326d82a9471324de6e9bf61110a37fdcba58ebcbf235ecaa084b5",
+      "translationHash": "26fa91b229c33b1d7abbb62f826f2b66516e39362c94d6dd220ab0d8a1627b47",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete English article with the complete Japanese source. Corrected the explanation of compilation loss, Rice versus code/data identification, disassembly guarantees, SSA claims, type inference, loop/control-flow analysis, DREAM, constant division, obfuscation, and neural-decompilation limits."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked disassembly, intermediate representations, SSA/phi and def-use terminology, signedness, pointers and layout inference, dominators, post-dominators, natural loops, control-flow structuring, and virtualization."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the theoretical claims and removed the overgeneralized constant-division equation. Remaining mathematical notation is qualitative or definitional; no numeric example requiring independent calculation remains."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed the assembly/SSA snippets, Mermaid diagram, inline code, and Markdown structure. Hugo generated the English page successfully. Example machine-code transformations were not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed all nine bibliography destinations and their relevance to the associated claims, including primary papers, Ghidra/Hex-Rays documentation, and the 2026 preprint. Generated output contains the bibliography links; live HTTP availability was not checked."
+        }
+      },
+      "summary": "Completed full English translation comparison against the Japanese source, fact-checked technical claims against primary papers and official tool documentation, and corrected confirmed overstatements and an incomplete IR explanation.",
+      "limitations": [
+        "AI proofreading by Codex only; no independent native-English or reverse-engineering specialist review was performed.",
+        "No machine-code sample was executed. The cited external URLs were not individually live-checked.",
+        "Only the English translation is reviewed so far; eleven other extant translations remain unreviewed. Full-site, browser, publication, and post-publication checks remain pending."
+      ]
+    },
+    "post/decompilation-reverse-engineering-control-flow-recovery-type-inference/index.de.md": {
+      "source": "post/decompilation-reverse-engineering-control-flow-recovery-type-inference/index.ja.md",
+      "sourceHash": "6a650f53d0c326d82a9471324de6e9bf61110a37fdcba58ebcbf235ecaa084b5",
+      "translationHash": "347a9f313e0b2859a0f824581021e4bc7d5c6e29e816b4afa0e607dbb67c250a",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete German translation with the Japanese source, using the reviewed English version as a secondary alignment reference. Corrected conflation of Rice’s theorem with code/data identification, unsound certainty about recovered source and pointer targets, incorrect signedness/type proofs, exaggerated SSA/DREAM claims, constant-division generalizations, and claims about neural name recovery."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Disassemblierung, IR-Lifting, SSA/phi, Def-Use, Vorzeichen, Zeiger, natürliche Schleifen, Dominatoren, Post-Dominatoren, Kontrollflussstrukturierung, Obfuskation, and neural decompilation terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Reviewed undecidability statements, CFG/back-edge notation, SSA phi notation, type-inference caveats, and constant-division discussion. Removed the unsupported universal lattice/meet description and the incorrect universal division formula."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed assembly/SSA snippets, Mermaid graph, inline code, links, and Markdown structure. Isolated Hugo build succeeded; generated German page contains math support, Mermaid, code content, and references. Code examples were not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the relevance and rendered presence of nine primary-paper, tool-documentation, and research links. Live HTTP availability was not checked."
+        }
+      },
+      "summary": "Replaced an abridged German article with a full translation aligned to the reviewed Japanese source; corrected overclaims and terminology and added primary references.",
+      "limitations": [
+        "AI review by Codex only; no independent native-German or reverse-engineering specialist review.",
+        "No binary or code sample was executed and live URL status was not checked.",
+        "Browser, full-site, deployment, and post-publication checks remain pending."
+      ]
+    },
+    "post/decompilation-reverse-engineering-control-flow-recovery-type-inference/index.zh-cn.md": {
+      "source": "post/decompilation-reverse-engineering-control-flow-recovery-type-inference/index.ja.md",
+      "sourceHash": "6a650f53d0c326d82a9471324de6e9bf61110a37fdcba58ebcbf235ecaa084b5",
+      "translationHash": "7e200a8aded467021fd8784db122506f4a1a8e0cc524fa329e0534c4ee293cf4",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete Simplified Chinese translation was compared against the complete Japanese source and reviewed English article. Corrected claims that undecidability follows wholesale from Rice’s theorem, complete source reconstruction, guaranteed disassembly/table recovery, fixed SSA savings, proven signedness/layouts, a universal type lattice, guaranteed goto-free recovery, universal constant-division arithmetic, randomized-per-run virtualization, and neural recovery of original names."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked反汇编、IR提升、SSA/phi、定义-使用、符号解释、指针与内存布局、支配/后支配、自然循环、控制流结构化、混淆和神经反编译 terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Reviewed Rice/Horspool distinctions, jump-table range caveats, CFG back-edge and dominance definitions, SSA, and constant-division qualification. Removed an unsupported fixed formula and universal type-lattice equations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed assembly/SSA snippets, Mermaid diagram, inline code, references, and Markdown structure. Isolated Hugo build succeeded and generated page contains rendered math support, Mermaid, code, and bibliography. No code or binary was executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed nine bibliography destinations for claim relevance and generated-page presence. Live URL status was not checked."
+        }
+      },
+      "summary": "Expanded the short translation to cover the complete source article, corrected unsupported assertions, and added a localized bibliography.",
+      "limitations": [
+        "AI proofreading by Codex only; no independent native-language or reverse-engineering specialist review.",
+        "No binary or code sample was executed; live link status was not checked.",
+        "Browser, full-site, deployment, and post-publication checks remain pending."
+      ]
+    },
+    "post/decompilation-reverse-engineering-control-flow-recovery-type-inference/index.zh-tw.md": {
+      "source": "post/decompilation-reverse-engineering-control-flow-recovery-type-inference/index.ja.md",
+      "sourceHash": "6a650f53d0c326d82a9471324de6e9bf61110a37fdcba58ebcbf235ecaa084b5",
+      "translationHash": "98452cb50608ea6972d4e13e2d78ae5cda2a8457b120d009691f3761d244eea7",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Taiwan Traditional Chinese edition with the Japanese source and reviewed English version after conversion from the corrected Simplified Chinese edition using OpenCC s2twp. Corrected the same overclaims and confirmed the locale conversion did not alter technical meaning."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized Taiwan vocabulary for 反編譯、反組譯、控制流程、型別、位元組、支配關係、自然迴圈, plus shared SSA/phi and IR terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Reviewed the same math/theory scope as the Simplified Chinese edition, including undecidability, dominance/back edges, and the removal of a blanket division formula."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed converted code identifiers, SSA example, Mermaid diagram, references, and Markdown structure. Isolated Hugo build succeeded; generated page contains math support, Mermaid, code, and bibliography. No code or binary was executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed all nine bibliography links for relevance and presence in generated output. Live HTTP availability was not checked."
+        }
+      },
+      "summary": "Expanded the short translation to cover the complete source article, corrected unsupported assertions, and added a localized bibliography.",
+      "limitations": [
+        "AI proofreading by Codex only; no independent native-language or reverse-engineering specialist review.",
+        "No binary or code sample was executed; live link status was not checked.",
+        "Browser, full-site, deployment, and post-publication checks remain pending."
+      ]
+    },
+    "post/decompilation-reverse-engineering-control-flow-recovery-type-inference/index.es.md": {
+      "source": "post/decompilation-reverse-engineering-control-flow-recovery-type-inference/index.ja.md",
+      "sourceHash": "6a650f53d0c326d82a9471324de6e9bf61110a37fdcba58ebcbf235ecaa084b5",
+      "translationHash": "19bb374e156ad95d071d8a8487e948dbe35ab516db1629549601247262a18d60",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Spanish translation with the Japanese source and reviewed English edition. Corrected the claims conflating Rice’s theorem and code/data identification, exact source recovery, disassembly/table completeness, type proofs, SSA guarantees, DREAM output, constant-division formulas, virtualization and neural recovery of identifiers."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked desensamblado, Linear Sweep, Recursive Traversal, IR, SSA/phi, cadenas definición-uso, signedness, pointers/layout, CFG, dominators/postdominators, natural loops, obfuscation and neural decompilation terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Reviewed undecidability distinctions, SSA/phi notation, CFG back-edge/dominance conditions, and constant-division limits. Removed blanket formulas and universal type-lattice assertions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed assembly and SSA examples, Mermaid diagram, inline code, bibliography and Markdown. Isolated Hugo build succeeded; generated Spanish page contains math support, Mermaid, code and references. No sample binary/code was executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed the relevance and rendered presence of nine cited papers, tool references, and research sources. Live HTTP availability was not checked."
+        }
+      },
+      "summary": "Expanded the abridged Spanish translation to cover the full Japanese article, corrected unsupported claims, and added a bibliography.",
+      "limitations": [
+        "AI proofreading by Codex only; no independent native-Spanish or reverse-engineering specialist review.",
+        "No sample binary or code was executed and live URL status was not checked.",
+        "Browser, full-site, deployment, and post-publication checks remain pending."
+      ]
+    },
+    "post/decompilation-reverse-engineering-control-flow-recovery-type-inference/index.fr.md": {
+      "source": "post/decompilation-reverse-engineering-control-flow-recovery-type-inference/index.ja.md",
+      "sourceHash": "6a650f53d0c326d82a9471324de6e9bf61110a37fdcba58ebcbf235ecaa084b5",
+      "translationHash": "0ce23b393bca1f9ccc6a2511073bf2523f379c0797ed81d98c9e5e6c0f86fd9a",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete French translation with the Japanese source and reviewed English edition. Corrected conflation of Rice’s theorem and code/data identification, certainty about source and indirect-target recovery, type proofs, SSA/DREAM guarantees, constant-division universals, virtualization, and neural name reconstruction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked désassemblage, levage IR, SSA/phi, chaînes définition-utilisation, signe, pointeurs/disposition mémoire, CFG, dominance/post-dominance, boucles naturelles, structuration, obfuscation and décompilation neuronale."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Reviewed undecidability distinctions, SSA/phi notation, CFG dominance/back-edge definition, natural-loop qualification, and constant-division limits. Removed unsupported universal formulas and type-lattice claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed assembly and SSA snippets, Mermaid diagram, inline code, bibliography, and Markdown. Isolated Hugo build succeeded; generated French page contains math support, Mermaid, code, and references. No sample code or binary was executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed the relevance and generated-page presence of nine primary paper, tool-documentation, and research links. Live HTTP availability was not checked."
+        }
+      },
+      "summary": "Expanded the abridged French translation to cover the full article, corrected unsupported assertions, and added primary references.",
+      "limitations": [
+        "AI proofreading by Codex only; no independent native-French or reverse-engineering specialist review.",
+        "No binary/code sample was executed and live URL status was not checked.",
+        "Browser, full-site, deployment, and post-publication checks remain pending."
+      ]
+    },
+    "post/decompilation-reverse-engineering-control-flow-recovery-type-inference/index.pt.md": {
+      "source": "post/decompilation-reverse-engineering-control-flow-recovery-type-inference/index.ja.md",
+      "sourceHash": "6a650f53d0c326d82a9471324de6e9bf61110a37fdcba58ebcbf235ecaa084b5",
+      "translationHash": "25359bb8bbc76df0e83fe0f371754fd7d4c8828af55f98585a59a951a7613dba",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Portuguese translation with the Japanese source and reviewed English edition. Corrected overstatements about Rice’s theorem, exact recovery, disassembly/table certainty, type proofs, SSA savings, DREAM output, constant division, virtualization and neural recovery of names."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked desmontagem, Linear Sweep, Recursive Traversal, IR, SSA/phi, definição-uso, signedness, ponteiros/layout, CFG, dominadores/pós-dominadores, laços naturais, ofuscação and descompilação neural."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Reviewed undecidability distinctions, phi notation, CFG dominance/back-edge conditions, natural-loop qualifications and constant-division limits; removed unsupported universal formulas and type-lattice claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed assembly/SSA examples, Mermaid diagram, inline code, bibliography and Markdown. Isolated Hugo build succeeded; generated Portuguese page contains math support, Mermaid, code and references. No code or binary was executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed relevance and rendered presence of nine cited papers, tool documents and research links. Live HTTP availability was not checked."
+        }
+      },
+      "summary": "Expanded the abridged Portuguese translation to cover the full article, corrected unsupported claims and added primary references.",
+      "limitations": [
+        "AI proofreading by Codex only; no independent native-Portuguese or reverse-engineering specialist review.",
+        "No code/binary execution or live URL status checks.",
+        "Browser, full-site, deployment and post-publication checks remain pending."
+      ]
+    },
+    "post/decompilation-reverse-engineering-control-flow-recovery-type-inference/index.ar.md": {
+      "source": "post/decompilation-reverse-engineering-control-flow-recovery-type-inference/index.ja.md",
+      "sourceHash": "6a650f53d0c326d82a9471324de6e9bf61110a37fdcba58ebcbf235ecaa084b5",
+      "translationHash": "e9e0ceb450fa65a20fcd1ef3110196c169b5f946872eddaab5bf618c6cc11421",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Arabic translation with the Japanese source and reviewed English edition. Corrected the conflation of Rice’s theorem with code/data identification, categorical source recovery, guaranteed disassembly/table resolution, signedness/type proofs, universal lattice/DREAM claims, constant-division simplification, random-per-run virtualization, and neural recovery of original names."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked تفكيك/Disassembly, تتبع عودي, IR, SSA/phi, تعريف-استخدام, signedness, pointer/layout, CFG, dominance/post-dominance, natural loops, obfuscation and neural decompilation terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Reviewed Rice versus code/data undecidability, range-analysis caveats, phi notation, CFG dominance/back-edge and natural-loop conditions, and constant-division limits. Removed unsupported universal formulas and lattice claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed assembly and SSA examples, Mermaid diagram, inline code, bibliography and Markdown direction/content. Isolated Hugo build succeeded; generated Arabic page contains math support, Mermaid, code and references. No sample code/binary was executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed relevance and generated-page presence of nine primary-paper, tool-documentation and research links. Live HTTP availability was not checked."
+        }
+      },
+      "summary": "Expanded the abridged Arabic translation to cover the full article, corrected unsupported claims, and added references.",
+      "limitations": [
+        "AI proofreading by Codex only; no independent native-Arabic or reverse-engineering specialist review.",
+        "No sample binary/code execution or live URL status check.",
+        "Browser, full-site, deployment, and post-publication checks remain pending."
+      ]
+    },
+    "post/decompilation-reverse-engineering-control-flow-recovery-type-inference/index.ko.md": {
+      "source": "post/decompilation-reverse-engineering-control-flow-recovery-type-inference/index.ja.md",
+      "sourceHash": "6a650f53d0c326d82a9471324de6e9bf61110a37fdcba58ebcbf235ecaa084b5",
+      "translationHash": "8dfee360c6dbf3fb5563f24431a827cf7fb417adb2b0f14457990dc8226a5361",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Korean translation with the Japanese source and English edition. Corrected overclaims about Rice’s theorem, exact source recovery, disassembly/table coverage, type proofs, SSA guarantees, DREAM, constant division, virtualization, and neural reconstruction of names."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked 디스어셈블, IR 리프팅, SSA/phi, 정의-사용, signedness, pointer/layout, CFG, 지배/후지배, 자연 루프, 제어 흐름 구조화, 난독화 and 신경망 디컴파일 terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Reviewed undecidability distinctions, phi notation, CFG dominance/back-edge definition, natural-loop conditions, and constant-division caveats. Removed universal formula/type-lattice claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed assembly/SSA example, Mermaid diagram, inline code, references and Markdown. Isolated Hugo build succeeded; generated Korean page contains math support, Mermaid, code, and bibliography. No code/binary was executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed relevance and rendered presence of nine primary research/tool-documentation references. Live HTTP availability was not checked."
+        }
+      },
+      "summary": "Expanded the abridged Korean article to cover the full Japanese source, corrected technical overstatements, and added references.",
+      "limitations": [
+        "AI proofreading by Codex only; no independent native-Korean or reverse-engineering specialist review.",
+        "No sample code/binary execution or live URL availability checks.",
+        "Browser, full-site, deployment, and post-publication checks remain pending."
+      ]
+    },
+    "post/decompilation-reverse-engineering-control-flow-recovery-type-inference/index.id.md": {
+      "source": "post/decompilation-reverse-engineering-control-flow-recovery-type-inference/index.ja.md",
+      "sourceHash": "6a650f53d0c326d82a9471324de6e9bf61110a37fdcba58ebcbf235ecaa084b5",
+      "translationHash": "a5c983eda89a5653c75419dec8147069f39838b1e401e8aaab335b3c5fd4f236",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Indonesian translation with the Japanese source and reviewed English edition. Corrected overclaims about Rice’s theorem, exact source recovery, code/data identification, disassembly completeness, type proofs, SSA guarantees, DREAM, constant division, virtualization and neural recovery of original names."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked disassembly, Linear Sweep, Recursive Traversal, IR, SSA/phi, definisi-penggunaan, signedness, pointer/memory layout, CFG, dominator/post-dominator, natural loop, obfuscation and neural decompilation terms."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Reviewed undecidability distinctions, phi notation, CFG dominance/back-edge definitions, natural-loop conditions and constant-division limits. Removed fixed guarantees and universal type-lattice claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed assembly/SSA example, Mermaid diagram, inline code, references and Markdown. Isolated Hugo build succeeded; generated Indonesian page contains math support, Mermaid, code and bibliography. No sample code/binary was run."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed the relevance and rendered presence of nine research papers, tool documents, and references. Live HTTP availability was not checked."
+        }
+      },
+      "summary": "Expanded the abridged Indonesian translation to cover the complete article, corrected technical overstatements and added references.",
+      "limitations": [
+        "AI proofreading by Codex only; no independent native-Indonesian or reverse-engineering specialist review.",
+        "No sample code/binary execution or live URL status check.",
+        "Browser, full-site, deployment, and post-publication checks remain pending."
+      ]
+    },
+    "post/decompilation-reverse-engineering-control-flow-recovery-type-inference/index.hi.md": {
+      "source": "post/decompilation-reverse-engineering-control-flow-recovery-type-inference/index.ja.md",
+      "sourceHash": "6a650f53d0c326d82a9471324de6e9bf61110a37fdcba58ebcbf235ecaa084b5",
+      "translationHash": "3a5a5f9448b6d7aa590d51a8a58807f38a0e02eb5d1613252d421aabc4e9adb3",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Hindi translation with the Japanese source and reviewed English edition. Corrected overclaims concerning Rice’s theorem, exact source recovery, disassembly/table coverage, signedness and type proofs, SSA guarantees, DREAM, constant division, virtualization and neural recovery of original names."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked डिसअसेंबली, IR lifting, SSA/phi, definition-use, signedness, pointers/layout, CFG, dominator/post-dominator, natural loops, obfuscation and neural decompilation terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Reviewed undecidability distinctions, phi notation, CFG dominance/back-edge and natural-loop definitions, and constant-division qualification. Removed universal formulas/type-lattice assertions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed assembly/SSA example, Mermaid graph, inline code, bibliography and Markdown. Isolated Hugo build succeeded; generated Hindi page contains math support, Mermaid, code and references. No code or binary was executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed the relevance and rendered presence of nine cited research, tool-documentation, and academic references. Live HTTP availability was not checked."
+        }
+      },
+      "summary": "Expanded the abridged Hindi translation to cover the full article, corrected technical overstatements and added references.",
+      "limitations": [
+        "AI proofreading by Codex only; no independent native-Hindi or reverse-engineering specialist review.",
+        "No sample code/binary execution or live URL availability check.",
+        "Browser, full-site, deployment, and post-publication checks remain pending."
+      ]
+    },
+    "post/decompilation-reverse-engineering-control-flow-recovery-type-inference/index.ru.md": {
+      "source": "post/decompilation-reverse-engineering-control-flow-recovery-type-inference/index.ja.md",
+      "sourceHash": "6a650f53d0c326d82a9471324de6e9bf61110a37fdcba58ebcbf235ecaa084b5",
+      "translationHash": "bb7c5b1a1a28ff257656339d8425936adec6b41f8dcb605707afb91c7b6d57d2",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Russian translation with the Japanese source and reviewed English edition. Corrected overclaims about Rice’s theorem, exact source recovery, code/data identification, disassembly/table completeness, type proofs, SSA, DREAM, constant division, virtualization, and neural reconstruction of original names."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked дизассемблирование, Linear Sweep, Recursive Traversal, IR, SSA/phi, определение-использование, signedness, pointers/layout, CFG, доминирование/постдоминирование, natural loops, obfuscation and neural decompilation terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Reviewed Rice versus code/data undecidability, range-check qualifications, phi notation, CFG dominance/back-edge and natural-loop definitions, and constant-division caveats. Removed universal formulas and type-lattice claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed assembly/SSA example, Mermaid diagram, inline code, bibliography and Markdown. Isolated Hugo build succeeded; generated Russian page contains math support, Mermaid, code, and references. No code or binary was run."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Reviewed relevance and generated-page presence of nine primary papers, tool documents and research links. Live HTTP availability was not checked."
+        }
+      },
+      "summary": "Expanded the abridged Russian translation to cover the complete article, corrected technical overstatements, and added references.",
+      "limitations": [
+        "AI proofreading by Codex only; no independent native-Russian or reverse-engineering specialist review.",
+        "No sample code/binary execution or live URL availability checks.",
+        "Browser, full-site, deployment, and post-publication checks remain pending."
+      ]
+    }
+  }
+}

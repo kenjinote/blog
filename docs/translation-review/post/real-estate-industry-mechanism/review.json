@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/real-estate-industry-mechanism/index.ar.md": {
+      "source": "post/real-estate-industry-mechanism/index.md",
+      "sourceHash": "95cc5901d866a3a0825618dea8717c499186d33295c261856276a1a82664072a",
+      "translationHash": "eae58849186fed709f90b9adca84d18a449a20ccbc514c56e2c4ee6a0502e0c0",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で開発、仲介、PM、BM、J-REIT、直接還元法を照合。日本固有の規制と一般的な説明を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "仲介報酬、投資法人、資産運用会社、NOI、還元利回りを国交省とJPX資料に照合。J-REITの元本保証がない点を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "直接還元法P=NOI/R、仲介報酬の段階計算と400万円超の速算式を確認。1,000万円の例で税込39.6万円。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。業務とREITのMermaid図、価格式を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "国交省の報酬告示と消費者向け案内、管理業務、評価基準、JPXのREIT資料の5 URLをHTTP 200で確認。報酬特例は2024年7月施行の告示を参照。"
+        }
+      },
+      "summary": "日本の売買仲介手数料の価格帯別上限と800万円以下の特例、事前合意を補足。NOIと還元利回りの条件、REITのリスクと外部委託を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。法務・不動産鑑定・金融の専門家と母語話者による独立校閲は未実施。",
+        "報酬規制は日本の一般的な売買媒介の説明。個別契約、税区分、特例の適用は別途確認が必要。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/real-estate-industry-mechanism/index.de.md": {
+      "source": "post/real-estate-industry-mechanism/index.md",
+      "sourceHash": "95cc5901d866a3a0825618dea8717c499186d33295c261856276a1a82664072a",
+      "translationHash": "4a4c6fefa4d8935d5fb75f3986999f1e918ec77f3d64147e42ad6bb1a0f1b5fb",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で開発、仲介、PM、BM、J-REIT、直接還元法を照合。日本固有の規制と一般的な説明を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "仲介報酬、投資法人、資産運用会社、NOI、還元利回りを国交省とJPX資料に照合。J-REITの元本保証がない点を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "直接還元法P=NOI/R、仲介報酬の段階計算と400万円超の速算式を確認。1,000万円の例で税込39.6万円。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。業務とREITのMermaid図、価格式を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "国交省の報酬告示と消費者向け案内、管理業務、評価基準、JPXのREIT資料の5 URLをHTTP 200で確認。報酬特例は2024年7月施行の告示を参照。"
+        }
+      },
+      "summary": "日本の売買仲介手数料の価格帯別上限と800万円以下の特例、事前合意を補足。NOIと還元利回りの条件、REITのリスクと外部委託を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。法務・不動産鑑定・金融の専門家と母語話者による独立校閲は未実施。",
+        "報酬規制は日本の一般的な売買媒介の説明。個別契約、税区分、特例の適用は別途確認が必要。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/real-estate-industry-mechanism/index.en.md": {
+      "source": "post/real-estate-industry-mechanism/index.md",
+      "sourceHash": "95cc5901d866a3a0825618dea8717c499186d33295c261856276a1a82664072a",
+      "translationHash": "114991206e15f8ecb10a7cbd7c73d700144d3e6dd19b0fd10a1c9d503300295c",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で開発、仲介、PM、BM、J-REIT、直接還元法を照合。日本固有の規制と一般的な説明を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "仲介報酬、投資法人、資産運用会社、NOI、還元利回りを国交省とJPX資料に照合。J-REITの元本保証がない点を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "直接還元法P=NOI/R、仲介報酬の段階計算と400万円超の速算式を確認。1,000万円の例で税込39.6万円。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。業務とREITのMermaid図、価格式を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "国交省の報酬告示と消費者向け案内、管理業務、評価基準、JPXのREIT資料の5 URLをHTTP 200で確認。報酬特例は2024年7月施行の告示を参照。"
+        }
+      },
+      "summary": "日本の売買仲介手数料の価格帯別上限と800万円以下の特例、事前合意を補足。NOIと還元利回りの条件、REITのリスクと外部委託を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。法務・不動産鑑定・金融の専門家と母語話者による独立校閲は未実施。",
+        "報酬規制は日本の一般的な売買媒介の説明。個別契約、税区分、特例の適用は別途確認が必要。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/real-estate-industry-mechanism/index.es.md": {
+      "source": "post/real-estate-industry-mechanism/index.md",
+      "sourceHash": "95cc5901d866a3a0825618dea8717c499186d33295c261856276a1a82664072a",
+      "translationHash": "93128b11a67f5fa63d9163bc24c2bb8294d02d1b74b5210cf549134e92ba40b7",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で開発、仲介、PM、BM、J-REIT、直接還元法を照合。日本固有の規制と一般的な説明を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "仲介報酬、投資法人、資産運用会社、NOI、還元利回りを国交省とJPX資料に照合。J-REITの元本保証がない点を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "直接還元法P=NOI/R、仲介報酬の段階計算と400万円超の速算式を確認。1,000万円の例で税込39.6万円。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。業務とREITのMermaid図、価格式を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "国交省の報酬告示と消費者向け案内、管理業務、評価基準、JPXのREIT資料の5 URLをHTTP 200で確認。報酬特例は2024年7月施行の告示を参照。"
+        }
+      },
+      "summary": "日本の売買仲介手数料の価格帯別上限と800万円以下の特例、事前合意を補足。NOIと還元利回りの条件、REITのリスクと外部委託を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。法務・不動産鑑定・金融の専門家と母語話者による独立校閲は未実施。",
+        "報酬規制は日本の一般的な売買媒介の説明。個別契約、税区分、特例の適用は別途確認が必要。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/real-estate-industry-mechanism/index.fr.md": {
+      "source": "post/real-estate-industry-mechanism/index.md",
+      "sourceHash": "95cc5901d866a3a0825618dea8717c499186d33295c261856276a1a82664072a",
+      "translationHash": "207670fe8594417ebd71ad8adec191ce46343f41ba9c3d2d0582c974e8a21381",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で開発、仲介、PM、BM、J-REIT、直接還元法を照合。日本固有の規制と一般的な説明を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "仲介報酬、投資法人、資産運用会社、NOI、還元利回りを国交省とJPX資料に照合。J-REITの元本保証がない点を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "直接還元法P=NOI/R、仲介報酬の段階計算と400万円超の速算式を確認。1,000万円の例で税込39.6万円。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。業務とREITのMermaid図、価格式を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "国交省の報酬告示と消費者向け案内、管理業務、評価基準、JPXのREIT資料の5 URLをHTTP 200で確認。報酬特例は2024年7月施行の告示を参照。"
+        }
+      },
+      "summary": "日本の売買仲介手数料の価格帯別上限と800万円以下の特例、事前合意を補足。NOIと還元利回りの条件、REITのリスクと外部委託を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。法務・不動産鑑定・金融の専門家と母語話者による独立校閲は未実施。",
+        "報酬規制は日本の一般的な売買媒介の説明。個別契約、税区分、特例の適用は別途確認が必要。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/real-estate-industry-mechanism/index.hi.md": {
+      "source": "post/real-estate-industry-mechanism/index.md",
+      "sourceHash": "95cc5901d866a3a0825618dea8717c499186d33295c261856276a1a82664072a",
+      "translationHash": "9e3ca2da02eb331587dc3198df5f56ab52277b2c8bff75d210b1b5d084f6fd2a",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で開発、仲介、PM、BM、J-REIT、直接還元法を照合。日本固有の規制と一般的な説明を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "仲介報酬、投資法人、資産運用会社、NOI、還元利回りを国交省とJPX資料に照合。J-REITの元本保証がない点を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "直接還元法P=NOI/R、仲介報酬の段階計算と400万円超の速算式を確認。1,000万円の例で税込39.6万円。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。業務とREITのMermaid図、価格式を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "国交省の報酬告示と消費者向け案内、管理業務、評価基準、JPXのREIT資料の5 URLをHTTP 200で確認。報酬特例は2024年7月施行の告示を参照。"
+        }
+      },
+      "summary": "日本の売買仲介手数料の価格帯別上限と800万円以下の特例、事前合意を補足。NOIと還元利回りの条件、REITのリスクと外部委託を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。法務・不動産鑑定・金融の専門家と母語話者による独立校閲は未実施。",
+        "報酬規制は日本の一般的な売買媒介の説明。個別契約、税区分、特例の適用は別途確認が必要。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/real-estate-industry-mechanism/index.id.md": {
+      "source": "post/real-estate-industry-mechanism/index.md",
+      "sourceHash": "95cc5901d866a3a0825618dea8717c499186d33295c261856276a1a82664072a",
+      "translationHash": "4de7741fc3ef04412cc93768b351157b2f08ff2bcf3ce0d23d7524d8eb12f91c",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で開発、仲介、PM、BM、J-REIT、直接還元法を照合。日本固有の規制と一般的な説明を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "仲介報酬、投資法人、資産運用会社、NOI、還元利回りを国交省とJPX資料に照合。J-REITの元本保証がない点を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "直接還元法P=NOI/R、仲介報酬の段階計算と400万円超の速算式を確認。1,000万円の例で税込39.6万円。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。業務とREITのMermaid図、価格式を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "国交省の報酬告示と消費者向け案内、管理業務、評価基準、JPXのREIT資料の5 URLをHTTP 200で確認。報酬特例は2024年7月施行の告示を参照。"
+        }
+      },
+      "summary": "日本の売買仲介手数料の価格帯別上限と800万円以下の特例、事前合意を補足。NOIと還元利回りの条件、REITのリスクと外部委託を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。法務・不動産鑑定・金融の専門家と母語話者による独立校閲は未実施。",
+        "報酬規制は日本の一般的な売買媒介の説明。個別契約、税区分、特例の適用は別途確認が必要。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/real-estate-industry-mechanism/index.ko.md": {
+      "source": "post/real-estate-industry-mechanism/index.md",
+      "sourceHash": "95cc5901d866a3a0825618dea8717c499186d33295c261856276a1a82664072a",
+      "translationHash": "be6f636faccd96332392559a4b6c137eb01413849b8f05b566e06e502e58f950",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で開発、仲介、PM、BM、J-REIT、直接還元法を照合。日本固有の規制と一般的な説明を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "仲介報酬、投資法人、資産運用会社、NOI、還元利回りを国交省とJPX資料に照合。J-REITの元本保証がない点を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "直接還元法P=NOI/R、仲介報酬の段階計算と400万円超の速算式を確認。1,000万円の例で税込39.6万円。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。業務とREITのMermaid図、価格式を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "国交省の報酬告示と消費者向け案内、管理業務、評価基準、JPXのREIT資料の5 URLをHTTP 200で確認。報酬特例は2024年7月施行の告示を参照。"
+        }
+      },
+      "summary": "日本の売買仲介手数料の価格帯別上限と800万円以下の特例、事前合意を補足。NOIと還元利回りの条件、REITのリスクと外部委託を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。法務・不動産鑑定・金融の専門家と母語話者による独立校閲は未実施。",
+        "報酬規制は日本の一般的な売買媒介の説明。個別契約、税区分、特例の適用は別途確認が必要。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/real-estate-industry-mechanism/index.pt.md": {
+      "source": "post/real-estate-industry-mechanism/index.md",
+      "sourceHash": "95cc5901d866a3a0825618dea8717c499186d33295c261856276a1a82664072a",
+      "translationHash": "4c617848e11598f4a76ee5b989513ba295674d0f1c98c7fc3de8f8d585b59cfc",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で開発、仲介、PM、BM、J-REIT、直接還元法を照合。日本固有の規制と一般的な説明を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "仲介報酬、投資法人、資産運用会社、NOI、還元利回りを国交省とJPX資料に照合。J-REITの元本保証がない点を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "直接還元法P=NOI/R、仲介報酬の段階計算と400万円超の速算式を確認。1,000万円の例で税込39.6万円。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。業務とREITのMermaid図、価格式を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "国交省の報酬告示と消費者向け案内、管理業務、評価基準、JPXのREIT資料の5 URLをHTTP 200で確認。報酬特例は2024年7月施行の告示を参照。"
+        }
+      },
+      "summary": "日本の売買仲介手数料の価格帯別上限と800万円以下の特例、事前合意を補足。NOIと還元利回りの条件、REITのリスクと外部委託を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。法務・不動産鑑定・金融の専門家と母語話者による独立校閲は未実施。",
+        "報酬規制は日本の一般的な売買媒介の説明。個別契約、税区分、特例の適用は別途確認が必要。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/real-estate-industry-mechanism/index.ru.md": {
+      "source": "post/real-estate-industry-mechanism/index.md",
+      "sourceHash": "95cc5901d866a3a0825618dea8717c499186d33295c261856276a1a82664072a",
+      "translationHash": "bd835474a43269a1eb7ac974ecb177b29a54b7135eef9f05d57da8f299aa3217",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で開発、仲介、PM、BM、J-REIT、直接還元法を照合。日本固有の規制と一般的な説明を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "仲介報酬、投資法人、資産運用会社、NOI、還元利回りを国交省とJPX資料に照合。J-REITの元本保証がない点を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "直接還元法P=NOI/R、仲介報酬の段階計算と400万円超の速算式を確認。1,000万円の例で税込39.6万円。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。業務とREITのMermaid図、価格式を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "国交省の報酬告示と消費者向け案内、管理業務、評価基準、JPXのREIT資料の5 URLをHTTP 200で確認。報酬特例は2024年7月施行の告示を参照。"
+        }
+      },
+      "summary": "日本の売買仲介手数料の価格帯別上限と800万円以下の特例、事前合意を補足。NOIと還元利回りの条件、REITのリスクと外部委託を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。法務・不動産鑑定・金融の専門家と母語話者による独立校閲は未実施。",
+        "報酬規制は日本の一般的な売買媒介の説明。個別契約、税区分、特例の適用は別途確認が必要。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/real-estate-industry-mechanism/index.zh-cn.md": {
+      "source": "post/real-estate-industry-mechanism/index.md",
+      "sourceHash": "95cc5901d866a3a0825618dea8717c499186d33295c261856276a1a82664072a",
+      "translationHash": "75cd865f971a490ba32da6cfd47e69e40e950cc77d2a64626636beb2e44afb03",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で開発、仲介、PM、BM、J-REIT、直接還元法を照合。日本固有の規制と一般的な説明を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "仲介報酬、投資法人、資産運用会社、NOI、還元利回りを国交省とJPX資料に照合。J-REITの元本保証がない点を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "直接還元法P=NOI/R、仲介報酬の段階計算と400万円超の速算式を確認。1,000万円の例で税込39.6万円。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。業務とREITのMermaid図、価格式を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "国交省の報酬告示と消費者向け案内、管理業務、評価基準、JPXのREIT資料の5 URLをHTTP 200で確認。報酬特例は2024年7月施行の告示を参照。"
+        }
+      },
+      "summary": "日本の売買仲介手数料の価格帯別上限と800万円以下の特例、事前合意を補足。NOIと還元利回りの条件、REITのリスクと外部委託を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。法務・不動産鑑定・金融の専門家と母語話者による独立校閲は未実施。",
+        "報酬規制は日本の一般的な売買媒介の説明。個別契約、税区分、特例の適用は別途確認が必要。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/real-estate-industry-mechanism/index.zh-tw.md": {
+      "source": "post/real-estate-industry-mechanism/index.md",
+      "sourceHash": "95cc5901d866a3a0825618dea8717c499186d33295c261856276a1a82664072a",
+      "translationHash": "6c2e1aee8475e544de00593df42505139f52e523c6adddb4f318b39a71ad1d38",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で開発、仲介、PM、BM、J-REIT、直接還元法を照合。日本固有の規制と一般的な説明を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "仲介報酬、投資法人、資産運用会社、NOI、還元利回りを国交省とJPX資料に照合。J-REITの元本保証がない点を明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "直接還元法P=NOI/R、仲介報酬の段階計算と400万円超の速算式を確認。1,000万円の例で税込39.6万円。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。業務とREITのMermaid図、価格式を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "国交省の報酬告示と消費者向け案内、管理業務、評価基準、JPXのREIT資料の5 URLをHTTP 200で確認。報酬特例は2024年7月施行の告示を参照。"
+        }
+      },
+      "summary": "日本の売買仲介手数料の価格帯別上限と800万円以下の特例、事前合意を補足。NOIと還元利回りの条件、REITのリスクと外部委託を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。法務・不動産鑑定・金融の専門家と母語話者による独立校閲は未実施。",
+        "報酬規制は日本の一般的な売買媒介の説明。個別契約、税区分、特例の適用は別途確認が必要。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-dale-carnegie/index.de.md": {
+      "source": "post/biography-dale-carnegie/index.md",
+      "sourceHash": "8973f989735a06e7fd9778c6304a1a55ef4fd9582c73f3a0795ec7b501159058",
+      "translationHash": "569b45443cc2abcc2c749deaf22efb1228c0d53e9b7529152848a316f7d28c2b",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete German edition with the revised Japanese source. Corrected debate/college and career chronology, YMCA course arrangement, unsupported assertions about course outcomes and current leadership trends, book-sales wording, and the distinction between practical advice and clinical treatment."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked German names and titles for Dale Carnegie, YMCA, How to Win Friends and Influence People, How to Stop Worrying and Start Living, public speaking, and the distinction between the historical course and later interpretations."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No formulas or mathematical reasoning. Checked dates, age, and the publisher-reported sales figure as a sourced claim."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code. Checked Mermaid chronology and revised its final influence label; no rendered diagram inspection claimed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked four bibliography links against the Japanese source: State Historical Society of Missouri, Missouri House of Representatives, Dale Carnegie organization, and Biography.com."
+        }
+      },
+      "summary": "AI proofreading of the complete German edition against the revised Japanese source. Corrected biographical chronology and unsupported claims, aligned book and course descriptions, removed duplicate date metadata, and added matching references.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent German native-speaker copyedit is claimed.",
+        "Evidence applies only to the exact Japanese source and German translation hashes listed.",
+        "Ten translations remain to be compared with this revised source. Article rendering and public deployment/live verification remain pending."
+      ]
+    }
+  }
+}

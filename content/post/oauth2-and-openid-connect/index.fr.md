@@ -24,7 +24,7 @@ Dans le monde réel, cela équivaut à présenter un passeport ou un permis de c
 Sur un système, cela correspond à la saisie d'un identifiant et d'un mot de passe, à l'authentification biométrique (empreinte digitale ou visage), ou encore à l'authentification multifacteur (MFA) via un smartphone.
 
 ### Autorisation (Authorization / AuthZ)
-C'est le processus qui contrôle **« Ce que vous pouvez faire » (What can you do?)**.
+Un passeport peut établir l’identité, mais il ne détermine pas à lui seul si l’on peut entrer dans une salle VIP ou consulter un document confidentiel.
 Dans le monde réel, cela consiste à déterminer, que vous ayez un passeport ou non, si « vous avez l'autorisation d'entrer dans cette salle VIP » ou si « vous pouvez consulter ce document confidentiel ».
 Sur un système, cela correspond au contrôle d'accès, comme « autoriser la lecture seule pour les utilisateurs normaux, et autoriser également l'écriture/suppression pour les administrateurs ».
 
@@ -52,7 +52,7 @@ Pour comprendre OAuth 2.0, il faut saisir quatre rôles distincts.
 4. **Serveur de ressources (Resource Server)** : Le serveur qui stocke les données de l'utilisateur, vérifie le jeton d'accès et fournit les données (ex : l'API de Google Photos).
 
 ### Flux du code d'autorisation (Authorization Code Flow)
-OAuth 2.0 possède plusieurs flux (types de concessions ou grant types), mais le plus sûr et le plus courant est le « flux du code d'autorisation ».
+Les recommandations de sécurité OAuth 2.0 actuelles préconisent le flux du code d’autorisation avec PKCE. PKCE est obligatoire pour les clients publics et recommandé aussi pour les clients confidentiels ([RFC 9700](https://www.rfc-editor.org/rfc/rfc9700.html)).
 
 ```mermaid
 sequenceDiagram
@@ -62,17 +62,17 @@ sequenceDiagram
     participant Resource as Serveur de ressources
 
     User->>Client: Début d'utilisation du service
-    Client->>User: Redirection vers le serveur d'autorisation
+    Client->>User: Rediriger vers le serveur d’autorisation (PKCE code_challenge)
     User->>AuthZ: Connexion et approbation des droits (écran de consentement)
     AuthZ->>User: Octroi du code d'autorisation et redirection
     User->>Client: Transmission du code d'autorisation
-    Client->>AuthZ: Envoi du code d'autorisation + Secret du client
+    Client->>AuthZ: Échanger le code avec `code_verifier` (PKCE) ; authentifier aussi le client s’il est confidentiel
     AuthZ->>Client: Émission du jeton d'accès
     Client->>Resource: Présentation du jeton d'accès pour demander les données
     Resource->>Client: Renvoi des données
 ```
 
-Le point crucial de ce flux est que **le jeton d'accès ne passe pas par le navigateur de l'utilisateur (frontend)**. Seul le code d'autorisation, qui est un ticket d'échange temporaire, transite par le frontend. Le véritable jeton d'accès est échangé uniquement en backend (entre le client et le serveur d'autorisation). Cela réduit considérablement le risque de fuite du jeton.
+Le flux du code d’autorisation fait transiter un code de courte durée par le navigateur, puis l’échange contre des jetons au point de terminaison des jetons. Un client confidentiel côté serveur effectue cet échange dans son backend : le jeton d’accès ne passe donc pas par le navigateur. Les SPA dans le navigateur et les applications natives sont des clients publics qui reçoivent les jetons eux-mêmes. Un secret client intégré à ces applications n’est pas secret ; utilisez PKCE et protégez les jetons contre toute exposition.
 
 ## 3. Les risques de détourner OAuth pour l'authentification
 
@@ -85,7 +85,7 @@ Un jeton d'accès indique le « droit d'accéder à une ressource spécifique »
 Il existe un risque d'attaque par substitution de jeton (Token Substitution Attack), où un client malveillant (App B) utilise un jeton d'accès qu'il a obtenu et l'envoie à un client cible (App A) pour tenter de s'y connecter.
 
 ### 2. Le manque d'informations sur l'événement d'authentification
-Le jeton d'accès d'OAuth ne contient pas d'informations sur « quand » ni « comment » l'utilisateur a été authentifié. Côté client, il est impossible de savoir si l'utilisateur vient tout juste de se connecter ou s'il s'agit simplement d'une session de connexion passée qui est toujours active.
+OAuth 2.0 ne normalise pas les claims relatifs aux événements d’authentification dans les jetons d’accès. Leur format et leurs attributs dépendent de l’implémentation ; un jeton donné peut contenir des données d’authentification propres au fournisseur. Ne considérez donc pas un jeton d’accès comme une preuve d’authentification de l’utilisateur. Si l’application a besoin de l’heure ou de la méthode d’authentification, utilisez un ID Token OIDC et validez les claims `auth_time`, `acr` ou `amr` lorsqu’ils sont présents.
 
 ## 4. La naissance d'OpenID Connect (OIDC)
 
@@ -96,16 +96,19 @@ OIDC a été conçu comme une spécification d'extension d'OAuth 2.0. En un mot,
 Là où OAuth 2.0 délivre un « jeton d'accès (la clé d'une chambre d'hôtel) », OIDC y ajoute un « jeton d'identité (une pièce d'identité) ».
 
 ### Le rôle du jeton d'identité
-Le jeton d'identité est un ensemble de données signé numériquement par lequel le serveur d'autorisation garantit que « cet utilisateur a bien été authentifié ». En vérifiant ce jeton d'identité, le client peut identifier en toute sécurité « qui s'est connecté ».
+OpenID Connect définit l’ID Token comme un JWT. La RFC 7519 spécifie le format général des JWT, qui peuvent être signés, protégés par MAC ou chiffrés.
 
 ## 5. Le fonctionnement et la vérification des JWT (JSON Web Token)
-
-Dans la plupart des cas, le jeton d'identité délivré par OIDC est formaté en tant que **JWT (JSON Web Token)**. Le JWT est un standard ouvert (RFC 7519) permettant de transmettre des informations de manière sécurisée sous format JSON.
+Cette section présente la structure des JWT et les vérifications nécessaires pour valider un ID Token OIDC.
 
 ### Structure d'un JWT
-Un JWT se compose de trois chaînes de caractères encodées en Base64URL et séparées par des points (`.`).
+Un JWT représente des claims dans un format compact et sûr pour les URL ([RFC 7519](https://www.rfc-editor.org/rfc/rfc7519.html)). JWS protège l’intégrité par signature ou MAC ; JWE chiffre les claims.
+
+Un JWS compact signé se compose de trois parties, dans cet ordre :
 
 `Header.Payload.Signature`
+
+La forme à trois parties ci-dessous est un exemple de JWS compact ; un JWE compact comporte généralement cinq parties. Base64URL est un encodage, pas un chiffrement. Le payload d’un JWT signé reste lisible s’il n’est pas chiffré séparément : ne mettez pas de secrets dans un JWT non chiffré. En OIDC, `sub` identifie l’utilisateur dans l’espace de noms de l’émetteur et `aud` inclut l’identifiant client.
 
 1. **Header (En-tête)** :
    Il contient des méta-informations telles que le type de jeton (JWT) et l'algorithme utilisé pour la signature (ex : RS256).
@@ -116,16 +119,20 @@ Un JWT se compose de trois chaînes de caractères encodées en Base64URL et sé
    - `aud` (Audience) : Le destinataire du jeton (ID du client).
    - `exp` (Expiration Time) : La date et l'heure d'expiration du jeton.
    - `iat` (Issued At) : La date et l'heure d'émission du jeton.
-3. **Signature** :
-   C'est une signature numérique créée à l'aide d'une clé privée sur la combinaison du Header et du Payload. Cela garantit que les données n'ont pas été altérées.
+
+3. **Signature / balise d’authentification**: Une signature JWS ou un MAC protège le header et le payload contre les modifications non détectées, mais n’en masque pas le contenu. Une signature asymétrique utilise une clé privée pour signer et la clé publique correspondante pour vérifier ; un MAC utilise un secret partagé.
 
 ### Le processus de vérification d'un JWT
-Pour que le client puisse faire confiance au JWT (jeton d'identité) reçu, le processus de vérification suivant est indispensable. Négliger cette étape reviendrait à autoriser des connexions frauduleuses avec des jetons falsifiés.
+Avant de faire confiance à un ID Token, suivez les règles de validation d’[OpenID Connect Core](https://openid.net/specs/openid-connect-core-1_0.html). Dans le flux du code d’autorisation, la spécification permet aussi de valider le serveur TLS d’un jeton reçu directement du point de terminaison des jetons au lieu de vérifier sa signature.
 
-1. **Vérification de la signature** : À l'aide de la clé publique diffusée par le serveur d'autorisation (obtenue via JWKS, etc.), on vérifie que la signature est correcte (que le Header et le Payload n'ont pas été modifiés).
+1. **Signature et algorithme** : N’acceptez que les algorithmes de signature configurés pour l’émetteur et vérifiez avec la clé correspondante (par exemple, une clé publique JWKS pour une signature asymétrique ou le secret partagé configuré pour un MAC).
 2. **Vérification de l'`iss` (Issuer)** : On vérifie que le jeton a bien été émis par le serveur d'autorisation attendu.
 3. **Vérification de l'`aud` (Audience)** : On vérifie que le jeton a été émis pour sa propre application. (Pour éviter qu'un jeton destiné à une autre application ne soit réutilisé).
 4. **Vérification de l'`exp` (Expiration)** : On vérifie que le jeton n'a pas expiré.
+
+5. **Vérifier `nonce`** : si un `nonce` a été envoyé dans la requête d’authentification, vérifiez que l’ID Token contient la même valeur.
+
+En OIDC, `aud` doit inclure votre `client_id` ; n’acceptez d’autres audiences que si elles sont prévues et vérifiez `azp` s’il y en a plusieurs. `iss` doit correspondre exactement à l’émetteur attendu. N’acceptez que les algorithmes configurés pour cet émetteur.
 
 ## Résumé
 

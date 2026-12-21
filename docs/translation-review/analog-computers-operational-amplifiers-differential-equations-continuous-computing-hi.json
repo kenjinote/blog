@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/analog-computers-operational-amplifiers-differential-equations-continuous-computing/index.hi.md": {
+      "source": "post/analog-computers-operational-amplifiers-differential-equations-continuous-computing/index.ja.md",
+      "sourceHash": "1efc7e026408df4db6d2b2d8825ae8807522f5504846e8c52bfd1534bc8f3451",
+      "translationHash": "65e03bd02c3aea0cb4a8d7fecc71dc05479ff851048aa1f048bf8d8873c6f94b",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "हिंदी अनुवाद का जापानी मूल से अध्याय-दर-अध्याय मिलान किया। छूटी हुई परिशुद्धता/शोर सामग्री, अपोलो हाइब्रिड कंप्यूटर, आधुनिक उपखंड, निष्कर्ष और क्रॉसबार आरेख जोड़े।",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "आठ अध्यायों और 20 शीर्षकों की तुलना की: यांत्रिक गणना का इतिहास, Op-Amp परिपथ, Kelvin bootstrap, स्केलिंग, शोर/परिशुद्धता, Apollo हाइब्रिड कंप्यूटिंग, आधुनिक AI/इन-मेमोरी/फोटोनिक/न्यूरोमॉर्फिक कंप्यूटिंग तथा निष्कर्ष। पहले संस्करण में Apollo स्वतंत्र अध्याय और निष्कर्ष नहीं थे; आधुनिक विषय एक अध्याय में सिमटे थे। उन्हें विभाजित कर मूल के प्रमुख उदाहरण व तर्क जोड़े।"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "एनालॉग/डिजिटल कंप्यूटिंग, वर्चुअल ग्राउंड, इंटीग्रेटर, Kelvin bootstrap, आयाम/समय स्केलिंग, Johnson-Nyquist और shot noise, offset drift, ENOB, hybrid computer, Von Neumann bottleneck, memristor crossbar, photonics, neuromorphic, Neural ODE तथा Ising machine के तकनीकी संदर्भ जाँचे। अंग्रेज़ी संक्षेप खोजयोग्यता हेतु साथ रखे गए।"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "यांत्रिक समाकलन, Op-Amp gain/virtual ground, summing/integrating परिपथ, damped oscillator और initial conditions, उच्चतम अवकलज, quarter-square पहचान, thermal/shot noise, integrator drift, ENOB/SNR व precision cost, MVM तथा crossbar Ohm/Kirchhoff संबंध जाँचे। मूल में 13 display समीकरण हैं और हिंदी में 8; शेष सूत्र inline हैं। कोई मूल संबंध या गुणांक छूटा नहीं मिला।"
+        },
+        "code": {
+          "status": "checked",
+          "note": "तीनों Mermaid आरेखों की तुलना की: mechanical, feedback integrator और crossbar आरेख मौजूद हैं; संरचनाएँ क्रमशः 18/8/6, 8/1/7 और 8/4/3 (पंक्तियाँ/नोड/किनारे) हैं। अनुपस्थित crossbar आरेख जोड़ा। चलाने योग्य कोड नहीं है।"
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "जापानी मूल और हिंदी अनुवाद में Markdown hyperlinks या bibliography नहीं हैं।"
+        }
+      },
+      "limitations": [
+        "यह Codex द्वारा AI proofreading है; हिंदी मातृभाषी संपादक या एनालॉग कंप्यूटिंग विशेषज्ञ की मानव स्वीकृति नहीं है।",
+        "संदर्भ-विहीन ऐतिहासिक और वैज्ञानिक कथनों को मूल से मिलाया गया, स्वतंत्र बाहरी स्रोत-जाँच नहीं की गई।",
+        "Hugo production build और multilingual validation सफल रहे: 317 पृष्ठ, अद्वितीय पारस्परिक hreflang और मेल खाते sidebar URLs। सार्वजनिक प्रकाशन या लाइव सत्यापन नहीं किया गया; इस लेख की तीन अन्य भाषाएँ और पूरे ब्लॉग की बाकी कतार लंबित हैं।"
+      ]
+    }
+  }
+}

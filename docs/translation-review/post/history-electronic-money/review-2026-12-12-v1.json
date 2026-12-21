@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/history-electronic-money/index.ar.md": {
+      "source": "post/history-electronic-money/index.md",
+      "sourceHash": "156c10d58bff19d207a77cc6af897335b069e7b1e327ded206a979d30ded4dc1",
+      "translationHash": "ad49fa316f2afcb0eb2fae430740cd5b5d7640ac940cc72a7f61394160455961",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, all six article sections and conclusion against the Japanese source, including chronology, claim strength and distinctions between stored-value cards, server-managed payments, and decentralized crypto assets. Corrected the server-managed QR-payment chronology from the first decade to the second decade of the 21st century (2010s)."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked names and usage for David Chaum, DigiCash/eCash, blind signatures, FeliCa, Suica, Osaifu-Keitai, Alipay/WeChat Pay, Bitcoin, blockchain, PoW, and CBDC against the source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the numerical details and dates, including the 1980s, 1990, 1998, 2001, 2004, 2008, the 2010s, and the 0.1-second tap claim. No mathematical formula is present."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no fenced code, executable example, diagram, or structured code block."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked both localized internal links in the article. After normalizing the locale prefix, both match the Japanese source destination; the target blockchain article exists in this locale. No external URLs are present."
+        }
+      },
+      "summary": "Completed full source-to-translation review of the ar version against the exact revisions recorded here. Compared all prose, frontmatter, named concepts, chronology, and links; corrected verified discrepancies where noted.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native-language editor has not verified idiom, regional usage, or register.",
+        "Historical and product claims were checked against the Japanese source, not independently verified against primary references.",
+        "This review is tied to the exact source and translation hashes recorded here; later edits require renewed comparison.",
+        "No site publication or post-publication check was performed."
+      ]
+    },
+    "post/history-electronic-money/index.de.md": {
+      "source": "post/history-electronic-money/index.md",
+      "sourceHash": "156c10d58bff19d207a77cc6af897335b069e7b1e327ded206a979d30ded4dc1",
+      "translationHash": "5c3498c83a58412bde3e828f0e1f51c38734429219fd306fcd5270fa742bd76d",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, all six article sections and conclusion against the Japanese source, including chronology, claim strength and distinctions between stored-value cards, server-managed payments, and decentralized crypto assets. No prose discrepancy requiring correction was found; the duplicate payment tag was removed from both the source and this translation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked names and usage for David Chaum, DigiCash/eCash, blind signatures, FeliCa, Suica, Osaifu-Keitai, Alipay/WeChat Pay, Bitcoin, blockchain, PoW, and CBDC against the source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the numerical details and dates, including the 1980s, 1990, 1998, 2001, 2004, 2008, the 2010s, and the 0.1-second tap claim. No mathematical formula is present."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no fenced code, executable example, diagram, or structured code block."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked both localized internal links in the article. After normalizing the locale prefix, both match the Japanese source destination; the target blockchain article exists in this locale. No external URLs are present."
+        }
+      },
+      "summary": "Completed full source-to-translation review of the de version against the exact revisions recorded here. Compared all prose, frontmatter, named concepts, chronology, and links; corrected verified discrepancies where noted.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native-language editor has not verified idiom, regional usage, or register.",
+        "Historical and product claims were checked against the Japanese source, not independently verified against primary references.",
+        "This review is tied to the exact source and translation hashes recorded here; later edits require renewed comparison.",
+        "No site publication or post-publication check was performed."
+      ]
+    },
+    "post/history-electronic-money/index.en.md": {
+      "source": "post/history-electronic-money/index.md",
+      "sourceHash": "156c10d58bff19d207a77cc6af897335b069e7b1e327ded206a979d30ded4dc1",
+      "translationHash": "beaa9bd7b03b6d28464e04b9df4d3e06d44f1df262d385fb6e34ccdd19c5432c",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, all six article sections and conclusion against the Japanese source, including chronology, claim strength and distinctions between stored-value cards, server-managed payments, and decentralized crypto assets. No prose discrepancy requiring correction was found; the duplicate payment tag was removed from both the source and this translation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked names and usage for David Chaum, DigiCash/eCash, blind signatures, FeliCa, Suica, Osaifu-Keitai, Alipay/WeChat Pay, Bitcoin, blockchain, PoW, and CBDC against the source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the numerical details and dates, including the 1980s, 1990, 1998, 2001, 2004, 2008, the 2010s, and the 0.1-second tap claim. No mathematical formula is present."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no fenced code, executable example, diagram, or structured code block."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked both localized internal links in the article. After normalizing the locale prefix, both match the Japanese source destination; the target blockchain article exists in this locale. No external URLs are present."
+        }
+      },
+      "summary": "Completed full source-to-translation review of the en version against the exact revisions recorded here. Compared all prose, frontmatter, named concepts, chronology, and links; corrected verified discrepancies where noted.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native-language editor has not verified idiom, regional usage, or register.",
+        "Historical and product claims were checked against the Japanese source, not independently verified against primary references.",
+        "This review is tied to the exact source and translation hashes recorded here; later edits require renewed comparison.",
+        "No site publication or post-publication check was performed."
+      ]
+    },
+    "post/history-electronic-money/index.es.md": {
+      "source": "post/history-electronic-money/index.md",
+      "sourceHash": "156c10d58bff19d207a77cc6af897335b069e7b1e327ded206a979d30ded4dc1",
+      "translationHash": "a63572abc5025aa3807346987bdde342c78e60e30eb5b90f3b6b19c477fb442a",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, all six article sections and conclusion against the Japanese source, including chronology, claim strength and distinctions between stored-value cards, server-managed payments, and decentralized crypto assets. Corrected the magnetic-ticket phrase that had become a ticket vending machine instead of a station access gate, and rendered “full-fledged” eCash as a fully developed electronic-money system. Removed the duplicate payment tag."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked names and usage for David Chaum, DigiCash/eCash, blind signatures, FeliCa, Suica, Osaifu-Keitai, Alipay/WeChat Pay, Bitcoin, blockchain, PoW, and CBDC against the source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the numerical details and dates, including the 1980s, 1990, 1998, 2001, 2004, 2008, the 2010s, and the 0.1-second tap claim. No mathematical formula is present."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no fenced code, executable example, diagram, or structured code block."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked both localized internal links in the article. After normalizing the locale prefix, both match the Japanese source destination; the target blockchain article exists in this locale. No external URLs are present."
+        }
+      },
+      "summary": "Completed full source-to-translation review of the es version against the exact revisions recorded here. Compared all prose, frontmatter, named concepts, chronology, and links; corrected verified discrepancies where noted.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native-language editor has not verified idiom, regional usage, or register.",
+        "Historical and product claims were checked against the Japanese source, not independently verified against primary references.",
+        "This review is tied to the exact source and translation hashes recorded here; later edits require renewed comparison.",
+        "No site publication or post-publication check was performed."
+      ]
+    },
+    "post/history-electronic-money/index.fr.md": {
+      "source": "post/history-electronic-money/index.md",
+      "sourceHash": "156c10d58bff19d207a77cc6af897335b069e7b1e327ded206a979d30ded4dc1",
+      "translationHash": "9bee6f86d037b44dee74a0e51ae76b445b1ddbe28a8ffce7c1a399aad496c3e5",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, all six article sections and conclusion against the Japanese source, including chronology, claim strength and distinctions between stored-value cards, server-managed payments, and decentralized crypto assets. No prose discrepancy requiring correction was found; the duplicate payment tag was removed from both the source and this translation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked names and usage for David Chaum, DigiCash/eCash, blind signatures, FeliCa, Suica, Osaifu-Keitai, Alipay/WeChat Pay, Bitcoin, blockchain, PoW, and CBDC against the source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the numerical details and dates, including the 1980s, 1990, 1998, 2001, 2004, 2008, the 2010s, and the 0.1-second tap claim. No mathematical formula is present."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no fenced code, executable example, diagram, or structured code block."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked both localized internal links in the article. After normalizing the locale prefix, both match the Japanese source destination; the target blockchain article exists in this locale. No external URLs are present."
+        }
+      },
+      "summary": "Completed full source-to-translation review of the fr version against the exact revisions recorded here. Compared all prose, frontmatter, named concepts, chronology, and links; corrected verified discrepancies where noted.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native-language editor has not verified idiom, regional usage, or register.",
+        "Historical and product claims were checked against the Japanese source, not independently verified against primary references.",
+        "This review is tied to the exact source and translation hashes recorded here; later edits require renewed comparison.",
+        "No site publication or post-publication check was performed."
+      ]
+    },
+    "post/history-electronic-money/index.hi.md": {
+      "source": "post/history-electronic-money/index.md",
+      "sourceHash": "156c10d58bff19d207a77cc6af897335b069e7b1e327ded206a979d30ded4dc1",
+      "translationHash": "e63eb855c4c1cd36fbfae7bc9e443d6793f2cb4c67774588026c85dc7b5f2c4d",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, all six article sections and conclusion against the Japanese source, including chronology, claim strength and distinctions between stored-value cards, server-managed payments, and decentralized crypto assets. No prose discrepancy requiring correction was found; the duplicate payment tag was removed from both the source and this translation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked names and usage for David Chaum, DigiCash/eCash, blind signatures, FeliCa, Suica, Osaifu-Keitai, Alipay/WeChat Pay, Bitcoin, blockchain, PoW, and CBDC against the source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the numerical details and dates, including the 1980s, 1990, 1998, 2001, 2004, 2008, the 2010s, and the 0.1-second tap claim. No mathematical formula is present."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no fenced code, executable example, diagram, or structured code block."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked both localized internal links in the article. After normalizing the locale prefix, both match the Japanese source destination; the target blockchain article exists in this locale. No external URLs are present."
+        }
+      },
+      "summary": "Completed full source-to-translation review of the hi version against the exact revisions recorded here. Compared all prose, frontmatter, named concepts, chronology, and links; corrected verified discrepancies where noted.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native-language editor has not verified idiom, regional usage, or register.",
+        "Historical and product claims were checked against the Japanese source, not independently verified against primary references.",
+        "This review is tied to the exact source and translation hashes recorded here; later edits require renewed comparison.",
+        "No site publication or post-publication check was performed."
+      ]
+    },
+    "post/history-electronic-money/index.id.md": {
+      "source": "post/history-electronic-money/index.md",
+      "sourceHash": "156c10d58bff19d207a77cc6af897335b069e7b1e327ded206a979d30ded4dc1",
+      "translationHash": "42e8dcbf1d0ff9ba26dff9548d1e840499997b0a4a09903989f67f872bce75c4",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, all six article sections and conclusion against the Japanese source, including chronology, claim strength and distinctions between stored-value cards, server-managed payments, and decentralized crypto assets. Corrected “fully intact digital data” to “entirely digital data,” changed the FeliCa heading from discovery to development, and corrected the conclusion heading from direction to future. Removed the duplicate payment tag."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked names and usage for David Chaum, DigiCash/eCash, blind signatures, FeliCa, Suica, Osaifu-Keitai, Alipay/WeChat Pay, Bitcoin, blockchain, PoW, and CBDC against the source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the numerical details and dates, including the 1980s, 1990, 1998, 2001, 2004, 2008, the 2010s, and the 0.1-second tap claim. No mathematical formula is present."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no fenced code, executable example, diagram, or structured code block."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked both localized internal links in the article. After normalizing the locale prefix, both match the Japanese source destination; the target blockchain article exists in this locale. No external URLs are present."
+        }
+      },
+      "summary": "Completed full source-to-translation review of the id version against the exact revisions recorded here. Compared all prose, frontmatter, named concepts, chronology, and links; corrected verified discrepancies where noted.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native-language editor has not verified idiom, regional usage, or register.",
+        "Historical and product claims were checked against the Japanese source, not independently verified against primary references.",
+        "This review is tied to the exact source and translation hashes recorded here; later edits require renewed comparison.",
+        "No site publication or post-publication check was performed."
+      ]
+    },
+    "post/history-electronic-money/index.ko.md": {
+      "source": "post/history-electronic-money/index.md",
+      "sourceHash": "156c10d58bff19d207a77cc6af897335b069e7b1e327ded206a979d30ded4dc1",
+      "translationHash": "a1d745825ca046a5d55de6822581cd751a6135ad8201727cce037af32dfc6e49",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, all six article sections and conclusion against the Japanese source, including chronology, claim strength and distinctions between stored-value cards, server-managed payments, and decentralized crypto assets. No prose discrepancy requiring correction was found; the duplicate payment tag was removed from both the source and this translation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked names and usage for David Chaum, DigiCash/eCash, blind signatures, FeliCa, Suica, Osaifu-Keitai, Alipay/WeChat Pay, Bitcoin, blockchain, PoW, and CBDC against the source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the numerical details and dates, including the 1980s, 1990, 1998, 2001, 2004, 2008, the 2010s, and the 0.1-second tap claim. No mathematical formula is present."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no fenced code, executable example, diagram, or structured code block."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked both localized internal links in the article. After normalizing the locale prefix, both match the Japanese source destination; the target blockchain article exists in this locale. No external URLs are present."
+        }
+      },
+      "summary": "Completed full source-to-translation review of the ko version against the exact revisions recorded here. Compared all prose, frontmatter, named concepts, chronology, and links; corrected verified discrepancies where noted.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native-language editor has not verified idiom, regional usage, or register.",
+        "Historical and product claims were checked against the Japanese source, not independently verified against primary references.",
+        "This review is tied to the exact source and translation hashes recorded here; later edits require renewed comparison.",
+        "No site publication or post-publication check was performed."
+      ]
+    },
+    "post/history-electronic-money/index.pt.md": {
+      "source": "post/history-electronic-money/index.md",
+      "sourceHash": "156c10d58bff19d207a77cc6af897335b069e7b1e327ded206a979d30ded4dc1",
+      "translationHash": "e6f062498f975114da2d3f0e8813dabe957c54e20be0cb0f60320a02dec7caf7",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, all six article sections and conclusion against the Japanese source, including chronology, claim strength and distinctions between stored-value cards, server-managed payments, and decentralized crypto assets. Corrected “full-fledged” eCash translated as “large-scale” to “fully developed.” Removed the duplicate payment tag."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked names and usage for David Chaum, DigiCash/eCash, blind signatures, FeliCa, Suica, Osaifu-Keitai, Alipay/WeChat Pay, Bitcoin, blockchain, PoW, and CBDC against the source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the numerical details and dates, including the 1980s, 1990, 1998, 2001, 2004, 2008, the 2010s, and the 0.1-second tap claim. No mathematical formula is present."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no fenced code, executable example, diagram, or structured code block."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked both localized internal links in the article. After normalizing the locale prefix, both match the Japanese source destination; the target blockchain article exists in this locale. No external URLs are present."
+        }
+      },
+      "summary": "Completed full source-to-translation review of the pt version against the exact revisions recorded here. Compared all prose, frontmatter, named concepts, chronology, and links; corrected verified discrepancies where noted.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native-language editor has not verified idiom, regional usage, or register.",
+        "Historical and product claims were checked against the Japanese source, not independently verified against primary references.",
+        "This review is tied to the exact source and translation hashes recorded here; later edits require renewed comparison.",
+        "No site publication or post-publication check was performed."
+      ]
+    },
+    "post/history-electronic-money/index.ru.md": {
+      "source": "post/history-electronic-money/index.md",
+      "sourceHash": "156c10d58bff19d207a77cc6af897335b069e7b1e327ded206a979d30ded4dc1",
+      "translationHash": "b82b71de487e3faf1b419c032846437c0aa367438bfb7f02c95ca5b6314e71c4",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, all six article sections and conclusion against the Japanese source, including chronology, claim strength and distinctions between stored-value cards, server-managed payments, and decentralized crypto assets. Restored the missing localized blockchain article link in the conclusion. Removed the duplicate payment tag."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked names and usage for David Chaum, DigiCash/eCash, blind signatures, FeliCa, Suica, Osaifu-Keitai, Alipay/WeChat Pay, Bitcoin, blockchain, PoW, and CBDC against the source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the numerical details and dates, including the 1980s, 1990, 1998, 2001, 2004, 2008, the 2010s, and the 0.1-second tap claim. No mathematical formula is present."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no fenced code, executable example, diagram, or structured code block."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked both localized internal links in the article. After normalizing the locale prefix, both match the Japanese source destination; the target blockchain article exists in this locale. No external URLs are present."
+        }
+      },
+      "summary": "Completed full source-to-translation review of the ru version against the exact revisions recorded here. Compared all prose, frontmatter, named concepts, chronology, and links; corrected verified discrepancies where noted.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native-language editor has not verified idiom, regional usage, or register.",
+        "Historical and product claims were checked against the Japanese source, not independently verified against primary references.",
+        "This review is tied to the exact source and translation hashes recorded here; later edits require renewed comparison.",
+        "No site publication or post-publication check was performed."
+      ]
+    },
+    "post/history-electronic-money/index.zh-cn.md": {
+      "source": "post/history-electronic-money/index.md",
+      "sourceHash": "156c10d58bff19d207a77cc6af897335b069e7b1e327ded206a979d30ded4dc1",
+      "translationHash": "c02b89eb99b84aa994309fc88e9261ad774f9f8dac33b7a40ad596d6f5d62892",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, all six article sections and conclusion against the Japanese source, including chronology, claim strength and distinctions between stored-value cards, server-managed payments, and decentralized crypto assets. No prose discrepancy requiring correction was found; the duplicate payment tag was removed from both the source and this translation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked names and usage for David Chaum, DigiCash/eCash, blind signatures, FeliCa, Suica, Osaifu-Keitai, Alipay/WeChat Pay, Bitcoin, blockchain, PoW, and CBDC against the source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the numerical details and dates, including the 1980s, 1990, 1998, 2001, 2004, 2008, the 2010s, and the 0.1-second tap claim. No mathematical formula is present."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no fenced code, executable example, diagram, or structured code block."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked both localized internal links in the article. After normalizing the locale prefix, both match the Japanese source destination; the target blockchain article exists in this locale. No external URLs are present."
+        }
+      },
+      "summary": "Completed full source-to-translation review of the zh-cn version against the exact revisions recorded here. Compared all prose, frontmatter, named concepts, chronology, and links; corrected verified discrepancies where noted.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native-language editor has not verified idiom, regional usage, or register.",
+        "Historical and product claims were checked against the Japanese source, not independently verified against primary references.",
+        "This review is tied to the exact source and translation hashes recorded here; later edits require renewed comparison.",
+        "No site publication or post-publication check was performed."
+      ]
+    },
+    "post/history-electronic-money/index.zh-tw.md": {
+      "source": "post/history-electronic-money/index.md",
+      "sourceHash": "156c10d58bff19d207a77cc6af897335b069e7b1e327ded206a979d30ded4dc1",
+      "translationHash": "46676ac72c2319f9835872b8e1b1ade4ce87ca9cea636d59552ef39b5bff3cfc",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared title, description, all six article sections and conclusion against the Japanese source, including chronology, claim strength and distinctions between stored-value cards, server-managed payments, and decentralized crypto assets. No prose discrepancy requiring correction was found; the duplicate payment tag was removed from both the source and this translation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked names and usage for David Chaum, DigiCash/eCash, blind signatures, FeliCa, Suica, Osaifu-Keitai, Alipay/WeChat Pay, Bitcoin, blockchain, PoW, and CBDC against the source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the numerical details and dates, including the 1980s, 1990, 1998, 2001, 2004, 2008, the 2010s, and the 0.1-second tap claim. No mathematical formula is present."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no fenced code, executable example, diagram, or structured code block."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked both localized internal links in the article. After normalizing the locale prefix, both match the Japanese source destination; the target blockchain article exists in this locale. No external URLs are present."
+        }
+      },
+      "summary": "Completed full source-to-translation review of the zh-tw version against the exact revisions recorded here. Compared all prose, frontmatter, named concepts, chronology, and links; corrected verified discrepancies where noted.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native-language editor has not verified idiom, regional usage, or register.",
+        "Historical and product claims were checked against the Japanese source, not independently verified against primary references.",
+        "This review is tied to the exact source and translation hashes recorded here; later edits require renewed comparison.",
+        "No site publication or post-publication check was performed."
+      ]
+    }
+  }
+}

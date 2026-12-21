@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/android-os-architecture-history/index.id.md": {
+      "source": "post/android-os-architecture-history/index.md",
+      "sourceHash": "ae186b600ff53f7662f6919829f2d65521f784310a81e1cc03b63c8ef4c8bdf4",
+      "translationHash": "f33513dd8d6b37279e3bb93351ec9cbe2b8c6746af5245c06a1027edb7c50e45",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Terjemahan bahasa Indonesia dibandingkan dengan seluruh isi sumber Jepang; struktur, istilah Android, versi, diagram, dan tautan diperiksa.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Sebelas bagian dibandingkan: pengantar, arsitektur lima lapis, kernel dan pengelolaan proses/memori, sandbox, HAL, Dalvik/JIT, ART/AOT/PGO, AOSP, dan kesimpulan. Argumen dan contoh utama dipertahankan tanpa bagian yang hilang."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Istilah kernel Linux, LMK, UID, Application Sandbox, HAL/API, Dalvik, .dex, JIT, ART, AOT, PGO, AOSP, Apache License, GPL, dan custom ROM diperiksa dalam konteks bahasa Indonesia."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Tidak ada persamaan matematis pada sumber maupun terjemahan; angka dan versi diperiksa: lima lapisan, Android 2.2/4.4/5.0/7.0, .dex, Apache License 2.0."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Diagram Mermaid tunggal mempertahankan lapisan dan tujuh relasi terarah pada sumber; tidak ada kode yang dapat dieksekusi."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Dua tautan internal ke sejarah kernel Linux dan garbage collection dipertahankan dengan jalur lokal /id/."
+        }
+      },
+      "limitations": [
+        "Pemeriksaan ini dilakukan Codex sebagai AI, bukan proofreading editor penutur asli atau persetujuan pakar Android.",
+        "Klaim teknis dan historis dicocokkan dengan sumber Jepang tetapi tidak diverifikasi secara independen.",
+        "Build produksi Hugo dan pemeriksaan multibahasa berhasil pada 156 halaman: hreflang unik/timbal balik dan URL sidebar cocok. Situs belum dipublikasikan atau diverifikasi setelah publikasi; seluruh antrean artikel lainnya masih terbuka."
+      ]
+    }
+  }
+}

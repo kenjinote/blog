@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/git-internal-architecture/index.ar.md": {
+      "source": "post/git-internal-architecture/index.md",
+      "sourceHash": "bc8136cf8cb5726544a91a761e27d6ee152089d5495a63abc1505aa817c577a0",
+      "translationHash": "cf196d957336ed4c9184d4d2e76a697d95503d96f00f09a78c440627baa62867",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the localized statements on object formats, loose and packed storage, Blob and Commit object-ID inputs, integrity limits, branch refs, and ID lengths with the corresponding Japanese passages. Scope is limited to these targeted claims; the rest of this article remains unreviewed in ar."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for object ID, SHA-1/SHA-256, loose object/ref, packfile, commit, branch, and packed-refs within the reviewed passages."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The reviewed passages contain no mathematical derivations or calculations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked that the reviewed prose clearly scopes example ID lengths and paths to default SHA-1 and notes SHA-256 variation. Other code blocks were not comprehensively checked or executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the two added official Git documentation links for hash-function transition and repository layout. Other article links and deployed destinations remain unchecked."
+        }
+      },
+      "summary": "Partial AI review and correction of targeted Git object-format, object storage, object-ID, integrity, and branch-reference claims against the Japanese source. Full-article review has not been completed.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Review covered only the identified technical passages, not the full article or every translation nuance.",
+        "The article code examples were not comprehensively reviewed or executed; mathematical review was not applicable to the scoped passages.",
+        "Only the added official Git documentation references were checked; other links, rendered pages, and deployed pages remain unchecked."
+      ]
+    },
+    "post/git-internal-architecture/index.de.md": {
+      "source": "post/git-internal-architecture/index.md",
+      "sourceHash": "bc8136cf8cb5726544a91a761e27d6ee152089d5495a63abc1505aa817c577a0",
+      "translationHash": "928f9c6e3b4b3afbccdf56e2956c3cddc67eb5a1f7f4a886b9cca45d355c1355",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the localized statements on object formats, loose and packed storage, Blob and Commit object-ID inputs, integrity limits, branch refs, and ID lengths with the corresponding Japanese passages. Scope is limited to these targeted claims; the rest of this article remains unreviewed in de."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for object ID, SHA-1/SHA-256, loose object/ref, packfile, commit, branch, and packed-refs within the reviewed passages."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The reviewed passages contain no mathematical derivations or calculations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked that the reviewed prose clearly scopes example ID lengths and paths to default SHA-1 and notes SHA-256 variation. Other code blocks were not comprehensively checked or executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the two added official Git documentation links for hash-function transition and repository layout. Other article links and deployed destinations remain unchecked."
+        }
+      },
+      "summary": "Partial AI review and correction of targeted Git object-format, object storage, object-ID, integrity, and branch-reference claims against the Japanese source. Full-article review has not been completed.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Review covered only the identified technical passages, not the full article or every translation nuance.",
+        "The article code examples were not comprehensively reviewed or executed; mathematical review was not applicable to the scoped passages.",
+        "Only the added official Git documentation references were checked; other links, rendered pages, and deployed pages remain unchecked."
+      ]
+    },
+    "post/git-internal-architecture/index.en.md": {
+      "source": "post/git-internal-architecture/index.md",
+      "sourceHash": "bc8136cf8cb5726544a91a761e27d6ee152089d5495a63abc1505aa817c577a0",
+      "translationHash": "0e714624bbc5ea0b7b43314724bafcf6b2eb014c3301b7ec993d00206dd163f9",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the localized statements on object formats, loose and packed storage, Blob and Commit object-ID inputs, integrity limits, branch refs, and ID lengths with the corresponding Japanese passages. Scope is limited to these targeted claims; the rest of this article remains unreviewed in en."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for object ID, SHA-1/SHA-256, loose object/ref, packfile, commit, branch, and packed-refs within the reviewed passages."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The reviewed passages contain no mathematical derivations or calculations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked that the reviewed prose clearly scopes example ID lengths and paths to default SHA-1 and notes SHA-256 variation. Other code blocks were not comprehensively checked or executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the two added official Git documentation links for hash-function transition and repository layout. Other article links and deployed destinations remain unchecked."
+        }
+      },
+      "summary": "Partial AI review and correction of targeted Git object-format, object storage, object-ID, integrity, and branch-reference claims against the Japanese source. Full-article review has not been completed.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Review covered only the identified technical passages, not the full article or every translation nuance.",
+        "The article code examples were not comprehensively reviewed or executed; mathematical review was not applicable to the scoped passages.",
+        "Only the added official Git documentation references were checked; other links, rendered pages, and deployed pages remain unchecked."
+      ]
+    },
+    "post/git-internal-architecture/index.es.md": {
+      "source": "post/git-internal-architecture/index.md",
+      "sourceHash": "bc8136cf8cb5726544a91a761e27d6ee152089d5495a63abc1505aa817c577a0",
+      "translationHash": "005d21ba03bbf337b47a212d0897c0d20560f6a38c9ecdfeb6f41b45b4b8e7cd",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the localized statements on object formats, loose and packed storage, Blob and Commit object-ID inputs, integrity limits, branch refs, and ID lengths with the corresponding Japanese passages. Scope is limited to these targeted claims; the rest of this article remains unreviewed in es."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for object ID, SHA-1/SHA-256, loose object/ref, packfile, commit, branch, and packed-refs within the reviewed passages."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The reviewed passages contain no mathematical derivations or calculations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked that the reviewed prose clearly scopes example ID lengths and paths to default SHA-1 and notes SHA-256 variation. Other code blocks were not comprehensively checked or executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the two added official Git documentation links for hash-function transition and repository layout. Other article links and deployed destinations remain unchecked."
+        }
+      },
+      "summary": "Partial AI review and correction of targeted Git object-format, object storage, object-ID, integrity, and branch-reference claims against the Japanese source. Full-article review has not been completed.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Review covered only the identified technical passages, not the full article or every translation nuance.",
+        "The article code examples were not comprehensively reviewed or executed; mathematical review was not applicable to the scoped passages.",
+        "Only the added official Git documentation references were checked; other links, rendered pages, and deployed pages remain unchecked."
+      ]
+    },
+    "post/git-internal-architecture/index.fr.md": {
+      "source": "post/git-internal-architecture/index.md",
+      "sourceHash": "bc8136cf8cb5726544a91a761e27d6ee152089d5495a63abc1505aa817c577a0",
+      "translationHash": "8d6b8ee20fd039ab72f1f1d5e9bb417a96f3708feffe30c50666126fda86acbe",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the localized statements on object formats, loose and packed storage, Blob and Commit object-ID inputs, integrity limits, branch refs, and ID lengths with the corresponding Japanese passages. Scope is limited to these targeted claims; the rest of this article remains unreviewed in fr."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for object ID, SHA-1/SHA-256, loose object/ref, packfile, commit, branch, and packed-refs within the reviewed passages."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The reviewed passages contain no mathematical derivations or calculations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked that the reviewed prose clearly scopes example ID lengths and paths to default SHA-1 and notes SHA-256 variation. Other code blocks were not comprehensively checked or executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the two added official Git documentation links for hash-function transition and repository layout. Other article links and deployed destinations remain unchecked."
+        }
+      },
+      "summary": "Partial AI review and correction of targeted Git object-format, object storage, object-ID, integrity, and branch-reference claims against the Japanese source. Full-article review has not been completed.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Review covered only the identified technical passages, not the full article or every translation nuance.",
+        "The article code examples were not comprehensively reviewed or executed; mathematical review was not applicable to the scoped passages.",
+        "Only the added official Git documentation references were checked; other links, rendered pages, and deployed pages remain unchecked."
+      ]
+    },
+    "post/git-internal-architecture/index.hi.md": {
+      "source": "post/git-internal-architecture/index.md",
+      "sourceHash": "bc8136cf8cb5726544a91a761e27d6ee152089d5495a63abc1505aa817c577a0",
+      "translationHash": "bf966fd7701a24e7b42574649279b94b361604e1933bd8e3fe138f9df48df69f",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the localized statements on object formats, loose and packed storage, Blob and Commit object-ID inputs, integrity limits, branch refs, and ID lengths with the corresponding Japanese passages. Scope is limited to these targeted claims; the rest of this article remains unreviewed in hi."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for object ID, SHA-1/SHA-256, loose object/ref, packfile, commit, branch, and packed-refs within the reviewed passages."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The reviewed passages contain no mathematical derivations or calculations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked that the reviewed prose clearly scopes example ID lengths and paths to default SHA-1 and notes SHA-256 variation. Other code blocks were not comprehensively checked or executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the two added official Git documentation links for hash-function transition and repository layout. Other article links and deployed destinations remain unchecked."
+        }
+      },
+      "summary": "Partial AI review and correction of targeted Git object-format, object storage, object-ID, integrity, and branch-reference claims against the Japanese source. Full-article review has not been completed.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Review covered only the identified technical passages, not the full article or every translation nuance.",
+        "The article code examples were not comprehensively reviewed or executed; mathematical review was not applicable to the scoped passages.",
+        "Only the added official Git documentation references were checked; other links, rendered pages, and deployed pages remain unchecked."
+      ]
+    },
+    "post/git-internal-architecture/index.id.md": {
+      "source": "post/git-internal-architecture/index.md",
+      "sourceHash": "bc8136cf8cb5726544a91a761e27d6ee152089d5495a63abc1505aa817c577a0",
+      "translationHash": "95f7cc98429f63f80f57193dd7d8ddb80fde684187baa69f6515ff944ae97107",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the localized statements on object formats, loose and packed storage, Blob and Commit object-ID inputs, integrity limits, branch refs, and ID lengths with the corresponding Japanese passages. Scope is limited to these targeted claims; the rest of this article remains unreviewed in id."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for object ID, SHA-1/SHA-256, loose object/ref, packfile, commit, branch, and packed-refs within the reviewed passages."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The reviewed passages contain no mathematical derivations or calculations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked that the reviewed prose clearly scopes example ID lengths and paths to default SHA-1 and notes SHA-256 variation. Other code blocks were not comprehensively checked or executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the two added official Git documentation links for hash-function transition and repository layout. Other article links and deployed destinations remain unchecked."
+        }
+      },
+      "summary": "Partial AI review and correction of targeted Git object-format, object storage, object-ID, integrity, and branch-reference claims against the Japanese source. Full-article review has not been completed.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Review covered only the identified technical passages, not the full article or every translation nuance.",
+        "The article code examples were not comprehensively reviewed or executed; mathematical review was not applicable to the scoped passages.",
+        "Only the added official Git documentation references were checked; other links, rendered pages, and deployed pages remain unchecked."
+      ]
+    },
+    "post/git-internal-architecture/index.ko.md": {
+      "source": "post/git-internal-architecture/index.md",
+      "sourceHash": "bc8136cf8cb5726544a91a761e27d6ee152089d5495a63abc1505aa817c577a0",
+      "translationHash": "75d1b7855b0ebb3fa8e7e5080f6fe09377973bed2f9d6c060bc907b85e632cb2",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the localized statements on object formats, loose and packed storage, Blob and Commit object-ID inputs, integrity limits, branch refs, and ID lengths with the corresponding Japanese passages. Scope is limited to these targeted claims; the rest of this article remains unreviewed in ko."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for object ID, SHA-1/SHA-256, loose object/ref, packfile, commit, branch, and packed-refs within the reviewed passages."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The reviewed passages contain no mathematical derivations or calculations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked that the reviewed prose clearly scopes example ID lengths and paths to default SHA-1 and notes SHA-256 variation. Other code blocks were not comprehensively checked or executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the two added official Git documentation links for hash-function transition and repository layout. Other article links and deployed destinations remain unchecked."
+        }
+      },
+      "summary": "Partial AI review and correction of targeted Git object-format, object storage, object-ID, integrity, and branch-reference claims against the Japanese source. Full-article review has not been completed.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Review covered only the identified technical passages, not the full article or every translation nuance.",
+        "The article code examples were not comprehensively reviewed or executed; mathematical review was not applicable to the scoped passages.",
+        "Only the added official Git documentation references were checked; other links, rendered pages, and deployed pages remain unchecked."
+      ]
+    },
+    "post/git-internal-architecture/index.pt.md": {
+      "source": "post/git-internal-architecture/index.md",
+      "sourceHash": "bc8136cf8cb5726544a91a761e27d6ee152089d5495a63abc1505aa817c577a0",
+      "translationHash": "1229a3e69527bc561098abf9ed2846d131e797d72d4ab66a758d7e424e07b892",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the localized statements on object formats, loose and packed storage, Blob and Commit object-ID inputs, integrity limits, branch refs, and ID lengths with the corresponding Japanese passages. Scope is limited to these targeted claims; the rest of this article remains unreviewed in pt."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for object ID, SHA-1/SHA-256, loose object/ref, packfile, commit, branch, and packed-refs within the reviewed passages."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The reviewed passages contain no mathematical derivations or calculations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked that the reviewed prose clearly scopes example ID lengths and paths to default SHA-1 and notes SHA-256 variation. Other code blocks were not comprehensively checked or executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the two added official Git documentation links for hash-function transition and repository layout. Other article links and deployed destinations remain unchecked."
+        }
+      },
+      "summary": "Partial AI review and correction of targeted Git object-format, object storage, object-ID, integrity, and branch-reference claims against the Japanese source. Full-article review has not been completed.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Review covered only the identified technical passages, not the full article or every translation nuance.",
+        "The article code examples were not comprehensively reviewed or executed; mathematical review was not applicable to the scoped passages.",
+        "Only the added official Git documentation references were checked; other links, rendered pages, and deployed pages remain unchecked."
+      ]
+    },
+    "post/git-internal-architecture/index.ru.md": {
+      "source": "post/git-internal-architecture/index.md",
+      "sourceHash": "bc8136cf8cb5726544a91a761e27d6ee152089d5495a63abc1505aa817c577a0",
+      "translationHash": "99a191a00c19ae5d4d40997e1b70d719b51728f36fbac50fdc700449f515e866",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the localized statements on object formats, loose and packed storage, Blob and Commit object-ID inputs, integrity limits, branch refs, and ID lengths with the corresponding Japanese passages. Scope is limited to these targeted claims; the rest of this article remains unreviewed in ru."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for object ID, SHA-1/SHA-256, loose object/ref, packfile, commit, branch, and packed-refs within the reviewed passages."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The reviewed passages contain no mathematical derivations or calculations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked that the reviewed prose clearly scopes example ID lengths and paths to default SHA-1 and notes SHA-256 variation. Other code blocks were not comprehensively checked or executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the two added official Git documentation links for hash-function transition and repository layout. Other article links and deployed destinations remain unchecked."
+        }
+      },
+      "summary": "Partial AI review and correction of targeted Git object-format, object storage, object-ID, integrity, and branch-reference claims against the Japanese source. Full-article review has not been completed.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Review covered only the identified technical passages, not the full article or every translation nuance.",
+        "The article code examples were not comprehensively reviewed or executed; mathematical review was not applicable to the scoped passages.",
+        "Only the added official Git documentation references were checked; other links, rendered pages, and deployed pages remain unchecked."
+      ]
+    },
+    "post/git-internal-architecture/index.zh-cn.md": {
+      "source": "post/git-internal-architecture/index.md",
+      "sourceHash": "bc8136cf8cb5726544a91a761e27d6ee152089d5495a63abc1505aa817c577a0",
+      "translationHash": "f91ddd05d996870a651c6e9391407a74f4f499e7c9bd8e9104ec3626188e855b",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the localized statements on object formats, loose and packed storage, Blob and Commit object-ID inputs, integrity limits, branch refs, and ID lengths with the corresponding Japanese passages. Scope is limited to these targeted claims; the rest of this article remains unreviewed in zh-cn."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for object ID, SHA-1/SHA-256, loose object/ref, packfile, commit, branch, and packed-refs within the reviewed passages."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The reviewed passages contain no mathematical derivations or calculations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked that the reviewed prose clearly scopes example ID lengths and paths to default SHA-1 and notes SHA-256 variation. Other code blocks were not comprehensively checked or executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the two added official Git documentation links for hash-function transition and repository layout. Other article links and deployed destinations remain unchecked."
+        }
+      },
+      "summary": "Partial AI review and correction of targeted Git object-format, object storage, object-ID, integrity, and branch-reference claims against the Japanese source. Full-article review has not been completed.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Review covered only the identified technical passages, not the full article or every translation nuance.",
+        "The article code examples were not comprehensively reviewed or executed; mathematical review was not applicable to the scoped passages.",
+        "Only the added official Git documentation references were checked; other links, rendered pages, and deployed pages remain unchecked."
+      ]
+    },
+    "post/git-internal-architecture/index.zh-tw.md": {
+      "source": "post/git-internal-architecture/index.md",
+      "sourceHash": "bc8136cf8cb5726544a91a761e27d6ee152089d5495a63abc1505aa817c577a0",
+      "translationHash": "5c91b1f9399c8df27bec33f55f2dd27e43f2a5d813624a158787f593237998d1",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the localized statements on object formats, loose and packed storage, Blob and Commit object-ID inputs, integrity limits, branch refs, and ID lengths with the corresponding Japanese passages. Scope is limited to these targeted claims; the rest of this article remains unreviewed in zh-tw."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the localized terms for object ID, SHA-1/SHA-256, loose object/ref, packfile, commit, branch, and packed-refs within the reviewed passages."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The reviewed passages contain no mathematical derivations or calculations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked that the reviewed prose clearly scopes example ID lengths and paths to default SHA-1 and notes SHA-256 variation. Other code blocks were not comprehensively checked or executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the two added official Git documentation links for hash-function transition and repository layout. Other article links and deployed destinations remain unchecked."
+        }
+      },
+      "summary": "Partial AI review and correction of targeted Git object-format, object storage, object-ID, integrity, and branch-reference claims against the Japanese source. Full-article review has not been completed.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Review covered only the identified technical passages, not the full article or every translation nuance.",
+        "The article code examples were not comprehensively reviewed or executed; mathematical review was not applicable to the scoped passages.",
+        "Only the added official Git documentation references were checked; other links, rendered pages, and deployed pages remain unchecked."
+      ]
+    }
+  }
+}

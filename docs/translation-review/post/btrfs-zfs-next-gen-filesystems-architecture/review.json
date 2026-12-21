@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/btrfs-zfs-next-gen-filesystems-architecture/index.ar.md": {
+      "source": "post/btrfs-zfs-next-gen-filesystems-architecture/index.md",
+      "sourceHash": "c858a8623b18fa510b230747b4b59a51afd2a0301f9db2aec9d8adc21a12f3b4",
+      "translationHash": "3542d07c8ec9a02a3bf4551b76a218388b71910879642a4dc928df91ceb9225e",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "قورنت الترجمة العربية كاملةً بالمصدر الياباني، وصُححت المقدمة والعنوان وادعاءات CoW واللقطات وZIL/SLOG والشيكات والإصلاح وScrub. The later consistency pass narrowed the overbroad statement about all Btrfs metadata being pure B-trees in both source and translation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "رُوجعت مصطلحات CoW وTXG وUberblock وZIL/SLOG وARC/L2ARC وB-tree وchecksum وRAID-Z وscrub، مع التمييز بين ZFS وBtrfs."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "لا توجد معادلات معروضة أو صيغ رياضية بين علامات الدولار؛ روجعت ادعاءات Reed–Solomon وGF(2^8) وحدود التعافي من أعطال الأقراص بحسب سياق المقال."
+        },
+        "code": {
+          "status": "checked",
+          "note": "فُحصت كتل Mermaid الثابتة وسياجا الشيفرة متوازنان؛ لم تُعرض المخططات ولم يُنفذ بناء Hugo أو الشيفرة."
+        },
+        "links": {
+          "status": "checked",
+          "note": "لا توجد روابط Markdown داخلية أو خارجية في النسخة العربية، لذا لا توجد وجهات روابط لفحصها."
+        }
+      },
+      "summary": "رُوجعت الترجمة العربية كاملةً بعد تحديث المصدر؛ صُححت ادعاءات مطلقة عن CoW والإصلاح الذاتي واللقطات وZIL/SLOG وبنية checksum وRAID-Z وL2ARC والذاكرة، وعُدّل العنوان والمقدمة لتحديد النطاق بدقة. A follow-up source-alignment pass also qualified the Btrfs B-tree organization statement.",
+      "limitations": [
+        "هذه مراجعة بالذكاء الاصطناعي؛ لم يؤكد محرر عربي أو مختص بشري في أنظمة الملفات سلامة الأسلوب والمصطلحات.",
+        "التحقق من المخططات والنص ثابت فقط؛ لا يوجد بناء للموقع أو عرض Mermaid أو تنفيذ للشيفرة أو فحص للموقع المنشور."
+      ]
+    },
+    "post/btrfs-zfs-next-gen-filesystems-architecture/index.en.md": {
+      "source": "post/btrfs-zfs-next-gen-filesystems-architecture/index.md",
+      "sourceHash": "c858a8623b18fa510b230747b4b59a51afd2a0301f9db2aec9d8adc21a12f3b4",
+      "translationHash": "27c73fb5b5040f1aa1e3b1aff0d7951899a7e1359a08e1f95347882f355a7f8c",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete English translation with the Japanese source. Corrected the introduction, CoW and snapshot guarantees, TXG/Uberblock descriptions, ZIL/SLOG, and the scope of checksumming and repair. The later consistency pass narrowed the overbroad statement about all Btrfs metadata being pure B-trees in both source and translation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed CoW, TXG, Uberblock, ZIL/SLOG, ARC/L2ARC, B-tree, checksums, RAID-Z, scrub, and filesystem terms; distinguished ZFS checksum pointers from Btrfs metadata headers and checksum tree."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No displayed formulas remain. Checked the RAID-Z and GF(2^8)/Reed–Solomon statements for scope; corrected the broad claim that every write is full-stripe and that repair is unconditional."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically reviewed both Mermaid diagrams and Markdown code fences; all fences are balanced. Diagrams were not rendered and code was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "No Markdown links are present in the English article, so there are no link targets to verify."
+        }
+      },
+      "summary": "Corrected the English translation against the updated Japanese source, including absolute CoW/snapshot claims, ZIL/SLOG behavior, Btrfs checksum placement, checksum certainty, redundancy prerequisites for repair, scrub scope, and memory/use-case overgeneralizations. Updated title and summary metadata. A follow-up source-alignment pass also qualified the Btrfs B-tree organization statement.",
+      "limitations": [
+        "AI review only; no English-language filesystem specialist or human copy editor confirmed the terminology or prose.",
+        "Static review only; no Hugo build, Mermaid rendering, code execution, publication, or public-site check."
+      ]
+    },
+    "post/btrfs-zfs-next-gen-filesystems-architecture/index.de.md": {
+      "source": "post/btrfs-zfs-next-gen-filesystems-architecture/index.md",
+      "sourceHash": "c858a8623b18fa510b230747b4b59a51afd2a0301f9db2aec9d8adc21a12f3b4",
+      "translationHash": "ebfa16966c459afdca6268f41a958f0b6bd10450dad73ff253169c474dcdd7e2",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Die vollständige deutsche Übersetzung wurde mit der japanischen Quelle verglichen. Korrigiert wurden CoW- und Snapshot-Garantien, TXG/Uberblock, ZIL/SLOG sowie die Bedingungen für Erkennung und Reparatur. The later consistency pass narrowed the overbroad statement about all Btrfs metadata being pure B-trees in both source and translation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Geprüft wurden CoW, TXG, Uberblock, ZIL/SLOG, ARC/L2ARC, B-Baum, Prüfsummen, RAID-Z und Scrub; ZFS-Prüfsummen-Zeiger und Btrfs-Metadaten-Header/Checksum tree sind unterschieden."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Es gibt keine dargestellten Gleichungen. RAID-Z und Reed-Solomon/GF(2^8) sowie die Grenzen der Fehlerkorrektur wurden im Kontext geprüft; absolute Aussagen über Full-Stripe-Writes und Reparatur wurden entfernt."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Beide Mermaid-Diagramme und Markdown-Codezäune wurden statisch geprüft und sind ausgeglichen. Diagramme wurden nicht gerendert und Code nicht ausgeführt."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Der deutsche Artikel enthält keine Markdown-Links; daher gab es keine Linkziele zu prüfen."
+        }
+      },
+      "summary": "Die deutsche Übersetzung wurde vollständig abgeglichen und zentrale Übertreibungen zu CoW, Snapshots, ZIL/SLOG, Checksum-Architektur, RAID-Z, Selbstreparatur, Scrub, Speicherverbrauch und Einsatzbeispielen wurden korrigiert. Titel, Beschreibung und lastmod wurden aktualisiert. A follow-up source-alignment pass also qualified the Btrfs B-tree organization statement.",
+      "limitations": [
+        "KI-Prüfung; ein deutschsprachiger Dateisystemexperte oder menschlicher Lektor hat Fachsprache und Stil nicht bestätigt.",
+        "Nur statische Prüfung; kein Hugo-Build, Mermaid-Rendering, Codeausführung, Veröffentlichung oder öffentliche Seitenkontrolle."
+      ]
+    },
+    "post/btrfs-zfs-next-gen-filesystems-architecture/index.es.md": {
+      "source": "post/btrfs-zfs-next-gen-filesystems-architecture/index.md",
+      "sourceHash": "c858a8623b18fa510b230747b4b59a51afd2a0301f9db2aec9d8adc21a12f3b4",
+      "translationHash": "221a51d927ee64b86da54363f4a8898eb22b5bfcc65dc2393733331e00466f36",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Se comparó la traducción completa con la fuente japonesa. Se corrigieron las garantías de CoW y snapshots, TXG/Uberblock, ZIL/SLOG y los requisitos para detectar y reparar errores. The later consistency pass narrowed the overbroad statement about all Btrfs metadata being pure B-trees in both source and translation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Se revisaron CoW, TXG, Uberblock, ZIL/SLOG, ARC/L2ARC, árboles B, checksums, RAID-Z y scrub; se diferenciaron los punteros de checksum de ZFS de las cabeceras y el árbol de checksums de Btrfs."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No quedan ecuaciones mostradas. Se revisaron RAID-Z, Reed–Solomon/GF(2^8) y el alcance de tolerancia a fallos; se eliminaron afirmaciones absolutas sobre Full-Stripe Write y reparación."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Se inspeccionaron estáticamente los dos diagramas Mermaid y los fences de Markdown, que están equilibrados. No se renderizaron los diagramas ni se ejecutó código."
+        },
+        "links": {
+          "status": "checked",
+          "note": "El artículo en español no contiene enlaces Markdown; no había destinos que comprobar."
+        }
+      },
+      "summary": "Se revisó toda la traducción española y se corrigieron afirmaciones absolutas sobre CoW, snapshots, ZIL/SLOG, ubicación de checksums, RAID-Z, autorreparación, scrub, memoria y adopción. Se actualizaron título, descripción y lastmod. A follow-up source-alignment pass also qualified the Btrfs B-tree organization statement.",
+      "limitations": [
+        "Revisión con IA; un editor humano de español o especialista en sistemas de archivos no confirmó el estilo ni la terminología.",
+        "Revisión estática; no se ejecutaron Hugo, Mermaid ni código, y no se publicó ni comprobó el sitio público."
+      ]
+    },
+    "post/btrfs-zfs-next-gen-filesystems-architecture/index.fr.md": {
+      "source": "post/btrfs-zfs-next-gen-filesystems-architecture/index.md",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "La traduction française complète a été comparée à la source japonaise. Les garanties CoW et snapshots, TXG/Uberblock, ZIL/SLOG et les conditions de réparation ont été corrigées; la généralisation sur les arbres B a été limitée aux principales structures."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Terminologie vérifiée : CoW, TXG, Uberblock, ZIL/SLOG, ARC/L2ARC, arbre B, sommes de contrôle, RAID-Z et scrub. Les différences entre les pointeurs de somme ZFS et les sommes Btrfs des métadonnées/données sont distinguées."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Aucune équation affichée ne subsiste. Les affirmations sur RAID-Z, Reed–Solomon/GF(2^8) et la tolérance aux pannes ont été vérifiées dans leur contexte; les affirmations absolues sur la réparation et les écritures pleine bande ont été supprimées."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Les deux diagrammes Mermaid et les clôtures de blocs Markdown ont été examinés statiquement; les clôtures sont équilibrées. Les diagrammes n’ont pas été rendus et le code n’a pas été exécuté."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Aucun lien Markdown ne figure dans l’article français; aucune destination n’était à vérifier."
+        }
+      },
+      "summary": "La traduction française a été révisée intégralement. Les affirmations absolues sur CoW, les snapshots, ZIL/SLOG, les sommes de contrôle, RAID-Z, la réparation, scrub, mémoire et les déploiements ont été précisées. Le résumé et le chapitre sur les arbres B ont été alignés sur la source corrigée.",
+      "limitations": [
+        "Révision par IA; aucun réviseur humain francophone ni spécialiste des systèmes de fichiers n’a confirmé le style ou la terminologie.",
+        "Révision statique uniquement; pas de build Hugo, rendu Mermaid, exécution de code, publication ou vérification du site public."
+      ],
+      "sourceHash": "c858a8623b18fa510b230747b4b59a51afd2a0301f9db2aec9d8adc21a12f3b4",
+      "translationHash": "3ad76499cb017ff49d6cce3096927a4b3f7351088a248825bbc172a8590d651f"
+    },
+    "post/btrfs-zfs-next-gen-filesystems-architecture/index.hi.md": {
+      "source": "post/btrfs-zfs-next-gen-filesystems-architecture/index.md",
+      "sourceHash": "c858a8623b18fa510b230747b4b59a51afd2a0301f9db2aec9d8adc21a12f3b4",
+      "translationHash": "cade4448f60d85dcfa5437e259d6b56126198a42d5c34a5e6651e72524d2af4c",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "पूरे हिंदी अनुवाद को जापानी स्रोत से मिलाया। CoW और स्नैपशॉट की गारंटी, TXG/Uberblock, ZIL/SLOG, Btrfs चेकसम संरचना और मरम्मत की पूर्वशर्तें सुधारीं; B-ट्री संबंधी पूर्ण दावा सीमित किया।"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CoW, TXG, Uberblock, ZIL/SLOG, ARC/L2ARC, B-tree, चेकसम, RAID-Z और scrub शब्दावली जांची; ZFS के ब्लॉक-पॉइंटर और Btrfs के मेटाडेटा हेडर/डेटा checksum tree में अंतर स्पष्ट किया।"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "कोई प्रदर्शित समीकरण शेष नहीं। RAID-Z, Reed–Solomon/GF(2^8) और विफल डिवाइस की सीमा संदर्भ में जांची; हर write को full-stripe बताने और बिना शर्त मरम्मत के दावे हटाए।"
+        },
+        "code": {
+          "status": "checked",
+          "note": "दोनों Mermaid आरेख और Markdown code fences स्थिर रूप से जांचे; fences संतुलित हैं। आरेख render या code execute नहीं किया।"
+        },
+        "links": {
+          "status": "checked",
+          "note": "हिंदी लेख में Markdown links नहीं हैं; जांचने के लिए कोई link target नहीं था।"
+        }
+      },
+      "summary": "हिंदी अनुवाद की पूरी जांच कर CoW, snapshots, ZIL/SLOG, checksums, RAID-Z, repair, scrub, memory और deployment के व्यापक दावों को सीमित किया। शीर्षक और विवरण अपडेट किए तथा Btrfs की B-tree संरचना को स्रोत के अनुरूप लिखा।",
+      "limitations": [
+        "AI समीक्षा; हिंदी संपादक या फ़ाइल सिस्टम विशेषज्ञ ने भाषा और तकनीकी शब्दावली की पुष्टि नहीं की।",
+        "केवल स्थिर पाठ जांच; Hugo build, Mermaid render, code execution, publication या live site check नहीं किया।"
+      ]
+    },
+    "post/btrfs-zfs-next-gen-filesystems-architecture/index.id.md": {
+      "source": "post/btrfs-zfs-next-gen-filesystems-architecture/index.md",
+      "sourceHash": "c858a8623b18fa510b230747b4b59a51afd2a0301f9db2aec9d8adc21a12f3b4",
+      "translationHash": "f61a63440b18e513d70da63fc5092b853b6d3e77cf41580316cf767e3d182efb",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Seluruh terjemahan bahasa Indonesia dibandingkan dengan sumber Jepang. Klaim CoW dan snapshot, TXG/Uberblock, ZIL/SLOG, lokasi checksum Btrfs, serta prasyarat perbaikan diperbaiki; generalisasi B-tree dibatasi."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Istilah CoW, TXG, Uberblock, ZIL/SLOG, ARC/L2ARC, B-tree, checksum, RAID-Z, dan scrub diperiksa; lokasi checksum ZFS dan Btrfs dibedakan."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Tidak ada persamaan yang ditampilkan. Pernyataan RAID-Z, Reed–Solomon/GF(2^8), dan batas toleransi kegagalan ditinjau; klaim mutlak tentang full-stripe write dan perbaikan dihapus."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Dua diagram Mermaid dan pagar kode Markdown diperiksa secara statis dan seimbang. Diagram tidak dirender dan kode tidak dijalankan."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Artikel bahasa Indonesia tidak berisi tautan Markdown, sehingga tidak ada target tautan untuk diverifikasi."
+        }
+      },
+      "summary": "Terjemahan bahasa Indonesia dikoreksi untuk klaim tentang CoW, snapshot, TXG/Uberblock, ZIL/SLOG, tata checksum Btrfs, RAID-Z, perbaikan, scrub, penggunaan memori, dan contoh pemakaian. Judul dan deskripsi diperbarui serta uraian B-tree diselaraskan dengan sumber.",
+      "limitations": [
+        "Tinjauan AI; editor bahasa Indonesia atau pakar sistem file manusia belum mengonfirmasi gaya dan istilah.",
+        "Tinjauan statis saja; tidak menjalankan Hugo, Mermaid, atau kode, serta tidak memublikasikan atau memeriksa situs publik."
+      ]
+    },
+    "post/btrfs-zfs-next-gen-filesystems-architecture/index.ko.md": {
+      "source": "post/btrfs-zfs-next-gen-filesystems-architecture/index.md",
+      "sourceHash": "c858a8623b18fa510b230747b4b59a51afd2a0301f9db2aec9d8adc21a12f3b4",
+      "translationHash": "60e28e4ff705bca40ba7b7e32e6de4e0c06fe79c44cf1d6cf1276239f9d85041",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "한국어 번역 전체를 일본어 원문과 대조했다. CoW와 스냅샷의 보장, TXG/Uberblock, ZIL/SLOG, Btrfs 체크섬 구조와 복구 조건을 수정하고 B-트리 관련 과도한 일반화를 제한했다."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "CoW, TXG, Uberblock, ZIL/SLOG, ARC/L2ARC, B-tree, 체크섬, RAID-Z, scrub 용어를 확인하고 ZFS와 Btrfs의 체크섬 배치를 구분했다."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "표시된 방정식은 없다. RAID-Z, Reed–Solomon/GF(2^8), 장애 허용 범위를 문맥에 맞게 확인했고 모든 쓰기가 full-stripe라는 주장과 무조건적인 복구 주장을 삭제했다."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Mermaid 다이어그램 두 개와 Markdown 코드 펜스를 정적으로 확인했고 펜스 짝이 맞는다. 다이어그램 렌더링과 코드 실행은 하지 않았다."
+        },
+        "links": {
+          "status": "checked",
+          "note": "한국어 문서에는 Markdown 링크가 없어 확인할 링크 대상이 없다."
+        }
+      },
+      "summary": "한국어 번역 전체를 검토하고 CoW, 스냅샷, ZIL/SLOG, 체크섬, RAID-Z, 복구, scrub, 메모리 사용량과 도입 사례의 과도한 주장을 바로잡았다. Btrfs B-트리 구조 설명을 원문에 맞췄으며 장 제목이 중복되지 않는 것도 확인했다. 제목과 설명을 갱신했다.",
+      "limitations": [
+        "AI 검토이며 한국어 편집자나 파일시스템 전문가의 확인은 받지 않았다.",
+        "정적 검토만 수행했다. Hugo 빌드, Mermaid 렌더링, 코드 실행, 게시 및 공개 사이트 확인은 하지 않았다."
+      ]
+    },
+    "post/btrfs-zfs-next-gen-filesystems-architecture/index.pt.md": {
+      "source": "post/btrfs-zfs-next-gen-filesystems-architecture/index.md",
+      "sourceHash": "c858a8623b18fa510b230747b4b59a51afd2a0301f9db2aec9d8adc21a12f3b4",
+      "translationHash": "0c0d9cc50d0585052a6a02cbc2b5a0e44dacc3ab37d1638767fa98594fef11e0",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "A tradução portuguesa completa foi comparada com a fonte japonesa. Corrigi garantias de CoW e snapshots, TXG/Uberblock, ZIL/SLOG, localização de checksums no Btrfs e pré-requisitos de reparação; limitei a generalização sobre árvores-B."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Revisei CoW, TXG, Uberblock, ZIL/SLOG, ARC/L2ARC, árvore-B, checksums, RAID-Z e scrub; distingui a localização dos checksums no ZFS e no Btrfs."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Não há equações exibidas restantes. Verifiquei no contexto as afirmações sobre RAID-Z, Reed–Solomon/GF(2^8) e tolerância a falhas; removi afirmações absolutas sobre full-stripe writes e reparação incondicional."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspecionei estaticamente os dois diagramas Mermaid e os blocos de código Markdown; os fences estão equilibrados. Não renderizei diagramas nem executei código."
+        },
+        "links": {
+          "status": "checked",
+          "note": "O artigo em português não contém links Markdown; não havia destinos a verificar."
+        }
+      },
+      "summary": "Revisei toda a tradução portuguesa e corrigi afirmações exageradas sobre CoW, snapshots, ZIL/SLOG, checksums, RAID-Z, reparação, scrub, memória e adoção. Atualizei título, descrição e lastmod e alinhei a descrição das árvores-B do Btrfs à fonte corrigida.",
+      "limitations": [
+        "Revisão por IA; nenhum editor humano de português ou especialista em sistemas de arquivos confirmou estilo e terminologia.",
+        "Revisão estática apenas; não executei Hugo, Mermaid nem código, e não publiquei nem verifiquei o site público."
+      ]
+    },
+    "post/btrfs-zfs-next-gen-filesystems-architecture/index.ru.md": {
+      "source": "post/btrfs-zfs-next-gen-filesystems-architecture/index.md",
+      "sourceHash": "c858a8623b18fa510b230747b4b59a51afd2a0301f9db2aec9d8adc21a12f3b4",
+      "translationHash": "6aeeaec85ebdf6997ade81f647e7df3a18f7c4af9a6de06ee8015928ddb99b84",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Полный русский перевод сверен с японским оригиналом. Исправлены гарантии CoW и снапшотов, TXG/Uberblock, ZIL/SLOG, размещение контрольных сумм Btrfs и условия ремонта; чрезмерное обобщение о B-деревьях ограничено."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Проверены термины CoW, TXG, Uberblock, ZIL/SLOG, ARC/L2ARC, B-дерево, контрольные суммы, RAID-Z и scrub; различия размещения контрольных сумм в ZFS и Btrfs разграничены."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Отображаемых уравнений нет. В контексте проверены утверждения о RAID-Z, Риде—Соломоне/GF(2^8) и допуске отказов; удалены абсолютные заявления о full-stripe write и безусловном восстановлении."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Статически проверены две диаграммы Mermaid и ограждения блоков Markdown; парность ограждений соблюдена. Диаграммы не рендерились, код не выполнялся."
+        },
+        "links": {
+          "status": "checked",
+          "note": "В русской статье нет ссылок Markdown, поэтому ссылочных адресов для проверки нет."
+        }
+      },
+      "summary": "Русский перевод целиком сверен и исправлен: уточнены CoW, снапшоты, ZIL/SLOG, контрольные суммы, RAID-Z, восстановление, scrub, память и примеры внедрения. Обновлены заголовок, описание и lastmod; текст о B-деревьях приведен в соответствие с исправленным оригиналом.",
+      "limitations": [
+        "Проверка выполнена ИИ; русскоязычный редактор или специалист по файловым системам стиль и терминологию не подтверждал.",
+        "Только статическая проверка: Hugo, Mermaid и код не запускались; публикация и проверка общедоступного сайта не выполнялись."
+      ]
+    },
+    "post/btrfs-zfs-next-gen-filesystems-architecture/index.zh-cn.md": {
+      "source": "post/btrfs-zfs-next-gen-filesystems-architecture/index.md",
+      "sourceHash": "c858a8623b18fa510b230747b4b59a51afd2a0301f9db2aec9d8adc21a12f3b4",
+      "translationHash": "8f715871832f8804ff08851abac5992349c771252ca40966d476d0a52e958682",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "完整简体中文译文已与日文原文对照。修正了CoW与快照保证、TXG/Uberblock、ZIL/SLOG、Btrfs校验和位置及修复条件，并缩小了对Btrfs B树结构的过度概括。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "核对了CoW、TXG、Uberblock、ZIL/SLOG、ARC/L2ARC、B树、校验和、RAID-Z与scrub术语，并区分ZFS和Btrfs的校验和存放方式。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "没有剩余的展示公式。结合上下文核对了RAID-Z、Reed–Solomon/GF(2^8)和容错范围；删除了每次写入都为完整条带写入及无条件修复的绝对说法。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "静态检查了两个Mermaid图和Markdown代码围栏，围栏配对完整。未渲染图表，也未执行代码。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "简体中文文章中没有Markdown链接，因此没有链接目标需要检查。"
+        }
+      },
+      "summary": "完整校阅简体中文译文，修正CoW、快照、ZIL/SLOG、Btrfs校验和、RAID-Z、修复、scrub、内存和采用情况的过度断言。更新了标题、描述和lastmod，并使Btrfs B树说明与修订后的原文保持一致。",
+      "limitations": [
+        "AI校阅；未由中文编辑或文件系统专家确认文风和术语。",
+        "仅静态审阅；未运行Hugo、渲染Mermaid或执行代码，也未发布或检查线上页面。"
+      ]
+    },
+    "post/btrfs-zfs-next-gen-filesystems-architecture/index.zh-tw.md": {
+      "source": "post/btrfs-zfs-next-gen-filesystems-architecture/index.md",
+      "sourceHash": "c858a8623b18fa510b230747b4b59a51afd2a0301f9db2aec9d8adc21a12f3b4",
+      "translationHash": "a4eec772b4dde04b4b7ecec1d78a4b4a3429623c2aed6b353dec93a52b728c16",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "完整繁體中文譯文已與日文原文對照。修正了 CoW 與快照保證、TXG/Uberblock、ZIL/SLOG、Btrfs 校驗和位置及修復條件，並縮小 Btrfs B 樹結構的過度概括。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "核對了 CoW、TXG、Uberblock、ZIL/SLOG、ARC/L2ARC、B 樹、校驗和、RAID-Z 與 scrub 術語，並區分 ZFS 與 Btrfs 的校驗和儲存方式。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "沒有剩餘的展示公式。結合上下文核對 RAID-Z、Reed–Solomon/GF(2^8) 與容錯範圍；刪除了每次寫入皆為完整條帶寫入及無條件修復的絕對說法。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "靜態檢查兩個 Mermaid 圖與 Markdown 程式碼圍欄，圍欄配對完整。未渲染圖表，也未執行程式碼。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "繁體中文文章沒有 Markdown 連結，因此沒有連結目標需要檢查。"
+        }
+      },
+      "summary": "完整校閱繁體中文譯文，修正 CoW、快照、ZIL/SLOG、Btrfs 校驗和、RAID-Z、修復、scrub、記憶體與採用案例的過度斷言。更新標題、描述與 lastmod，並修正 scrub 句子的誤譯及 Btrfs B 樹描述。",
+      "limitations": [
+        "AI 校閱；未由繁體中文編輯或檔案系統專家確認文風與術語。",
+        "僅靜態審閱；未執行 Hugo、渲染 Mermaid 或執行程式碼，也未發布或檢查線上頁面。"
+      ]
+    }
+  }
+}

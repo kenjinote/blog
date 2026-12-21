@@ -8,7 +8,7 @@ categories: ["mathematics", "biography"]
 tags: ["Théorie de Galois", "Algèbre", "Théorie des groupes", "Histoire"]
 ---
 
-Dans l'histoire des mathématiques, rares sont ceux qui ont mené une vie aussi dramatique et tragique qu'[Évariste Galois](https://kenji.blog/fr/p/galois/) (1811–1832). Ce jeune Français, qui a perdu la vie dans un duel à l'âge de 20 ans, a posé les bases d'une théorie magnifique qui allait changer fondamentalement les mathématiques ultérieures dans une lettre écrite à la veille de sa mort. Dans cet article, nous nous pencherons sur la vie tumultueuse de Galois et sur son plus grand héritage, la **théorie de [Galois](https://kenji.blog/fr/p/galois/)**.
+Dans l'histoire des mathématiques, rares sont ceux qui ont mené une vie aussi dramatique et tragique qu'[Évariste Galois](https://kenji.blog/fr/p/galois/) (1811–1832). Ce jeune Français est mort dans un duel à l'âge de 20 ans. Dans une lettre écrite la veille du duel, il a résumé des idées mathématiques sur lesquelles il travaillait déjà et qui contribueraient plus tard à la théorie qui porte son nom. Dans cet article, nous nous pencherons sur sa vie tumultueuse et sur son plus grand héritage, la **théorie de Galois**.
 
 ## 1. Une vie tumultueuse : Passion et frustration
 
@@ -22,17 +22,17 @@ La vie scolaire au lycée l'ennuyait, mais sa vie a complètement changé à l'�
 
 [Galois](https://kenji.blog/fr/p/galois/) souhaitait désespérément entrer à l'École polytechnique, la plus haute institution académique où se réunissaient les meilleurs mathématiciens de France à l'époque. Cependant, il a **échoué deux fois à l'examen d'entrée**.
 
-Le premier échec était dû à un manque de préparation, mais le second fut plus tragique. La légende raconte que l'examinateur n'a pas pu comprendre la profonde intuition mathématique de [Galois](https://kenji.blog/fr/p/galois/), et que ce dernier, irrité, lui a jeté un effaceur (ou un chiffon). Pour ne rien arranger, juste avant cette seconde tentative, il a subi la tragédie du suicide de son père bien-aimé après s'être retrouvé mêlé à un complot politique.
+Galois échoua à l'examen d'entrée en 1828, puis de nouveau en 1829, quelques semaines après le suicide de son père. Celui-ci s'était donné la mort après que le prêtre local eut diffusé des écrits falsifiés diffamant la famille. L'histoire souvent racontée selon laquelle Galois aurait lancé un effaceur à un examinateur lors de cette seconde épreuve n'est pas attestée. Le deuil de son père et la difficulté à présenter ses idées mathématiques à l'oral ont pu influencer le résultat.
 
 Finalement, il s'est inscrit à l'École normale, considérée comme un cran en dessous de l'École polytechnique.
 
-### Papiers perdus et ignorance par l'Académie
+### Soumission et examen de ses travaux
 
 [Galois](https://kenji.blog/fr/p/galois/) a résumé ses découvertes mathématiques dans des articles et les a soumis à l'Académie des sciences française. Cependant, une série d'événements malheureux a suivi.
 
-Le premier article soumis est tombé entre les mains du grand mathématicien [Cauchy](https://kenji.blog/fr/p/cauchy/), qui l'a perdu (ou, selon certains, l'a rendu en conseillant à [Galois](https://kenji.blog/fr/p/galois/) de l'intégrer à un autre article). L'article suivant a été envoyé à Fourier, mais ce dernier est mort subitement peu après, et l'article a de nouveau disparu.
+La relecture des premiers travaux de Galois fut confiée à [Cauchy](https://kenji.blog/fr/p/cauchy/). Plus tard, après avoir appris que certains résultats recoupaient ceux d'Abel, Galois remania son travail sur les conseils de Cauchy. Le mémoire envoyé à Fourier pour le prix de l'Académie de 1830 ne fut pas retrouvé après la mort de Fourier et ne put donc être examiné.
 
-Le troisième article soumis a été examiné par Poisson, mais a été rejeté au motif que "sa démonstration est obscure et incompréhensible". La théorie de [Galois](https://kenji.blog/fr/p/galois/) était tellement en avance sur son temps que les mathématiciens contemporains ne pouvaient pas en comprendre la véritable valeur.
+Poisson examina le mémoire soumis par Galois en 1831 et estima que l'argumentation n'était pas assez claire ni assez développée pour qu'il puisse en juger la rigueur. Il recommanda toutefois à Galois de publier ses recherches sous une forme plus complète.
 
 ### Activisme politique et emprisonnement
 
@@ -40,34 +40,34 @@ L'époque était en plein milieu de la "Révolution de Juillet" de 1830. Fervent
 
 Par la suite, il a rejoint l'artillerie de la Garde nationale, mais en raison de ses activités politiques radicales, il a été arrêté et emprisonné. Même en prison, il a continué ses recherches mathématiques, mais il est devenu physiquement et mentalement épuisé.
 
-### Le duel fatal et son testament
+### Le duel fatal et sa dernière lettre
 
-En 1832, [Galois](https://kenji.blog/fr/p/galois/), libéré sur parole en raison d'une épidémie de choléra, tombe amoureux d'une femme (Stéphanie-Félicie). Cependant, en raison de cette relation amoureuse, il est provoqué en duel. L'adversaire et les raisons exactes du duel restent entourés de mystère aujourd'hui, les théories allant d'un complot politique à une querelle amoureuse.
+Lors d'une épidémie de choléra, Galois fut transféré hors de la prison et rencontra Stéphanie-Félicie du Motel, fille d'un médecin. Le 30 mai 1832, il se battit en duel contre le républicain Perscheux d’Herbinville. Les circonstances exactes ne sont pas établies ; le duel est associé à Stéphanie.
 
-La veille du duel, ayant le pressentiment de sa mort, [Galois](https://kenji.blog/fr/p/galois/) a écrit une longue lettre à son ami proche Auguste Chevalier, y consignant ses découvertes mathématiques. Dans les marges de cette lettre, il a laissé ces mots déchirants : "Je n'ai pas le temps."
+La nuit précédant le duel, Galois confia ses résultats mathématiques à son ami proche Auguste Chevalier. Dans la marge d'un manuscrit, il nota en substance qu'il restait quelque chose à compléter dans la démonstration et qu'il manquait de temps. Cette note a donné naissance à la légende selon laquelle il aurait écrit toute sa théorie en une nuit ; comme il avait déjà soumis un travail lié à ces recherches en 1831, ce récit est considéré comme exagéré.
 
-Le lendemain matin, 30 mai 1832, [Galois](https://kenji.blog/fr/p/galois/) a reçu une balle dans l'abdomen et est décédé le jour suivant. Il avait 20 ans. Ses derniers mots à son jeune frère en pleurs furent : "Ne pleure pas, j'ai besoin de tout mon courage pour mourir à vingt ans."
+Le 30 mai 1832, Galois reçut une balle dans l'abdomen et mourut le lendemain, à l'âge de 20 ans. Les paroles souvent rapportées à son frère doivent être considérées comme une anecdote transmise par des récits ultérieurs.
 
-## 2. Réalisations mathématiques : Qu'est-ce que la théorie de [Galois](https://kenji.blog/fr/p/galois/) ?
+## 2. Réalisations mathématiques : Qu'est-ce que la [théorie de Galois](https://kenji.blog/fr/p/galois-theory/) ?
 
-Le plus grand héritage de [Galois](https://kenji.blog/fr/p/galois/) est ce qu'on appelle aujourd'hui la **théorie de [Galois](https://kenji.blog/fr/p/galois/)**. Celle-ci a apporté une réponse complète et fondamentale à un problème mathématique de longue date : "Pourquoi les équations de degré 5 ou supérieur ne peuvent-elles pas être résolues algébriquement ?"
+Le plus grand héritage de Galois est ce qu'on appelle aujourd'hui la **théorie de Galois**. Elle apporte une réponse structurelle à la question de savoir quels polynômes sont résolubles par radicaux. Le polynôme général de degré 5 ou plus ne l'est pas, même si certains polynômes particuliers de ces degrés le sont.
 
 ### Racines des équations et symétrie
 
 Il existe une célèbre "formule quadratique" pour les équations du second degré. Les équations cubiques et quartiques ont également des formules de racines, bien que plus complexes (découvertes par Cardan et Ferrari). Cependant, pour les équations quintiques, de nombreux mathématiciens ont lutté pendant des siècles pour trouver une formule, mais aucun n'a réussi.
 
-Au début du XIXe siècle, Ruffini et [Abel](https://kenji.blog/fr/p/abel/) ont prouvé qu'"il n'y a pas de formule pour les équations générales de degré 5 ou supérieur utilisant uniquement les quatre opérations arithmétiques de base et l'extraction de racines (radicaux)" (théorème d'[Abel](https://kenji.blog/fr/p/abel/)-Ruffini). Cependant, les structures plus profondes telles que "Alors, quel type d'équations peut être résolu ?" et "Pourquoi ne peuvent-elles pas être résolues lorsque le degré est de 5 ou supérieur ?" restaient inexpliquées.
+Au début du XIXe siècle, Ruffini et [Abel](https://kenji.blog/fr/p/abel/) ont démontré qu'il n'existe pas de formule par radicaux pour le polynôme général de degré 5 ou plus (théorème d'Abel-Ruffini). La question structurelle de savoir quels polynômes sont résolubles par radicaux restait toutefois ouverte.
 
 [Galois](https://kenji.blog/fr/p/galois/) s'est concentré sur la **symétrie** cachée derrière les racines d'une équation. Il a considéré l'ensemble des opérations qui permutent les racines (ce que nous appelons aujourd'hui un **groupe**) et a découvert que l'étude de la structure de ce groupe détermine si une équation est résoluble.
 
 ### Groupes et corps : Correspondance de [Galois](https://kenji.blog/fr/p/galois/)
 
-Le cœur de la théorie de [Galois](https://kenji.blog/fr/p/galois/) consiste à montrer qu'il existe une belle correspondance entre deux objets mathématiques en apparence complètement différents : les "corps" et les "groupes".
+Le cœur de la [théorie de Galois](https://kenji.blog/fr/p/galois-theory/) consiste à montrer qu'il existe une correspondance entre deux objets mathématiques en apparence très différents : les corps et les groupes.
 
 - **Corps (Field)** : Un ensemble de nombres où les quatre opérations arithmétiques de base (addition, soustraction, multiplication, division) peuvent être effectuées librement. Il représente l'étendue de l'espace contenant les coefficients et les racines d'une équation.
 - **Groupe (Group)** : Un ensemble de symétries ou de transformations. Il représente la structure des opérations (automorphismes) qui permutent les racines d'une équation.
 
-[Galois](https://kenji.blog/fr/p/galois/) a prouvé qu'il existe une correspondance biunivoque (la **correspondance de Galois**) entre les corps intermédiaires d'une extension de corps contenant toutes les racines d'une équation (une extension de Galois) et les sous-groupes du groupe de [Galois](https://kenji.blog/fr/p/galois/) représentant les symétries de cette extension.
+Pour une extension de Galois finie $L/K$, il existe une **correspondance de Galois** qui renverse l'ordre d'inclusion entre les corps intermédiaires $M$, tels que $K \subseteq M \subseteq L$, et les sous-groupes $H$ de $\mathrm{Gal}(L/K)$. Le corps $M$ correspond au sous-groupe $\mathrm{Gal}(L/M)$.
 
 Voici un diagramme (Mermaid) illustrant cette belle correspondance.
 
@@ -100,13 +100,13 @@ Comme le montre ce diagramme, l'agrandissement du corps (de bas en haut) corresp
 
 ### Conditions de résolubilité par radicaux
 
-[Galois](https://kenji.blog/fr/p/galois/) a caractérisé la condition nécessaire et suffisante pour qu'une équation soit résolue par des opérations arithmétiques de base et des radicaux (résoluble algébriquement) comme une propriété de son groupe de Galois correspondant. Plus précisément, il a montré qu'une équation est résoluble si et seulement si son groupe de [Galois](https://kenji.blog/fr/p/galois/) est un **groupe résoluble**.
+Pour un polynôme sur un corps de caractéristique zéro, la résolubilité par radicaux équivaut au fait que le groupe de Galois de son corps de décomposition soit un **groupe résoluble**.
 
 $$
-\text{L'équation est résoluble algébriquement} \iff \text{Le groupe de [Galois](https://kenji.blog/fr/p/galois/) est un groupe résoluble}
+\text{Polynôme sur un corps de caractéristique zéro résoluble par radicaux} \iff \text{groupe de Galois du corps de décomposition résoluble}
 $$
 
-Le groupe de [Galois](https://kenji.blog/fr/p/galois/) d'une équation générale de degré $n$ est le groupe symétrique $S_n$, qui est un ensemble de permutations de $n$ lettres. Un fait important de la théorie des groupes est que pour $n \ge 5$, le groupe alterné $A_n$, qui est un sous-groupe du groupe symétrique $S_n$, devient un **groupe simple** et est non commutatif. En d'autres termes, le groupe symétrique $S_n$ pour $n \ge 5$ n'est pas un groupe résoluble.
+Le groupe de Galois du polynôme général de degré $n$ à coefficients indépendants est le groupe symétrique $S_n$, qui contient toutes les permutations de ses $n$ racines. Un polynôme particulier peut avoir pour groupe de Galois un sous-groupe strict de $S_n$. Pour $n \ge 5$, le groupe alterné $A_n$ est simple non abélien et n'est donc pas résoluble. En particulier, le groupe $S_5$ du quintique général n'est pas résoluble.
 
 Ainsi, le fait que "les équations générales de degré 5 ou supérieur ne peuvent pas être résolues algébriquement" a été complètement prouvé du point de vue très clair de la structure de groupe.
 
@@ -116,4 +116,4 @@ Après la mort de [Galois](https://kenji.blog/fr/p/galois/), ses lettres ont ét
 
 Le concept de "groupe" introduit par [Galois](https://kenji.blog/fr/p/galois/) est devenu par la suite le langage fondamental non seulement de l'algèbre, mais de tous les domaines scientifiques, y compris la géométrie, la topologie et la physique (comme la physique des particules et la cristallographie). Aujourd'hui, l'algèbre abstraite, qui étudie les systèmes algébriques tels que les "[groupes, anneaux et corps](/fr/p/groups-rings-and-fields/)", est devenue l'un des piliers les plus importants des mathématiques modernes.
 
-[Évariste Galois](https://kenji.blog/fr/p/galois/) est décédé à la fleur de l'âge de 20 ans. Cependant, l'œuvre monumentale qu'il a établie au cours de sa courte vie n'a pas pâli même après près de 200 ans, et continue de briller d'une lumière puissante éclairant les profondeurs des mathématiques modernes. Ses derniers mots, "Je n'ai pas le temps", semblent nous confronter fortement à l'infinité de l'intellect humain et à la brièveté de la vie.
+[Évariste Galois](https://kenji.blog/fr/p/galois/) est mort à 20 ans. Son travail continue d'influencer les mathématiques modernes près de deux siècles plus tard. La phrase qu'on lui attribue, « Je n'ai pas le temps », provient de récits transmis et doit être lue comme une anecdote.

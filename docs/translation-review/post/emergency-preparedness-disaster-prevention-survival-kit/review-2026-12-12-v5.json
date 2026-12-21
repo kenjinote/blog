@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/emergency-preparedness-disaster-prevention-survival-kit/index.fr.md": {
+      "source": "post/emergency-preparedness-disaster-prevention-survival-kit/index.md",
+      "sourceHash": "3a34a8be937296173d300425a7f3fa3fe4ddb5e02edd998d8ce3129fb4b3fb30",
+      "translationHash": "dc41bc709b3483989d64970a40716359fc39cae8d8e0000ae8ccc508283fe3cd",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete French article with the Japanese source section by section. Removed the unsupported 10–15-minute respirator claim, corrected “shortwave” to radio, refined the glass-film heading so it means limiting shard dispersion, and corrected a qualifier and typo."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terminology for evacuation, water treatment, first aid, sanitation, Sphere Handbook/TKB48, LFP, MPPT, and communications; corrected the Sphere Handbook name, lithium battery heading and radio label."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked 111 volcanoes and approximately 10,000 years; three-day/preferably-one-week supplies; 3 L/person/day; 3 L × 4 × 7 = 84 L and 42 two-liter bottles; filter thresholds 0.3 μm/1 μm; boiling 1/3 minutes above 2,000 m; Sphere ratios 1:50, 1:20, 3:1; TKB48/48 hours; and 5/7-day pet supplies. Removed the unsupported 10–15-minute duration."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No fenced or executable code is present. The water-supply arithmetic was checked under mathematics."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All 32 unique external URL targets match the Japanese source exactly; checked placement alongside the relevant advice. Live availability was not independently probed."
+        }
+      },
+      "summary": "Full French source-to-translation review completed for the exact recorded hashes. Corrected several misleading or unsupported phrases and a terminology/typography issue. No remaining source-to-translation discrepancy was identified in meaning, terminology, figures, code, or link targets.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language human editor has confirmed idiom or register.",
+        "Live URL availability was not independently probed.",
+        "Four translations of this article remain subject to review.",
+        "The site has not been published, so post-publication verification remains pending."
+      ]
+    }
+  }
+}

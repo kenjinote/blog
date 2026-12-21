@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/antarctica-ice-sheet-ecosystem-polar-exploration-climate-science/index.zh-cn.md": {
+      "source": "post/antarctica-ice-sheet-ecosystem-polar-exploration-climate-science/index.ja.md",
+      "sourceHash": "ed08cf1a246b66542ca45190fd87a095ea7e2c74d13b90c85487c59a3300fd39",
+      "translationHash": "202f825488c716e7b4a1589e40fba2beed971cda7bbf2d015106f3162b6a61f2",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "完成简体中文版全文校阅。原译文缺少第8、9章并压缩多处小节；现与日文原文的9章、26个标题、8条陈列公式和7幅图逐项对齐，并收敛了过度断言。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "逐项对照九章与26个标题，补入原译文欠缺的章节和源文定量细节，包括湖泊生态、探险路线、AABW、冰芯和MICI争议；已将过度断言改成审慎措辞。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "核对EAIS、WAIS、APIS、Glen流动律、SIA、MISI、MICI、接地线、AABW、HSSW、CDW、增生冰、VSMOW、米兰科维奇周期及《南极条约》的简体中文术语。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "核对8条展示公式及原文数据：52米、5.3米、40 MPa、3,750米、HSSW温度−1.9°C且盐度>34.7 PSU、AABW位势密度>27.88 kg/m³、部分海域形成量下降>30%、EPICA/Dome Fuji记录时长及CO₂范围。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "核对7幅Mermaid图：冰盖分类、格伦变形、MISI反馈、沃斯托克剖面、AABW形成、探险队比较、冰芯记录流程；节点和因果方向与文章内容相符。无可执行代码。"
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "日文原文与简体中文稿均无Markdown内部或外部链接。"
+        }
+      },
+      "limitations": [
+        "本次由Codex作为AI执行，并非中文母语编辑或冰川学专家的人工校阅。",
+        "地质、气候和历史事实按日文原文核对，未独立进行外部事实查证。",
+        "网站尚未发布；本篇其余九种语言及全站翻译校阅仍在进行。"
+      ]
+    }
+  }
+}

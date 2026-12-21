@@ -36,7 +36,7 @@ graph TD
 Como base para a exploração em uma estrutura de árvore, temos a busca em profundidade (DFS) e a busca em largura (BFS).
 
 ## 2. Busca em Profundidade (DFS: Depth-First Search)
-A busca em profundidade é um algoritmo que parte de um certo nó, avança o mais fundo possível e, ao chegar a um beco sem saída, retorna ao nó anterior para continuar a exploração. Usando funções recursivas, pode ser implementado de forma muito simples. Uma estrutura de dados chamada pilha ([Stack](https://kenji.blog/pt/p/c-language-pointers-memory-management-stack-heap/)) também pode ser utilizada.
+A busca em profundidade é um algoritmo que parte de um certo nó, avança o mais fundo possível e, ao chegar a um beco sem saída, retorna ao nó anterior para continuar a exploração. Usando funções recursivas, pode ser implementado de forma muito simples. Uma estrutura de dados chamada pilha (Stack) também pode ser utilizada.
 
 ### Exemplo de implementação em Python de DFS em uma estrutura de árvore
 
@@ -110,6 +110,8 @@ Grafos gerais podem ter ciclos; por isso, DFS e BFS devem registrar os vértices
 ## 5. Algoritmo de Dijkstra (Dijkstra's Algorithm)
 O algoritmo de Dijkstra é um algoritmo para encontrar o caminho mais curto de um ponto de partida para todos os outros vértices em um grafo ponderado. No entanto, o peso da aresta deve ser não negativo (0 ou mais).
 
+Saiba mais sobre o criador do algoritmo: [Edsger Dijkstra](https://kenji.blog/pt/p/biography-edsger-dijkstra/).
+
 Uma fila de prioridade agiliza as seleções sucessivas. Ao processar uma aresta $(u,v)$ com peso $w(u,v)$, a relaxação atualiza a distância provisória por $d(v) = \min(d(v), d(u) + w(u,v))$. Quando as distâncias mínimas estão definidas, cada aresta que parte de um vértice alcançável satisfaz $d(v) \le d(u) + w(u,v)$.
 
 ### Exemplo de implementação em Python do algoritmo de Dijkstra
@@ -165,3 +167,5 @@ DFS explora primeiro em profundidade e é útil para percursos e retrocesso; BFS
 Árvores e grafos representam relações hierárquicas e redes. Escolher a busca adequada e verificar pressupostos como os pesos das arestas fornece uma base para aplicações maiores.
 
 Referências: documentação do Python para [deque](https://docs.python.org/3/library/collections.html#collections.deque) e [filas de prioridade heapq](https://docs.python.org/3/library/heapq.html#priority-queue-implementation-notes).
+
+Para uma introdução mais ampla, consulte o guia relacionado sobre [algoritmos de busca](https://kenji.blog/pt/p/search-algorithms-linear-binary-hash-table-principles/).

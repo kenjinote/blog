@@ -22,7 +22,7 @@ In 1754, in the candlelit *ridotti* (casinos) of Venice, the legendary adventure
 
 More than a century later, in the summer of 1891, the British fraudster and gambler <strong>Charles Wells</strong>—immortalized in the music-hall anthem *"The Man Who Broke the Bank at Monte Carlo"*—used an aggressive progression system at the Monte Carlo roulette tables, exhausting the table's reserve cash twelve times over eleven hours and walking away with a million francs. Yet mathematics is an unforgiving creditor. When Wells returned to Monte Carlo to repeat his triumph, a ruthless run of opposing outcomes wiped out his entire fortune. He eventually died penniless in Paris in 1922.
 
-Why have centuries of gamblers, Enlightenment intellectuals, and modern algorithmic foreign-exchange (FX) traders and hedge funds fallen under the spell of the <strong>Martingale Doubling Strategy</strong>, only to meet the exact same catastrophic end?
+Why do some gamblers and speculators find the <strong>Martingale Doubling Strategy</strong> compelling? Its frequent short-term wins can be mistaken for a reliable edge.
 
 The reason lies in an elementary arithmetic identity so clean and seductive that it feels like a loophole in the laws of nature. Consider a binary game paying even money ($1:1$), such as betting on Red or Black in roulette or flipping a coin. On each independent round, you win with probability $p \in (0, 1)$ and lose with probability $q = 1 - p$.
 
@@ -66,7 +66,7 @@ The seductive claim that the Martingale doubling strategy yields $+\$1$ with pro
 1. <strong>Infinite Bankroll ($B = \infty$)</strong>: The gambler possesses unlimited capital and credit to keep doubling through any losing streak of arbitrary length.
 2. <strong>No Table Limit ($M_{\max} = \infty$)</strong>: The casino willingly accepts wagers of arbitrary size $\$2^{k-1} \to \infty$.
 
-In the physical and financial universe, neither infinity exists. Every human being, corporation, and sovereign wealth fund operates under a strictly finite capital constraint, and every casino on Earth enforces a strict <strong>Table Limit</strong> (for instance, a minimum bet of $\$1$ and a maximum bet of $\$1,000$). Casino operators do not post maximum bet signs merely out of conservatism; the ratio between the table maximum and minimum is specifically engineered to cap the maximum number of consecutive doublings $K$ at around $7$ to $10$ steps.
+In practice, a gambler has finite capital, and a table may impose a maximum wager. To illustrate the effect, suppose a roulette table has a $\$1$ minimum and a $\$1,000$ maximum bet. In this example, the table limit bounds how many consecutive doublings are possible; the example does not imply that casino limits are specifically designed to target the Martingale strategy.
 
 Suppose a gambler has enough total capital (or table-limit headroom) to sustain at most <strong>$K$ consecutive bets</strong> in a single Martingale cycle. To place the $K$-th wager of $b_K = 2^{K-1}$ after losing the first $K - 1$ bets, the gambler must possess a <strong>total cumulative bankroll $B_K$</strong> equal to:
 
@@ -78,13 +78,13 @@ Let us examine how violently the required bet size $b_k = 2^{k-1}$ and total com
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | $k = 1$ | $\$1$ | $\$1$ | $+\$1$ | $50.000\%$ | $51.351\%$ |
 | $k = 3$ | $\$4$ | $\$7$ | $+\$1$ | $12.500\%$ | $13.541\%$ |
-| $k = 5$ | $\$16$ | $\$31$ | $+\$1$ | $3.125\%$ | $3.570\%$ |
-| $k = 10$ | $\$512$ | $\$1,023$ | $+\$1$ | $0.0977\%$ ($1$ in $1,024$) | $0.1276\%$ ($1$ in $784$) |
-| $k = 15$ | $\$16,384$ | $\$32,767$ | $+\$1$ | $0.00305\%$ ($1$ in $32,768$) | $0.00456\%$ ($1$ in $21,946$) |
-| $k = 20$ | $\$524,288$ | $\$1,048,575$ | $+\$1$ | $0.000095\%$ ($1$ in $1.05\text{M}$) | $0.000163\%$ ($1$ in $614,327$) |
-| $k = 30$ | $\$536,870,912$ | $\$1,073,741,823$ | $+\$1$ | $9.31 \times 10^{-10}$ | $2.09 \times 10^{-9}$ |
+| $k = 5$ | $\$16$ | $\$31$ | $+\$1$ | $3.125\%$ | $3.571\%$ |
+| $k = 10$ | $\$512$ | $\$1,023$ | $+\$1$ | $0.0977\%$ ($1$ in $1,024$) | $0.1275\%$ ($1$ in $784$) |
+| $k = 15$ | $\$16,384$ | $\$32,767$ | $+\$1$ | $0.00305\%$ ($1$ in $32,768$) | $0.004553\%$ ($1$ in $21,965$) |
+| $k = 20$ | $\$524,288$ | $\$1,048,575$ | $+\$1$ | $0.000095\%$ ($1$ in $1.05\text{M}$) | $0.000163\%$ ($1$ in $615,124$) |
+| $k = 30$ | $\$536,870,912$ | $\$1,073,741,823$ | $+\$1$ | $9.31 \times 10^{-10}$ | $2.07 \times 10^{-9}$ |
 
-The arithmetic is unforgiving. Merely to survive up to $K = 10$ rounds, you must put $\$1,023$ on the line to chase a $+\$1$ reward—and in European Roulette, a 10-spin losing streak occurs once every $784$ cycles (roughly once every 15 hours of play). To survive $K = 20$ consecutive losses, you must risk over <strong>$\$1.048\text{ million}$</strong> to win a single dollar!
+The arithmetic is unforgiving. To reach the $K = 10$ wager ($\$512$), the gambler needs $\$1,023$ in capital. In European roulette, the probability of ten consecutive losses in one cycle is $q^{10} = (19/37)^{10} \approx 0.1275\%$, or about one in $784$ cycles. At $50$ spins per hour, the expected waiting time until a run of ten consecutive losses first occurs is $\mathbb{E}[T_{10}] = \frac{1-q^{10}}{(1-q)q^{10}} \approx 1{,}610$ spins, or about $32$ hours. This is an expectation, not a regular interval. To survive $K = 20$ consecutive losses, you must risk over <strong>$\$1.048\text{ million}$</strong> to win a single dollar!
 
 ### 1.2 Exact Expected Value of a Single Cycle Under Finite Capacity $K$
 
@@ -157,7 +157,7 @@ flowchart TD
 
 From the standpoint of mathematical statistics and quantitative finance, the Martingale betting strategy does not alter the first moment (drift) of a fair game; it executes a radical <strong>skewness transformation (third central moment distortion)</strong>. It takes a symmetric, zero-mean random walk and compresses $1 - q^K \approx 99.9\%$ of the probability mass into a tiny positive outcome ($+\$1$), while sweeping all the accumulated risk into a catastrophic left-tail singularity of $-\$(2^K - 1)$ occurring with probability $q^K \approx 0.1\%$.
 
-Option trader and philosopher <strong>Nassim Nicholas Taleb</strong> famously dubbed this return profile <strong>"picking up pennies in front of a steamroller."</strong> For weeks or months, a Martingale trader generates a deceptively smooth, upward-sloping equity curve with a near-100% win rate and an artificially inflated Sharpe ratio—until a routine $K$-sigma tail event arrives, and the steamroller obliterates years of accumulated pennies in a single afternoon. From Nick Leeson's 1995 collapse of <strong>Barings Bank</strong> (doubling down on Nikkei 225 futures straddles after the Kobe earthquake) to the 1998 implosion of <strong>Long-Term Capital Management (LTCM)</strong> and modern retail FX "grid/Martingale" trading bots, the mathematical tombstone is always inscribed with $\mathbb{E}[\Delta W] = 1 - (2q)^K$.
+Option trader and philosopher <strong>Nassim Nicholas Taleb</strong> described this return profile as <strong>"picking up pennies in front of a steamroller."</strong> A stream of small gains can make returns and the Sharpe ratio look attractive until a rare, large loss erases accumulated profits. Barings and LTCM are examples of leveraged tail-risk exposure, not casino Martingale systems: the UK government inquiry records Nick Leeson’s unauthorized futures and options positions at Barings, including the large Nikkei futures long position he built after the Kobe earthquake, while the U.S. President’s Working Group describes LTCM’s near-collapse and excessive leverage. The analogy here concerns leverage and severe tail losses; it does not claim that either episode followed this gambler’s-ruin betting model.
 
 ---
 
@@ -289,11 +289,11 @@ $$P_{100} = \frac{1 - (q/p)^{100}}{1 - (q/p)^{200}} = \frac{1}{1 + (q/p)^{100}}$
 Let us plug in the actual roulette probabilities:
 
 - <strong>In European Roulette ($p = 18/37, q = 19/37 \implies q/p = 19/18 \approx 1.055556$)</strong>:
-  Although $19/18$ is barely above $1$, raising it to the $100$-th power yields $(19/18)^{100} \approx 222.258$. Therefore:
+  Although $19/18$ is barely above $1$, raising it to the $100$-th power yields $(19/18)^{100} \approx 222.900$. Therefore:
 
-  $$P_{100} = \frac{1}{1 + 222.258} \approx 0.004479 \quad (\mathbf{0.448\%}\text{ chance of success!})$$
+  $$P_{100} = \frac{1}{1 + 222.900} \approx 0.004466 \quad (\mathbf{0.447\%}\text{ chance of success!})$$
 
-  Your probability of going broke before reaching $\$200$ is <strong>$99.552\%$</strong>! And if you bet $\$0.50$ units ($k = 200, N = 400$), $(19/18)^{200} \approx 49,398.7$, so $P_{200} \approx 0.00202\%$—a <strong>$99.998\%$ probability of ruin</strong>!
+  Your probability of going broke before reaching $\$200$ is <strong>$99.553\%$</strong>! And if you bet $\$0.50$ units ($k = 200, N = 400$), $(19/18)^{200} \approx 49,684.3$, so $P_{200} \approx 0.00201\%$—a <strong>$99.998\%$ probability of ruin</strong>!
 
 - <strong>In American Roulette ($p = 18/38, q = 20/38 \implies q/p = 20/18 = 10/9 \approx 1.111111$)</strong>:
   Trying to double $\$100$ to $\$200$ via $\$1$ bets ($k = 100, N = 200$) runs headfirst into $(10/9)^{100} \approx 37,648.62$:
@@ -306,17 +306,17 @@ Let us plug in the actual roulette probabilities:
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | <strong>Fair Coin Toss</strong> ($\$1$ units) | $0.5000$ | $1.0000$ | $k = 100, N = 200$ | <strong>$50.000\%$</strong> | $50.000\%$ |
 | <strong>European Roulette (Bold Play: $\$100$ All-In)</strong> | $18/37 \approx 0.4865$ | $19/18 \approx 1.0556$ | $k = 1, N = 2$ | <strong>$48.649\%$</strong> | $51.351\%$ |
-| <strong>European Roulette ($\$5$ Bets)</strong> | $18/37 \approx 0.4865$ | $19/18 \approx 1.0556$ | $k = 20, N = 40$ | <strong>$25.335\%$</strong> | $74.665\%$ |
-| <strong>European Roulette ($\$1$ Bets)</strong> | $18/37 \approx 0.4865$ | $19/18 \approx 1.0556$ | $k = 100, N = 200$ | <strong>$0.448\%$</strong> | <strong>$99.552\%$</strong> |
-| <strong>European Roulette ($\$0.50$ Bets)</strong> | $18/37 \approx 0.4865$ | $19/18 \approx 1.0556$ | $k = 200, N = 400$ | <strong>$0.0020\%$</strong> | <strong>$99.998\%$</strong> |
+| <strong>European Roulette ($\$5$ Bets)</strong> | $18/37 \approx 0.4865$ | $19/18 \approx 1.0556$ | $k = 20, N = 40$ | <strong>$25.325\%$</strong> | $74.675\%$ |
+| <strong>European Roulette ($\$1$ Bets)</strong> | $18/37 \approx 0.4865$ | $19/18 \approx 1.0556$ | $k = 100, N = 200$ | <strong>$0.447\%$</strong> | <strong>$99.553\%$</strong> |
+| <strong>European Roulette ($\$0.50$ Bets)</strong> | $18/37 \approx 0.4865$ | $19/18 \approx 1.0556$ | $k = 200, N = 400$ | <strong>$0.00201\%$</strong> | <strong>$99.998\%$</strong> |
 | <strong>American Roulette ($\$1$ Bets)</strong> | $18/38 \approx 0.4737$ | $10/9 \approx 1.1111$ | $k = 100, N = 200$ | <strong>$0.0027\%$</strong> | <strong>$99.997\%$</strong> |
 
 ### 3.3 Consequence 3: Dubins and Savage's Theorem (1965) — Why Bold Play Is Optimal in Subfair Games
 
 Why does grinding small $\$1$ bets turn a $48.65\%$ chance of doubling your money into a $99.55\%$–$99.997\%$ certainty of ruin?
-Because in any game with negative drift ($p < 1/2$), <strong>the Law of Large Numbers is your mortal enemy</strong>. Splitting your capital into hundreds of small wagers forces the empirical win rate to converge tightly around $p < 1/2$, eliminating the variance you desperately need to overcome the negative drift.
+The direct basis for this comparison is the <strong>gambler's ruin probability formula</strong>; the Law of Large Numbers alone does not establish which strategy is optimal. In independent even-money bets with win probability $p < 1/2$, using small stakes requires more rounds to reach a target, and over many rounds the observed win rate concentrates near $p$. Its fluctuations do not disappear. In this model, the exact chance of reaching the target with flat bets follows from Chapter 2 and, as the table shows, can be far below the chance from one bold wager.
 
-In their landmark 1965 monograph *How to Gamble If You Must: Inequalities for Stochastic Processes*, <strong>Lester Dubins</strong> and <strong>Leonard J. Savage</strong> proved that in any subfair game ($p < 1/2$), the strategy that maximizes the probability of reaching a target fortune $N$ from initial fortune $k$ is <strong>Bold Play</strong>—wagering the maximum possible amount $\min(X_t, N - X_t)$ on every single turn so as to minimize the total number of trials exposed to the house edge.
+In their 1965 monograph *How to Gamble If You Must: Inequalities for Stochastic Processes*, <strong>Lester Dubins</strong> and <strong>Leonard J. Savage</strong> proved the optimality of <strong>Bold Play</strong> for the classic subfair red-and-black model: independent, identically distributed even-money bets continue without a limit on the number of rounds or bet size until the target or ruin. Bold Play wagers $\min(X_t, N - X_t)$ at each turn. The result should not be transferred unchanged to models with finite time horizons or house-imposed limits.
 
 ---
 
@@ -326,8 +326,8 @@ In their landmark 1965 monograph *How to Gamble If You Must: Inequalities for St
 
 So far we have analyzed doubling bets (Chapter 1) and constant bets (Chapters 2–3). But what if a gambler uses a complex, path-dependent betting rule $H_t$—such as the Fibonacci progression, the Labouchère cancellation system, D'Alembert's system, or a neural network that adjusts bet sizes based on the last 50 outcomes?
 
-To prove once and for all that <strong>no dynamic betting system can ever turn a fair or subfair game into a winning one</strong>, 20th-century mathematicians <strong>Jean Ville (1939)</strong>, <strong>Paul Lévy (1934–1937)</strong>, and <strong>Joseph Leo Doob (1940–1953)</strong> forged the modern measure-theoretic theory of <strong>Martingales</strong>.
-In a delightful stroke of historical irony, Ville and Doob named the mathematical concept of a "fair stochastic process" a <strong>martingale</strong> specifically because their theorems proved the futility of the 18th-century martingale betting strategy!
+The modern measure-theoretic theory of <strong>martingales</strong>, developed through the work of <strong>Jean Ville</strong>, <strong>Paul Lévy</strong>, and <strong>Joseph Leo Doob</strong>, provides a precise framework for analyzing this question. Under suitable integrability conditions, it shows that bounded predictable betting strategies cannot raise expected wealth at a fixed time in a fair game, or in a game unfavorable to the player.
+The history of the term is more nuanced than that familiar anecdote suggests. Ville used "martingale" for betting capital processes in his 1939 book. Doob called a related condition "property E" in his 1940 paper, and later adopted Ville's term as he developed the theory systematically. It is therefore inaccurate to say that Ville and Doob coined the name specifically to announce that doubling systems cannot beat a fair game. Here, "Martingale betting system" refers to the historical staking strategy, while "martingale" refers to the stochastic process.
 
 ### 4.2 Filtrations, Martingales, Submartingales, and Supermartingales
 
@@ -359,14 +359,14 @@ $$\mathbb{E}[M_t] = \mathbb{E}[M_0] \qquad (\forall t \ge 0)$$
 
 Suppose $\{M_t\}_{t \ge 0}$ represents the cumulative payoff of a unit-stake game, and a gambler dynamically varies their bet size $H_k$ on round $k$. Because the gambler cannot see into the future, the wager $H_k$ placed on round $k$ must be determined solely by the history observed up to round $k - 1$:
 
-$$H_k \in \mathcal{F}_{k-1} \qquad (\forall k \ge 1)$$
+$$H_k\text{ is }\mathcal{F}_{k-1}\text{-measurable} \qquad (\forall k \ge 1)$$
 
 Such a sequence $\{H_k\}_{k \ge 1}$ is called a <strong>predictable (or previsible) process</strong>. The gambler's wealth $W_n$ at time $n$ starting from initial wealth $W_0$ is given by the <strong>Martingale Transform (Discrete Stochastic Integral)</strong>:
 
 $$W_n = W_0 + (H \cdot M)_n = W_0 + \sum_{k=1}^n H_k (M_k - M_{k-1})$$
 
 > <strong>Theorem (Conservation of Fairness Under Predictable Betting Strategies)</strong>:
-> Let $\{H_k\}_{k \ge 1}$ be a bounded predictable process ($H_k \in \mathcal{F}_{k-1}$).
+> Let $\{H_k\}_{k \ge 1}$ be a bounded predictable process ($H_k$ is $\mathcal{F}_{k-1}$-measurable).
 > 1. If $\{M_t\}$ is a martingale, then the transformed wealth process $W_n = W_0 + (H \cdot M)_n$ is also a <strong>martingale</strong>, so $\mathbb{E}[W_n] = W_0$ for all $n \ge 0$.
 > 2. If $\{M_t\}$ is a supermartingale (subfair casino game) and the gambler can only place non-negative bets ($H_k \ge 0$), then $W_n$ is also a <strong>supermartingale</strong>, so $\mathbb{E}[W_n] \le W_0$ for all $n \ge 0$.
 
@@ -376,7 +376,7 @@ $$\mathbb{E}[W_n - W_{n-1} \mid \mathcal{F}_{n-1}] = \mathbb{E}[H_n (M_n - M_{n-
 
 If $\{M_t\}$ is a martingale, $\mathbb{E}[M_n - M_{n-1} \mid \mathcal{F}_{n-1}] = 0$, so $\mathbb{E}[W_n \mid \mathcal{F}_{n-1}] = W_{n-1}$. If $\{M_t\}$ is a supermartingale and $H_n \ge 0$, the product is $\le 0$, so $\mathbb{E}[W_n \mid \mathcal{F}_{n-1}] \le W_{n-1}$. $\blacksquare$
 
-This three-line proof is the mathematical death knell for every betting progression ever invented: <strong>multiplying a zero-expectation increment by any history-dependent bet size $H_n \in \mathcal{F}_{n-1}$ still yields zero conditional expectation.</strong>
+This proof shows that a bounded predictable strategy cannot improve expected wealth at a fixed time under the stated assumptions. It does not give an unconditional result for unbounded stakes or arbitrary stopping times; those cases require separate integrability and stopping conditions.
 
 ---
 
@@ -410,13 +410,13 @@ The answer is codified in <strong>Doob's Optional Stopping Theorem (OST)</strong
 >
 > $$\mathbb{E}[M_\tau] = \mathbb{E}[M_0]$$
 >
-> holds <strong>if and only if</strong> the stopped family $\{M_{t \wedge \tau}\}_{t \ge 0}$ is <strong>uniformly integrable (UI)</strong>—which is guaranteed whenever <strong>at least one</strong> of the following three sufficient conditions is satisfied:
+> is guaranteed if the stopped family $\{M_{t \wedge \tau}\}_{t \ge 0}$ is <strong>uniformly integrable (UI)</strong>. Under almost-sure convergence, UI is equivalent to convergence in $L^1$; equality of expectations alone does not imply UI. In particular, UI and expectation preservation follow whenever <strong>at least one</strong> of the following three sufficient conditions is satisfied:
 >
 > 1. <strong>[Condition 1: Bounded Stopping Time]</strong> $\tau$ is bounded almost surely: there exists a deterministic constant $C < \infty$ such that $\mathbb{P}(\tau \le C) = 1$.
 > 2. <strong>[Condition 2: Bounded Stopped Process]</strong> The stopped process is uniformly bounded almost surely: there exists a deterministic constant $K < \infty$ such that $|M_{t \wedge \tau}| \le K$ a.s. for all $t \ge 0$.
 > 3. <strong>[Condition 3: Integrable Stopping Time with Bounded Conditional Increments]</strong> The expected stopping time is finite, $\mathbb{E}[\tau] < \infty$, AND there exists a deterministic constant $c < \infty$ such that on the event $\{\tau > t\}$:
 >
->    $$\mathbb{E}[\tau] < \infty \quad \text{and} \quad \mathbb{E}\big[|M_{t+1} - M_t| \;\big|\; \mathcal{F}_t\big] \le c \;\;\text{a.s. for all } t \ge 0$$
+>    $$\mathbb{E}[\tau] < \infty \quad \text{and} \quad \mathbf{1}_{\{\tau > t\}}\,\mathbb{E}\big[|M_{t+1} - M_t| \;\big|\; \mathcal{F}_t\big] \le c \quad\text{a.s. for all }t \ge 0$$
 
 ### 5.3 Diagnosing the Unbounded Martingale Doubling Strategy Against Doob's Three Conditions
 
@@ -441,7 +441,7 @@ Taking $t \to \infty$ outside versus inside the expectation reveals the disconti
 
 $$\lim_{t \to \infty} \mathbb{E}[W_{t \wedge \tau}] = 0 \quad \ne \quad +1 = \mathbb{E}\left[\lim_{t \to \infty} W_{t \wedge \tau}\right] = \mathbb{E}[W_\tau]$$
 
-Because a vanishing probability mass $2^{-t}$ carries an exponentially exploding debt $-(2^t - 1)$, their product remains $-1$ all the way to $t \to \infty$ ("probability mass escaping to infinity"), violating uniform integrability!
+Because a vanishing probability mass $2^{-t}$ carries an exponentially exploding debt $-(2^t - 1)$, its contribution remains close to $-1$ as $t \to \infty$ ("probability mass escaping to infinity"), violating uniform integrability!
 
 ```mermaid
 flowchart TD
@@ -449,7 +449,8 @@ flowchart TD
     CheckUI -->|"Condition 1: τ ≤ C a.s.<br/>(Bounded Time Horizon / Max Rounds)"| Valid["Uniform Integrability Holds!<br/>lim E[M_(t∧τ)] = E[M_τ] = E[M_0]<br/>(Conservation of Expectation Guaranteed)"]
     CheckUI -->|"Condition 2: |M_(t∧τ)| ≤ K a.s.<br/>(Finite Bankroll B or Table Limit)"| Valid
     CheckUI -->|"Condition 3: E[τ] < ∞ AND E[|ΔM_t| | F_t] ≤ c<br/>(Finite Expected Duration & Bounded Bet Size)"| Valid
-    CheckUI -->|"All 3 Conditions Violated (Unphysical Infinity)"| Invalid["Uniform Integrability Fails: lim E[M_(t∧τ)] ≠ E[M_τ]"]
+    CheckUI -->|"None of these sufficient conditions applies"| Unknown["These conditions alone do not decide whether expectations agree;<br/>check UI or another OST criterion"]
+    CheckUI -->|"Tail calculation for this example"| Invalid["This example is not uniformly integrable"]
     Invalid --> CaseA["Pathology A: Unbounded Martingale Doubling<br/>E[τ] = 2 < ∞, but Bet Size |ΔW_t| = 2^t → ∞<br/>In Reality: Slammed Back into Condition 2 by Finite Bankroll"]
     Invalid --> CaseB["Pathology B: Flat Betting vs Infinite House (N → ∞)<br/>Bet Size |ΔX_t| = 1 ≤ c, but Expected Time E[τ] = ∞<br/>In Reality: Slammed Back into Condition 1 by Finite Lifespan"]
 ```
@@ -508,7 +509,7 @@ This remarkable formula $\mathbb{E}[\tau] = k(N - k)$ reveals three profound ins
    Here lies one of the most famous counterintuitive results in stochastic processes: against an infinitely wealthy house in a fair game ($p = 1/2$), <strong>ruin occurs with $100\%$ certainty ($\mathbb{P}(\tau_0 < \infty) = 1$), yet the expected time until ruin is infinite ($\mathbb{E}[\tau_0] = +\infty$)</strong>! Why? By the Reflection Principle, the first-hitting time $\tau_0$ to $0$ has a heavy power-law tail $\mathbb{P}(\tau_0 > t) \sim \sqrt{\frac{2}{\pi}} k t^{-1/2}$, whose sum diverges. And this infinite expected time $\mathbb{E}[\tau_0] = \infty$ is precisely why flat betting against an infinite house violates <strong>Condition 3</strong> of Doob's OST!
 
 #### (2) Biased Game ($p \ne q$) via Wald's First Identity
-When $p \ne q$, each step has drift $\mu = p - q \ne 0$, so $M_t = X_t - (p - q) t$ is a martingale. Applying Doob's OST (which is equivalent to <strong>Wald's First Identity</strong> $\mathbb{E}[X_\tau - X_0] = (p - q) \mathbb{E}[\tau]$) yields:
+When $p \ne q$, each step has drift $\mu = p - q \ne 0$, so $M_t = X_t - (p - q) t$ is a martingale. Applying Doob's OST gives this instance of <strong>Wald's First Identity</strong>, $\mathbb{E}[X_\tau - X_0] = (p - q) \mathbb{E}[\tau]$. With finite expected stopping time and bounded increments, this identity follows by applying OST to the drift-adjusted martingale:
 
 $$\mathbb{E}[X_\tau] - k = (p - q) \mathbb{E}[\tau] \implies \mathbb{E}[\tau] = \frac{N P_k - k}{p - q} = \frac{1}{q - p} \left( k - N \frac{1 - (q/p)^k}{1 - (q/p)^N} \right)$$
 
@@ -524,16 +525,18 @@ Let us synthesize the four canonical regimes of stochastic wealth dynamics in a 
 
 | Strategy & Game Regime | Single-Step Dynamics | Target Reach Prob $P_k$ | Ruin Probability $R_k$ | Expected Net Profit $\mathbb{E}[\Delta W]$ | Expected Duration $\mathbb{E}[\tau]$ | Status of Doob's OST (Uniform Integrability) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| <strong>1. Unbounded Martingale Doubling</strong> ($B = \infty$ Idealization) | $p = q = 1/2$<br/>Bet $b_t = 2^{t-1}$ | $1$ ($100\%$) | $0$ ($0\%$) | $+1$ (Apparent Paradox) | $\mathbb{E}[\tau] = \frac{1}{p} = 2$ | <strong>Violates All 3 UI Conditions</strong> ($\| \Delta W_t \| = 2^t \to \infty$ destroys UI) |
+| <strong>1. Unbounded Martingale Doubling</strong> ($B = \infty$ Idealization) | $p = q = 1/2$<br/>Bet $b_t = 2^{t-1}$ | $1$ ($100\%$) | $0$ ($0\%$) | $+1$ (Apparent Paradox) | $\mathbb{E}[\tau] = \frac{1}{p} = 2$ | <strong>None of the 3 sufficient conditions applies</strong> (non-vanishing tail expectation shows the stopped family is not UI) |
 | <strong>2. Real-World Martingale Doubling</strong> (Finite Bankroll $B = 2^K - 1$) | Any $p, q$<br/>Max $K$ losses | $1 - q^K$ | $q^K$ | $1 - (2q)^K \le 0$<br/>($0$ if fair; strictly negative & worsens with $K$ if $q > 1/2$) | $\dfrac{1 - q^K}{p}$ | <strong>Satisfies Conditions 1 & 2</strong> (Boundedness restores conservation of expectation) |
 | <strong>3. Gambler's Ruin: Fair Flat Betting</strong> | $p = q = 1/2$<br/>Bet $b_t = 1$ | $\dfrac{k}{N}$<br/>($0$ as $N \to \infty$) | $1 - \dfrac{k}{N}$<br/>(<strong>$100\%$</strong> as $N \to \infty$) | $0$ | $k(N - k)$<br/>(<strong>$\infty$</strong> as $N \to \infty$) | <strong>Satisfies Condition 2</strong> for finite $N$; <strong>Violates Condition 3</strong> ($\mathbb{E}[\tau] = \infty$) as $N \to \infty$ |
-| <strong>4. Gambler's Ruin: Biased Flat Betting</strong> | $p < q$<br/>Bet $b_t = 1$ | $\dfrac{1 - (q/p)^k}{1 - (q/p)^N}$<br/>(Decays exponentially) | $1 - P_k$<br/>(<strong>$99.55\%\text{–}99.997\%$</strong> in Roulette $k=100, N=200$) | $(p - q)\mathbb{E}[\tau] < 0$ | $\dfrac{k - N P_k}{q - p}$<br/>($\dfrac{k}{q - p}$ as $N \to \infty$) | Supermartingale; <strong>Satisfies Conditions 2 & 3</strong> (Time relentlessly erodes wealth) |
+| <strong>4. Gambler's Ruin: Biased Flat Betting</strong> | $p < q$<br/>Bet $b_t = 1$ | $\dfrac{1 - (q/p)^k}{1 - (q/p)^N}$<br/>(Decays exponentially) | $1 - P_k$<br/>(<strong>$99.55\%\text{–}99.997\%$</strong> in Roulette $k=100, N=200$) | $(p - q)\mathbb{E}[\tau] < 0$ | $\dfrac{k - N P_k}{q - p}$<br/>($\dfrac{k}{q - p}$ as $N \to \infty$) | Supermartingale; <strong>Conditions 2 and 3 hold for finite $N$.</strong> As $N \to \infty$, Condition 2 no longer applies, while Condition 3 still holds for $p < q$. |
 
 ### 7.1 The Fundamental Theorem of Asset Pricing (FTAP) and the Kelly Criterion
 
-Joseph Doob's martingale framework is the mathematical bedrock of modern <strong>Quantitative Finance</strong>. The <strong>First Fundamental Theorem of Asset Pricing (FTAP)</strong>—pioneered by Harrison and Kreps (1979) and proven in full generality by Delbaen and Schachermayer (1994)—states that a financial market is free of arbitrage (*No Free Lunch with Vanishing Risk*, NFLVR) if and only if there exists an <strong>Equivalent Martingale Measure (Risk-Neutral Measure) $\mathbb{Q}$</strong> under which discounted asset prices are martingales. Whenever a hedge fund claims to generate steady risk-free alpha by doubling down on losing positions or selling deep out-of-the-money tail options, it is merely exploiting the visual gap between a stopped non-UI local martingale and a true martingale—until the finite-capital boundary condition triggers catastrophic liquidation.
+Joseph Doob's martingale framework is central to modern <strong>Quantitative Finance</strong>. Under standard semimartingale-market assumptions and suitable trading constraints, the <strong>First Fundamental Theorem of Asset Pricing (FTAP)</strong>—developed in work by Harrison and Kreps (1979) and Delbaen and Schachermayer (1994)—states that <strong>No Free Lunch with Vanishing Risk (NFLVR)</strong> is equivalent to the existence of a probability measure $\mathbb{Q}$ equivalent to $\mathbb{P}$ under which discounted asset prices are local martingales. With additional integrability conditions, they are true martingales.
 
-What if you genuinely possess a positive statistical edge ($p > 1/2$, a true submartingale)? How should you size your bets so that you never go bankrupt?
-In 1956, Bell Labs physicist <strong>John L. Kelly Jr.</strong>, building on Claude Shannon's information theory, proved that the optimal strategy is the exact opposite of the Martingale doubling system: instead of increasing your bet after losses, <strong>wager a fixed proportional fraction $f^* = p - q$ of your current bankroll $X_t$ on each trial</strong> (scaling bets *down* after losses and *up* after wins). Under the <strong>Kelly Criterion</strong>, wealth evolves multiplicatively as $X_t = X_0 \prod_{i=1}^t (1 + f^* \xi_i)$, guaranteeing <strong>strictly zero probability of ruin ($\mathbb{P}(\text{Ruin}) = 0$)</strong> while maximizing the asymptotic logarithmic growth rate $g(f) = p \log(1 + f) + q \log(1 - f)$.
+Black–Scholes pricing and modern derivative valuation use risk-neutral expectations of discounted payoffs, subject to the assumptions of the chosen model. Some averaging-down and option-selling strategies can produce frequent small gains while carrying rare, large losses. A high win rate alone does not establish arbitrage or low risk; the model, integrability, admissibility, and capital constraints matter, including the distinction between a local martingale and a true martingale.
 
-Those who double their wagers in defiance of losses are crushed with probability $1$ by the boundary conditions of Doob's Optional Stopping Theorem; those who scale their risk in proportion to their edge and surviving capital harness the mathematics of stochastic processes to endure and compound forever.
+What if you genuinely have an edge in an independent even-money game with win probability $p > 1/2$? How should you size your bets to maximize long-run growth in this idealized model?
+In 1956, Bell Labs physicist <strong>John L. Kelly Jr.</strong>, building on Claude Shannon's information theory, derived the optimal fraction for this even-money model: <strong>wager a fixed fraction $f^* = p - q$ of current bankroll $X_t$ on each trial</strong> (scaling bets down after losses and up after wins). Wealth evolves as $X_t = X_0 \prod_{i=1}^t (1 + f^* \xi_i)$ and remains positive at every finite time, so the probability of reaching exactly zero is <strong>zero in this model</strong>. This does not guarantee freedom from practical ruin due to costs, limits, or minimum-bet rules. The fraction maximizes the asymptotic logarithmic growth rate $g(f) = p \log(1 + f) + q \log(1 - f)$.
+
+If finite-capital bettors repeatedly use a strategy with a nonzero chance of catastrophic loss per cycle, ruin eventually becomes certain under indefinite play. Proportional betting instead maximizes long-run logarithmic growth in the idealized Kelly model; real outcomes still depend on the assumptions and constraints of the market.

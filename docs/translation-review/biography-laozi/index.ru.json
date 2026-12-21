@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-laozi/index.ru.md": {
+      "source": "post/biography-laozi/index.md",
+      "sourceHash": "d21b6dc5ff2b9730d7c9aff8071a0fbc7c2ef76a0ee167db16193d797ec34528",
+      "translationHash": "d10364b668d5d39b2a6b29015c489a9d69336fdf26b1b862490bc55ec8eb02a5",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Russian translation and diagram with Japanese; the legendary biography, explicit historicity debate, major teachings and subsequent influence are preserved."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Dao, Wu Wei, Ziran, Daodejing, Daojia/Daojiao, Taishang Laojun and the distinction between philosophical and religious Daoism against the source."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical derivations appear."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The Mermaid diagram is conceptual; no executable code appears."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither edition contains inline links; no destinations require comparison."
+        }
+      },
+      "summary": "Reviewed the full Russian edition against Japanese; no verified translation defect requiring an edit was found. The duplicate date field was removed bundle-wide.",
+      "limitations": [
+        "AI-only review; no independent Russian native-speaker or Daoist-studies specialist review.",
+        "Public rendering and external verification remain pending."
+      ]
+    }
+  }
+}

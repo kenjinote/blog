@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/picks-theorem/index.ar.md": {
+      "source": "post/picks-theorem/index.md",
+      "sourceHash": "2bf6958bfa0035d7c3e8d1d844afe0f272106ad7e676523887892e88cacde225",
+      "translationHash": "7b6d761523d43101f3ea11f33fd7ae4655af638cbfba55a8abccc952ac7bfbb2",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な定理、歴史、証明、応用の説明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "格子点、原始三角形、境界、エルハート多項式の用語と条件を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "基本三角形の面積の根拠、穴の境界条件、凸多角形のエルハート式を補足。凹多角形の例を独立に検算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の境界点計数と面積関数を独立した靴ひも公式・内部点判定と比較。面積を有理数で計算するよう修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "内部リンクの存在と追加したMacTutor・Oxford資料のHTTP 200を確認。スペイン語・ポルトガル語の誤リンクを修正。"
+        }
+      },
+      "summary": "ピックの伝記を史料に合わせ、基本三角形の根拠、具体例、適用条件を補足。面積計算と誤リンクを修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/picks-theorem/index.de.md": {
+      "source": "post/picks-theorem/index.md",
+      "sourceHash": "2bf6958bfa0035d7c3e8d1d844afe0f272106ad7e676523887892e88cacde225",
+      "translationHash": "f5f192609b4d129089233d013a838bca27cbce1cc236dd153321729c34a9a3d8",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な定理、歴史、証明、応用の説明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "格子点、原始三角形、境界、エルハート多項式の用語と条件を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "基本三角形の面積の根拠、穴の境界条件、凸多角形のエルハート式を補足。凹多角形の例を独立に検算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の境界点計数と面積関数を独立した靴ひも公式・内部点判定と比較。面積を有理数で計算するよう修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "内部リンクの存在と追加したMacTutor・Oxford資料のHTTP 200を確認。スペイン語・ポルトガル語の誤リンクを修正。"
+        }
+      },
+      "summary": "ピックの伝記を史料に合わせ、基本三角形の根拠、具体例、適用条件を補足。面積計算と誤リンクを修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/picks-theorem/index.en.md": {
+      "source": "post/picks-theorem/index.md",
+      "sourceHash": "2bf6958bfa0035d7c3e8d1d844afe0f272106ad7e676523887892e88cacde225",
+      "translationHash": "9a978d1684e22e9f9ba86c7fd0485d3625d9c367b88a47d621053e42b51c8d3b",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な定理、歴史、証明、応用の説明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "格子点、原始三角形、境界、エルハート多項式の用語と条件を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "基本三角形の面積の根拠、穴の境界条件、凸多角形のエルハート式を補足。凹多角形の例を独立に検算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の境界点計数と面積関数を独立した靴ひも公式・内部点判定と比較。面積を有理数で計算するよう修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "内部リンクの存在と追加したMacTutor・Oxford資料のHTTP 200を確認。スペイン語・ポルトガル語の誤リンクを修正。"
+        }
+      },
+      "summary": "ピックの伝記を史料に合わせ、基本三角形の根拠、具体例、適用条件を補足。面積計算と誤リンクを修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/picks-theorem/index.es.md": {
+      "source": "post/picks-theorem/index.md",
+      "sourceHash": "2bf6958bfa0035d7c3e8d1d844afe0f272106ad7e676523887892e88cacde225",
+      "translationHash": "787821e3ebabadd0b6515ab93d3e1dcb0f1a5b9f9d7833daa5de4be359a080af",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な定理、歴史、証明、応用の説明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "格子点、原始三角形、境界、エルハート多項式の用語と条件を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "基本三角形の面積の根拠、穴の境界条件、凸多角形のエルハート式を補足。凹多角形の例を独立に検算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の境界点計数と面積関数を独立した靴ひも公式・内部点判定と比較。面積を有理数で計算するよう修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "内部リンクの存在と追加したMacTutor・Oxford資料のHTTP 200を確認。スペイン語・ポルトガル語の誤リンクを修正。"
+        }
+      },
+      "summary": "ピックの伝記を史料に合わせ、基本三角形の根拠、具体例、適用条件を補足。面積計算と誤リンクを修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/picks-theorem/index.fr.md": {
+      "source": "post/picks-theorem/index.md",
+      "sourceHash": "2bf6958bfa0035d7c3e8d1d844afe0f272106ad7e676523887892e88cacde225",
+      "translationHash": "2ee43d9e389898dffa8b125e163ed4f389f1a94efd440111eef9cc5070817d5d",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な定理、歴史、証明、応用の説明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "格子点、原始三角形、境界、エルハート多項式の用語と条件を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "基本三角形の面積の根拠、穴の境界条件、凸多角形のエルハート式を補足。凹多角形の例を独立に検算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の境界点計数と面積関数を独立した靴ひも公式・内部点判定と比較。面積を有理数で計算するよう修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "内部リンクの存在と追加したMacTutor・Oxford資料のHTTP 200を確認。スペイン語・ポルトガル語の誤リンクを修正。"
+        }
+      },
+      "summary": "ピックの伝記を史料に合わせ、基本三角形の根拠、具体例、適用条件を補足。面積計算と誤リンクを修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/picks-theorem/index.hi.md": {
+      "source": "post/picks-theorem/index.md",
+      "sourceHash": "2bf6958bfa0035d7c3e8d1d844afe0f272106ad7e676523887892e88cacde225",
+      "translationHash": "643a3f5f7080882918ea85cdaf83736b65183061936599b5169ab263c736e1e2",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な定理、歴史、証明、応用の説明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "格子点、原始三角形、境界、エルハート多項式の用語と条件を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "基本三角形の面積の根拠、穴の境界条件、凸多角形のエルハート式を補足。凹多角形の例を独立に検算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の境界点計数と面積関数を独立した靴ひも公式・内部点判定と比較。面積を有理数で計算するよう修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "内部リンクの存在と追加したMacTutor・Oxford資料のHTTP 200を確認。スペイン語・ポルトガル語の誤リンクを修正。"
+        }
+      },
+      "summary": "ピックの伝記を史料に合わせ、基本三角形の根拠、具体例、適用条件を補足。面積計算と誤リンクを修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/picks-theorem/index.id.md": {
+      "source": "post/picks-theorem/index.md",
+      "sourceHash": "2bf6958bfa0035d7c3e8d1d844afe0f272106ad7e676523887892e88cacde225",
+      "translationHash": "1aed5cbece66faf74b03e0bf087271f036b208a8c400c4e738d675c5fb41da3f",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な定理、歴史、証明、応用の説明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "格子点、原始三角形、境界、エルハート多項式の用語と条件を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "基本三角形の面積の根拠、穴の境界条件、凸多角形のエルハート式を補足。凹多角形の例を独立に検算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の境界点計数と面積関数を独立した靴ひも公式・内部点判定と比較。面積を有理数で計算するよう修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "内部リンクの存在と追加したMacTutor・Oxford資料のHTTP 200を確認。スペイン語・ポルトガル語の誤リンクを修正。"
+        }
+      },
+      "summary": "ピックの伝記を史料に合わせ、基本三角形の根拠、具体例、適用条件を補足。面積計算と誤リンクを修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/picks-theorem/index.ko.md": {
+      "source": "post/picks-theorem/index.md",
+      "sourceHash": "2bf6958bfa0035d7c3e8d1d844afe0f272106ad7e676523887892e88cacde225",
+      "translationHash": "79f84a4de606883bd44dc157fb1427f2586abb3d65864dc2c2555c7c33194c56",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な定理、歴史、証明、応用の説明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "格子点、原始三角形、境界、エルハート多項式の用語と条件を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "基本三角形の面積の根拠、穴の境界条件、凸多角形のエルハート式を補足。凹多角形の例を独立に検算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の境界点計数と面積関数を独立した靴ひも公式・内部点判定と比較。面積を有理数で計算するよう修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "内部リンクの存在と追加したMacTutor・Oxford資料のHTTP 200を確認。スペイン語・ポルトガル語の誤リンクを修正。"
+        }
+      },
+      "summary": "ピックの伝記を史料に合わせ、基本三角形の根拠、具体例、適用条件を補足。面積計算と誤リンクを修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/picks-theorem/index.pt.md": {
+      "source": "post/picks-theorem/index.md",
+      "sourceHash": "2bf6958bfa0035d7c3e8d1d844afe0f272106ad7e676523887892e88cacde225",
+      "translationHash": "3c88018cc91eb49c222ec7d76dd5dc145bf23d2bdcb4cbcd2cd4ff419d320991",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な定理、歴史、証明、応用の説明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "格子点、原始三角形、境界、エルハート多項式の用語と条件を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "基本三角形の面積の根拠、穴の境界条件、凸多角形のエルハート式を補足。凹多角形の例を独立に検算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の境界点計数と面積関数を独立した靴ひも公式・内部点判定と比較。面積を有理数で計算するよう修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "内部リンクの存在と追加したMacTutor・Oxford資料のHTTP 200を確認。スペイン語・ポルトガル語の誤リンクを修正。"
+        }
+      },
+      "summary": "ピックの伝記を史料に合わせ、基本三角形の根拠、具体例、適用条件を補足。面積計算と誤リンクを修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/picks-theorem/index.ru.md": {
+      "source": "post/picks-theorem/index.md",
+      "sourceHash": "2bf6958bfa0035d7c3e8d1d844afe0f272106ad7e676523887892e88cacde225",
+      "translationHash": "30a060290a7a78d08aa64088dc3bf9ea0f028c254a74ea208360f82b7e1bd65d",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な定理、歴史、証明、応用の説明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "格子点、原始三角形、境界、エルハート多項式の用語と条件を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "基本三角形の面積の根拠、穴の境界条件、凸多角形のエルハート式を補足。凹多角形の例を独立に検算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の境界点計数と面積関数を独立した靴ひも公式・内部点判定と比較。面積を有理数で計算するよう修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "内部リンクの存在と追加したMacTutor・Oxford資料のHTTP 200を確認。スペイン語・ポルトガル語の誤リンクを修正。"
+        }
+      },
+      "summary": "ピックの伝記を史料に合わせ、基本三角形の根拠、具体例、適用条件を補足。面積計算と誤リンクを修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/picks-theorem/index.zh-cn.md": {
+      "source": "post/picks-theorem/index.md",
+      "sourceHash": "2bf6958bfa0035d7c3e8d1d844afe0f272106ad7e676523887892e88cacde225",
+      "translationHash": "47210fccb37f241eb0e8dd9f8f3a61a4bcb1d00a60518d8a78f260b43d82802d",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な定理、歴史、証明、応用の説明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "格子点、原始三角形、境界、エルハート多項式の用語と条件を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "基本三角形の面積の根拠、穴の境界条件、凸多角形のエルハート式を補足。凹多角形の例を独立に検算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の境界点計数と面積関数を独立した靴ひも公式・内部点判定と比較。面積を有理数で計算するよう修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "内部リンクの存在と追加したMacTutor・Oxford資料のHTTP 200を確認。スペイン語・ポルトガル語の誤リンクを修正。"
+        }
+      },
+      "summary": "ピックの伝記を史料に合わせ、基本三角形の根拠、具体例、適用条件を補足。面積計算と誤リンクを修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/picks-theorem/index.zh-tw.md": {
+      "source": "post/picks-theorem/index.md",
+      "sourceHash": "2bf6958bfa0035d7c3e8d1d844afe0f272106ad7e676523887892e88cacde225",
+      "translationHash": "b710226bf5c924c2d18801da8b51eab1e33a3b5ebbcba7c09480f6bb6ea52fdb",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な定理、歴史、証明、応用の説明を照合。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "格子点、原始三角形、境界、エルハート多項式の用語と条件を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "基本三角形の面積の根拠、穴の境界条件、凸多角形のエルハート式を補足。凹多角形の例を独立に検算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の境界点計数と面積関数を独立した靴ひも公式・内部点判定と比較。面積を有理数で計算するよう修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "内部リンクの存在と追加したMacTutor・Oxford資料のHTTP 200を確認。スペイン語・ポルトガル語の誤リンクを修正。"
+        }
+      },
+      "summary": "ピックの伝記を史料に合わせ、基本三角形の根拠、具体例、適用条件を補足。面積計算と誤リンクを修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    }
+  }
+}

@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/history-of-macos/index.ar.md": {
+      "source": "post/history-of-macos/index.md",
+      "sourceHash": "d51ec4874cab468af9aa29d02dda2e9fd7c4ff694175bd8b6dbb6b19238a71f8",
+      "translationHash": "5af5e76684efad353971c6bbf50b33286ea20ddc8df4da5a70c3a97b3ab4d7c7",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でClassic、NeXT買収、Mac OS X、Intel、iOS、macOS改称、Apple Siliconを照合。短縮されていた版に主要な年代と移行経緯を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "NeXTSTEP、OPENSTEP、Darwin、XNU、BSD、Cocoa、Carbon、Universal Binary、Rosetta 2をApple資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。OS版番号と移行年をAppleの発表資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "uname -aをAppleのDarwin資料と静的照合。macOS実機での実行は未実施。系譜図を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple資料8件と内部13 URLをHTTP 200で確認。Rosettaの提供範囲はAppleの開発者向け資料で確認。"
+        }
+      },
+      "summary": "Classicのメモリ保護の限界、NeXT買収の発表と完了、Intel移行の発表と発売を区別。Rosettaの対応範囲とDarwinの共有基盤を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。歴史・OS専門家と母語話者による独立校閲は未実施。",
+        "unameは資料による静的確認。macOS実機での動作確認は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-macos/index.de.md": {
+      "source": "post/history-of-macos/index.md",
+      "sourceHash": "d51ec4874cab468af9aa29d02dda2e9fd7c4ff694175bd8b6dbb6b19238a71f8",
+      "translationHash": "0c7be20bdb75930ae55107004a05c794d2e342d6ebb340ce0bd056ce3d8411a0",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でClassic、NeXT買収、Mac OS X、Intel、iOS、macOS改称、Apple Siliconを照合。短縮されていた版に主要な年代と移行経緯を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "NeXTSTEP、OPENSTEP、Darwin、XNU、BSD、Cocoa、Carbon、Universal Binary、Rosetta 2をApple資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。OS版番号と移行年をAppleの発表資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "uname -aをAppleのDarwin資料と静的照合。macOS実機での実行は未実施。系譜図を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple資料8件と内部13 URLをHTTP 200で確認。Rosettaの提供範囲はAppleの開発者向け資料で確認。"
+        }
+      },
+      "summary": "Classicのメモリ保護の限界、NeXT買収の発表と完了、Intel移行の発表と発売を区別。Rosettaの対応範囲とDarwinの共有基盤を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。歴史・OS専門家と母語話者による独立校閲は未実施。",
+        "unameは資料による静的確認。macOS実機での動作確認は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-macos/index.en.md": {
+      "source": "post/history-of-macos/index.md",
+      "sourceHash": "d51ec4874cab468af9aa29d02dda2e9fd7c4ff694175bd8b6dbb6b19238a71f8",
+      "translationHash": "05797b3371766983b2cfa17416a15dcf56608da08bcb73b7d9c2c2d447ceaa01",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でClassic、NeXT買収、Mac OS X、Intel、iOS、macOS改称、Apple Siliconを照合。短縮されていた版に主要な年代と移行経緯を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "NeXTSTEP、OPENSTEP、Darwin、XNU、BSD、Cocoa、Carbon、Universal Binary、Rosetta 2をApple資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。OS版番号と移行年をAppleの発表資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "uname -aをAppleのDarwin資料と静的照合。macOS実機での実行は未実施。系譜図を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple資料8件と内部13 URLをHTTP 200で確認。Rosettaの提供範囲はAppleの開発者向け資料で確認。"
+        }
+      },
+      "summary": "Classicのメモリ保護の限界、NeXT買収の発表と完了、Intel移行の発表と発売を区別。Rosettaの対応範囲とDarwinの共有基盤を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。歴史・OS専門家と母語話者による独立校閲は未実施。",
+        "unameは資料による静的確認。macOS実機での動作確認は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-macos/index.es.md": {
+      "source": "post/history-of-macos/index.md",
+      "sourceHash": "d51ec4874cab468af9aa29d02dda2e9fd7c4ff694175bd8b6dbb6b19238a71f8",
+      "translationHash": "8a936ee4b9243b0bfcf83b7a6e8865779d93158007a87a436ea3cfc2cd995f0b",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でClassic、NeXT買収、Mac OS X、Intel、iOS、macOS改称、Apple Siliconを照合。短縮されていた版に主要な年代と移行経緯を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "NeXTSTEP、OPENSTEP、Darwin、XNU、BSD、Cocoa、Carbon、Universal Binary、Rosetta 2をApple資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。OS版番号と移行年をAppleの発表資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "uname -aをAppleのDarwin資料と静的照合。macOS実機での実行は未実施。系譜図を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple資料8件と内部13 URLをHTTP 200で確認。Rosettaの提供範囲はAppleの開発者向け資料で確認。"
+        }
+      },
+      "summary": "Classicのメモリ保護の限界、NeXT買収の発表と完了、Intel移行の発表と発売を区別。Rosettaの対応範囲とDarwinの共有基盤を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。歴史・OS専門家と母語話者による独立校閲は未実施。",
+        "unameは資料による静的確認。macOS実機での動作確認は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-macos/index.fr.md": {
+      "source": "post/history-of-macos/index.md",
+      "sourceHash": "d51ec4874cab468af9aa29d02dda2e9fd7c4ff694175bd8b6dbb6b19238a71f8",
+      "translationHash": "4ac13557368d3aadc4ca780fca639d241c64e9044d8e32d7577d4df861e717a6",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でClassic、NeXT買収、Mac OS X、Intel、iOS、macOS改称、Apple Siliconを照合。短縮されていた版に主要な年代と移行経緯を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "NeXTSTEP、OPENSTEP、Darwin、XNU、BSD、Cocoa、Carbon、Universal Binary、Rosetta 2をApple資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。OS版番号と移行年をAppleの発表資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "uname -aをAppleのDarwin資料と静的照合。macOS実機での実行は未実施。系譜図を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple資料8件と内部13 URLをHTTP 200で確認。Rosettaの提供範囲はAppleの開発者向け資料で確認。"
+        }
+      },
+      "summary": "Classicのメモリ保護の限界、NeXT買収の発表と完了、Intel移行の発表と発売を区別。Rosettaの対応範囲とDarwinの共有基盤を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。歴史・OS専門家と母語話者による独立校閲は未実施。",
+        "unameは資料による静的確認。macOS実機での動作確認は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-macos/index.hi.md": {
+      "source": "post/history-of-macos/index.md",
+      "sourceHash": "d51ec4874cab468af9aa29d02dda2e9fd7c4ff694175bd8b6dbb6b19238a71f8",
+      "translationHash": "32c18f35b0fed12dbc4857d0d19f1191be1df0497b5e21552ede9e8c63bd41b4",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でClassic、NeXT買収、Mac OS X、Intel、iOS、macOS改称、Apple Siliconを照合。短縮されていた版に主要な年代と移行経緯を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "NeXTSTEP、OPENSTEP、Darwin、XNU、BSD、Cocoa、Carbon、Universal Binary、Rosetta 2をApple資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。OS版番号と移行年をAppleの発表資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "uname -aをAppleのDarwin資料と静的照合。macOS実機での実行は未実施。系譜図を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple資料8件と内部13 URLをHTTP 200で確認。Rosettaの提供範囲はAppleの開発者向け資料で確認。"
+        }
+      },
+      "summary": "Classicのメモリ保護の限界、NeXT買収の発表と完了、Intel移行の発表と発売を区別。Rosettaの対応範囲とDarwinの共有基盤を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。歴史・OS専門家と母語話者による独立校閲は未実施。",
+        "unameは資料による静的確認。macOS実機での動作確認は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-macos/index.id.md": {
+      "source": "post/history-of-macos/index.md",
+      "sourceHash": "d51ec4874cab468af9aa29d02dda2e9fd7c4ff694175bd8b6dbb6b19238a71f8",
+      "translationHash": "1fcb9339e78068b49fa13e9585d423ed83b175ad37eb9e12abffd32311650654",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でClassic、NeXT買収、Mac OS X、Intel、iOS、macOS改称、Apple Siliconを照合。短縮されていた版に主要な年代と移行経緯を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "NeXTSTEP、OPENSTEP、Darwin、XNU、BSD、Cocoa、Carbon、Universal Binary、Rosetta 2をApple資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。OS版番号と移行年をAppleの発表資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "uname -aをAppleのDarwin資料と静的照合。macOS実機での実行は未実施。系譜図を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple資料8件と内部13 URLをHTTP 200で確認。Rosettaの提供範囲はAppleの開発者向け資料で確認。"
+        }
+      },
+      "summary": "Classicのメモリ保護の限界、NeXT買収の発表と完了、Intel移行の発表と発売を区別。Rosettaの対応範囲とDarwinの共有基盤を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。歴史・OS専門家と母語話者による独立校閲は未実施。",
+        "unameは資料による静的確認。macOS実機での動作確認は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-macos/index.ko.md": {
+      "source": "post/history-of-macos/index.md",
+      "sourceHash": "d51ec4874cab468af9aa29d02dda2e9fd7c4ff694175bd8b6dbb6b19238a71f8",
+      "translationHash": "ef0310cffa5817373a71ba367520f78d7c2d8742307c5ab8128866d97a54a4ef",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でClassic、NeXT買収、Mac OS X、Intel、iOS、macOS改称、Apple Siliconを照合。短縮されていた版に主要な年代と移行経緯を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "NeXTSTEP、OPENSTEP、Darwin、XNU、BSD、Cocoa、Carbon、Universal Binary、Rosetta 2をApple資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。OS版番号と移行年をAppleの発表資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "uname -aをAppleのDarwin資料と静的照合。macOS実機での実行は未実施。系譜図を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple資料8件と内部13 URLをHTTP 200で確認。Rosettaの提供範囲はAppleの開発者向け資料で確認。"
+        }
+      },
+      "summary": "Classicのメモリ保護の限界、NeXT買収の発表と完了、Intel移行の発表と発売を区別。Rosettaの対応範囲とDarwinの共有基盤を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。歴史・OS専門家と母語話者による独立校閲は未実施。",
+        "unameは資料による静的確認。macOS実機での動作確認は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-macos/index.pt.md": {
+      "source": "post/history-of-macos/index.md",
+      "sourceHash": "d51ec4874cab468af9aa29d02dda2e9fd7c4ff694175bd8b6dbb6b19238a71f8",
+      "translationHash": "8467200d39e73266e8a974ba20fe17af9204f93bb1032a3e665951d5c4c3bb2f",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でClassic、NeXT買収、Mac OS X、Intel、iOS、macOS改称、Apple Siliconを照合。短縮されていた版に主要な年代と移行経緯を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "NeXTSTEP、OPENSTEP、Darwin、XNU、BSD、Cocoa、Carbon、Universal Binary、Rosetta 2をApple資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。OS版番号と移行年をAppleの発表資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "uname -aをAppleのDarwin資料と静的照合。macOS実機での実行は未実施。系譜図を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple資料8件と内部13 URLをHTTP 200で確認。Rosettaの提供範囲はAppleの開発者向け資料で確認。"
+        }
+      },
+      "summary": "Classicのメモリ保護の限界、NeXT買収の発表と完了、Intel移行の発表と発売を区別。Rosettaの対応範囲とDarwinの共有基盤を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。歴史・OS専門家と母語話者による独立校閲は未実施。",
+        "unameは資料による静的確認。macOS実機での動作確認は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-macos/index.ru.md": {
+      "source": "post/history-of-macos/index.md",
+      "sourceHash": "d51ec4874cab468af9aa29d02dda2e9fd7c4ff694175bd8b6dbb6b19238a71f8",
+      "translationHash": "e2d7f90dda2a244ae9280576b84fdbb1f292e92ab05ae64ef71d5ac62bf392ea",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でClassic、NeXT買収、Mac OS X、Intel、iOS、macOS改称、Apple Siliconを照合。短縮されていた版に主要な年代と移行経緯を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "NeXTSTEP、OPENSTEP、Darwin、XNU、BSD、Cocoa、Carbon、Universal Binary、Rosetta 2をApple資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。OS版番号と移行年をAppleの発表資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "uname -aをAppleのDarwin資料と静的照合。macOS実機での実行は未実施。系譜図を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple資料8件と内部13 URLをHTTP 200で確認。Rosettaの提供範囲はAppleの開発者向け資料で確認。"
+        }
+      },
+      "summary": "Classicのメモリ保護の限界、NeXT買収の発表と完了、Intel移行の発表と発売を区別。Rosettaの対応範囲とDarwinの共有基盤を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。歴史・OS専門家と母語話者による独立校閲は未実施。",
+        "unameは資料による静的確認。macOS実機での動作確認は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-macos/index.zh-cn.md": {
+      "source": "post/history-of-macos/index.md",
+      "sourceHash": "d51ec4874cab468af9aa29d02dda2e9fd7c4ff694175bd8b6dbb6b19238a71f8",
+      "translationHash": "43eda193703584fab7fa4e04e1050aef0b2b19d0899601f88f61ff0c8062a2ae",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でClassic、NeXT買収、Mac OS X、Intel、iOS、macOS改称、Apple Siliconを照合。短縮されていた版に主要な年代と移行経緯を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "NeXTSTEP、OPENSTEP、Darwin、XNU、BSD、Cocoa、Carbon、Universal Binary、Rosetta 2をApple資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。OS版番号と移行年をAppleの発表資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "uname -aをAppleのDarwin資料と静的照合。macOS実機での実行は未実施。系譜図を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple資料8件と内部13 URLをHTTP 200で確認。Rosettaの提供範囲はAppleの開発者向け資料で確認。"
+        }
+      },
+      "summary": "Classicのメモリ保護の限界、NeXT買収の発表と完了、Intel移行の発表と発売を区別。Rosettaの対応範囲とDarwinの共有基盤を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。歴史・OS専門家と母語話者による独立校閲は未実施。",
+        "unameは資料による静的確認。macOS実機での動作確認は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/history-of-macos/index.zh-tw.md": {
+      "source": "post/history-of-macos/index.md",
+      "sourceHash": "d51ec4874cab468af9aa29d02dda2e9fd7c4ff694175bd8b6dbb6b19238a71f8",
+      "translationHash": "c52f03a4389fca5ed5a0f0e9e818875c280843b411dbd1bdcfbd8febaead9f63",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でClassic、NeXT買収、Mac OS X、Intel、iOS、macOS改称、Apple Siliconを照合。短縮されていた版に主要な年代と移行経緯を補足。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "NeXTSTEP、OPENSTEP、Darwin、XNU、BSD、Cocoa、Carbon、Universal Binary、Rosetta 2をApple資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。OS版番号と移行年をAppleの発表資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "uname -aをAppleのDarwin資料と静的照合。macOS実機での実行は未実施。系譜図を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple資料8件と内部13 URLをHTTP 200で確認。Rosettaの提供範囲はAppleの開発者向け資料で確認。"
+        }
+      },
+      "summary": "Classicのメモリ保護の限界、NeXT買収の発表と完了、Intel移行の発表と発売を区別。Rosettaの対応範囲とDarwinの共有基盤を明確化。",
+      "limitations": [
+        "Codex (AI) による校閲。歴史・OS専門家と母語話者による独立校閲は未実施。",
+        "unameは資料による静的確認。macOS実機での動作確認は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    }
+  }
+}

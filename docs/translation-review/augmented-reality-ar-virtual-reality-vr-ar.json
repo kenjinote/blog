@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/augmented-reality-ar-virtual-reality-vr/index.ar.md": {
+      "source": "post/augmented-reality-ar-virtual-reality-vr/index.md",
+      "sourceHash": "3f631f2ad3e44059a72cf26855e767056368b4c8b79e8560cbe44aa4d3f93108",
+      "translationHash": "1c5edaa80ee12ec08a40855970393077d41409dad8f5ba95b5de1517ff814689",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the Arabic translation against the Japanese source and corrected technical overstatements in stereo rendering, motion-to-photon latency, timewarp, SLAM/LiDAR, foveated rendering, VRS, and expected performance gains. Section structure and both diagrams match.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction, all four technical sections and conclusion. Preserved binocular disparity, stereo rendering, motion-to-photon delay and simulator sickness, ATW/ASW, SLAM sensor fusion, foveated rendering, and the related tradeoffs. Reworded absolutes as implementation- and context-dependent."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Arabic terms and acronyms for AR/VR, stereo rendering, binocular disparity, Motion-to-Photon latency, ATW, ASW, SLAM, VI-SLAM, IMU, LiDAR, foveated rendering, eye tracking, and VRS; retained common English technical names alongside Arabic explanations."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Neither source nor Arabic article contains displayed mathematical equations or formula derivations; numerical performance claims were reviewed and qualified."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Neither source nor Arabic article contains a code block. The two Mermaid diagrams were checked separately under links."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared the stereo-rendering and SLAM Mermaid diagrams; both preserve the source flow. Neither article body contains Markdown hyperlinks."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native Arabic editor proofread the prose.",
+        "Hardware behavior and vendor examples were compared with the source but not independently verified against current primary documentation.",
+        "No deployment or post-publication verification was performed."
+      ]
+    }
+  }
+}

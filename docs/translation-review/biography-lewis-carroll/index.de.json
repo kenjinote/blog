@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-lewis-carroll/index.de.md": {
+      "source": "post/biography-lewis-carroll/index.md",
+      "sourceHash": "302ff21492ca229d412765092c1552b0802ef56ac17d52591a77fee75ce2f604",
+      "translationHash": "bc18c68bd4d4a5b04712ca9152d64a35e8061343e116b170ebfd97df6b588998",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the entire article, including all prose sections and the translated Mermaid diagram, with Japanese; biographical chronology, works, philosophical claims and discussion of influence were checked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked names, Christ Church, Nonsens-Literatur, determinants, syllogistic fallacies, book titles and localized links."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, mathematical formulas or derivations appear; mathematics is discussed historically."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The Mermaid diagram is conceptual and translated; no executable program code appears."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Both localized internal article links (determinants and Wittgenstein) resolve to existing de target pages; the shared eyecatch image is present."
+        }
+      },
+      "summary": "Compared the complete German edition and translated diagram with Japanese. Localized the determinant treatise title and clarified the closing bottomless-hole metaphor; confirmed both localized links.",
+      "limitations": [
+        "AI-only review; no independent native-speaker or Lewis Carroll studies specialist review.",
+        "Public rendering and external-link verification remain pending."
+      ]
+    }
+  }
+}

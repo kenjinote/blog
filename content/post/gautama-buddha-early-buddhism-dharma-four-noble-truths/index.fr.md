@@ -460,30 +460,28 @@ La thérapie cognitive démontre que ce ne sont pas les événements extérieurs
 La pratique bouddhique de l'attention juste (sati) et de la méditation vipaśyanā constitue une véritable ingénierie cognitive : elle sépare chirurgicalement la première flèche (l'information sensorielle brute) de la seconde flèche (le flot de ruminations, d'angoisses et de jugements parasites qui s'y greffent), neutralisant ainsi le cercle vicieux de la souffrance psychique.
 
 ### 7.2 L'émergence de la pleine conscience (MBSR) et les neurosciences
-En 1979, le professeur Jon Kabat-Zinn, de la faculté de médecine de l'université du Massachusetts, dépouilla la technique de méditation bouddhique « sati » de ses oripeaux religieux et culturels traditionnels pour concevoir un protocole d'intervention médicale laïque et rigoureux : **la méthode de réduction du stress basée sur la pleine conscience (MBSR / Mindfulness-Based Stress Reduction)**.
+En 1979, Jon Kabat-Zinn a conçu le programme de réduction du stress basée sur la pleine conscience (MBSR) au centre médical de l’Université du Massachusetts. Le MBSR est un programme clinique de huit semaines qui associe des pratiques de pleine conscience et le yoga. Il a des liens historiques avec le sati bouddhique, mais le programme moderne n’est pas identique à une pratique bouddhique ancienne ([historique de UMass Memorial Health](https://www.ummhealth.org/services-treatments/center-mindfulness/about-center-mindfulness)).
 
 La pleine conscience se définit formellement comme : **« l'acte de porter son attention intentionnellement, au moment présent et sans porter de jugement (non-judgmental awareness), sur l'expérience qui se déploie instant après instant »**.
 
 ```
-【La méditation de pleine conscience contemporaine et la réorganisation des circuits cérébraux】
+【Comment interpréter les recherches sur le DMN et la pleine conscience】
 
-［Hyperactivité du réseau du mode par défaut (Default Mode Network - DMN)］
-・Activation excessive du cortex préfrontal médian et du cortex cingulaire postérieur
-・Boucles de ruminations : regrets du passé, anxiété de l'avenir, obsession du moi
-・Consomme 60 à 80 % de l'énergie métabolique cérébrale ; terreau fertile de la dépression et de l'angoisse
+［Réseau du mode par défaut (DMN)］
+・L’un des réseaux cérébraux impliqués dans des processus comme le repos et l’introspection.
+・Son activité varie selon la tâche et le contexte ; elle n’est pas pathologique en soi.
+・L’estimation de 60 à 80 % de l’énergie cérébrale consacrée à l’activité neuronale intrinsèque concerne le cerveau dans son ensemble, et non le DMN seul ([Raichle et Snyder, 2007](https://people.uncw.edu/tothj/PSY595/Raichle-A%20default%20mode%20of%20brain%20function-Ni-2007.pdf#page=5)).
   ↓
-［Pratique de la pleine conscience (Sati / Focalisation soutenue sur la respiration)］
-・Recrutement du réseau de contrôle attentionnel (cortex préfrontal dorsolatéral, cortex insulaire)
-・Inhibition significative de l'activité du DMN (extinction de la surchauffe cognitive)
+［Études sur les interventions de pleine conscience］
+・Certaines études rapportent, après l’entraînement, des changements de connectivité ou de profils d’activité dans des réseaux comprenant le DMN.
+・Les résultats varient selon les méthodes et les interventions ; ils ne montrent pas que la pratique « éteint » le DMN ([méta-analyse de 12 études](https://www.nature.com/articles/s41598-022-15195-6)).
   ↓
-［Modifications structurales du cerveau (Neuroplasticité)］
-・Réduction volumétrique et désensibilisation de l'amygdale (centre de la peur et du stress)
-・Augmentation de la densité de matière grise dans l'hippocampe (mémoire, régulation émotionnelle)
-  et le cortex préfrontal
-・Amélioration spectaculaire de l'autorégulation émotionnelle, de la concentration et du bien-être subjectif
+［Études sur la structure cérébrale］
+・Une petite étude a rapporté des changements de densité de matière grise dans certaines régions après le MBSR.
+・Une étude isolée ne permet pas d’établir des changements permanents ni des effets applicables à tous ([Hölzel et al., 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3004979/)).
 ```
 
-Les recherches de pointe menées sous imagerie par résonance magnétique fonctionnelle (IRMf) apportent aujourd'hui la preuve expérimentale que la méditation contemplative (vipaśyanā), découverte par le Bouddha il y a deux millénaires et demi, apaise l'emballement du réseau du mode par défaut (DMN), réduit la réactivité de l'amygdale cérébrale et reconfigure structurellement les connexions synaptiques de la régulation affective grâce au phénomène de neuroplasticité.
+Des études de neuro-imagerie rapportent des changements de connectivité cérébrale et de certaines mesures structurelles associés à l’entraînement à la pleine conscience. Toutefois, leur nombre, leur taille et leurs méthodes limitent les conclusions : ces résultats ne permettent pas d’affirmer une inhibition uniforme du DMN ou de l’amygdale, ni un « recâblage » littéral des circuits cérébraux. Les recherches sur le MBSR moderne ne prouvent pas non plus que le Bouddha ait pratiqué la même méthode il y a environ 2 500 ans. (Sources : [DMN et activité cérébrale intrinsèque](https://people.uncw.edu/tothj/PSY595/Raichle-A%20default%20mode%20of%20brain%20function-Ni-2007.pdf#page=5), [méta-analyse de l’entraînement à la pleine conscience](https://www.nature.com/articles/s41598-022-15195-6), [étude de la structure cérébrale après le MBSR](https://pmc.ncbi.nlm.nih.gov/articles/PMC3004979/))
 
 ### 7.3 Résonance avec la phénoménologie et l'énactivisme : Varela et Derrida
 Dans le champ de la philosophie théorique, la pensée du Non-Soi et de la coproduction conditionnée entre en résonance profonde avec les courants les plus radicaux de la philosophie de la seconde moitié du XXe siècle.

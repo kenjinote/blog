@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/shinkansen-bullet-train-technology/index.ar.md": {
+      "source": "post/shinkansen-bullet-train-technology/index.md",
+      "sourceHash": "eb6f12e264c0f927a877a6f0ff4f6bef00b500cb7bcb4622eec25fcf5b4bfd9c",
+      "translationHash": "1a76fac97dfe1e535925dd590be788634f5094a14082b032a091749c26e8b674",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で東海道の安全実績、ATC、車体、傾斜、トンネル微気圧波の説明を照合。安全実績の対象と車両・路線ごとの差を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ATC、フェイルセーフ、ダブルスキン、空気ばね、アクチュエーター、CFDを資料と照合。車体傾斜と左右動の能動制御を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式ブロックはない。並進運動エネルギーが質量と速度の二乗に比例する説明、E5の320 km/hの意味を全版で確認。消費電力には運転条件も影響する旨を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。概念図の地上情報、車上の減速パターン、ブレーキ制御の順序を照合し、13版のMermaidをEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "JR東海の報告書・技術資料、車両メーカー、日本機械学会のE5資料、トンネル評価資料の外部参照7件をHTTP 200で確認。"
+        }
+      },
+      "summary": "無事故という広い断定を東海道の車内旅客に関する報告へ限定。ATCの入力と減速パターン、傾斜の効果と速度制限、微気圧波と先頭形状の設計条件を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および鉄道技術者による独立校閲は未実施。",
+        "技術説明は資料に基づく概説。実車の制御仕様、路線別の速度設定や設計計算は検証対象外。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/shinkansen-bullet-train-technology/index.de.md": {
+      "source": "post/shinkansen-bullet-train-technology/index.md",
+      "sourceHash": "eb6f12e264c0f927a877a6f0ff4f6bef00b500cb7bcb4622eec25fcf5b4bfd9c",
+      "translationHash": "6dbaddc2c2fecee978d814c59d2a6ad116180f2ee5f084eaf2311c9ce384623a",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で東海道の安全実績、ATC、車体、傾斜、トンネル微気圧波の説明を照合。安全実績の対象と車両・路線ごとの差を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ATC、フェイルセーフ、ダブルスキン、空気ばね、アクチュエーター、CFDを資料と照合。車体傾斜と左右動の能動制御を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式ブロックはない。並進運動エネルギーが質量と速度の二乗に比例する説明、E5の320 km/hの意味を全版で確認。消費電力には運転条件も影響する旨を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。概念図の地上情報、車上の減速パターン、ブレーキ制御の順序を照合し、13版のMermaidをEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "JR東海の報告書・技術資料、車両メーカー、日本機械学会のE5資料、トンネル評価資料の外部参照7件をHTTP 200で確認。"
+        }
+      },
+      "summary": "無事故という広い断定を東海道の車内旅客に関する報告へ限定。ATCの入力と減速パターン、傾斜の効果と速度制限、微気圧波と先頭形状の設計条件を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および鉄道技術者による独立校閲は未実施。",
+        "技術説明は資料に基づく概説。実車の制御仕様、路線別の速度設定や設計計算は検証対象外。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/shinkansen-bullet-train-technology/index.en.md": {
+      "source": "post/shinkansen-bullet-train-technology/index.md",
+      "sourceHash": "eb6f12e264c0f927a877a6f0ff4f6bef00b500cb7bcb4622eec25fcf5b4bfd9c",
+      "translationHash": "8788636d2b73403ef4029e7fd13894281dbe559bb3f880019434eff68bd11259",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で東海道の安全実績、ATC、車体、傾斜、トンネル微気圧波の説明を照合。安全実績の対象と車両・路線ごとの差を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ATC、フェイルセーフ、ダブルスキン、空気ばね、アクチュエーター、CFDを資料と照合。車体傾斜と左右動の能動制御を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式ブロックはない。並進運動エネルギーが質量と速度の二乗に比例する説明、E5の320 km/hの意味を全版で確認。消費電力には運転条件も影響する旨を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。概念図の地上情報、車上の減速パターン、ブレーキ制御の順序を照合し、13版のMermaidをEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "JR東海の報告書・技術資料、車両メーカー、日本機械学会のE5資料、トンネル評価資料の外部参照7件をHTTP 200で確認。"
+        }
+      },
+      "summary": "無事故という広い断定を東海道の車内旅客に関する報告へ限定。ATCの入力と減速パターン、傾斜の効果と速度制限、微気圧波と先頭形状の設計条件を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および鉄道技術者による独立校閲は未実施。",
+        "技術説明は資料に基づく概説。実車の制御仕様、路線別の速度設定や設計計算は検証対象外。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/shinkansen-bullet-train-technology/index.es.md": {
+      "source": "post/shinkansen-bullet-train-technology/index.md",
+      "sourceHash": "eb6f12e264c0f927a877a6f0ff4f6bef00b500cb7bcb4622eec25fcf5b4bfd9c",
+      "translationHash": "ff9e69be8b968b04455c31c57fbc51414694108774f8b4c32eccd662989c9797",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で東海道の安全実績、ATC、車体、傾斜、トンネル微気圧波の説明を照合。安全実績の対象と車両・路線ごとの差を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ATC、フェイルセーフ、ダブルスキン、空気ばね、アクチュエーター、CFDを資料と照合。車体傾斜と左右動の能動制御を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式ブロックはない。並進運動エネルギーが質量と速度の二乗に比例する説明、E5の320 km/hの意味を全版で確認。消費電力には運転条件も影響する旨を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。概念図の地上情報、車上の減速パターン、ブレーキ制御の順序を照合し、13版のMermaidをEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "JR東海の報告書・技術資料、車両メーカー、日本機械学会のE5資料、トンネル評価資料の外部参照7件をHTTP 200で確認。"
+        }
+      },
+      "summary": "無事故という広い断定を東海道の車内旅客に関する報告へ限定。ATCの入力と減速パターン、傾斜の効果と速度制限、微気圧波と先頭形状の設計条件を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および鉄道技術者による独立校閲は未実施。",
+        "技術説明は資料に基づく概説。実車の制御仕様、路線別の速度設定や設計計算は検証対象外。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/shinkansen-bullet-train-technology/index.fr.md": {
+      "source": "post/shinkansen-bullet-train-technology/index.md",
+      "sourceHash": "eb6f12e264c0f927a877a6f0ff4f6bef00b500cb7bcb4622eec25fcf5b4bfd9c",
+      "translationHash": "ed1481e2bbef412c052ba63cacfbe78573aa8a1555d5e610d596f40bd7abc688",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で東海道の安全実績、ATC、車体、傾斜、トンネル微気圧波の説明を照合。安全実績の対象と車両・路線ごとの差を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ATC、フェイルセーフ、ダブルスキン、空気ばね、アクチュエーター、CFDを資料と照合。車体傾斜と左右動の能動制御を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式ブロックはない。並進運動エネルギーが質量と速度の二乗に比例する説明、E5の320 km/hの意味を全版で確認。消費電力には運転条件も影響する旨を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。概念図の地上情報、車上の減速パターン、ブレーキ制御の順序を照合し、13版のMermaidをEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "JR東海の報告書・技術資料、車両メーカー、日本機械学会のE5資料、トンネル評価資料の外部参照7件をHTTP 200で確認。"
+        }
+      },
+      "summary": "無事故という広い断定を東海道の車内旅客に関する報告へ限定。ATCの入力と減速パターン、傾斜の効果と速度制限、微気圧波と先頭形状の設計条件を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および鉄道技術者による独立校閲は未実施。",
+        "技術説明は資料に基づく概説。実車の制御仕様、路線別の速度設定や設計計算は検証対象外。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/shinkansen-bullet-train-technology/index.hi.md": {
+      "source": "post/shinkansen-bullet-train-technology/index.md",
+      "sourceHash": "eb6f12e264c0f927a877a6f0ff4f6bef00b500cb7bcb4622eec25fcf5b4bfd9c",
+      "translationHash": "cf2455fe552eb49dd763ac138bff62559ce2f7224fbf440a1ca4c863e5739a85",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で東海道の安全実績、ATC、車体、傾斜、トンネル微気圧波の説明を照合。安全実績の対象と車両・路線ごとの差を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ATC、フェイルセーフ、ダブルスキン、空気ばね、アクチュエーター、CFDを資料と照合。車体傾斜と左右動の能動制御を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式ブロックはない。並進運動エネルギーが質量と速度の二乗に比例する説明、E5の320 km/hの意味を全版で確認。消費電力には運転条件も影響する旨を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。概念図の地上情報、車上の減速パターン、ブレーキ制御の順序を照合し、13版のMermaidをEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "JR東海の報告書・技術資料、車両メーカー、日本機械学会のE5資料、トンネル評価資料の外部参照7件をHTTP 200で確認。"
+        }
+      },
+      "summary": "無事故という広い断定を東海道の車内旅客に関する報告へ限定。ATCの入力と減速パターン、傾斜の効果と速度制限、微気圧波と先頭形状の設計条件を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および鉄道技術者による独立校閲は未実施。",
+        "技術説明は資料に基づく概説。実車の制御仕様、路線別の速度設定や設計計算は検証対象外。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/shinkansen-bullet-train-technology/index.id.md": {
+      "source": "post/shinkansen-bullet-train-technology/index.md",
+      "sourceHash": "eb6f12e264c0f927a877a6f0ff4f6bef00b500cb7bcb4622eec25fcf5b4bfd9c",
+      "translationHash": "78388203ec0bfa8fe3c79ed93207ba91f4451013c3fd601cb9ef13ab6aa55d08",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で東海道の安全実績、ATC、車体、傾斜、トンネル微気圧波の説明を照合。安全実績の対象と車両・路線ごとの差を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ATC、フェイルセーフ、ダブルスキン、空気ばね、アクチュエーター、CFDを資料と照合。車体傾斜と左右動の能動制御を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式ブロックはない。並進運動エネルギーが質量と速度の二乗に比例する説明、E5の320 km/hの意味を全版で確認。消費電力には運転条件も影響する旨を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。概念図の地上情報、車上の減速パターン、ブレーキ制御の順序を照合し、13版のMermaidをEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "JR東海の報告書・技術資料、車両メーカー、日本機械学会のE5資料、トンネル評価資料の外部参照7件をHTTP 200で確認。"
+        }
+      },
+      "summary": "無事故という広い断定を東海道の車内旅客に関する報告へ限定。ATCの入力と減速パターン、傾斜の効果と速度制限、微気圧波と先頭形状の設計条件を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および鉄道技術者による独立校閲は未実施。",
+        "技術説明は資料に基づく概説。実車の制御仕様、路線別の速度設定や設計計算は検証対象外。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/shinkansen-bullet-train-technology/index.ko.md": {
+      "source": "post/shinkansen-bullet-train-technology/index.md",
+      "sourceHash": "eb6f12e264c0f927a877a6f0ff4f6bef00b500cb7bcb4622eec25fcf5b4bfd9c",
+      "translationHash": "86b043a3901bd62a089895538f5785a2733508143137255e4fe475d05dee0516",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で東海道の安全実績、ATC、車体、傾斜、トンネル微気圧波の説明を照合。安全実績の対象と車両・路線ごとの差を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ATC、フェイルセーフ、ダブルスキン、空気ばね、アクチュエーター、CFDを資料と照合。車体傾斜と左右動の能動制御を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式ブロックはない。並進運動エネルギーが質量と速度の二乗に比例する説明、E5の320 km/hの意味を全版で確認。消費電力には運転条件も影響する旨を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。概念図の地上情報、車上の減速パターン、ブレーキ制御の順序を照合し、13版のMermaidをEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "JR東海の報告書・技術資料、車両メーカー、日本機械学会のE5資料、トンネル評価資料の外部参照7件をHTTP 200で確認。"
+        }
+      },
+      "summary": "無事故という広い断定を東海道の車内旅客に関する報告へ限定。ATCの入力と減速パターン、傾斜の効果と速度制限、微気圧波と先頭形状の設計条件を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および鉄道技術者による独立校閲は未実施。",
+        "技術説明は資料に基づく概説。実車の制御仕様、路線別の速度設定や設計計算は検証対象外。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/shinkansen-bullet-train-technology/index.pt.md": {
+      "source": "post/shinkansen-bullet-train-technology/index.md",
+      "sourceHash": "eb6f12e264c0f927a877a6f0ff4f6bef00b500cb7bcb4622eec25fcf5b4bfd9c",
+      "translationHash": "99ba7241a4a2a149208c0447b7084e4cbb7799a85555c5724c6efc314e5aab49",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で東海道の安全実績、ATC、車体、傾斜、トンネル微気圧波の説明を照合。安全実績の対象と車両・路線ごとの差を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ATC、フェイルセーフ、ダブルスキン、空気ばね、アクチュエーター、CFDを資料と照合。車体傾斜と左右動の能動制御を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式ブロックはない。並進運動エネルギーが質量と速度の二乗に比例する説明、E5の320 km/hの意味を全版で確認。消費電力には運転条件も影響する旨を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。概念図の地上情報、車上の減速パターン、ブレーキ制御の順序を照合し、13版のMermaidをEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "JR東海の報告書・技術資料、車両メーカー、日本機械学会のE5資料、トンネル評価資料の外部参照7件をHTTP 200で確認。"
+        }
+      },
+      "summary": "無事故という広い断定を東海道の車内旅客に関する報告へ限定。ATCの入力と減速パターン、傾斜の効果と速度制限、微気圧波と先頭形状の設計条件を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および鉄道技術者による独立校閲は未実施。",
+        "技術説明は資料に基づく概説。実車の制御仕様、路線別の速度設定や設計計算は検証対象外。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/shinkansen-bullet-train-technology/index.ru.md": {
+      "source": "post/shinkansen-bullet-train-technology/index.md",
+      "sourceHash": "eb6f12e264c0f927a877a6f0ff4f6bef00b500cb7bcb4622eec25fcf5b4bfd9c",
+      "translationHash": "0b0a2cd7796ce538db2fc93c9f1572f94b98427510233fadb3bf04f94b8e8337",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で東海道の安全実績、ATC、車体、傾斜、トンネル微気圧波の説明を照合。安全実績の対象と車両・路線ごとの差を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ATC、フェイルセーフ、ダブルスキン、空気ばね、アクチュエーター、CFDを資料と照合。車体傾斜と左右動の能動制御を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式ブロックはない。並進運動エネルギーが質量と速度の二乗に比例する説明、E5の320 km/hの意味を全版で確認。消費電力には運転条件も影響する旨を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。概念図の地上情報、車上の減速パターン、ブレーキ制御の順序を照合し、13版のMermaidをEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "JR東海の報告書・技術資料、車両メーカー、日本機械学会のE5資料、トンネル評価資料の外部参照7件をHTTP 200で確認。"
+        }
+      },
+      "summary": "無事故という広い断定を東海道の車内旅客に関する報告へ限定。ATCの入力と減速パターン、傾斜の効果と速度制限、微気圧波と先頭形状の設計条件を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および鉄道技術者による独立校閲は未実施。",
+        "技術説明は資料に基づく概説。実車の制御仕様、路線別の速度設定や設計計算は検証対象外。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/shinkansen-bullet-train-technology/index.zh-cn.md": {
+      "source": "post/shinkansen-bullet-train-technology/index.md",
+      "sourceHash": "eb6f12e264c0f927a877a6f0ff4f6bef00b500cb7bcb4622eec25fcf5b4bfd9c",
+      "translationHash": "c837b24ed0261d8f050297fb450b1d018f699934aec715a2db6670bb51f670d9",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で東海道の安全実績、ATC、車体、傾斜、トンネル微気圧波の説明を照合。安全実績の対象と車両・路線ごとの差を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ATC、フェイルセーフ、ダブルスキン、空気ばね、アクチュエーター、CFDを資料と照合。車体傾斜と左右動の能動制御を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式ブロックはない。並進運動エネルギーが質量と速度の二乗に比例する説明、E5の320 km/hの意味を全版で確認。消費電力には運転条件も影響する旨を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。概念図の地上情報、車上の減速パターン、ブレーキ制御の順序を照合し、13版のMermaidをEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "JR東海の報告書・技術資料、車両メーカー、日本機械学会のE5資料、トンネル評価資料の外部参照7件をHTTP 200で確認。"
+        }
+      },
+      "summary": "無事故という広い断定を東海道の車内旅客に関する報告へ限定。ATCの入力と減速パターン、傾斜の効果と速度制限、微気圧波と先頭形状の設計条件を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および鉄道技術者による独立校閲は未実施。",
+        "技術説明は資料に基づく概説。実車の制御仕様、路線別の速度設定や設計計算は検証対象外。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/shinkansen-bullet-train-technology/index.zh-tw.md": {
+      "source": "post/shinkansen-bullet-train-technology/index.md",
+      "sourceHash": "eb6f12e264c0f927a877a6f0ff4f6bef00b500cb7bcb4622eec25fcf5b4bfd9c",
+      "translationHash": "bff4740a5c90faa56ece34527eb6fb24b3d5f544981798d69b65f38cee2f428a",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で東海道の安全実績、ATC、車体、傾斜、トンネル微気圧波の説明を照合。安全実績の対象と車両・路線ごとの差を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ATC、フェイルセーフ、ダブルスキン、空気ばね、アクチュエーター、CFDを資料と照合。車体傾斜と左右動の能動制御を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式ブロックはない。並進運動エネルギーが質量と速度の二乗に比例する説明、E5の320 km/hの意味を全版で確認。消費電力には運転条件も影響する旨を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。概念図の地上情報、車上の減速パターン、ブレーキ制御の順序を照合し、13版のMermaidをEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "JR東海の報告書・技術資料、車両メーカー、日本機械学会のE5資料、トンネル評価資料の外部参照7件をHTTP 200で確認。"
+        }
+      },
+      "summary": "無事故という広い断定を東海道の車内旅客に関する報告へ限定。ATCの入力と減速パターン、傾斜の効果と速度制限、微気圧波と先頭形状の設計条件を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および鉄道技術者による独立校閲は未実施。",
+        "技術説明は資料に基づく概説。実車の制御仕様、路線別の速度設定や設計計算は検証対象外。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/auction-theory-game-theory-vickrey-mechanism-design-guide/index.zh-cn.md": {
+      "source": "post/auction-theory-game-theory-vickrey-mechanism-design-guide/index.ja.md",
+      "sourceHash": "f787af42e90bc8a8fdc3028e6be33ca87bdedb6bfae0cc5e5733b42a07581d87",
+      "translationHash": "77e8f65c73fa75a8769e5be81da04d994b4606807231b5d82e0ceeacee2ee254",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the complete Simplified Chinese translation against the Japanese source. Restored missing sections on strategic equivalence, VCG, the first-price equilibrium derivation, the New Zealand case, SMRA design, GSP equilibrium, header bidding, and modern applications; checked the mathematical expressions and diagrams.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven main sections, 17 subsections, seven sub-subsections, auction examples, historical cases, and conclusion; the complete source structure is represented."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terms for 独立私有价值、共同价值、策略性压价、弱占优策略、收入等价、VCG/克拉克枢轴规则、赢者的诅咒、SMRA、GSP and Header Bidding."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the Vickrey payoff, revenue-equivalence assumptions, VCG allocation/payment, first-price expected utility and equilibrium derivation, winner’s-curse signal adjustment, and GSP pricing formula."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all nine Mermaid diagrams and their labels; no executable code occurs in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Japanese source and Simplified Chinese translation contain no Markdown links in the article body."
+        }
+      },
+      "limitations": [
+        "AI review by Codex, not human proofreading; a native Simplified Chinese editor may refine style and specialist terminology.",
+        "The translation was compared with the supplied Japanese source. Historical and empirical claims were not independently fact-checked.",
+        "This is locale 3 of 12 for the article; 9 locales remain. Publication verification is pending; no deployment was performed."
+      ]
+    }
+  }
+}

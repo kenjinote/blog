@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/macos-architecture-history/index.ar.md": {
+      "source": "post/macos-architecture-history/index.md",
+      "sourceHash": "c10c5a19f82bec026cb52ab6fc480854500f8d871fdbaec07e0b9ea418af4fb6",
+      "translationHash": "0b929709e11dd29a2b3030640439df22024ffc4de16439ce7023918be7096dd7",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でClassic Mac OS、Darwin、Cocoa、CPU移行の説明を照合。Rosettaが全移行を担ったという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "協調型とプリエンプティブ型、XNUのMachとBSD由来要素、CarbonとCocoa、Universalバイナリを照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。移行年、OS版、CPUアーキテクチャ名を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。移行図の対応を照合し、13版でMermaidの描画をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple公式の移植、Universalバイナリ、Rosetta対応方針の資料を参照。"
+        }
+      },
+      "summary": "OSのスケジューリング、XNU、APIとCPU移行を整理し、Rosettaの世代ごとの役割と対応期間を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を描画し、英語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/macos-architecture-history/index.de.md": {
+      "source": "post/macos-architecture-history/index.md",
+      "sourceHash": "c10c5a19f82bec026cb52ab6fc480854500f8d871fdbaec07e0b9ea418af4fb6",
+      "translationHash": "285e88fd095222ec5bacc3e2c5cc9cac4028cee23dd7d60f36a664e4f6c44273",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でClassic Mac OS、Darwin、Cocoa、CPU移行の説明を照合。Rosettaが全移行を担ったという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "協調型とプリエンプティブ型、XNUのMachとBSD由来要素、CarbonとCocoa、Universalバイナリを照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。移行年、OS版、CPUアーキテクチャ名を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。移行図の対応を照合し、13版でMermaidの描画をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple公式の移植、Universalバイナリ、Rosetta対応方針の資料を参照。"
+        }
+      },
+      "summary": "OSのスケジューリング、XNU、APIとCPU移行を整理し、Rosettaの世代ごとの役割と対応期間を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を描画し、英語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/macos-architecture-history/index.en.md": {
+      "source": "post/macos-architecture-history/index.md",
+      "sourceHash": "c10c5a19f82bec026cb52ab6fc480854500f8d871fdbaec07e0b9ea418af4fb6",
+      "translationHash": "593289fdf206212585beaa23a6791892d9d09acbaca5745689d1aee3edbfb98e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でClassic Mac OS、Darwin、Cocoa、CPU移行の説明を照合。Rosettaが全移行を担ったという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "協調型とプリエンプティブ型、XNUのMachとBSD由来要素、CarbonとCocoa、Universalバイナリを照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。移行年、OS版、CPUアーキテクチャ名を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。移行図の対応を照合し、13版でMermaidの描画をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple公式の移植、Universalバイナリ、Rosetta対応方針の資料を参照。"
+        }
+      },
+      "summary": "OSのスケジューリング、XNU、APIとCPU移行を整理し、Rosettaの世代ごとの役割と対応期間を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を描画し、英語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/macos-architecture-history/index.es.md": {
+      "source": "post/macos-architecture-history/index.md",
+      "sourceHash": "c10c5a19f82bec026cb52ab6fc480854500f8d871fdbaec07e0b9ea418af4fb6",
+      "translationHash": "9da57efe4955d267285d4a9c47db0760bc288ce4a73c7c768955657391f2aa2e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でClassic Mac OS、Darwin、Cocoa、CPU移行の説明を照合。Rosettaが全移行を担ったという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "協調型とプリエンプティブ型、XNUのMachとBSD由来要素、CarbonとCocoa、Universalバイナリを照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。移行年、OS版、CPUアーキテクチャ名を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。移行図の対応を照合し、13版でMermaidの描画をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple公式の移植、Universalバイナリ、Rosetta対応方針の資料を参照。"
+        }
+      },
+      "summary": "OSのスケジューリング、XNU、APIとCPU移行を整理し、Rosettaの世代ごとの役割と対応期間を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を描画し、英語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/macos-architecture-history/index.fr.md": {
+      "source": "post/macos-architecture-history/index.md",
+      "sourceHash": "c10c5a19f82bec026cb52ab6fc480854500f8d871fdbaec07e0b9ea418af4fb6",
+      "translationHash": "83b21c2341ba98db6f1bfb44eb389658461c9783deab3d3fa603f446b3802554",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でClassic Mac OS、Darwin、Cocoa、CPU移行の説明を照合。Rosettaが全移行を担ったという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "協調型とプリエンプティブ型、XNUのMachとBSD由来要素、CarbonとCocoa、Universalバイナリを照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。移行年、OS版、CPUアーキテクチャ名を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。移行図の対応を照合し、13版でMermaidの描画をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple公式の移植、Universalバイナリ、Rosetta対応方針の資料を参照。"
+        }
+      },
+      "summary": "OSのスケジューリング、XNU、APIとCPU移行を整理し、Rosettaの世代ごとの役割と対応期間を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を描画し、英語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/macos-architecture-history/index.hi.md": {
+      "source": "post/macos-architecture-history/index.md",
+      "sourceHash": "c10c5a19f82bec026cb52ab6fc480854500f8d871fdbaec07e0b9ea418af4fb6",
+      "translationHash": "37086279833d7c58b9bc235a930d1e2e95c2edb900aa8223e0d86ba90418b03e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でClassic Mac OS、Darwin、Cocoa、CPU移行の説明を照合。Rosettaが全移行を担ったという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "協調型とプリエンプティブ型、XNUのMachとBSD由来要素、CarbonとCocoa、Universalバイナリを照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。移行年、OS版、CPUアーキテクチャ名を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。移行図の対応を照合し、13版でMermaidの描画をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple公式の移植、Universalバイナリ、Rosetta対応方針の資料を参照。"
+        }
+      },
+      "summary": "OSのスケジューリング、XNU、APIとCPU移行を整理し、Rosettaの世代ごとの役割と対応期間を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を描画し、英語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/macos-architecture-history/index.id.md": {
+      "source": "post/macos-architecture-history/index.md",
+      "sourceHash": "c10c5a19f82bec026cb52ab6fc480854500f8d871fdbaec07e0b9ea418af4fb6",
+      "translationHash": "fa6c38d2f7f9234fa160b88156234c844cf31107627f0448d49587ccb7712a89",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でClassic Mac OS、Darwin、Cocoa、CPU移行の説明を照合。Rosettaが全移行を担ったという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "協調型とプリエンプティブ型、XNUのMachとBSD由来要素、CarbonとCocoa、Universalバイナリを照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。移行年、OS版、CPUアーキテクチャ名を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。移行図の対応を照合し、13版でMermaidの描画をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple公式の移植、Universalバイナリ、Rosetta対応方針の資料を参照。"
+        }
+      },
+      "summary": "OSのスケジューリング、XNU、APIとCPU移行を整理し、Rosettaの世代ごとの役割と対応期間を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を描画し、英語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/macos-architecture-history/index.ko.md": {
+      "source": "post/macos-architecture-history/index.md",
+      "sourceHash": "c10c5a19f82bec026cb52ab6fc480854500f8d871fdbaec07e0b9ea418af4fb6",
+      "translationHash": "bcf005112711ca83f64ddf730d58b2c98e75265a1a2f3951af0e2a3b0ef6c30b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でClassic Mac OS、Darwin、Cocoa、CPU移行の説明を照合。Rosettaが全移行を担ったという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "協調型とプリエンプティブ型、XNUのMachとBSD由来要素、CarbonとCocoa、Universalバイナリを照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。移行年、OS版、CPUアーキテクチャ名を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。移行図の対応を照合し、13版でMermaidの描画をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple公式の移植、Universalバイナリ、Rosetta対応方針の資料を参照。"
+        }
+      },
+      "summary": "OSのスケジューリング、XNU、APIとCPU移行を整理し、Rosettaの世代ごとの役割と対応期間を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を描画し、英語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/macos-architecture-history/index.pt.md": {
+      "source": "post/macos-architecture-history/index.md",
+      "sourceHash": "c10c5a19f82bec026cb52ab6fc480854500f8d871fdbaec07e0b9ea418af4fb6",
+      "translationHash": "88e444ab50b908391ec40bf0f93fa0ab410e07fa8992d5b18757a64cef68d9bf",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でClassic Mac OS、Darwin、Cocoa、CPU移行の説明を照合。Rosettaが全移行を担ったという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "協調型とプリエンプティブ型、XNUのMachとBSD由来要素、CarbonとCocoa、Universalバイナリを照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。移行年、OS版、CPUアーキテクチャ名を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。移行図の対応を照合し、13版でMermaidの描画をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple公式の移植、Universalバイナリ、Rosetta対応方針の資料を参照。"
+        }
+      },
+      "summary": "OSのスケジューリング、XNU、APIとCPU移行を整理し、Rosettaの世代ごとの役割と対応期間を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を描画し、英語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/macos-architecture-history/index.ru.md": {
+      "source": "post/macos-architecture-history/index.md",
+      "sourceHash": "c10c5a19f82bec026cb52ab6fc480854500f8d871fdbaec07e0b9ea418af4fb6",
+      "translationHash": "ea4ceac6fc45443956116d4b06f711c2bfd104a6cc3dc89b71595d149ca587c2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でClassic Mac OS、Darwin、Cocoa、CPU移行の説明を照合。Rosettaが全移行を担ったという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "協調型とプリエンプティブ型、XNUのMachとBSD由来要素、CarbonとCocoa、Universalバイナリを照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。移行年、OS版、CPUアーキテクチャ名を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。移行図の対応を照合し、13版でMermaidの描画をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple公式の移植、Universalバイナリ、Rosetta対応方針の資料を参照。"
+        }
+      },
+      "summary": "OSのスケジューリング、XNU、APIとCPU移行を整理し、Rosettaの世代ごとの役割と対応期間を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を描画し、英語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/macos-architecture-history/index.zh-cn.md": {
+      "source": "post/macos-architecture-history/index.md",
+      "sourceHash": "c10c5a19f82bec026cb52ab6fc480854500f8d871fdbaec07e0b9ea418af4fb6",
+      "translationHash": "320b29ed0b60ef29028cbee79cd984918ca0a792ebdd73a5278842594852252b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でClassic Mac OS、Darwin、Cocoa、CPU移行の説明を照合。Rosettaが全移行を担ったという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "協調型とプリエンプティブ型、XNUのMachとBSD由来要素、CarbonとCocoa、Universalバイナリを照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。移行年、OS版、CPUアーキテクチャ名を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。移行図の対応を照合し、13版でMermaidの描画をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple公式の移植、Universalバイナリ、Rosetta対応方針の資料を参照。"
+        }
+      },
+      "summary": "OSのスケジューリング、XNU、APIとCPU移行を整理し、Rosettaの世代ごとの役割と対応期間を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を描画し、英語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/macos-architecture-history/index.zh-tw.md": {
+      "source": "post/macos-architecture-history/index.md",
+      "sourceHash": "c10c5a19f82bec026cb52ab6fc480854500f8d871fdbaec07e0b9ea418af4fb6",
+      "translationHash": "96ac81d36773006966456341eb01c326c8720dd8d3a44872573370ab6135cf2e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でClassic Mac OS、Darwin、Cocoa、CPU移行の説明を照合。Rosettaが全移行を担ったという説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "協調型とプリエンプティブ型、XNUのMachとBSD由来要素、CarbonとCocoa、Universalバイナリを照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。移行年、OS版、CPUアーキテクチャ名を照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。移行図の対応を照合し、13版でMermaidの描画をEdgeで確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Apple公式の移植、Universalバイナリ、Rosetta対応方針の資料を参照。"
+        }
+      },
+      "summary": "OSのスケジューリング、XNU、APIとCPU移行を整理し、Rosettaの世代ごとの役割と対応期間を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edgeで13版の図を描画し、英語の初期画面を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    }
+  }
+}

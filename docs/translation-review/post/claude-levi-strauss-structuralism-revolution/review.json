@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/claude-levi-strauss-structuralism-revolution/index.ar.md": {
+      "source": "post/claude-levi-strauss-structuralism-revolution/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "668d7d8c51833a3110622599d44c981621e43afb787e106f81a59731380b736d",
+      "translationHash": "ce6b37ba1109ff1a750be4264c801e39f49ea9d4db67eb34e53bb7df01e7074f",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Arabic article across the six numbered chapters, the supplement and both case studies with the Japanese source. Preserved coverage of structuralism, kinship, ethnography, bricolage, myth analysis and later reception. Qualified the claim that Australian kinship systems are literally isomorphic to the Klein four-group; clarified that the Mermaid cycle is a schematic exchange diagram. Recast the LLM comparison as a present-day analogy rather than a prediction by Lévi-Strauss."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed Arabic terms and names for structuralism, phonology/phoneme, kinship alliance and exchange, Klein four-group, bricolage, Mythologiques, canonical formula, myth transformation, post-structuralism and AI. Clarified that phonemes contrast linguistic units rather than each carrying lexical meaning."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No display equations are present. Checked the mathematical claim and diagram concerning the Klein four-group; removed the misleading four-node directed cycle as a group representation and explicitly identified the replacement as a schematic generalized-exchange cycle."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically checked the single Mermaid graph after changing it to a three-group exchange cycle and removing the incorrect Klein-group label. No browser rendering was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked three relevant catalog/academic references: Smithsonian catalog entry for The Elementary Structures of Kinship, EHESS publisher description of exchange in the book, and Cambridge Companion discussion of Lévi-Strauss’s myth analysis and canonical formula."
+        }
+      },
+      "summary": "AI cross-review and correction of the complete Arabic article against the Japanese source revision. Clarified the scope of the Klein-group comparison, corrected the diagram, distinguished a modern AI analogy from a historical prediction, refined phonology wording and added academic references.",
+      "limitations": [
+        "Reviewer is an AI; an Arabic-native editor has not confirmed idiom, register or specialist anthropology terminology nuance.",
+        "Selected bibliographic and scholarly sources were consulted; this is not independent expert review of the complete article or all ethnographic interpretations.",
+        "The Mermaid graph was statically checked. The full Hugo build predates this revision; this exact revision has not been built or browser-rendered.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    },
+    "post/claude-levi-strauss-structuralism-revolution/index.de.md": {
+      "source": "post/claude-levi-strauss-structuralism-revolution/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "668d7d8c51833a3110622599d44c981621e43afb787e106f81a59731380b736d",
+      "translationHash": "ee8a702057d7498dac43299a4aa5131c62bf6f2749d28b2b6362a7000d86fa99",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all six chapters, the supplement and both case studies with the Japanese source. Preserved the discussions of structuralism, kinship, ethnography, bricolage, myth analysis and reception. Qualified the literal-isomorphism claim about Australian kinship systems, identified the Mermaid exchange cycle as schematic rather than a Klein-group diagram, and recast the AI comparison as a present-day analogy rather than Lévi-Strauss’s prediction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked German terms for phonology/phoneme, Verwandtschaft/Allianz/Austausch, Kleinsche Vierergruppe, Bricolage, Mythologica, kanonische Formel, myth transformation, Poststrukturalismus and KI. Clarified phonemic contrast versus lexical meaning and corrected the title term to mythological cartography."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "The article contains no display equations. Checked the stated group-theory relationship and corrected the claim of exact isomorphism and the directed four-cycle that had been labeled a Klein four-group model."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically checked the Mermaid exchange diagram after replacing the incorrect four-node directed cycle/Klein-group label with a schematic three-group alliance cycle. No browser rendering was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked three catalog/scholarly sources: Smithsonian catalog for The Elementary Structures of Kinship, EHESS publisher description of exchange in the work, and Cambridge Companion discussion of myth analysis and the canonical formula."
+        }
+      },
+      "summary": "AI cross-review and revision of the complete German article against the Japanese source. Corrected the mathematical analogy and graph, distinguished modern AI comparison from historical prediction, refined phonology terminology, and added scholarly references.",
+      "limitations": [
+        "Reviewer is an AI; a German-native editor has not confirmed idiom, register or specialist anthropology terminology nuance.",
+        "Selected catalog and scholarly sources were consulted; this is not independent expert review of the article or all ethnographic interpretations.",
+        "The Mermaid graph was statically checked. The full Hugo build predates this German revision; this exact revision has not been built or browser-rendered.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    },
+    "post/claude-levi-strauss-structuralism-revolution/index.en.md": {
+      "source": "post/claude-levi-strauss-structuralism-revolution/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "668d7d8c51833a3110622599d44c981621e43afb787e106f81a59731380b736d",
+      "translationHash": "2d947e103197404bf7858ff4056091a46b900ace9faf054a6423e4af88fc60a5",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the English article across the six chapters, supplement and both case studies with the Japanese source. Preserved structuralism, kinship, ethnography, bricolage, myth analysis and reception. Qualified the literal-isomorphism claim about Australian kinship systems, distinguished the schematic exchange cycle from a Klein-group operation diagram, and reframed the AI comparison as a present-day analogy, not a historical prediction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terminology for structuralism, phonology/phoneme, kinship alliance and exchange, Klein four-group, bricolage, Mythologiques, canonical formula, myth transformation, post-structuralism and AI. Clarified phonemic contrast versus lexical meaning."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No display equations are present. Checked the group-theory claim and corrected the assertion of exact isomorphism and the four-node directed cycle that had been labeled a Klein four-group model."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically checked the Mermaid graph after replacing the misleading four-node directed cycle/group label with a schematic three-group exchange cycle. No browser rendering was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked three catalog/scholarly references: Smithsonian catalog entry for The Elementary Structures of Kinship, EHESS publisher description of exchange in the work, and Cambridge Companion discussion of myth analysis and the canonical formula."
+        }
+      },
+      "summary": "AI cross-review and revision of the complete English article against the Japanese source revision. Corrected group-theory overstatement and diagram, distinguished modern AI analogy from historical prediction, refined phonology wording, and added scholarly references.",
+      "limitations": [
+        "Reviewer is an AI; an English-native editor has not confirmed idiom, register or specialist anthropology terminology nuance.",
+        "Selected catalog and academic sources were consulted; this is not independent expert review of the full article or all ethnographic interpretations.",
+        "The Mermaid graph was statically checked. The full Hugo build predates this English revision; this exact revision has not been built or browser-rendered.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    },
+    "post/claude-levi-strauss-structuralism-revolution/index.es.md": {
+      "source": "post/claude-levi-strauss-structuralism-revolution/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "668d7d8c51833a3110622599d44c981621e43afb787e106f81a59731380b736d",
+      "translationHash": "8cf2e66ca2903c99cb835580ecfe7428858a2c66b7e6c94bb991a87caac1619a",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all six chapters, supplement and both case studies with the Japanese source. Preserved structuralism, kinship, ethnography, bricolage, myth analysis and reception. Qualified literal isomorphism of Australian kinship systems, distinguished the schematic exchange cycle from the Klein-group operation, and reframed the AI connection as a current analogy rather than a historical prediction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Spanish terms for structuralism, phonology/phoneme, parentesco/alianza/intercambio, grupo de Klein, bricolaje, Mythologiques, fórmula canónica, transformación mítica, posestructuralismo and IA. Clarified phonemic contrast versus lexical meaning."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No display equations are present. Checked the group-theory statement and corrected the exact-isomorphism claim and four-node directed cycle mislabeled as the Klein four-group."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically checked the Mermaid graph after replacing the misleading four-node cycle/group label with a schematic three-group exchange cycle. No browser rendering was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked three catalog/academic sources: Smithsonian catalog entry for The Elementary Structures of Kinship, EHESS publisher description of exchange in the book, and Cambridge Companion discussion of myth analysis and the canonical formula."
+        }
+      },
+      "summary": "AI cross-review and revision of the complete Spanish article against the Japanese source. Corrected the group-theory overstatement and diagram, distinguished a modern AI analogy from historical prediction, refined phonology wording and added scholarly references.",
+      "limitations": [
+        "Reviewer is an AI; a Spanish-native editor has not confirmed idiom, regional register or specialist anthropology terminology nuance.",
+        "Selected catalog and academic sources were consulted; this is not independent expert review of the full article or all ethnographic interpretations.",
+        "The Mermaid graph was statically checked. The full Hugo build predates this Spanish revision; this exact revision has not been built or browser-rendered.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    },
+    "post/claude-levi-strauss-structuralism-revolution/index.fr.md": {
+      "source": "post/claude-levi-strauss-structuralism-revolution/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "668d7d8c51833a3110622599d44c981621e43afb787e106f81a59731380b736d",
+      "translationHash": "73ef535bfed7aa9041368377c8ac3a3b7b515e68e89a1dab84acf023ddbdfeaa",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all six chapters, supplement and both case studies with the Japanese source. Preserved structuralism, kinship, ethnography, bricolage, myth analysis and reception. Qualified literal isomorphism of Australian kinship systems, distinguished the schematic exchange cycle from Klein-group operations, and reframed the AI connection as a modern analogy rather than a prediction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked French terms for structuralism, phonology/phoneme, parenté/alliance/échange, groupe de Klein, bricolage, Mythologiques, formule canonique, transformation des mythes, poststructuralisme and IA. Clarified phonemic contrast versus lexical meaning."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No display equations are present. Checked the group-theory statement and corrected the exact-isomorphism claim and four-node directed cycle mislabeled as the Klein four-group."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically checked the Mermaid graph after replacing the misleading four-node cycle/group label with a schematic three-group exchange cycle. No browser rendering was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked three catalog/academic sources: Smithsonian catalog entry for The Elementary Structures of Kinship, EHESS publisher description of exchange in the book, and Cambridge Companion discussion of myth analysis and the canonical formula."
+        }
+      },
+      "summary": "AI cross-review and revision of the complete French article against the Japanese source. Corrected the group-theory overstatement and diagram, distinguished modern AI analogy from historical prediction, refined phonology wording and added scholarly references.",
+      "limitations": [
+        "Reviewer is an AI; a French-native editor has not confirmed idiom, register or specialist anthropology terminology nuance.",
+        "Selected catalog and academic sources were consulted; this is not independent expert review of the full article or all ethnographic interpretations.",
+        "The Mermaid graph was statically checked. The full Hugo build predates this French revision; this exact revision has not been built or browser-rendered.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    },
+    "post/claude-levi-strauss-structuralism-revolution/index.hi.md": {
+      "source": "post/claude-levi-strauss-structuralism-revolution/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "668d7d8c51833a3110622599d44c981621e43afb787e106f81a59731380b736d",
+      "translationHash": "0876a54212878be66e97ea72741e10972910a220b0c8c4520919d0b7984e430b",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Hindi article across six chapters, supplement and both case studies with the Japanese source. Preserved structuralism, kinship, ethnography, bricolage, myth analysis and reception. Qualified the literal-isomorphism claim, corrected the misleading Klein-group diagram, and identified the AI connection as a present-day analogy rather than a historical prediction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Hindi terminology for structuralism, phonology/phoneme, kinship exchange, Klein four-group, bricolage, Mythologiques, canonical formula, myth transformation, post-structuralism and AI. Clarified phonemic contrast versus lexical meaning."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No display equations are present. Checked the stated Klein-group property and corrected the claim that whole Australian kinship systems are isomorphic to that group; the exchange-cycle diagram is explicitly schematic."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically checked the Mermaid graph after replacing the incorrect four-group directed cycle with a schematic three-group alliance cycle. No browser rendering was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked three catalog/academic references: Smithsonian catalog entry for The Elementary Structures of Kinship, EHESS publisher description of exchange in the work, and Cambridge Companion discussion of myth analysis and the canonical formula."
+        }
+      },
+      "summary": "AI cross-review and correction of the complete Hindi article against the Japanese source. Refined phonology terminology, corrected the group-theory claim and diagram, distinguished modern AI analogy from historical prediction, and added scholarly references.",
+      "limitations": [
+        "Reviewer is an AI; a Hindi-native editor has not confirmed idiom, register or specialist anthropology terminology nuance.",
+        "Selected catalog and academic sources were consulted; this is not independent expert review of the full article or its ethnographic interpretations.",
+        "The Mermaid graph was statically checked. The full Hugo build predates this Hindi revision; this exact revision has not been built or browser-rendered.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    },
+    "post/claude-levi-strauss-structuralism-revolution/index.id.md": {
+      "source": "post/claude-levi-strauss-structuralism-revolution/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "668d7d8c51833a3110622599d44c981621e43afb787e106f81a59731380b736d",
+      "translationHash": "052a410fbb3894bb7340a915ed0b834c85ea071e279e5666210fde43dd00bc6c",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Indonesian article across all six chapters, the supplement and both case studies with the Japanese source. Preserved structuralism, kinship, ethnography, bricolage, myth analysis and reception. Corrected the literal-isomorphism claim, distinguished the schematic exchange cycle from Klein-group operations, and reframed the AI connection as a modern analogy rather than a prediction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Indonesian terminology for structuralism, phonology/phoneme, kekerabatan/pertukaran, Grup Klein, bricolage, Mythologiques, formula kanonis, transformasi mitos, pascastrukturalisme and AI. Clarified phonemic contrast versus lexical meaning."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No display equations are present. Checked the Klein-group property and corrected the claim of exact isomorphism between whole Australian kinship systems and the group."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically checked the Mermaid graph after replacing the incorrect four-group directed cycle with a schematic three-group exchange cycle. No browser rendering was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked three catalog/academic references: Smithsonian catalog entry for The Elementary Structures of Kinship, EHESS publisher description of exchange in the work, and Cambridge Companion discussion of myth analysis and the canonical formula."
+        }
+      },
+      "summary": "AI cross-review and revision of the complete Indonesian article against the Japanese source. Corrected group-theory overstatement and diagram, distinguished modern AI analogy from historical prediction, refined phonology wording and added academic references.",
+      "limitations": [
+        "Reviewer is an AI; an Indonesian-native editor has not confirmed idiom, register or specialist anthropology terminology nuance.",
+        "Selected catalog and academic sources were consulted; this is not independent expert review of the complete article or ethnographic interpretations.",
+        "The Mermaid graph was statically checked. The full Hugo build predates this revision; this exact revision has not been built or browser-rendered.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    },
+    "post/claude-levi-strauss-structuralism-revolution/index.ko.md": {
+      "source": "post/claude-levi-strauss-structuralism-revolution/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "668d7d8c51833a3110622599d44c981621e43afb787e106f81a59731380b736d",
+      "translationHash": "274a5f6a0361a5dae5160735e9fe4c8a4f73b7edf2b585e2760e96201be37bfa",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all six chapters, supplement and both case studies with the Japanese source. Preserved structuralism, kinship, ethnography, bricolage, myth analysis and reception. Qualified literal isomorphism of whole Australian kinship systems, distinguished the schematic exchange cycle from Klein-group operations, and reframed the AI link as a current analogy rather than a prediction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Korean terminology for structuralism, phonology/phoneme, 친족/교환, Klein four-group, bricolage, Mythologiques, canonical formula, myth transformation, post-structuralism and AI. Clarified phonemic contrast versus lexical meaning."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No display equations are present. Checked the group-theory statements and corrected the exact-isomorphism claim and misleading four-node cycle."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically checked the Mermaid diagram after replacing the false Klein-group depiction with a schematic three-group exchange cycle. No browser rendering was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked three catalog/academic references: Smithsonian catalog entry for The Elementary Structures of Kinship, EHESS publisher description of exchange in the book, and Cambridge Companion discussion of myth analysis and the canonical formula."
+        }
+      },
+      "summary": "AI cross-review and revision of the complete Korean article against the Japanese source. Corrected group-theory overstatement and diagram, distinguished modern AI analogy from historical prediction, refined phonology terminology and added scholarly references.",
+      "limitations": [
+        "Reviewer is an AI; a Korean-native editor has not confirmed idiom, register or specialist anthropology terminology nuance.",
+        "Selected catalog and academic sources were consulted; this is not independent expert review of the article or its ethnographic interpretations.",
+        "The Mermaid diagram was statically checked. The full Hugo build predates this Korean revision; this exact revision has not been built or browser-rendered.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    },
+    "post/claude-levi-strauss-structuralism-revolution/index.pt.md": {
+      "source": "post/claude-levi-strauss-structuralism-revolution/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "668d7d8c51833a3110622599d44c981621e43afb787e106f81a59731380b736d",
+      "translationHash": "554c8355a76e1ec45734ebd36ac8b11edcf21af1eb2821e8fb2aaf663d234eb6",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all six chapters, supplement and both case studies with the Japanese source. Preserved structuralism, kinship, ethnography, bricolage, myth analysis and reception. Qualified literal isomorphism of whole Australian kinship systems, identified the Mermaid graph as a schematic exchange cycle, and reframed AI as a modern analogy rather than a prediction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Portuguese terminology for structuralism, phonology/phoneme, parentesco/troca, grupo de Klein, bricolage, Mythologiques, fórmula canônica, transformação mítica, pós-estruturalismo and IA. Clarified phonemic contrast versus lexical meaning."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No display equations are present. Checked the Klein-group statement and corrected the exact-isomorphism claim and four-node directed cycle mislabeled as that group."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically checked the Mermaid graph after replacing the false Klein-group depiction with a schematic three-group exchange cycle. No browser rendering was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked three catalog/academic references: Smithsonian catalog entry for The Elementary Structures of Kinship, EHESS publisher description of exchange in the work, and Cambridge Companion discussion of myth analysis and the canonical formula."
+        }
+      },
+      "summary": "AI cross-review and revision of the complete Portuguese article against the Japanese source. Corrected group-theory overstatement and diagram, distinguished modern AI analogy from historical prediction, refined phonology terminology and added academic references.",
+      "limitations": [
+        "Reviewer is an AI; a Portuguese-native editor has not confirmed idiom, regional variant, register or specialist anthropology terminology nuance.",
+        "Selected catalog and academic sources were consulted; this is not independent expert review of the full article or ethnographic interpretations.",
+        "The Mermaid graph was statically checked. The full Hugo build predates this Portuguese revision; this exact revision has not been built or browser-rendered.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    },
+    "post/claude-levi-strauss-structuralism-revolution/index.ru.md": {
+      "source": "post/claude-levi-strauss-structuralism-revolution/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "668d7d8c51833a3110622599d44c981621e43afb787e106f81a59731380b736d",
+      "translationHash": "ed416b922ccd627318cc6e1fdfdc3fabec9d35ab8d6bb2bc8598daf4e1bf10cb",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all six chapters, supplement and both case studies with the Japanese source. Preserved structuralism, kinship, ethnography, bricolage, myth analysis and reception. Qualified the exact-isomorphism claim, distinguished the schematic exchange cycle from Klein-group operations, and reframed the AI link as a modern analogy rather than a prediction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Russian terminology for structuralism, phonology/phoneme, родство/обмен, четверная группа Клейна, bricolage, Mythologiques, каноническая формула, transformation of myths, post-structuralism and AI. Clarified phonemic contrast versus lexical meaning."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No display equations are present. Checked the group-theory claim and corrected the exact-isomorphism assertion and four-node directed cycle mislabeled as the Klein four-group."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically checked the Mermaid graph after replacing the incorrect four-node group diagram with a schematic three-group exchange cycle. No browser rendering was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked three catalog/academic references: Smithsonian catalog entry for The Elementary Structures of Kinship, EHESS publisher description of exchange in the work, and Cambridge Companion discussion of myth analysis and the canonical formula."
+        }
+      },
+      "summary": "AI cross-review and revision of the complete Russian article against the Japanese source. Corrected group-theory overstatement and graph, distinguished modern AI analogy from historical prediction, refined phonology wording and added scholarly references.",
+      "limitations": [
+        "Reviewer is an AI; a Russian-native editor has not confirmed idiom, register or specialist anthropology terminology nuance.",
+        "Selected catalog and academic sources were consulted; this is not independent expert review of the full article or all ethnographic interpretations.",
+        "The Mermaid graph was statically checked. The full Hugo build predates this Russian revision; this exact revision has not been built or browser-rendered.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    },
+    "post/claude-levi-strauss-structuralism-revolution/index.zh-cn.md": {
+      "source": "post/claude-levi-strauss-structuralism-revolution/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "668d7d8c51833a3110622599d44c981621e43afb787e106f81a59731380b736d",
+      "translationHash": "20b7bedab00e8fcbac3cff6a323fced20ebbe360c0ed98693c6a78cfa8fcc6c1",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Chinese article across six chapters, supplement and both case studies with the Japanese source. Preserved structuralism, kinship, ethnography, bricolage, myth analysis and reception. Qualified the literal-isomorphism claim, identified the Mermaid graph as a schematic exchange cycle, and recast the AI connection as a modern analogy, not a historical prediction."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Simplified Chinese terms for structuralism, phonology/phoneme, kinship exchange, Klein four-group, bricolage, Mythologiques, canonical formula, myth transformation, post-structuralism and AI. Clarified phonemic contrast versus lexical meaning. Corrected the rendering of the canonical formula from 正规方程 (which can mean a linear-algebra normal equation) to 规范公式."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No display equations are present. Checked the stated Klein-group property and corrected the assertion of exact isomorphism between entire Australian kinship systems and a mathematical group."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically checked the Mermaid graph after replacing the false four-group directed cycle with a schematic three-group exchange cycle. No browser rendering was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added and checked three catalog/academic references: Smithsonian catalog entry for The Elementary Structures of Kinship, EHESS publisher description of exchange in the work, and Cambridge Companion discussion of myth analysis and the canonical formula."
+        }
+      },
+      "summary": "AI cross-review and revision of the complete Simplified Chinese article against the Japanese source. Corrected group-theory overstatement and graph, distinguished modern AI analogy from historical prediction, refined phonology wording and added scholarly references.",
+      "limitations": [
+        "Reviewer is an AI; a Simplified Chinese-native editor has not confirmed idiom, register or specialist anthropology terminology nuance.",
+        "Selected catalog and academic sources were consulted; this is not independent expert review of the full article or ethnographic interpretations.",
+        "The Mermaid graph was statically checked. The full Hugo build predates this revision; this exact revision has not been built or browser-rendered.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    },
+    "post/claude-levi-strauss-structuralism-revolution/index.zh-tw.md": {
+      "source": "post/claude-levi-strauss-structuralism-revolution/index.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "668d7d8c51833a3110622599d44c981621e43afb787e106f81a59731380b736d",
+      "translationHash": "a7c2bac7673c23c4103f66a07bc9f14b6a7ac0047867389212cd1d29500daddf",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Taiwan Traditional Chinese edition with the Japanese source across six chapters, supplement and both case studies, using the corrected Simplified Chinese text as the conversion base. Preserved structuralism, kinship, ethnography, bricolage, myth analysis and reception; qualified the Klein-group claim and modern AI analogy."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Converted with OpenCC s2twp and checked Taiwan forms for 親屬、交換、克萊因四元群、修補術、神話學、典範公式 and AI. Corrected the canonical-formula term to 規範公式; native Taiwan review remains pending."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No display equations are present. Checked the Klein-group statement and confirmed the corrected text does not assert literal identity of entire kinship systems with a mathematical group."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically checked the converted Mermaid labels and schematic three-group exchange cycle. It is not presented as an operation diagram of the Klein four-group; no browser rendering was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked three catalog/academic references: Smithsonian catalog entry for The Elementary Structures of Kinship, EHESS publisher description of exchange in the book, and Cambridge Companion discussion of myth analysis and the canonical formula."
+        }
+      },
+      "summary": "AI cross-review of a Taiwan Traditional Chinese edition converted from the corrected Simplified Chinese text using OpenCC s2twp. Corrected group-theory and AI claims, checked regional terminology and source links.",
+      "limitations": [
+        "Reviewer is an AI; a Taiwan-native editor has not confirmed idiom, register or specialist anthropology terminology nuance.",
+        "This edition was converted from Simplified Chinese rather than independently translated into Traditional Chinese; it still requires native editorial review.",
+        "The Mermaid diagram was statically checked. The full Hugo build predates this revision; this exact revision has not been built or browser-rendered.",
+        "The page has not been deployed; no post-publication check has been performed. Any source or translation edit changes the reviewed hash and invalidates this record."
+      ]
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/arrows-impossibility-theorem/index.id.md": {
+      "source": "post/arrows-impossibility-theorem/index.md",
+      "sourceHash": "805d0da79e557003f3d113bb79a744aa62f82c293e938cf505f3d294f901882c",
+      "translationHash": "b4de388198598460e66dfa66d9a4d5901afe6f58c8435c1a648e92895f59fe74",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the Indonesian translation against the Japanese source, including the four conditions, voting examples, calculations, formal equations, diagrams, and localized links. Corrected the voter threshold, unanimity terminology, untranslated diagram labels, strategic-voting wording, and preference-acceptability term. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction, all six second-level sections, seven subsections, worked examples, and conclusion; the full source structure is present. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Indonesian terms for fungsi kesejahteraan sosial, domain tidak terbatas, kesepakatan bulat/Prinsip Pareto, independensi dari pilihan yang tidak relevan, non-diktator, Paradoks Condorcet, and Metode Borda."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 94 math delimiters, the threshold of two or more voters and three or more alternatives, the formal social-choice conditions, and both Borda calculations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all three Mermaid diagrams; replaced untranslated Japanese and Chinese labels with Indonesian. No executable code occurs."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all seven Indonesian-route Markdown links; each localized theorem self-link uses the Indonesian route."
+        }
+      },
+      "limitations": [
+        "AI review by Codex, not human proofreading; a native Indonesian editor may refine style and specialist terminology.",
+        "The voter threshold was checked against the formal statement in the Japanese source and a formal proof for two individuals and three alternatives; other historical claims were compared with the supplied source, not independently fact-checked.",
+        "This is locale 7 of 12 for the article; 5 locales remain. Publication verification is pending; no deployment was performed."
+      ]
+    }
+  }
+}

@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/twin-prime-conjecture/index.ar.md": {
+      "source": "post/twin-prime-conjecture/index.md",
+      "sourceHash": "67d5ca4b07ab5213ef0be8892bce66598f6ba4de797871bbf8ed5bfce7420b71",
+      "translationHash": "ff103b3e8f29861471481e8df672b67aa237aa4056aac3b36ca6292133119481",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の定義、予想、証明済みの結果の区別を照合。ポリニャック予想を連続素数の間隔として修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "双子素数、ブルン定数、篩のパリティ問題の説明を照合。張の発表年と出版年、Maynard と Polymath の結果を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "積の添字を素数に限定し、π₂の数え方と5の重複を明記。5表示式を13版で比較し、素数対と定数積を数値検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。2件のMermaid図を13版でEdge描画確認し、246の図を研究の順序に合わせ修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Annals の張・Maynard 論文、Polymath 論文と240を主張するStadlmannのプレプリントを区別して参照。"
+        }
+      },
+      "summary": "双子素数の計数、ブルン級数、ポリニャック予想と研究史を修正。出版済み246と2026年プレプリントの240を区別。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/twin-prime-conjecture/index.de.md": {
+      "source": "post/twin-prime-conjecture/index.md",
+      "sourceHash": "67d5ca4b07ab5213ef0be8892bce66598f6ba4de797871bbf8ed5bfce7420b71",
+      "translationHash": "6f7394925994b79c44f336c8c6d133115a8a88448b252119091205cc5f74c6c7",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の定義、予想、証明済みの結果の区別を照合。ポリニャック予想を連続素数の間隔として修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "双子素数、ブルン定数、篩のパリティ問題の説明を照合。張の発表年と出版年、Maynard と Polymath の結果を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "積の添字を素数に限定し、π₂の数え方と5の重複を明記。5表示式を13版で比較し、素数対と定数積を数値検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。2件のMermaid図を13版でEdge描画確認し、246の図を研究の順序に合わせ修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Annals の張・Maynard 論文、Polymath 論文と240を主張するStadlmannのプレプリントを区別して参照。"
+        }
+      },
+      "summary": "双子素数の計数、ブルン級数、ポリニャック予想と研究史を修正。出版済み246と2026年プレプリントの240を区別。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/twin-prime-conjecture/index.en.md": {
+      "source": "post/twin-prime-conjecture/index.md",
+      "sourceHash": "67d5ca4b07ab5213ef0be8892bce66598f6ba4de797871bbf8ed5bfce7420b71",
+      "translationHash": "fcd51c5568b1ca691233c0c9df9e42546e99b40d7abeee6ca6921b734093f973",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の定義、予想、証明済みの結果の区別を照合。ポリニャック予想を連続素数の間隔として修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "双子素数、ブルン定数、篩のパリティ問題の説明を照合。張の発表年と出版年、Maynard と Polymath の結果を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "積の添字を素数に限定し、π₂の数え方と5の重複を明記。5表示式を13版で比較し、素数対と定数積を数値検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。2件のMermaid図を13版でEdge描画確認し、246の図を研究の順序に合わせ修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Annals の張・Maynard 論文、Polymath 論文と240を主張するStadlmannのプレプリントを区別して参照。"
+        }
+      },
+      "summary": "双子素数の計数、ブルン級数、ポリニャック予想と研究史を修正。出版済み246と2026年プレプリントの240を区別。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/twin-prime-conjecture/index.es.md": {
+      "source": "post/twin-prime-conjecture/index.md",
+      "sourceHash": "67d5ca4b07ab5213ef0be8892bce66598f6ba4de797871bbf8ed5bfce7420b71",
+      "translationHash": "acc8cc3a6a844883df5123d70591ca12c91027830819f69906be2a15500031e9",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の定義、予想、証明済みの結果の区別を照合。ポリニャック予想を連続素数の間隔として修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "双子素数、ブルン定数、篩のパリティ問題の説明を照合。張の発表年と出版年、Maynard と Polymath の結果を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "積の添字を素数に限定し、π₂の数え方と5の重複を明記。5表示式を13版で比較し、素数対と定数積を数値検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。2件のMermaid図を13版でEdge描画確認し、246の図を研究の順序に合わせ修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Annals の張・Maynard 論文、Polymath 論文と240を主張するStadlmannのプレプリントを区別して参照。"
+        }
+      },
+      "summary": "双子素数の計数、ブルン級数、ポリニャック予想と研究史を修正。出版済み246と2026年プレプリントの240を区別。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/twin-prime-conjecture/index.fr.md": {
+      "source": "post/twin-prime-conjecture/index.md",
+      "sourceHash": "67d5ca4b07ab5213ef0be8892bce66598f6ba4de797871bbf8ed5bfce7420b71",
+      "translationHash": "a8da158e8ed8695399d9637b4e50206e261173713fefa98499b507932f039672",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の定義、予想、証明済みの結果の区別を照合。ポリニャック予想を連続素数の間隔として修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "双子素数、ブルン定数、篩のパリティ問題の説明を照合。張の発表年と出版年、Maynard と Polymath の結果を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "積の添字を素数に限定し、π₂の数え方と5の重複を明記。5表示式を13版で比較し、素数対と定数積を数値検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。2件のMermaid図を13版でEdge描画確認し、246の図を研究の順序に合わせ修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Annals の張・Maynard 論文、Polymath 論文と240を主張するStadlmannのプレプリントを区別して参照。"
+        }
+      },
+      "summary": "双子素数の計数、ブルン級数、ポリニャック予想と研究史を修正。出版済み246と2026年プレプリントの240を区別。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/twin-prime-conjecture/index.hi.md": {
+      "source": "post/twin-prime-conjecture/index.md",
+      "sourceHash": "67d5ca4b07ab5213ef0be8892bce66598f6ba4de797871bbf8ed5bfce7420b71",
+      "translationHash": "e8a8117a7398434f8f85a94bb07fa08b2e9641384f60727fd59f03434cfe0cec",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の定義、予想、証明済みの結果の区別を照合。ポリニャック予想を連続素数の間隔として修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "双子素数、ブルン定数、篩のパリティ問題の説明を照合。張の発表年と出版年、Maynard と Polymath の結果を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "積の添字を素数に限定し、π₂の数え方と5の重複を明記。5表示式を13版で比較し、素数対と定数積を数値検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。2件のMermaid図を13版でEdge描画確認し、246の図を研究の順序に合わせ修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Annals の張・Maynard 論文、Polymath 論文と240を主張するStadlmannのプレプリントを区別して参照。"
+        }
+      },
+      "summary": "双子素数の計数、ブルン級数、ポリニャック予想と研究史を修正。出版済み246と2026年プレプリントの240を区別。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/twin-prime-conjecture/index.id.md": {
+      "source": "post/twin-prime-conjecture/index.md",
+      "sourceHash": "67d5ca4b07ab5213ef0be8892bce66598f6ba4de797871bbf8ed5bfce7420b71",
+      "translationHash": "2d77dd3b5d5fb6fdf49cc47050c41944ff6354b632eddd6f36788e6d228aa6a2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の定義、予想、証明済みの結果の区別を照合。ポリニャック予想を連続素数の間隔として修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "双子素数、ブルン定数、篩のパリティ問題の説明を照合。張の発表年と出版年、Maynard と Polymath の結果を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "積の添字を素数に限定し、π₂の数え方と5の重複を明記。5表示式を13版で比較し、素数対と定数積を数値検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。2件のMermaid図を13版でEdge描画確認し、246の図を研究の順序に合わせ修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Annals の張・Maynard 論文、Polymath 論文と240を主張するStadlmannのプレプリントを区別して参照。"
+        }
+      },
+      "summary": "双子素数の計数、ブルン級数、ポリニャック予想と研究史を修正。出版済み246と2026年プレプリントの240を区別。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/twin-prime-conjecture/index.ko.md": {
+      "source": "post/twin-prime-conjecture/index.md",
+      "sourceHash": "67d5ca4b07ab5213ef0be8892bce66598f6ba4de797871bbf8ed5bfce7420b71",
+      "translationHash": "0e0c1acfd2ff412dbb0ad25a555a5d9565048d738e4f7959b967dd687ff74b60",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の定義、予想、証明済みの結果の区別を照合。ポリニャック予想を連続素数の間隔として修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "双子素数、ブルン定数、篩のパリティ問題の説明を照合。張の発表年と出版年、Maynard と Polymath の結果を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "積の添字を素数に限定し、π₂の数え方と5の重複を明記。5表示式を13版で比較し、素数対と定数積を数値検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。2件のMermaid図を13版でEdge描画確認し、246の図を研究の順序に合わせ修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Annals の張・Maynard 論文、Polymath 論文と240を主張するStadlmannのプレプリントを区別して参照。"
+        }
+      },
+      "summary": "双子素数の計数、ブルン級数、ポリニャック予想と研究史を修正。出版済み246と2026年プレプリントの240を区別。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/twin-prime-conjecture/index.pt.md": {
+      "source": "post/twin-prime-conjecture/index.md",
+      "sourceHash": "67d5ca4b07ab5213ef0be8892bce66598f6ba4de797871bbf8ed5bfce7420b71",
+      "translationHash": "6dc8e2d1b088b268c803e4d5ea5c10fe90fd73d26bb9d3ebb960054dcf23ba65",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の定義、予想、証明済みの結果の区別を照合。ポリニャック予想を連続素数の間隔として修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "双子素数、ブルン定数、篩のパリティ問題の説明を照合。張の発表年と出版年、Maynard と Polymath の結果を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "積の添字を素数に限定し、π₂の数え方と5の重複を明記。5表示式を13版で比較し、素数対と定数積を数値検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。2件のMermaid図を13版でEdge描画確認し、246の図を研究の順序に合わせ修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Annals の張・Maynard 論文、Polymath 論文と240を主張するStadlmannのプレプリントを区別して参照。"
+        }
+      },
+      "summary": "双子素数の計数、ブルン級数、ポリニャック予想と研究史を修正。出版済み246と2026年プレプリントの240を区別。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/twin-prime-conjecture/index.ru.md": {
+      "source": "post/twin-prime-conjecture/index.md",
+      "sourceHash": "67d5ca4b07ab5213ef0be8892bce66598f6ba4de797871bbf8ed5bfce7420b71",
+      "translationHash": "628bf65a2e2f929849c4f3dc892d4ad70cd7fce6763e7d64cb99b1c1553eb27f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の定義、予想、証明済みの結果の区別を照合。ポリニャック予想を連続素数の間隔として修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "双子素数、ブルン定数、篩のパリティ問題の説明を照合。張の発表年と出版年、Maynard と Polymath の結果を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "積の添字を素数に限定し、π₂の数え方と5の重複を明記。5表示式を13版で比較し、素数対と定数積を数値検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。2件のMermaid図を13版でEdge描画確認し、246の図を研究の順序に合わせ修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Annals の張・Maynard 論文、Polymath 論文と240を主張するStadlmannのプレプリントを区別して参照。"
+        }
+      },
+      "summary": "双子素数の計数、ブルン級数、ポリニャック予想と研究史を修正。出版済み246と2026年プレプリントの240を区別。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/twin-prime-conjecture/index.zh-cn.md": {
+      "source": "post/twin-prime-conjecture/index.md",
+      "sourceHash": "67d5ca4b07ab5213ef0be8892bce66598f6ba4de797871bbf8ed5bfce7420b71",
+      "translationHash": "e031a9c77feb4a33f7693ac6290faecba2e973b3faffce4fc08bc05effe57e5b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の定義、予想、証明済みの結果の区別を照合。ポリニャック予想を連続素数の間隔として修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "双子素数、ブルン定数、篩のパリティ問題の説明を照合。張の発表年と出版年、Maynard と Polymath の結果を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "積の添字を素数に限定し、π₂の数え方と5の重複を明記。5表示式を13版で比較し、素数対と定数積を数値検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。2件のMermaid図を13版でEdge描画確認し、246の図を研究の順序に合わせ修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Annals の張・Maynard 論文、Polymath 論文と240を主張するStadlmannのプレプリントを区別して参照。"
+        }
+      },
+      "summary": "双子素数の計数、ブルン級数、ポリニャック予想と研究史を修正。出版済み246と2026年プレプリントの240を区別。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/twin-prime-conjecture/index.zh-tw.md": {
+      "source": "post/twin-prime-conjecture/index.md",
+      "sourceHash": "67d5ca4b07ab5213ef0be8892bce66598f6ba4de797871bbf8ed5bfce7420b71",
+      "translationHash": "627175b15a3786f018ad4b74802026f693cb718252acb9a30c664585133665e1",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳の定義、予想、証明済みの結果の区別を照合。ポリニャック予想を連続素数の間隔として修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "双子素数、ブルン定数、篩のパリティ問題の説明を照合。張の発表年と出版年、Maynard と Polymath の結果を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "積の添字を素数に限定し、π₂の数え方と5の重複を明記。5表示式を13版で比較し、素数対と定数積を数値検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。2件のMermaid図を13版でEdge描画確認し、246の図を研究の順序に合わせ修正。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Annals の張・Maynard 論文、Polymath 論文と240を主張するStadlmannのプレプリントを区別して参照。"
+        }
+      },
+      "summary": "双子素数の計数、ブルン級数、ポリニャック予想と研究史を修正。出版済み246と2026年プレプリントの240を区別。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    }
+  }
+}

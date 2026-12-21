@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/how-touch-screens-work/index.ar.md": {
+      "source": "post/how-touch-screens-work/index.md",
+      "sourceHash": "c1f2eba1dd2fb5a91d17bda7473b5fea3e42dff6aca07957c753c68292c14cfb",
+      "translationHash": "190d5d1e4e3a232bdc3d0d6eacb42ec8e74204e90d84fecb8236c308e1a0cabd",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で抵抗膜、投影型静電容量、マルチタッチ、表示層を照合。ガラスを電荷が通るという誤解を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Microchip、Analog Devicesの資料で相互容量と電極を確認。インセルとオンセルを区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式の掲載なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。電極とコントローラーの信号図を13版で描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "部品メーカーの資料と表示技術の資料への参照を追加。"
+        }
+      },
+      "summary": "静電容量の変化、画素数と検出点の違い、ノイズ処理と表示層の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者と電子工学の専門家の確認は未実施。",
+        "13版の図をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/how-touch-screens-work/index.de.md": {
+      "source": "post/how-touch-screens-work/index.md",
+      "sourceHash": "c1f2eba1dd2fb5a91d17bda7473b5fea3e42dff6aca07957c753c68292c14cfb",
+      "translationHash": "644194cf14a58b06cbccf5a0cd8e2fc9d301b4e1e82d0bee75a7d0cbbfd52229",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で抵抗膜、投影型静電容量、マルチタッチ、表示層を照合。ガラスを電荷が通るという誤解を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Microchip、Analog Devicesの資料で相互容量と電極を確認。インセルとオンセルを区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式の掲載なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。電極とコントローラーの信号図を13版で描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "部品メーカーの資料と表示技術の資料への参照を追加。"
+        }
+      },
+      "summary": "静電容量の変化、画素数と検出点の違い、ノイズ処理と表示層の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者と電子工学の専門家の確認は未実施。",
+        "13版の図をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/how-touch-screens-work/index.en.md": {
+      "source": "post/how-touch-screens-work/index.md",
+      "sourceHash": "c1f2eba1dd2fb5a91d17bda7473b5fea3e42dff6aca07957c753c68292c14cfb",
+      "translationHash": "92f041060e3f69f44efab29f77eeb9643559a6b60d69833b3ec254157be523bd",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で抵抗膜、投影型静電容量、マルチタッチ、表示層を照合。ガラスを電荷が通るという誤解を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Microchip、Analog Devicesの資料で相互容量と電極を確認。インセルとオンセルを区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式の掲載なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。電極とコントローラーの信号図を13版で描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "部品メーカーの資料と表示技術の資料への参照を追加。"
+        }
+      },
+      "summary": "静電容量の変化、画素数と検出点の違い、ノイズ処理と表示層の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者と電子工学の専門家の確認は未実施。",
+        "13版の図をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/how-touch-screens-work/index.es.md": {
+      "source": "post/how-touch-screens-work/index.md",
+      "sourceHash": "c1f2eba1dd2fb5a91d17bda7473b5fea3e42dff6aca07957c753c68292c14cfb",
+      "translationHash": "a238b42fec5d3bcfa3b653d7948fa774c2e597d011eb288edf1ab9b69c4be2ee",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で抵抗膜、投影型静電容量、マルチタッチ、表示層を照合。ガラスを電荷が通るという誤解を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Microchip、Analog Devicesの資料で相互容量と電極を確認。インセルとオンセルを区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式の掲載なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。電極とコントローラーの信号図を13版で描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "部品メーカーの資料と表示技術の資料への参照を追加。"
+        }
+      },
+      "summary": "静電容量の変化、画素数と検出点の違い、ノイズ処理と表示層の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者と電子工学の専門家の確認は未実施。",
+        "13版の図をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/how-touch-screens-work/index.fr.md": {
+      "source": "post/how-touch-screens-work/index.md",
+      "sourceHash": "c1f2eba1dd2fb5a91d17bda7473b5fea3e42dff6aca07957c753c68292c14cfb",
+      "translationHash": "88ff1745f1f87fd2c287eb1d287c7bdae215c20c4cb87a4f8c61c153941fc342",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で抵抗膜、投影型静電容量、マルチタッチ、表示層を照合。ガラスを電荷が通るという誤解を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Microchip、Analog Devicesの資料で相互容量と電極を確認。インセルとオンセルを区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式の掲載なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。電極とコントローラーの信号図を13版で描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "部品メーカーの資料と表示技術の資料への参照を追加。"
+        }
+      },
+      "summary": "静電容量の変化、画素数と検出点の違い、ノイズ処理と表示層の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者と電子工学の専門家の確認は未実施。",
+        "13版の図をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/how-touch-screens-work/index.hi.md": {
+      "source": "post/how-touch-screens-work/index.md",
+      "sourceHash": "c1f2eba1dd2fb5a91d17bda7473b5fea3e42dff6aca07957c753c68292c14cfb",
+      "translationHash": "32fdc01194d83160dfe989a6ed756fc282b7cc0de3dcf4a44a465cb17bb08aca",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で抵抗膜、投影型静電容量、マルチタッチ、表示層を照合。ガラスを電荷が通るという誤解を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Microchip、Analog Devicesの資料で相互容量と電極を確認。インセルとオンセルを区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式の掲載なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。電極とコントローラーの信号図を13版で描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "部品メーカーの資料と表示技術の資料への参照を追加。"
+        }
+      },
+      "summary": "静電容量の変化、画素数と検出点の違い、ノイズ処理と表示層の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者と電子工学の専門家の確認は未実施。",
+        "13版の図をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/how-touch-screens-work/index.id.md": {
+      "source": "post/how-touch-screens-work/index.md",
+      "sourceHash": "c1f2eba1dd2fb5a91d17bda7473b5fea3e42dff6aca07957c753c68292c14cfb",
+      "translationHash": "3e8f51217d1d7889aa459f83e1662c5121fd1034c61d7cbd302e858fe465d51c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で抵抗膜、投影型静電容量、マルチタッチ、表示層を照合。ガラスを電荷が通るという誤解を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Microchip、Analog Devicesの資料で相互容量と電極を確認。インセルとオンセルを区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式の掲載なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。電極とコントローラーの信号図を13版で描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "部品メーカーの資料と表示技術の資料への参照を追加。"
+        }
+      },
+      "summary": "静電容量の変化、画素数と検出点の違い、ノイズ処理と表示層の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者と電子工学の専門家の確認は未実施。",
+        "13版の図をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/how-touch-screens-work/index.ko.md": {
+      "source": "post/how-touch-screens-work/index.md",
+      "sourceHash": "c1f2eba1dd2fb5a91d17bda7473b5fea3e42dff6aca07957c753c68292c14cfb",
+      "translationHash": "7b5a1766e43f8f192a6f2b9293572fd1bb01c2d90c4fabc11b0dfe74072aafc8",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で抵抗膜、投影型静電容量、マルチタッチ、表示層を照合。ガラスを電荷が通るという誤解を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Microchip、Analog Devicesの資料で相互容量と電極を確認。インセルとオンセルを区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式の掲載なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。電極とコントローラーの信号図を13版で描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "部品メーカーの資料と表示技術の資料への参照を追加。"
+        }
+      },
+      "summary": "静電容量の変化、画素数と検出点の違い、ノイズ処理と表示層の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者と電子工学の専門家の確認は未実施。",
+        "13版の図をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/how-touch-screens-work/index.pt.md": {
+      "source": "post/how-touch-screens-work/index.md",
+      "sourceHash": "c1f2eba1dd2fb5a91d17bda7473b5fea3e42dff6aca07957c753c68292c14cfb",
+      "translationHash": "b14db63efa3d34553ec117266e7b0ded79d757be95fe0f206225515e86b7d328",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で抵抗膜、投影型静電容量、マルチタッチ、表示層を照合。ガラスを電荷が通るという誤解を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Microchip、Analog Devicesの資料で相互容量と電極を確認。インセルとオンセルを区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式の掲載なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。電極とコントローラーの信号図を13版で描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "部品メーカーの資料と表示技術の資料への参照を追加。"
+        }
+      },
+      "summary": "静電容量の変化、画素数と検出点の違い、ノイズ処理と表示層の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者と電子工学の専門家の確認は未実施。",
+        "13版の図をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/how-touch-screens-work/index.ru.md": {
+      "source": "post/how-touch-screens-work/index.md",
+      "sourceHash": "c1f2eba1dd2fb5a91d17bda7473b5fea3e42dff6aca07957c753c68292c14cfb",
+      "translationHash": "9917213e540010b8de4c1d931d4624a88a88b3d1c86c818bd855a9163d836f25",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で抵抗膜、投影型静電容量、マルチタッチ、表示層を照合。ガラスを電荷が通るという誤解を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Microchip、Analog Devicesの資料で相互容量と電極を確認。インセルとオンセルを区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式の掲載なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。電極とコントローラーの信号図を13版で描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "部品メーカーの資料と表示技術の資料への参照を追加。"
+        }
+      },
+      "summary": "静電容量の変化、画素数と検出点の違い、ノイズ処理と表示層の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者と電子工学の専門家の確認は未実施。",
+        "13版の図をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/how-touch-screens-work/index.zh-cn.md": {
+      "source": "post/how-touch-screens-work/index.md",
+      "sourceHash": "c1f2eba1dd2fb5a91d17bda7473b5fea3e42dff6aca07957c753c68292c14cfb",
+      "translationHash": "2c3babdfeddcf7b781e6710aa5eb28b2206f04af4e989d4345cdcfd063f4eacd",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で抵抗膜、投影型静電容量、マルチタッチ、表示層を照合。ガラスを電荷が通るという誤解を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Microchip、Analog Devicesの資料で相互容量と電極を確認。インセルとオンセルを区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式の掲載なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。電極とコントローラーの信号図を13版で描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "部品メーカーの資料と表示技術の資料への参照を追加。"
+        }
+      },
+      "summary": "静電容量の変化、画素数と検出点の違い、ノイズ処理と表示層の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者と電子工学の専門家の確認は未実施。",
+        "13版の図をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/how-touch-screens-work/index.zh-tw.md": {
+      "source": "post/how-touch-screens-work/index.md",
+      "sourceHash": "c1f2eba1dd2fb5a91d17bda7473b5fea3e42dff6aca07957c753c68292c14cfb",
+      "translationHash": "82b3f20b513fbd2245d3c440dbb5d8b4ea353fa0a7a6b6bb5ee9b2cc9f3ff761",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳で抵抗膜、投影型静電容量、マルチタッチ、表示層を照合。ガラスを電荷が通るという誤解を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Microchip、Analog Devicesの資料で相互容量と電極を確認。インセルとオンセルを区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式の掲載なし。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードの掲載なし。電極とコントローラーの信号図を13版で描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "部品メーカーの資料と表示技術の資料への参照を追加。"
+        }
+      },
+      "summary": "静電容量の変化、画素数と検出点の違い、ノイズ処理と表示層の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ編集者と電子工学の専門家の確認は未実施。",
+        "13版の図をローカルで確認。公開後確認は未実施。"
+      ]
+    }
+  }
+}

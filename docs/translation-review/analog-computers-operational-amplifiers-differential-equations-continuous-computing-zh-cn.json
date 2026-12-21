@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/analog-computers-operational-amplifiers-differential-equations-continuous-computing/index.zh-cn.md": {
+      "source": "post/analog-computers-operational-amplifiers-differential-equations-continuous-computing/index.ja.md",
+      "sourceHash": "1efc7e026408df4db6d2b2d8825ae8807522f5504846e8c52bfd1534bc8f3451",
+      "translationHash": "1e20b9879b2264e18701abe078dc010b6d846d1d85c8beecaddc8c5c98278b3f",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "已将简体中文译文与日文原文逐章对照；补齐缺失章节、分节和交叉阵列图，并核对全部数学关系。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "对照了引言、机械计算史、运放电路、开尔文自举法、噪声与精度、阿波罗混合计算、现代AI/存内计算/光子学/神经形态计算及结论。原译文把现代计算压缩为第6章且缺少阿波罗章、结论与交叉阵列图；已补全并恢复8章、20个标题的结构。保留并核对了微分方程、Apollo子系统分工、噪声精度限制以及现代模拟计算三条路线。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "核对模拟/数字计算、运算放大器、虚地、积分器、开尔文反馈自举、幅值与时间缩放、约翰逊-奈奎斯特噪声、散粒噪声、漂移、有效位数（ENOB）、混合计算机、冯·诺依曼瓶颈、忆阻器交叉阵列、光子计算、神经形态计算和伊辛机等术语；姓名按中文常用译法表述，并保留英文技术名称便于检索。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "逐项核对机械积分关系、运放开环增益与虚地、反相加法器/积分器、阻尼振子方程及初始条件、最高阶导数、四分之一平方乘法恒等式、Johnson-Nyquist噪声、积分器偏置漂移、ENOB/SNR与精度成本、矩阵向量乘法、欧姆定律和交叉阵列KCL关系。源文13个显示公式，译文9个显示公式，其他已核对关系为行内公式；未发现缺失的原文方程或系数。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "比较三张Mermaid图的结构；机械计算图、反馈积分器图与交叉阵列图现均对应原文，节点/边结构分别为18行(8节点/6边)、8行(1节点/7边)、8行(4节点/3边)。新增原文中缺失的交叉阵列图。无可执行代码。"
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "日文原文与简体中文译文均无Markdown超链接或文献引用。"
+        }
+      },
+      "limitations": [
+        "本次为Codex AI校阅，未经中文母语人工校对或模拟计算领域专家审定。",
+        "无引用的历史和科学陈述依据原文进行翻译对照，未逐条独立查证。",
+        "Hugo生产构建成功；多语言校验通过，覆盖282页并确认hreflang唯一互惠、侧栏URL一致。未发布到公网，尚未进行线上确认；本文章仍有八个其他语言待校阅，网站其余文章也未完成。"
+      ]
+    }
+  }
+}

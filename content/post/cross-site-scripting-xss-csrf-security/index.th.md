@@ -72,7 +72,7 @@ DOM-based XSS เกิดเมื่อ JavaScript ฝั่งไคลเอ
 
 #### 2. ใช้ CSP (Content Security Policy)
 
-CSP เป็นกลไกป้องกัน XSS ที่มีประสิทธิภาพ โดยกำหนดผ่าน HTTP header ว่าเบราว์เซอร์ได้รับอนุญาตให้โหลดและเรียกใช้ทรัพยากรจากแหล่งใดได้บ้าง
+CSP จำกัดสคริปต์และทรัพยากรอื่นที่เบราว์เซอร์สามารถโหลดหรือเรียกใช้ได้ จึงเป็นชั้นการป้องกันเพิ่มเติมที่ช่วยจำกัดผลกระทบจาก XSS
 
 ```http
 Content-Security-Policy: default-src 'self'; script-src 'self' https://trusted.cdn.com;

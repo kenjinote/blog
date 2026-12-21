@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/ヒルベルトの無限ホテルのパラドックス/index.ar.md": {
+      "source": "post/ヒルベルトの無限ホテルのパラドックス/index.md",
+      "sourceHash": "746341a07b5285be5588268943e25b82f774155e7ad0da4b071b19641d9b2574",
+      "translationHash": "4bd52766072ff277e531c1fb28e8c0b155ba7684f79e20b43230dbfd9f7ed510",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で一人、可算無限の客、可算無限台のバスの割り当てを照合。移動時間に関する説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "可算無限と実数の非可算性を区別し、和と積の範囲を明確化。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "n+1、2n、2n−1、素数の正整数乗の割り当てを確認。有限範囲で重複がないことも検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。2図のグループ識別子を修正し、13版で重複IDと描画エラーがないことを確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IASの無限ホテル解説を各版に追加。"
+        }
+      },
+      "summary": "可算無限の割り当てと和・積の条件を明記し、図の重複IDを修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/ヒルベルトの無限ホテルのパラドックス/index.de.md": {
+      "source": "post/ヒルベルトの無限ホテルのパラドックス/index.md",
+      "sourceHash": "746341a07b5285be5588268943e25b82f774155e7ad0da4b071b19641d9b2574",
+      "translationHash": "e7714dbf98e92b07592dc786edb4c4afa76d62b5c12f763114176f21f33a2899",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で一人、可算無限の客、可算無限台のバスの割り当てを照合。移動時間に関する説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "可算無限と実数の非可算性を区別し、和と積の範囲を明確化。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "n+1、2n、2n−1、素数の正整数乗の割り当てを確認。有限範囲で重複がないことも検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。2図のグループ識別子を修正し、13版で重複IDと描画エラーがないことを確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IASの無限ホテル解説を各版に追加。"
+        }
+      },
+      "summary": "可算無限の割り当てと和・積の条件を明記し、図の重複IDを修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/ヒルベルトの無限ホテルのパラドックス/index.en.md": {
+      "source": "post/ヒルベルトの無限ホテルのパラドックス/index.md",
+      "sourceHash": "746341a07b5285be5588268943e25b82f774155e7ad0da4b071b19641d9b2574",
+      "translationHash": "5c50ca7121769fe21b534795b848983d91f0110accc19c12971fe605ad81d208",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で一人、可算無限の客、可算無限台のバスの割り当てを照合。移動時間に関する説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "可算無限と実数の非可算性を区別し、和と積の範囲を明確化。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "n+1、2n、2n−1、素数の正整数乗の割り当てを確認。有限範囲で重複がないことも検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。2図のグループ識別子を修正し、13版で重複IDと描画エラーがないことを確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IASの無限ホテル解説を各版に追加。"
+        }
+      },
+      "summary": "可算無限の割り当てと和・積の条件を明記し、図の重複IDを修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/ヒルベルトの無限ホテルのパラドックス/index.es.md": {
+      "source": "post/ヒルベルトの無限ホテルのパラドックス/index.md",
+      "sourceHash": "746341a07b5285be5588268943e25b82f774155e7ad0da4b071b19641d9b2574",
+      "translationHash": "51b3137f61d91b7f38ab1cc68a5aabed9a3a2340d30ac05b43ec77c6b4b0f167",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で一人、可算無限の客、可算無限台のバスの割り当てを照合。移動時間に関する説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "可算無限と実数の非可算性を区別し、和と積の範囲を明確化。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "n+1、2n、2n−1、素数の正整数乗の割り当てを確認。有限範囲で重複がないことも検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。2図のグループ識別子を修正し、13版で重複IDと描画エラーがないことを確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IASの無限ホテル解説を各版に追加。"
+        }
+      },
+      "summary": "可算無限の割り当てと和・積の条件を明記し、図の重複IDを修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/ヒルベルトの無限ホテルのパラドックス/index.fr.md": {
+      "source": "post/ヒルベルトの無限ホテルのパラドックス/index.md",
+      "sourceHash": "746341a07b5285be5588268943e25b82f774155e7ad0da4b071b19641d9b2574",
+      "translationHash": "4db3b70d3ac9b05332f72d59036b3e329c7cf480e5999417bb812b3ec0b9b7a6",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で一人、可算無限の客、可算無限台のバスの割り当てを照合。移動時間に関する説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "可算無限と実数の非可算性を区別し、和と積の範囲を明確化。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "n+1、2n、2n−1、素数の正整数乗の割り当てを確認。有限範囲で重複がないことも検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。2図のグループ識別子を修正し、13版で重複IDと描画エラーがないことを確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IASの無限ホテル解説を各版に追加。"
+        }
+      },
+      "summary": "可算無限の割り当てと和・積の条件を明記し、図の重複IDを修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/ヒルベルトの無限ホテルのパラドックス/index.hi.md": {
+      "source": "post/ヒルベルトの無限ホテルのパラドックス/index.md",
+      "sourceHash": "746341a07b5285be5588268943e25b82f774155e7ad0da4b071b19641d9b2574",
+      "translationHash": "3aeae205c84fabe1f33f6ad9fdde9ad44d7fb02de37ac265d63ba7d4adfe1301",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で一人、可算無限の客、可算無限台のバスの割り当てを照合。移動時間に関する説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "可算無限と実数の非可算性を区別し、和と積の範囲を明確化。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "n+1、2n、2n−1、素数の正整数乗の割り当てを確認。有限範囲で重複がないことも検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。2図のグループ識別子を修正し、13版で重複IDと描画エラーがないことを確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IASの無限ホテル解説を各版に追加。"
+        }
+      },
+      "summary": "可算無限の割り当てと和・積の条件を明記し、図の重複IDを修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/ヒルベルトの無限ホテルのパラドックス/index.id.md": {
+      "source": "post/ヒルベルトの無限ホテルのパラドックス/index.md",
+      "sourceHash": "746341a07b5285be5588268943e25b82f774155e7ad0da4b071b19641d9b2574",
+      "translationHash": "6b680ce370482d8c89e62796f3d2c97c54a2aab5b8a6a5771ab28f67bc71434c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で一人、可算無限の客、可算無限台のバスの割り当てを照合。移動時間に関する説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "可算無限と実数の非可算性を区別し、和と積の範囲を明確化。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "n+1、2n、2n−1、素数の正整数乗の割り当てを確認。有限範囲で重複がないことも検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。2図のグループ識別子を修正し、13版で重複IDと描画エラーがないことを確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IASの無限ホテル解説を各版に追加。"
+        }
+      },
+      "summary": "可算無限の割り当てと和・積の条件を明記し、図の重複IDを修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/ヒルベルトの無限ホテルのパラドックス/index.ko.md": {
+      "source": "post/ヒルベルトの無限ホテルのパラドックス/index.md",
+      "sourceHash": "746341a07b5285be5588268943e25b82f774155e7ad0da4b071b19641d9b2574",
+      "translationHash": "e8630b220318af2933f7f4e14c699196924f731bb51e53697bff435ca32afcbc",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で一人、可算無限の客、可算無限台のバスの割り当てを照合。移動時間に関する説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "可算無限と実数の非可算性を区別し、和と積の範囲を明確化。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "n+1、2n、2n−1、素数の正整数乗の割り当てを確認。有限範囲で重複がないことも検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。2図のグループ識別子を修正し、13版で重複IDと描画エラーがないことを確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IASの無限ホテル解説を各版に追加。"
+        }
+      },
+      "summary": "可算無限の割り当てと和・積の条件を明記し、図の重複IDを修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/ヒルベルトの無限ホテルのパラドックス/index.pt.md": {
+      "source": "post/ヒルベルトの無限ホテルのパラドックス/index.md",
+      "sourceHash": "746341a07b5285be5588268943e25b82f774155e7ad0da4b071b19641d9b2574",
+      "translationHash": "c91d95a4329db265fc35d86923955c18258140eb3e7480034d49723c3732d102",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で一人、可算無限の客、可算無限台のバスの割り当てを照合。移動時間に関する説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "可算無限と実数の非可算性を区別し、和と積の範囲を明確化。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "n+1、2n、2n−1、素数の正整数乗の割り当てを確認。有限範囲で重複がないことも検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。2図のグループ識別子を修正し、13版で重複IDと描画エラーがないことを確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IASの無限ホテル解説を各版に追加。"
+        }
+      },
+      "summary": "可算無限の割り当てと和・積の条件を明記し、図の重複IDを修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/ヒルベルトの無限ホテルのパラドックス/index.ru.md": {
+      "source": "post/ヒルベルトの無限ホテルのパラドックス/index.md",
+      "sourceHash": "746341a07b5285be5588268943e25b82f774155e7ad0da4b071b19641d9b2574",
+      "translationHash": "bd04729ed08f01ebc3f4fffad7cb4b1e865a28aea30e8b40edc037c0e9f62e9c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で一人、可算無限の客、可算無限台のバスの割り当てを照合。移動時間に関する説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "可算無限と実数の非可算性を区別し、和と積の範囲を明確化。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "n+1、2n、2n−1、素数の正整数乗の割り当てを確認。有限範囲で重複がないことも検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。2図のグループ識別子を修正し、13版で重複IDと描画エラーがないことを確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IASの無限ホテル解説を各版に追加。"
+        }
+      },
+      "summary": "可算無限の割り当てと和・積の条件を明記し、図の重複IDを修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/ヒルベルトの無限ホテルのパラドックス/index.zh-cn.md": {
+      "source": "post/ヒルベルトの無限ホテルのパラドックス/index.md",
+      "sourceHash": "746341a07b5285be5588268943e25b82f774155e7ad0da4b071b19641d9b2574",
+      "translationHash": "f73d27485fa6f745d95190ea6b31a1a9ebcfd2eb7a98d019dab39c5661800fdf",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で一人、可算無限の客、可算無限台のバスの割り当てを照合。移動時間に関する説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "可算無限と実数の非可算性を区別し、和と積の範囲を明確化。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "n+1、2n、2n−1、素数の正整数乗の割り当てを確認。有限範囲で重複がないことも検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。2図のグループ識別子を修正し、13版で重複IDと描画エラーがないことを確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IASの無限ホテル解説を各版に追加。"
+        }
+      },
+      "summary": "可算無限の割り当てと和・積の条件を明記し、図の重複IDを修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/ヒルベルトの無限ホテルのパラドックス/index.zh-tw.md": {
+      "source": "post/ヒルベルトの無限ホテルのパラドックス/index.md",
+      "sourceHash": "746341a07b5285be5588268943e25b82f774155e7ad0da4b071b19641d9b2574",
+      "translationHash": "8b73fd312810ed7502f3486887ee47215376a10bd8e4fef443e1921132e7d659",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版で一人、可算無限の客、可算無限台のバスの割り当てを照合。移動時間に関する説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "可算無限と実数の非可算性を区別し、和と積の範囲を明確化。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "n+1、2n、2n−1、素数の正整数乗の割り当てを確認。有限範囲で重複がないことも検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。2図のグループ識別子を修正し、13版で重複IDと描画エラーがないことを確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "IASの無限ホテル解説を各版に追加。"
+        }
+      },
+      "summary": "可算無限の割り当てと和・積の条件を明記し、図の重複IDを修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    }
+  }
+}

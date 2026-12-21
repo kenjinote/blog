@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/jet-engine-turbofan-mechanism/index.ar.md": {
+      "source": "post/jet-engine-turbofan-mechanism/index.md",
+      "sourceHash": "8aefddddf314963ee32874a4554b2e66eb154e0be6bb8042e0ff969186ec98f7",
+      "translationHash": "9379f598672b0303e0784839e7eb782f280322fb600b25236880c7c5bdceeae8",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で民間航空のブレイトンサイクル、コア流とバイパス流、推進効率、高温材料、持続可能な燃料を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ターボファン、ターボジェット、圧力比、バイパス比、クリープ、単結晶材料、SAFの用語を資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "バイパス比を質量流量の比として確認。10対1で全体の10/11、約91%がバイパス流となることを数値確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。理想サイクル図と式を13版でローカル描画確認。実機の性能測定は行っていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NASAの熱力学資料、FAAの民間航空資料、米エネルギー省のSAF資料をHTTP 200で確認。"
+        }
+      },
+      "summary": "バイパス比と流量割合を区別し、効率・騒音・材料温度・燃料の環境効果に条件を明記。理想サイクルと実機の差を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。航空工学専門家と母語話者による独立校閲は未実施。",
+        "実機測定や個別機種の性能評価は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/jet-engine-turbofan-mechanism/index.de.md": {
+      "source": "post/jet-engine-turbofan-mechanism/index.md",
+      "sourceHash": "8aefddddf314963ee32874a4554b2e66eb154e0be6bb8042e0ff969186ec98f7",
+      "translationHash": "1637fc5556f018dde17f73e92c2d0d8c01270eeb05bb5a40b50c2f9f49c00bf8",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で民間航空のブレイトンサイクル、コア流とバイパス流、推進効率、高温材料、持続可能な燃料を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ターボファン、ターボジェット、圧力比、バイパス比、クリープ、単結晶材料、SAFの用語を資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "バイパス比を質量流量の比として確認。10対1で全体の10/11、約91%がバイパス流となることを数値確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。理想サイクル図と式を13版でローカル描画確認。実機の性能測定は行っていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NASAの熱力学資料、FAAの民間航空資料、米エネルギー省のSAF資料をHTTP 200で確認。"
+        }
+      },
+      "summary": "バイパス比と流量割合を区別し、効率・騒音・材料温度・燃料の環境効果に条件を明記。理想サイクルと実機の差を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。航空工学専門家と母語話者による独立校閲は未実施。",
+        "実機測定や個別機種の性能評価は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/jet-engine-turbofan-mechanism/index.en.md": {
+      "source": "post/jet-engine-turbofan-mechanism/index.md",
+      "sourceHash": "8aefddddf314963ee32874a4554b2e66eb154e0be6bb8042e0ff969186ec98f7",
+      "translationHash": "195d5e6e1b7cdf353ff3eef87572f7c26c4d50969ca7bd11cc0858c4a3f236d2",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で民間航空のブレイトンサイクル、コア流とバイパス流、推進効率、高温材料、持続可能な燃料を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ターボファン、ターボジェット、圧力比、バイパス比、クリープ、単結晶材料、SAFの用語を資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "バイパス比を質量流量の比として確認。10対1で全体の10/11、約91%がバイパス流となることを数値確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。理想サイクル図と式を13版でローカル描画確認。実機の性能測定は行っていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NASAの熱力学資料、FAAの民間航空資料、米エネルギー省のSAF資料をHTTP 200で確認。"
+        }
+      },
+      "summary": "バイパス比と流量割合を区別し、効率・騒音・材料温度・燃料の環境効果に条件を明記。理想サイクルと実機の差を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。航空工学専門家と母語話者による独立校閲は未実施。",
+        "実機測定や個別機種の性能評価は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/jet-engine-turbofan-mechanism/index.es.md": {
+      "source": "post/jet-engine-turbofan-mechanism/index.md",
+      "sourceHash": "8aefddddf314963ee32874a4554b2e66eb154e0be6bb8042e0ff969186ec98f7",
+      "translationHash": "cc24ba047945ab23faa627dbbdc8b2d1a05c8671e022cd52a9f909f7909f2c94",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で民間航空のブレイトンサイクル、コア流とバイパス流、推進効率、高温材料、持続可能な燃料を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ターボファン、ターボジェット、圧力比、バイパス比、クリープ、単結晶材料、SAFの用語を資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "バイパス比を質量流量の比として確認。10対1で全体の10/11、約91%がバイパス流となることを数値確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。理想サイクル図と式を13版でローカル描画確認。実機の性能測定は行っていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NASAの熱力学資料、FAAの民間航空資料、米エネルギー省のSAF資料をHTTP 200で確認。"
+        }
+      },
+      "summary": "バイパス比と流量割合を区別し、効率・騒音・材料温度・燃料の環境効果に条件を明記。理想サイクルと実機の差を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。航空工学専門家と母語話者による独立校閲は未実施。",
+        "実機測定や個別機種の性能評価は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/jet-engine-turbofan-mechanism/index.fr.md": {
+      "source": "post/jet-engine-turbofan-mechanism/index.md",
+      "sourceHash": "8aefddddf314963ee32874a4554b2e66eb154e0be6bb8042e0ff969186ec98f7",
+      "translationHash": "c99e6b1bb657e4e96bf3cb19c1113191a81be8db607f3f5a3172b7952fd1ef53",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で民間航空のブレイトンサイクル、コア流とバイパス流、推進効率、高温材料、持続可能な燃料を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ターボファン、ターボジェット、圧力比、バイパス比、クリープ、単結晶材料、SAFの用語を資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "バイパス比を質量流量の比として確認。10対1で全体の10/11、約91%がバイパス流となることを数値確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。理想サイクル図と式を13版でローカル描画確認。実機の性能測定は行っていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NASAの熱力学資料、FAAの民間航空資料、米エネルギー省のSAF資料をHTTP 200で確認。"
+        }
+      },
+      "summary": "バイパス比と流量割合を区別し、効率・騒音・材料温度・燃料の環境効果に条件を明記。理想サイクルと実機の差を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。航空工学専門家と母語話者による独立校閲は未実施。",
+        "実機測定や個別機種の性能評価は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/jet-engine-turbofan-mechanism/index.hi.md": {
+      "source": "post/jet-engine-turbofan-mechanism/index.md",
+      "sourceHash": "8aefddddf314963ee32874a4554b2e66eb154e0be6bb8042e0ff969186ec98f7",
+      "translationHash": "28da4f7a9fe0c298ee5937c16dab94b7dd86b483b3ce9f6e43a5d1d65459fbb2",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で民間航空のブレイトンサイクル、コア流とバイパス流、推進効率、高温材料、持続可能な燃料を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ターボファン、ターボジェット、圧力比、バイパス比、クリープ、単結晶材料、SAFの用語を資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "バイパス比を質量流量の比として確認。10対1で全体の10/11、約91%がバイパス流となることを数値確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。理想サイクル図と式を13版でローカル描画確認。実機の性能測定は行っていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NASAの熱力学資料、FAAの民間航空資料、米エネルギー省のSAF資料をHTTP 200で確認。"
+        }
+      },
+      "summary": "バイパス比と流量割合を区別し、効率・騒音・材料温度・燃料の環境効果に条件を明記。理想サイクルと実機の差を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。航空工学専門家と母語話者による独立校閲は未実施。",
+        "実機測定や個別機種の性能評価は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/jet-engine-turbofan-mechanism/index.id.md": {
+      "source": "post/jet-engine-turbofan-mechanism/index.md",
+      "sourceHash": "8aefddddf314963ee32874a4554b2e66eb154e0be6bb8042e0ff969186ec98f7",
+      "translationHash": "6d5f6ab37bb5ce118a3723d012f1dedf43baa1505d59e52d8360612ce99aab71",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で民間航空のブレイトンサイクル、コア流とバイパス流、推進効率、高温材料、持続可能な燃料を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ターボファン、ターボジェット、圧力比、バイパス比、クリープ、単結晶材料、SAFの用語を資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "バイパス比を質量流量の比として確認。10対1で全体の10/11、約91%がバイパス流となることを数値確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。理想サイクル図と式を13版でローカル描画確認。実機の性能測定は行っていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NASAの熱力学資料、FAAの民間航空資料、米エネルギー省のSAF資料をHTTP 200で確認。"
+        }
+      },
+      "summary": "バイパス比と流量割合を区別し、効率・騒音・材料温度・燃料の環境効果に条件を明記。理想サイクルと実機の差を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。航空工学専門家と母語話者による独立校閲は未実施。",
+        "実機測定や個別機種の性能評価は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/jet-engine-turbofan-mechanism/index.ko.md": {
+      "source": "post/jet-engine-turbofan-mechanism/index.md",
+      "sourceHash": "8aefddddf314963ee32874a4554b2e66eb154e0be6bb8042e0ff969186ec98f7",
+      "translationHash": "3bff1c74380619eec06a64dc9143481c14d0c459b277f1e1f419a8d73ae72c16",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で民間航空のブレイトンサイクル、コア流とバイパス流、推進効率、高温材料、持続可能な燃料を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ターボファン、ターボジェット、圧力比、バイパス比、クリープ、単結晶材料、SAFの用語を資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "バイパス比を質量流量の比として確認。10対1で全体の10/11、約91%がバイパス流となることを数値確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。理想サイクル図と式を13版でローカル描画確認。実機の性能測定は行っていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NASAの熱力学資料、FAAの民間航空資料、米エネルギー省のSAF資料をHTTP 200で確認。"
+        }
+      },
+      "summary": "バイパス比と流量割合を区別し、効率・騒音・材料温度・燃料の環境効果に条件を明記。理想サイクルと実機の差を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。航空工学専門家と母語話者による独立校閲は未実施。",
+        "実機測定や個別機種の性能評価は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/jet-engine-turbofan-mechanism/index.pt.md": {
+      "source": "post/jet-engine-turbofan-mechanism/index.md",
+      "sourceHash": "8aefddddf314963ee32874a4554b2e66eb154e0be6bb8042e0ff969186ec98f7",
+      "translationHash": "db52c57131eb0a81f0dc9a3aa5c6442358f0d0233308f6330cb69c407d380f0d",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で民間航空のブレイトンサイクル、コア流とバイパス流、推進効率、高温材料、持続可能な燃料を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ターボファン、ターボジェット、圧力比、バイパス比、クリープ、単結晶材料、SAFの用語を資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "バイパス比を質量流量の比として確認。10対1で全体の10/11、約91%がバイパス流となることを数値確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。理想サイクル図と式を13版でローカル描画確認。実機の性能測定は行っていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NASAの熱力学資料、FAAの民間航空資料、米エネルギー省のSAF資料をHTTP 200で確認。"
+        }
+      },
+      "summary": "バイパス比と流量割合を区別し、効率・騒音・材料温度・燃料の環境効果に条件を明記。理想サイクルと実機の差を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。航空工学専門家と母語話者による独立校閲は未実施。",
+        "実機測定や個別機種の性能評価は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/jet-engine-turbofan-mechanism/index.ru.md": {
+      "source": "post/jet-engine-turbofan-mechanism/index.md",
+      "sourceHash": "8aefddddf314963ee32874a4554b2e66eb154e0be6bb8042e0ff969186ec98f7",
+      "translationHash": "f33d5bf44dbef5c7061ae8d58b8ab3b03eaf18d14af8bed5a524835401c8a158",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で民間航空のブレイトンサイクル、コア流とバイパス流、推進効率、高温材料、持続可能な燃料を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ターボファン、ターボジェット、圧力比、バイパス比、クリープ、単結晶材料、SAFの用語を資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "バイパス比を質量流量の比として確認。10対1で全体の10/11、約91%がバイパス流となることを数値確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。理想サイクル図と式を13版でローカル描画確認。実機の性能測定は行っていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NASAの熱力学資料、FAAの民間航空資料、米エネルギー省のSAF資料をHTTP 200で確認。"
+        }
+      },
+      "summary": "バイパス比と流量割合を区別し、効率・騒音・材料温度・燃料の環境効果に条件を明記。理想サイクルと実機の差を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。航空工学専門家と母語話者による独立校閲は未実施。",
+        "実機測定や個別機種の性能評価は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/jet-engine-turbofan-mechanism/index.zh-cn.md": {
+      "source": "post/jet-engine-turbofan-mechanism/index.md",
+      "sourceHash": "8aefddddf314963ee32874a4554b2e66eb154e0be6bb8042e0ff969186ec98f7",
+      "translationHash": "a8e04b884287cf28f3d8dcca2efd4ae5e50679d0a07bb58f09b05f52d154218f",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で民間航空のブレイトンサイクル、コア流とバイパス流、推進効率、高温材料、持続可能な燃料を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ターボファン、ターボジェット、圧力比、バイパス比、クリープ、単結晶材料、SAFの用語を資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "バイパス比を質量流量の比として確認。10対1で全体の10/11、約91%がバイパス流となることを数値確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。理想サイクル図と式を13版でローカル描画確認。実機の性能測定は行っていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NASAの熱力学資料、FAAの民間航空資料、米エネルギー省のSAF資料をHTTP 200で確認。"
+        }
+      },
+      "summary": "バイパス比と流量割合を区別し、効率・騒音・材料温度・燃料の環境効果に条件を明記。理想サイクルと実機の差を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。航空工学専門家と母語話者による独立校閲は未実施。",
+        "実機測定や個別機種の性能評価は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/jet-engine-turbofan-mechanism/index.zh-tw.md": {
+      "source": "post/jet-engine-turbofan-mechanism/index.md",
+      "sourceHash": "8aefddddf314963ee32874a4554b2e66eb154e0be6bb8042e0ff969186ec98f7",
+      "translationHash": "475615d00b9ca84745d48c69f49ce86d977cf71365df9210d93e0b174fe174b9",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で民間航空のブレイトンサイクル、コア流とバイパス流、推進効率、高温材料、持続可能な燃料を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ターボファン、ターボジェット、圧力比、バイパス比、クリープ、単結晶材料、SAFの用語を資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "バイパス比を質量流量の比として確認。10対1で全体の10/11、約91%がバイパス流となることを数値確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。理想サイクル図と式を13版でローカル描画確認。実機の性能測定は行っていない。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "NASAの熱力学資料、FAAの民間航空資料、米エネルギー省のSAF資料をHTTP 200で確認。"
+        }
+      },
+      "summary": "バイパス比と流量割合を区別し、効率・騒音・材料温度・燃料の環境効果に条件を明記。理想サイクルと実機の差を整理。",
+      "limitations": [
+        "Codex (AI) による校閲。航空工学専門家と母語話者による独立校閲は未実施。",
+        "実機測定や個別機種の性能評価は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    }
+  }
+}

@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/covid19-mrna-vaccine-science-mechanisms-future/index.ar.md": {
+      "source": "post/covid19-mrna-vaccine-science-mechanisms-future/index.md",
+      "sourceHash": "66a9e2e1a2d5f3d76cbd1455f2a5f61070b32b641033a693faac9c9743b75670",
+      "translationHash": "1cf39241cef21e8bf240031b45ae257692486d32bbea355a4c33c6e5a44553eb",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all nine chapters with the Japanese source. Corrected unsupported claims about genome alteration, RNA persistence, immune mechanisms, trial efficacy, myocarditis outcomes, comparative safety, and investigational therapies."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked mRNA, LNP, TLR, 2P, MHC, RRR/ARR, myocarditis/pericarditis, trial stages, product names, and date/number references throughout."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Matched I_p=0.0088, I_v=0.0004, RRR≈95%, ARR≈0.0084 (0.84 percentage points), and the formulas to the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code. Reviewed all three Mermaid diagrams; six code fences and three diagrams match the Japanese source."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The 18 external URLs exactly match the Japanese source. Checked key FDA 2026–2027, Merck Phase III, and prefusion-design sources; no relative links; eyecatch asset exists."
+        }
+      },
+      "summary": "AI校閲でアラビア語訳と日本語原文の全章を照合。序論、2P、mRNA設計図、LNP・免疫図、臨床数値、安全性、研究年表を整え、用語・数式・18件のURLを確認。",
+      "limitations": [
+        "AI校閲であり、アラビア語母語話者・専門家による独立校閲は未実施。",
+        {
+          "ar": "医療情報の独立した査読ではない。臨床推奨は各地域の最新の公的案内で確認する必要がある。",
+          "en": "This is not an independent medical peer review; consult current local public-health guidance for clinical recommendations.",
+          "zh-cn": "这不是独立医学同行评审；临床建议应参考当地最新官方指引。"
+        },
+        "記録はこの言語版と記載された日本語原文版のみが対象。他言語は未確認。"
+      ]
+    },
+    "post/covid19-mrna-vaccine-science-mechanisms-future/index.en.md": {
+      "source": "post/covid19-mrna-vaccine-science-mechanisms-future/index.md",
+      "sourceHash": "66a9e2e1a2d5f3d76cbd1455f2a5f61070b32b641033a693faac9c9743b75670",
+      "translationHash": "5928451b2a23b417cb57577641e0a8854b35798837089bd8d6abedc2796b2e24",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all nine chapters with the Japanese source. Corrected unsupported claims about genome alteration, RNA persistence, immune mechanisms, trial efficacy, myocarditis outcomes, comparative safety, and investigational therapies."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked mRNA, LNP, TLR, 2P, MHC, RRR/ARR, myocarditis/pericarditis, trial stages, product names, and date/number references throughout."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Matched I_p=0.0088, I_v=0.0004, RRR≈95%, ARR≈0.0084 (0.84 percentage points), and the formulas to the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code. Reviewed all three Mermaid diagrams; six code fences and three diagrams match the Japanese source."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The 18 external URLs exactly match the Japanese source. Checked key FDA 2026–2027, Merck Phase III, and prefusion-design sources; no relative links; eyecatch asset exists."
+        }
+      },
+      "summary": "AI review compared all nine chapters with the Japanese source. Rewrote the article to remove unsupported claims, align structure and evidence, update clinical and research status, and match all 18 reference URLs.",
+      "limitations": [
+        "This is an AI review; no independent review by a native English speaker or subject-matter editor has occurred.",
+        {
+          "ar": "医療情報の独立した査読ではない。臨床推奨は各地域の最新の公的案内で確認する必要がある。",
+          "en": "This is not an independent medical peer review; consult current local public-health guidance for clinical recommendations.",
+          "zh-cn": "这不是独立医学同行评审；临床建议应参考当地最新官方指引。"
+        },
+        "This record covers only this locale and the identified Japanese source revision; other locales remain unreviewed."
+      ]
+    },
+    "post/covid19-mrna-vaccine-science-mechanisms-future/index.zh-cn.md": {
+      "source": "post/covid19-mrna-vaccine-science-mechanisms-future/index.md",
+      "sourceHash": "66a9e2e1a2d5f3d76cbd1455f2a5f61070b32b641033a693faac9c9743b75670",
+      "translationHash": "119f53aa78043ef178b9e646e066f5ced0c6e2665b992eae16ab10397a32f934",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all nine chapters with the Japanese source. Corrected unsupported claims about genome alteration, RNA persistence, immune mechanisms, trial efficacy, myocarditis outcomes, comparative safety, and investigational therapies."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked mRNA, LNP, TLR, 2P, MHC, RRR/ARR, myocarditis/pericarditis, trial stages, product names, and date/number references throughout."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Matched I_p=0.0088, I_v=0.0004, RRR≈95%, ARR≈0.0084 (0.84 percentage points), and the formulas to the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code. Reviewed all three Mermaid diagrams; six code fences and three diagrams match the Japanese source."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The 18 external URLs exactly match the Japanese source. Checked key FDA 2026–2027, Merck Phase III, and prefusion-design sources; no relative links; eyecatch asset exists."
+        }
+      },
+      "summary": "AI校阅将简体中文版九章与日文原文逐章对照，修正基因组、RNA持续时间、免疫机制、临床有效性、心肌炎结局、安全性比较及研究阶段等断言，并核对术语、公式、图示和18个参考链接。",
+      "limitations": [
+        "本记录为AI校阅，尚无中文母语者或领域专家进行独立审校。",
+        {
+          "ar": "医療情報の独立した査読ではない。臨床推奨は各地域の最新の公的案内で確認する必要がある。",
+          "en": "This is not an independent medical peer review; consult current local public-health guidance for clinical recommendations.",
+          "zh-cn": "这不是独立医学同行评审；临床建议应参考当地最新官方指引。"
+        },
+        "本记录仅涵盖此语言版本和所列日文原文版本；其他语言尚未校阅。"
+      ]
+    },
+    "post/covid19-mrna-vaccine-science-mechanisms-future/index.es.md": {
+      "source": "post/covid19-mrna-vaccine-science-mechanisms-future/index.md",
+      "sourceHash": "66a9e2e1a2d5f3d76cbd1455f2a5f61070b32b641033a693faac9c9743b75670",
+      "translationHash": "634e3cd886a6a85da86e0d3dec094e3754f309de003ee70967ba473878b421f9",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Se compararon los nueve capítulos con el original japonés. Se corrigieron afirmaciones no justificadas sobre genoma, persistencia del ARN, mecanismos inmunitarios, eficacia clínica, evolución de miocarditis, comparaciones de seguridad y terapias en investigación."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Se comprobaron ARNm, LNP, TLR, 2P, MHC, RRR/ARR, miocarditis/pericarditis, fases clínicas, nombres de productos y referencias numéricas en todo el texto."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Se verificaron I_p=0.0088, I_v=0.0004, RRR≈95%, ARR≈0.0084 (0,84 puntos porcentuales) y las fórmulas frente al original."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No hay código ejecutable. Se revisaron los tres diagramas Mermaid; coinciden seis fences y tres diagramas con el original."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Los 18 URL externos coinciden exactamente con el original. Se comprobaron las fuentes FDA 2026–2027, Merck fase III y diseño de prefusión; no hay enlaces relativos y existe la imagen de portada."
+        }
+      },
+      "summary": "Revisión mediante IA de los nueve capítulos en español frente al original japonés. Se ajustaron estructura, afirmaciones clínicas y etapa de investigación, y se verificaron términos, fórmulas, diagramas y los 18 enlaces de referencia.",
+      "limitations": [
+        "Revisión mediante IA; no hubo revisión independiente por una persona hispanohablante nativa ni por un especialista.",
+        "No constituye una revisión médica independiente; las recomendaciones clínicas deben consultarse en fuentes oficiales locales vigentes.",
+        "Este registro cubre solo la versión española y la versión japonesa identificada; los demás idiomas siguen sin revisar."
+      ]
+    },
+    "post/covid19-mrna-vaccine-science-mechanisms-future/index.ko.md": {
+      "source": "post/covid19-mrna-vaccine-science-mechanisms-future/index.md",
+      "sourceHash": "66a9e2e1a2d5f3d76cbd1455f2a5f61070b32b641033a693faac9c9743b75670",
+      "translationHash": "f44dd4d23f3085e99b193649687d507fa189eeba3dbb2cbbf6176f672164da72",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "일본어 원문과 9개 장을 대조하고 유전체, RNA 지속, 면역 기전, 임상 효과, 심근염 경과, 안전성 비교, 연구 단계의 과도한 단정을 수정했습니다."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "mRNA, LNP, TLR, 2P, MHC, RRR/ARR, 심근염·심낭염, 임상 단계, 제품명과 수치 표기를 전편에서 대조했습니다."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "I_p=0.0088, I_v=0.0004, RRR≈95%, ARR≈0.0084(0.84퍼센트포인트)와 각 공식을 원문과 대조했습니다."
+        },
+        "code": {
+          "status": "checked",
+          "note": "실행 코드는 없으며 Mermaid 그림 3개를 검토했습니다. 코드 펜스 6개와 그림 3개가 원문과 일치합니다."
+        },
+        "links": {
+          "status": "checked",
+          "note": "외부 URL 18개가 원문과 정확히 일치합니다. FDA 2026–2027, Merck 3상, 융합 전 구조 설계 자료를 확인했고 상대 링크는 없습니다. 대표 이미지 파일도 확인했습니다."
+        }
+      },
+      "summary": "AI 교정으로 한국어 번역 9개 장을 일본어 원문과 대조했습니다. 과장되거나 근거 범위를 벗어난 주장을 수정하고 구조, 용어, 계산식, 그림, 참고 링크를 확인했습니다.",
+      "limitations": [
+        "AI 교정이며 한국어 원어민 또는 의학 전문가의 독립 검토는 수행하지 않았습니다.",
+        "독립적인 의학 동료 심사는 아닙니다. 임상 권고는 지역의 최신 공식 안내를 확인해야 합니다.",
+        "이 기록은 한국어판과 지정한 일본어 원문판만을 다룹니다. 다른 언어판은 미검토입니다."
+      ]
+    },
+    "post/covid19-mrna-vaccine-science-mechanisms-future/index.pt.md": {
+      "source": "post/covid19-mrna-vaccine-science-mechanisms-future/index.md",
+      "sourceHash": "66a9e2e1a2d5f3d76cbd1455f2a5f61070b32b641033a693faac9c9743b75670",
+      "translationHash": "58850bddfa76308680ffca8a9f33c3ff5578d137be56b46a74117d51e1bcc5e5",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Comparei as nove seções com a fonte japonesa; corrigi afirmações sem suporte sobre genoma, persistência do RNA, mecanismos imunes, eficácia dos ensaios, miocardite, comparações de segurança e terapias ainda em investigação."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Conferi mRNA, LNP, TLR, 2P, MHC, RRR/ARR, miocardite/pericardite, fases dos ensaios, nomes dos produtos e datas/números ao longo do artigo."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Conferi I_p=0,0088, I_v=0,0004, RRR≈95%, ARR≈0,0084 (0,84 ponto percentual) e as fórmulas com a fonte japonesa."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Não há código executável. Revisei os três diagramas Mermaid; seis delimitadores de bloco de código e três diagramas correspondem à fonte."
+        },
+        "links": {
+          "status": "checked",
+          "note": "As 18 URLs externas coincidem exatamente com a fonte japonesa. Conferi referências-chave da FDA para 2026–2027, o anúncio de fase III da Merck e o estudo de estrutura pré-fusão; não há links relativos e o arquivo da imagem de capa existe."
+        }
+      },
+      "summary": "Revisão por IA da tradução em português contra os nove capítulos da versão japonesa identificada. Corrigi afirmações médicas e científicas excessivas, alinhei a estrutura, os números, as fórmulas, os diagramas e as 18 referências.",
+      "limitations": [
+        "Revisão por IA; não houve revisão independente por falante nativo de português nem por especialista no assunto.",
+        "Não constitui revisão médica independente; recomendações clínicas devem ser conferidas nas orientações oficiais locais atuais.",
+        "Este registro cobre somente esta tradução em português e a revisão japonesa identificada; os demais idiomas não foram revisados."
+      ]
+    },
+    "post/covid19-mrna-vaccine-science-mechanisms-future/index.zh-tw.md": {
+      "source": "post/covid19-mrna-vaccine-science-mechanisms-future/index.md",
+      "sourceHash": "66a9e2e1a2d5f3d76cbd1455f2a5f61070b32b641033a693faac9c9743b75670",
+      "translationHash": "0b6373d1a8dc242a21636ddf1665ff429e643009d1171a0399e275ff67bbd475",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Comparei os nove capítulos em chinês tradicional com a fonte japonesa, usando a versão simplificada revisada como base de conversão; conferi a ressalva das afirmações médicas e científicas e o status das terapias em investigação."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Conferi a conversão para chinês tradicional de Taiwan e os termos mRNA, LNP, TLR, 2P, MHC, RRR/ARR, miocardite/pericardite, fases de ensaios, produtos e datas."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Conferi I_p=0.0088, I_v=0.0004, RRR≈95%, ARR≈0.0084 (0,84 ponto percentual) e as fórmulas com a fonte."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Não há código executável. Revisei os três diagramas Mermaid; seis delimitadores de bloco de código e três diagramas correspondem à fonte."
+        },
+        "links": {
+          "status": "checked",
+          "note": "As 18 URLs externas coincidem exatamente com a fonte japonesa. Não há links relativos; o arquivo da imagem de capa existe."
+        }
+      },
+      "summary": "Revisão por IA da tradução em chinês tradicional contra a fonte japonesa identificada. Converti a versão simplificada revisada para o uso tradicional de Taiwan e conferi afirmações, estrutura, fórmulas, diagramas e 18 referências.",
+      "limitations": [
+        "Revisão por IA; não houve revisão independente por falante nativo de chinês tradicional de Taiwan nem por especialista no assunto.",
+        "Não constitui revisão médica independente; recomendações clínicas devem ser conferidas nas orientações oficiais locais atuais.",
+        "Este registro cobre somente esta tradução e a versão japonesa identificada; outros idiomas não incluídos nesta revisão permanecem sem revisão."
+      ]
+    },
+    "post/covid19-mrna-vaccine-science-mechanisms-future/index.hi.md": {
+      "source": "post/covid19-mrna-vaccine-science-mechanisms-future/index.md",
+      "sourceHash": "66a9e2e1a2d5f3d76cbd1455f2a5f61070b32b641033a693faac9c9743b75670",
+      "translationHash": "f66ad18f94503dcfbbfd1235d68703acb4679f42e266eb64de7fdef83ed9be3d",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "जापानी मूल के सभी नौ अध्यायों से मिलान किया; जीनोम, RNA के बने रहने, प्रतिरक्षा तंत्र, परीक्षण प्रभावकारिता, मायोकार्डाइटिस और शोधाधीन उपचारों पर अतिरंजित दावों को सुधारा।"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "mRNA, LNP, TLR, 2P, MHC, RRR/ARR, मायोकार्डाइटिस/पेरीकार्डाइटिस, परीक्षण चरण, उत्पाद नाम तथा तारीख/संख्या पूरे लेख में जाँचे।"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "I_p=0.0088, I_v=0.0004, RRR≈95%, ARR≈0.0084 (0.84 प्रतिशत अंक) और सूत्र मूल से मिलाए।"
+        },
+        "code": {
+          "status": "checked",
+          "note": "चलने योग्य कोड नहीं है। तीनों Mermaid चित्र देखे; छह कोड-फ़ेंस और तीन चित्र मूल के अनुरूप हैं।"
+        },
+        "links": {
+          "status": "checked",
+          "note": "सभी 18 बाहरी URL जापानी मूल से बिल्कुल मेल खाते हैं। FDA 2026–2027, Merck चरण III घोषणा और प्री-फ्यूज़न डिज़ाइन के मुख्य स्रोत जाँचे; सापेक्ष लिंक नहीं हैं और कवर चित्र मौजूद है।"
+        }
+      },
+      "summary": "जापानी मूल के पहचाने गए संस्करण के विरुद्ध सभी नौ अध्यायों की AI समीक्षा। अतिरंजित चिकित्सकीय/वैज्ञानिक दावे सुधारे और संरचना, शब्दावली, गणित, चित्र तथा 18 संदर्भ जाँचे।",
+      "limitations": [
+        "यह AI समीक्षा है; हिंदी के मूल-भाषी संपादक या विषय-विशेषज्ञ ने स्वतंत्र समीक्षा नहीं की।",
+        "यह स्वतंत्र चिकित्सकीय सहकर्मी समीक्षा नहीं है; चिकित्सकीय सलाह के लिए स्थानीय वर्तमान आधिकारिक मार्गदर्शन देखें।",
+        "यह अभिलेख केवल इस हिंदी संस्करण और पहचाने गए जापानी मूल को शामिल करता है; अन्य भाषाएँ इस समीक्षा का हिस्सा नहीं हैं।"
+      ]
+    },
+    "post/covid19-mrna-vaccine-science-mechanisms-future/index.fr.md": {
+      "source": "post/covid19-mrna-vaccine-science-mechanisms-future/index.md",
+      "sourceHash": "66a9e2e1a2d5f3d76cbd1455f2a5f61070b32b641033a693faac9c9743b75670",
+      "translationHash": "a6ce81fe449c03b03ea42e4e1eabd8e9eb288cd1b76129468322067a9905c7d7",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Les neuf chapitres ont été comparés à la source japonaise ; les affirmations excessives sur le génome, la persistance de l’ARN, les mécanismes immunitaires, les essais, la myocardite et les traitements expérimentaux ont été corrigées."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Vérification d’ARNm, LNP, TLR, 2P, CMH, RRR/ARR, myocardite/péricardite, phases d’essai, noms de produits et dates/nombres."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Vérification de I_p=0.0088, I_v=0.0004, RRR≈95 %, ARR≈0.0084 (0,84 point de pourcentage) et des formules avec la source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Aucun code exécutable. Les trois diagrammes Mermaid ont été vérifiés ; les six délimiteurs de blocs et trois diagrammes concordent avec la source."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Les 18 URL externes correspondent exactement à la source japonaise. Les principales sources FDA 2026–2027, annonce de phase III de Merck et conception pré-fusion ont été vérifiées ; aucun lien relatif et image de couverture présente."
+        }
+      },
+      "summary": "Révision par IA des neuf chapitres français par rapport à la version japonaise identifiée. Correction d’affirmations scientifiques et médicales trop catégoriques et vérification de la structure, des termes, des calculs, des diagrammes et des 18 références.",
+      "limitations": [
+        "Révision par IA ; aucune révision indépendante par une personne de langue maternelle française ou un spécialiste n’a été réalisée.",
+        "Il ne s’agit pas d’une expertise médicale indépendante ; consulter les recommandations officielles locales actuelles pour les conseils cliniques.",
+        "Ce dossier ne couvre que cette version française et la version japonaise identifiée ; les autres langues non incluses dans cette révision restent non vérifiées."
+      ]
+    },
+    "post/covid19-mrna-vaccine-science-mechanisms-future/index.de.md": {
+      "source": "post/covid19-mrna-vaccine-science-mechanisms-future/index.md",
+      "sourceHash": "66a9e2e1a2d5f3d76cbd1455f2a5f61070b32b641033a693faac9c9743b75670",
+      "translationHash": "273627bfbb6e4fce5311d56e58eddf2f4420f9c43378a6537cdddbdef4d26b59",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Alle neun Kapitel wurden mit dem japanischen Ausgangstext verglichen. Überzogene Aussagen zu Genomveränderung, RNA-Persistenz, Immunmechanismen, Studienwirksamkeit, Myokarditis und Prüftherapien wurden korrigiert."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "mRNA, LNP, TLR, 2P, MHC, RRR/ARR, Myokarditis/Perikarditis, Studienphasen, Produktnamen sowie Datums- und Zahlenangaben wurden geprüft."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "I_p=0.0088, I_v=0.0004, RRR≈95 %, ARR≈0.0084 (0,84 Prozentpunkte) und die Formeln wurden mit dem Ausgangstext abgeglichen."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Kein ausführbarer Code. Alle drei Mermaid-Diagramme geprüft; sechs Codeblock-Markierungen und drei Diagramme stimmen mit dem Ausgangstext überein."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Alle 18 externen URLs stimmen genau mit dem japanischen Ausgangstext überein. FDA-Formel 2026–2027, Merck-Phase-III-Mitteilung und Präfusionsdesign-Quelle geprüft; keine relativen Links, Titelbilddatei vorhanden."
+        }
+      },
+      "summary": "KI-Prüfung der neun deutschen Kapitel anhand der identifizierten japanischen Fassung. Überzogene wissenschaftliche und medizinische Aussagen überarbeitet; Struktur, Fachbegriffe, Berechnungen, Diagramme und 18 Quellen geprüft.",
+      "limitations": [
+        "KI-Prüfung; keine unabhängige Prüfung durch deutschsprachige Muttersprachler oder Fachleute erfolgt.",
+        "Keine unabhängige medizinische Begutachtung; für klinische Empfehlungen sind aktuelle örtliche Behördeninformationen heranzuziehen.",
+        "Dieser Eintrag umfasst nur diese deutsche Übersetzung und die bezeichnete japanische Fassung; andere Sprachen sind nicht Teil dieser Prüfung."
+      ]
+    },
+    "post/covid19-mrna-vaccine-science-mechanisms-future/index.ru.md": {
+      "source": "post/covid19-mrna-vaccine-science-mechanisms-future/index.md",
+      "sourceHash": "66a9e2e1a2d5f3d76cbd1455f2a5f61070b32b641033a693faac9c9743b75670",
+      "translationHash": "521e1b6e8ccdf5ddd3e1198d23d509f70602aec4ce56e1643bbd419c4e948d5a",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Сверены все девять глав с японским оригиналом; исправлены чрезмерно категоричные утверждения о геноме, сохранении РНК, иммунных механизмах, эффективности испытаний, миокардите и исследуемых методах лечения."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Проверены мРНК, LNP, TLR, 2P, MHC, RRR/ARR, миокардит/перикардит, фазы испытаний, названия препаратов, даты и числовые данные."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Сверены I_p=0.0088, I_v=0.0004, RRR≈95%, ARR≈0.0084 (0,84 процентного пункта) и формулы с оригиналом."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Исполняемого кода нет. Проверены все три диаграммы Mermaid; шесть границ блоков кода и три диаграммы соответствуют оригиналу."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Все 18 внешних URL точно совпадают с японским оригиналом. Проверены основные источники FDA на 2026–2027 годы, сообщение Merck о III фазе и дизайн предсливочного состояния; относительных ссылок нет, файл обложки существует."
+        }
+      },
+      "summary": "ИИ-сверка всех девяти глав русского перевода с указанной версией японского оригинала. Исправлены чрезмерно категоричные научные и медицинские формулировки; проверены структура, термины, расчёты, диаграммы и 18 источников.",
+      "limitations": [
+        "Проверка выполнена ИИ; независимая редактура носителем русского языка или профильным специалистом не проводилась.",
+        "Это не независимая медицинская экспертиза; клинические рекомендации следует сверять с актуальными местными официальными источниками.",
+        "Запись относится только к этой русской версии и указанной версии японского оригинала; другие языки не входят в проверку."
+      ]
+    },
+    "post/covid19-mrna-vaccine-science-mechanisms-future/index.id.md": {
+      "source": "post/covid19-mrna-vaccine-science-mechanisms-future/index.md",
+      "sourceHash": "66a9e2e1a2d5f3d76cbd1455f2a5f61070b32b641033a693faac9c9743b75670",
+      "translationHash": "4ea2d8c426690500fa673aced3d68faf34496c7e7866403ff51c9826d207bb41",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Membandingkan seluruh sembilan bab dengan sumber bahasa Jepang; memperbaiki klaim berlebihan tentang genom, persistensi RNA, mekanisme imun, efektivitas uji, miokarditis, dan terapi yang masih diteliti."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Memeriksa mRNA, LNP, TLR, 2P, MHC, RRR/ARR, miokarditis/perikarditis, fase uji, nama produk, tanggal, dan angka di seluruh artikel."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Mencocokkan I_p=0.0088, I_v=0.0004, RRR≈95%, ARR≈0.0084 (0,84 poin persentase), dan rumus dengan sumber."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Tidak ada kode yang dapat dieksekusi. Memeriksa tiga diagram Mermaid; enam pembatas blok kode dan tiga diagram sesuai dengan sumber."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Ke-18 URL eksternal sama persis dengan sumber Jepang. Memeriksa sumber utama FDA 2026–2027, pengumuman fase III Merck, dan desain prafusi; tidak ada tautan relatif dan berkas gambar sampul tersedia."
+        }
+      },
+      "summary": "Tinjauan AI atas sembilan bab terjemahan bahasa Indonesia terhadap versi sumber Jepang yang diidentifikasi. Memperbaiki klaim medis dan ilmiah yang berlebihan serta memeriksa struktur, istilah, perhitungan, diagram, dan 18 referensi.",
+      "limitations": [
+        "Tinjauan dilakukan oleh AI; tidak ada penyuntingan independen oleh penutur asli bahasa Indonesia atau ahli bidang terkait.",
+        "Ini bukan tinjauan sejawat medis independen; panduan klinis harus merujuk pada informasi resmi setempat yang terkini.",
+        "Catatan ini hanya mencakup terjemahan bahasa Indonesia dan versi sumber Jepang yang disebutkan; bahasa lain tidak termasuk dalam pemeriksaan ini."
+      ]
+    }
+  }
+}

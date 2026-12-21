@@ -1,12 +1,12 @@
 {
   "version": 1,
   "article": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "reviewer": "Codex (AI)",
   "status": "partial_review_incomplete_scope",
   "source": {
     "file": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ja.md",
-    "hash": "1797146bb61bca62dc9be1c2638fd2a4e906141b71915422d1dcf73adc87d8bb"
+    "hash": "531cbdbadea3d630d3bcdf8d50f0734731172a8961033068e9be72770190871d"
   },
   "structuralAudit": {
     "method": "Compared top-level and subsection Markdown headings across the Japanese edition and all 12 translations; this is a coverage screen, not a sentence-level translation review.",
@@ -14,7 +14,7 @@
     "findings": [
       "The English edition lacked the Japanese Chapter 7 section on the Apollonian and Dionysian; that section has now been translated and inserted.",
       "The English chapter numbering now matches Japanese Chapters 8–10 for the masterworks, reception, and contemporary relevance.",
-      "The other 11 translations have substantially shorter heading structures (seven top-level sections each) and appear to omit multiple Japanese chapters; their coverage and meaning remain unreviewed.",
+      "After the earlier additions, all 12 translated editions now contain headings for Japanese Chapters 1–10 (English also has an added conclusion). This is structural coverage only: non-English body text remains substantially abridged, and sentence-level meaning and coverage still require review.",
       "German wording that implied Nietzsche exposed philosophical traditions “as dynamite and fate” was clarified; the sentence now separates his self-description from his critique.",
       "German wording that attributed a lack of capacity for action to the oppressed was corrected to the source meaning: inability to retaliate directly.",
       "German claims about the posthumous Will to Power compilation were made more precise, and German chapters on the Apollonian/Dionysian drives and the major works were added.",
@@ -82,23 +82,25 @@
     "Clarified Korean eternal-recurrence terminology and added source-aligned chapters 7–10.",
     "Corrected Portuguese semantic issues and added source-aligned chapters 7–10; recorded a targeted review against exact source and translation hashes.",
     "Corrected Simplified Chinese semantic issues and added source-aligned chapters 7–10; recorded a targeted review against exact source and translation hashes.",
-    "Corrected Traditional Chinese semantic issues and added source-aligned chapters 7–10; recorded a targeted review against exact source and translation hashes."
+    "Corrected Traditional Chinese semantic issues and added source-aligned chapters 7–10; recorded a targeted review against exact source and translation hashes.",
+    "Compared the English introduction and Chapter 1 with the Japanese source; corrected the active-nihilism chart, softened overclaiming about Nietzsche’s critique, restored contemporary AI/biotechnology context and the Lou von Salomé episode, qualified the possibly anecdotal horse story, and described The Will to Power as a posthumous note compilation. Added and checked SEP and Nietzsche Source references.",
+    "Compared the English introduction and Chapters 1–2 with the Japanese source; corrected overclaiming and gaps in the death-of-God/nihilism discussion, restored Lou von Salomé and contemporary AI/biotechnology coverage, qualified the horse-collapse story, clarified the posthumous Will to Power compilation, and repaired the active-nihilism table. Added SEP, Cambridge, and Nietzsche Source references.",
+    "Compared the English Chapter 3 with the Japanese source; removed the biological-incapacity description of ressentiment, restored the inability-to-retaliate meaning, and clarified Nietzsche’s account of meaningless suffering, bad conscience, ascetic explanation, and self-denial. Added SEP Nietzsche reference."
   ],
   "build": {
-    "command": "hugo --contentDir .tmp/nietzsche-review-20261217/content --destination .tmp/nietzsche-review-20261217/public --minify",
+    "command": "hugo --contentDir .tmp/nietzsche-review-continuation-20261219d/content --destination .tmp/nietzsche-review-continuation-20261219d/public --minify",
     "hugoVersion": "v0.139.0 extended",
     "exitCode": 0,
     "generatedTranslatedArticlePages": 12,
-    "renderedChecks": "English, German, Spanish, French, Russian, Arabic, Hindi, Indonesian, Korean, Portuguese, Simplified Chinese, and Traditional Chinese pages were generated and checked for additions/corrections.",
+    "renderedChecks": "English article generated; edited Chapter 3 paragraphs and the new SEP link are present in rendered HTML.",
     "limitations": [
-      "Japanese output uses the unprefixed route; 12 translated routes were generated.",
       "Article-only build warns about absent search/archive/JSON home layouts.",
       "Portuguese theme translation warnings remain.",
-      "No browser visual, assistive-technology, or deployed-page review was performed."
+      "No Mermaid visual, browser, full-site, assistive-technology, or deployed-page check was performed."
     ]
   },
   "integration": {
-    "status": "workspace_changes_pending_commit_and_push"
+    "status": "targeted_build_passed_full_site_integration_pending"
   },
   "publication": {
     "status": "not_published",
@@ -120,6 +122,38 @@
     "Complete a full sentence-level comparison of the Korean edition and verify its Mermaid diagrams.",
     "Complete a full sentence-level comparison of the Portuguese edition and verify its Mermaid diagram.",
     "Complete a full sentence-level comparison of the Simplified Chinese edition and verify its Mermaid diagram.",
-    "Complete a full sentence-level comparison of the Traditional Chinese edition and verify its Mermaid diagram."
-  ]
+    "Complete a full sentence-level comparison of the Traditional Chinese edition and verify its Mermaid diagram.",
+    "Complete sentence-level comparison of the English introduction and Chapters 1–3 (current pass) and Chapters 4–10."
+  ],
+  "sectionReviews": {
+    "chapter4": {
+      "reviewedAt": "2026-12-19",
+      "scope": "Targeted cross-language comparison of Schopenhauer/self-preservation and perspectivism/no-facts passages where present; not a full chapter or article review.",
+      "localesChanged": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "zh-cn",
+        "zh-tw"
+      ],
+      "pendingLocales": [],
+      "findings": [
+        "Corrected the Japanese BGE §13 quotation to “indirect and most frequent”; aligned English and Chinese versions.",
+        "Removed Darwinian “survival of the fittest” conflation from English, Spanish, Hindi, Korean, Portuguese, and Russian summaries.",
+        "Added the 1880s unpublished-notebook provenance and the interpretive-priority debate for the “no facts” formulation.",
+        "Corrected the Arabic Chapter 4 summary: removed the Darwinian comparison, aligned self-preservation with BGE §13, and added notebook provenance and the interpretive caveat."
+      ],
+      "sources": [
+        "https://www.gutenberg.org/files/4363/4363-h/4363-h.htm",
+        "https://plato.stanford.edu/archives/spr2024/entries/nietzsche-life-works/"
+      ]
+    }
+  }
 }

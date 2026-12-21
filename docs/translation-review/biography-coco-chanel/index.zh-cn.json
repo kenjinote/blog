@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-coco-chanel/index.zh-cn.md": {
+      "source": "post/biography-coco-chanel/index.md",
+      "sourceHash": "3e4d35f3257313ea3cacff2a2e45e23d673df6c734b5ebb55bea93a34f1fd5fc",
+      "translationHash": "48a9f85482672ab5a993edbc9cae5352a7ed3970cb35c71ba1e4ec5b566cecb9",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Simplified Chinese edition with the revised Japanese source. Corrected mother’s death/age, Aubazine timing, qualified nickname and aesthetic-origin accounts, distinguished the 1909/1910 shops, credited N°5 composition to Ernest Beaux, corrected the Vogue/LBD claim, described contested wartime events and distinguished 1953/1954 return dates."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Simplified Chinese names and terms for 索米尔、奥巴津、康朋街、针织面料、恩尼斯·博、N°5、高级定制时装 and 香奈儿套装."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical claims; checked dates and ages."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code. Mermaid chronology labels were checked against the revised text; rendered SVG was not separately inspected."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the eight shared source URLs: Met Museum, CHANEL biography/chronology, V&A article/exhibition, Independent wartime-history report and Cambridge University Press study. No internal links."
+        }
+      },
+      "summary": "AI proofreading of the complete Simplified Chinese edition against the revised Japanese source. Corrected unsupported claims, biographical chronology, perfume attribution, wartime nuance and Mermaid events; added references.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent Simplified Chinese native-speaker copyedit is claimed.",
+        "Evidence applies only to the exact source and Simplified Chinese translation hashes recorded.",
+        "Two translations remain unreviewed. Hugo rendering and live publication verification are pending."
+      ]
+    }
+  }
+}

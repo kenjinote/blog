@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-john-f-kennedy/index.es.md": {
+      "source": "post/biography-john-f-kennedy/index.md",
+      "sourceHash": "00b063742bf7fe3ba1f91731fe21d49300526165f28b4b286327a8846898a6ce",
+      "translationHash": "995351450c8b310c2ffb5d1663f65d2766e5ac76350e57534448824a3f46a7b1",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete edition with the Japanese source for chronology, actions, policy attribution, and qualifications."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked office and agency names, military award, Cold War terms, civil-rights legislation, and lunar program wording."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No formulas or quantitative reasoning are present; dates are historical references."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code samples are present."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All six institutional reference URLs match the Japanese edition: JFK Library, Naval History, National Archives, NASA, and Peace Corps."
+        }
+      },
+      "summary": "Revised and compared the full translation; qualified the PT-109 account and corrected crisis settlement, policy enactment, and Apollo attribution.",
+      "limitations": [
+        "AI-only review; no independent human or native-speaker proofreading.",
+        "Rendered public pages and external URL availability have not been verified after publication."
+      ]
+    }
+  }
+}

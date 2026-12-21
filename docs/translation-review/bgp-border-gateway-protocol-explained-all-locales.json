@@ -1,0 +1,441 @@
+{
+  "version": 1,
+  "article": "post/bgp-border-gateway-protocol-explained",
+  "sourceLocale": "ja",
+  "reviewedAt": "2026-11-26",
+  "reviewer": "Codex (AI)",
+  "reviews": {
+    "post/bgp-border-gateway-protocol-explained/index.en.md": {
+      "source": "post/bgp-border-gateway-protocol-explained/index.md",
+      "sourceHash": "4ee1c47abb6c50c765d4c7c47b3868bf7caf9e6c589bf4234935e3856cc834c4",
+      "translationHash": "2ecb8f911d810447160f6323e9c85d88f4dbbcd3f4fc750962078574b0e6f8e0",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete English edition against the Japanese source and English reference, including all six sections, headings, definitions, route-selection steps, examples, security limits, conclusion, metadata, and Mermaid topology. Verified that local route choice is policy-driven, the Cisco ordering is an example, hijacking and leaks are distinguished, and the 2008 YouTube incident is scoped to Pakistan Telecom. Corrected the malformed duplicated incremental-update paragraph in this locale where applicable."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked English terminology and usage for BGP/AS/ASN, reachability, AS_PATH, announcements and withdrawals, route origin, transit and peering, local preference, MED, hijacking, route leaks, RPKI/ROV, IRR, and MANRS. Added the RFC 6996 qualification that private-use ASNs are not globally unique and must be removed from AS_PATH before global advertisement."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or mathematical derivations. Checked that the dated figure of about 1.05 million IPv4 prefixes is identified as one APNIC observation point in January 2026 and not presented as a universal count."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code. Checked the included Mermaid AS/transit/peering diagram for structural integrity and consistency with the prose; the localized Hugo page renders."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized RFC 4271, Cisco best-path, RFC 6811, RFC 6996, RFC 7454, RFC 7908, RIPE NCC YouTube case study, APNIC measurement, and MANRS participant links. Confirmed source titles/URLs and their claims against the linked references."
+        }
+      },
+      "summary": "AI review completed for the English edition. The article distinguishes local policy from a global shortest-path calculation, origin validation from full AS_PATH validation, and route hijacks from route leaks; technical claims, localized wording, Mermaid diagram, and references were checked.",
+      "limitations": [
+        "Reviewer is an AI system; no native-speaker, network-operator, or independent human review is claimed.",
+        "The edition is a concise localization relative to the Japanese source and English reference; the review checked its complete contents and core claims, but it does not claim that every explanatory detail from the longer editions is reproduced.",
+        "This record applies only to the exact source and translation revisions identified by the hashes; later edits invalidate it."
+      ]
+    },
+    "post/bgp-border-gateway-protocol-explained/index.ar.md": {
+      "source": "post/bgp-border-gateway-protocol-explained/index.md",
+      "sourceHash": "4ee1c47abb6c50c765d4c7c47b3868bf7caf9e6c589bf4234935e3856cc834c4",
+      "translationHash": "3f0bf28d4b65177b450760bcb0f4b5fc485131b4d006a856a3bf07b36caad202",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Arabic edition against the Japanese source and English reference, including all six sections, headings, definitions, route-selection steps, examples, security limits, conclusion, metadata, and Mermaid topology. Verified that local route choice is policy-driven, the Cisco ordering is an example, hijacking and leaks are distinguished, and the 2008 YouTube incident is scoped to Pakistan Telecom. Corrected the malformed duplicated incremental-update paragraph in this locale where applicable."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Arabic terminology and usage for BGP/AS/ASN, reachability, AS_PATH, announcements and withdrawals, route origin, transit and peering, local preference, MED, hijacking, route leaks, RPKI/ROV, IRR, and MANRS. Added the RFC 6996 qualification that private-use ASNs are not globally unique and must be removed from AS_PATH before global advertisement."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or mathematical derivations. Checked that the dated figure of about 1.05 million IPv4 prefixes is identified as one APNIC observation point in January 2026 and not presented as a universal count."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code. Checked the included Mermaid AS/transit/peering diagram for structural integrity and consistency with the prose; the localized Hugo page renders."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized RFC 4271, Cisco best-path, RFC 6811, RFC 6996, RFC 7454, RFC 7908, RIPE NCC YouTube case study, APNIC measurement, and MANRS participant links. Confirmed source titles/URLs and their claims against the linked references."
+        }
+      },
+      "summary": "AI review completed for the Arabic edition. The article distinguishes local policy from a global shortest-path calculation, origin validation from full AS_PATH validation, and route hijacks from route leaks; technical claims, localized wording, Mermaid diagram, and references were checked.",
+      "limitations": [
+        "Reviewer is an AI system; no native-speaker, network-operator, or independent human review is claimed.",
+        "The edition is a concise localization relative to the Japanese source and English reference; the review checked its complete contents and core claims, but it does not claim that every explanatory detail from the longer editions is reproduced.",
+        "This record applies only to the exact source and translation revisions identified by the hashes; later edits invalidate it."
+      ]
+    },
+    "post/bgp-border-gateway-protocol-explained/index.de.md": {
+      "source": "post/bgp-border-gateway-protocol-explained/index.md",
+      "sourceHash": "4ee1c47abb6c50c765d4c7c47b3868bf7caf9e6c589bf4234935e3856cc834c4",
+      "translationHash": "c83c7139de7f5506a90e35b2b780fd124731d2b80b7fcc9c536a152e7d82f274",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete German edition against the Japanese source and English reference, including all six sections, headings, definitions, route-selection steps, examples, security limits, conclusion, metadata, and Mermaid topology. Verified that local route choice is policy-driven, the Cisco ordering is an example, hijacking and leaks are distinguished, and the 2008 YouTube incident is scoped to Pakistan Telecom. Corrected the malformed duplicated incremental-update paragraph in this locale where applicable."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked German terminology and usage for BGP/AS/ASN, reachability, AS_PATH, announcements and withdrawals, route origin, transit and peering, local preference, MED, hijacking, route leaks, RPKI/ROV, IRR, and MANRS. Added the RFC 6996 qualification that private-use ASNs are not globally unique and must be removed from AS_PATH before global advertisement."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or mathematical derivations. Checked that the dated figure of about 1.05 million IPv4 prefixes is identified as one APNIC observation point in January 2026 and not presented as a universal count."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code. Checked the included Mermaid AS/transit/peering diagram for structural integrity and consistency with the prose; the localized Hugo page renders."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized RFC 4271, Cisco best-path, RFC 6811, RFC 6996, RFC 7454, RFC 7908, RIPE NCC YouTube case study, APNIC measurement, and MANRS participant links. Confirmed source titles/URLs and their claims against the linked references."
+        }
+      },
+      "summary": "AI review completed for the German edition. The article distinguishes local policy from a global shortest-path calculation, origin validation from full AS_PATH validation, and route hijacks from route leaks; technical claims, localized wording, Mermaid diagram, and references were checked.",
+      "limitations": [
+        "Reviewer is an AI system; no native-speaker, network-operator, or independent human review is claimed.",
+        "The edition is a concise localization relative to the Japanese source and English reference; the review checked its complete contents and core claims, but it does not claim that every explanatory detail from the longer editions is reproduced.",
+        "This record applies only to the exact source and translation revisions identified by the hashes; later edits invalidate it."
+      ]
+    },
+    "post/bgp-border-gateway-protocol-explained/index.es.md": {
+      "source": "post/bgp-border-gateway-protocol-explained/index.md",
+      "sourceHash": "4ee1c47abb6c50c765d4c7c47b3868bf7caf9e6c589bf4234935e3856cc834c4",
+      "translationHash": "d6b222252b258a2edae1fd762852c0f0694979c933a6de81adbcad436ccea2a6",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Spanish edition against the Japanese source and English reference, including all six sections, headings, definitions, route-selection steps, examples, security limits, conclusion, metadata, and Mermaid topology. Verified that local route choice is policy-driven, the Cisco ordering is an example, hijacking and leaks are distinguished, and the 2008 YouTube incident is scoped to Pakistan Telecom. Corrected the malformed duplicated incremental-update paragraph in this locale where applicable."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Spanish terminology and usage for BGP/AS/ASN, reachability, AS_PATH, announcements and withdrawals, route origin, transit and peering, local preference, MED, hijacking, route leaks, RPKI/ROV, IRR, and MANRS. Added the RFC 6996 qualification that private-use ASNs are not globally unique and must be removed from AS_PATH before global advertisement."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or mathematical derivations. Checked that the dated figure of about 1.05 million IPv4 prefixes is identified as one APNIC observation point in January 2026 and not presented as a universal count."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code. Checked the included Mermaid AS/transit/peering diagram for structural integrity and consistency with the prose; the localized Hugo page renders."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized RFC 4271, Cisco best-path, RFC 6811, RFC 6996, RFC 7454, RFC 7908, RIPE NCC YouTube case study, APNIC measurement, and MANRS participant links. Confirmed source titles/URLs and their claims against the linked references."
+        }
+      },
+      "summary": "AI review completed for the Spanish edition. The article distinguishes local policy from a global shortest-path calculation, origin validation from full AS_PATH validation, and route hijacks from route leaks; technical claims, localized wording, Mermaid diagram, and references were checked.",
+      "limitations": [
+        "Reviewer is an AI system; no native-speaker, network-operator, or independent human review is claimed.",
+        "The edition is a concise localization relative to the Japanese source and English reference; the review checked its complete contents and core claims, but it does not claim that every explanatory detail from the longer editions is reproduced.",
+        "This record applies only to the exact source and translation revisions identified by the hashes; later edits invalidate it."
+      ]
+    },
+    "post/bgp-border-gateway-protocol-explained/index.fr.md": {
+      "source": "post/bgp-border-gateway-protocol-explained/index.md",
+      "sourceHash": "4ee1c47abb6c50c765d4c7c47b3868bf7caf9e6c589bf4234935e3856cc834c4",
+      "translationHash": "a9a1214395731341d20357f3e6c5d3d306c0023faf7b89a637b1492c0387c474",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete French edition against the Japanese source and English reference, including all six sections, headings, definitions, route-selection steps, examples, security limits, conclusion, metadata, and Mermaid topology. Verified that local route choice is policy-driven, the Cisco ordering is an example, hijacking and leaks are distinguished, and the 2008 YouTube incident is scoped to Pakistan Telecom. Corrected the malformed duplicated incremental-update paragraph in this locale where applicable."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked French terminology and usage for BGP/AS/ASN, reachability, AS_PATH, announcements and withdrawals, route origin, transit and peering, local preference, MED, hijacking, route leaks, RPKI/ROV, IRR, and MANRS. Added the RFC 6996 qualification that private-use ASNs are not globally unique and must be removed from AS_PATH before global advertisement."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or mathematical derivations. Checked that the dated figure of about 1.05 million IPv4 prefixes is identified as one APNIC observation point in January 2026 and not presented as a universal count."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code. Checked the included Mermaid AS/transit/peering diagram for structural integrity and consistency with the prose; the localized Hugo page renders."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized RFC 4271, Cisco best-path, RFC 6811, RFC 6996, RFC 7454, RFC 7908, RIPE NCC YouTube case study, APNIC measurement, and MANRS participant links. Confirmed source titles/URLs and their claims against the linked references."
+        }
+      },
+      "summary": "AI review completed for the French edition. The article distinguishes local policy from a global shortest-path calculation, origin validation from full AS_PATH validation, and route hijacks from route leaks; technical claims, localized wording, Mermaid diagram, and references were checked.",
+      "limitations": [
+        "Reviewer is an AI system; no native-speaker, network-operator, or independent human review is claimed.",
+        "The edition is a concise localization relative to the Japanese source and English reference; the review checked its complete contents and core claims, but it does not claim that every explanatory detail from the longer editions is reproduced.",
+        "This record applies only to the exact source and translation revisions identified by the hashes; later edits invalidate it."
+      ]
+    },
+    "post/bgp-border-gateway-protocol-explained/index.hi.md": {
+      "source": "post/bgp-border-gateway-protocol-explained/index.md",
+      "sourceHash": "4ee1c47abb6c50c765d4c7c47b3868bf7caf9e6c589bf4234935e3856cc834c4",
+      "translationHash": "c2626f1b4f4ce6f52285e1d7ec89d245810f6405fbd56c936888358eb07b8718",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Hindi edition against the Japanese source and English reference, including all six sections, headings, definitions, route-selection steps, examples, security limits, conclusion, metadata, and Mermaid topology. Verified that local route choice is policy-driven, the Cisco ordering is an example, hijacking and leaks are distinguished, and the 2008 YouTube incident is scoped to Pakistan Telecom. Corrected the malformed duplicated incremental-update paragraph in this locale where applicable."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Hindi terminology and usage for BGP/AS/ASN, reachability, AS_PATH, announcements and withdrawals, route origin, transit and peering, local preference, MED, hijacking, route leaks, RPKI/ROV, IRR, and MANRS. Added the RFC 6996 qualification that private-use ASNs are not globally unique and must be removed from AS_PATH before global advertisement."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or mathematical derivations. Checked that the dated figure of about 1.05 million IPv4 prefixes is identified as one APNIC observation point in January 2026 and not presented as a universal count."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code. Checked the included Mermaid AS/transit/peering diagram for structural integrity and consistency with the prose; the localized Hugo page renders."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized RFC 4271, Cisco best-path, RFC 6811, RFC 6996, RFC 7454, RFC 7908, RIPE NCC YouTube case study, APNIC measurement, and MANRS participant links. Confirmed source titles/URLs and their claims against the linked references."
+        }
+      },
+      "summary": "AI review completed for the Hindi edition. The article distinguishes local policy from a global shortest-path calculation, origin validation from full AS_PATH validation, and route hijacks from route leaks; technical claims, localized wording, Mermaid diagram, and references were checked.",
+      "limitations": [
+        "Reviewer is an AI system; no native-speaker, network-operator, or independent human review is claimed.",
+        "The edition is a concise localization relative to the Japanese source and English reference; the review checked its complete contents and core claims, but it does not claim that every explanatory detail from the longer editions is reproduced.",
+        "This record applies only to the exact source and translation revisions identified by the hashes; later edits invalidate it."
+      ]
+    },
+    "post/bgp-border-gateway-protocol-explained/index.id.md": {
+      "source": "post/bgp-border-gateway-protocol-explained/index.md",
+      "sourceHash": "4ee1c47abb6c50c765d4c7c47b3868bf7caf9e6c589bf4234935e3856cc834c4",
+      "translationHash": "249e8a05340e599a3bf302b4b3db85ad4c9a6d0a045ad6fcc3f1dc8ddbad1113",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Indonesian edition against the Japanese source and English reference, including all six sections, headings, definitions, route-selection steps, examples, security limits, conclusion, metadata, and Mermaid topology. Verified that local route choice is policy-driven, the Cisco ordering is an example, hijacking and leaks are distinguished, and the 2008 YouTube incident is scoped to Pakistan Telecom. Corrected the malformed duplicated incremental-update paragraph in this locale where applicable."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Indonesian terminology and usage for BGP/AS/ASN, reachability, AS_PATH, announcements and withdrawals, route origin, transit and peering, local preference, MED, hijacking, route leaks, RPKI/ROV, IRR, and MANRS. Added the RFC 6996 qualification that private-use ASNs are not globally unique and must be removed from AS_PATH before global advertisement."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or mathematical derivations. Checked that the dated figure of about 1.05 million IPv4 prefixes is identified as one APNIC observation point in January 2026 and not presented as a universal count."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code. Checked the included Mermaid AS/transit/peering diagram for structural integrity and consistency with the prose; the localized Hugo page renders."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized RFC 4271, Cisco best-path, RFC 6811, RFC 6996, RFC 7454, RFC 7908, RIPE NCC YouTube case study, APNIC measurement, and MANRS participant links. Confirmed source titles/URLs and their claims against the linked references."
+        }
+      },
+      "summary": "AI review completed for the Indonesian edition. The article distinguishes local policy from a global shortest-path calculation, origin validation from full AS_PATH validation, and route hijacks from route leaks; technical claims, localized wording, Mermaid diagram, and references were checked.",
+      "limitations": [
+        "Reviewer is an AI system; no native-speaker, network-operator, or independent human review is claimed.",
+        "The edition is a concise localization relative to the Japanese source and English reference; the review checked its complete contents and core claims, but it does not claim that every explanatory detail from the longer editions is reproduced.",
+        "This record applies only to the exact source and translation revisions identified by the hashes; later edits invalidate it."
+      ]
+    },
+    "post/bgp-border-gateway-protocol-explained/index.ko.md": {
+      "source": "post/bgp-border-gateway-protocol-explained/index.md",
+      "sourceHash": "4ee1c47abb6c50c765d4c7c47b3868bf7caf9e6c589bf4234935e3856cc834c4",
+      "translationHash": "4b69f1eff7a0c8205a5cb44e4778a05d8e444ddd5473ff85e04511052bbf3d9c",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Korean edition against the Japanese source and English reference, including all six sections, headings, definitions, route-selection steps, examples, security limits, conclusion, metadata, and Mermaid topology. Verified that local route choice is policy-driven, the Cisco ordering is an example, hijacking and leaks are distinguished, and the 2008 YouTube incident is scoped to Pakistan Telecom. Corrected the malformed duplicated incremental-update paragraph in this locale where applicable."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Korean terminology and usage for BGP/AS/ASN, reachability, AS_PATH, announcements and withdrawals, route origin, transit and peering, local preference, MED, hijacking, route leaks, RPKI/ROV, IRR, and MANRS. Added the RFC 6996 qualification that private-use ASNs are not globally unique and must be removed from AS_PATH before global advertisement."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or mathematical derivations. Checked that the dated figure of about 1.05 million IPv4 prefixes is identified as one APNIC observation point in January 2026 and not presented as a universal count."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code. Checked the included Mermaid AS/transit/peering diagram for structural integrity and consistency with the prose; the localized Hugo page renders."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized RFC 4271, Cisco best-path, RFC 6811, RFC 6996, RFC 7454, RFC 7908, RIPE NCC YouTube case study, APNIC measurement, and MANRS participant links. Confirmed source titles/URLs and their claims against the linked references."
+        }
+      },
+      "summary": "AI review completed for the Korean edition. The article distinguishes local policy from a global shortest-path calculation, origin validation from full AS_PATH validation, and route hijacks from route leaks; technical claims, localized wording, Mermaid diagram, and references were checked.",
+      "limitations": [
+        "Reviewer is an AI system; no native-speaker, network-operator, or independent human review is claimed.",
+        "The edition is a concise localization relative to the Japanese source and English reference; the review checked its complete contents and core claims, but it does not claim that every explanatory detail from the longer editions is reproduced.",
+        "This record applies only to the exact source and translation revisions identified by the hashes; later edits invalidate it."
+      ]
+    },
+    "post/bgp-border-gateway-protocol-explained/index.pt.md": {
+      "source": "post/bgp-border-gateway-protocol-explained/index.md",
+      "sourceHash": "4ee1c47abb6c50c765d4c7c47b3868bf7caf9e6c589bf4234935e3856cc834c4",
+      "translationHash": "52e43b4ce345f8e072580792b12ae08b2ceae5e8f50578609a3aca77cb0f1435",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Portuguese edition against the Japanese source and English reference, including all six sections, headings, definitions, route-selection steps, examples, security limits, conclusion, metadata, and Mermaid topology. Verified that local route choice is policy-driven, the Cisco ordering is an example, hijacking and leaks are distinguished, and the 2008 YouTube incident is scoped to Pakistan Telecom. Corrected the malformed duplicated incremental-update paragraph in this locale where applicable."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Portuguese terminology and usage for BGP/AS/ASN, reachability, AS_PATH, announcements and withdrawals, route origin, transit and peering, local preference, MED, hijacking, route leaks, RPKI/ROV, IRR, and MANRS. Added the RFC 6996 qualification that private-use ASNs are not globally unique and must be removed from AS_PATH before global advertisement."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or mathematical derivations. Checked that the dated figure of about 1.05 million IPv4 prefixes is identified as one APNIC observation point in January 2026 and not presented as a universal count."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code. Checked the included Mermaid AS/transit/peering diagram for structural integrity and consistency with the prose; the localized Hugo page renders."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized RFC 4271, Cisco best-path, RFC 6811, RFC 6996, RFC 7454, RFC 7908, RIPE NCC YouTube case study, APNIC measurement, and MANRS participant links. Confirmed source titles/URLs and their claims against the linked references."
+        }
+      },
+      "summary": "AI review completed for the Portuguese edition. The article distinguishes local policy from a global shortest-path calculation, origin validation from full AS_PATH validation, and route hijacks from route leaks; technical claims, localized wording, Mermaid diagram, and references were checked.",
+      "limitations": [
+        "Reviewer is an AI system; no native-speaker, network-operator, or independent human review is claimed.",
+        "The edition is a concise localization relative to the Japanese source and English reference; the review checked its complete contents and core claims, but it does not claim that every explanatory detail from the longer editions is reproduced.",
+        "This record applies only to the exact source and translation revisions identified by the hashes; later edits invalidate it."
+      ]
+    },
+    "post/bgp-border-gateway-protocol-explained/index.ru.md": {
+      "source": "post/bgp-border-gateway-protocol-explained/index.md",
+      "sourceHash": "4ee1c47abb6c50c765d4c7c47b3868bf7caf9e6c589bf4234935e3856cc834c4",
+      "translationHash": "59e0b12c57f0ff31d1a08ee455dd7b639a421e902616f9d9ab244738d4e4e72d",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Russian edition against the Japanese source and English reference, including all six sections, headings, definitions, route-selection steps, examples, security limits, conclusion, metadata, and Mermaid topology. Verified that local route choice is policy-driven, the Cisco ordering is an example, hijacking and leaks are distinguished, and the 2008 YouTube incident is scoped to Pakistan Telecom. Corrected the malformed duplicated incremental-update paragraph in this locale where applicable."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Russian terminology and usage for BGP/AS/ASN, reachability, AS_PATH, announcements and withdrawals, route origin, transit and peering, local preference, MED, hijacking, route leaks, RPKI/ROV, IRR, and MANRS. Added the RFC 6996 qualification that private-use ASNs are not globally unique and must be removed from AS_PATH before global advertisement."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or mathematical derivations. Checked that the dated figure of about 1.05 million IPv4 prefixes is identified as one APNIC observation point in January 2026 and not presented as a universal count."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code. Checked the included Mermaid AS/transit/peering diagram for structural integrity and consistency with the prose; the localized Hugo page renders."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized RFC 4271, Cisco best-path, RFC 6811, RFC 6996, RFC 7454, RFC 7908, RIPE NCC YouTube case study, APNIC measurement, and MANRS participant links. Confirmed source titles/URLs and their claims against the linked references."
+        }
+      },
+      "summary": "AI review completed for the Russian edition. The article distinguishes local policy from a global shortest-path calculation, origin validation from full AS_PATH validation, and route hijacks from route leaks; technical claims, localized wording, Mermaid diagram, and references were checked.",
+      "limitations": [
+        "Reviewer is an AI system; no native-speaker, network-operator, or independent human review is claimed.",
+        "The edition is a concise localization relative to the Japanese source and English reference; the review checked its complete contents and core claims, but it does not claim that every explanatory detail from the longer editions is reproduced.",
+        "This record applies only to the exact source and translation revisions identified by the hashes; later edits invalidate it."
+      ]
+    },
+    "post/bgp-border-gateway-protocol-explained/index.zh-cn.md": {
+      "source": "post/bgp-border-gateway-protocol-explained/index.md",
+      "sourceHash": "4ee1c47abb6c50c765d4c7c47b3868bf7caf9e6c589bf4234935e3856cc834c4",
+      "translationHash": "6fbad658c12c439f24999fb142252b88a0526fab5196d7b96ad0845cb8f42bf5",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Simplified Chinese edition against the Japanese source and English reference, including all six sections, headings, definitions, route-selection steps, examples, security limits, conclusion, metadata, and Mermaid topology. Verified that local route choice is policy-driven, the Cisco ordering is an example, hijacking and leaks are distinguished, and the 2008 YouTube incident is scoped to Pakistan Telecom. Corrected the malformed duplicated incremental-update paragraph in this locale where applicable."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Simplified Chinese terminology and usage for BGP/AS/ASN, reachability, AS_PATH, announcements and withdrawals, route origin, transit and peering, local preference, MED, hijacking, route leaks, RPKI/ROV, IRR, and MANRS. Added the RFC 6996 qualification that private-use ASNs are not globally unique and must be removed from AS_PATH before global advertisement."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or mathematical derivations. Checked that the dated figure of about 1.05 million IPv4 prefixes is identified as one APNIC observation point in January 2026 and not presented as a universal count."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code. Checked the included Mermaid AS/transit/peering diagram for structural integrity and consistency with the prose; the localized Hugo page renders."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized RFC 4271, Cisco best-path, RFC 6811, RFC 6996, RFC 7454, RFC 7908, RIPE NCC YouTube case study, APNIC measurement, and MANRS participant links. Confirmed source titles/URLs and their claims against the linked references."
+        }
+      },
+      "summary": "AI review completed for the Simplified Chinese edition. The article distinguishes local policy from a global shortest-path calculation, origin validation from full AS_PATH validation, and route hijacks from route leaks; technical claims, localized wording, Mermaid diagram, and references were checked.",
+      "limitations": [
+        "Reviewer is an AI system; no native-speaker, network-operator, or independent human review is claimed.",
+        "The edition is a concise localization relative to the Japanese source and English reference; the review checked its complete contents and core claims, but it does not claim that every explanatory detail from the longer editions is reproduced.",
+        "This record applies only to the exact source and translation revisions identified by the hashes; later edits invalidate it."
+      ]
+    },
+    "post/bgp-border-gateway-protocol-explained/index.zh-tw.md": {
+      "source": "post/bgp-border-gateway-protocol-explained/index.md",
+      "sourceHash": "4ee1c47abb6c50c765d4c7c47b3868bf7caf9e6c589bf4234935e3856cc834c4",
+      "translationHash": "7be0a9b2f2ebb0ed2298677a87f68417c80b64075311fac7fa96af2b0333cd6f",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Traditional Chinese edition against the Japanese source and English reference, including all six sections, headings, definitions, route-selection steps, examples, security limits, conclusion, metadata, and Mermaid topology. Verified that local route choice is policy-driven, the Cisco ordering is an example, hijacking and leaks are distinguished, and the 2008 YouTube incident is scoped to Pakistan Telecom. Corrected the malformed duplicated incremental-update paragraph in this locale where applicable."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Traditional Chinese terminology and usage for BGP/AS/ASN, reachability, AS_PATH, announcements and withdrawals, route origin, transit and peering, local preference, MED, hijacking, route leaks, RPKI/ROV, IRR, and MANRS. Added the RFC 6996 qualification that private-use ASNs are not globally unique and must be removed from AS_PATH before global advertisement."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations or mathematical derivations. Checked that the dated figure of about 1.05 million IPv4 prefixes is identified as one APNIC observation point in January 2026 and not presented as a universal count."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code. Checked the included Mermaid AS/transit/peering diagram for structural integrity and consistency with the prose; the localized Hugo page renders."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the localized RFC 4271, Cisco best-path, RFC 6811, RFC 6996, RFC 7454, RFC 7908, RIPE NCC YouTube case study, APNIC measurement, and MANRS participant links. Confirmed source titles/URLs and their claims against the linked references."
+        }
+      },
+      "summary": "AI review completed for the Traditional Chinese edition. The article distinguishes local policy from a global shortest-path calculation, origin validation from full AS_PATH validation, and route hijacks from route leaks; technical claims, localized wording, Mermaid diagram, and references were checked.",
+      "limitations": [
+        "Reviewer is an AI system; no native-speaker, network-operator, or independent human review is claimed.",
+        "The edition is a concise localization relative to the Japanese source and English reference; the review checked its complete contents and core claims, but it does not claim that every explanatory detail from the longer editions is reproduced.",
+        "This record applies only to the exact source and translation revisions identified by the hashes; later edits invalidate it."
+      ]
+    }
+  }
+}

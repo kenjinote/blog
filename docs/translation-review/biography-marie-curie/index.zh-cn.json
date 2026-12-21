@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-marie-curie/index.zh-cn.md": {
+      "source": "post/biography-marie-curie/index.md",
+      "sourceHash": "ac207c2e51e74b5521b5b2b6361569bb767d5921052306f63b09317a78fc8d18",
+      "translationHash": "83d197518c8dbfb8f4c57a29681f63c386eaa3827dbe6936f869fa7bb5aff99d",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all article prose and the full Mermaid diagram with Japanese, including the biographical chronology, discoveries, Nobel awards, World War I mobile X-ray units, the stated estimate of over one million lives helped, and the legacy passages."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked names and spellings for Maria Skłodowska, Marie/Pierre Curie, Henri Becquerel and Irène; polonium, radium, pitchblende/uraninite, radioactivity, aplastic anemia, radiochemistry, nuclear physics, and Petites Curies."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, formulas or mathematical derivations occur. Years, ages, quantities and award dates were compared as prose details with the source."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Each edition contains one conceptual Mermaid achievements diagram and no executable code."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The Japanese source and all 12 translations contain no Markdown links to resolve."
+        }
+      },
+      "summary": "Compared the complete translation with the Japanese source, including the full conceptual diagram, scientific terminology, chronology, names and numerical details. Removed the duplicate, conflicting date metadata from all editions and completed the truncated Hindi description. No verified meaning, terminology or diagram mismatch in the article body required correction.",
+      "limitations": [
+        "AI-only translation review; no native-speaker, professional translator, or historian of science independently reviewed the language versions.",
+        "The source’s historical and scientific claims were checked for translation fidelity, not independently fact-checked.",
+        "Public rendering and post-publication verification remain pending; isolated Hugo staging build passed."
+      ]
+    }
+  }
+}

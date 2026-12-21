@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/kronecker/index.ar.md": {
+      "source": "post/kronecker/index.md",
+      "sourceHash": "b9ad5ef0fbe632916f180ab2a8fdccc97043c7f2189bb68be55be5f253fd708c",
+      "translationHash": "26d967c7893ef5c439c8481ed852b3299b7787f086d01769606fc06411f41255",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で経歴、クンマーとの関係、集合論をめぐる論争、数学的貢献を照合。名言はヴェーバーの追悼文による伝聞と明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "MacTutorの伝記・引用資料を参照。ベルリンでの講義開始年、教授就任年、構成的数学観と現代の構成主義の違いを修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "デルタ、正規直交基底、行列のクロネッカー積の次元、有限アーベル拡大に対するクロネッカー・ヴェーバー定理を照合。虚二次体とヒルベルト第12問題の範囲を明確化。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。人物関係図から根拠のない共同研究の矢印を除き、13版の図と数式をHugo出力のEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutor、Oxford、Texas大学の4 URLをHTTP 200で確認。数式中のリンク記法と無関係なロックの記事へのリンクを除去。"
+        }
+      },
+      "summary": "引用の伝承元と大学での職歴を明記。論争の断定的な発言を改め、定理の有限性と青春の夢の解決範囲を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。数学史・代数の専門家と母語話者の独立校閲は未実施。",
+        "13版の数式と図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は確認箇所を探す補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/kronecker/index.de.md": {
+      "source": "post/kronecker/index.md",
+      "sourceHash": "b9ad5ef0fbe632916f180ab2a8fdccc97043c7f2189bb68be55be5f253fd708c",
+      "translationHash": "27b6a31945c9b63f6d3aa67c3e27b5e8968ad883869cb6c24dbb0bf62c1c22dd",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で経歴、クンマーとの関係、集合論をめぐる論争、数学的貢献を照合。名言はヴェーバーの追悼文による伝聞と明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "MacTutorの伝記・引用資料を参照。ベルリンでの講義開始年、教授就任年、構成的数学観と現代の構成主義の違いを修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "デルタ、正規直交基底、行列のクロネッカー積の次元、有限アーベル拡大に対するクロネッカー・ヴェーバー定理を照合。虚二次体とヒルベルト第12問題の範囲を明確化。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。人物関係図から根拠のない共同研究の矢印を除き、13版の図と数式をHugo出力のEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutor、Oxford、Texas大学の4 URLをHTTP 200で確認。数式中のリンク記法と無関係なロックの記事へのリンクを除去。"
+        }
+      },
+      "summary": "引用の伝承元と大学での職歴を明記。論争の断定的な発言を改め、定理の有限性と青春の夢の解決範囲を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。数学史・代数の専門家と母語話者の独立校閲は未実施。",
+        "13版の数式と図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は確認箇所を探す補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/kronecker/index.en.md": {
+      "source": "post/kronecker/index.md",
+      "sourceHash": "b9ad5ef0fbe632916f180ab2a8fdccc97043c7f2189bb68be55be5f253fd708c",
+      "translationHash": "4634c38f7e0819665644264c93b6c08722a383c6657e1f40fe4282d9637250f1",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で経歴、クンマーとの関係、集合論をめぐる論争、数学的貢献を照合。名言はヴェーバーの追悼文による伝聞と明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "MacTutorの伝記・引用資料を参照。ベルリンでの講義開始年、教授就任年、構成的数学観と現代の構成主義の違いを修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "デルタ、正規直交基底、行列のクロネッカー積の次元、有限アーベル拡大に対するクロネッカー・ヴェーバー定理を照合。虚二次体とヒルベルト第12問題の範囲を明確化。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。人物関係図から根拠のない共同研究の矢印を除き、13版の図と数式をHugo出力のEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutor、Oxford、Texas大学の4 URLをHTTP 200で確認。数式中のリンク記法と無関係なロックの記事へのリンクを除去。"
+        }
+      },
+      "summary": "引用の伝承元と大学での職歴を明記。論争の断定的な発言を改め、定理の有限性と青春の夢の解決範囲を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。数学史・代数の専門家と母語話者の独立校閲は未実施。",
+        "13版の数式と図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は確認箇所を探す補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/kronecker/index.es.md": {
+      "source": "post/kronecker/index.md",
+      "sourceHash": "b9ad5ef0fbe632916f180ab2a8fdccc97043c7f2189bb68be55be5f253fd708c",
+      "translationHash": "93f6b4c13238a25e894e53d79510a1b7a9bf78bd626a73675c10693a7642d298",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で経歴、クンマーとの関係、集合論をめぐる論争、数学的貢献を照合。名言はヴェーバーの追悼文による伝聞と明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "MacTutorの伝記・引用資料を参照。ベルリンでの講義開始年、教授就任年、構成的数学観と現代の構成主義の違いを修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "デルタ、正規直交基底、行列のクロネッカー積の次元、有限アーベル拡大に対するクロネッカー・ヴェーバー定理を照合。虚二次体とヒルベルト第12問題の範囲を明確化。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。人物関係図から根拠のない共同研究の矢印を除き、13版の図と数式をHugo出力のEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutor、Oxford、Texas大学の4 URLをHTTP 200で確認。数式中のリンク記法と無関係なロックの記事へのリンクを除去。"
+        }
+      },
+      "summary": "引用の伝承元と大学での職歴を明記。論争の断定的な発言を改め、定理の有限性と青春の夢の解決範囲を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。数学史・代数の専門家と母語話者の独立校閲は未実施。",
+        "13版の数式と図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は確認箇所を探す補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/kronecker/index.fr.md": {
+      "source": "post/kronecker/index.md",
+      "sourceHash": "b9ad5ef0fbe632916f180ab2a8fdccc97043c7f2189bb68be55be5f253fd708c",
+      "translationHash": "aac92a2b5e96c4b6d2b77d15873249ab427a11891410296232b00865d5d0fb88",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で経歴、クンマーとの関係、集合論をめぐる論争、数学的貢献を照合。名言はヴェーバーの追悼文による伝聞と明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "MacTutorの伝記・引用資料を参照。ベルリンでの講義開始年、教授就任年、構成的数学観と現代の構成主義の違いを修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "デルタ、正規直交基底、行列のクロネッカー積の次元、有限アーベル拡大に対するクロネッカー・ヴェーバー定理を照合。虚二次体とヒルベルト第12問題の範囲を明確化。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。人物関係図から根拠のない共同研究の矢印を除き、13版の図と数式をHugo出力のEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutor、Oxford、Texas大学の4 URLをHTTP 200で確認。数式中のリンク記法と無関係なロックの記事へのリンクを除去。"
+        }
+      },
+      "summary": "引用の伝承元と大学での職歴を明記。論争の断定的な発言を改め、定理の有限性と青春の夢の解決範囲を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。数学史・代数の専門家と母語話者の独立校閲は未実施。",
+        "13版の数式と図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は確認箇所を探す補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/kronecker/index.hi.md": {
+      "source": "post/kronecker/index.md",
+      "sourceHash": "b9ad5ef0fbe632916f180ab2a8fdccc97043c7f2189bb68be55be5f253fd708c",
+      "translationHash": "ce596cfa50694342b5d01a1bed6cc9b76ce8157b31ca20a9c5f83144faeb3197",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で経歴、クンマーとの関係、集合論をめぐる論争、数学的貢献を照合。名言はヴェーバーの追悼文による伝聞と明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "MacTutorの伝記・引用資料を参照。ベルリンでの講義開始年、教授就任年、構成的数学観と現代の構成主義の違いを修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "デルタ、正規直交基底、行列のクロネッカー積の次元、有限アーベル拡大に対するクロネッカー・ヴェーバー定理を照合。虚二次体とヒルベルト第12問題の範囲を明確化。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。人物関係図から根拠のない共同研究の矢印を除き、13版の図と数式をHugo出力のEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutor、Oxford、Texas大学の4 URLをHTTP 200で確認。数式中のリンク記法と無関係なロックの記事へのリンクを除去。"
+        }
+      },
+      "summary": "引用の伝承元と大学での職歴を明記。論争の断定的な発言を改め、定理の有限性と青春の夢の解決範囲を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。数学史・代数の専門家と母語話者の独立校閲は未実施。",
+        "13版の数式と図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は確認箇所を探す補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/kronecker/index.id.md": {
+      "source": "post/kronecker/index.md",
+      "sourceHash": "b9ad5ef0fbe632916f180ab2a8fdccc97043c7f2189bb68be55be5f253fd708c",
+      "translationHash": "989453782e92a48106e00b4a9ef4c810699654ac90b9fe6c1dce46e814722e20",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で経歴、クンマーとの関係、集合論をめぐる論争、数学的貢献を照合。名言はヴェーバーの追悼文による伝聞と明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "MacTutorの伝記・引用資料を参照。ベルリンでの講義開始年、教授就任年、構成的数学観と現代の構成主義の違いを修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "デルタ、正規直交基底、行列のクロネッカー積の次元、有限アーベル拡大に対するクロネッカー・ヴェーバー定理を照合。虚二次体とヒルベルト第12問題の範囲を明確化。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。人物関係図から根拠のない共同研究の矢印を除き、13版の図と数式をHugo出力のEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutor、Oxford、Texas大学の4 URLをHTTP 200で確認。数式中のリンク記法と無関係なロックの記事へのリンクを除去。"
+        }
+      },
+      "summary": "引用の伝承元と大学での職歴を明記。論争の断定的な発言を改め、定理の有限性と青春の夢の解決範囲を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。数学史・代数の専門家と母語話者の独立校閲は未実施。",
+        "13版の数式と図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は確認箇所を探す補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/kronecker/index.ko.md": {
+      "source": "post/kronecker/index.md",
+      "sourceHash": "b9ad5ef0fbe632916f180ab2a8fdccc97043c7f2189bb68be55be5f253fd708c",
+      "translationHash": "bd7d390980a9e610deceaf51b72adff7a9370142ba435f3cee09d610c8781e13",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で経歴、クンマーとの関係、集合論をめぐる論争、数学的貢献を照合。名言はヴェーバーの追悼文による伝聞と明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "MacTutorの伝記・引用資料を参照。ベルリンでの講義開始年、教授就任年、構成的数学観と現代の構成主義の違いを修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "デルタ、正規直交基底、行列のクロネッカー積の次元、有限アーベル拡大に対するクロネッカー・ヴェーバー定理を照合。虚二次体とヒルベルト第12問題の範囲を明確化。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。人物関係図から根拠のない共同研究の矢印を除き、13版の図と数式をHugo出力のEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutor、Oxford、Texas大学の4 URLをHTTP 200で確認。数式中のリンク記法と無関係なロックの記事へのリンクを除去。"
+        }
+      },
+      "summary": "引用の伝承元と大学での職歴を明記。論争の断定的な発言を改め、定理の有限性と青春の夢の解決範囲を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。数学史・代数の専門家と母語話者の独立校閲は未実施。",
+        "13版の数式と図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は確認箇所を探す補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/kronecker/index.pt.md": {
+      "source": "post/kronecker/index.md",
+      "sourceHash": "b9ad5ef0fbe632916f180ab2a8fdccc97043c7f2189bb68be55be5f253fd708c",
+      "translationHash": "93f82533740d25796428f1cbfbdd4c94a87494ea8d245e7db908fbb8ed50d971",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で経歴、クンマーとの関係、集合論をめぐる論争、数学的貢献を照合。名言はヴェーバーの追悼文による伝聞と明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "MacTutorの伝記・引用資料を参照。ベルリンでの講義開始年、教授就任年、構成的数学観と現代の構成主義の違いを修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "デルタ、正規直交基底、行列のクロネッカー積の次元、有限アーベル拡大に対するクロネッカー・ヴェーバー定理を照合。虚二次体とヒルベルト第12問題の範囲を明確化。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。人物関係図から根拠のない共同研究の矢印を除き、13版の図と数式をHugo出力のEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutor、Oxford、Texas大学の4 URLをHTTP 200で確認。数式中のリンク記法と無関係なロックの記事へのリンクを除去。"
+        }
+      },
+      "summary": "引用の伝承元と大学での職歴を明記。論争の断定的な発言を改め、定理の有限性と青春の夢の解決範囲を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。数学史・代数の専門家と母語話者の独立校閲は未実施。",
+        "13版の数式と図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は確認箇所を探す補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/kronecker/index.ru.md": {
+      "source": "post/kronecker/index.md",
+      "sourceHash": "b9ad5ef0fbe632916f180ab2a8fdccc97043c7f2189bb68be55be5f253fd708c",
+      "translationHash": "6ef8145057e1e1a8dd3608f9192c7955208d161208c6f7edd11ee8c06c451102",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で経歴、クンマーとの関係、集合論をめぐる論争、数学的貢献を照合。名言はヴェーバーの追悼文による伝聞と明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "MacTutorの伝記・引用資料を参照。ベルリンでの講義開始年、教授就任年、構成的数学観と現代の構成主義の違いを修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "デルタ、正規直交基底、行列のクロネッカー積の次元、有限アーベル拡大に対するクロネッカー・ヴェーバー定理を照合。虚二次体とヒルベルト第12問題の範囲を明確化。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。人物関係図から根拠のない共同研究の矢印を除き、13版の図と数式をHugo出力のEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutor、Oxford、Texas大学の4 URLをHTTP 200で確認。数式中のリンク記法と無関係なロックの記事へのリンクを除去。"
+        }
+      },
+      "summary": "引用の伝承元と大学での職歴を明記。論争の断定的な発言を改め、定理の有限性と青春の夢の解決範囲を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。数学史・代数の専門家と母語話者の独立校閲は未実施。",
+        "13版の数式と図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は確認箇所を探す補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/kronecker/index.zh-cn.md": {
+      "source": "post/kronecker/index.md",
+      "sourceHash": "b9ad5ef0fbe632916f180ab2a8fdccc97043c7f2189bb68be55be5f253fd708c",
+      "translationHash": "41be2bd8c71ae75edf4b10550197a8fd965131a99b76e37513938ae0339f6e90",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で経歴、クンマーとの関係、集合論をめぐる論争、数学的貢献を照合。名言はヴェーバーの追悼文による伝聞と明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "MacTutorの伝記・引用資料を参照。ベルリンでの講義開始年、教授就任年、構成的数学観と現代の構成主義の違いを修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "デルタ、正規直交基底、行列のクロネッカー積の次元、有限アーベル拡大に対するクロネッカー・ヴェーバー定理を照合。虚二次体とヒルベルト第12問題の範囲を明確化。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。人物関係図から根拠のない共同研究の矢印を除き、13版の図と数式をHugo出力のEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutor、Oxford、Texas大学の4 URLをHTTP 200で確認。数式中のリンク記法と無関係なロックの記事へのリンクを除去。"
+        }
+      },
+      "summary": "引用の伝承元と大学での職歴を明記。論争の断定的な発言を改め、定理の有限性と青春の夢の解決範囲を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。数学史・代数の専門家と母語話者の独立校閲は未実施。",
+        "13版の数式と図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は確認箇所を探す補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/kronecker/index.zh-tw.md": {
+      "source": "post/kronecker/index.md",
+      "sourceHash": "b9ad5ef0fbe632916f180ab2a8fdccc97043c7f2189bb68be55be5f253fd708c",
+      "translationHash": "b7817751d42d9fad4fa45c9a54c89146eadabeea0bc8de8530ce81e83dd8c3c2",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で経歴、クンマーとの関係、集合論をめぐる論争、数学的貢献を照合。名言はヴェーバーの追悼文による伝聞と明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "MacTutorの伝記・引用資料を参照。ベルリンでの講義開始年、教授就任年、構成的数学観と現代の構成主義の違いを修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "デルタ、正規直交基底、行列のクロネッカー積の次元、有限アーベル拡大に対するクロネッカー・ヴェーバー定理を照合。虚二次体とヒルベルト第12問題の範囲を明確化。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。人物関係図から根拠のない共同研究の矢印を除き、13版の図と数式をHugo出力のEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "MacTutor、Oxford、Texas大学の4 URLをHTTP 200で確認。数式中のリンク記法と無関係なロックの記事へのリンクを除去。"
+        }
+      },
+      "summary": "引用の伝承元と大学での職歴を明記。論争の断定的な発言を改め、定理の有限性と青春の夢の解決範囲を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。数学史・代数の専門家と母語話者の独立校閲は未実施。",
+        "13版の数式と図をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は確認箇所を探す補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    }
+  }
+}

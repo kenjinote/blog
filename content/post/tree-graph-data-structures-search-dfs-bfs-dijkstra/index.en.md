@@ -37,7 +37,7 @@ graph TD
 As the basics of searching in tree structures, there are Depth-First Search (DFS) and Breadth-First Search (BFS).
 
 ## 2. Depth-First Search (DFS)
-Depth-First Search is an algorithm that starts from a certain node, goes as deep as possible, and when it reaches a dead end, returns to the previous node to continue the search. It can be implemented very simply by using recursive functions. It also sometimes uses a data structure called a [Stack](https://kenji.blog/en/p/c-language-pointers-memory-management-stack-heap/).
+Depth-First Search is an algorithm that starts from a certain node, goes as deep as possible, and when it reaches a dead end, returns to the previous node to continue the search. It can be implemented very simply by using recursive functions. It also sometimes uses a data structure called a Stack.
 
 ### Python Implementation Example of DFS in a Tree Structure
 
@@ -111,6 +111,8 @@ For general graphs, cycles are possible, so DFS and BFS should track visited nod
 ## 5. Dijkstra's Algorithm
 Dijkstra's Algorithm is an algorithm for finding the shortest path from a starting point to all other vertices in a weighted graph. However, the edge weights must be non-negative (0 or greater).
 
+More about the person behind the algorithm: [Edsger Dijkstra](https://kenji.blog/en/p/biography-edsger-dijkstra/).
+
 A priority queue makes the repeated selection efficient. When processing an edge $(u,v)$ with weight $w(u,v)$, relaxation updates the tentative distance with $d(v) = \min(d(v), d(u) + w(u,v))$. Once the shortest distances are settled, every edge from a reachable vertex satisfies $d(v) \le d(u) + w(u,v)$.
 
 ### Python Implementation Example of Dijkstra's Algorithm
@@ -166,3 +168,5 @@ DFS explores deeply and is useful for traversal and backtracking; BFS explores b
 Trees and graphs model hierarchical and network relationships. Choosing the traversal based on the problem—and checking assumptions such as edge weights—makes these algorithms useful building blocks for larger applications.
 
 References: Python documentation for [deque](https://docs.python.org/3/library/collections.html#collections.deque) and [heapq priority queues](https://docs.python.org/3/library/heapq.html#priority-queue-implementation-notes).
+
+For a broader introduction, see the related guide to [search algorithms](https://kenji.blog/en/p/search-algorithms-linear-binary-hash-table-principles/).

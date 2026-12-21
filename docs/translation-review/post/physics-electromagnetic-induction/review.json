@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/physics-electromagnetic-induction/index.ar.md": {
+      "source": "post/physics-electromagnetic-induction/index.md",
+      "sourceHash": "2709558622b7c9cdc20259a04776d13a372038fbc8b1f51788be9216eccf8dc7",
+      "translationHash": "836cf9f079305a3e73ff645ef1ed12156d3b409aca3f71f5c2c4d9e4dae94117",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で磁束変化、電動機と発電機、回生制動、将来技術を照合。停止時トルクや回収量の無条件な断定を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "磁束、起電力、レンツの法則、BLDC、誘導電動機、永久磁石同期リラクタンス方式を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "同一磁束が鎖交するN巻の法則、ローレンツ力、一様磁界中の直線導体の力を確認し、13版のKaTeX描画を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。磁束変化から誘導電流までのMermaid図を13版で描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "OpenStaxのファラデーの法則とサイト内テスラ伝記のHTTP応答は200。"
+        }
+      },
+      "summary": "誘導起電力の巻数と適用条件、モーター方式、EVの損失と回生の制約、超電導の損失を明確化した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および電気工学専門家の独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/physics-electromagnetic-induction/index.de.md": {
+      "source": "post/physics-electromagnetic-induction/index.md",
+      "sourceHash": "2709558622b7c9cdc20259a04776d13a372038fbc8b1f51788be9216eccf8dc7",
+      "translationHash": "e542417a9544b19d011b57f96d659c3c338ffee4a6b799eaf2f84a050c7b7565",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で磁束変化、電動機と発電機、回生制動、将来技術を照合。停止時トルクや回収量の無条件な断定を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "磁束、起電力、レンツの法則、BLDC、誘導電動機、永久磁石同期リラクタンス方式を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "同一磁束が鎖交するN巻の法則、ローレンツ力、一様磁界中の直線導体の力を確認し、13版のKaTeX描画を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。磁束変化から誘導電流までのMermaid図を13版で描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "OpenStaxのファラデーの法則とサイト内テスラ伝記のHTTP応答は200。"
+        }
+      },
+      "summary": "誘導起電力の巻数と適用条件、モーター方式、EVの損失と回生の制約、超電導の損失を明確化した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および電気工学専門家の独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/physics-electromagnetic-induction/index.en.md": {
+      "source": "post/physics-electromagnetic-induction/index.md",
+      "sourceHash": "2709558622b7c9cdc20259a04776d13a372038fbc8b1f51788be9216eccf8dc7",
+      "translationHash": "4f99d4090ab4cfc3ced89608069ca8dfae3be27b7b4bde1d2f553fc4943edf90",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で磁束変化、電動機と発電機、回生制動、将来技術を照合。停止時トルクや回収量の無条件な断定を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "磁束、起電力、レンツの法則、BLDC、誘導電動機、永久磁石同期リラクタンス方式を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "同一磁束が鎖交するN巻の法則、ローレンツ力、一様磁界中の直線導体の力を確認し、13版のKaTeX描画を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。磁束変化から誘導電流までのMermaid図を13版で描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "OpenStaxのファラデーの法則とサイト内テスラ伝記のHTTP応答は200。"
+        }
+      },
+      "summary": "誘導起電力の巻数と適用条件、モーター方式、EVの損失と回生の制約、超電導の損失を明確化した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および電気工学専門家の独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/physics-electromagnetic-induction/index.es.md": {
+      "source": "post/physics-electromagnetic-induction/index.md",
+      "sourceHash": "2709558622b7c9cdc20259a04776d13a372038fbc8b1f51788be9216eccf8dc7",
+      "translationHash": "6350b56ec71a1bf16409274f2221cb11244e9b8d2174696e192031b416b389c6",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で磁束変化、電動機と発電機、回生制動、将来技術を照合。停止時トルクや回収量の無条件な断定を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "磁束、起電力、レンツの法則、BLDC、誘導電動機、永久磁石同期リラクタンス方式を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "同一磁束が鎖交するN巻の法則、ローレンツ力、一様磁界中の直線導体の力を確認し、13版のKaTeX描画を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。磁束変化から誘導電流までのMermaid図を13版で描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "OpenStaxのファラデーの法則とサイト内テスラ伝記のHTTP応答は200。"
+        }
+      },
+      "summary": "誘導起電力の巻数と適用条件、モーター方式、EVの損失と回生の制約、超電導の損失を明確化した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および電気工学専門家の独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/physics-electromagnetic-induction/index.fr.md": {
+      "source": "post/physics-electromagnetic-induction/index.md",
+      "sourceHash": "2709558622b7c9cdc20259a04776d13a372038fbc8b1f51788be9216eccf8dc7",
+      "translationHash": "f4feb287e2bfb3252bcb6e0f448f5fabb6fd4c4919241c43e3b24d759c0aa35e",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で磁束変化、電動機と発電機、回生制動、将来技術を照合。停止時トルクや回収量の無条件な断定を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "磁束、起電力、レンツの法則、BLDC、誘導電動機、永久磁石同期リラクタンス方式を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "同一磁束が鎖交するN巻の法則、ローレンツ力、一様磁界中の直線導体の力を確認し、13版のKaTeX描画を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。磁束変化から誘導電流までのMermaid図を13版で描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "OpenStaxのファラデーの法則とサイト内テスラ伝記のHTTP応答は200。"
+        }
+      },
+      "summary": "誘導起電力の巻数と適用条件、モーター方式、EVの損失と回生の制約、超電導の損失を明確化した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および電気工学専門家の独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/physics-electromagnetic-induction/index.hi.md": {
+      "source": "post/physics-electromagnetic-induction/index.md",
+      "sourceHash": "2709558622b7c9cdc20259a04776d13a372038fbc8b1f51788be9216eccf8dc7",
+      "translationHash": "3eff66be23d6bed8f053d5506890c984eb3a2f2a2ae8e28d68730a1cacb0073b",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で磁束変化、電動機と発電機、回生制動、将来技術を照合。停止時トルクや回収量の無条件な断定を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "磁束、起電力、レンツの法則、BLDC、誘導電動機、永久磁石同期リラクタンス方式を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "同一磁束が鎖交するN巻の法則、ローレンツ力、一様磁界中の直線導体の力を確認し、13版のKaTeX描画を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。磁束変化から誘導電流までのMermaid図を13版で描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "OpenStaxのファラデーの法則とサイト内テスラ伝記のHTTP応答は200。"
+        }
+      },
+      "summary": "誘導起電力の巻数と適用条件、モーター方式、EVの損失と回生の制約、超電導の損失を明確化した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および電気工学専門家の独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/physics-electromagnetic-induction/index.id.md": {
+      "source": "post/physics-electromagnetic-induction/index.md",
+      "sourceHash": "2709558622b7c9cdc20259a04776d13a372038fbc8b1f51788be9216eccf8dc7",
+      "translationHash": "e116000d5bdd5e83281a42237606c534596bea27d46f4b744a61ca56f06a0023",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で磁束変化、電動機と発電機、回生制動、将来技術を照合。停止時トルクや回収量の無条件な断定を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "磁束、起電力、レンツの法則、BLDC、誘導電動機、永久磁石同期リラクタンス方式を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "同一磁束が鎖交するN巻の法則、ローレンツ力、一様磁界中の直線導体の力を確認し、13版のKaTeX描画を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。磁束変化から誘導電流までのMermaid図を13版で描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "OpenStaxのファラデーの法則とサイト内テスラ伝記のHTTP応答は200。"
+        }
+      },
+      "summary": "誘導起電力の巻数と適用条件、モーター方式、EVの損失と回生の制約、超電導の損失を明確化した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および電気工学専門家の独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/physics-electromagnetic-induction/index.ko.md": {
+      "source": "post/physics-electromagnetic-induction/index.md",
+      "sourceHash": "2709558622b7c9cdc20259a04776d13a372038fbc8b1f51788be9216eccf8dc7",
+      "translationHash": "07602e6d9792682e6b48f1e293ba8cd93e1e70078ce55d109418ec3d5a0ef02a",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で磁束変化、電動機と発電機、回生制動、将来技術を照合。停止時トルクや回収量の無条件な断定を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "磁束、起電力、レンツの法則、BLDC、誘導電動機、永久磁石同期リラクタンス方式を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "同一磁束が鎖交するN巻の法則、ローレンツ力、一様磁界中の直線導体の力を確認し、13版のKaTeX描画を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。磁束変化から誘導電流までのMermaid図を13版で描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "OpenStaxのファラデーの法則とサイト内テスラ伝記のHTTP応答は200。"
+        }
+      },
+      "summary": "誘導起電力の巻数と適用条件、モーター方式、EVの損失と回生の制約、超電導の損失を明確化した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および電気工学専門家の独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/physics-electromagnetic-induction/index.pt.md": {
+      "source": "post/physics-electromagnetic-induction/index.md",
+      "sourceHash": "2709558622b7c9cdc20259a04776d13a372038fbc8b1f51788be9216eccf8dc7",
+      "translationHash": "b99dcc885dd4ce04098c006d935b466d06182defbfac118c0b3fe515f21a76f0",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で磁束変化、電動機と発電機、回生制動、将来技術を照合。停止時トルクや回収量の無条件な断定を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "磁束、起電力、レンツの法則、BLDC、誘導電動機、永久磁石同期リラクタンス方式を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "同一磁束が鎖交するN巻の法則、ローレンツ力、一様磁界中の直線導体の力を確認し、13版のKaTeX描画を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。磁束変化から誘導電流までのMermaid図を13版で描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "OpenStaxのファラデーの法則とサイト内テスラ伝記のHTTP応答は200。"
+        }
+      },
+      "summary": "誘導起電力の巻数と適用条件、モーター方式、EVの損失と回生の制約、超電導の損失を明確化した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および電気工学専門家の独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/physics-electromagnetic-induction/index.ru.md": {
+      "source": "post/physics-electromagnetic-induction/index.md",
+      "sourceHash": "2709558622b7c9cdc20259a04776d13a372038fbc8b1f51788be9216eccf8dc7",
+      "translationHash": "28186fb477826a1e27218eb1a5db089c59babcc68e7cac2e597bee5d49dabcff",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で磁束変化、電動機と発電機、回生制動、将来技術を照合。停止時トルクや回収量の無条件な断定を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "磁束、起電力、レンツの法則、BLDC、誘導電動機、永久磁石同期リラクタンス方式を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "同一磁束が鎖交するN巻の法則、ローレンツ力、一様磁界中の直線導体の力を確認し、13版のKaTeX描画を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。磁束変化から誘導電流までのMermaid図を13版で描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "OpenStaxのファラデーの法則とサイト内テスラ伝記のHTTP応答は200。"
+        }
+      },
+      "summary": "誘導起電力の巻数と適用条件、モーター方式、EVの損失と回生の制約、超電導の損失を明確化した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および電気工学専門家の独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/physics-electromagnetic-induction/index.zh-cn.md": {
+      "source": "post/physics-electromagnetic-induction/index.md",
+      "sourceHash": "2709558622b7c9cdc20259a04776d13a372038fbc8b1f51788be9216eccf8dc7",
+      "translationHash": "8ccdf0a9b7aa05bc37161fa3b1d7bafaa0069f9bf8007e236fa7c6a8c23dc6f0",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で磁束変化、電動機と発電機、回生制動、将来技術を照合。停止時トルクや回収量の無条件な断定を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "磁束、起電力、レンツの法則、BLDC、誘導電動機、永久磁石同期リラクタンス方式を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "同一磁束が鎖交するN巻の法則、ローレンツ力、一様磁界中の直線導体の力を確認し、13版のKaTeX描画を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。磁束変化から誘導電流までのMermaid図を13版で描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "OpenStaxのファラデーの法則とサイト内テスラ伝記のHTTP応答は200。"
+        }
+      },
+      "summary": "誘導起電力の巻数と適用条件、モーター方式、EVの損失と回生の制約、超電導の損失を明確化した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および電気工学専門家の独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/physics-electromagnetic-induction/index.zh-tw.md": {
+      "source": "post/physics-electromagnetic-induction/index.md",
+      "sourceHash": "2709558622b7c9cdc20259a04776d13a372038fbc8b1f51788be9216eccf8dc7",
+      "translationHash": "b340283334a8cd6bc4964ba8cbf3fc203261b1d40070df3479e99f956ace9648",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で磁束変化、電動機と発電機、回生制動、将来技術を照合。停止時トルクや回収量の無条件な断定を修正した。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "磁束、起電力、レンツの法則、BLDC、誘導電動機、永久磁石同期リラクタンス方式を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "同一磁束が鎖交するN巻の法則、ローレンツ力、一様磁界中の直線導体の力を確認し、13版のKaTeX描画を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。磁束変化から誘導電流までのMermaid図を13版で描画検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "OpenStaxのファラデーの法則とサイト内テスラ伝記のHTTP応答は200。"
+        }
+      },
+      "summary": "誘導起電力の巻数と適用条件、モーター方式、EVの損失と回生の制約、超電導の損失を明確化した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および電気工学専門家の独立校閲は未実施。",
+        "13版をローカル描画検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    }
+  }
+}

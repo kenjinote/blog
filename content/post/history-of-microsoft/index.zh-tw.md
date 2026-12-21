@@ -1,6 +1,6 @@
 ---
-title: "微軟的歷史：PC 的黎明、Windows 的霸權，以及對雲端與 AI 時代的適應"
-description: "從 Windows 到 Azure、與 OpenAI 合作的微軟歷史"
+title: "Microsoft 歷史：PC 的黎明、Windows 的主導地位，以及邁向雲端與 AI 時代的轉型"
+description: "從 Windows、Azure 到與 OpenAI 合作的 Microsoft 發展史"
 slug: "history-of-microsoft"
 date: "2026-09-23T00:00:00+09:00"
 image: "eyecatch.jpg"
@@ -13,18 +13,76 @@ tags:
     - "windows"
     - "azure"
     - "ai"
-    - "ai"
 ---
-## 1. PC 的黎明與 MS-DOS
-由比爾·蓋茲與保羅·艾倫於 1975 年創立。
 
-```mermaid
-graph TD
-    DOS["MS-DOS"] --> W31["Windows 3.1"]
-    W31 --> W95["Windows 95"]
-    W95 --> XP["Windows XP"]
-    XP --> W11["Windows 11"]
-```
+## 前言：改變世界的軟體帝國軌跡
 
-## 2. 薩蒂亞·納德拉的「雲端優先」
-歷經鮑爾默時代，薩蒂亞·納德拉就任 CEO。擺脫「對 Windows 的依賴」，轉型為以 Azure 為中心。
+Microsoft 是一家提供 Windows、Office、Azure、Xbox 等產品與服務的科技公司。成立以來，業務從 PC 軟體擴展至雲端服務、遊戲與 AI。本文回顧其歷史中的一些主要變化。
+
+## 1. 創業與 PC 的黎明：從 BASIC 解譯器到 MS-DOS
+
+Microsoft 於 1975 年由比爾・蓋茲與保羅・艾倫創立。兩人為 MITS 的 Altair 8800 開發 BASIC 解譯器，Microsoft 將 Altair BASIC 作為早期產品銷售。
+
+1980 年，IBM 請 Microsoft 為 IBM PC 提供作業系統。當時 Microsoft 尚無自有 OS，因此先向 Seattle Computer Products（SCP）取得 86-DOS 授權，再與 IBM 合作調整成適用於該 PC 的版本。1981 年，Microsoft 取得 86-DOS 的全部權利。IBM PC 搭載的是 PC DOS；Microsoft 則將 MS-DOS 授權給其他 PC 製造商。
+
+Microsoft 與 IBM 的協議允許 Microsoft 將 DOS 授權給其他製造商。因此，Compaq 等公司得以推出使用 MS-DOS 的 IBM PC 相容機。這種授權模式促成 MS-DOS 在 PC 上廣泛使用。
+
+
+
+## 2. Windows 與桌面環境的變化
+
+Microsoft 於 1985 年推出 Windows 1.0。這是一個執行於 MS-DOS 之上的圖形操作環境。
+
+Windows 3.0 於 1990 年推出，Windows 3.1 於 1992 年推出；後續版本增加了更多功能。
+
+1995 年推出的 Windows 95 採用了「開始」功能表和工作列。之後，Microsoft 開始隨 Windows 提供 Internet Explorer（IE）；瀏覽器的搭售與整合成為競爭政策爭議的一部分。
+
+在美國，司法部等原告於 1998 年對 Microsoft 提起訴訟。2000 年地方法院判決要求採取包括拆分公司在內的救濟措施；但上訴法院於 2001 年維持部分責任認定、將其他部分發回重審，並撤銷救濟命令。案件發回後，司法部表示不再尋求拆分公司；2002 年的最終判決主要規範商業行為。歐盟執委會的程序則是另一件獨立案件：2009 年接受 Microsoft 的承諾，讓 Windows 使用者能選擇瀏覽器。
+
+
+
+## 3. 行動裝置普及與 Microsoft 的因應
+
+Steve Ballmer 於 2000 年 1 月接任 Bill Gates，成為 Microsoft 執行長。Windows XP 於 2001 年 10 月推出，第一代 Xbox 也於同年 11 月在北美上市。
+
+從 2000 年代後期到 2010 年代初期，智慧型手機和平板電腦的使用增加。隨著運算裝置擴展至 PC 以外，Microsoft 提供 Windows Mobile 和 Windows Phone。
+
+Apple 於 2007 年發表 iPhone。Google 與 Open Handset Alliance 於同年 11 月宣布 Android，並在 2008 年 10 月公開該平台的原始碼。Microsoft 在 Windows Mobile 之後推出 Windows Phone，並於 2014 年 4 月完成收購 Nokia Devices and Services 業務的大部分。2015 年 7 月，Microsoft 宣布對與該收購相關的資產認列約 76 億美元減損，並計畫裁減最多 7,800 個職位，主要在手機業務。
+
+Windows Vista 於 2006 年 11 月提供給大量授權客戶，並於 2007 年 1 月推出消費者版本。Windows 8 於 2012 年 10 月推出，採用面向 PC 與平板電腦的新介面。
+
+
+
+## 4. 薩提亞・納德拉出任執行長與 Microsoft 的業務轉型
+
+Microsoft 於 2014 年 2 月任命薩提亞・納德拉為執行長。在此之前，他負責 Cloud and Enterprise 部門。納德拉提出「行動優先、雲端優先」方向，Microsoft 隨後擴展雲端服務、多裝置應用程式與開發者服務。
+
+### Azure 與雲端服務
+
+Microsoft 擴展了 Azure。在 2024 會計年度，公司報告 Azure 與其他雲端服務營收年增 30%。這是該業務類別的公司數據，並非整體市場排名。
+
+### 跨平台應用程式與開放原始碼
+
+2014 年，Microsoft 宣布推出 iPad 版 Office 應用程式，以及適用於 iPhone 和 Android 手機的 Office Mobile。2018 年，Microsoft 宣布以 75 億美元收購 GitHub，並於同年 10 月完成交易。Microsoft 表示 GitHub 會繼續獨立營運並維持開放平台。
+
+### 訂閱服務的擴展
+
+Microsoft 於 2011 年在全球推出 Office 365 雲端訂閱服務。訂閱成為其提供方式之一，但 Office 2024 等一次買斷版本仍持續供應。
+
+### 成長型思維作為公開的文化價值
+
+Microsoft 將成長型思維列為企業文化特徵之一，並表示重視持續學習。其公開行為準則鼓勵員工從錯誤中學習，並在需要時尋求協助。
+
+## 5. Microsoft 與 OpenAI：合作關係與 Copilot 產品
+
+Microsoft AI 業務的重要里程碑之一，是與 OpenAI 建立合作關係。2019 年 7 月，Microsoft 宣布投資 OpenAI 10 億美元，並簽訂多年合作協議，在 Azure 上共同開發 AI 超級電腦技術。依照最初協議，Azure 是 OpenAI 獨家的雲端運算供應商。
+
+之後雙方修改了協議條款。根據 2026 年 4 月的修訂，Microsoft 仍是 OpenAI 的主要雲端合作夥伴，OpenAI 產品會優先在 Azure 推出，除非 Microsoft 無法且選擇不提供必要功能；但 OpenAI 也能透過其他雲端供應商提供所有產品。Microsoft 對 OpenAI 模型與產品智慧財產權的授權延長至 2032 年，但不再具有專屬性。
+
+OpenAI 於 2022 年 11 月推出 ChatGPT 後，Microsoft 陸續在多項產品加入生成式 AI 功能。2023 年 2 月，Microsoft 預覽整合 AI 對話功能的 Edge 與[Bing 搜尋引擎](/zh-tw/p/how-search-engines-work/)；同年 11 月，Bing Chat 更名為 Microsoft Copilot。Microsoft 365 Copilot 於 2023 年 11 月開始向企業客戶全面提供，Microsoft Security Copilot 則於同年 3 月發表。GitHub Copilot 是獨立的程式開發輔助產品，技術預覽於 2021 年開始。
+
+2024 年 5 月，Microsoft 宣布推出專為 AI 工作設計並配備神經網路處理器（NPU）的 Windows PC 類別 Copilot+ PC。首批公布的裝置 NPU 效能達 40 TOPS 以上，並於 2024 年 6 月上市。
+
+## 6. 結語
+Microsoft 的歷史呈現其產品與業務從 PC 軟體轉向雲端服務、遊戲和 AI 的過程。各領域的成果與挑戰不同，因此不能將這段歷程簡化為單一的成功故事。
+目前 Microsoft 提供 Windows、Microsoft 365、Azure、Xbox 和 AI 相關服務。這些服務未來如何發展，將受到技術進步、競爭與使用者需求影響。

@@ -22,7 +22,7 @@ image: eyecatch.jpg
 
 ## Git 物件模型全貌
 
-Git 的核心（Core）只是一個簡單的鍵值儲存（Key-Value Store）。所有資料都以 SHA-1 雜湊值（40 個字元的十六進位字串）作為鍵，保存在 `.git/objects` 目錄下。
+Git 在物件資料庫中管理物件，並以物件 ID 作為索引。預設物件格式是 SHA-1（40 位十六進位數）；也支援 SHA-256（64 位），但目前兩種格式的儲存庫不能互通（[Git 雜湊函式轉換說明](https://git-scm.com/docs/hash-function-transition)）。物件可以壓縮後個別存放於 `.git/objects`，也可以合併至 packfile（[儲存庫配置](https://git-scm.com/docs/gitrepository-layout)）。下文的 40 位 ID 與路徑範例均以預設 SHA-1 格式說明。
 
 Git 主要處理的資料物件有以下三種主要類型：
 
@@ -50,7 +50,7 @@ graph TD
 
 Blob 是「Binary Large Object」的縮寫，在 Git 中是儲存檔案內容本身的單位。這裡的重點是，**Blob 不包含檔案名稱**。檔案名稱和目錄結構由後文將提到的 Tree 物件來管理。
 
-Blob 物件的鍵（SHA-1 雜湊值）是根據檔案內容本身以及大小等標頭資訊計算出來的。也就是說，即使是位於完全不同目錄下的兩個檔案，只要內容完全相同，在 Git 內部就會被儲存為一個 Blob 物件，從而節省磁碟空間。
+Blob 物件 ID 根據 `blob <大小>\0` 標頭及其後的檔案內容位元組，使用儲存庫選定的雜湊格式計算。在相同物件格式的儲存庫中，內容相同的檔案即使路徑不同，也能共用一個 Blob。
 
 實際上，我們可以使用 Git 的底層指令（Plumbing 指令）來計算檔案的 Blob 雜湊值。
 
@@ -70,7 +70,7 @@ Tree 物件扮演著類似 UNIX 目錄的角色。一個 Tree 包含多個項目
 
 - 檔案模式（如可執行檔、一般檔案、符號連結等）
 - 物件類型（blob 或 tree）
-- 物件的雜湊值（SHA-1）
+- 物件 ID（使用儲存庫的雜湊格式）
 - 檔案名稱或目錄名稱
 
 例如，某個專案根目錄的 Tree 的內容可能如下所示：
@@ -106,22 +106,22 @@ committer John Doe <john@example.com> 1695628790 +0900
 Add hello.txt to the project
 ```
 
-如上所示，Commit 物件其實只是純文字資料。這個文字資料本身的 SHA-1 雜湊值被計算出來，就成了我們所熟悉的「提交雜湊（commit hash）」。
+Commit 物件 ID 根據完整的序列化物件（包括標頭與訊息），使用儲存庫選定的雜湊格式計算。下方 SHA-1 輸出範例以預設格式為前提。
 
-因為提交雜湊不僅僅由修改內容計算得出，還包含了父雜湊、建立時間、提交訊息等所有資訊，所以一旦嘗試在事後篡改提交內容，雜湊值就會改變。這是保證 Git 強大的資料完整性（Integrity）的機制。
+修改序列化後的 commit 內容通常會改變其物件 ID，父 commit 參照也會將此變化沿著歷史傳遞。這有助於偵測內容變更，但 Author 欄位不能證明其中所列的人確實建立了該 commit。簽章驗證是另一套機制。
 
 ## 分支與 HEAD：僅僅是指標
 
 一旦理解了 Git 的內部架構，就能立刻明白 Git 最強大的功能——「分支（Branch）」為何如此輕量級。
 
-在 Git 中，分支只不過是**一個指向特定 Commit 物件的指標（文字檔）**而已。查看 `.git/refs/heads/main` 這個檔案的內容，你會發現裡面僅僅寫著最新提交的雜湊值（40 個字元的字串）。
+Git 分支是一種指向 commit 的參照（ref）。若以 loose ref 形式儲存，`.git/refs/heads/main` 是寫有 commit ID 的小型文字檔；參照也可以合併存入 `packed-refs`。SHA-1 儲存庫的 ID 為 40 位，SHA-256 儲存庫則為 64 位（[儲存庫配置](https://git-scm.com/docs/gitrepository-layout)）。
 
 ```bash
 $ cat .git/refs/heads/main
 a3c2f1e809b4d5a92c30b2c14078970e28f307f9
 ```
 
-建立新分支（`git branch feature`）的操作，僅僅是在 `.git/refs/heads/feature` 建立一個包含這 40 個字元字串的新檔案而已。根本不需要複製整個檔案系統，因此一瞬間就能完成。
+建立分支（`git branch feature`）會建立一個指向目前 commit 的小型參照。它不會複製整個工作樹；參照可以個別儲存，也可以放入 `packed-refs`。
 
 而記錄當前正在工作的分支的，就是 `HEAD`。`.git/HEAD` 檔案中記錄了指向當前檢出（checkout）分支的參照。
 

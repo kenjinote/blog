@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/physics-bluetooth/index.ar.md": {
+      "source": "post/physics-bluetooth/index.md",
+      "sourceHash": "6df74b208ca90d1f72916d3ae09ad9c2007b700ce25f525a989025c99fbd73cd",
+      "translationHash": "336279debf1daebabfd0cd8fc0f1b5a96cdf8c6e398dec09485e5440b0e7093e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳のClassic、LE、AFH、接続とペアリングを照合。混信が絶対に起きないという記述を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Bluetooth SIGの概要、LE primer、Core仕様を参照。チャネル数、ペアリングとボンディングを区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "625マイクロ秒と毎秒1600スロットの換算を確認。複数スロットのパケットの例外を明記。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードの掲載なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bluetooth SIGの技術概要、LE primer、仕様、名称の由来の資料を確認して追加。"
+        }
+      },
+      "summary": "ClassicとLEの違い、周波数切替、接続とペアリングの説明を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。無線専門家とネイティブ編集者の確認は未実施。",
+        "13版の数式をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/physics-bluetooth/index.de.md": {
+      "source": "post/physics-bluetooth/index.md",
+      "sourceHash": "6df74b208ca90d1f72916d3ae09ad9c2007b700ce25f525a989025c99fbd73cd",
+      "translationHash": "729e2188fbf159a61a45b59383974c462191b0fa7e26619a48cdfc8c9eff2e02",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳のClassic、LE、AFH、接続とペアリングを照合。混信が絶対に起きないという記述を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Bluetooth SIGの概要、LE primer、Core仕様を参照。チャネル数、ペアリングとボンディングを区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "625マイクロ秒と毎秒1600スロットの換算を確認。複数スロットのパケットの例外を明記。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードの掲載なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bluetooth SIGの技術概要、LE primer、仕様、名称の由来の資料を確認して追加。"
+        }
+      },
+      "summary": "ClassicとLEの違い、周波数切替、接続とペアリングの説明を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。無線専門家とネイティブ編集者の確認は未実施。",
+        "13版の数式をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/physics-bluetooth/index.en.md": {
+      "source": "post/physics-bluetooth/index.md",
+      "sourceHash": "6df74b208ca90d1f72916d3ae09ad9c2007b700ce25f525a989025c99fbd73cd",
+      "translationHash": "9ccda4bc9104dd512bfae36a753efa9d507f1255a36dbb384a8b52a94620c317",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳のClassic、LE、AFH、接続とペアリングを照合。混信が絶対に起きないという記述を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Bluetooth SIGの概要、LE primer、Core仕様を参照。チャネル数、ペアリングとボンディングを区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "625マイクロ秒と毎秒1600スロットの換算を確認。複数スロットのパケットの例外を明記。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードの掲載なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bluetooth SIGの技術概要、LE primer、仕様、名称の由来の資料を確認して追加。"
+        }
+      },
+      "summary": "ClassicとLEの違い、周波数切替、接続とペアリングの説明を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。無線専門家とネイティブ編集者の確認は未実施。",
+        "13版の数式をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/physics-bluetooth/index.es.md": {
+      "source": "post/physics-bluetooth/index.md",
+      "sourceHash": "6df74b208ca90d1f72916d3ae09ad9c2007b700ce25f525a989025c99fbd73cd",
+      "translationHash": "349a2b2cd4123873bda68c046c3d4b5ad0bede71e300f360ad166a5bb09627f7",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳のClassic、LE、AFH、接続とペアリングを照合。混信が絶対に起きないという記述を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Bluetooth SIGの概要、LE primer、Core仕様を参照。チャネル数、ペアリングとボンディングを区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "625マイクロ秒と毎秒1600スロットの換算を確認。複数スロットのパケットの例外を明記。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードの掲載なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bluetooth SIGの技術概要、LE primer、仕様、名称の由来の資料を確認して追加。"
+        }
+      },
+      "summary": "ClassicとLEの違い、周波数切替、接続とペアリングの説明を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。無線専門家とネイティブ編集者の確認は未実施。",
+        "13版の数式をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/physics-bluetooth/index.fr.md": {
+      "source": "post/physics-bluetooth/index.md",
+      "sourceHash": "6df74b208ca90d1f72916d3ae09ad9c2007b700ce25f525a989025c99fbd73cd",
+      "translationHash": "33a0de070034b1a4a74f20438ddca505a277349d05ffdbb280c63956081f67f8",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳のClassic、LE、AFH、接続とペアリングを照合。混信が絶対に起きないという記述を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Bluetooth SIGの概要、LE primer、Core仕様を参照。チャネル数、ペアリングとボンディングを区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "625マイクロ秒と毎秒1600スロットの換算を確認。複数スロットのパケットの例外を明記。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードの掲載なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bluetooth SIGの技術概要、LE primer、仕様、名称の由来の資料を確認して追加。"
+        }
+      },
+      "summary": "ClassicとLEの違い、周波数切替、接続とペアリングの説明を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。無線専門家とネイティブ編集者の確認は未実施。",
+        "13版の数式をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/physics-bluetooth/index.hi.md": {
+      "source": "post/physics-bluetooth/index.md",
+      "sourceHash": "6df74b208ca90d1f72916d3ae09ad9c2007b700ce25f525a989025c99fbd73cd",
+      "translationHash": "a7a23fe60156aefe6affc7fe35a14957316adc3c67db50559a162c50654bba9d",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳のClassic、LE、AFH、接続とペアリングを照合。混信が絶対に起きないという記述を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Bluetooth SIGの概要、LE primer、Core仕様を参照。チャネル数、ペアリングとボンディングを区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "625マイクロ秒と毎秒1600スロットの換算を確認。複数スロットのパケットの例外を明記。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードの掲載なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bluetooth SIGの技術概要、LE primer、仕様、名称の由来の資料を確認して追加。"
+        }
+      },
+      "summary": "ClassicとLEの違い、周波数切替、接続とペアリングの説明を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。無線専門家とネイティブ編集者の確認は未実施。",
+        "13版の数式をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/physics-bluetooth/index.id.md": {
+      "source": "post/physics-bluetooth/index.md",
+      "sourceHash": "6df74b208ca90d1f72916d3ae09ad9c2007b700ce25f525a989025c99fbd73cd",
+      "translationHash": "7183e555d7edec8f7af027fdc5c763388d5f63f05e8ff918d137fcd0fbe5a244",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳のClassic、LE、AFH、接続とペアリングを照合。混信が絶対に起きないという記述を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Bluetooth SIGの概要、LE primer、Core仕様を参照。チャネル数、ペアリングとボンディングを区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "625マイクロ秒と毎秒1600スロットの換算を確認。複数スロットのパケットの例外を明記。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードの掲載なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bluetooth SIGの技術概要、LE primer、仕様、名称の由来の資料を確認して追加。"
+        }
+      },
+      "summary": "ClassicとLEの違い、周波数切替、接続とペアリングの説明を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。無線専門家とネイティブ編集者の確認は未実施。",
+        "13版の数式をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/physics-bluetooth/index.ko.md": {
+      "source": "post/physics-bluetooth/index.md",
+      "sourceHash": "6df74b208ca90d1f72916d3ae09ad9c2007b700ce25f525a989025c99fbd73cd",
+      "translationHash": "724ea7661c8ab0a50a68fff1eca2c98b84595dac92a07b6ca22e8128fd0d6121",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳のClassic、LE、AFH、接続とペアリングを照合。混信が絶対に起きないという記述を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Bluetooth SIGの概要、LE primer、Core仕様を参照。チャネル数、ペアリングとボンディングを区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "625マイクロ秒と毎秒1600スロットの換算を確認。複数スロットのパケットの例外を明記。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードの掲載なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bluetooth SIGの技術概要、LE primer、仕様、名称の由来の資料を確認して追加。"
+        }
+      },
+      "summary": "ClassicとLEの違い、周波数切替、接続とペアリングの説明を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。無線専門家とネイティブ編集者の確認は未実施。",
+        "13版の数式をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/physics-bluetooth/index.pt.md": {
+      "source": "post/physics-bluetooth/index.md",
+      "sourceHash": "6df74b208ca90d1f72916d3ae09ad9c2007b700ce25f525a989025c99fbd73cd",
+      "translationHash": "24873f7ba85bb3dc5b771d22546c1ae3526da523b51b18d5b30bfd808d3f19e1",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳のClassic、LE、AFH、接続とペアリングを照合。混信が絶対に起きないという記述を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Bluetooth SIGの概要、LE primer、Core仕様を参照。チャネル数、ペアリングとボンディングを区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "625マイクロ秒と毎秒1600スロットの換算を確認。複数スロットのパケットの例外を明記。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードの掲載なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bluetooth SIGの技術概要、LE primer、仕様、名称の由来の資料を確認して追加。"
+        }
+      },
+      "summary": "ClassicとLEの違い、周波数切替、接続とペアリングの説明を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。無線専門家とネイティブ編集者の確認は未実施。",
+        "13版の数式をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/physics-bluetooth/index.ru.md": {
+      "source": "post/physics-bluetooth/index.md",
+      "sourceHash": "6df74b208ca90d1f72916d3ae09ad9c2007b700ce25f525a989025c99fbd73cd",
+      "translationHash": "1579f50c24ad7d0e405f4a5fdd43604da97c537f6d88e92fd32cd76cb0d3baaf",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳のClassic、LE、AFH、接続とペアリングを照合。混信が絶対に起きないという記述を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Bluetooth SIGの概要、LE primer、Core仕様を参照。チャネル数、ペアリングとボンディングを区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "625マイクロ秒と毎秒1600スロットの換算を確認。複数スロットのパケットの例外を明記。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードの掲載なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bluetooth SIGの技術概要、LE primer、仕様、名称の由来の資料を確認して追加。"
+        }
+      },
+      "summary": "ClassicとLEの違い、周波数切替、接続とペアリングの説明を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。無線専門家とネイティブ編集者の確認は未実施。",
+        "13版の数式をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/physics-bluetooth/index.zh-cn.md": {
+      "source": "post/physics-bluetooth/index.md",
+      "sourceHash": "6df74b208ca90d1f72916d3ae09ad9c2007b700ce25f525a989025c99fbd73cd",
+      "translationHash": "280327bb64b7ab41b1a2a018456bc5d41a809c981c1b02f372aaf9b6eb97de73",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳のClassic、LE、AFH、接続とペアリングを照合。混信が絶対に起きないという記述を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Bluetooth SIGの概要、LE primer、Core仕様を参照。チャネル数、ペアリングとボンディングを区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "625マイクロ秒と毎秒1600スロットの換算を確認。複数スロットのパケットの例外を明記。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードの掲載なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bluetooth SIGの技術概要、LE primer、仕様、名称の由来の資料を確認して追加。"
+        }
+      },
+      "summary": "ClassicとLEの違い、周波数切替、接続とペアリングの説明を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。無線専門家とネイティブ編集者の確認は未実施。",
+        "13版の数式をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/physics-bluetooth/index.zh-tw.md": {
+      "source": "post/physics-bluetooth/index.md",
+      "sourceHash": "6df74b208ca90d1f72916d3ae09ad9c2007b700ce25f525a989025c99fbd73cd",
+      "translationHash": "437324c7679ba7ede8e1a08288dc8f881c3f89d0da3cbea40fdf0bf5652f6bcc",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳のClassic、LE、AFH、接続とペアリングを照合。混信が絶対に起きないという記述を修正。 原文の正確な具体例を再照合して復元。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Bluetooth SIGの概要、LE primer、Core仕様を参照。チャネル数、ペアリングとボンディングを区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "625マイクロ秒と毎秒1600スロットの換算を確認。複数スロットのパケットの例外を明記。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードの掲載なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Bluetooth SIGの技術概要、LE primer、仕様、名称の由来の資料を確認して追加。"
+        }
+      },
+      "summary": "ClassicとLEの違い、周波数切替、接続とペアリングの説明を全版で修正。",
+      "limitations": [
+        "Codex (AI) による校閲。無線専門家とネイティブ編集者の確認は未実施。",
+        "13版の数式をローカルで確認。公開後確認は未実施。"
+      ]
+    }
+  }
+}

@@ -64,7 +64,7 @@ XSSを防ぐためには、多層防御 (Defense in Depth) のアプローチが
 最も基本的かつ重要な対策は、ユーザーからの入力をWebページに出力する際に、無害な文字列に変換するエスケープ（エンコーディング）処理です。重要なのは、データが出力される**コンテキスト（HTML本文、HTML属性、JavaScript内、CSS内、URL内など）** に応じて、適切なエスケープ方式を選択することです。現代の多くのWebフレームワーク（React, Vue, Angularなど）は、デフォルトでHTMLエスケープを行いますが、それでも注意が必要です。
 
 #### 2. CSP (Content Security Policy) の導入
-CSPは、XSSに対する非常に強力な防御メカニズムであり、ブラウザが読み込み・実行を許可するリソースのホワイトリストをHTTPヘッダーで定義します。
+CSPは、ブラウザーが読み込み・実行できるスクリプトなどを制限し、XSSの影響を抑えるために追加する防御層です。
 ```http
 Content-Security-Policy: default-src 'self'; script-src 'self' https://trusted.cdn.com;
 ```

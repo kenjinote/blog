@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/business-moores-law/index.ar.md": {
+      "source": "post/business-moores-law/index.md",
+      "sourceHash": "22013e5d75b89657d1c32ad92176f37f4857a9d3f2a8ea08ce7d24bf8e524a00",
+      "translationHash": "bf90748aab034b7a3f208cf5f8224c3f36b200ce7ece4dc866f0620cb4aa9a3f",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete ar translation was compared with the Japanese source across the history of Moore’s Law, exponential growth, scaling and lithography, economic effects, physical/economic limits, More than Moore, next-generation computing, and conclusion. Major quantitative claims and named technologies were checked against the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Moore’s Law, transistor doubling, exponential/linear growth, photolithography/EUV, leakage current, quantum tunneling, Dark Silicon, Rock’s Law, FinFET/GAA, chiplets, TSV/HBM, quantum/neuromorphic/optical computing."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No displayed mathematical formula occurs in the source or translation. Checked the 18–24 month doubling cadence, 30 doublings and 2^30 (>1 billion), 13.5 nm EUV wavelength, 5 nm/3 nm process examples, 2–3 trillion yen fab investment (including localized currency equivalents), 2.5D/3D terminology, and three leading manufacturers."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the Moore’s Law timeline has 6 nodes and 5 directed edges; the More than Moore diagram has 6 nodes and 7 directed edges. Labels and flow topology align. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks, so there are no link targets to validate."
+        }
+      },
+      "summary": "Complete static review of the ar translation. Compared all sections, technical terminology, quantitative claims, and both Mermaid diagrams with the Japanese source; no material translation discrepancies were found.",
+      "limitations": [
+        "AI review; a native-language editor or semiconductor specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the published page was not checked."
+      ]
+    },
+    "post/business-moores-law/index.de.md": {
+      "source": "post/business-moores-law/index.md",
+      "sourceHash": "22013e5d75b89657d1c32ad92176f37f4857a9d3f2a8ea08ce7d24bf8e524a00",
+      "translationHash": "cacbe9d6bd95943ebb1428288962979229d1965af784db8293fd64da2eabf7da",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete de translation was compared with the Japanese source across the history of Moore’s Law, exponential growth, scaling and lithography, economic effects, physical/economic limits, More than Moore, next-generation computing, and conclusion. Major quantitative claims and named technologies were checked against the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Moore’s Law, transistor doubling, exponential/linear growth, photolithography/EUV, leakage current, quantum tunneling, Dark Silicon, Rock’s Law, FinFET/GAA, chiplets, TSV/HBM, quantum/neuromorphic/optical computing."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No displayed mathematical formula occurs in the source or translation. Checked the 18–24 month doubling cadence, 30 doublings and 2^30 (>1 billion), 13.5 nm EUV wavelength, 5 nm/3 nm process examples, 2–3 trillion yen fab investment (including localized currency equivalents), 2.5D/3D terminology, and three leading manufacturers."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the Moore’s Law timeline has 6 nodes and 5 directed edges; the More than Moore diagram has 6 nodes and 7 directed edges. Labels and flow topology align. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks, so there are no link targets to validate."
+        }
+      },
+      "summary": "Complete static review of the de translation. Compared all sections, technical terminology, quantitative claims, and both Mermaid diagrams with the Japanese source; no material translation discrepancies were found.",
+      "limitations": [
+        "AI review; a native-language editor or semiconductor specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the published page was not checked."
+      ]
+    },
+    "post/business-moores-law/index.en.md": {
+      "source": "post/business-moores-law/index.md",
+      "sourceHash": "22013e5d75b89657d1c32ad92176f37f4857a9d3f2a8ea08ce7d24bf8e524a00",
+      "translationHash": "b7b7253d6465f7ec35d65cf857c81003421b4159e13d3f3b913bd2cc3d721e74",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete en translation was compared with the Japanese source across the history of Moore’s Law, exponential growth, scaling and lithography, economic effects, physical/economic limits, More than Moore, next-generation computing, and conclusion. Major quantitative claims and named technologies were checked against the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Moore’s Law, transistor doubling, exponential/linear growth, photolithography/EUV, leakage current, quantum tunneling, Dark Silicon, Rock’s Law, FinFET/GAA, chiplets, TSV/HBM, quantum/neuromorphic/optical computing."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No displayed mathematical formula occurs in the source or translation. Checked the 18–24 month doubling cadence, 30 doublings and 2^30 (>1 billion), 13.5 nm EUV wavelength, 5 nm/3 nm process examples, 2–3 trillion yen fab investment (including localized currency equivalents), 2.5D/3D terminology, and three leading manufacturers."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the Moore’s Law timeline has 6 nodes and 5 directed edges; the More than Moore diagram has 6 nodes and 7 directed edges. Labels and flow topology align. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks, so there are no link targets to validate."
+        }
+      },
+      "summary": "Complete static review of the en translation. Compared all sections, technical terminology, quantitative claims, and both Mermaid diagrams with the Japanese source; no material translation discrepancies were found.",
+      "limitations": [
+        "AI review; a native-language editor or semiconductor specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the published page was not checked."
+      ]
+    },
+    "post/business-moores-law/index.es.md": {
+      "source": "post/business-moores-law/index.md",
+      "sourceHash": "22013e5d75b89657d1c32ad92176f37f4857a9d3f2a8ea08ce7d24bf8e524a00",
+      "translationHash": "6e244d1285eb78f0acc528d77cd3d6688fa3c57a78c2a6a31cbaf263045957e7",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete es translation was compared with the Japanese source across the history of Moore’s Law, exponential growth, scaling and lithography, economic effects, physical/economic limits, More than Moore, next-generation computing, and conclusion. Major quantitative claims and named technologies were checked against the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Moore’s Law, transistor doubling, exponential/linear growth, photolithography/EUV, leakage current, quantum tunneling, Dark Silicon, Rock’s Law, FinFET/GAA, chiplets, TSV/HBM, quantum/neuromorphic/optical computing."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No displayed mathematical formula occurs in the source or translation. Checked the 18–24 month doubling cadence, 30 doublings and 2^30 (>1 billion), 13.5 nm EUV wavelength, 5 nm/3 nm process examples, 2–3 trillion yen fab investment (including localized currency equivalents), 2.5D/3D terminology, and three leading manufacturers."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the Moore’s Law timeline has 6 nodes and 5 directed edges; the More than Moore diagram has 6 nodes and 7 directed edges. Labels and flow topology align. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks, so there are no link targets to validate."
+        }
+      },
+      "summary": "Complete static review of the es translation. Compared all sections, technical terminology, quantitative claims, and both Mermaid diagrams with the Japanese source; no material translation discrepancies were found.",
+      "limitations": [
+        "AI review; a native-language editor or semiconductor specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the published page was not checked."
+      ]
+    },
+    "post/business-moores-law/index.fr.md": {
+      "source": "post/business-moores-law/index.md",
+      "sourceHash": "22013e5d75b89657d1c32ad92176f37f4857a9d3f2a8ea08ce7d24bf8e524a00",
+      "translationHash": "9c6ee5e76c25c011689efa9d21726f0372c61e28852300df60fb51e832e86886",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete fr translation was compared with the Japanese source across the history of Moore’s Law, exponential growth, scaling and lithography, economic effects, physical/economic limits, More than Moore, next-generation computing, and conclusion. Major quantitative claims and named technologies were checked against the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Moore’s Law, transistor doubling, exponential/linear growth, photolithography/EUV, leakage current, quantum tunneling, Dark Silicon, Rock’s Law, FinFET/GAA, chiplets, TSV/HBM, quantum/neuromorphic/optical computing."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No displayed mathematical formula occurs in the source or translation. Checked the 18–24 month doubling cadence, 30 doublings and 2^30 (>1 billion), 13.5 nm EUV wavelength, 5 nm/3 nm process examples, 2–3 trillion yen fab investment (including localized currency equivalents), 2.5D/3D terminology, and three leading manufacturers."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the Moore’s Law timeline has 6 nodes and 5 directed edges; the More than Moore diagram has 6 nodes and 7 directed edges. Labels and flow topology align. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks, so there are no link targets to validate."
+        }
+      },
+      "summary": "Complete static review of the fr translation. Compared all sections, technical terminology, quantitative claims, and both Mermaid diagrams with the Japanese source; no material translation discrepancies were found.",
+      "limitations": [
+        "AI review; a native-language editor or semiconductor specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the published page was not checked."
+      ]
+    },
+    "post/business-moores-law/index.hi.md": {
+      "source": "post/business-moores-law/index.md",
+      "sourceHash": "22013e5d75b89657d1c32ad92176f37f4857a9d3f2a8ea08ce7d24bf8e524a00",
+      "translationHash": "77700319801bd63873dd4f1ad520b524c320163564db8dd2b0d0c10951a232cf",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete hi translation was compared with the Japanese source across the history of Moore’s Law, exponential growth, scaling and lithography, economic effects, physical/economic limits, More than Moore, next-generation computing, and conclusion. Major quantitative claims and named technologies were checked against the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Moore’s Law, transistor doubling, exponential/linear growth, photolithography/EUV, leakage current, quantum tunneling, Dark Silicon, Rock’s Law, FinFET/GAA, chiplets, TSV/HBM, quantum/neuromorphic/optical computing."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No displayed mathematical formula occurs in the source or translation. Checked the 18–24 month doubling cadence, 30 doublings and 2^30 (>1 billion), 13.5 nm EUV wavelength, 5 nm/3 nm process examples, 2–3 trillion yen fab investment (including localized currency equivalents), 2.5D/3D terminology, and three leading manufacturers."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the Moore’s Law timeline has 6 nodes and 5 directed edges; the More than Moore diagram has 6 nodes and 7 directed edges. Labels and flow topology align. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks, so there are no link targets to validate."
+        }
+      },
+      "summary": "Complete static review of the hi translation. Compared all sections, technical terminology, quantitative claims, and both Mermaid diagrams with the Japanese source; no material translation discrepancies were found.",
+      "limitations": [
+        "AI review; a native-language editor or semiconductor specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the published page was not checked."
+      ]
+    },
+    "post/business-moores-law/index.id.md": {
+      "source": "post/business-moores-law/index.md",
+      "sourceHash": "22013e5d75b89657d1c32ad92176f37f4857a9d3f2a8ea08ce7d24bf8e524a00",
+      "translationHash": "35919bf59691424811c879b6f5555f01fb1b8d100a8807c3a1979e14a96ef382",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete id translation was compared with the Japanese source across the history of Moore’s Law, exponential growth, scaling and lithography, economic effects, physical/economic limits, More than Moore, next-generation computing, and conclusion. Major quantitative claims and named technologies were checked against the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Moore’s Law, transistor doubling, exponential/linear growth, photolithography/EUV, leakage current, quantum tunneling, Dark Silicon, Rock’s Law, FinFET/GAA, chiplets, TSV/HBM, quantum/neuromorphic/optical computing."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No displayed mathematical formula occurs in the source or translation. Checked the 18–24 month doubling cadence, 30 doublings and 2^30 (>1 billion), 13.5 nm EUV wavelength, 5 nm/3 nm process examples, 2–3 trillion yen fab investment (including localized currency equivalents), 2.5D/3D terminology, and three leading manufacturers."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the Moore’s Law timeline has 6 nodes and 5 directed edges; the More than Moore diagram has 6 nodes and 7 directed edges. Labels and flow topology align. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks, so there are no link targets to validate."
+        }
+      },
+      "summary": "Complete static review of the id translation. Compared all sections, technical terminology, quantitative claims, and both Mermaid diagrams with the Japanese source; no material translation discrepancies were found.",
+      "limitations": [
+        "AI review; a native-language editor or semiconductor specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the published page was not checked."
+      ]
+    },
+    "post/business-moores-law/index.ko.md": {
+      "source": "post/business-moores-law/index.md",
+      "sourceHash": "22013e5d75b89657d1c32ad92176f37f4857a9d3f2a8ea08ce7d24bf8e524a00",
+      "translationHash": "14781abd9c90a25138117ac1ca78657f668809ddb6e1cd17d5aae7d18da5b93d",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete ko translation was compared with the Japanese source across the history of Moore’s Law, exponential growth, scaling and lithography, economic effects, physical/economic limits, More than Moore, next-generation computing, and conclusion. Major quantitative claims and named technologies were checked against the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Moore’s Law, transistor doubling, exponential/linear growth, photolithography/EUV, leakage current, quantum tunneling, Dark Silicon, Rock’s Law, FinFET/GAA, chiplets, TSV/HBM, quantum/neuromorphic/optical computing."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No displayed mathematical formula occurs in the source or translation. Checked the 18–24 month doubling cadence, 30 doublings and 2^30 (>1 billion), 13.5 nm EUV wavelength, 5 nm/3 nm process examples, 2–3 trillion yen fab investment (including localized currency equivalents), 2.5D/3D terminology, and three leading manufacturers."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the Moore’s Law timeline has 6 nodes and 5 directed edges; the More than Moore diagram has 6 nodes and 7 directed edges. Labels and flow topology align. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks, so there are no link targets to validate."
+        }
+      },
+      "summary": "Complete static review of the ko translation. Compared all sections, technical terminology, quantitative claims, and both Mermaid diagrams with the Japanese source; no material translation discrepancies were found.",
+      "limitations": [
+        "AI review; a native-language editor or semiconductor specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the published page was not checked."
+      ]
+    },
+    "post/business-moores-law/index.pt.md": {
+      "source": "post/business-moores-law/index.md",
+      "sourceHash": "22013e5d75b89657d1c32ad92176f37f4857a9d3f2a8ea08ce7d24bf8e524a00",
+      "translationHash": "f383d5d0b48e7703f309b88a57875d63e730d1329d63afa9a4c45faf91520147",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete pt translation was compared with the Japanese source across the history of Moore’s Law, exponential growth, scaling and lithography, economic effects, physical/economic limits, More than Moore, next-generation computing, and conclusion. Major quantitative claims and named technologies were checked against the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Moore’s Law, transistor doubling, exponential/linear growth, photolithography/EUV, leakage current, quantum tunneling, Dark Silicon, Rock’s Law, FinFET/GAA, chiplets, TSV/HBM, quantum/neuromorphic/optical computing."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No displayed mathematical formula occurs in the source or translation. Checked the 18–24 month doubling cadence, 30 doublings and 2^30 (>1 billion), 13.5 nm EUV wavelength, 5 nm/3 nm process examples, 2–3 trillion yen fab investment (including localized currency equivalents), 2.5D/3D terminology, and three leading manufacturers."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the Moore’s Law timeline has 6 nodes and 5 directed edges; the More than Moore diagram has 6 nodes and 7 directed edges. Labels and flow topology align. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks, so there are no link targets to validate."
+        }
+      },
+      "summary": "Complete static review of the pt translation. Compared all sections, technical terminology, quantitative claims, and both Mermaid diagrams with the Japanese source; no material translation discrepancies were found.",
+      "limitations": [
+        "AI review; a native-language editor or semiconductor specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the published page was not checked."
+      ]
+    },
+    "post/business-moores-law/index.ru.md": {
+      "source": "post/business-moores-law/index.md",
+      "sourceHash": "22013e5d75b89657d1c32ad92176f37f4857a9d3f2a8ea08ce7d24bf8e524a00",
+      "translationHash": "581b15a02632541773c2fef134a99c2b07a85913d81f763ea42113a65c812d21",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete ru translation was compared with the Japanese source across the history of Moore’s Law, exponential growth, scaling and lithography, economic effects, physical/economic limits, More than Moore, next-generation computing, and conclusion. Major quantitative claims and named technologies were checked against the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Moore’s Law, transistor doubling, exponential/linear growth, photolithography/EUV, leakage current, quantum tunneling, Dark Silicon, Rock’s Law, FinFET/GAA, chiplets, TSV/HBM, quantum/neuromorphic/optical computing."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No displayed mathematical formula occurs in the source or translation. Checked the 18–24 month doubling cadence, 30 doublings and 2^30 (>1 billion), 13.5 nm EUV wavelength, 5 nm/3 nm process examples, 2–3 trillion yen fab investment (including localized currency equivalents), 2.5D/3D terminology, and three leading manufacturers."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the Moore’s Law timeline has 6 nodes and 5 directed edges; the More than Moore diagram has 6 nodes and 7 directed edges. Labels and flow topology align. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks, so there are no link targets to validate."
+        }
+      },
+      "summary": "Complete static review of the ru translation. Compared all sections, technical terminology, quantitative claims, and both Mermaid diagrams with the Japanese source; no material translation discrepancies were found.",
+      "limitations": [
+        "AI review; a native-language editor or semiconductor specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the published page was not checked."
+      ]
+    },
+    "post/business-moores-law/index.zh-cn.md": {
+      "source": "post/business-moores-law/index.md",
+      "sourceHash": "22013e5d75b89657d1c32ad92176f37f4857a9d3f2a8ea08ce7d24bf8e524a00",
+      "translationHash": "33e6f3900e6b94a267547469d86ddb310e43ad59f657a92c6975241df5f58c78",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete zh-cn translation was compared with the Japanese source across the history of Moore’s Law, exponential growth, scaling and lithography, economic effects, physical/economic limits, More than Moore, next-generation computing, and conclusion. Major quantitative claims and named technologies were checked against the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Moore’s Law, transistor doubling, exponential/linear growth, photolithography/EUV, leakage current, quantum tunneling, Dark Silicon, Rock’s Law, FinFET/GAA, chiplets, TSV/HBM, quantum/neuromorphic/optical computing."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No displayed mathematical formula occurs in the source or translation. Checked the 18–24 month doubling cadence, 30 doublings and 2^30 (>1 billion), 13.5 nm EUV wavelength, 5 nm/3 nm process examples, 2–3 trillion yen fab investment (including localized currency equivalents), 2.5D/3D terminology, and three leading manufacturers."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the Moore’s Law timeline has 6 nodes and 5 directed edges; the More than Moore diagram has 6 nodes and 7 directed edges. Labels and flow topology align. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks, so there are no link targets to validate."
+        }
+      },
+      "summary": "Complete static review of the zh-cn translation. Compared all sections, technical terminology, quantitative claims, and both Mermaid diagrams with the Japanese source; no material translation discrepancies were found.",
+      "limitations": [
+        "AI review; a native-language editor or semiconductor specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the published page was not checked."
+      ]
+    },
+    "post/business-moores-law/index.zh-tw.md": {
+      "source": "post/business-moores-law/index.md",
+      "sourceHash": "22013e5d75b89657d1c32ad92176f37f4857a9d3f2a8ea08ce7d24bf8e524a00",
+      "translationHash": "06e848f0dcdea4f7882ede84174085d365c51dc231adc4c5cabb45b08da23b97",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete zh-tw translation was compared with the Japanese source across the history of Moore’s Law, exponential growth, scaling and lithography, economic effects, physical/economic limits, More than Moore, next-generation computing, and conclusion. Major quantitative claims and named technologies were checked against the source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Moore’s Law, transistor doubling, exponential/linear growth, photolithography/EUV, leakage current, quantum tunneling, Dark Silicon, Rock’s Law, FinFET/GAA, chiplets, TSV/HBM, quantum/neuromorphic/optical computing."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "No displayed mathematical formula occurs in the source or translation. Checked the 18–24 month doubling cadence, 30 doublings and 2^30 (>1 billion), 13.5 nm EUV wavelength, 5 nm/3 nm process examples, 2–3 trillion yen fab investment (including localized currency equivalents), 2.5D/3D terminology, and three leading manufacturers."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically compared both Mermaid diagrams with the source: the Moore’s Law timeline has 6 nodes and 5 directed edges; the More than Moore diagram has 6 nodes and 7 directed edges. Labels and flow topology align. Diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks, so there are no link targets to validate."
+        }
+      },
+      "summary": "Complete static review of the zh-tw translation. Compared all sections, technical terminology, quantitative claims, and both Mermaid diagrams with the Japanese source; no material translation discrepancies were found.",
+      "limitations": [
+        "AI review; a native-language editor or semiconductor specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not rebuilt, and the published page was not checked."
+      ]
+    }
+  }
+}

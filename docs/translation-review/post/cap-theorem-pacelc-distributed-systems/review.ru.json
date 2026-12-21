@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/cap-theorem-pacelc-distributed-systems/index.ru.md": {
+      "source": "post/cap-theorem-pacelc-distributed-systems/index.md",
+      "sourceHash": "112d19dc9cff3121c7e78bed8ae2dd10263c069ab146ebaad4d4c44f90efe53c",
+      "translationHash": "1d32e687c4083d93c2d135dfa60b76471f1b309040b5069663b74fcd4132649f",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Russian translation with the Japanese source across all 14 headings/sections: CAP definitions, partition scenarios, CP/AP behavior, PACELC normal-operation tradeoff, classifications, and conclusion. No material omission or reversed claim was found."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Согласованность, Доступность, Устойчивость к разделению, Задержка, quorum, eventual consistency, and the CAP/PACELC category labels. Terms are used consistently through the article."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared CAP C/A/P labels, PACELC P/A/C/E/L/C structure, category labels, and all/majority qualifiers. There are no displayed equations or arithmetic examples."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams with the Japanese source; structure and arrows match. There are no executable code samples. Mermaid was inspected as text and not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The source and Russian translation contain no Markdown links, so there are no internal-link targets to resolve."
+        }
+      },
+      "summary": "Proofread the full Russian PACELC article against the Japanese source, covering 14 headings and two Mermaid diagrams. No material translation defect requiring a text change was found.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Russian-language editor; native-speaker editorial review remains advisable.",
+        "This was a translation-fidelity review, not an independent fact-check of distributed-systems claims, database classifications, or vendor behavior in the Japanese source.",
+        "Mermaid diagrams were inspected as text but not rendered. The site has not been rebuilt or published, so rendered-page and live URL verification remain pending."
+      ]
+    }
+  }
+}

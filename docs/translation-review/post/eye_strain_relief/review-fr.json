@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/eye_strain_relief/index.fr.md": {
+      "reviewKind": "ai",
+      "source": "post/eye_strain_relief/index.md",
+      "sourceHash": "853c55acea4fffa4e974c1c228e0b47d241f329714cde38a0780db6ff5964c0c",
+      "translationHash": "643cf8e5e55ad2a76ce509065494d6a558ff184dcd5978e9210dc837ff80e544",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "フランス語全文を改訂後の日本語原文と章・節ごとに照合。冒頭の症状・原因の説明、ブルーライト、色収差、近見、PWM、リフレッシュレート、表示色、夜間設定、照明、E-Ink、姿勢、休憩、結論の意味を合わせ、根拠のない健康効果・因果の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "digital eye strain/CVS、aberration chromatique、accommodation、PWM/modulation temporelle、profil ICC、E-Ink、20-20-20などの用語と説明を照合。タイトルも治療効果を断定しない表現へ変更。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "光子エネルギー、Cauchy分散近似、A≈1/dの近似と例、PWMデューティ比モデル、tanθ=h/dおよび60 cm/15°の計算を原文と照合。不要なWeber–Fechner式を除去。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "フランス語Tkinterの任意リマインダーを原文と照合し、after/mainloopを用いる非ブロッキング構造と説明を確認。Mermaidの要因図、色設定シーケンス、照明調整図の内容を照合。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Cauchy内部リンクと、AAO、Cochrane、欧州委員会SCHEER、OSHA、AOAの5資料のリンク先・引用対象を確認。生成HTML上のクリック動作と全URLの到達確認は未実施。"
+        }
+      },
+      "summary": "修正版日本語原文との全文比較で、旧稿の「ほぼ全員が眼精疲労」「高リフレッシュレートで症状軽減」などの誇張を改めた。章ごとの医学・光学の主張、式、図、コードを照合し、Weber–Fechner式を削除。タイトル・導入も原文の慎重な記述に合わせ、根拠資料5件を追加。",
+      "limitations": [
+        "校閲担当はCodex (AI)。フランス語母語話者による編集校閲は未実施。",
+        "参考資料のURL/引用対象を照合したが、全リンクのネットワーク到達性および生成HTMLでの動作は未確認。ビルド、公開、公開後確認も未完了。"
+      ]
+    }
+  }
+}

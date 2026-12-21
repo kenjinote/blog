@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/ntp-network-time-protocol-sync/index.ar.md": {
+      "source": "post/ntp-network-time-protocol-sync/index.md",
+      "sourceHash": "ef70a7e27624f820d7f56f8a5c8385999a0408d545e306f2142732cf87d3cc38",
+      "translationHash": "0f924bfa8a3c40ddccbb32734df42ae3721dab1564d37488a3b02bd287f7afc1",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でNTPの階層、4時刻、経路非対称性、NTS、PTP、光格子時計の説明を照合。時刻同期による完全な同時性の保証を否定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ストラタム、オフセット、往復遅延、dispersion、NTS、PTP、SI秒をRFCとBIPM資料に照合。階層と精度を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "RFC 5905の4時刻によるオフセットと往復遅延の式を照合。対称経路を含む3例を再計算し、13版の式を描画確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。ストラタムの概念図を整理し、13版のMermaid図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 958・5905・8915、IEEE、BIPM、NIST、ITUの公式資料8件をHTTP 200で確認。"
+        }
+      },
+      "summary": "ストラタムを精度保証とする説明、遅延非対称性を測定できるとする説明、完全同期の将来予測を修正。時刻差の式と例、NTSの範囲、PTPと光格子時計の限界を追記。",
+      "limitations": [
+        "Codex (AI) による校閲。時刻同期の専門家と母語話者の独立校閲は未実施。",
+        "数式は理想化した短時間の交換を仮定。実ネットワークでの精度や認証動作は測定していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/ntp-network-time-protocol-sync/index.de.md": {
+      "source": "post/ntp-network-time-protocol-sync/index.md",
+      "sourceHash": "ef70a7e27624f820d7f56f8a5c8385999a0408d545e306f2142732cf87d3cc38",
+      "translationHash": "69ffc7a4d83a8c3da0108aa7d0abd67a5671c2ce87b94932844bd022ac0f536f",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でNTPの階層、4時刻、経路非対称性、NTS、PTP、光格子時計の説明を照合。時刻同期による完全な同時性の保証を否定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ストラタム、オフセット、往復遅延、dispersion、NTS、PTP、SI秒をRFCとBIPM資料に照合。階層と精度を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "RFC 5905の4時刻によるオフセットと往復遅延の式を照合。対称経路を含む3例を再計算し、13版の式を描画確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。ストラタムの概念図を整理し、13版のMermaid図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 958・5905・8915、IEEE、BIPM、NIST、ITUの公式資料8件をHTTP 200で確認。"
+        }
+      },
+      "summary": "ストラタムを精度保証とする説明、遅延非対称性を測定できるとする説明、完全同期の将来予測を修正。時刻差の式と例、NTSの範囲、PTPと光格子時計の限界を追記。",
+      "limitations": [
+        "Codex (AI) による校閲。時刻同期の専門家と母語話者の独立校閲は未実施。",
+        "数式は理想化した短時間の交換を仮定。実ネットワークでの精度や認証動作は測定していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/ntp-network-time-protocol-sync/index.en.md": {
+      "source": "post/ntp-network-time-protocol-sync/index.md",
+      "sourceHash": "ef70a7e27624f820d7f56f8a5c8385999a0408d545e306f2142732cf87d3cc38",
+      "translationHash": "6d1e91aa68c97f1e927d236a279cbd11c9349b0a3151fde25016096145df7ef1",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でNTPの階層、4時刻、経路非対称性、NTS、PTP、光格子時計の説明を照合。時刻同期による完全な同時性の保証を否定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ストラタム、オフセット、往復遅延、dispersion、NTS、PTP、SI秒をRFCとBIPM資料に照合。階層と精度を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "RFC 5905の4時刻によるオフセットと往復遅延の式を照合。対称経路を含む3例を再計算し、13版の式を描画確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。ストラタムの概念図を整理し、13版のMermaid図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 958・5905・8915、IEEE、BIPM、NIST、ITUの公式資料8件をHTTP 200で確認。"
+        }
+      },
+      "summary": "ストラタムを精度保証とする説明、遅延非対称性を測定できるとする説明、完全同期の将来予測を修正。時刻差の式と例、NTSの範囲、PTPと光格子時計の限界を追記。",
+      "limitations": [
+        "Codex (AI) による校閲。時刻同期の専門家と母語話者の独立校閲は未実施。",
+        "数式は理想化した短時間の交換を仮定。実ネットワークでの精度や認証動作は測定していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/ntp-network-time-protocol-sync/index.es.md": {
+      "source": "post/ntp-network-time-protocol-sync/index.md",
+      "sourceHash": "ef70a7e27624f820d7f56f8a5c8385999a0408d545e306f2142732cf87d3cc38",
+      "translationHash": "704453d3638a1a2085d6edc5cc3906eddd638383ca3d15f2f128a50101a6a4ce",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でNTPの階層、4時刻、経路非対称性、NTS、PTP、光格子時計の説明を照合。時刻同期による完全な同時性の保証を否定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ストラタム、オフセット、往復遅延、dispersion、NTS、PTP、SI秒をRFCとBIPM資料に照合。階層と精度を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "RFC 5905の4時刻によるオフセットと往復遅延の式を照合。対称経路を含む3例を再計算し、13版の式を描画確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。ストラタムの概念図を整理し、13版のMermaid図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 958・5905・8915、IEEE、BIPM、NIST、ITUの公式資料8件をHTTP 200で確認。"
+        }
+      },
+      "summary": "ストラタムを精度保証とする説明、遅延非対称性を測定できるとする説明、完全同期の将来予測を修正。時刻差の式と例、NTSの範囲、PTPと光格子時計の限界を追記。",
+      "limitations": [
+        "Codex (AI) による校閲。時刻同期の専門家と母語話者の独立校閲は未実施。",
+        "数式は理想化した短時間の交換を仮定。実ネットワークでの精度や認証動作は測定していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/ntp-network-time-protocol-sync/index.fr.md": {
+      "source": "post/ntp-network-time-protocol-sync/index.md",
+      "sourceHash": "ef70a7e27624f820d7f56f8a5c8385999a0408d545e306f2142732cf87d3cc38",
+      "translationHash": "9319e88f67aa2372ebd4c84a58a9aeaae0e762e2e4b837fb8bf7a723a9d8cd5b",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でNTPの階層、4時刻、経路非対称性、NTS、PTP、光格子時計の説明を照合。時刻同期による完全な同時性の保証を否定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ストラタム、オフセット、往復遅延、dispersion、NTS、PTP、SI秒をRFCとBIPM資料に照合。階層と精度を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "RFC 5905の4時刻によるオフセットと往復遅延の式を照合。対称経路を含む3例を再計算し、13版の式を描画確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。ストラタムの概念図を整理し、13版のMermaid図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 958・5905・8915、IEEE、BIPM、NIST、ITUの公式資料8件をHTTP 200で確認。"
+        }
+      },
+      "summary": "ストラタムを精度保証とする説明、遅延非対称性を測定できるとする説明、完全同期の将来予測を修正。時刻差の式と例、NTSの範囲、PTPと光格子時計の限界を追記。",
+      "limitations": [
+        "Codex (AI) による校閲。時刻同期の専門家と母語話者の独立校閲は未実施。",
+        "数式は理想化した短時間の交換を仮定。実ネットワークでの精度や認証動作は測定していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/ntp-network-time-protocol-sync/index.hi.md": {
+      "source": "post/ntp-network-time-protocol-sync/index.md",
+      "sourceHash": "ef70a7e27624f820d7f56f8a5c8385999a0408d545e306f2142732cf87d3cc38",
+      "translationHash": "59a95071cba04227b703cc243cab5b8a00c205a2d9b55c1b2ac92d50cf262f8a",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でNTPの階層、4時刻、経路非対称性、NTS、PTP、光格子時計の説明を照合。時刻同期による完全な同時性の保証を否定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ストラタム、オフセット、往復遅延、dispersion、NTS、PTP、SI秒をRFCとBIPM資料に照合。階層と精度を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "RFC 5905の4時刻によるオフセットと往復遅延の式を照合。対称経路を含む3例を再計算し、13版の式を描画確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。ストラタムの概念図を整理し、13版のMermaid図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 958・5905・8915、IEEE、BIPM、NIST、ITUの公式資料8件をHTTP 200で確認。"
+        }
+      },
+      "summary": "ストラタムを精度保証とする説明、遅延非対称性を測定できるとする説明、完全同期の将来予測を修正。時刻差の式と例、NTSの範囲、PTPと光格子時計の限界を追記。",
+      "limitations": [
+        "Codex (AI) による校閲。時刻同期の専門家と母語話者の独立校閲は未実施。",
+        "数式は理想化した短時間の交換を仮定。実ネットワークでの精度や認証動作は測定していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/ntp-network-time-protocol-sync/index.id.md": {
+      "source": "post/ntp-network-time-protocol-sync/index.md",
+      "sourceHash": "ef70a7e27624f820d7f56f8a5c8385999a0408d545e306f2142732cf87d3cc38",
+      "translationHash": "fbd2bfe3ff45a22d47b7b036f6de4ee1c55f108f427e090ce3c459f22b166a2c",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でNTPの階層、4時刻、経路非対称性、NTS、PTP、光格子時計の説明を照合。時刻同期による完全な同時性の保証を否定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ストラタム、オフセット、往復遅延、dispersion、NTS、PTP、SI秒をRFCとBIPM資料に照合。階層と精度を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "RFC 5905の4時刻によるオフセットと往復遅延の式を照合。対称経路を含む3例を再計算し、13版の式を描画確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。ストラタムの概念図を整理し、13版のMermaid図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 958・5905・8915、IEEE、BIPM、NIST、ITUの公式資料8件をHTTP 200で確認。"
+        }
+      },
+      "summary": "ストラタムを精度保証とする説明、遅延非対称性を測定できるとする説明、完全同期の将来予測を修正。時刻差の式と例、NTSの範囲、PTPと光格子時計の限界を追記。",
+      "limitations": [
+        "Codex (AI) による校閲。時刻同期の専門家と母語話者の独立校閲は未実施。",
+        "数式は理想化した短時間の交換を仮定。実ネットワークでの精度や認証動作は測定していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/ntp-network-time-protocol-sync/index.ko.md": {
+      "source": "post/ntp-network-time-protocol-sync/index.md",
+      "sourceHash": "ef70a7e27624f820d7f56f8a5c8385999a0408d545e306f2142732cf87d3cc38",
+      "translationHash": "7c1c0c2bdaac72f6cab00e7c5e4b915cd069ac575d688764cf6e65375146f363",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でNTPの階層、4時刻、経路非対称性、NTS、PTP、光格子時計の説明を照合。時刻同期による完全な同時性の保証を否定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ストラタム、オフセット、往復遅延、dispersion、NTS、PTP、SI秒をRFCとBIPM資料に照合。階層と精度を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "RFC 5905の4時刻によるオフセットと往復遅延の式を照合。対称経路を含む3例を再計算し、13版の式を描画確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。ストラタムの概念図を整理し、13版のMermaid図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 958・5905・8915、IEEE、BIPM、NIST、ITUの公式資料8件をHTTP 200で確認。"
+        }
+      },
+      "summary": "ストラタムを精度保証とする説明、遅延非対称性を測定できるとする説明、完全同期の将来予測を修正。時刻差の式と例、NTSの範囲、PTPと光格子時計の限界を追記。",
+      "limitations": [
+        "Codex (AI) による校閲。時刻同期の専門家と母語話者の独立校閲は未実施。",
+        "数式は理想化した短時間の交換を仮定。実ネットワークでの精度や認証動作は測定していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/ntp-network-time-protocol-sync/index.pt.md": {
+      "source": "post/ntp-network-time-protocol-sync/index.md",
+      "sourceHash": "ef70a7e27624f820d7f56f8a5c8385999a0408d545e306f2142732cf87d3cc38",
+      "translationHash": "7f35b4e7deeaee7ecc7c8c4c42f5f16fa1e2a79f407c0343d14cd42fd073e231",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でNTPの階層、4時刻、経路非対称性、NTS、PTP、光格子時計の説明を照合。時刻同期による完全な同時性の保証を否定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ストラタム、オフセット、往復遅延、dispersion、NTS、PTP、SI秒をRFCとBIPM資料に照合。階層と精度を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "RFC 5905の4時刻によるオフセットと往復遅延の式を照合。対称経路を含む3例を再計算し、13版の式を描画確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。ストラタムの概念図を整理し、13版のMermaid図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 958・5905・8915、IEEE、BIPM、NIST、ITUの公式資料8件をHTTP 200で確認。"
+        }
+      },
+      "summary": "ストラタムを精度保証とする説明、遅延非対称性を測定できるとする説明、完全同期の将来予測を修正。時刻差の式と例、NTSの範囲、PTPと光格子時計の限界を追記。",
+      "limitations": [
+        "Codex (AI) による校閲。時刻同期の専門家と母語話者の独立校閲は未実施。",
+        "数式は理想化した短時間の交換を仮定。実ネットワークでの精度や認証動作は測定していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/ntp-network-time-protocol-sync/index.ru.md": {
+      "source": "post/ntp-network-time-protocol-sync/index.md",
+      "sourceHash": "ef70a7e27624f820d7f56f8a5c8385999a0408d545e306f2142732cf87d3cc38",
+      "translationHash": "467326ae494488e8c9a84f55f1bbaf339178444c77676f1485fa734d2eb5b687",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でNTPの階層、4時刻、経路非対称性、NTS、PTP、光格子時計の説明を照合。時刻同期による完全な同時性の保証を否定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ストラタム、オフセット、往復遅延、dispersion、NTS、PTP、SI秒をRFCとBIPM資料に照合。階層と精度を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "RFC 5905の4時刻によるオフセットと往復遅延の式を照合。対称経路を含む3例を再計算し、13版の式を描画確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。ストラタムの概念図を整理し、13版のMermaid図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 958・5905・8915、IEEE、BIPM、NIST、ITUの公式資料8件をHTTP 200で確認。"
+        }
+      },
+      "summary": "ストラタムを精度保証とする説明、遅延非対称性を測定できるとする説明、完全同期の将来予測を修正。時刻差の式と例、NTSの範囲、PTPと光格子時計の限界を追記。",
+      "limitations": [
+        "Codex (AI) による校閲。時刻同期の専門家と母語話者の独立校閲は未実施。",
+        "数式は理想化した短時間の交換を仮定。実ネットワークでの精度や認証動作は測定していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/ntp-network-time-protocol-sync/index.zh-cn.md": {
+      "source": "post/ntp-network-time-protocol-sync/index.md",
+      "sourceHash": "ef70a7e27624f820d7f56f8a5c8385999a0408d545e306f2142732cf87d3cc38",
+      "translationHash": "6ab016df2a7fa0eab8ed287a8865951390146abf5181982fd1545395892179cd",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でNTPの階層、4時刻、経路非対称性、NTS、PTP、光格子時計の説明を照合。時刻同期による完全な同時性の保証を否定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ストラタム、オフセット、往復遅延、dispersion、NTS、PTP、SI秒をRFCとBIPM資料に照合。階層と精度を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "RFC 5905の4時刻によるオフセットと往復遅延の式を照合。対称経路を含む3例を再計算し、13版の式を描画確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。ストラタムの概念図を整理し、13版のMermaid図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 958・5905・8915、IEEE、BIPM、NIST、ITUの公式資料8件をHTTP 200で確認。"
+        }
+      },
+      "summary": "ストラタムを精度保証とする説明、遅延非対称性を測定できるとする説明、完全同期の将来予測を修正。時刻差の式と例、NTSの範囲、PTPと光格子時計の限界を追記。",
+      "limitations": [
+        "Codex (AI) による校閲。時刻同期の専門家と母語話者の独立校閲は未実施。",
+        "数式は理想化した短時間の交換を仮定。実ネットワークでの精度や認証動作は測定していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/ntp-network-time-protocol-sync/index.zh-tw.md": {
+      "source": "post/ntp-network-time-protocol-sync/index.md",
+      "sourceHash": "ef70a7e27624f820d7f56f8a5c8385999a0408d545e306f2142732cf87d3cc38",
+      "translationHash": "e00085c462d219d19cabb6777b7d6be7f8cd3b3c200f542e60b4e8df97919548",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でNTPの階層、4時刻、経路非対称性、NTS、PTP、光格子時計の説明を照合。時刻同期による完全な同時性の保証を否定。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ストラタム、オフセット、往復遅延、dispersion、NTS、PTP、SI秒をRFCとBIPM資料に照合。階層と精度を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "RFC 5905の4時刻によるオフセットと往復遅延の式を照合。対称経路を含む3例を再計算し、13版の式を描画確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。ストラタムの概念図を整理し、13版のMermaid図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "RFC 958・5905・8915、IEEE、BIPM、NIST、ITUの公式資料8件をHTTP 200で確認。"
+        }
+      },
+      "summary": "ストラタムを精度保証とする説明、遅延非対称性を測定できるとする説明、完全同期の将来予測を修正。時刻差の式と例、NTSの範囲、PTPと光格子時計の限界を追記。",
+      "limitations": [
+        "Codex (AI) による校閲。時刻同期の専門家と母語話者の独立校閲は未実施。",
+        "数式は理想化した短時間の交換を仮定。実ネットワークでの精度や認証動作は測定していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "article": "post/zero-trust-architecture-beyondcorp",
+  "date": "2026-12-19",
+  "command": "hugo --environment production --minify --buildFuture --baseURL https://kenji.blog/ --contentDir <temporary isolated content> --destination <temporary output> --disableKinds=home,section,taxonomy,term,RSS,sitemap,robotsTXT,404",
+  "hugoVersion": "0.139.0",
+  "exitCode": 0,
+  "articlePages": 14,
+  "localizedEditions": 13,
+  "checks": {
+    "allLocalizedPagesGenerated": true,
+    "allLocalizedPagesContainRenderedMermaid": true,
+    "headingStructureMatchesSource": true,
+    "externalReferencesRendered": true
+  },
+  "warnings": [
+    "Hugo emitted missing translated-string warnings for Portuguese UI labels (toggleMenu, darkMode, tableOfContents, readingTime, footer labels); these are theme localization warnings, not article compilation errors."
+  ],
+  "limitations": [
+    "Isolated article-slice build only; not a full production build.",
+    "Mermaid was not browser-rendered or visually inspected.",
+    "No deployed-page check."
+  ]
+}

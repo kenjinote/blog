@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/graphql-vs-rest-api-design/index.ar.md": {
+      "source": "post/graphql-vs-rest-api-design/index.md",
+      "sourceHash": "ad8a25755c3d68d6ebe75c6674e0d76e5831f002484846248202173c437ec0f7",
+      "translationHash": "a1dfe1228aa8ce59237d181ff9191d40fd307e32b88aaed5999ba652edb9b7e7",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。RESTの制約、過不足取得、GraphQLの利点とN+1、運用コストを整理。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "FieldingのREST、GraphQLのスキーマとリゾルバー、HTTPキャッシュ、永続化クエリを公式資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。N+1は項目ごとの取得が増える場合の説明として確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のGraphQLスキーマとクエリをgraphql 16.11.0で構文・型検証。13版のMermaidをEdgeで描画し英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Fieldingの論文、GraphQLのHTTP・キャッシュ、Apolloの永続化クエリ資料を参照。"
+        }
+      },
+      "summary": "GraphQLでもN+1が起こり得る点と、永続化クエリの登録だけでは安全性を保証しない点を明示。検証可能なスキーマ例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "スキーマとクエリは構文・型検証済み。実サーバーや認可処理の実行は未実施。",
+        "13版をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/graphql-vs-rest-api-design/index.de.md": {
+      "source": "post/graphql-vs-rest-api-design/index.md",
+      "sourceHash": "ad8a25755c3d68d6ebe75c6674e0d76e5831f002484846248202173c437ec0f7",
+      "translationHash": "fa3f28ef02e79ece126f314952a060fcf3ab653b0f3d7d1dad17f9a256c07856",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。RESTの制約、過不足取得、GraphQLの利点とN+1、運用コストを整理。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "FieldingのREST、GraphQLのスキーマとリゾルバー、HTTPキャッシュ、永続化クエリを公式資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。N+1は項目ごとの取得が増える場合の説明として確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のGraphQLスキーマとクエリをgraphql 16.11.0で構文・型検証。13版のMermaidをEdgeで描画し英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Fieldingの論文、GraphQLのHTTP・キャッシュ、Apolloの永続化クエリ資料を参照。"
+        }
+      },
+      "summary": "GraphQLでもN+1が起こり得る点と、永続化クエリの登録だけでは安全性を保証しない点を明示。検証可能なスキーマ例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "スキーマとクエリは構文・型検証済み。実サーバーや認可処理の実行は未実施。",
+        "13版をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/graphql-vs-rest-api-design/index.en.md": {
+      "source": "post/graphql-vs-rest-api-design/index.md",
+      "sourceHash": "ad8a25755c3d68d6ebe75c6674e0d76e5831f002484846248202173c437ec0f7",
+      "translationHash": "69eb74ea13a234ffefb3cef316e88910680c8a1e3a0f69de6c812283f8e0d4ec",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。RESTの制約、過不足取得、GraphQLの利点とN+1、運用コストを整理。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "FieldingのREST、GraphQLのスキーマとリゾルバー、HTTPキャッシュ、永続化クエリを公式資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。N+1は項目ごとの取得が増える場合の説明として確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のGraphQLスキーマとクエリをgraphql 16.11.0で構文・型検証。13版のMermaidをEdgeで描画し英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Fieldingの論文、GraphQLのHTTP・キャッシュ、Apolloの永続化クエリ資料を参照。"
+        }
+      },
+      "summary": "GraphQLでもN+1が起こり得る点と、永続化クエリの登録だけでは安全性を保証しない点を明示。検証可能なスキーマ例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "スキーマとクエリは構文・型検証済み。実サーバーや認可処理の実行は未実施。",
+        "13版をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/graphql-vs-rest-api-design/index.es.md": {
+      "source": "post/graphql-vs-rest-api-design/index.md",
+      "sourceHash": "ad8a25755c3d68d6ebe75c6674e0d76e5831f002484846248202173c437ec0f7",
+      "translationHash": "37c087b9ab8eafd8acaa9cda2cf8e30bba5334f32a0b6f2729cb5bae318c3ac4",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。RESTの制約、過不足取得、GraphQLの利点とN+1、運用コストを整理。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "FieldingのREST、GraphQLのスキーマとリゾルバー、HTTPキャッシュ、永続化クエリを公式資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。N+1は項目ごとの取得が増える場合の説明として確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のGraphQLスキーマとクエリをgraphql 16.11.0で構文・型検証。13版のMermaidをEdgeで描画し英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Fieldingの論文、GraphQLのHTTP・キャッシュ、Apolloの永続化クエリ資料を参照。"
+        }
+      },
+      "summary": "GraphQLでもN+1が起こり得る点と、永続化クエリの登録だけでは安全性を保証しない点を明示。検証可能なスキーマ例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "スキーマとクエリは構文・型検証済み。実サーバーや認可処理の実行は未実施。",
+        "13版をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/graphql-vs-rest-api-design/index.fr.md": {
+      "source": "post/graphql-vs-rest-api-design/index.md",
+      "sourceHash": "ad8a25755c3d68d6ebe75c6674e0d76e5831f002484846248202173c437ec0f7",
+      "translationHash": "f09a859d3255eb5f52e8739b0d4a24113fe46ba985452fb614580432406d7fb0",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。RESTの制約、過不足取得、GraphQLの利点とN+1、運用コストを整理。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "FieldingのREST、GraphQLのスキーマとリゾルバー、HTTPキャッシュ、永続化クエリを公式資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。N+1は項目ごとの取得が増える場合の説明として確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のGraphQLスキーマとクエリをgraphql 16.11.0で構文・型検証。13版のMermaidをEdgeで描画し英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Fieldingの論文、GraphQLのHTTP・キャッシュ、Apolloの永続化クエリ資料を参照。"
+        }
+      },
+      "summary": "GraphQLでもN+1が起こり得る点と、永続化クエリの登録だけでは安全性を保証しない点を明示。検証可能なスキーマ例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "スキーマとクエリは構文・型検証済み。実サーバーや認可処理の実行は未実施。",
+        "13版をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/graphql-vs-rest-api-design/index.hi.md": {
+      "source": "post/graphql-vs-rest-api-design/index.md",
+      "sourceHash": "ad8a25755c3d68d6ebe75c6674e0d76e5831f002484846248202173c437ec0f7",
+      "translationHash": "636fb9fa95b1a7dc2f1534a4b5f0f0d23f94f982fff361dac3634b319c009316",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。RESTの制約、過不足取得、GraphQLの利点とN+1、運用コストを整理。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "FieldingのREST、GraphQLのスキーマとリゾルバー、HTTPキャッシュ、永続化クエリを公式資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。N+1は項目ごとの取得が増える場合の説明として確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のGraphQLスキーマとクエリをgraphql 16.11.0で構文・型検証。13版のMermaidをEdgeで描画し英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Fieldingの論文、GraphQLのHTTP・キャッシュ、Apolloの永続化クエリ資料を参照。"
+        }
+      },
+      "summary": "GraphQLでもN+1が起こり得る点と、永続化クエリの登録だけでは安全性を保証しない点を明示。検証可能なスキーマ例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "スキーマとクエリは構文・型検証済み。実サーバーや認可処理の実行は未実施。",
+        "13版をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/graphql-vs-rest-api-design/index.id.md": {
+      "source": "post/graphql-vs-rest-api-design/index.md",
+      "sourceHash": "ad8a25755c3d68d6ebe75c6674e0d76e5831f002484846248202173c437ec0f7",
+      "translationHash": "2290c31acbc9ff128cf98bfcb26b2d46bc148edf01a17b3c7e8c6db2f9c6cfb4",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。RESTの制約、過不足取得、GraphQLの利点とN+1、運用コストを整理。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "FieldingのREST、GraphQLのスキーマとリゾルバー、HTTPキャッシュ、永続化クエリを公式資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。N+1は項目ごとの取得が増える場合の説明として確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のGraphQLスキーマとクエリをgraphql 16.11.0で構文・型検証。13版のMermaidをEdgeで描画し英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Fieldingの論文、GraphQLのHTTP・キャッシュ、Apolloの永続化クエリ資料を参照。"
+        }
+      },
+      "summary": "GraphQLでもN+1が起こり得る点と、永続化クエリの登録だけでは安全性を保証しない点を明示。検証可能なスキーマ例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "スキーマとクエリは構文・型検証済み。実サーバーや認可処理の実行は未実施。",
+        "13版をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/graphql-vs-rest-api-design/index.ko.md": {
+      "source": "post/graphql-vs-rest-api-design/index.md",
+      "sourceHash": "ad8a25755c3d68d6ebe75c6674e0d76e5831f002484846248202173c437ec0f7",
+      "translationHash": "623d23a0140d2c3c91b9c76d6b3736392060f5b5779782eedb5b8fce5df8b207",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。RESTの制約、過不足取得、GraphQLの利点とN+1、運用コストを整理。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "FieldingのREST、GraphQLのスキーマとリゾルバー、HTTPキャッシュ、永続化クエリを公式資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。N+1は項目ごとの取得が増える場合の説明として確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のGraphQLスキーマとクエリをgraphql 16.11.0で構文・型検証。13版のMermaidをEdgeで描画し英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Fieldingの論文、GraphQLのHTTP・キャッシュ、Apolloの永続化クエリ資料を参照。"
+        }
+      },
+      "summary": "GraphQLでもN+1が起こり得る点と、永続化クエリの登録だけでは安全性を保証しない点を明示。検証可能なスキーマ例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "スキーマとクエリは構文・型検証済み。実サーバーや認可処理の実行は未実施。",
+        "13版をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/graphql-vs-rest-api-design/index.pt.md": {
+      "source": "post/graphql-vs-rest-api-design/index.md",
+      "sourceHash": "ad8a25755c3d68d6ebe75c6674e0d76e5831f002484846248202173c437ec0f7",
+      "translationHash": "85ba02cc6c669b8350c4e2daa9d42b39c814d3f6a7005ad6f2165a6b4767e22e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。RESTの制約、過不足取得、GraphQLの利点とN+1、運用コストを整理。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "FieldingのREST、GraphQLのスキーマとリゾルバー、HTTPキャッシュ、永続化クエリを公式資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。N+1は項目ごとの取得が増える場合の説明として確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のGraphQLスキーマとクエリをgraphql 16.11.0で構文・型検証。13版のMermaidをEdgeで描画し英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Fieldingの論文、GraphQLのHTTP・キャッシュ、Apolloの永続化クエリ資料を参照。"
+        }
+      },
+      "summary": "GraphQLでもN+1が起こり得る点と、永続化クエリの登録だけでは安全性を保証しない点を明示。検証可能なスキーマ例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "スキーマとクエリは構文・型検証済み。実サーバーや認可処理の実行は未実施。",
+        "13版をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/graphql-vs-rest-api-design/index.ru.md": {
+      "source": "post/graphql-vs-rest-api-design/index.md",
+      "sourceHash": "ad8a25755c3d68d6ebe75c6674e0d76e5831f002484846248202173c437ec0f7",
+      "translationHash": "e64d5d3fca995bf6105a9f03a9d4f2a7e21d6981b1ff4f41b53b2c0ea490feee",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。RESTの制約、過不足取得、GraphQLの利点とN+1、運用コストを整理。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "FieldingのREST、GraphQLのスキーマとリゾルバー、HTTPキャッシュ、永続化クエリを公式資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。N+1は項目ごとの取得が増える場合の説明として確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のGraphQLスキーマとクエリをgraphql 16.11.0で構文・型検証。13版のMermaidをEdgeで描画し英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Fieldingの論文、GraphQLのHTTP・キャッシュ、Apolloの永続化クエリ資料を参照。"
+        }
+      },
+      "summary": "GraphQLでもN+1が起こり得る点と、永続化クエリの登録だけでは安全性を保証しない点を明示。検証可能なスキーマ例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "スキーマとクエリは構文・型検証済み。実サーバーや認可処理の実行は未実施。",
+        "13版をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/graphql-vs-rest-api-design/index.zh-cn.md": {
+      "source": "post/graphql-vs-rest-api-design/index.md",
+      "sourceHash": "ad8a25755c3d68d6ebe75c6674e0d76e5831f002484846248202173c437ec0f7",
+      "translationHash": "44762531eb405ecf469c9dbb27a4eab94a453645dd903e5a415b409a1121c92d",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。RESTの制約、過不足取得、GraphQLの利点とN+1、運用コストを整理。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "FieldingのREST、GraphQLのスキーマとリゾルバー、HTTPキャッシュ、永続化クエリを公式資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。N+1は項目ごとの取得が増える場合の説明として確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のGraphQLスキーマとクエリをgraphql 16.11.0で構文・型検証。13版のMermaidをEdgeで描画し英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Fieldingの論文、GraphQLのHTTP・キャッシュ、Apolloの永続化クエリ資料を参照。"
+        }
+      },
+      "summary": "GraphQLでもN+1が起こり得る点と、永続化クエリの登録だけでは安全性を保証しない点を明示。検証可能なスキーマ例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "スキーマとクエリは構文・型検証済み。実サーバーや認可処理の実行は未実施。",
+        "13版をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/graphql-vs-rest-api-design/index.zh-tw.md": {
+      "source": "post/graphql-vs-rest-api-design/index.md",
+      "sourceHash": "ad8a25755c3d68d6ebe75c6674e0d76e5831f002484846248202173c437ec0f7",
+      "translationHash": "822d9465776a8e05bd097d32586b3e39c850807fc38e45ac2e58b99a700c18e4",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。RESTの制約、過不足取得、GraphQLの利点とN+1、運用コストを整理。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "FieldingのREST、GraphQLのスキーマとリゾルバー、HTTPキャッシュ、永続化クエリを公式資料と照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。N+1は項目ごとの取得が増える場合の説明として確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のGraphQLスキーマとクエリをgraphql 16.11.0で構文・型検証。13版のMermaidをEdgeで描画し英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Fieldingの論文、GraphQLのHTTP・キャッシュ、Apolloの永続化クエリ資料を参照。"
+        }
+      },
+      "summary": "GraphQLでもN+1が起こり得る点と、永続化クエリの登録だけでは安全性を保証しない点を明示。検証可能なスキーマ例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "スキーマとクエリは構文・型検証済み。実サーバーや認可処理の実行は未実施。",
+        "13版をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    }
+  }
+}

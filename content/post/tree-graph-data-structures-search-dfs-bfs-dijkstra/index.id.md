@@ -37,7 +37,7 @@ graph TD
 Sebagai dasar pencarian dalam struktur pohon, terdapat pencarian mendalam pertama (DFS) dan pencarian melebar pertama (BFS).
 
 ## 2. Pencarian Mendalam Pertama (DFS: Depth-First Search)
-Pencarian mendalam pertama adalah algoritma yang dimulai dari suatu simpul, bergerak sedalam mungkin, dan ketika mencapai jalan buntu, ia akan kembali ke simpul sebelumnya dan melanjutkan pencarian. Dengan menggunakan fungsi rekursif, ini dapat diimplementasikan dengan sangat sederhana. Terkadang ini juga memanfaatkan struktur data yang disebut tumpukan ([Stack](https://kenji.blog/id/p/c-language-pointers-memory-management-stack-heap/)).
+Pencarian mendalam pertama adalah algoritma yang dimulai dari suatu simpul, bergerak sedalam mungkin, dan ketika mencapai jalan buntu, ia akan kembali ke simpul sebelumnya dan melanjutkan pencarian. Dengan menggunakan fungsi rekursif, ini dapat diimplementasikan dengan sangat sederhana. Terkadang ini juga memanfaatkan struktur data yang disebut tumpukan (Stack).
 
 ### Contoh Implementasi Python dari DFS pada Struktur Pohon
 
@@ -111,6 +111,8 @@ Graf umum dapat memiliki siklus, jadi DFS dan BFS perlu mencatat simpul yang sud
 ## 5. Algoritma Dijkstra (Dijkstra's Algorithm)
 Algoritma Dijkstra adalah algoritma untuk mencari jalur terpendek dari suatu titik awal ke semua titik (simpul) lainnya dalam graf berbobot. Namun, bobot dari sisi harus non-negatif (0 atau lebih).
 
+Baca juga biografi [Edsger Dijkstra](https://kenji.blog/id/p/biography-edsger-dijkstra/).
+
 Antrean prioritas mempercepat pemilihan berulang. Saat memproses sisi $(u,v)$ berbobot $w(u,v)$, relaksasi memperbarui jarak sementara dengan $d(v) = \min(d(v), d(u) + w(u,v))$. Setelah jarak terpendek ditetapkan, setiap sisi dari simpul yang dapat dicapai memenuhi $d(v) \le d(u) + w(u,v)$.
 
 ### Contoh Implementasi Python dari Algoritma Dijkstra
@@ -166,3 +168,5 @@ DFS menelusuri kedalaman terlebih dahulu dan berguna untuk traversal serta backt
 Pohon dan graf memodelkan hubungan hierarkis serta jaringan. Memilih traversal sesuai masalah dan memeriksa asumsi seperti bobot sisi menjadi dasar yang berguna untuk aplikasi yang lebih besar.
 
 Referensi: dokumentasi Python untuk [deque](https://docs.python.org/3/library/collections.html#collections.deque) dan [antrean prioritas heapq](https://docs.python.org/3/library/heapq.html#priority-queue-implementation-notes).
+
+Untuk pengantar yang lebih luas, lihat panduan terkait tentang [algoritma pencarian](https://kenji.blog/id/p/search-algorithms-linear-binary-hash-table-principles/).

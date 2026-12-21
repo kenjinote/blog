@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/how-oled-displays-work/index.ar.md": {
+      "source": "post/how-oled-displays-work/index.md",
+      "sourceHash": "f3b8e1d261b4f6bd68647fe08bb2f687fbd2b6cf4c64e71c7a2fc8d3e9ad969c",
+      "translationHash": "ec8b60660936e2cb056e1cc394c46c0b11f1ba1cd83ad8d8f78afe28efa0444f",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のOLED・LCDの発光方式、黒表示、電力、焼き付き、製造と材料を照合。RGB独立発光と白色発光・フィルター方式を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "焼き付きと一時的残像、ABL、画素補正、真空蒸着、TADF、マイクロLEDの説明を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。コントラストの無限大を理想化した表現として明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。LCDとOLEDのMermaid図を13版でHugoとEdgeにより検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "LGの日本語・英語資料と米国エネルギー省の資料の3 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "黒レベルの測定条件、OLEDの色生成方式、消費電力、焼き付き対策の限界と製造方法の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とディスプレイ工学の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/how-oled-displays-work/index.de.md": {
+      "source": "post/how-oled-displays-work/index.md",
+      "sourceHash": "f3b8e1d261b4f6bd68647fe08bb2f687fbd2b6cf4c64e71c7a2fc8d3e9ad969c",
+      "translationHash": "6d59f51022508a5f999bb1913cfea565793433787442e6a31863a04df857cfa9",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のOLED・LCDの発光方式、黒表示、電力、焼き付き、製造と材料を照合。RGB独立発光と白色発光・フィルター方式を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "焼き付きと一時的残像、ABL、画素補正、真空蒸着、TADF、マイクロLEDの説明を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。コントラストの無限大を理想化した表現として明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。LCDとOLEDのMermaid図を13版でHugoとEdgeにより検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "LGの日本語・英語資料と米国エネルギー省の資料の3 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "黒レベルの測定条件、OLEDの色生成方式、消費電力、焼き付き対策の限界と製造方法の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とディスプレイ工学の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/how-oled-displays-work/index.en.md": {
+      "source": "post/how-oled-displays-work/index.md",
+      "sourceHash": "f3b8e1d261b4f6bd68647fe08bb2f687fbd2b6cf4c64e71c7a2fc8d3e9ad969c",
+      "translationHash": "67ac5f00a6d4aabee22f9737832d7bb098b65db27d003bb00d1cf461e7d001e5",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のOLED・LCDの発光方式、黒表示、電力、焼き付き、製造と材料を照合。RGB独立発光と白色発光・フィルター方式を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "焼き付きと一時的残像、ABL、画素補正、真空蒸着、TADF、マイクロLEDの説明を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。コントラストの無限大を理想化した表現として明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。LCDとOLEDのMermaid図を13版でHugoとEdgeにより検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "LGの日本語・英語資料と米国エネルギー省の資料の3 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "黒レベルの測定条件、OLEDの色生成方式、消費電力、焼き付き対策の限界と製造方法の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とディスプレイ工学の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/how-oled-displays-work/index.es.md": {
+      "source": "post/how-oled-displays-work/index.md",
+      "sourceHash": "f3b8e1d261b4f6bd68647fe08bb2f687fbd2b6cf4c64e71c7a2fc8d3e9ad969c",
+      "translationHash": "b52cf57622ab1a84056484134c86bddee89507dd5a849ddf4d3747ee8799f176",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のOLED・LCDの発光方式、黒表示、電力、焼き付き、製造と材料を照合。RGB独立発光と白色発光・フィルター方式を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "焼き付きと一時的残像、ABL、画素補正、真空蒸着、TADF、マイクロLEDの説明を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。コントラストの無限大を理想化した表現として明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。LCDとOLEDのMermaid図を13版でHugoとEdgeにより検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "LGの日本語・英語資料と米国エネルギー省の資料の3 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "黒レベルの測定条件、OLEDの色生成方式、消費電力、焼き付き対策の限界と製造方法の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とディスプレイ工学の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/how-oled-displays-work/index.fr.md": {
+      "source": "post/how-oled-displays-work/index.md",
+      "sourceHash": "f3b8e1d261b4f6bd68647fe08bb2f687fbd2b6cf4c64e71c7a2fc8d3e9ad969c",
+      "translationHash": "34ff56ffaff97f9d823abb7832ae4ef372848b355434ee3e3a0c3b68552e465d",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のOLED・LCDの発光方式、黒表示、電力、焼き付き、製造と材料を照合。RGB独立発光と白色発光・フィルター方式を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "焼き付きと一時的残像、ABL、画素補正、真空蒸着、TADF、マイクロLEDの説明を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。コントラストの無限大を理想化した表現として明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。LCDとOLEDのMermaid図を13版でHugoとEdgeにより検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "LGの日本語・英語資料と米国エネルギー省の資料の3 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "黒レベルの測定条件、OLEDの色生成方式、消費電力、焼き付き対策の限界と製造方法の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とディスプレイ工学の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/how-oled-displays-work/index.hi.md": {
+      "source": "post/how-oled-displays-work/index.md",
+      "sourceHash": "f3b8e1d261b4f6bd68647fe08bb2f687fbd2b6cf4c64e71c7a2fc8d3e9ad969c",
+      "translationHash": "aa03c1923077ee08876d85953f5cf89a883b2a0945e0554e527eed3c3ae35e14",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のOLED・LCDの発光方式、黒表示、電力、焼き付き、製造と材料を照合。RGB独立発光と白色発光・フィルター方式を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "焼き付きと一時的残像、ABL、画素補正、真空蒸着、TADF、マイクロLEDの説明を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。コントラストの無限大を理想化した表現として明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。LCDとOLEDのMermaid図を13版でHugoとEdgeにより検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "LGの日本語・英語資料と米国エネルギー省の資料の3 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "黒レベルの測定条件、OLEDの色生成方式、消費電力、焼き付き対策の限界と製造方法の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とディスプレイ工学の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/how-oled-displays-work/index.id.md": {
+      "source": "post/how-oled-displays-work/index.md",
+      "sourceHash": "f3b8e1d261b4f6bd68647fe08bb2f687fbd2b6cf4c64e71c7a2fc8d3e9ad969c",
+      "translationHash": "465494ad5b8e2c3fb9476e79215cee9da8ccf2dff190f331a3bd96b783faedb2",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のOLED・LCDの発光方式、黒表示、電力、焼き付き、製造と材料を照合。RGB独立発光と白色発光・フィルター方式を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "焼き付きと一時的残像、ABL、画素補正、真空蒸着、TADF、マイクロLEDの説明を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。コントラストの無限大を理想化した表現として明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。LCDとOLEDのMermaid図を13版でHugoとEdgeにより検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "LGの日本語・英語資料と米国エネルギー省の資料の3 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "黒レベルの測定条件、OLEDの色生成方式、消費電力、焼き付き対策の限界と製造方法の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とディスプレイ工学の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/how-oled-displays-work/index.ko.md": {
+      "source": "post/how-oled-displays-work/index.md",
+      "sourceHash": "f3b8e1d261b4f6bd68647fe08bb2f687fbd2b6cf4c64e71c7a2fc8d3e9ad969c",
+      "translationHash": "3f36cd7da0c6c948605c4460b8b9552f2bb23b14b371060f55d80998ddd1e040",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のOLED・LCDの発光方式、黒表示、電力、焼き付き、製造と材料を照合。RGB独立発光と白色発光・フィルター方式を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "焼き付きと一時的残像、ABL、画素補正、真空蒸着、TADF、マイクロLEDの説明を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。コントラストの無限大を理想化した表現として明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。LCDとOLEDのMermaid図を13版でHugoとEdgeにより検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "LGの日本語・英語資料と米国エネルギー省の資料の3 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "黒レベルの測定条件、OLEDの色生成方式、消費電力、焼き付き対策の限界と製造方法の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とディスプレイ工学の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/how-oled-displays-work/index.pt.md": {
+      "source": "post/how-oled-displays-work/index.md",
+      "sourceHash": "f3b8e1d261b4f6bd68647fe08bb2f687fbd2b6cf4c64e71c7a2fc8d3e9ad969c",
+      "translationHash": "37efe6b723c2c89ec146beefc56b5fb2481f49a5d49f0adbdf93a3c0999d5d2f",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のOLED・LCDの発光方式、黒表示、電力、焼き付き、製造と材料を照合。RGB独立発光と白色発光・フィルター方式を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "焼き付きと一時的残像、ABL、画素補正、真空蒸着、TADF、マイクロLEDの説明を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。コントラストの無限大を理想化した表現として明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。LCDとOLEDのMermaid図を13版でHugoとEdgeにより検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "LGの日本語・英語資料と米国エネルギー省の資料の3 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "黒レベルの測定条件、OLEDの色生成方式、消費電力、焼き付き対策の限界と製造方法の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とディスプレイ工学の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/how-oled-displays-work/index.ru.md": {
+      "source": "post/how-oled-displays-work/index.md",
+      "sourceHash": "f3b8e1d261b4f6bd68647fe08bb2f687fbd2b6cf4c64e71c7a2fc8d3e9ad969c",
+      "translationHash": "81eb80a3b3a482249bb5ffb1d703b9765cb08fe25fedb580e64620497a3b9036",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のOLED・LCDの発光方式、黒表示、電力、焼き付き、製造と材料を照合。RGB独立発光と白色発光・フィルター方式を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "焼き付きと一時的残像、ABL、画素補正、真空蒸着、TADF、マイクロLEDの説明を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。コントラストの無限大を理想化した表現として明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。LCDとOLEDのMermaid図を13版でHugoとEdgeにより検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "LGの日本語・英語資料と米国エネルギー省の資料の3 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "黒レベルの測定条件、OLEDの色生成方式、消費電力、焼き付き対策の限界と製造方法の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とディスプレイ工学の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/how-oled-displays-work/index.zh-cn.md": {
+      "source": "post/how-oled-displays-work/index.md",
+      "sourceHash": "f3b8e1d261b4f6bd68647fe08bb2f687fbd2b6cf4c64e71c7a2fc8d3e9ad969c",
+      "translationHash": "e7fb9f3b4aee26edf0383b7c7122b4c96c9140e69f97f6d015a4d0ac1a3eaaea",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のOLED・LCDの発光方式、黒表示、電力、焼き付き、製造と材料を照合。RGB独立発光と白色発光・フィルター方式を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "焼き付きと一時的残像、ABL、画素補正、真空蒸着、TADF、マイクロLEDの説明を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。コントラストの無限大を理想化した表現として明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。LCDとOLEDのMermaid図を13版でHugoとEdgeにより検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "LGの日本語・英語資料と米国エネルギー省の資料の3 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "黒レベルの測定条件、OLEDの色生成方式、消費電力、焼き付き対策の限界と製造方法の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とディスプレイ工学の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/how-oled-displays-work/index.zh-tw.md": {
+      "source": "post/how-oled-displays-work/index.md",
+      "sourceHash": "f3b8e1d261b4f6bd68647fe08bb2f687fbd2b6cf4c64e71c7a2fc8d3e9ad969c",
+      "translationHash": "ceeaab9df2eca96825bbb6897f411be9ba59da24511fc4cb321cd7303455b998",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳のOLED・LCDの発光方式、黒表示、電力、焼き付き、製造と材料を照合。RGB独立発光と白色発光・フィルター方式を区別。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "焼き付きと一時的残像、ABL、画素補正、真空蒸着、TADF、マイクロLEDの説明を確認。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。コントラストの無限大を理想化した表現として明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。LCDとOLEDのMermaid図を13版でHugoとEdgeにより検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "LGの日本語・英語資料と米国エネルギー省の資料の3 URLをHTTP 200で確認。"
+        }
+      },
+      "summary": "黒レベルの測定条件、OLEDの色生成方式、消費電力、焼き付き対策の限界と製造方法の説明を修正。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者とディスプレイ工学の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    }
+  }
+}

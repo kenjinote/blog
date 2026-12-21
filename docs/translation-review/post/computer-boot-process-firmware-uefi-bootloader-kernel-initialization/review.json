@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/computer-boot-process-firmware-uefi-bootloader-kernel-initialization/index.ar.md": {
+      "source": "post/computer-boot-process-firmware-uefi-bootloader-kernel-initialization/index.ja.md",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "75d4febe4849020f6503b67350c0a750e22d021ae8d5538fdd9c791388d9e766",
+      "translationHash": "4787389a828282682698af6a223dee1bd9dbf7aca703f04f011f561ff9b787af",
+      "reviewKind": "ai",
+      "summary": "Completed the full Arabic article review against the Japanese source. Corrected the KEK explanation, narrowed the Linux x86 kernel-flow diagram, separated Windows LogonUI from Linux's compositor, and clarified Bootstrapping terminology and the title. Checked source equations or equivalent expressions, the UEFI C call, nine Mermaid diagrams, and all 15 unique reference URLs.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the entire article, introduction and sections 1–8, against Japanese. Checked power/reset, UEFI/PI, Secure Boot, MBR/ESP, bootloader/ExitBootServices, Linux kernel/SMP/initramfs, PID 1, graphics, measured boot, Fast Startup, and ARM. Clarified that KEK authorizes authenticated db/dbx updates, scoped Linux x86 entry/device discovery/root handoff, and separated Windows rendering from Linux's display stack."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked x86 real-address mode, CS/EIP reset state, MBR/LBA 0/ESP, UEFI PI phases, Secure Boot PK/KEK/db/dbx, Boot Services vs Runtime Services and MapKey, Linux x86 entry, BSP/AP/INIT/SIPI, initramfs, PID 1, DRM/KMS, TPM/PCR Extend, Windows Fast Startup/ACPI S4, ARM Exception Levels, and the Arabic rendering of bootstrapping."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the real-address calculation, reset-vector address, three x86-64 EFI path strings, and TPM PCR Extend formula. The Arabic text preserves the source values and relationships; localized prose and path lists express the same items."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the UEFI ExitBootServices C invocation and inspected all nine Mermaid diagrams, including separate Linux and Windows display paths and the corrected Linux x86 flow. The API call matches the source; illustrative code was not executed and Mermaid was not rendered in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All 15 unique external URL targets match the Japanese source. Checked the Linux x86 boot-protocol documentation and compared the complete URL set; official UEFI pages were examined during the earlier English review, with some pages returning 403 to the web retrieval tool."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human or native-Arabic editorial sign-off.",
+        "Mermaid diagrams were inspected but not rendered; illustrative UEFI C code was not executed.",
+        "Some official UEFI pages returned 403 to the web retrieval tool; the pages and topics had been confirmed through official UEFI search results during the English review.",
+        "No site build, publication, or post-publication verification has been performed."
+      ]
+    },
+    "post/computer-boot-process-firmware-uefi-bootloader-kernel-initialization/index.hi.md": {
+      "source": "post/computer-boot-process-firmware-uefi-bootloader-kernel-initialization/index.ja.md",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "75d4febe4849020f6503b67350c0a750e22d021ae8d5538fdd9c791388d9e766",
+      "translationHash": "d124dfa53786032b9f7f493a3d76caa3b058b38bb7fcefaf5f0bb4ce3961c074",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Hindi article with the Japanese source. Replaced an overblown title and corrected the Linux x86 kernel-flow diagram to qualify startup_64, device discovery, and conditional initramfs/root handoff. Checked all source equations or equivalent expressions, the UEFI ExitBootServices C call, nine Mermaid diagrams, and all 15 unique reference URLs.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the introduction and sections 1–8 against Japanese, including power/reset, firmware/PI, Secure Boot, MBR/ESP, bootloader and ExitBootServices, kernel/SMP/initramfs, PID 1, graphics, measured boot, Fast Startup, and ARM. Corrected the title and narrowed overgeneralized Linux x86 kernel-entry, Device Tree, and initramfs/root flowchart claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked x86 real-address mode and CS/EIP reset state, MBR/LBA 0/ESP, UEFI PI phases, Secure Boot PK/KEK/db/dbx, Boot Services vs Runtime Services and MapKey, Linux x86 entry, BSP/AP/INIT/SIPI, initramfs, PID 1, DRM/KMS, TPM/PCR Extend, Windows Fast Startup/ACPI S4, and ARM Exception Levels."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared real-address arithmetic, reset-vector calculation, the three x86-64 EFI path strings, and TPM PCR Extend. Hindi presents the address expressions and paths inline rather than in separate display equations; values and paths match the source and PCR formula is equivalent."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the UEFI ExitBootServices C invocation and inspected all nine Mermaid diagrams, including the corrected Linux x86 flow. The API call matches the source; illustrative code was not executed and Mermaid was not rendered in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All 15 unique external URL targets match the Japanese source. Checked the Linux x86 boot-protocol documentation and compared the full URL set; official UEFI references were examined during the earlier English review, with some pages returning 403 to the web retrieval tool."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human or native-Hindi editorial sign-off.",
+        "Mermaid diagrams were inspected but not rendered; illustrative UEFI C code was not executed.",
+        "Some official UEFI pages returned 403 to the web retrieval tool; the pages and topics had been confirmed through official UEFI search results during the English review.",
+        "No site build, publication, or post-publication verification has been performed."
+      ]
+    },
+    "post/computer-boot-process-firmware-uefi-bootloader-kernel-initialization/index.de.md": {
+      "source": "post/computer-boot-process-firmware-uefi-bootloader-kernel-initialization/index.ja.md",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "75d4febe4849020f6503b67350c0a750e22d021ae8d5538fdd9c791388d9e766",
+      "translationHash": "0ddfafaf35318282ba835d454c19c792bdf3f6eb3968b80fc3dd2225c212bbbc",
+      "reviewKind": "ai",
+      "summary": "Compared the complete German article with the Japanese source. Restored the Secure Boot PK/KEK/db/dbx hierarchy and policy note, restored PID 1 orphan-process/service coordination, separated Windows LogonUI from the Linux display-manager flow, and revised the title to a precise descriptive form. Checked all source equations or equivalent expressions, the UEFI C call, nine Mermaid diagrams, and all 15 unique reference URLs.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the introduction and sections 1–8 against Japanese, including power/reset, firmware/PI, Secure Boot, MBR/ESP, bootloader and ExitBootServices, kernel/SMP/initramfs, user space/graphics, measured boot, Fast Startup, and ARM. Restored omitted Secure Boot key definitions and policy qualification, PID 1 responsibilities, and the separate Windows LogonUI path."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked x86 real-address mode, reset-vector arithmetic, MBR/LBA 0/ESP, UEFI PI phases, Secure Boot PK/KEK/db/dbx, Boot Services vs Runtime Services and MapKey, Linux x86 entry, BSP/AP/INIT/SIPI, initramfs, PID 1, DRM/KMS, TPM/PCR Extend, Windows Fast Startup/ACPI S4, and ARM Exception Levels."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the real-address formula, reset-vector arithmetic, three x86-64 EFI path strings, and TPM PCR Extend equation. Values and paths match the Japanese source; localized labels preserve the same expressions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the UEFI ExitBootServices C invocation and inspected all nine Mermaid diagrams, including separate Linux and Windows display flows. The API call matches the source; illustrative code was not executed and Mermaid was not rendered in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All 15 unique external URL targets match the Japanese source. Checked the Linux x86 boot-protocol documentation and compared the full URL set; official UEFI references were examined during the earlier English review, with some pages returning 403 to the web retrieval tool."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human or native-German editorial sign-off.",
+        "Mermaid diagrams were inspected but not rendered; illustrative UEFI C code was not executed.",
+        "Some official UEFI pages returned 403 to the web retrieval tool; the pages and topics had been confirmed through official UEFI search results during the English review.",
+        "No site build, publication, or post-publication verification has been performed."
+      ]
+    },
+    "post/computer-boot-process-firmware-uefi-bootloader-kernel-initialization/index.id.md": {
+      "source": "post/computer-boot-process-firmware-uefi-bootloader-kernel-initialization/index.ja.md",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "75d4febe4849020f6503b67350c0a750e22d021ae8d5538fdd9c791388d9e766",
+      "translationHash": "51c1158040c506acf76aed0673f79c09912dcb62f78e849746cc5e0858805ce3",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Indonesian article with the Japanese source. Corrected the Linux x86 kernel-flow diagram to qualify startup_64 as an example entry and scope device discovery and initramfs/root handoff to platform/configuration. Checked all five source equations or equivalent expressions, the UEFI ExitBootServices C call, nine Mermaid diagrams, and all 15 unique reference URLs.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the introduction and sections 1–8 against Japanese, including power/reset, firmware/PI, Secure Boot, MBR/ESP, bootloader and ExitBootServices, kernel/SMP/initramfs, PID 1, graphics, measured boot, Fast Startup, and ARM. Corrected overbroad x86-64 kernel-entry, Device Tree, and unconditional initramfs/root flowchart claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked x86 real-address mode and CS/EIP reset state, MBR/LBA 0/ESP, UEFI PI phases, Secure Boot PK/KEK/db/dbx, Boot Services vs Runtime Services and MapKey, Linux x86 entry, BSP/AP/INIT/SIPI, initramfs, PID 1, DRM/KMS, TPM/PCR Extend, Windows Fast Startup/ACPI S4, and ARM Exception Levels."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared reset-vector arithmetic, the three x86-64 EFI path strings, and TPM PCR Extend. Indonesian presents reset arithmetic and paths in prose/list form rather than separate display equations; values and paths match the source and the PCR equation is equivalent."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the UEFI ExitBootServices C invocation and inspected all nine Mermaid diagrams, including the revised Linux x86 flow. The API call matches the source; illustrative code was not executed and Mermaid was not rendered in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All 15 unique external URL targets match the Japanese source. Checked the Linux x86 boot-protocol documentation and compared the complete URL set; official UEFI references were examined during the earlier English review, with some pages returning 403 to the web retrieval tool."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human or native-Indonesian editorial sign-off.",
+        "Mermaid diagrams were inspected but not rendered; illustrative UEFI C code was not executed.",
+        "Some official UEFI pages returned 403 to the web retrieval tool; the pages and topics had been confirmed through official UEFI search results during the English review.",
+        "No site build, publication, or post-publication verification has been performed."
+      ]
+    },
+    "post/computer-boot-process-firmware-uefi-bootloader-kernel-initialization/index.ru.md": {
+      "source": "post/computer-boot-process-firmware-uefi-bootloader-kernel-initialization/index.ja.md",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "75d4febe4849020f6503b67350c0a750e22d021ae8d5538fdd9c791388d9e766",
+      "translationHash": "502090fc23a66f5295752080926b0a8d5225faa58370f924dc41b401d1f11b69",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Russian article with the Japanese source. Clarified UEFI Runtime Services after ExitBootServices, restored PID 1 orphan-process/service-coordination responsibilities, and separated Windows LogonUI from the Linux display-manager flow. Checked all five source equations or equivalent expressions, the UEFI C call, nine Mermaid diagrams, and all 15 unique reference URLs.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the introduction and sections 1–8 against Japanese, including power/reset, firmware/PI, Secure Boot, MBR/ESP, bootloader and ExitBootServices, kernel/SMP/initramfs, user space/graphics, measured boot, Fast Startup, and ARM. Clarified runtime-service continuity, restored PID 1 responsibilities, and separated the Windows LogonUI route from Linux display management."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked x86 real-address mode and CS/EIP reset state, MBR/LBA 0/ESP, UEFI PI phases, Secure Boot key hierarchy, Boot Services vs Runtime Services and MapKey, Linux x86 entry, BSP/AP/INIT/SIPI, initramfs, PID 1, DRM/KMS, TPM/PCR Extend, Windows Fast Startup/ACPI S4, and ARM Exception Levels."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared reset-vector arithmetic, the three x86-64 EFI path strings, and the TPM PCR Extend equation. Russian presents reset arithmetic and paths in prose rather than display equations; values and paths match the source and the PCR equation is equivalent."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the UEFI ExitBootServices C invocation and inspected all nine Mermaid diagrams, including the corrected separate Linux and Windows display flows. The API call matches the source; illustrative code was not executed and Mermaid was not rendered in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All 15 unique external URL targets match the Japanese source. Checked the Linux x86 boot-protocol documentation and compared the complete URL set; official UEFI references were examined during the earlier English review, with some pages returning 403 to the web retrieval tool."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human or native-Russian editorial sign-off.",
+        "Mermaid diagrams were inspected but not rendered; illustrative UEFI C code was not executed.",
+        "Some official UEFI pages returned 403 to the web retrieval tool; the pages and topics had been confirmed through official UEFI search results during the English review.",
+        "No site build, publication, or post-publication verification has been performed."
+      ]
+    },
+    "post/computer-boot-process-firmware-uefi-bootloader-kernel-initialization/index.ko.md": {
+      "source": "post/computer-boot-process-firmware-uefi-bootloader-kernel-initialization/index.ja.md",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "75d4febe4849020f6503b67350c0a750e22d021ae8d5538fdd9c791388d9e766",
+      "translationHash": "aeea1931cc9736e980ff689bc08684a6989082d7674ec2201db1acaafa9243cd",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Korean article with the Japanese source. Replaced an inaccurate/sensational microsecond title, restored PID 1 orphan-process and service-coordination responsibilities, and separated the Windows LogonUI route from Linux display management. Checked all five source equations or equivalent expressions, the UEFI ExitBootServices C call, nine Mermaid diagrams, and all 15 unique reference URLs.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the introduction and sections 1–8 against Japanese, including power/reset, firmware/PI, Secure Boot, bootloader/ExitBootServices, kernel/SMP/initramfs, user space/graphics, measured boot, Fast Startup, and ARM. Added PID 1 orphan adoption and service coordination; separated Windows LogonUI from the Linux display-manager path. Replaced the unsupported microsecond title with an accurate descriptive title."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked x86 real-address mode and CS/EIP reset state, MBR/LBA 0/ESP, UEFI PI phases, Secure Boot key hierarchy, Boot Services vs Runtime Services and MapKey, Linux x86 entry, BSP/AP/INIT/SIPI, initramfs, PID 1, DRM/KMS, TPM/PCR Extend, Windows Fast Startup/ACPI S4, and ARM Exception Levels."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared reset-vector arithmetic, the three x86-64 EFI path strings, and the TPM PCR Extend equation. Korean presents reset arithmetic and paths in prose rather than display equations; values and paths match the source and the PCR equation is equivalent."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the UEFI ExitBootServices C invocation and inspected all nine Mermaid diagrams, including the corrected separate Linux and Windows display paths. The API call matches the source; illustrative code was not executed and Mermaid was not rendered in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All 15 unique external URL targets match the Japanese source. Checked the Linux x86 boot-protocol documentation and compared the complete URL set; official UEFI references were examined during the earlier English review, with some pages returning 403 to the web retrieval tool."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human or native-Korean editorial sign-off.",
+        "Mermaid diagrams were inspected but not rendered; illustrative UEFI C code was not executed.",
+        "Some official UEFI pages returned 403 to the web retrieval tool; the pages and topics had been confirmed through official UEFI search results during the English review.",
+        "No site build, publication, or post-publication verification has been performed."
+      ]
+    },
+    "post/computer-boot-process-firmware-uefi-bootloader-kernel-initialization/index.pt.md": {
+      "source": "post/computer-boot-process-firmware-uefi-bootloader-kernel-initialization/index.ja.md",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "75d4febe4849020f6503b67350c0a750e22d021ae8d5538fdd9c791388d9e766",
+      "translationHash": "0e6cd96937f649fc03caccd9d7c72bd3a6e49d898429640b3d7dbcaf62eaf5e0",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Portuguese article with the Japanese source. Restored PID 1 orphan-process and service-coordination responsibilities, and separated the Windows LogonUI path from the Linux display-manager diagram. Checked all five source equations or equivalent expressions, the UEFI ExitBootServices C call, nine Mermaid diagrams, and all 15 unique reference URLs.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the introduction and sections 1–8 against Japanese, including power/reset, firmware/PI, Secure Boot, MBR/ESP, bootloader and ExitBootServices, kernel/SMP/initramfs, user space/graphics, measured boot, Fast Startup, and ARM. Added PID 1 orphan adoption and service coordination; corrected the diagram so the Windows LogonUI path no longer leads into the Linux display-manager path."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked x86 real-address mode and CS/EIP reset state, MBR/LBA 0/ESP, UEFI PI phases, Secure Boot key hierarchy, Boot Services vs Runtime Services and MapKey, Linux x86 entry, BSP/AP/INIT/SIPI, initramfs, PID 1, DRM/KMS, TPM/PCR Extend, Windows Fast Startup/ACPI S4, and ARM Exception Levels."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared reset-vector arithmetic, the three x86-64 EFI path strings, and the TPM PCR Extend equation. Portuguese presents reset arithmetic and paths in prose rather than display equations; values and paths match the source and the PCR equation is equivalent."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the UEFI ExitBootServices C invocation and inspected all nine Mermaid diagrams, including separate Linux and Windows display flows. The API call matches the source; illustrative code was not executed and Mermaid was not rendered in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All 15 unique external URL targets match the Japanese source. Checked the Linux x86 boot-protocol reference and compared the complete URL set; official UEFI references were examined during the earlier English review, with some pages returning 403 to the web retrieval tool."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human or native-Portuguese editorial sign-off.",
+        "Mermaid diagrams were inspected but not rendered; illustrative UEFI C code was not executed.",
+        "Some official UEFI pages returned 403 to the web retrieval tool; the pages and topics had been confirmed through official UEFI search results during the English review.",
+        "No site build, publication, or post-publication verification has been performed."
+      ]
+    },
+    "post/computer-boot-process-firmware-uefi-bootloader-kernel-initialization/index.fr.md": {
+      "source": "post/computer-boot-process-firmware-uefi-bootloader-kernel-initialization/index.ja.md",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "75d4febe4849020f6503b67350c0a750e22d021ae8d5538fdd9c791388d9e766",
+      "translationHash": "4790df26042e3cff68277563cefc2d52fb0141c102ac28b32cdeb5acb12e3b07",
+      "reviewKind": "ai",
+      "summary": "Compared the complete French article with the Japanese source. Corrected the Linux x86 kernel-flow diagram to identify startup_64 as an example entry and qualify platform-dependent device discovery and initramfs/root handoff. Checked all five source equations or equivalent expressions, the UEFI ExitBootServices C call, nine Mermaid diagrams, and all 15 unique reference URLs.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the introduction and sections 1–8 against the Japanese source, including the additional early root-filesystem subsection. Checked power/reset, firmware/PI, Secure Boot, bootloader and ExitBootServices, Linux kernel/SMP/initramfs, user-space/graphics, measured boot, fast startup, and ARM explanations. Qualified the kernel-flow diagram rather than presenting startup_64, ACPI/PCIe discovery, or initramfs use as universal."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked x86 real-address mode and CS/EIP reset state, MBR/LBA 0/ESP, UEFI PI phases, Secure Boot PK/KEK/db/dbx, Boot Services vs Runtime Services and MapKey, Linux x86 entry, BSP/AP/INIT/SIPI, initramfs, PID 1, DRM/KMS, TPM/PCR Extend, Windows Fast Startup/ACPI S4, and ARM Exception Levels."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the reset-vector address calculation, three x86-64 EFI path strings, and TPM PCR Extend equation. French renders reset arithmetic in prose and EFI paths as bullets rather than display equations; values and paths match the source, and the PCR formula is equivalent."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the UEFI ExitBootServices C invocation and inspected all nine Mermaid diagrams, including the corrected Linux x86 flow. The API call matches the source; illustrative code was not executed and Mermaid was not rendered in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All 15 unique external URL targets match the Japanese source. Checked the Linux x86 boot-protocol documentation and verified the cited URL set; official UEFI documents were also examined during the earlier English review, with some pages returning 403 to the web retrieval tool."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human or native-French editorial sign-off.",
+        "Mermaid diagrams were inspected but not rendered; illustrative UEFI C code was not executed.",
+        "Some official UEFI pages returned 403 to the web retrieval tool; the pages and topics had been confirmed through official UEFI search results during the English review.",
+        "No site build, publication, or post-publication verification has been performed."
+      ]
+    },
+    "post/computer-boot-process-firmware-uefi-bootloader-kernel-initialization/index.es.md": {
+      "source": "post/computer-boot-process-firmware-uefi-bootloader-kernel-initialization/index.ja.md",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "75d4febe4849020f6503b67350c0a750e22d021ae8d5538fdd9c791388d9e766",
+      "translationHash": "cceada83fb502dbf51c51703b1d0d05c0dbd58e0fe9642c37086215c27bf4b53",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Spanish article with the Japanese source. Corrected the Linux x86 kernel-flow diagram to identify startup_64 as an example entry and qualify platform-dependent device discovery and initramfs/root handoff. Checked all five source equations or equivalent expressions, the UEFI ExitBootServices C call, nine Mermaid diagrams, and all 15 unique reference URLs.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the introduction and sections 1–8 against the Japanese source, including the additional early root-filesystem subsection. Checked the power/reset, UEFI/PI, Secure Boot, bootloader and ExitBootServices, Linux kernel/SMP/initramfs, user-space/graphics, measured boot, fast startup, and ARM explanations. Qualified the kernel-flow diagram instead of presenting startup_64 and ACPI/PCIe enumeration as universal."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked x86 real-address mode and CS/EIP reset state, MBR/LBA 0/ESP, UEFI PI phases, Secure Boot PK/KEK/db/dbx, Boot Services vs Runtime Services and MapKey, Linux x86 entry, BSP/AP/INIT/SIPI, initramfs, PID 1, DRM/KMS, TPM/PCR Extend, Windows Fast Startup/ACPI S4, and ARM Exception Levels."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the reset-vector address calculation, the three x86-64 EFI path strings, and the TPM PCR Extend equation. Spanish renders the reset calculation in prose and EFI paths as bullets rather than display equations; values and paths match the source, and the PCR formula is equivalent."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the UEFI ExitBootServices C invocation and inspected all nine Mermaid diagrams, including the corrected Linux x86 flow. The API call matches the source; illustrative code was not executed and Mermaid was not rendered in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All 15 unique external URL targets match the Japanese source. Checked the Linux x86 boot-protocol documentation and verified the cited URL set; official UEFI documents were also examined during the earlier English review, with some pages returning 403 to the web retrieval tool."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human or native-Spanish editorial sign-off.",
+        "Mermaid diagrams were inspected but not rendered; illustrative UEFI C code was not executed.",
+        "Some official UEFI pages returned 403 to the web retrieval tool; the pages and topics had been confirmed through official UEFI search results during the English review.",
+        "No site build, publication, or post-publication verification has been performed."
+      ]
+    },
+    "post/computer-boot-process-firmware-uefi-bootloader-kernel-initialization/index.en.md": {
+      "source": "post/computer-boot-process-firmware-uefi-bootloader-kernel-initialization/index.ja.md",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "75d4febe4849020f6503b67350c0a750e22d021ae8d5538fdd9c791388d9e766",
+      "translationHash": "d34135d6362b9355249a0a07d99b0d21be2682b4fc5e4c51df5d53ae40c36df1",
+      "reviewKind": "ai",
+      "summary": "Compared the complete English article against the Japanese source. Corrected unsupported power-ramp/CPU-damage claims in the source and translation, qualified the bootstrapping and phase summaries, narrowed Linux x86 kernel-entry claims, corrected device discovery and graphics flows, separated Linux and Windows startup paths, and fixed the UEFI Secure Boot reference. Checked all five display equations, the ExitBootServices C example, nine Mermaid diagrams, and all 15 unique reference URLs against the Japanese source.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read sections 1–8 and references against the current Japanese source. Corrected unsupported power damage claims; qualified platform-dependent firmware/kernel steps; kept Linux and Windows startup and display flows distinct. The English article now describes a typical UEFI x86 Linux path without presenting it as universal."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Reset Vector/CS/EIP, real-address mode, UEFI PI phases, Secure Boot and PK/KEK/db/dbx, ESP/MBR, Boot Services vs Runtime Services, Linux x86 boot protocol, SMP/AP/SIPI, initramfs, PID 1, DRM/KMS, TPM/PCR, Fast Startup, and ARM Exception Levels."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all five display equations: reset-vector address, three x86-64 EFI paths, and TPM PCR Extend. Address arithmetic and paths match the source; PCR Extend is equivalent with localized variable names."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected the UEFI ExitBootServices C call and compared the nine Mermaid diagrams with the source structure and labels. The C call is the same API invocation; no code was executed and diagrams were not rendered in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The 15 unique external URL targets match Japanese. Opened Linux, systemd, Microsoft, Android, Intel, Boot Services, and several UEFI pages. The web fetcher returned 403 for some UEFI pages; official UEFI search results confirmed the GPT, Runtime Services, PI 1.10, and corrected Secure Boot chapter pages and subject matter."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no human or native-English editorial sign-off.",
+        "Some official UEFI pages returned 403 to the web retrieval tool; existence and subject were confirmed through official UEFI search results.",
+        "Mermaid diagrams were inspected but not rendered; illustrative UEFI code was not executed.",
+        "No site build, publication, or post-publication verification has been performed."
+      ]
+    },
+    "post/computer-boot-process-firmware-uefi-bootloader-kernel-initialization/index.zh-cn.md": {
+      "source": "post/computer-boot-process-firmware-uefi-bootloader-kernel-initialization/index.ja.md",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "75d4febe4849020f6503b67350c0a750e22d021ae8d5538fdd9c791388d9e766",
+      "translationHash": "aa807e27e6a3842ad9c07db0ce051997047cefab079c81409da8d6b6ecd4e411",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Simplified Chinese article with the Japanese source. Corrected a false bootstrap etymology, unconditional x86-64 boot-path claims, over-specific power/reset and PI descriptions, a SIPI microcode mistranslation, Device Tree/GDT claims in the x86 kernel flow, unconditional systemd service assertions, and duplicate/overstated framebuffer prose. Checked five display equations, the UEFI C example, nine Mermaid diagrams, and all 15 unique reference URLs.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction and sections 1–8 with Japanese. Removed the false 18th-century German-literature bootstrapping story; qualified platform-specific power, firmware and Linux x86 startup details; corrected the SIPI vector description; separated Linux and Windows startup flows; removed duplicate display text."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked x86 real-address mode, CS/EIP reset state, A20, UEFI PI phases, Secure Boot key hierarchy, LBA 0/MBR/ESP, Boot Services and Runtime Services, Linux x86 entry, BSP/AP/SIPI, initramfs, PID 1, DRM/KMS, PCR/Extend, Fast Startup and ARM Exception Levels."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all five displayed equations: reset-vector address, the three x86-64 EFI file paths, and TPM PCR Extend. Arithmetic, path strings, and the measurement formula match the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the UEFI ExitBootServices C example exactly and inspected the structure and labels of all nine Mermaid diagrams. The Linux x86 kernel flow now has the source sequence and platform-appropriate ACPI/PCIe scope. Code was not executed and diagrams were not browser-rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All 15 unique external URL targets match Japanese. The same targets were checked during the English review: most pages opened; several UEFI pages returned 403 from the retrieval tool but were confirmed by official UEFI search results."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no native Simplified Chinese editorial sign-off.",
+        "Mermaid diagrams were inspected but not rendered; illustrative C code was not executed.",
+        "Some UEFI pages could not be fetched directly by the web retrieval tool, though official search confirmed them.",
+        "No site build, publication, or post-publication verification has been performed."
+      ]
+    },
+    "post/computer-boot-process-firmware-uefi-bootloader-kernel-initialization/index.zh-tw.md": {
+      "source": "post/computer-boot-process-firmware-uefi-bootloader-kernel-initialization/index.ja.md",
+      "reviewedAt": "2026-11-30",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "75d4febe4849020f6503b67350c0a750e22d021ae8d5538fdd9c791388d9e766",
+      "translationHash": "0514588f2eb56919e3720027d96d932ca50d0fde258a723c4b990544b795cb9f",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Traditional Chinese article with the Japanese source. Corrected an invented bootstrap etymology, universal x86-64 and device-path claims, over-specific power/PI descriptions, a SIPI vector mistranslation, GDT/Device Tree claims in the x86 kernel flow, overbroad systemd claims, and framebuffer/display prose. Checked five equations, the UEFI C example, nine Mermaid diagrams, and all 15 unique external reference URLs.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction and sections 1–8 with Japanese. Removed the false 18th-century German-literature bootstrap story; qualified the power/firmware/kernel stages; corrected SIPI startup-vector meaning and x86 device enumeration; separated Linux and Windows process/display paths; removed duplicate display prose."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked x86 real-address mode and reset vector, CS/EIP, UEFI PI phases, Secure Boot/PK/KEK/db/dbx, MBR/LBA 0/ESP, Boot Services vs Runtime Services, Linux x86 startup, BSP/AP/SIPI, initramfs, PID 1, DRM/KMS, PCR Extend, Fast Startup and ARM Exception Levels."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all five display equations: reset-vector address, the three x86-64 EFI paths, and TPM PCR Extend. The arithmetic, path strings, and formula are equivalent to the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the ExitBootServices C example exactly and inspected all nine Mermaid diagrams, including the corrected seven-stage Linux x86 kernel flow and separate Linux/Windows desktop branches. Code was not executed and diagrams were not rendered in a browser."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All 15 unique external URL targets match the Japanese source. The same set was examined during the English review; most destinations opened, while some UEFI pages returned 403 from the retrieval tool but were confirmed by official UEFI search results."
+        }
+      },
+      "limitations": [
+        "Reviewer is Codex (AI); no native Traditional Chinese editorial sign-off.",
+        "Mermaid diagrams were inspected but not rendered; illustrative C code was not executed.",
+        "Some UEFI pages could not be fetched directly by the web retrieval tool, though official search confirmed them.",
+        "No site build, publication, or post-publication verification has been performed."
+      ]
+    }
+  }
+}

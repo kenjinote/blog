@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/four-color-theorem-computer-assisted-proof/index.ar.md": {
+      "source": "post/four-color-theorem-computer-assisted-proof/index.md",
+      "sourceHash": "b07564d47ef5d85d2c39ea34198febb49c80f5f9b6bffb2fcac1906470c8a526",
+      "translationHash": "bce48c5788874173f340de315568bf170a8a4dff75910286d3a1ea82032b8c97",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な歴史記述と証明の流れを照合。ヒーウッドが示したのはケンペの論証の欠陥であることを明確化。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "極大平面グラフ、可約性、不可避集合、形式化、判定問題と構成問題を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "極大化で彩色数が増え得ること、頂点数の条件、次数0を含むことを修正。平面性の保証と計算量の条件を明記。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。三角形分割の基本恒等式をPythonで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Gonthierの論文とMacTutorの資料はHTTP 200。13版の数式をEdgeで描画。"
+        }
+      },
+      "summary": "ケンペの論証の欠陥、極大化の条件、計算機検証とNP完全性の説明を修正。出典を追加。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/four-color-theorem-computer-assisted-proof/index.de.md": {
+      "source": "post/four-color-theorem-computer-assisted-proof/index.md",
+      "sourceHash": "b07564d47ef5d85d2c39ea34198febb49c80f5f9b6bffb2fcac1906470c8a526",
+      "translationHash": "554cfb7be95aeef510b0e6c92f825501ca5fffcf74258821c454146004f02799",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な歴史記述と証明の流れを照合。ヒーウッドが示したのはケンペの論証の欠陥であることを明確化。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "極大平面グラフ、可約性、不可避集合、形式化、判定問題と構成問題を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "極大化で彩色数が増え得ること、頂点数の条件、次数0を含むことを修正。平面性の保証と計算量の条件を明記。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。三角形分割の基本恒等式をPythonで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Gonthierの論文とMacTutorの資料はHTTP 200。13版の数式をEdgeで描画。"
+        }
+      },
+      "summary": "ケンペの論証の欠陥、極大化の条件、計算機検証とNP完全性の説明を修正。出典を追加。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/four-color-theorem-computer-assisted-proof/index.en.md": {
+      "source": "post/four-color-theorem-computer-assisted-proof/index.md",
+      "sourceHash": "b07564d47ef5d85d2c39ea34198febb49c80f5f9b6bffb2fcac1906470c8a526",
+      "translationHash": "135786df705f3ddbebc6a97792c49be06acba67959a5d39641458a12dc35f5ec",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な歴史記述と証明の流れを照合。ヒーウッドが示したのはケンペの論証の欠陥であることを明確化。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "極大平面グラフ、可約性、不可避集合、形式化、判定問題と構成問題を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "極大化で彩色数が増え得ること、頂点数の条件、次数0を含むことを修正。平面性の保証と計算量の条件を明記。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。三角形分割の基本恒等式をPythonで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Gonthierの論文とMacTutorの資料はHTTP 200。13版の数式をEdgeで描画。"
+        }
+      },
+      "summary": "ケンペの論証の欠陥、極大化の条件、計算機検証とNP完全性の説明を修正。出典を追加。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/four-color-theorem-computer-assisted-proof/index.es.md": {
+      "source": "post/four-color-theorem-computer-assisted-proof/index.md",
+      "sourceHash": "b07564d47ef5d85d2c39ea34198febb49c80f5f9b6bffb2fcac1906470c8a526",
+      "translationHash": "56dd988da968603e7f21cce404b1ae00cb02c491e491937d5e0616e7af3d700e",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な歴史記述と証明の流れを照合。ヒーウッドが示したのはケンペの論証の欠陥であることを明確化。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "極大平面グラフ、可約性、不可避集合、形式化、判定問題と構成問題を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "極大化で彩色数が増え得ること、頂点数の条件、次数0を含むことを修正。平面性の保証と計算量の条件を明記。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。三角形分割の基本恒等式をPythonで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Gonthierの論文とMacTutorの資料はHTTP 200。13版の数式をEdgeで描画。"
+        }
+      },
+      "summary": "ケンペの論証の欠陥、極大化の条件、計算機検証とNP完全性の説明を修正。出典を追加。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/four-color-theorem-computer-assisted-proof/index.fr.md": {
+      "source": "post/four-color-theorem-computer-assisted-proof/index.md",
+      "sourceHash": "b07564d47ef5d85d2c39ea34198febb49c80f5f9b6bffb2fcac1906470c8a526",
+      "translationHash": "6bf7740f500bb4a3b789fa01f86dfb3688032d07c3077d7b43ba17dd445a4dbb",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な歴史記述と証明の流れを照合。ヒーウッドが示したのはケンペの論証の欠陥であることを明確化。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "極大平面グラフ、可約性、不可避集合、形式化、判定問題と構成問題を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "極大化で彩色数が増え得ること、頂点数の条件、次数0を含むことを修正。平面性の保証と計算量の条件を明記。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。三角形分割の基本恒等式をPythonで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Gonthierの論文とMacTutorの資料はHTTP 200。13版の数式をEdgeで描画。"
+        }
+      },
+      "summary": "ケンペの論証の欠陥、極大化の条件、計算機検証とNP完全性の説明を修正。出典を追加。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/four-color-theorem-computer-assisted-proof/index.hi.md": {
+      "source": "post/four-color-theorem-computer-assisted-proof/index.md",
+      "sourceHash": "b07564d47ef5d85d2c39ea34198febb49c80f5f9b6bffb2fcac1906470c8a526",
+      "translationHash": "f23a981d6c8be164327b5cc4c29adf734480e309e95a814f8efa00b9652fa725",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な歴史記述と証明の流れを照合。ヒーウッドが示したのはケンペの論証の欠陥であることを明確化。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "極大平面グラフ、可約性、不可避集合、形式化、判定問題と構成問題を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "極大化で彩色数が増え得ること、頂点数の条件、次数0を含むことを修正。平面性の保証と計算量の条件を明記。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。三角形分割の基本恒等式をPythonで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Gonthierの論文とMacTutorの資料はHTTP 200。13版の数式をEdgeで描画。"
+        }
+      },
+      "summary": "ケンペの論証の欠陥、極大化の条件、計算機検証とNP完全性の説明を修正。出典を追加。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/four-color-theorem-computer-assisted-proof/index.id.md": {
+      "source": "post/four-color-theorem-computer-assisted-proof/index.md",
+      "sourceHash": "b07564d47ef5d85d2c39ea34198febb49c80f5f9b6bffb2fcac1906470c8a526",
+      "translationHash": "643bd428644733e7a24182731efb2393a14cb55516be506625a802e159cb9c8e",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な歴史記述と証明の流れを照合。ヒーウッドが示したのはケンペの論証の欠陥であることを明確化。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "極大平面グラフ、可約性、不可避集合、形式化、判定問題と構成問題を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "極大化で彩色数が増え得ること、頂点数の条件、次数0を含むことを修正。平面性の保証と計算量の条件を明記。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。三角形分割の基本恒等式をPythonで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Gonthierの論文とMacTutorの資料はHTTP 200。13版の数式をEdgeで描画。"
+        }
+      },
+      "summary": "ケンペの論証の欠陥、極大化の条件、計算機検証とNP完全性の説明を修正。出典を追加。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/four-color-theorem-computer-assisted-proof/index.ko.md": {
+      "source": "post/four-color-theorem-computer-assisted-proof/index.md",
+      "sourceHash": "b07564d47ef5d85d2c39ea34198febb49c80f5f9b6bffb2fcac1906470c8a526",
+      "translationHash": "9c10b8c19924af23555129bc0e227c23d9525e7f66d849e64b5cd9e370d57158",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な歴史記述と証明の流れを照合。ヒーウッドが示したのはケンペの論証の欠陥であることを明確化。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "極大平面グラフ、可約性、不可避集合、形式化、判定問題と構成問題を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "極大化で彩色数が増え得ること、頂点数の条件、次数0を含むことを修正。平面性の保証と計算量の条件を明記。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。三角形分割の基本恒等式をPythonで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Gonthierの論文とMacTutorの資料はHTTP 200。13版の数式をEdgeで描画。"
+        }
+      },
+      "summary": "ケンペの論証の欠陥、極大化の条件、計算機検証とNP完全性の説明を修正。出典を追加。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/four-color-theorem-computer-assisted-proof/index.pt.md": {
+      "source": "post/four-color-theorem-computer-assisted-proof/index.md",
+      "sourceHash": "b07564d47ef5d85d2c39ea34198febb49c80f5f9b6bffb2fcac1906470c8a526",
+      "translationHash": "64827da53d8651a1dbc4baa9d987238c628df0b012b984f7db4b0b87195e6fc9",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な歴史記述と証明の流れを照合。ヒーウッドが示したのはケンペの論証の欠陥であることを明確化。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "極大平面グラフ、可約性、不可避集合、形式化、判定問題と構成問題を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "極大化で彩色数が増え得ること、頂点数の条件、次数0を含むことを修正。平面性の保証と計算量の条件を明記。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。三角形分割の基本恒等式をPythonで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Gonthierの論文とMacTutorの資料はHTTP 200。13版の数式をEdgeで描画。"
+        }
+      },
+      "summary": "ケンペの論証の欠陥、極大化の条件、計算機検証とNP完全性の説明を修正。出典を追加。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/four-color-theorem-computer-assisted-proof/index.ru.md": {
+      "source": "post/four-color-theorem-computer-assisted-proof/index.md",
+      "sourceHash": "b07564d47ef5d85d2c39ea34198febb49c80f5f9b6bffb2fcac1906470c8a526",
+      "translationHash": "50b439b0206e1d4c66495d0852911a14682588a0d050e542575cc8f6b019e6e1",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な歴史記述と証明の流れを照合。ヒーウッドが示したのはケンペの論証の欠陥であることを明確化。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "極大平面グラフ、可約性、不可避集合、形式化、判定問題と構成問題を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "極大化で彩色数が増え得ること、頂点数の条件、次数0を含むことを修正。平面性の保証と計算量の条件を明記。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。三角形分割の基本恒等式をPythonで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Gonthierの論文とMacTutorの資料はHTTP 200。13版の数式をEdgeで描画。"
+        }
+      },
+      "summary": "ケンペの論証の欠陥、極大化の条件、計算機検証とNP完全性の説明を修正。出典を追加。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/four-color-theorem-computer-assisted-proof/index.zh-cn.md": {
+      "source": "post/four-color-theorem-computer-assisted-proof/index.md",
+      "sourceHash": "b07564d47ef5d85d2c39ea34198febb49c80f5f9b6bffb2fcac1906470c8a526",
+      "translationHash": "4af23900f8ecbb151b3c1811ef9734ea393e53e19579e27adf9abd5f8ce7ac38",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な歴史記述と証明の流れを照合。ヒーウッドが示したのはケンペの論証の欠陥であることを明確化。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "極大平面グラフ、可約性、不可避集合、形式化、判定問題と構成問題を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "極大化で彩色数が増え得ること、頂点数の条件、次数0を含むことを修正。平面性の保証と計算量の条件を明記。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。三角形分割の基本恒等式をPythonで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Gonthierの論文とMacTutorの資料はHTTP 200。13版の数式をEdgeで描画。"
+        }
+      },
+      "summary": "ケンペの論証の欠陥、極大化の条件、計算機検証とNP完全性の説明を修正。出典を追加。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    },
+    "post/four-color-theorem-computer-assisted-proof/index.zh-tw.md": {
+      "source": "post/four-color-theorem-computer-assisted-proof/index.md",
+      "sourceHash": "b07564d47ef5d85d2c39ea34198febb49c80f5f9b6bffb2fcac1906470c8a526",
+      "translationHash": "54428553768d5ec3fe119676e086ee95a67817f209863e626fa0c67a4dfed213",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "原文と12翻訳の主要な歴史記述と証明の流れを照合。ヒーウッドが示したのはケンペの論証の欠陥であることを明確化。全文を多言語モデルで補助検査。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "極大平面グラフ、可約性、不可避集合、形式化、判定問題と構成問題を区別。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "極大化で彩色数が増え得ること、頂点数の条件、次数0を含むことを修正。平面性の保証と計算量の条件を明記。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行コードはありません。三角形分割の基本恒等式をPythonで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Gonthierの論文とMacTutorの資料はHTTP 200。13版の数式をEdgeで描画。"
+        }
+      },
+      "summary": "ケンペの論証の欠陥、極大化の条件、計算機検証とNP完全性の説明を修正。出典を追加。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "多言語類似度は補助検査であり、全文の意味の同一性を保証しない。",
+        "公開後確認は未実施。"
+      ]
+    }
+  }
+}

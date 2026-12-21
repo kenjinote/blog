@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/グッドマンのグルーのパラドックス/index.ar.md": {
+      "source": "post/グッドマンのグルーのパラドックス/index.md",
+      "sourceHash": "068f90ca9564f687b2719d8de86068670aa103a304f97f821860543efa682510",
+      "translationHash": "83af28c64bda4b7bababc5c271fcdbda371ede364260c8f2ab32db7ee43f769d",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full localized article with Japanese; corrected the definition of grue, the conflicting predictions, the false simultaneous color-change claim, and the overstatement about what the puzzle proves."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked grue/bleen as predicates rather than ordinary color names, examination history, induction, projection, and entrenchment terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the formal grue definition in all editions, including first-examination time E(x), the cutoff t, and the green/blue cases."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or diagrams remain in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified the same Stanford Encyclopedia of Philosophy reference in every edition and checked its definition, Goodman solution, and bibliography."
+        }
+      },
+      "summary": "Rewrote the article to distinguish a time-indexed predicate from a physical color change and to describe Goodman’s entrenchment response without presenting the riddle as a proof that induction fails.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "A focused Hugo build and static HTML checks were performed; browser visual and assistive-technology review remain pending.",
+        "The changes are in the shared workspace but have not been published; deployed-page checks remain pending."
+      ]
+    },
+    "post/グッドマンのグルーのパラドックス/index.de.md": {
+      "source": "post/グッドマンのグルーのパラドックス/index.md",
+      "sourceHash": "068f90ca9564f687b2719d8de86068670aa103a304f97f821860543efa682510",
+      "translationHash": "046550449eb1f4e84afbad282207d0da0b70e1b6d1db25453f290b437d44b077",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full localized article with Japanese; corrected the definition of grue, the conflicting predictions, the false simultaneous color-change claim, and the overstatement about what the puzzle proves."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked grue/bleen as predicates rather than ordinary color names, examination history, induction, projection, and entrenchment terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the formal grue definition in all editions, including first-examination time E(x), the cutoff t, and the green/blue cases."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or diagrams remain in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified the same Stanford Encyclopedia of Philosophy reference in every edition and checked its definition, Goodman solution, and bibliography."
+        }
+      },
+      "summary": "Rewrote the article to distinguish a time-indexed predicate from a physical color change and to describe Goodman’s entrenchment response without presenting the riddle as a proof that induction fails.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "A focused Hugo build and static HTML checks were performed; browser visual and assistive-technology review remain pending.",
+        "The changes are in the shared workspace but have not been published; deployed-page checks remain pending."
+      ]
+    },
+    "post/グッドマンのグルーのパラドックス/index.en.md": {
+      "source": "post/グッドマンのグルーのパラドックス/index.md",
+      "sourceHash": "068f90ca9564f687b2719d8de86068670aa103a304f97f821860543efa682510",
+      "translationHash": "7f65211593a0923d4f710effc1160a38fe841ebec9d0176df6a1d16c99e81f9c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full localized article with Japanese; corrected the definition of grue, the conflicting predictions, the false simultaneous color-change claim, and the overstatement about what the puzzle proves."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked grue/bleen as predicates rather than ordinary color names, examination history, induction, projection, and entrenchment terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the formal grue definition in all editions, including first-examination time E(x), the cutoff t, and the green/blue cases."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or diagrams remain in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified the same Stanford Encyclopedia of Philosophy reference in every edition and checked its definition, Goodman solution, and bibliography."
+        }
+      },
+      "summary": "Rewrote the article to distinguish a time-indexed predicate from a physical color change and to describe Goodman’s entrenchment response without presenting the riddle as a proof that induction fails.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "A focused Hugo build and static HTML checks were performed; browser visual and assistive-technology review remain pending.",
+        "The changes are in the shared workspace but have not been published; deployed-page checks remain pending."
+      ]
+    },
+    "post/グッドマンのグルーのパラドックス/index.es.md": {
+      "source": "post/グッドマンのグルーのパラドックス/index.md",
+      "sourceHash": "068f90ca9564f687b2719d8de86068670aa103a304f97f821860543efa682510",
+      "translationHash": "d6c0c0f405da3382f8eca0a35eab77d9f358ee19b171f50b826784b5b4761084",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full localized article with Japanese; corrected the definition of grue, the conflicting predictions, the false simultaneous color-change claim, and the overstatement about what the puzzle proves."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked grue/bleen as predicates rather than ordinary color names, examination history, induction, projection, and entrenchment terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the formal grue definition in all editions, including first-examination time E(x), the cutoff t, and the green/blue cases."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or diagrams remain in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified the same Stanford Encyclopedia of Philosophy reference in every edition and checked its definition, Goodman solution, and bibliography."
+        }
+      },
+      "summary": "Rewrote the article to distinguish a time-indexed predicate from a physical color change and to describe Goodman’s entrenchment response without presenting the riddle as a proof that induction fails.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "A focused Hugo build and static HTML checks were performed; browser visual and assistive-technology review remain pending.",
+        "The changes are in the shared workspace but have not been published; deployed-page checks remain pending."
+      ]
+    },
+    "post/グッドマンのグルーのパラドックス/index.fr.md": {
+      "source": "post/グッドマンのグルーのパラドックス/index.md",
+      "sourceHash": "068f90ca9564f687b2719d8de86068670aa103a304f97f821860543efa682510",
+      "translationHash": "f44801bd9805a847858c5ffeec85ccd373bc73fcaf4e3bdaa62f5abb8e9b4360",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full localized article with Japanese; corrected the definition of grue, the conflicting predictions, the false simultaneous color-change claim, and the overstatement about what the puzzle proves."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked grue/bleen as predicates rather than ordinary color names, examination history, induction, projection, and entrenchment terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the formal grue definition in all editions, including first-examination time E(x), the cutoff t, and the green/blue cases."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or diagrams remain in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified the same Stanford Encyclopedia of Philosophy reference in every edition and checked its definition, Goodman solution, and bibliography."
+        }
+      },
+      "summary": "Rewrote the article to distinguish a time-indexed predicate from a physical color change and to describe Goodman’s entrenchment response without presenting the riddle as a proof that induction fails.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "A focused Hugo build and static HTML checks were performed; browser visual and assistive-technology review remain pending.",
+        "The changes are in the shared workspace but have not been published; deployed-page checks remain pending."
+      ]
+    },
+    "post/グッドマンのグルーのパラドックス/index.hi.md": {
+      "source": "post/グッドマンのグルーのパラドックス/index.md",
+      "sourceHash": "068f90ca9564f687b2719d8de86068670aa103a304f97f821860543efa682510",
+      "translationHash": "947b7fcb5382bd806c030d82f1a99cd0e5620f11f3f456b2dc02952bd557b309",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full localized article with Japanese; corrected the definition of grue, the conflicting predictions, the false simultaneous color-change claim, and the overstatement about what the puzzle proves."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked grue/bleen as predicates rather than ordinary color names, examination history, induction, projection, and entrenchment terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the formal grue definition in all editions, including first-examination time E(x), the cutoff t, and the green/blue cases."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or diagrams remain in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified the same Stanford Encyclopedia of Philosophy reference in every edition and checked its definition, Goodman solution, and bibliography."
+        }
+      },
+      "summary": "Rewrote the article to distinguish a time-indexed predicate from a physical color change and to describe Goodman’s entrenchment response without presenting the riddle as a proof that induction fails.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "A focused Hugo build and static HTML checks were performed; browser visual and assistive-technology review remain pending.",
+        "The changes are in the shared workspace but have not been published; deployed-page checks remain pending."
+      ]
+    },
+    "post/グッドマンのグルーのパラドックス/index.id.md": {
+      "source": "post/グッドマンのグルーのパラドックス/index.md",
+      "sourceHash": "068f90ca9564f687b2719d8de86068670aa103a304f97f821860543efa682510",
+      "translationHash": "ffecdbf8e39e4352f82404e35ba499f3b8662ef097aa514535ab1b8673f5a8b9",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full localized article with Japanese; corrected the definition of grue, the conflicting predictions, the false simultaneous color-change claim, and the overstatement about what the puzzle proves."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked grue/bleen as predicates rather than ordinary color names, examination history, induction, projection, and entrenchment terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the formal grue definition in all editions, including first-examination time E(x), the cutoff t, and the green/blue cases."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or diagrams remain in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified the same Stanford Encyclopedia of Philosophy reference in every edition and checked its definition, Goodman solution, and bibliography."
+        }
+      },
+      "summary": "Rewrote the article to distinguish a time-indexed predicate from a physical color change and to describe Goodman’s entrenchment response without presenting the riddle as a proof that induction fails.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "A focused Hugo build and static HTML checks were performed; browser visual and assistive-technology review remain pending.",
+        "The changes are in the shared workspace but have not been published; deployed-page checks remain pending."
+      ]
+    },
+    "post/グッドマンのグルーのパラドックス/index.ko.md": {
+      "source": "post/グッドマンのグルーのパラドックス/index.md",
+      "sourceHash": "068f90ca9564f687b2719d8de86068670aa103a304f97f821860543efa682510",
+      "translationHash": "fabb42ecd3323ace725db3991eb9532585535e279faffccefd031cce1a497c00",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full localized article with Japanese; corrected the definition of grue, the conflicting predictions, the false simultaneous color-change claim, and the overstatement about what the puzzle proves."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked grue/bleen as predicates rather than ordinary color names, examination history, induction, projection, and entrenchment terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the formal grue definition in all editions, including first-examination time E(x), the cutoff t, and the green/blue cases."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or diagrams remain in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified the same Stanford Encyclopedia of Philosophy reference in every edition and checked its definition, Goodman solution, and bibliography."
+        }
+      },
+      "summary": "Rewrote the article to distinguish a time-indexed predicate from a physical color change and to describe Goodman’s entrenchment response without presenting the riddle as a proof that induction fails.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "A focused Hugo build and static HTML checks were performed; browser visual and assistive-technology review remain pending.",
+        "The changes are in the shared workspace but have not been published; deployed-page checks remain pending."
+      ]
+    },
+    "post/グッドマンのグルーのパラドックス/index.pt.md": {
+      "source": "post/グッドマンのグルーのパラドックス/index.md",
+      "sourceHash": "068f90ca9564f687b2719d8de86068670aa103a304f97f821860543efa682510",
+      "translationHash": "21a5a5c7e9b5f9f225d34d1f463616468a0179412763c023b181cd42e1a3b99b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full localized article with Japanese; corrected the definition of grue, the conflicting predictions, the false simultaneous color-change claim, and the overstatement about what the puzzle proves."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked grue/bleen as predicates rather than ordinary color names, examination history, induction, projection, and entrenchment terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the formal grue definition in all editions, including first-examination time E(x), the cutoff t, and the green/blue cases."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or diagrams remain in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified the same Stanford Encyclopedia of Philosophy reference in every edition and checked its definition, Goodman solution, and bibliography."
+        }
+      },
+      "summary": "Rewrote the article to distinguish a time-indexed predicate from a physical color change and to describe Goodman’s entrenchment response without presenting the riddle as a proof that induction fails.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "A focused Hugo build and static HTML checks were performed; browser visual and assistive-technology review remain pending.",
+        "The changes are in the shared workspace but have not been published; deployed-page checks remain pending."
+      ]
+    },
+    "post/グッドマンのグルーのパラドックス/index.ru.md": {
+      "source": "post/グッドマンのグルーのパラドックス/index.md",
+      "sourceHash": "068f90ca9564f687b2719d8de86068670aa103a304f97f821860543efa682510",
+      "translationHash": "04620cb76d783b6779e621301b418269755807e5438943b4d31e3c20b87b38a9",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full localized article with Japanese; corrected the definition of grue, the conflicting predictions, the false simultaneous color-change claim, and the overstatement about what the puzzle proves."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked grue/bleen as predicates rather than ordinary color names, examination history, induction, projection, and entrenchment terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the formal grue definition in all editions, including first-examination time E(x), the cutoff t, and the green/blue cases."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or diagrams remain in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified the same Stanford Encyclopedia of Philosophy reference in every edition and checked its definition, Goodman solution, and bibliography."
+        }
+      },
+      "summary": "Rewrote the article to distinguish a time-indexed predicate from a physical color change and to describe Goodman’s entrenchment response without presenting the riddle as a proof that induction fails.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "A focused Hugo build and static HTML checks were performed; browser visual and assistive-technology review remain pending.",
+        "The changes are in the shared workspace but have not been published; deployed-page checks remain pending."
+      ]
+    },
+    "post/グッドマンのグルーのパラドックス/index.zh-cn.md": {
+      "source": "post/グッドマンのグルーのパラドックス/index.md",
+      "sourceHash": "068f90ca9564f687b2719d8de86068670aa103a304f97f821860543efa682510",
+      "translationHash": "f6343598dde123f8a9241096cb5da828b972cbd98811c5738aad3afd878ad80e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full localized article with Japanese; corrected the definition of grue, the conflicting predictions, the false simultaneous color-change claim, and the overstatement about what the puzzle proves."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked grue/bleen as predicates rather than ordinary color names, examination history, induction, projection, and entrenchment terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the formal grue definition in all editions, including first-examination time E(x), the cutoff t, and the green/blue cases."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or diagrams remain in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified the same Stanford Encyclopedia of Philosophy reference in every edition and checked its definition, Goodman solution, and bibliography."
+        }
+      },
+      "summary": "Rewrote the article to distinguish a time-indexed predicate from a physical color change and to describe Goodman’s entrenchment response without presenting the riddle as a proof that induction fails.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "A focused Hugo build and static HTML checks were performed; browser visual and assistive-technology review remain pending.",
+        "The changes are in the shared workspace but have not been published; deployed-page checks remain pending."
+      ]
+    },
+    "post/グッドマンのグルーのパラドックス/index.zh-tw.md": {
+      "source": "post/グッドマンのグルーのパラドックス/index.md",
+      "sourceHash": "068f90ca9564f687b2719d8de86068670aa103a304f97f821860543efa682510",
+      "translationHash": "a3d27df06b176228218722a5cbf3aece17cc7e276f126b4ff1a4b5b41e63d501",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full localized article with Japanese; corrected the definition of grue, the conflicting predictions, the false simultaneous color-change claim, and the overstatement about what the puzzle proves."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked grue/bleen as predicates rather than ordinary color names, examination history, induction, projection, and entrenchment terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the formal grue definition in all editions, including first-examination time E(x), the cutoff t, and the green/blue cases."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or diagrams remain in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified the same Stanford Encyclopedia of Philosophy reference in every edition and checked its definition, Goodman solution, and bibliography."
+        }
+      },
+      "summary": "Rewrote the article to distinguish a time-indexed predicate from a physical color change and to describe Goodman’s entrenchment response without presenting the riddle as a proof that induction fails.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-speaking editor has signed off.",
+        "A focused Hugo build and static HTML checks were performed; browser visual and assistive-technology review remain pending.",
+        "The changes are in the shared workspace but have not been published; deployed-page checks remain pending."
+      ]
+    }
+  }
+}

@@ -22,7 +22,7 @@ Esse conceito de "snapshot" é sustentado pelo modelo de objetos do Git, que exp
 
 ## Visão Geral do Modelo de Objetos do Git
 
-O núcleo (core) do Git é, na verdade, um simples armazenamento de chave-valor (Key-Value Store). Todos os dados são armazenados no diretório `.git/objects`, utilizando um hash SHA-1 (uma string hexadecimal de 40 caracteres) como chave.
+O Git gerencia objetos em um banco de dados indexado por IDs de objeto. O formato padrão é SHA-1 (40 dígitos hexadecimais); SHA-256 (64 dígitos) também está disponível, mas os dois formatos não são interoperáveis atualmente ([transição da função hash do Git](https://git-scm.com/docs/hash-function-transition)). Os objetos podem ser armazenados comprimidos, individualmente, em `.git/objects` ou agrupados em arquivos pack ([layout do repositório](https://git-scm.com/docs/gitrepository-layout)). Os IDs e caminhos de 40 dígitos abaixo pressupõem o formato SHA-1 padrão.
 
 O Git manipula principalmente três tipos principais de objetos de dados:
 
@@ -50,7 +50,7 @@ O diagrama acima ilustra a relação entre dois commits. O `Commit2` tem o `Comm
 
 Blob significa "Binary Large Object" (Grande Objeto Binário) e é a unidade fundamental na qual o Git salva o conteúdo dos arquivos. O ponto crucial aqui é que **um Blob não possui nome de arquivo**. Os nomes dos arquivos e a estrutura de diretórios são gerenciados pelos objetos Tree, que veremos mais adiante.
 
-A chave de um objeto Blob (o hash SHA-1) é calculada a partir do próprio conteúdo do arquivo e de algumas informações de cabeçalho, como o tamanho. Isso significa que mesmo dois arquivos em diretórios completamente diferentes, se tiverem o conteúdo exatamente igual, serão armazenados internamente pelo Git como um único objeto Blob, economizando espaço em disco.
+O ID de um objeto Blob é calculado a partir do cabeçalho `blob <tamanho>\0` seguido dos bytes do conteúdo do arquivo, usando o formato de hash do repositório. No mesmo formato, arquivos com conteúdo idêntico podem compartilhar um Blob mesmo que estejam em caminhos diferentes.
 
 Na prática, é possível calcular o hash de um Blob a partir de um arquivo utilizando os comandos de baixo nível (comandos Plumbing) do Git:
 
@@ -70,7 +70,7 @@ Os objetos Tree desempenham um papel semelhante aos diretórios do UNIX. Uma ún
 
 - O modo do arquivo (se é um arquivo executável, um arquivo normal, um link simbólico, etc.)
 - O tipo de objeto (`blob` ou `tree`)
-- O valor do hash do objeto (SHA-1)
+- ID do objeto (no formato de hash do repositório)
 - O nome do arquivo ou do diretório
 
 Por exemplo, o conteúdo da tree raiz de um determinado projeto pode ser visualizado assim:
@@ -106,22 +106,22 @@ committer John Doe <john@example.com> 1695628790 +0900
 Add hello.txt to the project
 ```
 
-Como podemos observar, um objeto Commit é um mero arquivo de texto plano. O hash SHA-1 é então calculado sobre os dados desse texto em si, e isso é o que nos é familiar como o "hash do commit".
+O ID de um objeto Commit é calculado a partir do objeto serializado completo, incluindo cabeçalhos e mensagem, usando o formato de hash escolhido para o repositório. O exemplo SHA-1 abaixo pressupõe o formato padrão.
 
-Como o hash do commit é calculado baseando-se não só no conteúdo alterado, mas sim em todas as informações (incluindo o hash do pai, a data de criação e a mensagem), se tentarmos alterar retrospectivamente (falsificar) um commit, seu valor de hash mudará de imediato. É esse mecanismo que assegura a formidável integridade de dados (Integrity) do Git.
+Alterar o conteúdo serializado de um commit normalmente altera seu ID de objeto, e as referências aos commits pais propagam essa mudança pelo histórico. Isso ajuda a detectar alterações no conteúdo, mas o campo Author não comprova que a pessoa indicada criou o commit. A verificação de assinaturas é um mecanismo separado.
 
 ## Branches e HEAD: Meros Ponteiros
 
 Ao compreender a arquitetura interna do Git, logo percebemos por que o recurso mais poderoso do Git, as "branches" (ramificações), são tão leves.
 
-Uma branch no Git é simplesmente **um ponteiro (um arquivo de texto) que aponta para um objeto Commit específico**. Se olharmos dentro do arquivo `.git/refs/heads/main`, veremos que ele contém apenas o hash do commit mais recente (uma string de 40 caracteres).
+Uma branch do Git é uma referência (ref) que aponta para um commit. Quando armazenada como ref solta, `.git/refs/heads/main` é um pequeno arquivo de texto com o ID do commit; refs também podem ser agrupadas em `packed-refs`. Os IDs têm 40 dígitos em repositórios SHA-1 e 64 em SHA-256 ([layout do repositório](https://git-scm.com/docs/gitrepository-layout)).
 
 ```bash
 $ cat .git/refs/heads/main
 a3c2f1e809b4d5a92c30b2c14078970e28f307f9
 ```
 
-A operação de criação de uma nova branch (`git branch feature`) consiste apenas na criação de um novo arquivo, contendo a mesma string de 40 caracteres, em `.git/refs/heads/feature`. Não há nenhuma necessidade de copiar todo o sistema de arquivos; portanto, a operação é concluída instantaneamente.
+Criar uma branch (`git branch feature`) cria uma referência pequena que aponta para o commit atual. A árvore de trabalho não é copiada; a ref pode ser armazenada solta ou em `packed-refs`.
 
 Além disso, é o `HEAD` quem registra em qual branch estamos trabalhando no momento. O arquivo `.git/HEAD` contém uma referência que indica a branch que está em check-out no instante atual.
 

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/capability-based-security-acls-confused-deputy-problem-object-capabilities-least-privilege/index.de.md": {
+      "source": "post/capability-based-security-acls-confused-deputy-problem-object-capabilities-least-privilege/index.ja.md",
+      "sourceHash": "0133f8ffadabcea0fc4b4e72c5c2d372a5d6b7cb0fe338125817a71619874fe8",
+      "translationHash": "25019496f18bbc277612f90e0e8475fee9fa26fa1118cbe985bd0b84b8f54419",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete German article with the Japanese source across all 32 headings, including the ACL/valet-key introduction, access-control matrix, complete confused-deputy case and mitigations, OCap invariants and propagation laws, attenuation/revocation patterns, modern implementations, and practical conclusion. Added omitted sections 3.3–3.5 and 7, plus omitted implementation details; no material section omission remains."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked ACL, Ambient Authority, Designation/Authority, Capability/OCap, POLA, TOCTOU, CSRF, SSRF, Facet, Caretaker, Membrane, Sealer/Unsealer, CSpace, seL4, Capsicum, CHERI, WASI, Macaroons and related German terms. Removed an inaccurate “Werkstattschlüssel” synonym for Valet Key and aligned the Home files license and access-matrix right set with the source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Rechecked all six displayed formula blocks against the revised Japanese source. The CHERI layout now distinguishes the 128-bit payload (permissions, object type, bounds, cursor) from the separate 1-bit out-of-band validity tag."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the four fenced executable-code examples and both Mermaid diagrams. Facet/quota, revocation, and membrane behavior align with the source; restored the intended /SYSX/STAT edge in the confused-deputy diagram. Mermaid was inspected as text, not rendered; code was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Japanese source and German translation contain no Markdown links, so there are no internal link destinations to verify."
+        }
+      },
+      "summary": "Proofread the complete German capability-security article against the Japanese source: 32 headings, six displayed formula blocks, four executable-code blocks, and two Mermaid diagrams. Expanded omitted source sections, corrected terminology and code/diagram alignment, and checked through the conclusion. Rechecked and synchronized the CHERI bit-layout correction in the Japanese source and all language files.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native German-language editor; native-speaker editorial review remains advisable for prose and technical terminology.",
+        "Translation fidelity was checked against the Japanese source; the revised CHERI bit-layout separates the 128-bit payload from its out-of-band tag, but the hardware-encoding details were not independently fact-checked.",
+        "Code was inspected but not run; Mermaid was inspected as text but not rendered. The site has not been rebuilt or published, so rendered-page and live URL verification remain pending."
+      ]
+    }
+  }
+}

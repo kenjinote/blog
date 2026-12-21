@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/antarctica-ice-sheet-ecosystem-polar-exploration-climate-science/index.en.md": {
+      "source": "post/antarctica-ice-sheet-ecosystem-polar-exploration-climate-science/index.ja.md",
+      "sourceHash": "ed08cf1a246b66542ca45190fd87a095ea7e2c74d13b90c85487c59a3300fd39",
+      "translationHash": "647272623a82acceb42dbee868b17d0ee0034ddfe14102aff817ab1843fd65a1",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the complete English article against all nine Japanese source sections. Corrected overstatement, a melting description, a geology mismatch, the EAIS sea-level value, an unsupported claim about Lake Vostok life, and pressure notation. The English article has additional explanatory material.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all nine main sections and the 27 English headings with the 26 source headings. All source topics are covered; English adds an explicit MICI subsection and supplemental discussion. Replaced “every coastal metropolis” and “proves” claims with qualified wording and corrected the melt-process phrasing."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked EAIS/WAIS/APIS, Glen’s Flow Law, SIA, MISI/MICI, grounding line, AABW/HSSW/CDW, Lake Vostok/accretion ice, EPICA, isotope terminology, and Antarctic Treaty terms. Changed the English basement age description to include both Proterozoic and Paleozoic, as in the source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all eight source display equations with the English rendering and checked five additional explanatory equations. Corrected A(T,P*) to A(T,P), aligned the EAIS sea-level equivalent from 52.2 m to approximately 52 m, and confirmed the shared δ and temperature-conversion equations and the reported key values."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all seven Mermaid diagrams for the ice-sheet divisions, flow mechanics, MISI/MICI, Vostok, AABW formation, expeditions, and ice-core record. No executable code is present."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither the Japanese source nor English translation contains Markdown links."
+        }
+      },
+      "limitations": [
+        "This is an AI review by Codex, not a human editorial or glaciology review.",
+        "English includes substantial supplemental numerical, historical, and scientific exposition beyond the Japanese source; those added claims were not independently fact-checked against external sources.",
+        "The site has not been deployed and has not received post-publication verification; ten other locales for this article and the wider site queue remain in progress."
+      ]
+    }
+  }
+}

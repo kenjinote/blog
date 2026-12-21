@@ -1,0 +1,537 @@
+{
+  "version": 1,
+  "article": "post/gauss",
+  "reviewedAt": "2026-12-19",
+  "reviewer": "Codex (AI)",
+  "sourceHash": "84fad8b321c2b51d03c140a1c94391806851b759c99281663f73d86b277a4a3f",
+  "scope": "Partial AI review of Section 4's Ceres orbit-calculation paragraph and corresponding diagram node across the Japanese source and 12 translations.",
+  "translations": [
+    "post/gauss/index.ar.md",
+    "post/gauss/index.de.md",
+    "post/gauss/index.en.md",
+    "post/gauss/index.es.md",
+    "post/gauss/index.fr.md",
+    "post/gauss/index.hi.md",
+    "post/gauss/index.id.md",
+    "post/gauss/index.ko.md",
+    "post/gauss/index.pt.md",
+    "post/gauss/index.ru.md",
+    "post/gauss/index.zh-cn.md",
+    "post/gauss/index.zh-tw.md"
+  ],
+  "reviews": {
+    "post/gauss/index.ar.md": {
+      "source": "post/gauss/index.md",
+      "sourceHash": "84fad8b321c2b51d03c140a1c94391806851b759c99281663f73d86b277a4a3f",
+      "translationHash": "3a8efe16155f5d1e399b56f3f74e9a3c1961a1b916b049a121de4798f6b4ef13",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the Ceres orbit-calculation paragraph and related diagram node in Section 4 with the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the distinction between orbit estimation, least-squares refinement, and Gauss's later published method in this passage."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No formulas were edited or verified in this paragraph-only review."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code is present in the reviewed passage; other article examples remain unchecked."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the two historical citations and the related least-squares link; all rendered in the isolated Hugo page."
+        }
+      },
+      "summary": "Revised the Ceres passage to distinguish the initial orbit calculation from later least-squares refinements and from Gauss's subsequently published method; clarified the adjacent diagram.",
+      "limitations": [
+        "Only the Ceres orbit-calculation paragraph and its diagram node in Section 4 were reviewed; other sections, formulas, code, and links remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the live site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated article build; 12 translated routes rendered and all had both citations plus the related least-squares link."
+      }
+    },
+    "post/gauss/index.de.md": {
+      "source": "post/gauss/index.md",
+      "sourceHash": "84fad8b321c2b51d03c140a1c94391806851b759c99281663f73d86b277a4a3f",
+      "translationHash": "cc08b2d5d6399e2155f6a91f006d9b545d2b7e838bda7e6b642ce550944163e7",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the Ceres orbit-calculation paragraph and related diagram node in Section 4 with the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the distinction between orbit estimation, least-squares refinement, and Gauss's later published method in this passage."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No formulas were edited or verified in this paragraph-only review."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code is present in the reviewed passage; other article examples remain unchecked."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the two historical citations and the related least-squares link; all rendered in the isolated Hugo page."
+        }
+      },
+      "summary": "Revised the Ceres passage to distinguish the initial orbit calculation from later least-squares refinements and from Gauss's subsequently published method; clarified the adjacent diagram.",
+      "limitations": [
+        "Only the Ceres orbit-calculation paragraph and its diagram node in Section 4 were reviewed; other sections, formulas, code, and links remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the live site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated article build; 12 translated routes rendered and all had both citations plus the related least-squares link."
+      }
+    },
+    "post/gauss/index.en.md": {
+      "source": "post/gauss/index.md",
+      "sourceHash": "84fad8b321c2b51d03c140a1c94391806851b759c99281663f73d86b277a4a3f",
+      "translationHash": "057f246e0f96aad0af3d649ab41c4cde492678c9c7fcf2572c076b77b6145b56",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the Ceres orbit-calculation paragraph and related diagram node in Section 4 with the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the distinction between orbit estimation, least-squares refinement, and Gauss's later published method in this passage."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No formulas were edited or verified in this paragraph-only review."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code is present in the reviewed passage; other article examples remain unchecked."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the two historical citations and the related least-squares link; all rendered in the isolated Hugo page."
+        }
+      },
+      "summary": "Revised the Ceres passage to distinguish the initial orbit calculation from later least-squares refinements and from Gauss's subsequently published method; clarified the adjacent diagram.",
+      "limitations": [
+        "Only the Ceres orbit-calculation paragraph and its diagram node in Section 4 were reviewed; other sections, formulas, code, and links remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the live site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated article build; 12 translated routes rendered and all had both citations plus the related least-squares link."
+      }
+    },
+    "post/gauss/index.es.md": {
+      "source": "post/gauss/index.md",
+      "sourceHash": "84fad8b321c2b51d03c140a1c94391806851b759c99281663f73d86b277a4a3f",
+      "translationHash": "c98383aa17ded1fc45249eb5d58098749641e33abec5a6c675c0c667c0dd28c4",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the Ceres orbit-calculation paragraph and related diagram node in Section 4 with the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the distinction between orbit estimation, least-squares refinement, and Gauss's later published method in this passage."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No formulas were edited or verified in this paragraph-only review."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code is present in the reviewed passage; other article examples remain unchecked."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the two historical citations and the related least-squares link; all rendered in the isolated Hugo page."
+        }
+      },
+      "summary": "Revised the Ceres passage to distinguish the initial orbit calculation from later least-squares refinements and from Gauss's subsequently published method; clarified the adjacent diagram.",
+      "limitations": [
+        "Only the Ceres orbit-calculation paragraph and its diagram node in Section 4 were reviewed; other sections, formulas, code, and links remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the live site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated article build; 12 translated routes rendered and all had both citations plus the related least-squares link."
+      }
+    },
+    "post/gauss/index.fr.md": {
+      "source": "post/gauss/index.md",
+      "sourceHash": "84fad8b321c2b51d03c140a1c94391806851b759c99281663f73d86b277a4a3f",
+      "translationHash": "8dbf663ed1603eaeae7db14ab183559e934e4ece4018cc5bfadc0803ccaa1bf6",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the Ceres orbit-calculation paragraph and related diagram node in Section 4 with the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the distinction between orbit estimation, least-squares refinement, and Gauss's later published method in this passage."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No formulas were edited or verified in this paragraph-only review."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code is present in the reviewed passage; other article examples remain unchecked."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the two historical citations and the related least-squares link; all rendered in the isolated Hugo page."
+        }
+      },
+      "summary": "Revised the Ceres passage to distinguish the initial orbit calculation from later least-squares refinements and from Gauss's subsequently published method; clarified the adjacent diagram.",
+      "limitations": [
+        "Only the Ceres orbit-calculation paragraph and its diagram node in Section 4 were reviewed; other sections, formulas, code, and links remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the live site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated article build; 12 translated routes rendered and all had both citations plus the related least-squares link."
+      }
+    },
+    "post/gauss/index.hi.md": {
+      "source": "post/gauss/index.md",
+      "sourceHash": "84fad8b321c2b51d03c140a1c94391806851b759c99281663f73d86b277a4a3f",
+      "translationHash": "65d57f5d5b5084cabaa55f6ec027a013f07d6fa7c8aabf68ba26e1d0bb349aac",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the Ceres orbit-calculation paragraph and related diagram node in Section 4 with the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the distinction between orbit estimation, least-squares refinement, and Gauss's later published method in this passage."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No formulas were edited or verified in this paragraph-only review."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code is present in the reviewed passage; other article examples remain unchecked."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the two historical citations and the related least-squares link; all rendered in the isolated Hugo page."
+        }
+      },
+      "summary": "Revised the Ceres passage to distinguish the initial orbit calculation from later least-squares refinements and from Gauss's subsequently published method; clarified the adjacent diagram.",
+      "limitations": [
+        "Only the Ceres orbit-calculation paragraph and its diagram node in Section 4 were reviewed; other sections, formulas, code, and links remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the live site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated article build; 12 translated routes rendered and all had both citations plus the related least-squares link."
+      }
+    },
+    "post/gauss/index.id.md": {
+      "source": "post/gauss/index.md",
+      "sourceHash": "84fad8b321c2b51d03c140a1c94391806851b759c99281663f73d86b277a4a3f",
+      "translationHash": "d27f7cc11a72da229939f8eb93e0f7099d6f0c9f84497de01a26ccaf39d67e4a",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the Ceres orbit-calculation paragraph and related diagram node in Section 4 with the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the distinction between orbit estimation, least-squares refinement, and Gauss's later published method in this passage."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No formulas were edited or verified in this paragraph-only review."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code is present in the reviewed passage; other article examples remain unchecked."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the two historical citations and the related least-squares link; all rendered in the isolated Hugo page."
+        }
+      },
+      "summary": "Revised the Ceres passage to distinguish the initial orbit calculation from later least-squares refinements and from Gauss's subsequently published method; clarified the adjacent diagram.",
+      "limitations": [
+        "Only the Ceres orbit-calculation paragraph and its diagram node in Section 4 were reviewed; other sections, formulas, code, and links remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the live site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated article build; 12 translated routes rendered and all had both citations plus the related least-squares link."
+      }
+    },
+    "post/gauss/index.ko.md": {
+      "source": "post/gauss/index.md",
+      "sourceHash": "84fad8b321c2b51d03c140a1c94391806851b759c99281663f73d86b277a4a3f",
+      "translationHash": "b5eae6e9dac6a92dfc5c64aff5b42d950a6608f6bd69cab89fe5c2fdea423723",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the Ceres orbit-calculation paragraph and related diagram node in Section 4 with the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the distinction between orbit estimation, least-squares refinement, and Gauss's later published method in this passage."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No formulas were edited or verified in this paragraph-only review."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code is present in the reviewed passage; other article examples remain unchecked."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the two historical citations and the related least-squares link; all rendered in the isolated Hugo page."
+        }
+      },
+      "summary": "Revised the Ceres passage to distinguish the initial orbit calculation from later least-squares refinements and from Gauss's subsequently published method; clarified the adjacent diagram.",
+      "limitations": [
+        "Only the Ceres orbit-calculation paragraph and its diagram node in Section 4 were reviewed; other sections, formulas, code, and links remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the live site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated article build; 12 translated routes rendered and all had both citations plus the related least-squares link."
+      }
+    },
+    "post/gauss/index.pt.md": {
+      "source": "post/gauss/index.md",
+      "sourceHash": "84fad8b321c2b51d03c140a1c94391806851b759c99281663f73d86b277a4a3f",
+      "translationHash": "f191d547b72e1e296fe08c0922f7c85b9d5e838bec20036edaa65800aceb76ce",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the Ceres orbit-calculation paragraph and related diagram node in Section 4 with the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the distinction between orbit estimation, least-squares refinement, and Gauss's later published method in this passage."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No formulas were edited or verified in this paragraph-only review."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code is present in the reviewed passage; other article examples remain unchecked."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the two historical citations and the related least-squares link; all rendered in the isolated Hugo page."
+        }
+      },
+      "summary": "Revised the Ceres passage to distinguish the initial orbit calculation from later least-squares refinements and from Gauss's subsequently published method; clarified the adjacent diagram.",
+      "limitations": [
+        "Only the Ceres orbit-calculation paragraph and its diagram node in Section 4 were reviewed; other sections, formulas, code, and links remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the live site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated article build; 12 translated routes rendered and all had both citations plus the related least-squares link."
+      }
+    },
+    "post/gauss/index.ru.md": {
+      "source": "post/gauss/index.md",
+      "sourceHash": "84fad8b321c2b51d03c140a1c94391806851b759c99281663f73d86b277a4a3f",
+      "translationHash": "d9ac4bddaf2350f5d9da10ef2adf2204379b979f93b37412d0d82cc0605f3437",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the Ceres orbit-calculation paragraph and related diagram node in Section 4 with the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the distinction between orbit estimation, least-squares refinement, and Gauss's later published method in this passage."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No formulas were edited or verified in this paragraph-only review."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code is present in the reviewed passage; other article examples remain unchecked."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the two historical citations and the related least-squares link; all rendered in the isolated Hugo page."
+        }
+      },
+      "summary": "Revised the Ceres passage to distinguish the initial orbit calculation from later least-squares refinements and from Gauss's subsequently published method; clarified the adjacent diagram.",
+      "limitations": [
+        "Only the Ceres orbit-calculation paragraph and its diagram node in Section 4 were reviewed; other sections, formulas, code, and links remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the live site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated article build; 12 translated routes rendered and all had both citations plus the related least-squares link."
+      }
+    },
+    "post/gauss/index.zh-cn.md": {
+      "source": "post/gauss/index.md",
+      "sourceHash": "84fad8b321c2b51d03c140a1c94391806851b759c99281663f73d86b277a4a3f",
+      "translationHash": "81785adeb08eefc3bb5f24abeb8391b7be4ba2878e4e9d1c77890085e3e4a23a",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the Ceres orbit-calculation paragraph and related diagram node in Section 4 with the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the distinction between orbit estimation, least-squares refinement, and Gauss's later published method in this passage."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No formulas were edited or verified in this paragraph-only review."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code is present in the reviewed passage; other article examples remain unchecked."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the two historical citations and the related least-squares link; all rendered in the isolated Hugo page."
+        }
+      },
+      "summary": "Revised the Ceres passage to distinguish the initial orbit calculation from later least-squares refinements and from Gauss's subsequently published method; clarified the adjacent diagram.",
+      "limitations": [
+        "Only the Ceres orbit-calculation paragraph and its diagram node in Section 4 were reviewed; other sections, formulas, code, and links remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the live site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated article build; 12 translated routes rendered and all had both citations plus the related least-squares link."
+      }
+    },
+    "post/gauss/index.zh-tw.md": {
+      "source": "post/gauss/index.md",
+      "sourceHash": "84fad8b321c2b51d03c140a1c94391806851b759c99281663f73d86b277a4a3f",
+      "translationHash": "a8ac680a915bef82982487e6ff97c87ce023d56b92e043fc5aa06528e9b52d3f",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the Ceres orbit-calculation paragraph and related diagram node in Section 4 with the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the distinction between orbit estimation, least-squares refinement, and Gauss's later published method in this passage."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No formulas were edited or verified in this paragraph-only review."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code is present in the reviewed passage; other article examples remain unchecked."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the two historical citations and the related least-squares link; all rendered in the isolated Hugo page."
+        }
+      },
+      "summary": "Revised the Ceres passage to distinguish the initial orbit calculation from later least-squares refinements and from Gauss's subsequently published method; clarified the adjacent diagram.",
+      "limitations": [
+        "Only the Ceres orbit-calculation paragraph and its diagram node in Section 4 were reviewed; other sections, formulas, code, and links remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the live site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated article build; 12 translated routes rendered and all had both citations plus the related least-squares link."
+      }
+    }
+  },
+  "remaining": [
+    "Review every other section, equation, code sample, diagram, and link against the source.",
+    "Arrange human/native-speaker checks.",
+    "Run full-site, live deployment, and browser/editor checks."
+  ],
+  "references": [
+    "https://mathshistory.st-andrews.ac.uk/Extras/Gauss_preface/",
+    "https://www.nasa.gov/wp-content/uploads/2025/07/a-history-of-near-earth-object-research-sp-4235.pdf#page=29"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/emperor-of-japan-history-tenno-symbolic-system/index.ru.md": {
+      "source": "post/emperor-of-japan-history-tenno-symbolic-system/index.md",
+      "sourceHash": "6323c795c463b4523917384e90bf687a8a384230a5e6f71207a8808efdfadbaf",
+      "translationHash": "652c88418c335446aaa5381a55cb288ea654fbab056d0d334eeda9ef2d610ff1",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Russian article with the Japanese source, including frontmatter, quoted text and all sections. Corrected the Guinness claim strength, the approximate 1,500-year span, the definition of usurpation, the 126-reign count and an unsupported “sacred duties” characterization."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked names, titles, ritual and constitutional terminology, and historical concepts. Confirmed Jito is described as Tenmu’s spouse, and Uchimura’s incident is limited to hesitation to bow, reprimand and dismissal as in the source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared dates, durations and counts, including approximately 1,500 years, eight million deities, eight empresses across ten reigns, one-million-scale guerrilla estimate, 126 reigns and 202 years. No formula is present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all 12 fenced blocks. All seven Mermaid graphs preserve the same edge topology; five fixed-width text structures preserve line counts and were reviewed. Both files have 42 headings and two Markdown tables with matching row counts (10 and 5, including headers). No executable code is present."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither the Japanese source nor Russian translation contains external URLs or internal Markdown link targets."
+        }
+      },
+      "summary": "Full Russian source-to-translation review completed against the exact revisions recorded here. Corrected meaning, quantity and terminology discrepancies; checked the complete article, diagrams, tables and links.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Russian-language editor has not verified idiom and register.",
+        "Historical assertions and quotations were compared against the Japanese source but not independently verified against cited primary or secondary references.",
+        "Three other translations of this article remain unreviewed.",
+        "The site has not been published; post-publication verification remains pending."
+      ]
+    }
+  }
+}

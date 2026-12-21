@@ -1,0 +1,214 @@
+{
+  "version": 1,
+  "article": "post/galois",
+  "updatedAt": "2026-12-19",
+  "reviewer": "Codex (AI)",
+  "status": "all_translation_comparisons_complete_integration_pending",
+  "source": {
+    "file": "post/galois/index.md",
+    "hash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
+    "editions": 1
+  },
+  "translations": {
+    "post/galois/index.ar.md": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
+      "translationHash": "18e81dea6a56d1ec94b6f96e8bf43bbf03707145e7c370f1b94cc6a6fcae5a08",
+      "status": "reviewed",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/galois/index.en.md": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
+      "translationHash": "bac712f4e97d616ea4d1c16b68d64280f67bb6e8e7446ce8ad83824160c686d6",
+      "status": "reviewed",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/galois/index.de.md": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
+      "translationHash": "dea8bd5f4d2cbb4a205b152be5948aae6ea723805c019d3a331d1d3356ba526d",
+      "status": "reviewed",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/galois/index.es.md": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
+      "translationHash": "e31571bee60922a3ee26a2840ef664d70b40f0ab79a94ad35758c044f9aa95ce",
+      "status": "reviewed",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/galois/index.fr.md": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
+      "translationHash": "dd7c8e8e18198f287823276a1da60c73ffd87e7f9fa176505394817a9ca6791f",
+      "status": "reviewed",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/galois/index.hi.md": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
+      "translationHash": "1b8e1737400ca2759fd0e7ac65ebd1b0aa315eda5041eb97798933498cc28b12",
+      "status": "reviewed",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/galois/index.id.md": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
+      "translationHash": "deed9f7246d9e76665efabcaf5fc08aac39cfa61655387079a5c9f0c8bea0f6d",
+      "status": "reviewed",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/galois/index.ko.md": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
+      "translationHash": "faac78291a9e825082c01a4f37ffb1beb6ab020f3dfe32b65d67494edf6a26f1",
+      "status": "reviewed",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/galois/index.pt.md": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
+      "translationHash": "b8ae49ecda5bb25e23f9dfe1be058244fcb828503b914540c7a067df6b29802c",
+      "status": "reviewed",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/galois/index.ru.md": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
+      "translationHash": "b255f45e1cd9cf552b23e8b9c5c6a1bafdca5b63f0b53e0a9b3788b50a961b72",
+      "status": "reviewed",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/galois/index.zh-cn.md": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
+      "translationHash": "aea3fb1370e168007eb61a546177dcd97ad0750d935dfb73b113d19e20814080",
+      "status": "reviewed",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    },
+    "post/galois/index.zh-tw.md": {
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "d11713e6a131913d3d536372bfeb5c0ac64071b0c45e243765d535c419c37d25",
+      "translationHash": "7040fa1ac6619103165132909a1a12b222bc413432be5c07cd00a1a2815e72d7",
+      "status": "reviewed",
+      "checks": {
+        "meaning": "checked",
+        "terminology": "checked",
+        "mathematics": "checked",
+        "code": "checked",
+        "links": "checked"
+      }
+    }
+  },
+  "findings": [
+    "Corrected the account of Galois’s father: contemporary historical summaries attribute his suicide to a defamatory campaign involving forged writings by the local priest, not an unspecified political conspiracy.",
+    "Qualified the blackboard-eraser anecdote and the story that Galois wrote his entire theory on the night before the duel; the manuscript margin note concerns an unfinished proof, and related work had been submitted earlier.",
+    "Corrected the submission chronology: Cauchy advised revisions, Fourier’s death left the 1830 prize memoir missing, and Poisson’s 1831 report said the argument was not sufficiently clear or developed.",
+    "Limited the radical-solvability criterion to polynomials over characteristic-zero fields and stated Galois correspondence for finite Galois extensions with subgroup Gal(L/M).",
+    "Qualified the no-radical-formula claim to general equations and distinguished the generic polynomial’s S_n group from the group of a particular polynomial.",
+    "Added contextual Arabic links to existing translated pages for Legendre, Lagrange, Cauchy, Abel, Liouville, Galois theory, and groups/rings/fields.",
+    "English edition received the same historical and mathematical scope corrections as the Arabic edition; seven linked English article routes were generated and checked.",
+    "Hindi edition received a full sentence-by-sentence comparison across all 44 Markdown body blocks; seven linked Hindi article routes were generated in a targeted Hugo build.",
+    "Arabic edition received a full sentence-by-sentence comparison across all 44 Markdown body blocks; eight linked Arabic article routes were generated in a targeted Hugo build.",
+    "Indonesian edition received a full sentence-by-sentence comparison across all 44 Markdown body blocks; seven linked Indonesian article routes were generated in a targeted Hugo build.",
+    "Korean edition received a full sentence-by-sentence comparison across all 44 Markdown body blocks; seven linked Korean article routes were generated in a targeted Hugo build.",
+    "Portuguese edition received a full sentence-by-sentence comparison across all 44 Markdown body blocks; seven linked Portuguese article routes were generated in a targeted Hugo build.",
+    "Russian edition received a full sentence-by-sentence comparison across all 44 Markdown body blocks; seven linked Russian article routes were generated in a targeted Hugo build.",
+    "Simplified Chinese edition received a full sentence-by-sentence comparison across all 44 Markdown body blocks; seven linked Simplified Chinese article routes were generated in a targeted Hugo build.",
+    "Traditional Chinese edition received a full sentence-by-sentence comparison across all 44 Markdown body blocks; seven linked Traditional Chinese article routes were generated in a targeted Hugo build."
+  ],
+  "remainingLanguages": [],
+  "remaining": [
+    "Verify remaining historical claims and application examples against primary or scholarly references.",
+    "Validate the Mermaid graph with a renderer and check Arabic RTL/browser presentation.",
+    "Audit all external and site-wide links in all editions.",
+    "Run resource-bounded full-site integration and, after an authorized release, deployed-page checks.",
+    "Verify all remaining historical claims and external links; render the Mermaid diagram and check RTL/browser presentation."
+  ],
+  "integration": {
+    "status": "full_article_comparisons_and_targeted_link_bundle_builds_passed_for_all_12_translated_editions; independent source checks, Mermaid rendering, comprehensive external/site-wide link audit, and full-site integration remain"
+  },
+  "publication": {
+    "status": "not_published",
+    "postPublicationChecks": "Pending full-site integration, release, deployment, and deployed-page verification."
+  }
+}

@@ -1,0 +1,475 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/プログラミングで使えるフォント集/index.ar.md": {
+      "source": "post/プログラミングで使えるフォント集/index.md",
+      "sourceHash": "0c4c0c557317eb159d975e4acaf8c511f4cbc6ca051c09334288bd9454ae45ad",
+      "translationHash": "ae78275cece28aedbdc9472dc7b5dd0f5674059fc7c0cefb74d85c52d19a75fd",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "照合済み。旧式のOsaka案内を削除し、Fira Codeを追加。Ricty Diminishedの作者による現行の注意書きを各翻訳版に反映。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "各版で書体名、グリフ、等幅、合字、ライセンスの表記を確認。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行可能なコード例なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で9件の外部URLと順序が一致。JetBrains、HackGen、Ricty、Cica、Migu、Fira Code、PlemolJP、Hack、DejaVu各ページを確認。到達を確認できなかったOsakaおよびRounded Mgen+の古い参照先は削除。"
+        }
+      },
+      "summary": "原文と12翻訳版を照合。Osakaの旧配布案内を外し、Fira Codeを追加。Ricty Diminishedを現行推奨と誤解しないよう作者の注意書きを加え、JetBrains Monoのリンクを公式共通ページへ更新。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "OS・エディタごとのフォント表示比較は未実施。",
+        "タイ語翻訳は未提供で対象外。公開および公開後確認は未実施。"
+      ]
+    },
+    "post/プログラミングで使えるフォント集/index.de.md": {
+      "source": "post/プログラミングで使えるフォント集/index.md",
+      "sourceHash": "0c4c0c557317eb159d975e4acaf8c511f4cbc6ca051c09334288bd9454ae45ad",
+      "translationHash": "aa8d419b4f22e422015f91631698dadca24ba58ac6e8780800b4e3b075254447",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "照合済み。旧式のOsaka案内を削除し、Fira Codeを追加。Ricty Diminishedの作者による現行の注意書きを各翻訳版に反映。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "各版で書体名、グリフ、等幅、合字、ライセンスの表記を確認。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行可能なコード例なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で9件の外部URLと順序が一致。JetBrains、HackGen、Ricty、Cica、Migu、Fira Code、PlemolJP、Hack、DejaVu各ページを確認。到達を確認できなかったOsakaおよびRounded Mgen+の古い参照先は削除。"
+        }
+      },
+      "summary": "原文と12翻訳版を照合。Osakaの旧配布案内を外し、Fira Codeを追加。Ricty Diminishedを現行推奨と誤解しないよう作者の注意書きを加え、JetBrains Monoのリンクを公式共通ページへ更新。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "OS・エディタごとのフォント表示比較は未実施。",
+        "タイ語翻訳は未提供で対象外。公開および公開後確認は未実施。"
+      ]
+    },
+    "post/プログラミングで使えるフォント集/index.en.md": {
+      "source": "post/プログラミングで使えるフォント集/index.md",
+      "sourceHash": "0c4c0c557317eb159d975e4acaf8c511f4cbc6ca051c09334288bd9454ae45ad",
+      "translationHash": "925d14f594df97d20636bf1b0a58478726f46a105a0b6bf9301b79052d456d39",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "照合済み。旧式のOsaka案内を削除し、Fira Codeを追加。Ricty Diminishedの作者による現行の注意書きを各翻訳版に反映。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "各版で書体名、グリフ、等幅、合字、ライセンスの表記を確認。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行可能なコード例なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で9件の外部URLと順序が一致。JetBrains、HackGen、Ricty、Cica、Migu、Fira Code、PlemolJP、Hack、DejaVu各ページを確認。到達を確認できなかったOsakaおよびRounded Mgen+の古い参照先は削除。"
+        }
+      },
+      "summary": "原文と12翻訳版を照合。Osakaの旧配布案内を外し、Fira Codeを追加。Ricty Diminishedを現行推奨と誤解しないよう作者の注意書きを加え、JetBrains Monoのリンクを公式共通ページへ更新。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "OS・エディタごとのフォント表示比較は未実施。",
+        "タイ語翻訳は未提供で対象外。公開および公開後確認は未実施。"
+      ]
+    },
+    "post/プログラミングで使えるフォント集/index.es.md": {
+      "source": "post/プログラミングで使えるフォント集/index.md",
+      "sourceHash": "0c4c0c557317eb159d975e4acaf8c511f4cbc6ca051c09334288bd9454ae45ad",
+      "translationHash": "7670acd42ff9f4795555dfc23274c51adc17b36a8f1f7b1448b874f6051c556f",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "照合済み。旧式のOsaka案内を削除し、Fira Codeを追加。Ricty Diminishedの作者による現行の注意書きを各翻訳版に反映。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "各版で書体名、グリフ、等幅、合字、ライセンスの表記を確認。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行可能なコード例なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で9件の外部URLと順序が一致。JetBrains、HackGen、Ricty、Cica、Migu、Fira Code、PlemolJP、Hack、DejaVu各ページを確認。到達を確認できなかったOsakaおよびRounded Mgen+の古い参照先は削除。"
+        }
+      },
+      "summary": "原文と12翻訳版を照合。Osakaの旧配布案内を外し、Fira Codeを追加。Ricty Diminishedを現行推奨と誤解しないよう作者の注意書きを加え、JetBrains Monoのリンクを公式共通ページへ更新。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "OS・エディタごとのフォント表示比較は未実施。",
+        "タイ語翻訳は未提供で対象外。公開および公開後確認は未実施。"
+      ]
+    },
+    "post/プログラミングで使えるフォント集/index.fr.md": {
+      "source": "post/プログラミングで使えるフォント集/index.md",
+      "sourceHash": "0c4c0c557317eb159d975e4acaf8c511f4cbc6ca051c09334288bd9454ae45ad",
+      "translationHash": "cca795a1ad2493890a63114cc3a8dbb615b63bafe0e81e4418102d4111562835",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "照合済み。旧式のOsaka案内を削除し、Fira Codeを追加。Ricty Diminishedの作者による現行の注意書きを各翻訳版に反映。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "各版で書体名、グリフ、等幅、合字、ライセンスの表記を確認。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行可能なコード例なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で9件の外部URLと順序が一致。JetBrains、HackGen、Ricty、Cica、Migu、Fira Code、PlemolJP、Hack、DejaVu各ページを確認。到達を確認できなかったOsakaおよびRounded Mgen+の古い参照先は削除。"
+        }
+      },
+      "summary": "原文と12翻訳版を照合。Osakaの旧配布案内を外し、Fira Codeを追加。Ricty Diminishedを現行推奨と誤解しないよう作者の注意書きを加え、JetBrains Monoのリンクを公式共通ページへ更新。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "OS・エディタごとのフォント表示比較は未実施。",
+        "タイ語翻訳は未提供で対象外。公開および公開後確認は未実施。"
+      ]
+    },
+    "post/プログラミングで使えるフォント集/index.hi.md": {
+      "source": "post/プログラミングで使えるフォント集/index.md",
+      "sourceHash": "0c4c0c557317eb159d975e4acaf8c511f4cbc6ca051c09334288bd9454ae45ad",
+      "translationHash": "8fdc56ca3d87c60ed98fd4242019e33132d48e45d679add0680b2402503e3784",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "照合済み。旧式のOsaka案内を削除し、Fira Codeを追加。Ricty Diminishedの作者による現行の注意書きを各翻訳版に反映。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "各版で書体名、グリフ、等幅、合字、ライセンスの表記を確認。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行可能なコード例なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で9件の外部URLと順序が一致。JetBrains、HackGen、Ricty、Cica、Migu、Fira Code、PlemolJP、Hack、DejaVu各ページを確認。到達を確認できなかったOsakaおよびRounded Mgen+の古い参照先は削除。"
+        }
+      },
+      "summary": "原文と12翻訳版を照合。Osakaの旧配布案内を外し、Fira Codeを追加。Ricty Diminishedを現行推奨と誤解しないよう作者の注意書きを加え、JetBrains Monoのリンクを公式共通ページへ更新。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "OS・エディタごとのフォント表示比較は未実施。",
+        "タイ語翻訳は未提供で対象外。公開および公開後確認は未実施。"
+      ]
+    },
+    "post/プログラミングで使えるフォント集/index.id.md": {
+      "source": "post/プログラミングで使えるフォント集/index.md",
+      "sourceHash": "0c4c0c557317eb159d975e4acaf8c511f4cbc6ca051c09334288bd9454ae45ad",
+      "translationHash": "0374d9954ecd1d620c679da99f2b152fc72ac0bb5a73c28b696b3dacb4290098",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "照合済み。旧式のOsaka案内を削除し、Fira Codeを追加。Ricty Diminishedの作者による現行の注意書きを各翻訳版に反映。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "各版で書体名、グリフ、等幅、合字、ライセンスの表記を確認。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行可能なコード例なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で9件の外部URLと順序が一致。JetBrains、HackGen、Ricty、Cica、Migu、Fira Code、PlemolJP、Hack、DejaVu各ページを確認。到達を確認できなかったOsakaおよびRounded Mgen+の古い参照先は削除。"
+        }
+      },
+      "summary": "原文と12翻訳版を照合。Osakaの旧配布案内を外し、Fira Codeを追加。Ricty Diminishedを現行推奨と誤解しないよう作者の注意書きを加え、JetBrains Monoのリンクを公式共通ページへ更新。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "OS・エディタごとのフォント表示比較は未実施。",
+        "タイ語翻訳は未提供で対象外。公開および公開後確認は未実施。"
+      ]
+    },
+    "post/プログラミングで使えるフォント集/index.ko.md": {
+      "source": "post/プログラミングで使えるフォント集/index.md",
+      "sourceHash": "0c4c0c557317eb159d975e4acaf8c511f4cbc6ca051c09334288bd9454ae45ad",
+      "translationHash": "d921accbe0754d6ba3297b74ac0a09e1ae87d75affce0172b6e2a01d72e4cdb1",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "照合済み。旧式のOsaka案内を削除し、Fira Codeを追加。Ricty Diminishedの作者による現行の注意書きを各翻訳版に反映。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "各版で書体名、グリフ、等幅、合字、ライセンスの表記を確認。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行可能なコード例なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で9件の外部URLと順序が一致。JetBrains、HackGen、Ricty、Cica、Migu、Fira Code、PlemolJP、Hack、DejaVu各ページを確認。到達を確認できなかったOsakaおよびRounded Mgen+の古い参照先は削除。"
+        }
+      },
+      "summary": "原文と12翻訳版を照合。Osakaの旧配布案内を外し、Fira Codeを追加。Ricty Diminishedを現行推奨と誤解しないよう作者の注意書きを加え、JetBrains Monoのリンクを公式共通ページへ更新。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "OS・エディタごとのフォント表示比較は未実施。",
+        "タイ語翻訳は未提供で対象外。公開および公開後確認は未実施。"
+      ]
+    },
+    "post/プログラミングで使えるフォント集/index.pt.md": {
+      "source": "post/プログラミングで使えるフォント集/index.md",
+      "sourceHash": "0c4c0c557317eb159d975e4acaf8c511f4cbc6ca051c09334288bd9454ae45ad",
+      "translationHash": "ddff70497fb379427e25df463c7391a25e47104a5b73f6ede837e34dc8d0ea4f",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "照合済み。旧式のOsaka案内を削除し、Fira Codeを追加。Ricty Diminishedの作者による現行の注意書きを各翻訳版に反映。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "各版で書体名、グリフ、等幅、合字、ライセンスの表記を確認。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行可能なコード例なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で9件の外部URLと順序が一致。JetBrains、HackGen、Ricty、Cica、Migu、Fira Code、PlemolJP、Hack、DejaVu各ページを確認。到達を確認できなかったOsakaおよびRounded Mgen+の古い参照先は削除。"
+        }
+      },
+      "summary": "原文と12翻訳版を照合。Osakaの旧配布案内を外し、Fira Codeを追加。Ricty Diminishedを現行推奨と誤解しないよう作者の注意書きを加え、JetBrains Monoのリンクを公式共通ページへ更新。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "OS・エディタごとのフォント表示比較は未実施。",
+        "タイ語翻訳は未提供で対象外。公開および公開後確認は未実施。"
+      ]
+    },
+    "post/プログラミングで使えるフォント集/index.ru.md": {
+      "source": "post/プログラミングで使えるフォント集/index.md",
+      "sourceHash": "0c4c0c557317eb159d975e4acaf8c511f4cbc6ca051c09334288bd9454ae45ad",
+      "translationHash": "07b9d81a830e7a36faa9f80c66066aaeb69eaf874efb0e2916c3205fc47ad8a2",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "照合済み。旧式のOsaka案内を削除し、Fira Codeを追加。Ricty Diminishedの作者による現行の注意書きを各翻訳版に反映。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "各版で書体名、グリフ、等幅、合字、ライセンスの表記を確認。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行可能なコード例なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で9件の外部URLと順序が一致。JetBrains、HackGen、Ricty、Cica、Migu、Fira Code、PlemolJP、Hack、DejaVu各ページを確認。到達を確認できなかったOsakaおよびRounded Mgen+の古い参照先は削除。"
+        }
+      },
+      "summary": "原文と12翻訳版を照合。Osakaの旧配布案内を外し、Fira Codeを追加。Ricty Diminishedを現行推奨と誤解しないよう作者の注意書きを加え、JetBrains Monoのリンクを公式共通ページへ更新。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "OS・エディタごとのフォント表示比較は未実施。",
+        "タイ語翻訳は未提供で対象外。公開および公開後確認は未実施。"
+      ]
+    },
+    "post/プログラミングで使えるフォント集/index.zh-cn.md": {
+      "source": "post/プログラミングで使えるフォント集/index.md",
+      "sourceHash": "0c4c0c557317eb159d975e4acaf8c511f4cbc6ca051c09334288bd9454ae45ad",
+      "translationHash": "183075d3ca3a0bfe918383d49d05c3e0df150cafa1f6213bc4b13342f4b07792",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "照合済み。旧式のOsaka案内を削除し、Fira Codeを追加。Ricty Diminishedの作者による現行の注意書きを各翻訳版に反映。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "各版で書体名、グリフ、等幅、合字、ライセンスの表記を確認。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行可能なコード例なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で9件の外部URLと順序が一致。JetBrains、HackGen、Ricty、Cica、Migu、Fira Code、PlemolJP、Hack、DejaVu各ページを確認。到達を確認できなかったOsakaおよびRounded Mgen+の古い参照先は削除。"
+        }
+      },
+      "summary": "原文と12翻訳版を照合。Osakaの旧配布案内を外し、Fira Codeを追加。Ricty Diminishedを現行推奨と誤解しないよう作者の注意書きを加え、JetBrains Monoのリンクを公式共通ページへ更新。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "OS・エディタごとのフォント表示比較は未実施。",
+        "タイ語翻訳は未提供で対象外。公開および公開後確認は未実施。"
+      ]
+    },
+    "post/プログラミングで使えるフォント集/index.zh-tw.md": {
+      "source": "post/プログラミングで使えるフォント集/index.md",
+      "sourceHash": "0c4c0c557317eb159d975e4acaf8c511f4cbc6ca051c09334288bd9454ae45ad",
+      "translationHash": "9eeb69d69b381e6c6276180462041b360f2f66a1a368ad08bcebbe76bc6e9404",
+      "reviewedAt": "2026-12-12",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "照合済み。旧式のOsaka案内を削除し、Fira Codeを追加。Ricty Diminishedの作者による現行の注意書きを各翻訳版に反映。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "各版で書体名、グリフ、等幅、合字、ライセンスの表記を確認。ネイティブ話者による独立校閲は未実施。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。"
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "実行可能なコード例なし。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "全13版で9件の外部URLと順序が一致。JetBrains、HackGen、Ricty、Cica、Migu、Fira Code、PlemolJP、Hack、DejaVu各ページを確認。到達を確認できなかったOsakaおよびRounded Mgen+の古い参照先は削除。"
+        }
+      },
+      "summary": "原文と12翻訳版を照合。Osakaの旧配布案内を外し、Fira Codeを追加。Ricty Diminishedを現行推奨と誤解しないよう作者の注意書きを加え、JetBrains Monoのリンクを公式共通ページへ更新。",
+      "limitations": [
+        "校閲者はCodex (AI)。各言語のネイティブ話者による独立校閲は未実施。",
+        "OS・エディタごとのフォント表示比較は未実施。",
+        "タイ語翻訳は未提供で対象外。公開および公開後確認は未実施。"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "title": "JetBrains Mono",
+      "url": "https://www.jetbrains.com/lp/mono/"
+    },
+    {
+      "title": "HackGen",
+      "url": "https://github.com/yuru7/HackGen/releases"
+    },
+    {
+      "title": "Ricty Diminished maintainer notice",
+      "url": "https://rictyfonts.github.io/diminished"
+    },
+    {
+      "title": "Cica",
+      "url": "https://github.com/miiton/Cica/releases"
+    },
+    {
+      "title": "Migu",
+      "url": "https://itouhiro.github.io/mixfont-mplus-ipa/migu/"
+    },
+    {
+      "title": "Fira Code",
+      "url": "https://github.com/tonsky/FiraCode"
+    },
+    {
+      "title": "PlemolJP",
+      "url": "https://github.com/yuru7/PlemolJP/releases"
+    },
+    {
+      "title": "Hack",
+      "url": "https://sourcefoundry.org/hack/"
+    },
+    {
+      "title": "DejaVu Fonts",
+      "url": "https://dejavu-fonts.github.io/"
+    }
+  ]
+}

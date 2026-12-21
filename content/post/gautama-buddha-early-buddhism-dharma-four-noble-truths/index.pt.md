@@ -454,29 +454,28 @@ O postulado fulcral da terapia cognitiva formula que "não são os fatos objetiv
 A meditação de visão clara do Budismo Primitivo (*Vipassanā* / através da Atenção Plena ou *Sammā-sati*) funciona como uma ferramenta cirúrgica de engenharia metacognitiva: ensina o indivíduo a discriminar com precisão a "Primeira Flecha" (o dado sensorial bruto da experiência presente) da "Segunda Flecha" (a proliferação neurótica de narrativas mentais, distorções cognitivas e reações de pânico projetadas sobre a realidade), cortando pela raiz o ciclo de sofrimento desnecessário autoinduzido.
 
 ### 7.2 A Gênese do Mindfulness Médico (MBSR) e a Revolução da Neurociência
-Em 1979, o Dr. Jon Kabat-Zinn, biólogo molecular e professor da Faculdade de Medicina da Universidade de Massachusetts, realizou um movimento histórico de tradução cultural: despojou a técnica meditativa de *Sati* (Atenção Plena) do Budismo Primitivo de toda roupagem religiosa, dogmática e cultural asiática, concebendo um protocolo clínico e científico padronizado de intervenção em saúde: o programa de **"Redução do Estresse Baseada em Mindfulness" (MBSR - Mindfulness-Based Stress Reduction)**.
+Em 1979, Jon Kabat-Zinn desenvolveu o programa de Redução do Estresse Baseada em Mindfulness (MBSR) no Centro Médico da Universidade de Massachusetts. O MBSR é um programa clínico de oito semanas que utiliza práticas de atenção plena e ioga. Há vínculos históricos com a sati budista, mas o programa moderno não é idêntico a uma prática budista antiga ([história da UMass Memorial Health](https://www.ummhealth.org/services-treatments/center-mindfulness/about-center-mindfulness)).
 
 A definição canônica de Mindfulness formulada por Kabat-Zinn reproduz a essência de *Sammā-sati*: **"A consciência que emerge ao prestarmos atenção deliberada e intencional ao momento presente, sem emitir julgamentos avaliativos (non-judgmental awareness)"**.
 
 ```
-【A Meditação Mindfulness Moderna e a Remodelação dos Circuitos Neurais】
+【Como interpretar pesquisas sobre a DMN e mindfulness】
 
-［Hiperativação da Rede de Modo Padrão (DMN - Default Mode Network)］
-・Córtex pré-frontal medial e córtex cingulado posterior operando em sobrecarga contínua;
-・Ciclos incessantes de ruminação sobre o passado, ansiedade pelo futuro e apego obsessivo ao Eu;
-・Desperdício de 60% a 80% do consumo energético do cérebro, alimentando transtornos depressivos e de ansiedade.
+［Rede de Modo Padrão (DMN)］
+・Uma das redes cerebrais envolvidas em processos como repouso e introspecção.
+・Sua atividade varia conforme a tarefa e o contexto; não é patológica por si só.
+・A estimativa de que 60–80% da energia cerebral sustenta atividade neural intrínseca refere-se ao cérebro como um todo, não apenas à DMN ([Raichle e Snyder, 2007](https://people.uncw.edu/tothj/PSY595/Raichle-A%20default%20mode%20of%20brain%20function-Ni-2007.pdf#page=5)).
   ↓
-［Prática Meditativa Mindfulness (Sati e foco vigilante contínuo na respiração)］
-・Ativação das redes de controle da atenção (córtex pré-frontal dorsolateral e córtex insular);
-・Supressão estatisticamente significativa da atividade basal da DMN (desaceleração do superaquecimento cerebral).
+［Estudos de intervenções de mindfulness］
+・Alguns estudos relatam mudanças na conectividade ou nos padrões de atividade de redes que incluem a DMN após o treinamento.
+・Os resultados variam conforme o método e a intervenção; não mostram que a prática simplesmente “desliga” a DMN ([metanálise de 12 estudos](https://www.nature.com/articles/s41598-022-15195-6)).
   ↓
-［Transformação Neuroestrutural Permanente (Neuroplasticidade)］
-・Redução volumétrica perceptível e menor reatividade da amígdala (centro regulador do medo e das respostas de estresse);
-・Aumento expressivo na densidade de massa cinzenta no hipocampo (memória/modulação afetiva) e no córtex pré-frontal;
-・Aprimoramento drástico na autorregulação emocional, no foco executivo e no bem-estar psicológico subjetivo.
+［Estudos sobre a estrutura cerebral］
+・Um estudo pequeno relatou mudanças na densidade de matéria cinzenta em algumas regiões após o MBSR.
+・Um estudo isolado não comprova mudanças permanentes nem efeitos em todas as pessoas ([Hölzel et al., 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3004979/)).
 ```
 
-Com a emergência das tecnologias de ponta em neuroimagem funcional (fMRI) e eletroencefalografia de alta densidade, a neurociência contemporânea (com estudos liderados por Richard Davidson, Sara Lazar e Judson Brewer) vem comprovando nos laboratórios mais conceituados do planeta aquilo que Gautama Buda descobriu empiricamente sob o manto estrelado de Bodh Gaya: a meditação de observação atenta atua desacelerando e reconfigurando os circuitos cerebrais associados à autorreferencialidade e ruminação obsessiva da **Rede de Modo Padrão (DMN - Default Mode Network)**. Ao modular a hipertrofia patológica da amígdala e fortalecer as conexões fronto-límbicas, a prática meditativa reorganiza a plasticidade cerebral (neuroplasticidade), operando transformações anatômicas duradouras na morfologia cortical e demonstrando que a paz interior é uma habilidade neural treinável e tangível.
+Estudos de neuroimagem relatam mudanças na conectividade das redes cerebrais e em algumas medidas estruturais associadas ao treinamento de mindfulness. Porém, o número, o tamanho e os métodos desses estudos limitam as conclusões: os resultados não autorizam generalizar uma supressão da DMN ou da amígdala, nem afirmar uma reconfiguração literal dos circuitos cerebrais. Estudos sobre o MBSR moderno também não provam cientificamente que o Buda praticava o mesmo método há cerca de 2.500 anos. (Fontes: [DMN e atividade intrínseca do cérebro](https://people.uncw.edu/tothj/PSY595/Raichle-A%20default%20mode%20of%20brain%20function-Ni-2007.pdf#page=5), [metanálise de treinamento de mindfulness](https://www.nature.com/articles/s41598-022-15195-6), [estudo da estrutura cerebral após MBSR](https://pmc.ncbi.nlm.nih.gov/articles/PMC3004979/))
 
 ### 7.3 Conexões Profundas com a Filosofia Ocidental: A Fenomenologia Enativa de Varela e a Desconstrução de Derrida
 No âmbito da epistemologia filosófica e da ciência cognitiva de ponta, as teses de Gautama Buda sobre a Originação Dependente e a dissolução do Eu substancial dialogam de modo simbiótico com os movimentos intelectuais mais audaciosos da segunda metade do século XX.

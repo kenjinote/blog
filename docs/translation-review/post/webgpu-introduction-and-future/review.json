@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/webgpu-introduction-and-future/index.ar.md": {
+      "source": "post/webgpu-introduction-and-future/index.md",
+      "sourceHash": "c5ba2af48fda9bf5bb42605264f8cff538212d8638ff9114de6cdb67f0461591",
+      "translationHash": "2f0b6f2fef8869dab5da6b84e953e7495c909304ff28467daf4bf2b8a7ab7fcf",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でWebGPUの利用条件、WebGLとの違い、WebLLM、将来機能を照合。性能とオフライン動作の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "パイプライン、コマンドエンコーダ、WGSL、subgroups、WebNNを区別。レイトレーシングの標準対応に関する断定を修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。配列の倍算と64要素のワークグループ数を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のWGSLとJavaScriptが一致。EdgeのWebGPUで65要素を実行し結果を照合。図2件の描画も確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "W3C WebGPU・WGSL仕様とWebLLMの公式資料を追加。"
+        }
+      },
+      "summary": "WebGPUの機能検出とWebLLMの取得条件を明記し、実行可能なホスト側JavaScriptを追加してEdgeで検査。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "EdgeのソフトウェアGPU設定でサンプルを実行。実機GPUや全ブラウザでの性能検証、全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/webgpu-introduction-and-future/index.de.md": {
+      "source": "post/webgpu-introduction-and-future/index.md",
+      "sourceHash": "c5ba2af48fda9bf5bb42605264f8cff538212d8638ff9114de6cdb67f0461591",
+      "translationHash": "e0645b2e160d3b2fba6a67744bc02f6ac854d04b2fbc9e1c3b06180bf4b3a300",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でWebGPUの利用条件、WebGLとの違い、WebLLM、将来機能を照合。性能とオフライン動作の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "パイプライン、コマンドエンコーダ、WGSL、subgroups、WebNNを区別。レイトレーシングの標準対応に関する断定を修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。配列の倍算と64要素のワークグループ数を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のWGSLとJavaScriptが一致。EdgeのWebGPUで65要素を実行し結果を照合。図2件の描画も確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "W3C WebGPU・WGSL仕様とWebLLMの公式資料を追加。"
+        }
+      },
+      "summary": "WebGPUの機能検出とWebLLMの取得条件を明記し、実行可能なホスト側JavaScriptを追加してEdgeで検査。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "EdgeのソフトウェアGPU設定でサンプルを実行。実機GPUや全ブラウザでの性能検証、全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/webgpu-introduction-and-future/index.en.md": {
+      "source": "post/webgpu-introduction-and-future/index.md",
+      "sourceHash": "c5ba2af48fda9bf5bb42605264f8cff538212d8638ff9114de6cdb67f0461591",
+      "translationHash": "ea74a6bb6c1664c862bcd558d69cf2b0c455987d46b473b2b4264a63a8e8291d",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でWebGPUの利用条件、WebGLとの違い、WebLLM、将来機能を照合。性能とオフライン動作の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "パイプライン、コマンドエンコーダ、WGSL、subgroups、WebNNを区別。レイトレーシングの標準対応に関する断定を修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。配列の倍算と64要素のワークグループ数を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のWGSLとJavaScriptが一致。EdgeのWebGPUで65要素を実行し結果を照合。図2件の描画も確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "W3C WebGPU・WGSL仕様とWebLLMの公式資料を追加。"
+        }
+      },
+      "summary": "WebGPUの機能検出とWebLLMの取得条件を明記し、実行可能なホスト側JavaScriptを追加してEdgeで検査。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "EdgeのソフトウェアGPU設定でサンプルを実行。実機GPUや全ブラウザでの性能検証、全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/webgpu-introduction-and-future/index.es.md": {
+      "source": "post/webgpu-introduction-and-future/index.md",
+      "sourceHash": "c5ba2af48fda9bf5bb42605264f8cff538212d8638ff9114de6cdb67f0461591",
+      "translationHash": "03c5b02f5521207ea0d39b6f10f4351fc02eb27ed8c0d0008973a6993d662aea",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でWebGPUの利用条件、WebGLとの違い、WebLLM、将来機能を照合。性能とオフライン動作の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "パイプライン、コマンドエンコーダ、WGSL、subgroups、WebNNを区別。レイトレーシングの標準対応に関する断定を修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。配列の倍算と64要素のワークグループ数を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のWGSLとJavaScriptが一致。EdgeのWebGPUで65要素を実行し結果を照合。図2件の描画も確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "W3C WebGPU・WGSL仕様とWebLLMの公式資料を追加。"
+        }
+      },
+      "summary": "WebGPUの機能検出とWebLLMの取得条件を明記し、実行可能なホスト側JavaScriptを追加してEdgeで検査。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "EdgeのソフトウェアGPU設定でサンプルを実行。実機GPUや全ブラウザでの性能検証、全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/webgpu-introduction-and-future/index.fr.md": {
+      "source": "post/webgpu-introduction-and-future/index.md",
+      "sourceHash": "c5ba2af48fda9bf5bb42605264f8cff538212d8638ff9114de6cdb67f0461591",
+      "translationHash": "5e87d9db8c792a1eabf9e8393682ce987be6aef9439e50677959aabcac692dba",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でWebGPUの利用条件、WebGLとの違い、WebLLM、将来機能を照合。性能とオフライン動作の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "パイプライン、コマンドエンコーダ、WGSL、subgroups、WebNNを区別。レイトレーシングの標準対応に関する断定を修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。配列の倍算と64要素のワークグループ数を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のWGSLとJavaScriptが一致。EdgeのWebGPUで65要素を実行し結果を照合。図2件の描画も確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "W3C WebGPU・WGSL仕様とWebLLMの公式資料を追加。"
+        }
+      },
+      "summary": "WebGPUの機能検出とWebLLMの取得条件を明記し、実行可能なホスト側JavaScriptを追加してEdgeで検査。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "EdgeのソフトウェアGPU設定でサンプルを実行。実機GPUや全ブラウザでの性能検証、全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/webgpu-introduction-and-future/index.hi.md": {
+      "source": "post/webgpu-introduction-and-future/index.md",
+      "sourceHash": "c5ba2af48fda9bf5bb42605264f8cff538212d8638ff9114de6cdb67f0461591",
+      "translationHash": "67b1ccb4a8f2799dfc4c94bddc57040e0e50c737d9fb7ec1339db4453a062473",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でWebGPUの利用条件、WebGLとの違い、WebLLM、将来機能を照合。性能とオフライン動作の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "パイプライン、コマンドエンコーダ、WGSL、subgroups、WebNNを区別。レイトレーシングの標準対応に関する断定を修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。配列の倍算と64要素のワークグループ数を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のWGSLとJavaScriptが一致。EdgeのWebGPUで65要素を実行し結果を照合。図2件の描画も確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "W3C WebGPU・WGSL仕様とWebLLMの公式資料を追加。"
+        }
+      },
+      "summary": "WebGPUの機能検出とWebLLMの取得条件を明記し、実行可能なホスト側JavaScriptを追加してEdgeで検査。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "EdgeのソフトウェアGPU設定でサンプルを実行。実機GPUや全ブラウザでの性能検証、全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/webgpu-introduction-and-future/index.id.md": {
+      "source": "post/webgpu-introduction-and-future/index.md",
+      "sourceHash": "c5ba2af48fda9bf5bb42605264f8cff538212d8638ff9114de6cdb67f0461591",
+      "translationHash": "552c5bae232c9276b97397f78bb3fa78c3e6e21181589307e8d218b93e2bdd50",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でWebGPUの利用条件、WebGLとの違い、WebLLM、将来機能を照合。性能とオフライン動作の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "パイプライン、コマンドエンコーダ、WGSL、subgroups、WebNNを区別。レイトレーシングの標準対応に関する断定を修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。配列の倍算と64要素のワークグループ数を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のWGSLとJavaScriptが一致。EdgeのWebGPUで65要素を実行し結果を照合。図2件の描画も確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "W3C WebGPU・WGSL仕様とWebLLMの公式資料を追加。"
+        }
+      },
+      "summary": "WebGPUの機能検出とWebLLMの取得条件を明記し、実行可能なホスト側JavaScriptを追加してEdgeで検査。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "EdgeのソフトウェアGPU設定でサンプルを実行。実機GPUや全ブラウザでの性能検証、全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/webgpu-introduction-and-future/index.ko.md": {
+      "source": "post/webgpu-introduction-and-future/index.md",
+      "sourceHash": "c5ba2af48fda9bf5bb42605264f8cff538212d8638ff9114de6cdb67f0461591",
+      "translationHash": "5dca4f149929eed465abec31345e69a52540115e1c4f05e7de05c410c208c638",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でWebGPUの利用条件、WebGLとの違い、WebLLM、将来機能を照合。性能とオフライン動作の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "パイプライン、コマンドエンコーダ、WGSL、subgroups、WebNNを区別。レイトレーシングの標準対応に関する断定を修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。配列の倍算と64要素のワークグループ数を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のWGSLとJavaScriptが一致。EdgeのWebGPUで65要素を実行し結果を照合。図2件の描画も確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "W3C WebGPU・WGSL仕様とWebLLMの公式資料を追加。"
+        }
+      },
+      "summary": "WebGPUの機能検出とWebLLMの取得条件を明記し、実行可能なホスト側JavaScriptを追加してEdgeで検査。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "EdgeのソフトウェアGPU設定でサンプルを実行。実機GPUや全ブラウザでの性能検証、全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/webgpu-introduction-and-future/index.pt.md": {
+      "source": "post/webgpu-introduction-and-future/index.md",
+      "sourceHash": "c5ba2af48fda9bf5bb42605264f8cff538212d8638ff9114de6cdb67f0461591",
+      "translationHash": "87d05db03bd58a5002ed38e919edb5137d1e7772efa67606d627151c853b3200",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でWebGPUの利用条件、WebGLとの違い、WebLLM、将来機能を照合。性能とオフライン動作の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "パイプライン、コマンドエンコーダ、WGSL、subgroups、WebNNを区別。レイトレーシングの標準対応に関する断定を修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。配列の倍算と64要素のワークグループ数を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のWGSLとJavaScriptが一致。EdgeのWebGPUで65要素を実行し結果を照合。図2件の描画も確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "W3C WebGPU・WGSL仕様とWebLLMの公式資料を追加。"
+        }
+      },
+      "summary": "WebGPUの機能検出とWebLLMの取得条件を明記し、実行可能なホスト側JavaScriptを追加してEdgeで検査。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "EdgeのソフトウェアGPU設定でサンプルを実行。実機GPUや全ブラウザでの性能検証、全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/webgpu-introduction-and-future/index.ru.md": {
+      "source": "post/webgpu-introduction-and-future/index.md",
+      "sourceHash": "c5ba2af48fda9bf5bb42605264f8cff538212d8638ff9114de6cdb67f0461591",
+      "translationHash": "8848a62348c0e7c0e28e62605439a46e42215933830a9b3df051321872459102",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でWebGPUの利用条件、WebGLとの違い、WebLLM、将来機能を照合。性能とオフライン動作の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "パイプライン、コマンドエンコーダ、WGSL、subgroups、WebNNを区別。レイトレーシングの標準対応に関する断定を修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。配列の倍算と64要素のワークグループ数を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のWGSLとJavaScriptが一致。EdgeのWebGPUで65要素を実行し結果を照合。図2件の描画も確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "W3C WebGPU・WGSL仕様とWebLLMの公式資料を追加。"
+        }
+      },
+      "summary": "WebGPUの機能検出とWebLLMの取得条件を明記し、実行可能なホスト側JavaScriptを追加してEdgeで検査。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "EdgeのソフトウェアGPU設定でサンプルを実行。実機GPUや全ブラウザでの性能検証、全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/webgpu-introduction-and-future/index.zh-cn.md": {
+      "source": "post/webgpu-introduction-and-future/index.md",
+      "sourceHash": "c5ba2af48fda9bf5bb42605264f8cff538212d8638ff9114de6cdb67f0461591",
+      "translationHash": "4f7519b5bab102680d519bbafb15ccf418f55a87954079f00af617a4f2e5f073",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でWebGPUの利用条件、WebGLとの違い、WebLLM、将来機能を照合。性能とオフライン動作の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "パイプライン、コマンドエンコーダ、WGSL、subgroups、WebNNを区別。レイトレーシングの標準対応に関する断定を修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。配列の倍算と64要素のワークグループ数を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のWGSLとJavaScriptが一致。EdgeのWebGPUで65要素を実行し結果を照合。図2件の描画も確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "W3C WebGPU・WGSL仕様とWebLLMの公式資料を追加。"
+        }
+      },
+      "summary": "WebGPUの機能検出とWebLLMの取得条件を明記し、実行可能なホスト側JavaScriptを追加してEdgeで検査。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "EdgeのソフトウェアGPU設定でサンプルを実行。実機GPUや全ブラウザでの性能検証、全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/webgpu-introduction-and-future/index.zh-tw.md": {
+      "source": "post/webgpu-introduction-and-future/index.md",
+      "sourceHash": "c5ba2af48fda9bf5bb42605264f8cff538212d8638ff9114de6cdb67f0461591",
+      "translationHash": "bed88bf80b5abb2f468800c39f8f01b503814d2abba413a75569396344b76ce9",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でWebGPUの利用条件、WebGLとの違い、WebLLM、将来機能を照合。性能とオフライン動作の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "パイプライン、コマンドエンコーダ、WGSL、subgroups、WebNNを区別。レイトレーシングの標準対応に関する断定を修正。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。配列の倍算と64要素のワークグループ数を検査。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "全13版のWGSLとJavaScriptが一致。EdgeのWebGPUで65要素を実行し結果を照合。図2件の描画も確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "W3C WebGPU・WGSL仕様とWebLLMの公式資料を追加。"
+        }
+      },
+      "summary": "WebGPUの機能検出とWebLLMの取得条件を明記し、実行可能なホスト側JavaScriptを追加してEdgeで検査。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "EdgeのソフトウェアGPU設定でサンプルを実行。実機GPUや全ブラウザでの性能検証、全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/archimedes/index.fr.md": {
+      "source": "post/archimedes/index.md",
+      "sourceHash": "0449602debb7255e979416381d469f337357bb841f92befd6c0f5e4a4d7dbf9a",
+      "translationHash": "f3c9f8c9d72e2586530479805c9bfafa7e543ec1b157b7e11fd1f906b43a86c9",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared all six French chapters with the Japanese source, including terminology, formulas, diagrams, and links. Removed a link to an unrelated crane paradox, translated an English parenthetical, corrected the false-friend crown phrase, clarified both cylinder bases, repaired formula grammar, and changed “guessed” to “estimated.” Added a localized link on the first mention of Archimedes.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all six chapters and subsections; biography, mathematics, physics, engineering, and conclusion are present."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked French terms for exhaustion method, sphere/cylinder, parabola segment, Archimedean solids, buoyancy, lever, and center of gravity."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared pi bounds, sphere/cylinder volume and total surface formulas, geometric series, and numerical claims; both Mermaid diagrams and equation counts match."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams with source concepts. Neither article contains executable code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Removed unrelated crane-paradox link and English label, added localized Archimedes first-mention link, and verified the four localized links resolve to French article bundles."
+        }
+      },
+      "limitations": [
+        "AI review by Codex, not human proofreading. A native French editor and mathematics historian may refine prose and terminology.",
+        "Claims were compared with the supplied Japanese source, not independently fact-checked against outside references.",
+        "This is locale 5 of 12 for this article; 7 locales remain. No publication or deployment verification was performed."
+      ]
+    }
+  }
+}

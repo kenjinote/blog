@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/auction-theory-game-theory-vickrey-mechanism-design-guide/index.es.md": {
+      "source": "post/auction-theory-game-theory-vickrey-mechanism-design-guide/index.ja.md",
+      "sourceHash": "f787af42e90bc8a8fdc3028e6be33ca87bdedb6bfae0cc5e5733b42a07581d87",
+      "translationHash": "560b4aeaeed344952eb521d09523db10ee603076a36c1926fd95f28a0b2285f8",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the complete Spanish translation against the Japanese source. Restored the full article structure, Vickrey and VCG mechanisms, revenue-equivalence assumptions, first-price equilibrium derivation, winner’s curse and New Zealand case, SMRA, GSP, header bidding, and the concluding applications.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven main sections, 17 subsections, seven sub-subsections, examples, historical cases, and conclusion; no source section is omitted."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Spanish terms for valores privados independientes, valor común, estrategia débilmente dominante, diseño de mecanismos, equivalencia de ingresos, VCG/regla de Clarke, maldición del ganador, SMRA, GSP and header bidding."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the Vickrey payoff and deviations, VCG allocation and payment, revenue-equivalence assumptions, first-price expected utility and equilibrium derivation, winner’s-curse signal adjustment, and GSP pricing formula."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all nine Mermaid diagrams and their localized labels; no executable code occurs in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Japanese source and Spanish translation contain no Markdown links in the article body."
+        }
+      },
+      "limitations": [
+        "AI review by Codex, not human proofreading; a native Spanish editor may refine style and specialist terminology.",
+        "The translation was checked against the supplied Japanese source. Historical and empirical claims were not independently fact-checked.",
+        "This is locale 4 of 12 for the article; 8 locales remain. Publication verification is pending; no deployment was performed."
+      ]
+    }
+  }
+}

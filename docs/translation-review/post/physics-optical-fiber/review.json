@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/physics-optical-fiber/index.ar.md": {
+      "source": "post/physics-optical-fiber/index.md",
+      "sourceHash": "636e99083868215a1132cd22ee73cd436e44772ead90d30de1b0d87d828e988a",
+      "translationHash": "c25b2e53cc0cdf0f34d61dad991025b791cdb182c465b26dbbf259ededfc7d79",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の光通信、全反射、導波、伝搬モード、WDMを照合。無損失伝送、単一の直進光線、通信割合の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "屈折率、法線、臨界角、コア、クラッド、モード、減衰、波長分割多重の用語を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Snellの法則から臨界角を確認。仮定した0.2 dB/kmと80 kmから16 dB、出力比10^(-1.6)を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。全反射の条件を表すMermaid図と3件の数式を13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "OpenStax、ITU-T G.652・G.978、FOAの参照資料を追加。"
+        }
+      },
+      "summary": "臨界角の測り方、波としてのモード、減衰と長距離増幅、WDMを修正し、損失の計算例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/physics-optical-fiber/index.de.md": {
+      "source": "post/physics-optical-fiber/index.md",
+      "sourceHash": "636e99083868215a1132cd22ee73cd436e44772ead90d30de1b0d87d828e988a",
+      "translationHash": "eccd667ab940e3048d7bd96b5e47144c22d96468afd265cc7e80e67ba28ff38d",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の光通信、全反射、導波、伝搬モード、WDMを照合。無損失伝送、単一の直進光線、通信割合の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "屈折率、法線、臨界角、コア、クラッド、モード、減衰、波長分割多重の用語を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Snellの法則から臨界角を確認。仮定した0.2 dB/kmと80 kmから16 dB、出力比10^(-1.6)を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。全反射の条件を表すMermaid図と3件の数式を13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "OpenStax、ITU-T G.652・G.978、FOAの参照資料を追加。"
+        }
+      },
+      "summary": "臨界角の測り方、波としてのモード、減衰と長距離増幅、WDMを修正し、損失の計算例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/physics-optical-fiber/index.en.md": {
+      "source": "post/physics-optical-fiber/index.md",
+      "sourceHash": "636e99083868215a1132cd22ee73cd436e44772ead90d30de1b0d87d828e988a",
+      "translationHash": "38d17487b91669ac435622f71191026a077c0fde57c9ddce3120f0eb71839c22",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の光通信、全反射、導波、伝搬モード、WDMを照合。無損失伝送、単一の直進光線、通信割合の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "屈折率、法線、臨界角、コア、クラッド、モード、減衰、波長分割多重の用語を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Snellの法則から臨界角を確認。仮定した0.2 dB/kmと80 kmから16 dB、出力比10^(-1.6)を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。全反射の条件を表すMermaid図と3件の数式を13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "OpenStax、ITU-T G.652・G.978、FOAの参照資料を追加。"
+        }
+      },
+      "summary": "臨界角の測り方、波としてのモード、減衰と長距離増幅、WDMを修正し、損失の計算例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/physics-optical-fiber/index.es.md": {
+      "source": "post/physics-optical-fiber/index.md",
+      "sourceHash": "636e99083868215a1132cd22ee73cd436e44772ead90d30de1b0d87d828e988a",
+      "translationHash": "069c44788b26bc9c4fa747a6cf2741362c8da1bad1766932ace06cfa82b70cc1",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の光通信、全反射、導波、伝搬モード、WDMを照合。無損失伝送、単一の直進光線、通信割合の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "屈折率、法線、臨界角、コア、クラッド、モード、減衰、波長分割多重の用語を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Snellの法則から臨界角を確認。仮定した0.2 dB/kmと80 kmから16 dB、出力比10^(-1.6)を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。全反射の条件を表すMermaid図と3件の数式を13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "OpenStax、ITU-T G.652・G.978、FOAの参照資料を追加。"
+        }
+      },
+      "summary": "臨界角の測り方、波としてのモード、減衰と長距離増幅、WDMを修正し、損失の計算例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/physics-optical-fiber/index.fr.md": {
+      "source": "post/physics-optical-fiber/index.md",
+      "sourceHash": "636e99083868215a1132cd22ee73cd436e44772ead90d30de1b0d87d828e988a",
+      "translationHash": "d52ff4ce6a6d326e6b9f7a07fe3c66d96fea7a1e62a5a701d7fc168562aa0412",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の光通信、全反射、導波、伝搬モード、WDMを照合。無損失伝送、単一の直進光線、通信割合の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "屈折率、法線、臨界角、コア、クラッド、モード、減衰、波長分割多重の用語を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Snellの法則から臨界角を確認。仮定した0.2 dB/kmと80 kmから16 dB、出力比10^(-1.6)を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。全反射の条件を表すMermaid図と3件の数式を13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "OpenStax、ITU-T G.652・G.978、FOAの参照資料を追加。"
+        }
+      },
+      "summary": "臨界角の測り方、波としてのモード、減衰と長距離増幅、WDMを修正し、損失の計算例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/physics-optical-fiber/index.hi.md": {
+      "source": "post/physics-optical-fiber/index.md",
+      "sourceHash": "636e99083868215a1132cd22ee73cd436e44772ead90d30de1b0d87d828e988a",
+      "translationHash": "d336bbc94c7494f104397f0e9c3d57c1367bd40741c605b8a63f1056d0918c30",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の光通信、全反射、導波、伝搬モード、WDMを照合。無損失伝送、単一の直進光線、通信割合の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "屈折率、法線、臨界角、コア、クラッド、モード、減衰、波長分割多重の用語を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Snellの法則から臨界角を確認。仮定した0.2 dB/kmと80 kmから16 dB、出力比10^(-1.6)を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。全反射の条件を表すMermaid図と3件の数式を13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "OpenStax、ITU-T G.652・G.978、FOAの参照資料を追加。"
+        }
+      },
+      "summary": "臨界角の測り方、波としてのモード、減衰と長距離増幅、WDMを修正し、損失の計算例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/physics-optical-fiber/index.id.md": {
+      "source": "post/physics-optical-fiber/index.md",
+      "sourceHash": "636e99083868215a1132cd22ee73cd436e44772ead90d30de1b0d87d828e988a",
+      "translationHash": "57eacff6a6e632cd80266542ae1c33489a2350737622088c697a555980a2e047",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の光通信、全反射、導波、伝搬モード、WDMを照合。無損失伝送、単一の直進光線、通信割合の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "屈折率、法線、臨界角、コア、クラッド、モード、減衰、波長分割多重の用語を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Snellの法則から臨界角を確認。仮定した0.2 dB/kmと80 kmから16 dB、出力比10^(-1.6)を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。全反射の条件を表すMermaid図と3件の数式を13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "OpenStax、ITU-T G.652・G.978、FOAの参照資料を追加。"
+        }
+      },
+      "summary": "臨界角の測り方、波としてのモード、減衰と長距離増幅、WDMを修正し、損失の計算例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/physics-optical-fiber/index.ko.md": {
+      "source": "post/physics-optical-fiber/index.md",
+      "sourceHash": "636e99083868215a1132cd22ee73cd436e44772ead90d30de1b0d87d828e988a",
+      "translationHash": "5c9d10280a462c080c80df809df0826227e68ced3a0b7a29b437979c6c81f251",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の光通信、全反射、導波、伝搬モード、WDMを照合。無損失伝送、単一の直進光線、通信割合の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "屈折率、法線、臨界角、コア、クラッド、モード、減衰、波長分割多重の用語を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Snellの法則から臨界角を確認。仮定した0.2 dB/kmと80 kmから16 dB、出力比10^(-1.6)を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。全反射の条件を表すMermaid図と3件の数式を13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "OpenStax、ITU-T G.652・G.978、FOAの参照資料を追加。"
+        }
+      },
+      "summary": "臨界角の測り方、波としてのモード、減衰と長距離増幅、WDMを修正し、損失の計算例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/physics-optical-fiber/index.pt.md": {
+      "source": "post/physics-optical-fiber/index.md",
+      "sourceHash": "636e99083868215a1132cd22ee73cd436e44772ead90d30de1b0d87d828e988a",
+      "translationHash": "f898b0c01b57c28d35af07843c14c42ce56ca3bf8561be1b3b4365b5952fb4c5",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の光通信、全反射、導波、伝搬モード、WDMを照合。無損失伝送、単一の直進光線、通信割合の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "屈折率、法線、臨界角、コア、クラッド、モード、減衰、波長分割多重の用語を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Snellの法則から臨界角を確認。仮定した0.2 dB/kmと80 kmから16 dB、出力比10^(-1.6)を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。全反射の条件を表すMermaid図と3件の数式を13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "OpenStax、ITU-T G.652・G.978、FOAの参照資料を追加。"
+        }
+      },
+      "summary": "臨界角の測り方、波としてのモード、減衰と長距離増幅、WDMを修正し、損失の計算例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/physics-optical-fiber/index.ru.md": {
+      "source": "post/physics-optical-fiber/index.md",
+      "sourceHash": "636e99083868215a1132cd22ee73cd436e44772ead90d30de1b0d87d828e988a",
+      "translationHash": "c46c3c9ef6f9fe72db95add2fa5b12785e06b062b655d87ae53491eec13772ce",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の光通信、全反射、導波、伝搬モード、WDMを照合。無損失伝送、単一の直進光線、通信割合の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "屈折率、法線、臨界角、コア、クラッド、モード、減衰、波長分割多重の用語を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Snellの法則から臨界角を確認。仮定した0.2 dB/kmと80 kmから16 dB、出力比10^(-1.6)を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。全反射の条件を表すMermaid図と3件の数式を13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "OpenStax、ITU-T G.652・G.978、FOAの参照資料を追加。"
+        }
+      },
+      "summary": "臨界角の測り方、波としてのモード、減衰と長距離増幅、WDMを修正し、損失の計算例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/physics-optical-fiber/index.zh-cn.md": {
+      "source": "post/physics-optical-fiber/index.md",
+      "sourceHash": "636e99083868215a1132cd22ee73cd436e44772ead90d30de1b0d87d828e988a",
+      "translationHash": "91c2afc493fd8e5fa2cf6bffe2a0cfeadab12480fcc0eb86b4ce52e594062b47",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の光通信、全反射、導波、伝搬モード、WDMを照合。無損失伝送、単一の直進光線、通信割合の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "屈折率、法線、臨界角、コア、クラッド、モード、減衰、波長分割多重の用語を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Snellの法則から臨界角を確認。仮定した0.2 dB/kmと80 kmから16 dB、出力比10^(-1.6)を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。全反射の条件を表すMermaid図と3件の数式を13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "OpenStax、ITU-T G.652・G.978、FOAの参照資料を追加。"
+        }
+      },
+      "summary": "臨界角の測り方、波としてのモード、減衰と長距離増幅、WDMを修正し、損失の計算例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/physics-optical-fiber/index.zh-tw.md": {
+      "source": "post/physics-optical-fiber/index.md",
+      "sourceHash": "636e99083868215a1132cd22ee73cd436e44772ead90d30de1b0d87d828e988a",
+      "translationHash": "0c24cce756b770b1367be8536d7072be026e204917e8199240752ef835f528d4",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の光通信、全反射、導波、伝搬モード、WDMを照合。無損失伝送、単一の直進光線、通信割合の断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "屈折率、法線、臨界角、コア、クラッド、モード、減衰、波長分割多重の用語を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Snellの法則から臨界角を確認。仮定した0.2 dB/kmと80 kmから16 dB、出力比10^(-1.6)を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。全反射の条件を表すMermaid図と3件の数式を13版でEdge描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "OpenStax、ITU-T G.652・G.978、FOAの参照資料を追加。"
+        }
+      },
+      "summary": "臨界角の測り方、波としてのモード、減衰と長距離増幅、WDMを修正し、損失の計算例を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで描画確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    }
+  }
+}

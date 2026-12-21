@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/eye_strain_relief/index.id.md": {
+      "reviewKind": "ai",
+      "source": "post/eye_strain_relief/index.md",
+      "sourceHash": "853c55acea4fffa4e974c1c228e0b47d241f329714cde38a0780db6ff5964c0c",
+      "translationHash": "846d5313bf438dbcacd580d7594f7d9ba45894dd2fa57dd00327f93ee8f36e14",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Versi bahasa Indonesia dibandingkan dengan naskah sumber Jepang yang telah direvisi, bagian demi bagian. Makna gejala dan faktor, cahaya biru, aberasi kromatik, fokus dekat, PWM, refresh rate, kontras, manajemen warna, pengaturan malam, pencahayaan, E-Ink, postur, jeda, dan kesimpulan diperiksa; klaim sebab-akibat dan manfaat kesehatan yang tidak didukung diperbaiki."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Istilah ketegangan mata digital/CVS, aberasi kromatik, kebutuhan akomodasi, PWM/modulasi temporal, profil ICC, E-Ink, dan aturan 20-20-20 diperiksa bersama judul dan subjudul; bahasa yang menjanjikan efek diubah."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Relasi energi foton Planck-Einstein, pendekatan dispersi Cauchy, perkiraan A≈1/d, model duty cycle PWM, tanθ=h/d, dan perhitungan contoh 60cm/15° diperiksa. Persamaan lensa tipis yang tidak tepat untuk menjelaskan mata serta rumus Weber-Fechner dihapus."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Contoh pengingat jeda Tkinter opsional ditinjau dan diubah menjadi implementasi non-blocking dengan after/mainloop. Tiga diagram Mermaid tentang faktor, pengaturan warna, dan penyesuaian cahaya dibandingkan dengan sumber."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Keberadaan artikel internal Cauchy bahasa Indonesia diperiksa. Lima sumber AAO, Cochrane, European Commission SCHEER, OSHA, dan AOA dicocokkan dengan klaim terkait. Keterjangkauan semua URL eksternal dan perilaku tautan pada HTML hasil render belum diverifikasi."
+        }
+      },
+      "summary": "Pencocokan lengkap dengan sumber Jepang memperbaiki klaim bahwa cahaya biru menyebabkan kerusakan retina oksidatif, aberasi kromatik membuat fokus di depan retina, otot siliaris mengalami kram, PWM berfrekuensi rendah menyebabkan mual, dan refresh rate tinggi mengurangi kelelahan mata. Diagram persentase penyebab dan spektrum emisi yang tidak berdasar dihapus. Penjelasan manajemen warna, pengaturan malam, ScreenBar/E-Ink, postur, jeda, serta contoh kode Python diperbarui; lima referensi ditambahkan.",
+      "limitations": [
+        "Peninjau adalah Codex (AI); penyunting penutur asli bahasa Indonesia belum meninjau hasilnya.",
+        "Pemeriksaan keterjangkauan seluruh URL eksternal, HTML hasil render, build, publikasi, dan verifikasi setelah publikasi masih belum dilakukan."
+      ]
+    }
+  }
+}

@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/technology-gps/index.ar.md": {
+      "source": "post/technology-gps/index.md",
+      "sourceHash": "04b51a57ec3779a868258bfc7af1e37a9cd1f9bff9cfed7918d62b807e082066",
+      "translationHash": "a728bb14edecb4721b8df8c8747a9bdb524471ed29ac47f056c5ddfb41f36d8f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every section, conclusion, examples and technical qualifications against the Japanese source in this translation. Corrected the signal direction, receiver clock bias/pseudorange, practical four-satellite solution, relativistic clock behavior, and limits of QZSS/CLAS where needed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked GPS/PNT, medium Earth orbit, one-way signal, trilateration, pseudorange, receiver clock error, special/general relativity, QZSS/Michibiki, CLAS and L6D terminology across the edition."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the light-speed range example (0.067 s ≈ 20,000 km), 1 μs ≈ 300 m, satellite-clock rates (−7 μs/day +45 μs/day = +38 μs/day), equivalent uncorrected range drift (~11 km/day), and the three position coordinates plus receiver clock bias."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or mathematical display environment is present in this edition. The former explanatory diagram was removed; its geometric explanation is now expressed in prose and checked under meaning."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified that all 13 editions contain the same seven official reference URLs. Opened GPS.gov overview/space segment/trilateration, the GPS interface specification, NIST relativity explanation, and QZSS overview/CLAS pages; checked that their cited claims and service limitations match the text."
+        }
+      },
+      "summary": "Aligned the edition with the source and official references; corrected the treatment of GPS signal timing, receiver clock bias, relativity, and the service and accuracy limits of QZSS/CLAS. Restored localized section/reference headings and corrected edition metadata where needed.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "A focused Hugo build rendered all 13 language versions and static structural checks passed. Browser visual, full-height and assistive-technology checks remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication and deployed-page checks remain pending.",
+        "The focused build emitted seven existing missing-theme-translation warnings for Portuguese (pt) strings."
+      ]
+    },
+    "post/technology-gps/index.de.md": {
+      "source": "post/technology-gps/index.md",
+      "sourceHash": "04b51a57ec3779a868258bfc7af1e37a9cd1f9bff9cfed7918d62b807e082066",
+      "translationHash": "76f38b46c41048d002bbd5816ca82db49e231e0f4c12fede59b8d704b3c7da0c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every section, conclusion, examples and technical qualifications against the Japanese source in this translation. Corrected the signal direction, receiver clock bias/pseudorange, practical four-satellite solution, relativistic clock behavior, and limits of QZSS/CLAS where needed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked GPS/PNT, medium Earth orbit, one-way signal, trilateration, pseudorange, receiver clock error, special/general relativity, QZSS/Michibiki, CLAS and L6D terminology across the edition."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the light-speed range example (0.067 s ≈ 20,000 km), 1 μs ≈ 300 m, satellite-clock rates (−7 μs/day +45 μs/day = +38 μs/day), equivalent uncorrected range drift (~11 km/day), and the three position coordinates plus receiver clock bias."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or mathematical display environment is present in this edition. The former explanatory diagram was removed; its geometric explanation is now expressed in prose and checked under meaning."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified that all 13 editions contain the same seven official reference URLs. Opened GPS.gov overview/space segment/trilateration, the GPS interface specification, NIST relativity explanation, and QZSS overview/CLAS pages; checked that their cited claims and service limitations match the text."
+        }
+      },
+      "summary": "Aligned the edition with the source and official references; corrected the treatment of GPS signal timing, receiver clock bias, relativity, and the service and accuracy limits of QZSS/CLAS. Restored localized section/reference headings and corrected edition metadata where needed.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "A focused Hugo build rendered all 13 language versions and static structural checks passed. Browser visual, full-height and assistive-technology checks remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication and deployed-page checks remain pending.",
+        "The focused build emitted seven existing missing-theme-translation warnings for Portuguese (pt) strings."
+      ]
+    },
+    "post/technology-gps/index.en.md": {
+      "source": "post/technology-gps/index.md",
+      "sourceHash": "04b51a57ec3779a868258bfc7af1e37a9cd1f9bff9cfed7918d62b807e082066",
+      "translationHash": "10e0d84685573d88bc320526b3b857d97dbb210229056c936027d8b455801519",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every section, conclusion, examples and technical qualifications against the Japanese source in this translation. Corrected the signal direction, receiver clock bias/pseudorange, practical four-satellite solution, relativistic clock behavior, and limits of QZSS/CLAS where needed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked GPS/PNT, medium Earth orbit, one-way signal, trilateration, pseudorange, receiver clock error, special/general relativity, QZSS/Michibiki, CLAS and L6D terminology across the edition."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the light-speed range example (0.067 s ≈ 20,000 km), 1 μs ≈ 300 m, satellite-clock rates (−7 μs/day +45 μs/day = +38 μs/day), equivalent uncorrected range drift (~11 km/day), and the three position coordinates plus receiver clock bias."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or mathematical display environment is present in this edition. The former explanatory diagram was removed; its geometric explanation is now expressed in prose and checked under meaning."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified that all 13 editions contain the same seven official reference URLs. Opened GPS.gov overview/space segment/trilateration, the GPS interface specification, NIST relativity explanation, and QZSS overview/CLAS pages; checked that their cited claims and service limitations match the text."
+        }
+      },
+      "summary": "Aligned the edition with the source and official references; corrected the treatment of GPS signal timing, receiver clock bias, relativity, and the service and accuracy limits of QZSS/CLAS. Restored localized section/reference headings and corrected edition metadata where needed.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "A focused Hugo build rendered all 13 language versions and static structural checks passed. Browser visual, full-height and assistive-technology checks remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication and deployed-page checks remain pending.",
+        "The focused build emitted seven existing missing-theme-translation warnings for Portuguese (pt) strings."
+      ]
+    },
+    "post/technology-gps/index.es.md": {
+      "source": "post/technology-gps/index.md",
+      "sourceHash": "04b51a57ec3779a868258bfc7af1e37a9cd1f9bff9cfed7918d62b807e082066",
+      "translationHash": "7b82a50619c6316e2c2f1791f4e795b6e18b8cf401281c3b5f230d8acbc2adfd",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every section, conclusion, examples and technical qualifications against the Japanese source in this translation. Corrected the signal direction, receiver clock bias/pseudorange, practical four-satellite solution, relativistic clock behavior, and limits of QZSS/CLAS where needed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked GPS/PNT, medium Earth orbit, one-way signal, trilateration, pseudorange, receiver clock error, special/general relativity, QZSS/Michibiki, CLAS and L6D terminology across the edition."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the light-speed range example (0.067 s ≈ 20,000 km), 1 μs ≈ 300 m, satellite-clock rates (−7 μs/day +45 μs/day = +38 μs/day), equivalent uncorrected range drift (~11 km/day), and the three position coordinates plus receiver clock bias."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or mathematical display environment is present in this edition. The former explanatory diagram was removed; its geometric explanation is now expressed in prose and checked under meaning."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified that all 13 editions contain the same seven official reference URLs. Opened GPS.gov overview/space segment/trilateration, the GPS interface specification, NIST relativity explanation, and QZSS overview/CLAS pages; checked that their cited claims and service limitations match the text."
+        }
+      },
+      "summary": "Aligned the edition with the source and official references; corrected the treatment of GPS signal timing, receiver clock bias, relativity, and the service and accuracy limits of QZSS/CLAS. Restored localized section/reference headings and corrected edition metadata where needed.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "A focused Hugo build rendered all 13 language versions and static structural checks passed. Browser visual, full-height and assistive-technology checks remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication and deployed-page checks remain pending.",
+        "The focused build emitted seven existing missing-theme-translation warnings for Portuguese (pt) strings."
+      ]
+    },
+    "post/technology-gps/index.fr.md": {
+      "source": "post/technology-gps/index.md",
+      "sourceHash": "04b51a57ec3779a868258bfc7af1e37a9cd1f9bff9cfed7918d62b807e082066",
+      "translationHash": "6ad3f3efa6fbaba2bef736f20c22203615fb118ae7f49c4562070591c56ea60b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every section, conclusion, examples and technical qualifications against the Japanese source in this translation. Corrected the signal direction, receiver clock bias/pseudorange, practical four-satellite solution, relativistic clock behavior, and limits of QZSS/CLAS where needed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked GPS/PNT, medium Earth orbit, one-way signal, trilateration, pseudorange, receiver clock error, special/general relativity, QZSS/Michibiki, CLAS and L6D terminology across the edition."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the light-speed range example (0.067 s ≈ 20,000 km), 1 μs ≈ 300 m, satellite-clock rates (−7 μs/day +45 μs/day = +38 μs/day), equivalent uncorrected range drift (~11 km/day), and the three position coordinates plus receiver clock bias."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or mathematical display environment is present in this edition. The former explanatory diagram was removed; its geometric explanation is now expressed in prose and checked under meaning."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified that all 13 editions contain the same seven official reference URLs. Opened GPS.gov overview/space segment/trilateration, the GPS interface specification, NIST relativity explanation, and QZSS overview/CLAS pages; checked that their cited claims and service limitations match the text."
+        }
+      },
+      "summary": "Aligned the edition with the source and official references; corrected the treatment of GPS signal timing, receiver clock bias, relativity, and the service and accuracy limits of QZSS/CLAS. Restored localized section/reference headings and corrected edition metadata where needed.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "A focused Hugo build rendered all 13 language versions and static structural checks passed. Browser visual, full-height and assistive-technology checks remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication and deployed-page checks remain pending.",
+        "The focused build emitted seven existing missing-theme-translation warnings for Portuguese (pt) strings."
+      ]
+    },
+    "post/technology-gps/index.hi.md": {
+      "source": "post/technology-gps/index.md",
+      "sourceHash": "04b51a57ec3779a868258bfc7af1e37a9cd1f9bff9cfed7918d62b807e082066",
+      "translationHash": "5c1082e04865f532f6f8909ea4391cb413df74d7edf76513a44d61724856d6d6",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every section, conclusion, examples and technical qualifications against the Japanese source in this translation. Corrected the signal direction, receiver clock bias/pseudorange, practical four-satellite solution, relativistic clock behavior, and limits of QZSS/CLAS where needed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked GPS/PNT, medium Earth orbit, one-way signal, trilateration, pseudorange, receiver clock error, special/general relativity, QZSS/Michibiki, CLAS and L6D terminology across the edition."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the light-speed range example (0.067 s ≈ 20,000 km), 1 μs ≈ 300 m, satellite-clock rates (−7 μs/day +45 μs/day = +38 μs/day), equivalent uncorrected range drift (~11 km/day), and the three position coordinates plus receiver clock bias."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or mathematical display environment is present in this edition. The former explanatory diagram was removed; its geometric explanation is now expressed in prose and checked under meaning."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified that all 13 editions contain the same seven official reference URLs. Opened GPS.gov overview/space segment/trilateration, the GPS interface specification, NIST relativity explanation, and QZSS overview/CLAS pages; checked that their cited claims and service limitations match the text."
+        }
+      },
+      "summary": "Aligned the edition with the source and official references; corrected the treatment of GPS signal timing, receiver clock bias, relativity, and the service and accuracy limits of QZSS/CLAS. Restored localized section/reference headings and corrected edition metadata where needed.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "A focused Hugo build rendered all 13 language versions and static structural checks passed. Browser visual, full-height and assistive-technology checks remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication and deployed-page checks remain pending.",
+        "The focused build emitted seven existing missing-theme-translation warnings for Portuguese (pt) strings."
+      ]
+    },
+    "post/technology-gps/index.id.md": {
+      "source": "post/technology-gps/index.md",
+      "sourceHash": "04b51a57ec3779a868258bfc7af1e37a9cd1f9bff9cfed7918d62b807e082066",
+      "translationHash": "4358d9c735aab1938e4c5a26e11558cfcc4b1082dfd4726c1adb67d52fcf6077",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every section, conclusion, examples and technical qualifications against the Japanese source in this translation. Corrected the signal direction, receiver clock bias/pseudorange, practical four-satellite solution, relativistic clock behavior, and limits of QZSS/CLAS where needed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked GPS/PNT, medium Earth orbit, one-way signal, trilateration, pseudorange, receiver clock error, special/general relativity, QZSS/Michibiki, CLAS and L6D terminology across the edition."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the light-speed range example (0.067 s ≈ 20,000 km), 1 μs ≈ 300 m, satellite-clock rates (−7 μs/day +45 μs/day = +38 μs/day), equivalent uncorrected range drift (~11 km/day), and the three position coordinates plus receiver clock bias."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or mathematical display environment is present in this edition. The former explanatory diagram was removed; its geometric explanation is now expressed in prose and checked under meaning."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified that all 13 editions contain the same seven official reference URLs. Opened GPS.gov overview/space segment/trilateration, the GPS interface specification, NIST relativity explanation, and QZSS overview/CLAS pages; checked that their cited claims and service limitations match the text."
+        }
+      },
+      "summary": "Aligned the edition with the source and official references; corrected the treatment of GPS signal timing, receiver clock bias, relativity, and the service and accuracy limits of QZSS/CLAS. Restored localized section/reference headings and corrected edition metadata where needed.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "A focused Hugo build rendered all 13 language versions and static structural checks passed. Browser visual, full-height and assistive-technology checks remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication and deployed-page checks remain pending.",
+        "The focused build emitted seven existing missing-theme-translation warnings for Portuguese (pt) strings."
+      ]
+    },
+    "post/technology-gps/index.ko.md": {
+      "source": "post/technology-gps/index.md",
+      "sourceHash": "04b51a57ec3779a868258bfc7af1e37a9cd1f9bff9cfed7918d62b807e082066",
+      "translationHash": "5540b252cadc6d6b5e772bc554b883cc9298ebc2d5ff1388a9d3fbe7f0c210d9",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every section, conclusion, examples and technical qualifications against the Japanese source in this translation. Corrected the signal direction, receiver clock bias/pseudorange, practical four-satellite solution, relativistic clock behavior, and limits of QZSS/CLAS where needed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked GPS/PNT, medium Earth orbit, one-way signal, trilateration, pseudorange, receiver clock error, special/general relativity, QZSS/Michibiki, CLAS and L6D terminology across the edition."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the light-speed range example (0.067 s ≈ 20,000 km), 1 μs ≈ 300 m, satellite-clock rates (−7 μs/day +45 μs/day = +38 μs/day), equivalent uncorrected range drift (~11 km/day), and the three position coordinates plus receiver clock bias."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or mathematical display environment is present in this edition. The former explanatory diagram was removed; its geometric explanation is now expressed in prose and checked under meaning."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified that all 13 editions contain the same seven official reference URLs. Opened GPS.gov overview/space segment/trilateration, the GPS interface specification, NIST relativity explanation, and QZSS overview/CLAS pages; checked that their cited claims and service limitations match the text."
+        }
+      },
+      "summary": "Aligned the edition with the source and official references; corrected the treatment of GPS signal timing, receiver clock bias, relativity, and the service and accuracy limits of QZSS/CLAS. Restored localized section/reference headings and corrected edition metadata where needed.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "A focused Hugo build rendered all 13 language versions and static structural checks passed. Browser visual, full-height and assistive-technology checks remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication and deployed-page checks remain pending.",
+        "The focused build emitted seven existing missing-theme-translation warnings for Portuguese (pt) strings."
+      ]
+    },
+    "post/technology-gps/index.pt.md": {
+      "source": "post/technology-gps/index.md",
+      "sourceHash": "04b51a57ec3779a868258bfc7af1e37a9cd1f9bff9cfed7918d62b807e082066",
+      "translationHash": "7a4522eb008781da17021a09a3b14b521b42535af62da2d1f05f2d0bc624e32d",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every section, conclusion, examples and technical qualifications against the Japanese source in this translation. Corrected the signal direction, receiver clock bias/pseudorange, practical four-satellite solution, relativistic clock behavior, and limits of QZSS/CLAS where needed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked GPS/PNT, medium Earth orbit, one-way signal, trilateration, pseudorange, receiver clock error, special/general relativity, QZSS/Michibiki, CLAS and L6D terminology across the edition."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the light-speed range example (0.067 s ≈ 20,000 km), 1 μs ≈ 300 m, satellite-clock rates (−7 μs/day +45 μs/day = +38 μs/day), equivalent uncorrected range drift (~11 km/day), and the three position coordinates plus receiver clock bias."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or mathematical display environment is present in this edition. The former explanatory diagram was removed; its geometric explanation is now expressed in prose and checked under meaning."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified that all 13 editions contain the same seven official reference URLs. Opened GPS.gov overview/space segment/trilateration, the GPS interface specification, NIST relativity explanation, and QZSS overview/CLAS pages; checked that their cited claims and service limitations match the text."
+        }
+      },
+      "summary": "Aligned the edition with the source and official references; corrected the treatment of GPS signal timing, receiver clock bias, relativity, and the service and accuracy limits of QZSS/CLAS. Restored localized section/reference headings and corrected edition metadata where needed.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "A focused Hugo build rendered all 13 language versions and static structural checks passed. Browser visual, full-height and assistive-technology checks remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication and deployed-page checks remain pending.",
+        "The focused build emitted seven existing missing-theme-translation warnings for Portuguese (pt) strings."
+      ]
+    },
+    "post/technology-gps/index.ru.md": {
+      "source": "post/technology-gps/index.md",
+      "sourceHash": "04b51a57ec3779a868258bfc7af1e37a9cd1f9bff9cfed7918d62b807e082066",
+      "translationHash": "32b576e12a36193735953a364b2500c8eeefece397bf84f72f465fbebd170a5f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every section, conclusion, examples and technical qualifications against the Japanese source in this translation. Corrected the signal direction, receiver clock bias/pseudorange, practical four-satellite solution, relativistic clock behavior, and limits of QZSS/CLAS where needed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked GPS/PNT, medium Earth orbit, one-way signal, trilateration, pseudorange, receiver clock error, special/general relativity, QZSS/Michibiki, CLAS and L6D terminology across the edition."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the light-speed range example (0.067 s ≈ 20,000 km), 1 μs ≈ 300 m, satellite-clock rates (−7 μs/day +45 μs/day = +38 μs/day), equivalent uncorrected range drift (~11 km/day), and the three position coordinates plus receiver clock bias."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or mathematical display environment is present in this edition. The former explanatory diagram was removed; its geometric explanation is now expressed in prose and checked under meaning."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified that all 13 editions contain the same seven official reference URLs. Opened GPS.gov overview/space segment/trilateration, the GPS interface specification, NIST relativity explanation, and QZSS overview/CLAS pages; checked that their cited claims and service limitations match the text."
+        }
+      },
+      "summary": "Aligned the edition with the source and official references; corrected the treatment of GPS signal timing, receiver clock bias, relativity, and the service and accuracy limits of QZSS/CLAS. Restored localized section/reference headings and corrected edition metadata where needed.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "A focused Hugo build rendered all 13 language versions and static structural checks passed. Browser visual, full-height and assistive-technology checks remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication and deployed-page checks remain pending.",
+        "The focused build emitted seven existing missing-theme-translation warnings for Portuguese (pt) strings."
+      ]
+    },
+    "post/technology-gps/index.zh-cn.md": {
+      "source": "post/technology-gps/index.md",
+      "sourceHash": "04b51a57ec3779a868258bfc7af1e37a9cd1f9bff9cfed7918d62b807e082066",
+      "translationHash": "73cf558cc8fe91762133eba3ac23c0e679ea410b0105306da7f315c72f30f62e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every section, conclusion, examples and technical qualifications against the Japanese source in this translation. Corrected the signal direction, receiver clock bias/pseudorange, practical four-satellite solution, relativistic clock behavior, and limits of QZSS/CLAS where needed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked GPS/PNT, medium Earth orbit, one-way signal, trilateration, pseudorange, receiver clock error, special/general relativity, QZSS/Michibiki, CLAS and L6D terminology across the edition."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the light-speed range example (0.067 s ≈ 20,000 km), 1 μs ≈ 300 m, satellite-clock rates (−7 μs/day +45 μs/day = +38 μs/day), equivalent uncorrected range drift (~11 km/day), and the three position coordinates plus receiver clock bias."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or mathematical display environment is present in this edition. The former explanatory diagram was removed; its geometric explanation is now expressed in prose and checked under meaning."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified that all 13 editions contain the same seven official reference URLs. Opened GPS.gov overview/space segment/trilateration, the GPS interface specification, NIST relativity explanation, and QZSS overview/CLAS pages; checked that their cited claims and service limitations match the text."
+        }
+      },
+      "summary": "Aligned the edition with the source and official references; corrected the treatment of GPS signal timing, receiver clock bias, relativity, and the service and accuracy limits of QZSS/CLAS. Restored localized section/reference headings and corrected edition metadata where needed.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "A focused Hugo build rendered all 13 language versions and static structural checks passed. Browser visual, full-height and assistive-technology checks remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication and deployed-page checks remain pending.",
+        "The focused build emitted seven existing missing-theme-translation warnings for Portuguese (pt) strings."
+      ]
+    },
+    "post/technology-gps/index.zh-tw.md": {
+      "source": "post/technology-gps/index.md",
+      "sourceHash": "04b51a57ec3779a868258bfc7af1e37a9cd1f9bff9cfed7918d62b807e082066",
+      "translationHash": "25b6acb776aea6e052c239e9ad168eb8c528b92e835a9a8b6f65f72739ba5209",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared every section, conclusion, examples and technical qualifications against the Japanese source in this translation. Corrected the signal direction, receiver clock bias/pseudorange, practical four-satellite solution, relativistic clock behavior, and limits of QZSS/CLAS where needed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked GPS/PNT, medium Earth orbit, one-way signal, trilateration, pseudorange, receiver clock error, special/general relativity, QZSS/Michibiki, CLAS and L6D terminology across the edition."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the light-speed range example (0.067 s ≈ 20,000 km), 1 μs ≈ 300 m, satellite-clock rates (−7 μs/day +45 μs/day = +38 μs/day), equivalent uncorrected range drift (~11 km/day), and the three position coordinates plus receiver clock bias."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code or mathematical display environment is present in this edition. The former explanatory diagram was removed; its geometric explanation is now expressed in prose and checked under meaning."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified that all 13 editions contain the same seven official reference URLs. Opened GPS.gov overview/space segment/trilateration, the GPS interface specification, NIST relativity explanation, and QZSS overview/CLAS pages; checked that their cited claims and service limitations match the text."
+        }
+      },
+      "summary": "Aligned the edition with the source and official references; corrected the treatment of GPS signal timing, receiver clock bias, relativity, and the service and accuracy limits of QZSS/CLAS. Restored localized section/reference headings and corrected edition metadata where needed.",
+      "limitations": [
+        "AI review; no native-language editor has signed off.",
+        "A focused Hugo build rendered all 13 language versions and static structural checks passed. Browser visual, full-height and assistive-technology checks remain pending.",
+        "Changes are integrated in the shared workspace but unpublished; full-site build, publication and deployed-page checks remain pending.",
+        "The focused build emitted seven existing missing-theme-translation warnings for Portuguese (pt) strings."
+      ]
+    }
+  }
+}

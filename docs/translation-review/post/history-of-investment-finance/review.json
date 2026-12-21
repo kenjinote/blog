@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/history-of-investment-finance/index.ar.md": {
+      "source": "post/history-of-investment-finance/index.md",
+      "sourceHash": "8936bc117123911f3a849c7df9c3bb48b5408eeac6f073433ef4d3eedba0339f",
+      "translationHash": "6234fec625b3bf0b52d36844691e01b354daafd5c3da625fa8164d0f0ea1dbc6",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で古代の貸借、VOC、三つの投機、産業化、金融理論、電子取引、DeFiの説明を照合。単一の発明や大量破産という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "譲渡可能な持分、国債転換、分散・共分散、オプション、流動性、ガバナンスの対応を照合。植民地支配との関係も明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式ブロックはない。期待収益と分散・共分散の関係、オプション評価の仮定を照合。二資産の分散を共分散0・正・負の例でテスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。共同出資と複数事業への資金配分の概念図を全版で照合し、13版のMermaidをEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "博物館、会計史資料、大学、中央銀行、ノーベル賞、BISの参照11件をHTTP 200で確認。"
+        }
+      },
+      "summary": "投資概念の発明者という説明、チューリップ投機の大量破産、金融理論による利益保証、急落の単一原因という誤解を修正。歴史的文脈とモデルの仮定を全版で統一。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および金融史・金融工学の専門家による独立校閲は未実施。",
+        "歴史的事例とモデルの概説を照合。個別の投資判断や将来の収益を評価するものではない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/history-of-investment-finance/index.de.md": {
+      "source": "post/history-of-investment-finance/index.md",
+      "sourceHash": "8936bc117123911f3a849c7df9c3bb48b5408eeac6f073433ef4d3eedba0339f",
+      "translationHash": "82acbfe7b66af7e5b169f529e4f4953a12e7e2fa6f360379712efff53f739748",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で古代の貸借、VOC、三つの投機、産業化、金融理論、電子取引、DeFiの説明を照合。単一の発明や大量破産という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "譲渡可能な持分、国債転換、分散・共分散、オプション、流動性、ガバナンスの対応を照合。植民地支配との関係も明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式ブロックはない。期待収益と分散・共分散の関係、オプション評価の仮定を照合。二資産の分散を共分散0・正・負の例でテスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。共同出資と複数事業への資金配分の概念図を全版で照合し、13版のMermaidをEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "博物館、会計史資料、大学、中央銀行、ノーベル賞、BISの参照11件をHTTP 200で確認。"
+        }
+      },
+      "summary": "投資概念の発明者という説明、チューリップ投機の大量破産、金融理論による利益保証、急落の単一原因という誤解を修正。歴史的文脈とモデルの仮定を全版で統一。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および金融史・金融工学の専門家による独立校閲は未実施。",
+        "歴史的事例とモデルの概説を照合。個別の投資判断や将来の収益を評価するものではない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/history-of-investment-finance/index.en.md": {
+      "source": "post/history-of-investment-finance/index.md",
+      "sourceHash": "8936bc117123911f3a849c7df9c3bb48b5408eeac6f073433ef4d3eedba0339f",
+      "translationHash": "19a2628b62ff94a2dd1e722d3deb0d79b161700d28d86b010493314daf4af1b8",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で古代の貸借、VOC、三つの投機、産業化、金融理論、電子取引、DeFiの説明を照合。単一の発明や大量破産という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "譲渡可能な持分、国債転換、分散・共分散、オプション、流動性、ガバナンスの対応を照合。植民地支配との関係も明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式ブロックはない。期待収益と分散・共分散の関係、オプション評価の仮定を照合。二資産の分散を共分散0・正・負の例でテスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。共同出資と複数事業への資金配分の概念図を全版で照合し、13版のMermaidをEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "博物館、会計史資料、大学、中央銀行、ノーベル賞、BISの参照11件をHTTP 200で確認。"
+        }
+      },
+      "summary": "投資概念の発明者という説明、チューリップ投機の大量破産、金融理論による利益保証、急落の単一原因という誤解を修正。歴史的文脈とモデルの仮定を全版で統一。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および金融史・金融工学の専門家による独立校閲は未実施。",
+        "歴史的事例とモデルの概説を照合。個別の投資判断や将来の収益を評価するものではない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/history-of-investment-finance/index.es.md": {
+      "source": "post/history-of-investment-finance/index.md",
+      "sourceHash": "8936bc117123911f3a849c7df9c3bb48b5408eeac6f073433ef4d3eedba0339f",
+      "translationHash": "ac894bf3ec3f52a528e9d23835798756ec75a99f0cd29ef0e36651ed1793193c",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で古代の貸借、VOC、三つの投機、産業化、金融理論、電子取引、DeFiの説明を照合。単一の発明や大量破産という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "譲渡可能な持分、国債転換、分散・共分散、オプション、流動性、ガバナンスの対応を照合。植民地支配との関係も明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式ブロックはない。期待収益と分散・共分散の関係、オプション評価の仮定を照合。二資産の分散を共分散0・正・負の例でテスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。共同出資と複数事業への資金配分の概念図を全版で照合し、13版のMermaidをEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "博物館、会計史資料、大学、中央銀行、ノーベル賞、BISの参照11件をHTTP 200で確認。"
+        }
+      },
+      "summary": "投資概念の発明者という説明、チューリップ投機の大量破産、金融理論による利益保証、急落の単一原因という誤解を修正。歴史的文脈とモデルの仮定を全版で統一。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および金融史・金融工学の専門家による独立校閲は未実施。",
+        "歴史的事例とモデルの概説を照合。個別の投資判断や将来の収益を評価するものではない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/history-of-investment-finance/index.fr.md": {
+      "source": "post/history-of-investment-finance/index.md",
+      "sourceHash": "8936bc117123911f3a849c7df9c3bb48b5408eeac6f073433ef4d3eedba0339f",
+      "translationHash": "1491eacb5ebfaf183d79398d43e723713cb688a297396c668febf599f463335b",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で古代の貸借、VOC、三つの投機、産業化、金融理論、電子取引、DeFiの説明を照合。単一の発明や大量破産という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "譲渡可能な持分、国債転換、分散・共分散、オプション、流動性、ガバナンスの対応を照合。植民地支配との関係も明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式ブロックはない。期待収益と分散・共分散の関係、オプション評価の仮定を照合。二資産の分散を共分散0・正・負の例でテスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。共同出資と複数事業への資金配分の概念図を全版で照合し、13版のMermaidをEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "博物館、会計史資料、大学、中央銀行、ノーベル賞、BISの参照11件をHTTP 200で確認。"
+        }
+      },
+      "summary": "投資概念の発明者という説明、チューリップ投機の大量破産、金融理論による利益保証、急落の単一原因という誤解を修正。歴史的文脈とモデルの仮定を全版で統一。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および金融史・金融工学の専門家による独立校閲は未実施。",
+        "歴史的事例とモデルの概説を照合。個別の投資判断や将来の収益を評価するものではない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/history-of-investment-finance/index.hi.md": {
+      "source": "post/history-of-investment-finance/index.md",
+      "sourceHash": "8936bc117123911f3a849c7df9c3bb48b5408eeac6f073433ef4d3eedba0339f",
+      "translationHash": "969fbe61ef03799be133146bb677b6ac3c45fe51f0759412f22b9cef05379d28",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で古代の貸借、VOC、三つの投機、産業化、金融理論、電子取引、DeFiの説明を照合。単一の発明や大量破産という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "譲渡可能な持分、国債転換、分散・共分散、オプション、流動性、ガバナンスの対応を照合。植民地支配との関係も明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式ブロックはない。期待収益と分散・共分散の関係、オプション評価の仮定を照合。二資産の分散を共分散0・正・負の例でテスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。共同出資と複数事業への資金配分の概念図を全版で照合し、13版のMermaidをEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "博物館、会計史資料、大学、中央銀行、ノーベル賞、BISの参照11件をHTTP 200で確認。"
+        }
+      },
+      "summary": "投資概念の発明者という説明、チューリップ投機の大量破産、金融理論による利益保証、急落の単一原因という誤解を修正。歴史的文脈とモデルの仮定を全版で統一。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および金融史・金融工学の専門家による独立校閲は未実施。",
+        "歴史的事例とモデルの概説を照合。個別の投資判断や将来の収益を評価するものではない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/history-of-investment-finance/index.id.md": {
+      "source": "post/history-of-investment-finance/index.md",
+      "sourceHash": "8936bc117123911f3a849c7df9c3bb48b5408eeac6f073433ef4d3eedba0339f",
+      "translationHash": "f4cad2a1fa29e9840e1c18328e227101aa63b4dba082ab097a720a6e9721a00d",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で古代の貸借、VOC、三つの投機、産業化、金融理論、電子取引、DeFiの説明を照合。単一の発明や大量破産という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "譲渡可能な持分、国債転換、分散・共分散、オプション、流動性、ガバナンスの対応を照合。植民地支配との関係も明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式ブロックはない。期待収益と分散・共分散の関係、オプション評価の仮定を照合。二資産の分散を共分散0・正・負の例でテスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。共同出資と複数事業への資金配分の概念図を全版で照合し、13版のMermaidをEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "博物館、会計史資料、大学、中央銀行、ノーベル賞、BISの参照11件をHTTP 200で確認。"
+        }
+      },
+      "summary": "投資概念の発明者という説明、チューリップ投機の大量破産、金融理論による利益保証、急落の単一原因という誤解を修正。歴史的文脈とモデルの仮定を全版で統一。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および金融史・金融工学の専門家による独立校閲は未実施。",
+        "歴史的事例とモデルの概説を照合。個別の投資判断や将来の収益を評価するものではない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/history-of-investment-finance/index.ko.md": {
+      "source": "post/history-of-investment-finance/index.md",
+      "sourceHash": "8936bc117123911f3a849c7df9c3bb48b5408eeac6f073433ef4d3eedba0339f",
+      "translationHash": "4ebcf8faa9c1bf875e24e20f9bfb77c4f9fd19b1067ef2789d6092bab87f0303",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で古代の貸借、VOC、三つの投機、産業化、金融理論、電子取引、DeFiの説明を照合。単一の発明や大量破産という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "譲渡可能な持分、国債転換、分散・共分散、オプション、流動性、ガバナンスの対応を照合。植民地支配との関係も明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式ブロックはない。期待収益と分散・共分散の関係、オプション評価の仮定を照合。二資産の分散を共分散0・正・負の例でテスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。共同出資と複数事業への資金配分の概念図を全版で照合し、13版のMermaidをEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "博物館、会計史資料、大学、中央銀行、ノーベル賞、BISの参照11件をHTTP 200で確認。"
+        }
+      },
+      "summary": "投資概念の発明者という説明、チューリップ投機の大量破産、金融理論による利益保証、急落の単一原因という誤解を修正。歴史的文脈とモデルの仮定を全版で統一。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および金融史・金融工学の専門家による独立校閲は未実施。",
+        "歴史的事例とモデルの概説を照合。個別の投資判断や将来の収益を評価するものではない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/history-of-investment-finance/index.pt.md": {
+      "source": "post/history-of-investment-finance/index.md",
+      "sourceHash": "8936bc117123911f3a849c7df9c3bb48b5408eeac6f073433ef4d3eedba0339f",
+      "translationHash": "7446e9da7af55ff4b7b1e38ccc5c65443f654592c73b6bdd081601272df7cd2e",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で古代の貸借、VOC、三つの投機、産業化、金融理論、電子取引、DeFiの説明を照合。単一の発明や大量破産という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "譲渡可能な持分、国債転換、分散・共分散、オプション、流動性、ガバナンスの対応を照合。植民地支配との関係も明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式ブロックはない。期待収益と分散・共分散の関係、オプション評価の仮定を照合。二資産の分散を共分散0・正・負の例でテスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。共同出資と複数事業への資金配分の概念図を全版で照合し、13版のMermaidをEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "博物館、会計史資料、大学、中央銀行、ノーベル賞、BISの参照11件をHTTP 200で確認。"
+        }
+      },
+      "summary": "投資概念の発明者という説明、チューリップ投機の大量破産、金融理論による利益保証、急落の単一原因という誤解を修正。歴史的文脈とモデルの仮定を全版で統一。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および金融史・金融工学の専門家による独立校閲は未実施。",
+        "歴史的事例とモデルの概説を照合。個別の投資判断や将来の収益を評価するものではない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/history-of-investment-finance/index.ru.md": {
+      "source": "post/history-of-investment-finance/index.md",
+      "sourceHash": "8936bc117123911f3a849c7df9c3bb48b5408eeac6f073433ef4d3eedba0339f",
+      "translationHash": "df537a803f43faf2b1827ab4478f133d81ac7042e174076921c94f29d5d909af",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で古代の貸借、VOC、三つの投機、産業化、金融理論、電子取引、DeFiの説明を照合。単一の発明や大量破産という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "譲渡可能な持分、国債転換、分散・共分散、オプション、流動性、ガバナンスの対応を照合。植民地支配との関係も明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式ブロックはない。期待収益と分散・共分散の関係、オプション評価の仮定を照合。二資産の分散を共分散0・正・負の例でテスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。共同出資と複数事業への資金配分の概念図を全版で照合し、13版のMermaidをEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "博物館、会計史資料、大学、中央銀行、ノーベル賞、BISの参照11件をHTTP 200で確認。"
+        }
+      },
+      "summary": "投資概念の発明者という説明、チューリップ投機の大量破産、金融理論による利益保証、急落の単一原因という誤解を修正。歴史的文脈とモデルの仮定を全版で統一。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および金融史・金融工学の専門家による独立校閲は未実施。",
+        "歴史的事例とモデルの概説を照合。個別の投資判断や将来の収益を評価するものではない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/history-of-investment-finance/index.zh-cn.md": {
+      "source": "post/history-of-investment-finance/index.md",
+      "sourceHash": "8936bc117123911f3a849c7df9c3bb48b5408eeac6f073433ef4d3eedba0339f",
+      "translationHash": "2c7ff0c9842194f9c7cd46c8dbef7f8de46bb60ac9830cb67d834b2d694ca1c1",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で古代の貸借、VOC、三つの投機、産業化、金融理論、電子取引、DeFiの説明を照合。単一の発明や大量破産という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "譲渡可能な持分、国債転換、分散・共分散、オプション、流動性、ガバナンスの対応を照合。植民地支配との関係も明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式ブロックはない。期待収益と分散・共分散の関係、オプション評価の仮定を照合。二資産の分散を共分散0・正・負の例でテスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。共同出資と複数事業への資金配分の概念図を全版で照合し、13版のMermaidをEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "博物館、会計史資料、大学、中央銀行、ノーベル賞、BISの参照11件をHTTP 200で確認。"
+        }
+      },
+      "summary": "投資概念の発明者という説明、チューリップ投機の大量破産、金融理論による利益保証、急落の単一原因という誤解を修正。歴史的文脈とモデルの仮定を全版で統一。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および金融史・金融工学の専門家による独立校閲は未実施。",
+        "歴史的事例とモデルの概説を照合。個別の投資判断や将来の収益を評価するものではない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    },
+    "post/history-of-investment-finance/index.zh-tw.md": {
+      "source": "post/history-of-investment-finance/index.md",
+      "sourceHash": "8936bc117123911f3a849c7df9c3bb48b5408eeac6f073433ef4d3eedba0339f",
+      "translationHash": "e3a8a0a21905a88d68ae886339739601919cc1196b6c032c9b560a967154f1b6",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で古代の貸借、VOC、三つの投機、産業化、金融理論、電子取引、DeFiの説明を照合。単一の発明や大量破産という断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "譲渡可能な持分、国債転換、分散・共分散、オプション、流動性、ガバナンスの対応を照合。植民地支配との関係も明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数式ブロックはない。期待収益と分散・共分散の関係、オプション評価の仮定を照合。二資産の分散を共分散0・正・負の例でテスト。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。共同出資と複数事業への資金配分の概念図を全版で照合し、13版のMermaidをEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "博物館、会計史資料、大学、中央銀行、ノーベル賞、BISの参照11件をHTTP 200で確認。"
+        }
+      },
+      "summary": "投資概念の発明者という説明、チューリップ投機の大量破産、金融理論による利益保証、急落の単一原因という誤解を修正。歴史的文脈とモデルの仮定を全版で統一。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者および金融史・金融工学の専門家による独立校閲は未実施。",
+        "歴史的事例とモデルの概説を照合。個別の投資判断や将来の収益を評価するものではない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。Mermaidはリポジトリ内のバンドルを使用。"
+      ]
+    }
+  }
+}

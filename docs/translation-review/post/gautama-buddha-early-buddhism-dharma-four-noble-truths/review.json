@@ -1,0 +1,539 @@
+{
+  "version": 1,
+  "article": "post/gautama-buddha-early-buddhism-dharma-four-noble-truths",
+  "reviewedAt": "2026-12-19",
+  "reviewer": "Codex (AI)",
+  "sourceHash": "c9aff9ad6312ffa767e2cbb020f5b019df0473dda854a2dd693209bb0cd396cb",
+  "scope": "Partial AI review of the MBSR and neuroscience subsection (Section 7.2) only, across the Japanese source and 12 existing translations.",
+  "translations": [
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.ar.md",
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.de.md",
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.en.md",
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.es.md",
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.fr.md",
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.hi.md",
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.id.md",
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.ko.md",
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.pt.md",
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.ru.md",
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.zh-cn.md",
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.zh-tw.md"
+  ],
+  "reviews": {
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.ar.md": {
+      "source": "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.md",
+      "sourceHash": "c9aff9ad6312ffa767e2cbb020f5b019df0473dda854a2dd693209bb0cd396cb",
+      "translationHash": "7cbd95560782f32830a17f49c26b859b914ad087399ad011ba834ba1f32e11db",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the three explanatory blocks in Section 7.2 against the Japanese source; the rest of the article is unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked MBSR, sati, DMN, intrinsic neural activity, connectivity, and the limits of the cited neuroimaging findings in this section."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas occur in the reviewed section."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No program code occurs in the reviewed section; its explanatory diagram was reviewed as prose."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked UMass program history, Raichle and Snyder, the mindfulness-training meta-analysis, and the Hölzel study; all four rendered as links."
+        }
+      },
+      "summary": "Corrected Section 7.2's conflation of whole-brain intrinsic energy use with DMN energy use, removed unsupported claims of uniform DMN suppression and proven circuit rewiring, and distinguished modern MBSR from ancient Buddhist practice.",
+      "limitations": [
+        "Only Section 7.2's MBSR overview, research diagram, and concluding paragraph were reviewed; all other sections, diagrams, citations, and claims remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the deployed site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated article build; 12 translation routes rendered and each contained all four cited sources as links."
+      }
+    },
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.de.md": {
+      "source": "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.md",
+      "sourceHash": "c9aff9ad6312ffa767e2cbb020f5b019df0473dda854a2dd693209bb0cd396cb",
+      "translationHash": "d4fc041406b0fe97e021a40bdcd8a903332be213fd68d9be447be165bea95ed5",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the three explanatory blocks in Section 7.2 against the Japanese source; the rest of the article is unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked MBSR, sati, DMN, intrinsic neural activity, connectivity, and the limits of the cited neuroimaging findings in this section."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas occur in the reviewed section."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No program code occurs in the reviewed section; its explanatory diagram was reviewed as prose."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked UMass program history, Raichle and Snyder, the mindfulness-training meta-analysis, and the Hölzel study; all four rendered as links."
+        }
+      },
+      "summary": "Corrected Section 7.2's conflation of whole-brain intrinsic energy use with DMN energy use, removed unsupported claims of uniform DMN suppression and proven circuit rewiring, and distinguished modern MBSR from ancient Buddhist practice.",
+      "limitations": [
+        "Only Section 7.2's MBSR overview, research diagram, and concluding paragraph were reviewed; all other sections, diagrams, citations, and claims remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the deployed site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated article build; 12 translation routes rendered and each contained all four cited sources as links."
+      }
+    },
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.en.md": {
+      "source": "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.md",
+      "sourceHash": "c9aff9ad6312ffa767e2cbb020f5b019df0473dda854a2dd693209bb0cd396cb",
+      "translationHash": "89934fb87c29014b9b40a241814697cd9e1d3f46862d099923d65cee3bfbc5ad",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the three explanatory blocks in Section 7.2 against the Japanese source; the rest of the article is unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked MBSR, sati, DMN, intrinsic neural activity, connectivity, and the limits of the cited neuroimaging findings in this section."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas occur in the reviewed section."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No program code occurs in the reviewed section; its explanatory diagram was reviewed as prose."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked UMass program history, Raichle and Snyder, the mindfulness-training meta-analysis, and the Hölzel study; all four rendered as links."
+        }
+      },
+      "summary": "Corrected Section 7.2's conflation of whole-brain intrinsic energy use with DMN energy use, removed unsupported claims of uniform DMN suppression and proven circuit rewiring, and distinguished modern MBSR from ancient Buddhist practice.",
+      "limitations": [
+        "Only Section 7.2's MBSR overview, research diagram, and concluding paragraph were reviewed; all other sections, diagrams, citations, and claims remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the deployed site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated article build; 12 translation routes rendered and each contained all four cited sources as links."
+      }
+    },
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.es.md": {
+      "source": "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.md",
+      "sourceHash": "c9aff9ad6312ffa767e2cbb020f5b019df0473dda854a2dd693209bb0cd396cb",
+      "translationHash": "99c2cc4088811ca129c1c9ef87dffb48ae15442505816f2bcdbda923e13190d1",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the three explanatory blocks in Section 7.2 against the Japanese source; the rest of the article is unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked MBSR, sati, DMN, intrinsic neural activity, connectivity, and the limits of the cited neuroimaging findings in this section."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas occur in the reviewed section."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No program code occurs in the reviewed section; its explanatory diagram was reviewed as prose."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked UMass program history, Raichle and Snyder, the mindfulness-training meta-analysis, and the Hölzel study; all four rendered as links."
+        }
+      },
+      "summary": "Corrected Section 7.2's conflation of whole-brain intrinsic energy use with DMN energy use, removed unsupported claims of uniform DMN suppression and proven circuit rewiring, and distinguished modern MBSR from ancient Buddhist practice.",
+      "limitations": [
+        "Only Section 7.2's MBSR overview, research diagram, and concluding paragraph were reviewed; all other sections, diagrams, citations, and claims remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the deployed site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated article build; 12 translation routes rendered and each contained all four cited sources as links."
+      }
+    },
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.fr.md": {
+      "source": "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.md",
+      "sourceHash": "c9aff9ad6312ffa767e2cbb020f5b019df0473dda854a2dd693209bb0cd396cb",
+      "translationHash": "f4f1925035a6e04b566303068610d6ed7db61b0ac09b6bb4a49af3604071a81b",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the three explanatory blocks in Section 7.2 against the Japanese source; the rest of the article is unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked MBSR, sati, DMN, intrinsic neural activity, connectivity, and the limits of the cited neuroimaging findings in this section."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas occur in the reviewed section."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No program code occurs in the reviewed section; its explanatory diagram was reviewed as prose."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked UMass program history, Raichle and Snyder, the mindfulness-training meta-analysis, and the Hölzel study; all four rendered as links."
+        }
+      },
+      "summary": "Corrected Section 7.2's conflation of whole-brain intrinsic energy use with DMN energy use, removed unsupported claims of uniform DMN suppression and proven circuit rewiring, and distinguished modern MBSR from ancient Buddhist practice.",
+      "limitations": [
+        "Only Section 7.2's MBSR overview, research diagram, and concluding paragraph were reviewed; all other sections, diagrams, citations, and claims remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the deployed site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated article build; 12 translation routes rendered and each contained all four cited sources as links."
+      }
+    },
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.hi.md": {
+      "source": "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.md",
+      "sourceHash": "c9aff9ad6312ffa767e2cbb020f5b019df0473dda854a2dd693209bb0cd396cb",
+      "translationHash": "371b8805501c8ac253114eb13bb260baab72afc994042fcd5fee057c16c80279",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the three explanatory blocks in Section 7.2 against the Japanese source; the rest of the article is unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked MBSR, sati, DMN, intrinsic neural activity, connectivity, and the limits of the cited neuroimaging findings in this section."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas occur in the reviewed section."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No program code occurs in the reviewed section; its explanatory diagram was reviewed as prose."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked UMass program history, Raichle and Snyder, the mindfulness-training meta-analysis, and the Hölzel study; all four rendered as links."
+        }
+      },
+      "summary": "Corrected Section 7.2's conflation of whole-brain intrinsic energy use with DMN energy use, removed unsupported claims of uniform DMN suppression and proven circuit rewiring, and distinguished modern MBSR from ancient Buddhist practice.",
+      "limitations": [
+        "Only Section 7.2's MBSR overview, research diagram, and concluding paragraph were reviewed; all other sections, diagrams, citations, and claims remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the deployed site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated article build; 12 translation routes rendered and each contained all four cited sources as links."
+      }
+    },
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.id.md": {
+      "source": "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.md",
+      "sourceHash": "c9aff9ad6312ffa767e2cbb020f5b019df0473dda854a2dd693209bb0cd396cb",
+      "translationHash": "b90e87e7e7f4b0393d563791c505349b6e84ce1d21d0d2f9023a9bc114da21b3",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the three explanatory blocks in Section 7.2 against the Japanese source; the rest of the article is unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked MBSR, sati, DMN, intrinsic neural activity, connectivity, and the limits of the cited neuroimaging findings in this section."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas occur in the reviewed section."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No program code occurs in the reviewed section; its explanatory diagram was reviewed as prose."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked UMass program history, Raichle and Snyder, the mindfulness-training meta-analysis, and the Hölzel study; all four rendered as links."
+        }
+      },
+      "summary": "Corrected Section 7.2's conflation of whole-brain intrinsic energy use with DMN energy use, removed unsupported claims of uniform DMN suppression and proven circuit rewiring, and distinguished modern MBSR from ancient Buddhist practice.",
+      "limitations": [
+        "Only Section 7.2's MBSR overview, research diagram, and concluding paragraph were reviewed; all other sections, diagrams, citations, and claims remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the deployed site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated article build; 12 translation routes rendered and each contained all four cited sources as links."
+      }
+    },
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.ko.md": {
+      "source": "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.md",
+      "sourceHash": "c9aff9ad6312ffa767e2cbb020f5b019df0473dda854a2dd693209bb0cd396cb",
+      "translationHash": "d8ed26e5112774e2cc2671e9c37cea9f53191da14da8ab934ae1af794bf444c8",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the three explanatory blocks in Section 7.2 against the Japanese source; the rest of the article is unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked MBSR, sati, DMN, intrinsic neural activity, connectivity, and the limits of the cited neuroimaging findings in this section."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas occur in the reviewed section."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No program code occurs in the reviewed section; its explanatory diagram was reviewed as prose."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked UMass program history, Raichle and Snyder, the mindfulness-training meta-analysis, and the Hölzel study; all four rendered as links."
+        }
+      },
+      "summary": "Corrected Section 7.2's conflation of whole-brain intrinsic energy use with DMN energy use, removed unsupported claims of uniform DMN suppression and proven circuit rewiring, and distinguished modern MBSR from ancient Buddhist practice.",
+      "limitations": [
+        "Only Section 7.2's MBSR overview, research diagram, and concluding paragraph were reviewed; all other sections, diagrams, citations, and claims remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the deployed site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated article build; 12 translation routes rendered and each contained all four cited sources as links."
+      }
+    },
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.pt.md": {
+      "source": "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.md",
+      "sourceHash": "c9aff9ad6312ffa767e2cbb020f5b019df0473dda854a2dd693209bb0cd396cb",
+      "translationHash": "ec572047aafeafbd6ee8e34e573badf05520c5a07544670803d17683054ee384",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the three explanatory blocks in Section 7.2 against the Japanese source; the rest of the article is unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked MBSR, sati, DMN, intrinsic neural activity, connectivity, and the limits of the cited neuroimaging findings in this section."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas occur in the reviewed section."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No program code occurs in the reviewed section; its explanatory diagram was reviewed as prose."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked UMass program history, Raichle and Snyder, the mindfulness-training meta-analysis, and the Hölzel study; all four rendered as links."
+        }
+      },
+      "summary": "Corrected Section 7.2's conflation of whole-brain intrinsic energy use with DMN energy use, removed unsupported claims of uniform DMN suppression and proven circuit rewiring, and distinguished modern MBSR from ancient Buddhist practice.",
+      "limitations": [
+        "Only Section 7.2's MBSR overview, research diagram, and concluding paragraph were reviewed; all other sections, diagrams, citations, and claims remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the deployed site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated article build; 12 translation routes rendered and each contained all four cited sources as links."
+      }
+    },
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.ru.md": {
+      "source": "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.md",
+      "sourceHash": "c9aff9ad6312ffa767e2cbb020f5b019df0473dda854a2dd693209bb0cd396cb",
+      "translationHash": "0906166d40e1e85af7df382a52451bea1744a7730c2a03fbe2d47a9046f170de",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the three explanatory blocks in Section 7.2 against the Japanese source; the rest of the article is unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked MBSR, sati, DMN, intrinsic neural activity, connectivity, and the limits of the cited neuroimaging findings in this section."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas occur in the reviewed section."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No program code occurs in the reviewed section; its explanatory diagram was reviewed as prose."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked UMass program history, Raichle and Snyder, the mindfulness-training meta-analysis, and the Hölzel study; all four rendered as links."
+        }
+      },
+      "summary": "Corrected Section 7.2's conflation of whole-brain intrinsic energy use with DMN energy use, removed unsupported claims of uniform DMN suppression and proven circuit rewiring, and distinguished modern MBSR from ancient Buddhist practice.",
+      "limitations": [
+        "Only Section 7.2's MBSR overview, research diagram, and concluding paragraph were reviewed; all other sections, diagrams, citations, and claims remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the deployed site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated article build; 12 translation routes rendered and each contained all four cited sources as links."
+      }
+    },
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.zh-cn.md": {
+      "source": "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.md",
+      "sourceHash": "c9aff9ad6312ffa767e2cbb020f5b019df0473dda854a2dd693209bb0cd396cb",
+      "translationHash": "b8707fbbc12377e40fc9d993926dcdfa26de5588983990ea29745c61c55136f0",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the three explanatory blocks in Section 7.2 against the Japanese source; the rest of the article is unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked MBSR, sati, DMN, intrinsic neural activity, connectivity, and the limits of the cited neuroimaging findings in this section."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas occur in the reviewed section."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No program code occurs in the reviewed section; its explanatory diagram was reviewed as prose."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked UMass program history, Raichle and Snyder, the mindfulness-training meta-analysis, and the Hölzel study; all four rendered as links."
+        }
+      },
+      "summary": "Corrected Section 7.2's conflation of whole-brain intrinsic energy use with DMN energy use, removed unsupported claims of uniform DMN suppression and proven circuit rewiring, and distinguished modern MBSR from ancient Buddhist practice.",
+      "limitations": [
+        "Only Section 7.2's MBSR overview, research diagram, and concluding paragraph were reviewed; all other sections, diagrams, citations, and claims remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the deployed site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated article build; 12 translation routes rendered and each contained all four cited sources as links."
+      }
+    },
+    "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.zh-tw.md": {
+      "source": "post/gautama-buddha-early-buddhism-dharma-four-noble-truths/index.md",
+      "sourceHash": "c9aff9ad6312ffa767e2cbb020f5b019df0473dda854a2dd693209bb0cd396cb",
+      "translationHash": "93d3efeefe84454e51abb75066df50b8afd36749e5b905b7518ee7068e685414",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared only the three explanatory blocks in Section 7.2 against the Japanese source; the rest of the article is unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked MBSR, sati, DMN, intrinsic neural activity, connectivity, and the limits of the cited neuroimaging findings in this section."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas occur in the reviewed section."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No program code occurs in the reviewed section; its explanatory diagram was reviewed as prose."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked UMass program history, Raichle and Snyder, the mindfulness-training meta-analysis, and the Hölzel study; all four rendered as links."
+        }
+      },
+      "summary": "Corrected Section 7.2's conflation of whole-brain intrinsic energy use with DMN energy use, removed unsupported claims of uniform DMN suppression and proven circuit rewiring, and distinguished modern MBSR from ancient Buddhist practice.",
+      "limitations": [
+        "Only Section 7.2's MBSR overview, research diagram, and concluding paragraph were reviewed; all other sections, diagrams, citations, and claims remain unchecked.",
+        "No human or native-speaker review was performed.",
+        "Only an isolated Hugo build was checked; the deployed site and browser/editor rendering were not checked."
+      ],
+      "buildVerification": {
+        "tool": "Hugo 0.139.0 extended",
+        "result": "passed",
+        "scope": "Isolated article build; 12 translation routes rendered and each contained all four cited sources as links."
+      }
+    }
+  },
+  "remaining": [
+    "Review every other section, doctrinal and historical claim, diagram, and citation against the source.",
+    "Arrange human/native-speaker checks.",
+    "Run full-site, live deployment, and browser/editor checks."
+  ],
+  "references": [
+    "https://www.ummhealth.org/services-treatments/center-mindfulness/about-center-mindfulness",
+    "https://people.uncw.edu/tothj/PSY595/Raichle-A%20default%20mode%20of%20brain%20function-Ni-2007.pdf#page=5",
+    "https://www.nature.com/articles/s41598-022-15195-6",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3004979/"
+  ]
+}

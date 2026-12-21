@@ -1,0 +1,521 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/oauth2-and-openid-connect/index.en.md": {
+      "source": "post/oauth2-and-openid-connect/index.md",
+      "sourceHash": "d9077c0dd360db4e1a9335a6a1f346ccb24bf39232d0ad27b6d21da1a81ad26d",
+      "translationHash": "e894d2965071f8fd9aef0bf2c14321f5b8bbdcb2bd41f7181ab1d96f04c603ec",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all 17 headings and the complete article text with Japanese. Corrected the grant/PKCE recommendation, client-type distinction in the browser flow, access-token authentication-event claims, ID-token/JWT relationship, and validation requirements; reviewed the OAuth role, AuthN/AuthZ, risk, summary, and example explanations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked AuthN/AuthZ, OAuth grant/client roles, confidential/public clients, PKCE, ID Token, JWT/JWS/JWE, claims, issuer, subject, audience, expiry, nonce, and authentication-event claim terminology in this edition. Corrected the Traditional Chinese rendering of “password anti-pattern.”"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or calculations are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. The one Mermaid authorization-code sequence was reviewed for the PKCE challenge/verifier and conditional client authentication and was generated in the isolated Hugo output; no browser visual inspection."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked official primary sources: RFC 6749, RFC 7636, RFC 7519, RFC 9700, and OpenID Connect Core. Confirmed the three linked RFC/OIDC references render in every generated edition. Deployed links remain unchecked."
+        }
+      },
+      "summary": "AI reviewed the complete edition against Japanese and the cited OAuth/OIDC primary specifications. Corrected security guidance around PKCE and client types, narrowed access-token and browser-flow claims, clarified JWT/JWS/JWE encoding and confidentiality, and expanded ID Token validation. Scope remains incomplete pending native/editor review and production/deployment gates.",
+      "limitations": [
+        "Reviewer is AI; no native-language editor sign-off.",
+        "Mermaid was checked in generated HTML but not visually in a browser.",
+        "Only an isolated article-slice build was run; full-site production, accessibility, and deployed-page checks remain outstanding."
+      ],
+      "referencesChecked": [
+        "IETF RFC 6749, The OAuth 2.0 Authorization Framework: https://www.rfc-editor.org/rfc/rfc6749.html",
+        "IETF RFC 7636, Proof Key for Code Exchange by OAuth Public Clients: https://www.rfc-editor.org/rfc/rfc7636.html",
+        "IETF RFC 7519, JSON Web Token: https://www.rfc-editor.org/rfc/rfc7519.html",
+        "IETF RFC 9700, Best Current Practice for OAuth 2.0 Security: https://www.rfc-editor.org/rfc/rfc9700.html",
+        "OpenID Connect Core 1.0 incorporating errata set 2: https://openid.net/specs/openid-connect-core-1_0.html"
+      ]
+    },
+    "post/oauth2-and-openid-connect/index.zh-cn.md": {
+      "source": "post/oauth2-and-openid-connect/index.md",
+      "sourceHash": "d9077c0dd360db4e1a9335a6a1f346ccb24bf39232d0ad27b6d21da1a81ad26d",
+      "translationHash": "5076fc9918781a3e161b80db5173c6c8aeb8917a0d3c953059a834f5dede1db2",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all 17 headings and the complete article text with Japanese. Corrected the grant/PKCE recommendation, client-type distinction in the browser flow, access-token authentication-event claims, ID-token/JWT relationship, and validation requirements; reviewed the OAuth role, AuthN/AuthZ, risk, summary, and example explanations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked AuthN/AuthZ, OAuth grant/client roles, confidential/public clients, PKCE, ID Token, JWT/JWS/JWE, claims, issuer, subject, audience, expiry, nonce, and authentication-event claim terminology in this edition. Corrected the Traditional Chinese rendering of “password anti-pattern.”"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or calculations are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. The one Mermaid authorization-code sequence was reviewed for the PKCE challenge/verifier and conditional client authentication and was generated in the isolated Hugo output; no browser visual inspection."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked official primary sources: RFC 6749, RFC 7636, RFC 7519, RFC 9700, and OpenID Connect Core. Confirmed the three linked RFC/OIDC references render in every generated edition. Deployed links remain unchecked."
+        }
+      },
+      "summary": "AI reviewed the complete edition against Japanese and the cited OAuth/OIDC primary specifications. Corrected security guidance around PKCE and client types, narrowed access-token and browser-flow claims, clarified JWT/JWS/JWE encoding and confidentiality, and expanded ID Token validation. Scope remains incomplete pending native/editor review and production/deployment gates.",
+      "limitations": [
+        "Reviewer is AI; no native-language editor sign-off.",
+        "Mermaid was checked in generated HTML but not visually in a browser.",
+        "Only an isolated article-slice build was run; full-site production, accessibility, and deployed-page checks remain outstanding."
+      ],
+      "referencesChecked": [
+        "IETF RFC 6749, The OAuth 2.0 Authorization Framework: https://www.rfc-editor.org/rfc/rfc6749.html",
+        "IETF RFC 7636, Proof Key for Code Exchange by OAuth Public Clients: https://www.rfc-editor.org/rfc/rfc7636.html",
+        "IETF RFC 7519, JSON Web Token: https://www.rfc-editor.org/rfc/rfc7519.html",
+        "IETF RFC 9700, Best Current Practice for OAuth 2.0 Security: https://www.rfc-editor.org/rfc/rfc9700.html",
+        "OpenID Connect Core 1.0 incorporating errata set 2: https://openid.net/specs/openid-connect-core-1_0.html"
+      ]
+    },
+    "post/oauth2-and-openid-connect/index.es.md": {
+      "source": "post/oauth2-and-openid-connect/index.md",
+      "sourceHash": "d9077c0dd360db4e1a9335a6a1f346ccb24bf39232d0ad27b6d21da1a81ad26d",
+      "translationHash": "7836499ab229facf6f032087dfee0564786365447f65760a33ab6b51c24821bf",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all 17 headings and the complete article text with Japanese. Corrected the grant/PKCE recommendation, client-type distinction in the browser flow, access-token authentication-event claims, ID-token/JWT relationship, and validation requirements; reviewed the OAuth role, AuthN/AuthZ, risk, summary, and example explanations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked AuthN/AuthZ, OAuth grant/client roles, confidential/public clients, PKCE, ID Token, JWT/JWS/JWE, claims, issuer, subject, audience, expiry, nonce, and authentication-event claim terminology in this edition. Corrected the Traditional Chinese rendering of “password anti-pattern.”"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or calculations are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. The one Mermaid authorization-code sequence was reviewed for the PKCE challenge/verifier and conditional client authentication and was generated in the isolated Hugo output; no browser visual inspection."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked official primary sources: RFC 6749, RFC 7636, RFC 7519, RFC 9700, and OpenID Connect Core. Confirmed the three linked RFC/OIDC references render in every generated edition. Deployed links remain unchecked."
+        }
+      },
+      "summary": "AI reviewed the complete edition against Japanese and the cited OAuth/OIDC primary specifications. Corrected security guidance around PKCE and client types, narrowed access-token and browser-flow claims, clarified JWT/JWS/JWE encoding and confidentiality, and expanded ID Token validation. Scope remains incomplete pending native/editor review and production/deployment gates.",
+      "limitations": [
+        "Reviewer is AI; no native-language editor sign-off.",
+        "Mermaid was checked in generated HTML but not visually in a browser.",
+        "Only an isolated article-slice build was run; full-site production, accessibility, and deployed-page checks remain outstanding."
+      ],
+      "referencesChecked": [
+        "IETF RFC 6749, The OAuth 2.0 Authorization Framework: https://www.rfc-editor.org/rfc/rfc6749.html",
+        "IETF RFC 7636, Proof Key for Code Exchange by OAuth Public Clients: https://www.rfc-editor.org/rfc/rfc7636.html",
+        "IETF RFC 7519, JSON Web Token: https://www.rfc-editor.org/rfc/rfc7519.html",
+        "IETF RFC 9700, Best Current Practice for OAuth 2.0 Security: https://www.rfc-editor.org/rfc/rfc9700.html",
+        "OpenID Connect Core 1.0 incorporating errata set 2: https://openid.net/specs/openid-connect-core-1_0.html"
+      ]
+    },
+    "post/oauth2-and-openid-connect/index.ko.md": {
+      "source": "post/oauth2-and-openid-connect/index.md",
+      "sourceHash": "d9077c0dd360db4e1a9335a6a1f346ccb24bf39232d0ad27b6d21da1a81ad26d",
+      "translationHash": "188919ba292534032ce9e751cc55fdd27f5c83fb722286ed379b519d47abb549",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all 17 headings and the complete article text with Japanese. Corrected the grant/PKCE recommendation, client-type distinction in the browser flow, access-token authentication-event claims, ID-token/JWT relationship, and validation requirements; reviewed the OAuth role, AuthN/AuthZ, risk, summary, and example explanations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked AuthN/AuthZ, OAuth grant/client roles, confidential/public clients, PKCE, ID Token, JWT/JWS/JWE, claims, issuer, subject, audience, expiry, nonce, and authentication-event claim terminology in this edition. Corrected the Traditional Chinese rendering of “password anti-pattern.”"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or calculations are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. The one Mermaid authorization-code sequence was reviewed for the PKCE challenge/verifier and conditional client authentication and was generated in the isolated Hugo output; no browser visual inspection."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked official primary sources: RFC 6749, RFC 7636, RFC 7519, RFC 9700, and OpenID Connect Core. Confirmed the three linked RFC/OIDC references render in every generated edition. Deployed links remain unchecked."
+        }
+      },
+      "summary": "AI reviewed the complete edition against Japanese and the cited OAuth/OIDC primary specifications. Corrected security guidance around PKCE and client types, narrowed access-token and browser-flow claims, clarified JWT/JWS/JWE encoding and confidentiality, and expanded ID Token validation. Scope remains incomplete pending native/editor review and production/deployment gates.",
+      "limitations": [
+        "Reviewer is AI; no native-language editor sign-off.",
+        "Mermaid was checked in generated HTML but not visually in a browser.",
+        "Only an isolated article-slice build was run; full-site production, accessibility, and deployed-page checks remain outstanding."
+      ],
+      "referencesChecked": [
+        "IETF RFC 6749, The OAuth 2.0 Authorization Framework: https://www.rfc-editor.org/rfc/rfc6749.html",
+        "IETF RFC 7636, Proof Key for Code Exchange by OAuth Public Clients: https://www.rfc-editor.org/rfc/rfc7636.html",
+        "IETF RFC 7519, JSON Web Token: https://www.rfc-editor.org/rfc/rfc7519.html",
+        "IETF RFC 9700, Best Current Practice for OAuth 2.0 Security: https://www.rfc-editor.org/rfc/rfc9700.html",
+        "OpenID Connect Core 1.0 incorporating errata set 2: https://openid.net/specs/openid-connect-core-1_0.html"
+      ]
+    },
+    "post/oauth2-and-openid-connect/index.pt.md": {
+      "source": "post/oauth2-and-openid-connect/index.md",
+      "sourceHash": "d9077c0dd360db4e1a9335a6a1f346ccb24bf39232d0ad27b6d21da1a81ad26d",
+      "translationHash": "efe0d7fff22ef7a2617b18e220ff0ef4ae9d6090c491f5336c77017f39824d3d",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all 17 headings and the complete article text with Japanese. Corrected the grant/PKCE recommendation, client-type distinction in the browser flow, access-token authentication-event claims, ID-token/JWT relationship, and validation requirements; reviewed the OAuth role, AuthN/AuthZ, risk, summary, and example explanations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked AuthN/AuthZ, OAuth grant/client roles, confidential/public clients, PKCE, ID Token, JWT/JWS/JWE, claims, issuer, subject, audience, expiry, nonce, and authentication-event claim terminology in this edition. Corrected the Traditional Chinese rendering of “password anti-pattern.”"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or calculations are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. The one Mermaid authorization-code sequence was reviewed for the PKCE challenge/verifier and conditional client authentication and was generated in the isolated Hugo output; no browser visual inspection."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked official primary sources: RFC 6749, RFC 7636, RFC 7519, RFC 9700, and OpenID Connect Core. Confirmed the three linked RFC/OIDC references render in every generated edition. Deployed links remain unchecked."
+        }
+      },
+      "summary": "AI reviewed the complete edition against Japanese and the cited OAuth/OIDC primary specifications. Corrected security guidance around PKCE and client types, narrowed access-token and browser-flow claims, clarified JWT/JWS/JWE encoding and confidentiality, and expanded ID Token validation. Scope remains incomplete pending native/editor review and production/deployment gates.",
+      "limitations": [
+        "Reviewer is AI; no native-language editor sign-off.",
+        "Mermaid was checked in generated HTML but not visually in a browser.",
+        "Only an isolated article-slice build was run; full-site production, accessibility, and deployed-page checks remain outstanding."
+      ],
+      "referencesChecked": [
+        "IETF RFC 6749, The OAuth 2.0 Authorization Framework: https://www.rfc-editor.org/rfc/rfc6749.html",
+        "IETF RFC 7636, Proof Key for Code Exchange by OAuth Public Clients: https://www.rfc-editor.org/rfc/rfc7636.html",
+        "IETF RFC 7519, JSON Web Token: https://www.rfc-editor.org/rfc/rfc7519.html",
+        "IETF RFC 9700, Best Current Practice for OAuth 2.0 Security: https://www.rfc-editor.org/rfc/rfc9700.html",
+        "OpenID Connect Core 1.0 incorporating errata set 2: https://openid.net/specs/openid-connect-core-1_0.html"
+      ]
+    },
+    "post/oauth2-and-openid-connect/index.zh-tw.md": {
+      "source": "post/oauth2-and-openid-connect/index.md",
+      "sourceHash": "d9077c0dd360db4e1a9335a6a1f346ccb24bf39232d0ad27b6d21da1a81ad26d",
+      "translationHash": "05cfecd087abe9d1ecc86a17d7f856eaa28a657aa887c760f9c8a3318e4a6c64",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all 17 headings and the complete article text with Japanese. Corrected the grant/PKCE recommendation, client-type distinction in the browser flow, access-token authentication-event claims, ID-token/JWT relationship, and validation requirements; reviewed the OAuth role, AuthN/AuthZ, risk, summary, and example explanations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked AuthN/AuthZ, OAuth grant/client roles, confidential/public clients, PKCE, ID Token, JWT/JWS/JWE, claims, issuer, subject, audience, expiry, nonce, and authentication-event claim terminology in this edition. Corrected the Traditional Chinese rendering of “password anti-pattern.”"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or calculations are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. The one Mermaid authorization-code sequence was reviewed for the PKCE challenge/verifier and conditional client authentication and was generated in the isolated Hugo output; no browser visual inspection."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked official primary sources: RFC 6749, RFC 7636, RFC 7519, RFC 9700, and OpenID Connect Core. Confirmed the three linked RFC/OIDC references render in every generated edition. Deployed links remain unchecked."
+        }
+      },
+      "summary": "AI reviewed the complete edition against Japanese and the cited OAuth/OIDC primary specifications. Corrected security guidance around PKCE and client types, narrowed access-token and browser-flow claims, clarified JWT/JWS/JWE encoding and confidentiality, and expanded ID Token validation. Scope remains incomplete pending native/editor review and production/deployment gates.",
+      "limitations": [
+        "Reviewer is AI; no native-language editor sign-off.",
+        "Mermaid was checked in generated HTML but not visually in a browser.",
+        "Only an isolated article-slice build was run; full-site production, accessibility, and deployed-page checks remain outstanding."
+      ],
+      "referencesChecked": [
+        "IETF RFC 6749, The OAuth 2.0 Authorization Framework: https://www.rfc-editor.org/rfc/rfc6749.html",
+        "IETF RFC 7636, Proof Key for Code Exchange by OAuth Public Clients: https://www.rfc-editor.org/rfc/rfc7636.html",
+        "IETF RFC 7519, JSON Web Token: https://www.rfc-editor.org/rfc/rfc7519.html",
+        "IETF RFC 9700, Best Current Practice for OAuth 2.0 Security: https://www.rfc-editor.org/rfc/rfc9700.html",
+        "OpenID Connect Core 1.0 incorporating errata set 2: https://openid.net/specs/openid-connect-core-1_0.html"
+      ]
+    },
+    "post/oauth2-and-openid-connect/index.hi.md": {
+      "source": "post/oauth2-and-openid-connect/index.md",
+      "sourceHash": "d9077c0dd360db4e1a9335a6a1f346ccb24bf39232d0ad27b6d21da1a81ad26d",
+      "translationHash": "8657a12887411add03db9723ebc0f4a8e4938b9979fb6c289398fc380cbb940f",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all 17 headings and the complete article text with Japanese. Corrected the grant/PKCE recommendation, client-type distinction in the browser flow, access-token authentication-event claims, ID-token/JWT relationship, and validation requirements; reviewed the OAuth role, AuthN/AuthZ, risk, summary, and example explanations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked AuthN/AuthZ, OAuth grant/client roles, confidential/public clients, PKCE, ID Token, JWT/JWS/JWE, claims, issuer, subject, audience, expiry, nonce, and authentication-event claim terminology in this edition. Corrected the Traditional Chinese rendering of “password anti-pattern.”"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or calculations are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. The one Mermaid authorization-code sequence was reviewed for the PKCE challenge/verifier and conditional client authentication and was generated in the isolated Hugo output; no browser visual inspection."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked official primary sources: RFC 6749, RFC 7636, RFC 7519, RFC 9700, and OpenID Connect Core. Confirmed the three linked RFC/OIDC references render in every generated edition. Deployed links remain unchecked."
+        }
+      },
+      "summary": "AI reviewed the complete edition against Japanese and the cited OAuth/OIDC primary specifications. Corrected security guidance around PKCE and client types, narrowed access-token and browser-flow claims, clarified JWT/JWS/JWE encoding and confidentiality, and expanded ID Token validation. Scope remains incomplete pending native/editor review and production/deployment gates.",
+      "limitations": [
+        "Reviewer is AI; no native-language editor sign-off.",
+        "Mermaid was checked in generated HTML but not visually in a browser.",
+        "Only an isolated article-slice build was run; full-site production, accessibility, and deployed-page checks remain outstanding."
+      ],
+      "referencesChecked": [
+        "IETF RFC 6749, The OAuth 2.0 Authorization Framework: https://www.rfc-editor.org/rfc/rfc6749.html",
+        "IETF RFC 7636, Proof Key for Code Exchange by OAuth Public Clients: https://www.rfc-editor.org/rfc/rfc7636.html",
+        "IETF RFC 7519, JSON Web Token: https://www.rfc-editor.org/rfc/rfc7519.html",
+        "IETF RFC 9700, Best Current Practice for OAuth 2.0 Security: https://www.rfc-editor.org/rfc/rfc9700.html",
+        "OpenID Connect Core 1.0 incorporating errata set 2: https://openid.net/specs/openid-connect-core-1_0.html"
+      ]
+    },
+    "post/oauth2-and-openid-connect/index.fr.md": {
+      "source": "post/oauth2-and-openid-connect/index.md",
+      "sourceHash": "d9077c0dd360db4e1a9335a6a1f346ccb24bf39232d0ad27b6d21da1a81ad26d",
+      "translationHash": "e9894cfc48df609694bf5ee941140ec31530f652466d38d674737690fcaaa1a5",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all 17 headings and the complete article text with Japanese. Corrected the grant/PKCE recommendation, client-type distinction in the browser flow, access-token authentication-event claims, ID-token/JWT relationship, and validation requirements; reviewed the OAuth role, AuthN/AuthZ, risk, summary, and example explanations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked AuthN/AuthZ, OAuth grant/client roles, confidential/public clients, PKCE, ID Token, JWT/JWS/JWE, claims, issuer, subject, audience, expiry, nonce, and authentication-event claim terminology in this edition. Corrected the Traditional Chinese rendering of “password anti-pattern.”"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or calculations are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. The one Mermaid authorization-code sequence was reviewed for the PKCE challenge/verifier and conditional client authentication and was generated in the isolated Hugo output; no browser visual inspection."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked official primary sources: RFC 6749, RFC 7636, RFC 7519, RFC 9700, and OpenID Connect Core. Confirmed the three linked RFC/OIDC references render in every generated edition. Deployed links remain unchecked."
+        }
+      },
+      "summary": "AI reviewed the complete edition against Japanese and the cited OAuth/OIDC primary specifications. Corrected security guidance around PKCE and client types, narrowed access-token and browser-flow claims, clarified JWT/JWS/JWE encoding and confidentiality, and expanded ID Token validation. Scope remains incomplete pending native/editor review and production/deployment gates.",
+      "limitations": [
+        "Reviewer is AI; no native-language editor sign-off.",
+        "Mermaid was checked in generated HTML but not visually in a browser.",
+        "Only an isolated article-slice build was run; full-site production, accessibility, and deployed-page checks remain outstanding."
+      ],
+      "referencesChecked": [
+        "IETF RFC 6749, The OAuth 2.0 Authorization Framework: https://www.rfc-editor.org/rfc/rfc6749.html",
+        "IETF RFC 7636, Proof Key for Code Exchange by OAuth Public Clients: https://www.rfc-editor.org/rfc/rfc7636.html",
+        "IETF RFC 7519, JSON Web Token: https://www.rfc-editor.org/rfc/rfc7519.html",
+        "IETF RFC 9700, Best Current Practice for OAuth 2.0 Security: https://www.rfc-editor.org/rfc/rfc9700.html",
+        "OpenID Connect Core 1.0 incorporating errata set 2: https://openid.net/specs/openid-connect-core-1_0.html"
+      ]
+    },
+    "post/oauth2-and-openid-connect/index.de.md": {
+      "source": "post/oauth2-and-openid-connect/index.md",
+      "sourceHash": "d9077c0dd360db4e1a9335a6a1f346ccb24bf39232d0ad27b6d21da1a81ad26d",
+      "translationHash": "c530cc50bd4c988dd0dbb6d81f5857b4e456b049ae19af447a1cf96bf5830106",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all 17 headings and the complete article text with Japanese. Corrected the grant/PKCE recommendation, client-type distinction in the browser flow, access-token authentication-event claims, ID-token/JWT relationship, and validation requirements; reviewed the OAuth role, AuthN/AuthZ, risk, summary, and example explanations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked AuthN/AuthZ, OAuth grant/client roles, confidential/public clients, PKCE, ID Token, JWT/JWS/JWE, claims, issuer, subject, audience, expiry, nonce, and authentication-event claim terminology in this edition. Corrected the Traditional Chinese rendering of “password anti-pattern.”"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or calculations are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. The one Mermaid authorization-code sequence was reviewed for the PKCE challenge/verifier and conditional client authentication and was generated in the isolated Hugo output; no browser visual inspection."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked official primary sources: RFC 6749, RFC 7636, RFC 7519, RFC 9700, and OpenID Connect Core. Confirmed the three linked RFC/OIDC references render in every generated edition. Deployed links remain unchecked."
+        }
+      },
+      "summary": "AI reviewed the complete edition against Japanese and the cited OAuth/OIDC primary specifications. Corrected security guidance around PKCE and client types, narrowed access-token and browser-flow claims, clarified JWT/JWS/JWE encoding and confidentiality, and expanded ID Token validation. Scope remains incomplete pending native/editor review and production/deployment gates.",
+      "limitations": [
+        "Reviewer is AI; no native-language editor sign-off.",
+        "Mermaid was checked in generated HTML but not visually in a browser.",
+        "Only an isolated article-slice build was run; full-site production, accessibility, and deployed-page checks remain outstanding."
+      ],
+      "referencesChecked": [
+        "IETF RFC 6749, The OAuth 2.0 Authorization Framework: https://www.rfc-editor.org/rfc/rfc6749.html",
+        "IETF RFC 7636, Proof Key for Code Exchange by OAuth Public Clients: https://www.rfc-editor.org/rfc/rfc7636.html",
+        "IETF RFC 7519, JSON Web Token: https://www.rfc-editor.org/rfc/rfc7519.html",
+        "IETF RFC 9700, Best Current Practice for OAuth 2.0 Security: https://www.rfc-editor.org/rfc/rfc9700.html",
+        "OpenID Connect Core 1.0 incorporating errata set 2: https://openid.net/specs/openid-connect-core-1_0.html"
+      ]
+    },
+    "post/oauth2-and-openid-connect/index.ar.md": {
+      "source": "post/oauth2-and-openid-connect/index.md",
+      "sourceHash": "d9077c0dd360db4e1a9335a6a1f346ccb24bf39232d0ad27b6d21da1a81ad26d",
+      "translationHash": "6c853ead140c1e24dc06fd5998c32d306c85e82a2496adf98b4476538bf1fe13",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all 17 headings and the complete article text with Japanese. Corrected the grant/PKCE recommendation, client-type distinction in the browser flow, access-token authentication-event claims, ID-token/JWT relationship, and validation requirements; reviewed the OAuth role, AuthN/AuthZ, risk, summary, and example explanations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked AuthN/AuthZ, OAuth grant/client roles, confidential/public clients, PKCE, ID Token, JWT/JWS/JWE, claims, issuer, subject, audience, expiry, nonce, and authentication-event claim terminology in this edition. Corrected the Traditional Chinese rendering of “password anti-pattern.”"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or calculations are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. The one Mermaid authorization-code sequence was reviewed for the PKCE challenge/verifier and conditional client authentication and was generated in the isolated Hugo output; no browser visual inspection."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked official primary sources: RFC 6749, RFC 7636, RFC 7519, RFC 9700, and OpenID Connect Core. Confirmed the three linked RFC/OIDC references render in every generated edition. Deployed links remain unchecked."
+        }
+      },
+      "summary": "AI reviewed the complete edition against Japanese and the cited OAuth/OIDC primary specifications. Corrected security guidance around PKCE and client types, narrowed access-token and browser-flow claims, clarified JWT/JWS/JWE encoding and confidentiality, and expanded ID Token validation. Scope remains incomplete pending native/editor review and production/deployment gates.",
+      "limitations": [
+        "Reviewer is AI; no native-language editor sign-off.",
+        "Mermaid was checked in generated HTML but not visually in a browser.",
+        "Only an isolated article-slice build was run; full-site production, accessibility, and deployed-page checks remain outstanding."
+      ],
+      "referencesChecked": [
+        "IETF RFC 6749, The OAuth 2.0 Authorization Framework: https://www.rfc-editor.org/rfc/rfc6749.html",
+        "IETF RFC 7636, Proof Key for Code Exchange by OAuth Public Clients: https://www.rfc-editor.org/rfc/rfc7636.html",
+        "IETF RFC 7519, JSON Web Token: https://www.rfc-editor.org/rfc/rfc7519.html",
+        "IETF RFC 9700, Best Current Practice for OAuth 2.0 Security: https://www.rfc-editor.org/rfc/rfc9700.html",
+        "OpenID Connect Core 1.0 incorporating errata set 2: https://openid.net/specs/openid-connect-core-1_0.html"
+      ]
+    },
+    "post/oauth2-and-openid-connect/index.ru.md": {
+      "source": "post/oauth2-and-openid-connect/index.md",
+      "sourceHash": "d9077c0dd360db4e1a9335a6a1f346ccb24bf39232d0ad27b6d21da1a81ad26d",
+      "translationHash": "5a559d72eee0e8290d558370ad6138e38eb3af67ca263d1d4168864da4859380",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all 17 headings and the complete article text with Japanese. Corrected the grant/PKCE recommendation, client-type distinction in the browser flow, access-token authentication-event claims, ID-token/JWT relationship, and validation requirements; reviewed the OAuth role, AuthN/AuthZ, risk, summary, and example explanations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked AuthN/AuthZ, OAuth grant/client roles, confidential/public clients, PKCE, ID Token, JWT/JWS/JWE, claims, issuer, subject, audience, expiry, nonce, and authentication-event claim terminology in this edition. Corrected the Traditional Chinese rendering of “password anti-pattern.”"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or calculations are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. The one Mermaid authorization-code sequence was reviewed for the PKCE challenge/verifier and conditional client authentication and was generated in the isolated Hugo output; no browser visual inspection."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked official primary sources: RFC 6749, RFC 7636, RFC 7519, RFC 9700, and OpenID Connect Core. Confirmed the three linked RFC/OIDC references render in every generated edition. Deployed links remain unchecked."
+        }
+      },
+      "summary": "AI reviewed the complete edition against Japanese and the cited OAuth/OIDC primary specifications. Corrected security guidance around PKCE and client types, narrowed access-token and browser-flow claims, clarified JWT/JWS/JWE encoding and confidentiality, and expanded ID Token validation. Scope remains incomplete pending native/editor review and production/deployment gates.",
+      "limitations": [
+        "Reviewer is AI; no native-language editor sign-off.",
+        "Mermaid was checked in generated HTML but not visually in a browser.",
+        "Only an isolated article-slice build was run; full-site production, accessibility, and deployed-page checks remain outstanding."
+      ],
+      "referencesChecked": [
+        "IETF RFC 6749, The OAuth 2.0 Authorization Framework: https://www.rfc-editor.org/rfc/rfc6749.html",
+        "IETF RFC 7636, Proof Key for Code Exchange by OAuth Public Clients: https://www.rfc-editor.org/rfc/rfc7636.html",
+        "IETF RFC 7519, JSON Web Token: https://www.rfc-editor.org/rfc/rfc7519.html",
+        "IETF RFC 9700, Best Current Practice for OAuth 2.0 Security: https://www.rfc-editor.org/rfc/rfc9700.html",
+        "OpenID Connect Core 1.0 incorporating errata set 2: https://openid.net/specs/openid-connect-core-1_0.html"
+      ]
+    },
+    "post/oauth2-and-openid-connect/index.id.md": {
+      "source": "post/oauth2-and-openid-connect/index.md",
+      "sourceHash": "d9077c0dd360db4e1a9335a6a1f346ccb24bf39232d0ad27b6d21da1a81ad26d",
+      "translationHash": "21d5a5ff85935619fabb648aa1b0833620bf536528b11dd0167abba845a4591c",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all 17 headings and the complete article text with Japanese. Corrected the grant/PKCE recommendation, client-type distinction in the browser flow, access-token authentication-event claims, ID-token/JWT relationship, and validation requirements; reviewed the OAuth role, AuthN/AuthZ, risk, summary, and example explanations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked AuthN/AuthZ, OAuth grant/client roles, confidential/public clients, PKCE, ID Token, JWT/JWS/JWE, claims, issuer, subject, audience, expiry, nonce, and authentication-event claim terminology in this edition. Corrected the Traditional Chinese rendering of “password anti-pattern.”"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical formulas or calculations are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. The one Mermaid authorization-code sequence was reviewed for the PKCE challenge/verifier and conditional client authentication and was generated in the isolated Hugo output; no browser visual inspection."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked official primary sources: RFC 6749, RFC 7636, RFC 7519, RFC 9700, and OpenID Connect Core. Confirmed the three linked RFC/OIDC references render in every generated edition. Deployed links remain unchecked."
+        }
+      },
+      "summary": "AI reviewed the complete edition against Japanese and the cited OAuth/OIDC primary specifications. Corrected security guidance around PKCE and client types, narrowed access-token and browser-flow claims, clarified JWT/JWS/JWE encoding and confidentiality, and expanded ID Token validation. Scope remains incomplete pending native/editor review and production/deployment gates.",
+      "limitations": [
+        "Reviewer is AI; no native-language editor sign-off.",
+        "Mermaid was checked in generated HTML but not visually in a browser.",
+        "Only an isolated article-slice build was run; full-site production, accessibility, and deployed-page checks remain outstanding."
+      ],
+      "referencesChecked": [
+        "IETF RFC 6749, The OAuth 2.0 Authorization Framework: https://www.rfc-editor.org/rfc/rfc6749.html",
+        "IETF RFC 7636, Proof Key for Code Exchange by OAuth Public Clients: https://www.rfc-editor.org/rfc/rfc7636.html",
+        "IETF RFC 7519, JSON Web Token: https://www.rfc-editor.org/rfc/rfc7519.html",
+        "IETF RFC 9700, Best Current Practice for OAuth 2.0 Security: https://www.rfc-editor.org/rfc/rfc9700.html",
+        "OpenID Connect Core 1.0 incorporating errata set 2: https://openid.net/specs/openid-connect-core-1_0.html"
+      ]
+    }
+  }
+}

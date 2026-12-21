@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/android-os-architecture-history/index.es.md": {
+      "source": "post/android-os-architecture-history/index.md",
+      "sourceHash": "ae186b600ff53f7662f6919829f2d65521f784310a81e1cc03b63c8ef4c8bdf4",
+      "translationHash": "4c6cb411e778426978d7338defae73be2749841ee5827f37e4b71cb778653de6",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "La traducción española se comparó con las once secciones del original; se corrigieron varias frases con construcciones poco naturales.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Se cotejaron arquitectura por capas, gestión Linux/LMK y UID, sandbox, HAL, Dalvik/JIT, ART/AOT/PGO, AOSP y conclusión. No faltan secciones ni ejemplos clave; se editaron la descripción inicial, la frase sobre Java/Kotlin y la conclusión para que suenen naturales."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Se revisaron kernel Linux, LMK, UID, Application Sandbox, HAL/API, Dalvik, .dex, JIT, ART/AOT, PGO, AOSP, Apache License y GPL."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "El original y la traducción no contienen ecuaciones; se cotejaron números y versiones: cinco capas, Android 2.2/4.4/5.0/7.0, .dex y licencia 2.0."
+        },
+        "code": {
+          "status": "checked",
+          "note": "El diagrama Mermaid único conserva las mismas capas y siete relaciones dirigidas; no hay código ejecutable."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Los dos enlaces internos están presentes con rutas /es/: historia del kernel Linux y garbage collection."
+        }
+      },
+      "limitations": [
+        "校閲はCodexによるAI支援で、母語話者の編集者やAndroid専門家による人手の承認ではありません。",
+        "歴史・技術上の主張は日本語原文との一致を確認しましたが、独立した外部検証はしていません。",
+        "Hugo本番ビルドと多言語検査が成功し、156ページのhreflang相互性とサイドバーURLを確認しました。公開・公開後確認は未実施で、他言語と全サイトの記事校閲が残っています。"
+      ]
+    }
+  }
+}

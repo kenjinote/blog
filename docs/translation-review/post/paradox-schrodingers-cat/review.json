@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/paradox-schrodingers-cat/index.ar.md": {
+      "source": "post/paradox-schrodingers-cat/index.md",
+      "sourceHash": "8774b1048b6ccafb0deb7902ab145d972aed5e2e84518df7e64a526e24a60365",
+      "translationHash": "2822da20308a3dda342128cc516eb9e728befc5ed9d8e87408de46ed5ce04551",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で1935年の思考実験、重ね合わせ、測定問題、解釈、量子情報と哲学の説明を照合。意識が結果や分岐を生むという断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "コペンハーゲン諸説、多世界解釈、もつれ、デコヒーレンス、客観的収縮をStanford Encyclopediaの解説と照合。デコヒーレンスだけでは単一結果を選ばないことを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "直交する二つの状態を仮定した等振幅の式のノルムは1。各結果の確率は1/2。記号の意味を全版で確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。状態の二つの成分を示す概念図と数式を全13版で照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophyの量子論、デコヒーレンス、多世界解釈の3項目をHTTP 200で確認。"
+        }
+      },
+      "summary": "重ね合わせと古典的混合の違い、測定問題、解釈間の違いを整理。デコヒーレンスが単独で結果を選ぶという誤解を修正し、理想化した状態式を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と量子基礎論の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/paradox-schrodingers-cat/index.de.md": {
+      "source": "post/paradox-schrodingers-cat/index.md",
+      "sourceHash": "8774b1048b6ccafb0deb7902ab145d972aed5e2e84518df7e64a526e24a60365",
+      "translationHash": "9f2bf2782993cf3ec263543b070ab85b678769da29df53f3b7406f1f31e0f885",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で1935年の思考実験、重ね合わせ、測定問題、解釈、量子情報と哲学の説明を照合。意識が結果や分岐を生むという断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "コペンハーゲン諸説、多世界解釈、もつれ、デコヒーレンス、客観的収縮をStanford Encyclopediaの解説と照合。デコヒーレンスだけでは単一結果を選ばないことを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "直交する二つの状態を仮定した等振幅の式のノルムは1。各結果の確率は1/2。記号の意味を全版で確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。状態の二つの成分を示す概念図と数式を全13版で照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophyの量子論、デコヒーレンス、多世界解釈の3項目をHTTP 200で確認。"
+        }
+      },
+      "summary": "重ね合わせと古典的混合の違い、測定問題、解釈間の違いを整理。デコヒーレンスが単独で結果を選ぶという誤解を修正し、理想化した状態式を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と量子基礎論の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/paradox-schrodingers-cat/index.en.md": {
+      "source": "post/paradox-schrodingers-cat/index.md",
+      "sourceHash": "8774b1048b6ccafb0deb7902ab145d972aed5e2e84518df7e64a526e24a60365",
+      "translationHash": "bfacdbf2583c5808b79afd19e3abe1626a4bce2d41dd32bda43b4436e86c951a",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で1935年の思考実験、重ね合わせ、測定問題、解釈、量子情報と哲学の説明を照合。意識が結果や分岐を生むという断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "コペンハーゲン諸説、多世界解釈、もつれ、デコヒーレンス、客観的収縮をStanford Encyclopediaの解説と照合。デコヒーレンスだけでは単一結果を選ばないことを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "直交する二つの状態を仮定した等振幅の式のノルムは1。各結果の確率は1/2。記号の意味を全版で確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。状態の二つの成分を示す概念図と数式を全13版で照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophyの量子論、デコヒーレンス、多世界解釈の3項目をHTTP 200で確認。"
+        }
+      },
+      "summary": "重ね合わせと古典的混合の違い、測定問題、解釈間の違いを整理。デコヒーレンスが単独で結果を選ぶという誤解を修正し、理想化した状態式を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と量子基礎論の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/paradox-schrodingers-cat/index.es.md": {
+      "source": "post/paradox-schrodingers-cat/index.md",
+      "sourceHash": "8774b1048b6ccafb0deb7902ab145d972aed5e2e84518df7e64a526e24a60365",
+      "translationHash": "1ce9298081cdf8d5df46b078e809c9c769fe130617d18209c079dd7bd7e891e0",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で1935年の思考実験、重ね合わせ、測定問題、解釈、量子情報と哲学の説明を照合。意識が結果や分岐を生むという断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "コペンハーゲン諸説、多世界解釈、もつれ、デコヒーレンス、客観的収縮をStanford Encyclopediaの解説と照合。デコヒーレンスだけでは単一結果を選ばないことを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "直交する二つの状態を仮定した等振幅の式のノルムは1。各結果の確率は1/2。記号の意味を全版で確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。状態の二つの成分を示す概念図と数式を全13版で照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophyの量子論、デコヒーレンス、多世界解釈の3項目をHTTP 200で確認。"
+        }
+      },
+      "summary": "重ね合わせと古典的混合の違い、測定問題、解釈間の違いを整理。デコヒーレンスが単独で結果を選ぶという誤解を修正し、理想化した状態式を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と量子基礎論の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/paradox-schrodingers-cat/index.fr.md": {
+      "source": "post/paradox-schrodingers-cat/index.md",
+      "sourceHash": "8774b1048b6ccafb0deb7902ab145d972aed5e2e84518df7e64a526e24a60365",
+      "translationHash": "21e9bc18843fdf94355feb81c0086004d95c602253f60fc1161fd450e3977eec",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で1935年の思考実験、重ね合わせ、測定問題、解釈、量子情報と哲学の説明を照合。意識が結果や分岐を生むという断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "コペンハーゲン諸説、多世界解釈、もつれ、デコヒーレンス、客観的収縮をStanford Encyclopediaの解説と照合。デコヒーレンスだけでは単一結果を選ばないことを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "直交する二つの状態を仮定した等振幅の式のノルムは1。各結果の確率は1/2。記号の意味を全版で確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。状態の二つの成分を示す概念図と数式を全13版で照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophyの量子論、デコヒーレンス、多世界解釈の3項目をHTTP 200で確認。"
+        }
+      },
+      "summary": "重ね合わせと古典的混合の違い、測定問題、解釈間の違いを整理。デコヒーレンスが単独で結果を選ぶという誤解を修正し、理想化した状態式を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と量子基礎論の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/paradox-schrodingers-cat/index.hi.md": {
+      "source": "post/paradox-schrodingers-cat/index.md",
+      "sourceHash": "8774b1048b6ccafb0deb7902ab145d972aed5e2e84518df7e64a526e24a60365",
+      "translationHash": "f9f7a1d57b1036f7c610e711a20953712139e6152e651dd5ad28be4085835856",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で1935年の思考実験、重ね合わせ、測定問題、解釈、量子情報と哲学の説明を照合。意識が結果や分岐を生むという断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "コペンハーゲン諸説、多世界解釈、もつれ、デコヒーレンス、客観的収縮をStanford Encyclopediaの解説と照合。デコヒーレンスだけでは単一結果を選ばないことを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "直交する二つの状態を仮定した等振幅の式のノルムは1。各結果の確率は1/2。記号の意味を全版で確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。状態の二つの成分を示す概念図と数式を全13版で照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophyの量子論、デコヒーレンス、多世界解釈の3項目をHTTP 200で確認。"
+        }
+      },
+      "summary": "重ね合わせと古典的混合の違い、測定問題、解釈間の違いを整理。デコヒーレンスが単独で結果を選ぶという誤解を修正し、理想化した状態式を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と量子基礎論の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/paradox-schrodingers-cat/index.id.md": {
+      "source": "post/paradox-schrodingers-cat/index.md",
+      "sourceHash": "8774b1048b6ccafb0deb7902ab145d972aed5e2e84518df7e64a526e24a60365",
+      "translationHash": "90e285aecfb1667a531e44974cceef6a12575b6b8a518e24e01477037e9e598a",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で1935年の思考実験、重ね合わせ、測定問題、解釈、量子情報と哲学の説明を照合。意識が結果や分岐を生むという断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "コペンハーゲン諸説、多世界解釈、もつれ、デコヒーレンス、客観的収縮をStanford Encyclopediaの解説と照合。デコヒーレンスだけでは単一結果を選ばないことを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "直交する二つの状態を仮定した等振幅の式のノルムは1。各結果の確率は1/2。記号の意味を全版で確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。状態の二つの成分を示す概念図と数式を全13版で照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophyの量子論、デコヒーレンス、多世界解釈の3項目をHTTP 200で確認。"
+        }
+      },
+      "summary": "重ね合わせと古典的混合の違い、測定問題、解釈間の違いを整理。デコヒーレンスが単独で結果を選ぶという誤解を修正し、理想化した状態式を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と量子基礎論の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/paradox-schrodingers-cat/index.ko.md": {
+      "source": "post/paradox-schrodingers-cat/index.md",
+      "sourceHash": "8774b1048b6ccafb0deb7902ab145d972aed5e2e84518df7e64a526e24a60365",
+      "translationHash": "caad7f19420e291bee58dd28e1ab8abbe1cad3bc1d8f552ec3a5468f494f7297",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で1935年の思考実験、重ね合わせ、測定問題、解釈、量子情報と哲学の説明を照合。意識が結果や分岐を生むという断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "コペンハーゲン諸説、多世界解釈、もつれ、デコヒーレンス、客観的収縮をStanford Encyclopediaの解説と照合。デコヒーレンスだけでは単一結果を選ばないことを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "直交する二つの状態を仮定した等振幅の式のノルムは1。各結果の確率は1/2。記号の意味を全版で確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。状態の二つの成分を示す概念図と数式を全13版で照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophyの量子論、デコヒーレンス、多世界解釈の3項目をHTTP 200で確認。"
+        }
+      },
+      "summary": "重ね合わせと古典的混合の違い、測定問題、解釈間の違いを整理。デコヒーレンスが単独で結果を選ぶという誤解を修正し、理想化した状態式を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と量子基礎論の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/paradox-schrodingers-cat/index.pt.md": {
+      "source": "post/paradox-schrodingers-cat/index.md",
+      "sourceHash": "8774b1048b6ccafb0deb7902ab145d972aed5e2e84518df7e64a526e24a60365",
+      "translationHash": "e3c128cb132924e88face5276ba8968dc7fa95506cfb0e98715bf88e4f4454dd",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で1935年の思考実験、重ね合わせ、測定問題、解釈、量子情報と哲学の説明を照合。意識が結果や分岐を生むという断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "コペンハーゲン諸説、多世界解釈、もつれ、デコヒーレンス、客観的収縮をStanford Encyclopediaの解説と照合。デコヒーレンスだけでは単一結果を選ばないことを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "直交する二つの状態を仮定した等振幅の式のノルムは1。各結果の確率は1/2。記号の意味を全版で確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。状態の二つの成分を示す概念図と数式を全13版で照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophyの量子論、デコヒーレンス、多世界解釈の3項目をHTTP 200で確認。"
+        }
+      },
+      "summary": "重ね合わせと古典的混合の違い、測定問題、解釈間の違いを整理。デコヒーレンスが単独で結果を選ぶという誤解を修正し、理想化した状態式を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と量子基礎論の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/paradox-schrodingers-cat/index.ru.md": {
+      "source": "post/paradox-schrodingers-cat/index.md",
+      "sourceHash": "8774b1048b6ccafb0deb7902ab145d972aed5e2e84518df7e64a526e24a60365",
+      "translationHash": "96ae52e13feae06b1bffd80c3f52a1b909e5bbf25e0786a4fbff4d4a0faeb3e5",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で1935年の思考実験、重ね合わせ、測定問題、解釈、量子情報と哲学の説明を照合。意識が結果や分岐を生むという断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "コペンハーゲン諸説、多世界解釈、もつれ、デコヒーレンス、客観的収縮をStanford Encyclopediaの解説と照合。デコヒーレンスだけでは単一結果を選ばないことを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "直交する二つの状態を仮定した等振幅の式のノルムは1。各結果の確率は1/2。記号の意味を全版で確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。状態の二つの成分を示す概念図と数式を全13版で照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophyの量子論、デコヒーレンス、多世界解釈の3項目をHTTP 200で確認。"
+        }
+      },
+      "summary": "重ね合わせと古典的混合の違い、測定問題、解釈間の違いを整理。デコヒーレンスが単独で結果を選ぶという誤解を修正し、理想化した状態式を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と量子基礎論の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/paradox-schrodingers-cat/index.zh-cn.md": {
+      "source": "post/paradox-schrodingers-cat/index.md",
+      "sourceHash": "8774b1048b6ccafb0deb7902ab145d972aed5e2e84518df7e64a526e24a60365",
+      "translationHash": "4d6bc8281d4441a726065491ecba8295e39db4b1756aed12ab196bfcad6bda3c",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で1935年の思考実験、重ね合わせ、測定問題、解釈、量子情報と哲学の説明を照合。意識が結果や分岐を生むという断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "コペンハーゲン諸説、多世界解釈、もつれ、デコヒーレンス、客観的収縮をStanford Encyclopediaの解説と照合。デコヒーレンスだけでは単一結果を選ばないことを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "直交する二つの状態を仮定した等振幅の式のノルムは1。各結果の確率は1/2。記号の意味を全版で確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。状態の二つの成分を示す概念図と数式を全13版で照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophyの量子論、デコヒーレンス、多世界解釈の3項目をHTTP 200で確認。"
+        }
+      },
+      "summary": "重ね合わせと古典的混合の違い、測定問題、解釈間の違いを整理。デコヒーレンスが単独で結果を選ぶという誤解を修正し、理想化した状態式を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と量子基礎論の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/paradox-schrodingers-cat/index.zh-tw.md": {
+      "source": "post/paradox-schrodingers-cat/index.md",
+      "sourceHash": "8774b1048b6ccafb0deb7902ab145d972aed5e2e84518df7e64a526e24a60365",
+      "translationHash": "f84bb39e06c92173da7c656080366f29811045928f2e3f18f41a922a5197e223",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で1935年の思考実験、重ね合わせ、測定問題、解釈、量子情報と哲学の説明を照合。意識が結果や分岐を生むという断定を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "コペンハーゲン諸説、多世界解釈、もつれ、デコヒーレンス、客観的収縮をStanford Encyclopediaの解説と照合。デコヒーレンスだけでは単一結果を選ばないことを明記。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "直交する二つの状態を仮定した等振幅の式のノルムは1。各結果の確率は1/2。記号の意味を全版で確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。状態の二つの成分を示す概念図と数式を全13版で照合し、Hugo出力をEdgeで検査。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Stanford Encyclopedia of Philosophyの量子論、デコヒーレンス、多世界解釈の3項目をHTTP 200で確認。"
+        }
+      },
+      "summary": "重ね合わせと古典的混合の違い、測定問題、解釈間の違いを整理。デコヒーレンスが単独で結果を選ぶという誤解を修正し、理想化した状態式を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者と量子基礎論の専門家による独立校閲は未実施。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    }
+  }
+}

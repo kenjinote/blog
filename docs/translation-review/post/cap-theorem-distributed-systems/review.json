@@ -1,0 +1,441 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/cap-theorem-distributed-systems/index.ar.md": {
+      "source": "post/cap-theorem-distributed-systems/index.md",
+      "sourceHash": "66c824cc958526e7a63215a2ad7db80c9d8b4ffa2caf3236d5d640d76b307b1f",
+      "translationHash": "d4db17c6f2ab6f15dce19f4cad37806dae05d9f2008bdcdcf71b4582d46432be",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Arabic article with the Japanese source across all 18 headings, including CAP definitions and proof, quorum tuning, vector clocks, Raft, Saga, and the conclusion. No major section omission was found."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Arabic terms for الاتساق, التوافر, تحمل التجزئة, linearizability, quorum, PACELC, vector clocks, consensus, idempotence, and Saga. Corrected the mistranslation قابلية التخطيط to الخطية (Linearizability)."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the CAP scenario, W + R > N condition, vector-clock state representation, and arithmetic examples against the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared four Mermaid diagrams and two Python code blocks (quorum and vector-clock examples). Corrected a malformed #quot; label in the Saga diagram. Diagrams were inspected as text, not browser-rendered; code was not executed. Fixed both quorum example calls to use the defined lowercase w_nodes/r_nodes keyword arguments; code was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 24 Arabic internal-link occurrences across 7 localized target paths; every Arabic target file exists."
+        }
+      },
+      "summary": "Proofread the full Arabic CAP article against the Japanese source across 18 headings, four Mermaid diagrams, two Python examples, and 24 internal-link occurrences. Corrected the Linearizability translation and a broken Saga-diagram label. Corrected the quorum example keyword arguments in the source and all translations.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Arabic-language editor; native-speaker editorial review remains advisable.",
+        "This review checks translation fidelity and internal consistency, not an independent distributed-systems fact-check of the Japanese source or its product-specific claims.",
+        "Mermaid was inspected as text but not browser-rendered; code was inspected but not executed. The site has not been rebuilt or published, so rendered-page and live URL verification remain pending."
+      ]
+    },
+    "post/cap-theorem-distributed-systems/index.de.md": {
+      "source": "post/cap-theorem-distributed-systems/index.md",
+      "sourceHash": "66c824cc958526e7a63215a2ad7db80c9d8b4ffa2caf3236d5d640d76b307b1f",
+      "translationHash": "40ab368bd1f6cccf70c1f511ec1689a439fbdb154546c2d9ec80736413a55d84",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full German article with Japanese across all 18 headings, including CAP definitions/proof, quorum, PACELC, vector clocks, Raft, Saga, and the conclusion. Clarified the sentence about effects of distributed transactions on availability and latency."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Konsistenz, Verfügbarkeit, Partitionstoleranz, Linearisierbarkeit, Quorum, Eventual Consistency, Vektoruhren, Raft, and Saga. Replaced the inaccurate Linearkonsistenz term, removed broad Ausfalltoleranz as a synonym for P, and repaired a split Zustandsverwaltung link."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the CAP scenario, W + R > N relation and examples, and vector-clock ordering/conflict rules with the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared four Mermaid diagrams and two Python code samples (quorum and vector clocks). Corrected malformed #quot; text in the Saga diagram. Mermaid was inspected as text, not rendered; code was not executed. Fixed both quorum example calls to use the defined lowercase w_nodes/r_nodes keyword arguments; code was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 28 German internal-link occurrences across 8 localized target paths; all German target files exist."
+        }
+      },
+      "summary": "Proofread the full German CAP overview against Japanese across 18 headings, four Mermaid diagrams, two Python examples, and 28 internal-link occurrences. Corrected technical terminology, a broken Saga diagram label, and a split internal link. Corrected the quorum example keyword arguments in the source and all translations.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native German-language editor; native-speaker editorial review remains advisable.",
+        "This review checks translation fidelity and internal consistency, not an independent distributed-systems fact-check of the Japanese source or product-specific claims.",
+        "Mermaid was inspected as text but not browser-rendered; code was inspected but not executed. The site has not been rebuilt or published, so rendered-page and live URL verification remain pending."
+      ]
+    },
+    "post/cap-theorem-distributed-systems/index.en.md": {
+      "source": "post/cap-theorem-distributed-systems/index.md",
+      "sourceHash": "66c824cc958526e7a63215a2ad7db80c9d8b4ffa2caf3236d5d640d76b307b1f",
+      "translationHash": "234ce50aff435fb54b7d84fdd4bf2af58273aa07f5a085f8f5d65fabb6bac5f0",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full English article with Japanese across all 18 headings, including the CAP proof sketch, quorum behavior, PACELC, vector clocks, Raft, Saga, and the conclusion. Corrected the sentence describing the effect of distributed transactions on availability and latency."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked English technical terms for Linearizability, strong consistency, availability, partition tolerance, Quorum, Eventual Consistency, vector clocks, Raft, Saga, and compensating transactions."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the CAP scenario, W + R > N relation and examples, and vector-clock ordering/conflict logic against Japanese."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared four Mermaid diagrams and two Python examples (quorum and vector clocks). Fixed malformed #quot; text in the Saga diagram. The shared Japanese quorum sample also has a potential runtime issue: method parameters are named w_nodes/r_nodes, while examples call W/R; code was not executed, and this source-level issue is pending cross-language review. Fixed both quorum example calls to use the defined lowercase w_nodes/r_nodes keyword arguments; code was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 29 English internal-link occurrences across 7 localized target paths; all English target files exist. Corrected the broken plural Transactions link."
+        }
+      },
+      "summary": "Proofread the full English CAP overview against Japanese across 18 headings, four Mermaid diagrams, two Python examples, and 29 internal-link occurrences. Corrected malformed Saga-diagram text, grammar, and a split transaction link. Corrected the quorum example keyword arguments in the source and all translations.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native English-language editor; native-speaker editorial review remains advisable.",
+        "This review checks translation fidelity and internal consistency, not an independent distributed-systems fact-check of the Japanese source or its product-specific claims.",
+        "Mermaid was inspected as text but not browser-rendered; code was inspected but not executed. The site has not been rebuilt or published, so rendered-page and live URL verification remain pending."
+      ]
+    },
+    "post/cap-theorem-distributed-systems/index.es.md": {
+      "source": "post/cap-theorem-distributed-systems/index.md",
+      "sourceHash": "66c824cc958526e7a63215a2ad7db80c9d8b4ffa2caf3236d5d640d76b307b1f",
+      "translationHash": "c4e34e400f3acf4f32264913b7c27d039ce758b539be86ee6bd5b0c4c5126b73",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Spanish article with Japanese across all 18 headings, including CAP definitions and proof, quorum, PACELC, vector clocks, Raft, Saga, and conclusion. Corrected a mistranslation that implied latency decreased when the source describes degraded response time."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Consistency/consistencia, Availability/disponibilidad, Partition Tolerance/tolerancia a particiones, linealizabilidad, Quorum/cuórum, consistencia eventual, relojes vectoriales, Raft, Saga, and compensating transactions."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the CAP example, W + R > N condition and quorum examples, vector-clock representation, and comparison logic with the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared four Mermaid diagrams and two Python examples (quorum and vector clocks). Fixed malformed #quot; text in the Saga diagram. The shared Japanese quorum sample uses uppercase W/R keyword arguments although the method signature is lowercase w_nodes/r_nodes; it was not executed and remains a source-level issue pending cross-language remediation. Fixed both quorum example calls to use the defined lowercase w_nodes/r_nodes keyword arguments; code was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 20 Spanish internal-link occurrences across 6 localized target paths; all Spanish target files exist."
+        }
+      },
+      "summary": "Proofread the complete Spanish CAP overview against the Japanese source across 18 headings, four Mermaid diagrams, two Python examples, and 20 internal-link occurrences. Corrected malformed Saga-diagram text and the direction of the latency impact. Corrected the quorum example keyword arguments in the source and all translations.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Spanish-language editor; native-speaker editorial review remains advisable.",
+        "This review checks translation fidelity and internal consistency, not an independent distributed-systems fact-check of the Japanese source or product-specific claims.",
+        "Mermaid was inspected as text but not browser-rendered; code was inspected but not executed. The site has not been rebuilt or published, so rendered-page and live URL verification remain pending."
+      ]
+    },
+    "post/cap-theorem-distributed-systems/index.fr.md": {
+      "source": "post/cap-theorem-distributed-systems/index.md",
+      "sourceHash": "66c824cc958526e7a63215a2ad7db80c9d8b4ffa2caf3236d5d640d76b307b1f",
+      "translationHash": "2e55e7f189c9d9ac07a3da3221e0189a2c84745d1421b7837cf624ac3f9339d6",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete French article with the Japanese source across all 18 headings, including the CAP explanation, quorum, PACELC, vector clocks, Raft, Saga, and conclusion. Corrected the latency consequence and refined the opening sentence."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked cohérence, disponibilité, tolérance au partitionnement, linéarisabilité, Quorum, cohérence éventuelle, horloges vectorielles, Raft, Saga, and compensation transactions."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the CAP scenario, W + R > N condition and examples, vector-clock state and conflict logic against Japanese."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all four Mermaid diagrams and two Python examples (quorum and vector clocks). Corrected malformed #quot; text in the Saga diagram. The shared Japanese quorum sample appears to call lowercase parameters w_nodes/r_nodes using uppercase W/R keywords; code was not executed and this remains an issue for consistent cross-language remediation. Fixed both quorum example calls to use the defined lowercase w_nodes/r_nodes keyword arguments; code was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 21 French internal-link occurrences across 7 localized target paths; all French target files exist."
+        }
+      },
+      "summary": "Proofread the complete French CAP overview against Japanese across 18 headings, four Mermaid diagrams, two Python examples, and 21 internal-link occurrences. Corrected malformed Saga-diagram text, the latency-direction translation, and the opening phrase. Corrected the quorum example keyword arguments in the source and all translations.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native French-language editor; native-speaker editorial review remains advisable.",
+        "This review checks translation fidelity and internal consistency, not an independent distributed-systems fact-check of the Japanese source or product-specific claims.",
+        "The shared quorum sample appears to pass uppercase W/R keyword arguments to a method whose parameters are lowercase w_nodes/r_nodes; it was not executed and remains a source-code issue to reconcile consistently across languages.",
+        "Mermaid was inspected as text but not browser-rendered; code was inspected but not executed. The site has not been rebuilt or published, so rendered-page and live URL verification remain pending."
+      ]
+    },
+    "post/cap-theorem-distributed-systems/index.hi.md": {
+      "source": "post/cap-theorem-distributed-systems/index.md",
+      "sourceHash": "66c824cc958526e7a63215a2ad7db80c9d8b4ffa2caf3236d5d640d76b307b1f",
+      "translationHash": "6c997e9ceb695d53e7ccd34e711c4e85fc9241f7712bfaa13f8e1785c23b7111",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Hindi article with the Japanese source across all 18 headings, including CAP definitions/proof, quorum, PACELC, vector clocks, Raft, Saga, and conclusion. Corrected the reversed latency effect in the distributed-transaction paragraph."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Standardized consistency as संगतता throughout, replacing निरंतरता (continuity) and inconsistent सुसंगति wording. Rendered Eventual Consistency as अंततः संगतता. Checked उपलब्धता, विभाजन सहनशीलता, quorum, vector clocks, Raft, and Saga."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the CAP example, W + R > N condition/examples, vector-clock representation, and clock-comparison logic with the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared four Mermaid diagrams and two Python examples (quorum and vector clocks). Fixed malformed #quot; text in the Saga diagram. The shared Japanese quorum example calls uppercase W/R keyword arguments although the method signature uses lowercase w_nodes/r_nodes; code was not executed and this remains a cross-language source issue. Fixed both quorum example calls to use the defined lowercase w_nodes/r_nodes keyword arguments; code was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 24 Hindi internal-link occurrences across 6 localized target paths; all Hindi target files exist."
+        }
+      },
+      "summary": "Proofread the complete Hindi CAP overview against Japanese across 18 headings, four Mermaid diagrams, two Python examples, and 24 internal-link occurrences. Standardized consistency terminology, corrected the latency direction, and repaired the Saga diagram label. Corrected the quorum example keyword arguments in the source and all translations.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Hindi-language editor; native-speaker editorial review remains advisable.",
+        "This review checks translation fidelity and internal consistency, not an independent distributed-systems fact-check of the Japanese source or product-specific claims.",
+        "The shared quorum sample appears to pass uppercase W/R keyword arguments to a method whose parameters are lowercase w_nodes/r_nodes; it was not executed and remains a source-code issue to reconcile consistently across languages.",
+        "Mermaid was inspected as text but not browser-rendered; code was inspected but not executed. The site has not been rebuilt or published, so rendered-page and live URL verification remain pending."
+      ]
+    },
+    "post/cap-theorem-distributed-systems/index.id.md": {
+      "source": "post/cap-theorem-distributed-systems/index.md",
+      "sourceHash": "66c824cc958526e7a63215a2ad7db80c9d8b4ffa2caf3236d5d640d76b307b1f",
+      "translationHash": "840400d2cbadfa04ba9d6a5ea67e86d02eeb6b46a4855fa7dea51d84f693c358",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Indonesian article against Japanese across all 18 headings, including CAP definitions/proof, quorum, PACELC, vector clocks, Raft, Saga, and conclusion. Corrected the latency effect and a literal phrase."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Konsistensi, Ketersediaan, Toleransi Partisi, Linearizability, Konsistensi Kuat, Eventual Consistency, Jam Vektor, Quorum, Raft, Saga, and compensating transactions."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the CAP scenario, W + R > N condition/configurations, vector-clock state and comparison logic with the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared four Mermaid diagrams and two Python examples (quorum and vector clocks). Corrected malformed #quot; text in the Saga diagram. The shared Japanese quorum example calls uppercase W/R keyword arguments although method parameters are lowercase w_nodes/r_nodes; code was not executed and this remains a cross-language source issue. Fixed both quorum example calls to use the defined lowercase w_nodes/r_nodes keyword arguments; code was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 24 Indonesian internal-link occurrences across 7 localized target paths; all Indonesian target files exist."
+        }
+      },
+      "summary": "Proofread the full Indonesian CAP overview against Japanese across 18 headings, four Mermaid diagrams, two Python examples, and 24 internal-link occurrences. Corrected Linearizability wording, the latency direction, malformed Saga-diagram text, and a literal phrase. Corrected the quorum example keyword arguments in the source and all translations.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Indonesian-language editor; native-speaker editorial review remains advisable.",
+        "This review checks translation fidelity and internal consistency, not an independent distributed-systems fact-check of the Japanese source or product-specific claims.",
+        "The shared quorum sample appears to pass uppercase W/R keyword arguments to a method whose parameters are lowercase w_nodes/r_nodes; it was not executed and remains a source-code issue to reconcile consistently across languages.",
+        "Mermaid was inspected as text but not browser-rendered; code was inspected but not executed. The site has not been rebuilt or published, so rendered-page and live URL verification remain pending."
+      ]
+    },
+    "post/cap-theorem-distributed-systems/index.ko.md": {
+      "source": "post/cap-theorem-distributed-systems/index.md",
+      "sourceHash": "66c824cc958526e7a63215a2ad7db80c9d8b4ffa2caf3236d5d640d76b307b1f",
+      "translationHash": "2419a1e7ae2b07b702cb07c57cd84ab07d48cf4109e230f63ffe8f7eadacb9b6",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Korean article against Japanese across all 18 headings, including CAP proof, quorum, PACELC, vector clocks, Raft, Saga, and summary. Corrected the direction of availability/latency changes under distributed transactions and clarified the final CP/AP choice."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked 일관성, 가용성, 분단 내성, 선형화 가능성, 강한 일관성, 결과적 일관성, 벡터 클락, Quorum, Raft, Saga, and compensating transactions."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the CAP scenario, W + R > N condition/examples, vector-clock state, and comparison logic against Japanese."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared four Mermaid diagrams and two Python examples (quorum and vector clocks). Fixed malformed #quot; text in the Saga diagram. The shared Japanese quorum example calls uppercase W/R keyword arguments while the method signature uses lowercase w_nodes/r_nodes; code was not executed and this remains a cross-language source issue. Fixed both quorum example calls to use the defined lowercase w_nodes/r_nodes keyword arguments; code was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 20 Korean internal-link occurrences across 6 localized target paths; all Korean target files exist."
+        }
+      },
+      "summary": "Proofread the complete Korean CAP overview against Japanese across 18 headings, four Mermaid diagrams, two Python examples, and 20 internal-link occurrences. Corrected malformed Saga-diagram text, the latency direction, and final-summary wording. Corrected the quorum example keyword arguments in the source and all translations.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Korean-language editor; native-speaker editorial review remains advisable.",
+        "This review checks translation fidelity and internal consistency, not an independent distributed-systems fact-check of the Japanese source or product-specific claims.",
+        "The shared quorum sample appears to pass uppercase W/R keyword arguments to a method whose parameters are lowercase w_nodes/r_nodes; it was not executed and remains a source-code issue to reconcile consistently across languages.",
+        "Mermaid was inspected as text but not browser-rendered; code was inspected but not executed. The site has not been rebuilt or published, so rendered-page and live URL verification remain pending."
+      ]
+    },
+    "post/cap-theorem-distributed-systems/index.pt.md": {
+      "source": "post/cap-theorem-distributed-systems/index.md",
+      "sourceHash": "66c824cc958526e7a63215a2ad7db80c9d8b4ffa2caf3236d5d640d76b307b1f",
+      "translationHash": "e44c8e55d2f4b3306cd16f3759ccef13ab95cfda47d85103269833631f001b84",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Portuguese article against the Japanese source across all 18 headings, including CAP, quorum, PACELC, vector clocks, Raft, Saga, and conclusion. Improved the opening description without changing its meaning."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistência, disponibilidade, tolerância a partições, linearizabilidade, quorum, consistência eventual, relógios vetoriais, Raft, Saga, and compensating transactions; corrected the singular partition-tolerance phrase."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the CAP scenario, W + R > N condition/examples, vector-clock state and comparison logic with the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared four Mermaid diagrams and two Python examples (quorum and vector clocks). Corrected malformed #quot; text in the Saga diagram. The shared Japanese quorum example calls uppercase W/R keyword arguments despite the method signature using lowercase w_nodes/r_nodes; code was not executed and this remains a cross-language source issue. Fixed both quorum example calls to use the defined lowercase w_nodes/r_nodes keyword arguments; code was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 20 Portuguese internal-link occurrences across 6 localized target paths; all Portuguese target files exist."
+        }
+      },
+      "summary": "Proofread the complete Portuguese CAP overview against Japanese across 18 headings, four Mermaid diagrams, two Python examples, and 20 internal-link occurrences. Corrected the opening phrase, partition-tolerance terminology, and malformed Saga diagram label. Corrected the quorum example keyword arguments in the source and all translations.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Portuguese-language editor; native-speaker editorial review remains advisable, including regional language preferences.",
+        "This review checks translation fidelity and internal consistency, not an independent distributed-systems fact-check of the Japanese source or product-specific claims.",
+        "Mermaid was inspected as text but not browser-rendered; code was inspected but not executed. The site has not been rebuilt or published, so rendered-page and live URL verification remain pending."
+      ]
+    },
+    "post/cap-theorem-distributed-systems/index.ru.md": {
+      "source": "post/cap-theorem-distributed-systems/index.md",
+      "sourceHash": "66c824cc958526e7a63215a2ad7db80c9d8b4ffa2caf3236d5d640d76b307b1f",
+      "translationHash": "11405171dafb089a6c3d623d92ca3799f301fd62f8957510b50be989d0580ce4",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Russian article with Japanese across all 18 headings, including the CAP proof, quorum, PACELC, vector clocks, Raft, Saga, and conclusion. Improved the opening sentence."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked согласованность, доступность, устойчивость к разделению, линеаризуемость, строгая согласованность, векторные часы, кворум, Raft, Saga, and compensating transactions."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the CAP example, W + R > N condition/examples, vector-clock state and comparison logic against Japanese."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared four Mermaid diagrams and two Python examples (quorum and vector clocks). Fixed malformed #quot; text in the Saga diagram. The shared Japanese quorum sample calls uppercase W/R keyword arguments although its method signature uses lowercase w_nodes/r_nodes; code was not executed and this remains a cross-language source issue. Fixed both quorum example calls to use the defined lowercase w_nodes/r_nodes keyword arguments; code was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 21 Russian internal-link occurrences across 6 localized target paths; all Russian target files exist."
+        }
+      },
+      "summary": "Proofread the complete Russian CAP overview against Japanese across 18 headings, four Mermaid diagrams, two Python examples, and 21 internal-link occurrences. Improved the opening phrase and repaired malformed Saga-diagram text. Corrected the quorum example keyword arguments in the source and all translations.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Russian-language editor; native-speaker editorial review remains advisable.",
+        "This review checks translation fidelity and internal consistency, not an independent distributed-systems fact-check of the Japanese source or product-specific claims.",
+        "Mermaid was inspected as text but not browser-rendered; code was inspected but not executed. The site has not been rebuilt or published, so rendered-page and live URL verification remain pending."
+      ]
+    },
+    "post/cap-theorem-distributed-systems/index.zh-cn.md": {
+      "source": "post/cap-theorem-distributed-systems/index.md",
+      "sourceHash": "66c824cc958526e7a63215a2ad7db80c9d8b4ffa2caf3236d5d640d76b307b1f",
+      "translationHash": "231b00ce38aa97a26a91a511766b468a17143781a221cd67f3081cf0ebdfc778",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Simplified Chinese article with Japanese across all 18 headings, including CAP, quorum, PACELC, vector clocks, Raft, Saga, and conclusion. Corrected the impact of distributed transactions on availability and latency."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked 一致性, 可用性, 分区容错性, 线性一致性, 强一致性, 最终一致性, 向量时钟, Quorum, Raft, Saga, and compensation transactions."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the CAP scenario, W + R > N condition/examples, vector-clock state and comparison logic against the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared four Mermaid diagrams and two Python examples (quorum and vector clocks). Corrected malformed #quot; text in the Saga diagram. The shared Japanese quorum sample calls uppercase W/R keyword arguments although the method signature uses lowercase w_nodes/r_nodes; code was not executed and this remains a cross-language source issue. Fixed both quorum example calls to use the defined lowercase w_nodes/r_nodes keyword arguments; code was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 22 Simplified Chinese internal-link occurrences across 6 localized target paths; all Simplified Chinese target files exist."
+        }
+      },
+      "summary": "Proofread the full Simplified Chinese CAP overview against Japanese across 18 headings, four Mermaid diagrams, two Python examples, and 22 internal-link occurrences. Corrected malformed Saga-diagram text and the availability/latency direction. Corrected the quorum example keyword arguments in the source and all translations.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Simplified Chinese-language editor; native-speaker editorial review remains advisable.",
+        "This review checks translation fidelity and internal consistency, not an independent distributed-systems fact-check of the Japanese source or product-specific claims.",
+        "Mermaid was inspected as text but not browser-rendered; code was inspected but not executed. The site has not been rebuilt or published, so rendered-page and live URL verification remain pending."
+      ]
+    },
+    "post/cap-theorem-distributed-systems/index.zh-tw.md": {
+      "source": "post/cap-theorem-distributed-systems/index.md",
+      "sourceHash": "66c824cc958526e7a63215a2ad7db80c9d8b4ffa2caf3236d5d640d76b307b1f",
+      "translationHash": "82dd0846d08841091937f0227ed4d5632f93479685d2e4e31964a846ccacd571",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Traditional Chinese article with Japanese across all 18 headings, including CAP, quorum, PACELC, vector clocks, Raft, Saga, and conclusion. Corrected the availability/latency effect in the distributed-transaction passage."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked 一致性, 可用性, 分區容錯性, 線性一致性, 強一致性, 最終一致性, 向量時鐘, Quorum, Raft, Saga, and compensation transactions."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the CAP example, W + R > N condition/examples, vector-clock state and comparison logic against the Japanese source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared four Mermaid diagrams and two Python examples (quorum and vector clocks). Corrected malformed #quot; text in the Saga diagram. The shared Japanese quorum sample calls uppercase W/R keyword arguments although the method signature uses lowercase w_nodes/r_nodes; code was not executed and this remains a cross-language source issue. Fixed both quorum example calls to use the defined lowercase w_nodes/r_nodes keyword arguments; code was not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 26 Traditional Chinese internal-link occurrences across 6 localized target paths; all Traditional Chinese target files exist."
+        }
+      },
+      "summary": "Proofread the complete Traditional Chinese CAP overview against Japanese across 18 headings, four Mermaid diagrams, two Python examples, and 26 internal-link occurrences. Corrected malformed Saga-diagram text and the availability/latency direction. Corrected the quorum example keyword arguments in the source and all translations.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Traditional Chinese-language editor; native-speaker editorial review remains advisable.",
+        "This review checks translation fidelity and internal consistency, not an independent distributed-systems fact-check of the Japanese source or product-specific claims.",
+        "Mermaid was inspected as text but not browser-rendered; code was inspected but not executed. The site has not been rebuilt or published, so rendered-page and live URL verification remain pending."
+      ]
+    }
+  }
+}

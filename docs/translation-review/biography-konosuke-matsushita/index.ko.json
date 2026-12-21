@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-konosuke-matsushita/index.ko.md": {
+      "source": "post/biography-konosuke-matsushita/index.md",
+      "sourceHash": "9ee17ed1491e131955ca542421c7e2612e95d1c432195e9266763b2eb4d6320c",
+      "translationHash": "f66b4afac4fdd19a1e7d7d6cd78232b30c3a81761c4325b2c575c47abc05af7c",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Korean edition and conceptual diagram with Japanese; corrected the postwar account to GHQ’s order to leave company leadership and its 1947 reversal allowing Matsushita and directors to remain."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reframed 산업 보국 as social contribution through industry and rendered the Shōwa crisis descriptively rather than as an unexplained proper noun; checked Tap Water Philosophy and product terms."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical derivations appear."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The Mermaid diagram is conceptual; no executable code appears."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither edition contains inline links; no link destinations require comparison."
+        }
+      },
+      "summary": "Reviewed the complete Korean translation against Japanese and Panasonic primary history; corrected the misleading public-office purge wording and clarified historical terminology.",
+      "limitations": [
+        "AI-only review; no independent Korean native-speaker or Matsushita historian review.",
+        "Public rendering and external verification remain pending."
+      ]
+    }
+  }
+}

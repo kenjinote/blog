@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "article": "post/数学の歴史",
+  "sourceLocale": "ja",
+  "reviewedAt": "2026-11-28",
+  "reviewer": "Codex (AI)",
+  "reviews": {
+    "post/数学の歴史/index.pt.md": {
+      "source": "post/数学の歴史/index.md",
+      "sourceHash": "1904ff9653cdc243a84a5e40b1c421d256a78e91bcb2b89db654f305e99c6aa5",
+      "translationHash": "692d244287317c1a82cbb0d7634f25954c269c42aa19c4d45b3a59a9589faf43",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete translation with the Japanese source; retained the three classical problems, spiral, curve/method list, and corrected distinction for Pappus’s hexagon theorem."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized terms for straightedge-and-compass construction, squaring the circle, angle trisection, cube duplication, Archimedean spiral, and Pappus hexagon."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified the general impossibility claims under the stated tool restriction and the three intersection pairs in Pappus’s hexagon theorem; no equations or derivations occur."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code blocks, configurations, or code examples occur."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all seven historical/mathematical reference targets and checked any locale-specific internal links against existing translated bundles."
+        }
+      },
+      "summary": "Clarified the straightedge-and-compass restriction, separated the Pappus hexagon theorem from the curve/method list, replaced unsupported timeline entries with sourced milestones, and aligned all language versions.",
+      "limitations": [
+        "AI review; no independent native-speaker or math-historian signoff is claimed.",
+        "Applies only to the exact source and translation hashes recorded here.",
+        "Thai translation is absent and was not reviewed.",
+        "Build, deployment, and post-publication checks remain pending."
+      ]
+    }
+  }
+}

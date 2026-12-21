@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-confucius/index.fr.md": {
+      "source": "post/biography-confucius/index.md",
+      "sourceHash": "2af9bc153bcddf105bd25c600ad33bdd03f22234aadd9c373243b3a4504c04c1",
+      "translationHash": "0d4050a850ba26058e4000efec0bb5985c20f07fc76b4d4a8141984f198a8801",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full French translation with the revised Japanese source. Corrected traditional chronology, disputed official positions and travel length, qualified the 77/3,000 student tradition, distinguished the Analects from later Confucian tradition, and revised Han/exam history and modern comparisons."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked French terms and transliteration for Kong Qiu, Zhongni, Lu, Entretiens, ren, li, Sikou, Han, Sui and Tang; removed OS and innovation exaggerations."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or quantitative reasoning; checked dates and qualified traditional counts."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code. Mermaid map revised to separate early ideas from later reception; SVG output not separately inspected."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked five references shared with Japanese: Stanford Encyclopedia of Philosophy, Columbia University primary texts, Oxford Research Encyclopedia, and U.S. Government Publishing Office. Removed an unnecessary internal Steve Jobs link."
+        }
+      },
+      "summary": "AI proofreading of the complete French edition against the revised Japanese source. Corrected biography, source attribution, examination timeline and overgeneralized influence; updated the Mermaid chart and bibliography.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent French native-speaker copyedit is claimed.",
+        "Evidence applies only to the exact source and French translation hashes listed.",
+        "Seven translations remain unreviewed against this source revision. Hugo rendering and live publication verification are pending."
+      ]
+    }
+  }
+}

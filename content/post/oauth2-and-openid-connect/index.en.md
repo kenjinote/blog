@@ -24,7 +24,7 @@ In the real world, this is equivalent to presenting a passport or driver's licen
 In a system, entering a user ID and password, biometric authentication (fingerprint or face), or multi-factor authentication (MFA) using a smartphone fall into this category.
 
 ### Authorization (AuthZ)
-This is the process of controlling **"What can you do?"**
+A passport can establish identity, but it does not by itself determine whether you may enter a VIP room or view a confidential file.
 In the real world, regardless of whether you have a passport, it is the act of judging "Do you have the authority to enter this VIP room?" or "Can you view this confidential file?".
 In a system, access controls such as "Allow read-only access to general users, and allow write/delete access to administrators" fall into this category.
 
@@ -52,7 +52,7 @@ To understand OAuth 2.0, you need to grasp four roles:
 4. **Resource Server**: The server that holds the user's data, verifies the access token, and provides the data (e.g., Google Photo API).
 
 ### Authorization Code Flow
-There are several flows (grant types) in OAuth 2.0, but the safest and most common is the "Authorization Code Flow".
+Current OAuth 2.0 security guidance recommends the Authorization Code grant with PKCE. PKCE is required for public clients and recommended for confidential clients as well ([RFC 9700](https://www.rfc-editor.org/rfc/rfc9700.html)).
 
 ```mermaid
 sequenceDiagram
@@ -62,17 +62,17 @@ sequenceDiagram
     participant Resource as Resource Server
 
     User->>Client: Start using the service
-    Client->>User: Redirect to Authorization Server
+    Client->>User: Redirect to Authorization Server (PKCE code_challenge)
     User->>AuthZ: Login and approve permissions (Consent screen)
     AuthZ->>User: Redirect with Authorization Code
     User->>Client: Pass Authorization Code
-    Client->>AuthZ: Send Authorization Code + Client Secret
+    Client->>AuthZ: Exchange the code with `code_verifier` (PKCE); authenticate confidential clients as well
     AuthZ->>Client: Issue Access Token
     Client->>Resource: Present Access Token to request data
     Resource->>Client: Return data
 ```
 
-The most important point of this flow is that **the access token does not pass through the user's browser (frontend)**. Only a temporary exchange ticket called an authorization code passes through the frontend, and the actual access token is exchanged only in the backend (between the client and the authorization server). This greatly reduces the risk of token leakage.
+The Authorization Code grant sends a short-lived authorization code through the browser, then exchanges it for tokens at the token endpoint. A server-side confidential client performs that exchange in its backend, so the access token does not pass through the browser. Browser-based SPAs and native apps are public clients and receive tokens themselves. A client secret embedded in such an app is not secret; use PKCE and protect tokens from exposure.
 
 ## 3. The Risks of Repurposing OAuth for Authentication
 
@@ -85,7 +85,7 @@ An access token indicates "the authority to access a specific resource," and it 
 There is a risk of a "Token Substitution Attack," where a malicious other client (App B) tries to log in by sending an access token it acquired to a target client (App A).
 
 ### 2. Lack of Information About Authentication Events
-OAuth access tokens do not contain information about "when" and "how" the user was authenticated. The client side cannot determine whether the user just logged in right now, or if it is merely a leftover session from a past login.
+OAuth 2.0 does not standardize authentication-event claims in access tokens. Their format and attributes depend on the implementation, and a particular token may contain custom authentication data. Do not treat an access token as proof of user authentication. If the application needs the time or method of authentication, use an OIDC ID Token and validate claims such as `auth_time`, `acr`, or `amr` when provided.
 
 ## 4. The Birth of OpenID Connect (OIDC)
 
@@ -96,16 +96,19 @@ OIDC was created as an extension specification of OAuth 2.0. In short, it is **"
 While OAuth 2.0 issues an "access token (hotel room key)", OIDC issues an "ID token (identification card)" in addition to it.
 
 ### The Role of the ID Token
-The ID token is digitally signed data where the authorization server guarantees "this user has certainly been authenticated." By verifying this ID token, the client can securely identify "who logged in."
+OpenID Connect defines the ID Token as a JWT. RFC 7519 specifies the general JWT format, which can be signed, MACed, or encrypted.
 
 ## 5. The Mechanism and Verification of JWT (JSON Web Token)
-
-The ID token issued in OIDC is most often represented in a format called **JWT (JSON Web Token)**. JWT is an open standard (RFC 7519) for securely transmitting information as a JSON object.
+This section explains JWT structure and the checks required when validating an OIDC ID Token.
 
 ### The Structure of a JWT
-A JWT consists of three Base64URL-encoded strings separated by `.` (dots).
+A JWT represents claims in a compact, URL-safe format ([RFC 7519](https://www.rfc-editor.org/rfc/rfc7519.html)). JWS protects integrity with a signature or MAC; JWE encrypts the claims.
+
+For a signed compact JWS, the three parts are:
 
 `Header.Payload.Signature`
+
+The three-part form below is a compact JWS example; compact JWE normally has five parts. Base64URL is encoding, not encryption. A signed JWT payload is readable unless separately encrypted, so do not put secrets in an unencrypted JWT. In OIDC, `sub` identifies a user within an issuer’s namespace and `aud` includes the client ID.
 
 1. **Header**:
    Contains meta-information such as the type of token (JWT) and the algorithm used for the signature (e.g., RS256).
@@ -116,16 +119,20 @@ A JWT consists of three Base64URL-encoded strings separated by `.` (dots).
    - `aud` (Audience): The intended recipient of the token (client ID).
    - `exp` (Expiration Time): The expiration date and time of the token.
    - `iat` (Issued At): The date and time the token was issued.
-3. **Signature**:
-   A digital signature created using a secret key against the combined Header and Payload. This guarantees that the data has not been tampered with.
+
+3. **Signature / authentication tag**: A JWS signature or MAC protects the header and payload against undetected changes; it does not hide their contents. Asymmetric signatures use a private signing key and the corresponding public key for verification; a MAC uses a shared secret.
 
 ### The Verification Process of a JWT
-To trust a JWT (ID token) received by a client, the following verification process is indispensable. Neglecting this will allow unauthorized logins using forged tokens.
+Before relying on an ID Token, follow the validation rules in [OpenID Connect Core](https://openid.net/specs/openid-connect-core-1_0.html). In the Authorization Code flow, the specification also permits TLS server validation for a token received directly from the token endpoint in place of signature validation.
 
-1. **Signature Verification**: Check whether the Signature is correct (the Header and Payload have not been tampered with) using the public key published by the authorization server (obtained via JWKS, etc.).
+1. **Signature and algorithm**: Accept only signing algorithms configured for the issuer and verify with matching issuer key material (for example, a published JWKS key for an asymmetric signature or the configured shared secret for a MAC).
 2. **`iss` (Issuer) Verification**: Check whether the token was issued by the expected authorization server.
 3. **`aud` (Audience) Verification**: Check whether the token was issued for your application. (To prevent tokens intended for other apps from being reused).
 4. **`exp` (Expiration) Verification**: Check whether the token has not expired.
+
+5. **`nonce` check**: If the authentication request sent a `nonce`, confirm that the ID Token contains the same value.
+
+For OIDC, require `aud` to contain your `client_id` and trust additional audiences only when intended; validate `azp` when multiple audiences are present. Require an exact `iss` match and accept only signing algorithms configured for the expected issuer.
 
 ## Summary
 

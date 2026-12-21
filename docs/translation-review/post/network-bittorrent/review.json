@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/network-bittorrent/index.ar.md": {
+      "source": "post/network-bittorrent/index.md",
+      "sourceHash": "7ba5af3cb66b0048ba668034350b6fd844556c1aff0d79db25e37395f0a46912",
+      "translationHash": "9492c92ec5f76e485d85aa26aa00f9e02f9524214c5fe0b7039df2d4539a40d2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でピース共有、希少性、送信制限、ピア探索を照合。速度向上や全ピースの可用性の保証を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "シード、ピア、choke、optimistic unchoke、トラッカー、DHTをBEPと照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。v1のSHA-1とv2のSHA-256マークル木の区別を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のスウォーム図をEdgeで描画し英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "BEP 3、5、52への参照を追加し、既存の関連記事リンクを保持。"
+        }
+      },
+      "summary": "BitTorrentの共有、希少性、choking、DHTの説明を修正し、速度と可用性の条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/network-bittorrent/index.de.md": {
+      "source": "post/network-bittorrent/index.md",
+      "sourceHash": "7ba5af3cb66b0048ba668034350b6fd844556c1aff0d79db25e37395f0a46912",
+      "translationHash": "c0d966b6b882d3b405dcd982efe322270dbabd1cf7b08e591a60cb0a8f516919",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でピース共有、希少性、送信制限、ピア探索を照合。速度向上や全ピースの可用性の保証を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "シード、ピア、choke、optimistic unchoke、トラッカー、DHTをBEPと照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。v1のSHA-1とv2のSHA-256マークル木の区別を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のスウォーム図をEdgeで描画し英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "BEP 3、5、52への参照を追加し、既存の関連記事リンクを保持。"
+        }
+      },
+      "summary": "BitTorrentの共有、希少性、choking、DHTの説明を修正し、速度と可用性の条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/network-bittorrent/index.en.md": {
+      "source": "post/network-bittorrent/index.md",
+      "sourceHash": "7ba5af3cb66b0048ba668034350b6fd844556c1aff0d79db25e37395f0a46912",
+      "translationHash": "a53b444725dc01bfa7147e519aad43363ad13756d9732a00cbac5b615421d042",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でピース共有、希少性、送信制限、ピア探索を照合。速度向上や全ピースの可用性の保証を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "シード、ピア、choke、optimistic unchoke、トラッカー、DHTをBEPと照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。v1のSHA-1とv2のSHA-256マークル木の区別を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のスウォーム図をEdgeで描画し英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "BEP 3、5、52への参照を追加し、既存の関連記事リンクを保持。"
+        }
+      },
+      "summary": "BitTorrentの共有、希少性、choking、DHTの説明を修正し、速度と可用性の条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/network-bittorrent/index.es.md": {
+      "source": "post/network-bittorrent/index.md",
+      "sourceHash": "7ba5af3cb66b0048ba668034350b6fd844556c1aff0d79db25e37395f0a46912",
+      "translationHash": "9c95864d98bf7e77fe5a9b588067bd993d068bb435c8665c73f41c47594e0ac7",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でピース共有、希少性、送信制限、ピア探索を照合。速度向上や全ピースの可用性の保証を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "シード、ピア、choke、optimistic unchoke、トラッカー、DHTをBEPと照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。v1のSHA-1とv2のSHA-256マークル木の区別を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のスウォーム図をEdgeで描画し英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "BEP 3、5、52への参照を追加し、既存の関連記事リンクを保持。"
+        }
+      },
+      "summary": "BitTorrentの共有、希少性、choking、DHTの説明を修正し、速度と可用性の条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/network-bittorrent/index.fr.md": {
+      "source": "post/network-bittorrent/index.md",
+      "sourceHash": "7ba5af3cb66b0048ba668034350b6fd844556c1aff0d79db25e37395f0a46912",
+      "translationHash": "d25d9a7c0406af0bb684c30a06e91be23027c20f8eb0ed799d356a7caf7b064e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でピース共有、希少性、送信制限、ピア探索を照合。速度向上や全ピースの可用性の保証を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "シード、ピア、choke、optimistic unchoke、トラッカー、DHTをBEPと照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。v1のSHA-1とv2のSHA-256マークル木の区別を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のスウォーム図をEdgeで描画し英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "BEP 3、5、52への参照を追加し、既存の関連記事リンクを保持。"
+        }
+      },
+      "summary": "BitTorrentの共有、希少性、choking、DHTの説明を修正し、速度と可用性の条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/network-bittorrent/index.hi.md": {
+      "source": "post/network-bittorrent/index.md",
+      "sourceHash": "7ba5af3cb66b0048ba668034350b6fd844556c1aff0d79db25e37395f0a46912",
+      "translationHash": "d6bd6aab001cef63d1063f11af75fd35f22ecb745870fab1b3d0eef2bc9f31ef",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でピース共有、希少性、送信制限、ピア探索を照合。速度向上や全ピースの可用性の保証を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "シード、ピア、choke、optimistic unchoke、トラッカー、DHTをBEPと照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。v1のSHA-1とv2のSHA-256マークル木の区別を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のスウォーム図をEdgeで描画し英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "BEP 3、5、52への参照を追加し、既存の関連記事リンクを保持。"
+        }
+      },
+      "summary": "BitTorrentの共有、希少性、choking、DHTの説明を修正し、速度と可用性の条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/network-bittorrent/index.id.md": {
+      "source": "post/network-bittorrent/index.md",
+      "sourceHash": "7ba5af3cb66b0048ba668034350b6fd844556c1aff0d79db25e37395f0a46912",
+      "translationHash": "8136099a4d8d2704158e9ca75e3d9fa8d107740e00fb339105df417d8fe144d6",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でピース共有、希少性、送信制限、ピア探索を照合。速度向上や全ピースの可用性の保証を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "シード、ピア、choke、optimistic unchoke、トラッカー、DHTをBEPと照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。v1のSHA-1とv2のSHA-256マークル木の区別を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のスウォーム図をEdgeで描画し英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "BEP 3、5、52への参照を追加し、既存の関連記事リンクを保持。"
+        }
+      },
+      "summary": "BitTorrentの共有、希少性、choking、DHTの説明を修正し、速度と可用性の条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/network-bittorrent/index.ko.md": {
+      "source": "post/network-bittorrent/index.md",
+      "sourceHash": "7ba5af3cb66b0048ba668034350b6fd844556c1aff0d79db25e37395f0a46912",
+      "translationHash": "fdb5ac2f806878a71fa4ddc5e23c795e3301f883fbe7b16be4fe4add2f7bd2d8",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でピース共有、希少性、送信制限、ピア探索を照合。速度向上や全ピースの可用性の保証を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "シード、ピア、choke、optimistic unchoke、トラッカー、DHTをBEPと照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。v1のSHA-1とv2のSHA-256マークル木の区別を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のスウォーム図をEdgeで描画し英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "BEP 3、5、52への参照を追加し、既存の関連記事リンクを保持。"
+        }
+      },
+      "summary": "BitTorrentの共有、希少性、choking、DHTの説明を修正し、速度と可用性の条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/network-bittorrent/index.pt.md": {
+      "source": "post/network-bittorrent/index.md",
+      "sourceHash": "7ba5af3cb66b0048ba668034350b6fd844556c1aff0d79db25e37395f0a46912",
+      "translationHash": "b6da055844c32a57ae3ad6b2646aa5eb1490664b4fc0537189816951ea5da313",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でピース共有、希少性、送信制限、ピア探索を照合。速度向上や全ピースの可用性の保証を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "シード、ピア、choke、optimistic unchoke、トラッカー、DHTをBEPと照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。v1のSHA-1とv2のSHA-256マークル木の区別を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のスウォーム図をEdgeで描画し英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "BEP 3、5、52への参照を追加し、既存の関連記事リンクを保持。"
+        }
+      },
+      "summary": "BitTorrentの共有、希少性、choking、DHTの説明を修正し、速度と可用性の条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/network-bittorrent/index.ru.md": {
+      "source": "post/network-bittorrent/index.md",
+      "sourceHash": "7ba5af3cb66b0048ba668034350b6fd844556c1aff0d79db25e37395f0a46912",
+      "translationHash": "7c998a96180674d28f28167262eed0e4ee7e494c3dad3c165fd51ce5aa7b124e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でピース共有、希少性、送信制限、ピア探索を照合。速度向上や全ピースの可用性の保証を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "シード、ピア、choke、optimistic unchoke、トラッカー、DHTをBEPと照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。v1のSHA-1とv2のSHA-256マークル木の区別を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のスウォーム図をEdgeで描画し英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "BEP 3、5、52への参照を追加し、既存の関連記事リンクを保持。"
+        }
+      },
+      "summary": "BitTorrentの共有、希少性、choking、DHTの説明を修正し、速度と可用性の条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/network-bittorrent/index.zh-cn.md": {
+      "source": "post/network-bittorrent/index.md",
+      "sourceHash": "7ba5af3cb66b0048ba668034350b6fd844556c1aff0d79db25e37395f0a46912",
+      "translationHash": "1251cce56e425e9137f5bd3fe6346ae435aaa077344a08d3e9f5ee6657602a55",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でピース共有、希少性、送信制限、ピア探索を照合。速度向上や全ピースの可用性の保証を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "シード、ピア、choke、optimistic unchoke、トラッカー、DHTをBEPと照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。v1のSHA-1とv2のSHA-256マークル木の区別を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のスウォーム図をEdgeで描画し英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "BEP 3、5、52への参照を追加し、既存の関連記事リンクを保持。"
+        }
+      },
+      "summary": "BitTorrentの共有、希少性、choking、DHTの説明を修正し、速度と可用性の条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/network-bittorrent/index.zh-tw.md": {
+      "source": "post/network-bittorrent/index.md",
+      "sourceHash": "7ba5af3cb66b0048ba668034350b6fd844556c1aff0d79db25e37395f0a46912",
+      "translationHash": "90c5e658fa03be66edf6ea93d1fcacb6003fd8f3da38e5db11fe5e2be45e2ff5",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でピース共有、希少性、送信制限、ピア探索を照合。速度向上や全ピースの可用性の保証を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "シード、ピア、choke、optimistic unchoke、トラッカー、DHTをBEPと照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式なし。v1のSHA-1とv2のSHA-256マークル木の区別を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。13版のスウォーム図をEdgeで描画し英語図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "BEP 3、5、52への参照を追加し、既存の関連記事リンクを保持。"
+        }
+      },
+      "summary": "BitTorrentの共有、希少性、choking、DHTの説明を修正し、速度と可用性の条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図をEdgeで描画し英語図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    }
+  }
+}

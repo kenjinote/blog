@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/analog-computers-operational-amplifiers-differential-equations-continuous-computing/index.en.md": {
+      "source": "post/analog-computers-operational-amplifiers-differential-equations-continuous-computing/index.ja.md",
+      "sourceHash": "1efc7e026408df4db6d2b2d8825ae8807522f5504846e8c52bfd1534bc8f3451",
+      "translationHash": "2db0ad87dd9a5f69011fb61954aaedcc06c173c0ee7afd6d7ff0faf1f2890bd5",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "The English translation was compared throughout with the Japanese source, including all eight sections, equations, diagrams, terminology, and links. No material omissions or mismatches were found.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction and all eight sections/20 headings: mechanical analog computing history; operational amplifiers; Kelvin bootstrap solution; scaling and nonlinear operations; noise and precision limits; Apollo hybrid computing; AI, in-memory crossbars, photonics and neuromorphic/Ising systems; conclusion. English preserves the source argument and examples. Its Apollo section has additional contextual detail rather than an omitted source section."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked technical terms and usage for analog/digital computation, operational amplifier, virtual ground, integrator, scaling, Johnson-Nyquist and shot noise, flicker noise, ENOB, hybrid computer, Von Neumann bottleneck, MVM, crossbar, photonics, neuromorphic computing and Ising machines. Symbols q/e denote the same elementary charge in the shot-noise expression."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all source relations and numeric claims: mechanical integration, op-amp gain/virtual ground, summing and integrating circuits, damped oscillator and initial conditions, quarter-square multiplication, thermal noise, integrator drift, ENOB/SNR, precision scaling, MVM, Ohm/Kirchhoff crossbar relations and Ising energy. Japanese has 13 display equations and English 15; English includes extra expanded equivalents. No source equation was missing or materially changed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the three Mermaid diagrams by node and edge structure (18 lines/8 nodes/6 edges; 8/1/7; 8/4/3); all structures correspond. The article has no executable code."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither Japanese source nor English translation contains Markdown hyperlinks or bibliography entries."
+        }
+      },
+      "limitations": [
+        "This was an AI review by Codex, not human proofreading or technical approval by an English-speaking analog-computing specialist.",
+        "Historical and scientific assertions were compared with the Japanese source but not independently fact-checked against external references.",
+        "Hugo production build succeeded in the isolated review tree, and the multilingual validator passed for 275 pages with unique reciprocal hreflang and matching sidebar URLs. No public deployment or live-site verification has occurred; ten other locales for this article and the broader review queue remain open."
+      ]
+    }
+  }
+}

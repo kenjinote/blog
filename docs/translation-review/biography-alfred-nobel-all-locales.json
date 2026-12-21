@@ -1,0 +1,465 @@
+{
+  "version": 1,
+  "article": "post/biography-alfred-nobel",
+  "sourceLocale": "default",
+  "reviewedAt": "2026-11-26",
+  "reviewer": "Codex (AI)",
+  "reviews": {
+    "post/biography-alfred-nobel/index.ar.md": {
+      "source": "post/biography-alfred-nobel/index.md",
+      "sourceHash": "270025064ca49c5aac1729bf085baf31f83acb291a22a423841ae964a9371398",
+      "translationHash": "3ef137f76081af6986243ede5eccd2354ecce6e276e8061d793b6df370e8de86",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete locale with the Japanese source: metadata, all four sections, historical sequence, explanations, qualifications, and diagram. Rewrote the article consistently to correct or qualify claims about dynamite’s intended uses, the 1864 explosion, the alleged “merchant of death” obituary, its supposed causal role in the will, Bertha von Suttner’s influence, the five original prize fields, the later economics award, and nuclear-deterrence framing. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use and context of nitroglycerin, kieselguhr/diatomaceous earth, dynamite, Nobel’s will and estate, the five original prize fields, the Nobel Peace Prize, and the economics award established separately in 1968. Proper names, dates, and categories were aligned."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, numerical derivations, or worked calculations. Dates and historical quantities were checked as factual claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Compared the single Mermaid timeline/relationship diagram with the article and Japanese source; Hugo rendered the diagram block in the staged multilingual build."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all five Markdown destinations across all locales. Each translation has the same five HTTPS sources: the University of Washington’s discussion of Nobel’s will and obituary story, NobelPrize.org’s Nobel profile, prize facts, Peace Prize history, and the 1974 Peace Prize presentation speech. There are no internal links."
+        }
+      },
+      "summary": "AI proofreading of the ar Alfred Nobel edition against the complete Japanese source. Historical claims, terms, prize chronology, Mermaid diagram, and sources were aligned and checked in a staged Hugo build. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence covers only the exact Japanese source and locale hashes recorded here; later edits invalidate these records.",
+        "The obituary wording and its alleged influence on the will are treated as disputed because surviving contemporary evidence does not establish the popular formulation or causal story.",
+        "The staged Hugo build used a reduced content set and emitted unrelated missing-layout and Portuguese theme-string warnings; the multilingual verifier nevertheless passed.",
+        "This review does not complete the sitewide queue, full-site build, publication, or post-deployment confirmation."
+      ]
+    },
+    "post/biography-alfred-nobel/index.de.md": {
+      "source": "post/biography-alfred-nobel/index.md",
+      "sourceHash": "270025064ca49c5aac1729bf085baf31f83acb291a22a423841ae964a9371398",
+      "translationHash": "5ace4ea2bfa6c24e233d0c2bd4004ee35edd8f1798143b01cc3fedc4d5797c9d",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete locale with the Japanese source: metadata, all four sections, historical sequence, explanations, qualifications, and diagram. Rewrote the article consistently to correct or qualify claims about dynamite’s intended uses, the 1864 explosion, the alleged “merchant of death” obituary, its supposed causal role in the will, Bertha von Suttner’s influence, the five original prize fields, the later economics award, and nuclear-deterrence framing. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use and context of nitroglycerin, kieselguhr/diatomaceous earth, dynamite, Nobel’s will and estate, the five original prize fields, the Nobel Peace Prize, and the economics award established separately in 1968. Proper names, dates, and categories were aligned."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, numerical derivations, or worked calculations. Dates and historical quantities were checked as factual claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Compared the single Mermaid timeline/relationship diagram with the article and Japanese source; Hugo rendered the diagram block in the staged multilingual build."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all five Markdown destinations across all locales. Each translation has the same five HTTPS sources: the University of Washington’s discussion of Nobel’s will and obituary story, NobelPrize.org’s Nobel profile, prize facts, Peace Prize history, and the 1974 Peace Prize presentation speech. There are no internal links."
+        }
+      },
+      "summary": "AI proofreading of the de Alfred Nobel edition against the complete Japanese source. Historical claims, terms, prize chronology, Mermaid diagram, and sources were aligned and checked in a staged Hugo build. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence covers only the exact Japanese source and locale hashes recorded here; later edits invalidate these records.",
+        "The obituary wording and its alleged influence on the will are treated as disputed because surviving contemporary evidence does not establish the popular formulation or causal story.",
+        "The staged Hugo build used a reduced content set and emitted unrelated missing-layout and Portuguese theme-string warnings; the multilingual verifier nevertheless passed.",
+        "This review does not complete the sitewide queue, full-site build, publication, or post-deployment confirmation."
+      ]
+    },
+    "post/biography-alfred-nobel/index.en.md": {
+      "source": "post/biography-alfred-nobel/index.md",
+      "sourceHash": "270025064ca49c5aac1729bf085baf31f83acb291a22a423841ae964a9371398",
+      "translationHash": "fe89cc44211501b989610582348c95bcf09abfd69d1a0e39123c264bdce823eb",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete locale with the Japanese source: metadata, all four sections, historical sequence, explanations, qualifications, and diagram. Rewrote the article consistently to correct or qualify claims about dynamite’s intended uses, the 1864 explosion, the alleged “merchant of death” obituary, its supposed causal role in the will, Bertha von Suttner’s influence, the five original prize fields, the later economics award, and nuclear-deterrence framing. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use and context of nitroglycerin, kieselguhr/diatomaceous earth, dynamite, Nobel’s will and estate, the five original prize fields, the Nobel Peace Prize, and the economics award established separately in 1968. Proper names, dates, and categories were aligned."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, numerical derivations, or worked calculations. Dates and historical quantities were checked as factual claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Compared the single Mermaid timeline/relationship diagram with the article and Japanese source; Hugo rendered the diagram block in the staged multilingual build."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all five Markdown destinations across all locales. Each translation has the same five HTTPS sources: the University of Washington’s discussion of Nobel’s will and obituary story, NobelPrize.org’s Nobel profile, prize facts, Peace Prize history, and the 1974 Peace Prize presentation speech. There are no internal links."
+        }
+      },
+      "summary": "AI proofreading of the en Alfred Nobel edition against the complete Japanese source. Historical claims, terms, prize chronology, Mermaid diagram, and sources were aligned and checked in a staged Hugo build. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence covers only the exact Japanese source and locale hashes recorded here; later edits invalidate these records.",
+        "The obituary wording and its alleged influence on the will are treated as disputed because surviving contemporary evidence does not establish the popular formulation or causal story.",
+        "The staged Hugo build used a reduced content set and emitted unrelated missing-layout and Portuguese theme-string warnings; the multilingual verifier nevertheless passed.",
+        "This review does not complete the sitewide queue, full-site build, publication, or post-deployment confirmation."
+      ]
+    },
+    "post/biography-alfred-nobel/index.es.md": {
+      "source": "post/biography-alfred-nobel/index.md",
+      "sourceHash": "270025064ca49c5aac1729bf085baf31f83acb291a22a423841ae964a9371398",
+      "translationHash": "4dd37dbdaa257827dcfcc4661e4d301520c9bd92248a16af79c364c263d2c84b",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete locale with the Japanese source: metadata, all four sections, historical sequence, explanations, qualifications, and diagram. Rewrote the article consistently to correct or qualify claims about dynamite’s intended uses, the 1864 explosion, the alleged “merchant of death” obituary, its supposed causal role in the will, Bertha von Suttner’s influence, the five original prize fields, the later economics award, and nuclear-deterrence framing. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use and context of nitroglycerin, kieselguhr/diatomaceous earth, dynamite, Nobel’s will and estate, the five original prize fields, the Nobel Peace Prize, and the economics award established separately in 1968. Proper names, dates, and categories were aligned."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, numerical derivations, or worked calculations. Dates and historical quantities were checked as factual claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Compared the single Mermaid timeline/relationship diagram with the article and Japanese source; Hugo rendered the diagram block in the staged multilingual build."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all five Markdown destinations across all locales. Each translation has the same five HTTPS sources: the University of Washington’s discussion of Nobel’s will and obituary story, NobelPrize.org’s Nobel profile, prize facts, Peace Prize history, and the 1974 Peace Prize presentation speech. There are no internal links."
+        }
+      },
+      "summary": "AI proofreading of the es Alfred Nobel edition against the complete Japanese source. Historical claims, terms, prize chronology, Mermaid diagram, and sources were aligned and checked in a staged Hugo build. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence covers only the exact Japanese source and locale hashes recorded here; later edits invalidate these records.",
+        "The obituary wording and its alleged influence on the will are treated as disputed because surviving contemporary evidence does not establish the popular formulation or causal story.",
+        "The staged Hugo build used a reduced content set and emitted unrelated missing-layout and Portuguese theme-string warnings; the multilingual verifier nevertheless passed.",
+        "This review does not complete the sitewide queue, full-site build, publication, or post-deployment confirmation."
+      ]
+    },
+    "post/biography-alfred-nobel/index.fr.md": {
+      "source": "post/biography-alfred-nobel/index.md",
+      "sourceHash": "270025064ca49c5aac1729bf085baf31f83acb291a22a423841ae964a9371398",
+      "translationHash": "ea4f4f0c2f0778e00d2d2ac3d82cee39bd12d02b189482b001da3e434eca78a0",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete locale with the Japanese source: metadata, all four sections, historical sequence, explanations, qualifications, and diagram. Rewrote the article consistently to correct or qualify claims about dynamite’s intended uses, the 1864 explosion, the alleged “merchant of death” obituary, its supposed causal role in the will, Bertha von Suttner’s influence, the five original prize fields, the later economics award, and nuclear-deterrence framing. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use and context of nitroglycerin, kieselguhr/diatomaceous earth, dynamite, Nobel’s will and estate, the five original prize fields, the Nobel Peace Prize, and the economics award established separately in 1968. Proper names, dates, and categories were aligned."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, numerical derivations, or worked calculations. Dates and historical quantities were checked as factual claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Compared the single Mermaid timeline/relationship diagram with the article and Japanese source; Hugo rendered the diagram block in the staged multilingual build."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all five Markdown destinations across all locales. Each translation has the same five HTTPS sources: the University of Washington’s discussion of Nobel’s will and obituary story, NobelPrize.org’s Nobel profile, prize facts, Peace Prize history, and the 1974 Peace Prize presentation speech. There are no internal links."
+        }
+      },
+      "summary": "AI proofreading of the fr Alfred Nobel edition against the complete Japanese source. Historical claims, terms, prize chronology, Mermaid diagram, and sources were aligned and checked in a staged Hugo build. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence covers only the exact Japanese source and locale hashes recorded here; later edits invalidate these records.",
+        "The obituary wording and its alleged influence on the will are treated as disputed because surviving contemporary evidence does not establish the popular formulation or causal story.",
+        "The staged Hugo build used a reduced content set and emitted unrelated missing-layout and Portuguese theme-string warnings; the multilingual verifier nevertheless passed.",
+        "This review does not complete the sitewide queue, full-site build, publication, or post-deployment confirmation."
+      ]
+    },
+    "post/biography-alfred-nobel/index.hi.md": {
+      "source": "post/biography-alfred-nobel/index.md",
+      "sourceHash": "270025064ca49c5aac1729bf085baf31f83acb291a22a423841ae964a9371398",
+      "translationHash": "fc766028398a55aaf0adae352f956fac6e3e021517d043cb87c4145917f6d1af",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete locale with the Japanese source: metadata, all four sections, historical sequence, explanations, qualifications, and diagram. Rewrote the article consistently to correct or qualify claims about dynamite’s intended uses, the 1864 explosion, the alleged “merchant of death” obituary, its supposed causal role in the will, Bertha von Suttner’s influence, the five original prize fields, the later economics award, and nuclear-deterrence framing. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use and context of nitroglycerin, kieselguhr/diatomaceous earth, dynamite, Nobel’s will and estate, the five original prize fields, the Nobel Peace Prize, and the economics award established separately in 1968. Proper names, dates, and categories were aligned."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, numerical derivations, or worked calculations. Dates and historical quantities were checked as factual claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Compared the single Mermaid timeline/relationship diagram with the article and Japanese source; Hugo rendered the diagram block in the staged multilingual build."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all five Markdown destinations across all locales. Each translation has the same five HTTPS sources: the University of Washington’s discussion of Nobel’s will and obituary story, NobelPrize.org’s Nobel profile, prize facts, Peace Prize history, and the 1974 Peace Prize presentation speech. There are no internal links."
+        }
+      },
+      "summary": "AI proofreading of the hi Alfred Nobel edition against the complete Japanese source. Historical claims, terms, prize chronology, Mermaid diagram, and sources were aligned and checked in a staged Hugo build. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence covers only the exact Japanese source and locale hashes recorded here; later edits invalidate these records.",
+        "The obituary wording and its alleged influence on the will are treated as disputed because surviving contemporary evidence does not establish the popular formulation or causal story.",
+        "The staged Hugo build used a reduced content set and emitted unrelated missing-layout and Portuguese theme-string warnings; the multilingual verifier nevertheless passed.",
+        "This review does not complete the sitewide queue, full-site build, publication, or post-deployment confirmation."
+      ]
+    },
+    "post/biography-alfred-nobel/index.id.md": {
+      "source": "post/biography-alfred-nobel/index.md",
+      "sourceHash": "270025064ca49c5aac1729bf085baf31f83acb291a22a423841ae964a9371398",
+      "translationHash": "3ec328a90457d3c6463827428edf49be09e96747a56f105a9c36e46f8b1f59a1",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete locale with the Japanese source: metadata, all four sections, historical sequence, explanations, qualifications, and diagram. Rewrote the article consistently to correct or qualify claims about dynamite’s intended uses, the 1864 explosion, the alleged “merchant of death” obituary, its supposed causal role in the will, Bertha von Suttner’s influence, the five original prize fields, the later economics award, and nuclear-deterrence framing. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use and context of nitroglycerin, kieselguhr/diatomaceous earth, dynamite, Nobel’s will and estate, the five original prize fields, the Nobel Peace Prize, and the economics award established separately in 1968. Proper names, dates, and categories were aligned."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, numerical derivations, or worked calculations. Dates and historical quantities were checked as factual claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Compared the single Mermaid timeline/relationship diagram with the article and Japanese source; Hugo rendered the diagram block in the staged multilingual build."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all five Markdown destinations across all locales. Each translation has the same five HTTPS sources: the University of Washington’s discussion of Nobel’s will and obituary story, NobelPrize.org’s Nobel profile, prize facts, Peace Prize history, and the 1974 Peace Prize presentation speech. There are no internal links."
+        }
+      },
+      "summary": "AI proofreading of the id Alfred Nobel edition against the complete Japanese source. Historical claims, terms, prize chronology, Mermaid diagram, and sources were aligned and checked in a staged Hugo build. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence covers only the exact Japanese source and locale hashes recorded here; later edits invalidate these records.",
+        "The obituary wording and its alleged influence on the will are treated as disputed because surviving contemporary evidence does not establish the popular formulation or causal story.",
+        "The staged Hugo build used a reduced content set and emitted unrelated missing-layout and Portuguese theme-string warnings; the multilingual verifier nevertheless passed.",
+        "This review does not complete the sitewide queue, full-site build, publication, or post-deployment confirmation."
+      ]
+    },
+    "post/biography-alfred-nobel/index.ko.md": {
+      "source": "post/biography-alfred-nobel/index.md",
+      "sourceHash": "270025064ca49c5aac1729bf085baf31f83acb291a22a423841ae964a9371398",
+      "translationHash": "0f06b5347ea7068cfb86ee0750585101f63f2d852227ec920870911af3428dad",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete locale with the Japanese source: metadata, all four sections, historical sequence, explanations, qualifications, and diagram. Rewrote the article consistently to correct or qualify claims about dynamite’s intended uses, the 1864 explosion, the alleged “merchant of death” obituary, its supposed causal role in the will, Bertha von Suttner’s influence, the five original prize fields, the later economics award, and nuclear-deterrence framing. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use and context of nitroglycerin, kieselguhr/diatomaceous earth, dynamite, Nobel’s will and estate, the five original prize fields, the Nobel Peace Prize, and the economics award established separately in 1968. Proper names, dates, and categories were aligned."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, numerical derivations, or worked calculations. Dates and historical quantities were checked as factual claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Compared the single Mermaid timeline/relationship diagram with the article and Japanese source; Hugo rendered the diagram block in the staged multilingual build."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all five Markdown destinations across all locales. Each translation has the same five HTTPS sources: the University of Washington’s discussion of Nobel’s will and obituary story, NobelPrize.org’s Nobel profile, prize facts, Peace Prize history, and the 1974 Peace Prize presentation speech. There are no internal links."
+        }
+      },
+      "summary": "AI proofreading of the ko Alfred Nobel edition against the complete Japanese source. Historical claims, terms, prize chronology, Mermaid diagram, and sources were aligned and checked in a staged Hugo build. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence covers only the exact Japanese source and locale hashes recorded here; later edits invalidate these records.",
+        "The obituary wording and its alleged influence on the will are treated as disputed because surviving contemporary evidence does not establish the popular formulation or causal story.",
+        "The staged Hugo build used a reduced content set and emitted unrelated missing-layout and Portuguese theme-string warnings; the multilingual verifier nevertheless passed.",
+        "This review does not complete the sitewide queue, full-site build, publication, or post-deployment confirmation."
+      ]
+    },
+    "post/biography-alfred-nobel/index.pt.md": {
+      "source": "post/biography-alfred-nobel/index.md",
+      "sourceHash": "270025064ca49c5aac1729bf085baf31f83acb291a22a423841ae964a9371398",
+      "translationHash": "987141128f0c8347374d52bc0a9d955cdae2cd4c3dda89f9600ffd58bd7a6db7",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete locale with the Japanese source: metadata, all four sections, historical sequence, explanations, qualifications, and diagram. Rewrote the article consistently to correct or qualify claims about dynamite’s intended uses, the 1864 explosion, the alleged “merchant of death” obituary, its supposed causal role in the will, Bertha von Suttner’s influence, the five original prize fields, the later economics award, and nuclear-deterrence framing. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use and context of nitroglycerin, kieselguhr/diatomaceous earth, dynamite, Nobel’s will and estate, the five original prize fields, the Nobel Peace Prize, and the economics award established separately in 1968. Proper names, dates, and categories were aligned."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, numerical derivations, or worked calculations. Dates and historical quantities were checked as factual claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Compared the single Mermaid timeline/relationship diagram with the article and Japanese source; Hugo rendered the diagram block in the staged multilingual build."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all five Markdown destinations across all locales. Each translation has the same five HTTPS sources: the University of Washington’s discussion of Nobel’s will and obituary story, NobelPrize.org’s Nobel profile, prize facts, Peace Prize history, and the 1974 Peace Prize presentation speech. There are no internal links."
+        }
+      },
+      "summary": "AI proofreading of the pt Alfred Nobel edition against the complete Japanese source. Historical claims, terms, prize chronology, Mermaid diagram, and sources were aligned and checked in a staged Hugo build. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence covers only the exact Japanese source and locale hashes recorded here; later edits invalidate these records.",
+        "The obituary wording and its alleged influence on the will are treated as disputed because surviving contemporary evidence does not establish the popular formulation or causal story.",
+        "The staged Hugo build used a reduced content set and emitted unrelated missing-layout and Portuguese theme-string warnings; the multilingual verifier nevertheless passed.",
+        "This review does not complete the sitewide queue, full-site build, publication, or post-deployment confirmation."
+      ]
+    },
+    "post/biography-alfred-nobel/index.ru.md": {
+      "source": "post/biography-alfred-nobel/index.md",
+      "sourceHash": "270025064ca49c5aac1729bf085baf31f83acb291a22a423841ae964a9371398",
+      "translationHash": "7a2550293f35bd3167f5d84f0cc1fd4bf9aa0bf79feb8847c8763ed9b0f63b74",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete locale with the Japanese source: metadata, all four sections, historical sequence, explanations, qualifications, and diagram. Rewrote the article consistently to correct or qualify claims about dynamite’s intended uses, the 1864 explosion, the alleged “merchant of death” obituary, its supposed causal role in the will, Bertha von Suttner’s influence, the five original prize fields, the later economics award, and nuclear-deterrence framing. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use and context of nitroglycerin, kieselguhr/diatomaceous earth, dynamite, Nobel’s will and estate, the five original prize fields, the Nobel Peace Prize, and the economics award established separately in 1968. Proper names, dates, and categories were aligned."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, numerical derivations, or worked calculations. Dates and historical quantities were checked as factual claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Compared the single Mermaid timeline/relationship diagram with the article and Japanese source; Hugo rendered the diagram block in the staged multilingual build."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all five Markdown destinations across all locales. Each translation has the same five HTTPS sources: the University of Washington’s discussion of Nobel’s will and obituary story, NobelPrize.org’s Nobel profile, prize facts, Peace Prize history, and the 1974 Peace Prize presentation speech. There are no internal links."
+        }
+      },
+      "summary": "AI proofreading of the ru Alfred Nobel edition against the complete Japanese source. Historical claims, terms, prize chronology, Mermaid diagram, and sources were aligned and checked in a staged Hugo build. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence covers only the exact Japanese source and locale hashes recorded here; later edits invalidate these records.",
+        "The obituary wording and its alleged influence on the will are treated as disputed because surviving contemporary evidence does not establish the popular formulation or causal story.",
+        "The staged Hugo build used a reduced content set and emitted unrelated missing-layout and Portuguese theme-string warnings; the multilingual verifier nevertheless passed.",
+        "This review does not complete the sitewide queue, full-site build, publication, or post-deployment confirmation."
+      ]
+    },
+    "post/biography-alfred-nobel/index.zh-cn.md": {
+      "source": "post/biography-alfred-nobel/index.md",
+      "sourceHash": "270025064ca49c5aac1729bf085baf31f83acb291a22a423841ae964a9371398",
+      "translationHash": "12b4d9bbfcdda38dbce044abd7ee329874ef371ce3dc1184bda575ea46427f66",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete locale with the Japanese source: metadata, all four sections, historical sequence, explanations, qualifications, and diagram. Rewrote the article consistently to correct or qualify claims about dynamite’s intended uses, the 1864 explosion, the alleged “merchant of death” obituary, its supposed causal role in the will, Bertha von Suttner’s influence, the five original prize fields, the later economics award, and nuclear-deterrence framing. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use and context of nitroglycerin, kieselguhr/diatomaceous earth, dynamite, Nobel’s will and estate, the five original prize fields, the Nobel Peace Prize, and the economics award established separately in 1968. Proper names, dates, and categories were aligned."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, numerical derivations, or worked calculations. Dates and historical quantities were checked as factual claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Compared the single Mermaid timeline/relationship diagram with the article and Japanese source; Hugo rendered the diagram block in the staged multilingual build."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all five Markdown destinations across all locales. Each translation has the same five HTTPS sources: the University of Washington’s discussion of Nobel’s will and obituary story, NobelPrize.org’s Nobel profile, prize facts, Peace Prize history, and the 1974 Peace Prize presentation speech. There are no internal links."
+        }
+      },
+      "summary": "AI proofreading of the zh-cn Alfred Nobel edition against the complete Japanese source. Historical claims, terms, prize chronology, Mermaid diagram, and sources were aligned and checked in a staged Hugo build. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence covers only the exact Japanese source and locale hashes recorded here; later edits invalidate these records.",
+        "The obituary wording and its alleged influence on the will are treated as disputed because surviving contemporary evidence does not establish the popular formulation or causal story.",
+        "The staged Hugo build used a reduced content set and emitted unrelated missing-layout and Portuguese theme-string warnings; the multilingual verifier nevertheless passed.",
+        "This review does not complete the sitewide queue, full-site build, publication, or post-deployment confirmation."
+      ]
+    },
+    "post/biography-alfred-nobel/index.zh-tw.md": {
+      "source": "post/biography-alfred-nobel/index.md",
+      "sourceHash": "270025064ca49c5aac1729bf085baf31f83acb291a22a423841ae964a9371398",
+      "translationHash": "32394eb3a3e06f0fed3c13f01230878516928336bd2c09825bf53120a1594f96",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete locale with the Japanese source: metadata, all four sections, historical sequence, explanations, qualifications, and diagram. Rewrote the article consistently to correct or qualify claims about dynamite’s intended uses, the 1864 explosion, the alleged “merchant of death” obituary, its supposed causal role in the will, Bertha von Suttner’s influence, the five original prize fields, the later economics award, and nuclear-deterrence framing. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked localized use and context of nitroglycerin, kieselguhr/diatomaceous earth, dynamite, Nobel’s will and estate, the five original prize fields, the Nobel Peace Prize, and the economics award established separately in 1968. Proper names, dates, and categories were aligned."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no equations, numerical derivations, or worked calculations. Dates and historical quantities were checked as factual claims."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable source code is present. Compared the single Mermaid timeline/relationship diagram with the article and Japanese source; Hugo rendered the diagram block in the staged multilingual build."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all five Markdown destinations across all locales. Each translation has the same five HTTPS sources: the University of Washington’s discussion of Nobel’s will and obituary story, NobelPrize.org’s Nobel profile, prize facts, Peace Prize history, and the 1974 Peace Prize presentation speech. There are no internal links."
+        }
+      },
+      "summary": "AI proofreading of the zh-tw Alfred Nobel edition against the complete Japanese source. Historical claims, terms, prize chronology, Mermaid diagram, and sources were aligned and checked in a staged Hugo build. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "limitations": [
+        "Reviewer is an AI system; no independent native-speaker copyedit is claimed.",
+        "Evidence covers only the exact Japanese source and locale hashes recorded here; later edits invalidate these records.",
+        "The obituary wording and its alleged influence on the will are treated as disputed because surviving contemporary evidence does not establish the popular formulation or causal story.",
+        "The staged Hugo build used a reduced content set and emitted unrelated missing-layout and Portuguese theme-string warnings; the multilingual verifier nevertheless passed.",
+        "This review does not complete the sitewide queue, full-site build, publication, or post-deployment confirmation."
+      ]
+    }
+  }
+}

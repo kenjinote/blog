@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/aperiodic-tiling-problem/index.id.md": {
+      "source": "post/aperiodic-tiling-problem/index.md",
+      "sourceHash": "c1c0d5df4b65aa5ee652bf3c69c492e6a62f2a498c12186d5cbe859646322c53",
+      "translationHash": "bd70e1c92c017fd494489d23e8550872c965d84eaaed5a49e9c25015977722da",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the Indonesian translation with all Japanese source sections and its Mermaid diagram. Restored the Wang-tile history, Penrose properties, full quasicrystal evidence, Hat/Spectre proof details, and closing materials application; corrected the spelling of tessellation.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Restored Hao Wang’s 1961 tiles; Penrose’s kite-and-dart tiles, exclusive aperiodicity, local isomorphism and golden ratio; Shechtman’s tenfold diffraction pattern in an Al-Mn alloy and 2011 Nobel; the Hat’s 13 sides and proof, Spectre without a mirror image, and materials potential."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Indonesian pengubinan, tessellation, ubin Wang/Penrose, kuasikristal, pola difraksi, masalah Einstein and metamaterial."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Neither source nor translation contains displayed mathematical equations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the sole Mermaid diagram: same six nodes, five directed edges and relationships; labels translated."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither source nor translation contains Markdown links."
+        }
+      },
+      "limitations": [
+        "This is an AI review by Codex, not human mathematical or editorial review.",
+        "Historical and scientific claims were checked for fidelity to the Japanese source, not independently verified against external references.",
+        "This is the seventh of 12 locales reviewed for this article; five remain and no public deployment was performed."
+      ]
+    }
+  }
+}

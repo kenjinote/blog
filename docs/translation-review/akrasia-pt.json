@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.pt.md": {
+      "source": "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ja.md",
+      "sourceHash": "2b8226675bf3882c8fb07bbc10bbb5d26ba38b3b45d0869106f85689fc64086b",
+      "translationHash": "fc6475926431e7589235fb212e9b2f6ad4de005d9f2f25a89760c9550639fd30",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Portuguese edition with the Japanese source across meaning, terminology, mathematics, diagrams/code, references and links. Restored omitted opening examples, Medea context and the philosophical question; corrected the self-control diagram to use the source’s general penalty condition.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete edition by corresponding sections (Portuguese combines several Japanese sections under a different numbering scheme). Checked the strict three-part definition, Socratic/Medea/Ovid framing, Plato/Aristotle, Davidson triad and conditional judgments, Watson/Holton/Rorty/Mele, economic/neural arguments and limits, self-control strategies, and conclusion. Restored the procrastination example, Medea’s lament, and the judgment-to-action problem/roadmap."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked akrasia/fraqueza da vontade/incontinência, continence, Aristotelian moral categories and impetuosity, practical syllogism, Davidsonian conditional vs. all-out judgments, Watson valuation/motivation, Holton resolutions, exponential/hyperbolic discounting, present bias, precommitment and bundling."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked exponential value ratio and time cancellation, hyperbolic value and rate equations, Laibson beta-delta notation, crossing at t*=7 and the t=0/4/7/9/10 table. Independently recalculated table values and the five-choice N=4, tau=10 bundle at t=9: LL≈52.68, SS≈50.73. The prose’s C=15 example matches the source; the Mermaid diagram now expresses the general inequality V_SS(t)-C < V_LL(t)."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams with the source: the practical-syllogism graph has 7 actual nodes/6 edges and the self-control graph has 9 actual nodes/8 edges (subgraph labels are not counted as nodes). Labels and edge relationships correspond. No executable fenced code block occurs in either edition."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 32 bibliography rows exactly against the Japanese source, including all seven Markdown DOI labels and destinations. Publisher DOI landing-page content could not be independently fetched because review-browser requests encountered redirects/403 responses."
+        }
+      },
+      "limitations": [
+        "AI review by Codex; no human or native-speaker certification.",
+        "This evidence applies to the exact Japanese source and Portuguese translation hashes recorded here; later edits make it stale.",
+        "Publisher DOI landing-page content was not independently fetched; identifiers, targets and bibliography parity were checked.",
+        "Public deployment and post-publication verification remain pending; other translations of this article and the site-wide queue remain incomplete."
+      ]
+    }
+  }
+}

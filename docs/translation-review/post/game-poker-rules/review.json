@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/game-poker-rules/index.ar.md": {
+      "source": "post/game-poker-rules/index.md",
+      "sourceHash": "4b0e320cc33542d8988fd0583b63b05c26e49553c86e1ad6d4e79591125d40a6",
+      "translationHash": "ebd00c1fa687b3bc5c8aa460594ee3b003ce04ebaae0775e3649803222a81319",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。共有札だけの役、同点時の分配、行動順、ヘッズアップの例外、利益の不確実性を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版のポジション、ブラインド、アウツ、ポットオッズ、期待値をPagatとPokerStarsの解説と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "コール50、最終ポット200から損益分岐25%を有理数で検算。EV=200p−50。9/47と1−(38/47)(37/46)を検算し仮定を明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。6人卓のプリフロップ順序をMermaidと照合。13版の図と数式をEdgeで描画し英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "PagatのルールとPokerStarsのポットオッズ・アウツ解説を参照し、各版に出典を追加。"
+        }
+      },
+      "summary": "役の選択、同点、位置と行動順を修正。25%は損益分岐と明示し、アウツの確率と前提を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/game-poker-rules/index.de.md": {
+      "source": "post/game-poker-rules/index.md",
+      "sourceHash": "4b0e320cc33542d8988fd0583b63b05c26e49553c86e1ad6d4e79591125d40a6",
+      "translationHash": "5efdf98e9e29d4bfcd453ece819edb86f26de604305c08976525da32d703bc76",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。共有札だけの役、同点時の分配、行動順、ヘッズアップの例外、利益の不確実性を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版のポジション、ブラインド、アウツ、ポットオッズ、期待値をPagatとPokerStarsの解説と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "コール50、最終ポット200から損益分岐25%を有理数で検算。EV=200p−50。9/47と1−(38/47)(37/46)を検算し仮定を明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。6人卓のプリフロップ順序をMermaidと照合。13版の図と数式をEdgeで描画し英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "PagatのルールとPokerStarsのポットオッズ・アウツ解説を参照し、各版に出典を追加。"
+        }
+      },
+      "summary": "役の選択、同点、位置と行動順を修正。25%は損益分岐と明示し、アウツの確率と前提を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/game-poker-rules/index.en.md": {
+      "source": "post/game-poker-rules/index.md",
+      "sourceHash": "4b0e320cc33542d8988fd0583b63b05c26e49553c86e1ad6d4e79591125d40a6",
+      "translationHash": "79538eb4add99a7f2da808e1c6b3c969a9afd1b0b5fbdc85ed3f20b64978f65f",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。共有札だけの役、同点時の分配、行動順、ヘッズアップの例外、利益の不確実性を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版のポジション、ブラインド、アウツ、ポットオッズ、期待値をPagatとPokerStarsの解説と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "コール50、最終ポット200から損益分岐25%を有理数で検算。EV=200p−50。9/47と1−(38/47)(37/46)を検算し仮定を明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。6人卓のプリフロップ順序をMermaidと照合。13版の図と数式をEdgeで描画し英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "PagatのルールとPokerStarsのポットオッズ・アウツ解説を参照し、各版に出典を追加。"
+        }
+      },
+      "summary": "役の選択、同点、位置と行動順を修正。25%は損益分岐と明示し、アウツの確率と前提を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/game-poker-rules/index.es.md": {
+      "source": "post/game-poker-rules/index.md",
+      "sourceHash": "4b0e320cc33542d8988fd0583b63b05c26e49553c86e1ad6d4e79591125d40a6",
+      "translationHash": "81410c3129174734d99dba7d667c648bf54c70d1b046cc0c6a6d80ddb9903450",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。共有札だけの役、同点時の分配、行動順、ヘッズアップの例外、利益の不確実性を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版のポジション、ブラインド、アウツ、ポットオッズ、期待値をPagatとPokerStarsの解説と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "コール50、最終ポット200から損益分岐25%を有理数で検算。EV=200p−50。9/47と1−(38/47)(37/46)を検算し仮定を明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。6人卓のプリフロップ順序をMermaidと照合。13版の図と数式をEdgeで描画し英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "PagatのルールとPokerStarsのポットオッズ・アウツ解説を参照し、各版に出典を追加。"
+        }
+      },
+      "summary": "役の選択、同点、位置と行動順を修正。25%は損益分岐と明示し、アウツの確率と前提を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/game-poker-rules/index.fr.md": {
+      "source": "post/game-poker-rules/index.md",
+      "sourceHash": "4b0e320cc33542d8988fd0583b63b05c26e49553c86e1ad6d4e79591125d40a6",
+      "translationHash": "0be29ce6a32fc3e96e3fe1abf2aa4d23bb13664dd5e4cea4cde706f268f0371e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。共有札だけの役、同点時の分配、行動順、ヘッズアップの例外、利益の不確実性を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版のポジション、ブラインド、アウツ、ポットオッズ、期待値をPagatとPokerStarsの解説と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "コール50、最終ポット200から損益分岐25%を有理数で検算。EV=200p−50。9/47と1−(38/47)(37/46)を検算し仮定を明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。6人卓のプリフロップ順序をMermaidと照合。13版の図と数式をEdgeで描画し英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "PagatのルールとPokerStarsのポットオッズ・アウツ解説を参照し、各版に出典を追加。"
+        }
+      },
+      "summary": "役の選択、同点、位置と行動順を修正。25%は損益分岐と明示し、アウツの確率と前提を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/game-poker-rules/index.hi.md": {
+      "source": "post/game-poker-rules/index.md",
+      "sourceHash": "4b0e320cc33542d8988fd0583b63b05c26e49553c86e1ad6d4e79591125d40a6",
+      "translationHash": "ca8162d91d905d24a2e6bd4aefa33a81e6f3210d54d8595efed8a19865e4a0a8",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。共有札だけの役、同点時の分配、行動順、ヘッズアップの例外、利益の不確実性を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版のポジション、ブラインド、アウツ、ポットオッズ、期待値をPagatとPokerStarsの解説と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "コール50、最終ポット200から損益分岐25%を有理数で検算。EV=200p−50。9/47と1−(38/47)(37/46)を検算し仮定を明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。6人卓のプリフロップ順序をMermaidと照合。13版の図と数式をEdgeで描画し英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "PagatのルールとPokerStarsのポットオッズ・アウツ解説を参照し、各版に出典を追加。"
+        }
+      },
+      "summary": "役の選択、同点、位置と行動順を修正。25%は損益分岐と明示し、アウツの確率と前提を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/game-poker-rules/index.id.md": {
+      "source": "post/game-poker-rules/index.md",
+      "sourceHash": "4b0e320cc33542d8988fd0583b63b05c26e49553c86e1ad6d4e79591125d40a6",
+      "translationHash": "582d2a20cdda6938b7c771650ee489873a12c190de71f6edd7e8e641022c21a3",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。共有札だけの役、同点時の分配、行動順、ヘッズアップの例外、利益の不確実性を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版のポジション、ブラインド、アウツ、ポットオッズ、期待値をPagatとPokerStarsの解説と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "コール50、最終ポット200から損益分岐25%を有理数で検算。EV=200p−50。9/47と1−(38/47)(37/46)を検算し仮定を明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。6人卓のプリフロップ順序をMermaidと照合。13版の図と数式をEdgeで描画し英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "PagatのルールとPokerStarsのポットオッズ・アウツ解説を参照し、各版に出典を追加。"
+        }
+      },
+      "summary": "役の選択、同点、位置と行動順を修正。25%は損益分岐と明示し、アウツの確率と前提を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/game-poker-rules/index.ko.md": {
+      "source": "post/game-poker-rules/index.md",
+      "sourceHash": "4b0e320cc33542d8988fd0583b63b05c26e49553c86e1ad6d4e79591125d40a6",
+      "translationHash": "84dc4e4350747cfe17111dd7ed56bd2e0559254b1d42b58bfda7f16ad1781317",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。共有札だけの役、同点時の分配、行動順、ヘッズアップの例外、利益の不確実性を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版のポジション、ブラインド、アウツ、ポットオッズ、期待値をPagatとPokerStarsの解説と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "コール50、最終ポット200から損益分岐25%を有理数で検算。EV=200p−50。9/47と1−(38/47)(37/46)を検算し仮定を明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。6人卓のプリフロップ順序をMermaidと照合。13版の図と数式をEdgeで描画し英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "PagatのルールとPokerStarsのポットオッズ・アウツ解説を参照し、各版に出典を追加。"
+        }
+      },
+      "summary": "役の選択、同点、位置と行動順を修正。25%は損益分岐と明示し、アウツの確率と前提を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/game-poker-rules/index.pt.md": {
+      "source": "post/game-poker-rules/index.md",
+      "sourceHash": "4b0e320cc33542d8988fd0583b63b05c26e49553c86e1ad6d4e79591125d40a6",
+      "translationHash": "64f952eba7cc0a081330644448f309f291bcfc55daef0aab2dc5bc693c87ac6c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。共有札だけの役、同点時の分配、行動順、ヘッズアップの例外、利益の不確実性を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版のポジション、ブラインド、アウツ、ポットオッズ、期待値をPagatとPokerStarsの解説と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "コール50、最終ポット200から損益分岐25%を有理数で検算。EV=200p−50。9/47と1−(38/47)(37/46)を検算し仮定を明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。6人卓のプリフロップ順序をMermaidと照合。13版の図と数式をEdgeで描画し英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "PagatのルールとPokerStarsのポットオッズ・アウツ解説を参照し、各版に出典を追加。"
+        }
+      },
+      "summary": "役の選択、同点、位置と行動順を修正。25%は損益分岐と明示し、アウツの確率と前提を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/game-poker-rules/index.ru.md": {
+      "source": "post/game-poker-rules/index.md",
+      "sourceHash": "4b0e320cc33542d8988fd0583b63b05c26e49553c86e1ad6d4e79591125d40a6",
+      "translationHash": "1ffd695fecfb6ba77c5c728a0ff1a090680e9b4dddd232787e8e57307cb7b824",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。共有札だけの役、同点時の分配、行動順、ヘッズアップの例外、利益の不確実性を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版のポジション、ブラインド、アウツ、ポットオッズ、期待値をPagatとPokerStarsの解説と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "コール50、最終ポット200から損益分岐25%を有理数で検算。EV=200p−50。9/47と1−(38/47)(37/46)を検算し仮定を明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。6人卓のプリフロップ順序をMermaidと照合。13版の図と数式をEdgeで描画し英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "PagatのルールとPokerStarsのポットオッズ・アウツ解説を参照し、各版に出典を追加。"
+        }
+      },
+      "summary": "役の選択、同点、位置と行動順を修正。25%は損益分岐と明示し、アウツの確率と前提を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/game-poker-rules/index.zh-cn.md": {
+      "source": "post/game-poker-rules/index.md",
+      "sourceHash": "4b0e320cc33542d8988fd0583b63b05c26e49553c86e1ad6d4e79591125d40a6",
+      "translationHash": "152abbd5bb42055650c13339b2c4ca72405e010aec1891c11daa892317253ea3",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。共有札だけの役、同点時の分配、行動順、ヘッズアップの例外、利益の不確実性を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版のポジション、ブラインド、アウツ、ポットオッズ、期待値をPagatとPokerStarsの解説と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "コール50、最終ポット200から損益分岐25%を有理数で検算。EV=200p−50。9/47と1−(38/47)(37/46)を検算し仮定を明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。6人卓のプリフロップ順序をMermaidと照合。13版の図と数式をEdgeで描画し英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "PagatのルールとPokerStarsのポットオッズ・アウツ解説を参照し、各版に出典を追加。"
+        }
+      },
+      "summary": "役の選択、同点、位置と行動順を修正。25%は損益分岐と明示し、アウツの確率と前提を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/game-poker-rules/index.zh-tw.md": {
+      "source": "post/game-poker-rules/index.md",
+      "sourceHash": "4b0e320cc33542d8988fd0583b63b05c26e49553c86e1ad6d4e79591125d40a6",
+      "translationHash": "f0fd81a6e2fe1dede6dd36c78c3588c0aaba189705446d76673b018d5ec81440",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。共有札だけの役、同点時の分配、行動順、ヘッズアップの例外、利益の不確実性を明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版のポジション、ブラインド、アウツ、ポットオッズ、期待値をPagatとPokerStarsの解説と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "コール50、最終ポット200から損益分岐25%を有理数で検算。EV=200p−50。9/47と1−(38/47)(37/46)を検算し仮定を明示。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。6人卓のプリフロップ順序をMermaidと照合。13版の図と数式をEdgeで描画し英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "PagatのルールとPokerStarsのポットオッズ・アウツ解説を参照し、各版に出典を追加。"
+        }
+      },
+      "summary": "役の選択、同点、位置と行動順を修正。25%は損益分岐と明示し、アウツの確率と前提を追加。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    }
+  }
+}

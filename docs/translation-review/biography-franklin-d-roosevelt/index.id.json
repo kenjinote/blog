@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-franklin-d-roosevelt/index.id.md": {
+      "source": "post/biography-franklin-d-roosevelt/index.md",
+      "sourceHash": "7e9a107e8d47180110420d32bc362a31034b854bfddf440081a02fffae456fd9",
+      "translationHash": "9fc1b3d619ece4478daf639d2a089f28e64f3199180995025db7f805a927df95",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared each section with the revised Japanese source, including scope and qualifications for the New Deal, World War II chronology, Japanese American removal and confinement, and Roosevelt’s death before the UN Charter signing."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked names, offices, agencies, legislation, transliterated names, and recurring policy terms against the source and referenced institutional material."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or calculations occur. Reviewed the approximate unemployment and removal figures, ages, dates, and four-election claim as textual quantities."
+        },
+        "code": {
+          "status": "checked",
+          "note": "No executable code is present. Reviewed Mermaid diagram syntax, labels, and relationships against the source; rendered diagram was not visually inspected."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed all seven bibliography URLs match the Japanese source and appear once; no separate live HTTP availability check was performed."
+        }
+      },
+      "summary": "Reviewed the full translation against the revised Japanese source; aligned dates and policy distinctions, made the incarceration of Japanese Americans explicit, and harmonized references and diagram content.",
+      "limitations": [
+        "Reviewer is AI; independent native-speaker proofreading has not been performed.",
+        "This review applies only to the exact source and translation SHA-256 hashes recorded here.",
+        "Rendered Mermaid output was not visually inspected.",
+        "Publication and public-page verification remain pending.",
+        "Reference URL consistency was checked; persistent live availability was not tested."
+      ]
+    }
+  }
+}

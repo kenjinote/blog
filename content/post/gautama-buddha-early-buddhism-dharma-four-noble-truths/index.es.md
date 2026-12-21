@@ -448,34 +448,28 @@ El postulado epistemológico fundamental de la terapia cognitiva sostiene que «
 La técnica meditativa del *Vipassanā* (la Recta Atención / *Sati*) en el budismo antiguo no es otra cosa que una sutil ingeniería cognitiva concebida para discernir de inmediato el impacto del primer dardo (la sensación sensorial pura e incondicionada) del fuego cruzado del segundo dardo (la proliferación desbocada de constructos reactivos, juicios cognitivos, autoacusaciones y delirios emocionales), cortando de raíz la cascada neuroafectiva que alimenta el sufrimiento neurótico.
 
 ### 7.2 El nacimiento del programa MBSR y la neurociencia del cerebro meditativo
-En 1979, el biólogo molecular Jon Kabat-Zinn, en la Facultad de Medicina de la Universidad de Massachusetts, acometió la pionera tarea de despojar a la técnica tradicional del *Sati* (atención vigilante o presencia plena) de cualquier ropaje religioso, dogmático o cultural asiático, formalizándola como un protocolo estandarizado de intervención médica y psiquiátrica: el programa de **«Reducción del Estrés Basado en la Atención Plena» (Mindfulness-Based Stress Reduction / MBSR)**.
+En 1979, Jon Kabat-Zinn desarrolló el programa de reducción del estrés basado en mindfulness (MBSR) en el Centro Médico de la Universidad de Massachusetts. MBSR es un programa clínico de ocho semanas que combina prácticas de atención plena y yoga. Tiene vínculos históricos con la sati budista, pero el programa moderno no es idéntico a una práctica budista antigua ([historia de UMass Memorial Health](https://www.ummhealth.org/services-treatments/center-mindfulness/about-center-mindfulness)).
 
 Kabat-Zinn definió la atención plena o mindfulness como: **«La capacidad humana intrínseca de prestar atención deliberada al despliegue de la experiencia momento a momento en el presente, sin juzgar, evaluar ni reaccionar automáticamente ante ella»**.
 
 ```
-【LA MEDITACIÓN MINDFULNESS Y LA RECONFIGURACIÓN DE LOS CIRCUITOS NEUROBIOLÓGICOS】
+【Cómo interpretar los estudios sobre la DMN y mindfulness】
 
-［Hiperactivación de la Red Neuronal por Defecto (Default Mode Network / DMN)］
-・Corteza prefrontal medial y corteza cingulada posterior encendidas.
-・Bucle de rumiación obsesiva, culpa por el pasado, ansiedad por el futuro,
-  hipertrofia y apego al ego («yo, me, conmigo»).
-・Consume del 60% al 80% de la energía metabólica cerebral; correlato directo
-  de la depresión mayor, la ansiedad crónica y el estrés psicógeno.
+［Red neuronal por defecto (DMN)］
+・Una de las redes cerebrales implicadas en procesos como el reposo y la introspección.
+・Su actividad varía según la tarea y el contexto; no es patológica por sí misma.
+・La estimación de que el 60–80 % de la energía cerebral sostiene actividad neuronal intrínseca se refiere al cerebro en conjunto, no solo a la DMN ([Raichle y Snyder, 2007](https://people.uncw.edu/tothj/PSY595/Raichle-A%20default%20mode%20of%20brain%20function-Ni-2007.pdf#page=5)).
   ↓
-［Praxis meditativa sistemática (Sati / foco atencional sostenido en la respiración)］
-・Activación robusta de la Red de Control Atencional (corteza prefrontal dorsolateral
-  y corteza insular anterior).
-・Desactivación y atenuación drástica del circuito DMN (cese de la rumiación mental).
+［Estudios de intervenciones de mindfulness］
+・Algunos estudios informan cambios en la conectividad o los patrones de actividad de redes que incluyen la DMN después del entrenamiento.
+・Los resultados varían según el método y la intervención; no demuestran que la práctica «apague» la DMN ([metaanálisis de 12 estudios](https://www.nature.com/articles/s41598-022-15195-6)).
   ↓
-［Transformaciones estructurales en el cerebro (Neuroplasticidad)］
-・Reducción volumétrica y atenuación de la reactividad de la amígdala cerebral
-  (el centro primario de la alarma, el pánico y el estrés biológico).
-・Incremento de la densidad de materia gris en el hipocampo (memoria y regulación
-  emocional) y en la corteza prefrontal dorsolateral.
-・Optimización de la resiliencia psicológica, foco cognitivo y bienestar subjetivo.
+［Estudios sobre la estructura cerebral］
+・Un estudio pequeño informó cambios en la densidad de materia gris en algunas regiones tras MBSR.
+・Un estudio aislado no demuestra cambios permanentes ni efectos aplicables a todo el mundo ([Hölzel et al., 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3004979/)).
 ```
 
-Las modernas tecnologías de neuroimagen por resonancia magnética funcional (fMRI) demuestran empíricamente hoy lo que el príncipe Siddhartha descubrió bajo la higuera sagrada: que la autoobservación consciente, sostenida y ecuánime de los fenómenos psicofísicos desactiva el circuito cerebral de la rumiación egocéntrica, aquieta los centros subcorticales del terror y reorganiza físicamente las conexiones neuronales hacia una ecuanimidad perdurable.
+Los estudios de neuroimagen informan cambios en la conectividad de redes cerebrales y en algunas medidas estructurales asociados con el entrenamiento en mindfulness. Sin embargo, el número, el tamaño y los métodos de estos estudios limitan las conclusiones: sus resultados no permiten afirmar una supresión uniforme de la DMN o la amígdala ni una reconfiguración literal de los circuitos cerebrales. Tampoco demuestran científicamente que el Buda practicara hace unos 2500 años el mismo método que el MBSR moderno. (Fuentes: [DMN y actividad cerebral intrínseca](https://people.uncw.edu/tothj/PSY595/Raichle-A%20default%20mode%20of%20brain%20function-Ni-2007.pdf#page=5), [metaanálisis del entrenamiento en mindfulness](https://www.nature.com/articles/s41598-022-15195-6), [estudio de la estructura cerebral tras MBSR](https://pmc.ncbi.nlm.nih.gov/articles/PMC3004979/))
 
 ### 7.3 Fenomenología y enactivismo: Las resonancias con Varela y Derrida
 En el territorio de la epistemología y la filosofía de la mente de vanguardia, el surgimiento dependiente (*pratītyasamutpāda*) y la doctrina del no-yo (*anattā*) han establecido una fértil convergencia con las corrientes más audaces del pensamiento del siglo XX y XXI.

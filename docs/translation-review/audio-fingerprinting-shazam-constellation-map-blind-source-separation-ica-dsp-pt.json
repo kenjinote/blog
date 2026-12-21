@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/audio-fingerprinting-shazam-constellation-map-blind-source-separation-ica-dsp/index.pt.md": {
+      "source": "post/audio-fingerprinting-shazam-constellation-map-blind-source-separation-ica-dsp/index.ja.md",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the Portuguese article with Japanese section by section. Restored the full 1–10 chapter and conclusion outline, missing equation/diagram coverage, and the complete Python implementation. Corrected misleading claims about direct correlation, STFT uncertainty, peak robustness, hash collision guarantees, retrieval complexity, and perfect source separation.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Reviewed the full article structure and major explanations from audio fingerprint construction through BSS, PCA, ICA, FD-ICA, and modern fingerprints. Restored omitted technical material and qualified claims whose certainty exceeded what the described algorithm supports."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Portuguese terminology for STFT, janela de Hann, mapa de constelações, picos locais, âncora-alvo, hash combinatório, índice invertido, branqueamento, curtose, negentropia, FastICA, FD-ICA, IVA, and aprendizado contrastivo."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 32 displayed equation blocks and key inline expressions. Audited normalized correlation, STFT and discrete resolution versus uncertainty bound, local maxima, target-zone constraints, 30-bit payload packing, time-shift invariance, offset voting, whitening/PCA rotation freedom, ICA contrasts and FastICA updates, and frequency-domain mixing. Counts and scope align; equivalent notation is used in several formulas."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Replaced the incomplete 69-line Portuguese code sample with the complete Japanese implementation. Static Python ASTs are identical after excluding translated docstrings. The program and synthetic output were not executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Both Mermaid diagrams and the comparison table were checked against the Japanese article. Neither article body contains Markdown hyperlinks."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native Portuguese editor proofread the prose.",
+        "Historical and technical statements were compared with the supplied Japanese source, not independently fact-checked against external primary sources.",
+        "Python was statically compared but not executed; synthetic demonstration output was not verified.",
+        "No deployment or post-publication verification was performed."
+      ],
+      "sourceHash": "b8d33d4f10136948b6a6e9619ae5fd85d0ebdb64e17c4da29dc40fe3669a6ed5",
+      "translationHash": "b6236a3446ea43098267472912b15199d0e090e5bc335adfae4f90c25aeb1a3a"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-lewis-carroll/index.en.md": {
+      "source": "post/biography-lewis-carroll/index.md",
+      "sourceHash": "302ff21492ca229d412765092c1552b0802ef56ac17d52591a77fee75ce2f604",
+      "translationHash": "633a49870feec5513030bc270f0a122dc44ce27b9a5eb401c7438de2aebece3f",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete English article and conceptual diagram with Japanese; biographical events, works, philosophical claims and impact discussion are preserved."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Carroll/Dodgson names, nonsense literature, determinants, syllogistic fallacies and Humpty Dumpty’s word-use quotation against the Japanese source."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, mathematical formulas or derivations appear; mathematics is discussed historically."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The single Mermaid diagram is conceptual; no executable code appears."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Both article cross-references (determinants and Wittgenstein) point to existing English target pages; the local eyecatch image is also shared."
+        }
+      },
+      "summary": "Reviewed the entire English edition against Japanese; confirmed both localized internal links and the conceptual diagram. No verified translation defect requiring an edit was found. The duplicate date field was removed bundle-wide.",
+      "limitations": [
+        "AI-only review; no independent English native-speaker or Lewis Carroll studies specialist review.",
+        "Public rendering and external verification remain pending."
+      ]
+    }
+  }
+}

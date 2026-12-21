@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.zh-cn.md": {
+      "source": "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ja.md",
+      "sourceHash": "2b8226675bf3882c8fb07bbc10bbb5d26ba38b3b45d0869106f85689fc64086b",
+      "translationHash": "c831369efce72e30f45714cde75574cd14add57e1f5bf5738e53b2f5a46de0dc",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete Simplified Chinese edition with the Japanese source by corresponding content, corrected the conclusion to preserve the source synthesis with appropriate limits, and checked meaning, terminology, mathematics, diagrams/code, references and links.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction, all body sections (grouped under a different numbering scheme in Chinese), conclusion, and cited examples with the Japanese edition. Confirmed the strict-akrasia criteria, Socratic/Medea framing, Plato/Aristotle distinctions, Davidson triad and conditional judgments, Watson/Holton/Rorty/Mele discussions, discounting argument, and self-control strategies; restored a fuller conclusion and corrected unsupported specifics and neuroscience overclaims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent distinctions among akrasia and weakness of will, Socratic intellectualism, the Platonic parts, Aristotelian character/knowledge/action terms, Davidson conditional and unconditional judgments, Watson valuation and motivation, Holton resolutions, exponential/hyperbolic discounting, present bias, precommitment and bundling."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked exponential value ratios and time consistency, hyperbolic value and instantaneous discount rate, quasi-hyperbolic beta-delta notation, preference reversal and t=0/4/7/9/10 examples, and the finite N+1 bundled-choice sum. Independently recalculated the listed individual values and bundle totals; equivalent expressions appear inline, in tables and diagrams."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams with the Japanese source: the practical-syllogism graph has 7 nodes/6 edges; the self-control graph has 9 nodes/8 edges. Node labels and edge relationships correspond. No executable fenced code block occurs in either edition."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared all 32 bibliography entries exactly against the Japanese source and all seven Markdown DOI label/destination pairs. DOI identifiers and destinations match; publisher landing pages could not be independently fetched through the review browser because of redirects/403 responses."
+        }
+      },
+      "limitations": [
+        "AI review by Codex; no human or native-speaker certification.",
+        "This record is tied to the exact Japanese source and Simplified Chinese translation hashes; any subsequent edit makes it stale.",
+        "Publisher DOI landing-page content was not independently fetched; identifiers, link targets and bibliography rows were compared with the source.",
+        "Public deployment and post-publication verification remain pending; ten other translations of this article and the rest of the site-wide review queue remain unreviewed."
+      ]
+    }
+  }
+}

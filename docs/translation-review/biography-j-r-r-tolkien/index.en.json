@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-j-r-r-tolkien/index.en.md": {
+      "source": "post/biography-j-r-r-tolkien/index.md",
+      "sourceHash": "0ba59066605e6feaba0d51609d97781a42205566254ba0b60920eee517e19831",
+      "translationHash": "ac6cc2bc98b20a1f7c5fede485e6d4c641584a9efda448ccebf856a8ad261e97",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections against the Japanese source; checked biography, academic appointments, war chronology, publication history, language-world relationship, and bounded legacy claims."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terms for philology, invented languages, legendarium, Middle-earth, and the fantasy genre in locale context."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or quantitative derivations; historical dates and publication chronology were checked against sources."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code samples or executable instructions are present; removed the unsupported diagram."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All five reference URLs match the Japanese edition and source subjects were consulted; future availability is not guaranteed."
+        }
+      },
+      "summary": "Reviewed and revised the complete edition against Japanese. Corrected academic biography and publication timeline, clarified that The Hobbit began independently of the legendarium and that languages and mythology evolved together, and removed unsupported allegory and genre-founder claims. Five references match.",
+      "limitations": [
+        "AI-only review; no independent human or native-speaker review.",
+        "No visual or post-publication production-page review."
+      ]
+    }
+  }
+}

@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/collective-synchronization-kuramoto-model-coupled-oscillators-math/index.ar.md": {
+      "source": "post/collective-synchronization-kuramoto-model-coupled-oscillators-math/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "c86262a805a46d4c1f4641a82f4914e3cfb98ee8362102a7de23eaa9362b86cd",
+      "translationHash": "ba60692dca7bf951852062a6d7754604094ec928bd6c1d57a1035a40d2375d7d",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Arabic article with all eight Japanese sections and conclusion. Restored missing coverage for examples across biology, infrastructure and the Millennium Bridge; limit-cycle phase reduction; self-consistent derivation of Kc; OA assumptions and fixed point; chimera states; renewable-grid and Parkinson’s applications. Corrected the firefly synchronization overstatement, the chimera attribution (Kuramoto & Battogtokh), and the unsupported claim that chimera states explain unihemispheric sleep. The Arabic remains an editorially concise adaptation in several passages."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Arabic names and terms for Huygens, limit-cycle oscillator, phase reduction, Kuramoto order parameter, entrainment/phase locking, drifting oscillators, critical coupling, Ott–Antonsen reduction and chimera states. Corrected the transliteration of Thomas Antonsen and the chimera coauthor Dorjsuren Battogtokh."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared 20 displayed Japanese formulas with 21 Arabic formulas; the Arabic adds an explicit locked-phase condition. Checked the Kuramoto equation, complex order parameter and mean-field reduction, locked/drifting criterion, self-consistency change of variables, semicircle integral and Kc expression, square-root onset, OA ansatz, Lorentzian density, rotating-frame amplitude equation and stable fixed point. The threshold derivation states the symmetric unimodal density assumption."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected diagrams statically: Japanese has 8 Mermaid diagrams and one fenced derivation block; Arabic has 9 Mermaid diagrams, including 7 added explanatory diagrams. The extra diagram is supplementary. No executable code. Mermaid rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Japanese source has no external URLs. Added three primary-source references: Kuramoto’s 1975 DOI and the Ott–Antonsen and Kuramoto–Battogtokh arXiv papers. Checked each destination by HTTP HEAD; all returned HTTP 200. The arXiv abstract confirms Kuramoto and Battogtokh as authors and describes coexisting synchronized and desynchronized domains."
+        }
+      },
+      "summary": "AI-proofread the Arabic synchronization article against the Japanese source. Restored key missing explanations and equations, corrected a firefly overstatement and chimera attribution/interpretation, clarified assumptions for the critical-coupling and OA results, expanded the diagrams, and added primary references. This review applies only to the exact source and translation hashes stored here.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Arabic-speaking nonlinear-dynamics editor has not independently reviewed the article.",
+        "Several passages remain concise Arabic summaries rather than sentence-for-sentence translations; the claims and mathematical coverage were compared with the source.",
+        "Mermaid diagrams were inspected statically but not rendered. No Hugo build, browser rendering, deployment or post-publication check was performed."
+      ]
+    },
+    "post/collective-synchronization-kuramoto-model-coupled-oscillators-math/index.de.md": {
+      "source": "post/collective-synchronization-kuramoto-model-coupled-oscillators-math/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "c86262a805a46d4c1f4641a82f4914e3cfb98ee8362102a7de23eaa9362b86cd",
+      "translationHash": "2bad195509a861f70c2cc100417cc549e2f3ab4d3d52813f300caaacf4117fbb",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the German article with all eight Japanese sections and conclusion. Restored the missing synchronization examples, phase-reduction material, self-consistency derivation for Kc, OA assumptions and stationary amplitude, and applications to renewable grids and Parkinson’s. Corrected the Huygens timing, removed an overprecise firefly claim, corrected the chimera coauthor to Battogtokh, and removed the unsupported claim that chimera states explain unihemispheric sleep. Several passages remain concise German summaries."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked German terminology for weak coupling, limit cycle, phase reduction, Kuramoto order parameter, phase locking/drift, critical coupling, Ott–Antonsen ansatz and chimera states. Corrected the coauthor name and qualified the relationship between chimera models and unihemispheric sleep."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared 20 Japanese displayed formulas with 21 German formulas; the German text adds a displayed special-case result Kc = 2γ. Checked the Kuramoto equation and mean-field reduction, locked/drifting condition, symmetric unimodal density assumption, self-consistency substitution and semicircle integral, square-root onset, Lorentzian OA ansatz, amplitude equation and stable fixed point."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected all Mermaid diagrams statically: both source and German contain 8 diagrams. The Japanese source also has one fenced text derivation, rendered as explanatory German prose and equations. No executable code. Mermaid rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Japanese source has no external URLs. Added three primary-source links: Kuramoto’s 1975 DOI and the Ott–Antonsen and Kuramoto–Battogtokh arXiv papers. Checked each destination by HTTP HEAD; all returned HTTP 200."
+        }
+      },
+      "summary": "AI-proofread the German synchronization article against the Japanese source. Restored key scientific explanations and derivations, corrected factual and attribution issues, expanded diagrams and applications, and added three primary references. This review applies only to the exact source and translation hashes stored here.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native German-speaking nonlinear-dynamics editor has not independently reviewed the article.",
+        "Several passages remain concise German summaries rather than sentence-for-sentence translations; the claims and mathematical coverage were compared with the source.",
+        "Mermaid diagrams were inspected statically but not rendered. No Hugo build, browser rendering, deployment or post-publication check was performed."
+      ]
+    },
+    "post/collective-synchronization-kuramoto-model-coupled-oscillators-math/index.en.md": {
+      "source": "post/collective-synchronization-kuramoto-model-coupled-oscillators-math/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "c86262a805a46d4c1f4641a82f4914e3cfb98ee8362102a7de23eaa9362b86cd",
+      "translationHash": "fca3257452497b3fc0efe681fb614a12bd1835e4f6d479ee4c56449417a0f380",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full English article with all eight Japanese sections and the conclusion. Added a standalone synchronization-spectrum section; corrected the claim of millisecond-perfect firefly flashes and the Huygens timing/quote framing; qualified the chimera definition and its proposed relation to unihemispheric sleep. Checked the detailed critical-coupling derivation, OA conditions, and grid/DBS applications. English contains additional explanatory material beyond the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terminology for Huygens anti-phase synchronization, limit cycles, phase reduction and PRCs, Kuramoto order parameter, phase locking/drift, critical coupling, Ott–Antonsen reduction, chimera states, grid inertia, and DBS. Confirmed the chimera coauthor is Dorjsuren Battogtokh and removed overstrong claims about chaos and sleep."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared 20 displayed Japanese equations with 24 English equations. Matched the source equations for phase reduction, the Kuramoto model and order parameter, mean-field reduction, locked/drifting condition, self-consistency derivation and Kc, square-root onset, OA ansatz, Lorentzian density, and reduced amplitude equation. Additional English equations cover the phase-response curve, continuum density, Fourier expansion, and grid swing dynamics; these were checked for notation and internal consistency, not independently peer-reviewed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected Mermaid diagrams statically: Japanese has 8 and English has 10, with supplementary bridge-feedback and engineering-application diagrams. No executable code. Mermaid rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Japanese source has no external URLs. Added three primary-source links: Kuramoto’s 1975 DOI and the Ott–Antonsen and Kuramoto–Battogtokh arXiv papers. Checked each destination by HTTP HEAD; all returned HTTP 200."
+        }
+      },
+      "summary": "AI-proofread the English synchronization article against the Japanese source. Corrected overclaims about firefly timing and chimera implications, restored the source’s dedicated synchronization-spectrum section, checked its core mathematics, and added three primary references. This review applies only to the exact source and translation hashes stored here.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native English-speaking nonlinear-dynamics editor has not independently reviewed the article.",
+        "The English article contains detailed explanatory material not present in the Japanese source; added equations and claims were checked for internal consistency but not independently peer-reviewed in every application area.",
+        "Mermaid diagrams were inspected statically but not rendered. No Hugo build, browser rendering, deployment or post-publication check was performed."
+      ]
+    },
+    "post/collective-synchronization-kuramoto-model-coupled-oscillators-math/index.es.md": {
+      "source": "post/collective-synchronization-kuramoto-model-coupled-oscillators-math/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "c86262a805a46d4c1f4641a82f4914e3cfb98ee8362102a7de23eaa9362b86cd",
+      "translationHash": "22ffa2c062e77a0b2a11c63117b4883f08a7c232a15a2195b019ff84a2be1d0d",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Spanish article against all eight Japanese sections and conclusion. Added the missing synchronization-spectrum section and expanded phase reduction, the Kc derivation, OA equations, and renewable-grid/Parkinson applications. Corrected the firefly precision claim, Huygens timing, chimera attribution to Kuramoto and Battogtokh, and overstatements about chaos, unihemispheric sleep, and epilepsy."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Spanish terms for limit-cycle oscillator, phase reduction, order parameter, mean field, phase locking and drift, critical coupling, Ott–Antonsen ansatz, and chimera states. Replaced the incorrect coauthor name “Shima” with Dorjsuren Battogtokh."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 20 displayed Japanese formulas with 20 Spanish formulas. Checked the phase equations, Kuramoto equation and mean-field transformations, locked/drifting condition, self-consistency change of variables, semicircle integral and Kc, square-root onset, OA Fourier ansatz, Lorentzian density, reduced amplitude equation, and stable fixed point. The Kc derivation states the smooth symmetric unimodal density assumption."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected Mermaid diagrams statically: Japanese and Spanish each have 8 diagrams after restoring the overview, bridge feedback, limit cycle, order parameter, threshold, and chimera visual explanations. No executable code. Mermaid rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Japanese source has no external URLs. Added three primary-source references: Kuramoto’s 1975 DOI and the Ott–Antonsen and Kuramoto–Battogtokh arXiv papers. These same destinations were checked by HTTP HEAD and returned HTTP 200."
+        }
+      },
+      "summary": "AI-proofread the Spanish synchronization article against the Japanese source. Restored missing section coverage and derivations, corrected firefly and chimera claims, expanded diagrams and applications, and added three primary references. This record applies only to the exact source and translation hashes stored here.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native Spanish-speaking nonlinear-dynamics editor has not independently reviewed the article.",
+        "Several passages remain concise Spanish summaries rather than sentence-for-sentence translations; their claims and mathematical coverage were compared with the source.",
+        "Mermaid diagrams were inspected statically but not rendered. No Hugo build, browser rendering, deployment or post-publication check was performed."
+      ]
+    },
+    "post/collective-synchronization-kuramoto-model-coupled-oscillators-math/index.fr.md": {
+      "source": "post/collective-synchronization-kuramoto-model-coupled-oscillators-math/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "c86262a805a46d4c1f4641a82f4914e3cfb98ee8362102a7de23eaa9362b86cd",
+      "translationHash": "7a5dd86d7e65af568b0d53ed5be2e0cc1afffac33b2436c3a8c3385b9a4e606d",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the French article with all eight Japanese sections and conclusion. Restored the synchronization-spectrum section, phase-reduction equations, Kc self-consistency derivation, OA formulas and assumptions, and renewable-grid/Parkinson applications. Corrected the firefly precision claim, Huygens timing, chimera attribution to Kuramoto and Battogtokh, and the overstatement about chimera states explaining unihemispheric sleep."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked French terminology for limit cycles, phase reduction, the complex order parameter, mean field, locked and drifting oscillators, critical coupling, Ott–Antonsen reduction and chimera states. Replaced the incorrect coauthor name “Shima” with Dorjsuren Battogtokh."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 20 displayed Japanese equations with 20 French equations. Checked phase equations, Kuramoto equation and mean-field transformations, locked/drifting criterion, self-consistency substitution, semicircle integral and Kc result, square-root onset, OA Fourier ansatz, Lorentzian density, reduced amplitude equation and stable fixed point. The critical-threshold derivation states the smooth symmetric unimodal density assumption."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Inspected Mermaid diagrams statically: source and French each have 8 diagrams after restoring the overview, bridge feedback, limit-cycle, order-parameter, threshold and chimera visuals. No executable code. Mermaid rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Japanese source has no external URLs. Added three primary-source links: Kuramoto’s 1975 DOI and the Ott–Antonsen and Kuramoto–Battogtokh arXiv papers. Checked all three destinations by HTTP HEAD; each returned HTTP 200."
+        }
+      },
+      "summary": "AI-proofread the French synchronization article against the Japanese source. Restored missing conceptual and mathematical coverage, corrected Huygens and chimera inaccuracies, expanded diagrams and applications, and added primary references. This review applies only to the exact source and translation hashes stored here.",
+      "limitations": [
+        "Reviewer was Codex (AI); a native French-speaking nonlinear-dynamics editor has not independently reviewed the article.",
+        "Some passages remain concise French summaries rather than sentence-for-sentence translations; their claims and mathematical coverage were compared with the source.",
+        "Mermaid diagrams were inspected statically but not rendered. No Hugo build, browser rendering, deployment or post-publication check was performed."
+      ]
+    },
+    "post/collective-synchronization-kuramoto-model-coupled-oscillators-math/index.hi.md": {
+      "source": "post/collective-synchronization-kuramoto-model-coupled-oscillators-math/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "c86262a805a46d4c1f4641a82f4914e3cfb98ee8362102a7de23eaa9362b86cd",
+      "translationHash": "514c7e9d9e239ebafac5dfe9dba5cd9898653b46f40e296bba281037ee638d3b",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all eight numbered Japanese sections and conclusion with the Hindi article. Expanded the missing synchronization examples, phase-reduction explanation, locked/drifting distinction, critical-coupling derivation, OA assumptions/reduction, applications, and references. Corrected the firefly claim of exact millisecond synchrony, overconfident Huygens interpretation, chimera author attribution and overstatement, and broad medical/grid risk claims. The Hindi is an adapted explanation, not a sentence-by-sentence translation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Hindi renderings and consistent use of phase, limit cycle, phase reduction, natural frequency, order parameter, mean field, locked/drifting oscillators, critical coupling, Lorentzian distribution, Ott–Antonsen ansatz, and chimera state. Corrected coauthor attribution to Dorjsuren Battogtokh."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the source’s 20 display equations with 20 Hindi display equations. Checked the Kuramoto model/order parameter and mean-field identity, locked-state criterion and change of variables in the Kc self-consistency derivation, Kc=2/(πg(0)) under a symmetric unimodal frequency-density assumption, the Lorentzian case, OA continuity/Fourier ansatz and reduced amplitude ODE, phase-response and simplified swing equations. Added explanatory conditions where the source wording was too broad. The additional Hindi phase-response and grid equations were checked for notation and internal consistency, not independently peer-reviewed as application models."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically inspected the source’s 8 Mermaid diagrams and the Hindi’s 7 Mermaid diagrams, including the new phase-space, threshold, OA, chimera, and application diagrams. Hindi prose preserves some source diagram concepts without reproducing every diagram. No executable code. Mermaid rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Japanese source had no external URLs. Added three selected primary references for Kuramoto (1975), Ott–Antonsen (2008), and Kuramoto–Battogtokh (2002). HTTP HEAD returned 200 for the DOI (redirecting to Springer) and both arXiv pages."
+        }
+      },
+      "summary": "AI-proofread and corrected the Hindi synchronization article against its Japanese source, restoring missing sections and derivations, qualifying scientific claims, and adding primary references. This record applies only to the exact source and translation hashes stored here.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Hindi-speaking nonlinear-dynamics editor independently reviewed the article.",
+        "The Hindi is a concise adapted explanation; it is not a sentence-for-sentence translation.",
+        "Mermaid was inspected statically but not rendered. No site build, browser rendering, deployment, or post-publication inspection was performed."
+      ]
+    },
+    "post/collective-synchronization-kuramoto-model-coupled-oscillators-math/index.id.md": {
+      "source": "post/collective-synchronization-kuramoto-model-coupled-oscillators-math/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "c86262a805a46d4c1f4641a82f4914e3cfb98ee8362102a7de23eaa9362b86cd",
+      "translationHash": "de88b91ea5295ab8de7fab0dc81aee1cf236a50dfdef8a80b01d20fefe428100",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all eight numbered source sections and conclusion. Added the missing nature/technology examples, phase-reduction explanation, critical-coupling derivation, OA assumptions and reduced equations, and engineering/neuroscience applications. Corrected the claim of exact millisecond firefly synchrony, simplified Huygens explanation, chimera coauthor and claims about chaos/unihemispheric sleep, and overbroad clinical/grid risk claims. This is an adapted Indonesian explanation, not a sentence-for-sentence translation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Indonesian terms and consistency for coupled oscillator, limit cycle, phase response curve, natural frequency, order parameter, phase locking/drift, critical coupling, Lorentzian distribution, Ott–Antonsen ansatz, and chimera state. Corrected the coauthor attribution to Dorjsuren Battogtokh."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared source’s 20 display equations with 22 Indonesian display equations. Checked Kuramoto model, order parameter and mean-field identity; locked-state condition and self-consistency change of variables for Kc under symmetric unimodal frequency-density assumptions; Lorentzian Kc case; phase-density continuity equation, OA Fourier ansatz, alpha equation and reduced amplitude ODE; phase-response and simplified swing equations. Additional grid/OA equations were checked for notation and internal consistency, not independently peer-reviewed as application models."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically inspected all 8 source Mermaid diagrams and 5 Indonesian Mermaid diagrams, including new OA, chimera, and applications diagrams. The Indonesian adaptation does not reproduce every source illustration. No executable code; Mermaid rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Japanese source had no external URLs. Added selected primary references for Kuramoto (1975), Ott–Antonsen (2008), and Kuramoto–Battogtokh (2002). HTTP HEAD returned 200 for the DOI (redirecting to Springer) and both arXiv pages."
+        }
+      },
+      "summary": "AI-proofread and corrected the Indonesian synchronization article against its Japanese source, restoring key scientific content and equations, qualifying scientific claims, and adding primary references. This review applies only to the exact source and translation hashes stored here.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Indonesian-speaking nonlinear-dynamics editor independently reviewed the article.",
+        "The Indonesian is a concise adaptation rather than a sentence-for-sentence translation.",
+        "Mermaid was inspected statically but not rendered. No site build, browser rendering, deployment, or post-publication inspection was performed."
+      ]
+    },
+    "post/collective-synchronization-kuramoto-model-coupled-oscillators-math/index.ko.md": {
+      "source": "post/collective-synchronization-kuramoto-model-coupled-oscillators-math/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "c86262a805a46d4c1f4641a82f4914e3cfb98ee8362102a7de23eaa9362b86cd",
+      "translationHash": "29e25e622d255a1a0818ab146852fe5236a7228117573dff21a67627434e5856",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all eight source sections and conclusion with the Korean article. Added the missing nature/technology synchronization overview, critical-coupling derivation, OA transport/Fourier reduction and application details. Corrected exact-millisecond firefly synchronization, the unsupported Royal Society letter/quotation and precise timing claims, the assertion that Kuramoto merely preserved Winfree’s model exactly, chimera coauthor attribution (Kuramoto & Battogtokh), equal-half/chaos overstatement, and the claim that chimera explains unihemispheric sleep. Qualified grid and neurological applications."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Korean terms for phase reduction, limit cycle, phase response curve, order parameter, locked/drifting oscillators, critical coupling, Ott–Antonsen ansatz, and chimera state. Replaced the incorrect chimera coauthor Shigeru Shima with Dorjsuren Battogtokh."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the source’s 20 displayed equations with 24 Korean equations. Checked the Kuramoto equation/order parameter and mean-field identity; locked/drifting condition and self-consistency derivation for Kc under symmetric unimodal density assumptions; Lorentzian case; continuity equation, OA Fourier ansatz and alpha equation; Lorentzian amplitude ODE/fixed point; weak phase-response and simplified swing equations. The equations added beyond the source were checked for notation and internal consistency, not independently peer-reviewed as application models."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically inspected all 8 source Mermaid diagrams and 3 Korean Mermaid diagrams. The Korean adaptation retains fewer diagrams; the included coupling/locked-versus-drifting diagrams were inspected for structural consistency. No executable code. Mermaid rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Japanese source had no external URLs. Added selected primary references for Kuramoto (1975), Ott–Antonsen (2008), and Kuramoto–Battogtokh (2002). HTTP HEAD returned 200 for the DOI (redirecting to Springer) and both arXiv pages."
+        }
+      },
+      "summary": "AI-proofread and corrected the Korean synchronization article against its Japanese source, restoring key derivations, correcting historical/scientific attribution and qualifying application claims. This review applies only to the exact source and translation hashes stored here.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Korean-speaking nonlinear-dynamics editor independently reviewed the article.",
+        "The Korean is an adapted explanation, not a sentence-for-sentence translation.",
+        "Mermaid was inspected statically but not rendered. No site build, browser rendering, deployment, or post-publication inspection was performed."
+      ]
+    },
+    "post/collective-synchronization-kuramoto-model-coupled-oscillators-math/index.pt.md": {
+      "source": "post/collective-synchronization-kuramoto-model-coupled-oscillators-math/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "c86262a805a46d4c1f4641a82f4914e3cfb98ee8362102a7de23eaa9362b86cd",
+      "translationHash": "a456ef23614afc2e1cb31788f407415e2f6c7f5d87da16e93fb2617cf7b845c3",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all eight Japanese sections and conclusion with the Portuguese article. Added the missing nature/technology examples, phase-reduction equations, self-consistent critical-coupling derivation, OA assumptions and reduced equations, and power-grid/DBS explanations. Corrected exact-synchrony claims about fireflies, the overconfident Huygens explanation, chimera attribution to Kuramoto & Battogtokh, and the claim that chimera establishes unihemispheric-sleep biology. Qualified medical and grid consequences. This is an adapted Portuguese explanation, not a sentence-for-sentence translation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Portuguese terms for weak coupling, limit cycle, phase response curve, natural frequency, order parameter, locked/drifting oscillators, critical coupling, Lorentzian distribution, Ott–Antonsen ansatz, and chimera state. Corrected the chimera coauthor attribution to Dorjsuren Battogtokh."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared 20 source display equations with 21 Portuguese display equations. Checked the Kuramoto equation/order parameter and mean-field relation; phase locking and the variable change in the Kc self-consistency derivation under symmetric unimodal density assumptions; Lorentzian threshold; continuity equation, OA Fourier ansatz/alpha equation/order-parameter integral and amplitude ODE; phase-response and simplified swing equations. The additional equations were checked for notation and internal consistency, not independently peer-reviewed as application models."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically inspected the 8 Japanese and 2 Portuguese Mermaid diagrams. The Portuguese adaptation does not reproduce every source illustration; the retained coupling diagrams were checked for structure. No executable code; Mermaid was not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Japanese source had no external URLs. Added selected primary references for Kuramoto (1975), Ott–Antonsen (2008), and Kuramoto–Battogtokh (2002). HTTP HEAD returned 200 for the DOI (redirecting to Springer) and both arXiv pages."
+        }
+      },
+      "summary": "AI-proofread and corrected the Portuguese synchronization article against the Japanese source, restoring core derivations and applications, qualifying overstatements, and adding primary references. This review applies only to the exact source and translation hashes stored here.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Portuguese-speaking nonlinear-dynamics editor independently reviewed the article.",
+        "The Portuguese is an adapted explanation, not a sentence-for-sentence translation.",
+        "Mermaid was inspected statically but not rendered. No site build, browser rendering, deployment, or post-publication inspection was performed."
+      ]
+    },
+    "post/collective-synchronization-kuramoto-model-coupled-oscillators-math/index.ru.md": {
+      "source": "post/collective-synchronization-kuramoto-model-coupled-oscillators-math/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "c86262a805a46d4c1f4641a82f4914e3cfb98ee8362102a7de23eaa9362b86cd",
+      "translationHash": "4233c50cf1c4ec47794dfe7cdbabd959fea3259063b286c04dd0dc5f108c9087",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all eight source sections and conclusion. Added the missing nature/technology examples, phase-reduction equations, self-consistent Kc derivation, OA assumptions and equations, and power-grid/DBS details. Corrected claims of exact millisecond synchrony, overconfident Huygens interpretation, chimera attribution (Kuramoto & Battogtokh), equal-part/chaos overstatement, and claims that chimera explains unihemispheric sleep. Qualified health and grid risks."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Russian terms for weak coupling, limit cycle, phase reduction, natural frequency, order parameter, locked/drifting oscillators, critical coupling, Lorentzian distribution, Ott–Antonsen ansatz, and chimera state. Corrected the chimera coauthor attribution to Dorjsuren Battogtokh."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared 20 source and 20 Russian display equations. Checked the Kuramoto model and order parameter; locked-state condition, self-consistency integral and variable change for Kc under symmetric unimodal frequency-density assumptions; Lorentzian case; OA continuity/Fourier ansatz, alpha evolution, order-parameter integral and reduced amplitude ODE; and simplified grid swing equation. The grid equation was checked for notation and internal consistency, not independently peer-reviewed as an application model."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically inspected all 8 source Mermaid diagrams and 2 Russian Mermaid diagrams. The Russian adaptation retains fewer illustrations; the Huygens and all-to-all coupling diagrams were reviewed for structural consistency. No executable code. Mermaid rendering was not performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Japanese source had no external URLs. Added selected primary references for Kuramoto (1975), Ott–Antonsen (2008), and Kuramoto–Battogtokh (2002). HTTP HEAD returned 200 for the DOI (redirecting to Springer) and both arXiv pages."
+        }
+      },
+      "summary": "AI-proofread and corrected the Russian synchronization article against the Japanese source, restoring missing derivations, correcting scientific attribution and qualifying application claims. This review applies only to the exact source and translation hashes stored here.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Russian-speaking nonlinear-dynamics editor independently reviewed the article.",
+        "The Russian is an adapted explanation, not a sentence-for-sentence translation.",
+        "Mermaid was inspected statically but not rendered. No site build, browser rendering, deployment, or post-publication inspection was performed."
+      ]
+    },
+    "post/collective-synchronization-kuramoto-model-coupled-oscillators-math/index.zh-cn.md": {
+      "source": "post/collective-synchronization-kuramoto-model-coupled-oscillators-math/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "c86262a805a46d4c1f4641a82f4914e3cfb98ee8362102a7de23eaa9362b86cd",
+      "translationHash": "8b82364152e5991b2d1f38d87bf7a487fee63b47b9b3d14982436d4a557fe316",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all eight source sections and conclusion. Corrected firefly exact-millisecond claims, the Huygens quote/attribution and energy-loss explanation, the overstatement of Winfree’s reduction, chimera coauthor attribution (Kuramoto & Battogtokh), equal-half/chaos overstatement, and the claim that chimera proves unihemispheric sleep. Qualified Kc scaling assumptions, OA applicability, grid stability and clinical claims; added the OA order-parameter and reduced-amplitude equations plus DBS context."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terminology for phase reduction, limit cycle, phase response, order parameter, locked/drifting oscillators, critical coupling, Ott–Antonsen ansatz, and chimera state. Corrected Chinese transliteration/author identification of Dorjsuren Battogtokh. Both Simplified and Traditional editions were individually inspected."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared 20 Japanese display equations with 23 Chinese display equations. Checked Kuramoto model and mean-field identities, locking threshold and self-consistency change of variables under symmetric unimodal frequency-density assumptions, Lorentzian Kc, OA continuity/Fourier ansatz, complex order-parameter and radial ODEs, phase reduction, and simplified swing equation. Extra equations were checked for internal consistency, not independently peer-reviewed as application models."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically inspected the 8 source Mermaid diagrams and 4 diagrams in this edition, including coupling/locked-drifting, chimera and application diagrams. The Chinese editions retain fewer diagrams than the source. Mermaid was not rendered; there is no executable code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Japanese source had no external URLs. Added selected primary references for Kuramoto (1975), Ott–Antonsen (2008), and Kuramoto–Battogtokh (2002). HTTP HEAD returned 200 for the DOI (redirecting to Springer) and both arXiv pages."
+        }
+      },
+      "summary": "AI-proofread and corrected the Simplified Chinese synchronization article against its Japanese source, correcting factual/scientific overstatements and strengthening the derivation and applications. This record applies only to the exact source and translation hashes stored here.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Chinese-speaking nonlinear-dynamics editor independently reviewed this edition.",
+        "The Chinese text is an adapted explanation, not a sentence-for-sentence translation.",
+        "Mermaid was inspected statically but not rendered. No site build, browser rendering, deployment, or post-publication inspection was performed."
+      ]
+    },
+    "post/collective-synchronization-kuramoto-model-coupled-oscillators-math/index.zh-tw.md": {
+      "source": "post/collective-synchronization-kuramoto-model-coupled-oscillators-math/index.ja.md",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "sourceHash": "c86262a805a46d4c1f4641a82f4914e3cfb98ee8362102a7de23eaa9362b86cd",
+      "translationHash": "2261075485a7ec0ef52cfef12deaab8d6ad3dfc2e1f6ee9391a071f72223dbe6",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all eight source sections and conclusion. Corrected firefly exact-millisecond claims, the Huygens quote/attribution and energy-loss explanation, the overstatement of Winfree’s reduction, chimera coauthor attribution (Kuramoto & Battogtokh), equal-half/chaos overstatement, and the claim that chimera proves unihemispheric sleep. Qualified Kc scaling assumptions, OA applicability, grid stability and clinical claims; added the OA order-parameter and reduced-amplitude equations plus DBS context."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terminology for phase reduction, limit cycle, phase response, order parameter, locked/drifting oscillators, critical coupling, Ott–Antonsen ansatz, and chimera state. Corrected Chinese transliteration/author identification of Dorjsuren Battogtokh. Both Simplified and Traditional editions were individually inspected."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared 20 Japanese display equations with 23 Chinese display equations. Checked Kuramoto model and mean-field identities, locking threshold and self-consistency change of variables under symmetric unimodal frequency-density assumptions, Lorentzian Kc, OA continuity/Fourier ansatz, complex order-parameter and radial ODEs, phase reduction, and simplified swing equation. Extra equations were checked for internal consistency, not independently peer-reviewed as application models."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Statically inspected the 8 source Mermaid diagrams and 4 diagrams in this edition, including coupling/locked-drifting, chimera and application diagrams. The Chinese editions retain fewer diagrams than the source. Mermaid was not rendered; there is no executable code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Japanese source had no external URLs. Added selected primary references for Kuramoto (1975), Ott–Antonsen (2008), and Kuramoto–Battogtokh (2002). HTTP HEAD returned 200 for the DOI (redirecting to Springer) and both arXiv pages."
+        }
+      },
+      "summary": "AI-proofread and corrected the Traditional Chinese synchronization article against its Japanese source, correcting factual/scientific overstatements and strengthening the derivation and applications. This record applies only to the exact source and translation hashes stored here.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native Chinese-speaking nonlinear-dynamics editor independently reviewed this edition.",
+        "The Chinese text is an adapted explanation, not a sentence-for-sentence translation.",
+        "Mermaid was inspected statically but not rendered. No site build, browser rendering, deployment, or post-publication inspection was performed."
+      ]
+    }
+  }
+}

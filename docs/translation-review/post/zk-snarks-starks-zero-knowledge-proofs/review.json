@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/zk-snarks-starks-zero-knowledge-proofs/index.ar.md": {
+      "source": "post/zk-snarks-starks-zero-knowledge-proofs/index.md",
+      "sourceHash": "5d1f8c07283e7be78bb714723e509c0f5b8604e22a2f29c26eed1c0496e79db2",
+      "translationHash": "92749059302230d7df141e7e33dc3bee8bbfb6dec245fcbd394f699793b2e3d7",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でゼロ知識性、知識の論証、洞窟の比喩、Groth16、STARK、ロールアップとプライバシーを照合。方式固有の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "R1CS、QAP、ペアリング、コミットメント、信頼された設定、Fiat–Shamir、データ可用性を論文と資料で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "独立な公平な20回の推測確率2^-20と、有限集合からの独立一様抽出に対するSchwartz–Zippelの上界d/|S|を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。洞窟と方式比較のMermaid図、2式を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "洞窟の原論文、補題の講義資料、Groth16とSTARKの論文、EthereumとZcashの資料の7 URLがHTTP 200。"
+        }
+      },
+      "summary": "SNARK全般に設定が必要という断定を修正。ペアリング、STARKの仮定、証明サイズ、データ可用性と取引の秘匿性を区別。",
+      "limitations": [
+        "Codex (AI) による校閲。暗号研究者と母語話者による独立校閲は未実施。",
+        "暗号方式の安全性証明や実装の監査、性能測定は実施していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/zk-snarks-starks-zero-knowledge-proofs/index.de.md": {
+      "source": "post/zk-snarks-starks-zero-knowledge-proofs/index.md",
+      "sourceHash": "5d1f8c07283e7be78bb714723e509c0f5b8604e22a2f29c26eed1c0496e79db2",
+      "translationHash": "943c2aed9b24fe220d145a34e22f44ef88fa5c2ecb0a0a6141aa45bf37570ccf",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でゼロ知識性、知識の論証、洞窟の比喩、Groth16、STARK、ロールアップとプライバシーを照合。方式固有の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "R1CS、QAP、ペアリング、コミットメント、信頼された設定、Fiat–Shamir、データ可用性を論文と資料で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "独立な公平な20回の推測確率2^-20と、有限集合からの独立一様抽出に対するSchwartz–Zippelの上界d/|S|を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。洞窟と方式比較のMermaid図、2式を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "洞窟の原論文、補題の講義資料、Groth16とSTARKの論文、EthereumとZcashの資料の7 URLがHTTP 200。"
+        }
+      },
+      "summary": "SNARK全般に設定が必要という断定を修正。ペアリング、STARKの仮定、証明サイズ、データ可用性と取引の秘匿性を区別。",
+      "limitations": [
+        "Codex (AI) による校閲。暗号研究者と母語話者による独立校閲は未実施。",
+        "暗号方式の安全性証明や実装の監査、性能測定は実施していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/zk-snarks-starks-zero-knowledge-proofs/index.en.md": {
+      "source": "post/zk-snarks-starks-zero-knowledge-proofs/index.md",
+      "sourceHash": "5d1f8c07283e7be78bb714723e509c0f5b8604e22a2f29c26eed1c0496e79db2",
+      "translationHash": "9c8990ce76f5dad7592b8a0bfde423ab04aeee48673fd91e5e85cb09e5250cd1",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でゼロ知識性、知識の論証、洞窟の比喩、Groth16、STARK、ロールアップとプライバシーを照合。方式固有の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "R1CS、QAP、ペアリング、コミットメント、信頼された設定、Fiat–Shamir、データ可用性を論文と資料で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "独立な公平な20回の推測確率2^-20と、有限集合からの独立一様抽出に対するSchwartz–Zippelの上界d/|S|を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。洞窟と方式比較のMermaid図、2式を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "洞窟の原論文、補題の講義資料、Groth16とSTARKの論文、EthereumとZcashの資料の7 URLがHTTP 200。"
+        }
+      },
+      "summary": "SNARK全般に設定が必要という断定を修正。ペアリング、STARKの仮定、証明サイズ、データ可用性と取引の秘匿性を区別。",
+      "limitations": [
+        "Codex (AI) による校閲。暗号研究者と母語話者による独立校閲は未実施。",
+        "暗号方式の安全性証明や実装の監査、性能測定は実施していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/zk-snarks-starks-zero-knowledge-proofs/index.es.md": {
+      "source": "post/zk-snarks-starks-zero-knowledge-proofs/index.md",
+      "sourceHash": "5d1f8c07283e7be78bb714723e509c0f5b8604e22a2f29c26eed1c0496e79db2",
+      "translationHash": "32f9a88d3358e7f89bed8167c7b88692f741e6c09a5fa1cb53102d4b28582334",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でゼロ知識性、知識の論証、洞窟の比喩、Groth16、STARK、ロールアップとプライバシーを照合。方式固有の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "R1CS、QAP、ペアリング、コミットメント、信頼された設定、Fiat–Shamir、データ可用性を論文と資料で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "独立な公平な20回の推測確率2^-20と、有限集合からの独立一様抽出に対するSchwartz–Zippelの上界d/|S|を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。洞窟と方式比較のMermaid図、2式を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "洞窟の原論文、補題の講義資料、Groth16とSTARKの論文、EthereumとZcashの資料の7 URLがHTTP 200。"
+        }
+      },
+      "summary": "SNARK全般に設定が必要という断定を修正。ペアリング、STARKの仮定、証明サイズ、データ可用性と取引の秘匿性を区別。",
+      "limitations": [
+        "Codex (AI) による校閲。暗号研究者と母語話者による独立校閲は未実施。",
+        "暗号方式の安全性証明や実装の監査、性能測定は実施していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/zk-snarks-starks-zero-knowledge-proofs/index.fr.md": {
+      "source": "post/zk-snarks-starks-zero-knowledge-proofs/index.md",
+      "sourceHash": "5d1f8c07283e7be78bb714723e509c0f5b8604e22a2f29c26eed1c0496e79db2",
+      "translationHash": "72c24dea41f4e7ee89f9469dfe888cdc12a24e85b2009da9181b5dfd715537a0",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でゼロ知識性、知識の論証、洞窟の比喩、Groth16、STARK、ロールアップとプライバシーを照合。方式固有の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "R1CS、QAP、ペアリング、コミットメント、信頼された設定、Fiat–Shamir、データ可用性を論文と資料で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "独立な公平な20回の推測確率2^-20と、有限集合からの独立一様抽出に対するSchwartz–Zippelの上界d/|S|を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。洞窟と方式比較のMermaid図、2式を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "洞窟の原論文、補題の講義資料、Groth16とSTARKの論文、EthereumとZcashの資料の7 URLがHTTP 200。"
+        }
+      },
+      "summary": "SNARK全般に設定が必要という断定を修正。ペアリング、STARKの仮定、証明サイズ、データ可用性と取引の秘匿性を区別。",
+      "limitations": [
+        "Codex (AI) による校閲。暗号研究者と母語話者による独立校閲は未実施。",
+        "暗号方式の安全性証明や実装の監査、性能測定は実施していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/zk-snarks-starks-zero-knowledge-proofs/index.hi.md": {
+      "source": "post/zk-snarks-starks-zero-knowledge-proofs/index.md",
+      "sourceHash": "5d1f8c07283e7be78bb714723e509c0f5b8604e22a2f29c26eed1c0496e79db2",
+      "translationHash": "92ce0d1a2e779ec0ae5fc8f7ae3654d0878fc6cfc7a73077908a35cf68d77a9b",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でゼロ知識性、知識の論証、洞窟の比喩、Groth16、STARK、ロールアップとプライバシーを照合。方式固有の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "R1CS、QAP、ペアリング、コミットメント、信頼された設定、Fiat–Shamir、データ可用性を論文と資料で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "独立な公平な20回の推測確率2^-20と、有限集合からの独立一様抽出に対するSchwartz–Zippelの上界d/|S|を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。洞窟と方式比較のMermaid図、2式を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "洞窟の原論文、補題の講義資料、Groth16とSTARKの論文、EthereumとZcashの資料の7 URLがHTTP 200。"
+        }
+      },
+      "summary": "SNARK全般に設定が必要という断定を修正。ペアリング、STARKの仮定、証明サイズ、データ可用性と取引の秘匿性を区別。",
+      "limitations": [
+        "Codex (AI) による校閲。暗号研究者と母語話者による独立校閲は未実施。",
+        "暗号方式の安全性証明や実装の監査、性能測定は実施していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/zk-snarks-starks-zero-knowledge-proofs/index.id.md": {
+      "source": "post/zk-snarks-starks-zero-knowledge-proofs/index.md",
+      "sourceHash": "5d1f8c07283e7be78bb714723e509c0f5b8604e22a2f29c26eed1c0496e79db2",
+      "translationHash": "4885869b8ac53b120a64ac00c488e8cc72cc066b5d59fafe83c734b249e4bb55",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でゼロ知識性、知識の論証、洞窟の比喩、Groth16、STARK、ロールアップとプライバシーを照合。方式固有の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "R1CS、QAP、ペアリング、コミットメント、信頼された設定、Fiat–Shamir、データ可用性を論文と資料で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "独立な公平な20回の推測確率2^-20と、有限集合からの独立一様抽出に対するSchwartz–Zippelの上界d/|S|を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。洞窟と方式比較のMermaid図、2式を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "洞窟の原論文、補題の講義資料、Groth16とSTARKの論文、EthereumとZcashの資料の7 URLがHTTP 200。"
+        }
+      },
+      "summary": "SNARK全般に設定が必要という断定を修正。ペアリング、STARKの仮定、証明サイズ、データ可用性と取引の秘匿性を区別。",
+      "limitations": [
+        "Codex (AI) による校閲。暗号研究者と母語話者による独立校閲は未実施。",
+        "暗号方式の安全性証明や実装の監査、性能測定は実施していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/zk-snarks-starks-zero-knowledge-proofs/index.ko.md": {
+      "source": "post/zk-snarks-starks-zero-knowledge-proofs/index.md",
+      "sourceHash": "5d1f8c07283e7be78bb714723e509c0f5b8604e22a2f29c26eed1c0496e79db2",
+      "translationHash": "fc2938b633b132b0a62142bf8b1101fb9499730fa9a6b17c78f37e64d2419119",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でゼロ知識性、知識の論証、洞窟の比喩、Groth16、STARK、ロールアップとプライバシーを照合。方式固有の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "R1CS、QAP、ペアリング、コミットメント、信頼された設定、Fiat–Shamir、データ可用性を論文と資料で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "独立な公平な20回の推測確率2^-20と、有限集合からの独立一様抽出に対するSchwartz–Zippelの上界d/|S|を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。洞窟と方式比較のMermaid図、2式を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "洞窟の原論文、補題の講義資料、Groth16とSTARKの論文、EthereumとZcashの資料の7 URLがHTTP 200。"
+        }
+      },
+      "summary": "SNARK全般に設定が必要という断定を修正。ペアリング、STARKの仮定、証明サイズ、データ可用性と取引の秘匿性を区別。",
+      "limitations": [
+        "Codex (AI) による校閲。暗号研究者と母語話者による独立校閲は未実施。",
+        "暗号方式の安全性証明や実装の監査、性能測定は実施していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/zk-snarks-starks-zero-knowledge-proofs/index.pt.md": {
+      "source": "post/zk-snarks-starks-zero-knowledge-proofs/index.md",
+      "sourceHash": "5d1f8c07283e7be78bb714723e509c0f5b8604e22a2f29c26eed1c0496e79db2",
+      "translationHash": "98fc2580075f738a2c0f57c80ea33daab941816f9da54a5520c06721ea38ce54",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でゼロ知識性、知識の論証、洞窟の比喩、Groth16、STARK、ロールアップとプライバシーを照合。方式固有の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "R1CS、QAP、ペアリング、コミットメント、信頼された設定、Fiat–Shamir、データ可用性を論文と資料で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "独立な公平な20回の推測確率2^-20と、有限集合からの独立一様抽出に対するSchwartz–Zippelの上界d/|S|を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。洞窟と方式比較のMermaid図、2式を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "洞窟の原論文、補題の講義資料、Groth16とSTARKの論文、EthereumとZcashの資料の7 URLがHTTP 200。"
+        }
+      },
+      "summary": "SNARK全般に設定が必要という断定を修正。ペアリング、STARKの仮定、証明サイズ、データ可用性と取引の秘匿性を区別。",
+      "limitations": [
+        "Codex (AI) による校閲。暗号研究者と母語話者による独立校閲は未実施。",
+        "暗号方式の安全性証明や実装の監査、性能測定は実施していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/zk-snarks-starks-zero-knowledge-proofs/index.ru.md": {
+      "source": "post/zk-snarks-starks-zero-knowledge-proofs/index.md",
+      "sourceHash": "5d1f8c07283e7be78bb714723e509c0f5b8604e22a2f29c26eed1c0496e79db2",
+      "translationHash": "ef7897918b0ae6e3b1049e52f77335866d5cacfb550b5e493a08134755f42580",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でゼロ知識性、知識の論証、洞窟の比喩、Groth16、STARK、ロールアップとプライバシーを照合。方式固有の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "R1CS、QAP、ペアリング、コミットメント、信頼された設定、Fiat–Shamir、データ可用性を論文と資料で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "独立な公平な20回の推測確率2^-20と、有限集合からの独立一様抽出に対するSchwartz–Zippelの上界d/|S|を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。洞窟と方式比較のMermaid図、2式を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "洞窟の原論文、補題の講義資料、Groth16とSTARKの論文、EthereumとZcashの資料の7 URLがHTTP 200。"
+        }
+      },
+      "summary": "SNARK全般に設定が必要という断定を修正。ペアリング、STARKの仮定、証明サイズ、データ可用性と取引の秘匿性を区別。",
+      "limitations": [
+        "Codex (AI) による校閲。暗号研究者と母語話者による独立校閲は未実施。",
+        "暗号方式の安全性証明や実装の監査、性能測定は実施していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/zk-snarks-starks-zero-knowledge-proofs/index.zh-cn.md": {
+      "source": "post/zk-snarks-starks-zero-knowledge-proofs/index.md",
+      "sourceHash": "5d1f8c07283e7be78bb714723e509c0f5b8604e22a2f29c26eed1c0496e79db2",
+      "translationHash": "140167914bd362d587a4ddfdccfb7caed766a8aaed52df709d33bc33d794eaab",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でゼロ知識性、知識の論証、洞窟の比喩、Groth16、STARK、ロールアップとプライバシーを照合。方式固有の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "R1CS、QAP、ペアリング、コミットメント、信頼された設定、Fiat–Shamir、データ可用性を論文と資料で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "独立な公平な20回の推測確率2^-20と、有限集合からの独立一様抽出に対するSchwartz–Zippelの上界d/|S|を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。洞窟と方式比較のMermaid図、2式を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "洞窟の原論文、補題の講義資料、Groth16とSTARKの論文、EthereumとZcashの資料の7 URLがHTTP 200。"
+        }
+      },
+      "summary": "SNARK全般に設定が必要という断定を修正。ペアリング、STARKの仮定、証明サイズ、データ可用性と取引の秘匿性を区別。",
+      "limitations": [
+        "Codex (AI) による校閲。暗号研究者と母語話者による独立校閲は未実施。",
+        "暗号方式の安全性証明や実装の監査、性能測定は実施していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    },
+    "post/zk-snarks-starks-zero-knowledge-proofs/index.zh-tw.md": {
+      "source": "post/zk-snarks-starks-zero-knowledge-proofs/index.md",
+      "sourceHash": "5d1f8c07283e7be78bb714723e509c0f5b8604e22a2f29c26eed1c0496e79db2",
+      "translationHash": "02c741725c29effb1296672c11f23a11e04dc2ba2d3a7c8922b7bf8d549bca2d",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でゼロ知識性、知識の論証、洞窟の比喩、Groth16、STARK、ロールアップとプライバシーを照合。方式固有の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "R1CS、QAP、ペアリング、コミットメント、信頼された設定、Fiat–Shamir、データ可用性を論文と資料で照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "独立な公平な20回の推測確率2^-20と、有限集合からの独立一様抽出に対するSchwartz–Zippelの上界d/|S|を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはない。洞窟と方式比較のMermaid図、2式を13版でローカル描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "洞窟の原論文、補題の講義資料、Groth16とSTARKの論文、EthereumとZcashの資料の7 URLがHTTP 200。"
+        }
+      },
+      "summary": "SNARK全般に設定が必要という断定を修正。ペアリング、STARKの仮定、証明サイズ、データ可用性と取引の秘匿性を区別。",
+      "limitations": [
+        "Codex (AI) による校閲。暗号研究者と母語話者による独立校閲は未実施。",
+        "暗号方式の安全性証明や実装の監査、性能測定は実施していない。",
+        "13版をローカルHugoとEdgeで検査。全ページの視覚・アクセシビリティ確認、公開後確認は未実施。"
+      ]
+    }
+  }
+}

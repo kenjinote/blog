@@ -1,21 +1,21 @@
 {
   "version": 1,
   "article": "post/cross-site-scripting-xss-csrf-security",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-19",
   "reviewer": "Codex (AI)",
   "kind": "ai",
   "status": "full_scope_ai_review_integrated_unpublished",
   "source": {
     "file": "post/cross-site-scripting-xss-csrf-security/index.md",
-    "hash": "784d6d68ead52aaa2e8194504a807e233bbb5b191fa2784c1b5c15b3d4c2944e",
+    "hash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
     "editions": 1
   },
   "translations": {
     "post/cross-site-scripting-xss-csrf-security/index.ar.md": {
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "784d6d68ead52aaa2e8194504a807e233bbb5b191fa2784c1b5c15b3d4c2944e",
-      "translationHash": "96878509a92878346568202812abccf3591d1b8194c9913ee0f50af591683097",
+      "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
+      "translationHash": "aa0cc75fc1ff639adda4e6ac5e371a9d4c79a7b7136987143495fd60d09b441f",
       "checks": {
         "meaning": "checked",
         "terminology": "checked",
@@ -25,10 +25,10 @@
       }
     },
     "post/cross-site-scripting-xss-csrf-security/index.de.md": {
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "784d6d68ead52aaa2e8194504a807e233bbb5b191fa2784c1b5c15b3d4c2944e",
-      "translationHash": "4402b8996b1d962194adcfa157df3463652326f33400f255e373e86fe8254868",
+      "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
+      "translationHash": "eb5ce70890886b33ccdc21f23ef995592da72e17f4d6e1b1ecbb1abe00718151",
       "checks": {
         "meaning": "checked",
         "terminology": "checked",
@@ -38,10 +38,10 @@
       }
     },
     "post/cross-site-scripting-xss-csrf-security/index.en.md": {
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "784d6d68ead52aaa2e8194504a807e233bbb5b191fa2784c1b5c15b3d4c2944e",
-      "translationHash": "c085fefe7a7410a1a1d742972633336efd2a92d26ddad99324f10c3cc2f3561a",
+      "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
+      "translationHash": "d78be72cc7f561cbae067a24ecef72af45e44c0b921303bdd386baed3775082e",
       "checks": {
         "meaning": "checked",
         "terminology": "checked",
@@ -51,9 +51,9 @@
       }
     },
     "post/cross-site-scripting-xss-csrf-security/index.es.md": {
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "784d6d68ead52aaa2e8194504a807e233bbb5b191fa2784c1b5c15b3d4c2944e",
+      "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
       "translationHash": "71f262c3ccadfaf3bbfc367c32a55fdc50ef6c3b727627ecb3bf73b70268774e",
       "checks": {
         "meaning": "checked",
@@ -64,10 +64,10 @@
       }
     },
     "post/cross-site-scripting-xss-csrf-security/index.fr.md": {
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "784d6d68ead52aaa2e8194504a807e233bbb5b191fa2784c1b5c15b3d4c2944e",
-      "translationHash": "31478a0f110f619dbbb8486a41d94b047cddbc8e8ea946dc38c699772f5a2d22",
+      "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
+      "translationHash": "a34257fd6c2f3014cbd47bb42d9cab75acff3a6656001306469f15cf108f7dc8",
       "checks": {
         "meaning": "checked",
         "terminology": "checked",
@@ -77,10 +77,10 @@
       }
     },
     "post/cross-site-scripting-xss-csrf-security/index.hi.md": {
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "784d6d68ead52aaa2e8194504a807e233bbb5b191fa2784c1b5c15b3d4c2944e",
-      "translationHash": "769ad711c78f5fce998d1edeacc1725ae5058b75d97a31e2da28db9aa741b873",
+      "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
+      "translationHash": "c24faf4f03aefa66d252d92cb982e70890bbb6d60d13f8aab6fcfc99ed19df2d",
       "checks": {
         "meaning": "checked",
         "terminology": "checked",
@@ -90,10 +90,10 @@
       }
     },
     "post/cross-site-scripting-xss-csrf-security/index.id.md": {
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "784d6d68ead52aaa2e8194504a807e233bbb5b191fa2784c1b5c15b3d4c2944e",
-      "translationHash": "9265ca20aaaa6e000fd38ef6289eb47918815bf07a2c9dae4e6be2c67040dad2",
+      "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
+      "translationHash": "f393876661e83dc37993978f6baab36c61a6cdf3199e5d64817ecd26b212a765",
       "checks": {
         "meaning": "checked",
         "terminology": "checked",
@@ -103,10 +103,10 @@
       }
     },
     "post/cross-site-scripting-xss-csrf-security/index.ko.md": {
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "784d6d68ead52aaa2e8194504a807e233bbb5b191fa2784c1b5c15b3d4c2944e",
-      "translationHash": "ca2f91433635c3b000f1bad32b81ae4fdcf7a010d14537612a1da4436fd30029",
+      "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
+      "translationHash": "36118f8902cefafdd0bbb385956625599e97afa6cb8247caf359730e6194ad27",
       "checks": {
         "meaning": "checked",
         "terminology": "checked",
@@ -116,10 +116,10 @@
       }
     },
     "post/cross-site-scripting-xss-csrf-security/index.pt.md": {
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "784d6d68ead52aaa2e8194504a807e233bbb5b191fa2784c1b5c15b3d4c2944e",
-      "translationHash": "f6fcbf3f5860c04d912d706d790f37e365a22ddb89d6a49fc61ecbd65a8e6338",
+      "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
+      "translationHash": "181b2d39d7d098b17825901c744fb51a624d5cfbc08562419a185f8ed1d159b8",
       "checks": {
         "meaning": "checked",
         "terminology": "checked",
@@ -129,10 +129,10 @@
       }
     },
     "post/cross-site-scripting-xss-csrf-security/index.ru.md": {
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "784d6d68ead52aaa2e8194504a807e233bbb5b191fa2784c1b5c15b3d4c2944e",
-      "translationHash": "a7a95ac7db04c1295c0ad0bf645aadf6158926b40e4c90cee44b10dc4f9aceb3",
+      "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
+      "translationHash": "6238879a563f1c51052e8a42f28331d4f4141822d226f4565c066fc6a62cd497",
       "checks": {
         "meaning": "checked",
         "terminology": "checked",
@@ -142,10 +142,10 @@
       }
     },
     "post/cross-site-scripting-xss-csrf-security/index.th.md": {
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "784d6d68ead52aaa2e8194504a807e233bbb5b191fa2784c1b5c15b3d4c2944e",
-      "translationHash": "bad54d907b9f5cfea667b98e9b622cbbb753441e9ddc8ed4b7fb4c9346683b30",
+      "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
+      "translationHash": "71337dc4e9fca60fecf907e681d70c9e7d02cb7cf527064dd4d87338d776c523",
       "checks": {
         "meaning": "checked",
         "terminology": "checked",
@@ -155,9 +155,9 @@
       }
     },
     "post/cross-site-scripting-xss-csrf-security/index.zh-cn.md": {
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "784d6d68ead52aaa2e8194504a807e233bbb5b191fa2784c1b5c15b3d4c2944e",
+      "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
       "translationHash": "cf3b43313460446fe5cdf1635a965ddc0886aefdcfdeab4af8fc5c1cbf50bf52",
       "checks": {
         "meaning": "checked",
@@ -168,10 +168,10 @@
       }
     },
     "post/cross-site-scripting-xss-csrf-security/index.zh-tw.md": {
-      "reviewedAt": "2026-12-15",
+      "reviewedAt": "2026-12-19",
       "reviewer": "Codex (AI)",
-      "sourceHash": "784d6d68ead52aaa2e8194504a807e233bbb5b191fa2784c1b5c15b3d4c2944e",
-      "translationHash": "d71f10bb8b3563e055c3c752962075fb3ac578957e12114db018b3b3025a099c",
+      "sourceHash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
+      "translationHash": "4c29ab9d7b24d7585326c0adf233d0ee1b957e023214c30f3ff6186ddff2be40",
       "checks": {
         "meaning": "checked",
         "terminology": "checked",
@@ -204,7 +204,7 @@
     "Confirmed defense-in-depth guidance: context-aware output encoding, safe DOM/sanitization, CSP as an additional layer, and HttpOnly as mitigation rather than XSS prevention.",
     "Confirmed CSRF scenario explicitly assumes SameSite=None; Secure, missing token/Origin checks, and browser permission for cross-site cookies.",
     "Confirmed signed double-submit HMAC tokens are session-bound; simple equality alone is discouraged.",
-    "Confirmed SameSite site-vs-origin, safe-method navigation, state-changing GET limitation, and explicit cookie-setting caveat. No verified content defect requiring edits was found."
+    "Found and corrected the CSP introduction overstatement in the Japanese source and 11 translations; wording now presents CSP as an additional layer that can limit XSS impact, consistent with the existing caveats and OWASP guidance. Spanish and Simplified Chinese already described it as one layer and were left unchanged."
   ],
   "sources": [
     "OWASP XSS Prevention Cheat Sheet: https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html",
@@ -213,23 +213,49 @@
     "MDN Set-Cookie: https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie"
   ],
   "build": {
-    "command": "Hugo --minify using staged contentDir and audit config override; unrelated global kinds disabled",
+    "command": "hugo --contentDir .tmp/xss-review-20261219/content --destination .tmp/xss-review-20261219/public",
     "hugoVersion": "v0.139.0 extended",
     "exitCode": 0,
     "generatedLocalizedArticlePages": 14,
-    "staticHtmlChecks": "All 14 localized cross-site-scripting-xss-csrf-security HTML pages passed viewport, duplicate ID, image alt, and replacement-character checks in the cumulative build.",
-    "notes": [
-      "Cumulative staged build generated 81 article HTML pages across six article bundles; this was not a full production build.",
-      "Portuguese theme translation warnings remain, including toggleMenu, darkMode, tableOfContents, readingTime, lastUpdatedOn, relatedContent and footer labels.",
+    "renderedChecks": "All 14 localized pages generated. Verified the CSP section, CSP example, and OWASP references in the rendered pages; sampled the English/Japanese correction and confirmed Spanish/Simplified Chinese existing layer descriptions. This isolated article build does not verify full-site integration or deployment.",
+    "warnings": [
+      "Article-only build warns about missing search, archives and JSON home layouts.",
+      "Portuguese theme translation warnings remain.",
       "No browser visual, assistive-technology or deployed-page review was performed."
     ]
   },
   "integration": {
-    "status": "integrated_unpublished",
-    "reason": "The Japanese source, all 13 translated editions, and full-scope AI review evidence are integrated in this branch."
+    "status": "pushed_review_branch_unpublished",
+    "reason": "The article source, translations, and review evidence are committed on codex/review-all-translations; production publication has not occurred."
   },
   "publication": {
     "status": "not_published",
-    "postPublicationChecks": "Pending release, deployment, and deployed-page verification."
+    "postPublicationChecks": "Pending integration into the publication branch, deployment, and deployed-page verification."
+  },
+  "sectionReviews": {
+    "csp": {
+      "reviewedAt": "2026-12-19",
+      "scope": "Compared the CSP introduction across the Japanese source and 13 translations, checked against OWASP XSS Prevention guidance. The rest of the previously full-scope AI review remains bound to its earlier scope.",
+      "changedLocales": [
+        "ja",
+        "ar",
+        "de",
+        "en",
+        "fr",
+        "hi",
+        "id",
+        "ko",
+        "pt",
+        "ru",
+        "th",
+        "zh-tw"
+      ],
+      "unchangedAlignedLocales": [
+        "es",
+        "zh-cn"
+      ],
+      "finding": "Removed wording that could overstate CSP as a very powerful or standalone defense; describes CSP as an additional layer that may limit XSS impact. The code example and following caveat about strict nonce/hash policies remain.",
+      "source": "https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html"
+    }
   }
 }

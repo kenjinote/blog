@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/laplace-transform/index.ar.md": {
+      "source": "post/laplace-transform/index.md",
+      "sourceHash": "9522a76d50fc189c71f877d8798c77f2b6835955a35b303a5f3b1ab593439ace",
+      "translationHash": "e1b1f16ebbf5987a966967d73fd039b5e89765ee97f593e2e2971643f17f0666",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で片側ラプラス変換、微分公式、変換表、RC回路の解法を照合。線形問題の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "収束領域、指数オーダー、右側初期値、逆変換を区別。表に十分条件を追加。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "9個の表示式を全版で比較。RCの部分分数と時間応答の方程式・初期値を数値検査。MIT講義資料を参照。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "scripts/test_laplace_example.pyの3テストが成功。13版の図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "自己リンクと数式外のLaTeX text表記を修正し、MITの講義資料を追加。"
+        }
+      },
+      "summary": "片側変換の仮定と表の収束条件を明示し、自己リンクと数式外の表記を修正。RC例と全版の式を検査。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/laplace-transform/index.de.md": {
+      "source": "post/laplace-transform/index.md",
+      "sourceHash": "9522a76d50fc189c71f877d8798c77f2b6835955a35b303a5f3b1ab593439ace",
+      "translationHash": "3f4530b137dfd87538f0c21f8bd97365c56b7e4cb078435ebe25cf37bc846352",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で片側ラプラス変換、微分公式、変換表、RC回路の解法を照合。線形問題の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "収束領域、指数オーダー、右側初期値、逆変換を区別。表に十分条件を追加。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "9個の表示式を全版で比較。RCの部分分数と時間応答の方程式・初期値を数値検査。MIT講義資料を参照。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "scripts/test_laplace_example.pyの3テストが成功。13版の図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "自己リンクと数式外のLaTeX text表記を修正し、MITの講義資料を追加。"
+        }
+      },
+      "summary": "片側変換の仮定と表の収束条件を明示し、自己リンクと数式外の表記を修正。RC例と全版の式を検査。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/laplace-transform/index.en.md": {
+      "source": "post/laplace-transform/index.md",
+      "sourceHash": "9522a76d50fc189c71f877d8798c77f2b6835955a35b303a5f3b1ab593439ace",
+      "translationHash": "f6ccc48dad0aa8f54bfb4e2dd35cad45dfd90c68626ae5c87dafb66dacee0413",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で片側ラプラス変換、微分公式、変換表、RC回路の解法を照合。線形問題の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "収束領域、指数オーダー、右側初期値、逆変換を区別。表に十分条件を追加。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "9個の表示式を全版で比較。RCの部分分数と時間応答の方程式・初期値を数値検査。MIT講義資料を参照。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "scripts/test_laplace_example.pyの3テストが成功。13版の図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "自己リンクと数式外のLaTeX text表記を修正し、MITの講義資料を追加。"
+        }
+      },
+      "summary": "片側変換の仮定と表の収束条件を明示し、自己リンクと数式外の表記を修正。RC例と全版の式を検査。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/laplace-transform/index.es.md": {
+      "source": "post/laplace-transform/index.md",
+      "sourceHash": "9522a76d50fc189c71f877d8798c77f2b6835955a35b303a5f3b1ab593439ace",
+      "translationHash": "ec15d1bbe620842fbcbf7b60af5cc3a1ae815ffae92edeed7c0e62ec5df94620",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で片側ラプラス変換、微分公式、変換表、RC回路の解法を照合。線形問題の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "収束領域、指数オーダー、右側初期値、逆変換を区別。表に十分条件を追加。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "9個の表示式を全版で比較。RCの部分分数と時間応答の方程式・初期値を数値検査。MIT講義資料を参照。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "scripts/test_laplace_example.pyの3テストが成功。13版の図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "自己リンクと数式外のLaTeX text表記を修正し、MITの講義資料を追加。"
+        }
+      },
+      "summary": "片側変換の仮定と表の収束条件を明示し、自己リンクと数式外の表記を修正。RC例と全版の式を検査。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/laplace-transform/index.fr.md": {
+      "source": "post/laplace-transform/index.md",
+      "sourceHash": "9522a76d50fc189c71f877d8798c77f2b6835955a35b303a5f3b1ab593439ace",
+      "translationHash": "d52c30ecf79c1dd048d33f4c8bfde665191c25eeb915de3d430119699f57c12e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で片側ラプラス変換、微分公式、変換表、RC回路の解法を照合。線形問題の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "収束領域、指数オーダー、右側初期値、逆変換を区別。表に十分条件を追加。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "9個の表示式を全版で比較。RCの部分分数と時間応答の方程式・初期値を数値検査。MIT講義資料を参照。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "scripts/test_laplace_example.pyの3テストが成功。13版の図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "自己リンクと数式外のLaTeX text表記を修正し、MITの講義資料を追加。"
+        }
+      },
+      "summary": "片側変換の仮定と表の収束条件を明示し、自己リンクと数式外の表記を修正。RC例と全版の式を検査。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/laplace-transform/index.hi.md": {
+      "source": "post/laplace-transform/index.md",
+      "sourceHash": "9522a76d50fc189c71f877d8798c77f2b6835955a35b303a5f3b1ab593439ace",
+      "translationHash": "48793863182028a9cc12fbb871bb0801742a0b2899ae275abd2c79e288903dca",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で片側ラプラス変換、微分公式、変換表、RC回路の解法を照合。線形問題の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "収束領域、指数オーダー、右側初期値、逆変換を区別。表に十分条件を追加。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "9個の表示式を全版で比較。RCの部分分数と時間応答の方程式・初期値を数値検査。MIT講義資料を参照。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "scripts/test_laplace_example.pyの3テストが成功。13版の図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "自己リンクと数式外のLaTeX text表記を修正し、MITの講義資料を追加。"
+        }
+      },
+      "summary": "片側変換の仮定と表の収束条件を明示し、自己リンクと数式外の表記を修正。RC例と全版の式を検査。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/laplace-transform/index.id.md": {
+      "source": "post/laplace-transform/index.md",
+      "sourceHash": "9522a76d50fc189c71f877d8798c77f2b6835955a35b303a5f3b1ab593439ace",
+      "translationHash": "675b8ab0f64cdebc306a7a4916d5038359fde687e8e47e42c327adeea66f4589",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で片側ラプラス変換、微分公式、変換表、RC回路の解法を照合。線形問題の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "収束領域、指数オーダー、右側初期値、逆変換を区別。表に十分条件を追加。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "9個の表示式を全版で比較。RCの部分分数と時間応答の方程式・初期値を数値検査。MIT講義資料を参照。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "scripts/test_laplace_example.pyの3テストが成功。13版の図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "自己リンクと数式外のLaTeX text表記を修正し、MITの講義資料を追加。"
+        }
+      },
+      "summary": "片側変換の仮定と表の収束条件を明示し、自己リンクと数式外の表記を修正。RC例と全版の式を検査。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/laplace-transform/index.ko.md": {
+      "source": "post/laplace-transform/index.md",
+      "sourceHash": "9522a76d50fc189c71f877d8798c77f2b6835955a35b303a5f3b1ab593439ace",
+      "translationHash": "ec55b03660d34a86f3b4cab8096ae231917e50f9cdab28ede5c9d8f3dc8d7cdb",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で片側ラプラス変換、微分公式、変換表、RC回路の解法を照合。線形問題の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "収束領域、指数オーダー、右側初期値、逆変換を区別。表に十分条件を追加。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "9個の表示式を全版で比較。RCの部分分数と時間応答の方程式・初期値を数値検査。MIT講義資料を参照。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "scripts/test_laplace_example.pyの3テストが成功。13版の図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "自己リンクと数式外のLaTeX text表記を修正し、MITの講義資料を追加。"
+        }
+      },
+      "summary": "片側変換の仮定と表の収束条件を明示し、自己リンクと数式外の表記を修正。RC例と全版の式を検査。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/laplace-transform/index.pt.md": {
+      "source": "post/laplace-transform/index.md",
+      "sourceHash": "9522a76d50fc189c71f877d8798c77f2b6835955a35b303a5f3b1ab593439ace",
+      "translationHash": "b53ea595a037f83b2c7d1f4c20cd5fda1212e0142f454efd07dd3c2dd5f87314",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で片側ラプラス変換、微分公式、変換表、RC回路の解法を照合。線形問題の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "収束領域、指数オーダー、右側初期値、逆変換を区別。表に十分条件を追加。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "9個の表示式を全版で比較。RCの部分分数と時間応答の方程式・初期値を数値検査。MIT講義資料を参照。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "scripts/test_laplace_example.pyの3テストが成功。13版の図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "自己リンクと数式外のLaTeX text表記を修正し、MITの講義資料を追加。"
+        }
+      },
+      "summary": "片側変換の仮定と表の収束条件を明示し、自己リンクと数式外の表記を修正。RC例と全版の式を検査。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/laplace-transform/index.ru.md": {
+      "source": "post/laplace-transform/index.md",
+      "sourceHash": "9522a76d50fc189c71f877d8798c77f2b6835955a35b303a5f3b1ab593439ace",
+      "translationHash": "592ffc809185a1eab231b2aeb56f235a2b504a02bb08bdb77cef1d9a662bf0c1",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で片側ラプラス変換、微分公式、変換表、RC回路の解法を照合。線形問題の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "収束領域、指数オーダー、右側初期値、逆変換を区別。表に十分条件を追加。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "9個の表示式を全版で比較。RCの部分分数と時間応答の方程式・初期値を数値検査。MIT講義資料を参照。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "scripts/test_laplace_example.pyの3テストが成功。13版の図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "自己リンクと数式外のLaTeX text表記を修正し、MITの講義資料を追加。"
+        }
+      },
+      "summary": "片側変換の仮定と表の収束条件を明示し、自己リンクと数式外の表記を修正。RC例と全版の式を検査。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/laplace-transform/index.zh-cn.md": {
+      "source": "post/laplace-transform/index.md",
+      "sourceHash": "9522a76d50fc189c71f877d8798c77f2b6835955a35b303a5f3b1ab593439ace",
+      "translationHash": "6f956111be7e8b7f9d2f2fd5eec977cf298a5c5eb391ef2cdd5307837e4fa110",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で片側ラプラス変換、微分公式、変換表、RC回路の解法を照合。線形問題の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "収束領域、指数オーダー、右側初期値、逆変換を区別。表に十分条件を追加。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "9個の表示式を全版で比較。RCの部分分数と時間応答の方程式・初期値を数値検査。MIT講義資料を参照。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "scripts/test_laplace_example.pyの3テストが成功。13版の図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "自己リンクと数式外のLaTeX text表記を修正し、MITの講義資料を追加。"
+        }
+      },
+      "summary": "片側変換の仮定と表の収束条件を明示し、自己リンクと数式外の表記を修正。RC例と全版の式を検査。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/laplace-transform/index.zh-tw.md": {
+      "source": "post/laplace-transform/index.md",
+      "sourceHash": "9522a76d50fc189c71f877d8798c77f2b6835955a35b303a5f3b1ab593439ace",
+      "translationHash": "1085704e1bf1261b7c7bf7a91994b9d56bb589e38b5df84ab7bca99b2eedd651",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で片側ラプラス変換、微分公式、変換表、RC回路の解法を照合。線形問題の条件を明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "収束領域、指数オーダー、右側初期値、逆変換を区別。表に十分条件を追加。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "9個の表示式を全版で比較。RCの部分分数と時間応答の方程式・初期値を数値検査。MIT講義資料を参照。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "scripts/test_laplace_example.pyの3テストが成功。13版の図と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "自己リンクと数式外のLaTeX text表記を修正し、MITの講義資料を追加。"
+        }
+      },
+      "summary": "片側変換の仮定と表の収束条件を明示し、自己リンクと数式外の表記を修正。RC例と全版の式を検査。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    }
+  }
+}

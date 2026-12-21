@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/progressive-web-apps-pwa-service-worker/index.ar.md": {
+      "source": "post/progressive-web-apps-pwa-service-worker/index.md",
+      "sourceHash": "ef62ddeec1b004b913d51c6b68128f4312d2ccb148f4bba95d1cc00b2e166c6a",
+      "translationHash": "e9877ad70c5cc151cae4158fa5c46f4441fdbf68df76bbcdcd80f708d447c4ab",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でPWA、Service Workerのスコープ、ライフサイクル、キャッシュ戦略、同期と通知の条件を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "install、activate、fetch、waiting、waitUntil、Background Sync、Push APIの意味を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の3例をNode VMとEdgeで検査。登録、有効化、所有キャッシュの削除、オフラインのHTML・CSS取得を確認し、範囲外要求はネットワーク失敗となることを確認。Mermaid図も13版で描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Chrome WorkboxとMDNの参照先はHTTP 200。"
+        }
+      },
+      "summary": "キャッシュ削除をアプリ所有範囲に限定し、同一オリジンの静的GETを対象とする処理例に修正。キャッシュ済みHTMLのオフライン応答を追加し、APIの制約を明記した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による独立校閲は未実施。",
+        "Node VMとEdge上のローカルHTTP統合試験を実施。複数ブラウザ・実運用の配信環境は網羅していない。",
+        "13版のローカル描画を検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/progressive-web-apps-pwa-service-worker/index.de.md": {
+      "source": "post/progressive-web-apps-pwa-service-worker/index.md",
+      "sourceHash": "ef62ddeec1b004b913d51c6b68128f4312d2ccb148f4bba95d1cc00b2e166c6a",
+      "translationHash": "4cabf3f2af05d759c413212dce869df06a223f8def3f7e0cf6d660ac7b4a132f",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でPWA、Service Workerのスコープ、ライフサイクル、キャッシュ戦略、同期と通知の条件を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "install、activate、fetch、waiting、waitUntil、Background Sync、Push APIの意味を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の3例をNode VMとEdgeで検査。登録、有効化、所有キャッシュの削除、オフラインのHTML・CSS取得を確認し、範囲外要求はネットワーク失敗となることを確認。Mermaid図も13版で描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Chrome WorkboxとMDNの参照先はHTTP 200。"
+        }
+      },
+      "summary": "キャッシュ削除をアプリ所有範囲に限定し、同一オリジンの静的GETを対象とする処理例に修正。キャッシュ済みHTMLのオフライン応答を追加し、APIの制約を明記した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による独立校閲は未実施。",
+        "Node VMとEdge上のローカルHTTP統合試験を実施。複数ブラウザ・実運用の配信環境は網羅していない。",
+        "13版のローカル描画を検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/progressive-web-apps-pwa-service-worker/index.en.md": {
+      "source": "post/progressive-web-apps-pwa-service-worker/index.md",
+      "sourceHash": "ef62ddeec1b004b913d51c6b68128f4312d2ccb148f4bba95d1cc00b2e166c6a",
+      "translationHash": "d5a27bc5d43be132e3c8e3fddc22368ca087de52de103fc1a0181175330314ca",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でPWA、Service Workerのスコープ、ライフサイクル、キャッシュ戦略、同期と通知の条件を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "install、activate、fetch、waiting、waitUntil、Background Sync、Push APIの意味を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の3例をNode VMとEdgeで検査。登録、有効化、所有キャッシュの削除、オフラインのHTML・CSS取得を確認し、範囲外要求はネットワーク失敗となることを確認。Mermaid図も13版で描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Chrome WorkboxとMDNの参照先はHTTP 200。"
+        }
+      },
+      "summary": "キャッシュ削除をアプリ所有範囲に限定し、同一オリジンの静的GETを対象とする処理例に修正。キャッシュ済みHTMLのオフライン応答を追加し、APIの制約を明記した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による独立校閲は未実施。",
+        "Node VMとEdge上のローカルHTTP統合試験を実施。複数ブラウザ・実運用の配信環境は網羅していない。",
+        "13版のローカル描画を検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/progressive-web-apps-pwa-service-worker/index.es.md": {
+      "source": "post/progressive-web-apps-pwa-service-worker/index.md",
+      "sourceHash": "ef62ddeec1b004b913d51c6b68128f4312d2ccb148f4bba95d1cc00b2e166c6a",
+      "translationHash": "c6720b09a18850995544d2ee06d36c66ca46342dde162327c86b46b4e49ec624",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でPWA、Service Workerのスコープ、ライフサイクル、キャッシュ戦略、同期と通知の条件を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "install、activate、fetch、waiting、waitUntil、Background Sync、Push APIの意味を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の3例をNode VMとEdgeで検査。登録、有効化、所有キャッシュの削除、オフラインのHTML・CSS取得を確認し、範囲外要求はネットワーク失敗となることを確認。Mermaid図も13版で描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Chrome WorkboxとMDNの参照先はHTTP 200。"
+        }
+      },
+      "summary": "キャッシュ削除をアプリ所有範囲に限定し、同一オリジンの静的GETを対象とする処理例に修正。キャッシュ済みHTMLのオフライン応答を追加し、APIの制約を明記した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による独立校閲は未実施。",
+        "Node VMとEdge上のローカルHTTP統合試験を実施。複数ブラウザ・実運用の配信環境は網羅していない。",
+        "13版のローカル描画を検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/progressive-web-apps-pwa-service-worker/index.fr.md": {
+      "source": "post/progressive-web-apps-pwa-service-worker/index.md",
+      "sourceHash": "ef62ddeec1b004b913d51c6b68128f4312d2ccb148f4bba95d1cc00b2e166c6a",
+      "translationHash": "e549f054fb470e710e3c1a251df5155465b18f21251e3c08009d188239202085",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でPWA、Service Workerのスコープ、ライフサイクル、キャッシュ戦略、同期と通知の条件を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "install、activate、fetch、waiting、waitUntil、Background Sync、Push APIの意味を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の3例をNode VMとEdgeで検査。登録、有効化、所有キャッシュの削除、オフラインのHTML・CSS取得を確認し、範囲外要求はネットワーク失敗となることを確認。Mermaid図も13版で描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Chrome WorkboxとMDNの参照先はHTTP 200。"
+        }
+      },
+      "summary": "キャッシュ削除をアプリ所有範囲に限定し、同一オリジンの静的GETを対象とする処理例に修正。キャッシュ済みHTMLのオフライン応答を追加し、APIの制約を明記した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による独立校閲は未実施。",
+        "Node VMとEdge上のローカルHTTP統合試験を実施。複数ブラウザ・実運用の配信環境は網羅していない。",
+        "13版のローカル描画を検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/progressive-web-apps-pwa-service-worker/index.hi.md": {
+      "source": "post/progressive-web-apps-pwa-service-worker/index.md",
+      "sourceHash": "ef62ddeec1b004b913d51c6b68128f4312d2ccb148f4bba95d1cc00b2e166c6a",
+      "translationHash": "4c23232634d9b64c9c5039be2437ef310033cc3a6c446c782cbc3d57fde7f019",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でPWA、Service Workerのスコープ、ライフサイクル、キャッシュ戦略、同期と通知の条件を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "install、activate、fetch、waiting、waitUntil、Background Sync、Push APIの意味を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の3例をNode VMとEdgeで検査。登録、有効化、所有キャッシュの削除、オフラインのHTML・CSS取得を確認し、範囲外要求はネットワーク失敗となることを確認。Mermaid図も13版で描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Chrome WorkboxとMDNの参照先はHTTP 200。"
+        }
+      },
+      "summary": "キャッシュ削除をアプリ所有範囲に限定し、同一オリジンの静的GETを対象とする処理例に修正。キャッシュ済みHTMLのオフライン応答を追加し、APIの制約を明記した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による独立校閲は未実施。",
+        "Node VMとEdge上のローカルHTTP統合試験を実施。複数ブラウザ・実運用の配信環境は網羅していない。",
+        "13版のローカル描画を検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/progressive-web-apps-pwa-service-worker/index.id.md": {
+      "source": "post/progressive-web-apps-pwa-service-worker/index.md",
+      "sourceHash": "ef62ddeec1b004b913d51c6b68128f4312d2ccb148f4bba95d1cc00b2e166c6a",
+      "translationHash": "5e44c64855148f3b3a7adab4a49902f8ccd2c235aad76707c2ff477bdc02773e",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でPWA、Service Workerのスコープ、ライフサイクル、キャッシュ戦略、同期と通知の条件を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "install、activate、fetch、waiting、waitUntil、Background Sync、Push APIの意味を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の3例をNode VMとEdgeで検査。登録、有効化、所有キャッシュの削除、オフラインのHTML・CSS取得を確認し、範囲外要求はネットワーク失敗となることを確認。Mermaid図も13版で描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Chrome WorkboxとMDNの参照先はHTTP 200。"
+        }
+      },
+      "summary": "キャッシュ削除をアプリ所有範囲に限定し、同一オリジンの静的GETを対象とする処理例に修正。キャッシュ済みHTMLのオフライン応答を追加し、APIの制約を明記した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による独立校閲は未実施。",
+        "Node VMとEdge上のローカルHTTP統合試験を実施。複数ブラウザ・実運用の配信環境は網羅していない。",
+        "13版のローカル描画を検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/progressive-web-apps-pwa-service-worker/index.ko.md": {
+      "source": "post/progressive-web-apps-pwa-service-worker/index.md",
+      "sourceHash": "ef62ddeec1b004b913d51c6b68128f4312d2ccb148f4bba95d1cc00b2e166c6a",
+      "translationHash": "6157c2e3de5bb55288de6fc45ad448451ae736cd3420473afb4a7a9236a1915d",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でPWA、Service Workerのスコープ、ライフサイクル、キャッシュ戦略、同期と通知の条件を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "install、activate、fetch、waiting、waitUntil、Background Sync、Push APIの意味を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の3例をNode VMとEdgeで検査。登録、有効化、所有キャッシュの削除、オフラインのHTML・CSS取得を確認し、範囲外要求はネットワーク失敗となることを確認。Mermaid図も13版で描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Chrome WorkboxとMDNの参照先はHTTP 200。"
+        }
+      },
+      "summary": "キャッシュ削除をアプリ所有範囲に限定し、同一オリジンの静的GETを対象とする処理例に修正。キャッシュ済みHTMLのオフライン応答を追加し、APIの制約を明記した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による独立校閲は未実施。",
+        "Node VMとEdge上のローカルHTTP統合試験を実施。複数ブラウザ・実運用の配信環境は網羅していない。",
+        "13版のローカル描画を検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/progressive-web-apps-pwa-service-worker/index.pt.md": {
+      "source": "post/progressive-web-apps-pwa-service-worker/index.md",
+      "sourceHash": "ef62ddeec1b004b913d51c6b68128f4312d2ccb148f4bba95d1cc00b2e166c6a",
+      "translationHash": "bfa4b27125fbe828aef2a9fb4d31256737bcbbade7b48d914dd4960c4e2c7fa5",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でPWA、Service Workerのスコープ、ライフサイクル、キャッシュ戦略、同期と通知の条件を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "install、activate、fetch、waiting、waitUntil、Background Sync、Push APIの意味を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の3例をNode VMとEdgeで検査。登録、有効化、所有キャッシュの削除、オフラインのHTML・CSS取得を確認し、範囲外要求はネットワーク失敗となることを確認。Mermaid図も13版で描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Chrome WorkboxとMDNの参照先はHTTP 200。"
+        }
+      },
+      "summary": "キャッシュ削除をアプリ所有範囲に限定し、同一オリジンの静的GETを対象とする処理例に修正。キャッシュ済みHTMLのオフライン応答を追加し、APIの制約を明記した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による独立校閲は未実施。",
+        "Node VMとEdge上のローカルHTTP統合試験を実施。複数ブラウザ・実運用の配信環境は網羅していない。",
+        "13版のローカル描画を検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/progressive-web-apps-pwa-service-worker/index.ru.md": {
+      "source": "post/progressive-web-apps-pwa-service-worker/index.md",
+      "sourceHash": "ef62ddeec1b004b913d51c6b68128f4312d2ccb148f4bba95d1cc00b2e166c6a",
+      "translationHash": "14dbfaebdebc48000c2893d3102db0bc8631eccfbca712347dd080900dcd805d",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でPWA、Service Workerのスコープ、ライフサイクル、キャッシュ戦略、同期と通知の条件を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "install、activate、fetch、waiting、waitUntil、Background Sync、Push APIの意味を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の3例をNode VMとEdgeで検査。登録、有効化、所有キャッシュの削除、オフラインのHTML・CSS取得を確認し、範囲外要求はネットワーク失敗となることを確認。Mermaid図も13版で描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Chrome WorkboxとMDNの参照先はHTTP 200。"
+        }
+      },
+      "summary": "キャッシュ削除をアプリ所有範囲に限定し、同一オリジンの静的GETを対象とする処理例に修正。キャッシュ済みHTMLのオフライン応答を追加し、APIの制約を明記した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による独立校閲は未実施。",
+        "Node VMとEdge上のローカルHTTP統合試験を実施。複数ブラウザ・実運用の配信環境は網羅していない。",
+        "13版のローカル描画を検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/progressive-web-apps-pwa-service-worker/index.zh-cn.md": {
+      "source": "post/progressive-web-apps-pwa-service-worker/index.md",
+      "sourceHash": "ef62ddeec1b004b913d51c6b68128f4312d2ccb148f4bba95d1cc00b2e166c6a",
+      "translationHash": "19d2c81a9de7cb3902c3e43038d547cbe2bde056bc3e693d77bdcedb1fcdcf20",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でPWA、Service Workerのスコープ、ライフサイクル、キャッシュ戦略、同期と通知の条件を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "install、activate、fetch、waiting、waitUntil、Background Sync、Push APIの意味を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の3例をNode VMとEdgeで検査。登録、有効化、所有キャッシュの削除、オフラインのHTML・CSS取得を確認し、範囲外要求はネットワーク失敗となることを確認。Mermaid図も13版で描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Chrome WorkboxとMDNの参照先はHTTP 200。"
+        }
+      },
+      "summary": "キャッシュ削除をアプリ所有範囲に限定し、同一オリジンの静的GETを対象とする処理例に修正。キャッシュ済みHTMLのオフライン応答を追加し、APIの制約を明記した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による独立校閲は未実施。",
+        "Node VMとEdge上のローカルHTTP統合試験を実施。複数ブラウザ・実運用の配信環境は網羅していない。",
+        "13版のローカル描画を検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    },
+    "post/progressive-web-apps-pwa-service-worker/index.zh-tw.md": {
+      "source": "post/progressive-web-apps-pwa-service-worker/index.md",
+      "sourceHash": "ef62ddeec1b004b913d51c6b68128f4312d2ccb148f4bba95d1cc00b2e166c6a",
+      "translationHash": "e35dd1a4238dc92fc98969eb9796c974cdbfef6f36274862149a0ec0b18f6ffe",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳でPWA、Service Workerのスコープ、ライフサイクル、キャッシュ戦略、同期と通知の条件を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "install、activate、fetch、waiting、waitUntil、Background Sync、Push APIの意味を照合。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "独立した数式はない。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版の3例をNode VMとEdgeで検査。登録、有効化、所有キャッシュの削除、オフラインのHTML・CSS取得を確認し、範囲外要求はネットワーク失敗となることを確認。Mermaid図も13版で描画。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Chrome WorkboxとMDNの参照先はHTTP 200。"
+        }
+      },
+      "summary": "キャッシュ削除をアプリ所有範囲に限定し、同一オリジンの静的GETを対象とする処理例に修正。キャッシュ済みHTMLのオフライン応答を追加し、APIの制約を明記した。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による独立校閲は未実施。",
+        "Node VMとEdge上のローカルHTTP統合試験を実施。複数ブラウザ・実運用の配信環境は網羅していない。",
+        "13版のローカル描画を検査。公開後確認は未実施。",
+        "多言語E5の類似度は補助情報であり、翻訳の同等性を証明しない。"
+      ]
+    }
+  }
+}

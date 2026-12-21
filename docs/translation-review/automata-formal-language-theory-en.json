@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/automata-formal-language-theory/index.en.md": {
+      "source": "post/automata-formal-language-theory/index.md",
+      "sourceHash": "ef7154e92e886c82e2a2da81888d1ffa660483d52b602dba8065c2dc969fe782",
+      "translationHash": "69e3046b5800a312304cb7d00ab0f69f9f9a9c50c235ba420e809a94a9b92acb",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Corrected claims about Type-0 languages, parsing complexity, semantic analysis, natural-language grammar, Turing-machine scope, regex execution, LL parsing of left-recursive grammar, syntax highlighting, compiler stages, and static-analysis limits. Also repaired an unrelated State-to-IaC link and restored relevant translated cross-references.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the full translation against Japanese, including definitions, all hierarchy levels, automata, grammars, examples, parsing, computability, security, and conclusion. Corrected overclaims about Type-0 decidability, compiler semantic analysis, natural-language classification, regex execution, Turing-machine scope, static analysis, and compiler stages."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terminology for formal languages, Kleene closure, DFA/NFA, regular and context-free grammars, PDA, CSL/LBA, recursively enumerable languages, Turing machines, LL/LR parsing, backtracking and ReDoS."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Both displayed equations match Japanese exactly. Checked the a^n b^n and a^n b^n c^n examples and their domains; clarified Type-0 recognizability and left recursion."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared two Python examples, three Mermaid diagrams and one BNF block. Executed both Python examples for this locale; all five DFA and four PDA demonstrations returned the expected results."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all 16 internal links; every translated target exists. Removed a misleading IaC state-function link and added relevant cross-references for programming languages, stacks, Turing machines, and ReDoS. An AST/tree cross-reference is contextually relevant."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native editor proofread this locale.",
+        "The article is an explanatory overview rather than a fully source-cited academic treatment; theory claims were checked against university course notes and a natural-language grammar survey.",
+        "Isolated Hugo output was checked; no deployment or post-publication verification was performed."
+      ]
+    }
+  }
+}

@@ -1,6 +1,5 @@
 ---
 title: "Carl Friedrich Gauss: Vida e Conquistas do Príncipe dos Matemáticos"
-date: "2026-09-24T19:44:38+09:00"
 description: "Uma explicação detalhada da vida, dos episódios surpreendentes e das imensas contribuições para a ciência moderna de Carl Friedrich Gauss, conhecido como o 'Príncipe dos Matemáticos'."
 slug: "gauss"
 date: 2026-09-20T19:10:00+09:00
@@ -92,7 +91,7 @@ Os talentos de Gauss não se limitaram à matemática pura; ele também alcanço
 
 Em 1º de janeiro de 1801, o astrônomo italiano Giuseppe Piazzi descobriu um novo corpo celeste (mais tarde chamado de planeta anão Ceres). No entanto, após alguns dias de observação, o corpo celeste escondeu-se atrás do sol e foi perdido de vista. Os astrônomos da época tentaram prever sua órbita subsequente com base em apenas alguns dias de dados de observação, mas todos falharam.
 
-É aqui que entra Gauss. Ele calculou a órbita de Ceres usando uma nova técnica matemática que construiu secretamente por algum tempo, o **"[Método dos Mínimos Quadrados](https://kenji.blog/pt/p/method-of-least-squares/)"**. O [método dos mínimos quadrados](/pt/p/method-of-least-squares/) é uma técnica para estimar os parâmetros mais prováveis para minimizar os erros contidos nos dados de observação.
+Gauss calculou a órbita de Ceres a partir de um pequeno conjunto de observações, e sua previsão ajudou a levar à redescoberta do astro no fim de 1801. O método dos mínimos quadrados também foi usado no refinamento da órbita, mas o procedimento específico do primeiro cálculo não era idêntico ao método que Gauss publicou mais tarde. O próprio Gauss escreveu que alterou substancialmente o método depois da primeira aplicação. Portanto, é simplista afirmar que ele calculou a órbita usando desde o início apenas a forma plenamente desenvolvida dos mínimos quadrados conhecida hoje ([relato de Gauss sobre seu método orbital](https://mathshistory.st-andrews.ac.uk/Extras/Gauss_preface/), [história da NASA sobre a pesquisa de pequenos corpos](https://www.nasa.gov/wp-content/uploads/2025/07/a-history-of-near-earth-object-research-sp-4235.pdf#page=29)).
 
 Assumindo que o valor observado é $y_i$ e o valor teórico é $f(x_i, \boldsymbol{\theta})$, encontramos o parâmetro $\boldsymbol{\theta}$ que minimiza a soma dos erros quadráticos $S$.
 
@@ -105,7 +104,7 @@ A posição prevista calculada por Gauss diferia muito das previsões de outros 
 ```mermaid
 flowchart TD
     A["Janeiro de 1801: Descoberta de Ceres por Piazzi"] --> B["Ceres se esconde atrás do sol e é perdido"]
-    B --> C["Cálculo de órbita usando o 'Método dos Mínimos Quadrados' por Gauss"]
+    B --> C["Cálculo e refinamento da órbita"]
     C --> D["Reobservação bem-sucedida na posição especificada por Gauss"]
     D --> E["1807: Nomeado Diretor do Observatório de Göttingen"]
 ```

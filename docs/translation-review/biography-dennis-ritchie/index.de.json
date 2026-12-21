@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-dennis-ritchie/index.de.md": {
+      "source": "post/biography-dennis-ritchie/index.md",
+      "sourceHash": "c398a9d19ec73a418b4e41e8a6a10dfb07f4afc7272e292be053b91319d7127d",
+      "translationHash": "fe082194a5e6ef9170fbe1429b01f9889432db53d4eddea816df1dd304161e42",
+      "reviewedAt": "2026-11-26",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete German edition with the revised Japanese source. Corrected the Harvard doctorate claim, UNIX's PDP-7/Space Travel origin and collaborative roles, C's development range and portability claims, UNIX-philosophy attribution, OS lineage, awards and unsupported Steve Jobs comparison/quote."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked German names and technical terms for Dennis Ritchie, Ken Thompson, Bell Labs, Multics, PDP-7, UNIX, C, B, kernel, BSD, Linux and Android."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or quantitative reasoning. Verified dates, degree status and award chronology against historical references."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code. Reviewed Mermaid diagram labels and lineage; no rendered diagram inspection claimed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked five bibliography links against the Japanese source: Computer History Museum profile and Unix history, Ritchie's C-language history, dissertation record, and Brian Kernighan's memorial tribute."
+        }
+      },
+      "summary": "AI proofreading of the complete German edition against the revised Japanese source. Corrected educational history, UNIX/C development, portability and OS lineage; removed unsupported quote and comparison; fixed duplicate date metadata and added matching sources.",
+      "limitations": [
+        "Reviewer is Codex (AI); no independent German native-speaker copyedit is claimed.",
+        "Evidence applies only to the exact Japanese source and German translation hashes listed.",
+        "Ten translations remain to be compared with this revised source. Article rendering and public deployment/live verification remain pending."
+      ]
+    }
+  }
+}

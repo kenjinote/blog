@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "article": "post/extended-mind-thesis-clark-chalmers-active-externalism-cognitive-science/index.ja.md",
+  "reviews": {
+    "post/extended-mind-thesis-clark-chalmers-active-externalism-cognitive-science/index.zh-tw.md": {
+      "reviewKind": "ai",
+      "source": "post/extended-mind-thesis-clark-chalmers-active-externalism-cognitive-science/index.ja.md",
+      "sourceHash": "a4aa9cbb6283086abe054e590cf91bfd1b5832bc4d3a4123aa0e3e97d40cc01c",
+      "translationHash": "1f2e2859252f3afe10b48d5ea081005d21b4550db7f07135950293ee7c315e85",
+      "reviewedAt": "2026-12-13",
+      "reviewer": "Codex (AI)",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "繁體中文短篇全文與日文原文對應論點逐項核對。修正了過強的本體論斷言、英格記憶的神經定位、奧托病情程度、對等原則的歸屬、「完全同構／證明」等過度表述，以及法律含義。短篇未涵蓋的原文內容不視為已校閱。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "核對並修正 Clark & Chalmers 四項特徵、Parity Principle、Adams/Aizawa 的認知標誌、Rupert 的 HEMC 與 Sterelny 的認知鷹架之區別；移除誤稱的「膠水與信任標準」，並將認知規律示例對齊原文。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "核對變分自由能恆等式、符號與上界說明；公式標註為自由能架構中的恆等式，而非 Clark & Chalmers 1998 年論文中的公式。未發現需修改的數學內容。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "沒有可執行程式碼。檢查兩幅 Mermaid 圖的標籤、人物關係與論點流程，並移除將英格記憶定位於海馬體／新皮質的錯誤。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "七項參考資料的作者、標題、年份及連結目標已核對；將舊 Wiley 商品頁替換為官方 Wiley Online Books 頁面。Riley、Clark & Chalmers、Wiley、Kirsh & Maglio、Sterelny、Gallagher 頁面均可開啟；Rupert DOI 無法直接載入，但已用學術書目資料比對論文與 DOI。生成網頁後的連結點擊仍待確認。"
+        }
+      },
+      "summary": "AI 校閱後修正過度斷言、錯誤歸屬、神經記憶定位、無根據的病情限定、認知規律示例和理論分類，並補上 Adams 與 Aizawa 的著作。檢查了短篇全文、兩幅 Mermaid 圖、自由能公式和七項參考資料。",
+      "limitations": [
+        "繁體中文版本是日文原文的濃縮摘要；未收錄章節和觀點不屬於本次校閱範圍，不能據此視為全文翻譯已完成。",
+        "校閱者為 AI；沒有繁體中文母語編輯的複核。",
+        "尚未檢查生成後網頁中的圖表渲染、連結點擊、網站建置及發布後頁面。",
+        "Rupert DOI did not load directly; academic catalog records confirmed its bibliographic data and DOI. Native-speaker review and rendered-page/link checks remain pending."
+      ]
+    }
+  }
+}

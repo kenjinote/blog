@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/alfred-adler-individual-psychology-teleology/index.ar.md": {
+      "source": "post/alfred-adler-individual-psychology-teleology/index.md",
+      "sourceHash": "cc9ef755ac449833603ef374d85e49f69d520d5a91a8b2b7bd89f1c027aed092",
+      "translationHash": "752f6dc8e241e62585a172e473b41a8a5e318edaa518a105b86d8f35c8dc4a03",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the Arabic edition across the complete article structure, concepts, examples and diagrams. Corrected an unsupported childhood/classmate detail in the social-anxiety example and checked the output build.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Mapped the introduction and all ten main sections and their subsections to the Japanese source. Compared the historical narrative, causality/teleology contrast, inferiority vs. inferiority-complex distinction, lifestyle components, life tasks/social interest, task separation, encouragement, counseling process, CBT/philosophy/Well-being discussions and conclusion. Checked the examples and eight text figures; removed the added claim that the social-anxiety example involved childhood ridicule by classmates."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent Arabic renderings for Individual Psychology (علم النفس الفردي), teleology/causality (الغائية/السببية), inferiority feeling vs. inferiority complex (الشعور بالنقص/عقدة النقص), striving for superiority, lifestyle, social interest, separation of tasks, encouragement, early recollections, family constellation and reorientation."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "The source contains no equations or mathematical model. Checked the article’s quantitative examples and dates for parity, including Adler’s dates and milestones, developmental age ranges, the 100-point praise example, 30 clinics and the 80% work-in-progress example; some numerals are idiomatically spelled out in Arabic without changing their value."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all four Mermaid diagrams: node counts and edge relationships match the source (7/4, 6/4, 6/6 and 4/2). Compared the eight fenced text figures: line counts and order match (12, 14, 22, 16, 17, 14, 12 and 15 lines). No executable code is present."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither the Japanese source nor the Arabic edition contains hyperlink targets or a bibliography section to compare."
+        }
+      },
+      "limitations": [
+        "AI review by Codex; no human or native-Arabic-speaker certification.",
+        "The source itself contains uncited historical, psychological and scientific claims; this review checks the translation against the source and does not independently fact-check those claims.",
+        "Public deployment and post-publication verification remain pending; eleven other translations of this article and the wider site review queue are unreviewed."
+      ]
+    }
+  }
+}

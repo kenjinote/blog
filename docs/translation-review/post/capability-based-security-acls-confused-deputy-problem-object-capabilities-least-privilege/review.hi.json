@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/capability-based-security-acls-confused-deputy-problem-object-capabilities-least-privilege/index.hi.md": {
+      "source": "post/capability-based-security-acls-confused-deputy-problem-object-capabilities-least-privilege/index.ja.md",
+      "sourceHash": "0133f8ffadabcea0fc4b4e72c5c2d372a5d6b7cb0fe338125817a71619874fe8",
+      "translationHash": "bab14c447498d3c31eb038903d1d83627c0ee68941cdf1a73cfd6ccd9c59bf8c",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Hindi article with the Japanese source across 32 headings through the conclusion. Expanded the previous condensed version with ACL workarounds and capability solution, modern examples, OCap invariants and introduction laws, facet/Caretaker/membrane/sealer patterns, and the kernel, hardware, WASI, SES, and Macaroon sections. Expanded kernel sections to retain the source details on seL4 Badges, Capsicum ECAPMODE/openat confinement and fine-grained rights, and Fuchsia handle size/rights."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Hindi technical wording for ACL, Ambient Authority, designation/authority, capabilities/OCap, POLA, TOCTOU, CSRF, SSRF, Facet, Caretaker, Membrane, Sealer/Unsealer, CSpace, seL4, Capsicum, CHERI, WASI, SES, Macaroons, and Biscuit; retained standard identifiers and API names. Also aligned the illustrative access-right set with the Japanese source."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared six displayed formulas: access-control matrix, ACL(o), CSpace(s), introduction rule, CHERI payload layout, and Macaroon HMAC chain. The 128-bit payload is separated from the out-of-band 1-bit validity tag."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared three JavaScript examples and two Mermaid diagrams. Restored source coverage for quota-limited facets and mediated revocation; clarified that the membrane sketch does not implement arguments/callbacks, writes, reflection, or receiver handling. Code was inspected, not executed; diagrams were inspected as text, not rendered."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Neither source nor translation contains Markdown link destinations. Compared illustrative URL and endpoint examples; live availability was not checked."
+        }
+      },
+      "summary": "Proofread the complete Hindi capability-security article against the Japanese source: 32 headings, six displayed formulas, three JavaScript code fences, two Mermaid diagrams, and material through the conclusion. Expanded the prior condensed article and restored the missing sections. Preserved additional Capsicum and Fuchsia implementation details during final comparison. Corrected the illustrative access-right set to match the source.",
+      "limitations": [
+        "Reviewer is AI (Codex), not a native Hindi editor; native-speaker review remains useful for idiom and publication polish.",
+        "This was a translation-fidelity review, not independent fact-checking of all historical, hardware, cryptographic, or security claims in the Japanese source.",
+        "Code was inspected but not run; Mermaid was inspected as text but not rendered. No site build, deployment, or public-page check was performed."
+      ]
+    }
+  }
+}

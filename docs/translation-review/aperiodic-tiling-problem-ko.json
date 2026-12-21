@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/aperiodic-tiling-problem/index.ko.md": {
+      "source": "post/aperiodic-tiling-problem/index.md",
+      "sourceHash": "c1c0d5df4b65aa5ee652bf3c69c492e6a62f2a498c12186d5cbe859646322c53",
+      "translationHash": "72af52a29da5eab38e0684999b48a3bb9136ff3e1c868c5e17221ee2de6b2ab8",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the Korean translation with all source sections and the Mermaid diagram. All four sections and source details are represented. Refined the term for tenfold rotational symmetry and removed unsupported wording about unknown physical properties in the closing materials claim.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Checked Wang’s 1961 tiles; Penrose’s two shapes and local/golden-ratio properties; Shechtman’s 1982 tenfold diffraction pattern in Al-Mn alloy and 2011 Nobel; the 13-sided Hat and proof, Spectre without mirror image, and materials potential."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Korean terms for 주기적/비주기적 타일링, 왕의 타일, 펜로즈 타일, 회절 패턴, 10회전 대칭성, 준결정 and 아인슈타인 문제."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Neither source nor translation contains displayed mathematical equations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the sole Mermaid diagram: same six nodes, five directed edges and relationships; labels translated."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither source nor translation contains Markdown links."
+        }
+      },
+      "limitations": [
+        "This is an AI review by Codex, not human mathematical or editorial review.",
+        "Historical and scientific claims were checked for fidelity to the Japanese source, not independently verified against external references.",
+        "This is the eighth of 12 locales reviewed for this article; four remain and no public deployment was performed."
+      ]
+    }
+  }
+}

@@ -22,7 +22,7 @@ Konsep "snapshot" inilah yang didukung oleh model objek Git, yang akan dijelaska
 
 ## Gambaran Umum Model Objek Git
 
-Inti (core) dari Git hanyalah sebuah Key-Value Store. Semua data disimpan di bawah direktori `.git/objects` dengan hash SHA-1 (string heksadesimal 40 karakter) sebagai kuncinya.
+Git mengelola objek dalam basis data objek yang diindeks dengan ID objek. Format bawaan adalah SHA-1 (40 digit heksadesimal); SHA-256 (64 digit) juga tersedia, tetapi kedua format repositori saat ini tidak interoperabel ([transisi fungsi hash Git](https://git-scm.com/docs/hash-function-transition)). Objek dapat disimpan sebagai loose object terkompresi di `.git/objects` atau dihimpun dalam packfile ([tata letak repositori](https://git-scm.com/docs/gitrepository-layout)). ID dan path 40 digit di bawah ini mengasumsikan format SHA-1 bawaan.
 
 Ada tiga tipe utama dari objek data yang sering ditangani oleh Git:
 
@@ -50,7 +50,7 @@ Diagram di atas menunjukkan hubungan antara dua commit. `Commit2` menjadikan `Co
 
 Blob adalah singkatan dari "Binary Large Object", yang merupakan unit penyimpanan untuk isi file itu sendiri dalam Git. Poin penting di sini adalah bahwa **Blob tidak memiliki nama file**. Nama file dan struktur direktori dikelola oleh objek Tree, yang akan dijelaskan nanti.
 
-Kunci (hash SHA-1) dari objek Blob dihitung berdasarkan konten file itu sendiri dan informasi header seperti ukurannya. Ini berarti, bahkan jika dua file berada di direktori yang sama sekali berbeda, selama kontennya benar-benar identik, Git akan menyimpannya sebagai satu objek Blob secara internal, sehingga menghemat ruang penyimpanan.
+ID objek Blob dihitung dari header `blob <ukuran>\0` yang diikuti byte konten berkas, menggunakan format hash repositori. Dalam format yang sama, berkas dengan konten identik dapat berbagi satu Blob meski path-nya berbeda.
 
 Faktanya, Anda bisa menghitung hash Blob dari sebuah file menggunakan perintah tingkat rendah (Plumbing command) dari Git.
 
@@ -70,7 +70,7 @@ Objek Tree memiliki peran yang mirip dengan direktori UNIX. Satu Tree memiliki b
 
 - Mode file (apakah itu file yang dapat dieksekusi, file biasa, atau symbolic link, dll.)
 - Tipe objek (blob atau tree)
-- Nilai hash dari objek (SHA-1)
+- ID objek (mengikuti format hash repositori)
 - Nama file atau nama direktori
 
 Sebagai contoh, isi dari tree root suatu proyek terlihat seperti ini:
@@ -106,22 +106,22 @@ committer John Doe <john@example.com> 1695628790 +0900
 Add hello.txt to the project
 ```
 
-Seperti yang bisa dilihat, objek Commit hanyalah sebuah data teks biasa. Hash SHA-1 dari data teks itu sendiri kemudian dihitung, dan itulah yang kita kenal sebagai "hash commit".
+ID objek Commit dihitung dari seluruh objek terserialisasi, termasuk header dan pesan, menggunakan format hash yang dipilih untuk repositori. Contoh SHA-1 di bawah mengasumsikan format bawaan.
 
-Karena hash commit dihitung dari semua informasi seperti isi perubahan, hash dari parent, waktu pembuatan, pesan, dll., maka jika ada yang mencoba memalsukan isi commit setelahnya, nilai hash-nya pasti akan berubah. Ini adalah mekanisme yang menjamin integritas data (Integrity) Git yang kuat.
+Perubahan pada konten commit yang terserialisasi biasanya mengubah ID objeknya, dan referensi ke commit induk meneruskan perubahan itu sepanjang riwayat. Ini membantu mendeteksi perubahan konten, tetapi kolom Author tidak membuktikan bahwa orang yang tercantum benar-benar membuat commit. Verifikasi tanda tangan adalah mekanisme terpisah.
 
 ## Branch dan HEAD: Sekadar Pointer
 
 Setelah Anda memahami arsitektur internal Git, akan sangat mudah untuk melihat mengapa "branch", yang merupakan fitur Git paling kuat, menjadi sangat ringan (lightweight).
 
-Branch di Git hanyalah **sebuah pointer (file teks) yang merujuk pada objek Commit tertentu**. Jika Anda melihat isi dari file `.git/refs/heads/main`, yang tertulis di sana hanyalah sebuah hash commit terbaru (string berukuran 40 karakter).
+Branch Git adalah referensi (ref) yang menunjuk ke suatu commit. Jika disimpan sebagai ref lepas, `.git/refs/heads/main` berupa berkas teks kecil yang berisi ID commit; ref juga dapat dihimpun di `packed-refs`. ID berjumlah 40 digit pada repositori SHA-1 dan 64 digit pada SHA-256 ([tata letak repositori](https://git-scm.com/docs/gitrepository-layout)).
 
 ```bash
 $ cat .git/refs/heads/main
 a3c2f1e809b4d5a92c30b2c14078970e28f307f9
 ```
 
-Tindakan membuat branch baru (`git branch feature`) hanyalah proses pembuatan file baru di `.git/refs/heads/feature` yang berisi string 40 karakter ini. Proses ini tidak memerlukan penyalinan seluruh file sistem sama sekali, sehingga selesai dalam sekejap.
+Membuat branch (`git branch feature`) membuat ref kecil yang menunjuk ke commit saat ini. Git tidak menyalin seluruh working tree; ref dapat disimpan lepas atau di `packed-refs`.
 
 Kemudian, yang merekam branch tempat Anda sedang bekerja adalah `HEAD`. File `.git/HEAD` berisi sebuah rujukan (reference) ke branch yang saat ini sedang di-checkout.
 

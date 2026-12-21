@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/ブラスのパラドックス/index.ar.md": {
+      "source": "post/ブラスのパラドックス/index.md",
+      "sourceHash": "5847818c0365eeaf0d8b3bd1a69f772b6cb8883a9fa451528312aa3efcffe51e",
+      "translationHash": "1c31a7cfcdb4256b2c5d007216e90592aaadcaca3e41c505a015b91bbe4dfcf9",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。固定需要、個人の時間最小化、均衡と全体費用の違いを明示。根拠のない実例の断定を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ブラスのパラドックス、交通均衡、経路と混雑費用をBraessおよびCohen・Kellyの資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4,000人モデルで追加前2,000人ずつ65分、追加後80分、単独変更約85分を有理数で再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。追加前後のMermaidの辺と経路を照合。13版の図2点と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "元の無関係なリンクを除去し、Braessの論文資料と混雑ネットワークの論文を追加。"
+        }
+      },
+      "summary": "モデルの前提、追加前後の均衡と所要時間を明示。検証できない交通実例の断定と無関係なリンクを整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/ブラスのパラドックス/index.de.md": {
+      "source": "post/ブラスのパラドックス/index.md",
+      "sourceHash": "5847818c0365eeaf0d8b3bd1a69f772b6cb8883a9fa451528312aa3efcffe51e",
+      "translationHash": "f30fc293eafee51174812da4a14924d603e3056aabafbe637e0b53e7a02bbaec",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。固定需要、個人の時間最小化、均衡と全体費用の違いを明示。根拠のない実例の断定を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ブラスのパラドックス、交通均衡、経路と混雑費用をBraessおよびCohen・Kellyの資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4,000人モデルで追加前2,000人ずつ65分、追加後80分、単独変更約85分を有理数で再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。追加前後のMermaidの辺と経路を照合。13版の図2点と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "元の無関係なリンクを除去し、Braessの論文資料と混雑ネットワークの論文を追加。"
+        }
+      },
+      "summary": "モデルの前提、追加前後の均衡と所要時間を明示。検証できない交通実例の断定と無関係なリンクを整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/ブラスのパラドックス/index.en.md": {
+      "source": "post/ブラスのパラドックス/index.md",
+      "sourceHash": "5847818c0365eeaf0d8b3bd1a69f772b6cb8883a9fa451528312aa3efcffe51e",
+      "translationHash": "8317ea0d84fc0775414e2fb8baaa6131da2a14c3c30e1c1c59d7128cc56c1ddf",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。固定需要、個人の時間最小化、均衡と全体費用の違いを明示。根拠のない実例の断定を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ブラスのパラドックス、交通均衡、経路と混雑費用をBraessおよびCohen・Kellyの資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4,000人モデルで追加前2,000人ずつ65分、追加後80分、単独変更約85分を有理数で再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。追加前後のMermaidの辺と経路を照合。13版の図2点と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "元の無関係なリンクを除去し、Braessの論文資料と混雑ネットワークの論文を追加。"
+        }
+      },
+      "summary": "モデルの前提、追加前後の均衡と所要時間を明示。検証できない交通実例の断定と無関係なリンクを整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/ブラスのパラドックス/index.es.md": {
+      "source": "post/ブラスのパラドックス/index.md",
+      "sourceHash": "5847818c0365eeaf0d8b3bd1a69f772b6cb8883a9fa451528312aa3efcffe51e",
+      "translationHash": "93351de5019debb97b0865fe06d18975a3dfdfe24304650686193480caa4abbe",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。固定需要、個人の時間最小化、均衡と全体費用の違いを明示。根拠のない実例の断定を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ブラスのパラドックス、交通均衡、経路と混雑費用をBraessおよびCohen・Kellyの資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4,000人モデルで追加前2,000人ずつ65分、追加後80分、単独変更約85分を有理数で再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。追加前後のMermaidの辺と経路を照合。13版の図2点と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "元の無関係なリンクを除去し、Braessの論文資料と混雑ネットワークの論文を追加。"
+        }
+      },
+      "summary": "モデルの前提、追加前後の均衡と所要時間を明示。検証できない交通実例の断定と無関係なリンクを整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/ブラスのパラドックス/index.fr.md": {
+      "source": "post/ブラスのパラドックス/index.md",
+      "sourceHash": "5847818c0365eeaf0d8b3bd1a69f772b6cb8883a9fa451528312aa3efcffe51e",
+      "translationHash": "45ca0ad606b444a40fee4d25633d3db62cbaef60b4a2f012ecbe57e045c06696",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。固定需要、個人の時間最小化、均衡と全体費用の違いを明示。根拠のない実例の断定を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ブラスのパラドックス、交通均衡、経路と混雑費用をBraessおよびCohen・Kellyの資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4,000人モデルで追加前2,000人ずつ65分、追加後80分、単独変更約85分を有理数で再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。追加前後のMermaidの辺と経路を照合。13版の図2点と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "元の無関係なリンクを除去し、Braessの論文資料と混雑ネットワークの論文を追加。"
+        }
+      },
+      "summary": "モデルの前提、追加前後の均衡と所要時間を明示。検証できない交通実例の断定と無関係なリンクを整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/ブラスのパラドックス/index.hi.md": {
+      "source": "post/ブラスのパラドックス/index.md",
+      "sourceHash": "5847818c0365eeaf0d8b3bd1a69f772b6cb8883a9fa451528312aa3efcffe51e",
+      "translationHash": "94c202d8c591a91b97fd8333b418924a9af34e053f175f441c3baa9f3517c307",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。固定需要、個人の時間最小化、均衡と全体費用の違いを明示。根拠のない実例の断定を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ブラスのパラドックス、交通均衡、経路と混雑費用をBraessおよびCohen・Kellyの資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4,000人モデルで追加前2,000人ずつ65分、追加後80分、単独変更約85分を有理数で再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。追加前後のMermaidの辺と経路を照合。13版の図2点と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "元の無関係なリンクを除去し、Braessの論文資料と混雑ネットワークの論文を追加。"
+        }
+      },
+      "summary": "モデルの前提、追加前後の均衡と所要時間を明示。検証できない交通実例の断定と無関係なリンクを整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/ブラスのパラドックス/index.id.md": {
+      "source": "post/ブラスのパラドックス/index.md",
+      "sourceHash": "5847818c0365eeaf0d8b3bd1a69f772b6cb8883a9fa451528312aa3efcffe51e",
+      "translationHash": "8e38c7015f5bc3db88a40287001e9a7ab68b9f2e92bc27cc44bfcb341f64d6ce",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。固定需要、個人の時間最小化、均衡と全体費用の違いを明示。根拠のない実例の断定を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ブラスのパラドックス、交通均衡、経路と混雑費用をBraessおよびCohen・Kellyの資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4,000人モデルで追加前2,000人ずつ65分、追加後80分、単独変更約85分を有理数で再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。追加前後のMermaidの辺と経路を照合。13版の図2点と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "元の無関係なリンクを除去し、Braessの論文資料と混雑ネットワークの論文を追加。"
+        }
+      },
+      "summary": "モデルの前提、追加前後の均衡と所要時間を明示。検証できない交通実例の断定と無関係なリンクを整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/ブラスのパラドックス/index.ko.md": {
+      "source": "post/ブラスのパラドックス/index.md",
+      "sourceHash": "5847818c0365eeaf0d8b3bd1a69f772b6cb8883a9fa451528312aa3efcffe51e",
+      "translationHash": "54a0b7e106c16e127f46a9de2c9ea749acb8ab058032f152f3a4592d260af8c1",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。固定需要、個人の時間最小化、均衡と全体費用の違いを明示。根拠のない実例の断定を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ブラスのパラドックス、交通均衡、経路と混雑費用をBraessおよびCohen・Kellyの資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4,000人モデルで追加前2,000人ずつ65分、追加後80分、単独変更約85分を有理数で再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。追加前後のMermaidの辺と経路を照合。13版の図2点と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "元の無関係なリンクを除去し、Braessの論文資料と混雑ネットワークの論文を追加。"
+        }
+      },
+      "summary": "モデルの前提、追加前後の均衡と所要時間を明示。検証できない交通実例の断定と無関係なリンクを整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/ブラスのパラドックス/index.pt.md": {
+      "source": "post/ブラスのパラドックス/index.md",
+      "sourceHash": "5847818c0365eeaf0d8b3bd1a69f772b6cb8883a9fa451528312aa3efcffe51e",
+      "translationHash": "c02a3b24977081c7b139023ba305bf2ec60aa6eadeee208d9bdf2dc2c12fa424",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。固定需要、個人の時間最小化、均衡と全体費用の違いを明示。根拠のない実例の断定を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ブラスのパラドックス、交通均衡、経路と混雑費用をBraessおよびCohen・Kellyの資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4,000人モデルで追加前2,000人ずつ65分、追加後80分、単独変更約85分を有理数で再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。追加前後のMermaidの辺と経路を照合。13版の図2点と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "元の無関係なリンクを除去し、Braessの論文資料と混雑ネットワークの論文を追加。"
+        }
+      },
+      "summary": "モデルの前提、追加前後の均衡と所要時間を明示。検証できない交通実例の断定と無関係なリンクを整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/ブラスのパラドックス/index.ru.md": {
+      "source": "post/ブラスのパラドックス/index.md",
+      "sourceHash": "5847818c0365eeaf0d8b3bd1a69f772b6cb8883a9fa451528312aa3efcffe51e",
+      "translationHash": "fd83cfcfa8da7e34052091b9d4ecb7d5de3a97df781a08bda14b8de2773b5858",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。固定需要、個人の時間最小化、均衡と全体費用の違いを明示。根拠のない実例の断定を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ブラスのパラドックス、交通均衡、経路と混雑費用をBraessおよびCohen・Kellyの資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4,000人モデルで追加前2,000人ずつ65分、追加後80分、単独変更約85分を有理数で再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。追加前後のMermaidの辺と経路を照合。13版の図2点と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "元の無関係なリンクを除去し、Braessの論文資料と混雑ネットワークの論文を追加。"
+        }
+      },
+      "summary": "モデルの前提、追加前後の均衡と所要時間を明示。検証できない交通実例の断定と無関係なリンクを整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/ブラスのパラドックス/index.zh-cn.md": {
+      "source": "post/ブラスのパラドックス/index.md",
+      "sourceHash": "5847818c0365eeaf0d8b3bd1a69f772b6cb8883a9fa451528312aa3efcffe51e",
+      "translationHash": "d8dffc120eb81b387f32511611406b4a2614a60a3d4fc7e84186f96723845bf2",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。固定需要、個人の時間最小化、均衡と全体費用の違いを明示。根拠のない実例の断定を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ブラスのパラドックス、交通均衡、経路と混雑費用をBraessおよびCohen・Kellyの資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4,000人モデルで追加前2,000人ずつ65分、追加後80分、単独変更約85分を有理数で再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。追加前後のMermaidの辺と経路を照合。13版の図2点と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "元の無関係なリンクを除去し、Braessの論文資料と混雑ネットワークの論文を追加。"
+        }
+      },
+      "summary": "モデルの前提、追加前後の均衡と所要時間を明示。検証できない交通実例の断定と無関係なリンクを整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/ブラスのパラドックス/index.zh-tw.md": {
+      "source": "post/ブラスのパラドックス/index.md",
+      "sourceHash": "5847818c0365eeaf0d8b3bd1a69f772b6cb8883a9fa451528312aa3efcffe51e",
+      "translationHash": "05bba471607060a511f4d7b185de980850efabed70024e1a2f0236778cf98a5d",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。固定需要、個人の時間最小化、均衡と全体費用の違いを明示。根拠のない実例の断定を除去。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ブラスのパラドックス、交通均衡、経路と混雑費用をBraessおよびCohen・Kellyの資料と照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "4,000人モデルで追加前2,000人ずつ65分、追加後80分、単独変更約85分を有理数で再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。追加前後のMermaidの辺と経路を照合。13版の図2点と数式をEdgeで描画確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "元の無関係なリンクを除去し、Braessの論文資料と混雑ネットワークの論文を追加。"
+        }
+      },
+      "summary": "モデルの前提、追加前後の均衡と所要時間を明示。検証できない交通実例の断定と無関係なリンクを整理。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の図と数式をEdgeで確認し英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    }
+  }
+}

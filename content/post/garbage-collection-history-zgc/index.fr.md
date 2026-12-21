@@ -20,7 +20,7 @@ Dans cet article, nous allons retracer l'histoire de la gestion de la mémoire e
 
 ## 1. L'ère du chaos : La gestion manuelle de la mémoire et ses limites
 
-À l'époque où le Garbage Collection n'existait pas (et même aujourd'hui dans les domaines où des langages comme C, C++ et Rust excellent), la gestion de la mémoire relevait de la seule responsabilité du programmeur. Le processus consistait à allouer de la mémoire au système d'exploitation (OS) lorsque le programme en avait besoin, et à la restituer explicitement à l'OS lorsqu'elle n'était plus nécessaire.
+Dans les environnements sans ramasse-miettes traçant, comme C et C++, les programmeurs gèrent explicitement l’allocation de mémoire et la durée de vie des objets. Rust adopte une autre approche : le compilateur vérifie les règles de propriété et d’emprunt.
 
 ### Le monde de `malloc` et `free`
 
@@ -84,11 +84,6 @@ La première grande approche pour surmonter les limites de la gestion manuelle d
 
 Le mécanisme du comptage de références est très simple. Dans la zone d'en-tête de chaque objet, on maintient un compteur (compteur de références) indiquant "par combien de variables (pointeurs) cet objet est-il actuellement référencé ?".
 
-- Lorsqu'un objet est nouvellement créé et assigné à une variable, le compteur est défini sur `1`.
-- Lorsqu'une autre variable commence à référencer cet objet, le compteur fait `+1`.
-- Lorsqu'une référence est perdue, par exemple lorsqu'une variable sort de sa portée, le compteur fait `-1`.
-- Au moment où le compteur atteint `0`, il est certain que l'objet n'est "référencé de nulle part", et sa mémoire est donc immédiatement libérée.
-
 ```mermaid
 graph TD;
     Root1["Root Variable (Scope)"] -- "ref count: 2" --> ObjA["Object A"];
@@ -103,7 +98,7 @@ graph TD;
 2. **Répartition du temps de pause (Pause Time) :** La charge de la libération de la mémoire étant répartie sur l'ensemble de l'exécution du programme, il est peu probable que des temps de pause gigantesques comme le "Stop-The-World (STW)" (décrit plus loin) se produisent.
 
 **Inconvénients :**
-1. **Surcoût de la mise à jour du compteur :** À chaque fois qu'une affectation de pointeur a lieu, des instructions d'incrémentation et de décrémentation doivent être exécutées. Dans un environnement multithread, cette mise à jour du compteur doit se faire par des opérations atomiques (comme des verrous), ce qui devient un goulot d'étranglement majeur pour les performances.
+1. **Surcoût de la mise à jour du compteur :** L’ajout ou la suppression d’une référence nécessite une mise à jour du compteur. Lorsqu’un objet est partagé entre plusieurs threads, des opérations atomiques ou une autre synchronisation peuvent être nécessaires, avec un coût pour les performances.
 2. **Le défaut fatal des références circulaires (Circular Reference) :** C'est sa plus grande faiblesse. Si un objet A référence un objet B, et que l'objet B référence l'objet A, même si A et B deviennent inaccessibles de n'importe où dans le programme, puisqu'ils se référencent mutuellement, leurs compteurs ne tomberont jamais à `0`, ce qui entraîne une fuite de mémoire permanente.
 
 Pour résoudre les références circulaires, les développeurs doivent utiliser explicitement des "références faibles (Weak Reference)", mais en fin de compte, cela signifie que "les développeurs doivent rester conscients des dépendances de la mémoire", ce qui ne peut être considéré comme une automatisation complète.
@@ -114,7 +109,7 @@ Pour résoudre les références circulaires, les développeurs doivent utiliser 
 
 Le "Garbage Collection traçant (Tracing GC)" a fondamentalement résolu le problème des références circulaires et réalisé une véritable gestion automatique de la mémoire, et son algorithme représentatif est le "Mark & Sweep" (Marquer et Balayer).
 
-Cet algorithme révolutionnaire, inventé par John McCarthy pour le langage LISP, constitue la base de presque tous les GC avancés modernes, tels que Java (JVM), Go, ou le moteur V8 (JavaScript).
+L’article de John McCarthy sur LISP, publié en 1960, décrit un système précurseur de gestion automatique de la mémoire. Mark & Sweep est l’un des algorithmes de GC par traçage : il marque les objets accessibles et récupère la mémoire non marquée. Les GC modernes utilisent des algorithmes variés ; Go utilise par exemple Mark & Sweep, tandis que le GC majeur de V8 utilise Mark-Compact.
 
 ### Le concept d'accessibilité (Reachability)
 
@@ -149,8 +144,7 @@ graph TD;
 
 Le Mark & Sweep semblait être une méthode parfaite pour résoudre les références circulaires, mais il avait un prix élevé.
 
-Le premier coût est le **Stop-The-World (STW)**.
-Pendant le processus de marquage, si les threads de l'application (appelés mutateurs) modifient les relations de référence des objets, il y a un risque de rater des objets vivants. C'est pourquoi, dans les premiers GC, il était nécessaire d'arrêter complètement tous les threads de l'application pendant le marquage et le balayage. Plus la taille du tas était grande, plus ce temps d'arrêt pouvait durer de quelques secondes à plusieurs dizaines de minutes, ce qui était fatal pour les systèmes nécessitant du temps réel.
+Le premier coût est le **Stop-The-World (STW)**. Si les threads de l’application (mutateurs) modifient les références entre objets pendant le marquage, le ramasse-miettes peut manquer des objets encore vivants. Les implémentations simples de type Stop-The-World suspendent donc les threads de l’application pendant le GC afin de préserver la cohérence. La durée de la pause dépend du collecteur, du tas et de l’application ; elle peut être importante avec de grands tas.
 
 Le second coût est la **fragmentation de la mémoire**.
 Les espaces récupérés lors de la phase de balayage sont éparpillés sur l'ensemble du tas comme un fromage à trous. Bien que la capacité totale disponible soit suffisante, il est impossible d'allouer de grands blocs de mémoire contigus, ce qui entraîne une erreur OutOfMemoryError.
@@ -182,9 +176,7 @@ Sur la base de cette hypothèse, le GC générationnel divise logiquement la mé
    Le Minor GC exécute un marquage et une copie uniquement dans l'espace Young. Les objets survivants sont déplacés vers l'espace Survivor, et seuls les objets qui survivent à plusieurs Minor GC (qui vieillissent) sont promus (Promotion) vers l'espace Old en tant qu'"objets à longue durée de vie".
    Comme la plupart des objets sont éphémères, très peu d'objets survivent dans l'espace Young, la copie est extrêmement rapide, et le temps de STW est maintenu très court.
 
-2. **L'ancienne génération (Old Generation / Tenured) :**
-   C'est la zone où sont placés les objets ayant survécu longtemps. Lorsque l'espace Old est plein, un **Major GC (Full GC)**, qui cible l'ensemble du tas, se produit.
-   Le Full GC prend du temps, mais comme les objets éphémères ont déjà été éliminés par les Minor GC de l'espace Young, la fréquence d'apparition du Full GC lui-même peut être considérablement réduite.
+La zone où sont placés les objets à longue durée de vie. Dans les GC générationnels classiques, la collecte de l’ancienne génération ou de tout le tas dépend de son occupation, de l’espace disponible et des conditions propres au collecteur. La règle « l’ancienne génération est pleine, donc Full GC » est une simplification ; le sens et les déclencheurs de Major GC et Full GC varient selon le collecteur.
 
 ```mermaid
 graph TD;
@@ -205,7 +197,7 @@ graph TD;
 
 Pour réaliser le GC générationnel, il y avait un autre défi technique. "Si un objet de l'espace Old référence un objet de l'espace Young, comment exécuter en toute sécurité un GC uniquement sur l'espace Young (Minor GC) ?" Si l'on ne faisait que suivre depuis les GC Roots, il faudrait scanner l'ensemble de l'espace Old.
 
-Pour résoudre ce problème, une structure de données appelée "table de cartes (Card Table)" a été introduite. Elle divise l'espace Old en petites pages (cartes). Lorsqu'une écriture de référence de Old vers Young se produit, un code spécial appelé barrière d'écriture (Write Barrier) est inséré pour marquer la carte correspondante comme "Dirty (sale)". Lors d'un Minor GC, il suffit de scanner uniquement ces cartes Dirty en plus des GC Roots, ce qui élimine complètement le coût de balayage de l'ensemble de l'espace Old.
+Pour résoudre ce problème, une structure appelée « Card Table » a été introduite. L’ancienne génération est divisée en petites cartes. Une Write Barrier marque une carte comme « Dirty » lors de l’écriture d’une référence de Old vers Young. Un Minor GC examine ces cartes en plus des GC Roots, ce qui évite de parcourir toute l’ancienne génération à chaque fois.
 
 Avec l'apparition des GC générationnels (comme le CMS : Concurrent Mark Sweep), Java allait acquérir une part de marché écrasante dans le domaine des entreprises.
 
@@ -234,35 +226,36 @@ Lors du GC, G1GC ne compacte pas tout le tas en une seule fois, mais **"récupè
 
 De plus, G1GC a une caractéristique de temps réel souple qui tente de respecter un "temps de pause cible" défini par l'utilisateur (par exemple, 200 millisecondes). Sur la base des données statistiques des GC passés, il utilise des heuristiques pour calculer "combien de régions peuvent être récupérées (copiées) cette fois-ci en moins de 200 millisecondes", et détermine dynamiquement le nombre de régions à récupérer (CSet : Collection Set).
 
-Cela a permis de fonctionner avec des STW prévisibles et courts, même pour des tailles de tas de plusieurs dizaines de gigaoctets.
+
+
+G1GC permet de définir un objectif de pause, mais ne le garantit pas. La durée réelle varie notamment selon l’ensemble des racines, l’ensemble de collecte et l’état du tas.
 
 ---
 
 ## 6. L'aboutissement des GC modernes : ZGC et Shenandoah ouvrent la voie vers le monde des millisecondes
 
-Bien que l'introduction du G1GC ait considérablement amélioré les problèmes liés aux grands tas, le problème fondamental selon lequel "si la taille du tas augmente, le temps STW finira par s'allonger proportionnellement" (en particulier la mise à jour des pointeurs lors du déplacement d'objets ou du compactage) n'était pas complètement résolu.
+G1GC a amélioré la collecte sur les grands tas grâce à la sélection de régions et à un objectif de pause, mais il ne supprime pas les pauses et leur durée n’augmente pas simplement en proportion de la taille du tas. Les pauses dépendent du travail de collecte, de l’ensemble des racines et de la charge de l’application. ZGC et Shenandoah visent à exécuter davantage de travail en parallèle afin de les réduire.
 
-Pour répondre aux exigences strictes de "pas plus de quelques millisecondes d'arrêt quelles que soient les circonstances", comme c'est le cas dans les systèmes financiers, le trading à haute fréquence (HFT) ou les grands serveurs de jeux multijoueurs en temps réel, les architectures de GC ultimes sont nées. Elles maintiennent le STW à moins d'une milliseconde (sub-milliseconde) même pour des tas de plusieurs téraoctets (To). Il s'agit de **ZGC (Z Garbage Collector)** et **Shenandoah GC**.
+ZGC et Shenandoah sont des GC à faible latence qui exécutent une grande partie de leur travail en parallèle de l’application. Le guide Oracle de JDK 24 indique que ZGC n’arrête pas les threads applicatifs pendant plus d’une milliseconde. Le guide OpenJDK de Shenandoah précise que les pauses dépendent surtout du parcours et de la mise à jour de l’ensemble des racines. Ce sont des caractéristiques de performance, pas des garanties d’échéance temps réel strict.
 
-### La magie de la relocalisation concurrente (Concurrent Relocation)
+### Relocalisation concurrente (Concurrent Relocation)
 
-La principale cause des STW dans les GC traditionnels était le "déplacement d'objets (compactage)". Après avoir copié un objet vers une nouvelle zone mémoire, il fallait arrêter l'application pendant la réécriture des millions de pointeurs qui pointaient vers cet objet. Si l'application ne s'arrêtait pas et accédait à l'ancienne adresse mémoire, les données seraient corrompues.
+Avec un GC compactant qui arrête l’application, le déplacement des objets exige de mettre à jour les références pour éviter que l’application utilise des adresses obsolètes. Les threads applicatifs sont suspendus pendant cette opération ; sinon, ils pourraient accéder à un objet à son ancienne adresse.
 
-ZGC et Shenandoah ont accompli l'exploit magique d'effectuer **même ce "déplacement d'objets et mise à jour de pointeurs" de manière concurrente (parallèle) sans arrêter les threads de l'application**.
+ZGC et Shenandoah effectuent une grande partie de la relocalisation des objets et de la mise à jour des références en parallèle de l’application. Cela réduit les pauses sans les supprimer : de brèves pauses peuvent rester nécessaires pour la préparation, le parcours et la mise à jour des racines, ainsi que la coordination des threads.
 
 ### La technologie de base de ZGC : Pointers colorés (Colored Pointers) et Barrières de lecture (Load Barriers)
 
-ZGC, développé principalement par Oracle, utilise une technologie révolutionnaire appelée **pointeurs colorés (Colored Pointers)**, qui exploite au maximum les caractéristiques des architectures 64 bits.
+ZGC, développé principalement par Oracle, utilise une technologie révolutionnaire appelée **pointeurs colorés (Colored Pointers)**, qui exploite au maximum les caractéristiques des architectures 64 bits. Depuis JDK 24, ZGC est générationnel ; son mode non générationnel a été supprimé (JEP 490).
 
-Sur l'espace de 64 bits d'un pointeur, seuls les 44 bits de poids faible (environ 16 To) sont réellement utilisés comme adresse mémoire. ZGC utilise une partie des bits de poids fort restants comme "métadonnées (couleur)".
-Ces bits de couleur enregistrent des états tels que "Ce pointeur est-il déjà marqué ?" ou "L'objet pointé par ce pointeur est-il en cours de déplacement (Relocated) ?".
+Dans les configurations 64 bits prises en charge, le schéma des pointeurs colorés de ZGC utilise 44 bits pour les adresses et permet un espace allant jusqu’à 16 To. La plage utilisable dépend de la JVM et de la plateforme. Le schéma est simplifié.
 
 ```
 [ Unused ] [ Marked0 ] [ Marked1 ] [ Remapped ] [ Finalizable ] [   Object Address (44 bits)   ]
    ...          1           0           0              0        1010101010101010...
 ```
 
-De plus, ZGC insère dynamiquement une infime instruction assembleur, appelée **barrière de lecture (Load Barrier)**, à chaque endroit où l'application lit (charge) une référence vers un objet.
+Lors du chargement d’une référence d’objet, le code généré par le JIT ou le compilateur applique une barrière de lecture pour examiner les métadonnées du pointeur. Elle utilise des instructions machine ; il ne s’agit pas d’une petite instruction assembleur insérée dynamiquement à chaque lecture du code source.
 
 **Fonctionnement de la barrière de lecture :**
 1. Le thread de l'application lit un pointeur.
@@ -271,7 +264,7 @@ De plus, ZGC insère dynamiquement une infime instruction assembleur, appelée *
 4. Elle consulte la "table de transfert (Forwarding Table)" gérée par ZGC et obtient la nouvelle adresse correcte.
 5. Le pointeur lui-même est réécrit avec la nouvelle adresse (auto-réparation / Self-Healing), et l'objet à la nouvelle adresse est renvoyé à l'application.
 
-Grâce à ce mécanisme d'auto-réparation, même pendant que les threads du GC s'activent en arrière-plan pour déplacer des objets, les threads de l'application peuvent toujours accéder en toute sécurité à l'"objet correct le plus récent". Les STW sont limités à des phases extrêmement spécifiques telles que le "balayage des GC Roots" (généralement moins de 1 milliseconde), et le temps de pause reste le même que la taille du tas soit de 10 Mo ou de 16 To.
+Grâce à ce mécanisme d’auto-réparation, les threads applicatifs peuvent accéder au bon objet pendant que les threads GC le déplacent. Selon le guide Oracle, les pauses de ZGC ne dépendent pas de la taille du tas ; cela ne signifie pas qu’elles sont identiques quelle que soit cette taille. Le traitement des racines et la charge ont aussi un effet. Le guide OpenJDK de Shenandoah indique également que le parcours et la mise à jour des racines déterminent largement ses pauses.
 
 ### La technologie de base de Shenandoah : Pointeur Brooks (Brooks Pointers)
 
@@ -288,11 +281,10 @@ Lorsque l'application lit ou écrit un objet, elle passe toujours par ce pointeu
 
 Depuis l'ère du chaos avec `malloc/free` en langage C, la naissance du Mark & Sweep avec LISP, les GC générationnels qui ont soutenu les entreprises, G1GC pour maîtriser les tas géants, jusqu'aux ZGC et Shenandoah offrant une latence extrêmement faible.
 
-L'histoire du Garbage Collection est elle-même l'histoire des défis de l'humanité pour "savoir comment lutter contre la complexité des logiciels".
-Aujourd'hui, grâce à la fusion des évolutions matérielles (prédiction de branchement du CPU et optimisation des lignes de cache) et des algorithmes logiciels, le "GC entièrement concurrent qui ne s'arrête jamais", autrefois considéré comme impossible, est devenu une réalité.
+L’histoire du ramasse-miettes reflète aussi les efforts pour maîtriser la complexité des logiciels. Les GC modernes s’appuient sur les progrès matériels et algorithmiques pour exécuter une grande partie du travail en parallèle et garder les pauses courtes. De brèves pauses peuvent encore être nécessaires pour traiter les racines et coordonner les threads ; parler d’un GC entièrement concurrent et sans pause serait donc inexact.
 
 D'autres approches telles que la gestion statique de la mémoire par un "modèle de propriété à la compilation" (comme en Rust) gagnent également en importance. Cependant, pour les applications à grande échelle traitant des graphes d'objets dynamiques et complexes, le Garbage Collection continuera d'être une infrastructure indispensable.
 Pourquoi ne pas prendre de temps en temps un moment pour penser aux algorithmes GC, qui gèrent silencieusement mais avec une incroyable virtuosité la mémoire en arrière-plan ?
 
 ---
-*Reference: The Garbage Collection Handbook, OpenJDK Wiki, various JEPs (JEP 333, JEP 189)*
+*References: [McCarthy's 1960 Lisp paper](https://www-formal.stanford.edu/jmc/recursive/), [Go GC guide](https://go.dev/doc/gc-guide), [V8 GC article](https://v8.dev/blog/trash-talk), [Oracle JDK 24 ZGC guide](https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html), [OpenJDK Shenandoah performance guidelines](https://wiki.openjdk.org/display/shenandoah/Main), [JEP 333](https://openjdk.org/jeps/333), [JEP 189](https://openjdk.org/jeps/189), [JEP 439](https://openjdk.org/jeps/439), and [JEP 490](https://openjdk.org/jeps/490).*

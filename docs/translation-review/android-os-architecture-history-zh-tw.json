@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/android-os-architecture-history/index.zh-tw.md": {
+      "source": "post/android-os-architecture-history/index.md",
+      "sourceHash": "ae186b600ff53f7662f6919829f2d65521f784310a81e1cc03b63c8ef4c8bdf4",
+      "translationHash": "c16d92faa9323c1447fb5079cb6d3023ce718d8d0d6906e94bf375f57e6dccda",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "繁體中文全文已與日文原文對照，並將 PGO 術語修正為明確的「設定檔引導最佳化」。",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "逐段核對 Android 層級、Linux 程序/記憶體與 LMK、UID 隔離、HAL、Dalvik/JIT、ART/AOT、AOSP 和結語。沒有缺章或主要說明遺漏。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "核對 Linux 核心、LMK、UID、Application Sandbox、HAL/API、Dalvik、.dex、JIT、ART、AOT、PGO、AOSP、Apache License 與 GPL；修正「設定檔引導編譯」為「設定檔引導最佳化」。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "原文與譯文均無數學公式；核對五層架構、Android 2.2/4.4/5.0/7.0、.dex 與授權版本等數字與版本。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "唯一 Mermaid 圖的層級和七條有向關係與原文相符，沒有可執行程式碼。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "兩個內部連結均保留並使用 /zh-tw/ 路徑：Linux 核心歷史與垃圾回收。"
+        }
+      },
+      "limitations": [
+        "本次校閱由Codex AI進行，未經母語編輯或Android專家人工核准。",
+        "技術與歷史主張只和日文原文比對，未作獨立外部查證。",
+        "Hugo建置及多語檢查已通過156頁，hreflang唯一互惠且側欄URL一致。尚未公開發布或做發布後確認；其他語言與文章仍待校閱。"
+      ]
+    }
+  }
+}

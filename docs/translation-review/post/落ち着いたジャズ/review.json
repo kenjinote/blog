@@ -1,0 +1,517 @@
+{
+  "version": 1,
+  "article": "post/落ち着いたジャズ",
+  "reviewDate": "2026-12-15",
+  "auditor": "Codex (AI)",
+  "reviewType": "full_text_translation_alignment",
+  "status": "ai_full_scope_alignment_reviewed",
+  "sourceEdition": {
+    "locale": "ja",
+    "path": "post/落ち着いたジャズ/index.md",
+    "sha256Normalized": "60d5e69f9abc294fdf79b805f55d380497e9f682d990dd6b3a21b564eb93bf1f"
+  },
+  "translationEditions": [
+    {
+      "locale": "ar",
+      "path": "post/落ち着いたジャズ/index.ar.md",
+      "sha256Normalized": "e6102e52c91990f5d743e8839eb7a752ec9902750a8e260966ccf7f5c5f6bafd"
+    },
+    {
+      "locale": "de",
+      "path": "post/落ち着いたジャズ/index.de.md",
+      "sha256Normalized": "eb18b0a8f922bedba214160bb9e82a46e2a9a9574a578d0982d55200b0a1f2e5"
+    },
+    {
+      "locale": "en",
+      "path": "post/落ち着いたジャズ/index.en.md",
+      "sha256Normalized": "7e9d17f3ec5172dfcf201ee08e764dbebddf7a0f6edcf6cbd87f9cf7c70b3092"
+    },
+    {
+      "locale": "es",
+      "path": "post/落ち着いたジャズ/index.es.md",
+      "sha256Normalized": "a9b496e0b71d361ad875ea9bb069c7f0139c9d94e273b2e016a24271d3b72473"
+    },
+    {
+      "locale": "fr",
+      "path": "post/落ち着いたジャズ/index.fr.md",
+      "sha256Normalized": "724d26f282a71c50666b43a2824dc755ea6adc1addf44cd3f36bc1c93e580690"
+    },
+    {
+      "locale": "hi",
+      "path": "post/落ち着いたジャズ/index.hi.md",
+      "sha256Normalized": "69c58166f169ac426a367117a0ebd3472c334e7211625f909b6d856fc2b57de3"
+    },
+    {
+      "locale": "id",
+      "path": "post/落ち着いたジャズ/index.id.md",
+      "sha256Normalized": "22fc150e67dafc9a33a46fbd4ecf23411d9d2e0fae26b7afcb476fbb7075e706"
+    },
+    {
+      "locale": "ko",
+      "path": "post/落ち着いたジャズ/index.ko.md",
+      "sha256Normalized": "0e35759a948c45a0b60dd0be9134b5696ee928b464d44efca6a6ab108e014717"
+    },
+    {
+      "locale": "pt",
+      "path": "post/落ち着いたジャズ/index.pt.md",
+      "sha256Normalized": "e758bfbe2ef45d1bc67778d9ec1c9b479a9c04027de4da69bfbbe3eeb5da113c"
+    },
+    {
+      "locale": "ru",
+      "path": "post/落ち着いたジャズ/index.ru.md",
+      "sha256Normalized": "544ce3bb56edb5faa75ea043784319037086def8029005874a3ffb8b86cdfec3"
+    },
+    {
+      "locale": "zh-cn",
+      "path": "post/落ち着いたジャズ/index.zh-cn.md",
+      "sha256Normalized": "160cc9c9c0ac140e4db52821dbc8c75df95c6ef698fa701fa588f8fe886aa128"
+    },
+    {
+      "locale": "zh-tw",
+      "path": "post/落ち着いたジャズ/index.zh-tw.md",
+      "sha256Normalized": "da5ccaf1a96775a28ec3490c02949690968997f7821a28b7302b058e0c1fdf59"
+    }
+  ],
+  "reviewScope": "The complete article is a short title, description, one brief body passage and one video embed. Compared each of the 12 extant translations against the Japanese source for meaning, localized wording, terminology and the video reference. No mathematical claims, executable code, or diagrams are present.",
+  "externalResource": {
+    "provider": "YouTube",
+    "videoId": "hOJ76cZEt08",
+    "oEmbedTitle": "[ 𝐍𝐈𝐆𝐇𝐓 𝐉𝐀𝐙𝐙 ] 저녁에 듣기 좋은 잔잔한 재즈플레이리스트🌃 l Romantic Jazz, Relaxing Jazz Piano Music for Good Mood🌠",
+    "channel": "MONKEY BGM",
+    "checkedAt": "2026-12-15",
+    "method": "YouTube oEmbed API response"
+  },
+  "renderCheck": {
+    "command": "hugo --minify --contentDir <temporary staged content> --destination <unique temporary directory>",
+    "exitCode": 0,
+    "renderedArticlePages": 13,
+    "expectedExistingEditions": 13,
+    "embeddedVideoId": "hOJ76cZEt08"
+  },
+  "reviews": {
+    "post/落ち着いたジャズ/index.ar.md": {
+      "source": "post/落ち着いたジャズ/index.md",
+      "sourceHash": "60d5e69f9abc294fdf79b805f55d380497e9f682d990dd6b3a21b564eb93bf1f",
+      "translationHash": "e6102e52c91990f5d743e8839eb7a752ec9902750a8e260966ccf7f5c5f6bafd",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete source and translation. The title, description, short body, invitation to use the music during work/rest, and embedded video preserve the same intent."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared localized equivalents of calm/relaxing jazz, playlist, and background music; terms fit the short recommendation and no specialized terminology appears."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical claims, equations, quantities, or scientific statements."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code, code samples, or diagrams; its only shortcode embeds the same YouTube video."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All 13 editions use YouTube video ID hOJ76cZEt08. YouTube oEmbed returned the current title and channel (MONKEY BGM), matching a calm jazz playlist; the 13 rendered pages all contain the embed."
+        }
+      },
+      "summary": "Full-text AI comparison of this short article and translation completed. No material meaning, terminology, or link discrepancy was found; no editorial correction was needed.",
+      "limitations": [
+        "AI review does not certify native-speaker idiom; no human editor sign-off is recorded.",
+        "The video was confirmed through YouTube oEmbed metadata; playback quality, regional availability, and future availability can change."
+      ]
+    },
+    "post/落ち着いたジャズ/index.de.md": {
+      "source": "post/落ち着いたジャズ/index.md",
+      "sourceHash": "60d5e69f9abc294fdf79b805f55d380497e9f682d990dd6b3a21b564eb93bf1f",
+      "translationHash": "eb18b0a8f922bedba214160bb9e82a46e2a9a9574a578d0982d55200b0a1f2e5",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete source and translation. The title, description, short body, invitation to use the music during work/rest, and embedded video preserve the same intent."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared localized equivalents of calm/relaxing jazz, playlist, and background music; terms fit the short recommendation and no specialized terminology appears."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical claims, equations, quantities, or scientific statements."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code, code samples, or diagrams; its only shortcode embeds the same YouTube video."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All 13 editions use YouTube video ID hOJ76cZEt08. YouTube oEmbed returned the current title and channel (MONKEY BGM), matching a calm jazz playlist; the 13 rendered pages all contain the embed."
+        }
+      },
+      "summary": "Full-text AI comparison of this short article and translation completed. No material meaning, terminology, or link discrepancy was found; no editorial correction was needed.",
+      "limitations": [
+        "AI review does not certify native-speaker idiom; no human editor sign-off is recorded.",
+        "The video was confirmed through YouTube oEmbed metadata; playback quality, regional availability, and future availability can change."
+      ]
+    },
+    "post/落ち着いたジャズ/index.en.md": {
+      "source": "post/落ち着いたジャズ/index.md",
+      "sourceHash": "60d5e69f9abc294fdf79b805f55d380497e9f682d990dd6b3a21b564eb93bf1f",
+      "translationHash": "7e9d17f3ec5172dfcf201ee08e764dbebddf7a0f6edcf6cbd87f9cf7c70b3092",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete source and translation. The title, description, short body, invitation to use the music during work/rest, and embedded video preserve the same intent."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared localized equivalents of calm/relaxing jazz, playlist, and background music; terms fit the short recommendation and no specialized terminology appears."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical claims, equations, quantities, or scientific statements."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code, code samples, or diagrams; its only shortcode embeds the same YouTube video."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All 13 editions use YouTube video ID hOJ76cZEt08. YouTube oEmbed returned the current title and channel (MONKEY BGM), matching a calm jazz playlist; the 13 rendered pages all contain the embed."
+        }
+      },
+      "summary": "Full-text AI comparison of this short article and translation completed. No material meaning, terminology, or link discrepancy was found; no editorial correction was needed.",
+      "limitations": [
+        "AI review does not certify native-speaker idiom; no human editor sign-off is recorded.",
+        "The video was confirmed through YouTube oEmbed metadata; playback quality, regional availability, and future availability can change."
+      ]
+    },
+    "post/落ち着いたジャズ/index.es.md": {
+      "source": "post/落ち着いたジャズ/index.md",
+      "sourceHash": "60d5e69f9abc294fdf79b805f55d380497e9f682d990dd6b3a21b564eb93bf1f",
+      "translationHash": "a9b496e0b71d361ad875ea9bb069c7f0139c9d94e273b2e016a24271d3b72473",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete source and translation. The title, description, short body, invitation to use the music during work/rest, and embedded video preserve the same intent."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared localized equivalents of calm/relaxing jazz, playlist, and background music; terms fit the short recommendation and no specialized terminology appears."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical claims, equations, quantities, or scientific statements."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code, code samples, or diagrams; its only shortcode embeds the same YouTube video."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All 13 editions use YouTube video ID hOJ76cZEt08. YouTube oEmbed returned the current title and channel (MONKEY BGM), matching a calm jazz playlist; the 13 rendered pages all contain the embed."
+        }
+      },
+      "summary": "Full-text AI comparison of this short article and translation completed. No material meaning, terminology, or link discrepancy was found; no editorial correction was needed.",
+      "limitations": [
+        "AI review does not certify native-speaker idiom; no human editor sign-off is recorded.",
+        "The video was confirmed through YouTube oEmbed metadata; playback quality, regional availability, and future availability can change."
+      ]
+    },
+    "post/落ち着いたジャズ/index.fr.md": {
+      "source": "post/落ち着いたジャズ/index.md",
+      "sourceHash": "60d5e69f9abc294fdf79b805f55d380497e9f682d990dd6b3a21b564eb93bf1f",
+      "translationHash": "724d26f282a71c50666b43a2824dc755ea6adc1addf44cd3f36bc1c93e580690",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete source and translation. The title, description, short body, invitation to use the music during work/rest, and embedded video preserve the same intent."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared localized equivalents of calm/relaxing jazz, playlist, and background music; terms fit the short recommendation and no specialized terminology appears."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical claims, equations, quantities, or scientific statements."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code, code samples, or diagrams; its only shortcode embeds the same YouTube video."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All 13 editions use YouTube video ID hOJ76cZEt08. YouTube oEmbed returned the current title and channel (MONKEY BGM), matching a calm jazz playlist; the 13 rendered pages all contain the embed."
+        }
+      },
+      "summary": "Full-text AI comparison of this short article and translation completed. No material meaning, terminology, or link discrepancy was found; no editorial correction was needed.",
+      "limitations": [
+        "AI review does not certify native-speaker idiom; no human editor sign-off is recorded.",
+        "The video was confirmed through YouTube oEmbed metadata; playback quality, regional availability, and future availability can change."
+      ]
+    },
+    "post/落ち着いたジャズ/index.hi.md": {
+      "source": "post/落ち着いたジャズ/index.md",
+      "sourceHash": "60d5e69f9abc294fdf79b805f55d380497e9f682d990dd6b3a21b564eb93bf1f",
+      "translationHash": "69c58166f169ac426a367117a0ebd3472c334e7211625f909b6d856fc2b57de3",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete source and translation. The title, description, short body, invitation to use the music during work/rest, and embedded video preserve the same intent."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared localized equivalents of calm/relaxing jazz, playlist, and background music; terms fit the short recommendation and no specialized terminology appears."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical claims, equations, quantities, or scientific statements."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code, code samples, or diagrams; its only shortcode embeds the same YouTube video."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All 13 editions use YouTube video ID hOJ76cZEt08. YouTube oEmbed returned the current title and channel (MONKEY BGM), matching a calm jazz playlist; the 13 rendered pages all contain the embed."
+        }
+      },
+      "summary": "Full-text AI comparison of this short article and translation completed. No material meaning, terminology, or link discrepancy was found; no editorial correction was needed.",
+      "limitations": [
+        "AI review does not certify native-speaker idiom; no human editor sign-off is recorded.",
+        "The video was confirmed through YouTube oEmbed metadata; playback quality, regional availability, and future availability can change."
+      ]
+    },
+    "post/落ち着いたジャズ/index.id.md": {
+      "source": "post/落ち着いたジャズ/index.md",
+      "sourceHash": "60d5e69f9abc294fdf79b805f55d380497e9f682d990dd6b3a21b564eb93bf1f",
+      "translationHash": "22fc150e67dafc9a33a46fbd4ecf23411d9d2e0fae26b7afcb476fbb7075e706",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete source and translation. The title, description, short body, invitation to use the music during work/rest, and embedded video preserve the same intent."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared localized equivalents of calm/relaxing jazz, playlist, and background music; terms fit the short recommendation and no specialized terminology appears."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical claims, equations, quantities, or scientific statements."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code, code samples, or diagrams; its only shortcode embeds the same YouTube video."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All 13 editions use YouTube video ID hOJ76cZEt08. YouTube oEmbed returned the current title and channel (MONKEY BGM), matching a calm jazz playlist; the 13 rendered pages all contain the embed."
+        }
+      },
+      "summary": "Full-text AI comparison of this short article and translation completed. No material meaning, terminology, or link discrepancy was found; no editorial correction was needed.",
+      "limitations": [
+        "AI review does not certify native-speaker idiom; no human editor sign-off is recorded.",
+        "The video was confirmed through YouTube oEmbed metadata; playback quality, regional availability, and future availability can change."
+      ]
+    },
+    "post/落ち着いたジャズ/index.ko.md": {
+      "source": "post/落ち着いたジャズ/index.md",
+      "sourceHash": "60d5e69f9abc294fdf79b805f55d380497e9f682d990dd6b3a21b564eb93bf1f",
+      "translationHash": "0e35759a948c45a0b60dd0be9134b5696ee928b464d44efca6a6ab108e014717",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete source and translation. The title, description, short body, invitation to use the music during work/rest, and embedded video preserve the same intent."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared localized equivalents of calm/relaxing jazz, playlist, and background music; terms fit the short recommendation and no specialized terminology appears."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical claims, equations, quantities, or scientific statements."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code, code samples, or diagrams; its only shortcode embeds the same YouTube video."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All 13 editions use YouTube video ID hOJ76cZEt08. YouTube oEmbed returned the current title and channel (MONKEY BGM), matching a calm jazz playlist; the 13 rendered pages all contain the embed."
+        }
+      },
+      "summary": "Full-text AI comparison of this short article and translation completed. No material meaning, terminology, or link discrepancy was found; no editorial correction was needed.",
+      "limitations": [
+        "AI review does not certify native-speaker idiom; no human editor sign-off is recorded.",
+        "The video was confirmed through YouTube oEmbed metadata; playback quality, regional availability, and future availability can change."
+      ]
+    },
+    "post/落ち着いたジャズ/index.pt.md": {
+      "source": "post/落ち着いたジャズ/index.md",
+      "sourceHash": "60d5e69f9abc294fdf79b805f55d380497e9f682d990dd6b3a21b564eb93bf1f",
+      "translationHash": "e758bfbe2ef45d1bc67778d9ec1c9b479a9c04027de4da69bfbbe3eeb5da113c",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete source and translation. The title, description, short body, invitation to use the music during work/rest, and embedded video preserve the same intent."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared localized equivalents of calm/relaxing jazz, playlist, and background music; terms fit the short recommendation and no specialized terminology appears."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical claims, equations, quantities, or scientific statements."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code, code samples, or diagrams; its only shortcode embeds the same YouTube video."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All 13 editions use YouTube video ID hOJ76cZEt08. YouTube oEmbed returned the current title and channel (MONKEY BGM), matching a calm jazz playlist; the 13 rendered pages all contain the embed."
+        }
+      },
+      "summary": "Full-text AI comparison of this short article and translation completed. No material meaning, terminology, or link discrepancy was found; no editorial correction was needed.",
+      "limitations": [
+        "AI review does not certify native-speaker idiom; no human editor sign-off is recorded.",
+        "The video was confirmed through YouTube oEmbed metadata; playback quality, regional availability, and future availability can change."
+      ]
+    },
+    "post/落ち着いたジャズ/index.ru.md": {
+      "source": "post/落ち着いたジャズ/index.md",
+      "sourceHash": "60d5e69f9abc294fdf79b805f55d380497e9f682d990dd6b3a21b564eb93bf1f",
+      "translationHash": "544ce3bb56edb5faa75ea043784319037086def8029005874a3ffb8b86cdfec3",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete source and translation. The title, description, short body, invitation to use the music during work/rest, and embedded video preserve the same intent."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared localized equivalents of calm/relaxing jazz, playlist, and background music; terms fit the short recommendation and no specialized terminology appears."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical claims, equations, quantities, or scientific statements."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code, code samples, or diagrams; its only shortcode embeds the same YouTube video."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All 13 editions use YouTube video ID hOJ76cZEt08. YouTube oEmbed returned the current title and channel (MONKEY BGM), matching a calm jazz playlist; the 13 rendered pages all contain the embed."
+        }
+      },
+      "summary": "Full-text AI comparison of this short article and translation completed. No material meaning, terminology, or link discrepancy was found; no editorial correction was needed.",
+      "limitations": [
+        "AI review does not certify native-speaker idiom; no human editor sign-off is recorded.",
+        "The video was confirmed through YouTube oEmbed metadata; playback quality, regional availability, and future availability can change."
+      ]
+    },
+    "post/落ち着いたジャズ/index.zh-cn.md": {
+      "source": "post/落ち着いたジャズ/index.md",
+      "sourceHash": "60d5e69f9abc294fdf79b805f55d380497e9f682d990dd6b3a21b564eb93bf1f",
+      "translationHash": "160cc9c9c0ac140e4db52821dbc8c75df95c6ef698fa701fa588f8fe886aa128",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete source and translation. The title, description, short body, invitation to use the music during work/rest, and embedded video preserve the same intent."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared localized equivalents of calm/relaxing jazz, playlist, and background music; terms fit the short recommendation and no specialized terminology appears."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical claims, equations, quantities, or scientific statements."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code, code samples, or diagrams; its only shortcode embeds the same YouTube video."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All 13 editions use YouTube video ID hOJ76cZEt08. YouTube oEmbed returned the current title and channel (MONKEY BGM), matching a calm jazz playlist; the 13 rendered pages all contain the embed."
+        }
+      },
+      "summary": "Full-text AI comparison of this short article and translation completed. No material meaning, terminology, or link discrepancy was found; no editorial correction was needed.",
+      "limitations": [
+        "AI review does not certify native-speaker idiom; no human editor sign-off is recorded.",
+        "The video was confirmed through YouTube oEmbed metadata; playback quality, regional availability, and future availability can change."
+      ]
+    },
+    "post/落ち着いたジャズ/index.zh-tw.md": {
+      "source": "post/落ち着いたジャズ/index.md",
+      "sourceHash": "60d5e69f9abc294fdf79b805f55d380497e9f682d990dd6b3a21b564eb93bf1f",
+      "translationHash": "da5ccaf1a96775a28ec3490c02949690968997f7821a28b7302b058e0c1fdf59",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete source and translation. The title, description, short body, invitation to use the music during work/rest, and embedded video preserve the same intent."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared localized equivalents of calm/relaxing jazz, playlist, and background music; terms fit the short recommendation and no specialized terminology appears."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The article contains no mathematical claims, equations, quantities, or scientific statements."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The article contains no executable code, code samples, or diagrams; its only shortcode embeds the same YouTube video."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All 13 editions use YouTube video ID hOJ76cZEt08. YouTube oEmbed returned the current title and channel (MONKEY BGM), matching a calm jazz playlist; the 13 rendered pages all contain the embed."
+        }
+      },
+      "summary": "Full-text AI comparison of this short article and translation completed. No material meaning, terminology, or link discrepancy was found; no editorial correction was needed.",
+      "limitations": [
+        "AI review does not certify native-speaker idiom; no human editor sign-off is recorded.",
+        "The video was confirmed through YouTube oEmbed metadata; playback quality, regional availability, and future availability can change."
+      ]
+    }
+  },
+  "limitations": [
+    "AI review does not certify native-speaker idiom; no human editor sign-off is recorded.",
+    "YouTube playback and regional availability were not independently tested."
+  ]
+}

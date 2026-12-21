@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/mapreduce-distributed-processing-paradigm/index.ar.md": {
+      "source": "post/mapreduce-distributed-processing-paradigm/index.md",
+      "sourceHash": "b0fb3cb9df35ff7a0cedcfbe6b65f31a752c63744b2aa6afc9293ef0ce0ede04",
+      "translationHash": "a87624c819508d4ca37253a850db9a2f41828a32926f8419cf1930759ee92f18",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版でMapReduceの設計、障害時の再計算、HadoopとSparkの関係を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Map、Reduce、shuffle、RPC、RDDの役割を整理し、Hadoopの成立時期を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数値数式なし。性能の一律な倍率や固定の実行時間を避け、条件への依存を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Googleの2004年論文とSpark RDDガイドに沿って説明を修正し、13版の図を表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Google Researchの論文とApache SparkのRDDガイドを追加。"
+        }
+      },
+      "summary": "Map中間出力とReduce出力の障害時の扱い、shuffleの手順、Sparkのメモリ利用とHadoopの沿革を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/mapreduce-distributed-processing-paradigm/index.de.md": {
+      "source": "post/mapreduce-distributed-processing-paradigm/index.md",
+      "sourceHash": "b0fb3cb9df35ff7a0cedcfbe6b65f31a752c63744b2aa6afc9293ef0ce0ede04",
+      "translationHash": "2df812fa2d65edd8a52c25d239f23de46bd61b3e2ba164927173ae4e73f8a660",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版でMapReduceの設計、障害時の再計算、HadoopとSparkの関係を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Map、Reduce、shuffle、RPC、RDDの役割を整理し、Hadoopの成立時期を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数値数式なし。性能の一律な倍率や固定の実行時間を避け、条件への依存を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Googleの2004年論文とSpark RDDガイドに沿って説明を修正し、13版の図を表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Google Researchの論文とApache SparkのRDDガイドを追加。"
+        }
+      },
+      "summary": "Map中間出力とReduce出力の障害時の扱い、shuffleの手順、Sparkのメモリ利用とHadoopの沿革を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/mapreduce-distributed-processing-paradigm/index.en.md": {
+      "source": "post/mapreduce-distributed-processing-paradigm/index.md",
+      "sourceHash": "b0fb3cb9df35ff7a0cedcfbe6b65f31a752c63744b2aa6afc9293ef0ce0ede04",
+      "translationHash": "9912c551d04dfd3f1043c6388ee60ac7836efc95b002daac044b5ff6eee4aa29",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版でMapReduceの設計、障害時の再計算、HadoopとSparkの関係を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Map、Reduce、shuffle、RPC、RDDの役割を整理し、Hadoopの成立時期を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数値数式なし。性能の一律な倍率や固定の実行時間を避け、条件への依存を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Googleの2004年論文とSpark RDDガイドに沿って説明を修正し、13版の図を表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Google Researchの論文とApache SparkのRDDガイドを追加。"
+        }
+      },
+      "summary": "Map中間出力とReduce出力の障害時の扱い、shuffleの手順、Sparkのメモリ利用とHadoopの沿革を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/mapreduce-distributed-processing-paradigm/index.es.md": {
+      "source": "post/mapreduce-distributed-processing-paradigm/index.md",
+      "sourceHash": "b0fb3cb9df35ff7a0cedcfbe6b65f31a752c63744b2aa6afc9293ef0ce0ede04",
+      "translationHash": "ac45863a6934e567a2d7f9ff1b8ab5495e158bef9fe3eb6eedd9616cd76b860b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版でMapReduceの設計、障害時の再計算、HadoopとSparkの関係を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Map、Reduce、shuffle、RPC、RDDの役割を整理し、Hadoopの成立時期を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数値数式なし。性能の一律な倍率や固定の実行時間を避け、条件への依存を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Googleの2004年論文とSpark RDDガイドに沿って説明を修正し、13版の図を表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Google Researchの論文とApache SparkのRDDガイドを追加。"
+        }
+      },
+      "summary": "Map中間出力とReduce出力の障害時の扱い、shuffleの手順、Sparkのメモリ利用とHadoopの沿革を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/mapreduce-distributed-processing-paradigm/index.fr.md": {
+      "source": "post/mapreduce-distributed-processing-paradigm/index.md",
+      "sourceHash": "b0fb3cb9df35ff7a0cedcfbe6b65f31a752c63744b2aa6afc9293ef0ce0ede04",
+      "translationHash": "5117c9631f97ccf18a31b99b57919387300bdd98fad260123c90996e856a1fa6",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版でMapReduceの設計、障害時の再計算、HadoopとSparkの関係を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Map、Reduce、shuffle、RPC、RDDの役割を整理し、Hadoopの成立時期を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数値数式なし。性能の一律な倍率や固定の実行時間を避け、条件への依存を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Googleの2004年論文とSpark RDDガイドに沿って説明を修正し、13版の図を表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Google Researchの論文とApache SparkのRDDガイドを追加。"
+        }
+      },
+      "summary": "Map中間出力とReduce出力の障害時の扱い、shuffleの手順、Sparkのメモリ利用とHadoopの沿革を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/mapreduce-distributed-processing-paradigm/index.hi.md": {
+      "source": "post/mapreduce-distributed-processing-paradigm/index.md",
+      "sourceHash": "b0fb3cb9df35ff7a0cedcfbe6b65f31a752c63744b2aa6afc9293ef0ce0ede04",
+      "translationHash": "2e5a62ef19939816aa7bf9ab0e3624949cfe19a306e997fe39832d405792cd04",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版でMapReduceの設計、障害時の再計算、HadoopとSparkの関係を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Map、Reduce、shuffle、RPC、RDDの役割を整理し、Hadoopの成立時期を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数値数式なし。性能の一律な倍率や固定の実行時間を避け、条件への依存を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Googleの2004年論文とSpark RDDガイドに沿って説明を修正し、13版の図を表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Google Researchの論文とApache SparkのRDDガイドを追加。"
+        }
+      },
+      "summary": "Map中間出力とReduce出力の障害時の扱い、shuffleの手順、Sparkのメモリ利用とHadoopの沿革を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/mapreduce-distributed-processing-paradigm/index.id.md": {
+      "source": "post/mapreduce-distributed-processing-paradigm/index.md",
+      "sourceHash": "b0fb3cb9df35ff7a0cedcfbe6b65f31a752c63744b2aa6afc9293ef0ce0ede04",
+      "translationHash": "32cb82eb74273e26b70a2ca3caf02019c1296408abcd1e0cd9db3736e60c5434",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版でMapReduceの設計、障害時の再計算、HadoopとSparkの関係を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Map、Reduce、shuffle、RPC、RDDの役割を整理し、Hadoopの成立時期を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数値数式なし。性能の一律な倍率や固定の実行時間を避け、条件への依存を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Googleの2004年論文とSpark RDDガイドに沿って説明を修正し、13版の図を表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Google Researchの論文とApache SparkのRDDガイドを追加。"
+        }
+      },
+      "summary": "Map中間出力とReduce出力の障害時の扱い、shuffleの手順、Sparkのメモリ利用とHadoopの沿革を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/mapreduce-distributed-processing-paradigm/index.ko.md": {
+      "source": "post/mapreduce-distributed-processing-paradigm/index.md",
+      "sourceHash": "b0fb3cb9df35ff7a0cedcfbe6b65f31a752c63744b2aa6afc9293ef0ce0ede04",
+      "translationHash": "f559fcbabcc0df37ef766b55afb61eae45a15eefc535fcdd17f2852c62d3103e",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版でMapReduceの設計、障害時の再計算、HadoopとSparkの関係を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Map、Reduce、shuffle、RPC、RDDの役割を整理し、Hadoopの成立時期を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数値数式なし。性能の一律な倍率や固定の実行時間を避け、条件への依存を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Googleの2004年論文とSpark RDDガイドに沿って説明を修正し、13版の図を表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Google Researchの論文とApache SparkのRDDガイドを追加。"
+        }
+      },
+      "summary": "Map中間出力とReduce出力の障害時の扱い、shuffleの手順、Sparkのメモリ利用とHadoopの沿革を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/mapreduce-distributed-processing-paradigm/index.pt.md": {
+      "source": "post/mapreduce-distributed-processing-paradigm/index.md",
+      "sourceHash": "b0fb3cb9df35ff7a0cedcfbe6b65f31a752c63744b2aa6afc9293ef0ce0ede04",
+      "translationHash": "c94c3e7248ed6afd49625df7e4a2a2000e148439788a1f9be00351285cea73fb",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版でMapReduceの設計、障害時の再計算、HadoopとSparkの関係を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Map、Reduce、shuffle、RPC、RDDの役割を整理し、Hadoopの成立時期を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数値数式なし。性能の一律な倍率や固定の実行時間を避け、条件への依存を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Googleの2004年論文とSpark RDDガイドに沿って説明を修正し、13版の図を表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Google Researchの論文とApache SparkのRDDガイドを追加。"
+        }
+      },
+      "summary": "Map中間出力とReduce出力の障害時の扱い、shuffleの手順、Sparkのメモリ利用とHadoopの沿革を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/mapreduce-distributed-processing-paradigm/index.ru.md": {
+      "source": "post/mapreduce-distributed-processing-paradigm/index.md",
+      "sourceHash": "b0fb3cb9df35ff7a0cedcfbe6b65f31a752c63744b2aa6afc9293ef0ce0ede04",
+      "translationHash": "70047f902a053bba22403ef79a4d0cc8cebcc210617845d06f88203459debfb4",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版でMapReduceの設計、障害時の再計算、HadoopとSparkの関係を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Map、Reduce、shuffle、RPC、RDDの役割を整理し、Hadoopの成立時期を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数値数式なし。性能の一律な倍率や固定の実行時間を避け、条件への依存を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Googleの2004年論文とSpark RDDガイドに沿って説明を修正し、13版の図を表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Google Researchの論文とApache SparkのRDDガイドを追加。"
+        }
+      },
+      "summary": "Map中間出力とReduce出力の障害時の扱い、shuffleの手順、Sparkのメモリ利用とHadoopの沿革を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/mapreduce-distributed-processing-paradigm/index.zh-cn.md": {
+      "source": "post/mapreduce-distributed-processing-paradigm/index.md",
+      "sourceHash": "b0fb3cb9df35ff7a0cedcfbe6b65f31a752c63744b2aa6afc9293ef0ce0ede04",
+      "translationHash": "a91554525bdf23657ba099fac2fddaa6ee2acb7b098594c7496e4ab5e938ebf3",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版でMapReduceの設計、障害時の再計算、HadoopとSparkの関係を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Map、Reduce、shuffle、RPC、RDDの役割を整理し、Hadoopの成立時期を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数値数式なし。性能の一律な倍率や固定の実行時間を避け、条件への依存を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Googleの2004年論文とSpark RDDガイドに沿って説明を修正し、13版の図を表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Google Researchの論文とApache SparkのRDDガイドを追加。"
+        }
+      },
+      "summary": "Map中間出力とReduce出力の障害時の扱い、shuffleの手順、Sparkのメモリ利用とHadoopの沿革を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    },
+    "post/mapreduce-distributed-processing-paradigm/index.zh-tw.md": {
+      "source": "post/mapreduce-distributed-processing-paradigm/index.md",
+      "sourceHash": "b0fb3cb9df35ff7a0cedcfbe6b65f31a752c63744b2aa6afc9293ef0ce0ede04",
+      "translationHash": "fd69e997f77420cf39e28c8778e751b6b5aec94bbe91b673e0f75f9f2b6d2dae",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "13版でMapReduceの設計、障害時の再計算、HadoopとSparkの関係を照合。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Map、Reduce、shuffle、RPC、RDDの役割を整理し、Hadoopの成立時期を修正。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "数値数式なし。性能の一律な倍率や固定の実行時間を避け、条件への依存を明記。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードなし。Googleの2004年論文とSpark RDDガイドに沿って説明を修正し、13版の図を表示確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Google Researchの論文とApache SparkのRDDガイドを追加。"
+        }
+      },
+      "summary": "Map中間出力とReduce出力の障害時の扱い、shuffleの手順、Sparkのメモリ利用とHadoopの沿革を修正。",
+      "limitations": [
+        "Codex（AI）による校閲。母語話者の校閲は未実施。",
+        "13版をローカルで確認。公開後確認は未実施。"
+      ]
+    }
+  }
+}

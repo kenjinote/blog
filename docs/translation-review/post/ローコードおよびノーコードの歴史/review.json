@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/ローコードおよびノーコードの歴史/index.ar.md": {
+      "source": "post/ローコードおよびノーコードの歴史/index.md",
+      "sourceHash": "10d077e1d76e30ffe73c39f27352e096765969872e23188e09ce3cc093877ee4",
+      "translationHash": "7e87e1089cbc64ce19c697c2c0ba65b2afc4e0eba93be1e95100ba95d4d8f2f3",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の開発手法、年代と製品例を照合。GUI開発環境すべてをノーコードとする説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ローコード、ノーコード、イベント処理、ワークフロー、権限の用語を照合。製品の用途を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。年表の年を各資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid年表の製品と年代を照合し、13版をEdgeで描画。英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Science Museum、Microsoft、Adobe、WordPress、MIT、OutSystemsの資料を参照。製品と無関係な内部リンクと根拠のない価格表示を除去。"
+        }
+      },
+      "summary": "製品の用途と年代を整理し、Flash Playerの終了時期を明記。変動する価格の断定を除き、選定時の権限と保守を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の年表をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/ローコードおよびノーコードの歴史/index.de.md": {
+      "source": "post/ローコードおよびノーコードの歴史/index.md",
+      "sourceHash": "10d077e1d76e30ffe73c39f27352e096765969872e23188e09ce3cc093877ee4",
+      "translationHash": "f6cba3da85f4c49eedac015412c00f1c8e6a92ebd23c9c5d04fa4cd688fca530",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の開発手法、年代と製品例を照合。GUI開発環境すべてをノーコードとする説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ローコード、ノーコード、イベント処理、ワークフロー、権限の用語を照合。製品の用途を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。年表の年を各資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid年表の製品と年代を照合し、13版をEdgeで描画。英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Science Museum、Microsoft、Adobe、WordPress、MIT、OutSystemsの資料を参照。製品と無関係な内部リンクと根拠のない価格表示を除去。"
+        }
+      },
+      "summary": "製品の用途と年代を整理し、Flash Playerの終了時期を明記。変動する価格の断定を除き、選定時の権限と保守を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の年表をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/ローコードおよびノーコードの歴史/index.en.md": {
+      "source": "post/ローコードおよびノーコードの歴史/index.md",
+      "sourceHash": "10d077e1d76e30ffe73c39f27352e096765969872e23188e09ce3cc093877ee4",
+      "translationHash": "1c50a8d3a4734ea4aecc8d623755d5d70e2ed03414832bdf27111054d94d41ab",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の開発手法、年代と製品例を照合。GUI開発環境すべてをノーコードとする説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ローコード、ノーコード、イベント処理、ワークフロー、権限の用語を照合。製品の用途を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。年表の年を各資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid年表の製品と年代を照合し、13版をEdgeで描画。英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Science Museum、Microsoft、Adobe、WordPress、MIT、OutSystemsの資料を参照。製品と無関係な内部リンクと根拠のない価格表示を除去。"
+        }
+      },
+      "summary": "製品の用途と年代を整理し、Flash Playerの終了時期を明記。変動する価格の断定を除き、選定時の権限と保守を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の年表をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/ローコードおよびノーコードの歴史/index.es.md": {
+      "source": "post/ローコードおよびノーコードの歴史/index.md",
+      "sourceHash": "10d077e1d76e30ffe73c39f27352e096765969872e23188e09ce3cc093877ee4",
+      "translationHash": "c5693bca9d36676420bce0ab789b080fe43e11fd9fc39d69153ad8c003315ccd",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の開発手法、年代と製品例を照合。GUI開発環境すべてをノーコードとする説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ローコード、ノーコード、イベント処理、ワークフロー、権限の用語を照合。製品の用途を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。年表の年を各資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid年表の製品と年代を照合し、13版をEdgeで描画。英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Science Museum、Microsoft、Adobe、WordPress、MIT、OutSystemsの資料を参照。製品と無関係な内部リンクと根拠のない価格表示を除去。"
+        }
+      },
+      "summary": "製品の用途と年代を整理し、Flash Playerの終了時期を明記。変動する価格の断定を除き、選定時の権限と保守を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の年表をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/ローコードおよびノーコードの歴史/index.fr.md": {
+      "source": "post/ローコードおよびノーコードの歴史/index.md",
+      "sourceHash": "10d077e1d76e30ffe73c39f27352e096765969872e23188e09ce3cc093877ee4",
+      "translationHash": "7a4f350415ee76df930a2c3750ae641d79446a56ffd778a9e5dbdb9395638b49",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の開発手法、年代と製品例を照合。GUI開発環境すべてをノーコードとする説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ローコード、ノーコード、イベント処理、ワークフロー、権限の用語を照合。製品の用途を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。年表の年を各資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid年表の製品と年代を照合し、13版をEdgeで描画。英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Science Museum、Microsoft、Adobe、WordPress、MIT、OutSystemsの資料を参照。製品と無関係な内部リンクと根拠のない価格表示を除去。"
+        }
+      },
+      "summary": "製品の用途と年代を整理し、Flash Playerの終了時期を明記。変動する価格の断定を除き、選定時の権限と保守を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の年表をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/ローコードおよびノーコードの歴史/index.hi.md": {
+      "source": "post/ローコードおよびノーコードの歴史/index.md",
+      "sourceHash": "10d077e1d76e30ffe73c39f27352e096765969872e23188e09ce3cc093877ee4",
+      "translationHash": "5ce5d6cc90d3c83c938dab01bfa7230e1b7b5e11ddb7b800b45b3410910f4a99",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の開発手法、年代と製品例を照合。GUI開発環境すべてをノーコードとする説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ローコード、ノーコード、イベント処理、ワークフロー、権限の用語を照合。製品の用途を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。年表の年を各資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid年表の製品と年代を照合し、13版をEdgeで描画。英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Science Museum、Microsoft、Adobe、WordPress、MIT、OutSystemsの資料を参照。製品と無関係な内部リンクと根拠のない価格表示を除去。"
+        }
+      },
+      "summary": "製品の用途と年代を整理し、Flash Playerの終了時期を明記。変動する価格の断定を除き、選定時の権限と保守を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の年表をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/ローコードおよびノーコードの歴史/index.id.md": {
+      "source": "post/ローコードおよびノーコードの歴史/index.md",
+      "sourceHash": "10d077e1d76e30ffe73c39f27352e096765969872e23188e09ce3cc093877ee4",
+      "translationHash": "80f8cf1e389c3ab5f1b8601f65719817518b2f4f96648f945245208b1a557d65",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の開発手法、年代と製品例を照合。GUI開発環境すべてをノーコードとする説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ローコード、ノーコード、イベント処理、ワークフロー、権限の用語を照合。製品の用途を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。年表の年を各資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid年表の製品と年代を照合し、13版をEdgeで描画。英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Science Museum、Microsoft、Adobe、WordPress、MIT、OutSystemsの資料を参照。製品と無関係な内部リンクと根拠のない価格表示を除去。"
+        }
+      },
+      "summary": "製品の用途と年代を整理し、Flash Playerの終了時期を明記。変動する価格の断定を除き、選定時の権限と保守を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の年表をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/ローコードおよびノーコードの歴史/index.ko.md": {
+      "source": "post/ローコードおよびノーコードの歴史/index.md",
+      "sourceHash": "10d077e1d76e30ffe73c39f27352e096765969872e23188e09ce3cc093877ee4",
+      "translationHash": "261484adb69e57e5d3e9698b9ac4ea44f07b6214ee05ce5b15ffd9da87e921bc",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の開発手法、年代と製品例を照合。GUI開発環境すべてをノーコードとする説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ローコード、ノーコード、イベント処理、ワークフロー、権限の用語を照合。製品の用途を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。年表の年を各資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid年表の製品と年代を照合し、13版をEdgeで描画。英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Science Museum、Microsoft、Adobe、WordPress、MIT、OutSystemsの資料を参照。製品と無関係な内部リンクと根拠のない価格表示を除去。"
+        }
+      },
+      "summary": "製品の用途と年代を整理し、Flash Playerの終了時期を明記。変動する価格の断定を除き、選定時の権限と保守を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の年表をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/ローコードおよびノーコードの歴史/index.pt.md": {
+      "source": "post/ローコードおよびノーコードの歴史/index.md",
+      "sourceHash": "10d077e1d76e30ffe73c39f27352e096765969872e23188e09ce3cc093877ee4",
+      "translationHash": "a4742d4d00b6b132213811c014659c8e19ab4eb4a0dd257ed7221568ccb90839",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の開発手法、年代と製品例を照合。GUI開発環境すべてをノーコードとする説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ローコード、ノーコード、イベント処理、ワークフロー、権限の用語を照合。製品の用途を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。年表の年を各資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid年表の製品と年代を照合し、13版をEdgeで描画。英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Science Museum、Microsoft、Adobe、WordPress、MIT、OutSystemsの資料を参照。製品と無関係な内部リンクと根拠のない価格表示を除去。"
+        }
+      },
+      "summary": "製品の用途と年代を整理し、Flash Playerの終了時期を明記。変動する価格の断定を除き、選定時の権限と保守を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の年表をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/ローコードおよびノーコードの歴史/index.ru.md": {
+      "source": "post/ローコードおよびノーコードの歴史/index.md",
+      "sourceHash": "10d077e1d76e30ffe73c39f27352e096765969872e23188e09ce3cc093877ee4",
+      "translationHash": "b6ef69aba0f5fadc352b88b529c12355ddc1b5dd5008347779b2ddcfac602774",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の開発手法、年代と製品例を照合。GUI開発環境すべてをノーコードとする説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ローコード、ノーコード、イベント処理、ワークフロー、権限の用語を照合。製品の用途を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。年表の年を各資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid年表の製品と年代を照合し、13版をEdgeで描画。英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Science Museum、Microsoft、Adobe、WordPress、MIT、OutSystemsの資料を参照。製品と無関係な内部リンクと根拠のない価格表示を除去。"
+        }
+      },
+      "summary": "製品の用途と年代を整理し、Flash Playerの終了時期を明記。変動する価格の断定を除き、選定時の権限と保守を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の年表をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/ローコードおよびノーコードの歴史/index.zh-cn.md": {
+      "source": "post/ローコードおよびノーコードの歴史/index.md",
+      "sourceHash": "10d077e1d76e30ffe73c39f27352e096765969872e23188e09ce3cc093877ee4",
+      "translationHash": "1d4e22cf399c9a05be3cd31f68d1065aabb719de7055814b8c1311215eb2d0aa",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の開発手法、年代と製品例を照合。GUI開発環境すべてをノーコードとする説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ローコード、ノーコード、イベント処理、ワークフロー、権限の用語を照合。製品の用途を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。年表の年を各資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid年表の製品と年代を照合し、13版をEdgeで描画。英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Science Museum、Microsoft、Adobe、WordPress、MIT、OutSystemsの資料を参照。製品と無関係な内部リンクと根拠のない価格表示を除去。"
+        }
+      },
+      "summary": "製品の用途と年代を整理し、Flash Playerの終了時期を明記。変動する価格の断定を除き、選定時の権限と保守を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の年表をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    },
+    "post/ローコードおよびノーコードの歴史/index.zh-tw.md": {
+      "source": "post/ローコードおよびノーコードの歴史/index.md",
+      "sourceHash": "10d077e1d76e30ffe73c39f27352e096765969872e23188e09ce3cc093877ee4",
+      "translationHash": "3d2cb20bcfe556328a5228a64521d25697687b7ed6df883b5303728be3e274c3",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳の開発手法、年代と製品例を照合。GUI開発環境すべてをノーコードとする説明を修正。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ローコード、ノーコード、イベント処理、ワークフロー、権限の用語を照合。製品の用途を区別。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はなし。年表の年を各資料と照合。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid年表の製品と年代を照合し、13版をEdgeで描画。英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Science Museum、Microsoft、Adobe、WordPress、MIT、OutSystemsの資料を参照。製品と無関係な内部リンクと根拠のない価格表示を除去。"
+        }
+      },
+      "summary": "製品の用途と年代を整理し、Flash Playerの終了時期を明記。変動する価格の断定を除き、選定時の権限と保守を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "13版の年表をEdgeで描画確認。英語の図を目視確認。全ページの視覚・アクセシビリティ確認と公開後確認は未実施。"
+      ]
+    }
+  }
+}

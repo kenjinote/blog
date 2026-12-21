@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-guido-van-rossum/index.zh-cn.md": {
+      "source": "post/biography-guido-van-rossum/index.md",
+      "sourceHash": "d6a327929542a0d7b39e80d275e962b730370ee90dcdecda6f96c90c1d13fbcf",
+      "translationHash": "5814a715cbf65ad97140da1552dc2eb1bdd213f68abc04699077db20868fb03d",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections with the Japanese source. Corrected the duplicated date metadata; distinguished personal initial work from community development; corrected attribution of The Zen of Python to Tim Peters (PEP 20), described the PEP process as collaborative, removed the unsupported claim that Python delayed AI progress by several years, and updated career chronology through the author’s 2026 retirement."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked ABC, CWI, Python 0.9.0, indentation, BDFL, Steering Council, PEP, PSF and machine-learning terminology across the editions."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations, numerical derivations or measured quantitative comparisons. Reviewed all dates, release numbers and career years as historical claims."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable source code or code examples occur in the revised article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the same five bibliography URLs in the Japanese source and all twelve translations. Presence and cross-language parity were checked; persistent availability was not."
+        }
+      },
+      "summary": "Revised the edition against the fact-checked Japanese article, including Python’s origin and release, community-wide authorship, attribution of the Zen of Python and PEP process, and the author’s employment and retirement chronology; synchronized bibliography links.",
+      "limitations": [
+        "AI proofreading only; no independent human or native-speaker review is claimed.",
+        "Historical claims were checked against the cited official and first-party references, not exhaustive archival research.",
+        "The staged Hugo render does not verify live publication, visual rendering of every locale, persistent URL availability, or post-publication pages.",
+        "There are no equations or executable code examples; the prior outdated Mermaid career diagram was removed."
+      ]
+    }
+  }
+}

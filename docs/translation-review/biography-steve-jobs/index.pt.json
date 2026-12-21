@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-steve-jobs/index.pt.md": {
+      "source": "post/biography-steve-jobs/index.md",
+      "sourceHash": "fdc123b9f13c422db61a4cd14cbebb00ed3f82fe23db8a0522874cc4deb8058d",
+      "translationHash": "01d0d186905a455ad10a9937f4819d2b67def14acfbd4029280b33afcfbaf558",
+      "reviewedAt": "2026-11-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete Japanese source with all 12 existing translations: adoption and education, calligraphy as Jobs's retrospective, Apple cofounding and Wozniak's engineering role, Jobs's departure, NeXT/Pixar/Apple chronology, product dates, death, and qualified influence. Removed the duplicate batch-generated publication date in this revision; retained the original 2026-09-23T19:18:00+09:00 date in both source and translations."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked names, Reed College, Apple Computer, NeXT, Lucasfilm Computer Division, Pixar, Macintosh typography, and product names/dates across all available locales."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No mathematical expressions or quantitative derivations occur; dates and ages were checked against cited history sources."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code, configuration, or Mermaid diagram remains in the revised source or translations."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "No inline Markdown links occur in the article files; research references are stored in review evidence."
+        }
+      },
+      "summary": "全言語で経歴と製品年表を照合。カリグラフィー逸話は本人の回顧として明示し、ウォズニアックの技術貢献とApple離脱・Pixar・Apple復帰の順序を整理。 Front matter was normalized to one source-backed publication date, and the matching revision hashes were refreshed.",
+      "limitations": [
+        "Reviewer is AI (Codex); no independent native-speaker or professional historical review is claimed.",
+        "Applies only to the exact source and translation hashes recorded here.",
+        "Checked against Stanford, Library of Congress, Smithsonian, Pixar, and Apple sources listed in source-notes.md; not an exhaustive industry history.",
+        "Japanese is the reference text; translation nuance and local naming conventions merit native-speaker review.",
+        "Thai is absent and remains unreviewed. Reduced build is not deployment or post-publication verification."
+      ]
+    }
+  }
+}

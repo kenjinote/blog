@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/business-blue-ocean-strategy/index.en.md": {
+      "source": "post/business-blue-ocean-strategy/index.md",
+      "sourceHash": "0985f63408e8b6622ebd4ad5f5bfca34b7a6778c6af0e114a5fff1e8a16c8d23",
+      "translationHash": "8bc33e8fd6db566a3f8b3be02306773cd9d68a77535c114e549c9f6a0debc3ab",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete en article was compared with the Japanese source across all ten sections, including the Red/Blue Ocean comparison, value innovation, three business cases, six paths, the Strategy Canvas, four organizational hurdles, and the conclusion. Corrected awkward wording for the multi-ring circus factor and clarified that QB House serves more customers in less time; refined the corporate hospitality example."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed and aligned the localized terms for Red Ocean/Blue Ocean, value innovation, the four ERRC actions, non-customers, the six paths, the Strategy Canvas, tipping-point leadership, and fair process."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no mathematical formulas or quantitative derivations; numerical examples and dates in the prose were compared with the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked both Mermaid diagrams statically: each has five nodes and four directed edges; their flow directions and action/process relationships match the source. The diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks, so there are no link targets to validate."
+        }
+      },
+      "summary": "Complete article review. Corrected awkward wording for the multi-ring circus factor and clarified that QB House serves more customers in less time; refined the corporate hospitality example. Compared the three cases, four ERRC actions, six paths, and two diagram structures with the Japanese source.",
+      "limitations": [
+        "AI review; a native-language editor or business-strategy specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not built, and the published page was not checked."
+      ]
+    },
+    "post/business-blue-ocean-strategy/index.de.md": {
+      "source": "post/business-blue-ocean-strategy/index.md",
+      "sourceHash": "0985f63408e8b6622ebd4ad5f5bfca34b7a6778c6af0e114a5fff1e8a16c8d23",
+      "translationHash": "c091c7da02c60fb4c1b636f7ee949830552b2d245fbaa42e232feee196020ba7",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete de article was compared with the Japanese source across all ten sections, including the Red/Blue Ocean comparison, value innovation, three business cases, six paths, the Strategy Canvas, four organizational hurdles, and the conclusion. Standardized Strategy Canvas terminology, fixed the chart label and capitalization, clarified barber selection and customer throughput, and smoothed a grammatical phrase."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed and aligned the localized terms for Red Ocean/Blue Ocean, value innovation, the four ERRC actions, non-customers, the six paths, the Strategy Canvas, tipping-point leadership, and fair process."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no mathematical formulas or quantitative derivations; numerical examples and dates in the prose were compared with the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked both Mermaid diagrams statically: each has five nodes and four directed edges; their flow directions and action/process relationships match the source. The diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks, so there are no link targets to validate."
+        }
+      },
+      "summary": "Complete article review. Standardized Strategy Canvas terminology, fixed the chart label and capitalization, clarified barber selection and customer throughput, and smoothed a grammatical phrase. Compared the three cases, four ERRC actions, six paths, and two diagram structures with the Japanese source.",
+      "limitations": [
+        "AI review; a native-language editor or business-strategy specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not built, and the published page was not checked."
+      ]
+    },
+    "post/business-blue-ocean-strategy/index.es.md": {
+      "source": "post/business-blue-ocean-strategy/index.md",
+      "sourceHash": "0985f63408e8b6622ebd4ad5f5bfca34b7a6778c6af0e114a5fff1e8a16c8d23",
+      "translationHash": "e0ec811200448517c5e065bb9d99167e7942a8e96d8bd266f3d79647784f9b2f",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete es article was compared with the Japanese source across all ten sections, including the Red/Blue Ocean comparison, value innovation, three business cases, six paths, the Strategy Canvas, four organizational hurdles, and the conclusion. Clarified the corporate hospitality example, barber selection, and customer throughput; checked all cases and framework descriptions."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed and aligned the localized terms for Red Ocean/Blue Ocean, value innovation, the four ERRC actions, non-customers, the six paths, the Strategy Canvas, tipping-point leadership, and fair process."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no mathematical formulas or quantitative derivations; numerical examples and dates in the prose were compared with the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked both Mermaid diagrams statically: each has five nodes and four directed edges; their flow directions and action/process relationships match the source. The diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks, so there are no link targets to validate."
+        }
+      },
+      "summary": "Complete article review. Clarified the corporate hospitality example, barber selection, and customer throughput; checked all cases and framework descriptions. Compared the three cases, four ERRC actions, six paths, and two diagram structures with the Japanese source.",
+      "limitations": [
+        "AI review; a native-language editor or business-strategy specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not built, and the published page was not checked."
+      ]
+    },
+    "post/business-blue-ocean-strategy/index.fr.md": {
+      "source": "post/business-blue-ocean-strategy/index.md",
+      "sourceHash": "0985f63408e8b6622ebd4ad5f5bfca34b7a6778c6af0e114a5fff1e8a16c8d23",
+      "translationHash": "57a7fa1dacc41052c63a1f4088ee7ce9f99452a9ec682007034b62636d41e26b",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete fr article was compared with the Japanese source across all ten sections, including the Red/Blue Ocean comparison, value innovation, three business cases, six paths, the Strategy Canvas, four organizational hurdles, and the conclusion. Corrected the Reduce/Raise questions, clarified corporate hospitality and customer throughput, and adjusted the value-innovation wording."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed and aligned the localized terms for Red Ocean/Blue Ocean, value innovation, the four ERRC actions, non-customers, the six paths, the Strategy Canvas, tipping-point leadership, and fair process."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no mathematical formulas or quantitative derivations; numerical examples and dates in the prose were compared with the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked both Mermaid diagrams statically: each has five nodes and four directed edges; their flow directions and action/process relationships match the source. The diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks, so there are no link targets to validate."
+        }
+      },
+      "summary": "Complete article review. Corrected the Reduce/Raise questions, clarified corporate hospitality and customer throughput, and adjusted the value-innovation wording. Compared the three cases, four ERRC actions, six paths, and two diagram structures with the Japanese source.",
+      "limitations": [
+        "AI review; a native-language editor or business-strategy specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not built, and the published page was not checked."
+      ]
+    },
+    "post/business-blue-ocean-strategy/index.ar.md": {
+      "source": "post/business-blue-ocean-strategy/index.md",
+      "sourceHash": "0985f63408e8b6622ebd4ad5f5bfca34b7a6778c6af0e114a5fff1e8a16c8d23",
+      "translationHash": "db44e209148ce78a0950b12305ce7c0087c7ad07c28ba9d0dd62ecf0dfc1385a",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete ar article was compared with the Japanese source across all ten sections, including the Red/Blue Ocean comparison, value innovation, three business cases, six paths, the Strategy Canvas, four organizational hurdles, and the conclusion. Clarified corporate hospitality customers and customer throughput; checked the four actions, six paths, examples, and leadership hurdles."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed and aligned the localized terms for Red Ocean/Blue Ocean, value innovation, the four ERRC actions, non-customers, the six paths, the Strategy Canvas, tipping-point leadership, and fair process."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no mathematical formulas or quantitative derivations; numerical examples and dates in the prose were compared with the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked both Mermaid diagrams statically: each has five nodes and four directed edges; their flow directions and action/process relationships match the source. The diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks, so there are no link targets to validate."
+        }
+      },
+      "summary": "Complete article review. Clarified corporate hospitality customers and customer throughput; checked the four actions, six paths, examples, and leadership hurdles. Compared the three cases, four ERRC actions, six paths, and two diagram structures with the Japanese source.",
+      "limitations": [
+        "AI review; a native-language editor or business-strategy specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not built, and the published page was not checked."
+      ]
+    },
+    "post/business-blue-ocean-strategy/index.hi.md": {
+      "source": "post/business-blue-ocean-strategy/index.md",
+      "sourceHash": "0985f63408e8b6622ebd4ad5f5bfca34b7a6778c6af0e114a5fff1e8a16c8d23",
+      "translationHash": "58db593a1c55ab4fe6f2f881c6e1fda3441c59a874589cbc0b88c6be376d40f4",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete hi article was compared with the Japanese source across all ten sections, including the Red/Blue Ocean comparison, value innovation, three business cases, six paths, the Strategy Canvas, four organizational hurdles, and the conclusion. Corrected barber selection, console startup speed, customer throughput, the sixth path, and the tagline length; clarified corporate hospitality."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed and aligned the localized terms for Red Ocean/Blue Ocean, value innovation, the four ERRC actions, non-customers, the six paths, the Strategy Canvas, tipping-point leadership, and fair process."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no mathematical formulas or quantitative derivations; numerical examples and dates in the prose were compared with the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked both Mermaid diagrams statically: each has five nodes and four directed edges; their flow directions and action/process relationships match the source. The diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks, so there are no link targets to validate."
+        }
+      },
+      "summary": "Complete article review. Corrected barber selection, console startup speed, customer throughput, the sixth path, and the tagline length; clarified corporate hospitality. Compared the three cases, four ERRC actions, six paths, and two diagram structures with the Japanese source.",
+      "limitations": [
+        "AI review; a native-language editor or business-strategy specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not built, and the published page was not checked."
+      ]
+    },
+    "post/business-blue-ocean-strategy/index.id.md": {
+      "source": "post/business-blue-ocean-strategy/index.md",
+      "sourceHash": "0985f63408e8b6622ebd4ad5f5bfca34b7a6778c6af0e114a5fff1e8a16c8d23",
+      "translationHash": "9f853d313386a103623ff8627c4fb7b96e7e060d72837275436255fe2d64c424",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete id article was compared with the Japanese source across all ten sections, including the Red/Blue Ocean comparison, value innovation, three business cases, six paths, the Strategy Canvas, four organizational hurdles, and the conclusion. Corrected the four-action framework label, customer-throughput phrasing, and corporate hospitality wording."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed and aligned the localized terms for Red Ocean/Blue Ocean, value innovation, the four ERRC actions, non-customers, the six paths, the Strategy Canvas, tipping-point leadership, and fair process."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no mathematical formulas or quantitative derivations; numerical examples and dates in the prose were compared with the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked both Mermaid diagrams statically: each has five nodes and four directed edges; their flow directions and action/process relationships match the source. The diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks, so there are no link targets to validate."
+        }
+      },
+      "summary": "Complete article review. Corrected the four-action framework label, customer-throughput phrasing, and corporate hospitality wording. Compared the three cases, four ERRC actions, six paths, and two diagram structures with the Japanese source.",
+      "limitations": [
+        "AI review; a native-language editor or business-strategy specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not built, and the published page was not checked."
+      ]
+    },
+    "post/business-blue-ocean-strategy/index.ko.md": {
+      "source": "post/business-blue-ocean-strategy/index.md",
+      "sourceHash": "0985f63408e8b6622ebd4ad5f5bfca34b7a6778c6af0e114a5fff1e8a16c8d23",
+      "translationHash": "eca85ba645f056e47d0b76b66445919b02c9ff534c7e238f9cce248faf9759f9",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete ko article was compared with the Japanese source across all ten sections, including the Red/Blue Ocean comparison, value innovation, three business cases, six paths, the Strategy Canvas, four organizational hurdles, and the conclusion. Clarified the simultaneous performances in multiple circus rings and replaced ambiguous customer-turnover wording with service throughput."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed and aligned the localized terms for Red Ocean/Blue Ocean, value innovation, the four ERRC actions, non-customers, the six paths, the Strategy Canvas, tipping-point leadership, and fair process."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no mathematical formulas or quantitative derivations; numerical examples and dates in the prose were compared with the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked both Mermaid diagrams statically: each has five nodes and four directed edges; their flow directions and action/process relationships match the source. The diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks, so there are no link targets to validate."
+        }
+      },
+      "summary": "Complete article review. Clarified the simultaneous performances in multiple circus rings and replaced ambiguous customer-turnover wording with service throughput. Compared the three cases, four ERRC actions, six paths, and two diagram structures with the Japanese source.",
+      "limitations": [
+        "AI review; a native-language editor or business-strategy specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not built, and the published page was not checked."
+      ]
+    },
+    "post/business-blue-ocean-strategy/index.pt.md": {
+      "source": "post/business-blue-ocean-strategy/index.md",
+      "sourceHash": "0985f63408e8b6622ebd4ad5f5bfca34b7a6778c6af0e114a5fff1e8a16c8d23",
+      "translationHash": "ffab8ac3afb0674e57f6ef71a82014cf432e514ef4705e24ac4f61c5c772ddc7",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete pt article was compared with the Japanese source across all ten sections, including the Red/Blue Ocean comparison, value innovation, three business cases, six paths, the Strategy Canvas, four organizational hurdles, and the conclusion. Clarified the one-tent circus facilities, corporate hospitality, barber selection, customer throughput, and inevitable future trends."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed and aligned the localized terms for Red Ocean/Blue Ocean, value innovation, the four ERRC actions, non-customers, the six paths, the Strategy Canvas, tipping-point leadership, and fair process."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no mathematical formulas or quantitative derivations; numerical examples and dates in the prose were compared with the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked both Mermaid diagrams statically: each has five nodes and four directed edges; their flow directions and action/process relationships match the source. The diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks, so there are no link targets to validate."
+        }
+      },
+      "summary": "Complete article review. Clarified the one-tent circus facilities, corporate hospitality, barber selection, customer throughput, and inevitable future trends. Compared the three cases, four ERRC actions, six paths, and two diagram structures with the Japanese source.",
+      "limitations": [
+        "AI review; a native-language editor or business-strategy specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not built, and the published page was not checked."
+      ]
+    },
+    "post/business-blue-ocean-strategy/index.ru.md": {
+      "source": "post/business-blue-ocean-strategy/index.md",
+      "sourceHash": "0985f63408e8b6622ebd4ad5f5bfca34b7a6778c6af0e114a5fff1e8a16c8d23",
+      "translationHash": "96e560c7c958033987c7980b9a1f7103c1fd00db9dca661ced0f481419dbe17a",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete ru article was compared with the Japanese source across all ten sections, including the Red/Blue Ocean comparison, value innovation, three business cases, six paths, the Strategy Canvas, four organizational hurdles, and the conclusion. Replaced ambiguous turnover wording with customer throughput and checked all framework terms and examples."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed and aligned the localized terms for Red Ocean/Blue Ocean, value innovation, the four ERRC actions, non-customers, the six paths, the Strategy Canvas, tipping-point leadership, and fair process."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no mathematical formulas or quantitative derivations; numerical examples and dates in the prose were compared with the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked both Mermaid diagrams statically: each has five nodes and four directed edges; their flow directions and action/process relationships match the source. The diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks, so there are no link targets to validate."
+        }
+      },
+      "summary": "Complete article review. Replaced ambiguous turnover wording with customer throughput and checked all framework terms and examples. Compared the three cases, four ERRC actions, six paths, and two diagram structures with the Japanese source.",
+      "limitations": [
+        "AI review; a native-language editor or business-strategy specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not built, and the published page was not checked."
+      ]
+    },
+    "post/business-blue-ocean-strategy/index.zh-cn.md": {
+      "source": "post/business-blue-ocean-strategy/index.md",
+      "sourceHash": "0985f63408e8b6622ebd4ad5f5bfca34b7a6778c6af0e114a5fff1e8a16c8d23",
+      "translationHash": "c570368267d07c85501d923cca83fe944ac94c2e2dcef173be6ab05eaf9618f2",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete zh-cn article was compared with the Japanese source across all ten sections, including the Red/Blue Ocean comparison, value innovation, three business cases, six paths, the Strategy Canvas, four organizational hurdles, and the conclusion. Corrected the four-action framework label and clarified corporate hospitality and customer throughput."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed and aligned the localized terms for Red Ocean/Blue Ocean, value innovation, the four ERRC actions, non-customers, the six paths, the Strategy Canvas, tipping-point leadership, and fair process."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no mathematical formulas or quantitative derivations; numerical examples and dates in the prose were compared with the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked both Mermaid diagrams statically: each has five nodes and four directed edges; their flow directions and action/process relationships match the source. The diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks, so there are no link targets to validate."
+        }
+      },
+      "summary": "Complete article review. Corrected the four-action framework label and clarified corporate hospitality and customer throughput. Compared the three cases, four ERRC actions, six paths, and two diagram structures with the Japanese source.",
+      "limitations": [
+        "AI review; a native-language editor or business-strategy specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not built, and the published page was not checked."
+      ]
+    },
+    "post/business-blue-ocean-strategy/index.zh-tw.md": {
+      "source": "post/business-blue-ocean-strategy/index.md",
+      "sourceHash": "0985f63408e8b6622ebd4ad5f5bfca34b7a6778c6af0e114a5fff1e8a16c8d23",
+      "translationHash": "ef99b7dee748924092b1970316b96d232bec14ecece8d04b92d45e673be18542",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "The complete zh-tw article was compared with the Japanese source across all ten sections, including the Red/Blue Ocean comparison, value innovation, three business cases, six paths, the Strategy Canvas, four organizational hurdles, and the conclusion. Corrected the four-action framework label and clarified corporate hospitality and customer throughput."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed and aligned the localized terms for Red Ocean/Blue Ocean, value innovation, the four ERRC actions, non-customers, the six paths, the Strategy Canvas, tipping-point leadership, and fair process."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no mathematical formulas or quantitative derivations; numerical examples and dates in the prose were compared with the source."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Checked both Mermaid diagrams statically: each has five nodes and four directed edges; their flow directions and action/process relationships match the source. The diagrams were not rendered."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "The source and translation contain no hyperlinks, so there are no link targets to validate."
+        }
+      },
+      "summary": "Complete article review. Corrected the four-action framework label and clarified corporate hospitality and customer throughput. Compared the three cases, four ERRC actions, six paths, and two diagram structures with the Japanese source.",
+      "limitations": [
+        "AI review; a native-language editor or business-strategy specialist has not confirmed the translation.",
+        "Static review only: Mermaid diagrams were not rendered, Hugo was not built, and the published page was not checked."
+      ]
+    }
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-19",
+  "build": "Hugo article-slice build",
+  "scope": {
+    "articlePagesChecked": 13,
+    "localizedGodelTargetsChecked": 13,
+    "httpChecks": "local generated output only"
+  },
+  "sourceStructure": {
+    "h1": 6,
+    "h2": 5,
+    "mermaidDiagrams": 2
+  },
+  "locales": {
+    "ja": {
+      "articlePageGenerated": true,
+      "articleH1": 6,
+      "articleH2": 5,
+      "mermaidDiagrams": 2,
+      "godelHref": "/p/godel/",
+      "localizedGodelTargetGenerated": true
+    },
+    "ar": {
+      "articlePageGenerated": true,
+      "articleH1": 6,
+      "articleH2": 5,
+      "mermaidDiagrams": 2,
+      "godelHref": "/ar/p/godel/",
+      "localizedGodelTargetGenerated": true
+    },
+    "de": {
+      "articlePageGenerated": true,
+      "articleH1": 6,
+      "articleH2": 5,
+      "mermaidDiagrams": 2,
+      "godelHref": "/de/p/godel/",
+      "localizedGodelTargetGenerated": true
+    },
+    "en": {
+      "articlePageGenerated": true,
+      "articleH1": 6,
+      "articleH2": 5,
+      "mermaidDiagrams": 2,
+      "godelHref": "/en/p/godel/",
+      "localizedGodelTargetGenerated": true
+    },
+    "es": {
+      "articlePageGenerated": true,
+      "articleH1": 6,
+      "articleH2": 5,
+      "mermaidDiagrams": 2,
+      "godelHref": "/es/p/godel/",
+      "localizedGodelTargetGenerated": true
+    },
+    "fr": {
+      "articlePageGenerated": true,
+      "articleH1": 6,
+      "articleH2": 5,
+      "mermaidDiagrams": 2,
+      "godelHref": "/fr/p/godel/",
+      "localizedGodelTargetGenerated": true
+    },
+    "hi": {
+      "articlePageGenerated": true,
+      "articleH1": 6,
+      "articleH2": 5,
+      "mermaidDiagrams": 2,
+      "godelHref": "/hi/p/godel/",
+      "localizedGodelTargetGenerated": true
+    },
+    "id": {
+      "articlePageGenerated": true,
+      "articleH1": 6,
+      "articleH2": 5,
+      "mermaidDiagrams": 2,
+      "godelHref": "/id/p/godel/",
+      "localizedGodelTargetGenerated": true
+    },
+    "ko": {
+      "articlePageGenerated": true,
+      "articleH1": 6,
+      "articleH2": 5,
+      "mermaidDiagrams": 2,
+      "godelHref": "/ko/p/godel/",
+      "localizedGodelTargetGenerated": true
+    },
+    "pt": {
+      "articlePageGenerated": true,
+      "articleH1": 6,
+      "articleH2": 5,
+      "mermaidDiagrams": 2,
+      "godelHref": "/pt/p/godel/",
+      "localizedGodelTargetGenerated": true
+    },
+    "ru": {
+      "articlePageGenerated": true,
+      "articleH1": 6,
+      "articleH2": 5,
+      "mermaidDiagrams": 2,
+      "godelHref": "/ru/p/godel/",
+      "localizedGodelTargetGenerated": true
+    },
+    "zh-cn": {
+      "articlePageGenerated": true,
+      "articleH1": 6,
+      "articleH2": 5,
+      "mermaidDiagrams": 2,
+      "godelHref": "/zh-cn/p/godel/",
+      "localizedGodelTargetGenerated": true
+    },
+    "zh-tw": {
+      "articlePageGenerated": true,
+      "articleH1": 6,
+      "articleH2": 5,
+      "mermaidDiagrams": 2,
+      "godelHref": "/zh-tw/p/godel/",
+      "localizedGodelTargetGenerated": true
+    }
+  },
+  "warnings": [
+    "Existing missing search, archives, and home JSON layouts.",
+    "Existing missing Portuguese theme translation strings."
+  ],
+  "limitations": [
+    "The build included only the grandfather paradox and Gödel article bundles; it does not verify the full site.",
+    "Generated local routes do not confirm the live deployment."
+  ]
+}

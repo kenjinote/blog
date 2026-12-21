@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/ヘンペルのカラス/index.ar.md": {
+      "source": "post/ヘンペルのカラス/index.md",
+      "sourceHash": "b9e6998006626747a24d1be5cf22e7240eeec62e26f4dd6d7073de8e57e508c9",
+      "translationHash": "9c88c7436da449d59815a976454a242ff8cf4b24bbe8d5458cae0750015b3591",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。演繹的証明と帰納的確認を区別し、ヘンペルの確認条件と観察方法による違いを明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で対偶、論理的同値、正例、ベイズ的比較に対応する用語と H1・H2・H・K・E・F の意味を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "∀x(R(x)→B(x)) と ∀x(¬B(x)→¬R(x)) の同値性を確認。100個の有限モデルの個数を検査し、尤度比 90/89 と 10/9 を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid の H1 と H2 の双方向矢印を本文と照合。Edge で13版の SVG 描画を確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "1945年の原論文の DOI を出版社の書誌情報で確認。Stanford Encyclopedia of Philosophy の確認論の項目は HTTP 200。DOI はローカル環境で HTTP 403。"
+        }
+      },
+      "summary": "論理的同値を仮説の証明と混同する記述を修正。有限モデルで証拠の強さを示し、選択方法と背景知識への依存を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edge で13版の図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "論文 DOI は出版社の書誌情報を確認したが、ローカル HTTP 検査は 403。公開後のリンク確認が必要。",
+        "Mermaid はリポジトリ内のバンドルで描画。公開 CDN の動作、全サイトビルド、公開、公開後確認は未確認。"
+      ]
+    },
+    "post/ヘンペルのカラス/index.de.md": {
+      "source": "post/ヘンペルのカラス/index.md",
+      "sourceHash": "b9e6998006626747a24d1be5cf22e7240eeec62e26f4dd6d7073de8e57e508c9",
+      "translationHash": "054ddc1737baff4a6fd1633b2c2afbef4de299b7a58473a12823fd819efb5e53",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。演繹的証明と帰納的確認を区別し、ヘンペルの確認条件と観察方法による違いを明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で対偶、論理的同値、正例、ベイズ的比較に対応する用語と H1・H2・H・K・E・F の意味を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "∀x(R(x)→B(x)) と ∀x(¬B(x)→¬R(x)) の同値性を確認。100個の有限モデルの個数を検査し、尤度比 90/89 と 10/9 を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid の H1 と H2 の双方向矢印を本文と照合。Edge で13版の SVG 描画を確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "1945年の原論文の DOI を出版社の書誌情報で確認。Stanford Encyclopedia of Philosophy の確認論の項目は HTTP 200。DOI はローカル環境で HTTP 403。"
+        }
+      },
+      "summary": "論理的同値を仮説の証明と混同する記述を修正。有限モデルで証拠の強さを示し、選択方法と背景知識への依存を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edge で13版の図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "論文 DOI は出版社の書誌情報を確認したが、ローカル HTTP 検査は 403。公開後のリンク確認が必要。",
+        "Mermaid はリポジトリ内のバンドルで描画。公開 CDN の動作、全サイトビルド、公開、公開後確認は未確認。"
+      ]
+    },
+    "post/ヘンペルのカラス/index.en.md": {
+      "source": "post/ヘンペルのカラス/index.md",
+      "sourceHash": "b9e6998006626747a24d1be5cf22e7240eeec62e26f4dd6d7073de8e57e508c9",
+      "translationHash": "7aa0b00ec092dbfbd360b6fd7512952cacee98af448d2a57a9a048b6c6b26a4a",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。演繹的証明と帰納的確認を区別し、ヘンペルの確認条件と観察方法による違いを明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で対偶、論理的同値、正例、ベイズ的比較に対応する用語と H1・H2・H・K・E・F の意味を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "∀x(R(x)→B(x)) と ∀x(¬B(x)→¬R(x)) の同値性を確認。100個の有限モデルの個数を検査し、尤度比 90/89 と 10/9 を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid の H1 と H2 の双方向矢印を本文と照合。Edge で13版の SVG 描画を確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "1945年の原論文の DOI を出版社の書誌情報で確認。Stanford Encyclopedia of Philosophy の確認論の項目は HTTP 200。DOI はローカル環境で HTTP 403。"
+        }
+      },
+      "summary": "論理的同値を仮説の証明と混同する記述を修正。有限モデルで証拠の強さを示し、選択方法と背景知識への依存を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edge で13版の図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "論文 DOI は出版社の書誌情報を確認したが、ローカル HTTP 検査は 403。公開後のリンク確認が必要。",
+        "Mermaid はリポジトリ内のバンドルで描画。公開 CDN の動作、全サイトビルド、公開、公開後確認は未確認。"
+      ]
+    },
+    "post/ヘンペルのカラス/index.es.md": {
+      "source": "post/ヘンペルのカラス/index.md",
+      "sourceHash": "b9e6998006626747a24d1be5cf22e7240eeec62e26f4dd6d7073de8e57e508c9",
+      "translationHash": "a4b0a6c1f28b2728d1988ab57361ec843068827dde7dacde4aba0198aedcc7c3",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。演繹的証明と帰納的確認を区別し、ヘンペルの確認条件と観察方法による違いを明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で対偶、論理的同値、正例、ベイズ的比較に対応する用語と H1・H2・H・K・E・F の意味を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "∀x(R(x)→B(x)) と ∀x(¬B(x)→¬R(x)) の同値性を確認。100個の有限モデルの個数を検査し、尤度比 90/89 と 10/9 を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid の H1 と H2 の双方向矢印を本文と照合。Edge で13版の SVG 描画を確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "1945年の原論文の DOI を出版社の書誌情報で確認。Stanford Encyclopedia of Philosophy の確認論の項目は HTTP 200。DOI はローカル環境で HTTP 403。"
+        }
+      },
+      "summary": "論理的同値を仮説の証明と混同する記述を修正。有限モデルで証拠の強さを示し、選択方法と背景知識への依存を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edge で13版の図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "論文 DOI は出版社の書誌情報を確認したが、ローカル HTTP 検査は 403。公開後のリンク確認が必要。",
+        "Mermaid はリポジトリ内のバンドルで描画。公開 CDN の動作、全サイトビルド、公開、公開後確認は未確認。"
+      ]
+    },
+    "post/ヘンペルのカラス/index.fr.md": {
+      "source": "post/ヘンペルのカラス/index.md",
+      "sourceHash": "b9e6998006626747a24d1be5cf22e7240eeec62e26f4dd6d7073de8e57e508c9",
+      "translationHash": "a84d85de589ef7decb6e416f82368e8562bbae98408692b755240824fc8a52c8",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。演繹的証明と帰納的確認を区別し、ヘンペルの確認条件と観察方法による違いを明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で対偶、論理的同値、正例、ベイズ的比較に対応する用語と H1・H2・H・K・E・F の意味を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "∀x(R(x)→B(x)) と ∀x(¬B(x)→¬R(x)) の同値性を確認。100個の有限モデルの個数を検査し、尤度比 90/89 と 10/9 を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid の H1 と H2 の双方向矢印を本文と照合。Edge で13版の SVG 描画を確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "1945年の原論文の DOI を出版社の書誌情報で確認。Stanford Encyclopedia of Philosophy の確認論の項目は HTTP 200。DOI はローカル環境で HTTP 403。"
+        }
+      },
+      "summary": "論理的同値を仮説の証明と混同する記述を修正。有限モデルで証拠の強さを示し、選択方法と背景知識への依存を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edge で13版の図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "論文 DOI は出版社の書誌情報を確認したが、ローカル HTTP 検査は 403。公開後のリンク確認が必要。",
+        "Mermaid はリポジトリ内のバンドルで描画。公開 CDN の動作、全サイトビルド、公開、公開後確認は未確認。"
+      ]
+    },
+    "post/ヘンペルのカラス/index.hi.md": {
+      "source": "post/ヘンペルのカラス/index.md",
+      "sourceHash": "b9e6998006626747a24d1be5cf22e7240eeec62e26f4dd6d7073de8e57e508c9",
+      "translationHash": "31360ce8823a878fd3ea93b9b6bc25dc4234cb5adb02c319b79d84b334f17ff9",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。演繹的証明と帰納的確認を区別し、ヘンペルの確認条件と観察方法による違いを明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で対偶、論理的同値、正例、ベイズ的比較に対応する用語と H1・H2・H・K・E・F の意味を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "∀x(R(x)→B(x)) と ∀x(¬B(x)→¬R(x)) の同値性を確認。100個の有限モデルの個数を検査し、尤度比 90/89 と 10/9 を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid の H1 と H2 の双方向矢印を本文と照合。Edge で13版の SVG 描画を確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "1945年の原論文の DOI を出版社の書誌情報で確認。Stanford Encyclopedia of Philosophy の確認論の項目は HTTP 200。DOI はローカル環境で HTTP 403。"
+        }
+      },
+      "summary": "論理的同値を仮説の証明と混同する記述を修正。有限モデルで証拠の強さを示し、選択方法と背景知識への依存を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edge で13版の図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "論文 DOI は出版社の書誌情報を確認したが、ローカル HTTP 検査は 403。公開後のリンク確認が必要。",
+        "Mermaid はリポジトリ内のバンドルで描画。公開 CDN の動作、全サイトビルド、公開、公開後確認は未確認。"
+      ]
+    },
+    "post/ヘンペルのカラス/index.id.md": {
+      "source": "post/ヘンペルのカラス/index.md",
+      "sourceHash": "b9e6998006626747a24d1be5cf22e7240eeec62e26f4dd6d7073de8e57e508c9",
+      "translationHash": "e7b829a9256e056a83da04bc17e7f6d1bd9a56b25b39868771be418e585d859b",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。演繹的証明と帰納的確認を区別し、ヘンペルの確認条件と観察方法による違いを明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で対偶、論理的同値、正例、ベイズ的比較に対応する用語と H1・H2・H・K・E・F の意味を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "∀x(R(x)→B(x)) と ∀x(¬B(x)→¬R(x)) の同値性を確認。100個の有限モデルの個数を検査し、尤度比 90/89 と 10/9 を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid の H1 と H2 の双方向矢印を本文と照合。Edge で13版の SVG 描画を確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "1945年の原論文の DOI を出版社の書誌情報で確認。Stanford Encyclopedia of Philosophy の確認論の項目は HTTP 200。DOI はローカル環境で HTTP 403。"
+        }
+      },
+      "summary": "論理的同値を仮説の証明と混同する記述を修正。有限モデルで証拠の強さを示し、選択方法と背景知識への依存を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edge で13版の図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "論文 DOI は出版社の書誌情報を確認したが、ローカル HTTP 検査は 403。公開後のリンク確認が必要。",
+        "Mermaid はリポジトリ内のバンドルで描画。公開 CDN の動作、全サイトビルド、公開、公開後確認は未確認。"
+      ]
+    },
+    "post/ヘンペルのカラス/index.ko.md": {
+      "source": "post/ヘンペルのカラス/index.md",
+      "sourceHash": "b9e6998006626747a24d1be5cf22e7240eeec62e26f4dd6d7073de8e57e508c9",
+      "translationHash": "e1e2f2a20a7d72bf54205ca92b39c7a9510aee511bafbb26ffa052e206da3608",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。演繹的証明と帰納的確認を区別し、ヘンペルの確認条件と観察方法による違いを明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で対偶、論理的同値、正例、ベイズ的比較に対応する用語と H1・H2・H・K・E・F の意味を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "∀x(R(x)→B(x)) と ∀x(¬B(x)→¬R(x)) の同値性を確認。100個の有限モデルの個数を検査し、尤度比 90/89 と 10/9 を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid の H1 と H2 の双方向矢印を本文と照合。Edge で13版の SVG 描画を確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "1945年の原論文の DOI を出版社の書誌情報で確認。Stanford Encyclopedia of Philosophy の確認論の項目は HTTP 200。DOI はローカル環境で HTTP 403。"
+        }
+      },
+      "summary": "論理的同値を仮説の証明と混同する記述を修正。有限モデルで証拠の強さを示し、選択方法と背景知識への依存を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edge で13版の図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "論文 DOI は出版社の書誌情報を確認したが、ローカル HTTP 検査は 403。公開後のリンク確認が必要。",
+        "Mermaid はリポジトリ内のバンドルで描画。公開 CDN の動作、全サイトビルド、公開、公開後確認は未確認。"
+      ]
+    },
+    "post/ヘンペルのカラス/index.pt.md": {
+      "source": "post/ヘンペルのカラス/index.md",
+      "sourceHash": "b9e6998006626747a24d1be5cf22e7240eeec62e26f4dd6d7073de8e57e508c9",
+      "translationHash": "aa73fa1b8a31fa8fe7fcb273325198ab13ccc95c7a5393f25451d966c87f8108",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。演繹的証明と帰納的確認を区別し、ヘンペルの確認条件と観察方法による違いを明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で対偶、論理的同値、正例、ベイズ的比較に対応する用語と H1・H2・H・K・E・F の意味を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "∀x(R(x)→B(x)) と ∀x(¬B(x)→¬R(x)) の同値性を確認。100個の有限モデルの個数を検査し、尤度比 90/89 と 10/9 を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid の H1 と H2 の双方向矢印を本文と照合。Edge で13版の SVG 描画を確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "1945年の原論文の DOI を出版社の書誌情報で確認。Stanford Encyclopedia of Philosophy の確認論の項目は HTTP 200。DOI はローカル環境で HTTP 403。"
+        }
+      },
+      "summary": "論理的同値を仮説の証明と混同する記述を修正。有限モデルで証拠の強さを示し、選択方法と背景知識への依存を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edge で13版の図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "論文 DOI は出版社の書誌情報を確認したが、ローカル HTTP 検査は 403。公開後のリンク確認が必要。",
+        "Mermaid はリポジトリ内のバンドルで描画。公開 CDN の動作、全サイトビルド、公開、公開後確認は未確認。"
+      ]
+    },
+    "post/ヘンペルのカラス/index.ru.md": {
+      "source": "post/ヘンペルのカラス/index.md",
+      "sourceHash": "b9e6998006626747a24d1be5cf22e7240eeec62e26f4dd6d7073de8e57e508c9",
+      "translationHash": "23d84f436f649c634bb7502a3df83ce8adc910217b25de6b1b8f04597e4c4494",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。演繹的証明と帰納的確認を区別し、ヘンペルの確認条件と観察方法による違いを明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で対偶、論理的同値、正例、ベイズ的比較に対応する用語と H1・H2・H・K・E・F の意味を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "∀x(R(x)→B(x)) と ∀x(¬B(x)→¬R(x)) の同値性を確認。100個の有限モデルの個数を検査し、尤度比 90/89 と 10/9 を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid の H1 と H2 の双方向矢印を本文と照合。Edge で13版の SVG 描画を確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "1945年の原論文の DOI を出版社の書誌情報で確認。Stanford Encyclopedia of Philosophy の確認論の項目は HTTP 200。DOI はローカル環境で HTTP 403。"
+        }
+      },
+      "summary": "論理的同値を仮説の証明と混同する記述を修正。有限モデルで証拠の強さを示し、選択方法と背景知識への依存を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edge で13版の図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "論文 DOI は出版社の書誌情報を確認したが、ローカル HTTP 検査は 403。公開後のリンク確認が必要。",
+        "Mermaid はリポジトリ内のバンドルで描画。公開 CDN の動作、全サイトビルド、公開、公開後確認は未確認。"
+      ]
+    },
+    "post/ヘンペルのカラス/index.zh-cn.md": {
+      "source": "post/ヘンペルのカラス/index.md",
+      "sourceHash": "b9e6998006626747a24d1be5cf22e7240eeec62e26f4dd6d7073de8e57e508c9",
+      "translationHash": "f557b5b6af7c40861b2805e7a9efe7c431e29f02e0615edfdb75d5e081119201",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。演繹的証明と帰納的確認を区別し、ヘンペルの確認条件と観察方法による違いを明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で対偶、論理的同値、正例、ベイズ的比較に対応する用語と H1・H2・H・K・E・F の意味を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "∀x(R(x)→B(x)) と ∀x(¬B(x)→¬R(x)) の同値性を確認。100個の有限モデルの個数を検査し、尤度比 90/89 と 10/9 を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid の H1 と H2 の双方向矢印を本文と照合。Edge で13版の SVG 描画を確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "1945年の原論文の DOI を出版社の書誌情報で確認。Stanford Encyclopedia of Philosophy の確認論の項目は HTTP 200。DOI はローカル環境で HTTP 403。"
+        }
+      },
+      "summary": "論理的同値を仮説の証明と混同する記述を修正。有限モデルで証拠の強さを示し、選択方法と背景知識への依存を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edge で13版の図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "論文 DOI は出版社の書誌情報を確認したが、ローカル HTTP 検査は 403。公開後のリンク確認が必要。",
+        "Mermaid はリポジトリ内のバンドルで描画。公開 CDN の動作、全サイトビルド、公開、公開後確認は未確認。"
+      ]
+    },
+    "post/ヘンペルのカラス/index.zh-tw.md": {
+      "source": "post/ヘンペルのカラス/index.md",
+      "sourceHash": "b9e6998006626747a24d1be5cf22e7240eeec62e26f4dd6d7073de8e57e508c9",
+      "translationHash": "f5dc21e99d3d17013cbd3cfa16d2ad719c7d347fb232e5b95dcab4de81d8bd04",
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語原文と12翻訳を照合。演繹的証明と帰納的確認を区別し、ヘンペルの確認条件と観察方法による違いを明示。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "全版で対偶、論理的同値、正例、ベイズ的比較に対応する用語と H1・H2・H・K・E・F の意味を照合。"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "∀x(R(x)→B(x)) と ∀x(¬B(x)→¬R(x)) の同値性を確認。100個の有限モデルの個数を検査し、尤度比 90/89 と 10/9 を再計算。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "実行コードはなし。Mermaid の H1 と H2 の双方向矢印を本文と照合。Edge で13版の SVG 描画を確認し、英語の図を目視確認。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "1945年の原論文の DOI を出版社の書誌情報で確認。Stanford Encyclopedia of Philosophy の確認論の項目は HTTP 200。DOI はローカル環境で HTTP 403。"
+        }
+      },
+      "summary": "論理的同値を仮説の証明と混同する記述を修正。有限モデルで証拠の強さを示し、選択方法と背景知識への依存を補足。",
+      "limitations": [
+        "Codex (AI) による校閲。ネイティブ言語編集者の確認は未実施。",
+        "Edge で13版の図を確認し、英語の図を目視確認。全ページの視覚・アクセシビリティ確認は未実施。",
+        "論文 DOI は出版社の書誌情報を確認したが、ローカル HTTP 検査は 403。公開後のリンク確認が必要。",
+        "Mermaid はリポジトリ内のバンドルで描画。公開 CDN の動作、全サイトビルド、公開、公開後確認は未確認。"
+      ]
+    }
+  }
+}

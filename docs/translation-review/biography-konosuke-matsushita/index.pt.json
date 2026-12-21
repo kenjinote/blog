@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-konosuke-matsushita/index.pt.md": {
+      "source": "post/biography-konosuke-matsushita/index.md",
+      "sourceHash": "9ee17ed1491e131955ca542421c7e2612e95d1c432195e9266763b2eb4d6320c",
+      "translationHash": "9158c46f8e0d13dbff42ee36d813f4f113ad071df6cfb72668f6c5df94121c16",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Portuguese edition and Mermaid diagram with Japanese; corrected the postwar account to GHQ’s order to leave company leadership, the 1947 reversal, and the continued service of Matsushita and the directors."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reframed patriotismo industrial as social contribution through industry and described the Shōwa-era economic crisis; checked Tap Water Philosophy and product terminology."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or mathematical derivations appear."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The Mermaid diagram is conceptual; no executable code appears."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither edition contains inline links; no link destinations require comparison."
+        }
+      },
+      "summary": "Reviewed the complete Portuguese translation against Japanese and Panasonic primary history; corrected the public-office implication and clarified the industrial mission and Shōwa crisis terms.",
+      "limitations": [
+        "AI-only review; no independent Portuguese native-speaker or Matsushita historian review.",
+        "Public rendering and external verification remain pending."
+      ]
+    }
+  }
+}

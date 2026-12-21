@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/apportionment-paradoxes-alabama-paradox-hamilton-jefferson-fair-representation/index.id.md": {
+      "source": "post/apportionment-paradoxes-alabama-paradox-hamilton-jefferson-fair-representation/index.ja.md",
+      "sourceHash": "831ced1f165a1bfdea82825d4ac962f9358b4dd21ccd5a3a3a9e776b59506d94",
+      "translationHash": "40d6cf8d30fc3d911512fed8f6ea6e3db1bdf360ac85029888d049f3575af9bc",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared all seven Indonesian chapters with the complete Japanese source. Restored the Hamilton method and Vinton history, historical Alabama data, separate population and new-state examples, theorem reasoning, and Arrow comparison. Corrected monotonicity wording, strict signpost boundaries and ties, the priority formula, and theorem assumptions.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full seven-chapter article; verified procedure, historical examples, paradox explanations, theorem argument, trade-offs, and conclusion."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Indonesian terms for quota, remainder, divisor, signpost, highest averages, population and house monotonicity, consistency, and theorem names."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all five data tables, numeric examples, formulas, strict interval bounds, tie handling, priority values, and theorem assumptions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams against the source reasoning. Neither article contains executable code blocks."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither source nor translation contains Markdown links or HTML anchors."
+        }
+      },
+      "limitations": [
+        "AI review by Codex; not human proofreading. A native Indonesian editor and apportionment specialist may refine wording and terminology.",
+        "Historical and mathematical claims were checked against the supplied Japanese source, not independently fact-checked against outside references.",
+        "All 12 locales for this article have now been reviewed. Publication verification remains pending; no deployment was performed."
+      ]
+    }
+  }
+}

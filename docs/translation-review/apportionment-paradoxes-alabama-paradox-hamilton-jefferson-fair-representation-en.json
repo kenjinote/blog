@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/apportionment-paradoxes-alabama-paradox-hamilton-jefferson-fair-representation/index.en.md": {
+      "source": "post/apportionment-paradoxes-alabama-paradox-hamilton-jefferson-fair-representation/index.ja.md",
+      "sourceHash": "831ced1f165a1bfdea82825d4ac962f9358b4dd21ccd5a3a3a9e776b59506d94",
+      "translationHash": "76cfcfa8223eded020017ec7cdb0f4f8d7bb4d7a8ba54498c64d9cb248c9ed5f",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Compared the complete English article with the Japanese source. Restored the missing Arrow-impossibility comparison chapter; corrected the signpost interval and tie rule, added the missing consistency condition to Theorem 1, separated the priority-value definition from a non-equivalent interval, and removed a claim about the new-states paradox that the source did not make.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven source chapters and the English conclusion. Added the Arrow comparison and source trade-offs; aligned the introductory impossibility statement and Quota Method discussion with the Japanese source."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent use of apportionment, exact/lower/upper quota, house and population monotonicity, consistency, divisor/signpost/highest-averages methods, and theorem names."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all five numerical tables and the divisor formulas. Corrected the signpost interval to strict inequalities with d(-1)=0 and explicit tie handling; corrected the false equivalence between the divisor interval and priority-value definition; restored the theorem assumptions."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams; the English article retains both diagrams and their node relationships/edges, with translated labels."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Neither the Japanese source nor the English article contains Markdown links or inline HTML anchors."
+        }
+      },
+      "limitations": [
+        "This is an AI review by Codex, not a human review; a human mathematical/editorial review may refine style and specialist terminology.",
+        "The English-only references and claims added beyond the Japanese source were not independently fact-checked against the cited books and papers.",
+        "This is the second of 12 translated locales reviewed for this article; 10 locales remain. No public deployment was performed."
+      ]
+    }
+  }
+}

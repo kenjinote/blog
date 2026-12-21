@@ -1,7 +1,7 @@
 {
   "version": 1,
   "article": "post/central-limit-theorem",
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-19",
   "reviewer": "Codex (AI)",
   "kind": "ai",
   "status": "full_scope_ai_review_complete_target_build_verified_pending_full_site_integration_publication_and_postpublication_check",
@@ -214,25 +214,27 @@
     "University of Michigan lecture notes, independent non-identical CLT and Lindeberg condition: https://websites.umich.edu/itobasco/courses/NYU/LimitThms1.pdf#page=33"
   ],
   "build": {
-    "command": "hugo --contentDir .tmp/clt-content-20261216/content --destination .tmp/clt-content-20261216/public",
+    "command": "hugo --contentDir .tmp/clt-review-20261219/content --destination .tmp/clt-review-20261219/public",
     "hugoVersion": "v0.139.0 extended",
     "exitCode": 0,
     "generatedLocalizedArticlePages": 14,
-    "renderedChecks": "All 14 localized article pages exist; each rendered diagram label, additional-conditions phrase, and Lindeberg DOI is present in its page HTML.",
+    "renderedChecks": "All 14 article pages exist and contain the rendered CLT expression, Python code block, and Mermaid diagram markup. This is an isolated article build; it does not verify browser rendering, assistive technology, full-site integration, or deployment.",
     "warnings": [
-      "The article-only staged build warns about absent search, archives and JSON home layouts.",
-      "The theme has missing Portuguese translations for interface labels.",
-      "No browser visual, assistive-technology or deployed-page review was performed."
+      "Article-only build warns about missing search, archives, and JSON home layouts.",
+      "Portuguese theme translation warnings remain.",
+      "Full-site build and deployed-page verification remain pending."
     ],
-    "fullSiteAttempt": "Interrupted after memory use reached approximately 8 GB; used the isolated 14-edition build instead."
+    "supplementalCodeCheck": "All 13 translation Python ASTs match the source. Executed the Japanese source block with CPython, NumPy, and Matplotlib Agg; it completed with only the expected non-interactive plt.show warning.",
+    "supplementalMathCheck": "Compared all four display equations across Japanese and 13 translations. Equations 2–4 are identical; equation 1 differs only in localized wording for n tending to infinity.",
+    "fullSiteAttempt": "Earlier full-site build was interrupted after memory use reached approximately 8 GB; no new full-site attempt was made in this pass."
   },
   "integration": {
-    "status": "current_workspace_changes_pending_commit_and_push",
-    "note": "Review corrections and their hashes are present in C:\\work\\kenji.blog; this is not publication."
+    "status": "reviewed_on_pushed_branch_not_published",
+    "note": "Article, translations, and evidence are committed in the current C: workspace and pushed to origin/codex/review-all-translations. The review branch is not a production publication."
   },
   "publication": {
     "status": "not_published",
-    "postPublicationChecks": "pending integration, release and deployment"
+    "postPublicationChecks": "Pending integration into the publication branch, deployment, and verification of deployed localized pages."
   },
   "buildVerification": {
     "date": "2026-12-17",

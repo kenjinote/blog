@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/auction-theory-game-theory-vickrey-mechanism-design-guide/index.ru.md": {
+      "source": "post/auction-theory-game-theory-vickrey-mechanism-design-guide/index.ja.md",
+      "sourceHash": "f787af42e90bc8a8fdc3028e6be33ca87bdedb6bfae0cc5e5733b42a07581d87",
+      "translationHash": "9b23ad8b66bd038b661cab13bf11c104ed5589447e265079c164f85ae58c1012",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the full Russian translation against the Japanese source. Restored missing sections on strategic equivalence, private/common values, VCG, first-price equilibrium, New Zealand spectrum auctions, SMRA, GSP, header bidding, and modern applications; added the corresponding mathematical reasoning and diagrams.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all seven main sections, 17 subsections, seven sub-subsections, core examples, historical cases, and conclusion; the source article structure is represented."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked terms for independent private values, common values, bid shading, weakly dominant strategy, revenue equivalence, VCG/Clarke pivot payments, winner’s curse, SMRA, GSP, and header bidding."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the second-price payoff, VCG allocation and externality payment, revenue-equivalence conditions, first-price expected utility and symmetric equilibrium derivation, winner’s-curse conditioning, and GSP price formula."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared all nine Mermaid diagrams and their labels; no executable code occurs in the article."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The Japanese source and Russian translation contain no Markdown links in the article body."
+        }
+      },
+      "limitations": [
+        "AI review by Codex, not human proofreading; a native Russian editor may refine style and specialist terminology.",
+        "The translation was checked against the supplied Japanese source. Historical and empirical claims were not independently fact-checked.",
+        "This is locale 2 of 12 for the article; 10 locales remain. Publication verification is pending; no deployment was performed."
+      ]
+    }
+  }
+}

@@ -24,7 +24,7 @@ In der realen Welt entspricht dies der Vorlage eines Reisepasses oder Führersch
 Im Systemumfeld umfasst dies die Eingabe einer Benutzer-ID und eines Passworts, biometrische Authentifizierung (Fingerabdruck oder Gesicht) oder Multi-Faktor-Authentifizierung (MFA) mit einem Smartphone.
 
 ### Autorisierung (Authorization / AuthZ)
-Dies ist der Prozess der Kontrolle: **"Was darfst du tun? (What can you do?)"**.
+Ein Reisepass kann die Identität bestätigen, entscheidet aber nicht darüber, ob man einen VIP-Raum betreten oder eine vertrauliche Datei einsehen darf.
 In der realen Welt bedeutet dies, unabhängig davon, ob man einen Reisepass hat, zu entscheiden: "Hat diese Person die Berechtigung, diesen VIP-Raum zu betreten?" oder "Darf diese Person dieses vertrauliche Dokument einsehen?".
 Im Systemumfeld entspricht dies der Zugriffskontrolle, z. B. "Allgemeine Benutzer haben nur Leserechte, während Administratoren auch Schreib- und Löschrechte haben".
 
@@ -52,7 +52,7 @@ Um OAuth 2.0 zu verstehen, muss man vier Rollen kennen:
 4. **Ressourcenserver (Resource Server)**: Der Server, der die Daten des Benutzers speichert, das Access-Token verifiziert und die Daten bereitstellt (z. B. die Google Photo API).
 
 ### Autorisierungscode-Fluss (Authorization Code Flow)
-OAuth 2.0 verfügt über mehrere Abläufe (Grant Types), aber der sicherste und gängigste ist der "Autorisierungscode-Fluss".
+Die aktuellen OAuth-2.0-Sicherheitsempfehlungen raten zum Authorization-Code-Grant mit PKCE. PKCE ist für öffentliche Clients verpflichtend und wird auch für vertrauliche Clients empfohlen ([RFC 9700](https://www.rfc-editor.org/rfc/rfc9700.html)).
 
 ```mermaid
 sequenceDiagram
@@ -62,17 +62,17 @@ sequenceDiagram
     participant Resource as Ressourcenserver
 
     User->>Client: Nutzung des Dienstes starten
-    Client->>User: Weiterleitung zum Autorisierungsserver
+    Client->>User: Weiterleitung zum Autorisierungsserver (PKCE code_challenge)
     User->>AuthZ: Login und Genehmigung von Berechtigungen (Zustimmungsbildschirm)
     AuthZ->>User: Weiterleitung mit Autorisierungscode
     User->>Client: Autorisierungscode übergeben
-    Client->>AuthZ: Autorisierungscode + Client-Secret senden
+    Client->>AuthZ: Code zusammen mit `code_verifier` (PKCE) eintauschen; vertrauliche Clients zusätzlich authentifizieren
     AuthZ->>Client: Access-Token ausstellen
     Client->>Resource: Datenanforderung mit Access-Token
     Resource->>Client: Daten zurückgeben
 ```
 
-Der wichtigste Punkt in diesem Ablauf ist, dass **das Access-Token nicht über den Browser (Frontend) des Benutzers gesendet wird**. Nur der temporäre Autorisierungscode passiert das Frontend, während das tatsächliche Access-Token nur im Backend (zwischen Client und Autorisierungsserver) ausgetauscht wird. Dadurch wird das Risiko eines Token-Lecks drastisch reduziert.
+Beim Authorization-Code-Grant wird ein kurzlebiger Autorisierungscode über den Browser übertragen und anschließend am Token-Endpunkt gegen Tokens eingetauscht. Ein serverseitiger vertraulicher Client führt den Austausch im Backend aus; das Access-Token läuft dabei nicht durch den Browser. Browser-SPAs und native Apps sind öffentliche Clients und erhalten Tokens selbst. Ein in eine solche App eingebettetes Client-Secret ist nicht geheim; verwenden Sie PKCE und schützen Sie die Tokens vor Offenlegung.
 
 ## 3. Die Risiken der Zweckentfremdung von OAuth zur Authentifizierung
 
@@ -85,7 +85,7 @@ Ein Access-Token zeigt "die Berechtigung für den Zugriff auf eine bestimmte Res
 Es besteht die Gefahr von Angriffen wie der "Token Substitution Attack", bei der ein böswilliger Client (App B) ein erworbenes Access-Token an einen Ziel-Client (App A) sendet, um einen Login zu versuchen.
 
 ### 2. Fehlende Informationen über das Authentifizierungsereignis
-Das Access-Token von OAuth enthält keine Informationen darüber, "wann" und "wie" sich der Benutzer authentifiziert hat. Die Client-Seite kann nicht feststellen, ob der Benutzer sich gerade erst angemeldet hat oder ob noch eine alte Login-Sitzung aus der Vergangenheit aktiv ist.
+OAuth 2.0 standardisiert keine Claims zu Authentifizierungsereignissen in Access-Tokens. Format und Attribute hängen von der Implementierung ab; ein bestimmtes Token kann eigene Authentifizierungsdaten enthalten. Behandeln Sie ein Access-Token daher nicht als Nachweis einer Benutzerauthentifizierung. Benötigt die Anwendung Zeitpunkt oder Methode der Anmeldung, verwenden und prüfen Sie ein OIDC-ID-Token mit Claims wie `auth_time`, `acr` oder `amr`, sofern vorhanden.
 
 ## 4. Die Entstehung von OpenID Connect (OIDC)
 
@@ -96,16 +96,19 @@ OIDC ist eine Erweiterungsspezifikation von OAuth 2.0. Kurz gesagt: **"OIDC füg
 Während OAuth 2.0 ein "Access-Token (Zimmerschlüssel im Hotel)" ausstellt, stellt OIDC zusätzlich ein "ID-Token (Ausweisdokument)" aus.
 
 ### Die Rolle des ID-Tokens
-Das ID-Token sind digital signierte Daten, mit denen der Autorisierungsserver garantiert: "Dieser Benutzer wurde tatsächlich authentifiziert". Durch die Überprüfung dieses ID-Tokens kann der Client sicher feststellen, "wer sich angemeldet hat".
+OpenID Connect definiert das ID-Token als JWT. RFC 7519 legt das allgemeine JWT-Format fest, das signiert, per MAC geschützt oder verschlüsselt werden kann.
 
 ## 5. Die Funktionsweise und Verifizierung von JWT (JSON Web Token)
-
-Das von OIDC ausgestellte ID-Token liegt oft im **JWT (JSON Web Token)**-Format vor. JWT ist ein offener Standard (RFC 7519) zur sicheren Übertragung von Informationen im JSON-Format.
+Dieser Abschnitt erläutert den Aufbau von JWTs und die erforderlichen Prüfungen eines OIDC-ID-Tokens.
 
 ### Die Struktur von JWT
-Ein JWT besteht aus drei Base64URL-codierten Zeichenfolgen, die durch Punkte (`.`) getrennt sind:
+Ein JWT stellt Claims in einem kompakten, URL-sicheren Format dar ([RFC 7519](https://www.rfc-editor.org/rfc/rfc7519.html)). JWS schützt die Integrität durch Signatur oder MAC; JWE verschlüsselt die Claims.
+
+Ein signiertes kompaktes JWS besteht in dieser Reihenfolge aus drei Teilen:
 
 `Header.Payload.Signature`
+
+Die unten gezeigte Form mit drei Teilen ist ein kompaktes JWS-Beispiel; ein kompaktes JWE hat normalerweise fünf Teile. Base64URL ist eine Kodierung, keine Verschlüsselung. Der Payload eines signierten JWT ist lesbar, sofern er nicht zusätzlich verschlüsselt wurde; unverschlüsselte JWTs sollten daher keine Geheimnisse enthalten. In OIDC identifiziert `sub` den Benutzer innerhalb des Issuers, und `aud` enthält die Client-ID.
 
 1. **Header (Header)**:
    Enthält Metainformationen wie den Token-Typ (JWT) und den für die Signatur verwendeten Algorithmus (z. B. RS256).
@@ -116,16 +119,20 @@ Ein JWT besteht aus drei Base64URL-codierten Zeichenfolgen, die durch Punkte (`.
    - `aud` (Audience): Der Empfänger des Tokens (Client-ID).
    - `exp` (Expiration Time): Das Ablaufdatum des Tokens.
    - `iat` (Issued At): Das Ausstellungsdatum des Tokens.
-3. **Signature (Signatur)**:
-   Eine digitale Signatur, die über den kombinierten Header und Payload mit einem geheimen Schlüssel erstellt wird. Dies stellt sicher, dass die Daten nicht manipuliert wurden.
+
+3. **Signatur / Authentifizierungstag**: Eine JWS-Signatur oder ein MAC schützt Header und Payload vor unbemerkten Änderungen, verbirgt ihren Inhalt aber nicht. Asymmetrische Signaturen verwenden einen privaten Signaturschlüssel und den passenden öffentlichen Schlüssel zur Prüfung; ein MAC verwendet ein gemeinsames Geheimnis.
 
 ### Der Verifizierungsprozess von JWT
-Um dem erhaltenen JWT (ID-Token) vertrauen zu können, muss der Client den folgenden Verifizierungsprozess durchführen. Wenn dieser vernachlässigt wird, ermöglicht man unbefugte Logins mit gefälschten Tokens.
+Bevor Sie einem ID-Token vertrauen, befolgen Sie die Prüfregeln in [OpenID Connect Core](https://openid.net/specs/openid-connect-core-1_0.html). Im Authorization-Code-Flow erlaubt die Spezifikation bei einem direkt vom Token-Endpunkt empfangenen Token auch die TLS-Serverprüfung anstelle der Signaturprüfung.
 
-1. **Verifizierung der Signatur**: Verwenden Sie den vom Autorisierungsserver veröffentlichten öffentlichen Schlüssel (z. B. über JWKS bezogen), um zu überprüfen, ob die Signatur gültig ist (ob Header und Payload nicht manipuliert wurden).
+1. **Signatur und Algorithmus**: Akzeptieren Sie nur für den Issuer konfigurierte Signaturalgorithmen und prüfen Sie mit dem passenden Issuer-Schlüssel (etwa einem veröffentlichten JWKS-Schlüssel für asymmetrische Signaturen oder dem eingerichteten gemeinsamen Geheimnis für MAC).
 2. **Überprüfung von `iss` (Issuer)**: Überprüfen Sie, ob das Token von dem erwarteten Autorisierungsserver ausgestellt wurde.
 3. **Überprüfung von `aud` (Audience)**: Überprüfen Sie, ob das Token für Ihre eigene Anwendung ausgestellt wurde (um zu verhindern, dass Tokens, die für andere Apps bestimmt sind, wiederverwendet werden).
 4. **Überprüfung von `exp` (Expiration)**: Stellen Sie sicher, dass das Token nicht abgelaufen ist.
+
+5. **`nonce` prüfen**: Wurde in der Authentifizierungsanfrage ein `nonce` gesendet, muss derselbe Wert im ID-Token geprüft werden.
+
+Bei OIDC muss `aud` die eigene `client_id` enthalten; zusätzliche Audiences sind nur zu akzeptieren, wenn sie erwartet werden. Bei mehreren Audiences ist `azp` zu prüfen. `iss` muss exakt dem erwarteten Issuer entsprechen. Akzeptieren Sie nur für diesen Issuer konfigurierte Signaturalgorithmen.
 
 ## Zusammenfassung
 

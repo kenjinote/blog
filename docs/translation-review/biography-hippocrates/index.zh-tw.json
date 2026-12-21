@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/biography-hippocrates/index.zh-tw.md": {
+      "source": "post/biography-hippocrates/index.md",
+      "sourceHash": "fa3991320edf271e11b63fd92adc2eff0eeedaa45b35f27be121a0abcaa4da6e",
+      "translationHash": "3316293fb2dbfdacb319d5aa6e64c76a211742b9b8db4cd9af6b487882b9d6b8",
+      "reviewedAt": "2026-11-27",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared all sections with the Japanese source; distinguished traditional biographical claims from evidence and corrected authorship/date uncertainty for the Corpus and Oath."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked locale terms for Hippocratic Corpus, humoral theory, On the Sacred Disease, oath, and medical ethics in context."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or quantitative derivations are present."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No code samples or executable instructions are present; removed the unsupported diagram."
+        },
+        "links": {
+          "status": "checked",
+          "note": "All four bibliography URLs match the Japanese edition and their source subjects were checked; future availability is not guaranteed."
+        }
+      },
+      "summary": "Reviewed and revised the complete edition against Japanese. Corrected unsupported certainty about Hippocrates’ biography, single authorship of the Corpus, humoral theory, and authorship of the Oath; clarified the natural/religious context and the later “first, do no harm” paraphrase. Four references match.",
+      "limitations": [
+        "AI-only review; no independent human or native-speaker review.",
+        "No visual review or post-publication public-page verification."
+      ]
+    }
+  }
+}

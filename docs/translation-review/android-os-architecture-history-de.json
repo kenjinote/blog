@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/android-os-architecture-history/index.de.md": {
+      "source": "post/android-os-architecture-history/index.md",
+      "sourceHash": "ae186b600ff53f7662f6919829f2d65521f784310a81e1cc03b63c8ef4c8bdf4",
+      "translationHash": "df8acd926b2fff6a603efd8cd568cf7501556eda29a068288fe7fb5d1e79ef71",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Die deutsche Übersetzung wurde vollständig mit dem japanischen Original verglichen; eine unnatürliche Einleitung wurde korrigiert.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Alle elf Überschriften und die Abschnitte zu Android-Schichten, Linux-Prozessverwaltung und Sandbox, HAL, Dalvik/JIT, ART/AOT/PGO, AOSP und Schluss verglichen. Inhalt und Versionsfolge entsprechen dem Original."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Linux-Kernel, LMK, UID, Application Sandbox, HAL, API, Dalvik, DEX, JIT, ART, AOT, PGO, AOSP, Apache License und GPL geprüft. Die unnatürliche Formulierung „unverzichtbare Existenz“ wurde zu einem unverzichtbaren Bestandteil des Alltags korrigiert."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "Quelle und Übersetzung enthalten keine mathematischen Formeln. Zahlen und Versionen (fünf Schichten, Android 2.2/4.4/5.0/7.0, .dex, Lizenz 2.0) wurden abgeglichen."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Das einzelne Mermaid-Architekturdiagramm wurde geprüft; Komponenten und sieben gerichtete Beziehungen stimmen überein. Kein ausführbarer Code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Beide internen Links sind mit /de/-Pfaden lokalisiert: Linux-Kernel-Geschichte und Garbage Collection."
+        }
+      },
+      "limitations": [
+        "KI-Korrektur durch Codex, keine menschliche Redaktion oder Freigabe durch Android-Fachleute.",
+        "Technische und historische Aussagen wurden mit der japanischen Quelle verglichen, nicht unabhängig überprüft.",
+        "Hugo-Produktionsbuild und Mehrsprachenprüfung bestanden für 156 Seiten mit eindeutigen wechselseitigen hreflang-Angaben und passenden Sidebar-URLs. Keine Veröffentlichung oder Kontrolle nach Veröffentlichung; weitere Sprachen und Artikel stehen aus."
+      ]
+    }
+  }
+}

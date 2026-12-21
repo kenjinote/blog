@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/nft-non-fungible-token-erc721/index.ar.md": {
+      "source": "post/nft-non-fungible-token-erc721/index.md",
+      "sourceHash": "1276c5507bde31eff6e1d67ec8787509be98ef6986954f73f8bffaf70ebfaa2e",
+      "translationHash": "7d026afb20271248132459e96f3ace759e0e599004cff24c995b2436a854bb8c",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で代替性、トークン識別、所有記録、メタデータ、保存方式と権利を照合。同一画像を複数トークンが参照できることを明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ERC-721の必須インターフェースと任意のメタデータ拡張を区別。CIDとファイルのハッシュ、ピン留めと可用性を整理。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。トークンID、コントラクト、チェーンの識別範囲と図の対応を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のJSONをパーサーで検査し、ownerOfとtokenURIの説明を仕様と照合。Mermaid図をEdgeで描画。JSON内のexample.orgは説明用のURI。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ERC-721仕様、IPFSのCIDと保存資料、米国著作権局の調査、Arweave資料の5件をHTTP 200で確認。"
+        }
+      },
+      "summary": "NFTが画像の複製を防ぐという誤解と、著作権・永続保存の自動保証という断定を修正。任意のtokenURI拡張とIPFSの保存条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "権利に関する記述は一般的説明。個別契約や法域の法的判断は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。"
+      ]
+    },
+    "post/nft-non-fungible-token-erc721/index.de.md": {
+      "source": "post/nft-non-fungible-token-erc721/index.md",
+      "sourceHash": "1276c5507bde31eff6e1d67ec8787509be98ef6986954f73f8bffaf70ebfaa2e",
+      "translationHash": "3ee3f9f1b59aaa8b2f4066f84b1bd00854a42603fe785d966b2b9466c0295ae3",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で代替性、トークン識別、所有記録、メタデータ、保存方式と権利を照合。同一画像を複数トークンが参照できることを明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ERC-721の必須インターフェースと任意のメタデータ拡張を区別。CIDとファイルのハッシュ、ピン留めと可用性を整理。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。トークンID、コントラクト、チェーンの識別範囲と図の対応を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のJSONをパーサーで検査し、ownerOfとtokenURIの説明を仕様と照合。Mermaid図をEdgeで描画。JSON内のexample.orgは説明用のURI。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ERC-721仕様、IPFSのCIDと保存資料、米国著作権局の調査、Arweave資料の5件をHTTP 200で確認。"
+        }
+      },
+      "summary": "NFTが画像の複製を防ぐという誤解と、著作権・永続保存の自動保証という断定を修正。任意のtokenURI拡張とIPFSの保存条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "権利に関する記述は一般的説明。個別契約や法域の法的判断は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。"
+      ]
+    },
+    "post/nft-non-fungible-token-erc721/index.en.md": {
+      "source": "post/nft-non-fungible-token-erc721/index.md",
+      "sourceHash": "1276c5507bde31eff6e1d67ec8787509be98ef6986954f73f8bffaf70ebfaa2e",
+      "translationHash": "703eacf2b50bae5b333b4835bd4fd166027f6b372ebae9593376a7f69f98cf4f",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で代替性、トークン識別、所有記録、メタデータ、保存方式と権利を照合。同一画像を複数トークンが参照できることを明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ERC-721の必須インターフェースと任意のメタデータ拡張を区別。CIDとファイルのハッシュ、ピン留めと可用性を整理。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。トークンID、コントラクト、チェーンの識別範囲と図の対応を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のJSONをパーサーで検査し、ownerOfとtokenURIの説明を仕様と照合。Mermaid図をEdgeで描画。JSON内のexample.orgは説明用のURI。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ERC-721仕様、IPFSのCIDと保存資料、米国著作権局の調査、Arweave資料の5件をHTTP 200で確認。"
+        }
+      },
+      "summary": "NFTが画像の複製を防ぐという誤解と、著作権・永続保存の自動保証という断定を修正。任意のtokenURI拡張とIPFSの保存条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "権利に関する記述は一般的説明。個別契約や法域の法的判断は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。"
+      ]
+    },
+    "post/nft-non-fungible-token-erc721/index.es.md": {
+      "source": "post/nft-non-fungible-token-erc721/index.md",
+      "sourceHash": "1276c5507bde31eff6e1d67ec8787509be98ef6986954f73f8bffaf70ebfaa2e",
+      "translationHash": "d5f80ad30abea34ac814458f7250c90095c2e3189734b7b98f0e24fb7dd0b044",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で代替性、トークン識別、所有記録、メタデータ、保存方式と権利を照合。同一画像を複数トークンが参照できることを明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ERC-721の必須インターフェースと任意のメタデータ拡張を区別。CIDとファイルのハッシュ、ピン留めと可用性を整理。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。トークンID、コントラクト、チェーンの識別範囲と図の対応を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のJSONをパーサーで検査し、ownerOfとtokenURIの説明を仕様と照合。Mermaid図をEdgeで描画。JSON内のexample.orgは説明用のURI。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ERC-721仕様、IPFSのCIDと保存資料、米国著作権局の調査、Arweave資料の5件をHTTP 200で確認。"
+        }
+      },
+      "summary": "NFTが画像の複製を防ぐという誤解と、著作権・永続保存の自動保証という断定を修正。任意のtokenURI拡張とIPFSの保存条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "権利に関する記述は一般的説明。個別契約や法域の法的判断は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。"
+      ]
+    },
+    "post/nft-non-fungible-token-erc721/index.fr.md": {
+      "source": "post/nft-non-fungible-token-erc721/index.md",
+      "sourceHash": "1276c5507bde31eff6e1d67ec8787509be98ef6986954f73f8bffaf70ebfaa2e",
+      "translationHash": "19dfd79c7d0cbede1f9161112c98c57c64db23b0e6f5e2e320512bf31fabec6d",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で代替性、トークン識別、所有記録、メタデータ、保存方式と権利を照合。同一画像を複数トークンが参照できることを明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ERC-721の必須インターフェースと任意のメタデータ拡張を区別。CIDとファイルのハッシュ、ピン留めと可用性を整理。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。トークンID、コントラクト、チェーンの識別範囲と図の対応を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のJSONをパーサーで検査し、ownerOfとtokenURIの説明を仕様と照合。Mermaid図をEdgeで描画。JSON内のexample.orgは説明用のURI。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ERC-721仕様、IPFSのCIDと保存資料、米国著作権局の調査、Arweave資料の5件をHTTP 200で確認。"
+        }
+      },
+      "summary": "NFTが画像の複製を防ぐという誤解と、著作権・永続保存の自動保証という断定を修正。任意のtokenURI拡張とIPFSの保存条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "権利に関する記述は一般的説明。個別契約や法域の法的判断は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。"
+      ]
+    },
+    "post/nft-non-fungible-token-erc721/index.hi.md": {
+      "source": "post/nft-non-fungible-token-erc721/index.md",
+      "sourceHash": "1276c5507bde31eff6e1d67ec8787509be98ef6986954f73f8bffaf70ebfaa2e",
+      "translationHash": "16f7df792ff156a5ed66c25d6b2571d23b9bfa561bc5fd10977fe33365e82fb0",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で代替性、トークン識別、所有記録、メタデータ、保存方式と権利を照合。同一画像を複数トークンが参照できることを明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ERC-721の必須インターフェースと任意のメタデータ拡張を区別。CIDとファイルのハッシュ、ピン留めと可用性を整理。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。トークンID、コントラクト、チェーンの識別範囲と図の対応を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のJSONをパーサーで検査し、ownerOfとtokenURIの説明を仕様と照合。Mermaid図をEdgeで描画。JSON内のexample.orgは説明用のURI。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ERC-721仕様、IPFSのCIDと保存資料、米国著作権局の調査、Arweave資料の5件をHTTP 200で確認。"
+        }
+      },
+      "summary": "NFTが画像の複製を防ぐという誤解と、著作権・永続保存の自動保証という断定を修正。任意のtokenURI拡張とIPFSの保存条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "権利に関する記述は一般的説明。個別契約や法域の法的判断は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。"
+      ]
+    },
+    "post/nft-non-fungible-token-erc721/index.id.md": {
+      "source": "post/nft-non-fungible-token-erc721/index.md",
+      "sourceHash": "1276c5507bde31eff6e1d67ec8787509be98ef6986954f73f8bffaf70ebfaa2e",
+      "translationHash": "e7683136526ad73d614fdac3193bc6010d3caf9449a3ba447d3901e154b6d7f0",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で代替性、トークン識別、所有記録、メタデータ、保存方式と権利を照合。同一画像を複数トークンが参照できることを明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ERC-721の必須インターフェースと任意のメタデータ拡張を区別。CIDとファイルのハッシュ、ピン留めと可用性を整理。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。トークンID、コントラクト、チェーンの識別範囲と図の対応を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のJSONをパーサーで検査し、ownerOfとtokenURIの説明を仕様と照合。Mermaid図をEdgeで描画。JSON内のexample.orgは説明用のURI。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ERC-721仕様、IPFSのCIDと保存資料、米国著作権局の調査、Arweave資料の5件をHTTP 200で確認。"
+        }
+      },
+      "summary": "NFTが画像の複製を防ぐという誤解と、著作権・永続保存の自動保証という断定を修正。任意のtokenURI拡張とIPFSの保存条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "権利に関する記述は一般的説明。個別契約や法域の法的判断は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。"
+      ]
+    },
+    "post/nft-non-fungible-token-erc721/index.ko.md": {
+      "source": "post/nft-non-fungible-token-erc721/index.md",
+      "sourceHash": "1276c5507bde31eff6e1d67ec8787509be98ef6986954f73f8bffaf70ebfaa2e",
+      "translationHash": "f6437d929a78a98f4f3a17d79aeee0457e50f0b400cab772f36bb7310f5a7099",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で代替性、トークン識別、所有記録、メタデータ、保存方式と権利を照合。同一画像を複数トークンが参照できることを明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ERC-721の必須インターフェースと任意のメタデータ拡張を区別。CIDとファイルのハッシュ、ピン留めと可用性を整理。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。トークンID、コントラクト、チェーンの識別範囲と図の対応を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のJSONをパーサーで検査し、ownerOfとtokenURIの説明を仕様と照合。Mermaid図をEdgeで描画。JSON内のexample.orgは説明用のURI。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ERC-721仕様、IPFSのCIDと保存資料、米国著作権局の調査、Arweave資料の5件をHTTP 200で確認。"
+        }
+      },
+      "summary": "NFTが画像の複製を防ぐという誤解と、著作権・永続保存の自動保証という断定を修正。任意のtokenURI拡張とIPFSの保存条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "権利に関する記述は一般的説明。個別契約や法域の法的判断は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。"
+      ]
+    },
+    "post/nft-non-fungible-token-erc721/index.pt.md": {
+      "source": "post/nft-non-fungible-token-erc721/index.md",
+      "sourceHash": "1276c5507bde31eff6e1d67ec8787509be98ef6986954f73f8bffaf70ebfaa2e",
+      "translationHash": "259ded841566d10123722d630c852784eba03097da412ea743d921f5a182d351",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で代替性、トークン識別、所有記録、メタデータ、保存方式と権利を照合。同一画像を複数トークンが参照できることを明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ERC-721の必須インターフェースと任意のメタデータ拡張を区別。CIDとファイルのハッシュ、ピン留めと可用性を整理。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。トークンID、コントラクト、チェーンの識別範囲と図の対応を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のJSONをパーサーで検査し、ownerOfとtokenURIの説明を仕様と照合。Mermaid図をEdgeで描画。JSON内のexample.orgは説明用のURI。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ERC-721仕様、IPFSのCIDと保存資料、米国著作権局の調査、Arweave資料の5件をHTTP 200で確認。"
+        }
+      },
+      "summary": "NFTが画像の複製を防ぐという誤解と、著作権・永続保存の自動保証という断定を修正。任意のtokenURI拡張とIPFSの保存条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "権利に関する記述は一般的説明。個別契約や法域の法的判断は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。"
+      ]
+    },
+    "post/nft-non-fungible-token-erc721/index.ru.md": {
+      "source": "post/nft-non-fungible-token-erc721/index.md",
+      "sourceHash": "1276c5507bde31eff6e1d67ec8787509be98ef6986954f73f8bffaf70ebfaa2e",
+      "translationHash": "824ab4ac673972b1bc10e2990ca2b70e4dc347dd154ed8e82aa672b491b5fbba",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で代替性、トークン識別、所有記録、メタデータ、保存方式と権利を照合。同一画像を複数トークンが参照できることを明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ERC-721の必須インターフェースと任意のメタデータ拡張を区別。CIDとファイルのハッシュ、ピン留めと可用性を整理。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。トークンID、コントラクト、チェーンの識別範囲と図の対応を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のJSONをパーサーで検査し、ownerOfとtokenURIの説明を仕様と照合。Mermaid図をEdgeで描画。JSON内のexample.orgは説明用のURI。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ERC-721仕様、IPFSのCIDと保存資料、米国著作権局の調査、Arweave資料の5件をHTTP 200で確認。"
+        }
+      },
+      "summary": "NFTが画像の複製を防ぐという誤解と、著作権・永続保存の自動保証という断定を修正。任意のtokenURI拡張とIPFSの保存条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "権利に関する記述は一般的説明。個別契約や法域の法的判断は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。"
+      ]
+    },
+    "post/nft-non-fungible-token-erc721/index.zh-cn.md": {
+      "source": "post/nft-non-fungible-token-erc721/index.md",
+      "sourceHash": "1276c5507bde31eff6e1d67ec8787509be98ef6986954f73f8bffaf70ebfaa2e",
+      "translationHash": "8cede08510e20f9508203e246a400aae90cf3e552465dc4f90f58d22c3410757",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で代替性、トークン識別、所有記録、メタデータ、保存方式と権利を照合。同一画像を複数トークンが参照できることを明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ERC-721の必須インターフェースと任意のメタデータ拡張を区別。CIDとファイルのハッシュ、ピン留めと可用性を整理。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。トークンID、コントラクト、チェーンの識別範囲と図の対応を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のJSONをパーサーで検査し、ownerOfとtokenURIの説明を仕様と照合。Mermaid図をEdgeで描画。JSON内のexample.orgは説明用のURI。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ERC-721仕様、IPFSのCIDと保存資料、米国著作権局の調査、Arweave資料の5件をHTTP 200で確認。"
+        }
+      },
+      "summary": "NFTが画像の複製を防ぐという誤解と、著作権・永続保存の自動保証という断定を修正。任意のtokenURI拡張とIPFSの保存条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "権利に関する記述は一般的説明。個別契約や法域の法的判断は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。"
+      ]
+    },
+    "post/nft-non-fungible-token-erc721/index.zh-tw.md": {
+      "source": "post/nft-non-fungible-token-erc721/index.md",
+      "sourceHash": "1276c5507bde31eff6e1d67ec8787509be98ef6986954f73f8bffaf70ebfaa2e",
+      "translationHash": "b7b17741e377791c60a3fa07d698dc9ef8d4a5f74d4e9c195980fd77011cd490",
+      "reviewedAt": "2026-12-16",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "日本語と12翻訳で代替性、トークン識別、所有記録、メタデータ、保存方式と権利を照合。同一画像を複数トークンが参照できることを明記。"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "ERC-721の必須インターフェースと任意のメタデータ拡張を区別。CIDとファイルのハッシュ、ピン留めと可用性を整理。"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "数式はない。トークンID、コントラクト、チェーンの識別範囲と図の対応を確認。"
+        },
+        "code": {
+          "status": "checked",
+          "note": "13版のJSONをパーサーで検査し、ownerOfとtokenURIの説明を仕様と照合。Mermaid図をEdgeで描画。JSON内のexample.orgは説明用のURI。"
+        },
+        "links": {
+          "status": "checked",
+          "note": "ERC-721仕様、IPFSのCIDと保存資料、米国著作権局の調査、Arweave資料の5件をHTTP 200で確認。"
+        }
+      },
+      "summary": "NFTが画像の複製を防ぐという誤解と、著作権・永続保存の自動保証という断定を修正。任意のtokenURI拡張とIPFSの保存条件を明記。",
+      "limitations": [
+        "Codex (AI) による校閲。母語話者による校閲は未実施。",
+        "権利に関する記述は一般的説明。個別契約や法域の法的判断は未実施。",
+        "Mermaidはリポジトリ内のバンドルで描画。全ページの視覚・アクセシビリティ確認、公開と公開後確認は未実施。"
+      ]
+    }
+  }
+}

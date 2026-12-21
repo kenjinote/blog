@@ -1,0 +1,463 @@
+{
+  "version": 1,
+  "slug": "database-transaction-isolation-levels-mvcc",
+  "source": "post/database-transaction-isolation-levels-mvcc/index.md",
+  "sourceHash": "564895cbe1125b4aa49890064cc97d2278af36c2f419959ac089586723037e83",
+  "reviewer": "Codex (AI)",
+  "reviewedAt": "2026-12-01",
+  "status": "locales_reviewed_checks_pending",
+  "translationHashes": {
+    "post/database-transaction-isolation-levels-mvcc/index.en.md": "8ab127d41bd910f4977045776d39741bdb18afe4b55d5c367eb96d1dd6ba80b6",
+    "post/database-transaction-isolation-levels-mvcc/index.zh-cn.md": "17954fa047f711400af6d370e298a01a32c1b3f7e676218e31c4a0c943e3c25c",
+    "post/database-transaction-isolation-levels-mvcc/index.es.md": "64509518538627a60dd2df5238a698806811268105f254d958b3ba4acef5a60f",
+    "post/database-transaction-isolation-levels-mvcc/index.ko.md": "fa59c2a686d29b8bf0a4ea15373dc99d11beb7afd7e96c24e32b847491a9e9f2",
+    "post/database-transaction-isolation-levels-mvcc/index.pt.md": "2ddbec561dbc54d6eb8d10b9033be2a52fcc66a85400d4bf259b9d55542d2ed5",
+    "post/database-transaction-isolation-levels-mvcc/index.zh-tw.md": "93f585daab571033e2739710b2f0e11b80ab1325411078447a16db5e697c955f",
+    "post/database-transaction-isolation-levels-mvcc/index.hi.md": "6d906e485985e0883f9b6031230f378da415727f5a3448cf5232ac3dfa1f670d",
+    "post/database-transaction-isolation-levels-mvcc/index.fr.md": "696a6f9d60ae6e53dd33bba549d0ab0f8533e02f76eccc30916af2072f8808f4",
+    "post/database-transaction-isolation-levels-mvcc/index.de.md": "7c020c9e6cd29743e1d10ed76f5786730182a7381075ac8011d52c9aa40bb240",
+    "post/database-transaction-isolation-levels-mvcc/index.ar.md": "c904852de69bd67f5c7d5688effade93d563a5e01061666485377c433aceabf0",
+    "post/database-transaction-isolation-levels-mvcc/index.ru.md": "32657f2bf7e3f6685148b9fc0afedaf414f992eed7a74fe47f98069679e3c011",
+    "post/database-transaction-isolation-levels-mvcc/index.id.md": "70c15b448fe3e5c60b62e17e3a7cc0892751bfa4d3834807a7525e2835f040dc"
+  },
+  "reviews": {
+    "post/database-transaction-isolation-levels-mvcc/index.en.md": {
+      "source": "post/database-transaction-isolation-levels-mvcc/index.md",
+      "sourceHash": "564895cbe1125b4aa49890064cc97d2278af36c2f419959ac089586723037e83",
+      "translationHash": "8ab127d41bd910f4977045776d39741bdb18afe4b55d5c367eb96d1dd6ba80b6",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Japanese source with the full English and Arabic texts. Corrected claims about 2PL, SQL-92 coverage, Snapshot Isolation/write skew and read-only anomalies, MVCC blocking, PostgreSQL cleanup, InnoDB undo history, SSI, and distributed database behavior."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked isolation-level names, serializability, dirty write, snapshot isolation, MVCC visibility, heap tuple, xmin/xmax, undo/purge, rw-antidependency/SIREAD, TrueTime/HLC/TSO. Corrected Korean text accidentally embedded in the Arabic translation."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the T1/T2 serial schedules and the on-call write-skew example, including SQL statements and the distinction between SI and Serializable. No numeric derivations or equations are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed SQL examples, inline database identifiers and Markdown structure. Isolated Hugo build succeeded for all 13 locales; the English and Arabic generated pages contain the expected references and SQL examples, and Arabic output includes RTL direction metadata. No database code was executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added primary/relevant references to the two papers and official PostgreSQL, MySQL, Spanner, and TiDB documentation in the reviewed locales. Reference targets were previously consulted; generated pages build. Live-site links and post-publication redirects have not been checked."
+        }
+      },
+      "summary": "Full English translation reviewed against the Japanese source. Corrected overclaims around 2PL, Dirty Write, read-only anomalies, PostgreSQL heap versions, TrueTime, CockroachDB, and TiDB; retained product-specific caveats and citations. Also qualified serializability claims so retry behavior remains explicit.",
+      "limitations": [
+        "AI review by Codex; no independent native-language or database-practitioner review was performed.",
+        "All 12 translations currently present for this article were read and compared with the Japanese source. This article-level record does not imply that the rest of the site's translations have been reviewed.",
+        "The isolated Hugo build and generated-page checks passed. Browser visual review, a full-site Hugo build, deployment, and post-publication checks remain outstanding; a previously observed full-site TOC slice-bounds failure remains unresolved."
+      ]
+    },
+    "post/database-transaction-isolation-levels-mvcc/index.ar.md": {
+      "source": "post/database-transaction-isolation-levels-mvcc/index.md",
+      "sourceHash": "564895cbe1125b4aa49890064cc97d2278af36c2f419959ac089586723037e83",
+      "translationHash": "c904852de69bd67f5c7d5688effade93d563a5e01061666485377c433aceabf0",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full Japanese source with the full English and Arabic texts. Corrected claims about 2PL, SQL-92 coverage, Snapshot Isolation/write skew and read-only anomalies, MVCC blocking, PostgreSQL cleanup, InnoDB undo history, SSI, and distributed database behavior."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked isolation-level names, serializability, dirty write, snapshot isolation, MVCC visibility, heap tuple, xmin/xmax, undo/purge, rw-antidependency/SIREAD, TrueTime/HLC/TSO. Corrected Korean text accidentally embedded in the Arabic translation."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the T1/T2 serial schedules and the on-call write-skew example, including SQL statements and the distinction between SI and Serializable. No numeric derivations or equations are present."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed SQL examples, inline database identifiers and Markdown structure. Isolated Hugo build succeeded for all 13 locales; the English and Arabic generated pages contain the expected references and SQL examples, and Arabic output includes RTL direction metadata. No database code was executed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added primary/relevant references to the two papers and official PostgreSQL, MySQL, Spanner, and TiDB documentation in the reviewed locales. Reference targets were previously consulted; generated pages build. Live-site links and post-publication redirects have not been checked."
+        }
+      },
+      "summary": "Full Arabic translation reviewed against the Japanese source. Corrected overclaims across isolation semantics, MVCC visibility, PostgreSQL vacuuming, InnoDB undo/purge, SSI, and distributed database implementations; fixed an embedded Korean word, added product/version caveats and citations. Also qualified serializability claims so retry behavior remains explicit.",
+      "limitations": [
+        "AI review by Codex; no independent native-language or database-practitioner review was performed.",
+        "All 12 translations currently present for this article were read and compared with the Japanese source. This article-level record does not imply that the rest of the site's translations have been reviewed.",
+        "The isolated Hugo build and generated-page checks passed. Browser visual review, a full-site Hugo build, deployment, and post-publication checks remain outstanding; a previously observed full-site TOC slice-bounds failure remains unresolved."
+      ]
+    },
+    "post/database-transaction-isolation-levels-mvcc/index.de.md": {
+      "source": "post/database-transaction-isolation-levels-mvcc/index.md",
+      "sourceHash": "564895cbe1125b4aa49890064cc97d2278af36c2f419959ac089586723037e83",
+      "translationHash": "7c020c9e6cd29743e1d10ed76f5786730182a7381075ac8011d52c9aa40bb240",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Vollständiger Abgleich mit dem japanischen Ausgangstext. Übertreibungen zu 2PL, SQL-92, Snapshot Isolation und Write Skew, MVCC-Sperrverhalten, VACUUM, InnoDB, SSI sowie verteilten Datenbanken korrigiert."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Begriffe zu Isolation, Serialisierbarkeit, Dirty Write, Snapshot, Sichtbarkeit, Heap-Tupeln, Undo/Purge, SSI und TrueTime/HLC/TSO geprüft; grammatische Fehler berichtigt."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Serielle T1/T2-Ausführungen sowie das On-Call-Beispiel mit SQL gelesen und die Einschränkungen unter SI gegenüber Serializable abgeglichen. Keine numerischen Herleitungen vorhanden."
+        },
+        "code": {
+          "status": "checked",
+          "note": "SQL-Beispiele, Inline-Bezeichner und Markdown geprüft. Isolierter Hugo-Build für alle 13 Sprachvarianten erfolgreich; Datenbankcode wurde nicht ausgeführt."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Primärarbeit zu ANSI-Anomalien und SSI sowie offizielle Dokumentation von PostgreSQL, MySQL, Spanner und TiDB ergänzt. Die geprüften Seiten werden generiert; Live- und Veröffentlichungslinks nicht geprüft."
+        }
+      },
+      "summary": "Vollständige deutsche Übersetzung mit dem japanischen Text abgeglichen. Sachliche Verallgemeinerungen und Übertreibungen korrigiert, technische Begriffe präzisiert, Quellen ergänzt und einen deutschen Grammatikfehler behoben.",
+      "limitations": [
+        "AI review by Codex; no independent native-language or database-practitioner review was performed.",
+        "All 12 translations currently present for this article were read and compared with the Japanese source. This article-level record does not imply that the rest of the site's translations have been reviewed.",
+        "The isolated Hugo build and generated-page checks passed. Browser visual review, a full-site Hugo build, deployment, and post-publication checks remain outstanding; a previously observed full-site TOC slice-bounds failure remains unresolved."
+      ]
+    },
+    "post/database-transaction-isolation-levels-mvcc/index.es.md": {
+      "source": "post/database-transaction-isolation-levels-mvcc/index.md",
+      "sourceHash": "564895cbe1125b4aa49890064cc97d2278af36c2f419959ac089586723037e83",
+      "translationHash": "64509518538627a60dd2df5238a698806811268105f254d958b3ba4acef5a60f",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Comparación completa con el original japonés. Se corrigieron afirmaciones excesivas sobre 2PL, los fenómenos SQL-92, SI, Write Skew, MVCC, VACUUM, InnoDB, SSI y bases distribuidas."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Se revisaron los términos de aislamiento, serializabilidad, Dirty Write, snapshot, visibilidad, heap/tuplas, undo/purge, rw-antidependency y TrueTime/HLC/TSO; se normalizó el uso técnico en español."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Se revisaron las ejecuciones seriales T1/T2 y el ejemplo de guardia médica, incluidos los SQL; se precisó la diferencia entre SI y Serializable. No hay derivaciones numéricas."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Se revisaron ejemplos SQL, identificadores inline y estructura Markdown. La compilación Hugo aislada para las 13 variantes idiomáticas tuvo éxito; no se ejecutó código de base de datos."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Se añadieron el artículo de Berenson, el trabajo de SSI y documentación oficial de PostgreSQL, MySQL, Spanner y TiDB. La página generada contiene las referencias; no se comprobó publicación ni el sitio en vivo."
+        }
+      },
+      "summary": "Traducción española completa contrastada con el original japonés. Se corrigieron generalizaciones sobre garantías de aislamiento y comportamiento de productos, se precisó la terminología y se añadieron referencias primarias.",
+      "limitations": [
+        "AI review by Codex; no independent native-language or database-practitioner review was performed.",
+        "All 12 translations currently present for this article were read and compared with the Japanese source. This article-level record does not imply that the rest of the site's translations have been reviewed.",
+        "The isolated Hugo build and generated-page checks passed. Browser visual review, a full-site Hugo build, deployment, and post-publication checks remain outstanding; a previously observed full-site TOC slice-bounds failure remains unresolved."
+      ]
+    },
+    "post/database-transaction-isolation-levels-mvcc/index.fr.md": {
+      "source": "post/database-transaction-isolation-levels-mvcc/index.md",
+      "sourceHash": "564895cbe1125b4aa49890064cc97d2278af36c2f419959ac089586723037e83",
+      "translationHash": "696a6f9d60ae6e53dd33bba549d0ab0f8533e02f76eccc30916af2072f8808f4",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Comparaison intégrale avec le texte japonais. Les généralisations sur 2PL, les phénomènes SQL-92, SI/Write Skew, le comportement des verrous MVCC, VACUUM, InnoDB, SSI et les bases distribuées ont été corrigées."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Les termes d’isolement, sérialisabilité, Dirty Write, snapshot, visibilité, heap/tuple, undo/purge, rw-antidependency et TrueTime/HLC/TSO ont été vérifiés et harmonisés."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Les horaires T1/T2 et l’exemple du médecin de garde avec les requêtes SQL ont été examinés ; la distinction entre SI et Serializable a été précisée. Aucune dérivation numérique."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Exemples SQL, identifiants inline et structure Markdown vérifiés. La compilation Hugo isolée a réussi pour les 13 variantes linguistiques ; aucun code de base de données n’a été exécuté."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Ajout de l’article de Berenson, de l’étude SSI et des documentations officielles PostgreSQL, MySQL, Spanner et TiDB. La page générée inclut les références ; le site publié n’a pas été vérifié."
+        }
+      },
+      "summary": "Traduction française intégralement comparée à l’original japonais. Les garanties et comportements propres aux produits ont été précisés, le vocabulaire technique harmonisé et les références primaires ajoutées.",
+      "limitations": [
+        "AI review by Codex; no independent native-language or database-practitioner review was performed.",
+        "All 12 translations currently present for this article were read and compared with the Japanese source. This article-level record does not imply that the rest of the site's translations have been reviewed.",
+        "The isolated Hugo build and generated-page checks passed. Browser visual review, a full-site Hugo build, deployment, and post-publication checks remain outstanding; a previously observed full-site TOC slice-bounds failure remains unresolved."
+      ]
+    },
+    "post/database-transaction-isolation-levels-mvcc/index.hi.md": {
+      "source": "post/database-transaction-isolation-levels-mvcc/index.md",
+      "sourceHash": "564895cbe1125b4aa49890064cc97d2278af36c2f419959ac089586723037e83",
+      "translationHash": "6d906e485985e0883f9b6031230f378da415727f5a3448cf5232ac3dfa1f670d",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "जापानी मूल से पूरा मिलान किया। 2PL, SQL-92 की सीमाएँ, SI/Write Skew, MVCC लॉकिंग, VACUUM, InnoDB, SSI और वितरित DB के दावों को उत्पाद-सापेक्ष बनाया।"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "आइसोलेशन, Serializable, Dirty Write, Snapshot, Visibility, heap/tuple, Undo/purge, rw-antidependency और TrueTime/HLC/TSO शब्द जाँचे।"
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "T1/T2 क्रमिक निष्पादन, ऑन-कॉल उदाहरण और SQL जाँचे; SI तथा Serializable का अंतर स्पष्ट किया। कोई संख्यात्मक व्युत्पत्ति नहीं।"
+        },
+        "code": {
+          "status": "checked",
+          "note": "SQL उदाहरण, inline पहचानकर्ता और Markdown संरचना जाँची। सभी 13 भाषा-वेरिएंट का पृथक Hugo build सफल हुआ; डेटाबेस कोड चलाया नहीं गया।"
+        },
+        "links": {
+          "status": "checked",
+          "note": "Berenson और SSI के शोधपत्र तथा PostgreSQL, MySQL, Spanner और TiDB के आधिकारिक दस्तावेज़ जोड़े। उत्पन्न पृष्ठों में संदर्भ सूची शामिल है; लाइव साइट नहीं जाँची।"
+        }
+      },
+      "summary": "पूरे हिंदी अनुवाद को जापानी मूल से मिलाया। आइसोलेशन व्यवहार और उत्पाद-विशिष्ट गारंटियों को सुधारा, तकनीकी शब्द स्पष्ट किए और प्राथमिक संदर्भ जोड़े।",
+      "limitations": [
+        "AI review by Codex; no independent native-language or database-practitioner review was performed.",
+        "All 12 translations currently present for this article were read and compared with the Japanese source. This article-level record does not imply that the rest of the site's translations have been reviewed.",
+        "The isolated Hugo build and generated-page checks passed. Browser visual review, a full-site Hugo build, deployment, and post-publication checks remain outstanding; a previously observed full-site TOC slice-bounds failure remains unresolved."
+      ]
+    },
+    "post/database-transaction-isolation-levels-mvcc/index.id.md": {
+      "source": "post/database-transaction-isolation-levels-mvcc/index.md",
+      "sourceHash": "564895cbe1125b4aa49890064cc97d2278af36c2f419959ac089586723037e83",
+      "translationHash": "70c15b448fe3e5c60b62e17e3a7cc0892751bfa4d3834807a7525e2835f040dc",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Teks Indonesia dibandingkan seluruhnya dengan sumber Jepang. Klaim umum mengenai 2PL, daftar anomali SQL-92, SI/Write Skew, locking MVCC, VACUUM, InnoDB, SSI, dan database terdistribusi diperbaiki."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Istilah isolasi, serializability, Dirty Write, snapshot, visibilitas, heap/tuple, undo/purge, rw-antidependency, TrueTime/HLC/TSO diperiksa dan diseragamkan."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Urutan serial T1/T2, contoh dokter on-call, dan SQL diperiksa; beda SI dan Serializable diperjelas. Tidak ada derivasi numerik."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Contoh SQL, identifier inline, dan struktur Markdown diperiksa. Isolated Hugo build untuk 13 varian bahasa berhasil; kode database tidak dieksekusi."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Makalah Berenson dan SSI serta dokumentasi resmi PostgreSQL, MySQL, Spanner, dan TiDB ditambahkan. Halaman terbangun memuat referensi; situs langsung dan pascapublikasi belum diperiksa."
+        }
+      },
+      "summary": "Terjemahan Indonesia dibandingkan secara menyeluruh dengan sumber Jepang. Generalisasi jaminan isolasi dan perilaku produk dikoreksi, istilah teknis diperjelas, dan referensi primer ditambahkan.",
+      "limitations": [
+        "AI review by Codex; no independent native-language or database-practitioner review was performed.",
+        "All 12 translations currently present for this article were read and compared with the Japanese source. This article-level record does not imply that the rest of the site's translations have been reviewed.",
+        "The isolated Hugo build and generated-page checks passed. Browser visual review, a full-site Hugo build, deployment, and post-publication checks remain outstanding; a previously observed full-site TOC slice-bounds failure remains unresolved."
+      ]
+    },
+    "post/database-transaction-isolation-levels-mvcc/index.ko.md": {
+      "source": "post/database-transaction-isolation-levels-mvcc/index.md",
+      "sourceHash": "564895cbe1125b4aa49890064cc97d2278af36c2f419959ac089586723037e83",
+      "translationHash": "fa59c2a686d29b8bf0a4ea15373dc99d11beb7afd7e96c24e32b847491a9e9f2",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "일본어 원문과 전체 대조. 2PL, SQL-92 현상 목록, SI/Write Skew, MVCC 잠금, VACUUM, InnoDB, SSI와 분산 DB에 대한 과도한 일반화를 수정했다."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "격리, 직렬화 가능성, Dirty Write, snapshot, visibility, heap/tuple, undo/purge, rw-antidependency, TrueTime/HLC/TSO 용어를 확인했다."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "T1/T2 직렬 실행, 당직 의사 사례, SQL 예시를 확인하고 SI와 Serializable의 차이를 보완했다. 수치 유도는 없다."
+        },
+        "code": {
+          "status": "checked",
+          "note": "SQL 예시, 인라인 식별자와 Markdown 구조를 확인했다. 13개 언어 변형의 격리 Hugo 빌드 성공; DB 코드는 실행하지 않았다."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Berenson/SSI 논문과 PostgreSQL, MySQL, Spanner, TiDB 공식 문서를 추가했다. 생성 HTML에 참고 링크가 포함된다. 라이브 게시 및 게시 후 링크는 확인하지 않았다."
+        }
+      },
+      "summary": "한국어 전체 번역을 일본어 원문과 대조하고 격리 수준 및 DB 제품별 보장을 바로잡았으며 공식 참고 문헌을 추가했다.",
+      "limitations": [
+        "AI review by Codex; no independent native-language or database-practitioner review was performed.",
+        "All 12 translations currently present for this article were read and compared with the Japanese source. This article-level record does not imply that the rest of the site's translations have been reviewed.",
+        "The isolated Hugo build and generated-page checks passed. Browser visual review, a full-site Hugo build, deployment, and post-publication checks remain outstanding; a previously observed full-site TOC slice-bounds failure remains unresolved."
+      ]
+    },
+    "post/database-transaction-isolation-levels-mvcc/index.pt.md": {
+      "source": "post/database-transaction-isolation-levels-mvcc/index.md",
+      "sourceHash": "564895cbe1125b4aa49890064cc97d2278af36c2f419959ac089586723037e83",
+      "translationHash": "2ddbec561dbc54d6eb8d10b9033be2a52fcc66a85400d4bf259b9d55542d2ed5",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Texto português comparado integralmente com a fonte japonesa. Corrigidas generalizações sobre 2PL, SQL-92, SI/Write Skew, bloqueios MVCC, VACUUM, InnoDB, SSI e bancos distribuídos."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Verificados isolamento, serializabilidade, Dirty Write, snapshot, visibilidade, heap/tupla, undo/purge, rw-antidependency e TrueTime/HLC/TSO."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verificados o escalonamento serial T1/T2, o exemplo dos médicos de plantão e as consultas SQL; explicitada a diferença entre SI e Serializable. Não há derivação numérica."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Exemplos SQL, identificadores inline e estrutura Markdown revisados. Build Hugo isolado para as 13 variantes de idioma passou; nenhum código de banco foi executado."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Adicionados os artigos de Berenson e SSI e a documentação oficial de PostgreSQL, MySQL, Spanner e TiDB. A página gerada contém referências; site publicado não foi verificado."
+        }
+      },
+      "summary": "Tradução portuguesa integralmente comparada com a fonte japonesa. Corrigidas afirmações gerais sobre garantias de isolamento e comportamentos específicos de produtos; adicionadas referências primárias.",
+      "limitations": [
+        "AI review by Codex; no independent native-language or database-practitioner review was performed.",
+        "All 12 translations currently present for this article were read and compared with the Japanese source. This article-level record does not imply that the rest of the site's translations have been reviewed.",
+        "The isolated Hugo build and generated-page checks passed. Browser visual review, a full-site Hugo build, deployment, and post-publication checks remain outstanding; a previously observed full-site TOC slice-bounds failure remains unresolved."
+      ]
+    },
+    "post/database-transaction-isolation-levels-mvcc/index.ru.md": {
+      "source": "post/database-transaction-isolation-levels-mvcc/index.md",
+      "sourceHash": "564895cbe1125b4aa49890064cc97d2278af36c2f419959ac089586723037e83",
+      "translationHash": "32657f2bf7e3f6685148b9fc0afedaf414f992eed7a74fe47f98069679e3c011",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Полный перевод сопоставлен с японским оригиналом. Исправлены обобщения о 2PL, SQL-92, SI/Write Skew, блокировках MVCC, VACUUM, InnoDB, SSI и распределенных СУБД."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Проверены термины изоляции, сериализуемости, Dirty Write, snapshot, видимости, heap/tuple, undo/purge, rw-antidependency, TrueTime/HLC/TSO."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Проверены последовательности T1/T2, пример дежурных врачей и SQL; уточнено различие SI и Serializable. Числовых выводов нет."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Проверены SQL-примеры, встроенные идентификаторы и структура Markdown. Изолированная сборка Hugo для 13 языковых вариантов прошла; код СУБД не запускался."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Добавлены статья Беренсона, работа по SSI и официальная документация PostgreSQL, MySQL, Spanner и TiDB. Сгенерированная страница содержит ссылки; опубликованный сайт не проверялся."
+        }
+      },
+      "summary": "Полный русский перевод сверен с японским оригиналом. Уточнены гарантии уровней изоляции и особенности продуктов, добавлены первичные и официальные источники.",
+      "limitations": [
+        "AI review by Codex; no independent native-language or database-practitioner review was performed.",
+        "All 12 translations currently present for this article were read and compared with the Japanese source. This article-level record does not imply that the rest of the site's translations have been reviewed.",
+        "The isolated Hugo build and generated-page checks passed. Browser visual review, a full-site Hugo build, deployment, and post-publication checks remain outstanding; a previously observed full-site TOC slice-bounds failure remains unresolved."
+      ]
+    },
+    "post/database-transaction-isolation-levels-mvcc/index.zh-cn.md": {
+      "source": "post/database-transaction-isolation-levels-mvcc/index.md",
+      "sourceHash": "564895cbe1125b4aa49890064cc97d2278af36c2f419959ac089586723037e83",
+      "translationHash": "17954fa047f711400af6d370e298a01a32c1b3f7e676218e31c4a0c943e3c25c",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Chinese translation against the complete Japanese source. Corrected SQL-92 scope, SI/vendor-level semantics, Serializable retries, MVCC visibility, PostgreSQL cleanup, InnoDB undo history, and SSI/distributed-database claims where needed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Traditional/Simplified Chinese usage for isolation levels, dirty read/write, snapshot isolation, write skew, MVCC versions, heap/tuple, xmin/xmax, undo/purge, SSI, TrueTime, HLC, and TSO."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked T1/T2 serializability, the on-call doctor schedule, transaction ordering, and SQL count/update examples. There are no numerical derivations; no formula or result was changed without a source basis."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed SQL snippets, database identifiers, inline code, headings, lists, and Markdown structure. Isolated Hugo build succeeded for the Japanese page and all 12 locale pages; SQL was not executed against a database."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added the Berenson and SSI papers plus official PostgreSQL, MySQL, Spanner, and TiDB references. Generated Simplified and Traditional Chinese pages contain the reference URL and SQL examples. Live-site links have not been checked."
+        }
+      },
+      "summary": "Full Chinese translation compared with the Japanese source; corrected product-specific isolation and MVCC claims, qualified implementation details, and added primary or official references.",
+      "limitations": [
+        "AI review by Codex; no independent native-language or database-practitioner review was performed.",
+        "All 12 translations currently present for this article were read and compared with the Japanese source. This article-level record does not imply that the rest of the site's translations have been reviewed.",
+        "The isolated Hugo build and generated-page checks passed. Browser visual review, a full-site Hugo build, deployment, and post-publication checks remain outstanding; a previously observed full-site TOC slice-bounds failure remains unresolved."
+      ]
+    },
+    "post/database-transaction-isolation-levels-mvcc/index.zh-tw.md": {
+      "source": "post/database-transaction-isolation-levels-mvcc/index.md",
+      "sourceHash": "564895cbe1125b4aa49890064cc97d2278af36c2f419959ac089586723037e83",
+      "translationHash": "93f585daab571033e2739710b2f0e11b80ab1325411078447a16db5e697c955f",
+      "reviewedAt": "2026-12-01",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Read the complete Chinese translation against the complete Japanese source. Corrected SQL-92 scope, SI/vendor-level semantics, Serializable retries, MVCC visibility, PostgreSQL cleanup, InnoDB undo history, and SSI/distributed-database claims where needed."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked Traditional/Simplified Chinese usage for isolation levels, dirty read/write, snapshot isolation, write skew, MVCC versions, heap/tuple, xmin/xmax, undo/purge, SSI, TrueTime, HLC, and TSO."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked T1/T2 serializability, the on-call doctor schedule, transaction ordering, and SQL count/update examples. There are no numerical derivations; no formula or result was changed without a source basis."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed SQL snippets, database identifiers, inline code, headings, lists, and Markdown structure. Isolated Hugo build succeeded for the Japanese page and all 12 locale pages; SQL was not executed against a database."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added the Berenson and SSI papers plus official PostgreSQL, MySQL, Spanner, and TiDB references. Generated Simplified and Traditional Chinese pages contain the reference URL and SQL examples. Live-site links have not been checked."
+        }
+      },
+      "summary": "Full Chinese translation compared with the Japanese source; corrected product-specific isolation and MVCC claims, qualified implementation details, and added primary or official references.",
+      "limitations": [
+        "AI review by Codex; no independent native-language or database-practitioner review was performed.",
+        "All 12 translations currently present for this article were read and compared with the Japanese source. This article-level record does not imply that the rest of the site's translations have been reviewed.",
+        "The isolated Hugo build and generated-page checks passed. Browser visual review, a full-site Hugo build, deployment, and post-publication checks remain outstanding; a previously observed full-site TOC slice-bounds failure remains unresolved."
+      ]
+    }
+  },
+  "limitations": [
+    "AI review by Codex; no independent native-language or database-practitioner review was performed.",
+    "All 12 translations currently present for this article were read and compared with the Japanese source. This article-level record does not imply that the rest of the site's translations have been reviewed.",
+    "The isolated Hugo build and generated-page checks passed. Browser visual review, a full-site Hugo build, deployment, and post-publication checks remain outstanding; a previously observed full-site TOC slice-bounds failure remains unresolved."
+  ],
+  "scope": "Japanese source and all 12 available translations were read in full and compared for meaning, terminology, equations and transaction examples, SQL/code, Markdown structure, and references. Confirmed inaccuracies were corrected."
+}

@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/audio-fingerprinting-shazam-constellation-map-blind-source-separation-ica-dsp/index.id.md": {
+      "source": "post/audio-fingerprinting-shazam-constellation-map-blind-source-separation-ica-dsp/index.ja.md",
+      "sourceHash": "b8d33d4f10136948b6a6e9619ae5fd85d0ebdb64e17c4da29dc40fe3669a6ed5",
+      "translationHash": "c5859e979d1ebeb960e415f947445941deb9d420431e2d77bd896e68988ed4d1",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "Reviewed the Indonesian article across all chapters. Restored the complete outline, 32 equations, both diagrams, comparison table, and Python implementation. Corrected unsupported claims about parameter provenance, robustness, collision probabilities, lookup complexity, histogram precision, ICA guarantees, and FastICA convergence. The demo now labels a low-vote result as a candidate.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the introduction, all 10 technical chapters, table, implementation notes, and conclusion against Japanese. Preserved the Shazam fingerprint pipeline, offset voting, BSS/PCA/ICA distinction, convolutional mixtures, permutation issue, and modern fingerprint directions; qualified claims that implied guaranteed identification or perfect separation."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Reviewed Indonesian wording for acoustic fingerprint, STFT, Hann window, local maxima, constellation map, anchor-target pair, fan-out, inverted index, time offset, whitening, kurtosis, negentropy, FastICA, FD-ICA, permutation ambiguity, and contrastive learning. English technical terms are retained where useful and paired with Indonesian explanations."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 32 displayed equations in order, including normalized correlation, STFT and resolution, peak selection, packed pair hashes and time-shift invariance, temporal-offset voting, mixing covariance, whitening/rotation freedom, ICA contrast measures, FastICA updates, and frequency-domain mixtures. The two explanatory Japanese phrases inside formulas were translated without changing the equations."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Reviewed the complete 192-line Python block. Computational AST matches the Japanese implementation after excluding translated docstrings and comments and normalizing the translated display strings. Executed the demo: the synthetic Shazam example returned Track_03 as top candidate with 2 votes and a 7.49 s offset for a 7.50 s start; FastICA source correlations were approximately 0.99999 and 1.00000. The article now describes this as a low-evidence candidate and states that a production threshold needs validation."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Compared both Mermaid diagrams and the method-comparison table; neither article body contains Markdown hyperlinks."
+        }
+      },
+      "limitations": [
+        "AI-only review; no native Indonesian editor proofread the prose.",
+        "Technical and historical claims were checked against the Japanese source and corrected where clear overstatement was identified, but were not independently fact-checked against primary sources.",
+        "The executable demo uses synthetic signals only; its two-vote result is weak evidence and does not validate production recognition quality.",
+        "A targeted isolated Hugo build was used; no site deployment or post-publication verification was performed."
+      ]
+    }
+  }
+}

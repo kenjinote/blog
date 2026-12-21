@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/antarctica-ice-sheet-ecosystem-polar-exploration-climate-science/index.pt.md": {
+      "source": "post/antarctica-ice-sheet-ecosystem-polar-exploration-climate-science/index.ja.md",
+      "sourceHash": "ed08cf1a246b66542ca45190fd87a095ea7e2c74d13b90c85487c59a3300fd39",
+      "translationHash": "8e8377dc9c17a48de74af0a024bba96727b5c37efb3187043200fa803e73acd3",
+      "reviewedAt": "2026-11-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "summary": "A versão em português foi completada e comparada com as nove seções japonesas. Foram restaurados os detalhes quantitativos, alinhadas as oito equações e sete diagramas e qualificadas as hipóteses ainda debatidas.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Comparação das nove seções e 26 títulos: estrutura das camadas, fluxo, MISI, Vostok, AABW, expedições, paleoclima, CDW/MICI e conclusão. Foram incluídos os dados de expedição, oceano e núcleos de gelo ausentes na versão anterior."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Verificados EAIS/WAIS/APIS, Lei de Glen, SIA, linha de aterramento, MISI/MICI, gelo de acreção, HSSW, AABW, CDW, VSMOW, ciclos de Milankovitch e Tratado da Antártida em português brasileiro."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Conferidas as oito equações e os valores do original: 52 m, 5,3 m, 40 MPa, 3.750 m, HSSW a −1,9 °C e >34,7 PSU, densidade AABW >27,88 kg/m³, queda regional >30 %, registros EPICA/Dome Fuji e CO₂ de 180–280 ppm versus >420 ppm."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Conferidos os sete diagramas Mermaid quanto a entidades, sequências e relações para as camadas, fluxo de Glen, MISI, Vostok, AABW, expedições e núcleos de gelo. Não há código executável."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "O original japonês e a versão em português não contêm links Markdown."
+        }
+      },
+      "limitations": [
+        "Revisão feita por Codex como IA, sem revisão humana de editor lusófono ou especialista em glaciologia.",
+        "As afirmações científicas e históricas foram comparadas ao texto japonês, sem verificação independente em fontes externas.",
+        "O site não foi publicado; cinco idiomas deste artigo e a fila geral continuam pendentes."
+      ]
+    }
+  }
+}

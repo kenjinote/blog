@@ -1,0 +1,545 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/random-walk/index.en.md": {
+      "source": "post/random-walk/index.md",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "1b6ca66f09a6086a1a995c2faee49f5683e3a0f39795b6a0f083616fba6e654f",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete en edition with the Japanese source across the introduction and all ten main sections, including historical context, definitions, derivations, applications, examples, conclusion, and stated qualifications. Previously abbreviated editions were expanded to cover the full article."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent terminology for random walk, symmetric nearest-neighbor walk, expectation, variance, standard deviation, central limit theorem, Gaussian density, diffusion coefficient, Brownian/Wiener process, recurrence/transience, geometric Brownian motion, and Black–Scholes; retained standard mathematical symbols and model names."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 14 displayed equation blocks with the source, including the binomial position law, expectation and variance, Gaussian approximation, finite-difference diffusion derivation, Wiener-process properties, recurrence statement, and geometric Brownian motion. Clarified in every edition that the CLT concerns standardized sums and that the displayed density approximates the unstandardized sum with variance n. Qualified the 3D return probability as the simple symmetric nearest-neighbor walk on Z^d, choosing uniformly among 2d adjacent sites."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Each edition contains the source Python example and all three Mermaid diagrams. Python AST structure matches the source in all 12 editions after ignoring comments and display strings; the Mermaid edge count is 14 in every edition, matching the source. No code execution or visual diagram review was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked locale-specific links to the article and central-limit-theorem article. All 24 destination routes returned HTTP 200. The article-only rendered page for each locale contains ten h2 sections, three Mermaid blocks, one Python block, and no internal article href with the wrong locale prefix."
+        }
+      },
+      "summary": "AI editorial comparison of the en translation with the Japanese source. Verified full ten-section coverage, 14 displayed formulas, Python and Mermaid structure, terminology, and locale links. Corrected missing mathematical detail where needed and incorporated shared clarifications about the CLT and the lattice model for the 3D return probability.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Primary historical sources were checked for Pearson/Rayleigh, Pólya, and Einstein milestones. The 3D decimal was not independently re-derived from the lattice Green-function integral; the Kakutani quotation attribution and all finance-market claims were not independently verified.",
+        "The Python sample was structurally compared but not executed. Mermaid edge structure was checked, but diagrams were not visually reviewed in a browser.",
+        "No complete site build, accessibility, performance, or deployed-page review was performed. The article-only Hugo build completed with existing search/archive/json-home-layout and Portuguese theme-string warnings.",
+        "No Thai translation file exists in this article bundle; only the twelve available language editions were reviewed."
+      ],
+      "referencesChecked": [
+        "Karl Pearson, The Problem of the Random Walk, Nature 72, 294 (1905): https://www.nature.com/articles/072294b0",
+        "Lord Rayleigh, The Problem of the Random Walk, Nature 72, 318 (1905): https://www.nature.com/articles/072318a0",
+        "George Pólya, Über eine Aufgabe der Wahrscheinlichkeitsrechnung betreffend die Irrfahrt im Straßennetz, Mathematische Annalen 84, 149–160 (1921): https://doi.org/10.1007/BF01458701",
+        "Albert Einstein, Über die von der molekularkinetischen Theorie der Wärme geforderte Bewegung von in ruhenden Flüssigkeiten suspendierten Teilchen, Annalen der Physik (1905): https://doi.org/10.1002/andp.19053220806"
+      ]
+    },
+    "post/random-walk/index.es.md": {
+      "source": "post/random-walk/index.md",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "c621f5c2b3414de42a29073301c0e2bc43b8a68f6f58f895d3f18b5c51bb6249",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete es edition with the Japanese source across the introduction and all ten main sections, including historical context, definitions, derivations, applications, examples, conclusion, and stated qualifications. Previously abbreviated editions were expanded to cover the full article."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent terminology for random walk, symmetric nearest-neighbor walk, expectation, variance, standard deviation, central limit theorem, Gaussian density, diffusion coefficient, Brownian/Wiener process, recurrence/transience, geometric Brownian motion, and Black–Scholes; retained standard mathematical symbols and model names."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 14 displayed equation blocks with the source, including the binomial position law, expectation and variance, Gaussian approximation, finite-difference diffusion derivation, Wiener-process properties, recurrence statement, and geometric Brownian motion. Clarified in every edition that the CLT concerns standardized sums and that the displayed density approximates the unstandardized sum with variance n. Qualified the 3D return probability as the simple symmetric nearest-neighbor walk on Z^d, choosing uniformly among 2d adjacent sites."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Each edition contains the source Python example and all three Mermaid diagrams. Python AST structure matches the source in all 12 editions after ignoring comments and display strings; the Mermaid edge count is 14 in every edition, matching the source. No code execution or visual diagram review was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked locale-specific links to the article and central-limit-theorem article. All 24 destination routes returned HTTP 200. The article-only rendered page for each locale contains ten h2 sections, three Mermaid blocks, one Python block, and no internal article href with the wrong locale prefix."
+        }
+      },
+      "summary": "AI editorial comparison of the es translation with the Japanese source. Verified full ten-section coverage, 14 displayed formulas, Python and Mermaid structure, terminology, and locale links. Corrected missing mathematical detail where needed and incorporated shared clarifications about the CLT and the lattice model for the 3D return probability.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Primary historical sources were checked for Pearson/Rayleigh, Pólya, and Einstein milestones. The 3D decimal was not independently re-derived from the lattice Green-function integral; the Kakutani quotation attribution and all finance-market claims were not independently verified.",
+        "The Python sample was structurally compared but not executed. Mermaid edge structure was checked, but diagrams were not visually reviewed in a browser.",
+        "No complete site build, accessibility, performance, or deployed-page review was performed. The article-only Hugo build completed with existing search/archive/json-home-layout and Portuguese theme-string warnings.",
+        "No Thai translation file exists in this article bundle; only the twelve available language editions were reviewed."
+      ],
+      "referencesChecked": [
+        "Karl Pearson, The Problem of the Random Walk, Nature 72, 294 (1905): https://www.nature.com/articles/072294b0",
+        "Lord Rayleigh, The Problem of the Random Walk, Nature 72, 318 (1905): https://www.nature.com/articles/072318a0",
+        "George Pólya, Über eine Aufgabe der Wahrscheinlichkeitsrechnung betreffend die Irrfahrt im Straßennetz, Mathematische Annalen 84, 149–160 (1921): https://doi.org/10.1007/BF01458701",
+        "Albert Einstein, Über die von der molekularkinetischen Theorie der Wärme geforderte Bewegung von in ruhenden Flüssigkeiten suspendierten Teilchen, Annalen der Physik (1905): https://doi.org/10.1002/andp.19053220806"
+      ]
+    },
+    "post/random-walk/index.fr.md": {
+      "source": "post/random-walk/index.md",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "db04594f340d3a22315339e9ef574ccb5c5c1f21cf7a2dba9a189f71a0941c48",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete fr edition with the Japanese source across the introduction and all ten main sections, including historical context, definitions, derivations, applications, examples, conclusion, and stated qualifications. Previously abbreviated editions were expanded to cover the full article."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent terminology for random walk, symmetric nearest-neighbor walk, expectation, variance, standard deviation, central limit theorem, Gaussian density, diffusion coefficient, Brownian/Wiener process, recurrence/transience, geometric Brownian motion, and Black–Scholes; retained standard mathematical symbols and model names."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 14 displayed equation blocks with the source, including the binomial position law, expectation and variance, Gaussian approximation, finite-difference diffusion derivation, Wiener-process properties, recurrence statement, and geometric Brownian motion. Clarified in every edition that the CLT concerns standardized sums and that the displayed density approximates the unstandardized sum with variance n. Qualified the 3D return probability as the simple symmetric nearest-neighbor walk on Z^d, choosing uniformly among 2d adjacent sites."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Each edition contains the source Python example and all three Mermaid diagrams. Python AST structure matches the source in all 12 editions after ignoring comments and display strings; the Mermaid edge count is 14 in every edition, matching the source. No code execution or visual diagram review was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked locale-specific links to the article and central-limit-theorem article. All 24 destination routes returned HTTP 200. The article-only rendered page for each locale contains ten h2 sections, three Mermaid blocks, one Python block, and no internal article href with the wrong locale prefix."
+        }
+      },
+      "summary": "AI editorial comparison of the fr translation with the Japanese source. Verified full ten-section coverage, 14 displayed formulas, Python and Mermaid structure, terminology, and locale links. Corrected missing mathematical detail where needed and incorporated shared clarifications about the CLT and the lattice model for the 3D return probability.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Primary historical sources were checked for Pearson/Rayleigh, Pólya, and Einstein milestones. The 3D decimal was not independently re-derived from the lattice Green-function integral; the Kakutani quotation attribution and all finance-market claims were not independently verified.",
+        "The Python sample was structurally compared but not executed. Mermaid edge structure was checked, but diagrams were not visually reviewed in a browser.",
+        "No complete site build, accessibility, performance, or deployed-page review was performed. The article-only Hugo build completed with existing search/archive/json-home-layout and Portuguese theme-string warnings.",
+        "No Thai translation file exists in this article bundle; only the twelve available language editions were reviewed."
+      ],
+      "referencesChecked": [
+        "Karl Pearson, The Problem of the Random Walk, Nature 72, 294 (1905): https://www.nature.com/articles/072294b0",
+        "Lord Rayleigh, The Problem of the Random Walk, Nature 72, 318 (1905): https://www.nature.com/articles/072318a0",
+        "George Pólya, Über eine Aufgabe der Wahrscheinlichkeitsrechnung betreffend die Irrfahrt im Straßennetz, Mathematische Annalen 84, 149–160 (1921): https://doi.org/10.1007/BF01458701",
+        "Albert Einstein, Über die von der molekularkinetischen Theorie der Wärme geforderte Bewegung von in ruhenden Flüssigkeiten suspendierten Teilchen, Annalen der Physik (1905): https://doi.org/10.1002/andp.19053220806"
+      ]
+    },
+    "post/random-walk/index.de.md": {
+      "source": "post/random-walk/index.md",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "d67eb96e235528db7fc0fd105cbb76fd098b267d2c53508810be730b6a7c82d7",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete de edition with the Japanese source across the introduction and all ten main sections, including historical context, definitions, derivations, applications, examples, conclusion, and stated qualifications. Previously abbreviated editions were expanded to cover the full article."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent terminology for random walk, symmetric nearest-neighbor walk, expectation, variance, standard deviation, central limit theorem, Gaussian density, diffusion coefficient, Brownian/Wiener process, recurrence/transience, geometric Brownian motion, and Black–Scholes; retained standard mathematical symbols and model names."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 14 displayed equation blocks with the source, including the binomial position law, expectation and variance, Gaussian approximation, finite-difference diffusion derivation, Wiener-process properties, recurrence statement, and geometric Brownian motion. Clarified in every edition that the CLT concerns standardized sums and that the displayed density approximates the unstandardized sum with variance n. Qualified the 3D return probability as the simple symmetric nearest-neighbor walk on Z^d, choosing uniformly among 2d adjacent sites."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Each edition contains the source Python example and all three Mermaid diagrams. Python AST structure matches the source in all 12 editions after ignoring comments and display strings; the Mermaid edge count is 14 in every edition, matching the source. No code execution or visual diagram review was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked locale-specific links to the article and central-limit-theorem article. All 24 destination routes returned HTTP 200. The article-only rendered page for each locale contains ten h2 sections, three Mermaid blocks, one Python block, and no internal article href with the wrong locale prefix."
+        }
+      },
+      "summary": "AI editorial comparison of the de translation with the Japanese source. Verified full ten-section coverage, 14 displayed formulas, Python and Mermaid structure, terminology, and locale links. Corrected missing mathematical detail where needed and incorporated shared clarifications about the CLT and the lattice model for the 3D return probability.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Primary historical sources were checked for Pearson/Rayleigh, Pólya, and Einstein milestones. The 3D decimal was not independently re-derived from the lattice Green-function integral; the Kakutani quotation attribution and all finance-market claims were not independently verified.",
+        "The Python sample was structurally compared but not executed. Mermaid edge structure was checked, but diagrams were not visually reviewed in a browser.",
+        "No complete site build, accessibility, performance, or deployed-page review was performed. The article-only Hugo build completed with existing search/archive/json-home-layout and Portuguese theme-string warnings.",
+        "No Thai translation file exists in this article bundle; only the twelve available language editions were reviewed."
+      ],
+      "referencesChecked": [
+        "Karl Pearson, The Problem of the Random Walk, Nature 72, 294 (1905): https://www.nature.com/articles/072294b0",
+        "Lord Rayleigh, The Problem of the Random Walk, Nature 72, 318 (1905): https://www.nature.com/articles/072318a0",
+        "George Pólya, Über eine Aufgabe der Wahrscheinlichkeitsrechnung betreffend die Irrfahrt im Straßennetz, Mathematische Annalen 84, 149–160 (1921): https://doi.org/10.1007/BF01458701",
+        "Albert Einstein, Über die von der molekularkinetischen Theorie der Wärme geforderte Bewegung von in ruhenden Flüssigkeiten suspendierten Teilchen, Annalen der Physik (1905): https://doi.org/10.1002/andp.19053220806"
+      ]
+    },
+    "post/random-walk/index.pt.md": {
+      "source": "post/random-walk/index.md",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "495844924ebb0c654cdd5f30481b434475251e3786b2e303c4bab9da6c710a3c",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete pt edition with the Japanese source across the introduction and all ten main sections, including historical context, definitions, derivations, applications, examples, conclusion, and stated qualifications. Previously abbreviated editions were expanded to cover the full article."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent terminology for random walk, symmetric nearest-neighbor walk, expectation, variance, standard deviation, central limit theorem, Gaussian density, diffusion coefficient, Brownian/Wiener process, recurrence/transience, geometric Brownian motion, and Black–Scholes; retained standard mathematical symbols and model names."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 14 displayed equation blocks with the source, including the binomial position law, expectation and variance, Gaussian approximation, finite-difference diffusion derivation, Wiener-process properties, recurrence statement, and geometric Brownian motion. Clarified in every edition that the CLT concerns standardized sums and that the displayed density approximates the unstandardized sum with variance n. Qualified the 3D return probability as the simple symmetric nearest-neighbor walk on Z^d, choosing uniformly among 2d adjacent sites."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Each edition contains the source Python example and all three Mermaid diagrams. Python AST structure matches the source in all 12 editions after ignoring comments and display strings; the Mermaid edge count is 14 in every edition, matching the source. No code execution or visual diagram review was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked locale-specific links to the article and central-limit-theorem article. All 24 destination routes returned HTTP 200. The article-only rendered page for each locale contains ten h2 sections, three Mermaid blocks, one Python block, and no internal article href with the wrong locale prefix."
+        }
+      },
+      "summary": "AI editorial comparison of the pt translation with the Japanese source. Verified full ten-section coverage, 14 displayed formulas, Python and Mermaid structure, terminology, and locale links. Corrected missing mathematical detail where needed and incorporated shared clarifications about the CLT and the lattice model for the 3D return probability.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Primary historical sources were checked for Pearson/Rayleigh, Pólya, and Einstein milestones. The 3D decimal was not independently re-derived from the lattice Green-function integral; the Kakutani quotation attribution and all finance-market claims were not independently verified.",
+        "The Python sample was structurally compared but not executed. Mermaid edge structure was checked, but diagrams were not visually reviewed in a browser.",
+        "No complete site build, accessibility, performance, or deployed-page review was performed. The article-only Hugo build completed with existing search/archive/json-home-layout and Portuguese theme-string warnings.",
+        "No Thai translation file exists in this article bundle; only the twelve available language editions were reviewed."
+      ],
+      "referencesChecked": [
+        "Karl Pearson, The Problem of the Random Walk, Nature 72, 294 (1905): https://www.nature.com/articles/072294b0",
+        "Lord Rayleigh, The Problem of the Random Walk, Nature 72, 318 (1905): https://www.nature.com/articles/072318a0",
+        "George Pólya, Über eine Aufgabe der Wahrscheinlichkeitsrechnung betreffend die Irrfahrt im Straßennetz, Mathematische Annalen 84, 149–160 (1921): https://doi.org/10.1007/BF01458701",
+        "Albert Einstein, Über die von der molekularkinetischen Theorie der Wärme geforderte Bewegung von in ruhenden Flüssigkeiten suspendierten Teilchen, Annalen der Physik (1905): https://doi.org/10.1002/andp.19053220806"
+      ]
+    },
+    "post/random-walk/index.ru.md": {
+      "source": "post/random-walk/index.md",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "97a89060f80c34cb97493e7eeb3932f1a0c62bcc393ac8cf99b7c67c01763609",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete ru edition with the Japanese source across the introduction and all ten main sections, including historical context, definitions, derivations, applications, examples, conclusion, and stated qualifications. Previously abbreviated editions were expanded to cover the full article."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent terminology for random walk, symmetric nearest-neighbor walk, expectation, variance, standard deviation, central limit theorem, Gaussian density, diffusion coefficient, Brownian/Wiener process, recurrence/transience, geometric Brownian motion, and Black–Scholes; retained standard mathematical symbols and model names."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 14 displayed equation blocks with the source, including the binomial position law, expectation and variance, Gaussian approximation, finite-difference diffusion derivation, Wiener-process properties, recurrence statement, and geometric Brownian motion. Clarified in every edition that the CLT concerns standardized sums and that the displayed density approximates the unstandardized sum with variance n. Qualified the 3D return probability as the simple symmetric nearest-neighbor walk on Z^d, choosing uniformly among 2d adjacent sites."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Each edition contains the source Python example and all three Mermaid diagrams. Python AST structure matches the source in all 12 editions after ignoring comments and display strings; the Mermaid edge count is 14 in every edition, matching the source. No code execution or visual diagram review was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked locale-specific links to the article and central-limit-theorem article. All 24 destination routes returned HTTP 200. The article-only rendered page for each locale contains ten h2 sections, three Mermaid blocks, one Python block, and no internal article href with the wrong locale prefix."
+        }
+      },
+      "summary": "AI editorial comparison of the ru translation with the Japanese source. Verified full ten-section coverage, 14 displayed formulas, Python and Mermaid structure, terminology, and locale links. Corrected missing mathematical detail where needed and incorporated shared clarifications about the CLT and the lattice model for the 3D return probability.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Primary historical sources were checked for Pearson/Rayleigh, Pólya, and Einstein milestones. The 3D decimal was not independently re-derived from the lattice Green-function integral; the Kakutani quotation attribution and all finance-market claims were not independently verified.",
+        "The Python sample was structurally compared but not executed. Mermaid edge structure was checked, but diagrams were not visually reviewed in a browser.",
+        "No complete site build, accessibility, performance, or deployed-page review was performed. The article-only Hugo build completed with existing search/archive/json-home-layout and Portuguese theme-string warnings.",
+        "No Thai translation file exists in this article bundle; only the twelve available language editions were reviewed."
+      ],
+      "referencesChecked": [
+        "Karl Pearson, The Problem of the Random Walk, Nature 72, 294 (1905): https://www.nature.com/articles/072294b0",
+        "Lord Rayleigh, The Problem of the Random Walk, Nature 72, 318 (1905): https://www.nature.com/articles/072318a0",
+        "George Pólya, Über eine Aufgabe der Wahrscheinlichkeitsrechnung betreffend die Irrfahrt im Straßennetz, Mathematische Annalen 84, 149–160 (1921): https://doi.org/10.1007/BF01458701",
+        "Albert Einstein, Über die von der molekularkinetischen Theorie der Wärme geforderte Bewegung von in ruhenden Flüssigkeiten suspendierten Teilchen, Annalen der Physik (1905): https://doi.org/10.1002/andp.19053220806"
+      ]
+    },
+    "post/random-walk/index.id.md": {
+      "source": "post/random-walk/index.md",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "d0b76c0650c580dbf79a45f3cbf652f9df28ce7a9624421b7fb17d2a1bc56e4c",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete id edition with the Japanese source across the introduction and all ten main sections, including historical context, definitions, derivations, applications, examples, conclusion, and stated qualifications. Previously abbreviated editions were expanded to cover the full article."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent terminology for random walk, symmetric nearest-neighbor walk, expectation, variance, standard deviation, central limit theorem, Gaussian density, diffusion coefficient, Brownian/Wiener process, recurrence/transience, geometric Brownian motion, and Black–Scholes; retained standard mathematical symbols and model names."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 14 displayed equation blocks with the source, including the binomial position law, expectation and variance, Gaussian approximation, finite-difference diffusion derivation, Wiener-process properties, recurrence statement, and geometric Brownian motion. Clarified in every edition that the CLT concerns standardized sums and that the displayed density approximates the unstandardized sum with variance n. Qualified the 3D return probability as the simple symmetric nearest-neighbor walk on Z^d, choosing uniformly among 2d adjacent sites."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Each edition contains the source Python example and all three Mermaid diagrams. Python AST structure matches the source in all 12 editions after ignoring comments and display strings; the Mermaid edge count is 14 in every edition, matching the source. No code execution or visual diagram review was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked locale-specific links to the article and central-limit-theorem article. All 24 destination routes returned HTTP 200. The article-only rendered page for each locale contains ten h2 sections, three Mermaid blocks, one Python block, and no internal article href with the wrong locale prefix."
+        }
+      },
+      "summary": "AI editorial comparison of the id translation with the Japanese source. Verified full ten-section coverage, 14 displayed formulas, Python and Mermaid structure, terminology, and locale links. Corrected missing mathematical detail where needed and incorporated shared clarifications about the CLT and the lattice model for the 3D return probability.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Primary historical sources were checked for Pearson/Rayleigh, Pólya, and Einstein milestones. The 3D decimal was not independently re-derived from the lattice Green-function integral; the Kakutani quotation attribution and all finance-market claims were not independently verified.",
+        "The Python sample was structurally compared but not executed. Mermaid edge structure was checked, but diagrams were not visually reviewed in a browser.",
+        "No complete site build, accessibility, performance, or deployed-page review was performed. The article-only Hugo build completed with existing search/archive/json-home-layout and Portuguese theme-string warnings.",
+        "No Thai translation file exists in this article bundle; only the twelve available language editions were reviewed."
+      ],
+      "referencesChecked": [
+        "Karl Pearson, The Problem of the Random Walk, Nature 72, 294 (1905): https://www.nature.com/articles/072294b0",
+        "Lord Rayleigh, The Problem of the Random Walk, Nature 72, 318 (1905): https://www.nature.com/articles/072318a0",
+        "George Pólya, Über eine Aufgabe der Wahrscheinlichkeitsrechnung betreffend die Irrfahrt im Straßennetz, Mathematische Annalen 84, 149–160 (1921): https://doi.org/10.1007/BF01458701",
+        "Albert Einstein, Über die von der molekularkinetischen Theorie der Wärme geforderte Bewegung von in ruhenden Flüssigkeiten suspendierten Teilchen, Annalen der Physik (1905): https://doi.org/10.1002/andp.19053220806"
+      ]
+    },
+    "post/random-walk/index.hi.md": {
+      "source": "post/random-walk/index.md",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "54efd186f518efd7e253807493839cf7d569279d6c221cac22bfccccc9fd28b4",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete hi edition with the Japanese source across the introduction and all ten main sections, including historical context, definitions, derivations, applications, examples, conclusion, and stated qualifications. Previously abbreviated editions were expanded to cover the full article."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent terminology for random walk, symmetric nearest-neighbor walk, expectation, variance, standard deviation, central limit theorem, Gaussian density, diffusion coefficient, Brownian/Wiener process, recurrence/transience, geometric Brownian motion, and Black–Scholes; retained standard mathematical symbols and model names."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 14 displayed equation blocks with the source, including the binomial position law, expectation and variance, Gaussian approximation, finite-difference diffusion derivation, Wiener-process properties, recurrence statement, and geometric Brownian motion. Clarified in every edition that the CLT concerns standardized sums and that the displayed density approximates the unstandardized sum with variance n. Qualified the 3D return probability as the simple symmetric nearest-neighbor walk on Z^d, choosing uniformly among 2d adjacent sites."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Each edition contains the source Python example and all three Mermaid diagrams. Python AST structure matches the source in all 12 editions after ignoring comments and display strings; the Mermaid edge count is 14 in every edition, matching the source. No code execution or visual diagram review was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked locale-specific links to the article and central-limit-theorem article. All 24 destination routes returned HTTP 200. The article-only rendered page for each locale contains ten h2 sections, three Mermaid blocks, one Python block, and no internal article href with the wrong locale prefix."
+        }
+      },
+      "summary": "AI editorial comparison of the hi translation with the Japanese source. Verified full ten-section coverage, 14 displayed formulas, Python and Mermaid structure, terminology, and locale links. Corrected missing mathematical detail where needed and incorporated shared clarifications about the CLT and the lattice model for the 3D return probability.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Primary historical sources were checked for Pearson/Rayleigh, Pólya, and Einstein milestones. The 3D decimal was not independently re-derived from the lattice Green-function integral; the Kakutani quotation attribution and all finance-market claims were not independently verified.",
+        "The Python sample was structurally compared but not executed. Mermaid edge structure was checked, but diagrams were not visually reviewed in a browser.",
+        "No complete site build, accessibility, performance, or deployed-page review was performed. The article-only Hugo build completed with existing search/archive/json-home-layout and Portuguese theme-string warnings.",
+        "No Thai translation file exists in this article bundle; only the twelve available language editions were reviewed."
+      ],
+      "referencesChecked": [
+        "Karl Pearson, The Problem of the Random Walk, Nature 72, 294 (1905): https://www.nature.com/articles/072294b0",
+        "Lord Rayleigh, The Problem of the Random Walk, Nature 72, 318 (1905): https://www.nature.com/articles/072318a0",
+        "George Pólya, Über eine Aufgabe der Wahrscheinlichkeitsrechnung betreffend die Irrfahrt im Straßennetz, Mathematische Annalen 84, 149–160 (1921): https://doi.org/10.1007/BF01458701",
+        "Albert Einstein, Über die von der molekularkinetischen Theorie der Wärme geforderte Bewegung von in ruhenden Flüssigkeiten suspendierten Teilchen, Annalen der Physik (1905): https://doi.org/10.1002/andp.19053220806"
+      ]
+    },
+    "post/random-walk/index.ar.md": {
+      "source": "post/random-walk/index.md",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "46f2e41d3103bc8005aa9f8ec8e032ed4278e601e9eb92acf87e823434dd7d87",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete ar edition with the Japanese source across the introduction and all ten main sections, including historical context, definitions, derivations, applications, examples, conclusion, and stated qualifications. Previously abbreviated editions were expanded to cover the full article."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent terminology for random walk, symmetric nearest-neighbor walk, expectation, variance, standard deviation, central limit theorem, Gaussian density, diffusion coefficient, Brownian/Wiener process, recurrence/transience, geometric Brownian motion, and Black–Scholes; retained standard mathematical symbols and model names."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 14 displayed equation blocks with the source, including the binomial position law, expectation and variance, Gaussian approximation, finite-difference diffusion derivation, Wiener-process properties, recurrence statement, and geometric Brownian motion. Clarified in every edition that the CLT concerns standardized sums and that the displayed density approximates the unstandardized sum with variance n. Qualified the 3D return probability as the simple symmetric nearest-neighbor walk on Z^d, choosing uniformly among 2d adjacent sites."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Each edition contains the source Python example and all three Mermaid diagrams. Python AST structure matches the source in all 12 editions after ignoring comments and display strings; the Mermaid edge count is 14 in every edition, matching the source. No code execution or visual diagram review was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked locale-specific links to the article and central-limit-theorem article. All 24 destination routes returned HTTP 200. The article-only rendered page for each locale contains ten h2 sections, three Mermaid blocks, one Python block, and no internal article href with the wrong locale prefix."
+        }
+      },
+      "summary": "AI editorial comparison of the ar translation with the Japanese source. Verified full ten-section coverage, 14 displayed formulas, Python and Mermaid structure, terminology, and locale links. Corrected missing mathematical detail where needed and incorporated shared clarifications about the CLT and the lattice model for the 3D return probability.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Primary historical sources were checked for Pearson/Rayleigh, Pólya, and Einstein milestones. The 3D decimal was not independently re-derived from the lattice Green-function integral; the Kakutani quotation attribution and all finance-market claims were not independently verified.",
+        "The Python sample was structurally compared but not executed. Mermaid edge structure was checked, but diagrams were not visually reviewed in a browser.",
+        "No complete site build, accessibility, performance, or deployed-page review was performed. The article-only Hugo build completed with existing search/archive/json-home-layout and Portuguese theme-string warnings.",
+        "No Thai translation file exists in this article bundle; only the twelve available language editions were reviewed."
+      ],
+      "referencesChecked": [
+        "Karl Pearson, The Problem of the Random Walk, Nature 72, 294 (1905): https://www.nature.com/articles/072294b0",
+        "Lord Rayleigh, The Problem of the Random Walk, Nature 72, 318 (1905): https://www.nature.com/articles/072318a0",
+        "George Pólya, Über eine Aufgabe der Wahrscheinlichkeitsrechnung betreffend die Irrfahrt im Straßennetz, Mathematische Annalen 84, 149–160 (1921): https://doi.org/10.1007/BF01458701",
+        "Albert Einstein, Über die von der molekularkinetischen Theorie der Wärme geforderte Bewegung von in ruhenden Flüssigkeiten suspendierten Teilchen, Annalen der Physik (1905): https://doi.org/10.1002/andp.19053220806"
+      ]
+    },
+    "post/random-walk/index.ko.md": {
+      "source": "post/random-walk/index.md",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "4dea51e5ebca0a0f2bc2f29675a8833fbc1da76b4861ed5eeb6828b13cd56df1",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete ko edition with the Japanese source across the introduction and all ten main sections, including historical context, definitions, derivations, applications, examples, conclusion, and stated qualifications. Previously abbreviated editions were expanded to cover the full article."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent terminology for random walk, symmetric nearest-neighbor walk, expectation, variance, standard deviation, central limit theorem, Gaussian density, diffusion coefficient, Brownian/Wiener process, recurrence/transience, geometric Brownian motion, and Black–Scholes; retained standard mathematical symbols and model names."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 14 displayed equation blocks with the source, including the binomial position law, expectation and variance, Gaussian approximation, finite-difference diffusion derivation, Wiener-process properties, recurrence statement, and geometric Brownian motion. Clarified in every edition that the CLT concerns standardized sums and that the displayed density approximates the unstandardized sum with variance n. Qualified the 3D return probability as the simple symmetric nearest-neighbor walk on Z^d, choosing uniformly among 2d adjacent sites."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Each edition contains the source Python example and all three Mermaid diagrams. Python AST structure matches the source in all 12 editions after ignoring comments and display strings; the Mermaid edge count is 14 in every edition, matching the source. No code execution or visual diagram review was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked locale-specific links to the article and central-limit-theorem article. All 24 destination routes returned HTTP 200. The article-only rendered page for each locale contains ten h2 sections, three Mermaid blocks, one Python block, and no internal article href with the wrong locale prefix."
+        }
+      },
+      "summary": "AI editorial comparison of the ko translation with the Japanese source. Verified full ten-section coverage, 14 displayed formulas, Python and Mermaid structure, terminology, and locale links. Corrected missing mathematical detail where needed and incorporated shared clarifications about the CLT and the lattice model for the 3D return probability.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Primary historical sources were checked for Pearson/Rayleigh, Pólya, and Einstein milestones. The 3D decimal was not independently re-derived from the lattice Green-function integral; the Kakutani quotation attribution and all finance-market claims were not independently verified.",
+        "The Python sample was structurally compared but not executed. Mermaid edge structure was checked, but diagrams were not visually reviewed in a browser.",
+        "No complete site build, accessibility, performance, or deployed-page review was performed. The article-only Hugo build completed with existing search/archive/json-home-layout and Portuguese theme-string warnings.",
+        "No Thai translation file exists in this article bundle; only the twelve available language editions were reviewed."
+      ],
+      "referencesChecked": [
+        "Karl Pearson, The Problem of the Random Walk, Nature 72, 294 (1905): https://www.nature.com/articles/072294b0",
+        "Lord Rayleigh, The Problem of the Random Walk, Nature 72, 318 (1905): https://www.nature.com/articles/072318a0",
+        "George Pólya, Über eine Aufgabe der Wahrscheinlichkeitsrechnung betreffend die Irrfahrt im Straßennetz, Mathematische Annalen 84, 149–160 (1921): https://doi.org/10.1007/BF01458701",
+        "Albert Einstein, Über die von der molekularkinetischen Theorie der Wärme geforderte Bewegung von in ruhenden Flüssigkeiten suspendierten Teilchen, Annalen der Physik (1905): https://doi.org/10.1002/andp.19053220806"
+      ]
+    },
+    "post/random-walk/index.zh-cn.md": {
+      "source": "post/random-walk/index.md",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "643e0c38bcc2b7e445aac51659c92ac6ec065c312b351761de25dc76d98f6cc6",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete zh-cn edition with the Japanese source across the introduction and all ten main sections, including historical context, definitions, derivations, applications, examples, conclusion, and stated qualifications. Previously abbreviated editions were expanded to cover the full article."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent terminology for random walk, symmetric nearest-neighbor walk, expectation, variance, standard deviation, central limit theorem, Gaussian density, diffusion coefficient, Brownian/Wiener process, recurrence/transience, geometric Brownian motion, and Black–Scholes; retained standard mathematical symbols and model names."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 14 displayed equation blocks with the source, including the binomial position law, expectation and variance, Gaussian approximation, finite-difference diffusion derivation, Wiener-process properties, recurrence statement, and geometric Brownian motion. Clarified in every edition that the CLT concerns standardized sums and that the displayed density approximates the unstandardized sum with variance n. Qualified the 3D return probability as the simple symmetric nearest-neighbor walk on Z^d, choosing uniformly among 2d adjacent sites."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Each edition contains the source Python example and all three Mermaid diagrams. Python AST structure matches the source in all 12 editions after ignoring comments and display strings; the Mermaid edge count is 14 in every edition, matching the source. No code execution or visual diagram review was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked locale-specific links to the article and central-limit-theorem article. All 24 destination routes returned HTTP 200. The article-only rendered page for each locale contains ten h2 sections, three Mermaid blocks, one Python block, and no internal article href with the wrong locale prefix."
+        }
+      },
+      "summary": "AI editorial comparison of the zh-cn translation with the Japanese source. Verified full ten-section coverage, 14 displayed formulas, Python and Mermaid structure, terminology, and locale links. Corrected missing mathematical detail where needed and incorporated shared clarifications about the CLT and the lattice model for the 3D return probability.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Primary historical sources were checked for Pearson/Rayleigh, Pólya, and Einstein milestones. The 3D decimal was not independently re-derived from the lattice Green-function integral; the Kakutani quotation attribution and all finance-market claims were not independently verified.",
+        "The Python sample was structurally compared but not executed. Mermaid edge structure was checked, but diagrams were not visually reviewed in a browser.",
+        "No complete site build, accessibility, performance, or deployed-page review was performed. The article-only Hugo build completed with existing search/archive/json-home-layout and Portuguese theme-string warnings.",
+        "No Thai translation file exists in this article bundle; only the twelve available language editions were reviewed."
+      ],
+      "referencesChecked": [
+        "Karl Pearson, The Problem of the Random Walk, Nature 72, 294 (1905): https://www.nature.com/articles/072294b0",
+        "Lord Rayleigh, The Problem of the Random Walk, Nature 72, 318 (1905): https://www.nature.com/articles/072318a0",
+        "George Pólya, Über eine Aufgabe der Wahrscheinlichkeitsrechnung betreffend die Irrfahrt im Straßennetz, Mathematische Annalen 84, 149–160 (1921): https://doi.org/10.1007/BF01458701",
+        "Albert Einstein, Über die von der molekularkinetischen Theorie der Wärme geforderte Bewegung von in ruhenden Flüssigkeiten suspendierten Teilchen, Annalen der Physik (1905): https://doi.org/10.1002/andp.19053220806"
+      ]
+    },
+    "post/random-walk/index.zh-tw.md": {
+      "source": "post/random-walk/index.md",
+      "sourceHash": "f28593211b0f83075de8d1d47f5e4a81c01275a4bb210fd80e94ffebf19f8648",
+      "translationHash": "7d23aabb3e153768fd388847f4c56557d4554fe19543d3fecc83f6f67cc4c4dd",
+      "reviewedAt": "2026-12-19",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the complete zh-tw edition with the Japanese source across the introduction and all ten main sections, including historical context, definitions, derivations, applications, examples, conclusion, and stated qualifications. Previously abbreviated editions were expanded to cover the full article."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked consistent terminology for random walk, symmetric nearest-neighbor walk, expectation, variance, standard deviation, central limit theorem, Gaussian density, diffusion coefficient, Brownian/Wiener process, recurrence/transience, geometric Brownian motion, and Black–Scholes; retained standard mathematical symbols and model names."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared all 14 displayed equation blocks with the source, including the binomial position law, expectation and variance, Gaussian approximation, finite-difference diffusion derivation, Wiener-process properties, recurrence statement, and geometric Brownian motion. Clarified in every edition that the CLT concerns standardized sums and that the displayed density approximates the unstandardized sum with variance n. Qualified the 3D return probability as the simple symmetric nearest-neighbor walk on Z^d, choosing uniformly among 2d adjacent sites."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Each edition contains the source Python example and all three Mermaid diagrams. Python AST structure matches the source in all 12 editions after ignoring comments and display strings; the Mermaid edge count is 14 in every edition, matching the source. No code execution or visual diagram review was performed."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked locale-specific links to the article and central-limit-theorem article. All 24 destination routes returned HTTP 200. The article-only rendered page for each locale contains ten h2 sections, three Mermaid blocks, one Python block, and no internal article href with the wrong locale prefix."
+        }
+      },
+      "summary": "AI editorial comparison of the zh-tw translation with the Japanese source. Verified full ten-section coverage, 14 displayed formulas, Python and Mermaid structure, terminology, and locale links. Corrected missing mathematical detail where needed and incorporated shared clarifications about the CLT and the lattice model for the 3D return probability.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "Primary historical sources were checked for Pearson/Rayleigh, Pólya, and Einstein milestones. The 3D decimal was not independently re-derived from the lattice Green-function integral; the Kakutani quotation attribution and all finance-market claims were not independently verified.",
+        "The Python sample was structurally compared but not executed. Mermaid edge structure was checked, but diagrams were not visually reviewed in a browser.",
+        "No complete site build, accessibility, performance, or deployed-page review was performed. The article-only Hugo build completed with existing search/archive/json-home-layout and Portuguese theme-string warnings.",
+        "No Thai translation file exists in this article bundle; only the twelve available language editions were reviewed."
+      ],
+      "referencesChecked": [
+        "Karl Pearson, The Problem of the Random Walk, Nature 72, 294 (1905): https://www.nature.com/articles/072294b0",
+        "Lord Rayleigh, The Problem of the Random Walk, Nature 72, 318 (1905): https://www.nature.com/articles/072318a0",
+        "George Pólya, Über eine Aufgabe der Wahrscheinlichkeitsrechnung betreffend die Irrfahrt im Straßennetz, Mathematische Annalen 84, 149–160 (1921): https://doi.org/10.1007/BF01458701",
+        "Albert Einstein, Über die von der molekularkinetischen Theorie der Wärme geforderte Bewegung von in ruhenden Flüssigkeiten suspendierten Teilchen, Annalen der Physik (1905): https://doi.org/10.1002/andp.19053220806"
+      ]
+    }
+  }
+}
