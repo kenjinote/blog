@@ -102,6 +102,8 @@ CP4["प्रविष्ट CP4-EPSPS"] -- "ग्लाइफोसेट क
 - **रेनबो और सनअप पपीता**: इनमें PRSV के कोट-प्रोटीन का जीन व्यक्त होता है। हवाई के कई PRSV आइसोलेट के विरुद्ध प्रतिरोध दिखा; इसमें अनुक्रम-निर्भर पोस्ट-ट्रांसक्रिप्शनल जीन साइलेंसिंग की भूमिका है। यह सभी स्ट्रेन के विरुद्ध पूर्ण प्रतिरक्षा नहीं है।
 - **गोल्डन राइस**: भ्रूणपोष में β-कैरोटीन (प्रोविटामिन A) बनाने के लिए विकसित किया गया। शुरुआती लाइनों और Golden Rice 2 में *psy* का स्रोत अलग है; *crtI* जीवाणु से है। खाद्य-सुरक्षा समीक्षा से यह सिद्ध नहीं होता कि किसी आबादी में विटामिन A की कमी घटेगी; प्रभाव सेवन और जैव-उपलब्धता पर भी निर्भर करता है।
 
+स्रोत: [Primary PRSV study](https://www.microbiologyresearch.org/content/journal/jgv/10.1099/0022-1317-82-11-2827); [PRSV review](https://pmc.ncbi.nlm.nih.gov/articles/PMC6640413/).
+
 ### 2.4 पोषण-सुदृढ़ीकरण: गोल्डन राइस
 
 अफ्रीका और दक्षिण-पूर्व एशिया के कुछ हिस्सों में विटामिन A की कमी सार्वजनिक स्वास्थ्य की समस्या है। पॉलिश चावल के भ्रूणपोष में β-कैरोटीन बहुत कम होता है; यह प्रोविटामिन A है। WHO का अनुमान है कि हर वर्ष इस कमी वाले 250,000–500,000 बच्चे अंधे हो जाते हैं। ([WHO](https://www.who.int/data/nutrition/nlis/info/vitamin-a-deficiency))
@@ -130,15 +132,28 @@ BETA --> VITA["विटामिन A; उपलब्धता आहार �
 ## अध्याय 3: लक्षित जीनोम संपादन
 ### 3.1 लक्षित बदलाव
 जीनोम संपादन चुने हुए DNA क्षेत्र को लक्ष्य करता है, लेकिन मरम्मत का परिणाम पूरी तरह अनुमानित होने की गारंटी नहीं देता। छोटे बदलाव का केवल अनुक्रम देखकर उसका स्रोत हमेशा तय नहीं किया जा सकता; इससे विश्लेषण या पहचान की असंभवता सिद्ध नहीं होती।
+
+स्रोत: [EFSA plant genome-editing assessment](https://www.efsa.europa.eu/en/news/existing-guidance-appropriate-assessment-genome-editing-plants).
+
 ### 3.2 ZFN, TALEN और CRISPR-Cas
 ZFN और TALEN प्रोटीन से लक्ष्य पहचानते हैं, जबकि CRISPR-Cas गाइड RNA का उपयोग करता है। SpCas9 को सामान्यतः NGG जैसा PAM चाहिए; अन्य Cas एंजाइमों की शर्तें अलग हो सकती हैं।
+
+स्रोत: [Jinek et al. (2012)](https://pubmed.ncbi.nlm.nih.gov/22745249/).
+
 ### 3.3 SDN श्रेणियाँ और नियमन
 SDN-1 में मरम्मत टेम्पलेट नहीं, SDN-2 में छोटा टेम्पलेट और SDN-3 में बड़ा DNA अंश शामिल होता है। विदेशी DNA और नियामक स्थिति डिलीवरी, अंतिम उत्पाद और देश के नियम पर निर्भर करते हैं। जापान GABA-समृद्ध टमाटर और अधिक खाद्य भाग वाली मछली की सूचनाएँ प्रकाशित करता है; घटक बढ़ना अपने आप स्वास्थ्य लाभ सिद्ध नहीं करता।
 
+स्रोत: [Japan MHLW notification list](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/bio/genomed/newpage_00010.html).
+
 ### 3.4 बेस एडिटिंग और प्राइम एडिटिंग
 बेस एडिटर आम तौर पर डबल-स्ट्रैंड ब्रेक किए बिना C→T या A→G बदलाव लक्ष्य करते हैं; एक स्ट्रैंड में निक, एडिटिंग विंडो के भीतर साथ-साथ बदलाव और ऑफ-टार्गेट प्रभाव फिर भी संभव हैं। प्राइम एडिटिंग Cas9 निकेज़, रिवर्स ट्रांसक्रिप्टेज़ और pegRNA का उपयोग कर प्रतिस्थापन, जोड़ या विलोपन कर सकती है; दक्षता और अवांछित उत्पाद जीव तथा लक्ष्य के अनुसार बदलते हैं।
+
+स्रोत: [Komor et al. (2016)](https://www.nature.com/articles/nature17946); [Anzalone et al. (2019)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6907074/); [Plant prime-editing review](https://academic.oup.com/jxb/article/75/17/5344/7609109).
+
 ### 3.5 उदाहरण और सीमाएँ
 जापान GABA-समृद्ध टमाटर और वृद्धि या खाद्य हिस्से में बदलाव वाली जीन-संपादित मछलियों की सूचनाएँ प्रकाशित करता है; किसी घटक की वृद्धि अपने आप चिकित्सीय लाभ सिद्ध नहीं करती। 2016 में USDA-APHIS ने एक विशेष आवेदन में वर्णित गैर-भूरे मशरूम को उस समय लागू पौधा-कीट नियमों के तहत विनियमित नहीं माना; यह वैश्विक सुरक्षा मंजूरी नहीं थी। कुछ एलर्जेन घटाने का शोध भोजन को एलर्जेन-मुक्त या सभी रोगियों के लिए सुरक्षित सिद्ध नहीं करता; सीलिएक रोग सामान्य गेहूं एलर्जी नहीं है।
+
+स्रोत: [USDA-APHIS response](https://www.aphis.usda.gov/sites/default/files/15-321-01_air_response_signed.pdf#page=1).
 
 ## अध्याय 4: वैश्विक कृषि परिदृश्य और आर्थिक प्रभाव
 ISAAA के अनुसार 2024 में 31 देशों में 20 से अधिक जैव-प्रौद्योगिकी/GM फसलें उगाई गईं; अमेरिका ने सबसे बड़ा क्षेत्र, 7.99 करोड़ हेक्टेयर, दर्ज किया। यह एक विशिष्ट डेटा-श्रृंखला का आंकड़ा है और अलग परिभाषाओं या फसलों वाली गणनाओं से सीधे तुलना योग्य नहीं है। ([ISAAA Brief 57](https://isaaa.org/resources/publications/briefs/57/); [2024 का ISAAA सारांश](https://www.isaaa.org/kc/cropbiotechupdate/article/default.asp?ID=21764))
@@ -262,6 +277,8 @@ EU का GMO कानून, जिसमें निर्देश 2001/18/
 नियम बदल सकते हैं; उत्पाद-विशेष निर्णय के लिए आधिकारिक स्रोत देखें: [APHIS और SECURE](https://www.aphis.usda.gov/biotechnology/court-vacatur-2020-biotechnology-regulations), [FDA](https://www.fda.gov/food/food-new-plant-varieties/programs-food-new-plant-varieties), [EPA](https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/overview-plant-incorporated-protectants), [यूरोपीय आयोग](https://food.ec.europa.eu/plants/new-genomic-techniques/legislation-plants_en), [जापान MAFF](https://www.maff.go.jp/j/syouan/nouan/carta/tetuduki/nbt_tetuzuki.html), [जापान CAA](https://www.caa.go.jp/policies/policy/standards_evaluation/bio/genome_edited_food/), [CAA genome-editing food labeling](https://www.caa.go.jp/policies/policy/food_labeling/quality/genome/assets/food_labeling_cms201_240401_03.pdf)।
 
 ---
+
+स्रोत: [USDA-APHIS regulations](https://www.aphis.usda.gov/web/biotechnology/regulations).
 
 ## अध्याय 8: उपभोक्ता मनोविज्ञान, लेबल और विज्ञान-संचार
 

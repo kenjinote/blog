@@ -102,6 +102,8 @@ CP4["导入的CP4-EPSPS"] -- "对草甘膦较不敏感" --> BYPASS["作物耐受
 - **Rainbow和SunUp番木瓜**表达PRSV外壳蛋白基因，对夏威夷的多个PRSV分离株表现出抗性；序列依赖的转录后基因沉默参与其中，但这不代表对所有毒株完全免疫。
 - **黄金大米**旨在让胚乳产生β-胡萝卜素（维生素A原）。早期品系与Golden Rice 2使用的*psy*来源不同，*crtI*来自细菌。食品安全评估并不能单独证明它会降低某一人群的维生素A缺乏；效果还取决于摄入量和生物利用度。
 
+参考资料: [Primary PRSV study](https://www.microbiologyresearch.org/content/journal/jgv/10.1099/0022-1317-82-11-2827); [PRSV review](https://pmc.ncbi.nlm.nih.gov/articles/PMC6640413/).
+
 ### 2.4 营养强化：黄金大米
 
 维生素A缺乏是非洲和东南亚部分地区的公共卫生问题。精米胚乳几乎不含β-胡萝卜素，这种类胡萝卜素可作为维生素A原。世界卫生组织估计，每年有25万至50万名缺乏维生素A的儿童失明。([世界卫生组织](https://www.who.int/data/nutrition/nlis/info/vitamin-a-deficiency))
@@ -130,15 +132,28 @@ BETA --> VITA["维生素A；可利用量受饮食影响"]
 ## 第3章：靶向基因组编辑
 ### 3.1 定向改变
 基因组编辑可瞄准选定区域，但修复结果并非完全可预测。仅凭小变异的序列有时无法判断其产生方式；这不等于总是无法检测或追溯。
+
+参考资料: [EFSA plant genome-editing assessment](https://www.efsa.europa.eu/en/news/existing-guidance-appropriate-assessment-genome-editing-plants).
+
 ### 3.2 ZFN、TALEN与CRISPR-Cas
 ZFN和TALEN用蛋白质识别靶点，CRISPR-Cas使用引导RNA。常用SpCas9通常需要NGG等PAM；其他Cas的要求不同。
+
+参考资料: [Jinek et al. (2012)](https://pubmed.ncbi.nlm.nih.gov/22745249/).
+
 ### 3.3 SDN类别与监管
 SDN-1不提供修复模板，SDN-2使用短模板，SDN-3则定向插入较长DNA片段。外源DNA残留和监管状态取决于递送方法、最终产品及司法辖区。日本公布了高GABA番茄和可食部分增加的鱼类申报信息；成分变化本身不等于健康获益已获证明。
 
+参考资料: [Japan MHLW notification list](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/bio/genomed/newpage_00010.html).
+
 ### 3.4 碱基编辑与先导编辑
 碱基编辑通常在不刻意造成双链断裂的情况下实现C→T或A→G变化；单链切口、编辑窗口内的邻近碱基变化及脱靶效应仍可能发生。先导编辑结合Cas9切口酶、逆转录酶和pegRNA，可尝试引入替换、插入或缺失，但效率和副产物会随生物种类与靶点而变。
+
+参考资料: [Komor et al. (2016)](https://www.nature.com/articles/nature17946); [Anzalone et al. (2019)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6907074/); [Plant prime-editing review](https://academic.oup.com/jxb/article/75/17/5344/7609109).
+
 ### 3.5 案例与限制
 日本公布了高GABA番茄以及生长或可食部分性状经过编辑的鱼类申报信息；成分增加本身不能证明临床健康获益。2016年，USDA-APHIS认为一项具体申请中描述的抗褐变蘑菇不受该机构当时执行的植物害虫法规管辖；这不是全球性的安全批准。降低某些过敏原的研究不等于食品无过敏原或对所有患者安全；乳糜泻也不同于普通小麦过敏。
+
+参考资料: [USDA-APHIS response](https://www.aphis.usda.gov/sites/default/files/15-321-01_air_response_signed.pdf#page=1).
 
 ## 第4章：全球种植格局与农业经济影响
 ISAAA称，2024年有31个国家种植了20多种生物技术/转基因作物；美国报告的种植面积最大，为7,990万公顷。该数字属于特定统计序列，不能与定义或作物范围不同的估算值直接比较。([ISAAA Brief 57](https://isaaa.org/resources/publications/briefs/57/)；[ISAAA 2024年摘要](https://www.isaaa.org/kc/cropbiotechupdate/article/default.asp?ID=21764))
@@ -262,6 +277,8 @@ Bt作物在一些生产体系中可减少广谱杀虫剂使用。其对非目标
 法规可能变化，具体产品应查阅主管部门最新说明。来源：[APHIS和SECURE](https://www.aphis.usda.gov/biotechnology/court-vacatur-2020-biotechnology-regulations)、[FDA](https://www.fda.gov/food/food-new-plant-varieties/programs-food-new-plant-varieties)、[EPA](https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/overview-plant-incorporated-protectants)、[欧盟委员会](https://food.ec.europa.eu/plants/new-genomic-techniques/legislation-plants_en)、[日本农林水产省](https://www.maff.go.jp/j/syouan/nouan/carta/tetuduki/nbt_tetuzuki.html)和[日本消费者厅](https://www.caa.go.jp/policies/policy/standards_evaluation/bio/genome_edited_food/), [CAA genome-editing food labeling](https://www.caa.go.jp/policies/policy/food_labeling/quality/genome/assets/food_labeling_cms201_240401_03.pdf)。
 
 ---
+
+参考资料: [USDA-APHIS regulations](https://www.aphis.usda.gov/web/biotechnology/regulations).
 
 ## 第8章：消费者心理、标签与科学传播
 

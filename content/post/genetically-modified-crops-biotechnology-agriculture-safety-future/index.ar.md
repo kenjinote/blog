@@ -102,6 +102,8 @@ CP4["CP4-EPSPS المُدخل"] -- "أقل حساسية للغليفوسات" --
 - **بابايا Rainbow وSunUp**: تعبّران عن جين بروتين غلاف PRSV. أظهرتا مقاومة لعدة عزلات في هاواي، مع دور لإسكات الجينات بعد النسخ بوساطة تشابه التسلسل؛ ولا يعني ذلك مناعة كاملة ضد كل السلالات.
 - **الأرز الذهبي**: صُمم لإنتاج β-كاروتين، وهو طليعة لفيتامين A، في السويداء. تختلف نسخ *psy* بين السلالات، ويُستخدم *crtI* بكتيري. الأثر على نقص الفيتامين في السكان لم يُثبت بمجرد تقييم السلامة؛ ويتوقف على الاستهلاك والتوافر الحيوي والتدخلات الصحية الأخرى.
 
+المصادر: [Primary PRSV study](https://www.microbiologyresearch.org/content/journal/jgv/10.1099/0022-1317-82-11-2827); [PRSV review](https://pmc.ncbi.nlm.nih.gov/articles/PMC6640413/).
+
 ### 2.4 تدعيم القيمة الغذائية: الأرز الذهبي
 
 نقص فيتامين A مشكلة صحية عامة في أجزاء من أفريقيا وجنوب شرق آسيا. وقد يضر النقص الشديد بالبصر. ويحتوي إندوسبيرم الأرز المصقول على القليل جدًا من β-كاروتين، وهو طليعة فيتامين A. وتقدّر منظمة الصحة العالمية أن 250 ألفًا إلى 500 ألف طفل يعانون هذا النقص يصابون بالعمى كل عام. ([منظمة الصحة العالمية](https://www.who.int/data/nutrition/nlis/info/vitamin-a-deficiency))
@@ -130,15 +132,28 @@ BETA --> VITA["فيتامين A؛ الاستفادة تتأثر بالغذاء"]
 ## الفصل 3: تحرير الجينوم والتعديلات الموجهة
 ### 3.1 التحرير الموجّه
 تستهدف أدوات التحرير موضعاً محدداً، لكن نتائج الإصلاح ليست مضمونة بالكامل وقد تحدث تغييرات غير مقصودة. وقد يتعذر أحياناً استنتاج طريقة إنشاء طفرة صغيرة من تسلسلها وحده؛ وهذا لا يعني استحالة كشفها أو تحديد منشئها دائماً.
+
+المصادر: [EFSA plant genome-editing assessment](https://www.efsa.europa.eu/en/news/existing-guidance-appropriate-assessment-genome-editing-plants).
+
 ### 3.2 ZFN وTALEN وCRISPR-Cas
 تستخدم ZFN وTALEN بروتينات للتعرّف على الهدف، بينما يستخدم CRISPR-Cas دليلاً من RNA. يتطلب SpCas9 عادةً PAM مثل NGG، وتختلف الشروط باختلاف إنزيم Cas.
+
+المصادر: [Jinek et al. (2012)](https://pubmed.ncbi.nlm.nih.gov/22745249/).
+
 ### 3.3 فئات SDN والتنظيم
 SDN-1 لا يستخدم قالب إصلاح؛ وSDN-2 يستخدم قالباً قصيراً؛ وSDN-3 يوجّه إدخال DNA أطول. حالة DNA الأجنبي والتنظيم يعتمدان على طريقة الإيصال والمنتج النهائي وقواعد كل بلد. ومن أمثلة اليابان طماطم مرتفعة GABA وأسماك بحرية محررة جينياً؛ ولا تثبت زيادة مكوّن غذائي وحدها فائدة صحية.
 
+المصادر: [Japan MHLW notification list](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/bio/genomed/newpage_00010.html).
+
 ### 3.4 تحرير القواعد والتحرير الأولي
 يحوّل محرر القواعد عادةً C إلى T أو A إلى G من دون قطع مزدوج مقصود، لكن قد تحدث تغييرات جانبية داخل نافذة التحرير أو آثار خارج الهدف. يجمع التحرير الأولي بين Cas9 نيكاز وإنزيم النسخ العكسي وpegRNA لإدخال تبديلات أو إدخالات أو حذوفات؛ وتختلف الكفاءة والآثار غير المرغوبة حسب الهدف والكائن.
+
+المصادر: [Komor et al. (2016)](https://www.nature.com/articles/nature17946); [Anzalone et al. (2019)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6907074/); [Plant prime-editing review](https://academic.oup.com/jxb/article/75/17/5344/7609109).
+
 ### 3.5 أمثلة وحدود
 تشمل أمثلة اليابان طماطم مرتفعة GABA وأسماكاً محررة جينياً لزيادة الجزء الصالح للأكل أو النمو؛ ولا يثبت ارتفاع المكوّن الغذائي وحده فائدة صحية سريرية. وقررت USDA-APHIS في 2016 أن فطراً غير مائل للاسمرار وصف في طلب محدد لا يخضع لقواعد آفات النبات التي كانت تطبقها حينها؛ وليس ذلك اعتماداً شاملاً للسلامة أو إعفاءً عالمياً. أبحاث خفض بعض مسببات الحساسية لا تثبت أن الغذاء خالٍ من المحسسات أو آمن لكل مريض؛ والداء البطني ليس حساسية قمح تقليدية.
+
+المصادر: [USDA-APHIS response](https://www.aphis.usda.gov/sites/default/files/15-321-01_air_response_signed.pdf#page=1).
 
 ## الفصل 4: اتجاهات الزراعة العالمية والآثار الاقتصادية
 تفيد ملخصات ISAAA لعام 2024 بزراعة أكثر من 20 محصولاً من محاصيل التكنولوجيا الحيوية/المعدلة وراثياً في 31 دولة؛ وسجلت الولايات المتحدة أكبر مساحة، 79.9 مليون هكتار. ويخص هذا الرقم سلسلة بيانات محددة، فلا ينبغي دمجه مباشرة مع تقديرات تختلف في التعريفات أو المحاصيل. ([ISAAA Brief 57](https://isaaa.org/resources/publications/briefs/57/)، [ملخص ISAAA لعام 2024](https://www.isaaa.org/kc/cropbiotechupdate/article/default.asp?ID=21764))
@@ -263,6 +278,8 @@ RES --> REF["الملاجئ وغيرها من تدابير إدارة المقا
 قد تتغير القواعد؛ يُرجى مراجعة الجهات الرسمية لكل منتج. المصادر: [APHIS وSECURE](https://www.aphis.usda.gov/biotechnology/court-vacatur-2020-biotechnology-regulations)، [FDA](https://www.fda.gov/food/food-new-plant-varieties/programs-food-new-plant-varieties)، [EPA](https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/overview-plant-incorporated-protectants)، [المفوضية الأوروبية](https://food.ec.europa.eu/plants/new-genomic-techniques/legislation-plants_en)، [وزارة الزراعة اليابانية](https://www.maff.go.jp/j/syouan/nouan/carta/tetuduki/nbt_tetuzuki.html)، و[وكالة شؤون المستهلك اليابانية](https://www.caa.go.jp/policies/policy/standards_evaluation/bio/genome_edited_food/), [CAA genome-editing food labeling](https://www.caa.go.jp/policies/policy/food_labeling/quality/genome/assets/food_labeling_cms201_240401_03.pdf).
 
 ---
+
+المصادر: [USDA-APHIS regulations](https://www.aphis.usda.gov/web/biotechnology/regulations).
 
 ## الفصل 8: نفسية المستهلك والوسم والتواصل العلمي
 

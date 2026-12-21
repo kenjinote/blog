@@ -103,6 +103,8 @@ Kristalline Endotoxine von *Bacillus thuringiensis* (Cry-Proteine) besitzen eine
 - **Rainbow- und SunUp-Papaya**: Sie exprimieren ein PRSV-Hüllproteingen und zeigten Resistenz gegen mehrere hawaiianische PRSV-Isolate. Sequenzabhängiges posttranskriptionelles Gene Silencing trägt dazu bei; eine vollständige Resistenz gegen alle Virusvarianten ist damit nicht gemeint.
 - **Golden Rice**: Er wurde so entwickelt, dass das Endosperm β-Carotin, eine Provitamin-A-Quelle, bildet. Die verwendete *psy*-Variante unterscheidet sich zwischen frühen Linien und Golden Rice 2; *crtI* stammt aus Bakterien. Eine Sicherheitsbewertung belegt noch keine Wirkung auf Vitamin-A-Mangel in einer Bevölkerung; diese hängt auch von Verzehr und Bioverfügbarkeit ab.
 
+Quellen: [Primary PRSV study](https://www.microbiologyresearch.org/content/journal/jgv/10.1099/0022-1317-82-11-2827); [PRSV review](https://pmc.ncbi.nlm.nih.gov/articles/PMC6640413/).
+
 ### 2.4 Biofortifizierung: Golden Rice
 
 Vitamin-A-Mangel ist in Teilen Afrikas und Südostasiens ein Problem der öffentlichen Gesundheit. Im Endosperm von poliertem Reis ist kaum β-Carotin enthalten, ein Provitamin A. Die WHO schätzt, dass jährlich 250.000 bis 500.000 Kinder mit Vitamin-A-Mangel erblinden. ([WHO](https://www.who.int/data/nutrition/nlis/info/vitamin-a-deficiency))
@@ -131,15 +133,28 @@ In Feldversuchen von 2009 bis 2011 lag der Kornertrag unter Wassermangel im Mitt
 ## Kapitel 3: Zielgerichtete Genomeditierung
 ### 3.1 Zielgerichtete Veränderung
 Genomeditierung zielt auf ausgewählte DNA-Abschnitte, garantiert aber keine vollständig vorhersehbaren Reparaturergebnisse. Kleine Varianten lassen ihre Entstehungsmethode nicht immer aus der Sequenz allein erkennen; daraus folgt keine allgemeine Unmöglichkeit der Analyse.
+
+Quellen: [EFSA plant genome-editing assessment](https://www.efsa.europa.eu/en/news/existing-guidance-appropriate-assessment-genome-editing-plants).
+
 ### 3.2 ZFN, TALEN und CRISPR-Cas
 ZFN und TALEN erkennen Zielsequenzen mit Proteinen, CRISPR-Cas mit Guide-RNA. SpCas9 benötigt meist ein PAM wie NGG; andere Cas-Enzyme haben andere Anforderungen.
+
+Quellen: [Jinek et al. (2012)](https://pubmed.ncbi.nlm.nih.gov/22745249/).
+
 ### 3.3 SDN-Kategorien und Regulierung
 SDN-1 verwendet keine Reparaturvorlage, SDN-2 eine kurze Vorlage und SDN-3 ein größeres DNA-Fragment. Fremd-DNA und Rechtsstatus hängen von Zustellung, Endprodukt und Rechtsraum ab. Japan veröffentlicht Meldungen etwa zu GABA-Tomaten und Fischen mit verändertem essbarem Anteil; ein geänderter Inhaltsstoff belegt nicht automatisch einen gesundheitlichen Nutzen.
 
+Quellen: [Japan MHLW notification list](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/bio/genomed/newpage_00010.html).
+
 ### 3.4 Basen- und Prime-Editing
 Basen-Editoren zielen meist auf C→T- oder A→G-Änderungen ohne beabsichtigten Doppelstrangbruch; Nicking, Begleitänderungen im Editierfenster und Off-Target-Effekte bleiben möglich. Prime-Editing kombiniert Cas9-Nickase, Reverse Transkriptase und pegRNA und kann verschiedene Austausche, Insertionen oder Deletionen erzeugen. Effizienz und Nebenprodukte variieren je nach Organismus und Ziel.
+
+Quellen: [Komor et al. (2016)](https://www.nature.com/articles/nature17946); [Anzalone et al. (2019)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6907074/); [Plant prime-editing review](https://academic.oup.com/jxb/article/75/17/5344/7609109).
+
 ### 3.5 Beispiele und Grenzen
 Japan veröffentlicht Meldungen zu GABA-Tomaten und genetisch editierten Fischen mit veränderten Wachstums- oder Essanteilsmerkmalen; ein höherer Inhaltsstoff belegt keinen klinischen Nutzen. USDA-APHIS stufte 2016 einen konkret beschriebenen nicht bräunenden Pilz nach den damals von der Behörde verwalteten Pflanzen-Schädlingsregeln als nicht reguliert ein; das ist keine weltweite Sicherheitsfreigabe. Forschung zu weniger Allergenen beweist weder Allergenfreiheit noch Sicherheit für alle Betroffenen; Zöliakie ist keine gewöhnliche Weizenallergie.
+
+Quellen: [USDA-APHIS response](https://www.aphis.usda.gov/sites/default/files/15-321-01_air_response_signed.pdf#page=1).
 
 ## Kapitel 4: Globale Anbautrends und sozioökonomische Faktoren
 ISAAA berichtet für 2024, dass in 31 Ländern mehr als 20 Biotechnologie-/GM-Kulturen angebaut wurden; die USA meldeten mit 79,9 Mio. ha die größte Fläche. Die Zahl gehört zu einer bestimmten Datenreihe und ist nicht ohne Weiteres mit Schätzungen anderer Definitionen oder Kulturen vergleichbar. ([ISAAA Brief 57](https://isaaa.org/resources/publications/briefs/57/); [ISAAA-Zusammenfassung 2024](https://www.isaaa.org/kc/cropbiotechupdate/article/default.asp?ID=21764))
@@ -263,6 +278,8 @@ Nach dem aktuellen japanischen Verfahren konsultieren Entwickler vor der Meldung
 Die Regeln können sich ändern; produktspezifische Entscheidungen sind bei den Behörden zu prüfen. Quellen: [APHIS und SECURE](https://www.aphis.usda.gov/biotechnology/court-vacatur-2020-biotechnology-regulations), [FDA](https://www.fda.gov/food/food-new-plant-varieties/programs-food-new-plant-varieties), [EPA](https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/overview-plant-incorporated-protectants), [Europäische Kommission](https://food.ec.europa.eu/plants/new-genomic-techniques/legislation-plants_en), [MAFF Japan](https://www.maff.go.jp/j/syouan/nouan/carta/tetuduki/nbt_tetuzuki.html) und [japanische Verbraucherbehörde](https://www.caa.go.jp/policies/policy/standards_evaluation/bio/genome_edited_food/), [CAA genome-editing food labeling](https://www.caa.go.jp/policies/policy/food_labeling/quality/genome/assets/food_labeling_cms201_240401_03.pdf).
 
 ---
+
+Quellen: [USDA-APHIS regulations](https://www.aphis.usda.gov/web/biotechnology/regulations).
 
 ## Kapitel 8: Verbraucherpsychologie, Kennzeichnung und Wissenschaftskommunikation
 

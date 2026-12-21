@@ -102,6 +102,8 @@ CP4["도입된 CP4-EPSPS"] -- "글리포세이트에 덜 민감" --> BYPASS["등
 - **레인보우·선업 파파야**는 PRSV 외피 단백질 유전자를 발현하며 하와이의 여러 PRSV 분리주에 저항성을 보였습니다. 서열 유사성에 의존하는 전사 후 유전자 침묵이 관여하며, 모든 바이러스 계통에 대한 완전한 면역을 뜻하지는 않습니다.
 - **골든라이스**는 배유에서 비타민 A 전구체인 β-카로틴을 만들도록 개발됐습니다. 초기 계통과 Golden Rice 2는 *psy* 유래가 다르고 *crtI*는 세균 유래입니다. 식품 안전성 평가는 인구집단의 결핍 감소 효과를 입증하는 것과 다르며, 실제 효과는 섭취량과 생체이용률에도 달려 있습니다.
 
+참고 자료: [Primary PRSV study](https://www.microbiologyresearch.org/content/journal/jgv/10.1099/0022-1317-82-11-2827); [PRSV review](https://pmc.ncbi.nlm.nih.gov/articles/PMC6640413/).
+
 ### 2.4 영양 강화: 골든라이스
 
 비타민 A 결핍은 아프리카와 동남아시아 일부 지역의 공중보건 문제다. 도정한 쌀 배유에는 프로비타민 A인 β-카로틴이 거의 없다. WHO는 매년 결핍 아동 25만~50만 명이 실명한다고 추정한다. ([WHO](https://www.who.int/data/nutrition/nlis/info/vitamin-a-deficiency))
@@ -130,15 +132,28 @@ BETA --> VITA["비타민 A; 이용량은 식단에 좌우됨"]
 ## 제3장: 표적 유전체 편집
 ### 3.1 표적 변화
 유전체 편집은 선택한 DNA 영역을 겨냥하지만 복구 결과가 완전히 예측된다고 보장하지 않습니다. 작은 변이의 서열만으로 생성 방법을 항상 알아낼 수는 없지만, 분석이나 추적이 언제나 불가능하다는 뜻도 아닙니다.
+
+참고 자료: [EFSA plant genome-editing assessment](https://www.efsa.europa.eu/en/news/existing-guidance-appropriate-assessment-genome-editing-plants).
+
 ### 3.2 ZFN, TALEN, CRISPR-Cas
 ZFN과 TALEN은 단백질로 표적을 인식하고 CRISPR-Cas는 가이드 RNA를 사용합니다. SpCas9은 대개 NGG 같은 PAM이 필요하며 다른 Cas 효소는 요구 조건이 다릅니다.
+
+참고 자료: [Jinek et al. (2012)](https://pubmed.ncbi.nlm.nih.gov/22745249/).
+
 ### 3.3 SDN 분류와 규제
 SDN-1은 복구 주형을 쓰지 않고, SDN-2는 짧은 주형을 쓰며, SDN-3은 더 큰 DNA 절편 삽입을 유도합니다. 외래 DNA 잔존과 규제는 전달 방법·최종 산물·관할 지역에 따라 달라집니다. 일본은 고GABA 토마토와 가식부가 늘어난 어류의 신고 정보를 공개하지만, 성분 변화만으로 건강상 이점이 입증되지는 않습니다.
 
+참고 자료: [Japan MHLW notification list](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/bio/genomed/newpage_00010.html).
+
 ### 3.4 염기 편집과 프라임 편집
 염기 편집은 보통 이중가닥 절단 없이 C→T 또는 A→G 변화를 유도하지만, 한 가닥 절단, 편집 창 안의 주변 염기 변화, 표적 외 효과가 생길 수 있습니다. 프라임 편집은 Cas9 니케이스, 역전사효소, pegRNA를 결합해 치환·삽입·결실을 만들며 효율과 부산물은 생물종과 표적에 따라 다릅니다.
+
+참고 자료: [Komor et al. (2016)](https://www.nature.com/articles/nature17946); [Anzalone et al. (2019)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6907074/); [Plant prime-editing review](https://academic.oup.com/jxb/article/75/17/5344/7609109).
+
 ### 3.5 사례와 한계
 일본은 GABA 함량을 높인 토마토와 성장 또는 가식부 특성을 바꾼 유전자 편집 어류의 신고 정보를 공개합니다. 성분 증가만으로 임상적 건강 이점이 입증되지는 않습니다. USDA-APHIS는 2016년 특정 신청서에 설명된 갈변 방지 버섯이 당시 담당하던 식물병해충 규정 대상이 아니라고 판단했으며, 이는 세계적 안전 승인이나 면제가 아닙니다. 특정 알레르겐을 줄이는 연구가 알레르겐 제거 또는 모든 환자에 대한 안전성을 입증하지는 않습니다. 셀리악병은 일반적인 밀 알레르기와 다릅니다.
+
+참고 자료: [USDA-APHIS response](https://www.aphis.usda.gov/sites/default/files/15-321-01_air_response_signed.pdf#page=1).
 
 ## 제4장: 전 세계 재배 동향과 농업 경제적 영향
 ISAAA에 따르면 2024년에는 31개국에서 20종이 넘는 생명공학/GM 작물이 재배되었고, 미국이 7,990만 ha로 가장 넓은 면적을 보고했다. 이 수치는 특정 보고 체계의 값이므로 정의나 작물 범위가 다른 추정치와 직접 비교해서는 안 된다. ([ISAAA Brief 57](https://isaaa.org/resources/publications/briefs/57/); [ISAAA 2024 요약](https://www.isaaa.org/kc/cropbiotechupdate/article/default.asp?ID=21764))
@@ -262,6 +277,8 @@ EU의 GMO 법령(지침 2001/18/EC 포함)은 생물을 만든 방법도 고려�
 제도는 바뀔 수 있으므로 품목별 판단은 공식 안내를 확인한다. 출처: [APHIS와 SECURE](https://www.aphis.usda.gov/biotechnology/court-vacatur-2020-biotechnology-regulations), [FDA](https://www.fda.gov/food/food-new-plant-varieties/programs-food-new-plant-varieties), [EPA](https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/overview-plant-incorporated-protectants), [유럽연합 집행위원회](https://food.ec.europa.eu/plants/new-genomic-techniques/legislation-plants_en), [일본 농림수산성](https://www.maff.go.jp/j/syouan/nouan/carta/tetuduki/nbt_tetuzuki.html), [일본 소비자청](https://www.caa.go.jp/policies/policy/standards_evaluation/bio/genome_edited_food/), [CAA genome-editing food labeling](https://www.caa.go.jp/policies/policy/food_labeling/quality/genome/assets/food_labeling_cms201_240401_03.pdf)。
 
 ---
+
+참고 자료: [USDA-APHIS regulations](https://www.aphis.usda.gov/web/biotechnology/regulations).
 
 ## 제8장: 소비자 심리, 표시, 과학 커뮤니케이션
 

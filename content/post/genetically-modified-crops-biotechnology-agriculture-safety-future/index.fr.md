@@ -102,6 +102,8 @@ Les gènes introduits *pat* et *bar* codent la PAT. Avec l’acétyl-CoA, elle N
 - **Papayes Rainbow et SunUp** : elles expriment un gène de protéine de capside du PRSV et ont montré une résistance à plusieurs isolats hawaïens. Le silençage post-transcriptionnel dépendant de la séquence y contribue ; cela ne signifie pas une immunité complète contre toutes les souches.
 - **Riz doré** : il a été conçu pour produire du β-carotène, précurseur de la vitamine A, dans l’endosperme. La version de *psy* varie entre les premières lignées et Golden Rice 2 ; *crtI* est d’origine bactérienne. Une évaluation de sécurité ne démontre pas à elle seule une réduction des carences dans une population ; l’effet dépend aussi de la consommation et de la biodisponibilité.
 
+Sources: [Primary PRSV study](https://www.microbiologyresearch.org/content/journal/jgv/10.1099/0022-1317-82-11-2827); [PRSV review](https://pmc.ncbi.nlm.nih.gov/articles/PMC6640413/).
+
 ### 2.4 Biofortification : riz doré
 
 La carence en vitamine A est un problème de santé publique dans certaines régions d’Afrique et d’Asie du Sud-Est. L’endosperme du riz blanchi contient très peu de β-carotène, une provitamine A. L’OMS estime que 250 000 à 500 000 enfants carencés deviennent aveugles chaque année. ([OMS](https://www.who.int/data/nutrition/nlis/info/vitamin-a-deficiency))
@@ -130,15 +132,28 @@ Lors d’essais au champ menés de 2009 à 2011, le rendement moyen en grain ét
 ## Chapitre 3 : Édition ciblée du génome
 ### 3.1 Modification ciblée
 L’édition vise des régions choisies, sans garantir des réparations entièrement prévisibles. La séquence seule ne permet pas toujours de connaître l’origine d’une petite variante ; cela ne signifie pas que son analyse ou sa traçabilité soit toujours impossible.
+
+Sources: [EFSA plant genome-editing assessment](https://www.efsa.europa.eu/en/news/existing-guidance-appropriate-assessment-genome-editing-plants).
+
 ### 3.2 ZFN, TALEN et CRISPR-Cas
 ZFN et TALEN reconnaissent la cible par des protéines ; CRISPR-Cas utilise un ARN guide. SpCas9 requiert généralement un PAM tel que NGG, tandis que d’autres Cas ont d’autres exigences.
+
+Sources: [Jinek et al. (2012)](https://pubmed.ncbi.nlm.nih.gov/22745249/).
+
 ### 3.3 Catégories SDN et réglementation
 SDN-1 n’utilise pas de matrice de réparation, SDN-2 en utilise une courte et SDN-3 dirige l’insertion d’un fragment d’ADN plus long. ADN étranger et statut réglementaire dépendent de la délivrance, du produit final et du pays. Le Japon publie des notifications de tomate riche en GABA et de poissons à part comestible augmentée ; une modification de composition ne prouve pas à elle seule un bénéfice clinique.
 
+Sources: [Japan MHLW notification list](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/bio/genomed/newpage_00010.html).
+
 ### 3.4 Édition de bases et prime editing
 Les éditeurs de bases visent souvent C→T ou A→G sans provoquer volontairement de cassure double brin ; un nick, des changements voisins dans la fenêtre d’édition et des effets hors cible restent possibles. Le prime editing associe Cas9 nickase, transcriptase inverse et pegRNA pour introduire substitutions, insertions ou délétions, avec une efficacité et des sous-produits variables selon l’organisme et la cible.
+
+Sources: [Komor et al. (2016)](https://www.nature.com/articles/nature17946); [Anzalone et al. (2019)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6907074/); [Plant prime-editing review](https://academic.oup.com/jxb/article/75/17/5344/7609109).
+
 ### 3.5 Exemples et limites
 Le Japon publie des notifications de tomate riche en GABA et de poissons édités pour modifier croissance ou part comestible ; une hausse de composant ne prouve pas un bénéfice clinique. En 2016, l’USDA-APHIS a estimé qu’un champignon anti-brunissement décrit dans une demande précise n’était pas réglementé par les règles phytosanitaires alors administrées par l’agence ; ce n’est ni une approbation générale de sécurité ni une exemption mondiale. Réduire certains allergènes ne prouve pas l’absence d’allergènes ou la sécurité pour tous ; la maladie cœliaque n’est pas une allergie ordinaire au blé.
+
+Sources: [USDA-APHIS response](https://www.aphis.usda.gov/sites/default/files/15-321-01_air_response_signed.pdf#page=1).
 
 ## Chapitre 4 : Tendances mondiales et impacts socio-économiques
 Selon ISAAA, plus de 20 cultures biotechnologiques/GM ont été cultivées dans 31 pays en 2024 ; les États-Unis ont déclaré la plus grande superficie, soit 79,9 millions d'hectares. Cette valeur relève d'une série de données précise et ne se compare pas directement aux estimations reposant sur d'autres définitions ou périmètres de cultures. ([ISAAA Brief 57](https://isaaa.org/resources/publications/briefs/57/) ; [synthèse ISAAA pour 2024](https://www.isaaa.org/kc/cropbiotechupdate/article/default.asp?ID=21764))
@@ -262,6 +277,8 @@ Dans la procédure japonaise actuelle sur les aliments, les développeurs consul
 Les règles évoluent ; vérifier les décisions applicables à chaque produit auprès des autorités. Sources : [APHIS et SECURE](https://www.aphis.usda.gov/biotechnology/court-vacatur-2020-biotechnology-regulations), [FDA](https://www.fda.gov/food/food-new-plant-varieties/programs-food-new-plant-varieties), [EPA](https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/overview-plant-incorporated-protectants), [Commission européenne](https://food.ec.europa.eu/plants/new-genomic-techniques/legislation-plants_en), [MAFF du Japon](https://www.maff.go.jp/j/syouan/nouan/carta/tetuduki/nbt_tetuzuki.html) et [Agence japonaise de la consommation](https://www.caa.go.jp/policies/policy/standards_evaluation/bio/genome_edited_food/), [CAA genome-editing food labeling](https://www.caa.go.jp/policies/policy/food_labeling/quality/genome/assets/food_labeling_cms201_240401_03.pdf).
 
 ---
+
+Sources: [USDA-APHIS regulations](https://www.aphis.usda.gov/web/biotechnology/regulations).
 
 ## Chapitre 8 : Psychologie du consommateur, étiquetage et communication scientifique
 

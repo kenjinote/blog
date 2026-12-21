@@ -102,6 +102,8 @@ CP4["導入的CP4-EPSPS"] -- "對嘉磷塞較不敏感" --> BYPASS["作物耐受
 - **Rainbow與SunUp木瓜**表現PRSV外殼蛋白基因，對夏威夷的多個PRSV分離株呈現抗性；序列相依的轉錄後基因沉默參與其中，但不代表對所有病毒株完全免疫。
 - **黃金米**旨在讓胚乳產生β-胡蘿蔔素（維生素A原）。早期品系與Golden Rice 2使用的*psy*來源不同，*crtI*來自細菌。食品安全評估本身不能證明它會降低某一族群的維生素A缺乏；效果也取決於攝取量與生物利用率。
 
+參考資料: [Primary PRSV study](https://www.microbiologyresearch.org/content/journal/jgv/10.1099/0022-1317-82-11-2827); [PRSV review](https://pmc.ncbi.nlm.nih.gov/articles/PMC6640413/).
+
 ### 2.4 營養強化：黃金米
 
 維生素A缺乏是非洲和東南亞部分地區的公共衛生問題。精米胚乳幾乎不含β-胡蘿蔔素；這種類胡蘿蔔素可作為維生素A原。世界衛生組織估計，每年有25萬至50萬名缺乏維生素A的兒童失明。([世界衛生組織](https://www.who.int/data/nutrition/nlis/info/vitamin-a-deficiency))
@@ -130,15 +132,28 @@ BETA --> VITA["維生素A；可利用量受飲食影響"]
 ## 第3章：標的基因組編輯
 ### 3.1 定向改變
 基因組編輯可瞄準選定區域，但修復結果並非完全可預測。僅憑小變異的序列有時無法判斷其產生方式；這不代表總是無法檢測或追溯。
+
+參考資料: [EFSA plant genome-editing assessment](https://www.efsa.europa.eu/en/news/existing-guidance-appropriate-assessment-genome-editing-plants).
+
 ### 3.2 ZFN、TALEN與CRISPR-Cas
 ZFN和TALEN以蛋白質辨識標的，CRISPR-Cas使用導引RNA。常用SpCas9通常需要NGG等PAM；其他Cas的要求不同。
+
+參考資料: [Jinek et al. (2012)](https://pubmed.ncbi.nlm.nih.gov/22745249/).
+
 ### 3.3 SDN類別與監管
 SDN-1不提供修復模板，SDN-2使用短模板，SDN-3則定向插入較長DNA片段。外源DNA殘留與監管狀態取決於遞送方法、最終產品及司法管轄區。日本公布了高GABA番茄和可食部分增加的魚類申報資訊；成分變化本身不等於健康效益已獲證明。
 
+參考資料: [Japan MHLW notification list](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/bio/genomed/newpage_00010.html).
+
 ### 3.4 鹼基編輯與先導編輯
 鹼基編輯通常在不刻意造成雙股斷裂的情況下實現C→T或A→G變化；單股切口、編輯視窗內的鄰近鹼基變化及脫靶效應仍可能發生。先導編輯結合Cas9切口酶、反轉錄酶與pegRNA，可嘗試引入置換、插入或缺失，但效率與副產物會隨生物種類和標的而異。
+
+參考資料: [Komor et al. (2016)](https://www.nature.com/articles/nature17946); [Anzalone et al. (2019)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6907074/); [Plant prime-editing review](https://academic.oup.com/jxb/article/75/17/5344/7609109).
+
 ### 3.5 案例與限制
 日本公布了高GABA番茄以及生長或可食部分性狀經編輯的魚類申報資訊；成分增加本身不能證明臨床健康效益。2016年，USDA-APHIS認為一項特定申請中描述的抗褐變蘑菇不受該機構當時執行的植物害蟲法規管轄；這不是全球性的安全核准。降低某些過敏原的研究不等於食品沒有過敏原或對所有患者安全；乳糜瀉也不同於一般小麥過敏。
+
+參考資料: [USDA-APHIS response](https://www.aphis.usda.gov/sites/default/files/15-321-01_air_response_signed.pdf#page=1).
 
 ## 第4章：全球種植現況與農業經濟效益
 ISAAA指出，2024年有31個國家種植超過20種生物技術／基改作物；美國回報的種植面積最大，為7,990萬公頃。此數值屬於特定統計系列，不能直接與定義或作物範圍不同的估算比較。([ISAAA Brief 57](https://isaaa.org/resources/publications/briefs/57/)；[ISAAA 2024年摘要](https://www.isaaa.org/kc/cropbiotechupdate/article/default.asp?ID=21764))
@@ -262,6 +277,8 @@ Bt作物在部分生產系統中可減少廣效殺蟲劑使用。對非目標生
 法規可能變動，個別產品請查閱主管機關最新說明。來源：[APHIS與SECURE](https://www.aphis.usda.gov/biotechnology/court-vacatur-2020-biotechnology-regulations)、[FDA](https://www.fda.gov/food/food-new-plant-varieties/programs-food-new-plant-varieties)、[EPA](https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/overview-plant-incorporated-protectants)、[歐盟執委會](https://food.ec.europa.eu/plants/new-genomic-techniques/legislation-plants_en)、[日本農林水產省](https://www.maff.go.jp/j/syouan/nouan/carta/tetuduki/nbt_tetuzuki.html)及[日本消費者廳](https://www.caa.go.jp/policies/policy/standards_evaluation/bio/genome_edited_food/), [CAA genome-editing food labeling](https://www.caa.go.jp/policies/policy/food_labeling/quality/genome/assets/food_labeling_cms201_240401_03.pdf)。
 
 ---
+
+參考資料: [USDA-APHIS regulations](https://www.aphis.usda.gov/web/biotechnology/regulations).
 
 ## 第8章：消費者心理、標示與科學傳播
 

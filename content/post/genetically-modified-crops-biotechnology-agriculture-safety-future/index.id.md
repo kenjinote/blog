@@ -102,6 +102,8 @@ Gen *pat* dan *bar* yang dimasukkan mengode PAT. Dengan asetil-KoA, PAT mengaset
 - **Pepaya Rainbow dan SunUp** mengekspresikan gen protein selubung PRSV dan menunjukkan ketahanan terhadap beberapa isolat Hawaii. Pembungkaman gen pascatranskripsi yang bergantung pada kemiripan sekuens berperan; ini bukan kekebalan penuh terhadap semua galur.
 - **Beras Emas** dikembangkan agar endosperma menghasilkan β-karoten, provitamin A. Varian *psy* berbeda antara galur awal dan Golden Rice 2; *crtI* berasal dari bakteri. Penilaian keamanan pangan tidak dengan sendirinya membuktikan penurunan defisiensi pada populasi; dampaknya juga bergantung pada konsumsi dan bioavailabilitas.
 
+Sumber: [Primary PRSV study](https://www.microbiologyresearch.org/content/journal/jgv/10.1099/0022-1317-82-11-2827); [PRSV review](https://pmc.ncbi.nlm.nih.gov/articles/PMC6640413/).
+
 ### 2.4 Biofortifikasi: Beras Emas
 
 Kekurangan vitamin A merupakan masalah kesehatan masyarakat di sebagian Afrika dan Asia Tenggara. Endosperma beras poles mengandung sangat sedikit β-karoten, suatu provitamin A. WHO memperkirakan 250.000–500.000 anak dengan kekurangan ini menjadi buta setiap tahun. ([WHO](https://www.who.int/data/nutrition/nlis/info/vitamin-a-deficiency))
@@ -130,15 +132,28 @@ Dalam uji lapangan 2009–2011, hasil biji rata-rata 6% lebih tinggi daripada ko
 ## Bab 3: Penyuntingan Genom Terarah
 ### 3.1 Perubahan terarah
 Penyuntingan genom menargetkan wilayah tertentu, tetapi hasil perbaikannya tidak selalu dapat diprediksi sepenuhnya. Urutan varian kecil kadang tidak cukup untuk memastikan cara pembuatannya; hal itu tidak berarti analisis atau penelusuran asal selalu mustahil.
+
+Sumber: [EFSA plant genome-editing assessment](https://www.efsa.europa.eu/en/news/existing-guidance-appropriate-assessment-genome-editing-plants).
+
 ### 3.2 ZFN, TALEN, dan CRISPR-Cas
 ZFN dan TALEN mengenali target dengan protein, sedangkan CRISPR-Cas memakai RNA pemandu. SpCas9 umumnya memerlukan PAM seperti NGG; Cas lain memiliki persyaratan berbeda.
+
+Sumber: [Jinek et al. (2012)](https://pubmed.ncbi.nlm.nih.gov/22745249/).
+
 ### 3.3 Kategori SDN dan regulasi
 SDN-1 tidak memakai cetakan perbaikan, SDN-2 memakai cetakan pendek, dan SDN-3 mengarahkan penyisipan fragmen DNA lebih besar. DNA asing dan status regulasi bergantung pada metode pengiriman, produk akhir, dan yurisdiksi. Jepang menerbitkan notifikasi tomat tinggi GABA dan ikan dengan bagian dapat dimakan lebih banyak; perubahan komposisi saja tidak membuktikan manfaat kesehatan.
 
+Sumber: [Japan MHLW notification list](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/bio/genomed/newpage_00010.html).
+
 ### 3.4 Penyuntingan Basa dan Prime Editing
 Penyunting basa umumnya menargetkan perubahan C→T atau A→G tanpa sengaja membuat patahan untai ganda; nick satu untai, perubahan tetangga dalam jendela edit, dan efek di luar target tetap mungkin. Prime editing menggabungkan Cas9 nickase, transkriptase balik, dan pegRNA untuk membuat substitusi, insersi, atau delesi; efisiensi serta produk samping berbeda menurut organisme dan target.
+
+Sumber: [Komor et al. (2016)](https://www.nature.com/articles/nature17946); [Anzalone et al. (2019)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6907074/); [Plant prime-editing review](https://academic.oup.com/jxb/article/75/17/5344/7609109).
+
 ### 3.5 Contoh dan Batasan
 Jepang menerbitkan notifikasi tomat tinggi GABA dan ikan hasil penyuntingan dengan perubahan pertumbuhan atau porsi yang dapat dimakan; kenaikan suatu komponen tidak membuktikan manfaat klinis. Pada 2016, USDA-APHIS menyatakan jamur anti-pencokelatan yang dijelaskan dalam pengajuan tertentu tidak diatur berdasarkan aturan hama tanaman yang saat itu dikelola badan tersebut; ini bukan persetujuan keamanan global. Riset pengurangan alergen tertentu tidak membuktikan pangan bebas alergen atau aman bagi semua pasien; penyakit celiac bukan alergi gandum biasa.
+
+Sumber: [USDA-APHIS response](https://www.aphis.usda.gov/sites/default/files/15-321-01_air_response_signed.pdf#page=1).
 
 ## Bab 4: Tren Budidaya Global dan Dampak Sosial-Ekonomi
 ISAAA melaporkan bahwa pada 2024 lebih dari 20 tanaman bioteknologi/GM dibudidayakan di 31 negara; Amerika Serikat mencatat area terbesar, 79,9 juta hektar. Angka ini berasal dari seri data tertentu dan tidak dapat langsung dibandingkan dengan estimasi yang memakai definisi atau cakupan tanaman berbeda. ([ISAAA Brief 57](https://isaaa.org/resources/publications/briefs/57/); [ringkasan ISAAA 2024](https://www.isaaa.org/kc/cropbiotechupdate/article/default.asp?ID=21764))
@@ -262,6 +277,8 @@ Dalam prosedur keamanan pangan Jepang saat ini, pengembang berkonsultasi dengan 
 Aturan dapat berubah; periksa sumber resmi untuk keputusan tiap produk: [APHIS dan SECURE](https://www.aphis.usda.gov/biotechnology/court-vacatur-2020-biotechnology-regulations), [FDA](https://www.fda.gov/food/food-new-plant-varieties/programs-food-new-plant-varieties), [EPA](https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/overview-plant-incorporated-protectants), [Komisi Eropa](https://food.ec.europa.eu/plants/new-genomic-techniques/legislation-plants_en), [MAFF Jepang](https://www.maff.go.jp/j/syouan/nouan/carta/tetuduki/nbt_tetuzuki.html), dan [CAA Jepang](https://www.caa.go.jp/policies/policy/standards_evaluation/bio/genome_edited_food/), [CAA genome-editing food labeling](https://www.caa.go.jp/policies/policy/food_labeling/quality/genome/assets/food_labeling_cms201_240401_03.pdf)。
 
 ---
+
+Sumber: [USDA-APHIS regulations](https://www.aphis.usda.gov/web/biotechnology/regulations).
 
 ## Bab 8: Psikologi Konsumen, Pelabelan, dan Komunikasi Sains
 

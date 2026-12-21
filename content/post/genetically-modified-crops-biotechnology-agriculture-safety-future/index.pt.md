@@ -102,6 +102,8 @@ Os genes introduzidos *pat* e *bar* codificam PAT. Com acetil-CoA, a PAT N-aceti
 - **Mamão Rainbow e SunUp**: expressam um gene da proteína do capsídeo do PRSV e mostraram resistência a vários isolados havaianos. O silenciamento gênico pós-transcricional dependente de sequência contribui para isso; não significa imunidade completa a todas as estirpes.
 - **Arroz Dourado**: foi desenvolvido para produzir β-caroteno, precursor da vitamina A, no endosperma. A variante de *psy* difere entre as primeiras linhagens e o Golden Rice 2; *crtI* é de origem bacteriana. Uma avaliação de segurança não prova, por si só, redução da deficiência numa população; o efeito também depende do consumo e da biodisponibilidade.
 
+Fontes: [Primary PRSV study](https://www.microbiologyresearch.org/content/journal/jgv/10.1099/0022-1317-82-11-2827); [PRSV review](https://pmc.ncbi.nlm.nih.gov/articles/PMC6640413/).
+
 ### 2.4 Biofortificação: Arroz Dourado
 
 A deficiência de vitamina A é um problema de saúde pública em partes da África e do Sudeste Asiático. O endosperma do arroz polido contém pouquíssimo β-caroteno, uma provitamina A. A OMS estima que 250 mil a 500 mil crianças com deficiência ficam cegas a cada ano. ([OMS](https://www.who.int/data/nutrition/nlis/info/vitamin-a-deficiency))
@@ -130,15 +132,28 @@ Em ensaios de campo realizados de 2009 a 2011, o rendimento médio de grãos foi
 ## Capítulo 3: Edição direcionada do genoma
 ### 3.1 Alteração dirigida
 A edição genômica visa regiões escolhidas, mas não garante resultados de reparo totalmente previsíveis. Às vezes, a sequência de uma variante pequena não revela por si só como foi produzida; isso não torna sempre impossível analisá-la ou rastrear sua origem.
+
+Fontes: [EFSA plant genome-editing assessment](https://www.efsa.europa.eu/en/news/existing-guidance-appropriate-assessment-genome-editing-plants).
+
 ### 3.2 ZFN, TALEN e CRISPR-Cas
 ZFN e TALEN reconhecem alvos por proteínas; CRISPR-Cas usa RNA guia. SpCas9 costuma exigir um PAM como NGG; outros Cas têm requisitos diferentes.
+
+Fontes: [Jinek et al. (2012)](https://pubmed.ncbi.nlm.nih.gov/22745249/).
+
 ### 3.3 Categorias SDN e regulação
 SDN-1 não usa molde de reparo, SDN-2 usa um molde curto e SDN-3 direciona a inserção de um fragmento de DNA maior. DNA exógeno e regulação dependem da entrega, do produto final e da jurisdição. O Japão publica notificações de tomate com mais GABA e peixes com maior porção comestível; alterar um componente não comprova por si só benefício à saúde.
 
+Fontes: [Japan MHLW notification list](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/bio/genomed/newpage_00010.html).
+
 ### 3.4 Edição de bases e prime editing
 Editores de bases geralmente visam mudanças C→T ou A→G sem provocar intencionalmente uma quebra de dupla fita; nick de fita simples, alterações acompanhantes na janela e efeitos fora do alvo ainda podem ocorrer. Prime editing combina Cas9 nickase, transcriptase reversa e pegRNA para inserir substituições, inserções ou deleções, com eficiência e subprodutos variáveis conforme organismo e alvo.
+
+Fontes: [Komor et al. (2016)](https://www.nature.com/articles/nature17946); [Anzalone et al. (2019)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6907074/); [Plant prime-editing review](https://academic.oup.com/jxb/article/75/17/5344/7609109).
+
 ### 3.5 Exemplos e limites
 O Japão publica notificações de tomate com mais GABA e peixes editados com características alteradas de crescimento ou porção comestível; aumentar um componente não comprova benefício clínico. Em 2016, o USDA-APHIS considerou que um cogumelo anti-escurecimento descrito em pedido específico não era regulado pelas regras de pragas vegetais então administradas pela agência; isso não foi aprovação mundial de segurança. Pesquisas para reduzir certos alérgenos não provam que o alimento seja livre de alérgenos ou seguro para todos; doença celíaca não é uma alergia comum ao trigo.
+
+Fontes: [USDA-APHIS response](https://www.aphis.usda.gov/sites/default/files/15-321-01_air_response_signed.pdf#page=1).
 
 ## Capítulo 4: Panorama global e impactos socioeconômicos
 Segundo a ISAAA, em 2024 mais de 20 culturas biotecnológicas/GM foram cultivadas em 31 países; os Estados Unidos registraram a maior área, 79,9 milhões de hectares. O valor pertence a uma série de dados específica e não deve ser comparado diretamente a estimativas com definições ou cobertura de culturas diferentes. ([ISAAA Brief 57](https://isaaa.org/resources/publications/briefs/57/); [resumo da ISAAA de 2024](https://www.isaaa.org/kc/cropbiotechupdate/article/default.asp?ID=21764))
@@ -262,6 +277,8 @@ No procedimento japonês atual de higiene alimentar, os desenvolvedores consulta
 As regras podem mudar; consulte as autoridades para decisões sobre cada produto. Fontes: [APHIS e SECURE](https://www.aphis.usda.gov/biotechnology/court-vacatur-2020-biotechnology-regulations), [FDA](https://www.fda.gov/food/food-new-plant-varieties/programs-food-new-plant-varieties), [EPA](https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/overview-plant-incorporated-protectants), [Comissão Europeia](https://food.ec.europa.eu/plants/new-genomic-techniques/legislation-plants_en), [MAFF do Japão](https://www.maff.go.jp/j/syouan/nouan/carta/tetuduki/nbt_tetuzuki.html) e [Agência de Assuntos do Consumidor do Japão](https://www.caa.go.jp/policies/policy/standards_evaluation/bio/genome_edited_food/), [CAA genome-editing food labeling](https://www.caa.go.jp/policies/policy/food_labeling/quality/genome/assets/food_labeling_cms201_240401_03.pdf).
 
 ---
+
+Fontes: [USDA-APHIS regulations](https://www.aphis.usda.gov/web/biotechnology/regulations).
 
 ## Capítulo 8: Psicologia do consumidor, rotulagem e comunicação científica
 
