@@ -61,8 +61,8 @@ Eine funktionelle Kassette umfasst:
 ## Kapitel 2: Biochemische Wirkmechanismen transgener Pflanzen
 
 ### 2.1 Herbizidtoleranz: Glyphosat und Glufosinat
-- **Glyphosat-Toleranz (Roundup Ready)**: Glyphosat hemmt kompetitiv das Enzym EPSPS im Shikimatweg, wodurch die Synthese aromatischer Aminosäuren (Phe, Tyr, Trp) blockiert wird. Das aus *Agrobacterium* sp. CP4 isolierte bakterielle Enzym **CP4-EPSPS** bindet Glyphosat kaum und hält die Aminosäuresynthese intakt.
-- **Glufosinat-Toleranz (LibertyLink)**: Glufosinat hemmt die Glutaminsynthetase, was zu toxischen Ammoniak-Anreicherungen führt. Das Enzym Phosphinothricin-Acetyltransferase (PAT, codiert durch *pat*/*bar*) acetyliert Glufosinat und entgiftet es vollständig.
+- **Glyphosat** hemmt EPSPS im Shikimatweg. Es bindet an die PEP-Bindungsstelle; die Hemmung ist kompetitiv gegenüber PEP und unkompetitiv gegenüber S3P. Das bakterielle CP4-EPSPS aus *Agrobacterium* sp. CP4 ist weniger empfindlich gegenüber Glyphosat und ermöglicht Toleranz bei Anwendung nach den zugelassenen Bedingungen, keine vollständige Immunität.
+- **Glufosinat** hemmt die Glutaminsynthetase (GS), wodurch Ammoniak ansteigen und der pflanzliche Stoffwechsel gestört werden kann. PAT, codiert durch *pat* oder *bar*, acetyliert Phosphinothricin zu einem Produkt, das GS nicht hemmt. *pat* stammt von *Streptomyces viridochromogenes*, *bar* von *S. hygroscopicus*.
 
 ### 2.2 Insektenresistenz: Bt-Cry-Proteine
 Kristalline Endotoxine von *Bacillus thuringiensis* (Cry-Proteine) besitzen eine strikte Wirtsspezifität:

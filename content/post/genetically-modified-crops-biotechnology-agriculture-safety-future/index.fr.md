@@ -58,9 +58,9 @@ Composants essentiels :
 
 ## Chapitre 2 : Biochimie des caractères transgéniques majeurs
 
-### 2.1 Tolérance aux herbicides : Glyphosate et Glufosinate
-- **Tolérance au glyphosate (Roundup Ready)** : Le glyphosate inhibe l'enzyme EPSPS de la voie du shikimate, bloquant la synthèse des acides aminés aromatiques (Phe, Tyr, Trp). L'enzyme bactérienne **CP4-EPSPS** d'*Agrobacterium* sp. CP4 est insensible au glyphosate et maintient la biosynthèse intacte.
-- **Tolérance au glufosinate (LibertyLink)** : Le glufosinate inhibe la glutamine synthétase. L'enzyme phosphinothricine acétyltransférase (PAT, gènes *pat*/*bar*) acétyle le glufosinate en dérivé non toxique.
+### 2.1 Tolérance aux herbicides : glyphosate et glufosinate
+- **Glyphosate** : il inhibe l’EPSPS de la voie du shikimate et se lie au site de fixation du PEP ; l’inhibition est compétitive vis-à-vis du PEP et incompétitive vis-à-vis du S3P. CP4-EPSPS, issu d’*Agrobacterium* sp. CP4, est moins sensible au glyphosate et permet une tolérance dans les conditions d’emploi autorisées, sans immunité complète.
+- **Glufosinate** : il inhibe la glutamine synthétase (GS), ce qui peut entraîner une accumulation d’ammoniac et perturber le métabolisme végétal. La PAT codée par *pat* ou *bar* acétyle la phosphinothricine en un produit qui n’inhibe pas la GS. *pat* est associé à *Streptomyces viridochromogenes* et *bar* à *S. hygroscopicus*.
 
 ### 2.2 Résistance aux insectes : Toxines Cry de Bacillus thuringiensis
 1. **Solubilisation** : Les cristaux de protoxine (130 kDa) se dissolvent uniquement dans le tube digestif alcalin (pH 9,0–11,0) des insectes cibles.

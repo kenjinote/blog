@@ -58,8 +58,8 @@ Rekayasa genetika bertumpu pada:
 ## Bab 2: Biokimia Sifat Transgenik Utama
 
 ### 2.1 Toleransi Herbisida: Glifosat dan Glufosinat
-- **Toleransi Glifosat (Roundup Ready)**: Glifosat menghambat enzim EPSPS pada jalur sikimat, menghentikan sintesis asam amino aromatik (Phe, Tyr, Trp). Enzim bakteri **CP4-EPSPS** dari *Agrobacterium* sp. CP4 tidak dihambat oleh glifosat, menjaga metabolisme tanaman tetap normal.
-- **Toleransi Glufosinat (LibertyLink)**: Glufosinat menghambat glutamin sintetase, memicu penumpukan amonia yang mematikan. Gen *pat*/*bar* menghasilkan enzim fosfinotrisin asetiltransferase yang menetralkan herbisida.
+- **Glifosat** menghambat EPSPS pada jalur sikimat dengan berikatan di lokasi PEP; penghambatannya kompetitif terhadap PEP dan uncompetitive (akompetitif) terhadap S3P. CP4-EPSPS dari *Agrobacterium* sp. CP4 kurang sensitif terhadap glifosat sehingga tanaman dapat toleran bila digunakan sesuai ketentuan produk, bukan kebal sepenuhnya.
+- **Glufosinat** menghambat glutamin sintetase (GS), yang dapat menyebabkan akumulasi amonia dan mengganggu metabolisme tanaman. PAT yang dikodekan oleh *pat* atau *bar* mengasetilasi fosfinotrisin menjadi produk yang tidak menghambat GS. *pat* terkait dengan *Streptomyces viridochromogenes* dan *bar* dengan *S. hygroscopicus*.
 
 ### 2.2 Ketahanan Hama: Protein Cry dari Bacillus thuringiensis
 1. **Pelarutan Basa**: Kristal protoksin (130 kDa) hanya larut dalam usus tengah larva lepidoptera yang bersifat basa kuat (pH 9,0–11,0).

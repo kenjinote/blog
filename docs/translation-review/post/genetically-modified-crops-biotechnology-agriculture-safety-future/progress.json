@@ -3,94 +3,94 @@
   "article": "post/genetically-modified-crops-biotechnology-agriculture-safety-future",
   "updatedAt": "2026-12-22",
   "reviewer": "Codex (AI)",
-  "status": "partial_sections_2_2_5_1_to_5_4_and_6_1_to_6_4_reviewed_article_scope_incomplete_publication_checks_pending",
-  "scope": "Compared Japanese Sections 2.2, 5.1–5.4, and 6.1–6.4 with the English edition and all 11 other translations. Corrected verified overstatements in Cry safety/mechanism, case-by-case food-safety assessment, Cartagena AIA scope, monarch-butterfly risk, gene flow, herbicide-resistant weeds, and Bt refuge assumptions. All other article sections remain unreviewed.",
+  "status": "partial_sections_2_1_2_2_5_1_to_5_4_and_6_1_to_6_4_reviewed_article_scope_incomplete_publication_checks_pending",
+  "scope": "Compared Japanese Sections 2.1–2.2, 5.1–5.4, and 6.1–6.4 with the English edition and all 11 other translations. Corrected verified overstatements in glyphosate/glufosinate mechanism and crop tolerance, Cry safety/mechanism, case-by-case food-safety assessment, Cartagena AIA scope, monarch-butterfly risk, gene flow, herbicide-resistant weeds, and Bt refuge assumptions. All other article sections remain unreviewed.",
   "source": {
     "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ja.md",
-    "hash": "b78896797b7fd6618e9467bef042b39b3adde7825f6b5fff5985a7d17ca48461",
+    "hash": "ef7c0524621f4ebd09414a8dde0d715854ef029e6cf37de514b5a0a9e7e1bd08",
     "editions": 1
   },
   "translations": {
     "ar": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ar.md",
-      "hash": "69d01d1e8439fd8e0822b13276945ecd55bf30e415521a2036255c4f2eae4846",
+      "hash": "0d40385d841e38222d1c73b02109f7bf6c21b525d72cd37ad8f79c5ebdca4c14",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "de": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.de.md",
-      "hash": "ca5a38dcb1721de6cb124eaa0c4642325d34a999d832e63080994b3e99465aa2",
+      "hash": "88e05a4a4010c07c9fb72ec8307cc630d75b5f892c33551fb3f24bd3afadb5e5",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "en": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.en.md",
-      "hash": "d45b89cfc2ca11888d2862bc63a944ed7eb45e8ef3d1d90e0c1839fac0a97524",
+      "hash": "e36284cf00bab8d2bdc31e59f9cac252e6f8972dfd1808572b1a3164b1e6ea4b",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "es": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.es.md",
-      "hash": "78bd24d4560dd5d7e85ae8f2b468f0a461ac3fa93d83c2151d28773ca9f1e3ea",
+      "hash": "4dc593f005c4583a74a138c17c8859ebe19ab56e5967fc4b5ff1052122bcf299",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "fr": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.fr.md",
-      "hash": "106a23b6220580c380f1c8c3e5e0fd2c93e1e7f4dba06cb091648b4b8765f28e",
+      "hash": "bbfe54eccc42a1f0c89d027671d1d38e43aae1b24d5e42e40ecd194ca72fe466",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "hi": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.hi.md",
-      "hash": "d9cc79901337cfd61c5cb353366adabc950745ab5244d5f8e7a77b9953672808",
+      "hash": "970c52091e45034d4af97786f00a896d16495775b0adb0c9922f19e598b3b0f6",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "id": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.id.md",
-      "hash": "040db84be486472a77f748ee15f154d755b74589ea7133bd0a86993e2435c44f",
+      "hash": "46144f8565afa0f84ac6ae48005563b1b29f163a92559a92b7ec7d1fab20e57d",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "ko": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ko.md",
-      "hash": "9a985683578d5cef998587341936d82d4eb21e2a4592a31f6b4a53dba5ae0942",
+      "hash": "2cbef5d4127ca1ac783a37abd27af041c9e8dcf501d95139621b1e56198de0f6",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "pt": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.pt.md",
-      "hash": "404bc0ac042e213f053b426e1886add4707b4681a5d213155132c5fc7a575aef",
+      "hash": "931e80270992640afee1ecf3a79d659be60fb93d309db82d13a9e5fc071c8ded",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "ru": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ru.md",
-      "hash": "714d2a8b98bcb171d43a90930872d35e7dadf3b3fc7bc8958cdecd2d8c37059a",
+      "hash": "8b4fd97560bddd80c3a9a03092b8661bf702780a9d7b1ab125b61977814f10ce",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "zh-cn": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.zh-cn.md",
-      "hash": "436fc957140aa6d10f7e8e57dcce6eff0f0fd0d6b37c3e81caa0a83fe76c6f13",
+      "hash": "ee13250093f895cad402daa24d6d1270e4350a7d7f378b1016382d41bd96bfff",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "zh-tw": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.zh-tw.md",
-      "hash": "e252022afe2eb048f09df2cb5fd10a3b30037aeb03a513272d87c9d4b97a6656",
+      "hash": "c89efccbf103c857c67a05c425174fb394ac83c520b9f5deb9a7a739d9b06017",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
@@ -99,22 +99,22 @@
   "sectionReview": {
     "reviewedAt": "2026-12-22",
     "reviewer": "Codex (AI)",
-    "status": "partial_sections_2_2_5_1_to_5_4_and_6_1_to_6_4_reviewed",
-    "scope": "Compared Sections 2.2, 5.1–5.4, and 6.1–6.4 across all 12 locales. Remaining sections and subchapters are unreviewed; native-language, visual/accessibility, deployment, and post-publication checks are pending.",
-    "sourceHash": "b78896797b7fd6618e9467bef042b39b3adde7825f6b5fff5985a7d17ca48461",
+    "status": "partial_sections_2_1_2_2_5_1_to_5_4_and_6_1_to_6_4_reviewed",
+    "scope": "Compared Sections 2.1–2.2, 5.1–5.4, and 6.1–6.4 across all 12 translations. Remaining sections and subchapters are unreviewed; native-language, visual/accessibility, deployment, and post-publication checks are pending.",
+    "sourceHash": "ef7c0524621f4ebd09414a8dde0d715854ef029e6cf37de514b5a0a9e7e1bd08",
     "translationHashes": {
-      "ar": "69d01d1e8439fd8e0822b13276945ecd55bf30e415521a2036255c4f2eae4846",
-      "de": "ca5a38dcb1721de6cb124eaa0c4642325d34a999d832e63080994b3e99465aa2",
-      "en": "d45b89cfc2ca11888d2862bc63a944ed7eb45e8ef3d1d90e0c1839fac0a97524",
-      "es": "78bd24d4560dd5d7e85ae8f2b468f0a461ac3fa93d83c2151d28773ca9f1e3ea",
-      "fr": "106a23b6220580c380f1c8c3e5e0fd2c93e1e7f4dba06cb091648b4b8765f28e",
-      "hi": "d9cc79901337cfd61c5cb353366adabc950745ab5244d5f8e7a77b9953672808",
-      "id": "040db84be486472a77f748ee15f154d755b74589ea7133bd0a86993e2435c44f",
-      "ko": "9a985683578d5cef998587341936d82d4eb21e2a4592a31f6b4a53dba5ae0942",
-      "pt": "404bc0ac042e213f053b426e1886add4707b4681a5d213155132c5fc7a575aef",
-      "ru": "714d2a8b98bcb171d43a90930872d35e7dadf3b3fc7bc8958cdecd2d8c37059a",
-      "zh-cn": "436fc957140aa6d10f7e8e57dcce6eff0f0fd0d6b37c3e81caa0a83fe76c6f13",
-      "zh-tw": "e252022afe2eb048f09df2cb5fd10a3b30037aeb03a513272d87c9d4b97a6656"
+      "ar": "0d40385d841e38222d1c73b02109f7bf6c21b525d72cd37ad8f79c5ebdca4c14",
+      "de": "88e05a4a4010c07c9fb72ec8307cc630d75b5f892c33551fb3f24bd3afadb5e5",
+      "en": "e36284cf00bab8d2bdc31e59f9cac252e6f8972dfd1808572b1a3164b1e6ea4b",
+      "es": "4dc593f005c4583a74a138c17c8859ebe19ab56e5967fc4b5ff1052122bcf299",
+      "fr": "bbfe54eccc42a1f0c89d027671d1d38e43aae1b24d5e42e40ecd194ca72fe466",
+      "hi": "970c52091e45034d4af97786f00a896d16495775b0adb0c9922f19e598b3b0f6",
+      "id": "46144f8565afa0f84ac6ae48005563b1b29f163a92559a92b7ec7d1fab20e57d",
+      "ko": "2cbef5d4127ca1ac783a37abd27af041c9e8dcf501d95139621b1e56198de0f6",
+      "pt": "931e80270992640afee1ecf3a79d659be60fb93d309db82d13a9e5fc071c8ded",
+      "ru": "8b4fd97560bddd80c3a9a03092b8661bf702780a9d7b1ab125b61977814f10ce",
+      "zh-cn": "ee13250093f895cad402daa24d6d1270e4350a7d7f378b1016382d41bd96bfff",
+      "zh-tw": "c89efccbf103c857c67a05c425174fb394ac83c520b9f5deb9a7a739d9b06017"
     },
     "referencesChecked": [
       "https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods",
@@ -128,7 +128,11 @@
       "USDA-APHIS, canola gene-flow and feral-population assessment example: https://www.aphis.usda.gov/sites/default/files/17_32101p_dea.pdf#page=74",
       "National Academies, Genetically Engineered Crops: Experiences and Prospects (2016), integrated weed management: https://www.nationalacademies.org/read/23395/chapter/7",
       "U.S. EPA, current Bt crop refuge requirements: https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated",
-      "U.S. EPA, White Paper on Resistance in Lepidopteran Pests of Bt PIPs (2018): https://www.epa.gov/sites/default/files/2018-07/documents/position_paper_07132018.pdf"
+      "U.S. EPA, White Paper on Resistance in Lepidopteran Pests of Bt PIPs (2018): https://www.epa.gov/sites/default/files/2018-07/documents/position_paper_07132018.pdf",
+      "Dong et al., Desensitizing plant EPSP synthase to glyphosate: CP4-EPSPS active-site basis (2019): https://pmc.ncbi.nlm.nih.gov/articles/PMC6333898/",
+      "Structural Basis of Glyphosate Resistance in EPSPS (2009): https://pmc.ncbi.nlm.nih.gov/articles/PMC2665107/",
+      "U.S. EPA, PAT enzyme mode of action and glufosinate tolerance assessment: https://archive.epa.gov/scipoly/sap/meetings/web/pdf/pipinertenvironmentalriskassessment11-18-05.pdf#page=2",
+      "FAO, assessment documenting *pat* and *bar* gene sources and PAT function: https://www.fao.org/fileadmin/user_upload/gmfp/docs/A1081-GM-AppR-SD1.pdf#page=10"
     ]
   },
   "build": {

@@ -57,9 +57,9 @@ A engenharia genética clássica apoia-se em:
 
 ## Capítulo 2: Bioquímica das características transgênicas
 
-### 2.1 Tolerância a herbicidas: Glifosato e Glufosinato
-- **Glifosato (Roundup Ready)**: O herbicida inibe competitivamente a enzima EPSPS na rota do chiquimato, paralisando a síntese de aminoácidos aromáticos (Phe, Tyr, Trp). A enzima bacteriana **CP4-EPSPS** de *Agrobacterium* sp. CP4 não é inibida pelo glifosato, mantendo o metabolismo vegetal normal.
-- **Glufosinato (LibertyLink)**: O composto inibe a glutamina sintetase, provocando o acúmulo letal de amônia. O gene *pat*/*bar* expressa a enzima fosfinotricina acetiltransferase, que acetila e neutraliza o herbicida.
+### 2.1 Tolerância a herbicidas: glifosato e glufosinato
+- **Glifosato**: inibe a EPSPS na via do chiquimato e se liga ao sítio de PEP; a inibição é competitiva em relação ao PEP e incompetitiva em relação ao S3P. A CP4-EPSPS de *Agrobacterium* sp. CP4 é menos sensível ao glifosato e permite tolerância quando usado conforme as condições autorizadas, sem imunidade completa.
+- **Glufosinato**: inibe a glutamina sintetase (GS), podendo acumular amônia e perturbar o metabolismo vegetal. A PAT, codificada por *pat* ou *bar*, acetila a fosfinotricina e a converte em um produto que não inibe a GS. *pat* é associado a *Streptomyces viridochromogenes* e *bar* a *S. hygroscopicus*.
 
 ### 2.2 Resistência a insetos: Proteínas Cry de Bacillus thuringiensis
 1. **Solubilização alcalina**: Cristais de protoxina dissolvem-se unicamente no intestino alcalino (pH 9,0–11,0) de lagartas-alvo.

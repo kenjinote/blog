@@ -58,9 +58,9 @@ Elementos esenciales:
 
 ## Capítulo 2: Mecanismos bioquímicos de los rasgos transgénicos
 
-### 2.1 Tolerancia a herbicidas: Glifosato y Glufosinato
-- **Tolerancia a glifosato (Roundup Ready)**: El glifosato inhibe la enzima EPSPS en la ruta del shikimato, frenando la síntesis de aminoácidos aromáticos (Phe, Tyr, Trp). La enzima bacteriana **CP4-EPSPS** de *Agrobacterium* sp. CP4 posee bajísima afinidad por el glifosato y mantiene intacta la ruta metabólica.
-- **Tolerancia a glufosinato (LibertyLink)**: El glufosinato inhibe la glutamina sintetasa. La enzima fosfinotricina acetiltransferasa (PAT, genes *pat*/*bar*) acetila y desintoxica el compuesto.
+### 2.1 Tolerancia a herbicidas: glifosato y glufosinato
+- **Glifosato**: inhibe EPSPS en la vía del shikimato. Se une al sitio de PEP; la inhibición es competitiva respecto de PEP y acompetitiva respecto de S3P. CP4-EPSPS, de *Agrobacterium* sp. CP4, es menos sensible al glifosato y permite tolerancia cuando se aplica según las condiciones autorizadas; no confiere inmunidad completa.
+- **Glufosinato**: inhibe la glutamina sintetasa (GS), lo que puede acumular amoníaco y alterar el metabolismo vegetal. PAT, codificada por *pat* o *bar*, acetila la fosfinotricina y la convierte en un producto que no inhibe GS. *pat* se asocia con *Streptomyces viridochromogenes* y *bar* con *S. hygroscopicus*.
 
 ### 2.2 Resistencia a insectos: Proteínas Cry de Bacillus thuringiensis
 1. **Solubilización alcalina**: Las protoxinas cristalinas (130 kDa) se solubilizan únicamente en el intestino alcalino (pH 9,0–11,0) de las orugas diana.

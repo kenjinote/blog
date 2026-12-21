@@ -91,28 +91,28 @@ Stable transgenic expression requires meticulous structural optimization within 
 ## Chapter 2: Biochemistry of Major Transgenic Traits
 
 ### 2.1 Herbicide Tolerance: Glyphosate and Glufosinate
-Herbicide-tolerant (HT) crops constitute over 80% of global commercial transgenic acreage. By permitting over-the-top application of broad-spectrum herbicides, they replaced intensive mechanical tillage and complex multi-chemical weed control regimens.
 
-#### ① Glyphosate Tolerance (Roundup Ready)
-Glyphosate (*N*-(phosphonomethyl)glycine) is a systemic, broad-spectrum herbicide that acts as a transition-state competitive inhibitor of the enzyme **EPSPS (5-enolpyruvylshikimate-3-phosphate synthase)**. EPSPS catalyzes the penultimate step of the shikimate pathway—the condensation of shikimate-3-phosphate (S3P) and phosphoenolpyruvate (PEP) into 5-enolpyruvylshikimate-3-phosphate.
+Herbicide-tolerant crops are common among commercial genetically engineered crops. They can simplify weed control by allowing a crop to withstand a specified herbicide under its registered use conditions. Performance depends on the crop, weed species, product, and application conditions. Repeated reliance on herbicides with the same site of action can select resistant weeds.
 
-Because the shikimate pathway is the sole metabolic route for synthesizing essential aromatic amino acids (phenylalanine, tyrosine, and tryptophan) and downstream phenylpropanoids (lignin, flavonoids), glyphosate binding arrests protein synthesis and causes toxic accumulation of upstream shikimate intermediates, starving and killing the plant within 7–14 days. Notably, animals lack the shikimate pathway entirely, obtaining aromatic amino acids through dietary intake.
+#### ① Glyphosate Tolerance
 
-Monsanto researchers isolated *Agrobacterium* sp. strain CP4 from glyphosate factory wastewater. The bacterial EPSPS enzyme (**CP4-EPSPS**) features subtle conformational variations in its catalytic cleft: it binds the natural substrate PEP with high affinity but exhibits an exceptionally low affinity for glyphosate. When fused to a chloroplast transit peptide (CTP) and expressed in crops (soybean, maize, cotton, canola), CP4-EPSPS sustains aromatic amino acid synthesis unhindered, rendering crops fully immune to glyphosate applications.
+Glyphosate inhibits EPSPS, an enzyme in the shikimate pathway used by plants and many microorganisms to synthesize aromatic amino acids. EPSPS catalyzes a reaction using shikimate-3-phosphate (S3P) and phosphoenolpyruvate (PEP). Glyphosate binds in the PEP-binding site: inhibition is competitive with respect to PEP and uncompetitive with respect to S3P. Animals lack the shikimate pathway and obtain aromatic amino acids from food. ([Structural study of EPSPS inhibition](https://pmc.ncbi.nlm.nih.gov/articles/PMC2665107/))
+
+Roundup Ready crops and related traits express CP4-EPSPS from *Agrobacterium* sp. strain CP4. CP4-EPSPS is less sensitive to glyphosate and can retain enzyme activity, allowing the crop to tolerate glyphosate when it is used according to the product's registered conditions. This is tolerance, not complete immunity to the herbicide. ([CP4-EPSPS structural and activity study](https://pmc.ncbi.nlm.nih.gov/articles/PMC6333898/))
 
 ```mermaid
 flowchart TD
-    PEP["Phosphoenolpyruvate (PEP)"] & S3P["Shikimate-3-Phosphate (S3P)"] --> ENZ{"Plant Class I EPSPS"}
-    GLY["Glyphosate Application"] -. "Competitive Inhibition at PEP Site" .-> ENZ
-    ENZ -- "Enzyme Inactivation" --> ARO["Aromatic Amino Acid Depletion -> Plant Death"]
-    
-    CP4["Bacterial CP4-EPSPS Introduced"] -- "Low Affinity for Glyphosate" --> BYPASS["Unimpaired Shikimate Flux -> Crop Thrives"]
+    PEP["Phosphoenolpyruvate (PEP)"] & S3P["Shikimate-3-phosphate (S3P)"] --> ENZ{"EPSPS enzyme"}
+    GLY["Glyphosate"] -. "Binds at PEP site and inhibits" .-> ENZ
+    ENZ -- "Inhibition disrupts pathway" --> ARO["Reduced aromatic amino-acid synthesis"]
+    CP4["Introduced CP4-EPSPS"] -- "Less sensitive to glyphosate" --> BYPASS["Crop tolerates registered use conditions"]
 ```
 
-#### ② Glufosinate Tolerance (LibertyLink)
-Glufosinate-ammonium is a synthetic analog of phosphinothricin, a natural microbial toxin from *Streptomyces viridochromogenes*. It irreversibly inhibits glutamine synthetase (GS), the central enzyme in plant nitrogen assimilation. This blocks the conversion of glutamate and ammonia into glutamine, causing toxic intracellular accumulation of free ammonia that rapidly uncouples photosynthetic photophosphorylation.
+#### ② Glufosinate Tolerance
 
-Tolerance is conferred by introducing the **`pat`** or **`bar`** genes encoding phosphinothricin acetyltransferase (PAT). PAT specifically transfers an acetyl group from acetyl-CoA to the free amino group of glufosinate, converting it into non-toxic *N*-acetyl-glufosinate, thereby protecting the plant.
+Glufosinate is related to the microbial compound phosphinothricin (PPT). It inhibits glutamine synthetase (GS), an enzyme involved in plant nitrogen assimilation. This can lead to ammonia accumulation, reduced glutamine, and disruption of plant metabolism. ([U.S. EPA PAT assessment material](https://archive.epa.gov/scipoly/sap/meetings/web/pdf/pipinertenvironmentalriskassessment11-18-05.pdf#page=2))
+
+The introduced *pat* and *bar* genes encode phosphinothricin N-acetyltransferase (PAT). The *pat* gene is associated with *Streptomyces viridochromogenes* and *bar* with *S. hygroscopicus*. Using acetyl-CoA, PAT N-acetylates PPT to a product that does not inhibit GS, contributing to crop tolerance. ([FAO assessment](https://www.fao.org/fileadmin/user_upload/gmfp/docs/A1081-GM-AppR-SD1.pdf#page=10))
 
 ### 2.2 Insect Resistance: Bt Cry Proteins
 Insect-resistant crops express insecticidal crystal proteins (**Cry proteins**) derived from the ubiquitous soil bacterium *Bacillus thuringiensis* (Bt). Bt sprays have been used in agriculture for decades. Bt crops can reduce applications of some conventional insecticides for susceptible target pests, but outcomes vary by crop, pest pressure, and local management. They do not eliminate the need for integrated pest management, resistance management, or assessment of non-target effects.
