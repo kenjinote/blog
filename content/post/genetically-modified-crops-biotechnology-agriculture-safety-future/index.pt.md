@@ -32,26 +32,19 @@ flowchart TD
 
 ---
 
-## Capítulo 1: Histórico do melhoramento e princípios do DNA recombinante
+## Capítulo 1: História do melhoramento e princípios do DNA recombinante
 
-### 1.1 Da domesticação tradicional à mutagênese induzida
-A transição do teosinto silvestre para o milho moderno (*Zea mays*) envolveu a seleção contínua de mutações genéticas estruturais (*tb1*, *tga1*). No século XX, o melhoramento científico explorou o vigor híbrido (heterose), porém permaneceu restrito à compatibilidade sexual e ao arrasto por ligação gênica (*linkage drag*). A mutagênese física e química (radiação e EMS) gerou milhares de linhagens, mas tratava-se de um processo destrutivo aleatório no genoma.
+### 1.1 Domesticação, cruzamentos e mutações induzidas
+Desde o início da agricultura, as pessoas selecionam plantas com características desejadas. O milho foi domesticado a partir do teosinto; uma alteração no regulador de transcrição *tga1* foi importante para expor grãos antes cobertos por glumas duras, junto com outras mudanças genéticas. No cruzamento, selecionam-se características desejadas na descendência; o arrasto por ligação pode ocorrer, mas não é inevitável. O melhoramento por mutação induz variação por radiação ou agentes químicos e seleciona variantes úteis; não visa previamente uma mutação específica nem representa destruição uniforme de todo o genoma. ([estudo de *tga1*](https://www.nature.com/articles/nature03863); [base FAO/IAEA de variedades mutantes](https://nucleus.iaea.org/Sites/Mvd/SitePages/Home.Aspx))
 
-### 1.2 O conjunto de ferramentas moleculares do rDNA
-A engenharia genética clássica apoia-se em:
-- **Endonucleases de restrição**: Enzimas bacterianas que clivam sequências palindrômicas específicas.
-- **DNA ligase**: Restauração enzimática das ligações fosfodiéster.
-- **Vetores de clonagem**: Plasmídeos para replicação autônoma e transferência de genes.
+### 1.2 Ferramentas do DNA recombinante
+Enzimas de restrição reconhecem e cortam sequências específicas; ligases unem extremidades de DNA. Os sítios de reconhecimento e cofatores variam conforme a enzima. Em 1973, Cohen, Chang, Boyer e Helling descreveram plasmídeos recombinantes montados com fragmentos de plasmídeos distintos e introduzidos em *E. coli*. ([artigo original](https://pmc.ncbi.nlm.nih.gov/articles/PMC427208/))
 
-### 1.3 Sistemas de transformação: Agrobacterium e biobalística
-1. **Agrobacterium tumefaciens**: Utiliza o plasmídeo Ti desarmado; genes de virulência (*vir*) transferem o T-DNA de fita simples para integração no núcleo da célula vegetal.
-2. **Biobalística (Arma de genes)**: Microprojéteis de ouro ou tungstênio acelerados por gás hélio em alta pressão penetram a parede celular, técnica indispensável para cereais monocotiledôneos e cloroplastos.
+### 1.3 Transferência de DNA para plantas
+A transformação por *Agrobacterium* usa vetores T-DNA modificados; o DNA transferido pode integrar-se aleatoriamente ao genoma vegetal, por mecanismos que não se resumem a uma única via. O método foi relatado em arroz em 1994, mas a eficiência depende da variedade e das condições. O bombardeamento de partículas introduz DNA ligado a partículas metálicas; parâmetros e resultados variam por protocolo, e o método também é usado na transformação de plastídios. ([transformação de arroz](https://onlinelibrary.wiley.com/doi/10.1046/j.1365-313X.1994.6020271.x); [bombardeamento de partículas](https://doi.org/10.1080/02726358708904533))
 
-### 1.4 Arquitetura dos cassetes de expressão
-- **Promotores**: Constitutivos (CaMV 35S, Ubiquitina-1) ou tecido-específicos.
-- **Gene de interesse**: Sequência codificadora otimizada para códons vegetais.
-- **Terminadores**: Sinais de poliadenilação (*nos*, *rbcS*).
-- **Marcadores de seleção**: Resistência a antibióticos (*nptII*) ou herbicidas (*bar*).
+### 1.4 Cassetes de expressão
+Um cassete pode conter promotor, sequência codificadora, região terminadora/de processamento de RNA e marcador de seleção. A otimização de códons não garante, por si só, maior expressão; alguns projetos permitem remover marcadores posteriormente, mas isso não é universal.
 
 ---
 

@@ -32,27 +32,19 @@ flowchart TD
 
 ---
 
-## Chapitre 1 : Histoire de l'amélioration des plantes et principes de l'ADN recombinant
+## Chapitre 1 : Histoire de l’amélioration des plantes et principes de l’ADN recombinant
 
-### 1.1 De la domestication à la mutagenèse
-La domestication transforma le téosinte en maïs moderne par sélection de mutations morphologiques majeures (*tb1*, *tga1*). Au XXe siècle, la sélection par hybridation exploita la vigueur hybride (hétérosis), mais resta limitée par les barrières sexuelles et le fardeau de liaison génétique (« linkage drag »). La mutagenèse par rayonnements ou agents chimiques (EMS) provoqua des millions de cassures aléatoires sans maîtrise des mutations secondaires.
+### 1.1 Domestication, croisements et mutations induites
+Depuis les débuts de l’agriculture, les humains sélectionnent des plantes présentant des caractères recherchés. Le maïs a été domestiqué à partir de la téosinte ; une variation du régulateur de transcription *tga1* a joué un rôle important dans l’exposition de grains auparavant enfermés dans des glumes dures, parmi d’autres changements génétiques. En sélection par croisement, les caractères souhaités sont choisis parmi la descendance ; le linkage drag peut se produire, sans être inévitable. La sélection par mutation induit de la variation par rayonnements ou agents chimiques, puis sélectionne des variants utiles ; elle ne cible pas une mutation à l’avance et ne détruit pas uniformément tout le génome. ([étude de *tga1*](https://www.nature.com/articles/nature03863) ; [base FAO/AIEA des variétés mutantes](https://nucleus.iaea.org/Sites/Mvd/SitePages/Home.Aspx))
 
-### 1.2 La boîte à outils moléculaire de l'ADNr
-L'ADNr repose sur trois piliers :
-- **Enzymes de restriction** : Ciseaux moléculaires coupant des séquences palindromiques spécifiques.
-- **ADN ligase** : Soudure des liaisons phosphodiester.
-- **Vecteurs de clonage** : Plasmides bactériens permettant la réplication autonome de fragments d'ADN.
+### 1.2 Outils de l’ADN recombinant
+Les enzymes de restriction reconnaissent et coupent des séquences précises ; les ligases relient des extrémités d’ADN. Les sites reconnus et les cofacteurs diffèrent selon l’enzyme. En 1973, Cohen, Chang, Boyer et Helling ont décrit des plasmides recombinants assemblés à partir de fragments de plasmides distincts puis introduits dans *E. coli*. ([article original](https://pmc.ncbi.nlm.nih.gov/articles/PMC427208/))
 
-### 1.3 Méthodes de transformation : Agrobacterium et canon à particules
-1. **Agrobacterium tumefaciens** : Utilisation du plasmide Ti désarmé. Les gènes de virulence (*vir*) transfèrent le T-DNA monocaténaire porteur du transgène à travers les parois cellulaires pour s'intégrer au génome végétal.
-2. **Biolistique (Canon à gènes)** : Des microprojectiles d'or ou de tungstène enrobés d'ADN sont propulsés à haute pression d'hélium (jusqu'à 1 500 psi) directement dans les cellules, méthode indispensable pour les monocotylédones récalcitrantes et les chloroplastes.
+### 1.3 Transfert d’ADN dans les plantes
+La transformation par *Agrobacterium* utilise des vecteurs T-DNA modifiés ; l’ADN transféré peut s’intégrer de façon aléatoire au génome végétal, par des mécanismes qui ne se réduisent pas à une seule voie. La méthode a été décrite chez le riz en 1994, mais son efficacité dépend du cultivar et des conditions. Le bombardement de particules introduit de l’ADN fixé sur des particules métalliques ; paramètres et résultats varient selon le protocole, et la méthode sert aussi à transformer des plastes. ([transformation du riz](https://onlinelibrary.wiley.com/doi/10.1046/j.1365-313X.1994.6020271.x) ; [bombardement de particules](https://doi.org/10.1080/02726358708904533))
 
-### 1.4 Architecture des cassettes d'expression
-Composants essentiels :
-- **Promoteurs** : Constitutifs (CaMV 35S, Ubiquitine-1) ou tissu-spécifiques.
-- **Gène d'intérêt** : Séquences à codons optimisés pour la plante.
-- **Terminateurs** : Signaux de polyadénylation (*nos*, *rbcS*).
-- **Marqueurs de sélection** : Résistance aux antibiotiques (*nptII*) ou herbicides (*bar*).
+### 1.4 Cassettes d’expression
+Une cassette peut comprendre un promoteur, une séquence codante, une région de terminaison/traitement de l’ARN et un marqueur de sélection. L’optimisation des codons ne garantit pas à elle seule une expression plus élevée ; certains dispositifs permettent ensuite d’éliminer un marqueur, mais ce n’est pas universel.
 
 ---
 

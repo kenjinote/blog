@@ -32,26 +32,19 @@ flowchart TD
 
 ---
 
-## Bab 1: Sejarah Pemuliaan dan Prinsip DNA Rekombinan
+## Bab 1: Sejarah pemuliaan tanaman dan prinsip DNA rekombinan
 
-### 1.1 Dari Domestikasi hingga Keterbatasan Mutagenesis
-Pemuliaan ilmiah abad ke-20 memanfaatkan hukum Mendel dan heterosis (hibrida F1). Namun, persilangan konvensional dibatasi oleh sawar seksual dan "linkage drag" (terikutnya gen yang tidak diinginkan). Pemuliaan mutasi melalui radiasi atau zat kimia (EMS) menghasilkan ribuan varietas, tetapi prosesnya bersifat acak dan merusak genom secara tidak terkendali.
+### 1.1 Domestikasi, persilangan, dan mutasi terinduksi
+Sejak pertanian dimulai, manusia memilih tanaman dengan sifat yang diinginkan. Jagung didomestikasi dari teosinte; perubahan pada regulator transkripsi *tga1* berperan penting dalam menampakkan biji yang sebelumnya tertutup gluma keras, bersama perubahan genetik lainnya. Dalam persilangan, pemulia menyeleksi sifat yang diinginkan dari keturunan; linkage drag dapat terjadi, tetapi tidak selalu. Pemuliaan mutasi menginduksi variasi dengan radiasi atau bahan kimia lalu menyeleksi varian berguna; metode ini tidak menargetkan mutasi tertentu sejak awal dan bukan berarti merusak seluruh genom. ([studi *tga1*](https://www.nature.com/articles/nature03863); [basis data varietas mutan FAO/IAEA](https://nucleus.iaea.org/Sites/Mvd/SitePages/Home.Aspx))
 
-### 1.2 Perangkat Molekuler Teknologi rDNA
-Rekayasa genetika bertumpu pada:
-- **Endonuklease Restriksi**: Enzim pemotong urutan palindromik spesifik.
-- **DNA Ligase**: Enzim penyambung ikatan fosfodiester.
-- **Vektor Kloning**: Plasmid untuk replikasi otonom dan transfer gen.
+### 1.2 Perangkat DNA rekombinan
+Enzim restriksi mengenali dan memotong urutan DNA tertentu; ligase menyambungkan ujung DNA. Situs pengenalan dan kofaktor berbeda menurut enzim. Pada 1973, Cohen, Chang, Boyer, dan Helling melaporkan plasmid rekombinan yang dirakit dari fragmen plasmid berbeda lalu dimasukkan ke *E. coli*. ([artikel asli](https://pmc.ncbi.nlm.nih.gov/articles/PMC427208/))
 
-### 1.3 Sistem Transformasi Tanaman: Agrobacterium dan Penembakan Partikel
-1. **Agrobacterium tumefaciens**: Memanfaatkan plasmid Ti yang dilumpuhkan; gen virulensi (*vir*) mentransfer T-DNA untai tunggal ke dalam inti sel tanaman untuk berintegrasi ke dalam kromosom.
-2. **Biolistik (Gene Gun)**: Mikroproyektil emas atau tungsten berbalut DNA ditembakkan dengan gas helium bertekanan tinggi (1.500 psi) menembus dinding sel, sangat penting untuk serealia monokotil dan genom kloroplas.
+### 1.3 Pemindahan DNA ke tanaman
+Transformasi *Agrobacterium* menggunakan vektor T-DNA yang direkayasa; DNA yang ditransfer dapat berintegrasi secara acak ke genom tanaman dan prosesnya tidak hanya melalui satu jalur sederhana. Metode ini dilaporkan pada padi pada 1994, tetapi efisiensinya bergantung pada varietas dan kondisi. Biolistik memasukkan DNA yang menempel pada partikel logam; parameter dan hasilnya bergantung pada protokol, dan metode ini juga digunakan untuk transformasi plastida. ([transformasi padi](https://onlinelibrary.wiley.com/doi/10.1046/j.1365-313X.1994.6020271.x); [biolistik](https://doi.org/10.1080/02726358708904533))
 
-### 1.4 Struktur Kaset Ekspresi Tanaman
-- **Promotor**: Konstitutif (CaMV 35S, Ubiquitin-1) atau spesifik jaringan.
-- **Gen Sasaran**: Urutan pengkode yang dioptimalkan kodonnya.
-- **Terminator**: Sinyal poliadenilasi (*nos*, *rbcS*).
-- **Penanda Seleksi**: Gen resistensi antibiotik (*nptII*) atau herbisida (*bar*).
+### 1.4 Kaset ekspresi
+Kaset dapat memuat promotor, urutan pengkode, wilayah terminator/pemrosesan RNA, dan penanda seleksi. Optimasi kodon tidak dengan sendirinya menjamin ekspresi yang lebih tinggi; beberapa desain memungkinkan penanda dihapus kemudian, tetapi hal ini tidak berlaku universal.
 
 ---
 

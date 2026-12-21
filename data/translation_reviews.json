@@ -89124,133 +89124,133 @@
       "source": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ja.md",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "f29faa0a994c732c0272a92f64c53990c5ca0aa614619dee1ea23bfafa10c512",
-      "translationHash": "b1808c179bbc52742d1178486ced901c7bf1d7b77cad3af78ca2659f03b4ec41",
+      "sourceHash": "cf8d39271cd5450a6cb4759e9478fd1927e9e226664b57cb52a0c3c44cfd1ab8",
+      "translationHash": "4078800158d16db41c3bf6b160b25fddac89523d06c340399b8960981eda3e3f",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/genetically-modified-crops-biotechnology-agriculture-safety-future/review.json",
-      "evidenceHash": "954be7404a56a927b44a9ff73325d6eb2e352f4bee93dcbc41140b2d37a24637"
+      "evidenceHash": "7e7b9adfcbbd645e70f18d9bcf0432b877ad438ec54bcbcd2e97c81376a2afd8"
     },
     "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.de.md": {
       "source": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ja.md",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "f29faa0a994c732c0272a92f64c53990c5ca0aa614619dee1ea23bfafa10c512",
-      "translationHash": "311a82dc7c8e9979312373527f381c985ad1d731640255c86779eaa26d7a2e45",
+      "sourceHash": "cf8d39271cd5450a6cb4759e9478fd1927e9e226664b57cb52a0c3c44cfd1ab8",
+      "translationHash": "a9dcad8e49ea2df436abe062347c29dd6863f076da0522a01d4ce36994373776",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/genetically-modified-crops-biotechnology-agriculture-safety-future/review.json",
-      "evidenceHash": "65d49c77d73beaef243e6cd1cd766d137596ab7cad5ef3742443c147d242f070"
+      "evidenceHash": "08d40c2e53b2eb56246718fcd150fd3a0a28acdf2d5c9498db7c222aaff36fb0"
     },
     "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.en.md": {
       "source": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ja.md",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "f29faa0a994c732c0272a92f64c53990c5ca0aa614619dee1ea23bfafa10c512",
-      "translationHash": "9dbb594c855e96b552ca903f1f47c832484e1b191cf18e261ba8d80a1b22bc7f",
+      "sourceHash": "cf8d39271cd5450a6cb4759e9478fd1927e9e226664b57cb52a0c3c44cfd1ab8",
+      "translationHash": "e13a51e1ca92f185a07a6e016f6ee0619c32ceeff2b058b09593f9ebd88101cb",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/genetically-modified-crops-biotechnology-agriculture-safety-future/review.json",
-      "evidenceHash": "83ad1cec645ec61aaedc3f4e8d4d3a29f602a414ece67075cfddc6f9b841ee60"
+      "evidenceHash": "ec54ec2187dfb8c0aed8e02cf60d90ca03cc0a6f614d2c45c948f7fadf13d8b2"
     },
     "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.es.md": {
       "source": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ja.md",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "f29faa0a994c732c0272a92f64c53990c5ca0aa614619dee1ea23bfafa10c512",
-      "translationHash": "871fa4f45ff25365872b87e2b044ffd75a4ad185491883800cf810c58a79fdac",
+      "sourceHash": "cf8d39271cd5450a6cb4759e9478fd1927e9e226664b57cb52a0c3c44cfd1ab8",
+      "translationHash": "21485f1cd8e0d1a74a5ef070562321badd8d227cffeaa28e49481d72413fe6aa",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/genetically-modified-crops-biotechnology-agriculture-safety-future/review.json",
-      "evidenceHash": "b1454f5994b470aab9c61e78601f4c7af94e1e73eb33e99158e192a2edd86ce3"
+      "evidenceHash": "cc88d3f955902a3976288d8960f3577cb7510ca4ab1ffae0845cfda183793ef2"
     },
     "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.fr.md": {
       "source": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ja.md",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "f29faa0a994c732c0272a92f64c53990c5ca0aa614619dee1ea23bfafa10c512",
-      "translationHash": "b6bab520c1e00354b1de206ad605899c4f7c807984b6dbdf750cdd131b07a6f5",
+      "sourceHash": "cf8d39271cd5450a6cb4759e9478fd1927e9e226664b57cb52a0c3c44cfd1ab8",
+      "translationHash": "773737e771e6076b099c29202670a76327e8fea7737b58ee7078a60e47ae237e",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/genetically-modified-crops-biotechnology-agriculture-safety-future/review.json",
-      "evidenceHash": "790fdec81a1422399918d20794faa6849d508ad6e8a77055f804ac9a2b00ceb4"
+      "evidenceHash": "afedd6eca8ff6c6fdfc80881c04130552f5103a5a757a121c7e633642872ea8a"
     },
     "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.hi.md": {
       "source": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ja.md",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "f29faa0a994c732c0272a92f64c53990c5ca0aa614619dee1ea23bfafa10c512",
-      "translationHash": "50f9a795f5e1051ed86d31c3d4b95cd704a936a54a34d7b70f98d4b05ca51bfb",
+      "sourceHash": "cf8d39271cd5450a6cb4759e9478fd1927e9e226664b57cb52a0c3c44cfd1ab8",
+      "translationHash": "586c5c145c60af04ddfe404f95f873b0664872f27535c6edd7309e43efcca660",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/genetically-modified-crops-biotechnology-agriculture-safety-future/review.json",
-      "evidenceHash": "803ffa29f78ed7645de6d1b4343116294b1aff741f904ccef8ccfd8acab1c59d"
+      "evidenceHash": "da9a9f4ba7d0e802461a8f6daa02ace4e0512dc4cee097c36f73f0c77e69f4a2"
     },
     "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.id.md": {
       "source": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ja.md",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "f29faa0a994c732c0272a92f64c53990c5ca0aa614619dee1ea23bfafa10c512",
-      "translationHash": "88e737250ee24a6f8a452bd9ffb86cf23183d84401871a142ba0b5fd48706a6b",
+      "sourceHash": "cf8d39271cd5450a6cb4759e9478fd1927e9e226664b57cb52a0c3c44cfd1ab8",
+      "translationHash": "6da287cf98d5902a770993aed92f635e84d46ed6137b1ae71b7bc8daac4f5b00",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/genetically-modified-crops-biotechnology-agriculture-safety-future/review.json",
-      "evidenceHash": "b2a053bc5f563ba1dd9b5812814691d4f317abab8d9e2b4cd4846fb716ba98c7"
+      "evidenceHash": "c0a9087e2cfb7d81a42249910463b651c60fde345a1fd78cc18d6f9e3512260c"
     },
     "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ko.md": {
       "source": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ja.md",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "f29faa0a994c732c0272a92f64c53990c5ca0aa614619dee1ea23bfafa10c512",
-      "translationHash": "bdac38ab13f437eeb2b5784b614dd70b84a71eec4ca4ae81925c9ac9a67dd2a0",
+      "sourceHash": "cf8d39271cd5450a6cb4759e9478fd1927e9e226664b57cb52a0c3c44cfd1ab8",
+      "translationHash": "e5009230d6cc7d549617d01ce8f1c7b3edde954b9475f770ca63eebe1a7238b4",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/genetically-modified-crops-biotechnology-agriculture-safety-future/review.json",
-      "evidenceHash": "076a0629a93150f77237fcbcd9b4b7657bac520ed8a2e8b0b46be27371ff0fdc"
+      "evidenceHash": "26360c859c5efcaa7a6da621849bb0ee2f4dddc9912d270a5420f5aad404db76"
     },
     "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.pt.md": {
       "source": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ja.md",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "f29faa0a994c732c0272a92f64c53990c5ca0aa614619dee1ea23bfafa10c512",
-      "translationHash": "fedac1ba39eb14b945d350d9805b3ab692e8fde07373c065d76f55f46802611d",
+      "sourceHash": "cf8d39271cd5450a6cb4759e9478fd1927e9e226664b57cb52a0c3c44cfd1ab8",
+      "translationHash": "13c698af97d308f62e6e2614eb3e2a121468d2500ac1ad64b2b9007ef033d1d7",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/genetically-modified-crops-biotechnology-agriculture-safety-future/review.json",
-      "evidenceHash": "ad75ea00f1f45b4771dedc7138e5471fd4a96f14e8a2a8f5bc43b2e0ff8a9687"
+      "evidenceHash": "3db58c841daa5f3fb292d2a3d45733c4423c68ae467ad483499aec201639041a"
     },
     "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ru.md": {
       "source": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ja.md",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "f29faa0a994c732c0272a92f64c53990c5ca0aa614619dee1ea23bfafa10c512",
-      "translationHash": "a6d86c52e3bb0ba43e10d2487c0f94daf06b0bc3447b63a7037995a434a34725",
+      "sourceHash": "cf8d39271cd5450a6cb4759e9478fd1927e9e226664b57cb52a0c3c44cfd1ab8",
+      "translationHash": "abbfd3127c6333b214efd957900e3ad014b94c155ca3e2db0a24a819c084597d",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/genetically-modified-crops-biotechnology-agriculture-safety-future/review.json",
-      "evidenceHash": "47a15555edcea436b849ccff0bd57106192def62b11437595f55a1b439a9e7bb"
+      "evidenceHash": "d0d7ac05a92c87acef93fe3dbb851865054faf5391ac3b5bd77ff3d902dcc04a"
     },
     "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.zh-cn.md": {
       "source": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ja.md",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "f29faa0a994c732c0272a92f64c53990c5ca0aa614619dee1ea23bfafa10c512",
-      "translationHash": "4b9139ed6f3e8971a6d0edc91c242f7acc97015b7cabdd4506b2c8b2b4dd4b48",
+      "sourceHash": "cf8d39271cd5450a6cb4759e9478fd1927e9e226664b57cb52a0c3c44cfd1ab8",
+      "translationHash": "af4ed52c8202bbd07d0e31460409691555e912679db45e176eb64990f86687e0",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/genetically-modified-crops-biotechnology-agriculture-safety-future/review.json",
-      "evidenceHash": "a1ee6166d544b38ce00c3f937872939bb9f01e20281111d32cebae17fafd3ff2"
+      "evidenceHash": "4d56a560a57910b168cf5cf552beae3a9e2f712b01bfb5844a302cb7599c1ff3"
     },
     "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.zh-tw.md": {
       "source": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ja.md",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "f29faa0a994c732c0272a92f64c53990c5ca0aa614619dee1ea23bfafa10c512",
-      "translationHash": "6d3fef40cf907f4432d5340d1f5fb98dc6b3e08f7b289c48a8e21a08319c83f1",
+      "sourceHash": "cf8d39271cd5450a6cb4759e9478fd1927e9e226664b57cb52a0c3c44cfd1ab8",
+      "translationHash": "d61ac61758586039d9246e66d0c4ee095a6de065615da0e131edf7e58f514062",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/genetically-modified-crops-biotechnology-agriculture-safety-future/review.json",
-      "evidenceHash": "3a37f1a728ab6ddfc1924981e37a0f4d8b6d0d5d63bfa8a82ecd140df1c99b01"
+      "evidenceHash": "ea2d044a75d64fd6df3d67e92600cc9c4f727ebc17e67102b6674c014464df77"
     },
     "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ar.md": {
       "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",

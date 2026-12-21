@@ -34,25 +34,17 @@ flowchart TD
 
 ## Capítulo 1: Historia del fitomejoramiento y principios del ADN recombinante
 
-### 1.1 De la domesticación a la mutagénesis inducida
-El teocintle silvestre fue transformado en maíz moderno mediante selección de genes maestros (*tb1*, *tga1*). El mejoramiento científico del siglo XX explotó el vigor híbrido (heterosis), pero chocó con la incompatibilidad sexual y el arrastre por ligamiento («linkage drag»). La mutagénesis por radiación o químicos (EMS) introdujo millones de roturas cromosómicas aleatorias sin control sobre mutaciones perjudiciales.
+### 1.1 Domesticación, cruzamiento y mutaciones inducidas
+Desde el inicio de la agricultura, las personas han seleccionado plantas por rasgos deseados. El maíz se domesticó a partir del teocintle; un cambio en el regulador de transcripción *tga1* fue importante para exponer granos antes cubiertos por glumas duras, junto con otros cambios genéticos. En los cruzamientos se seleccionan rasgos entre la descendencia; el arrastre por ligamiento puede ocurrir, pero no es inevitable. El mejoramiento por mutación induce variación con radiación o sustancias químicas y luego selecciona variantes útiles; no dirige de antemano una mutación concreta ni equivale a destruir todo el genoma. ([estudio de *tga1*](https://www.nature.com/articles/nature03863); [base de variedades mutantes FAO/OIEA](https://nucleus.iaea.org/Sites/Mvd/SitePages/Home.Aspx))
 
-### 1.2 Herramientas moleculares del ADNr
-La tecnología recombinante se basa en:
-- **Endonucleasas de restricción**: Enzimas bacterianas que reconocen y cortan secuencias palindrómicas.
-- **ADN ligasa**: Unión covalente de enlaces fosfodiéster.
-- **Vectores de clonación**: Plásmidos para propagación y expresión génica.
+### 1.2 Herramientas del ADN recombinante
+Las enzimas de restricción reconocen y cortan secuencias concretas; las ligasas unen extremos de ADN. Los sitios de reconocimiento y cofactores varían según la enzima. En 1973, Cohen, Chang, Boyer y Helling describieron plásmidos recombinantes formados con fragmentos de distintos plásmidos e introducidos en *E. coli*. ([artículo original](https://pmc.ncbi.nlm.nih.gov/articles/PMC427208/))
 
-### 1.3 Sistemas de transformación: Agrobacterium y biobalística
-1. **Agrobacterium tumefaciens**: Transferencia biológica del T-DNA desde plásmidos Ti desarmados; las proteínas *vir* transportan el complejo de ADN monocatenario al núcleo vegetal para su integración cromosómica.
-2. **Biobalística (Pistola de genes)**: Microproyectiles de oro o tungsteno acelerados con helio a alta presión (1.500 psi) atraviesan paredes celulares, técnica clave para monocotiledóneas y genomas de cloroplastos.
+### 1.3 Transferencia de ADN a plantas
+La transformación con *Agrobacterium* usa vectores T-DNA modificados; el ADN transferido puede integrarse al azar en el genoma vegetal y la integración no sigue una única vía simple. El método se describió en arroz en 1994, pero la eficiencia depende de la variedad y las condiciones. La biobalística introduce ADN unido a partículas metálicas; los parámetros y resultados varían según el protocolo y también se ha usado para transformar plastidios. ([transformación de arroz](https://onlinelibrary.wiley.com/doi/10.1046/j.1365-313X.1994.6020271.x); [biobalística](https://doi.org/10.1080/02726358708904533))
 
-### 1.4 Estructura del casete de expresión
-Elementos esenciales:
-- **Promotores**: Constitutivos (CaMV 35S, Ubiquitina-1) o tejido-específicos.
-- **Gen diana**: Secuencia codificante con codones optimizados.
-- **Terminador**: Señales de poliadenilación (*nos*, *rbcS*).
-- **Marcadores de selección**: Genes de resistencia a antibióticos (*nptII*) o herbicidas (*bar*).
+### 1.4 Casetes de expresión
+Un casete puede contener promotor, secuencia codificante, región terminadora/procesadora de ARN y marcador de selección. La optimización de codones no garantiza por sí sola mayor expresión; algunos diseños permiten retirar marcadores después, pero no es universal.
 
 ---
 

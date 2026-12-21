@@ -34,27 +34,17 @@ flowchart TD
 
 ## Kapitel 1: Züchtungsgeschichte und molekulare Grundlagen der Gentechnik
 
-### 1.1 Von der Domestikation über Kreuzungs- zur Mutationszüchtung
-Die Domestikation von Wildpflanzen war ein Jahrtausende währender Selektionsprozess. Der moderne Mais (*Zea mays*) entwickelte sich aus dem mexikanischen Wildgras Teosinte, das nur wenige harte Körner besaß. Im 20. Jahrhundert ermöglichte die wissenschaftliche Kreuzungszüchtung und die Nutzung des Heterosis-Effekts (F1-Hybriden) enorme Ertragssteigerungen. Jedoch stieß die Kreuzungszüchtung an biologische Grenzen: Gene ließen sich nur zwischen sexuell kompatiblen Arten austauschen, und unerwünschte flankierende Gene („Linkage Drag“) mussten mühsam über Generationen rückgekreuzt werden.
+### 1.1 Domestikation, Kreuzungszüchtung und induzierte Mutationen
+Seit Beginn des Ackerbaus haben Menschen Pflanzen nach gewünschten Merkmalen ausgewählt. Mais wurde aus Teosinte domestiziert; eine Veränderung des Transkriptionsregulators *tga1* war wichtig für die Freilegung zuvor hart umhüllter Körner, neben weiteren genetischen Veränderungen. Bei Kreuzungen wählen Züchter gewünschte Merkmale aus Nachkommen aus. Linkage Drag kann auftreten, ist aber nicht unvermeidlich. Mutationszüchtung erzeugt mit Strahlung oder Chemikalien Variation und selektiert daraus nützliche Varianten; sie zielt nicht auf eine vorab bestimmte Mutation und bedeutet keine Zerstörung des gesamten Genoms. ([*tga1*-Studie](https://www.nature.com/articles/nature03863); [FAO/IAEA-Mutant-Variety-Datenbank](https://nucleus.iaea.org/Sites/Mvd/SitePages/Home.Aspx))
 
-Die Mutationszüchtung mittels ionisierender Strahlung (Gamma-, Röntgenstrahlung) oder Chemikalien (Ethylmethansulfonat, EMS) erzeugte zwar tausende Sorten, blieb jedoch ein ungerichteter, zerstörerischer Prozess mit unkalkulierbaren genomweiten Begleitmutationen.
+### 1.2 Werkzeuge der rekombinanten DNA
+Restriktionsenzyme erkennen und schneiden bestimmte DNA-Sequenzen; DNA-Ligasen verbinden DNA-Enden. Erkennungsstellen und benötigte Cofaktoren unterscheiden sich je nach Enzym. Cohen, Chang, Boyer und Helling beschrieben 1973 rekombinante Plasmide aus Fragmenten verschiedener Plasmide, die in *E. coli* eingeführt wurden. ([Originalarbeit](https://pmc.ncbi.nlm.nih.gov/articles/PMC427208/))
 
-### 1.2 Die Werkzeuge der rekombinanten DNA-Technologie
-In den 1970er Jahren etablierten Cohen, Boyer und Berg die rekombinante DNA-Technik auf Basis dreier molekularer Werkzeuge:
-- **Restriktionsendonukleasen**: Bakterielle molekulare Scheren, die spezifische DNA-Erkennungssequenzen schneiden.
-- **DNA-Ligase**: Molekularer Klebstoff zur Verknüpfung von Phosphodiesterbindungen.
-- **Vektoren**: Plasmide zur autonomen Replikation und Genübertragung.
+### 1.3 DNA-Übertragung in Pflanzen
+Bei der Agrobacterium-Methode werden veränderte T-DNA-Vektoren genutzt. Übertragene DNA kann zufällig in das Pflanzengenom integrieren; die Integration folgt nicht nur einem einzigen Weg. Die Methode wurde 1994 auch für Reis beschrieben, ihre Effizienz hängt jedoch von Sorte und Bedingungen ab. Bei der Partikelbombardierung wird DNA an Metallpartikeln in Pflanzengewebe eingebracht; Einstellungen und Ergebnisse variieren je nach Protokoll. Die Methode wurde auch zur Plastidentransformation eingesetzt. ([Reistransformation](https://onlinelibrary.wiley.com/doi/10.1046/j.1365-313X.1994.6020271.x); [Partikelbombardierung](https://doi.org/10.1080/02726358708904533))
 
-### 1.3 Transformationsmethoden: Agrobacterium und Partikelkanone
-1. **Agrobacterium tumefaciens**: Natürlicher Gentransfer über das Ti-Plasmid. Durch Entwaffnung der Tumorbildungsgene und Einbau der Zielgene in die T-DNA transferiert das Bakterium über *vir*-Proteine fremde DNA stabil in das Pflanzengenom.
-2. **Biolistische Partikelkanone (Gene Gun)**: Mit DNA beschichtete Gold- oder Wolframpartikel (0,6–1,0 μm) werden unter hohem Heliumdruck (bis 1.500 psi) direkt in Pflanzenzellen geschossen, unverzichtbar für Getreide und Chloroplastentransformation.
-
-### 1.4 Aufbau von Pflanzen-Expressionskassetten
-Eine funktionelle Kassette umfasst:
-- **Promotor**: Konstitutive Promotoren (CaMV 35S, Ubiquitin-1) oder gewebespezifische Promotoren.
-- **Zielgen (Coding Sequence)**: Für Pflanzen kodon-optimierte Gene (z. B. *cp4-epsps*, *cry1Ac*).
-- **Terminator**: 3'-Polyadenylierungssignale (z. B. *nos*-Terminator).
-- **Selektionsmarker**: Antibiotika- (*nptII*) oder Herbizidresistenzgene (*bar*).
+### 1.4 Expressionskassetten
+Eine Expressionskassette kann Promotor, codierende Sequenz, Terminator-/RNA-Verarbeitungsregion und Selektionsmarker enthalten. Codonoptimierung garantiert für sich allein keine höhere Expression; Marker können in manchen Konstrukten später entfernt werden, dies ist jedoch nicht für alle Linien üblich.
 
 ---
 
