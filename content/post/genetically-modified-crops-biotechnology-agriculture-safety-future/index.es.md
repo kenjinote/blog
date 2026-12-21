@@ -1,4 +1,4 @@
----
+﻿---
 title: "Ciencia de los cultivos transgénicos y edición genómica: Principios moleculares, bioseguridad, legislación y seguridad alimentaria"
 slug: "genetically-modified-crops-biotechnology-agriculture-safety-future"
 date: "2026-10-04T00:00:00+09:00"
@@ -66,7 +66,7 @@ Elementos esenciales:
 1. **Solubilización alcalina**: Las protoxinas cristalinas (130 kDa) se solubilizan únicamente en el intestino alcalino (pH 9,0–11,0) de las orugas diana.
 2. **Activación proteolítica**: Proteasas del insecto cortan la protoxina rindiendo la toxina activa de 65 kDa.
 3. **Unión a receptores y poros líticos**: La toxina se une a receptores cadherina y forma poros oligoméricos de 1–2 nm que causan lisis coloidosmótica, perforación intestinal y muerte del insecto.
-4. **Inocuidad en mamíferos**: Ausencia absoluta de receptores cadherina específicos en el tracto digestivo de mamíferos y digestión gástrica ácida inmediata por pepsina en menos de 30 segundos.
+4. **Evaluación de seguridad**: El efecto de las proteínas Cry depende de la proteína y de la especie objetivo. Cada planta Bt se evalúa por separado, incluida la toxicidad y alergenicidad de la proteína introducida, la composición, la exposición y los posibles efectos ambientales. La selectividad frente a ciertas plagas no significa riesgo cero para todos los organismos.
 
 ### 2.3 Resistencia viral y biofortificación
 - **Papaya Rainbow**: Resistencia al virus de la mancha anular (PRSV) mediada por ARN interferente (ARNi).
@@ -107,18 +107,18 @@ flowchart LR
 ---
 
 ## Capítulo 5: Inocuidad para la salud humana y consenso científico
-- **Equivalencia sustancial**: Marco analítico OECD/WHO/Codex que compara la variedad biotecnológica con su contraparte convencional segura.
-- **Ensayos toxicológicos**: Ensayos de toxicidad aguda oral, análisis bioinformático de alérgenos y digestión rápida en pepsina gástrica.
+**Equivalencia sustancial**: Cada alimento se evalúa caso por caso frente a un equivalente convencional adecuado, considerando cambios intencionados y no intencionados. La comparación no garantiza automáticamente ausencia de riesgo.
+**Toxicidad y alergenicidad**: Los datos y pruebas adicionales dependen del producto y del rasgo. La evaluación de alergenicidad combina varias evidencias; una búsqueda de secuencias o una digestión con pepsina no predice por sí sola una alergia. No existe una regla universal de degradación completa en dos minutos.
+**Lectura de la evidencia**: El informe de 2016 de las Academias Nacionales de EE. UU. no halló pruebas fundamentadas de diferencias en riesgos para la salud entre los cultivos modificados disponibles entonces y los convencionales, aunque reconoció límites para detectar efectos sutiles o a largo plazo. La OMS pide evaluar cada alimento por separado, sin generalizar a todos los alimentos GM.
 - **Cómo interpretar dos estudios citados con frecuencia**: La Royal Society consideró que el estudio de Pusztai tenía deficiencias metodológicas y no permitía extraer conclusiones; el artículo de Séralini fue retractado en 2013 porque los datos se consideraron no concluyentes y sus conclusiones, poco fiables. Esto no equivale a demostrar fraude ni permite generalizar sobre todos los alimentos GM.
 
 ---
 
 ## Capítulo 6: Evaluación ambiental y bioseguridad
-- **Protocolo de Cartagena**: Marco vinculante sobre movimientos transfronterizos de organismos vivos modificados (OVM).
-- **Fauna no diana**: Estudios de campo refutaron la toxicidad del polen Bt en la mariposa monarca en condiciones silvestres.
-- **Zonas de refugio**: Obligación legal de sembrar bloques no Bt (5–20 %) para evitar que las plagas desarrollen resistencia genética.
-
----
+- **Protocolo de Cartagena**: El procedimiento de acuerdo fundamentado previo se aplica, por regla general, antes del primer movimiento transfronterizo intencional de un OVM destinado a su introducción deliberada en el medio ambiente del país importador. Hay disposiciones o excepciones distintas para alimentos/piensos, procesamiento, tránsito y uso confinado.
+- **Organismos no objetivo**: Evaluaciones estadounidenses estimaron bajo o insignificante, en las condiciones estudiadas, el riesgo para poblaciones de monarca asociado al polen de determinados eventos de maíz Bt. No es una conclusión universal para todos los eventos, insectos o regiones.
+- **Flujo génico**: El cruzamiento depende de la especie, los parientes compatibles y el lugar. En colza se han documentado plantas espontáneas y cruzamientos; la frecuencia y las consecuencias ecológicas deben evaluarse por separado. Las distancias de aislamiento varían.
+- **Gestión de resistencias**: El uso repetido de herbicidas con modos de acción similares puede seleccionar malas hierbas resistentes. Los refugios no Bt pueden retrasar la resistencia bajo ciertos supuestos, pero no la impiden con garantía; los requisitos varían según rasgo, plaga y región.
 
 ## Capítulo 7: Regulación internacional comparada
 - **Estados Unidos (Enfoque en el Producto)**: Supervisión coordinada USDA, FDA, EPA; exención de plantas SDN-1 bajo la norma SECURE.

@@ -1,4 +1,4 @@
----
+﻿---
 title: "Sains Tanaman Transgenik dan Penyuntingan Genom: Prinsip Molekuler, Biosafety, Regulasi Internasional, dan Ketahanan Pangan Masa Depan"
 slug: "genetically-modified-crops-biotechnology-agriculture-safety-future"
 date: "2026-10-04T00:00:00+09:00"
@@ -65,7 +65,7 @@ Rekayasa genetika bertumpu pada:
 1. **Pelarutan Basa**: Kristal protoksin (130 kDa) hanya larut dalam usus tengah larva lepidoptera yang bersifat basa kuat (pH 9,0–11,0).
 2. **Aktivasi Proteolitik**: Protease serangga memotong protoksin menjadi toksin aktif 65 kDa.
 3. **Pengikatan Reseptor & Pembentukan Pori**: Toksin berikatan dengan reseptor cadherin pada mikrovili, membentuk pori 1–2 nm yang menyebabkan lisis sel osmotik dan kematian ulat.
-4. **Keamanan bagi Mamalia**: Saluran pencernaan mamalia tidak memiliki reseptor cadherin spesifik dan asam lambung (pH 1–2) mencerna protein Cry dengan pepsin dalam hitungan detik.
+4. **Penilaian keamanan**: Dampak protein Cry bergantung pada jenis protein dan spesies sasaran. Setiap tanaman Bt dinilai secara kasus per kasus, termasuk toksisitas dan alergenisitas protein yang dimasukkan, komposisi pangan, paparan, serta dampak lingkungan yang relevan. Selektivitas terhadap hama tertentu tidak berarti risikonya nol bagi semua organisme.
 
 ### 2.3 Ketahanan Virus dan Biofortifikasi
 - **Pepaya Rainbow**: Ketahanan terhadap virus bintik cincin (PRSV) melalui pembungkaman RNA (RNAi).
@@ -106,18 +106,18 @@ flowchart LR
 ---
 
 ## Bab 5: Penilaian Keamanan Pangan dan Konsensus Ilmiah
-- **Prinsip Kesetaraan Substansial**: Membandingkan varietas bioteknologi dengan galur konvensional yang memiliki rekam jejak aman (Codex, WHO, FAO).
-- **Uji Toksisitas**: Uji toksisitas oral akut, penelusuran homologi alergen, dan uji pencernaan pepsin cairan lambung (<2 menit).
+**Kesetaraan Substansial**: Setiap pangan dinilai satu per satu dengan pembanding konvensional yang sesuai, termasuk perubahan yang disengaja maupun tidak disengaja. Perbandingan ini bukan jaminan otomatis bahwa risiko tidak ada.
+**Toksisitas dan alergenisitas**: Data serta pengujian tambahan bergantung pada produk dan sifatnya. Penilaian alergenisitas menggabungkan beberapa bukti; pencarian sekuens atau uji pepsin saja tidak dapat memastikan alergi. Tidak ada aturan universal bahwa protein harus terurai sempurna dalam dua menit.
+**Membaca bukti**: Laporan National Academies AS tahun 2016 tidak menemukan bukti kuat bahwa risiko kesehatan manusia berbeda antara tanaman rekayasa genetika yang tersedia saat itu dan tanaman konvensional, sambil mengakui keterbatasan dalam mendeteksi efek halus atau jangka panjang. WHO menekankan penilaian tiap pangan secara kasus per kasus, bukan generalisasi untuk semua pangan GM.
 - **Cara menafsirkan dua studi yang sering dikutip**: Royal Society menilai studi kentang Pusztai memiliki kelemahan metodologis dan tidak mendukung kesimpulan; artikel Séralini ditarik pada 2013 karena datanya dinilai tidak konklusif dan kesimpulannya tidak andal. Hal ini bukan bukti penipuan dan tidak dapat digeneralisasi untuk semua pangan transgenik.
 
 ---
 
 ## Bab 6: Penilaian Risiko Ekologis dan Biosafety
-- **Protokol Cartagena**: Peraturan internasional perpindahan lintas batas organisme hasil modifikasi hidup (LMO).
-- **Fauna Non-Target**: Penelitian lapangan membantah bahaya serbuk sari Bt terhadap ulat kupu-kupu Monarch di alam bebas.
-- **Strategi Refuge**: Kewajiban menanam blok tanaman non-Bt (5–20%) untuk mempertahankan alel rentan pada populasi serangga hama guna mencegah resistensi.
-
----
+- **Protokol Cartagena**: Prosedur persetujuan berdasarkan informasi awal umumnya berlaku sebelum perpindahan lintas batas pertama yang disengaja untuk pelepasan LMO ke lingkungan negara pengimpor. Pangan/pakan, pemrosesan, transit, dan penggunaan tertutup memiliki ketentuan atau pengecualian berbeda.
+- **Organisme non-target**: Penilaian di AS memperkirakan risiko terhadap populasi kupu-kupu monarch dari serbuk sari beberapa event jagung Bt rendah atau dapat diabaikan dalam kondisi yang diteliti. Ini bukan kesimpulan umum untuk semua event, serangga, atau wilayah.
+- **Aliran gen**: Persilangan bergantung pada spesies tanaman, kerabat yang kompatibel, dan lokasi. Tanaman canola liar dan persilangan telah ditemukan; frekuensi serta dampak ekologisnya perlu dinilai terpisah. Jarak isolasi berbeda-beda.
+- **Pengelolaan resistensi**: Penggunaan berulang herbisida dengan cara kerja serupa dapat menyeleksi gulma resisten. Refuge non-Bt dapat memperlambat resistensi dengan asumsi tertentu, tetapi tidak menjamin pencegahan; ketentuan berbeda menurut sifat, hama, dan wilayah.
 
 ## Bab 7: Perbandingan Regulasi Internasional
 - **Amerika Serikat (Berbasis Produk)**: Regulasi terkoordinasi USDA, FDA, EPA; tanaman SDN-1 dibebaskan dari aturan GMO di bawah aturan SECURE.

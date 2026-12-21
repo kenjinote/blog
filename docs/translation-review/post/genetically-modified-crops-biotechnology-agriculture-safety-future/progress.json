@@ -1,116 +1,134 @@
 {
   "version": 1,
   "article": "post/genetically-modified-crops-biotechnology-agriculture-safety-future",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-22",
   "reviewer": "Codex (AI)",
-  "status": "partial_section_review_complete_article_scope_incomplete_publication_checks_pending",
-  "scope": "Compared Japanese source Section 5.4 against the English full discussion and the corresponding Chapter 5 summaries in all 11 other extant translations. Corrected unsupported statements about the Royal Society's Pusztai assessment and the rationale for retracting the Séralini article. No other sections were reviewed.",
+  "status": "partial_sections_2_2_5_1_to_5_4_and_6_1_to_6_4_reviewed_article_scope_incomplete_publication_checks_pending",
+  "scope": "Compared Japanese Sections 2.2, 5.1–5.4, and 6.1–6.4 with the English edition and all 11 other translations. Corrected verified overstatements in Cry safety/mechanism, case-by-case food-safety assessment, Cartagena AIA scope, monarch-butterfly risk, gene flow, herbicide-resistant weeds, and Bt refuge assumptions. All other article sections remain unreviewed.",
   "source": {
     "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ja.md",
-    "hash": "1ea2b58e9f84965189dac950c05c435cf6ebbdb3b0c136ed39891e7a8effc68c",
+    "hash": "b78896797b7fd6618e9467bef042b39b3adde7825f6b5fff5985a7d17ca48461",
     "editions": 1
   },
   "translations": {
     "ar": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ar.md",
-      "hash": "515a500e7389f75a6a63b13e0a8d6917fe03bd09db1b1b85c99ac8ba3d55ea6e",
+      "hash": "69d01d1e8439fd8e0822b13276945ecd55bf30e415521a2036255c4f2eae4846",
       "status": "scope_incomplete",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "de": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.de.md",
-      "hash": "9ce9130b40be2b3a7df5aa993fa1fcf9d42b216b0517d55028c335c1110cd447",
+      "hash": "ca5a38dcb1721de6cb124eaa0c4642325d34a999d832e63080994b3e99465aa2",
       "status": "scope_incomplete",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "en": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.en.md",
-      "hash": "971431d6d60c5d17b14ffd36a6285cb0378a6ca19865ebaceaa4c7b9fdf696d1",
+      "hash": "d45b89cfc2ca11888d2862bc63a944ed7eb45e8ef3d1d90e0c1839fac0a97524",
       "status": "scope_incomplete",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "es": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.es.md",
-      "hash": "612b7465a1d48b673a53b62e81bd8097bd5fd95d600c875ea3660b3ead0baa00",
+      "hash": "78bd24d4560dd5d7e85ae8f2b468f0a461ac3fa93d83c2151d28773ca9f1e3ea",
       "status": "scope_incomplete",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "fr": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.fr.md",
-      "hash": "896bd854d52091130120bb277a09a6280776edeacb1aadaf6a864da351875bf2",
+      "hash": "106a23b6220580c380f1c8c3e5e0fd2c93e1e7f4dba06cb091648b4b8765f28e",
       "status": "scope_incomplete",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "hi": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.hi.md",
-      "hash": "40b1a10d0ff30ea78195ac7dabe36154e45fe9a6f4faf8f1fe692673c04fce41",
+      "hash": "d9cc79901337cfd61c5cb353366adabc950745ab5244d5f8e7a77b9953672808",
       "status": "scope_incomplete",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "id": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.id.md",
-      "hash": "2b5181f912c22705280134f24d4ba825a933238a74f0449ecd851e9b4adfb060",
+      "hash": "040db84be486472a77f748ee15f154d755b74589ea7133bd0a86993e2435c44f",
       "status": "scope_incomplete",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "ko": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ko.md",
-      "hash": "194e3d4d20f3f337d9a35d648377e9fa34ae691b2327501b2119baa430e70ae0",
+      "hash": "9a985683578d5cef998587341936d82d4eb21e2a4592a31f6b4a53dba5ae0942",
       "status": "scope_incomplete",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "pt": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.pt.md",
-      "hash": "01262ffbae1c1dc87216d0fb918eebc0e443964dcfbec76d20d41c65d6b437b6",
+      "hash": "404bc0ac042e213f053b426e1886add4707b4681a5d213155132c5fc7a575aef",
       "status": "scope_incomplete",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "ru": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ru.md",
-      "hash": "b8b0930e8bcefc6680f06859b1d80f3d3ae6355ff0447b77f736d04d79ea3edf",
+      "hash": "714d2a8b98bcb171d43a90930872d35e7dadf3b3fc7bc8958cdecd2d8c37059a",
       "status": "scope_incomplete",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "zh-cn": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.zh-cn.md",
-      "hash": "f8d83c367e6c3235fa44a13fb241118548c0f98b179387badd2cb72ecd25466b",
+      "hash": "436fc957140aa6d10f7e8e57dcce6eff0f0fd0d6b37c3e81caa0a83fe76c6f13",
       "status": "scope_incomplete",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "zh-tw": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.zh-tw.md",
-      "hash": "8842db6def1b11bfbb5ccddb0312f105e4dfd0e15510e594c1b24f1d9304b05a",
+      "hash": "e252022afe2eb048f09df2cb5fd10a3b30037aeb03a513272d87c9d4b97a6656",
       "status": "scope_incomplete",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     }
   },
   "sectionReview": {
-    "section": "5.4 and corresponding Chapter 5 summary",
-    "reviewedAt": "2026-12-19",
+    "reviewedAt": "2026-12-22",
     "reviewer": "Codex (AI)",
-    "status": "section_reviewed",
-    "findings": [
-      "The Royal Society's 1999 report described multiple design, execution, and analysis flaws, said no conclusions should be drawn, and found no convincing evidence of adverse effects from the potatoes tested; it did not say the Lancet letter had been retracted or identify protein deficiency as the sole explanation.",
-      "The journal retracted the 2012 Séralini article in 2013 after finding its data inconclusive and its conclusions unreliable. EFSA separately noted that the sample size could not support conclusions about long-term carcinogenicity or mortality; this is not a finding of fraud or proof that GM maize caused the reported tumors."
-    ],
+    "status": "partial_sections_2_2_5_1_to_5_4_and_6_1_to_6_4_reviewed",
+    "scope": "Compared Sections 2.2, 5.1–5.4, and 6.1–6.4 across all 12 locales. Remaining sections and subchapters are unreviewed; native-language, visual/accessibility, deployment, and post-publication checks are pending.",
+    "sourceHash": "b78896797b7fd6618e9467bef042b39b3adde7825f6b5fff5985a7d17ca48461",
+    "translationHashes": {
+      "ar": "69d01d1e8439fd8e0822b13276945ecd55bf30e415521a2036255c4f2eae4846",
+      "de": "ca5a38dcb1721de6cb124eaa0c4642325d34a999d832e63080994b3e99465aa2",
+      "en": "d45b89cfc2ca11888d2862bc63a944ed7eb45e8ef3d1d90e0c1839fac0a97524",
+      "es": "78bd24d4560dd5d7e85ae8f2b468f0a461ac3fa93d83c2151d28773ca9f1e3ea",
+      "fr": "106a23b6220580c380f1c8c3e5e0fd2c93e1e7f4dba06cb091648b4b8765f28e",
+      "hi": "d9cc79901337cfd61c5cb353366adabc950745ab5244d5f8e7a77b9953672808",
+      "id": "040db84be486472a77f748ee15f154d755b74589ea7133bd0a86993e2435c44f",
+      "ko": "9a985683578d5cef998587341936d82d4eb21e2a4592a31f6b4a53dba5ae0942",
+      "pt": "404bc0ac042e213f053b426e1886add4707b4681a5d213155132c5fc7a575aef",
+      "ru": "714d2a8b98bcb171d43a90930872d35e7dadf3b3fc7bc8958cdecd2d8c37059a",
+      "zh-cn": "436fc957140aa6d10f7e8e57dcce6eff0f0fd0d6b37c3e81caa0a83fe76c6f13",
+      "zh-tw": "e252022afe2eb048f09df2cb5fd10a3b30037aeb03a513272d87c9d4b97a6656"
+    },
     "referencesChecked": [
-      "Royal Society, Review of data on possible toxicity of GM potatoes (1999): https://royalsociety.org/-/media/policy/publications/1999/10092.pdf#page=1",
-      "Ewen and Pusztai, Lancet research letter bibliographic record: https://pubmed.ncbi.nlm.nih.gov/10533866/",
-      "Elsevier, 2013 Séralini article retraction announcement: https://www.prnewswire.com/news-releases/elsevier-announces-article-retraction-from-journal-food-and-chemical-toxicology-233754901.html",
-      "Food and Chemical Toxicology editor's response on inconclusive data and unreliable conclusions: https://www.prnewswire.com/news-releases/food-and-chemical-toxicology-editor-in-chief-a-wallace-hayes-publishes-response-to-letters-to-the-editors-235189711.html",
-      "EFSA, assessment of the Séralini et al. study: https://www.efsa.europa.eu/en/press/news/121128"
+      "https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods",
+      "https://www.efsa.europa.eu/en/discover/infographics/risk-assessment-genetically-modified-plants",
+      "https://www.nationalacademies.org/read/23395/chapter/7",
+      "https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/are-bt-crops-safe",
+      "Convention on Biological Diversity, Cartagena Protocol Article 7: https://www.cbd.int/biosafety/articles.shtml?a=cpb-07",
+      "Cartagena Protocol Biosafety Clearing-House FAQ (AIA scope and exclusions): https://bch.cbd.int/protocol/cpb_faq.shtml",
+      "U.S. EPA, Regulation of Bt Crops and monarch-butterfly risk assessment: https://www3.epa.gov/pesticides/chem_search/reg_actions/pip/regofbtcrops.htm",
+      "National Research Council, Environmental Effects of Transgenic Plants (2002), monarch risk review: https://www.nationalacademies.org/read/10258/chapter/7",
+      "USDA-APHIS, canola gene-flow and feral-population assessment example: https://www.aphis.usda.gov/sites/default/files/17_32101p_dea.pdf#page=74",
+      "National Academies, Genetically Engineered Crops: Experiences and Prospects (2016), integrated weed management: https://www.nationalacademies.org/read/23395/chapter/7",
+      "U.S. EPA, current Bt crop refuge requirements: https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated",
+      "U.S. EPA, White Paper on Resistance in Lepidopteran Pests of Bt PIPs (2018): https://www.epa.gov/sites/default/files/2018-07/documents/position_paper_07132018.pdf"
     ]
   },
   "build": {
@@ -129,8 +147,8 @@
     "postPublicationChecks": "Pending publication and verification of deployed localized pages."
   },
   "remaining": [
-    "Review all remaining sections in the Japanese source and each translation, including claims and references outside Section 5.4.",
-    "Obtain native-speaker review where available.",
+    "Review all remaining chapters and subchapters against all 12 translations.",
+    "Obtain native-language review where available.",
     "Run full-site integration, visual/accessibility, deployment, and post-publication checks."
   ]
 }

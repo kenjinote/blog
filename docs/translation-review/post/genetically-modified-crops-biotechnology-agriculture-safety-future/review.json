@@ -3,531 +3,747 @@
   "reviews": {
     "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ar.md": {
       "source": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ja.md",
-      "sourceHash": "1ea2b58e9f84965189dac950c05c435cf6ebbdb3b0c136ed39891e7a8effc68c",
-      "translationHash": "515a500e7389f75a6a63b13e0a8d6917fe03bd09db1b1b85c99ac8ba3d55ea6e",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "b78896797b7fd6618e9467bef042b39b3adde7825f6b5fff5985a7d17ca48461",
+      "translationHash": "69d01d1e8439fd8e0822b13276945ecd55bf30e415521a2036255c4f2eae4846",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the Japanese source's Section 5.4 with the English full section and each of the 11 other localized Chapter 5 summaries. Corrected the Pusztai review's scope and the Séralini retraction rationale; removed unsupported claims of fraud, formal retraction of Pusztai, protein deficiency as the sole explanation, and universal conclusions. The 11 summaries remain summaries and do not provide the full case-study discussion."
+          "note": "Compared the Japanese source's Section 5.4 with the English full section and each of the 11 other localized Chapter 5 summaries. Corrected the Pusztai review's scope and the Séralini retraction rationale; removed unsupported claims of fraud, formal retraction of Pusztai, protein deficiency as the sole explanation, and universal conclusions. The 11 summaries remain summaries and do not provide the full case-study discussion. Additionally reviewed Chapter 5.1–5.3: clarified that comparative/substantial-equivalence assessment is case by case, revised claims about universal testing, and limited the scientific-consensus wording to assessed, currently marketed products and the evidence scope. On 2026-12-22, compared Section 2.2 in the Japanese source, English edition, and all 11 other translations. Removed blanket claims of zero mammalian/non-target toxicity and universal absence of receptors; clarified that Cry proteins and susceptible species differ and that approved crop traits require product-specific food/environmental assessment. Qualified the broad pesticide-reduction claim and recast the alkaline-midgut pore-forming description as a representative pathway, not a universal mechanism. The rest of this article remains unreviewed. Compared Chapters 6.1–6.4 in the Japanese source and all 12 translations. Narrowed the Cartagena AIA scope; qualified monarch-butterfly field-risk findings; distinguished absence of compatible wild relatives from crop-to-crop pollen flow; qualified canola gene flow; and replaced categorical refuge/resistance claims with their high-dose/refuge assumptions, variable regulatory requirements, and non-guarantee. The non-English editions remain concise summaries."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked language-specific wording for the Royal Society assessment, methodological flaws, inability to draw conclusions, the 2013 journal retraction, inconclusive data, unreliable conclusions, and the distinction between criticism and a finding of fraud."
+          "note": "Checked language-specific wording for the Royal Society assessment, methodological flaws, inability to draw conclusions, the 2013 journal retraction, inconclusive data, unreliable conclusions, and the distinction between criticism and a finding of fraud. Checked conventional counterpart, intended/unintended effects, case-by-case safety assessment, allergenicity evidence, and the distinction between a test component and a definitive predictor. Checked Cry proteins/insecticidal crystal proteins, target pests, host selectivity, protoxin, cadherin/APN receptors, allergenicity, and case-by-case assessment. Replaced “endotoxins” in English with “insecticidal crystal proteins” to avoid conflating Cry proteins with bacterial lipopolysaccharide endotoxin. Checked LMO/AIA scope, non-target exposure, gene flow versus ecological consequence, herbicide-resistant weeds, Bt resistance, high-dose/refuge assumptions, and jurisdiction-specific refuge requirements."
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No equations or quantitative calculations remain in the reviewed Section 5.4 passages. Dates are bibliographic chronology, not calculations."
+          "note": "No equations or quantitative calculations remain in the reviewed Section 5.4 passages. Dates are bibliographic chronology, not calculations. Removed universal quantitative claims that newly expressed proteins must be fully degraded within two minutes at pH 1.2 or that all products undergo the same acute-toxicity test battery; these are not universal Codex decision rules. Section 2.2 has no derivation. The pH and molecular-mass figures are retained only as representative context for some Cry proteins and target insects; removed universal and precise digestion-time claims that the article did not substantiate. Rechecked refuge-model assumptions and percentages. Removed a universal 5–20% claim and the deterministic claim that all heterozygotes die; current U.S. EPA requirements vary by crop, trait, and target pest, and the model is conditional rather than a guarantee."
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code is present in the reviewed passages."
+          "note": "No executable code is present in the reviewed passages. No executable code or mathematical expressions were changed in this chapter; the existing flowchart was not rendered visually during this incremental review. Checked the Section 2.2 Mermaid diagram text where present and revised the Japanese human-exposure node. No executable code occurs in this section; browser rendering and assistive-technology behavior have not been reviewed. Revised Japanese and English Mermaid diagram labels to express case-specific assessment and resistance management; semantics were checked as text, but rendering and accessibility remain pending."
         },
         "links": {
           "status": "checked",
-          "note": "Verified the Royal Society's 1999 review, the Lancet paper's PubMed record, the publisher's retraction announcement and editor rationale, and EFSA's assessment. Citations were added to the Japanese and English full sections. Other language summaries have no new citations; article-wide links and deployed routes were not audited."
+          "note": "Verified the Royal Society's 1999 review, the Lancet paper's PubMed record, the publisher's retraction announcement and editor rationale, and EFSA's assessment. Citations were added to the Japanese and English full sections. Other language summaries have no new citations; article-wide links and deployed routes were not audited. Checked WHO and Codex primary guidance and the NASEM 2016 report; EFSA background material was also consulted. These sources support product-specific assessment, a stepwise evidence approach, and appropriately scoped claims. Checked current primary and official sources on case-by-case food safety, Bt crop risk management, non-target and resistance considerations: WHO GM foods FAQ https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods; EFSA GM plant risk assessment https://www.efsa.europa.eu/en/discover/infographics/risk-assessment-genetically-modified-plants; U.S. National Academies GE crops report https://www.nationalacademies.org/read/23395/chapter/7; U.S. EPA Bt crop safety https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/are-bt-crops-safe. Checked official CBD/Cartagena text and FAQ, EPA monarch-risk and refuge material, National Academies ecological-risk and weed-management reviews, and USDA-APHIS canola gene-flow assessment."
         }
       },
-      "summary": "Section 5.4 / Chapter 5 summary only: claims about the Royal Society's Pusztai review and the journal's Séralini retraction were corrected against primary institutional, bibliographic, publisher, and regulatory sources. This record does not represent a full-article proofread.",
+      "summary": "Partial AI content review: Sections 2.2, 5.1–5.4, and 6.1–6.4 were compared against this edition. Verified overstatements were corrected. All other article sections remain unreviewed.",
       "limitations": [
-        "This is a partial review of Section 5.4 and its Chapter 5 summary only; the rest of the article, including other safety claims, remains unreviewed.",
-        "Codex (AI) performed the language comparison; no native-speaking editor has signed off.",
-        "The non-English and non-Japanese translations present only a condensed Chapter 5 summary for these case studies; the detailed narrative is not present in those editions.",
-        "Only citations in the reviewed Japanese and English passages were checked. Full-site integration, visual/accessibility, deployment, and post-publication checks remain pending."
+        "Partial content review only: Sections 2.2, 5.1–5.4, and 6.1–6.4 were checked; all other article sections remain unreviewed.",
+        "Reviewer was Codex (AI); native-language editor review remains outstanding.",
+        "Mermaid diagrams were reviewed as text; browser rendering and accessibility remain pending.",
+        "Full-site integration, production deployment, and post-publication checks remain pending."
       ],
       "referencesChecked": [
         "Royal Society, Review of data on possible toxicity of GM potatoes (1999): https://royalsociety.org/-/media/policy/publications/1999/10092.pdf#page=1",
         "Ewen and Pusztai, Lancet research letter bibliographic record: https://pubmed.ncbi.nlm.nih.gov/10533866/",
         "Elsevier, 2013 Séralini article retraction announcement: https://www.prnewswire.com/news-releases/elsevier-announces-article-retraction-from-journal-food-and-chemical-toxicology-233754901.html",
         "Food and Chemical Toxicology editor's response on inconclusive data and unreliable conclusions: https://www.prnewswire.com/news-releases/food-and-chemical-toxicology-editor-in-chief-a-wallace-hayes-publishes-response-to-letters-to-the-editors-235189711.html",
-        "EFSA, assessment of the Séralini et al. study: https://www.efsa.europa.eu/en/press/news/121128"
-      ]
+        "EFSA, assessment of the Séralini et al. study: https://www.efsa.europa.eu/en/press/news/121128",
+        "WHO, Food, genetically modified (case-by-case assessment and no general statement about all GM foods): https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods",
+        "Codex/WHO, Guideline for the Conduct of Food Safety Assessment of Foods Derived from Recombinant-DNA Plants, CAC/GL 45-2003: https://www.who.int/docs/default-source/food-safety/food-genetically-modified/cxg-045e.pdf",
+        "U.S. National Academies of Sciences, Engineering, and Medicine, Genetically Engineered Crops: Experiences and Prospects (2016): https://www.nationalacademies.org/news/genetically-engineered-crops-experiences-and-prospects-new-report",
+        "EFSA, Protein safety of present and future GM plants (stepwise, weight-of-evidence/case-specific context): https://www.efsa.europa.eu/sites/default/files/2024-05/3-protein-safety.pdf",
+        "WHO, Food, genetically modified (case-by-case assessment), https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods",
+        "EFSA, Risk assessment of genetically modified plants, https://www.efsa.europa.eu/en/discover/infographics/risk-assessment-genetically-modified-plants",
+        "National Academies, Genetically Engineered Crops: Experiences and Prospects, https://www.nationalacademies.org/read/23395/chapter/7",
+        "U.S. EPA, Are Bt crops safe?, https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/are-bt-crops-safe",
+        "U.S. EPA, Insect Resistance Management for Bt Plant-Incorporated Protectants, https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated",
+        "Convention on Biological Diversity, Cartagena Protocol Article 7: https://www.cbd.int/biosafety/articles.shtml?a=cpb-07",
+        "Cartagena Protocol Biosafety Clearing-House FAQ (AIA scope and exclusions): https://bch.cbd.int/protocol/cpb_faq.shtml",
+        "U.S. EPA, Regulation of Bt Crops and monarch-butterfly risk assessment: https://www3.epa.gov/pesticides/chem_search/reg_actions/pip/regofbtcrops.htm",
+        "National Research Council, Environmental Effects of Transgenic Plants (2002), monarch risk review: https://www.nationalacademies.org/read/10258/chapter/7",
+        "USDA-APHIS, canola gene-flow and feral-population assessment example: https://www.aphis.usda.gov/sites/default/files/17_32101p_dea.pdf#page=74",
+        "National Academies, Genetically Engineered Crops: Experiences and Prospects (2016), integrated weed management: https://www.nationalacademies.org/read/23395/chapter/7",
+        "U.S. EPA, current Bt crop refuge requirements: https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated",
+        "U.S. EPA, White Paper on Resistance in Lepidopteran Pests of Bt PIPs (2018): https://www.epa.gov/sites/default/files/2018-07/documents/position_paper_07132018.pdf"
+      ],
+      "scopeIncomplete": true
     },
     "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.de.md": {
       "source": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ja.md",
-      "sourceHash": "1ea2b58e9f84965189dac950c05c435cf6ebbdb3b0c136ed39891e7a8effc68c",
-      "translationHash": "9ce9130b40be2b3a7df5aa993fa1fcf9d42b216b0517d55028c335c1110cd447",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "b78896797b7fd6618e9467bef042b39b3adde7825f6b5fff5985a7d17ca48461",
+      "translationHash": "ca5a38dcb1721de6cb124eaa0c4642325d34a999d832e63080994b3e99465aa2",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the Japanese source's Section 5.4 with the English full section and each of the 11 other localized Chapter 5 summaries. Corrected the Pusztai review's scope and the Séralini retraction rationale; removed unsupported claims of fraud, formal retraction of Pusztai, protein deficiency as the sole explanation, and universal conclusions. The 11 summaries remain summaries and do not provide the full case-study discussion."
+          "note": "Compared the Japanese source's Section 5.4 with the English full section and each of the 11 other localized Chapter 5 summaries. Corrected the Pusztai review's scope and the Séralini retraction rationale; removed unsupported claims of fraud, formal retraction of Pusztai, protein deficiency as the sole explanation, and universal conclusions. The 11 summaries remain summaries and do not provide the full case-study discussion. Additionally reviewed Chapter 5.1–5.3: clarified that comparative/substantial-equivalence assessment is case by case, revised claims about universal testing, and limited the scientific-consensus wording to assessed, currently marketed products and the evidence scope. On 2026-12-22, compared Section 2.2 in the Japanese source, English edition, and all 11 other translations. Removed blanket claims of zero mammalian/non-target toxicity and universal absence of receptors; clarified that Cry proteins and susceptible species differ and that approved crop traits require product-specific food/environmental assessment. Qualified the broad pesticide-reduction claim and recast the alkaline-midgut pore-forming description as a representative pathway, not a universal mechanism. The rest of this article remains unreviewed. Compared Chapters 6.1–6.4 in the Japanese source and all 12 translations. Narrowed the Cartagena AIA scope; qualified monarch-butterfly field-risk findings; distinguished absence of compatible wild relatives from crop-to-crop pollen flow; qualified canola gene flow; and replaced categorical refuge/resistance claims with their high-dose/refuge assumptions, variable regulatory requirements, and non-guarantee. The non-English editions remain concise summaries."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked language-specific wording for the Royal Society assessment, methodological flaws, inability to draw conclusions, the 2013 journal retraction, inconclusive data, unreliable conclusions, and the distinction between criticism and a finding of fraud."
+          "note": "Checked language-specific wording for the Royal Society assessment, methodological flaws, inability to draw conclusions, the 2013 journal retraction, inconclusive data, unreliable conclusions, and the distinction between criticism and a finding of fraud. Checked conventional counterpart, intended/unintended effects, case-by-case safety assessment, allergenicity evidence, and the distinction between a test component and a definitive predictor. Checked Cry proteins/insecticidal crystal proteins, target pests, host selectivity, protoxin, cadherin/APN receptors, allergenicity, and case-by-case assessment. Replaced “endotoxins” in English with “insecticidal crystal proteins” to avoid conflating Cry proteins with bacterial lipopolysaccharide endotoxin. Checked LMO/AIA scope, non-target exposure, gene flow versus ecological consequence, herbicide-resistant weeds, Bt resistance, high-dose/refuge assumptions, and jurisdiction-specific refuge requirements."
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No equations or quantitative calculations remain in the reviewed Section 5.4 passages. Dates are bibliographic chronology, not calculations."
+          "note": "No equations or quantitative calculations remain in the reviewed Section 5.4 passages. Dates are bibliographic chronology, not calculations. Removed universal quantitative claims that newly expressed proteins must be fully degraded within two minutes at pH 1.2 or that all products undergo the same acute-toxicity test battery; these are not universal Codex decision rules. Section 2.2 has no derivation. The pH and molecular-mass figures are retained only as representative context for some Cry proteins and target insects; removed universal and precise digestion-time claims that the article did not substantiate. Rechecked refuge-model assumptions and percentages. Removed a universal 5–20% claim and the deterministic claim that all heterozygotes die; current U.S. EPA requirements vary by crop, trait, and target pest, and the model is conditional rather than a guarantee."
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code is present in the reviewed passages."
+          "note": "No executable code is present in the reviewed passages. No executable code or mathematical expressions were changed in this chapter; the existing flowchart was not rendered visually during this incremental review. Checked the Section 2.2 Mermaid diagram text where present and revised the Japanese human-exposure node. No executable code occurs in this section; browser rendering and assistive-technology behavior have not been reviewed. Revised Japanese and English Mermaid diagram labels to express case-specific assessment and resistance management; semantics were checked as text, but rendering and accessibility remain pending."
         },
         "links": {
           "status": "checked",
-          "note": "Verified the Royal Society's 1999 review, the Lancet paper's PubMed record, the publisher's retraction announcement and editor rationale, and EFSA's assessment. Citations were added to the Japanese and English full sections. Other language summaries have no new citations; article-wide links and deployed routes were not audited."
+          "note": "Verified the Royal Society's 1999 review, the Lancet paper's PubMed record, the publisher's retraction announcement and editor rationale, and EFSA's assessment. Citations were added to the Japanese and English full sections. Other language summaries have no new citations; article-wide links and deployed routes were not audited. Checked WHO and Codex primary guidance and the NASEM 2016 report; EFSA background material was also consulted. These sources support product-specific assessment, a stepwise evidence approach, and appropriately scoped claims. Checked current primary and official sources on case-by-case food safety, Bt crop risk management, non-target and resistance considerations: WHO GM foods FAQ https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods; EFSA GM plant risk assessment https://www.efsa.europa.eu/en/discover/infographics/risk-assessment-genetically-modified-plants; U.S. National Academies GE crops report https://www.nationalacademies.org/read/23395/chapter/7; U.S. EPA Bt crop safety https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/are-bt-crops-safe. Checked official CBD/Cartagena text and FAQ, EPA monarch-risk and refuge material, National Academies ecological-risk and weed-management reviews, and USDA-APHIS canola gene-flow assessment."
         }
       },
-      "summary": "Section 5.4 / Chapter 5 summary only: claims about the Royal Society's Pusztai review and the journal's Séralini retraction were corrected against primary institutional, bibliographic, publisher, and regulatory sources. This record does not represent a full-article proofread.",
+      "summary": "Partial AI content review: Sections 2.2, 5.1–5.4, and 6.1–6.4 were compared against this edition. Verified overstatements were corrected. All other article sections remain unreviewed.",
       "limitations": [
-        "This is a partial review of Section 5.4 and its Chapter 5 summary only; the rest of the article, including other safety claims, remains unreviewed.",
-        "Codex (AI) performed the language comparison; no native-speaking editor has signed off.",
-        "The non-English and non-Japanese translations present only a condensed Chapter 5 summary for these case studies; the detailed narrative is not present in those editions.",
-        "Only citations in the reviewed Japanese and English passages were checked. Full-site integration, visual/accessibility, deployment, and post-publication checks remain pending."
+        "Partial content review only: Sections 2.2, 5.1–5.4, and 6.1–6.4 were checked; all other article sections remain unreviewed.",
+        "Reviewer was Codex (AI); native-language editor review remains outstanding.",
+        "Mermaid diagrams were reviewed as text; browser rendering and accessibility remain pending.",
+        "Full-site integration, production deployment, and post-publication checks remain pending."
       ],
       "referencesChecked": [
         "Royal Society, Review of data on possible toxicity of GM potatoes (1999): https://royalsociety.org/-/media/policy/publications/1999/10092.pdf#page=1",
         "Ewen and Pusztai, Lancet research letter bibliographic record: https://pubmed.ncbi.nlm.nih.gov/10533866/",
         "Elsevier, 2013 Séralini article retraction announcement: https://www.prnewswire.com/news-releases/elsevier-announces-article-retraction-from-journal-food-and-chemical-toxicology-233754901.html",
         "Food and Chemical Toxicology editor's response on inconclusive data and unreliable conclusions: https://www.prnewswire.com/news-releases/food-and-chemical-toxicology-editor-in-chief-a-wallace-hayes-publishes-response-to-letters-to-the-editors-235189711.html",
-        "EFSA, assessment of the Séralini et al. study: https://www.efsa.europa.eu/en/press/news/121128"
-      ]
+        "EFSA, assessment of the Séralini et al. study: https://www.efsa.europa.eu/en/press/news/121128",
+        "WHO, Food, genetically modified (case-by-case assessment and no general statement about all GM foods): https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods",
+        "Codex/WHO, Guideline for the Conduct of Food Safety Assessment of Foods Derived from Recombinant-DNA Plants, CAC/GL 45-2003: https://www.who.int/docs/default-source/food-safety/food-genetically-modified/cxg-045e.pdf",
+        "U.S. National Academies of Sciences, Engineering, and Medicine, Genetically Engineered Crops: Experiences and Prospects (2016): https://www.nationalacademies.org/news/genetically-engineered-crops-experiences-and-prospects-new-report",
+        "EFSA, Protein safety of present and future GM plants (stepwise, weight-of-evidence/case-specific context): https://www.efsa.europa.eu/sites/default/files/2024-05/3-protein-safety.pdf",
+        "WHO, Food, genetically modified (case-by-case assessment), https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods",
+        "EFSA, Risk assessment of genetically modified plants, https://www.efsa.europa.eu/en/discover/infographics/risk-assessment-genetically-modified-plants",
+        "National Academies, Genetically Engineered Crops: Experiences and Prospects, https://www.nationalacademies.org/read/23395/chapter/7",
+        "U.S. EPA, Are Bt crops safe?, https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/are-bt-crops-safe",
+        "U.S. EPA, Insect Resistance Management for Bt Plant-Incorporated Protectants, https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated",
+        "Convention on Biological Diversity, Cartagena Protocol Article 7: https://www.cbd.int/biosafety/articles.shtml?a=cpb-07",
+        "Cartagena Protocol Biosafety Clearing-House FAQ (AIA scope and exclusions): https://bch.cbd.int/protocol/cpb_faq.shtml",
+        "U.S. EPA, Regulation of Bt Crops and monarch-butterfly risk assessment: https://www3.epa.gov/pesticides/chem_search/reg_actions/pip/regofbtcrops.htm",
+        "National Research Council, Environmental Effects of Transgenic Plants (2002), monarch risk review: https://www.nationalacademies.org/read/10258/chapter/7",
+        "USDA-APHIS, canola gene-flow and feral-population assessment example: https://www.aphis.usda.gov/sites/default/files/17_32101p_dea.pdf#page=74",
+        "National Academies, Genetically Engineered Crops: Experiences and Prospects (2016), integrated weed management: https://www.nationalacademies.org/read/23395/chapter/7",
+        "U.S. EPA, current Bt crop refuge requirements: https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated",
+        "U.S. EPA, White Paper on Resistance in Lepidopteran Pests of Bt PIPs (2018): https://www.epa.gov/sites/default/files/2018-07/documents/position_paper_07132018.pdf"
+      ],
+      "scopeIncomplete": true
     },
     "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.en.md": {
       "source": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ja.md",
-      "sourceHash": "1ea2b58e9f84965189dac950c05c435cf6ebbdb3b0c136ed39891e7a8effc68c",
-      "translationHash": "971431d6d60c5d17b14ffd36a6285cb0378a6ca19865ebaceaa4c7b9fdf696d1",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "b78896797b7fd6618e9467bef042b39b3adde7825f6b5fff5985a7d17ca48461",
+      "translationHash": "d45b89cfc2ca11888d2862bc63a944ed7eb45e8ef3d1d90e0c1839fac0a97524",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the Japanese source's Section 5.4 with the English full section and each of the 11 other localized Chapter 5 summaries. Corrected the Pusztai review's scope and the Séralini retraction rationale; removed unsupported claims of fraud, formal retraction of Pusztai, protein deficiency as the sole explanation, and universal conclusions. The 11 summaries remain summaries and do not provide the full case-study discussion."
+          "note": "Compared the Japanese source's Section 5.4 with the English full section and each of the 11 other localized Chapter 5 summaries. Corrected the Pusztai review's scope and the Séralini retraction rationale; removed unsupported claims of fraud, formal retraction of Pusztai, protein deficiency as the sole explanation, and universal conclusions. The 11 summaries remain summaries and do not provide the full case-study discussion. Additionally reviewed Chapter 5.1–5.3: clarified that comparative/substantial-equivalence assessment is case by case, revised claims about universal testing, and limited the scientific-consensus wording to assessed, currently marketed products and the evidence scope. On 2026-12-22, compared Section 2.2 in the Japanese source, English edition, and all 11 other translations. Removed blanket claims of zero mammalian/non-target toxicity and universal absence of receptors; clarified that Cry proteins and susceptible species differ and that approved crop traits require product-specific food/environmental assessment. Qualified the broad pesticide-reduction claim and recast the alkaline-midgut pore-forming description as a representative pathway, not a universal mechanism. The rest of this article remains unreviewed. Compared Chapters 6.1–6.4 in the Japanese source and all 12 translations. Narrowed the Cartagena AIA scope; qualified monarch-butterfly field-risk findings; distinguished absence of compatible wild relatives from crop-to-crop pollen flow; qualified canola gene flow; and replaced categorical refuge/resistance claims with their high-dose/refuge assumptions, variable regulatory requirements, and non-guarantee. The non-English editions remain concise summaries."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked language-specific wording for the Royal Society assessment, methodological flaws, inability to draw conclusions, the 2013 journal retraction, inconclusive data, unreliable conclusions, and the distinction between criticism and a finding of fraud."
+          "note": "Checked language-specific wording for the Royal Society assessment, methodological flaws, inability to draw conclusions, the 2013 journal retraction, inconclusive data, unreliable conclusions, and the distinction between criticism and a finding of fraud. Checked conventional counterpart, intended/unintended effects, case-by-case safety assessment, allergenicity evidence, and the distinction between a test component and a definitive predictor. Checked Cry proteins/insecticidal crystal proteins, target pests, host selectivity, protoxin, cadherin/APN receptors, allergenicity, and case-by-case assessment. Replaced “endotoxins” in English with “insecticidal crystal proteins” to avoid conflating Cry proteins with bacterial lipopolysaccharide endotoxin. Checked LMO/AIA scope, non-target exposure, gene flow versus ecological consequence, herbicide-resistant weeds, Bt resistance, high-dose/refuge assumptions, and jurisdiction-specific refuge requirements."
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No equations or quantitative calculations remain in the reviewed Section 5.4 passages. Dates are bibliographic chronology, not calculations."
+          "note": "No equations or quantitative calculations remain in the reviewed Section 5.4 passages. Dates are bibliographic chronology, not calculations. Removed universal quantitative claims that newly expressed proteins must be fully degraded within two minutes at pH 1.2 or that all products undergo the same acute-toxicity test battery; these are not universal Codex decision rules. Section 2.2 has no derivation. The pH and molecular-mass figures are retained only as representative context for some Cry proteins and target insects; removed universal and precise digestion-time claims that the article did not substantiate. Rechecked refuge-model assumptions and percentages. Removed a universal 5–20% claim and the deterministic claim that all heterozygotes die; current U.S. EPA requirements vary by crop, trait, and target pest, and the model is conditional rather than a guarantee."
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code is present in the reviewed passages."
+          "note": "No executable code is present in the reviewed passages. No executable code or mathematical expressions were changed in this chapter; the existing flowchart was not rendered visually during this incremental review. Checked the Section 2.2 Mermaid diagram text where present and revised the Japanese human-exposure node. No executable code occurs in this section; browser rendering and assistive-technology behavior have not been reviewed. Revised Japanese and English Mermaid diagram labels to express case-specific assessment and resistance management; semantics were checked as text, but rendering and accessibility remain pending."
         },
         "links": {
           "status": "checked",
-          "note": "Verified the Royal Society's 1999 review, the Lancet paper's PubMed record, the publisher's retraction announcement and editor rationale, and EFSA's assessment. Citations were added to the Japanese and English full sections. Other language summaries have no new citations; article-wide links and deployed routes were not audited."
+          "note": "Verified the Royal Society's 1999 review, the Lancet paper's PubMed record, the publisher's retraction announcement and editor rationale, and EFSA's assessment. Citations were added to the Japanese and English full sections. Other language summaries have no new citations; article-wide links and deployed routes were not audited. Checked WHO and Codex primary guidance and the NASEM 2016 report; EFSA background material was also consulted. These sources support product-specific assessment, a stepwise evidence approach, and appropriately scoped claims. Checked current primary and official sources on case-by-case food safety, Bt crop risk management, non-target and resistance considerations: WHO GM foods FAQ https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods; EFSA GM plant risk assessment https://www.efsa.europa.eu/en/discover/infographics/risk-assessment-genetically-modified-plants; U.S. National Academies GE crops report https://www.nationalacademies.org/read/23395/chapter/7; U.S. EPA Bt crop safety https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/are-bt-crops-safe. Checked official CBD/Cartagena text and FAQ, EPA monarch-risk and refuge material, National Academies ecological-risk and weed-management reviews, and USDA-APHIS canola gene-flow assessment."
         }
       },
-      "summary": "Section 5.4 / Chapter 5 summary only: claims about the Royal Society's Pusztai review and the journal's Séralini retraction were corrected against primary institutional, bibliographic, publisher, and regulatory sources. This record does not represent a full-article proofread.",
+      "summary": "Partial AI content review: Sections 2.2, 5.1–5.4, and 6.1–6.4 were compared against this edition. Verified overstatements were corrected. All other article sections remain unreviewed.",
       "limitations": [
-        "This is a partial review of Section 5.4 and its Chapter 5 summary only; the rest of the article, including other safety claims, remains unreviewed.",
-        "Codex (AI) performed the language comparison; no native-speaking editor has signed off.",
-        "The non-English and non-Japanese translations present only a condensed Chapter 5 summary for these case studies; the detailed narrative is not present in those editions.",
-        "Only citations in the reviewed Japanese and English passages were checked. Full-site integration, visual/accessibility, deployment, and post-publication checks remain pending."
+        "Partial content review only: Sections 2.2, 5.1–5.4, and 6.1–6.4 were checked; all other article sections remain unreviewed.",
+        "Reviewer was Codex (AI); native-language editor review remains outstanding.",
+        "Mermaid diagrams were reviewed as text; browser rendering and accessibility remain pending.",
+        "Full-site integration, production deployment, and post-publication checks remain pending."
       ],
       "referencesChecked": [
         "Royal Society, Review of data on possible toxicity of GM potatoes (1999): https://royalsociety.org/-/media/policy/publications/1999/10092.pdf#page=1",
         "Ewen and Pusztai, Lancet research letter bibliographic record: https://pubmed.ncbi.nlm.nih.gov/10533866/",
         "Elsevier, 2013 Séralini article retraction announcement: https://www.prnewswire.com/news-releases/elsevier-announces-article-retraction-from-journal-food-and-chemical-toxicology-233754901.html",
         "Food and Chemical Toxicology editor's response on inconclusive data and unreliable conclusions: https://www.prnewswire.com/news-releases/food-and-chemical-toxicology-editor-in-chief-a-wallace-hayes-publishes-response-to-letters-to-the-editors-235189711.html",
-        "EFSA, assessment of the Séralini et al. study: https://www.efsa.europa.eu/en/press/news/121128"
-      ]
+        "EFSA, assessment of the Séralini et al. study: https://www.efsa.europa.eu/en/press/news/121128",
+        "WHO, Food, genetically modified (case-by-case assessment and no general statement about all GM foods): https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods",
+        "Codex/WHO, Guideline for the Conduct of Food Safety Assessment of Foods Derived from Recombinant-DNA Plants, CAC/GL 45-2003: https://www.who.int/docs/default-source/food-safety/food-genetically-modified/cxg-045e.pdf",
+        "U.S. National Academies of Sciences, Engineering, and Medicine, Genetically Engineered Crops: Experiences and Prospects (2016): https://www.nationalacademies.org/news/genetically-engineered-crops-experiences-and-prospects-new-report",
+        "EFSA, Protein safety of present and future GM plants (stepwise, weight-of-evidence/case-specific context): https://www.efsa.europa.eu/sites/default/files/2024-05/3-protein-safety.pdf",
+        "WHO, Food, genetically modified (case-by-case assessment), https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods",
+        "EFSA, Risk assessment of genetically modified plants, https://www.efsa.europa.eu/en/discover/infographics/risk-assessment-genetically-modified-plants",
+        "National Academies, Genetically Engineered Crops: Experiences and Prospects, https://www.nationalacademies.org/read/23395/chapter/7",
+        "U.S. EPA, Are Bt crops safe?, https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/are-bt-crops-safe",
+        "U.S. EPA, Insect Resistance Management for Bt Plant-Incorporated Protectants, https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated",
+        "Convention on Biological Diversity, Cartagena Protocol Article 7: https://www.cbd.int/biosafety/articles.shtml?a=cpb-07",
+        "Cartagena Protocol Biosafety Clearing-House FAQ (AIA scope and exclusions): https://bch.cbd.int/protocol/cpb_faq.shtml",
+        "U.S. EPA, Regulation of Bt Crops and monarch-butterfly risk assessment: https://www3.epa.gov/pesticides/chem_search/reg_actions/pip/regofbtcrops.htm",
+        "National Research Council, Environmental Effects of Transgenic Plants (2002), monarch risk review: https://www.nationalacademies.org/read/10258/chapter/7",
+        "USDA-APHIS, canola gene-flow and feral-population assessment example: https://www.aphis.usda.gov/sites/default/files/17_32101p_dea.pdf#page=74",
+        "National Academies, Genetically Engineered Crops: Experiences and Prospects (2016), integrated weed management: https://www.nationalacademies.org/read/23395/chapter/7",
+        "U.S. EPA, current Bt crop refuge requirements: https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated",
+        "U.S. EPA, White Paper on Resistance in Lepidopteran Pests of Bt PIPs (2018): https://www.epa.gov/sites/default/files/2018-07/documents/position_paper_07132018.pdf"
+      ],
+      "scopeIncomplete": true
     },
     "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.es.md": {
       "source": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ja.md",
-      "sourceHash": "1ea2b58e9f84965189dac950c05c435cf6ebbdb3b0c136ed39891e7a8effc68c",
-      "translationHash": "612b7465a1d48b673a53b62e81bd8097bd5fd95d600c875ea3660b3ead0baa00",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "b78896797b7fd6618e9467bef042b39b3adde7825f6b5fff5985a7d17ca48461",
+      "translationHash": "78bd24d4560dd5d7e85ae8f2b468f0a461ac3fa93d83c2151d28773ca9f1e3ea",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the Japanese source's Section 5.4 with the English full section and each of the 11 other localized Chapter 5 summaries. Corrected the Pusztai review's scope and the Séralini retraction rationale; removed unsupported claims of fraud, formal retraction of Pusztai, protein deficiency as the sole explanation, and universal conclusions. The 11 summaries remain summaries and do not provide the full case-study discussion."
+          "note": "Compared the Japanese source's Section 5.4 with the English full section and each of the 11 other localized Chapter 5 summaries. Corrected the Pusztai review's scope and the Séralini retraction rationale; removed unsupported claims of fraud, formal retraction of Pusztai, protein deficiency as the sole explanation, and universal conclusions. The 11 summaries remain summaries and do not provide the full case-study discussion. Additionally reviewed Chapter 5.1–5.3: clarified that comparative/substantial-equivalence assessment is case by case, revised claims about universal testing, and limited the scientific-consensus wording to assessed, currently marketed products and the evidence scope. On 2026-12-22, compared Section 2.2 in the Japanese source, English edition, and all 11 other translations. Removed blanket claims of zero mammalian/non-target toxicity and universal absence of receptors; clarified that Cry proteins and susceptible species differ and that approved crop traits require product-specific food/environmental assessment. Qualified the broad pesticide-reduction claim and recast the alkaline-midgut pore-forming description as a representative pathway, not a universal mechanism. The rest of this article remains unreviewed. Compared Chapters 6.1–6.4 in the Japanese source and all 12 translations. Narrowed the Cartagena AIA scope; qualified monarch-butterfly field-risk findings; distinguished absence of compatible wild relatives from crop-to-crop pollen flow; qualified canola gene flow; and replaced categorical refuge/resistance claims with their high-dose/refuge assumptions, variable regulatory requirements, and non-guarantee. The non-English editions remain concise summaries."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked language-specific wording for the Royal Society assessment, methodological flaws, inability to draw conclusions, the 2013 journal retraction, inconclusive data, unreliable conclusions, and the distinction between criticism and a finding of fraud."
+          "note": "Checked language-specific wording for the Royal Society assessment, methodological flaws, inability to draw conclusions, the 2013 journal retraction, inconclusive data, unreliable conclusions, and the distinction between criticism and a finding of fraud. Checked conventional counterpart, intended/unintended effects, case-by-case safety assessment, allergenicity evidence, and the distinction between a test component and a definitive predictor. Checked Cry proteins/insecticidal crystal proteins, target pests, host selectivity, protoxin, cadherin/APN receptors, allergenicity, and case-by-case assessment. Replaced “endotoxins” in English with “insecticidal crystal proteins” to avoid conflating Cry proteins with bacterial lipopolysaccharide endotoxin. Checked LMO/AIA scope, non-target exposure, gene flow versus ecological consequence, herbicide-resistant weeds, Bt resistance, high-dose/refuge assumptions, and jurisdiction-specific refuge requirements."
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No equations or quantitative calculations remain in the reviewed Section 5.4 passages. Dates are bibliographic chronology, not calculations."
+          "note": "No equations or quantitative calculations remain in the reviewed Section 5.4 passages. Dates are bibliographic chronology, not calculations. Removed universal quantitative claims that newly expressed proteins must be fully degraded within two minutes at pH 1.2 or that all products undergo the same acute-toxicity test battery; these are not universal Codex decision rules. Section 2.2 has no derivation. The pH and molecular-mass figures are retained only as representative context for some Cry proteins and target insects; removed universal and precise digestion-time claims that the article did not substantiate. Rechecked refuge-model assumptions and percentages. Removed a universal 5–20% claim and the deterministic claim that all heterozygotes die; current U.S. EPA requirements vary by crop, trait, and target pest, and the model is conditional rather than a guarantee."
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code is present in the reviewed passages."
+          "note": "No executable code is present in the reviewed passages. No executable code or mathematical expressions were changed in this chapter; the existing flowchart was not rendered visually during this incremental review. Checked the Section 2.2 Mermaid diagram text where present and revised the Japanese human-exposure node. No executable code occurs in this section; browser rendering and assistive-technology behavior have not been reviewed. Revised Japanese and English Mermaid diagram labels to express case-specific assessment and resistance management; semantics were checked as text, but rendering and accessibility remain pending."
         },
         "links": {
           "status": "checked",
-          "note": "Verified the Royal Society's 1999 review, the Lancet paper's PubMed record, the publisher's retraction announcement and editor rationale, and EFSA's assessment. Citations were added to the Japanese and English full sections. Other language summaries have no new citations; article-wide links and deployed routes were not audited."
+          "note": "Verified the Royal Society's 1999 review, the Lancet paper's PubMed record, the publisher's retraction announcement and editor rationale, and EFSA's assessment. Citations were added to the Japanese and English full sections. Other language summaries have no new citations; article-wide links and deployed routes were not audited. Checked WHO and Codex primary guidance and the NASEM 2016 report; EFSA background material was also consulted. These sources support product-specific assessment, a stepwise evidence approach, and appropriately scoped claims. Checked current primary and official sources on case-by-case food safety, Bt crop risk management, non-target and resistance considerations: WHO GM foods FAQ https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods; EFSA GM plant risk assessment https://www.efsa.europa.eu/en/discover/infographics/risk-assessment-genetically-modified-plants; U.S. National Academies GE crops report https://www.nationalacademies.org/read/23395/chapter/7; U.S. EPA Bt crop safety https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/are-bt-crops-safe. Checked official CBD/Cartagena text and FAQ, EPA monarch-risk and refuge material, National Academies ecological-risk and weed-management reviews, and USDA-APHIS canola gene-flow assessment."
         }
       },
-      "summary": "Section 5.4 / Chapter 5 summary only: claims about the Royal Society's Pusztai review and the journal's Séralini retraction were corrected against primary institutional, bibliographic, publisher, and regulatory sources. This record does not represent a full-article proofread.",
+      "summary": "Partial AI content review: Sections 2.2, 5.1–5.4, and 6.1–6.4 were compared against this edition. Verified overstatements were corrected. All other article sections remain unreviewed.",
       "limitations": [
-        "This is a partial review of Section 5.4 and its Chapter 5 summary only; the rest of the article, including other safety claims, remains unreviewed.",
-        "Codex (AI) performed the language comparison; no native-speaking editor has signed off.",
-        "The non-English and non-Japanese translations present only a condensed Chapter 5 summary for these case studies; the detailed narrative is not present in those editions.",
-        "Only citations in the reviewed Japanese and English passages were checked. Full-site integration, visual/accessibility, deployment, and post-publication checks remain pending."
+        "Partial content review only: Sections 2.2, 5.1–5.4, and 6.1–6.4 were checked; all other article sections remain unreviewed.",
+        "Reviewer was Codex (AI); native-language editor review remains outstanding.",
+        "Mermaid diagrams were reviewed as text; browser rendering and accessibility remain pending.",
+        "Full-site integration, production deployment, and post-publication checks remain pending."
       ],
       "referencesChecked": [
         "Royal Society, Review of data on possible toxicity of GM potatoes (1999): https://royalsociety.org/-/media/policy/publications/1999/10092.pdf#page=1",
         "Ewen and Pusztai, Lancet research letter bibliographic record: https://pubmed.ncbi.nlm.nih.gov/10533866/",
         "Elsevier, 2013 Séralini article retraction announcement: https://www.prnewswire.com/news-releases/elsevier-announces-article-retraction-from-journal-food-and-chemical-toxicology-233754901.html",
         "Food and Chemical Toxicology editor's response on inconclusive data and unreliable conclusions: https://www.prnewswire.com/news-releases/food-and-chemical-toxicology-editor-in-chief-a-wallace-hayes-publishes-response-to-letters-to-the-editors-235189711.html",
-        "EFSA, assessment of the Séralini et al. study: https://www.efsa.europa.eu/en/press/news/121128"
-      ]
+        "EFSA, assessment of the Séralini et al. study: https://www.efsa.europa.eu/en/press/news/121128",
+        "WHO, Food, genetically modified (case-by-case assessment and no general statement about all GM foods): https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods",
+        "Codex/WHO, Guideline for the Conduct of Food Safety Assessment of Foods Derived from Recombinant-DNA Plants, CAC/GL 45-2003: https://www.who.int/docs/default-source/food-safety/food-genetically-modified/cxg-045e.pdf",
+        "U.S. National Academies of Sciences, Engineering, and Medicine, Genetically Engineered Crops: Experiences and Prospects (2016): https://www.nationalacademies.org/news/genetically-engineered-crops-experiences-and-prospects-new-report",
+        "EFSA, Protein safety of present and future GM plants (stepwise, weight-of-evidence/case-specific context): https://www.efsa.europa.eu/sites/default/files/2024-05/3-protein-safety.pdf",
+        "WHO, Food, genetically modified (case-by-case assessment), https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods",
+        "EFSA, Risk assessment of genetically modified plants, https://www.efsa.europa.eu/en/discover/infographics/risk-assessment-genetically-modified-plants",
+        "National Academies, Genetically Engineered Crops: Experiences and Prospects, https://www.nationalacademies.org/read/23395/chapter/7",
+        "U.S. EPA, Are Bt crops safe?, https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/are-bt-crops-safe",
+        "U.S. EPA, Insect Resistance Management for Bt Plant-Incorporated Protectants, https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated",
+        "Convention on Biological Diversity, Cartagena Protocol Article 7: https://www.cbd.int/biosafety/articles.shtml?a=cpb-07",
+        "Cartagena Protocol Biosafety Clearing-House FAQ (AIA scope and exclusions): https://bch.cbd.int/protocol/cpb_faq.shtml",
+        "U.S. EPA, Regulation of Bt Crops and monarch-butterfly risk assessment: https://www3.epa.gov/pesticides/chem_search/reg_actions/pip/regofbtcrops.htm",
+        "National Research Council, Environmental Effects of Transgenic Plants (2002), monarch risk review: https://www.nationalacademies.org/read/10258/chapter/7",
+        "USDA-APHIS, canola gene-flow and feral-population assessment example: https://www.aphis.usda.gov/sites/default/files/17_32101p_dea.pdf#page=74",
+        "National Academies, Genetically Engineered Crops: Experiences and Prospects (2016), integrated weed management: https://www.nationalacademies.org/read/23395/chapter/7",
+        "U.S. EPA, current Bt crop refuge requirements: https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated",
+        "U.S. EPA, White Paper on Resistance in Lepidopteran Pests of Bt PIPs (2018): https://www.epa.gov/sites/default/files/2018-07/documents/position_paper_07132018.pdf"
+      ],
+      "scopeIncomplete": true
     },
     "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.fr.md": {
       "source": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ja.md",
-      "sourceHash": "1ea2b58e9f84965189dac950c05c435cf6ebbdb3b0c136ed39891e7a8effc68c",
-      "translationHash": "896bd854d52091130120bb277a09a6280776edeacb1aadaf6a864da351875bf2",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "b78896797b7fd6618e9467bef042b39b3adde7825f6b5fff5985a7d17ca48461",
+      "translationHash": "106a23b6220580c380f1c8c3e5e0fd2c93e1e7f4dba06cb091648b4b8765f28e",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the Japanese source's Section 5.4 with the English full section and each of the 11 other localized Chapter 5 summaries. Corrected the Pusztai review's scope and the Séralini retraction rationale; removed unsupported claims of fraud, formal retraction of Pusztai, protein deficiency as the sole explanation, and universal conclusions. The 11 summaries remain summaries and do not provide the full case-study discussion."
+          "note": "Compared the Japanese source's Section 5.4 with the English full section and each of the 11 other localized Chapter 5 summaries. Corrected the Pusztai review's scope and the Séralini retraction rationale; removed unsupported claims of fraud, formal retraction of Pusztai, protein deficiency as the sole explanation, and universal conclusions. The 11 summaries remain summaries and do not provide the full case-study discussion. Additionally reviewed Chapter 5.1–5.3: clarified that comparative/substantial-equivalence assessment is case by case, revised claims about universal testing, and limited the scientific-consensus wording to assessed, currently marketed products and the evidence scope. On 2026-12-22, compared Section 2.2 in the Japanese source, English edition, and all 11 other translations. Removed blanket claims of zero mammalian/non-target toxicity and universal absence of receptors; clarified that Cry proteins and susceptible species differ and that approved crop traits require product-specific food/environmental assessment. Qualified the broad pesticide-reduction claim and recast the alkaline-midgut pore-forming description as a representative pathway, not a universal mechanism. The rest of this article remains unreviewed. Compared Chapters 6.1–6.4 in the Japanese source and all 12 translations. Narrowed the Cartagena AIA scope; qualified monarch-butterfly field-risk findings; distinguished absence of compatible wild relatives from crop-to-crop pollen flow; qualified canola gene flow; and replaced categorical refuge/resistance claims with their high-dose/refuge assumptions, variable regulatory requirements, and non-guarantee. The non-English editions remain concise summaries."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked language-specific wording for the Royal Society assessment, methodological flaws, inability to draw conclusions, the 2013 journal retraction, inconclusive data, unreliable conclusions, and the distinction between criticism and a finding of fraud."
+          "note": "Checked language-specific wording for the Royal Society assessment, methodological flaws, inability to draw conclusions, the 2013 journal retraction, inconclusive data, unreliable conclusions, and the distinction between criticism and a finding of fraud. Checked conventional counterpart, intended/unintended effects, case-by-case safety assessment, allergenicity evidence, and the distinction between a test component and a definitive predictor. Checked Cry proteins/insecticidal crystal proteins, target pests, host selectivity, protoxin, cadherin/APN receptors, allergenicity, and case-by-case assessment. Replaced “endotoxins” in English with “insecticidal crystal proteins” to avoid conflating Cry proteins with bacterial lipopolysaccharide endotoxin. Checked LMO/AIA scope, non-target exposure, gene flow versus ecological consequence, herbicide-resistant weeds, Bt resistance, high-dose/refuge assumptions, and jurisdiction-specific refuge requirements."
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No equations or quantitative calculations remain in the reviewed Section 5.4 passages. Dates are bibliographic chronology, not calculations."
+          "note": "No equations or quantitative calculations remain in the reviewed Section 5.4 passages. Dates are bibliographic chronology, not calculations. Removed universal quantitative claims that newly expressed proteins must be fully degraded within two minutes at pH 1.2 or that all products undergo the same acute-toxicity test battery; these are not universal Codex decision rules. Section 2.2 has no derivation. The pH and molecular-mass figures are retained only as representative context for some Cry proteins and target insects; removed universal and precise digestion-time claims that the article did not substantiate. Rechecked refuge-model assumptions and percentages. Removed a universal 5–20% claim and the deterministic claim that all heterozygotes die; current U.S. EPA requirements vary by crop, trait, and target pest, and the model is conditional rather than a guarantee."
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code is present in the reviewed passages."
+          "note": "No executable code is present in the reviewed passages. No executable code or mathematical expressions were changed in this chapter; the existing flowchart was not rendered visually during this incremental review. Checked the Section 2.2 Mermaid diagram text where present and revised the Japanese human-exposure node. No executable code occurs in this section; browser rendering and assistive-technology behavior have not been reviewed. Revised Japanese and English Mermaid diagram labels to express case-specific assessment and resistance management; semantics were checked as text, but rendering and accessibility remain pending."
         },
         "links": {
           "status": "checked",
-          "note": "Verified the Royal Society's 1999 review, the Lancet paper's PubMed record, the publisher's retraction announcement and editor rationale, and EFSA's assessment. Citations were added to the Japanese and English full sections. Other language summaries have no new citations; article-wide links and deployed routes were not audited."
+          "note": "Verified the Royal Society's 1999 review, the Lancet paper's PubMed record, the publisher's retraction announcement and editor rationale, and EFSA's assessment. Citations were added to the Japanese and English full sections. Other language summaries have no new citations; article-wide links and deployed routes were not audited. Checked WHO and Codex primary guidance and the NASEM 2016 report; EFSA background material was also consulted. These sources support product-specific assessment, a stepwise evidence approach, and appropriately scoped claims. Checked current primary and official sources on case-by-case food safety, Bt crop risk management, non-target and resistance considerations: WHO GM foods FAQ https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods; EFSA GM plant risk assessment https://www.efsa.europa.eu/en/discover/infographics/risk-assessment-genetically-modified-plants; U.S. National Academies GE crops report https://www.nationalacademies.org/read/23395/chapter/7; U.S. EPA Bt crop safety https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/are-bt-crops-safe. Checked official CBD/Cartagena text and FAQ, EPA monarch-risk and refuge material, National Academies ecological-risk and weed-management reviews, and USDA-APHIS canola gene-flow assessment."
         }
       },
-      "summary": "Section 5.4 / Chapter 5 summary only: claims about the Royal Society's Pusztai review and the journal's Séralini retraction were corrected against primary institutional, bibliographic, publisher, and regulatory sources. This record does not represent a full-article proofread.",
+      "summary": "Partial AI content review: Sections 2.2, 5.1–5.4, and 6.1–6.4 were compared against this edition. Verified overstatements were corrected. All other article sections remain unreviewed.",
       "limitations": [
-        "This is a partial review of Section 5.4 and its Chapter 5 summary only; the rest of the article, including other safety claims, remains unreviewed.",
-        "Codex (AI) performed the language comparison; no native-speaking editor has signed off.",
-        "The non-English and non-Japanese translations present only a condensed Chapter 5 summary for these case studies; the detailed narrative is not present in those editions.",
-        "Only citations in the reviewed Japanese and English passages were checked. Full-site integration, visual/accessibility, deployment, and post-publication checks remain pending."
+        "Partial content review only: Sections 2.2, 5.1–5.4, and 6.1–6.4 were checked; all other article sections remain unreviewed.",
+        "Reviewer was Codex (AI); native-language editor review remains outstanding.",
+        "Mermaid diagrams were reviewed as text; browser rendering and accessibility remain pending.",
+        "Full-site integration, production deployment, and post-publication checks remain pending."
       ],
       "referencesChecked": [
         "Royal Society, Review of data on possible toxicity of GM potatoes (1999): https://royalsociety.org/-/media/policy/publications/1999/10092.pdf#page=1",
         "Ewen and Pusztai, Lancet research letter bibliographic record: https://pubmed.ncbi.nlm.nih.gov/10533866/",
         "Elsevier, 2013 Séralini article retraction announcement: https://www.prnewswire.com/news-releases/elsevier-announces-article-retraction-from-journal-food-and-chemical-toxicology-233754901.html",
         "Food and Chemical Toxicology editor's response on inconclusive data and unreliable conclusions: https://www.prnewswire.com/news-releases/food-and-chemical-toxicology-editor-in-chief-a-wallace-hayes-publishes-response-to-letters-to-the-editors-235189711.html",
-        "EFSA, assessment of the Séralini et al. study: https://www.efsa.europa.eu/en/press/news/121128"
-      ]
+        "EFSA, assessment of the Séralini et al. study: https://www.efsa.europa.eu/en/press/news/121128",
+        "WHO, Food, genetically modified (case-by-case assessment and no general statement about all GM foods): https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods",
+        "Codex/WHO, Guideline for the Conduct of Food Safety Assessment of Foods Derived from Recombinant-DNA Plants, CAC/GL 45-2003: https://www.who.int/docs/default-source/food-safety/food-genetically-modified/cxg-045e.pdf",
+        "U.S. National Academies of Sciences, Engineering, and Medicine, Genetically Engineered Crops: Experiences and Prospects (2016): https://www.nationalacademies.org/news/genetically-engineered-crops-experiences-and-prospects-new-report",
+        "EFSA, Protein safety of present and future GM plants (stepwise, weight-of-evidence/case-specific context): https://www.efsa.europa.eu/sites/default/files/2024-05/3-protein-safety.pdf",
+        "WHO, Food, genetically modified (case-by-case assessment), https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods",
+        "EFSA, Risk assessment of genetically modified plants, https://www.efsa.europa.eu/en/discover/infographics/risk-assessment-genetically-modified-plants",
+        "National Academies, Genetically Engineered Crops: Experiences and Prospects, https://www.nationalacademies.org/read/23395/chapter/7",
+        "U.S. EPA, Are Bt crops safe?, https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/are-bt-crops-safe",
+        "U.S. EPA, Insect Resistance Management for Bt Plant-Incorporated Protectants, https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated",
+        "Convention on Biological Diversity, Cartagena Protocol Article 7: https://www.cbd.int/biosafety/articles.shtml?a=cpb-07",
+        "Cartagena Protocol Biosafety Clearing-House FAQ (AIA scope and exclusions): https://bch.cbd.int/protocol/cpb_faq.shtml",
+        "U.S. EPA, Regulation of Bt Crops and monarch-butterfly risk assessment: https://www3.epa.gov/pesticides/chem_search/reg_actions/pip/regofbtcrops.htm",
+        "National Research Council, Environmental Effects of Transgenic Plants (2002), monarch risk review: https://www.nationalacademies.org/read/10258/chapter/7",
+        "USDA-APHIS, canola gene-flow and feral-population assessment example: https://www.aphis.usda.gov/sites/default/files/17_32101p_dea.pdf#page=74",
+        "National Academies, Genetically Engineered Crops: Experiences and Prospects (2016), integrated weed management: https://www.nationalacademies.org/read/23395/chapter/7",
+        "U.S. EPA, current Bt crop refuge requirements: https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated",
+        "U.S. EPA, White Paper on Resistance in Lepidopteran Pests of Bt PIPs (2018): https://www.epa.gov/sites/default/files/2018-07/documents/position_paper_07132018.pdf"
+      ],
+      "scopeIncomplete": true
     },
     "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.hi.md": {
       "source": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ja.md",
-      "sourceHash": "1ea2b58e9f84965189dac950c05c435cf6ebbdb3b0c136ed39891e7a8effc68c",
-      "translationHash": "40b1a10d0ff30ea78195ac7dabe36154e45fe9a6f4faf8f1fe692673c04fce41",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "b78896797b7fd6618e9467bef042b39b3adde7825f6b5fff5985a7d17ca48461",
+      "translationHash": "d9cc79901337cfd61c5cb353366adabc950745ab5244d5f8e7a77b9953672808",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the Japanese source's Section 5.4 with the English full section and each of the 11 other localized Chapter 5 summaries. Corrected the Pusztai review's scope and the Séralini retraction rationale; removed unsupported claims of fraud, formal retraction of Pusztai, protein deficiency as the sole explanation, and universal conclusions. The 11 summaries remain summaries and do not provide the full case-study discussion."
+          "note": "Compared the Japanese source's Section 5.4 with the English full section and each of the 11 other localized Chapter 5 summaries. Corrected the Pusztai review's scope and the Séralini retraction rationale; removed unsupported claims of fraud, formal retraction of Pusztai, protein deficiency as the sole explanation, and universal conclusions. The 11 summaries remain summaries and do not provide the full case-study discussion. Additionally reviewed Chapter 5.1–5.3: clarified that comparative/substantial-equivalence assessment is case by case, revised claims about universal testing, and limited the scientific-consensus wording to assessed, currently marketed products and the evidence scope. On 2026-12-22, compared Section 2.2 in the Japanese source, English edition, and all 11 other translations. Removed blanket claims of zero mammalian/non-target toxicity and universal absence of receptors; clarified that Cry proteins and susceptible species differ and that approved crop traits require product-specific food/environmental assessment. Qualified the broad pesticide-reduction claim and recast the alkaline-midgut pore-forming description as a representative pathway, not a universal mechanism. The rest of this article remains unreviewed. Compared Chapters 6.1–6.4 in the Japanese source and all 12 translations. Narrowed the Cartagena AIA scope; qualified monarch-butterfly field-risk findings; distinguished absence of compatible wild relatives from crop-to-crop pollen flow; qualified canola gene flow; and replaced categorical refuge/resistance claims with their high-dose/refuge assumptions, variable regulatory requirements, and non-guarantee. The non-English editions remain concise summaries."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked language-specific wording for the Royal Society assessment, methodological flaws, inability to draw conclusions, the 2013 journal retraction, inconclusive data, unreliable conclusions, and the distinction between criticism and a finding of fraud."
+          "note": "Checked language-specific wording for the Royal Society assessment, methodological flaws, inability to draw conclusions, the 2013 journal retraction, inconclusive data, unreliable conclusions, and the distinction between criticism and a finding of fraud. Checked conventional counterpart, intended/unintended effects, case-by-case safety assessment, allergenicity evidence, and the distinction between a test component and a definitive predictor. Checked Cry proteins/insecticidal crystal proteins, target pests, host selectivity, protoxin, cadherin/APN receptors, allergenicity, and case-by-case assessment. Replaced “endotoxins” in English with “insecticidal crystal proteins” to avoid conflating Cry proteins with bacterial lipopolysaccharide endotoxin. Checked LMO/AIA scope, non-target exposure, gene flow versus ecological consequence, herbicide-resistant weeds, Bt resistance, high-dose/refuge assumptions, and jurisdiction-specific refuge requirements."
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No equations or quantitative calculations remain in the reviewed Section 5.4 passages. Dates are bibliographic chronology, not calculations."
+          "note": "No equations or quantitative calculations remain in the reviewed Section 5.4 passages. Dates are bibliographic chronology, not calculations. Removed universal quantitative claims that newly expressed proteins must be fully degraded within two minutes at pH 1.2 or that all products undergo the same acute-toxicity test battery; these are not universal Codex decision rules. Section 2.2 has no derivation. The pH and molecular-mass figures are retained only as representative context for some Cry proteins and target insects; removed universal and precise digestion-time claims that the article did not substantiate. Rechecked refuge-model assumptions and percentages. Removed a universal 5–20% claim and the deterministic claim that all heterozygotes die; current U.S. EPA requirements vary by crop, trait, and target pest, and the model is conditional rather than a guarantee."
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code is present in the reviewed passages."
+          "note": "No executable code is present in the reviewed passages. No executable code or mathematical expressions were changed in this chapter; the existing flowchart was not rendered visually during this incremental review. Checked the Section 2.2 Mermaid diagram text where present and revised the Japanese human-exposure node. No executable code occurs in this section; browser rendering and assistive-technology behavior have not been reviewed. Revised Japanese and English Mermaid diagram labels to express case-specific assessment and resistance management; semantics were checked as text, but rendering and accessibility remain pending."
         },
         "links": {
           "status": "checked",
-          "note": "Verified the Royal Society's 1999 review, the Lancet paper's PubMed record, the publisher's retraction announcement and editor rationale, and EFSA's assessment. Citations were added to the Japanese and English full sections. Other language summaries have no new citations; article-wide links and deployed routes were not audited."
+          "note": "Verified the Royal Society's 1999 review, the Lancet paper's PubMed record, the publisher's retraction announcement and editor rationale, and EFSA's assessment. Citations were added to the Japanese and English full sections. Other language summaries have no new citations; article-wide links and deployed routes were not audited. Checked WHO and Codex primary guidance and the NASEM 2016 report; EFSA background material was also consulted. These sources support product-specific assessment, a stepwise evidence approach, and appropriately scoped claims. Checked current primary and official sources on case-by-case food safety, Bt crop risk management, non-target and resistance considerations: WHO GM foods FAQ https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods; EFSA GM plant risk assessment https://www.efsa.europa.eu/en/discover/infographics/risk-assessment-genetically-modified-plants; U.S. National Academies GE crops report https://www.nationalacademies.org/read/23395/chapter/7; U.S. EPA Bt crop safety https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/are-bt-crops-safe. Checked official CBD/Cartagena text and FAQ, EPA monarch-risk and refuge material, National Academies ecological-risk and weed-management reviews, and USDA-APHIS canola gene-flow assessment."
         }
       },
-      "summary": "Section 5.4 / Chapter 5 summary only: claims about the Royal Society's Pusztai review and the journal's Séralini retraction were corrected against primary institutional, bibliographic, publisher, and regulatory sources. This record does not represent a full-article proofread.",
+      "summary": "Partial AI content review: Sections 2.2, 5.1–5.4, and 6.1–6.4 were compared against this edition. Verified overstatements were corrected. All other article sections remain unreviewed.",
       "limitations": [
-        "This is a partial review of Section 5.4 and its Chapter 5 summary only; the rest of the article, including other safety claims, remains unreviewed.",
-        "Codex (AI) performed the language comparison; no native-speaking editor has signed off.",
-        "The non-English and non-Japanese translations present only a condensed Chapter 5 summary for these case studies; the detailed narrative is not present in those editions.",
-        "Only citations in the reviewed Japanese and English passages were checked. Full-site integration, visual/accessibility, deployment, and post-publication checks remain pending."
+        "Partial content review only: Sections 2.2, 5.1–5.4, and 6.1–6.4 were checked; all other article sections remain unreviewed.",
+        "Reviewer was Codex (AI); native-language editor review remains outstanding.",
+        "Mermaid diagrams were reviewed as text; browser rendering and accessibility remain pending.",
+        "Full-site integration, production deployment, and post-publication checks remain pending."
       ],
       "referencesChecked": [
         "Royal Society, Review of data on possible toxicity of GM potatoes (1999): https://royalsociety.org/-/media/policy/publications/1999/10092.pdf#page=1",
         "Ewen and Pusztai, Lancet research letter bibliographic record: https://pubmed.ncbi.nlm.nih.gov/10533866/",
         "Elsevier, 2013 Séralini article retraction announcement: https://www.prnewswire.com/news-releases/elsevier-announces-article-retraction-from-journal-food-and-chemical-toxicology-233754901.html",
         "Food and Chemical Toxicology editor's response on inconclusive data and unreliable conclusions: https://www.prnewswire.com/news-releases/food-and-chemical-toxicology-editor-in-chief-a-wallace-hayes-publishes-response-to-letters-to-the-editors-235189711.html",
-        "EFSA, assessment of the Séralini et al. study: https://www.efsa.europa.eu/en/press/news/121128"
-      ]
+        "EFSA, assessment of the Séralini et al. study: https://www.efsa.europa.eu/en/press/news/121128",
+        "WHO, Food, genetically modified (case-by-case assessment and no general statement about all GM foods): https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods",
+        "Codex/WHO, Guideline for the Conduct of Food Safety Assessment of Foods Derived from Recombinant-DNA Plants, CAC/GL 45-2003: https://www.who.int/docs/default-source/food-safety/food-genetically-modified/cxg-045e.pdf",
+        "U.S. National Academies of Sciences, Engineering, and Medicine, Genetically Engineered Crops: Experiences and Prospects (2016): https://www.nationalacademies.org/news/genetically-engineered-crops-experiences-and-prospects-new-report",
+        "EFSA, Protein safety of present and future GM plants (stepwise, weight-of-evidence/case-specific context): https://www.efsa.europa.eu/sites/default/files/2024-05/3-protein-safety.pdf",
+        "WHO, Food, genetically modified (case-by-case assessment), https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods",
+        "EFSA, Risk assessment of genetically modified plants, https://www.efsa.europa.eu/en/discover/infographics/risk-assessment-genetically-modified-plants",
+        "National Academies, Genetically Engineered Crops: Experiences and Prospects, https://www.nationalacademies.org/read/23395/chapter/7",
+        "U.S. EPA, Are Bt crops safe?, https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/are-bt-crops-safe",
+        "U.S. EPA, Insect Resistance Management for Bt Plant-Incorporated Protectants, https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated",
+        "Convention on Biological Diversity, Cartagena Protocol Article 7: https://www.cbd.int/biosafety/articles.shtml?a=cpb-07",
+        "Cartagena Protocol Biosafety Clearing-House FAQ (AIA scope and exclusions): https://bch.cbd.int/protocol/cpb_faq.shtml",
+        "U.S. EPA, Regulation of Bt Crops and monarch-butterfly risk assessment: https://www3.epa.gov/pesticides/chem_search/reg_actions/pip/regofbtcrops.htm",
+        "National Research Council, Environmental Effects of Transgenic Plants (2002), monarch risk review: https://www.nationalacademies.org/read/10258/chapter/7",
+        "USDA-APHIS, canola gene-flow and feral-population assessment example: https://www.aphis.usda.gov/sites/default/files/17_32101p_dea.pdf#page=74",
+        "National Academies, Genetically Engineered Crops: Experiences and Prospects (2016), integrated weed management: https://www.nationalacademies.org/read/23395/chapter/7",
+        "U.S. EPA, current Bt crop refuge requirements: https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated",
+        "U.S. EPA, White Paper on Resistance in Lepidopteran Pests of Bt PIPs (2018): https://www.epa.gov/sites/default/files/2018-07/documents/position_paper_07132018.pdf"
+      ],
+      "scopeIncomplete": true
     },
     "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.id.md": {
       "source": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ja.md",
-      "sourceHash": "1ea2b58e9f84965189dac950c05c435cf6ebbdb3b0c136ed39891e7a8effc68c",
-      "translationHash": "2b5181f912c22705280134f24d4ba825a933238a74f0449ecd851e9b4adfb060",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "b78896797b7fd6618e9467bef042b39b3adde7825f6b5fff5985a7d17ca48461",
+      "translationHash": "040db84be486472a77f748ee15f154d755b74589ea7133bd0a86993e2435c44f",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the Japanese source's Section 5.4 with the English full section and each of the 11 other localized Chapter 5 summaries. Corrected the Pusztai review's scope and the Séralini retraction rationale; removed unsupported claims of fraud, formal retraction of Pusztai, protein deficiency as the sole explanation, and universal conclusions. The 11 summaries remain summaries and do not provide the full case-study discussion."
+          "note": "Compared the Japanese source's Section 5.4 with the English full section and each of the 11 other localized Chapter 5 summaries. Corrected the Pusztai review's scope and the Séralini retraction rationale; removed unsupported claims of fraud, formal retraction of Pusztai, protein deficiency as the sole explanation, and universal conclusions. The 11 summaries remain summaries and do not provide the full case-study discussion. Additionally reviewed Chapter 5.1–5.3: clarified that comparative/substantial-equivalence assessment is case by case, revised claims about universal testing, and limited the scientific-consensus wording to assessed, currently marketed products and the evidence scope. On 2026-12-22, compared Section 2.2 in the Japanese source, English edition, and all 11 other translations. Removed blanket claims of zero mammalian/non-target toxicity and universal absence of receptors; clarified that Cry proteins and susceptible species differ and that approved crop traits require product-specific food/environmental assessment. Qualified the broad pesticide-reduction claim and recast the alkaline-midgut pore-forming description as a representative pathway, not a universal mechanism. The rest of this article remains unreviewed. Compared Chapters 6.1–6.4 in the Japanese source and all 12 translations. Narrowed the Cartagena AIA scope; qualified monarch-butterfly field-risk findings; distinguished absence of compatible wild relatives from crop-to-crop pollen flow; qualified canola gene flow; and replaced categorical refuge/resistance claims with their high-dose/refuge assumptions, variable regulatory requirements, and non-guarantee. The non-English editions remain concise summaries."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked language-specific wording for the Royal Society assessment, methodological flaws, inability to draw conclusions, the 2013 journal retraction, inconclusive data, unreliable conclusions, and the distinction between criticism and a finding of fraud."
+          "note": "Checked language-specific wording for the Royal Society assessment, methodological flaws, inability to draw conclusions, the 2013 journal retraction, inconclusive data, unreliable conclusions, and the distinction between criticism and a finding of fraud. Checked conventional counterpart, intended/unintended effects, case-by-case safety assessment, allergenicity evidence, and the distinction between a test component and a definitive predictor. Checked Cry proteins/insecticidal crystal proteins, target pests, host selectivity, protoxin, cadherin/APN receptors, allergenicity, and case-by-case assessment. Replaced “endotoxins” in English with “insecticidal crystal proteins” to avoid conflating Cry proteins with bacterial lipopolysaccharide endotoxin. Checked LMO/AIA scope, non-target exposure, gene flow versus ecological consequence, herbicide-resistant weeds, Bt resistance, high-dose/refuge assumptions, and jurisdiction-specific refuge requirements."
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No equations or quantitative calculations remain in the reviewed Section 5.4 passages. Dates are bibliographic chronology, not calculations."
+          "note": "No equations or quantitative calculations remain in the reviewed Section 5.4 passages. Dates are bibliographic chronology, not calculations. Removed universal quantitative claims that newly expressed proteins must be fully degraded within two minutes at pH 1.2 or that all products undergo the same acute-toxicity test battery; these are not universal Codex decision rules. Section 2.2 has no derivation. The pH and molecular-mass figures are retained only as representative context for some Cry proteins and target insects; removed universal and precise digestion-time claims that the article did not substantiate. Rechecked refuge-model assumptions and percentages. Removed a universal 5–20% claim and the deterministic claim that all heterozygotes die; current U.S. EPA requirements vary by crop, trait, and target pest, and the model is conditional rather than a guarantee."
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code is present in the reviewed passages."
+          "note": "No executable code is present in the reviewed passages. No executable code or mathematical expressions were changed in this chapter; the existing flowchart was not rendered visually during this incremental review. Checked the Section 2.2 Mermaid diagram text where present and revised the Japanese human-exposure node. No executable code occurs in this section; browser rendering and assistive-technology behavior have not been reviewed. Revised Japanese and English Mermaid diagram labels to express case-specific assessment and resistance management; semantics were checked as text, but rendering and accessibility remain pending."
         },
         "links": {
           "status": "checked",
-          "note": "Verified the Royal Society's 1999 review, the Lancet paper's PubMed record, the publisher's retraction announcement and editor rationale, and EFSA's assessment. Citations were added to the Japanese and English full sections. Other language summaries have no new citations; article-wide links and deployed routes were not audited."
+          "note": "Verified the Royal Society's 1999 review, the Lancet paper's PubMed record, the publisher's retraction announcement and editor rationale, and EFSA's assessment. Citations were added to the Japanese and English full sections. Other language summaries have no new citations; article-wide links and deployed routes were not audited. Checked WHO and Codex primary guidance and the NASEM 2016 report; EFSA background material was also consulted. These sources support product-specific assessment, a stepwise evidence approach, and appropriately scoped claims. Checked current primary and official sources on case-by-case food safety, Bt crop risk management, non-target and resistance considerations: WHO GM foods FAQ https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods; EFSA GM plant risk assessment https://www.efsa.europa.eu/en/discover/infographics/risk-assessment-genetically-modified-plants; U.S. National Academies GE crops report https://www.nationalacademies.org/read/23395/chapter/7; U.S. EPA Bt crop safety https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/are-bt-crops-safe. Checked official CBD/Cartagena text and FAQ, EPA monarch-risk and refuge material, National Academies ecological-risk and weed-management reviews, and USDA-APHIS canola gene-flow assessment."
         }
       },
-      "summary": "Section 5.4 / Chapter 5 summary only: claims about the Royal Society's Pusztai review and the journal's Séralini retraction were corrected against primary institutional, bibliographic, publisher, and regulatory sources. This record does not represent a full-article proofread.",
+      "summary": "Partial AI content review: Sections 2.2, 5.1–5.4, and 6.1–6.4 were compared against this edition. Verified overstatements were corrected. All other article sections remain unreviewed.",
       "limitations": [
-        "This is a partial review of Section 5.4 and its Chapter 5 summary only; the rest of the article, including other safety claims, remains unreviewed.",
-        "Codex (AI) performed the language comparison; no native-speaking editor has signed off.",
-        "The non-English and non-Japanese translations present only a condensed Chapter 5 summary for these case studies; the detailed narrative is not present in those editions.",
-        "Only citations in the reviewed Japanese and English passages were checked. Full-site integration, visual/accessibility, deployment, and post-publication checks remain pending."
+        "Partial content review only: Sections 2.2, 5.1–5.4, and 6.1–6.4 were checked; all other article sections remain unreviewed.",
+        "Reviewer was Codex (AI); native-language editor review remains outstanding.",
+        "Mermaid diagrams were reviewed as text; browser rendering and accessibility remain pending.",
+        "Full-site integration, production deployment, and post-publication checks remain pending."
       ],
       "referencesChecked": [
         "Royal Society, Review of data on possible toxicity of GM potatoes (1999): https://royalsociety.org/-/media/policy/publications/1999/10092.pdf#page=1",
         "Ewen and Pusztai, Lancet research letter bibliographic record: https://pubmed.ncbi.nlm.nih.gov/10533866/",
         "Elsevier, 2013 Séralini article retraction announcement: https://www.prnewswire.com/news-releases/elsevier-announces-article-retraction-from-journal-food-and-chemical-toxicology-233754901.html",
         "Food and Chemical Toxicology editor's response on inconclusive data and unreliable conclusions: https://www.prnewswire.com/news-releases/food-and-chemical-toxicology-editor-in-chief-a-wallace-hayes-publishes-response-to-letters-to-the-editors-235189711.html",
-        "EFSA, assessment of the Séralini et al. study: https://www.efsa.europa.eu/en/press/news/121128"
-      ]
+        "EFSA, assessment of the Séralini et al. study: https://www.efsa.europa.eu/en/press/news/121128",
+        "WHO, Food, genetically modified (case-by-case assessment and no general statement about all GM foods): https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods",
+        "Codex/WHO, Guideline for the Conduct of Food Safety Assessment of Foods Derived from Recombinant-DNA Plants, CAC/GL 45-2003: https://www.who.int/docs/default-source/food-safety/food-genetically-modified/cxg-045e.pdf",
+        "U.S. National Academies of Sciences, Engineering, and Medicine, Genetically Engineered Crops: Experiences and Prospects (2016): https://www.nationalacademies.org/news/genetically-engineered-crops-experiences-and-prospects-new-report",
+        "EFSA, Protein safety of present and future GM plants (stepwise, weight-of-evidence/case-specific context): https://www.efsa.europa.eu/sites/default/files/2024-05/3-protein-safety.pdf",
+        "WHO, Food, genetically modified (case-by-case assessment), https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods",
+        "EFSA, Risk assessment of genetically modified plants, https://www.efsa.europa.eu/en/discover/infographics/risk-assessment-genetically-modified-plants",
+        "National Academies, Genetically Engineered Crops: Experiences and Prospects, https://www.nationalacademies.org/read/23395/chapter/7",
+        "U.S. EPA, Are Bt crops safe?, https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/are-bt-crops-safe",
+        "U.S. EPA, Insect Resistance Management for Bt Plant-Incorporated Protectants, https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated",
+        "Convention on Biological Diversity, Cartagena Protocol Article 7: https://www.cbd.int/biosafety/articles.shtml?a=cpb-07",
+        "Cartagena Protocol Biosafety Clearing-House FAQ (AIA scope and exclusions): https://bch.cbd.int/protocol/cpb_faq.shtml",
+        "U.S. EPA, Regulation of Bt Crops and monarch-butterfly risk assessment: https://www3.epa.gov/pesticides/chem_search/reg_actions/pip/regofbtcrops.htm",
+        "National Research Council, Environmental Effects of Transgenic Plants (2002), monarch risk review: https://www.nationalacademies.org/read/10258/chapter/7",
+        "USDA-APHIS, canola gene-flow and feral-population assessment example: https://www.aphis.usda.gov/sites/default/files/17_32101p_dea.pdf#page=74",
+        "National Academies, Genetically Engineered Crops: Experiences and Prospects (2016), integrated weed management: https://www.nationalacademies.org/read/23395/chapter/7",
+        "U.S. EPA, current Bt crop refuge requirements: https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated",
+        "U.S. EPA, White Paper on Resistance in Lepidopteran Pests of Bt PIPs (2018): https://www.epa.gov/sites/default/files/2018-07/documents/position_paper_07132018.pdf"
+      ],
+      "scopeIncomplete": true
     },
     "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ko.md": {
       "source": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ja.md",
-      "sourceHash": "1ea2b58e9f84965189dac950c05c435cf6ebbdb3b0c136ed39891e7a8effc68c",
-      "translationHash": "194e3d4d20f3f337d9a35d648377e9fa34ae691b2327501b2119baa430e70ae0",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "b78896797b7fd6618e9467bef042b39b3adde7825f6b5fff5985a7d17ca48461",
+      "translationHash": "9a985683578d5cef998587341936d82d4eb21e2a4592a31f6b4a53dba5ae0942",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the Japanese source's Section 5.4 with the English full section and each of the 11 other localized Chapter 5 summaries. Corrected the Pusztai review's scope and the Séralini retraction rationale; removed unsupported claims of fraud, formal retraction of Pusztai, protein deficiency as the sole explanation, and universal conclusions. The 11 summaries remain summaries and do not provide the full case-study discussion."
+          "note": "Compared the Japanese source's Section 5.4 with the English full section and each of the 11 other localized Chapter 5 summaries. Corrected the Pusztai review's scope and the Séralini retraction rationale; removed unsupported claims of fraud, formal retraction of Pusztai, protein deficiency as the sole explanation, and universal conclusions. The 11 summaries remain summaries and do not provide the full case-study discussion. Additionally reviewed Chapter 5.1–5.3: clarified that comparative/substantial-equivalence assessment is case by case, revised claims about universal testing, and limited the scientific-consensus wording to assessed, currently marketed products and the evidence scope. On 2026-12-22, compared Section 2.2 in the Japanese source, English edition, and all 11 other translations. Removed blanket claims of zero mammalian/non-target toxicity and universal absence of receptors; clarified that Cry proteins and susceptible species differ and that approved crop traits require product-specific food/environmental assessment. Qualified the broad pesticide-reduction claim and recast the alkaline-midgut pore-forming description as a representative pathway, not a universal mechanism. The rest of this article remains unreviewed. Compared Chapters 6.1–6.4 in the Japanese source and all 12 translations. Narrowed the Cartagena AIA scope; qualified monarch-butterfly field-risk findings; distinguished absence of compatible wild relatives from crop-to-crop pollen flow; qualified canola gene flow; and replaced categorical refuge/resistance claims with their high-dose/refuge assumptions, variable regulatory requirements, and non-guarantee. The non-English editions remain concise summaries."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked language-specific wording for the Royal Society assessment, methodological flaws, inability to draw conclusions, the 2013 journal retraction, inconclusive data, unreliable conclusions, and the distinction between criticism and a finding of fraud."
+          "note": "Checked language-specific wording for the Royal Society assessment, methodological flaws, inability to draw conclusions, the 2013 journal retraction, inconclusive data, unreliable conclusions, and the distinction between criticism and a finding of fraud. Checked conventional counterpart, intended/unintended effects, case-by-case safety assessment, allergenicity evidence, and the distinction between a test component and a definitive predictor. Checked Cry proteins/insecticidal crystal proteins, target pests, host selectivity, protoxin, cadherin/APN receptors, allergenicity, and case-by-case assessment. Replaced “endotoxins” in English with “insecticidal crystal proteins” to avoid conflating Cry proteins with bacterial lipopolysaccharide endotoxin. Checked LMO/AIA scope, non-target exposure, gene flow versus ecological consequence, herbicide-resistant weeds, Bt resistance, high-dose/refuge assumptions, and jurisdiction-specific refuge requirements."
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No equations or quantitative calculations remain in the reviewed Section 5.4 passages. Dates are bibliographic chronology, not calculations."
+          "note": "No equations or quantitative calculations remain in the reviewed Section 5.4 passages. Dates are bibliographic chronology, not calculations. Removed universal quantitative claims that newly expressed proteins must be fully degraded within two minutes at pH 1.2 or that all products undergo the same acute-toxicity test battery; these are not universal Codex decision rules. Section 2.2 has no derivation. The pH and molecular-mass figures are retained only as representative context for some Cry proteins and target insects; removed universal and precise digestion-time claims that the article did not substantiate. Rechecked refuge-model assumptions and percentages. Removed a universal 5–20% claim and the deterministic claim that all heterozygotes die; current U.S. EPA requirements vary by crop, trait, and target pest, and the model is conditional rather than a guarantee."
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code is present in the reviewed passages."
+          "note": "No executable code is present in the reviewed passages. No executable code or mathematical expressions were changed in this chapter; the existing flowchart was not rendered visually during this incremental review. Checked the Section 2.2 Mermaid diagram text where present and revised the Japanese human-exposure node. No executable code occurs in this section; browser rendering and assistive-technology behavior have not been reviewed. Revised Japanese and English Mermaid diagram labels to express case-specific assessment and resistance management; semantics were checked as text, but rendering and accessibility remain pending."
         },
         "links": {
           "status": "checked",
-          "note": "Verified the Royal Society's 1999 review, the Lancet paper's PubMed record, the publisher's retraction announcement and editor rationale, and EFSA's assessment. Citations were added to the Japanese and English full sections. Other language summaries have no new citations; article-wide links and deployed routes were not audited."
+          "note": "Verified the Royal Society's 1999 review, the Lancet paper's PubMed record, the publisher's retraction announcement and editor rationale, and EFSA's assessment. Citations were added to the Japanese and English full sections. Other language summaries have no new citations; article-wide links and deployed routes were not audited. Checked WHO and Codex primary guidance and the NASEM 2016 report; EFSA background material was also consulted. These sources support product-specific assessment, a stepwise evidence approach, and appropriately scoped claims. Checked current primary and official sources on case-by-case food safety, Bt crop risk management, non-target and resistance considerations: WHO GM foods FAQ https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods; EFSA GM plant risk assessment https://www.efsa.europa.eu/en/discover/infographics/risk-assessment-genetically-modified-plants; U.S. National Academies GE crops report https://www.nationalacademies.org/read/23395/chapter/7; U.S. EPA Bt crop safety https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/are-bt-crops-safe. Checked official CBD/Cartagena text and FAQ, EPA monarch-risk and refuge material, National Academies ecological-risk and weed-management reviews, and USDA-APHIS canola gene-flow assessment."
         }
       },
-      "summary": "Section 5.4 / Chapter 5 summary only: claims about the Royal Society's Pusztai review and the journal's Séralini retraction were corrected against primary institutional, bibliographic, publisher, and regulatory sources. This record does not represent a full-article proofread.",
+      "summary": "Partial AI content review: Sections 2.2, 5.1–5.4, and 6.1–6.4 were compared against this edition. Verified overstatements were corrected. All other article sections remain unreviewed.",
       "limitations": [
-        "This is a partial review of Section 5.4 and its Chapter 5 summary only; the rest of the article, including other safety claims, remains unreviewed.",
-        "Codex (AI) performed the language comparison; no native-speaking editor has signed off.",
-        "The non-English and non-Japanese translations present only a condensed Chapter 5 summary for these case studies; the detailed narrative is not present in those editions.",
-        "Only citations in the reviewed Japanese and English passages were checked. Full-site integration, visual/accessibility, deployment, and post-publication checks remain pending."
+        "Partial content review only: Sections 2.2, 5.1–5.4, and 6.1–6.4 were checked; all other article sections remain unreviewed.",
+        "Reviewer was Codex (AI); native-language editor review remains outstanding.",
+        "Mermaid diagrams were reviewed as text; browser rendering and accessibility remain pending.",
+        "Full-site integration, production deployment, and post-publication checks remain pending."
       ],
       "referencesChecked": [
         "Royal Society, Review of data on possible toxicity of GM potatoes (1999): https://royalsociety.org/-/media/policy/publications/1999/10092.pdf#page=1",
         "Ewen and Pusztai, Lancet research letter bibliographic record: https://pubmed.ncbi.nlm.nih.gov/10533866/",
         "Elsevier, 2013 Séralini article retraction announcement: https://www.prnewswire.com/news-releases/elsevier-announces-article-retraction-from-journal-food-and-chemical-toxicology-233754901.html",
         "Food and Chemical Toxicology editor's response on inconclusive data and unreliable conclusions: https://www.prnewswire.com/news-releases/food-and-chemical-toxicology-editor-in-chief-a-wallace-hayes-publishes-response-to-letters-to-the-editors-235189711.html",
-        "EFSA, assessment of the Séralini et al. study: https://www.efsa.europa.eu/en/press/news/121128"
-      ]
+        "EFSA, assessment of the Séralini et al. study: https://www.efsa.europa.eu/en/press/news/121128",
+        "WHO, Food, genetically modified (case-by-case assessment and no general statement about all GM foods): https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods",
+        "Codex/WHO, Guideline for the Conduct of Food Safety Assessment of Foods Derived from Recombinant-DNA Plants, CAC/GL 45-2003: https://www.who.int/docs/default-source/food-safety/food-genetically-modified/cxg-045e.pdf",
+        "U.S. National Academies of Sciences, Engineering, and Medicine, Genetically Engineered Crops: Experiences and Prospects (2016): https://www.nationalacademies.org/news/genetically-engineered-crops-experiences-and-prospects-new-report",
+        "EFSA, Protein safety of present and future GM plants (stepwise, weight-of-evidence/case-specific context): https://www.efsa.europa.eu/sites/default/files/2024-05/3-protein-safety.pdf",
+        "WHO, Food, genetically modified (case-by-case assessment), https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods",
+        "EFSA, Risk assessment of genetically modified plants, https://www.efsa.europa.eu/en/discover/infographics/risk-assessment-genetically-modified-plants",
+        "National Academies, Genetically Engineered Crops: Experiences and Prospects, https://www.nationalacademies.org/read/23395/chapter/7",
+        "U.S. EPA, Are Bt crops safe?, https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/are-bt-crops-safe",
+        "U.S. EPA, Insect Resistance Management for Bt Plant-Incorporated Protectants, https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated",
+        "Convention on Biological Diversity, Cartagena Protocol Article 7: https://www.cbd.int/biosafety/articles.shtml?a=cpb-07",
+        "Cartagena Protocol Biosafety Clearing-House FAQ (AIA scope and exclusions): https://bch.cbd.int/protocol/cpb_faq.shtml",
+        "U.S. EPA, Regulation of Bt Crops and monarch-butterfly risk assessment: https://www3.epa.gov/pesticides/chem_search/reg_actions/pip/regofbtcrops.htm",
+        "National Research Council, Environmental Effects of Transgenic Plants (2002), monarch risk review: https://www.nationalacademies.org/read/10258/chapter/7",
+        "USDA-APHIS, canola gene-flow and feral-population assessment example: https://www.aphis.usda.gov/sites/default/files/17_32101p_dea.pdf#page=74",
+        "National Academies, Genetically Engineered Crops: Experiences and Prospects (2016), integrated weed management: https://www.nationalacademies.org/read/23395/chapter/7",
+        "U.S. EPA, current Bt crop refuge requirements: https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated",
+        "U.S. EPA, White Paper on Resistance in Lepidopteran Pests of Bt PIPs (2018): https://www.epa.gov/sites/default/files/2018-07/documents/position_paper_07132018.pdf"
+      ],
+      "scopeIncomplete": true
     },
     "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.pt.md": {
       "source": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ja.md",
-      "sourceHash": "1ea2b58e9f84965189dac950c05c435cf6ebbdb3b0c136ed39891e7a8effc68c",
-      "translationHash": "01262ffbae1c1dc87216d0fb918eebc0e443964dcfbec76d20d41c65d6b437b6",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "b78896797b7fd6618e9467bef042b39b3adde7825f6b5fff5985a7d17ca48461",
+      "translationHash": "404bc0ac042e213f053b426e1886add4707b4681a5d213155132c5fc7a575aef",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the Japanese source's Section 5.4 with the English full section and each of the 11 other localized Chapter 5 summaries. Corrected the Pusztai review's scope and the Séralini retraction rationale; removed unsupported claims of fraud, formal retraction of Pusztai, protein deficiency as the sole explanation, and universal conclusions. The 11 summaries remain summaries and do not provide the full case-study discussion."
+          "note": "Compared the Japanese source's Section 5.4 with the English full section and each of the 11 other localized Chapter 5 summaries. Corrected the Pusztai review's scope and the Séralini retraction rationale; removed unsupported claims of fraud, formal retraction of Pusztai, protein deficiency as the sole explanation, and universal conclusions. The 11 summaries remain summaries and do not provide the full case-study discussion. Additionally reviewed Chapter 5.1–5.3: clarified that comparative/substantial-equivalence assessment is case by case, revised claims about universal testing, and limited the scientific-consensus wording to assessed, currently marketed products and the evidence scope. On 2026-12-22, compared Section 2.2 in the Japanese source, English edition, and all 11 other translations. Removed blanket claims of zero mammalian/non-target toxicity and universal absence of receptors; clarified that Cry proteins and susceptible species differ and that approved crop traits require product-specific food/environmental assessment. Qualified the broad pesticide-reduction claim and recast the alkaline-midgut pore-forming description as a representative pathway, not a universal mechanism. The rest of this article remains unreviewed. Compared Chapters 6.1–6.4 in the Japanese source and all 12 translations. Narrowed the Cartagena AIA scope; qualified monarch-butterfly field-risk findings; distinguished absence of compatible wild relatives from crop-to-crop pollen flow; qualified canola gene flow; and replaced categorical refuge/resistance claims with their high-dose/refuge assumptions, variable regulatory requirements, and non-guarantee. The non-English editions remain concise summaries."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked language-specific wording for the Royal Society assessment, methodological flaws, inability to draw conclusions, the 2013 journal retraction, inconclusive data, unreliable conclusions, and the distinction between criticism and a finding of fraud."
+          "note": "Checked language-specific wording for the Royal Society assessment, methodological flaws, inability to draw conclusions, the 2013 journal retraction, inconclusive data, unreliable conclusions, and the distinction between criticism and a finding of fraud. Checked conventional counterpart, intended/unintended effects, case-by-case safety assessment, allergenicity evidence, and the distinction between a test component and a definitive predictor. Checked Cry proteins/insecticidal crystal proteins, target pests, host selectivity, protoxin, cadherin/APN receptors, allergenicity, and case-by-case assessment. Replaced “endotoxins” in English with “insecticidal crystal proteins” to avoid conflating Cry proteins with bacterial lipopolysaccharide endotoxin. Checked LMO/AIA scope, non-target exposure, gene flow versus ecological consequence, herbicide-resistant weeds, Bt resistance, high-dose/refuge assumptions, and jurisdiction-specific refuge requirements."
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No equations or quantitative calculations remain in the reviewed Section 5.4 passages. Dates are bibliographic chronology, not calculations."
+          "note": "No equations or quantitative calculations remain in the reviewed Section 5.4 passages. Dates are bibliographic chronology, not calculations. Removed universal quantitative claims that newly expressed proteins must be fully degraded within two minutes at pH 1.2 or that all products undergo the same acute-toxicity test battery; these are not universal Codex decision rules. Section 2.2 has no derivation. The pH and molecular-mass figures are retained only as representative context for some Cry proteins and target insects; removed universal and precise digestion-time claims that the article did not substantiate. Rechecked refuge-model assumptions and percentages. Removed a universal 5–20% claim and the deterministic claim that all heterozygotes die; current U.S. EPA requirements vary by crop, trait, and target pest, and the model is conditional rather than a guarantee."
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code is present in the reviewed passages."
+          "note": "No executable code is present in the reviewed passages. No executable code or mathematical expressions were changed in this chapter; the existing flowchart was not rendered visually during this incremental review. Checked the Section 2.2 Mermaid diagram text where present and revised the Japanese human-exposure node. No executable code occurs in this section; browser rendering and assistive-technology behavior have not been reviewed. Revised Japanese and English Mermaid diagram labels to express case-specific assessment and resistance management; semantics were checked as text, but rendering and accessibility remain pending."
         },
         "links": {
           "status": "checked",
-          "note": "Verified the Royal Society's 1999 review, the Lancet paper's PubMed record, the publisher's retraction announcement and editor rationale, and EFSA's assessment. Citations were added to the Japanese and English full sections. Other language summaries have no new citations; article-wide links and deployed routes were not audited."
+          "note": "Verified the Royal Society's 1999 review, the Lancet paper's PubMed record, the publisher's retraction announcement and editor rationale, and EFSA's assessment. Citations were added to the Japanese and English full sections. Other language summaries have no new citations; article-wide links and deployed routes were not audited. Checked WHO and Codex primary guidance and the NASEM 2016 report; EFSA background material was also consulted. These sources support product-specific assessment, a stepwise evidence approach, and appropriately scoped claims. Checked current primary and official sources on case-by-case food safety, Bt crop risk management, non-target and resistance considerations: WHO GM foods FAQ https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods; EFSA GM plant risk assessment https://www.efsa.europa.eu/en/discover/infographics/risk-assessment-genetically-modified-plants; U.S. National Academies GE crops report https://www.nationalacademies.org/read/23395/chapter/7; U.S. EPA Bt crop safety https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/are-bt-crops-safe. Checked official CBD/Cartagena text and FAQ, EPA monarch-risk and refuge material, National Academies ecological-risk and weed-management reviews, and USDA-APHIS canola gene-flow assessment."
         }
       },
-      "summary": "Section 5.4 / Chapter 5 summary only: claims about the Royal Society's Pusztai review and the journal's Séralini retraction were corrected against primary institutional, bibliographic, publisher, and regulatory sources. This record does not represent a full-article proofread.",
+      "summary": "Partial AI content review: Sections 2.2, 5.1–5.4, and 6.1–6.4 were compared against this edition. Verified overstatements were corrected. All other article sections remain unreviewed.",
       "limitations": [
-        "This is a partial review of Section 5.4 and its Chapter 5 summary only; the rest of the article, including other safety claims, remains unreviewed.",
-        "Codex (AI) performed the language comparison; no native-speaking editor has signed off.",
-        "The non-English and non-Japanese translations present only a condensed Chapter 5 summary for these case studies; the detailed narrative is not present in those editions.",
-        "Only citations in the reviewed Japanese and English passages were checked. Full-site integration, visual/accessibility, deployment, and post-publication checks remain pending."
+        "Partial content review only: Sections 2.2, 5.1–5.4, and 6.1–6.4 were checked; all other article sections remain unreviewed.",
+        "Reviewer was Codex (AI); native-language editor review remains outstanding.",
+        "Mermaid diagrams were reviewed as text; browser rendering and accessibility remain pending.",
+        "Full-site integration, production deployment, and post-publication checks remain pending."
       ],
       "referencesChecked": [
         "Royal Society, Review of data on possible toxicity of GM potatoes (1999): https://royalsociety.org/-/media/policy/publications/1999/10092.pdf#page=1",
         "Ewen and Pusztai, Lancet research letter bibliographic record: https://pubmed.ncbi.nlm.nih.gov/10533866/",
         "Elsevier, 2013 Séralini article retraction announcement: https://www.prnewswire.com/news-releases/elsevier-announces-article-retraction-from-journal-food-and-chemical-toxicology-233754901.html",
         "Food and Chemical Toxicology editor's response on inconclusive data and unreliable conclusions: https://www.prnewswire.com/news-releases/food-and-chemical-toxicology-editor-in-chief-a-wallace-hayes-publishes-response-to-letters-to-the-editors-235189711.html",
-        "EFSA, assessment of the Séralini et al. study: https://www.efsa.europa.eu/en/press/news/121128"
-      ]
+        "EFSA, assessment of the Séralini et al. study: https://www.efsa.europa.eu/en/press/news/121128",
+        "WHO, Food, genetically modified (case-by-case assessment and no general statement about all GM foods): https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods",
+        "Codex/WHO, Guideline for the Conduct of Food Safety Assessment of Foods Derived from Recombinant-DNA Plants, CAC/GL 45-2003: https://www.who.int/docs/default-source/food-safety/food-genetically-modified/cxg-045e.pdf",
+        "U.S. National Academies of Sciences, Engineering, and Medicine, Genetically Engineered Crops: Experiences and Prospects (2016): https://www.nationalacademies.org/news/genetically-engineered-crops-experiences-and-prospects-new-report",
+        "EFSA, Protein safety of present and future GM plants (stepwise, weight-of-evidence/case-specific context): https://www.efsa.europa.eu/sites/default/files/2024-05/3-protein-safety.pdf",
+        "WHO, Food, genetically modified (case-by-case assessment), https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods",
+        "EFSA, Risk assessment of genetically modified plants, https://www.efsa.europa.eu/en/discover/infographics/risk-assessment-genetically-modified-plants",
+        "National Academies, Genetically Engineered Crops: Experiences and Prospects, https://www.nationalacademies.org/read/23395/chapter/7",
+        "U.S. EPA, Are Bt crops safe?, https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/are-bt-crops-safe",
+        "U.S. EPA, Insect Resistance Management for Bt Plant-Incorporated Protectants, https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated",
+        "Convention on Biological Diversity, Cartagena Protocol Article 7: https://www.cbd.int/biosafety/articles.shtml?a=cpb-07",
+        "Cartagena Protocol Biosafety Clearing-House FAQ (AIA scope and exclusions): https://bch.cbd.int/protocol/cpb_faq.shtml",
+        "U.S. EPA, Regulation of Bt Crops and monarch-butterfly risk assessment: https://www3.epa.gov/pesticides/chem_search/reg_actions/pip/regofbtcrops.htm",
+        "National Research Council, Environmental Effects of Transgenic Plants (2002), monarch risk review: https://www.nationalacademies.org/read/10258/chapter/7",
+        "USDA-APHIS, canola gene-flow and feral-population assessment example: https://www.aphis.usda.gov/sites/default/files/17_32101p_dea.pdf#page=74",
+        "National Academies, Genetically Engineered Crops: Experiences and Prospects (2016), integrated weed management: https://www.nationalacademies.org/read/23395/chapter/7",
+        "U.S. EPA, current Bt crop refuge requirements: https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated",
+        "U.S. EPA, White Paper on Resistance in Lepidopteran Pests of Bt PIPs (2018): https://www.epa.gov/sites/default/files/2018-07/documents/position_paper_07132018.pdf"
+      ],
+      "scopeIncomplete": true
     },
     "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ru.md": {
       "source": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ja.md",
-      "sourceHash": "1ea2b58e9f84965189dac950c05c435cf6ebbdb3b0c136ed39891e7a8effc68c",
-      "translationHash": "b8b0930e8bcefc6680f06859b1d80f3d3ae6355ff0447b77f736d04d79ea3edf",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "b78896797b7fd6618e9467bef042b39b3adde7825f6b5fff5985a7d17ca48461",
+      "translationHash": "714d2a8b98bcb171d43a90930872d35e7dadf3b3fc7bc8958cdecd2d8c37059a",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the Japanese source's Section 5.4 with the English full section and each of the 11 other localized Chapter 5 summaries. Corrected the Pusztai review's scope and the Séralini retraction rationale; removed unsupported claims of fraud, formal retraction of Pusztai, protein deficiency as the sole explanation, and universal conclusions. The 11 summaries remain summaries and do not provide the full case-study discussion."
+          "note": "Compared the Japanese source's Section 5.4 with the English full section and each of the 11 other localized Chapter 5 summaries. Corrected the Pusztai review's scope and the Séralini retraction rationale; removed unsupported claims of fraud, formal retraction of Pusztai, protein deficiency as the sole explanation, and universal conclusions. The 11 summaries remain summaries and do not provide the full case-study discussion. Additionally reviewed Chapter 5.1–5.3: clarified that comparative/substantial-equivalence assessment is case by case, revised claims about universal testing, and limited the scientific-consensus wording to assessed, currently marketed products and the evidence scope. On 2026-12-22, compared Section 2.2 in the Japanese source, English edition, and all 11 other translations. Removed blanket claims of zero mammalian/non-target toxicity and universal absence of receptors; clarified that Cry proteins and susceptible species differ and that approved crop traits require product-specific food/environmental assessment. Qualified the broad pesticide-reduction claim and recast the alkaline-midgut pore-forming description as a representative pathway, not a universal mechanism. The rest of this article remains unreviewed. Compared Chapters 6.1–6.4 in the Japanese source and all 12 translations. Narrowed the Cartagena AIA scope; qualified monarch-butterfly field-risk findings; distinguished absence of compatible wild relatives from crop-to-crop pollen flow; qualified canola gene flow; and replaced categorical refuge/resistance claims with their high-dose/refuge assumptions, variable regulatory requirements, and non-guarantee. The non-English editions remain concise summaries."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked language-specific wording for the Royal Society assessment, methodological flaws, inability to draw conclusions, the 2013 journal retraction, inconclusive data, unreliable conclusions, and the distinction between criticism and a finding of fraud."
+          "note": "Checked language-specific wording for the Royal Society assessment, methodological flaws, inability to draw conclusions, the 2013 journal retraction, inconclusive data, unreliable conclusions, and the distinction between criticism and a finding of fraud. Checked conventional counterpart, intended/unintended effects, case-by-case safety assessment, allergenicity evidence, and the distinction between a test component and a definitive predictor. Checked Cry proteins/insecticidal crystal proteins, target pests, host selectivity, protoxin, cadherin/APN receptors, allergenicity, and case-by-case assessment. Replaced “endotoxins” in English with “insecticidal crystal proteins” to avoid conflating Cry proteins with bacterial lipopolysaccharide endotoxin. Checked LMO/AIA scope, non-target exposure, gene flow versus ecological consequence, herbicide-resistant weeds, Bt resistance, high-dose/refuge assumptions, and jurisdiction-specific refuge requirements."
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No equations or quantitative calculations remain in the reviewed Section 5.4 passages. Dates are bibliographic chronology, not calculations."
+          "note": "No equations or quantitative calculations remain in the reviewed Section 5.4 passages. Dates are bibliographic chronology, not calculations. Removed universal quantitative claims that newly expressed proteins must be fully degraded within two minutes at pH 1.2 or that all products undergo the same acute-toxicity test battery; these are not universal Codex decision rules. Section 2.2 has no derivation. The pH and molecular-mass figures are retained only as representative context for some Cry proteins and target insects; removed universal and precise digestion-time claims that the article did not substantiate. Rechecked refuge-model assumptions and percentages. Removed a universal 5–20% claim and the deterministic claim that all heterozygotes die; current U.S. EPA requirements vary by crop, trait, and target pest, and the model is conditional rather than a guarantee."
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code is present in the reviewed passages."
+          "note": "No executable code is present in the reviewed passages. No executable code or mathematical expressions were changed in this chapter; the existing flowchart was not rendered visually during this incremental review. Checked the Section 2.2 Mermaid diagram text where present and revised the Japanese human-exposure node. No executable code occurs in this section; browser rendering and assistive-technology behavior have not been reviewed. Revised Japanese and English Mermaid diagram labels to express case-specific assessment and resistance management; semantics were checked as text, but rendering and accessibility remain pending."
         },
         "links": {
           "status": "checked",
-          "note": "Verified the Royal Society's 1999 review, the Lancet paper's PubMed record, the publisher's retraction announcement and editor rationale, and EFSA's assessment. Citations were added to the Japanese and English full sections. Other language summaries have no new citations; article-wide links and deployed routes were not audited."
+          "note": "Verified the Royal Society's 1999 review, the Lancet paper's PubMed record, the publisher's retraction announcement and editor rationale, and EFSA's assessment. Citations were added to the Japanese and English full sections. Other language summaries have no new citations; article-wide links and deployed routes were not audited. Checked WHO and Codex primary guidance and the NASEM 2016 report; EFSA background material was also consulted. These sources support product-specific assessment, a stepwise evidence approach, and appropriately scoped claims. Checked current primary and official sources on case-by-case food safety, Bt crop risk management, non-target and resistance considerations: WHO GM foods FAQ https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods; EFSA GM plant risk assessment https://www.efsa.europa.eu/en/discover/infographics/risk-assessment-genetically-modified-plants; U.S. National Academies GE crops report https://www.nationalacademies.org/read/23395/chapter/7; U.S. EPA Bt crop safety https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/are-bt-crops-safe. Checked official CBD/Cartagena text and FAQ, EPA monarch-risk and refuge material, National Academies ecological-risk and weed-management reviews, and USDA-APHIS canola gene-flow assessment."
         }
       },
-      "summary": "Section 5.4 / Chapter 5 summary only: claims about the Royal Society's Pusztai review and the journal's Séralini retraction were corrected against primary institutional, bibliographic, publisher, and regulatory sources. This record does not represent a full-article proofread.",
+      "summary": "Partial AI content review: Sections 2.2, 5.1–5.4, and 6.1–6.4 were compared against this edition. Verified overstatements were corrected. All other article sections remain unreviewed.",
       "limitations": [
-        "This is a partial review of Section 5.4 and its Chapter 5 summary only; the rest of the article, including other safety claims, remains unreviewed.",
-        "Codex (AI) performed the language comparison; no native-speaking editor has signed off.",
-        "The non-English and non-Japanese translations present only a condensed Chapter 5 summary for these case studies; the detailed narrative is not present in those editions.",
-        "Only citations in the reviewed Japanese and English passages were checked. Full-site integration, visual/accessibility, deployment, and post-publication checks remain pending."
+        "Partial content review only: Sections 2.2, 5.1–5.4, and 6.1–6.4 were checked; all other article sections remain unreviewed.",
+        "Reviewer was Codex (AI); native-language editor review remains outstanding.",
+        "Mermaid diagrams were reviewed as text; browser rendering and accessibility remain pending.",
+        "Full-site integration, production deployment, and post-publication checks remain pending."
       ],
       "referencesChecked": [
         "Royal Society, Review of data on possible toxicity of GM potatoes (1999): https://royalsociety.org/-/media/policy/publications/1999/10092.pdf#page=1",
         "Ewen and Pusztai, Lancet research letter bibliographic record: https://pubmed.ncbi.nlm.nih.gov/10533866/",
         "Elsevier, 2013 Séralini article retraction announcement: https://www.prnewswire.com/news-releases/elsevier-announces-article-retraction-from-journal-food-and-chemical-toxicology-233754901.html",
         "Food and Chemical Toxicology editor's response on inconclusive data and unreliable conclusions: https://www.prnewswire.com/news-releases/food-and-chemical-toxicology-editor-in-chief-a-wallace-hayes-publishes-response-to-letters-to-the-editors-235189711.html",
-        "EFSA, assessment of the Séralini et al. study: https://www.efsa.europa.eu/en/press/news/121128"
-      ]
+        "EFSA, assessment of the Séralini et al. study: https://www.efsa.europa.eu/en/press/news/121128",
+        "WHO, Food, genetically modified (case-by-case assessment and no general statement about all GM foods): https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods",
+        "Codex/WHO, Guideline for the Conduct of Food Safety Assessment of Foods Derived from Recombinant-DNA Plants, CAC/GL 45-2003: https://www.who.int/docs/default-source/food-safety/food-genetically-modified/cxg-045e.pdf",
+        "U.S. National Academies of Sciences, Engineering, and Medicine, Genetically Engineered Crops: Experiences and Prospects (2016): https://www.nationalacademies.org/news/genetically-engineered-crops-experiences-and-prospects-new-report",
+        "EFSA, Protein safety of present and future GM plants (stepwise, weight-of-evidence/case-specific context): https://www.efsa.europa.eu/sites/default/files/2024-05/3-protein-safety.pdf",
+        "WHO, Food, genetically modified (case-by-case assessment), https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods",
+        "EFSA, Risk assessment of genetically modified plants, https://www.efsa.europa.eu/en/discover/infographics/risk-assessment-genetically-modified-plants",
+        "National Academies, Genetically Engineered Crops: Experiences and Prospects, https://www.nationalacademies.org/read/23395/chapter/7",
+        "U.S. EPA, Are Bt crops safe?, https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/are-bt-crops-safe",
+        "U.S. EPA, Insect Resistance Management for Bt Plant-Incorporated Protectants, https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated",
+        "Convention on Biological Diversity, Cartagena Protocol Article 7: https://www.cbd.int/biosafety/articles.shtml?a=cpb-07",
+        "Cartagena Protocol Biosafety Clearing-House FAQ (AIA scope and exclusions): https://bch.cbd.int/protocol/cpb_faq.shtml",
+        "U.S. EPA, Regulation of Bt Crops and monarch-butterfly risk assessment: https://www3.epa.gov/pesticides/chem_search/reg_actions/pip/regofbtcrops.htm",
+        "National Research Council, Environmental Effects of Transgenic Plants (2002), monarch risk review: https://www.nationalacademies.org/read/10258/chapter/7",
+        "USDA-APHIS, canola gene-flow and feral-population assessment example: https://www.aphis.usda.gov/sites/default/files/17_32101p_dea.pdf#page=74",
+        "National Academies, Genetically Engineered Crops: Experiences and Prospects (2016), integrated weed management: https://www.nationalacademies.org/read/23395/chapter/7",
+        "U.S. EPA, current Bt crop refuge requirements: https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated",
+        "U.S. EPA, White Paper on Resistance in Lepidopteran Pests of Bt PIPs (2018): https://www.epa.gov/sites/default/files/2018-07/documents/position_paper_07132018.pdf"
+      ],
+      "scopeIncomplete": true
     },
     "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.zh-cn.md": {
       "source": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ja.md",
-      "sourceHash": "1ea2b58e9f84965189dac950c05c435cf6ebbdb3b0c136ed39891e7a8effc68c",
-      "translationHash": "f8d83c367e6c3235fa44a13fb241118548c0f98b179387badd2cb72ecd25466b",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "b78896797b7fd6618e9467bef042b39b3adde7825f6b5fff5985a7d17ca48461",
+      "translationHash": "436fc957140aa6d10f7e8e57dcce6eff0f0fd0d6b37c3e81caa0a83fe76c6f13",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the Japanese source's Section 5.4 with the English full section and each of the 11 other localized Chapter 5 summaries. Corrected the Pusztai review's scope and the Séralini retraction rationale; removed unsupported claims of fraud, formal retraction of Pusztai, protein deficiency as the sole explanation, and universal conclusions. The 11 summaries remain summaries and do not provide the full case-study discussion."
+          "note": "Compared the Japanese source's Section 5.4 with the English full section and each of the 11 other localized Chapter 5 summaries. Corrected the Pusztai review's scope and the Séralini retraction rationale; removed unsupported claims of fraud, formal retraction of Pusztai, protein deficiency as the sole explanation, and universal conclusions. The 11 summaries remain summaries and do not provide the full case-study discussion. Additionally reviewed Chapter 5.1–5.3: clarified that comparative/substantial-equivalence assessment is case by case, revised claims about universal testing, and limited the scientific-consensus wording to assessed, currently marketed products and the evidence scope. On 2026-12-22, compared Section 2.2 in the Japanese source, English edition, and all 11 other translations. Removed blanket claims of zero mammalian/non-target toxicity and universal absence of receptors; clarified that Cry proteins and susceptible species differ and that approved crop traits require product-specific food/environmental assessment. Qualified the broad pesticide-reduction claim and recast the alkaline-midgut pore-forming description as a representative pathway, not a universal mechanism. The rest of this article remains unreviewed. Compared Chapters 6.1–6.4 in the Japanese source and all 12 translations. Narrowed the Cartagena AIA scope; qualified monarch-butterfly field-risk findings; distinguished absence of compatible wild relatives from crop-to-crop pollen flow; qualified canola gene flow; and replaced categorical refuge/resistance claims with their high-dose/refuge assumptions, variable regulatory requirements, and non-guarantee. The non-English editions remain concise summaries."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked language-specific wording for the Royal Society assessment, methodological flaws, inability to draw conclusions, the 2013 journal retraction, inconclusive data, unreliable conclusions, and the distinction between criticism and a finding of fraud."
+          "note": "Checked language-specific wording for the Royal Society assessment, methodological flaws, inability to draw conclusions, the 2013 journal retraction, inconclusive data, unreliable conclusions, and the distinction between criticism and a finding of fraud. Checked conventional counterpart, intended/unintended effects, case-by-case safety assessment, allergenicity evidence, and the distinction between a test component and a definitive predictor. Checked Cry proteins/insecticidal crystal proteins, target pests, host selectivity, protoxin, cadherin/APN receptors, allergenicity, and case-by-case assessment. Replaced “endotoxins” in English with “insecticidal crystal proteins” to avoid conflating Cry proteins with bacterial lipopolysaccharide endotoxin. Checked LMO/AIA scope, non-target exposure, gene flow versus ecological consequence, herbicide-resistant weeds, Bt resistance, high-dose/refuge assumptions, and jurisdiction-specific refuge requirements."
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No equations or quantitative calculations remain in the reviewed Section 5.4 passages. Dates are bibliographic chronology, not calculations."
+          "note": "No equations or quantitative calculations remain in the reviewed Section 5.4 passages. Dates are bibliographic chronology, not calculations. Removed universal quantitative claims that newly expressed proteins must be fully degraded within two minutes at pH 1.2 or that all products undergo the same acute-toxicity test battery; these are not universal Codex decision rules. Section 2.2 has no derivation. The pH and molecular-mass figures are retained only as representative context for some Cry proteins and target insects; removed universal and precise digestion-time claims that the article did not substantiate. Rechecked refuge-model assumptions and percentages. Removed a universal 5–20% claim and the deterministic claim that all heterozygotes die; current U.S. EPA requirements vary by crop, trait, and target pest, and the model is conditional rather than a guarantee."
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code is present in the reviewed passages."
+          "note": "No executable code is present in the reviewed passages. No executable code or mathematical expressions were changed in this chapter; the existing flowchart was not rendered visually during this incremental review. Checked the Section 2.2 Mermaid diagram text where present and revised the Japanese human-exposure node. No executable code occurs in this section; browser rendering and assistive-technology behavior have not been reviewed. Revised Japanese and English Mermaid diagram labels to express case-specific assessment and resistance management; semantics were checked as text, but rendering and accessibility remain pending."
         },
         "links": {
           "status": "checked",
-          "note": "Verified the Royal Society's 1999 review, the Lancet paper's PubMed record, the publisher's retraction announcement and editor rationale, and EFSA's assessment. Citations were added to the Japanese and English full sections. Other language summaries have no new citations; article-wide links and deployed routes were not audited."
+          "note": "Verified the Royal Society's 1999 review, the Lancet paper's PubMed record, the publisher's retraction announcement and editor rationale, and EFSA's assessment. Citations were added to the Japanese and English full sections. Other language summaries have no new citations; article-wide links and deployed routes were not audited. Checked WHO and Codex primary guidance and the NASEM 2016 report; EFSA background material was also consulted. These sources support product-specific assessment, a stepwise evidence approach, and appropriately scoped claims. Checked current primary and official sources on case-by-case food safety, Bt crop risk management, non-target and resistance considerations: WHO GM foods FAQ https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods; EFSA GM plant risk assessment https://www.efsa.europa.eu/en/discover/infographics/risk-assessment-genetically-modified-plants; U.S. National Academies GE crops report https://www.nationalacademies.org/read/23395/chapter/7; U.S. EPA Bt crop safety https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/are-bt-crops-safe. Checked official CBD/Cartagena text and FAQ, EPA monarch-risk and refuge material, National Academies ecological-risk and weed-management reviews, and USDA-APHIS canola gene-flow assessment."
         }
       },
-      "summary": "Section 5.4 / Chapter 5 summary only: claims about the Royal Society's Pusztai review and the journal's Séralini retraction were corrected against primary institutional, bibliographic, publisher, and regulatory sources. This record does not represent a full-article proofread.",
+      "summary": "Partial AI content review: Sections 2.2, 5.1–5.4, and 6.1–6.4 were compared against this edition. Verified overstatements were corrected. All other article sections remain unreviewed.",
       "limitations": [
-        "This is a partial review of Section 5.4 and its Chapter 5 summary only; the rest of the article, including other safety claims, remains unreviewed.",
-        "Codex (AI) performed the language comparison; no native-speaking editor has signed off.",
-        "The non-English and non-Japanese translations present only a condensed Chapter 5 summary for these case studies; the detailed narrative is not present in those editions.",
-        "Only citations in the reviewed Japanese and English passages were checked. Full-site integration, visual/accessibility, deployment, and post-publication checks remain pending."
+        "Partial content review only: Sections 2.2, 5.1–5.4, and 6.1–6.4 were checked; all other article sections remain unreviewed.",
+        "Reviewer was Codex (AI); native-language editor review remains outstanding.",
+        "Mermaid diagrams were reviewed as text; browser rendering and accessibility remain pending.",
+        "Full-site integration, production deployment, and post-publication checks remain pending."
       ],
       "referencesChecked": [
         "Royal Society, Review of data on possible toxicity of GM potatoes (1999): https://royalsociety.org/-/media/policy/publications/1999/10092.pdf#page=1",
         "Ewen and Pusztai, Lancet research letter bibliographic record: https://pubmed.ncbi.nlm.nih.gov/10533866/",
         "Elsevier, 2013 Séralini article retraction announcement: https://www.prnewswire.com/news-releases/elsevier-announces-article-retraction-from-journal-food-and-chemical-toxicology-233754901.html",
         "Food and Chemical Toxicology editor's response on inconclusive data and unreliable conclusions: https://www.prnewswire.com/news-releases/food-and-chemical-toxicology-editor-in-chief-a-wallace-hayes-publishes-response-to-letters-to-the-editors-235189711.html",
-        "EFSA, assessment of the Séralini et al. study: https://www.efsa.europa.eu/en/press/news/121128"
-      ]
+        "EFSA, assessment of the Séralini et al. study: https://www.efsa.europa.eu/en/press/news/121128",
+        "WHO, Food, genetically modified (case-by-case assessment and no general statement about all GM foods): https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods",
+        "Codex/WHO, Guideline for the Conduct of Food Safety Assessment of Foods Derived from Recombinant-DNA Plants, CAC/GL 45-2003: https://www.who.int/docs/default-source/food-safety/food-genetically-modified/cxg-045e.pdf",
+        "U.S. National Academies of Sciences, Engineering, and Medicine, Genetically Engineered Crops: Experiences and Prospects (2016): https://www.nationalacademies.org/news/genetically-engineered-crops-experiences-and-prospects-new-report",
+        "EFSA, Protein safety of present and future GM plants (stepwise, weight-of-evidence/case-specific context): https://www.efsa.europa.eu/sites/default/files/2024-05/3-protein-safety.pdf",
+        "WHO, Food, genetically modified (case-by-case assessment), https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods",
+        "EFSA, Risk assessment of genetically modified plants, https://www.efsa.europa.eu/en/discover/infographics/risk-assessment-genetically-modified-plants",
+        "National Academies, Genetically Engineered Crops: Experiences and Prospects, https://www.nationalacademies.org/read/23395/chapter/7",
+        "U.S. EPA, Are Bt crops safe?, https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/are-bt-crops-safe",
+        "U.S. EPA, Insect Resistance Management for Bt Plant-Incorporated Protectants, https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated",
+        "Convention on Biological Diversity, Cartagena Protocol Article 7: https://www.cbd.int/biosafety/articles.shtml?a=cpb-07",
+        "Cartagena Protocol Biosafety Clearing-House FAQ (AIA scope and exclusions): https://bch.cbd.int/protocol/cpb_faq.shtml",
+        "U.S. EPA, Regulation of Bt Crops and monarch-butterfly risk assessment: https://www3.epa.gov/pesticides/chem_search/reg_actions/pip/regofbtcrops.htm",
+        "National Research Council, Environmental Effects of Transgenic Plants (2002), monarch risk review: https://www.nationalacademies.org/read/10258/chapter/7",
+        "USDA-APHIS, canola gene-flow and feral-population assessment example: https://www.aphis.usda.gov/sites/default/files/17_32101p_dea.pdf#page=74",
+        "National Academies, Genetically Engineered Crops: Experiences and Prospects (2016), integrated weed management: https://www.nationalacademies.org/read/23395/chapter/7",
+        "U.S. EPA, current Bt crop refuge requirements: https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated",
+        "U.S. EPA, White Paper on Resistance in Lepidopteran Pests of Bt PIPs (2018): https://www.epa.gov/sites/default/files/2018-07/documents/position_paper_07132018.pdf"
+      ],
+      "scopeIncomplete": true
     },
     "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.zh-tw.md": {
       "source": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ja.md",
-      "sourceHash": "1ea2b58e9f84965189dac950c05c435cf6ebbdb3b0c136ed39891e7a8effc68c",
-      "translationHash": "8842db6def1b11bfbb5ccddb0312f105e4dfd0e15510e594c1b24f1d9304b05a",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "b78896797b7fd6618e9467bef042b39b3adde7825f6b5fff5985a7d17ca48461",
+      "translationHash": "e252022afe2eb048f09df2cb5fd10a3b30037aeb03a513272d87c9d4b97a6656",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the Japanese source's Section 5.4 with the English full section and each of the 11 other localized Chapter 5 summaries. Corrected the Pusztai review's scope and the Séralini retraction rationale; removed unsupported claims of fraud, formal retraction of Pusztai, protein deficiency as the sole explanation, and universal conclusions. The 11 summaries remain summaries and do not provide the full case-study discussion."
+          "note": "Compared the Japanese source's Section 5.4 with the English full section and each of the 11 other localized Chapter 5 summaries. Corrected the Pusztai review's scope and the Séralini retraction rationale; removed unsupported claims of fraud, formal retraction of Pusztai, protein deficiency as the sole explanation, and universal conclusions. The 11 summaries remain summaries and do not provide the full case-study discussion. Additionally reviewed Chapter 5.1–5.3: clarified that comparative/substantial-equivalence assessment is case by case, revised claims about universal testing, and limited the scientific-consensus wording to assessed, currently marketed products and the evidence scope. On 2026-12-22, compared Section 2.2 in the Japanese source, English edition, and all 11 other translations. Removed blanket claims of zero mammalian/non-target toxicity and universal absence of receptors; clarified that Cry proteins and susceptible species differ and that approved crop traits require product-specific food/environmental assessment. Qualified the broad pesticide-reduction claim and recast the alkaline-midgut pore-forming description as a representative pathway, not a universal mechanism. The rest of this article remains unreviewed. Compared Chapters 6.1–6.4 in the Japanese source and all 12 translations. Narrowed the Cartagena AIA scope; qualified monarch-butterfly field-risk findings; distinguished absence of compatible wild relatives from crop-to-crop pollen flow; qualified canola gene flow; and replaced categorical refuge/resistance claims with their high-dose/refuge assumptions, variable regulatory requirements, and non-guarantee. The non-English editions remain concise summaries."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked language-specific wording for the Royal Society assessment, methodological flaws, inability to draw conclusions, the 2013 journal retraction, inconclusive data, unreliable conclusions, and the distinction between criticism and a finding of fraud."
+          "note": "Checked language-specific wording for the Royal Society assessment, methodological flaws, inability to draw conclusions, the 2013 journal retraction, inconclusive data, unreliable conclusions, and the distinction between criticism and a finding of fraud. Checked conventional counterpart, intended/unintended effects, case-by-case safety assessment, allergenicity evidence, and the distinction between a test component and a definitive predictor. Checked Cry proteins/insecticidal crystal proteins, target pests, host selectivity, protoxin, cadherin/APN receptors, allergenicity, and case-by-case assessment. Replaced “endotoxins” in English with “insecticidal crystal proteins” to avoid conflating Cry proteins with bacterial lipopolysaccharide endotoxin. Checked LMO/AIA scope, non-target exposure, gene flow versus ecological consequence, herbicide-resistant weeds, Bt resistance, high-dose/refuge assumptions, and jurisdiction-specific refuge requirements."
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "No equations or quantitative calculations remain in the reviewed Section 5.4 passages. Dates are bibliographic chronology, not calculations."
+          "note": "No equations or quantitative calculations remain in the reviewed Section 5.4 passages. Dates are bibliographic chronology, not calculations. Removed universal quantitative claims that newly expressed proteins must be fully degraded within two minutes at pH 1.2 or that all products undergo the same acute-toxicity test battery; these are not universal Codex decision rules. Section 2.2 has no derivation. The pH and molecular-mass figures are retained only as representative context for some Cry proteins and target insects; removed universal and precise digestion-time claims that the article did not substantiate. Rechecked refuge-model assumptions and percentages. Removed a universal 5–20% claim and the deterministic claim that all heterozygotes die; current U.S. EPA requirements vary by crop, trait, and target pest, and the model is conditional rather than a guarantee."
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code is present in the reviewed passages."
+          "note": "No executable code is present in the reviewed passages. No executable code or mathematical expressions were changed in this chapter; the existing flowchart was not rendered visually during this incremental review. Checked the Section 2.2 Mermaid diagram text where present and revised the Japanese human-exposure node. No executable code occurs in this section; browser rendering and assistive-technology behavior have not been reviewed. Revised Japanese and English Mermaid diagram labels to express case-specific assessment and resistance management; semantics were checked as text, but rendering and accessibility remain pending."
         },
         "links": {
           "status": "checked",
-          "note": "Verified the Royal Society's 1999 review, the Lancet paper's PubMed record, the publisher's retraction announcement and editor rationale, and EFSA's assessment. Citations were added to the Japanese and English full sections. Other language summaries have no new citations; article-wide links and deployed routes were not audited."
+          "note": "Verified the Royal Society's 1999 review, the Lancet paper's PubMed record, the publisher's retraction announcement and editor rationale, and EFSA's assessment. Citations were added to the Japanese and English full sections. Other language summaries have no new citations; article-wide links and deployed routes were not audited. Checked WHO and Codex primary guidance and the NASEM 2016 report; EFSA background material was also consulted. These sources support product-specific assessment, a stepwise evidence approach, and appropriately scoped claims. Checked current primary and official sources on case-by-case food safety, Bt crop risk management, non-target and resistance considerations: WHO GM foods FAQ https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods; EFSA GM plant risk assessment https://www.efsa.europa.eu/en/discover/infographics/risk-assessment-genetically-modified-plants; U.S. National Academies GE crops report https://www.nationalacademies.org/read/23395/chapter/7; U.S. EPA Bt crop safety https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/are-bt-crops-safe. Checked official CBD/Cartagena text and FAQ, EPA monarch-risk and refuge material, National Academies ecological-risk and weed-management reviews, and USDA-APHIS canola gene-flow assessment."
         }
       },
-      "summary": "Section 5.4 / Chapter 5 summary only: claims about the Royal Society's Pusztai review and the journal's Séralini retraction were corrected against primary institutional, bibliographic, publisher, and regulatory sources. This record does not represent a full-article proofread.",
+      "summary": "Partial AI content review: Sections 2.2, 5.1–5.4, and 6.1–6.4 were compared against this edition. Verified overstatements were corrected. All other article sections remain unreviewed.",
       "limitations": [
-        "This is a partial review of Section 5.4 and its Chapter 5 summary only; the rest of the article, including other safety claims, remains unreviewed.",
-        "Codex (AI) performed the language comparison; no native-speaking editor has signed off.",
-        "The non-English and non-Japanese translations present only a condensed Chapter 5 summary for these case studies; the detailed narrative is not present in those editions.",
-        "Only citations in the reviewed Japanese and English passages were checked. Full-site integration, visual/accessibility, deployment, and post-publication checks remain pending."
+        "Partial content review only: Sections 2.2, 5.1–5.4, and 6.1–6.4 were checked; all other article sections remain unreviewed.",
+        "Reviewer was Codex (AI); native-language editor review remains outstanding.",
+        "Mermaid diagrams were reviewed as text; browser rendering and accessibility remain pending.",
+        "Full-site integration, production deployment, and post-publication checks remain pending."
       ],
       "referencesChecked": [
         "Royal Society, Review of data on possible toxicity of GM potatoes (1999): https://royalsociety.org/-/media/policy/publications/1999/10092.pdf#page=1",
         "Ewen and Pusztai, Lancet research letter bibliographic record: https://pubmed.ncbi.nlm.nih.gov/10533866/",
         "Elsevier, 2013 Séralini article retraction announcement: https://www.prnewswire.com/news-releases/elsevier-announces-article-retraction-from-journal-food-and-chemical-toxicology-233754901.html",
         "Food and Chemical Toxicology editor's response on inconclusive data and unreliable conclusions: https://www.prnewswire.com/news-releases/food-and-chemical-toxicology-editor-in-chief-a-wallace-hayes-publishes-response-to-letters-to-the-editors-235189711.html",
-        "EFSA, assessment of the Séralini et al. study: https://www.efsa.europa.eu/en/press/news/121128"
-      ]
+        "EFSA, assessment of the Séralini et al. study: https://www.efsa.europa.eu/en/press/news/121128",
+        "WHO, Food, genetically modified (case-by-case assessment and no general statement about all GM foods): https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods",
+        "Codex/WHO, Guideline for the Conduct of Food Safety Assessment of Foods Derived from Recombinant-DNA Plants, CAC/GL 45-2003: https://www.who.int/docs/default-source/food-safety/food-genetically-modified/cxg-045e.pdf",
+        "U.S. National Academies of Sciences, Engineering, and Medicine, Genetically Engineered Crops: Experiences and Prospects (2016): https://www.nationalacademies.org/news/genetically-engineered-crops-experiences-and-prospects-new-report",
+        "EFSA, Protein safety of present and future GM plants (stepwise, weight-of-evidence/case-specific context): https://www.efsa.europa.eu/sites/default/files/2024-05/3-protein-safety.pdf",
+        "WHO, Food, genetically modified (case-by-case assessment), https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods",
+        "EFSA, Risk assessment of genetically modified plants, https://www.efsa.europa.eu/en/discover/infographics/risk-assessment-genetically-modified-plants",
+        "National Academies, Genetically Engineered Crops: Experiences and Prospects, https://www.nationalacademies.org/read/23395/chapter/7",
+        "U.S. EPA, Are Bt crops safe?, https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/are-bt-crops-safe",
+        "U.S. EPA, Insect Resistance Management for Bt Plant-Incorporated Protectants, https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated",
+        "Convention on Biological Diversity, Cartagena Protocol Article 7: https://www.cbd.int/biosafety/articles.shtml?a=cpb-07",
+        "Cartagena Protocol Biosafety Clearing-House FAQ (AIA scope and exclusions): https://bch.cbd.int/protocol/cpb_faq.shtml",
+        "U.S. EPA, Regulation of Bt Crops and monarch-butterfly risk assessment: https://www3.epa.gov/pesticides/chem_search/reg_actions/pip/regofbtcrops.htm",
+        "National Research Council, Environmental Effects of Transgenic Plants (2002), monarch risk review: https://www.nationalacademies.org/read/10258/chapter/7",
+        "USDA-APHIS, canola gene-flow and feral-population assessment example: https://www.aphis.usda.gov/sites/default/files/17_32101p_dea.pdf#page=74",
+        "National Academies, Genetically Engineered Crops: Experiences and Prospects (2016), integrated weed management: https://www.nationalacademies.org/read/23395/chapter/7",
+        "U.S. EPA, current Bt crop refuge requirements: https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated",
+        "U.S. EPA, White Paper on Resistance in Lepidopteran Pests of Bt PIPs (2018): https://www.epa.gov/sites/default/files/2018-07/documents/position_paper_07132018.pdf"
+      ],
+      "scopeIncomplete": true
     }
   }
 }

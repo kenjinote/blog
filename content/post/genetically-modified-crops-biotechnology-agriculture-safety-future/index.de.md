@@ -1,4 +1,4 @@
----
+﻿---
 title: "Wissenschaft gentechnisch veränderter Pflanzen und Genom-Editierung: Molekulare Grundlagen, Sicherheitsbewertung, Ökologie, Gesetzgebung und globale Ernährungssicherheit"
 slug: "genetically-modified-crops-biotechnology-agriculture-safety-future"
 date: "2026-10-04T00:00:00+09:00"
@@ -69,7 +69,7 @@ Kristalline Endotoxine von *Bacillus thuringiensis* (Cry-Proteine) besitzen eine
 1. **Auflösung im alkalischen Darm**: Das inaktive Protoxin löst sich nur im stark alkalischen Mitteldarm (pH 9,0–11,0) von Schadinsekten.
 2. **Proteolytische Spaltung**: Insektendarm-Proteasen spalten das Protoxin in das aktive 65-kDa-Toxin.
 3. **Rezeptorbindung & Porenbildung**: Das Toxin bindet an Cadherin-Rezeptoren auf den Mikrovilli-Membranen, bildet oligomere Poren (1–2 nm) und führt zur osmotischen Lyse der Darmzellen und zum Tod der Larve.
-4. **Sicherheit für Säugetiere**: Säugetiere besitzen keine entsprechenden Cadherin-Rezeptoren, und das saure Milieu des Magens (pH 1–2) baut Cry-Proteine binnen Sekunden vollständig ab.
+4. **Sicherheitsbewertung**: Die Wirkung von Cry-Proteinen hängt von Protein und Zielart ab. Jede Bt-Pflanze wird einzeln auf Toxizität und Allergenität des eingeführten Proteins, Zusammensetzung, Exposition und relevante Umwelteffekte geprüft. Selektivität für Zielschädlinge bedeutet keine absolute Risikofreiheit für alle Organismen.
 
 ### 2.3 Virusresistenz und Biofortifikation
 - **Regenbogen-Papaya (Rainbow Papaya)**: Schutz vor dem Papaya Ringspot Virus (PRSV) durch RNA-Interferenz (RNAi), vermittelt über das virale Hüllprotein.
@@ -110,18 +110,18 @@ flowchart LR
 ---
 
 ## Kapitel 5: Lebensmittelsicherheit und wissenschaftlicher Konsens
-- **Substantielle Äquivalenz**: Der OECD/WHO/Codex-Prüfrahmen vergleicht GM-Sorten mit traditionellen isogenen Ausgangslinien.
-- **Toxikologische Prüfungen**: Akute Toxizitätstests, Bioinformatik-Abgleiche mit Allergen-Datenbanken, Pepsin-Verdauungstests (<2 Minuten Abbau) und Nährstoffprofilierungen.
+**Substantielle Äquivalenz**: Jedes Lebensmittel wird anhand eines geeigneten konventionellen Gegenstücks und seiner beabsichtigten wie unbeabsichtigten Veränderungen fallbezogen bewertet. Der Vergleich ist keine automatische Sicherheitsgarantie.
+**Toxizität und Allergenität**: Daten und zusätzliche Prüfungen richten sich nach Produkt und Merkmal. Die Allergenitätsbewertung kombiniert mehrere Hinweise; Sequenzsuche oder Pepsinverdau allein sagen eine Allergie nicht sicher voraus. Eine allgemeine Zwei-Minuten-Abbauregel gibt es nicht.
+**Einordnung der Evidenz**: Der Bericht der US National Academies von 2016 fand für damals kommerziell verfügbare GE-Pflanzen keine belastbaren Hinweise auf andere Gesundheitsrisiken als bei konventionellen Pflanzen, verwies aber auf Grenzen bei subtilen oder langfristigen Effekten. Die WHO verlangt eine Einzelfallprüfung und keine pauschale Aussage über alle GM-Lebensmittel.
 - **Einordnung häufig zitierter Studien**: Die Royal Society hielt die Pusztai-Kartoffelstudie für methodisch mangelhaft und nicht schlussfolgerungsfähig; die Séralini-Studie wurde 2013 wegen nicht schlüssiger Daten und unzuverlässiger Schlussfolgerungen zurückgezogen. Das belegt weder Betrug noch eine allgemeine Aussage über alle GM-Lebensmittel.
 
 ---
 
 ## Kapitel 6: Biosicherheit und ökologische Risikobewertung
-- **Cartagena-Protokoll**: Internationale Vorschriften für den grenzüberschreitenden Verkehr lebender modifizierter Organismen (LMO).
-- **Nichtzielorganismen & Genfluss**: Feldforschungen widerlegten die Gefährdung des Monarchfalters unter natürlichen Bedingungen. Pufferzonen verhindern unerwünschte Auskreuzungen.
-- **Resistenzmanagement**: Die gesetzliche Verpflichtung zu nicht-Bt-Refugienflächen (5–20 %) verhindert mathematisch die Zunahme resistenter Schädlingspopulationen.
-
----
+- **Cartagena-Protokoll**: Das AIA-Verfahren gilt grundsätzlich vor der ersten beabsichtigten grenzüberschreitenden Verbringung eines LMO zur absichtlichen Einführung in die Umwelt des Importstaats. Für Lebensmittel/Futtermittel, Verarbeitung, Transit und geschlossene Verwendung gelten andere Regeln oder Ausnahmen.
+- **Nichtzielorganismen**: US-Bewertungen schätzten das Monarchfalter-Risiko durch Pollen bestimmter Bt-Maisereignisse unter den untersuchten Bedingungen als gering oder vernachlässigbar ein. Das ist keine allgemeine Aussage über alle Bt-Pflanzen, Insekten und Regionen.
+- **Genfluss**: Kreuzungen hängen von Pflanzenart, kompatiblen Verwandten und Standort ab. Bei Raps wurden Auskreuzung und verwilderte Pflanzen dokumentiert; Häufigkeit und ökologische Folgen sind gesondert zu bewerten. Abstandsregeln sind nicht überall gleich.
+- **Resistenzmanagement**: Wiederholter Einsatz ähnlicher Herbizide kann resistente Unkräuter selektieren. Nicht-Bt-Refugien können die Resistenzentwicklung unter bestimmten Annahmen verlangsamen, verhindern sie aber nicht garantiert. Größe und Auflagen unterscheiden sich nach Bt-Merkmal, Schädling und Region.
 
 ## Kapitel 7: Internationale Regulierungssysteme im Vergleich
 - **USA (Produktansatz)**: Coordinated Framework (USDA, FDA, EPA) bewertet Eigenschaften des Endprodukts; SDN-1-Pflanzen sind weitgehend von GVO-Auflagen befreit.

@@ -1,4 +1,4 @@
----
+﻿---
 title: "The Science of Genetically Modified Crops and Genome Editing: Molecular Principles, Safety Assessments, Ecological Impacts, Regulatory Frameworks, and Future Food Security"
 slug: "genetically-modified-crops-biotechnology-agriculture-safety-future"
 date: "2026-10-04T00:00:00+09:00"
@@ -115,10 +115,12 @@ Glufosinate-ammonium is a synthetic analog of phosphinothricin, a natural microb
 Tolerance is conferred by introducing the **`pat`** or **`bar`** genes encoding phosphinothricin acetyltransferase (PAT). PAT specifically transfers an acetyl group from acetyl-CoA to the free amino group of glufosinate, converting it into non-toxic *N*-acetyl-glufosinate, thereby protecting the plant.
 
 ### 2.2 Insect Resistance: Bt Cry Proteins
-Insect-resistant crops express crystalline endotoxins (**Cry proteins**) derived from the ubiquitous soil bacterium *Bacillus thuringiensis* (Bt). Bt sprays have been utilized by organic farmers since the 1930s, but transgenic expression directly within plant tissues provides continuous, weather-independent protection against destructive boring pests (such as the European corn borer, *Ostrinia nubilalis*, and cotton bollworm, *Helicoverpa zea*).
+Insect-resistant crops express insecticidal crystal proteins (**Cry proteins**) derived from the ubiquitous soil bacterium *Bacillus thuringiensis* (Bt). Bt sprays have been used in agriculture for decades. Bt crops can reduce applications of some conventional insecticides for susceptible target pests, but outcomes vary by crop, pest pressure, and local management. They do not eliminate the need for integrated pest management, resistance management, or assessment of non-target effects.
 
-#### The Multi-Step Pore-Forming Cascade:
-1. **Solubilization**: The ingested crystalline protoxin (typically 130–140 kDa) is completely insoluble at neutral or acidic pH. It dissolves exclusively within the highly alkaline midgut environment (pH 9.0–11.0) characteristic of lepidopteran and coleopteran larvae.
+#### A representative Cry mode of action
+
+The pore-forming steps below describe a commonly studied pathway for some Cry proteins and susceptible insects. The molecular details vary among Cry proteins and target species.
+1. **Solubilization**: The ingested crystalline protoxin (typically 130–140 kDa) is completely insoluble at neutral or acidic pH. For some Cry proteins and susceptible target insects, alkaline midgut conditions help solubilize the protoxin; pH and activation conditions vary among toxins and species.
 2. **Proteolytic Activation**: Insect midgut endoproteases cleave N-terminal and C-terminal prosegments, liberating an active core toxin of ~60–65 kDa consisting of three structural domains: Domain I (a seven-helix bundle mediating membrane insertion), Domain II (three antiparallel β-sheets dictating receptor recognition), and Domain III (a β-sandwich involved in receptor binding and ion channel stabilization).
 3. **Specific Receptor Binding**: The core toxin binds with high nanomolar affinity to specific cadherin-like transmembrane proteins (CAD) and aminopeptidase N (APN) on the microvillar brush border membrane of midgut epithelial cells.
 4. **Oligomerization and Membrane Insertion**: Receptor binding induces proteolytic cleavage of the α-1 helix, driving toxin monomers to assemble into a tetrameric pre-pore oligomer. This oligomer undergoes a conformational shift, inserting its hydrophobic helical hairpins into the lipid bilayer.
@@ -133,13 +135,12 @@ flowchart TD
     OLIGO --> LYSIS["Cation Pore Formation -> Colloid-Osmotic Cell Lysis & Death"]
     
     MAMMAL["Mammalian & Human Ingestion"] --> ACID["Acidic Gastric Fluid (pH 1.0-2.0)"]
-    ACID --> PEPSIN["Rapid Degradation by Pepsin in <30 Seconds (Zero Receptors)"]
+    ACID --> PEPSIN["Food safety assessed for each protein, crop, and exposure"]
 ```
 
-#### Mammalian Safety Rationale:
-Cry proteins pose zero toxicity to humans, livestock, and non-target wildlife due to two fundamental physiological barriers:
-- **Acidic Gastric Hydrolysis**: Human gastric fluid is strongly acidic (pH 1.0–2.0). Cry proteins are rapidly denatured and cleaved into harmless peptide fragments and amino acids by pepsin within seconds.
-- **Total Absence of Target Receptors**: The specific cadherin extracellular domain loop epitopes required for Cry toxin binding are genetically absent in the mammalian gastrointestinal tract. Without receptor-mediated oligomerization, Cry proteins act as non-toxic dietary proteins.
+#### Food and non-target safety assessment
+
+The safety of a Bt crop cannot be established by a single claim that every Cry protein is destroyed within seconds or that all mammals and non-target organisms lack relevant receptors. Cry proteins and target species differ. Regulators assess each crop and trait case by case, including the introduced protein’s toxicity and allergenicity, food composition, expression and exposure, and relevant environmental effects. Bt traits can be selective for target pests, but this does not imply zero risk to every organism or replace resistance-management and non-target assessments.
 
 ### 2.3 Viral Resistance: Coat Protein-Mediated RNA Interference
 Plant viruses cause devastating agricultural losses because chemical virucides do not exist. In the 1990s, Hawaii's papaya industry faced annihilation from the aphid-transmitted Papaya Ringspot Virus (PRSV).
@@ -259,26 +260,19 @@ The commercial success of GM crops has simultaneously exacerbated socioeconomic 
 
 ## Chapter 5: Human Health Safety Assessments and Scientific Consensus
 
-### 5.1 The Principle of Substantial Equivalence
-Safety evaluations for GM foods are grounded in the concept of **Substantial Equivalence**, formulated by the OECD and codified by the Codex Alimentarius Commission (FAO/WHO):
-- Rather than demanding absolute proof of zero risk (a scientific impossibility for any complex biological food), substantial equivalence compares the novel GM crop to its conventional non-transgenic near-isogenic counterpart that has an established **History of Safe Use**.
-- If thorough molecular, compositional, and toxicological profiling reveals that the GM variety differs only in the intended intentional trait and poses no unexpected hazardous alterations, it is deemed as safe and nutritious as conventional food.
+### 5.1 Substantial Equivalence and Case-by-Case Assessment
 
-### 5.2 Multi-Tiered Safety Testing Protocols
-Regulatory approval requires a rigorous suite of empirical bioassays:
-1. **Molecular Integrity**: NGS mapping confirms insertion site stability, verifies flanking genomic sequences, and proves the absence of chimeric open reading frames (ORFs).
-2. **Acute Oral Toxicity**: High-dose purified target protein is administered to rodent models at concentrations thousands of times higher than anticipated human dietary exposure, confirming the absence of lethality or organ pathology.
-3. **Allergenicity Risk Assessment**:
-   - Bioinformatic alignment against the WHO/FAO AllergenOnline database confirms no sequence identity matches (>35% identity across 80 amino acids or identical 8-amino-acid contiguous matches).
-   - In vitro pepsin gastric fluid digestion tests demonstrate complete degradation into non-immunogenic fragments within 30 to 120 seconds at pH 1.2.
-   - Thermal stability tests verify protein denaturation during standard culinary cooking.
-4. **Comprehensive Compositional Profiling**: Measuring proximates, amino acids, fatty acids, micronutrients, and endogenous anti-nutrients (e.g., phytic acid, lectins, trypsin inhibitors) confirms equivalence within natural biological variation ranges.
+Codex guidance compares a food derived from a recombinant-DNA plant with an appropriate conventional counterpart, considering both intended and unintended changes. This comparison is a starting point for safety assessment; it is not an automatic finding of safety whenever two foods are similar, nor proof of zero risk. Toxicity, possible allergenicity, nutritionally important components, and stability of the introduced genetic material are among the matters assessed using product-specific evidence. ([Codex plant-food guideline](https://www.who.int/docs/default-source/food-safety/food-genetically-modified/cxg-045e.pdf); [WHO overview](https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods))
 
-### 5.3 Global Scientific Consensus
-Every major independent scientific and medical academy across the globe has affirmed the safety of approved GM foods:
-- **US National Academy of Sciences (NAS, 2016)**: Found no substantiated evidence of differences in risks to human health between commercially available GM and conventional crops.
-- **European Commission (25 Years of Research)**: Reviewing over 130 public research projects encompassing 500 independent research groups concluded that biotechnology is not per se more risky than conventional plant breeding.
-- **World Health Organization (WHO) & American Medical Association (AMA)**: Consistently state that commercial GM foods present no unique hazards to human consumers.
+### 5.2 Assessing Toxicity, Allergenicity, and Composition
+
+The evidence and any additional studies depend on the introduced trait, the food's intended use, and existing knowledge. There is no single identical battery of acute-toxicity tests that every GM food must undergo, and the process is not a uniform pharmaceutical-style trial sequence.
+
+Potential allergenicity of a newly expressed protein is assessed by considering several lines of evidence, including the source organism, similarity to known allergens, and properties such as digestibility and heat stability. Sequence searches and pepsin-digestion tests are pieces of evidence, not definitive stand-alone predictors of allergy. There is no universal rule that every protein must be completely degraded within two minutes at pH 1.2. Compositional comparisons also examine nutrients and crop-specific toxic or anti-nutritional compounds where relevant. ([Codex plant-food guideline](https://www.who.int/docs/default-source/food-safety/food-genetically-modified/cxg-045e.pdf))
+
+### 5.3 Reading the Evidence
+
+The 2016 U.S. National Academies report found no substantiated evidence of a difference in human-health risks between then-current commercially available genetically engineered crops and conventionally bred crops, while acknowledging difficulty in detecting subtle or long-term effects. WHO likewise says currently marketed GM foods have passed safety assessments, but emphasizes that individual foods must be assessed case by case and that this does not support a blanket statement about every GM food. Evidence about assessed products should not be presented as an unconditional safety guarantee for all crops and traits. ([National Academies 2016](https://www.nationalacademies.org/news/genetically-engineered-crops-experiences-and-prospects-new-report); [WHO](https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods))
 
 ### 5.4 What the Pusztai and Séralini Studies Can—and Cannot—Show
 These two studies have been cited in debates about GM food safety, but their findings and limitations should be described precisely:
@@ -287,36 +281,46 @@ These two studies have been cited in debates about GM food safety, but their fin
 
 ---
 
-## Chapter 6: Biosafety and Ecological Risk Assessments
+## Chapter 6: Biosafety and Ecological Risk Assessment
 
-### 6.1 The Cartagena Protocol on Biosafety
-Governed under the Convention on Biological Diversity, the **Cartagena Protocol on Biosafety** establishes international rules governing transboundary movements of Living Modified Organisms (LMOs). It mandates Advance Informed Agreement (AIA) procedures and comprehensive environmental risk assessments (ERAs) to prevent adverse impacts on biological diversity.
+### 6.1 The Cartagena Protocol and biodiversity
 
-### 6.2 Non-Target Organism Impacts: The Monarch Butterfly Controversy
-In 1999, laboratory trials suggested Bt corn pollen caused mortality in Monarch butterfly (*Danaus plexippus*) larvae feeding on milkweed (*Asclepias*). Extensive two-year field studies orchestrated by the USDA and EPA disproved this threat in nature:
-- Corn pollen is dense and settles within 3–5 meters of field edges.
-- Pollen shedding periods rarely synchronize with peak monarch larval emergence.
-- Modern commercial Bt events (such as MON810) express negligible Cry protein levels in pollen.
-- Landscape-scale analyses demonstrated that eliminating broad-spectrum chemical insecticide sprays significantly enhanced overall beneficial insect biodiversity (predatory beetles, lacewings, parasitoid wasps).
-
-### 6.3 Gene Flow and Introgression
-Gene flow via pollen dispersal is a natural biological process governed by sexual compatibility:
-- **Low-Risk Crops**: Crops lacking wild sexually compatible relatives in their cultivation regions (e.g., maize and soybean in Europe and Japan) present zero hybridization risk.
-- **High-Risk Crops**: Crops with wild congeners (e.g., canola, *Brassica napus*, crossing with wild mustard, *Brassica rapa*) require spatial isolation buffers and physical separation distances mandated by law.
-
-### 6.4 Herbicide-Resistant Superweeds and Insect Refuge Math
-1. **Superweeds**: Continuous, exclusive over-application of glyphosate without chemical rotation exerted intense selective pressure, driving the emergence of glyphosate-resistant weeds (e.g., *Palmer amaranth*, *Conyza canadensis*). *Palmer amaranth* evolved resistance by amplifying the *EPSPS* gene locus dozens of times. This underscores the necessity of Integrated Weed Management (IWM), multi-herbicide stacked traits (glufosinate, dicamba, 2,4-D), and cover cropping.
-2. **Refuge Strategy Mathematics**: To prevent target pests from evolving resistance to Bt crops, farmers are legally required to plant a structured "refuge" block of non-Bt crops (5–20% of acreage). Because Bt resistance alleles ($r$) are recessive, rare homozygous resistant moths ($rr$) emerging from Bt fields mate with the overwhelming majority of homozygous susceptible moths ($RR$) from refuge areas, producing heterozygous ($Rr$) progeny that remain fully susceptible to Bt toxin, thereby neutralizing resistance evolution.
+The Cartagena Protocol provides an international framework for addressing potential effects of transboundary movements of living modified organisms (LMOs) on biodiversity. Its Advance Informed Agreement (AIA) procedure generally applies before the first intentional transboundary movement of an LMO intended for intentional introduction into the environment of the importing Party. Different provisions or exceptions apply to LMOs intended for direct use as food or feed, for processing, in transit, or for contained use. Domestic cultivation and import controls depend on the crop, intended use, and national rules. ([Cartagena Protocol, Article 7](https://www.cbd.int/biosafety/articles.shtml?a=cpb-07); [Protocol FAQ](https://bch.cbd.int/protocol/cpb_faq.shtml))
 
 ```mermaid
 flowchart TD
-    REF["Mandatory Non-Bt Refuge Area (5-20% Acreage)"] --> RR["Abundant Homozygous Susceptible Moths (RR)"]
-    BT["Bt Crop Acreage"] --> RES["Rare Emergent Resistant Moths (rr)"]
-    RR & RES -- "Random Interbreeding" --> HET["Heterozygous Progeny (Rr)"]
-    HET -- "Feed on Bt Crop" --> DIE["100% Mortality (Recessive Resistance Overcome)"]
+    BIO["Main questions in environmental risk assessment"]
+    BIO --> NT["Non-target effects and actual exposure"]
+    BIO --> GF["Pollen/seed gene flow and crossability"]
+    BIO --> RES["Weed and pest resistance under management practices"]
+    NT --> MON["Bt corn pollen: assess by event, trait, and region"]
+    GF --> ISO["Coexistence measures depend on crop and local conditions"]
+    RES --> REF["Refuges and other resistance-management measures"]
 ```
 
----
+### 6.2 Non-target insects: Bt corn pollen and monarch butterflies
+
+A 1999 laboratory study reported effects on monarch larvae that consumed milkweed dusted with Bt corn pollen, prompting further assessment of non-target risks. Subsequent U.S. research showed that pollen toxin levels and toxicity vary among Bt events, while exposure amounts and timing vary by place. U.S. assessments of major commercial events judged population-level risk to be low or negligible under the conditions studied. That conclusion does not mean that Bt pollen is harmless to every insect or that every crop and region has no risk. ([EPA Bt-crop assessment materials](https://www3.epa.gov/pesticides/chem_search/reg_actions/pip/regofbtcrops.htm); [National Academies review](https://www.nationalacademies.org/read/10258/chapter/7))
+
+Bt crops can reduce use of broad-spectrum insecticides in some production systems, which may reduce effects on non-target organisms. Outcomes depend on the crop, target pest, region, habitat, and alternative control practices; they do not establish a uniform increase in farm-wide biodiversity.
+
+### 6.3 Gene flow and cross-pollination
+
+Whether pollen- or seed-mediated gene flow occurs, and whether it matters, depends on crop biology, sexually compatible relatives, local ecology, and cultivation and transport practices. Where a crop has no sexually compatible wild relatives, gene flow to such wild relatives does not occur, but pollen flow to non-GM varieties of the same crop and seed admixture are separate possibilities. Soybean requires regional context because its wild relative, *Glycine soja*, occurs in parts of East Asia, including Japan.
+
+Canola (*Brassica napus*) can cross with other cultivated canola and some wild relatives, and spilled seed can establish feral plants. The frequency of gene flow and the ecological consequences if a herbicide-tolerance trait becomes established are separate questions. Isolation and coexistence measures vary by crop, region, use, and national rules; a single legally required distance does not apply to all plantings. ([USDA-APHIS canola assessment example](https://www.aphis.usda.gov/sites/default/files/17_32101p_dea.pdf#page=74))
+
+### 6.4 Herbicide-resistant weeds and Bt resistance management
+
+#### ① Herbicide-resistant weeds
+
+Repeated reliance on the same herbicide or a narrow range of sites of action can select for resistant weeds. Glyphosate-resistant weeds have been documented in areas where glyphosate-tolerant crops are grown; increased copy number of the EPSPS gene is one resistance mechanism identified in Palmer amaranth. Resistance is shaped by weed-management practices and selection pressure, not by a crop trait alone. Herbicide-tolerant crop stacks by themselves do not prevent resistance. Integrated weed management can combine appropriate herbicide rotation or mixtures with different sites of action, crop rotation, cover crops, and mechanical control. ([National Academies 2016](https://www.nationalacademies.org/read/23395/chapter/7))
+
+#### ② Bt resistance and refuges
+
+Non-Bt refuges are a resistance-management measure: they produce susceptible insects that can mate with resistant insects from Bt fields and thereby slow resistance spread. A simplified high-dose/refuge model assumes, among other things, that resistance is rare and recessive, Bt crops sufficiently control heterozygotes, and susceptible refuge insects mate with resistant survivors. Outcomes differ when these assumptions do not hold or when the pest or trait differs.
+
+Refuge size, placement, and crop composition vary with target pest, Bt trait, and local regulation. Current U.S. EPA requirements include different proportions, such as 5%, 10%, 20%, or 50%, depending on crop and trait. A refuge does not guarantee that resistance will be prevented indefinitely; it is one part of resistance management that also depends on design, compliance, and monitoring. ([Current EPA refuge requirements](https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated); [EPA resistance-management paper](https://www.epa.gov/sites/default/files/2018-07/documents/position_paper_07132018.pdf))
 
 ## Chapter 7: Comparative International Regulations
 

@@ -1,4 +1,4 @@
----
+﻿---
 title: "Science des cultures génétiquement modifiées et édition génomique : Principes moléculaires, biosécurité, cadres juridiques et sécurité alimentaire future"
 slug: "genetically-modified-crops-biotechnology-agriculture-safety-future"
 date: "2026-10-04T00:00:00+09:00"
@@ -66,7 +66,7 @@ Composants essentiels :
 1. **Solubilisation** : Les cristaux de protoxine (130 kDa) se dissolvent uniquement dans le tube digestif alcalin (pH 9,0–11,0) des insectes cibles.
 2. **Activation protéolytique** : Des protéases d'insectes clivent le protoxine en toxine active de 65 kDa.
 3. **Liaison aux récepteurs & Pores lytiques** : La toxine se lie aux récepteurs cadhérines des microvillosités, formant des pores oligomériques de 1–2 nm provoquant la lyse osmotique et la mort de la larve.
-4. **Innocuité humaine** : Absence totale de récepteurs cadhérines spécifiques chez les mammifères et dégradation complète par la pepsine gastrique en moins de deux minutes.
+4. **Évaluation de la sécurité** : L’effet des protéines Cry dépend de la protéine et de l’espèce cible. Chaque plante Bt est évaluée au cas par cas, notamment pour la toxicité et l’allergénicité de la protéine introduite, la composition, l’exposition et les effets environnementaux pertinents. La sélectivité pour certains ravageurs ne signifie pas un risque nul pour tous les organismes.
 
 ### 2.3 Résistance virale et biofortification
 - **Papaye Rainbow** : Résistance au virus de la tache annulaire (PRSV) par interférence ARN (ARNi).
@@ -107,18 +107,18 @@ flowchart LR
 ---
 
 ## Chapitre 5 : Innocuité sanitaire et consensus scientifique
-- **Principe d'équivalence en substance** : Comparaison rigoureuse avec les lignées conventionnelles ayant un historique de consommation sans danger.
-- **Examens toxicologiques** : Toxicité orale aiguë, recherche d'homologies allergéniques et tests de digestion à la pepsine.
+**Équivalence en substance** : Chaque aliment est évalué au cas par cas par comparaison avec un équivalent conventionnel approprié, en tenant compte des changements voulus et non voulus. Cette comparaison ne garantit pas automatiquement l’absence de risque.
+**Toxicité et allergénicité** : Les données et essais complémentaires dépendent du produit et du caractère introduit. L’évaluation de l’allergénicité combine plusieurs indices ; une recherche de séquence ou une digestion à la pepsine ne prédit pas à elle seule une allergie. Il n’existe pas de règle universelle de dégradation complète en deux minutes.
+**Lecture des données** : Le rapport 2016 des National Academies des États-Unis n’a pas trouvé de preuve étayée d’une différence de risque pour la santé entre les cultures modifiées alors commercialisées et les cultures conventionnelles, tout en reconnaissant les limites pour détecter les effets subtils ou à long terme. L’OMS demande une évaluation au cas par cas, sans généralisation à tous les aliments GM.
 - **Interpréter deux études souvent citées** : La Royal Society a jugé l'étude de Pusztai méthodologiquement défaillante et impropre à toute conclusion ; l'article de Séralini a été rétracté en 2013, les données ayant été jugées non concluantes et ses conclusions peu fiables. Cela ne constitue pas une preuve de fraude et ne permet pas de généraliser à tous les aliments GM.
 
 ---
 
 ## Chapitre 6 : Biosécurité et risques écologiques
-- **Protocole de Carthagène** : Règles internationales régissant les mouvements transfrontières d'organismes vivants modifiés (OVM).
-- **Faune non-cible & Flux génique** : Démenti scientifique de la toxicité du pollen Bt sur le papillon Monarque en milieu naturel ; zones tampons contre l'hybridation sauvage.
-- **Gestion des résistances** : Obligation légale de bandes de culture refuges non-Bt (5–20 %) maintenant les allèles de sensibilité chez les insectes ravageurs.
-
----
+- **Protocole de Cartagena** : La procédure d’accord préalable s’applique en principe avant le premier mouvement transfrontière intentionnel d’un OVM destiné à être introduit délibérément dans l’environnement du pays importateur. Des règles ou exceptions différentes concernent l’alimentation, la transformation, le transit et l’utilisation confinée.
+- **Organismes non ciblés** : Les évaluations américaines ont estimé faible ou négligeable, dans les conditions étudiées, le risque pour les populations de monarques lié au pollen de certains événements de maïs Bt. Cette conclusion ne vaut pas pour tous les événements, insectes ou milieux.
+- **Flux de gènes** : Les croisements dépendent de l’espèce, des apparentés compatibles et du lieu. Des repousses et des croisements de colza ont été documentés ; leur fréquence et leurs effets écologiques doivent être évalués séparément. Les distances d’isolement varient.
+- **Gestion de la résistance** : La répétition d’herbicides aux modes d’action similaires peut sélectionner des adventices résistantes. Les refuges non-Bt peuvent ralentir la résistance sous certaines hypothèses, sans la prévenir à coup sûr ; les exigences varient selon le caractère, le ravageur et la région.
 
 ## Chapitre 7 : Régulations internationales comparées
 - **États-Unis (Approche Produit)** : Cadre coordonné USDA, FDA, EPA ; exemption réglementaire des plantes éditées SDN-1.
