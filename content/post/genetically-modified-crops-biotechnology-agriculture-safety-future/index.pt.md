@@ -68,10 +68,8 @@ A engenharia genética clássica apoia-se em:
 4. **Avaliação de segurança**: O efeito das proteínas Cry depende da proteína e da espécie-alvo. Cada planta Bt é avaliada caso a caso, incluindo a toxicidade e alergenicidade da proteína introduzida, a composição, a exposição e os efeitos ambientais relevantes. A seletividade para certas pragas não significa risco nulo para todos os organismos.
 
 ### 2.3 Resistência viral e biofortificação
-- **Mamão Rainbow**: Resistência ao vírus da mancha anelar (PRSV) via interferência de RNA (RNAi).
-- **Arroz Dourado (Golden Rice)**: Introdução dos genes de fitoeno sintase (*psy*) e fitoeno dessaturase bacteriana (*crtI*) no endosperma para biossíntese de β-caroteno contra a hipovitaminose A.
-
----
+- **Mamão Rainbow e SunUp**: expressam um gene da proteína do capsídeo do PRSV e mostraram resistência a vários isolados havaianos. O silenciamento gênico pós-transcricional dependente de sequência contribui para isso; não significa imunidade completa a todas as estirpes.
+- **Arroz Dourado**: foi desenvolvido para produzir β-caroteno, precursor da vitamina A, no endosperma. A variante de *psy* difere entre as primeiras linhagens e o Golden Rice 2; *crtI* é de origem bacteriana. Uma avaliação de segurança não prova, por si só, redução da deficiência numa população; o efeito também depende do consumo e da biodisponibilidade.
 
 ## Capítulo 3: Diferenciação: Transgênicos vs Edição Genômica CRISPR
 

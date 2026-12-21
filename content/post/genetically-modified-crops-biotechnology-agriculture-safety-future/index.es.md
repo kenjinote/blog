@@ -69,10 +69,8 @@ Elementos esenciales:
 4. **Evaluación de seguridad**: El efecto de las proteínas Cry depende de la proteína y de la especie objetivo. Cada planta Bt se evalúa por separado, incluida la toxicidad y alergenicidad de la proteína introducida, la composición, la exposición y los posibles efectos ambientales. La selectividad frente a ciertas plagas no significa riesgo cero para todos los organismos.
 
 ### 2.3 Resistencia viral y biofortificación
-- **Papaya Rainbow**: Resistencia al virus de la mancha anular (PRSV) mediada por ARN interferente (ARNi).
-- **Arroz Dorado (Golden Rice)**: Expresión de fitoeno sintasa (*psy*) y fitoeno desaturasa bacteriana (*crtI*) en el endospermo, sintetizando β-caroteno para erradicar la deficiencia de vitamina A.
-
----
+- **Papayas Rainbow y SunUp**: expresan un gen de la proteína de la cápside del PRSV y mostraron resistencia a varios aislados de Hawái. Participa el silenciamiento génico postranscripcional dependiente de secuencia; no implica inmunidad completa frente a todas las cepas.
+- **Arroz dorado**: se desarrolló para producir β-caroteno, precursor de vitamina A, en el endospermo. La variante de *psy* cambia entre las primeras líneas y Golden Rice 2; *crtI* es bacteriano. Una evaluación de inocuidad no demuestra por sí sola que reduzca la deficiencia en una población; el efecto depende también del consumo y la biodisponibilidad.
 
 ## Capítulo 3: Diferenciación: OGM convencionales frente a Edición Genómica
 

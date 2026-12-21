@@ -72,10 +72,8 @@ Kristalline Endotoxine von *Bacillus thuringiensis* (Cry-Proteine) besitzen eine
 4. **Sicherheitsbewertung**: Die Wirkung von Cry-Proteinen hängt von Protein und Zielart ab. Jede Bt-Pflanze wird einzeln auf Toxizität und Allergenität des eingeführten Proteins, Zusammensetzung, Exposition und relevante Umwelteffekte geprüft. Selektivität für Zielschädlinge bedeutet keine absolute Risikofreiheit für alle Organismen.
 
 ### 2.3 Virusresistenz und Biofortifikation
-- **Regenbogen-Papaya (Rainbow Papaya)**: Schutz vor dem Papaya Ringspot Virus (PRSV) durch RNA-Interferenz (RNAi), vermittelt über das virale Hüllprotein.
-- **Goldener Reis (Golden Rice)**: Rekonstruktion des β-Carotin-Stoffwechsels im Reisendosperm durch Expression von Phytoensynthase (*psy*) und bakterieller Phytoendesaturase (*crtI*) zur Bekämpfung des Vitamin-A-Mangels.
-
----
+- **Rainbow- und SunUp-Papaya**: Sie exprimieren ein PRSV-Hüllproteingen und zeigten Resistenz gegen mehrere hawaiianische PRSV-Isolate. Sequenzabhängiges posttranskriptionelles Gene Silencing trägt dazu bei; eine vollständige Resistenz gegen alle Virusvarianten ist damit nicht gemeint.
+- **Golden Rice**: Er wurde so entwickelt, dass das Endosperm β-Carotin, eine Provitamin-A-Quelle, bildet. Die verwendete *psy*-Variante unterscheidet sich zwischen frühen Linien und Golden Rice 2; *crtI* stammt aus Bakterien. Eine Sicherheitsbewertung belegt noch keine Wirkung auf Vitamin-A-Mangel in einer Bevölkerung; diese hängt auch von Verzehr und Bioverfügbarkeit ab.
 
 ## Kapitel 3: Differenzierung: Klassische GVO vs. CRISPR-Genom-Editierung
 

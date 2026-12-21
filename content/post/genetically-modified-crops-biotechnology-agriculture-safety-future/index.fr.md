@@ -69,10 +69,8 @@ Composants essentiels :
 4. **Évaluation de la sécurité** : L’effet des protéines Cry dépend de la protéine et de l’espèce cible. Chaque plante Bt est évaluée au cas par cas, notamment pour la toxicité et l’allergénicité de la protéine introduite, la composition, l’exposition et les effets environnementaux pertinents. La sélectivité pour certains ravageurs ne signifie pas un risque nul pour tous les organismes.
 
 ### 2.3 Résistance virale et biofortification
-- **Papaye Rainbow** : Résistance au virus de la tache annulaire (PRSV) par interférence ARN (ARNi).
-- **Riz Doré (Golden Rice)** : Synthèse de β-carotène dans l'amande du grain grâce aux gènes de phytoène synthase (*psy*) et phytoène désaturase bactérienne (*crtI*).
-
----
+- **Papayes Rainbow et SunUp** : elles expriment un gène de protéine de capside du PRSV et ont montré une résistance à plusieurs isolats hawaïens. Le silençage post-transcriptionnel dépendant de la séquence y contribue ; cela ne signifie pas une immunité complète contre toutes les souches.
+- **Riz doré** : il a été conçu pour produire du β-carotène, précurseur de la vitamine A, dans l’endosperme. La version de *psy* varie entre les premières lignées et Golden Rice 2 ; *crtI* est d’origine bactérienne. Une évaluation de sécurité ne démontre pas à elle seule une réduction des carences dans une population ; l’effet dépend aussi de la consommation et de la biodisponibilité.
 
 ## Chapitre 3 : Différenciation fondamentale : OGM vs Édition génomique CRISPR
 

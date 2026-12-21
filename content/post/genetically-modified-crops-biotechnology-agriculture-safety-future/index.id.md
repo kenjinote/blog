@@ -68,10 +68,8 @@ Rekayasa genetika bertumpu pada:
 4. **Penilaian keamanan**: Dampak protein Cry bergantung pada jenis protein dan spesies sasaran. Setiap tanaman Bt dinilai secara kasus per kasus, termasuk toksisitas dan alergenisitas protein yang dimasukkan, komposisi pangan, paparan, serta dampak lingkungan yang relevan. Selektivitas terhadap hama tertentu tidak berarti risikonya nol bagi semua organisme.
 
 ### 2.3 Ketahanan Virus dan Biofortifikasi
-- **Pepaya Rainbow**: Ketahanan terhadap virus bintik cincin (PRSV) melalui pembungkaman RNA (RNAi).
-- **Beras Emas (Golden Rice)**: Rekayasa jalur biosintesis β-karoten dalam endosperma beras menggunakan gen fitoen sintase (*psy*) dan desaturase (*crtI*) untuk mengatasi defisiensi vitamin A.
-
----
+- **Pepaya Rainbow dan SunUp** mengekspresikan gen protein selubung PRSV dan menunjukkan ketahanan terhadap beberapa isolat Hawaii. Pembungkaman gen pascatranskripsi yang bergantung pada kemiripan sekuens berperan; ini bukan kekebalan penuh terhadap semua galur.
+- **Beras Emas** dikembangkan agar endosperma menghasilkan β-karoten, provitamin A. Varian *psy* berbeda antara galur awal dan Golden Rice 2; *crtI* berasal dari bakteri. Penilaian keamanan pangan tidak dengan sendirinya membuktikan penurunan defisiensi pada populasi; dampaknya juga bergantung pada konsumsi dan bioavailabilitas.
 
 ## Bab 3: Perbedaan Mendasar: GMO Tradisional vs CRISPR
 

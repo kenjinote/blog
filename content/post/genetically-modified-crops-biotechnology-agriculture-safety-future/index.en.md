@@ -142,29 +142,26 @@ flowchart TD
 
 The safety of a Bt crop cannot be established by a single claim that every Cry protein is destroyed within seconds or that all mammals and non-target organisms lack relevant receptors. Cry proteins and target species differ. Regulators assess each crop and trait case by case, including the introduced protein’s toxicity and allergenicity, food composition, expression and exposure, and relevant environmental effects. Bt traits can be selective for target pests, but this does not imply zero risk to every organism or replace resistance-management and non-target assessments.
 
-### 2.3 Viral Resistance: Coat Protein-Mediated RNA Interference
-Plant viruses cause devastating agricultural losses because chemical virucides do not exist. In the 1990s, Hawaii's papaya industry faced annihilation from the aphid-transmitted Papaya Ringspot Virus (PRSV).
+### 2.3 Viral Resistance: Coat-Protein-Mediated Resistance
 
-Dennis Gonsalves and colleagues cloned the PRSV coat protein (*cp*) gene and transformed papaya via biolistics, creating the "Rainbow" and "SunUp" cultivars. The underlying defense mechanism is post-transcriptional gene silencing (**PTGS / RNA interference**):
-1. Overexpression of viral coat protein sequences generates double-stranded RNA (dsRNA) hairpins.
-2. Host Dicer-like (DCL) endonucleases cleave these dsRNAs into 21–24 nucleotide small interfering RNAs (siRNAs).
-3. The RNA-Induced Silencing Complex (RISC) incorporates these siRNAs to target and degrade incoming viral genomic RNA, providing complete viral immunity.
+Papaya ringspot virus (PRSV) is transmitted non-persistently by aphids and can severely reduce papaya growth and fruit production. There is no curative spray that removes a virus from an infected plant; disease management includes resistant cultivars and other measures adapted to local conditions.
+
+The Rainbow and SunUp papaya cultivars developed in Hawaii express a coat-protein gene from PRSV. They showed resistance to several Hawaii PRSV isolates, and research identified homology-dependent post-transcriptional gene silencing (PTGS/RNA silencing) as a mechanism. RNA silencing is one sequence-directed plant defense response; it does not mean complete immunity to every PRSV strain. ([Primary study of PRSV resistance](https://www.microbiologyresearch.org/content/journal/jgv/10.1099/0022-1317-82-11-2827); [PRSV review](https://pmc.ncbi.nlm.nih.gov/articles/PMC6640413/))
 
 ### 2.4 Biofortification: The Metabolic Engineering of Golden Rice
-Micronutrient malnutrition ("hidden hunger") affects over two billion people worldwide. Vitamin A deficiency (VAD) is particularly severe in developing nations reliant on polished white rice, causing blindness in 500,000 children annually and elevating childhood mortality from common infections.
 
-While rice leaves synthesize carotenoids, wild-type rice endosperm (the edible milled kernel) accumulates geranylgeranyl diphosphate (GGPP) but silences downstream carotenoid biosynthetic enzymes. Ingo Potrykus and Peter Beyer engineered **Golden Rice** by reconstituting provitamin A synthesis exclusively in the endosperm:
-1. **`psy` (Phytoene Synthase)**: Derived from maize (*Zea mays*), this enzyme condenses two molecules of GGPP into the uncolored intermediate phytoene under an endosperm-specific glutelin promoter.
-2. **`crtI` (Phytoene Desaturase)**: Derived from the soil bacterium *Pantoea ananatis* (formerly *Erwinia uredovora*). Plants require two distinct desaturases (PDS and ZDS) plus isomerases to convert phytoene to lycopene. The bacterial CrtI enzyme performs all four desaturation steps autonomously.
+Vitamin A deficiency is a public-health problem in parts of Africa and South-East Asia. Severe deficiency can cause visual impairment and contribute to illness and mortality. Polished rice endosperm contains little or no β-carotene, a provitamin A carotenoid. WHO estimates that 250,000–500,000 vitamin-A-deficient children become blind each year. ([WHO vitamin A deficiency information](https://www.who.int/data/nutrition/nlis/info/vitamin-a-deficiency))
 
-Endogenous rice endosperm lycopene cyclase enzymes subsequently cyclize lycopene into β-carotene, conferring a distinct golden hue. A single cup of Golden Rice 2 (GR2E) provides over 50% of the Recommended Dietary Allowance (RDA) of vitamin A for children.
+Golden Rice was developed to produce provitamin A (β-carotene) in rice endosperm. Early lines used *psy* from daffodil and *crtI* from the bacterium *Pantoea ananatis* (formerly *Erwinia uredovora*). Golden Rice 2 used maize *psy* to increase carotenoid accumulation. CrtI carries out reactions from phytoene toward lycopene that ordinarily involve several plant enzymes; endogenous rice enzymes can then convert lycopene into β-carotene. ([Original Golden Rice study](https://pubmed.ncbi.nlm.nih.gov/11880581/); [Golden Rice 2 study](https://www.nature.com/articles/nbt1082))
+
+The body converts β-carotene to vitamin A, but the amount available depends on factors including food preparation, dietary fat, and the rest of the diet. Food-safety assessment is separate from evidence that a crop reduces vitamin A deficiency in a target population: Health Canada’s GR2E assessment did not evaluate that population-level efficacy. Golden Rice should therefore be described as a potential dietary source of provitamin A, not as a proven means to eradicate deficiency or as delivering a fixed share of a child’s daily requirement from one serving. ([Health Canada GR2E assessment](https://www.canada.ca/en/health-canada/services/food-nutrition/genetically-modified-foods-other-novel-foods/approved-products/golden-rice-gr2e.html))
 
 ```mermaid
 flowchart LR
-    GGPP["Geranylgeranyl Diphosphate (GGPP: Endogenous in Rice Endosperm)"] -- "Transgenic: psy (Maize Phytoene Synthase)" --> PHY["Phytoene (Colorless)"]
-    PHY -- "Transgenic: crtI (Bacterial Multi-Step Desaturase)" --> LYCO["Lycopene (Red Carotenoid)"]
-    LYCO -- "Endogenous Rice Lycopene Cyclase" --> BETA["Beta-Carotene (Provitamin A: Golden Grain)"]
-    BETA --> VITA["Human Intestinal Cleavage into Retinol (Active Vitamin A)"]
+    GGPP["Geranylgeranyl diphosphate (GGPP)"] -- "Introduced psy" --> PHY["Phytoene"]
+    PHY -- "Introduced crtI" --> LYCO["Lycopene"]
+    LYCO -- "Endogenous rice enzymes" --> BETA["Beta-carotene (provitamin A)"]
+    BETA --> VITA["Converted to vitamin A; availability depends on diet"]
 ```
 
 ### 2.5 Abiotic Stress Tolerance: Cold Shock Protein B and Osmoprotection
