@@ -20,7 +20,7 @@
       "checks": {
         "meaning": "sections 1–4 and 5–10 compared in full; section 4 response caption qualified to allow errors/partial data",
         "terminology": "sections 1–4 and 5–10 terminology compared across all editions",
-        "code": "sections 5–8 snippets checked statically across editions; TypeScript examples not compiled; section 9 prose and links compared",
+        "code": "Compared GraphQL SDL, GraphQL query, resolver, and DataLoader code bodies in all 13 editions after removing localized comments (48 cross-locale comparisons). Executed the source resolver and DataLoader batch-function logic in a Node.js 22.14 harness with mocked database methods and a minimal DataLoader-compatible batch wrapper; verified post/author/comments resolution and requested-order preservation. The React/TypeScript JSX sample was statically inspected but not compiled: TypeScript, React, and generated GraphQL packages are absent.",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "2 relevant internal destinations represented across all editions; 26 localized target URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; code-fence and Mermaid structure checked"
@@ -35,7 +35,7 @@
       "checks": {
         "meaning": "sections 1–4 and 5–10 compared in full; section 4 response caption qualified to allow errors/partial data",
         "terminology": "sections 1–4 and 5–10 terminology compared across all editions",
-        "code": "sections 5–8 snippets checked statically across editions; TypeScript examples not compiled; section 9 prose and links compared",
+        "code": "Compared GraphQL SDL, GraphQL query, resolver, and DataLoader code bodies in all 13 editions after removing localized comments (48 cross-locale comparisons). Executed the source resolver and DataLoader batch-function logic in a Node.js 22.14 harness with mocked database methods and a minimal DataLoader-compatible batch wrapper; verified post/author/comments resolution and requested-order preservation. The React/TypeScript JSX sample was statically inspected but not compiled: TypeScript, React, and generated GraphQL packages are absent.",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "2 relevant internal destinations represented across all editions; 26 localized target URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; code-fence and Mermaid structure checked"
@@ -50,7 +50,7 @@
       "checks": {
         "meaning": "sections 1–4 and 5–10 compared in full; section 4 response caption qualified to allow errors/partial data",
         "terminology": "sections 1–4 and 5–10 terminology compared across all editions",
-        "code": "sections 5–8 snippets checked statically across editions; TypeScript examples not compiled; section 9 prose and links compared",
+        "code": "Compared GraphQL SDL, GraphQL query, resolver, and DataLoader code bodies in all 13 editions after removing localized comments (48 cross-locale comparisons). Executed the source resolver and DataLoader batch-function logic in a Node.js 22.14 harness with mocked database methods and a minimal DataLoader-compatible batch wrapper; verified post/author/comments resolution and requested-order preservation. The React/TypeScript JSX sample was statically inspected but not compiled: TypeScript, React, and generated GraphQL packages are absent.",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "2 relevant internal destinations represented across all editions; 26 localized target URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; code-fence and Mermaid structure checked"
@@ -65,7 +65,7 @@
       "checks": {
         "meaning": "sections 1–4 and 5–10 compared in full; section 4 response caption qualified to allow errors/partial data",
         "terminology": "sections 1–4 and 5–10 terminology compared across all editions",
-        "code": "sections 5–8 snippets checked statically across editions; TypeScript examples not compiled; section 9 prose and links compared",
+        "code": "Compared GraphQL SDL, GraphQL query, resolver, and DataLoader code bodies in all 13 editions after removing localized comments (48 cross-locale comparisons). Executed the source resolver and DataLoader batch-function logic in a Node.js 22.14 harness with mocked database methods and a minimal DataLoader-compatible batch wrapper; verified post/author/comments resolution and requested-order preservation. The React/TypeScript JSX sample was statically inspected but not compiled: TypeScript, React, and generated GraphQL packages are absent.",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "2 relevant internal destinations represented across all editions; 26 localized target URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; code-fence and Mermaid structure checked"
@@ -80,7 +80,7 @@
       "checks": {
         "meaning": "sections 1–4 and 5–10 compared in full; section 4 response caption qualified to allow errors/partial data",
         "terminology": "sections 1–4 and 5–10 terminology compared across all editions",
-        "code": "sections 5–8 snippets checked statically across editions; TypeScript examples not compiled; section 9 prose and links compared",
+        "code": "Compared GraphQL SDL, GraphQL query, resolver, and DataLoader code bodies in all 13 editions after removing localized comments (48 cross-locale comparisons). Executed the source resolver and DataLoader batch-function logic in a Node.js 22.14 harness with mocked database methods and a minimal DataLoader-compatible batch wrapper; verified post/author/comments resolution and requested-order preservation. The React/TypeScript JSX sample was statically inspected but not compiled: TypeScript, React, and generated GraphQL packages are absent.",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "2 relevant internal destinations represented across all editions; 26 localized target URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; code-fence and Mermaid structure checked"
@@ -95,7 +95,7 @@
       "checks": {
         "meaning": "sections 1–4 and 5–10 compared in full; section 4 response caption qualified to allow errors/partial data",
         "terminology": "sections 1–4 and 5–10 terminology compared across all editions",
-        "code": "sections 5–8 snippets checked statically across editions; TypeScript examples not compiled; section 9 prose and links compared",
+        "code": "Compared GraphQL SDL, GraphQL query, resolver, and DataLoader code bodies in all 13 editions after removing localized comments (48 cross-locale comparisons). Executed the source resolver and DataLoader batch-function logic in a Node.js 22.14 harness with mocked database methods and a minimal DataLoader-compatible batch wrapper; verified post/author/comments resolution and requested-order preservation. The React/TypeScript JSX sample was statically inspected but not compiled: TypeScript, React, and generated GraphQL packages are absent.",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "2 relevant internal destinations represented across all editions; 26 localized target URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; code-fence and Mermaid structure checked"
@@ -110,7 +110,7 @@
       "checks": {
         "meaning": "sections 1–4 and 5–10 compared in full; section 4 response caption qualified to allow errors/partial data",
         "terminology": "sections 1–4 and 5–10 terminology compared across all editions",
-        "code": "sections 5–8 snippets checked statically across editions; TypeScript examples not compiled; section 9 prose and links compared",
+        "code": "Compared GraphQL SDL, GraphQL query, resolver, and DataLoader code bodies in all 13 editions after removing localized comments (48 cross-locale comparisons). Executed the source resolver and DataLoader batch-function logic in a Node.js 22.14 harness with mocked database methods and a minimal DataLoader-compatible batch wrapper; verified post/author/comments resolution and requested-order preservation. The React/TypeScript JSX sample was statically inspected but not compiled: TypeScript, React, and generated GraphQL packages are absent.",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "2 relevant internal destinations represented across all editions; 26 localized target URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; code-fence and Mermaid structure checked"
@@ -125,7 +125,7 @@
       "checks": {
         "meaning": "sections 1–4 and 5–10 compared in full; section 4 response caption qualified to allow errors/partial data",
         "terminology": "sections 1–4 and 5–10 terminology compared across all editions",
-        "code": "sections 5–8 snippets checked statically across editions; TypeScript examples not compiled; section 9 prose and links compared",
+        "code": "Compared GraphQL SDL, GraphQL query, resolver, and DataLoader code bodies in all 13 editions after removing localized comments (48 cross-locale comparisons). Executed the source resolver and DataLoader batch-function logic in a Node.js 22.14 harness with mocked database methods and a minimal DataLoader-compatible batch wrapper; verified post/author/comments resolution and requested-order preservation. The React/TypeScript JSX sample was statically inspected but not compiled: TypeScript, React, and generated GraphQL packages are absent.",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "2 relevant internal destinations represented across all editions; 26 localized target URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; code-fence and Mermaid structure checked"
@@ -140,7 +140,7 @@
       "checks": {
         "meaning": "sections 1–4 and 5–10 compared in full; section 4 response caption qualified to allow errors/partial data",
         "terminology": "sections 1–4 and 5–10 terminology compared across all editions",
-        "code": "sections 5–8 snippets checked statically across editions; TypeScript examples not compiled; section 9 prose and links compared",
+        "code": "Compared GraphQL SDL, GraphQL query, resolver, and DataLoader code bodies in all 13 editions after removing localized comments (48 cross-locale comparisons). Executed the source resolver and DataLoader batch-function logic in a Node.js 22.14 harness with mocked database methods and a minimal DataLoader-compatible batch wrapper; verified post/author/comments resolution and requested-order preservation. The React/TypeScript JSX sample was statically inspected but not compiled: TypeScript, React, and generated GraphQL packages are absent.",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "2 relevant internal destinations represented across all editions; 26 localized target URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; code-fence and Mermaid structure checked"
@@ -155,7 +155,7 @@
       "checks": {
         "meaning": "sections 1–4 and 5–10 compared in full; section 4 response caption qualified to allow errors/partial data",
         "terminology": "sections 1–4 and 5–10 terminology compared across all editions",
-        "code": "sections 5–8 snippets checked statically across editions; TypeScript examples not compiled; section 9 prose and links compared",
+        "code": "Compared GraphQL SDL, GraphQL query, resolver, and DataLoader code bodies in all 13 editions after removing localized comments (48 cross-locale comparisons). Executed the source resolver and DataLoader batch-function logic in a Node.js 22.14 harness with mocked database methods and a minimal DataLoader-compatible batch wrapper; verified post/author/comments resolution and requested-order preservation. The React/TypeScript JSX sample was statically inspected but not compiled: TypeScript, React, and generated GraphQL packages are absent.",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "2 relevant internal destinations represented across all editions; 26 localized target URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; code-fence and Mermaid structure checked"
@@ -170,7 +170,7 @@
       "checks": {
         "meaning": "sections 1–4 and 5–10 compared in full; section 4 response caption qualified to allow errors/partial data",
         "terminology": "sections 1–4 and 5–10 terminology compared across all editions",
-        "code": "sections 5–8 snippets checked statically across editions; TypeScript examples not compiled; section 9 prose and links compared",
+        "code": "Compared GraphQL SDL, GraphQL query, resolver, and DataLoader code bodies in all 13 editions after removing localized comments (48 cross-locale comparisons). Executed the source resolver and DataLoader batch-function logic in a Node.js 22.14 harness with mocked database methods and a minimal DataLoader-compatible batch wrapper; verified post/author/comments resolution and requested-order preservation. The React/TypeScript JSX sample was statically inspected but not compiled: TypeScript, React, and generated GraphQL packages are absent.",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "2 relevant internal destinations represented across all editions; 26 localized target URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; code-fence and Mermaid structure checked"
@@ -185,7 +185,7 @@
       "checks": {
         "meaning": "sections 1–4 and 5–10 compared in full; section 4 response caption qualified to allow errors/partial data",
         "terminology": "sections 1–4 and 5–10 terminology compared across all editions",
-        "code": "sections 5–8 snippets checked statically across editions; TypeScript examples not compiled; section 9 prose and links compared",
+        "code": "Compared GraphQL SDL, GraphQL query, resolver, and DataLoader code bodies in all 13 editions after removing localized comments (48 cross-locale comparisons). Executed the source resolver and DataLoader batch-function logic in a Node.js 22.14 harness with mocked database methods and a minimal DataLoader-compatible batch wrapper; verified post/author/comments resolution and requested-order preservation. The React/TypeScript JSX sample was statically inspected but not compiled: TypeScript, React, and generated GraphQL packages are absent.",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "2 relevant internal destinations represented across all editions; 26 localized target URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; code-fence and Mermaid structure checked"
@@ -255,7 +255,8 @@
     "Qualified Apollo cache identity in all editions: the default uses __typename plus id or _id and type-specific keyFields can change it. Removed an Indonesian-only unsupported claim that Relay is stricter and more performance-focused than Apollo.",
     "Qualified section 10 server-side defenses across all editions: need depends on API exposure and allowed query shapes; DataLoader is an example batching option, not a universal requirement.",
     "Compared section 2 across all editions and removed the unrelated C-pointers article link from the email-address example. Verified the 2 remaining internal targets in 26 localized routes; all returned HTTP 206.",
-    "Compared sections 3–4 in full across the Japanese source and all 12 translations. The section 4 diagram caption overstated response exactness; revised all 13 captions to allow errors and partial data. Added the missing Traditional Chinese section 3 concept label."
+    "Compared sections 3–4 in full across the Japanese source and all 12 translations. The section 4 diagram caption overstated response exactness; revised all 13 captions to allow errors and partial data. Added the missing Traditional Chinese section 3 concept label.",
+    "On 2026-12-21, compared four non-localized GraphQL/TypeScript code blocks across all 13 editions (48 comparisons) and executed the source resolver and DataLoader batch logic in a Node.js mock harness; the TSX component remains statically reviewed only."
   ],
   "sources": [
     "Roy Fielding, Architectural Styles and the Design of Network-based Software Architectures: https://ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm",
@@ -287,7 +288,7 @@
     ]
   },
   "remainingScope": [
-    "Compile or execute code snippets where a faithful harness is available; otherwise record exact limits and static findings.",
+    "Compile the TypeScript/JSX component when its generated GraphQL types, React, and TypeScript compiler are available; currently only static review was possible because those packages are not installed.",
     "Check all source links and translated destinations after publication; 26 live route checks cover 2 remaining internal targets in this article.",
     "Run full-site integration checks, visual/accessibility review, deployment, and post-publication verification.",
     "AI review only; native-speaker and domain-expert review has not been performed."
@@ -301,5 +302,29 @@
     "localizedRoutesChecked": 26,
     "method": "GET with Range: bytes=0-0",
     "status": "26 returned HTTP 206; each localized target responded successfully"
+  },
+  "codeExecution": {
+    "date": "2026-12-21",
+    "node": "v22.14.0",
+    "sourceBlocks": [
+      "GraphQL resolver block",
+      "DataLoader batch function and resolver block"
+    ],
+    "crossLocaleCodeBlocks": 4,
+    "crossLocaleComparisons": 48,
+    "executedAssertions": [
+      "Query.post resolves a known post ID",
+      "Post.author resolves the owner",
+      "Post.comments and Comment.author resolve expected records",
+      "DataLoader result order matches requested IDs u2,u1"
+    ],
+    "mocked": [
+      "Database methods",
+      "Minimal DataLoader-compatible wrapper; the actual dataloader package was not loaded"
+    ],
+    "notExecuted": [
+      "React/TypeScript JSX sample was not compiled because TypeScript, React and generated GraphQL packages are absent.",
+      "GraphQL server runtime was not started."
+    ]
   }
 }
