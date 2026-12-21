@@ -7,188 +7,188 @@
   "status": "partial_scope_ai_review_in_progress",
   "source": {
     "file": "post/graphql-vs-rest-api-overfetching-type-safety/index.md",
-    "hash": "e3d9e9c55191c1abcb0dbc458c6d0d607c95b1b125586c4ebc0733b5c7907486",
+    "hash": "25b93595b8f128526b90810e1633885d1bc709af3b9813b3b6060980adb50d95",
     "editions": 1
   },
   "translations": {
     "post/graphql-vs-rest-api-overfetching-type-safety/index.ar.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e3d9e9c55191c1abcb0dbc458c6d0d607c95b1b125586c4ebc0733b5c7907486",
-      "translationHash": "7e7dfc0d4b889d596e0913bb53d5d98d212c758964d5e4bc7c5c9c3d0491ff77",
-      "scope": "Sections 2–4 only: corrections to REST over/underfetching framing, the N+1 definition, GraphQL response-shape benefits and limits, and client-to-API versus backend/database request counts.",
+      "sourceHash": "25b93595b8f128526b90810e1633885d1bc709af3b9813b3b6060980adb50d95",
+      "translationHash": "e82f010cf386c956abacd0164b15456131140b4ba09f1cae353081612e2dc571",
+      "scope": "Partial comparison of translated passages changed in sections 1–10; not a complete line-by-line review of the full edition.",
       "checks": {
-        "meaning": "checked for the listed changed passages only",
-        "terminology": "checked for the listed changed passages only",
-        "mathematics": "not_checked",
-        "code": "not_checked",
-        "links": "not_checked",
-        "remaining_article_sections": "5–10 not checked in this pass"
+        "meaning": "checked for corrected technical claims only",
+        "terminology": "checked in corrected passages only",
+        "code": "checked static consistency of section 5 operation, response ID and section 8 variables; code examples not executed",
+        "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
+        "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
+        "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
       }
     },
     "post/graphql-vs-rest-api-overfetching-type-safety/index.de.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e3d9e9c55191c1abcb0dbc458c6d0d607c95b1b125586c4ebc0733b5c7907486",
-      "translationHash": "20414c6b574a9779860e8404e0c85c8c71ed0805c8de6ba097ec587dd39efa60",
-      "scope": "Sections 2–4 only: corrections to REST over/underfetching framing, the N+1 definition, GraphQL response-shape benefits and limits, and client-to-API versus backend/database request counts.",
+      "sourceHash": "25b93595b8f128526b90810e1633885d1bc709af3b9813b3b6060980adb50d95",
+      "translationHash": "4c9a55b3057f19bf3fad271c20c0869d26150ba27cc1086f289f285612dfc916",
+      "scope": "Partial comparison of translated passages changed in sections 1–10; not a complete line-by-line review of the full edition.",
       "checks": {
-        "meaning": "checked for the listed changed passages only",
-        "terminology": "checked for the listed changed passages only",
-        "mathematics": "not_checked",
-        "code": "not_checked",
-        "links": "not_checked",
-        "remaining_article_sections": "5–10 not checked in this pass"
+        "meaning": "checked for corrected technical claims only",
+        "terminology": "checked in corrected passages only",
+        "code": "checked static consistency of section 5 operation, response ID and section 8 variables; code examples not executed",
+        "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
+        "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
+        "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
       }
     },
     "post/graphql-vs-rest-api-overfetching-type-safety/index.en.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e3d9e9c55191c1abcb0dbc458c6d0d607c95b1b125586c4ebc0733b5c7907486",
-      "translationHash": "b90cfe2497b11068cabd0b52bbcbfd13b71a38d563fa57c9fa252ba5c2f63fe6",
-      "scope": "Sections 2–4 only: corrections to REST over/underfetching framing, the N+1 definition, GraphQL response-shape benefits and limits, and client-to-API versus backend/database request counts.",
+      "sourceHash": "25b93595b8f128526b90810e1633885d1bc709af3b9813b3b6060980adb50d95",
+      "translationHash": "408389c3c9da2f5c5c229eee2535597ca1049a31a72a230728b72626f724d83c",
+      "scope": "Partial comparison of translated passages changed in sections 1–10; not a complete line-by-line review of the full edition.",
       "checks": {
-        "meaning": "checked for the listed changed passages only",
-        "terminology": "checked for the listed changed passages only",
-        "mathematics": "not_checked",
-        "code": "not_checked",
-        "links": "not_checked",
-        "remaining_article_sections": "5–10 not checked in this pass"
+        "meaning": "checked for corrected technical claims only",
+        "terminology": "checked in corrected passages only",
+        "code": "checked static consistency of section 5 operation, response ID and section 8 variables; code examples not executed",
+        "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
+        "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
+        "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
       }
     },
     "post/graphql-vs-rest-api-overfetching-type-safety/index.es.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e3d9e9c55191c1abcb0dbc458c6d0d607c95b1b125586c4ebc0733b5c7907486",
-      "translationHash": "01f0777d702a7d8e85d225ff6c2b03808b570ae5a4d0c2ddcadc9b539e8defa1",
-      "scope": "Sections 2–4 only: corrections to REST over/underfetching framing, the N+1 definition, GraphQL response-shape benefits and limits, and client-to-API versus backend/database request counts.",
+      "sourceHash": "25b93595b8f128526b90810e1633885d1bc709af3b9813b3b6060980adb50d95",
+      "translationHash": "2c5ad7c785b95c546cf5ef1fdbb4caed87816dfe1a2ae96cddca6f825d07e172",
+      "scope": "Partial comparison of translated passages changed in sections 1–10; not a complete line-by-line review of the full edition.",
       "checks": {
-        "meaning": "checked for the listed changed passages only",
-        "terminology": "checked for the listed changed passages only",
-        "mathematics": "not_checked",
-        "code": "not_checked",
-        "links": "not_checked",
-        "remaining_article_sections": "5–10 not checked in this pass"
+        "meaning": "checked for corrected technical claims only",
+        "terminology": "checked in corrected passages only",
+        "code": "checked static consistency of section 5 operation, response ID and section 8 variables; code examples not executed",
+        "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
+        "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
+        "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
       }
     },
     "post/graphql-vs-rest-api-overfetching-type-safety/index.fr.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e3d9e9c55191c1abcb0dbc458c6d0d607c95b1b125586c4ebc0733b5c7907486",
-      "translationHash": "b1514b19339f710f2470b73a210a42dc19030a6b1c9bb5172d01d7905a6c7499",
-      "scope": "Sections 2–4 only: corrections to REST over/underfetching framing, the N+1 definition, GraphQL response-shape benefits and limits, and client-to-API versus backend/database request counts.",
+      "sourceHash": "25b93595b8f128526b90810e1633885d1bc709af3b9813b3b6060980adb50d95",
+      "translationHash": "71920152541d72b2feaab1a70489ef78098b01dd0264db7f98cad495b7b4cf77",
+      "scope": "Partial comparison of translated passages changed in sections 1–10; not a complete line-by-line review of the full edition.",
       "checks": {
-        "meaning": "checked for the listed changed passages only",
-        "terminology": "checked for the listed changed passages only",
-        "mathematics": "not_checked",
-        "code": "not_checked",
-        "links": "not_checked",
-        "remaining_article_sections": "5–10 not checked in this pass"
+        "meaning": "checked for corrected technical claims only",
+        "terminology": "checked in corrected passages only",
+        "code": "checked static consistency of section 5 operation, response ID and section 8 variables; code examples not executed",
+        "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
+        "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
+        "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
       }
     },
     "post/graphql-vs-rest-api-overfetching-type-safety/index.hi.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e3d9e9c55191c1abcb0dbc458c6d0d607c95b1b125586c4ebc0733b5c7907486",
-      "translationHash": "a893116ff7d793edcdaa1cb61531c4587e8281d93f775b4b0047d149eb9b1de5",
-      "scope": "Sections 2–4 only: corrections to REST over/underfetching framing, the N+1 definition, GraphQL response-shape benefits and limits, and client-to-API versus backend/database request counts.",
+      "sourceHash": "25b93595b8f128526b90810e1633885d1bc709af3b9813b3b6060980adb50d95",
+      "translationHash": "cee78a46eae88e545380046576e514ee718150bb022f7c689066df371f50e2b3",
+      "scope": "Partial comparison of translated passages changed in sections 1–10; not a complete line-by-line review of the full edition.",
       "checks": {
-        "meaning": "checked for the listed changed passages only",
-        "terminology": "checked for the listed changed passages only",
-        "mathematics": "not_checked",
-        "code": "not_checked",
-        "links": "not_checked",
-        "remaining_article_sections": "5–10 not checked in this pass"
+        "meaning": "checked for corrected technical claims only",
+        "terminology": "checked in corrected passages only",
+        "code": "checked static consistency of section 5 operation, response ID and section 8 variables; code examples not executed",
+        "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
+        "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
+        "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
       }
     },
     "post/graphql-vs-rest-api-overfetching-type-safety/index.id.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e3d9e9c55191c1abcb0dbc458c6d0d607c95b1b125586c4ebc0733b5c7907486",
-      "translationHash": "98cada0db97cc3e98f1cb9a1195bee4bd2e985eae146b5d991f73180c42212cb",
-      "scope": "Sections 2–4 only: corrections to REST over/underfetching framing, the N+1 definition, GraphQL response-shape benefits and limits, and client-to-API versus backend/database request counts.",
+      "sourceHash": "25b93595b8f128526b90810e1633885d1bc709af3b9813b3b6060980adb50d95",
+      "translationHash": "1a8ddc013235f6562b4a4f022a0a9b4726cc30c5e9f5bff39e696ce08eb7efba",
+      "scope": "Partial comparison of translated passages changed in sections 1–10; not a complete line-by-line review of the full edition.",
       "checks": {
-        "meaning": "checked for the listed changed passages only",
-        "terminology": "checked for the listed changed passages only",
-        "mathematics": "not_checked",
-        "code": "not_checked",
-        "links": "not_checked",
-        "remaining_article_sections": "5–10 not checked in this pass"
+        "meaning": "checked for corrected technical claims only",
+        "terminology": "checked in corrected passages only",
+        "code": "checked static consistency of section 5 operation, response ID and section 8 variables; code examples not executed",
+        "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
+        "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
+        "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
       }
     },
     "post/graphql-vs-rest-api-overfetching-type-safety/index.ko.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e3d9e9c55191c1abcb0dbc458c6d0d607c95b1b125586c4ebc0733b5c7907486",
-      "translationHash": "f477568b9d7a365d022dad6c87aa92aaa4c4f01050c718e94ab2730fefcec904",
-      "scope": "Sections 2–4 only: corrections to REST over/underfetching framing, the N+1 definition, GraphQL response-shape benefits and limits, and client-to-API versus backend/database request counts.",
+      "sourceHash": "25b93595b8f128526b90810e1633885d1bc709af3b9813b3b6060980adb50d95",
+      "translationHash": "34d72d1e985cef60e549ce65b5847b885df010614bf1ac6f9727a09a082d8393",
+      "scope": "Partial comparison of translated passages changed in sections 1–10; not a complete line-by-line review of the full edition.",
       "checks": {
-        "meaning": "checked for the listed changed passages only",
-        "terminology": "checked for the listed changed passages only",
-        "mathematics": "not_checked",
-        "code": "not_checked",
-        "links": "not_checked",
-        "remaining_article_sections": "5–10 not checked in this pass"
+        "meaning": "checked for corrected technical claims only",
+        "terminology": "checked in corrected passages only",
+        "code": "checked static consistency of section 5 operation, response ID and section 8 variables; code examples not executed",
+        "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
+        "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
+        "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
       }
     },
     "post/graphql-vs-rest-api-overfetching-type-safety/index.pt.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e3d9e9c55191c1abcb0dbc458c6d0d607c95b1b125586c4ebc0733b5c7907486",
-      "translationHash": "e29666e8face5073853e4c0936732419a906946ea72b7981f04241c8f0845377",
-      "scope": "Sections 2–4 only: corrections to REST over/underfetching framing, the N+1 definition, GraphQL response-shape benefits and limits, and client-to-API versus backend/database request counts.",
+      "sourceHash": "25b93595b8f128526b90810e1633885d1bc709af3b9813b3b6060980adb50d95",
+      "translationHash": "20b6b885c270fe4714e5a0495451e6d08c25d11abbc2ece5d2a757b050758d7f",
+      "scope": "Partial comparison of translated passages changed in sections 1–10; not a complete line-by-line review of the full edition.",
       "checks": {
-        "meaning": "checked for the listed changed passages only",
-        "terminology": "checked for the listed changed passages only",
-        "mathematics": "not_checked",
-        "code": "not_checked",
-        "links": "not_checked",
-        "remaining_article_sections": "5–10 not checked in this pass"
+        "meaning": "checked for corrected technical claims only",
+        "terminology": "checked in corrected passages only",
+        "code": "checked static consistency of section 5 operation, response ID and section 8 variables; code examples not executed",
+        "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
+        "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
+        "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
       }
     },
     "post/graphql-vs-rest-api-overfetching-type-safety/index.ru.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e3d9e9c55191c1abcb0dbc458c6d0d607c95b1b125586c4ebc0733b5c7907486",
-      "translationHash": "416159fce32f7e76def53b0d3dab1af9e7a6bcf15608cb60cad5451e0e2e4c0c",
-      "scope": "Sections 2–4 only: corrections to REST over/underfetching framing, the N+1 definition, GraphQL response-shape benefits and limits, and client-to-API versus backend/database request counts.",
+      "sourceHash": "25b93595b8f128526b90810e1633885d1bc709af3b9813b3b6060980adb50d95",
+      "translationHash": "cf5c495157e22099d48cb32b5b7bca92a6954b2b9d6c7de696eb8d8e6b5d21ca",
+      "scope": "Partial comparison of translated passages changed in sections 1–10; not a complete line-by-line review of the full edition.",
       "checks": {
-        "meaning": "checked for the listed changed passages only",
-        "terminology": "checked for the listed changed passages only",
-        "mathematics": "not_checked",
-        "code": "not_checked",
-        "links": "not_checked",
-        "remaining_article_sections": "5–10 not checked in this pass"
+        "meaning": "checked for corrected technical claims only",
+        "terminology": "checked in corrected passages only",
+        "code": "checked static consistency of section 5 operation, response ID and section 8 variables; code examples not executed",
+        "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
+        "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
+        "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
       }
     },
     "post/graphql-vs-rest-api-overfetching-type-safety/index.zh-cn.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e3d9e9c55191c1abcb0dbc458c6d0d607c95b1b125586c4ebc0733b5c7907486",
-      "translationHash": "69eb924cefc6f2289c4bd92d28b81b84245dbd726d9f0ab41ccd875c8cd1a30f",
-      "scope": "Sections 2–4 only: corrections to REST over/underfetching framing, the N+1 definition, GraphQL response-shape benefits and limits, and client-to-API versus backend/database request counts.",
+      "sourceHash": "25b93595b8f128526b90810e1633885d1bc709af3b9813b3b6060980adb50d95",
+      "translationHash": "0b1b45a0c482f03766800457a2b5493c4e184dafb6a3185703859641805b9da7",
+      "scope": "Partial comparison of translated passages changed in sections 1–10; not a complete line-by-line review of the full edition.",
       "checks": {
-        "meaning": "checked for the listed changed passages only",
-        "terminology": "checked for the listed changed passages only",
-        "mathematics": "not_checked",
-        "code": "not_checked",
-        "links": "not_checked",
-        "remaining_article_sections": "5–10 not checked in this pass"
+        "meaning": "checked for corrected technical claims only",
+        "terminology": "checked in corrected passages only",
+        "code": "checked static consistency of section 5 operation, response ID and section 8 variables; code examples not executed",
+        "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
+        "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
+        "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
       }
     },
     "post/graphql-vs-rest-api-overfetching-type-safety/index.zh-tw.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e3d9e9c55191c1abcb0dbc458c6d0d607c95b1b125586c4ebc0733b5c7907486",
-      "translationHash": "ff204248909ecaa43bd75146267edf282ed3073ad7b2c4194e7717b9ca7b656e",
-      "scope": "Sections 2–4 only: corrections to REST over/underfetching framing, the N+1 definition, GraphQL response-shape benefits and limits, and client-to-API versus backend/database request counts.",
+      "sourceHash": "25b93595b8f128526b90810e1633885d1bc709af3b9813b3b6060980adb50d95",
+      "translationHash": "07dc6418f2929fc18d189993fd5797d4d559a9e3ad4033bcc731e9536e296797",
+      "scope": "Partial comparison of translated passages changed in sections 1–10; not a complete line-by-line review of the full edition.",
       "checks": {
-        "meaning": "checked for the listed changed passages only",
-        "terminology": "checked for the listed changed passages only",
-        "mathematics": "not_checked",
-        "code": "not_checked",
-        "links": "not_checked",
-        "remaining_article_sections": "5–10 not checked in this pass"
+        "meaning": "checked for corrected technical claims only",
+        "terminology": "checked in corrected passages only",
+        "code": "checked static consistency of section 5 operation, response ID and section 8 variables; code examples not executed",
+        "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
+        "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
+        "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
       }
     }
   },
@@ -196,53 +196,78 @@
     "editions": 13,
     "translations": 12,
     "reviewedSections": [
-      "2",
-      "3",
-      "4"
+      "1 (optional Code-on-Demand note)",
+      "2–4 (REST/GraphQL claims, N+1 terminology, request-count scope)",
+      "5 (GraphQL query variable, selected ID and response example alignment)",
+      "6 (resolver execution order)",
+      "7 (DataLoader batching and necessity claims)",
+      "8 (compile-time type-generation limits and query-variable consistency)",
+      "9 (HTTP methods, normalized cache behavior, Relay fragments)",
+      "10 (qualified comparison summary)"
     ],
     "checks": [
-      "meaning and technical terminology in changed passages"
+      "AI comparison of changed passages across Japanese source and 12 translations",
+      "static GraphQL query/Hook variable consistency",
+      "internal URL parity and 39 HTTP reachability responses",
+      "section/code/Mermaid structure",
+      "article-slice Hugo rendering"
     ],
     "notChecked": [
-      "full-article meaning and translation fidelity",
-      "mathematics",
-      "code",
-      "all links",
-      "sections 5–10",
-      "native-speaker review"
+      "complete line-by-line semantic and terminology review of every unchanged paragraph",
+      "execution/compilation of TypeScript and resolver snippets",
+      "browser, accessibility and visual inspection",
+      "full-site integration and production deployment",
+      "native-speaker/domain-expert review"
     ]
   },
   "findings": [
-    "Clarified that overfetching and underfetching are API-design tradeoffs rather than inevitable properties of REST.",
-    "Corrected the three-request example: it illustrates underfetching/multiple round trips, not an N+1 pattern; defined N+1 as a list fetch followed by one related-data fetch per item.",
-    "Qualified GraphQL benefits: clients can select response fields and combine data in one operation, but this does not guarantee reduced backend work or database calls.",
-    "Clarified that the diagram counts client-to-API requests and that one GraphQL request may cause multiple resolver or downstream/database calls."
+    "Clarified that overfetching and underfetching depend on API design and are not inevitable properties of REST; the three-request example is not N+1.",
+    "Qualified GraphQL response-shape and request-count benefits: one client-to-API request does not guarantee less backend/database work.",
+    "Added REST optional Code-on-Demand context and corrected resolver execution order: query sibling fields may run in parallel while top-level mutation fields run serially.",
+    "Qualified DataLoader as one batching option whose behavior/query count depends on the batch function, not a GraphQL requirement.",
+    "Clarified that generated types help at compile time and do not validate runtime responses or eliminate nullable/error states.",
+    "Corrected GraphQL-over-HTTP method claims, normalized-cache list-update guarantees, and absolute Relay field-removal claims.",
+    "Aligned the section 5 GraphQL operation and response ID with section 8 Hook variables; corrected nullable type commentary.",
+    "Restored the three internal links from the Japanese source in all 12 translations and removed a spurious German link embedded in the translation of statelessness."
   ],
   "sources": [
+    "Roy Fielding, Architectural Styles and the Design of Network-based Software Architectures: https://ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm",
     "GraphQL, Execution: https://graphql.org/learn/execution/",
+    "GraphQL, Mutations: https://graphql.org/learn/mutations/",
     "GraphQL over HTTP, Current Working Draft: https://http-spec.graphql.org/draft/",
-    "Apollo, Data loaders under the hood: https://www.apollographql.com/tutorials/dataloaders-typescript/03-data-loaders-under-the-hood"
+    "Apollo, Data loaders under the hood: https://www.apollographql.com/tutorials/dataloaders-typescript/03-data-loaders-under-the-hood",
+    "GraphQL Code Generator, How does it work?: https://the-guild.dev/graphql/codegen/docs/advanced/how-does-it-work",
+    "Apollo Client, Caching overview: https://www.apollographql.com/docs/react/caching/overview",
+    "Apollo Client, Mutations: https://www.apollographql.com/docs/react/data/mutations",
+    "Relay, Fragments: https://relay.dev/docs/guided-tour/rendering/fragments/",
+    "Relay, Compiler: https://relay.dev/docs/en/graphql-in-relay/"
   ],
   "build": {
     "command": "hugo --contentDir .tmp/graphql-review-20261221/content --destination .tmp/graphql-review-20261221/public --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT --printPathWarnings --printI18nWarnings",
     "hugoVersion": "v0.139.0 extended",
     "exitCode": 0,
     "generatedArticlePages": 13,
-    "renderedChecks": "Isolated article content-slice build completed and generated the Japanese source route plus all 12 translation routes.",
+    "renderedChecks": "All 13 source/translation article routes exist. HTML text extraction confirms the corrected query operation and variable token on each route; each generated route contains all 3 expected localized internal hrefs.",
     "warnings": [
-      "Portuguese theme translation warnings unrelated to the changed article text.",
-      "This build does not verify full-site integration, browser/accessibility rendering, or deployment."
+      "Portuguese theme translation warnings unrelated to the article content.",
+      "This isolated content-slice build does not verify full-site integration or deployed output."
     ]
   },
   "remainingScope": [
-    "Review the complete meaning, terminology, code, math and links in sections 1 and 5–10 across all 13 editions.",
-    "Correct remaining claims about DataLoader, generated type safety, HTTP methods, normalized cache behavior and Relay in all editions.",
-    "Recheck all internal/external links and code examples across languages.",
-    "Run focused structural/content checks, full integration checks where feasible, and verify all deployed language pages after publication.",
+    "Complete line-by-line comparison of all unchanged prose in all 13 editions, especially sections 1 and 5–10.",
+    "Compile or execute code snippets where a faithful harness is available; otherwise record exact limits and static findings.",
+    "Check all source links and translated destinations after publication; the 39 live checks cover only the 3 internal links in this article.",
+    "Run full-site integration checks, visual/accessibility review, deployment, and post-publication verification.",
     "AI review only; native-speaker and domain-expert review has not been performed."
   ],
   "publication": {
     "status": "not_published",
     "postPublicationChecks": "Pending integration, deployment and verification of deployed localized pages."
+  },
+  "linkCheck": {
+    "localizedInternalTargets": 3,
+    "localizedRoutesChecked": 39,
+    "method": "GET with Range: bytes=0-0",
+    "status": "39 returned HTTP 206; each localized target responded successfully"
   }
 }

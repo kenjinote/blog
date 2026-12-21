@@ -32,6 +32,8 @@ REST APIを設計する際、以下の制約を満たすことが理想とされ
 
 これらの原則により、RESTはWebのスケールにおいて非常に強固な基盤を築きました。しかし、現代の多様なデバイスや複雑なUI要件においては、以下に述べるような課題に直面しています。
 
+RESTには、サーバーから実行可能コードを送ってクライアントの機能を拡張する、任意の制約「コード・オン・デマンド」もあります。
+
 ## 2. オーバーフェッチとアンダーフェッチ問題
 
 オーバーフェッチやアンダーフェッチはRESTという制約条件から必ず生じる性質ではなく、エンドポイントが返す表現や関連データの取得方法など、API設計によって起こりやすさが変わります。RESTでもフィールド選択や関連データの埋め込みを提供する設計は可能です。
@@ -157,8 +159,9 @@ type Query {
 
 クライアントが送信するクエリ:
 ```graphql
-query GetPostDetails {
-  post(id: "1") {
+query GetPostDetails($id: ID!) {
+  post(id: $id) {
+    id
     title
     content
     author {
@@ -179,6 +182,7 @@ query GetPostDetails {
 {
   "data": {
     "post": {
+      "id": "1",
       "title": "GraphQLの導入",
       "content": "GraphQLは素晴らしい...",
       "author": {
@@ -230,7 +234,7 @@ const resolvers = {
 };
 ```
 
-このように、リゾルバはデータ[グラフ](https://kenji.blog/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/)を辿るように連鎖的に呼び出されます。バックエンドの実装者は「どのURLで何を返すか」を考えるのではなく、「この型のこのフィールドにはどうやってデータを入れるか」に集中できます。
+GraphQLの実行では選択されたフィールドに対応するリゾルバが呼ばれますが、呼び出し順がソース順に固定されるわけではありません。queryの兄弟フィールドは並列に処理でき、mutationの最上位フィールドは直列に処理されます。
 
 ## 7. バックエンドの N+1 問題とその解決策（DataLoader）
 
@@ -245,7 +249,9 @@ const resolvers = {
 
 ### DataLoaderによるバッチ処理とキャッシュ
 
-DataLoaderは、JavaScriptのイベントループ（マイクロタスクキュー）を活用し、1回のティック内で発生したキーの取得リクエストをバッチ化して、1つのクエリにまとめます。
+
+
+DataLoaderはdispatchまでに集まったload要求をバッチ関数へ渡します。1回のDBクエリになるか、何を取得するかはバッチ関数の実装次第です。
 
 ```typescript
 import DataLoader from 'dataloader';
@@ -255,7 +261,7 @@ const userLoader = new DataLoader(async (userIds) => {
   // [1, 2, 3] のような ID の配列が渡される
   // 1回のINクエリでまとめて取得
   const users = await db.User.find({ id: { $in: userIds } });
-  
+
   // userIds の順序に対応した配列を返す必要がある
   const userMap = users.reduce((acc, user) => {
     acc[user.id] = user;
@@ -275,9 +281,9 @@ const resolvers = {
 };
 ```
 
-これにより、先ほどの例でも著者を引くクエリは `SELECT * FROM users WHERE id IN (?, ?, ...)` の1回のみに最適化されます。GraphQLを実運用環境でスケールさせるためには、DataLoaderの導入は事実上必須と言えます。
+著者IDをまとめると1回のIN検索にできる場合がありますが、実際のDB処理はバッチ関数とデータソースに依存します。DataLoaderはN+1を抑える一般的な手段でありGraphQLの必須機能ではありません。JOINやバルク取得APIなど、適切な方法は構成によって異なります。
 
-## 8. GraphQL Code Generator がもたらす究極の型安全
+## 8. GraphQL Code Generatorによるコンパイル時の型支援
 
 GraphQLの型システム（スキーマ）は、フロントエンド開発に絶大なメリットをもたらします。**GraphQL Code Generator** のようなツールを使うことで、スキーマからTypeScriptの型定義やデータフェッチ用のカスタムHooks（Reactの場合）を自動生成できます。
 
@@ -297,9 +303,9 @@ const PostPage = ({ postId }: { postId: string }) => {
 
   if (loading) return <p>Loading...</p>;
   if (error) return <p>Error</p>;
-  
+
   // data の型はクエリで指定した通りに厳格に推論される！
-  // data.post.title は string 型として認識される
+  // postが存在するときtitleはstring型です。dataやpost自体は未定義・nullになり得ます
   // もしクエリに含めていないフィールド(email等)にアクセスしようとすると、TSのコンパイルエラーになる
   return (
     <div>
@@ -310,11 +316,11 @@ const PostPage = ({ postId }: { postId: string }) => {
 };
 ```
 
-これにより、「実行時にプロパティが undefined でクラッシュする」といった不具合を静的解析（コンパイル時）にほぼ防ぐことが可能になり、フロントエンドの DX（Developer Experience）が飛躍的に向上します。
+生成型はスキーマと操作定義に基づくコンパイル時の支援であり、実行時の応答検証ではありません。nullになり得る値、通信・サーバーエラー、スキーマと生成物のずれによる問題は残り得るため、型生成だけで実行時エラーをほぼ防げるとは限りません。
 
 ## 9. 高度なキャッシュ戦略: Apollo Client と Relay
 
-REST API の長所の1つに、HTTPの標準的なキャッシング（ETag, Cache-Control など）が利用しやすいという点がありました。GraphQLは原則として全てPOSTリクエストで単一エンドポイントを利用するため、HTTPレベルのキャッシングは困難です（Persisted Queriesなどの手法はありますが）。
+GraphQL自体はHTTPを必須とせず、HTTP利用時の方式はサーバーとクライアントの実装に依存します。GraphQL over HTTPの草案ではサーバーにPOST対応を求め、GETなど他方式は任意としています。GETでmutationを実行することはできません。単一エンドポイントとPOST利用が多い構成は一般的なHTTPキャッシュを難しくすることがありますが、方式や運用によって異なります。
 
 代わりに、GraphQLエコシステムでは強力な **クライアントサイド・キャッシュ** （正規化キャッシュ）を備えたクライアントライブラリが進化しました。代表的なものが **Apollo Client** と **Relay** です。
 
@@ -330,12 +336,11 @@ Apollo Client などのスマートなGraphQLクライアントは、レスポ�
 3. Apollo Clientは、ストア内の `Post:1` のデータを自動的に更新する。
 4. すると、「投稿一覧」画面で表示されていた同じ `Post:1` の情報も **自動的に再レンダリングされ、最新状態に同期される** のです。
 
-エンジニアが手動で[状態管理](https://kenji.blog/p/state-management-history-redux-context-recoil-zustand/)（[Redux](https://kenji.blog/p/state-management-history-redux-context-recoil-zustand/)など）を更新するコードを書く必要がなくなり、UI全体のデータの一貫性がライブラリによって保証されます。これは、複雑なSPA（Single Page Application）を構築する上で、RESTに対してGraphQLが決定的な優位性を持つ部分です。
+変更後のオブジェクトが識別子付きでmutation応答に含まれれば、Apolloは同じキャッシュIDのフィールドを更新し、そのデータを参照するクエリに反映できます。ただし、一覧への追加や削除、並べ替えは自動とは限らず、明示的なキャッシュ更新や再取得が必要な場合があります。
 
-### Relay - Facebookが誇る究極のGraphQLクライアント
+### Relay - Relayのfragmentとコンポーネント単位のデータ依存
 
-Reactの開発元であるFacebookが作っている **Relay** は、Apolloよりもさらに厳格でパフォーマンスに特化したアプローチを取ります。
-コンポーネントごとに必要なデータを **Fragment（フラグメント）** として定義し、親コンポーネントがそれを集約して1つの巨大なクエリとしてサーバーに送信します。データの依存関係がコンポーネント単位でカプセル化されるため、「コンポーネントを削除したのにクエリに不要なフィールドが残り続ける」といった問題を完全に排除できる、極めて高度なアーキテクチャを実現可能です。
+Relayのfragmentはコンポーネントごとのデータ依存を宣言し、Relay Compilerがfragmentを含む操作や型を生成します。依存関係を局所化して不要フィールドを見つけやすくしますが、コンポーネント削除後の不要な選択項目を常に自動除去する保証ではありません。fragmentや操作の更新と検証が必要です。
 
 ## 10. GraphQLを採用すべきか？（トレードオフと結論）
 
@@ -350,6 +355,6 @@ Reactの開発元であるFacebookが作っている **Relay** は、Apolloよ�
 
 REST APIは依然として素晴らしいアーキテクチャであり、パブリックなAPIやサービス間通信（[マイクロサービス](https://kenji.blog/p/microservices-architecture-bff-api-gateway/)）などで強力な選択肢であり続けます。
 
-一方で、高度にインタラクティブでデータ要件が複雑なモダンWeb・モバイルアプリケーションにおいて、 **GraphQL** は「オーバーフェッチ/アンダーフェッチの撲滅」「強力な型推論による安全なフロントエンド開発」「正規化キャッシュによる状態管理の自動化」という圧倒的なDXとUXを提供します。
+GraphQLはレスポンス項目の選択、関連データの一括要求、型生成や正規化キャッシュを利用できる点が利点です。ただし通信回数、バックエンド負荷、実行時安全性、状態の整合性が自動的に改善するわけではなく、APIとクライアントの設計・実装に左右されます。
 
 開発チームのスキルセット、プロダクトの複雑さ、将来的なスケールを慎重に評価し、最適なAPIアーキテクチャを選択することが、現代のソフトウェア開発において最も重要な意思決定の1つとなるでしょう。

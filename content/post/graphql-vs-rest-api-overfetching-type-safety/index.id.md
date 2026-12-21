@@ -33,6 +33,8 @@ Saat merancang REST API, sangat ideal untuk memenuhi batasan-batasan berikut (RE
 
 Prinsip-prinsip ini telah memungkinkan REST untuk membangun fondasi yang sangat kuat dalam skala Web. Namun, dalam menghadapi beragam perangkat modern dan persyaratan UI yang kompleks, arsitektur ini menghadapi tantangan seperti yang dijelaskan di bawah ini.
 
+REST juga memiliki batasan opsional Code-on-Demand, yaitu server dapat memperluas kemampuan klien dengan mengirimkan kode yang dapat dijalankan.
+
 ## 2. Masalah Overfetching dan Underfetching
 
 Overfetching dan underfetching bukan konsekuensi yang pasti dari REST; kemungkinannya bergantung pada desain API, termasuk representasi yang dikembalikan endpoint dan cara data terkait disediakan. API REST juga dapat mendukung pemilihan field atau penyertaan data terkait.
@@ -41,7 +43,7 @@ Overfetching dan underfetching bukan konsekuensi yang pasti dari REST; kemungkin
 
 Overfetching adalah fenomena di mana lebih banyak data yang dikirim dari server daripada yang sebenarnya dibutuhkan oleh klien.
 
-Misalnya, ada layar yang hanya menampilkan daftar "nama" dan "gambar ikon" pengguna. Ketika mengakses endpoint `/users` dengan REST API, dalam banyak kasus, JSON yang dikembalikan akan berisi sejumlah besar data yang sama sekali tidak digunakan pada layar tersebut, seperti alamat email, waktu pembuatan, dan informasi profil terperinci. Di lingkungan dengan bandwidth terbatas seperti jaringan seluler, transfer data yang sia-sia ini menjadi penyebab langsung dari penurunan performa.
+Misalnya, ada layar yang hanya menampilkan daftar "nama" dan "gambar ikon" pengguna. Ketika mengakses endpoint `/users` dengan REST API, dalam banyak kasus, JSON yang dikembalikan akan berisi sejumlah besar data yang sama sekali tidak digunakan pada layar tersebut, seperti [alamat email](https://kenji.blog/id/p/c-language-pointers-memory-management-stack-heap/), waktu pembuatan, dan informasi profil terperinci. Di lingkungan dengan bandwidth terbatas seperti jaringan seluler, transfer data yang sia-sia ini menjadi penyebab langsung dari penurunan performa.
 
 ### Underfetching dan Beberapa Permintaan
 
@@ -158,8 +160,9 @@ Pada titik ini, meskipun Anda sebenarnya hanya ingin mengetahui nama dari `autho
 
 Kueri yang dikirim oleh klien:
 ```graphql
-query GetPostDetails {
-  post(id: "1") {
+query GetPostDetails($id: ID!) {
+  post(id: $id) {
+    id
     title
     content
     author {
@@ -180,6 +183,7 @@ Respons dari server:
 {
   "data": {
     "post": {
+      "id": "1",
       "title": "Pengenalan GraphQL",
       "content": "GraphQL itu luar biasa...",
       "author": {
@@ -231,7 +235,7 @@ const resolvers = {
 };
 ```
 
-Dengan cara ini, resolver dipanggil secara berantai seolah-olah menelusuri grafik data. Implementator backend tidak perlu memikirkan "apa yang harus dikembalikan pada URL mana", melainkan dapat berkonsentrasi pada "bagaimana cara memasukkan data ke kolom ini untuk tipe ini".
+Eksekusi GraphQL memanggil resolver untuk field yang dipilih, tetapi urutannya tidak harus mengikuti urutan teks. Field bersaudara pada query dapat dijalankan paralel, sedangkan field tingkat teratas pada mutation dijalankan serial.
 
 ## 7. Masalah N+1 di Backend dan Solusinya (DataLoader)
 
@@ -246,7 +250,9 @@ Jika ini menjadi 100 atau 1000 item, maka beban pada database akan sangat besar.
 
 ### Pemrosesan Batch dan Caching dengan DataLoader
 
-DataLoader memanfaatkan siklus peristiwa (antrean mikrotugas / microtask queue) di JavaScript untuk menggabungkan permintaan pengambilan kunci yang terjadi dalam satu ketukan (tick) menjadi satu kueri batch.
+
+
+DataLoader meneruskan pemanggilan load yang terkumpul sebelum dispatch ke fungsi batch. Apakah fungsi itu menjalankan satu kueri database dan data apa yang diambil bergantung pada implementasinya.
 
 ```typescript
 import DataLoader from 'dataloader';
@@ -256,7 +262,7 @@ const userLoader = new DataLoader(async (userIds) => {
   // Array ID seperti [1, 2, 3] dilemparkan ke sini
   // Mengambil semuanya sekaligus dengan 1 kueri IN
   const users = await db.User.find({ id: { $in: userIds } });
-  
+
   // Perlu mengembalikan array yang sesuai dengan urutan userIds
   const userMap = users.reduce((acc, user) => {
     acc[user.id] = user;
@@ -276,9 +282,9 @@ const resolvers = {
 };
 ```
 
-Dengan ini, bahkan pada contoh sebelumnya, kueri untuk mengambil penulis dioptimalkan menjadi hanya 1 kali eksekusi dari `SELECT * FROM users WHERE id IN (?, ?, ...)`. Untuk membuat GraphQL diskalakan di lingkungan produksi, pengenalan DataLoader bisa dibilang sangat wajib.
+Penggabungan ID penulis dapat membuat pencarian terkait menjadi satu kueri `IN`, tetapi pekerjaan database bergantung pada fungsi batch dan sumber data. DataLoader adalah cara umum untuk mengurangi pola N+1, bukan persyaratan GraphQL; JOIN atau API bulk mungkin lebih sesuai.
 
-## 8. Keamanan Tipe Ekstrem yang Dihadirkan oleh GraphQL Code Generator
+## 8. Dukungan Tipe Saat Kompilasi dengan GraphQL Code Generator
 
 Sistem tipe (skema) GraphQL membawa manfaat yang luar biasa untuk pengembangan frontend. Dengan menggunakan alat seperti **GraphQL Code Generator**, Anda dapat secara otomatis menghasilkan definisi tipe TypeScript atau custom Hooks untuk pengambilan data (dalam kasus React) dari skema tersebut.
 
@@ -298,9 +304,9 @@ const PostPage = ({ postId }: { postId: string }) => {
 
   if (loading) return <p>Loading...</p>;
   if (error) return <p>Error</p>;
-  
+
   // Tipe dari data disimpulkan secara ketat sesuai dengan yang ditentukan dalam kueri!
-  // data.post.title dikenali sebagai tipe string
+  // Jika post ada, title bertipe string; data atau post sendiri dapat tidak ada/null.
   // Jika mencoba mengakses kolom yang tidak disertakan dalam kueri (seperti email), maka akan terjadi error kompilasi TS
   return (
     <div>
@@ -311,17 +317,17 @@ const PostPage = ({ postId }: { postId: string }) => {
 };
 ```
 
-Dengan demikian, hal ini memungkinkan Anda untuk hampir sepenuhnya mencegah bug seperti "crash karena properti undefined pada saat runtime" melalui analisis statis (saat kompilasi), dan meningkatkan DX (Developer Experience) di frontend secara drastis.
+Tipe hasil generasi membantu pemeriksaan compile-time berdasarkan skema dan dokumen operasi, tetapi tidak memvalidasi respons saat runtime. Nilai nullable, kesalahan jaringan/server, dan file generasi yang tidak sinkron masih dapat menimbulkan masalah; code generation saja tidak hampir sepenuhnya mencegah kegagalan runtime.
 
 ## 9. Strategi Caching Lanjutan: Apollo Client dan Relay
 
-Salah satu kelebihan dari REST API adalah kemudahan dalam memanfaatkan caching HTTP standar (ETag, Cache-Control, dll.). Karena GraphQL pada prinsipnya menggunakan satu endpoint dengan permintaan POST untuk semuanya, caching di level HTTP menjadi sulit (meskipun ada metode seperti Persisted Queries).
+GraphQL tidak mewajibkan HTTP; transport bergantung pada server dan klien. Draf GraphQL-over-HTTP mewajibkan server mendukung POST dan mengizinkan metode lain seperti GET secara opsional; GET tidak boleh menjalankan mutation. Satu endpoint dan penggunaan POST dapat menyulitkan caching HTTP biasa, bergantung pada transport dan deployment.
 
 Sebagai gantinya, pustaka klien dengan **Cache Sisi Klien** (Cache Ternormalisasi) yang kuat telah berkembang dalam ekosistem GraphQL. Contoh yang paling representatif adalah **Apollo Client** dan **Relay**.
 
 ### Apa itu Cache Ternormalisasi (Normalized Cache)?
 
-Klien GraphQL cerdas seperti Apollo Client tidak sekadar menyimpan struktur pohon (tree structure) JSON yang diterima sebagai respons apa adanya, melainkan menyimpannya sebagai penyimpan record yang datar.
+Klien GraphQL cerdas seperti Apollo Client tidak sekadar menyimpan [struktur pohon (tree structure)](https://kenji.blog/id/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/) JSON yang diterima sebagai respons apa adanya, melainkan menyimpannya sebagai penyimpan record yang datar.
 
 Setiap objek disimpan (dinormalisasi) menggunakan kombinasi `__typename` (nama tipe) dan `id` (pengidentifikasi unik) sebagai kunci (contoh: `Post:1`).
 
@@ -334,13 +340,13 @@ Misalnya, Anda memiliki kueri untuk "Daftar Postingan" dan kueri untuk "Detail P
 3. Apollo Client secara otomatis memperbarui data `Post:1` di dalam penyimpanannya (store).
 4. Kemudian, informasi `Post:1` yang sama yang ditampilkan pada layar "Daftar Postingan" juga **dirender ulang secara otomatis dan disinkronkan ke status terbaru**.
 
-Insinyur tidak perlu lagi menulis kode untuk memperbarui manajemen status secara manual (seperti dengan [Redux](https://kenji.blog/id/p/state-management-history-redux-context-recoil-zustand/)), dan konsistensi data di seluruh UI akan dijamin oleh pustaka. Inilah bagian di mana GraphQL memiliki keunggulan mutlak dibandingkan REST dalam membangun SPA (Single Page Application) yang kompleks.
+Jika respons mutation menyertakan objek berubah yang dapat diidentifikasi, Apollo dapat memperbarui field dengan cache ID yang sama dan memberi tahu kueri yang membaca data tersebut. Keanggotaan/urutan daftar dan penghapusan tidak selalu otomatis diperbarui; cache update eksplisit atau refetch mungkin diperlukan.
 
-### Relay - Klien GraphQL Terbaik Kebanggaan Facebook
+### Relay - Fragment dan Dependensi Data per Komponen
 
 **Relay**, yang dibuat oleh Facebook selaku pengembang React, menggunakan pendekatan yang bahkan lebih ketat dan berfokus pada performa daripada Apollo.
 
-Data yang dibutuhkan untuk setiap komponen didefinisikan sebagai sebuah **Fragment**, dan komponen induk menggabungkannya lalu mengirimkannya sebagai satu kueri raksasa ke server. Karena dependensi data dienkapsulasi pada level komponen, masalah seperti "kolom yang tidak diperlukan tetap ada di dalam kueri meskipun komponennya telah dihapus" dapat sepenuhnya dihilangkan, sehingga memungkinkan realisasi dari arsitektur yang sangat canggih.
+Fragment Relay mendeklarasikan dependensi data tiap komponen, dan Relay Compiler menghasilkan operasi serta artefak yang menyertakannya. Ini memudahkan pelacakan dependensi dan penemuan pilihan field yang tidak terpakai, tetapi tidak menjamin semua field tak diperlukan otomatis dihapus saat komponen dihapus; fragment dan operasi tetap perlu dipelihara dan divalidasi.
 
 ## 10. Haruskah Mengadopsi GraphQL? (Pertukaran dan Kesimpulan)
 
@@ -354,8 +360,8 @@ Sejauh ini saya telah memaparkan manfaat kuat dari GraphQL, tetapi ia sama sekal
 
 ### Ringkasan
 
-REST API masih merupakan arsitektur yang luar biasa dan akan terus menjadi pilihan yang kuat untuk API publik maupun komunikasi antar layanan (layanan mikro / microservices).
+REST API masih merupakan arsitektur yang luar biasa dan akan terus menjadi pilihan yang kuat untuk API publik maupun komunikasi antar layanan ([layanan mikro / microservices](https://kenji.blog/id/p/microservices-architecture-bff-api-gateway/)).
 
-Di sisi lain, pada aplikasi web dan seluler modern yang sangat interaktif dan memiliki persyaratan data yang kompleks, **GraphQL** memberikan DX (Pengalaman Pengembang) dan UX (Pengalaman Pengguna) yang luar biasa melalui "Pemberantasan overfetching/underfetching", "Pengembangan frontend yang aman melalui inferensi tipe yang kuat", dan "Otomatisasi manajemen status dengan cache ternormalisasi".
+GraphQL memungkinkan klien memilih field respons dan meminta data terkait dalam satu operasi; ekosistemnya juga menyediakan code generation dan cache ternormalisasi. Fitur ini tidak otomatis mengurangi permintaan jaringan atau pekerjaan backend, mencegah kegagalan runtime, atau menjamin konsistensi semua tampilan; hasilnya bergantung pada desain API dan klien.
 
 Mengevaluasi secara cermat keahlian tim pengembang, kompleksitas produk, serta skala di masa depan untuk memilih arsitektur API yang paling optimal, akan menjadi salah satu keputusan terpenting dalam pengembangan perangkat lunak modern.

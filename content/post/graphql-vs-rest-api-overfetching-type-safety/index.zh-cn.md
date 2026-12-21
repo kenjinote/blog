@@ -33,6 +33,8 @@ tags:
 
 凭借这些原则，REST 在 Web 规模上建立了一个非常坚固的基础。然而，在现代多样化的设备和复杂的 UI 需求下，它正面临着如下所述的挑战。
 
+REST 还包含可选的 Code-on-Demand 约束：服务器可以发送可执行代码来扩展客户端功能。
+
 ## 2. 过度获取与获取不足问题
 
 过度获取和获取不足并非 REST 必然存在的问题；它们出现的可能性取决于 API 设计，包括端点返回的数据表示形式以及相关数据的提供方式。REST API 也可以支持字段选择或嵌入相关数据。
@@ -41,7 +43,7 @@ tags:
 
 过度获取是指从服务器发送了超出客户端所需的数据的现象。
 
-例如，假设有一个仅列表显示用户的“名称”和“图标图像”的画面。当通过 REST API 请求 `/users` 端点时，通常会返回包含该画面完全用不到的大量数据的 JSON，如电子邮件地址、创建时间、详细的个人资料信息等。在移动网络等带宽有限的环境中，这种无效的数据传输是性能下降的直接原因。
+例如，假设有一个仅列表显示用户的“名称”和“图标图像”的画面。当通过 REST API 请求 `/users` 端点时，通常会返回包含该画面完全用不到的大量数据的 JSON，如[电子邮件地址](https://kenji.blog/zh-cn/p/c-language-pointers-memory-management-stack-heap/)、创建时间、详细的个人资料信息等。在移动网络等带宽有限的环境中，这种无效的数据传输是性能下降的直接原因。
 
 ### 获取不足（Underfetching）与多个请求
 
@@ -158,8 +160,9 @@ type Query {
 
 客户端发送的查询:
 ```graphql
-query GetPostDetails {
-  post(id: "1") {
+query GetPostDetails($id: ID!) {
+  post(id: $id) {
+    id
     title
     content
     author {
@@ -180,6 +183,7 @@ query GetPostDetails {
 {
   "data": {
     "post": {
+      "id": "1",
       "title": "GraphQL的引入",
       "content": "GraphQL非常出色...",
       "author": {
@@ -231,7 +235,7 @@ const resolvers = {
 };
 ```
 
-就像这样，解析器会像遍历数据图一样被连锁调用。后端的实现者无需考虑“在哪个 URL 返回什么”，而是可以专注于“如何为这个类型的这个字段填入数据”。
+GraphQL 执行会调用所选字段对应的解析器，但调用顺序不固定为源码顺序。query 的同级字段可以并行执行，而 mutation 的顶层字段会串行执行。
 
 ## 7. 后端的 N+1 问题及其解决方案（DataLoader）
 
@@ -246,7 +250,9 @@ const resolvers = {
 
 ### 通过 DataLoader 进行批处理与缓存
 
-DataLoader 运用 JavaScript 的事件循环（微任务队列），将 1 个 tick 内发生的键获取请求进行批处理，并合并为一个查询。
+
+
+DataLoader 会把 dispatch 前收集到的 load 调用交给批处理函数。是否只执行一次数据库查询以及获取哪些数据，取决于该函数的实现。
 
 ```typescript
 import DataLoader from 'dataloader';
@@ -256,7 +262,7 @@ const userLoader = new DataLoader(async (userIds) => {
   // 传入如 [1, 2, 3] 这样的 ID 数组
   // 通过 1 次 IN 查询批量获取
   const users = await db.User.find({ id: { $in: userIds } });
-  
+
   // 必须返回与 userIds 顺序对应的数组
   const userMap = users.reduce((acc, user) => {
     acc[user.id] = user;
@@ -276,9 +282,9 @@ const resolvers = {
 };
 ```
 
-这样一来，即使在先前的例子中，获取作者的查询也被优化为仅执行 1 次 `SELECT * FROM users WHERE id IN (?, ?, ...)` 。为了让 GraphQL 能够在实际生产环境中扩展，引入 DataLoader 实际上可以说是必须的。
+批量处理作者 ID 后，相关查询可能合并成一次 `IN` 查询，但实际数据库工作取决于批处理函数和数据源。DataLoader 是缓解 N+1 的常见方式，并非 GraphQL 必需组件；JOIN 或批量 API 也可能更合适。
 
-## 8. GraphQL Code Generator 带来的极致类型安全
+## 8. 使用 GraphQL Code Generator 进行编译时类型检查
 
 GraphQL 的类型系统（模式）为前端开发带来了绝大的优势。通过使用像 **GraphQL Code Generator** 这样的工具，可以根据模式自动生成 TypeScript 的类型定义以及用于数据获取的自定义 Hooks（在 React 中）。
 
@@ -298,9 +304,9 @@ const PostPage = ({ postId }: { postId: string }) => {
 
   if (loading) return <p>Loading...</p>;
   if (error) return <p>Error</p>;
-  
+
   // data 的类型会严格按照查询中指定的进行推断！
-  // data.post.title 会被识别为 string 类型
+  // post 存在时 title 为 string；data 或 post 本身可能缺失或为 null。
   // 如果试图访问未包含在查询中的字段（如 email 等），则会引发 TS 编译错误
   return (
     <div>
@@ -311,17 +317,17 @@ const PostPage = ({ postId }: { postId: string }) => {
 };
 ```
 
-通过这种方式，“运行时因属性为 undefined 而崩溃”之类的 bug 几乎可以在静态分析（编译时）阶段被防止，前端的 DX（Developer Experience，开发者体验）得到了飞跃性的提升。
+生成类型依据 schema 和 operation 文档提供编译时帮助，但不会在运行时验证响应。可空值、网络或服务器错误，以及与 schema 不同步的生成文件仍可能带来问题，因此仅靠类型生成无法几乎消除运行时错误。
 
 ## 9. 高级的缓存策略: Apollo Client 与 Relay
 
-REST API 的长处之一是，易于利用 HTTP 标准的缓存（ETag, Cache-Control 等）。由于 GraphQL 原则上均使用 POST 请求和单一端点，因此很难在 HTTP 层面进行缓存（尽管有 Persisted Queries 等手法）。
+GraphQL 本身不要求使用 HTTP；传输行为取决于服务器和客户端实现。GraphQL-over-HTTP 草案要求服务器支持 POST，并允许可选支持 GET 等方法；GET 不得执行 mutation。单一端点和常用 POST 可能让常规 HTTP 缓存更难使用，具体取决于传输与部署。
 
 取而代之的是，在 GraphQL 生态系统中，具备强大 **客户端侧缓存** （规范化缓存）的客户端库得到了进化。代表性的就是 **Apollo Client** 和 **Relay** 。
 
 ### 什么是规范化缓存 (Normalized Cache)
 
-Apollo Client 等智能的 GraphQL 客户端，不会将作为响应接收到的 JSON 树结构原封不动地保存，而是将其作为扁平化的记录存储来进行保存。
+Apollo Client 等智能的 GraphQL 客户端，不会将作为响应接收到的 [JSON 树结构](https://kenji.blog/zh-cn/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/)原封不动地保存，而是将其作为扁平化的记录存储来进行保存。
 每个对象都会以 `__typename` （类型名）和 `id` （唯一标识符）的组合（例如: `Post:1` ）作为键进行保存（规范化）。
 
 这种机制带来了令人惊叹的好处。
@@ -331,12 +337,11 @@ Apollo Client 等智能的 GraphQL 客户端，不会将作为响应接收到的
 3. Apollo Client 会自动更新存储内 `Post:1` 的数据。
 4. 随后，在“帖子列表”画面中显示的相同的 `Post:1` 的信息也 **会被自动重新渲染，并同步为最新状态** 。
 
-工程师无需编写手动更新状态管理（如 [Redux](https://kenji.blog/zh-cn/p/state-management-history-redux-context-recoil-zustand/)）的代码，UI 整体数据的一致性由库来保证。这也是在构建复杂的 SPA（Single Page Application）时，GraphQL 相比 REST 拥有决定性优势的部分。
+如果 mutation 响应返回了可识别的已修改对象，Apollo 可以更新相同缓存 ID 对应的字段，并通知读取这些数据的查询。不过，列表成员、排序和删除不一定会自动更新；可能需要显式更新缓存或重新获取数据。
 
-### Relay - Facebook 引以为傲的终极 GraphQL 客户端
+### Relay：Fragment 与组件级数据依赖
 
-作为 React 开发者的 Facebook 所制作的 **Relay** ，采取了比 Apollo 更严格、更侧重于性能的方法。
-它将每个组件所需的数据作为 **Fragment（片段）** 进行定义，由父组件将其汇总并作为一个巨大的查询发送给服务器。由于数据的依赖关系是以组件为单位进行封装的，因此可以实现完全消除“删除了组件但在查询中仍残留不需要的字段”此类问题的极度高级的架构。
+Relay fragment 声明各组件的数据依赖，Relay Compiler 会生成包含这些 fragment 的操作和产物。这有助于跟踪依赖并发现未使用的字段选择，但不保证删除组件后所有多余字段都会自动移除；仍需维护和检查 fragment 与操作。
 
 ## 10. 应该采用 GraphQL 吗？（权衡与结论）
 
@@ -349,8 +354,8 @@ Apollo Client 等智能的 GraphQL 客户端，不会将作为响应接收到的
 
 ### 总结
 
-REST API 依然是非常优秀的架构，在公开 API 和服务间通信（微服务）等场景中，将继续作为强大的选项。
+REST API 依然是非常优秀的架构，在公开 API 和服务间通信（[微服务](https://kenji.blog/zh-cn/p/microservices-architecture-bff-api-gateway/)）等场景中，将继续作为强大的选项。
 
-另一方面，在高度交互且数据需求复杂的现代 Web、移动应用程序中， **GraphQL** 提供了“消灭过度获取/获取不足”、“利用强大类型推断实现安全的前端开发”、“基于规范化缓存实现状态管理的自动化”这样压倒性的 DX 和 UX。
+GraphQL 可以让客户端选择响应字段并在一次操作中请求相关数据，其生态也提供类型生成和规范化缓存。这些功能不会自动减少网络请求或后端工作、避免运行时错误，也不保证所有视图始终一致；效果取决于 API 和客户端设计。
 
 仔细评估开发团队的技能栈、产品的复杂性以及未来的扩展性，选择最合适的 API 架构，这无疑将是现代软件开发中最重要的决策之一。

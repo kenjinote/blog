@@ -33,6 +33,8 @@ When designing a REST API, it is ideal to satisfy the following constraints (RES
 
 These principles have built a very solid foundation for REST at web scale. However, it faces challenges as described below in modern diverse devices and complex UI requirements.
 
+REST also has an optional Code-on-Demand constraint, under which a server can extend a client by sending executable code.
+
 ## 2. Overfetching and Underfetching Problems
 
 Overfetching and underfetching are not inherent requirements of REST; their likelihood depends on API design, including the representations returned by endpoints and how related data is exposed. A REST API can also support field selection or embedding related data.
@@ -41,7 +43,7 @@ Overfetching and underfetching are not inherent requirements of REST; their like
 
 Overfetching is a phenomenon where the server sends more data than the client needs.
 
-For example, suppose there is a screen that only lists the user's "name" and "icon image". When you hit the `/users` endpoint with a REST API, in many cases, a JSON containing a large amount of data not used on that screen at all, such as email addresses, creation dates, and detailed profile information, is returned. In environments with limited bandwidth like mobile networks, this unnecessary data transfer is a direct cause of performance degradation.
+For example, suppose there is a screen that only lists the user's "name" and "icon image". When you hit the `/users` endpoint with a REST API, in many cases, a JSON containing a large amount of data not used on that screen at all, such as [email addresses](https://kenji.blog/en/p/c-language-pointers-memory-management-stack-heap/), creation dates, and detailed profile information, is returned. In environments with limited bandwidth like mobile networks, this unnecessary data transfer is a direct cause of performance degradation.
 
 ### Underfetching and Multiple Requests
 
@@ -158,8 +160,9 @@ At this time, even though you really just want to know the `author`'s name, REST
 
 Query sent by the client:
 ```graphql
-query GetPostDetails {
-  post(id: "1") {
+query GetPostDetails($id: ID!) {
+  post(id: $id) {
+    id
     title
     content
     author {
@@ -180,6 +183,7 @@ Response from the server:
 {
   "data": {
     "post": {
+      "id": "1",
       "title": "Introduction to GraphQL",
       "content": "GraphQL is wonderful...",
       "author": {
@@ -231,7 +235,7 @@ const resolvers = {
 };
 ```
 
-In this way, resolvers are called sequentially as if traversing the data graph. Backend implementers can focus on "how to put data into this field of this type" instead of thinking about "what to return at which URL".
+GraphQL execution invokes resolvers for selected fields, but their order is not fixed to source order. Sibling query fields can be executed in parallel, whereas top-level mutation fields execute serially.
 
 ## 7. Backend N+1 Problem and its Solution (DataLoader)
 
@@ -246,7 +250,9 @@ If this becomes 100 or 1000 items, a massive load will be placed on the database
 
 ### Batch Processing and Caching with DataLoader
 
-DataLoader leverages the JavaScript event loop (microtask queue) to batch key retrieval requests generated within a single tick and combines them into a single query.
+
+
+DataLoader passes load calls collected before dispatch to a batch function. Whether that function makes one database query, and what it fetches, depends on its implementation.
 
 ```typescript
 import DataLoader from 'dataloader';
@@ -256,7 +262,7 @@ const userLoader = new DataLoader(async (userIds) => {
   // An array of IDs like [1, 2, 3] is passed in
   // Fetch all together in a single IN query
   const users = await db.User.find({ id: { $in: userIds } });
-  
+
   // Need to return an array that corresponds to the order of userIds
   const userMap = users.reduce((acc, user) => {
     acc[user.id] = user;
@@ -276,9 +282,9 @@ const resolvers = {
 };
 ```
 
-With this, even in the previous example, the query to fetch the author is optimized to just one: `SELECT * FROM users WHERE id IN (?, ?, ...)`. To scale GraphQL in a production environment, introducing DataLoader is practically mandatory.
+Batching the author IDs can turn the related lookup into one `IN` query, but actual database work depends on the batch function and data source. DataLoader is a common way to mitigate N+1 patterns, not a GraphQL requirement; joins, bulk APIs, or other designs may fit a system better.
 
-## 8. Ultimate Type Safety Brought by GraphQL Code Generator
+## 8. Compile-time Type Support with GraphQL Code Generator
 
 The GraphQL type system (schema) brings immense benefits to frontend development. By using tools like **GraphQL Code Generator**, you can auto-generate TypeScript type definitions and custom hooks for data fetching (in the case of React) from the schema.
 
@@ -298,9 +304,9 @@ const PostPage = ({ postId }: { postId: string }) => {
 
   if (loading) return <p>Loading...</p>;
   if (error) return <p>Error</p>;
-  
+
   // The type of data is strictly inferred exactly as specified in the query!
-  // data.post.title is recognized as string type
+  // When post exists, title is a string; data or post itself can be absent/null.
   // If you try to access a field not included in the query (like email), it will cause a TS compile error
   return (
     <div>
@@ -311,17 +317,17 @@ const PostPage = ({ postId }: { postId: string }) => {
 };
 ```
 
-This makes it possible to almost entirely prevent bugs like "crashing due to properties being undefined at runtime" during static analysis (compile time), leading to a dramatic improvement in frontend DX (Developer Experience).
+Generated types provide compile-time help based on the schema and operation documents; they do not validate responses at runtime. Nullable values, network or server errors, and generated files out of sync with the schema can still cause problems, so code generation alone does not nearly eliminate runtime failures.
 
 ## 9. Advanced Caching Strategy: Apollo Client and Relay
 
-One of the strengths of REST APIs was that it was easy to utilize standard HTTP caching (ETag, Cache-Control, etc.). Since GraphQL essentially utilizes a single endpoint with POST requests, HTTP-level caching is difficult (although there are techniques like Persisted Queries).
+GraphQL itself does not require HTTP; transport behavior depends on the server and client. The GraphQL-over-HTTP draft requires servers to support POST and makes other methods such as GET optional; GET must not execute mutations. A single endpoint and frequent POST use can make ordinary HTTP caching harder, but details depend on transport and deployment.
 
 Instead, within the GraphQL ecosystem, client libraries equipped with powerful **client-side caching** (normalized cache) have evolved. Prominent examples are **Apollo Client** and **Relay**.
 
 ### What is Normalized Cache?
 
-Smart GraphQL clients like Apollo Client don't just save the tree structure of the received JSON response as is, but save it as a flat store of records.
+Smart GraphQL clients like Apollo Client don't just save the [tree structure](https://kenji.blog/en/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/) of the received JSON response as is, but save it as a flat store of records.
 Each object is saved (normalized) using a combination of `__typename` (type name) and `id` (unique identifier) as a key (e.g., `Post:1`).
 
 Through this mechanism, astonishing benefits can be achieved.
@@ -331,12 +337,11 @@ For example, suppose there was a "post list" query and a "post details" query.
 3. Apollo Client automatically updates the data for `Post:1` in the store.
 4. Then, the information of the same `Post:1` displayed on the "post list" screen is also **automatically re-rendered and synchronized to the latest state**.
 
-Engineers no longer need to write code to manually update state management (like [Redux](https://kenji.blog/en/p/state-management-history-redux-context-recoil-zustand/)), and the overall UI data consistency is guaranteed by the library. This is an area where GraphQL holds a decisive advantage over REST when building complex SPAs (Single Page Applications).
+When a mutation returns an identifiable changed object, Apollo can update fields for the matching cache ID and notify queries that read that data. It does not necessarily update list membership, ordering, or removals automatically; an explicit cache update or refetch may be needed.
 
-### Relay - Facebook's Ultimate GraphQL Client
+### Relay - Fragments and Component-Level Data Dependencies
 
-**Relay**, created by Facebook, the developer of React, takes an even stricter and more performance-focused approach than Apollo.
-The necessary data for each component is defined as a **Fragment**, and the parent component aggregates them to send to the server as a single massive query. Because data dependencies are encapsulated per component, you can achieve an extremely advanced architecture that completely eliminates problems like "unnecessary fields remaining in the query even after deleting a component."
+Relay fragments declare component-level data dependencies, and the Relay Compiler generates operations and artifacts that include those fragments. This makes dependencies easier to track and unused selections easier to spot, but does not guarantee every unused field is automatically removed when a component is deleted; fragments and operations still need maintenance and validation.
 
 ## 10. Should You Adopt GraphQL? (Trade-offs and Conclusion)
 
@@ -349,8 +354,8 @@ We have stated the powerful benefits of GraphQL so far, but it is by no means a 
 
 ### Conclusion
 
-REST API remains an excellent architecture and continues to be a strong choice for public APIs and inter-service communication (microservices).
+REST API remains an excellent architecture and continues to be a strong choice for public APIs and inter-service communication ([microservices](https://kenji.blog/en/p/microservices-architecture-bff-api-gateway/)).
 
-On the other hand, in modern web and mobile applications that are highly interactive and have complex data requirements, **GraphQL** provides overwhelming DX and UX through "eliminating overfetching/underfetching," "safe frontend development via strong type inference," and "automation of state management via normalized caching."
+GraphQL can let clients select response fields and combine related data in one operation, and its ecosystem offers code generation and normalized caches. These features do not automatically reduce network or backend work, prevent runtime failures, or keep every view consistent; outcomes depend on API and client design.
 
 Carefully evaluating the development team's skill set, product complexity, and future scale to choose the optimal API architecture will likely be one of the most critical decisions in modern software development.
