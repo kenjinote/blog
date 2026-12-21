@@ -81,6 +81,11 @@ ZFN e TALEN reconhecem alvos por proteínas; CRISPR-Cas usa RNA guia. SpCas9 cos
 ### 3.3 Categorias SDN e regulação
 SDN-1 não usa molde de reparo, SDN-2 usa um molde curto e SDN-3 direciona a inserção de um fragmento de DNA maior. DNA exógeno e regulação dependem da entrega, do produto final e da jurisdição. O Japão publica notificações de tomate com mais GABA e peixes com maior porção comestível; alterar um componente não comprova por si só benefício à saúde.
 
+### 3.4 Edição de bases e prime editing
+Editores de bases geralmente visam mudanças C→T ou A→G sem provocar intencionalmente uma quebra de dupla fita; nick de fita simples, alterações acompanhantes na janela e efeitos fora do alvo ainda podem ocorrer. Prime editing combina Cas9 nickase, transcriptase reversa e pegRNA para inserir substituições, inserções ou deleções, com eficiência e subprodutos variáveis conforme organismo e alvo.
+### 3.5 Exemplos e limites
+O Japão publica notificações de tomate com mais GABA e peixes editados com características alteradas de crescimento ou porção comestível; aumentar um componente não comprova benefício clínico. Em 2016, o USDA-APHIS considerou que um cogumelo anti-escurecimento descrito em pedido específico não era regulado pelas regras de pragas vegetais então administradas pela agência; isso não foi aprovação mundial de segurança. Pesquisas para reduzir certos alérgenos não provam que o alimento seja livre de alérgenos ou seguro para todos; doença celíaca não é uma alergia comum ao trigo.
+
 ## Capítulo 4: Panorama global e impactos socioeconômicos
 - **Adoção global**: 190 milhões de hectares cultivados (EUA 71,5 Mha, Brasil 52,8 Mha, Argentina 24 Mha, Índia 11,9 Mha). 78% da soja e 76% do algodão mundiais são transgênicos.
 - **Dividendos ambientais**: 261 bilhões de dólares em renda agrícola adicional, redução de 748 milhões de kg de pesticidas e fixação de 23 milhões de toneladas de carbono por ano via plantio direto.

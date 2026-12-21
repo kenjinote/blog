@@ -3,94 +3,94 @@
   "article": "post/genetically-modified-crops-biotechnology-agriculture-safety-future",
   "updatedAt": "2026-12-22",
   "reviewer": "Codex (AI)",
-  "status": "partial_sections_2_1_to_2_4_3_1_to_3_3_5_1_to_5_4_and_6_1_to_6_4_reviewed_article_scope_incomplete_publication_checks_pending",
-  "scope": "Compared Japanese Sections 2.1–2.4, 3.1–3.3, 5.1–5.4, and 6.1–6.4 with English and all 11 other translations. Corrected verified overstatements in herbicide mechanisms/tolerance, PRSV resistance, Golden Rice nutritional claims, genome-editing precision and classification, case-by-case food safety, Cartagena AIA scope, monarch-butterfly risk, gene flow, herbicide-resistant weeds, and Bt refuge assumptions. All other article sections remain unreviewed.",
+  "status": "partial_sections_2_1_to_2_4_3_1_to_3_5_5_1_to_5_4_and_6_1_to_6_4_reviewed_article_scope_incomplete_publication_checks_pending",
+  "scope": "Compared Japanese Sections 2.1–2.4, 3.1–3.5, 5.1–5.4, and 6.1–6.4 with English and all 11 other translations. Corrected verified overstatements in herbicide mechanisms/tolerance, PRSV resistance, Golden Rice nutritional claims, genome-editing precision/classification and editing examples, case-by-case food safety, Cartagena AIA scope, monarch-butterfly risk, gene flow, herbicide-resistant weeds, and Bt refuge assumptions. All other article sections remain unreviewed.",
   "source": {
     "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ja.md",
-    "hash": "a61d66f9ed7059acccafd5c7b7c1b0f197f49b888cb99ef6fd3998a52a858b45",
+    "hash": "41017652b425a2d08b62d2d527fde35b4db5a74e856ca824755930de9c9277be",
     "editions": 1
   },
   "translations": {
     "ar": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ar.md",
-      "hash": "17caf38a9bb92dce8ba456847036fd8cb6fc34a73bb35b2dc1cebbf716621bad",
+      "hash": "085a8a505a602c1d7ca9704bc880566b6c1eff69410cc423624473ddba423fa8",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "de": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.de.md",
-      "hash": "bd519b9349070d78ea839d072ef5ee80f865c9e14214a31150ca2c98f89a43e5",
+      "hash": "bda6c14c7c964238a6c7159ccb01c1cebb2dbd19b672d95a20ce50dd5254932f",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "en": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.en.md",
-      "hash": "a35e0904a310b294bcc7851c415e4dcacdfe7420c388c23bf2cb7488fe1c2f49",
+      "hash": "64c7ab8606ab21e078465ae35654c16c5f21c3b1aab8e7f3b5ca2d8476200b39",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "es": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.es.md",
-      "hash": "b6f1367037e559d0cf5526e3658d6350f25e7e3d7771406aa3349acbff3ab71c",
+      "hash": "f8fb0ad4762801e7cdcd0af70ca0fe9356807f4d1caa62735321a9c2493bc9d5",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "fr": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.fr.md",
-      "hash": "d78e9eb13921b97dda2a782e22032b67e3b4a408ba7e017e5e96799ab67dc2f6",
+      "hash": "4432d31cd2890f76cf93308aad6f964c7232d9a610502004b64be064984665d2",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "hi": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.hi.md",
-      "hash": "3ef9fa5122432fb943a6df4ccd466b64c64e030f1f1d118774ca2a41f30b1c0c",
+      "hash": "f244a67ddbe1db3d5b7e2ca2cd5417eaa43df7192492ab22b89d08c4f171860c",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "id": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.id.md",
-      "hash": "30c37101f3a4238bad3877a7e1221f5c64a240ca5352a6ee961a3867e036a5bc",
+      "hash": "a495cd3c3648ea31fbef3701680fcc6d86e684c78e35ad41aa2973280ff175b1",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "ko": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ko.md",
-      "hash": "839839dec3f8eb2916751d76d08ec2cddbf8eb2684b47d5bcfd4c8f45294cba4",
+      "hash": "7e107e8afae1558eeb1412cd9ff8a623b25f6ee83fa0af682b9fb43608ac0640",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "pt": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.pt.md",
-      "hash": "56583e28f7021c21dee49c75a73921da9c8e25a470f917dabf40a506cab43a39",
+      "hash": "4808b734a5e3cc9eb9fd28364bbec410d1a7b7f16a6010aa9d478024cf5035c5",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "ru": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ru.md",
-      "hash": "0382f14872c9a3558bc78683c5d17d8bc9405addd2ff41c0d729e16136b9320f",
+      "hash": "c626d98a1933833927ce94cbedb46a468782e35ad28bb4f1d89e5fab0e0aae68",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "zh-cn": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.zh-cn.md",
-      "hash": "63e5b32db9dce12b39250b4cba2e3b18ba4066b787a9c2086712806bd9f49c4b",
+      "hash": "4bf7f3eac89ad7df103104ff843dba061ba6016f7f694e740f8412ccb7c527bb",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "zh-tw": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.zh-tw.md",
-      "hash": "63c01bc5b5ce838c19ea02e13e1fa108f7f2e786bd2f2de6d3b0080b513ae5ec",
+      "hash": "c9494b13619aa838d83a89f4f02f4c15a31b6e85131d6730ca575b8e05ffdea4",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
@@ -99,22 +99,22 @@
   "sectionReview": {
     "reviewedAt": "2026-12-22",
     "reviewer": "Codex (AI)",
-    "status": "partial_sections_2_1_to_2_4_3_1_to_3_3_5_1_to_5_4_and_6_1_to_6_4_reviewed",
-    "scope": "Compared Sections 2.1–2.4, 3.1–3.3, 5.1–5.4, and 6.1–6.4 across all 12 translations. Chapter 3.4–3.5 and all other remaining content are unreviewed; native-language, visual/accessibility, deployment, and post-publication checks are pending.",
-    "sourceHash": "a61d66f9ed7059acccafd5c7b7c1b0f197f49b888cb99ef6fd3998a52a858b45",
+    "status": "partial_sections_2_1_to_2_4_3_1_to_3_5_5_1_to_5_4_and_6_1_to_6_4_reviewed",
+    "scope": "Compared Sections 2.1–2.4, 3.1–3.5, 5.1–5.4, and 6.1–6.4 across all 12 translations. All other article chapters/subchapters remain unreviewed; native-language, visual/accessibility, deployment, and post-publication checks are pending.",
+    "sourceHash": "41017652b425a2d08b62d2d527fde35b4db5a74e856ca824755930de9c9277be",
     "translationHashes": {
-      "ar": "17caf38a9bb92dce8ba456847036fd8cb6fc34a73bb35b2dc1cebbf716621bad",
-      "de": "bd519b9349070d78ea839d072ef5ee80f865c9e14214a31150ca2c98f89a43e5",
-      "en": "a35e0904a310b294bcc7851c415e4dcacdfe7420c388c23bf2cb7488fe1c2f49",
-      "es": "b6f1367037e559d0cf5526e3658d6350f25e7e3d7771406aa3349acbff3ab71c",
-      "fr": "d78e9eb13921b97dda2a782e22032b67e3b4a408ba7e017e5e96799ab67dc2f6",
-      "hi": "3ef9fa5122432fb943a6df4ccd466b64c64e030f1f1d118774ca2a41f30b1c0c",
-      "id": "30c37101f3a4238bad3877a7e1221f5c64a240ca5352a6ee961a3867e036a5bc",
-      "ko": "839839dec3f8eb2916751d76d08ec2cddbf8eb2684b47d5bcfd4c8f45294cba4",
-      "pt": "56583e28f7021c21dee49c75a73921da9c8e25a470f917dabf40a506cab43a39",
-      "ru": "0382f14872c9a3558bc78683c5d17d8bc9405addd2ff41c0d729e16136b9320f",
-      "zh-cn": "63e5b32db9dce12b39250b4cba2e3b18ba4066b787a9c2086712806bd9f49c4b",
-      "zh-tw": "63c01bc5b5ce838c19ea02e13e1fa108f7f2e786bd2f2de6d3b0080b513ae5ec"
+      "ar": "085a8a505a602c1d7ca9704bc880566b6c1eff69410cc423624473ddba423fa8",
+      "de": "bda6c14c7c964238a6c7159ccb01c1cebb2dbd19b672d95a20ce50dd5254932f",
+      "en": "64c7ab8606ab21e078465ae35654c16c5f21c3b1aab8e7f3b5ca2d8476200b39",
+      "es": "f8fb0ad4762801e7cdcd0af70ca0fe9356807f4d1caa62735321a9c2493bc9d5",
+      "fr": "4432d31cd2890f76cf93308aad6f964c7232d9a610502004b64be064984665d2",
+      "hi": "f244a67ddbe1db3d5b7e2ca2cd5417eaa43df7192492ab22b89d08c4f171860c",
+      "id": "a495cd3c3648ea31fbef3701680fcc6d86e684c78e35ad41aa2973280ff175b1",
+      "ko": "7e107e8afae1558eeb1412cd9ff8a623b25f6ee83fa0af682b9fb43608ac0640",
+      "pt": "4808b734a5e3cc9eb9fd28364bbec410d1a7b7f16a6010aa9d478024cf5035c5",
+      "ru": "c626d98a1933833927ce94cbedb46a468782e35ad28bb4f1d89e5fab0e0aae68",
+      "zh-cn": "4bf7f3eac89ad7df103104ff843dba061ba6016f7f694e740f8412ccb7c527bb",
+      "zh-tw": "c9494b13619aa838d83a89f4f02f4c15a31b6e85131d6730ca575b8e05ffdea4"
     },
     "referencesChecked": [
       "https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods",
@@ -143,7 +143,11 @@
       "EFSA, Existing guidance appropriate for assessment of genome editing in plants (2020): https://www.efsa.europa.eu/en/news/existing-guidance-appropriate-assessment-genome-editing-plants",
       "USDA-APHIS, CRISPR-edited non-browning mushroom confirmation (2016), illustrating product- and statute-specific review: https://www.aphis.usda.gov/sites/default/files/15-321-01_air_response_signed.pdf#page=1",
       "European Commission, current legislation for NGT plants; new rules apply from 17 July 2028: https://food.ec.europa.eu/plants/new-genomic-techniques/legislation-plants_en",
-      "Japan MHLW, notified genome-edited foods including GABA tomato and fish: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/bio/genomed/newpage_00010.html"
+      "Japan MHLW, notified genome-edited foods including GABA tomato and fish: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/bio/genomed/newpage_00010.html",
+      "Komor et al., Programmable editing of a target base without double-stranded DNA cleavage (2016): https://www.nature.com/articles/nature17946",
+      "Anzalone et al., Search-and-replace genome editing without double-strand breaks or donor DNA (2019): https://pmc.ncbi.nlm.nih.gov/articles/PMC6907074/",
+      "Plant prime-editing efficiency and limitations review (2024): https://academic.oup.com/jxb/article/75/17/5344/7609109",
+      "USDA-APHIS, specific 2016 non-browning mushroom determination: https://www.aphis.usda.gov/sites/default/files/15-321-01_air_response_signed.pdf#page=1"
     ]
   },
   "build": {
@@ -162,7 +166,7 @@
     "postPublicationChecks": "Pending publication and verification of deployed localized pages."
   },
   "remaining": [
-    "Review Chapter 3.4–3.5 and all other remaining chapters/subchapters against all 12 translations.",
+    "Review all other article chapters and subchapters against all 12 translations.",
     "Obtain native-language review where available.",
     "Run full-site integration, visual/accessibility, deployment, and post-publication checks."
   ]

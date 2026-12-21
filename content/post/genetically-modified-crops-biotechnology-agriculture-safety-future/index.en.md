@@ -204,15 +204,19 @@ Regulatory treatment varies by jurisdiction, final product, residual DNA, and in
 
 Japan publishes notifications for genome-edited foods, including high-GABA tomato and red sea bream with increased edible portions. Notification or a measured change in composition does not by itself establish a health benefit. ([Japan MHLW notification list](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/bio/genomed/newpage_00010.html))
 
-### 3.4 Beyond Double-Strand Breaks: Base Editing and Prime Editing
-Standard Cas9 cleaves both DNA strands, which can occasionally provoke large chromosomal deletions or translocations. Cutting-edge synthetic biology has engineered nuclease-free editing:
-- **Base Editors (CBE & ABE)**: Catalytically impaired Cas9 nickases (nCas9) fused to deaminase enzymes (cytidine or adenosine deaminases). Base editors achieve direct C-to-T or A-to-G transitions without generating DSBs or requiring donor templates.
-- **Prime Editing**: nCas9 fused to an engineered reverse transcriptase. Directed by a prime editing guide RNA (pegRNA) encoding both the target site and the desired genetic edit, prime editing can install all 12 possible base-to-base transitions, transversions, insertions, and deletions with surgical fidelity.
+### 3.4 Base Editing and Prime Editing
 
-### 3.5 Commercial Case Studies
-- **Sanatech Seed Sicilian Rouge High-GABA Tomato**: Japan became the first nation to commercialize an SDN-1 crop. Researchers targeted the autoinhibitory domain of glutamate decarboxylase (*GAD*), truncating the C-terminus. This unlocked constitutive GAD enzyme activity, elevating GABA (gamma-aminobutyric acid) concentrations 4- to 5-fold to support cardiovascular health.
-- **Non-Browning Button Mushrooms**: Inactivation of polyphenol oxidase (*PPO*) genes prevents enzymatic browning upon bruising, reducing retail food waste.
-- **Hypoallergenic Wheat and Soybean**: Targeted knockout of immunoreactive ω-5 gliadin and Gly m Bd 30K storage proteins prevents celiac and severe allergic reactions.
+Base editors fuse a DNA-targeting Cas9 nickase or catalytically impaired Cas9 to a deaminase or related enzyme. Common cytosine base editors aim for C•G-to-T•A changes, and adenine base editors for A•T-to-G•C changes. They are designed to avoid a double-strand break, but may nick one strand; bystander edits within the editing window, off-target changes, and variable efficiency still need evaluation. ([Komor et al. 2016](https://www.nature.com/articles/nature17946))
+
+Prime editing fuses a Cas9 nickase to a reverse transcriptase and uses a pegRNA that carries the desired edit. Cell studies demonstrated substitutions, insertions, and deletions, but efficiency and byproducts vary by organism and target, including in plants. It is not an unrestricted, error-free “genome word processor.” ([Anzalone et al. 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6907074/); [review of plant prime-editing challenges](https://academic.oup.com/jxb/article/75/17/5344/7609109))
+
+### 3.5 Examples and Limits of Genome-Edited Foods
+
+Japan’s notification list includes a tomato with increased GABA, red sea bream with increased edible portions, and tiger puffer with a growth-related edit. The GABA tomato has a modification in part of a GAD gene; notification of increased GABA does not establish a clinical blood-pressure benefit. ([Japan MHLW notification list](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/bio/genomed/newpage_00010.html))
+
+In 2016, USDA-APHIS replied that a CRISPR-edited non-browning mushroom, with changes to a polyphenol oxidase gene and no foreign DNA described in the submission, was not regulated under the plant-pest rules then administered by APHIS. This was a product- and statute-specific determination, not a general safety approval or a worldwide regulatory exemption. ([USDA-APHIS response](https://www.aphis.usda.gov/sites/default/files/15-321-01_air_response_signed.pdf#page=1))
+
+Research also aims to reduce selected allergen proteins in wheat and soy, but reducing one protein does not establish “allergen-free” food or safety for every allergic person. Celiac disease is an immune-mediated response to gluten, not the same condition as an IgE-mediated wheat allergy. Do not describe an edited crop as safe for patients without clinical and regulatory evidence.
 
 ## Chapter 4: Global Cultivation Trends and Socioeconomic Impacts
 

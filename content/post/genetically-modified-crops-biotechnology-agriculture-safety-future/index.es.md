@@ -82,6 +82,11 @@ ZFN y TALEN reconocen el objetivo mediante proteínas; CRISPR-Cas utiliza ARN gu
 ### 3.3 Categorías SDN y regulación
 SDN-1 no usa molde de reparación, SDN-2 usa uno corto y SDN-3 dirige la inserción de un fragmento de ADN mayor. El ADN exógeno y la regulación dependen de la entrega, el producto final y la jurisdicción. Japón publica notificaciones de tomate con más GABA y pescado con mayor porción comestible; cambiar un componente no demuestra por sí solo un beneficio clínico.
 
+### 3.4 Edición de bases y edición prime
+Los editores de bases suelen buscar cambios C→T o A→G sin provocar intencionadamente una rotura de doble cadena; aún pueden aparecer cortes de una sola hebra, cambios acompañantes en la ventana de edición y efectos fuera del objetivo. La edición prime combina Cas9 nickasa, transcriptasa inversa y pegRNA para introducir sustituciones, inserciones o deleciones, con eficiencia y subproductos variables según el organismo y el sitio.
+### 3.5 Ejemplos y límites
+Japón publica notificaciones de tomate con más GABA y peces editados con rasgos de crecimiento o porción comestible modificados; un aumento de un componente no demuestra beneficio clínico. En 2016, USDA-APHIS determinó que un hongo anti-pardeamiento descrito en una solicitud concreta no estaba regulado por las normas fitosanitarias que administraba entonces; no fue una aprobación mundial de seguridad. Reducir ciertos alérgenos no demuestra que el alimento sea libre de alérgenos o seguro para todos; la celiaquía no es una alergia común al trigo.
+
 ## Capítulo 4: Estadísticas globales y repercusiones socioeconómicas
 - **Superficie cultivada**: Más de 190 millones de hectáreas en 29 países (EE. UU. 71,5 Mha, Brasil 52,8 Mha, Argentina 24 Mha, India 11,9 Mha).
 - **Beneficios**: 261.000 millones de dólares en ingresos agrícolas acumulados, reducción de 748 millones de kg de plaguicidas y captura de 23 millones de toneladas de CO2 al año mediante siembra directa (no-till).

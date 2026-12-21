@@ -82,6 +82,11 @@ ZFN et TALEN reconnaissent la cible par des protéines ; CRISPR-Cas utilise un A
 ### 3.3 Catégories SDN et réglementation
 SDN-1 n’utilise pas de matrice de réparation, SDN-2 en utilise une courte et SDN-3 dirige l’insertion d’un fragment d’ADN plus long. ADN étranger et statut réglementaire dépendent de la délivrance, du produit final et du pays. Le Japon publie des notifications de tomate riche en GABA et de poissons à part comestible augmentée ; une modification de composition ne prouve pas à elle seule un bénéfice clinique.
 
+### 3.4 Édition de bases et prime editing
+Les éditeurs de bases visent souvent C→T ou A→G sans provoquer volontairement de cassure double brin ; un nick, des changements voisins dans la fenêtre d’édition et des effets hors cible restent possibles. Le prime editing associe Cas9 nickase, transcriptase inverse et pegRNA pour introduire substitutions, insertions ou délétions, avec une efficacité et des sous-produits variables selon l’organisme et la cible.
+### 3.5 Exemples et limites
+Le Japon publie des notifications de tomate riche en GABA et de poissons édités pour modifier croissance ou part comestible ; une hausse de composant ne prouve pas un bénéfice clinique. En 2016, l’USDA-APHIS a estimé qu’un champignon anti-brunissement décrit dans une demande précise n’était pas réglementé par les règles phytosanitaires alors administrées par l’agence ; ce n’est ni une approbation générale de sécurité ni une exemption mondiale. Réduire certains allergènes ne prouve pas l’absence d’allergènes ou la sécurité pour tous ; la maladie cœliaque n’est pas une allergie ordinaire au blé.
+
 ## Chapitre 4 : Tendances mondiales et impacts socio-économiques
 - **Adoption internationale** : 190 millions d'hectares cultivés dans 29 pays (États-Unis 71,5 Mha, Brésil 52,8 Mha, Argentine 24 Mha, Inde 11,9 Mha).
 - **Bénéfices quantifiés** : 261 milliards de dollars de revenus agricoles supplémentaires, réduction de 748 millions de kg d'insecticides et séquestration de 23 millions de tonnes de CO2 par an grâce à l'agriculture sans labour.

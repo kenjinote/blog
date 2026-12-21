@@ -81,6 +81,11 @@ ZFN dan TALEN mengenali target dengan protein, sedangkan CRISPR-Cas memakai RNA 
 ### 3.3 Kategori SDN dan regulasi
 SDN-1 tidak memakai cetakan perbaikan, SDN-2 memakai cetakan pendek, dan SDN-3 mengarahkan penyisipan fragmen DNA lebih besar. DNA asing dan status regulasi bergantung pada metode pengiriman, produk akhir, dan yurisdiksi. Jepang menerbitkan notifikasi tomat tinggi GABA dan ikan dengan bagian dapat dimakan lebih banyak; perubahan komposisi saja tidak membuktikan manfaat kesehatan.
 
+### 3.4 Penyuntingan Basa dan Prime Editing
+Penyunting basa umumnya menargetkan perubahan C→T atau A→G tanpa sengaja membuat patahan untai ganda; nick satu untai, perubahan tetangga dalam jendela edit, dan efek di luar target tetap mungkin. Prime editing menggabungkan Cas9 nickase, transkriptase balik, dan pegRNA untuk membuat substitusi, insersi, atau delesi; efisiensi serta produk samping berbeda menurut organisme dan target.
+### 3.5 Contoh dan Batasan
+Jepang menerbitkan notifikasi tomat tinggi GABA dan ikan hasil penyuntingan dengan perubahan pertumbuhan atau porsi yang dapat dimakan; kenaikan suatu komponen tidak membuktikan manfaat klinis. Pada 2016, USDA-APHIS menyatakan jamur anti-pencokelatan yang dijelaskan dalam pengajuan tertentu tidak diatur berdasarkan aturan hama tanaman yang saat itu dikelola badan tersebut; ini bukan persetujuan keamanan global. Riset pengurangan alergen tertentu tidak membuktikan pangan bebas alergen atau aman bagi semua pasien; penyakit celiac bukan alergi gandum biasa.
+
 ## Bab 4: Tren Budidaya Global dan Dampak Sosial-Ekonomi
 - **Luas Lahan**: Lebih dari 190 juta hektar di 29 negara (AS 71,5 juta ha, Brasil 52,8 juta ha, Argentina 24 juta ha, India 11,9 juta ha). Sebanyak 78% kedelai dan 76% kapas dunia adalah tanaman bioteknologi.
 - **Dampak Finansial & Lingkungan**: Pendapatan petani kumulatif mencapai $261 miliar, pengurangan penggunaan pestisida sebesar 748 juta kg, dan penyerapan 23 juta ton CO2 per tahun melalui pertanian tanpa olah tanah (no-till).

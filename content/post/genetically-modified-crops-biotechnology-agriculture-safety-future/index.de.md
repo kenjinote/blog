@@ -85,6 +85,11 @@ ZFN und TALEN erkennen Zielsequenzen mit Proteinen, CRISPR-Cas mit Guide-RNA. Sp
 ### 3.3 SDN-Kategorien und Regulierung
 SDN-1 verwendet keine Reparaturvorlage, SDN-2 eine kurze Vorlage und SDN-3 ein größeres DNA-Fragment. Fremd-DNA und Rechtsstatus hängen von Zustellung, Endprodukt und Rechtsraum ab. Japan veröffentlicht Meldungen etwa zu GABA-Tomaten und Fischen mit verändertem essbarem Anteil; ein geänderter Inhaltsstoff belegt nicht automatisch einen gesundheitlichen Nutzen.
 
+### 3.4 Basen- und Prime-Editing
+Basen-Editoren zielen meist auf C→T- oder A→G-Änderungen ohne beabsichtigten Doppelstrangbruch; Nicking, Begleitänderungen im Editierfenster und Off-Target-Effekte bleiben möglich. Prime-Editing kombiniert Cas9-Nickase, Reverse Transkriptase und pegRNA und kann verschiedene Austausche, Insertionen oder Deletionen erzeugen. Effizienz und Nebenprodukte variieren je nach Organismus und Ziel.
+### 3.5 Beispiele und Grenzen
+Japan veröffentlicht Meldungen zu GABA-Tomaten und genetisch editierten Fischen mit veränderten Wachstums- oder Essanteilsmerkmalen; ein höherer Inhaltsstoff belegt keinen klinischen Nutzen. USDA-APHIS stufte 2016 einen konkret beschriebenen nicht bräunenden Pilz nach den damals von der Behörde verwalteten Pflanzen-Schädlingsregeln als nicht reguliert ein; das ist keine weltweite Sicherheitsfreigabe. Forschung zu weniger Allergenen beweist weder Allergenfreiheit noch Sicherheit für alle Betroffenen; Zöliakie ist keine gewöhnliche Weizenallergie.
+
 ## Kapitel 4: Globale Anbautrends und sozioökonomische Faktoren
 - **Globale Verbreitung**: Über 190 Millionen Hektar weltweit (USA 71,5 Mio. ha, Brasilien 52,8 Mio. ha, Argentinien 24,0 Mio. ha, Indien 11,9 Mio. ha). 78 % aller Sojabohnen und 76 % aller Baumwolle weltweit sind gentechnisch verändert.
 - **Ökologische & ökonomische Dividenden**: 261 Milliarden Dollar zusätzliches Farmeinkommen, 748 Millionen kg weniger chemische Pflanzenschutzmittel und jährliche Sequestrierung von 23 Millionen Tonnen CO2 durch pfluglosen Anbau (No-Till).
