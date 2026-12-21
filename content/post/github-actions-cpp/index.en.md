@@ -17,7 +17,7 @@ In this article, we will explain in extreme detail how to build a robust and pra
 
 ## 1. The Significance of CI/CD in C++ Projects and Its Specific Challenges
 
-For development involving web applications and scripting languages, testing and building on a single [Docker](https://kenji.blog/en/p/docker-container-namespace-[cgroups](https://kenji.blog/en/p/docker-container-namespace-cgroups-layers/)-layers/) container is often sufficient. However, C++ is a natively compiled language and heavily depends on the hardware architecture and operating system of the execution environment.
+For development involving web applications and scripting languages, testing and building on a single [Docker](https://kenji.blog/en/p/docker-container-namespace-cgroups-layers/) container is often sufficient. However, C++ is a natively compiled language and heavily depends on the hardware architecture and operating system of the execution environment.
 
 When introducing CI/CD into a C++ project, the main challenges faced are as follows:
 

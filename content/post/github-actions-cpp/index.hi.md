@@ -17,7 +17,7 @@ tags: ['GitHub Actions', 'CI/CD', 'C++', 'CMake']
 
 ## 1. C++ प्रोजेक्ट्स में CI/CD का महत्व और विशिष्ट चुनौतियाँ
 
-वेब एप्लिकेशन और स्क्रिप्टिंग भाषाओं के विकास में, एक सिंगल [Docker](https://kenji.blog/hi/p/docker-container-namespace-[cgroups](https://kenji.blog/hi/p/docker-container-namespace-cgroups-layers/)-layers/) कंटेनर पर परीक्षण और निर्माण (build) ज्यादातर मामलों में पर्याप्त होता है। हालांकि, C++ एक मूल रूप से संकलित (natively compiled) भाषा है, जो निष्पादन वातावरण (execution environment) के हार्डवेयर आर्किटेक्चर और ऑपरेटिंग सिस्टम पर अत्यधिक निर्भर करती है।
+वेब एप्लिकेशन और स्क्रिप्टिंग भाषाओं के विकास में, एक सिंगल [Docker](https://kenji.blog/hi/p/docker-container-namespace-cgroups-layers/) कंटेनर पर परीक्षण और निर्माण (build) ज्यादातर मामलों में पर्याप्त होता है। हालांकि, C++ एक मूल रूप से संकलित (natively compiled) भाषा है, जो निष्पादन वातावरण (execution environment) के हार्डवेयर आर्किटेक्चर और ऑपरेटिंग सिस्टम पर अत्यधिक निर्भर करती है।
 
 C++ प्रोजेक्ट में CI/CD को लागू करते समय सामने आने वाली मुख्य चुनौतियाँ निम्नलिखित हैं:
 

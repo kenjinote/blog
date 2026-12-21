@@ -17,7 +17,7 @@ Cet article explique en détail comment utiliser GitHub Actions pour construire 
 
 ## 1. L'importance du CI/CD dans les projets C++ et ses défis spécifiques
 
-Pour les applications Web et le développement avec des langages de script, les tests et les builds sur un seul conteneur [Docker](https://kenji.blog/fr/p/docker-container-namespace-[cgroups](https://kenji.blog/fr/p/docker-container-namespace-cgroups-layers/)-layers/) sont souvent suffisants. Cependant, C++ est un langage compilé nativement, fortement dépendant de l'architecture matérielle et du système d'exploitation de l'environnement d'exécution.
+Pour les applications Web et le développement avec des langages de script, les tests et les builds sur un seul conteneur [Docker](https://kenji.blog/fr/p/docker-container-namespace-cgroups-layers/) sont souvent suffisants. Cependant, C++ est un langage compilé nativement, fortement dépendant de l'architecture matérielle et du système d'exploitation de l'environnement d'exécution.
 
 Lors de l'introduction du CI/CD dans un projet C++, les principaux défis rencontrés sont les suivants :
 

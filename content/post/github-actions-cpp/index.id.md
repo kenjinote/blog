@@ -17,7 +17,7 @@ Pada artikel ini, kita akan membahas secara sangat detail tentang cara memanfaat
 
 ## 1. Signifikansi dan Tantangan Khusus CI/CD pada Proyek C++
 
-Dalam pengembangan aplikasi Web atau yang menggunakan bahasa skrip, sering kali menguji atau membangun di atas sebuah kontainer [Docker](https://kenji.blog/id/p/docker-container-namespace-[cgroups](https://kenji.blog/id/p/docker-container-namespace-cgroups-layers/)-layers/) tunggal sudah cukup. Namun, C++ adalah bahasa yang dikompilasi secara native dan sangat bergantung pada arsitektur perangkat keras dan sistem operasi dari lingkungan eksekusinya.
+Dalam pengembangan aplikasi Web atau yang menggunakan bahasa skrip, sering kali menguji atau membangun di atas sebuah kontainer [Docker](https://kenji.blog/id/p/docker-container-namespace-cgroups-layers/) tunggal sudah cukup. Namun, C++ adalah bahasa yang dikompilasi secara native dan sangat bergantung pada arsitektur perangkat keras dan sistem operasi dari lingkungan eksekusinya.
 
 Berikut adalah tantangan utama yang dihadapi ketika menerapkan CI/CD ke dalam proyek C++:
 

@@ -17,7 +17,7 @@ tags: ['GitHub Actions', 'CI/CD', 'C++', 'CMake']
 
 ## 1. C++ 專案中 CI/CD 的意義與特有挑戰
 
-在開發 Web 應用程式或使用腳本語言時，大多只需在單一 [Docker](https://kenji.blog/zh-tw/p/docker-container-namespace-[cgroups](https://kenji.blog/zh-tw/p/docker-container-namespace-cgroups-layers/)-layers/) 容器上進行測試和建置就足夠了。然而，C++ 是原生編譯的語言，強烈依賴執行環境的硬體架構和作業系統。
+在開發 Web 應用程式或使用腳本語言時，大多只需在單一 [Docker](https://kenji.blog/zh-tw/p/docker-container-namespace-cgroups-layers/) 容器上進行測試和建置就足夠了。然而，C++ 是原生編譯的語言，強烈依賴執行環境的硬體架構和作業系統。
 
 在為 C++ 專案導入 [CI/CD](/zh-tw/p/cicd-pipeline-github-actions-best-practices/) 時，主要會面臨以下挑戰：
 

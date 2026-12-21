@@ -17,7 +17,7 @@ Neste artigo, explicaremos de forma extremamente detalhada como construir um pip
 
 ## 1. O Significado e os Desafios Únicos do CI/CD em Projetos C++
 
-No desenvolvimento de aplicações web ou uso de linguagens de script, testar e compilar em um único contêiner [Docker](https://kenji.blog/pt/p/docker-container-namespace-[cgroups](https://kenji.blog/pt/p/docker-container-namespace-cgroups-layers/)-layers/) costuma ser suficiente na maioria dos casos. No entanto, o C++ é uma linguagem compilada nativamente e depende fortemente da arquitetura de hardware e do sistema operacional do ambiente de execução.
+No desenvolvimento de aplicações web ou uso de linguagens de script, testar e compilar em um único contêiner [Docker](https://kenji.blog/pt/p/docker-container-namespace-cgroups-layers/) costuma ser suficiente na maioria dos casos. No entanto, o C++ é uma linguagem compilada nativamente e depende fortemente da arquitetura de hardware e do sistema operacional do ambiente de execução.
 
 Ao introduzir CI/CD em um projeto C++, os principais desafios enfrentados são:
 

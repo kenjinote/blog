@@ -17,7 +17,7 @@ En este artículo, explicaremos en gran detalle cómo construir desde cero un pi
 
 ## 1. La importancia del CI/CD en proyectos C++ y sus desafíos únicos
 
-En el desarrollo de aplicaciones web o lenguajes de script, a menudo basta con realizar pruebas y construcciones en un único contenedor [Docker](https://kenji.blog/es/p/docker-container-namespace-[cgroups](https://kenji.blog/es/p/docker-container-namespace-cgroups-layers/)-layers/). Sin embargo, C++ es un lenguaje que se compila de forma nativa y depende fuertemente de la arquitectura de hardware y del sistema operativo del entorno de ejecución.
+En el desarrollo de aplicaciones web o lenguajes de script, a menudo basta con realizar pruebas y construcciones en un único contenedor [Docker](https://kenji.blog/es/p/docker-container-namespace-cgroups-layers/). Sin embargo, C++ es un lenguaje que se compila de forma nativa y depende fuertemente de la arquitectura de hardware y del sistema operativo del entorno de ejecución.
 
 Al introducir CI/CD en un proyecto C++, los principales desafíos a los que nos enfrentamos son los siguientes:
 
