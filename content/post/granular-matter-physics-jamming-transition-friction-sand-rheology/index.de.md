@@ -29,14 +29,30 @@ In dieser Abhandlung untersuchen wir die kontraintuitive Physik granularer Syste
 
 ## 1. Der vierte Aggregatzustand: Athermische Natur und Dissipation
 
-In gewöhnlichen molekularen Fluiden steuert die thermische Fluktuation $k_B T$ die Brownsche Bewegung. Für ein einzelnes Sandkorn mit Durchmesser $d = 1\,\text{mm}$ und Masse $m \approx 1.3\,\text{mg}$ ist die Energie, um es um seinen eigenen Durchmesser anzuheben:
-$$\Delta E_g = m g h \approx 1.28 \times 10^{-8}\,\text{J}$$
-Das Verhältnis zur thermischen Energie bei Raumtemperatur ($k_B T \approx 4.14 \times 10^{-21}\,\text{J}$) beträgt über <strong>$3 \times 10^{12}$</strong>. 
+### 1.1 Thermische Fluktuationen sind auf der Korngrößenskala vernachlässigbar
 
-Der Vergleich zeigt, dass eine thermisch verursachte Umlagerung von etwa 1 mm großen Körnern auf der Korngrößenskala normalerweise vernachlässigbar ist. Er bedeutet jedoch nicht, dass die thermodynamische Temperatur oder jede als „effektive Temperatur“ bezeichnete Größe dem absoluten Nullpunkt entspricht. In angetriebenen Granulatsystemen kann eine Granulattemperatur beispielsweise Geschwindigkeitsfluktuationen beschreiben; Bedeutung und Wert hängen vom Zustand und von der Definition ab.（[Baldassarri et al. (2005)](https://arxiv.org/abs/cond-mat/0501488); [Bi et al. (2015)](https://arxiv.org/abs/1404.1854)）
+In der Thermodynamik molekularer Fluide und Kontinua wie Wasser und Luft ist die thermische Energie $k_B T$ proportional zur absoluten Temperatur $T$. Bei Raumtemperatur ($300\,\text{K}$) beträgt $k_B T$ etwa $4.14 \times 10^{-21}\,\text{J}$; $k_B$ ist die Boltzmann-Konstante. Diese Energie treibt die Brownsche Bewegung der Moleküle an und ermöglicht unter anderem Diffusion.
 
----
+Betrachten wir ein gewöhnliches Quarzsandkorn mit dem Durchmesser $d = 1\,\text{mm}$ und der Dichte $\rho = 2.5 \times 10^3\,\text{kg/m}^3$. Seine Masse $m$ beträgt:
+$$m = \frac{\pi}{6} \rho d^3 \approx \frac{3.1416}{6} \times (2500) \times (10^{-3})^3 \approx 1.31 \times 10^{-6}\,\text{kg} = 1.31\,\text{mg}$$
 
+Die gravitative potenzielle Energie $\Delta E_g$, die nötig ist, um das Korn um eine Höhe gleich seinem Durchmesser ($h = 1\,\text{mm}$) anzuheben, beträgt:
+$$\Delta E_g = m g h = (1.31 \times 10^{-6}\,\text{kg}) \times (9.8\,\text{m/s}^2) \times (10^{-3}\,\text{m}) \approx 1.28 \times 10^{-8}\,\text{J}$$
+
+Das Verhältnis dieser Energie zur thermischen Energie lautet:
+$$\frac{\Delta E_g}{k_B T} \approx \frac{1.28 \times 10^{-8}}{4.14 \times 10^{-21}} \approx 3.1 \times 10^{12}$$
+
+Dieser Vergleich zeigt, dass thermische Fluktuationen bei etwa 1 mm großen Körnern für Umlagerungen auf der Korngrößenskala normalerweise vernachlässigbar sind. Das bedeutet nicht, dass die thermodynamische Temperatur oder jede als „effektive Temperatur“ bezeichnete Größe dem absoluten Nullpunkt entspricht. In angetriebenen Granulatsystemen kann eine Granulattemperatur beispielsweise Geschwindigkeitsfluktuationen beschreiben; ihre Bedeutung und ihr Wert hängen vom Zustand und von der Definition ab ([Baldassarri et al. (2005)](https://arxiv.org/abs/cond-mat/0501488); [Bi et al. (2015)](https://arxiv.org/abs/1404.1854)).
+
+```mermaid
+flowchart TD
+    subgraph ThermodynamischerVergleich["Molekulare Systeme und granulare Materie"]
+        Molekular["Molekulare Systeme (Wasser und Gase)<br>Thermische Energie k_B T ≫ Gravitation<br>Spontane Brownsche Bewegung und Entropie"]
+        Granular["Granulare Materie (Sand und Körner)<br>Gravitation mgh ≫ k_B T (Verhältnis 10^12)<br>Thermische Umlagerung auf Korngröße vernachlässigbar"]
+    end
+    Molekular --> Gleichgewicht["Gleichgewichtsthermodynamik"]
+    Granular --> Nichtgleichgewicht["Nichtgleichgewicht, Reibungsdissipation und metastabiles Verklemmen"]
+```
 
 ### 1.2 Energiedissipation bei inelastischen Stößen
 
@@ -106,7 +122,7 @@ Die Skalierung $D^{5/2}$ ist damit vereinbar, dass eine wirksame Fläche von der
 Wird die Öffnung im Verhältnis zu den Partikeln klein, können vorübergehende oder dauerhafte Bögen entstehen und den Ausfluss blockieren. Die Verstopfungswahrscheinlichkeit hängt nicht allein vom Größenverhältnis ab, sondern auch von Partikelform und -reibung, Öffnungsgeometrie, Verformbarkeit und Erschütterungen. Daher gibt es keinen einzigen universellen kritischen Wert für $D/d$ ([Wang et al. (2021)](https://arxiv.org/abs/2102.00958)).
 
 ---
-## 6. Jamming: Modelle und Gültigkeitsbereich
+## 6. Jamming-Übergang: Modelle und Gültigkeitsbereich
 
 Jamming bezeichnet, dass eine ungeordnete Teilchenanordnung ohne Kristallisation Spannung tragen und der Strömung widerstehen kann. Liu und Nagel schlugen ein konzeptionelles Phasendiagramm mit Dichte, Spannung und Temperatur als Achsen vor, um Jamming in Granulaten, Kolloiden, Schäumen und Emulsionen zu vergleichen. Das Diagramm ist ein Vergleichsrahmen; es belegt weder einen gemeinsamen Mechanismus noch denselben thermodynamischen Phasenübergang für alle Systeme. Sand bei Raumtemperatur als $T=0$ zu behandeln, ist eine athermale Modellgrenze, in der thermische Fluktuationen vernachlässigt werden ([Liu und Nagel (1998)](https://www.nature.com/articles/23819)).
 
