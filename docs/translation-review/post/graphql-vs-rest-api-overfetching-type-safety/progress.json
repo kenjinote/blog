@@ -7,7 +7,7 @@
   "status": "partial_scope_ai_review_in_progress",
   "source": {
     "file": "post/graphql-vs-rest-api-overfetching-type-safety/index.md",
-    "hash": "1167dd5b916aa60356e6425cabf0f2c04e99f2a4257d4a61054cb89e5579690b",
+    "hash": "a60daf149051553e91661d277cece05319c9925170a2035253736a612a212347",
     "editions": 1
   },
   "translations": {
@@ -15,7 +15,7 @@
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "sourceHash": "1167dd5b916aa60356e6425cabf0f2c04e99f2a4257d4a61054cb89e5579690b",
-      "translationHash": "3c0bdee8c38f993e33daeda17e6f8210686e7f2208fabba577615aba7d82838d",
+      "translationHash": "33e6cf1ef0300655b439cccf17c5cc370763542a615b961a48a0442905c4b21b",
       "scope": "Partial AI review: sections 1–4 and 5–10 compared in full.",
       "checks": {
         "meaning": "sections 1–4 and 5–10 compared in full; section 4 response caption qualified to allow errors/partial data",
@@ -30,7 +30,7 @@
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "sourceHash": "1167dd5b916aa60356e6425cabf0f2c04e99f2a4257d4a61054cb89e5579690b",
-      "translationHash": "d3f5264aba30e58e3e0c0dce5f0dc07b012c4fa776529d4b1088d3bc7ff0cc6a",
+      "translationHash": "f801181f767b2017a9b3c7dc0cd96311be7ea23ca9571af3ae4ba34d23b5cf52",
       "scope": "Partial AI review: sections 1–4 and 5–10 compared in full.",
       "checks": {
         "meaning": "sections 1–4 and 5–10 compared in full; section 4 response caption qualified to allow errors/partial data",
@@ -45,7 +45,7 @@
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "sourceHash": "1167dd5b916aa60356e6425cabf0f2c04e99f2a4257d4a61054cb89e5579690b",
-      "translationHash": "8f342fe8d5c369399620995d4f6805becf2a9976d2cb34b27a25d007ba6da996",
+      "translationHash": "8a93ed4c223b726b472fd65ebd30e3a0bae21003fce39afbbf513110dd99760f",
       "scope": "Partial AI review: sections 1–4 and 5–10 compared in full.",
       "checks": {
         "meaning": "sections 1–4 and 5–10 compared in full; section 4 response caption qualified to allow errors/partial data",
@@ -60,7 +60,7 @@
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "sourceHash": "1167dd5b916aa60356e6425cabf0f2c04e99f2a4257d4a61054cb89e5579690b",
-      "translationHash": "3e115110ce86281942d373a7237a762739bb21de51f1b5700a4be43bfa906167",
+      "translationHash": "af5fb51053ce92285591826d2358b2d3036770e45354e619c3b643fee7c10a37",
       "scope": "Partial AI review: sections 1–4 and 5–10 compared in full.",
       "checks": {
         "meaning": "sections 1–4 and 5–10 compared in full; section 4 response caption qualified to allow errors/partial data",
@@ -75,7 +75,7 @@
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "sourceHash": "1167dd5b916aa60356e6425cabf0f2c04e99f2a4257d4a61054cb89e5579690b",
-      "translationHash": "c2a7233c98b5d6b661bd2ff0d1e340ec7e879ae49e33e96439078da73b90c98a",
+      "translationHash": "b257171d97983a876b80c66d69d607bb717ebe39e7a4be12a5cf7fbc8b9f7294",
       "scope": "Partial AI review: sections 1–4 and 5–10 compared in full.",
       "checks": {
         "meaning": "sections 1–4 and 5–10 compared in full; section 4 response caption qualified to allow errors/partial data",
@@ -90,7 +90,7 @@
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "sourceHash": "1167dd5b916aa60356e6425cabf0f2c04e99f2a4257d4a61054cb89e5579690b",
-      "translationHash": "57cd3b8b3d725d251ab4b95c2a4c0c9a3a7f578eb299c312dd39ee4e4452ec63",
+      "translationHash": "b50b4000751a10419c520d3ef5003ed9a498552af48a1be8f79486b584970873",
       "scope": "Partial AI review: sections 1–4 and 5–10 compared in full.",
       "checks": {
         "meaning": "sections 1–4 and 5–10 compared in full; section 4 response caption qualified to allow errors/partial data",
@@ -105,7 +105,7 @@
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "sourceHash": "1167dd5b916aa60356e6425cabf0f2c04e99f2a4257d4a61054cb89e5579690b",
-      "translationHash": "d71d81c5335531580850544db26009f4a495a116273f642f20c573a886c39654",
+      "translationHash": "e04f42a3762afd658f810fbef24f164c4802e78afd8dfe7885905f13e451766a",
       "scope": "Partial AI review: sections 1–4 and 5–10 compared in full.",
       "checks": {
         "meaning": "sections 1–4 and 5–10 compared in full; section 4 response caption qualified to allow errors/partial data",
@@ -120,7 +120,7 @@
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "sourceHash": "1167dd5b916aa60356e6425cabf0f2c04e99f2a4257d4a61054cb89e5579690b",
-      "translationHash": "bc211558b142941eaec1e58c5631dcf4a0ff5fd3d81e12a6b47d33093f5d1bae",
+      "translationHash": "7be7c3d95775ef560e89f030e1c47172c6406e7367cbcb4e0312727c78cebf01",
       "scope": "Partial AI review: sections 1–4 and 5–10 compared in full.",
       "checks": {
         "meaning": "sections 1–4 and 5–10 compared in full; section 4 response caption qualified to allow errors/partial data",
@@ -135,7 +135,7 @@
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "sourceHash": "1167dd5b916aa60356e6425cabf0f2c04e99f2a4257d4a61054cb89e5579690b",
-      "translationHash": "9ba062c08961f8e0e94ac9e414fc12315e468f6f10e25ced52b24877fdfb85c6",
+      "translationHash": "a4ea10f5880313faa1e8ddb5b6b6ccc70d882d1db5ca4bc20a0fd9935df14350",
       "scope": "Partial AI review: sections 1–4 and 5–10 compared in full.",
       "checks": {
         "meaning": "sections 1–4 and 5–10 compared in full; section 4 response caption qualified to allow errors/partial data",
@@ -150,7 +150,7 @@
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "sourceHash": "1167dd5b916aa60356e6425cabf0f2c04e99f2a4257d4a61054cb89e5579690b",
-      "translationHash": "f6c8c9150fff2f5d8a8b7a4190e2dabf7d8c4635280a81f4e382e357c6a41991",
+      "translationHash": "3481d4dfc463145fdccb1443ba55ad15b8b4250a5de7d4292107e7ef25c982a8",
       "scope": "Partial AI review: sections 1–4 and 5–10 compared in full.",
       "checks": {
         "meaning": "sections 1–4 and 5–10 compared in full; section 4 response caption qualified to allow errors/partial data",
@@ -165,7 +165,7 @@
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "sourceHash": "1167dd5b916aa60356e6425cabf0f2c04e99f2a4257d4a61054cb89e5579690b",
-      "translationHash": "b2d3cb539e1e0bc182430de67473de8348d0cb4802219bc892fccb6041f1646c",
+      "translationHash": "cde0bfe219fa80909c7e8735b8bd579d1ccfa526e73a49a595b7d9e9cc77ca44",
       "scope": "Partial AI review: sections 1–4 and 5–10 compared in full.",
       "checks": {
         "meaning": "sections 1–4 and 5–10 compared in full; section 4 response caption qualified to allow errors/partial data",
@@ -180,7 +180,7 @@
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "sourceHash": "1167dd5b916aa60356e6425cabf0f2c04e99f2a4257d4a61054cb89e5579690b",
-      "translationHash": "ff9fdc1c7cfbb0df1f3bedd3d90c58641ed9a401a03b36674ff9969cead7a3a1",
+      "translationHash": "ab5ac304f85613fca032b18119ad1300eea5d14a994ec0f2c241b2b09a09cba3",
       "scope": "Partial AI review: sections 1–4 and 5–10 compared in full.",
       "checks": {
         "meaning": "sections 1–4 and 5–10 compared in full; section 4 response caption qualified to allow errors/partial data",

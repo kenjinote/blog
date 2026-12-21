@@ -1,0 +1,467 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/graphql-vs-rest-api-overfetching-type-safety/index.ar.md": {
+      "source": "post/graphql-vs-rest-api-overfetching-type-safety/index.md",
+      "sourceHash": "a60daf149051553e91661d277cece05319c9925170a2035253736a612a212347",
+      "translationHash": "33e6cf1ef0300655b439cccf17c5cc370763542a615b961a48a0442905c4b21b",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "sections 1–4 and 5–10 compared in full; section 4 response caption qualified to allow errors/partial data"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "sections 1–4 and 5–10 terminology compared across all editions"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No inline or display mathematics delimiters occur in this article; no mathematical proof or derivation review applies."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared GraphQL SDL, GraphQL query, resolver, and DataLoader code bodies in all 13 editions after removing localized comments (48 cross-locale comparisons). Executed the source resolver and DataLoader batch-function logic in a Node.js 22.14 harness with mocked database methods and a minimal DataLoader-compatible batch wrapper; verified post/author/comments resolution and requested-order preservation. The React/TypeScript JSX sample was statically inspected but not compiled: TypeScript, React, and generated GraphQL packages are absent."
+        },
+        "links": {
+          "status": "checked",
+          "note": "2 relevant internal destinations represented across all editions; 26 localized target URLs returned HTTP 206 to ranged GET requests"
+        }
+      },
+      "summary": "Compared the full documented body (sections 1–10) of the Japanese source and this translation. Corrected and rechecked request-count claims, GraphQL response caveats, REST constraints, execution order, DataLoader behavior, generated-type limits, caching claims, and internal links. AI review only; article-level completion remains pending the limitations below.",
+      "limitations": [
+        "React/TypeScript JSX example was statically inspected but not compiled because TypeScript, React, and generated GraphQL packages are unavailable in the workspace.",
+        "Browser visual and assistive-technology review has not been performed.",
+        "Native-speaker and domain-expert review has not been performed.",
+        "Full-site integration, production deployment, and post-publication verification remain pending."
+      ]
+    },
+    "post/graphql-vs-rest-api-overfetching-type-safety/index.de.md": {
+      "source": "post/graphql-vs-rest-api-overfetching-type-safety/index.md",
+      "sourceHash": "a60daf149051553e91661d277cece05319c9925170a2035253736a612a212347",
+      "translationHash": "f801181f767b2017a9b3c7dc0cd96311be7ea23ca9571af3ae4ba34d23b5cf52",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "sections 1–4 and 5–10 compared in full; section 4 response caption qualified to allow errors/partial data"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "sections 1–4 and 5–10 terminology compared across all editions"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No inline or display mathematics delimiters occur in this article; no mathematical proof or derivation review applies."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared GraphQL SDL, GraphQL query, resolver, and DataLoader code bodies in all 13 editions after removing localized comments (48 cross-locale comparisons). Executed the source resolver and DataLoader batch-function logic in a Node.js 22.14 harness with mocked database methods and a minimal DataLoader-compatible batch wrapper; verified post/author/comments resolution and requested-order preservation. The React/TypeScript JSX sample was statically inspected but not compiled: TypeScript, React, and generated GraphQL packages are absent."
+        },
+        "links": {
+          "status": "checked",
+          "note": "2 relevant internal destinations represented across all editions; 26 localized target URLs returned HTTP 206 to ranged GET requests"
+        }
+      },
+      "summary": "Compared the full documented body (sections 1–10) of the Japanese source and this translation. Corrected and rechecked request-count claims, GraphQL response caveats, REST constraints, execution order, DataLoader behavior, generated-type limits, caching claims, and internal links. AI review only; article-level completion remains pending the limitations below.",
+      "limitations": [
+        "React/TypeScript JSX example was statically inspected but not compiled because TypeScript, React, and generated GraphQL packages are unavailable in the workspace.",
+        "Browser visual and assistive-technology review has not been performed.",
+        "Native-speaker and domain-expert review has not been performed.",
+        "Full-site integration, production deployment, and post-publication verification remain pending."
+      ]
+    },
+    "post/graphql-vs-rest-api-overfetching-type-safety/index.en.md": {
+      "source": "post/graphql-vs-rest-api-overfetching-type-safety/index.md",
+      "sourceHash": "a60daf149051553e91661d277cece05319c9925170a2035253736a612a212347",
+      "translationHash": "8a93ed4c223b726b472fd65ebd30e3a0bae21003fce39afbbf513110dd99760f",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "sections 1–4 and 5–10 compared in full; section 4 response caption qualified to allow errors/partial data"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "sections 1–4 and 5–10 terminology compared across all editions"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No inline or display mathematics delimiters occur in this article; no mathematical proof or derivation review applies."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared GraphQL SDL, GraphQL query, resolver, and DataLoader code bodies in all 13 editions after removing localized comments (48 cross-locale comparisons). Executed the source resolver and DataLoader batch-function logic in a Node.js 22.14 harness with mocked database methods and a minimal DataLoader-compatible batch wrapper; verified post/author/comments resolution and requested-order preservation. The React/TypeScript JSX sample was statically inspected but not compiled: TypeScript, React, and generated GraphQL packages are absent."
+        },
+        "links": {
+          "status": "checked",
+          "note": "2 relevant internal destinations represented across all editions; 26 localized target URLs returned HTTP 206 to ranged GET requests"
+        }
+      },
+      "summary": "Compared the full documented body (sections 1–10) of the Japanese source and this translation. Corrected and rechecked request-count claims, GraphQL response caveats, REST constraints, execution order, DataLoader behavior, generated-type limits, caching claims, and internal links. AI review only; article-level completion remains pending the limitations below.",
+      "limitations": [
+        "React/TypeScript JSX example was statically inspected but not compiled because TypeScript, React, and generated GraphQL packages are unavailable in the workspace.",
+        "Browser visual and assistive-technology review has not been performed.",
+        "Native-speaker and domain-expert review has not been performed.",
+        "Full-site integration, production deployment, and post-publication verification remain pending."
+      ]
+    },
+    "post/graphql-vs-rest-api-overfetching-type-safety/index.es.md": {
+      "source": "post/graphql-vs-rest-api-overfetching-type-safety/index.md",
+      "sourceHash": "a60daf149051553e91661d277cece05319c9925170a2035253736a612a212347",
+      "translationHash": "af5fb51053ce92285591826d2358b2d3036770e45354e619c3b643fee7c10a37",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "sections 1–4 and 5–10 compared in full; section 4 response caption qualified to allow errors/partial data"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "sections 1–4 and 5–10 terminology compared across all editions"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No inline or display mathematics delimiters occur in this article; no mathematical proof or derivation review applies."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared GraphQL SDL, GraphQL query, resolver, and DataLoader code bodies in all 13 editions after removing localized comments (48 cross-locale comparisons). Executed the source resolver and DataLoader batch-function logic in a Node.js 22.14 harness with mocked database methods and a minimal DataLoader-compatible batch wrapper; verified post/author/comments resolution and requested-order preservation. The React/TypeScript JSX sample was statically inspected but not compiled: TypeScript, React, and generated GraphQL packages are absent."
+        },
+        "links": {
+          "status": "checked",
+          "note": "2 relevant internal destinations represented across all editions; 26 localized target URLs returned HTTP 206 to ranged GET requests"
+        }
+      },
+      "summary": "Compared the full documented body (sections 1–10) of the Japanese source and this translation. Corrected and rechecked request-count claims, GraphQL response caveats, REST constraints, execution order, DataLoader behavior, generated-type limits, caching claims, and internal links. AI review only; article-level completion remains pending the limitations below.",
+      "limitations": [
+        "React/TypeScript JSX example was statically inspected but not compiled because TypeScript, React, and generated GraphQL packages are unavailable in the workspace.",
+        "Browser visual and assistive-technology review has not been performed.",
+        "Native-speaker and domain-expert review has not been performed.",
+        "Full-site integration, production deployment, and post-publication verification remain pending."
+      ]
+    },
+    "post/graphql-vs-rest-api-overfetching-type-safety/index.fr.md": {
+      "source": "post/graphql-vs-rest-api-overfetching-type-safety/index.md",
+      "sourceHash": "a60daf149051553e91661d277cece05319c9925170a2035253736a612a212347",
+      "translationHash": "b257171d97983a876b80c66d69d607bb717ebe39e7a4be12a5cf7fbc8b9f7294",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "sections 1–4 and 5–10 compared in full; section 4 response caption qualified to allow errors/partial data"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "sections 1–4 and 5–10 terminology compared across all editions"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No inline or display mathematics delimiters occur in this article; no mathematical proof or derivation review applies."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared GraphQL SDL, GraphQL query, resolver, and DataLoader code bodies in all 13 editions after removing localized comments (48 cross-locale comparisons). Executed the source resolver and DataLoader batch-function logic in a Node.js 22.14 harness with mocked database methods and a minimal DataLoader-compatible batch wrapper; verified post/author/comments resolution and requested-order preservation. The React/TypeScript JSX sample was statically inspected but not compiled: TypeScript, React, and generated GraphQL packages are absent."
+        },
+        "links": {
+          "status": "checked",
+          "note": "2 relevant internal destinations represented across all editions; 26 localized target URLs returned HTTP 206 to ranged GET requests"
+        }
+      },
+      "summary": "Compared the full documented body (sections 1–10) of the Japanese source and this translation. Corrected and rechecked request-count claims, GraphQL response caveats, REST constraints, execution order, DataLoader behavior, generated-type limits, caching claims, and internal links. AI review only; article-level completion remains pending the limitations below.",
+      "limitations": [
+        "React/TypeScript JSX example was statically inspected but not compiled because TypeScript, React, and generated GraphQL packages are unavailable in the workspace.",
+        "Browser visual and assistive-technology review has not been performed.",
+        "Native-speaker and domain-expert review has not been performed.",
+        "Full-site integration, production deployment, and post-publication verification remain pending."
+      ]
+    },
+    "post/graphql-vs-rest-api-overfetching-type-safety/index.hi.md": {
+      "source": "post/graphql-vs-rest-api-overfetching-type-safety/index.md",
+      "sourceHash": "a60daf149051553e91661d277cece05319c9925170a2035253736a612a212347",
+      "translationHash": "b50b4000751a10419c520d3ef5003ed9a498552af48a1be8f79486b584970873",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "sections 1–4 and 5–10 compared in full; section 4 response caption qualified to allow errors/partial data"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "sections 1–4 and 5–10 terminology compared across all editions"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No inline or display mathematics delimiters occur in this article; no mathematical proof or derivation review applies."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared GraphQL SDL, GraphQL query, resolver, and DataLoader code bodies in all 13 editions after removing localized comments (48 cross-locale comparisons). Executed the source resolver and DataLoader batch-function logic in a Node.js 22.14 harness with mocked database methods and a minimal DataLoader-compatible batch wrapper; verified post/author/comments resolution and requested-order preservation. The React/TypeScript JSX sample was statically inspected but not compiled: TypeScript, React, and generated GraphQL packages are absent."
+        },
+        "links": {
+          "status": "checked",
+          "note": "2 relevant internal destinations represented across all editions; 26 localized target URLs returned HTTP 206 to ranged GET requests"
+        }
+      },
+      "summary": "Compared the full documented body (sections 1–10) of the Japanese source and this translation. Corrected and rechecked request-count claims, GraphQL response caveats, REST constraints, execution order, DataLoader behavior, generated-type limits, caching claims, and internal links. AI review only; article-level completion remains pending the limitations below.",
+      "limitations": [
+        "React/TypeScript JSX example was statically inspected but not compiled because TypeScript, React, and generated GraphQL packages are unavailable in the workspace.",
+        "Browser visual and assistive-technology review has not been performed.",
+        "Native-speaker and domain-expert review has not been performed.",
+        "Full-site integration, production deployment, and post-publication verification remain pending."
+      ]
+    },
+    "post/graphql-vs-rest-api-overfetching-type-safety/index.id.md": {
+      "source": "post/graphql-vs-rest-api-overfetching-type-safety/index.md",
+      "sourceHash": "a60daf149051553e91661d277cece05319c9925170a2035253736a612a212347",
+      "translationHash": "e04f42a3762afd658f810fbef24f164c4802e78afd8dfe7885905f13e451766a",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "sections 1–4 and 5–10 compared in full; section 4 response caption qualified to allow errors/partial data"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "sections 1–4 and 5–10 terminology compared across all editions"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No inline or display mathematics delimiters occur in this article; no mathematical proof or derivation review applies."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared GraphQL SDL, GraphQL query, resolver, and DataLoader code bodies in all 13 editions after removing localized comments (48 cross-locale comparisons). Executed the source resolver and DataLoader batch-function logic in a Node.js 22.14 harness with mocked database methods and a minimal DataLoader-compatible batch wrapper; verified post/author/comments resolution and requested-order preservation. The React/TypeScript JSX sample was statically inspected but not compiled: TypeScript, React, and generated GraphQL packages are absent."
+        },
+        "links": {
+          "status": "checked",
+          "note": "2 relevant internal destinations represented across all editions; 26 localized target URLs returned HTTP 206 to ranged GET requests"
+        }
+      },
+      "summary": "Compared the full documented body (sections 1–10) of the Japanese source and this translation. Corrected and rechecked request-count claims, GraphQL response caveats, REST constraints, execution order, DataLoader behavior, generated-type limits, caching claims, and internal links. AI review only; article-level completion remains pending the limitations below.",
+      "limitations": [
+        "React/TypeScript JSX example was statically inspected but not compiled because TypeScript, React, and generated GraphQL packages are unavailable in the workspace.",
+        "Browser visual and assistive-technology review has not been performed.",
+        "Native-speaker and domain-expert review has not been performed.",
+        "Full-site integration, production deployment, and post-publication verification remain pending."
+      ]
+    },
+    "post/graphql-vs-rest-api-overfetching-type-safety/index.ko.md": {
+      "source": "post/graphql-vs-rest-api-overfetching-type-safety/index.md",
+      "sourceHash": "a60daf149051553e91661d277cece05319c9925170a2035253736a612a212347",
+      "translationHash": "7be7c3d95775ef560e89f030e1c47172c6406e7367cbcb4e0312727c78cebf01",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "sections 1–4 and 5–10 compared in full; section 4 response caption qualified to allow errors/partial data"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "sections 1–4 and 5–10 terminology compared across all editions"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No inline or display mathematics delimiters occur in this article; no mathematical proof or derivation review applies."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared GraphQL SDL, GraphQL query, resolver, and DataLoader code bodies in all 13 editions after removing localized comments (48 cross-locale comparisons). Executed the source resolver and DataLoader batch-function logic in a Node.js 22.14 harness with mocked database methods and a minimal DataLoader-compatible batch wrapper; verified post/author/comments resolution and requested-order preservation. The React/TypeScript JSX sample was statically inspected but not compiled: TypeScript, React, and generated GraphQL packages are absent."
+        },
+        "links": {
+          "status": "checked",
+          "note": "2 relevant internal destinations represented across all editions; 26 localized target URLs returned HTTP 206 to ranged GET requests"
+        }
+      },
+      "summary": "Compared the full documented body (sections 1–10) of the Japanese source and this translation. Corrected and rechecked request-count claims, GraphQL response caveats, REST constraints, execution order, DataLoader behavior, generated-type limits, caching claims, and internal links. AI review only; article-level completion remains pending the limitations below.",
+      "limitations": [
+        "React/TypeScript JSX example was statically inspected but not compiled because TypeScript, React, and generated GraphQL packages are unavailable in the workspace.",
+        "Browser visual and assistive-technology review has not been performed.",
+        "Native-speaker and domain-expert review has not been performed.",
+        "Full-site integration, production deployment, and post-publication verification remain pending."
+      ]
+    },
+    "post/graphql-vs-rest-api-overfetching-type-safety/index.pt.md": {
+      "source": "post/graphql-vs-rest-api-overfetching-type-safety/index.md",
+      "sourceHash": "a60daf149051553e91661d277cece05319c9925170a2035253736a612a212347",
+      "translationHash": "a4ea10f5880313faa1e8ddb5b6b6ccc70d882d1db5ca4bc20a0fd9935df14350",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "sections 1–4 and 5–10 compared in full; section 4 response caption qualified to allow errors/partial data"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "sections 1–4 and 5–10 terminology compared across all editions"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No inline or display mathematics delimiters occur in this article; no mathematical proof or derivation review applies."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared GraphQL SDL, GraphQL query, resolver, and DataLoader code bodies in all 13 editions after removing localized comments (48 cross-locale comparisons). Executed the source resolver and DataLoader batch-function logic in a Node.js 22.14 harness with mocked database methods and a minimal DataLoader-compatible batch wrapper; verified post/author/comments resolution and requested-order preservation. The React/TypeScript JSX sample was statically inspected but not compiled: TypeScript, React, and generated GraphQL packages are absent."
+        },
+        "links": {
+          "status": "checked",
+          "note": "2 relevant internal destinations represented across all editions; 26 localized target URLs returned HTTP 206 to ranged GET requests"
+        }
+      },
+      "summary": "Compared the full documented body (sections 1–10) of the Japanese source and this translation. Corrected and rechecked request-count claims, GraphQL response caveats, REST constraints, execution order, DataLoader behavior, generated-type limits, caching claims, and internal links. AI review only; article-level completion remains pending the limitations below.",
+      "limitations": [
+        "React/TypeScript JSX example was statically inspected but not compiled because TypeScript, React, and generated GraphQL packages are unavailable in the workspace.",
+        "Browser visual and assistive-technology review has not been performed.",
+        "Native-speaker and domain-expert review has not been performed.",
+        "Full-site integration, production deployment, and post-publication verification remain pending."
+      ]
+    },
+    "post/graphql-vs-rest-api-overfetching-type-safety/index.ru.md": {
+      "source": "post/graphql-vs-rest-api-overfetching-type-safety/index.md",
+      "sourceHash": "a60daf149051553e91661d277cece05319c9925170a2035253736a612a212347",
+      "translationHash": "3481d4dfc463145fdccb1443ba55ad15b8b4250a5de7d4292107e7ef25c982a8",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "sections 1–4 and 5–10 compared in full; section 4 response caption qualified to allow errors/partial data"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "sections 1–4 and 5–10 terminology compared across all editions"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No inline or display mathematics delimiters occur in this article; no mathematical proof or derivation review applies."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared GraphQL SDL, GraphQL query, resolver, and DataLoader code bodies in all 13 editions after removing localized comments (48 cross-locale comparisons). Executed the source resolver and DataLoader batch-function logic in a Node.js 22.14 harness with mocked database methods and a minimal DataLoader-compatible batch wrapper; verified post/author/comments resolution and requested-order preservation. The React/TypeScript JSX sample was statically inspected but not compiled: TypeScript, React, and generated GraphQL packages are absent."
+        },
+        "links": {
+          "status": "checked",
+          "note": "2 relevant internal destinations represented across all editions; 26 localized target URLs returned HTTP 206 to ranged GET requests"
+        }
+      },
+      "summary": "Compared the full documented body (sections 1–10) of the Japanese source and this translation. Corrected and rechecked request-count claims, GraphQL response caveats, REST constraints, execution order, DataLoader behavior, generated-type limits, caching claims, and internal links. AI review only; article-level completion remains pending the limitations below.",
+      "limitations": [
+        "React/TypeScript JSX example was statically inspected but not compiled because TypeScript, React, and generated GraphQL packages are unavailable in the workspace.",
+        "Browser visual and assistive-technology review has not been performed.",
+        "Native-speaker and domain-expert review has not been performed.",
+        "Full-site integration, production deployment, and post-publication verification remain pending."
+      ]
+    },
+    "post/graphql-vs-rest-api-overfetching-type-safety/index.zh-cn.md": {
+      "source": "post/graphql-vs-rest-api-overfetching-type-safety/index.md",
+      "sourceHash": "a60daf149051553e91661d277cece05319c9925170a2035253736a612a212347",
+      "translationHash": "cde0bfe219fa80909c7e8735b8bd579d1ccfa526e73a49a595b7d9e9cc77ca44",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "sections 1–4 and 5–10 compared in full; section 4 response caption qualified to allow errors/partial data"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "sections 1–4 and 5–10 terminology compared across all editions"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No inline or display mathematics delimiters occur in this article; no mathematical proof or derivation review applies."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared GraphQL SDL, GraphQL query, resolver, and DataLoader code bodies in all 13 editions after removing localized comments (48 cross-locale comparisons). Executed the source resolver and DataLoader batch-function logic in a Node.js 22.14 harness with mocked database methods and a minimal DataLoader-compatible batch wrapper; verified post/author/comments resolution and requested-order preservation. The React/TypeScript JSX sample was statically inspected but not compiled: TypeScript, React, and generated GraphQL packages are absent."
+        },
+        "links": {
+          "status": "checked",
+          "note": "2 relevant internal destinations represented across all editions; 26 localized target URLs returned HTTP 206 to ranged GET requests"
+        }
+      },
+      "summary": "Compared the full documented body (sections 1–10) of the Japanese source and this translation. Corrected and rechecked request-count claims, GraphQL response caveats, REST constraints, execution order, DataLoader behavior, generated-type limits, caching claims, and internal links. AI review only; article-level completion remains pending the limitations below.",
+      "limitations": [
+        "React/TypeScript JSX example was statically inspected but not compiled because TypeScript, React, and generated GraphQL packages are unavailable in the workspace.",
+        "Browser visual and assistive-technology review has not been performed.",
+        "Native-speaker and domain-expert review has not been performed.",
+        "Full-site integration, production deployment, and post-publication verification remain pending."
+      ]
+    },
+    "post/graphql-vs-rest-api-overfetching-type-safety/index.zh-tw.md": {
+      "source": "post/graphql-vs-rest-api-overfetching-type-safety/index.md",
+      "sourceHash": "a60daf149051553e91661d277cece05319c9925170a2035253736a612a212347",
+      "translationHash": "ab5ac304f85613fca032b18119ad1300eea5d14a994ec0f2c241b2b09a09cba3",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "sections 1–4 and 5–10 compared in full; section 4 response caption qualified to allow errors/partial data"
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "sections 1–4 and 5–10 terminology compared across all editions"
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No inline or display mathematics delimiters occur in this article; no mathematical proof or derivation review applies."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared GraphQL SDL, GraphQL query, resolver, and DataLoader code bodies in all 13 editions after removing localized comments (48 cross-locale comparisons). Executed the source resolver and DataLoader batch-function logic in a Node.js 22.14 harness with mocked database methods and a minimal DataLoader-compatible batch wrapper; verified post/author/comments resolution and requested-order preservation. The React/TypeScript JSX sample was statically inspected but not compiled: TypeScript, React, and generated GraphQL packages are absent."
+        },
+        "links": {
+          "status": "checked",
+          "note": "2 relevant internal destinations represented across all editions; 26 localized target URLs returned HTTP 206 to ranged GET requests"
+        }
+      },
+      "summary": "Compared the full documented body (sections 1–10) of the Japanese source and this translation. Corrected and rechecked request-count claims, GraphQL response caveats, REST constraints, execution order, DataLoader behavior, generated-type limits, caching claims, and internal links. AI review only; article-level completion remains pending the limitations below.",
+      "limitations": [
+        "React/TypeScript JSX example was statically inspected but not compiled because TypeScript, React, and generated GraphQL packages are unavailable in the workspace.",
+        "Browser visual and assistive-technology review has not been performed.",
+        "Native-speaker and domain-expert review has not been performed.",
+        "Full-site integration, production deployment, and post-publication verification remain pending."
+      ]
+    }
+  },
+  "referencesChecked": [
+    "Roy Fielding, Architectural Styles and the Design of Network-based Software Architectures: https://ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm",
+    "GraphQL, Execution: https://graphql.org/learn/execution/",
+    "GraphQL, Mutations: https://graphql.org/learn/mutations/",
+    "GraphQL over HTTP, Current Working Draft: https://http-spec.graphql.org/draft/",
+    "Apollo, Data loaders under the hood: https://www.apollographql.com/tutorials/dataloaders-typescript/03-data-loaders-under-the-hood",
+    "GraphQL Code Generator, How does it work?: https://the-guild.dev/graphql/codegen/docs/advanced/how-does-it-work",
+    "Apollo Client, Caching overview: https://www.apollographql.com/docs/react/caching/overview",
+    "Apollo Client, Mutations: https://www.apollographql.com/docs/react/data/mutations",
+    "Relay, Fragments: https://relay.dev/docs/guided-tour/rendering/fragments/",
+    "Relay, Compiler: https://relay.dev/docs/en/graphql-in-relay/",
+    "GraphQL, Response: https://graphql.org/learn/response/",
+    "DataLoader, GitHub README: https://github.com/graphql/dataloader",
+    "GraphQL Code Generator, React Apollo plugin: https://the-guild.dev/graphql/codegen/plugins/typescript/typescript-react-apollo",
+    "OpenAPI Generator, Documentation: https://openapi-generator.tech/docs/what-is-openapi-generator/",
+    "GraphQL Specification, September 2026, Normal and Serial Execution: https://spec.graphql.org/September2026/#sec-Normal-and-Serial-Execution",
+    "Apollo Client, Cache configuration: https://www.apollographql.com/docs/react/caching/cache-configuration"
+  ]
+}
