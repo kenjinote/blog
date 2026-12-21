@@ -16,7 +16,7 @@
     "translationFiles": 12,
     "finding": "All 12 existing translations have matching counts of 19 headings, 12 fenced blocks, and 3 display-math blocks; display equations match the Japanese source."
   },
-  "reviewedScope": "Corrected and compared the runner-CPU and Amdahl passages, action versions, release workflow and permissions, relevant metadata, and selected links in the Japanese source and all 12 translations. Rechecked the complete workflow YAML in Section 9 and compared the prose in Sections 10 and Conclusion across all 12 translations; the release job no longer requests actions:read for same-run artifact download. Corrected the malformed closing Markdown fence after the Section 9 YAML block in all editions, restoring Sections 10 and Conclusion to normal prose rendering; parsed the corrected workflow YAML. Reviewed Section 8 release prose and heading links across all 12 locales; removed the unrelated automata link from the English heading.",
+  "reviewedScope": "Corrected and compared the runner-CPU and Amdahl passages, action versions, release workflow and permissions, relevant metadata, and selected links in the Japanese source and all 12 translations. Rechecked the complete workflow YAML in Section 9 and compared the prose in Sections 10 and Conclusion across all 12 translations; the release job no longer requests actions:read for same-run artifact download. Corrected the malformed closing Markdown fence after the Section 9 YAML block in all editions, restoring Sections 10 and Conclusion to normal prose rendering; parsed the corrected workflow YAML. Reviewed Section 8 release prose and heading links across all 12 locales; removed the unrelated automata link from the English heading. Compared Section 7 coverage prose, CMake flags, lcov exclusions, and Codecov report path across all 12 translations; parsed the coverage YAML blocks and found no discrepancy in this scope.",
   "translations": {
     "ar": {
       "file": "post/github-actions-cpp/index.ar.md",
@@ -89,13 +89,14 @@
     "Added the promised Clang-Tidy job to the integrated workflow and made release publishing depend on both matrix build/test and static-analysis success.",
     "Removed redundant actions:read from the release job in the Japanese source and all 12 translations. The official download-artifact README states a token is needed for a different repository or workflow run; this example downloads artifacts from its current run. contents:write remains scoped to the release job.",
     "Fixed the Section 9 closing fence in all 13 editions. Before this fix, the closing backticks were attached to the final YAML line, so Markdown did not close the fenced block and following sections could render as code.",
-    "Removed a malformed English heading link in Section 8: “Automated Binary Delivery” had “Automate” linked to an unrelated automata/formal-language article."
+    "Removed a malformed English heading link in Section 8: “Automated Binary Delivery” had “Automate” linked to an unrelated automata/formal-language article.",
+    "Section 7 coverage claims and both code examples were compared across all editions. The GNU compiler guard, coverage flags, lcov filters, and build/coverage.info upload path align; YAML parsed successfully."
   ],
   "remainingWork": [
-    "Full semantic and terminology comparison of all remaining article sections (Sections 1–8) in every locale.",
+    "Full semantic and terminology comparison of the remaining article sections (Sections 1–6) in every locale.",
     "Check all remaining external/internal links and their deployed destinations.",
     "Rendered-page, accessibility, and native-language review.",
-    "The workflow was statically inspected but has not been executed; verify its YAML and behavior on the intended GitHub runner/plan before adopting it."
+    "Workflow examples were statically inspected but not executed; verify behavior on the intended GitHub runner/plan before adoption."
   ],
   "limitations": [
     "This record is deliberately partial and does not mark any translation fully current.",
