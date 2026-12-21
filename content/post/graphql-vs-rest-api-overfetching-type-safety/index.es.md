@@ -305,7 +305,7 @@ En su lugar, el ecosistema de GraphQL ha evolucionado desarrollando potentes lib
 ### ¿Qué es la Caché Normalizada (Normalized Cache)?
 
 Clientes GraphQL inteligentes como Apollo Client no almacenan la [estructura de árbol](https://kenji.blog/es/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/) del JSON recibido como respuesta tal cual, sino que la guardan como un almacén (store) de registros planos.
-Cada objeto se guarda (normaliza) utilizando la combinación de `__typename` (nombre del tipo) e `id` (identificador único) como clave (ej. `Post:1`).
+De forma predeterminada, Apollo Client crea el ID de caché de un objeto a partir de `__typename` y de su campo `id` o `_id` (por ejemplo, `Post:1`). La configuración `keyFields` de cada tipo puede cambiar esta identificación.
 
 Gracias a este mecanismo, se obtienen increíbles beneficios.
 Por ejemplo, supongamos que hay una consulta para la "Lista de publicaciones" y otra para los "Detalles de la publicación".

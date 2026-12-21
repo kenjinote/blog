@@ -305,7 +305,7 @@ GraphQL 本身不要求使用 HTTP；傳輸行為取決於伺服器與客戶端�
 ### 正規化快取 (Normalized Cache) 是什麼
 
 像 Apollo Client 這樣聰明的 GraphQL 客戶端，並不會將作為回應接收到的 [JSON 樹狀結構](https://kenji.blog/zh-tw/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/)原封不動地儲存，而是將其儲存為扁平的記錄儲存庫。
-每個物件會以 `__typename` （型別名稱）與 `id` （唯一識別碼）的組合（例如：`Post:1`）作為鍵值被儲存（正規化）。
+預設情況下，Apollo Client 會根據 `__typename` 和物件的 `id` 或 `_id` 欄位產生快取 ID（例如 `Post:1`）。各型別的 `keyFields` 設定可以變更這種識別方式。
 
 這個機制帶來了驚人的好處。
 例如，假設有一個「文章列表」的查詢，與一個「文章詳情」的查詢。

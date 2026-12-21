@@ -7,20 +7,20 @@
   "status": "partial_scope_ai_review_in_progress",
   "source": {
     "file": "post/graphql-vs-rest-api-overfetching-type-safety/index.md",
-    "hash": "d11138289e5ada61afa7c47f5324b5325e786287b47220e81f0520afa3f6d7e1",
+    "hash": "88f7b9d5b8937eef777445b300572589cdc666e69a04a7d4deb016f59ca3d055",
     "editions": 1
   },
   "translations": {
     "post/graphql-vs-rest-api-overfetching-type-safety/index.ar.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "d11138289e5ada61afa7c47f5324b5325e786287b47220e81f0520afa3f6d7e1",
-      "translationHash": "eeaad6b003f9dd1062b0ca07ca675bbc38674833e2fa6e9b0eeac54cca3796f2",
-      "scope": "Partial AI review: sections 1, 5, 6, 7 and 8 compared in full; in sections 2–4, 9 and 10, only documented passages were checked.",
+      "sourceHash": "88f7b9d5b8937eef777445b300572589cdc666e69a04a7d4deb016f59ca3d055",
+      "translationHash": "0abc188b5762cb5a242df0285f68fef1249b1067c6275806ef55b62f6d26927a",
+      "scope": "Partial AI review: sections 1 and 5–9 compared in full; in sections 2–4 and 10, only documented passages were checked.",
       "checks": {
-        "meaning": "sections 1 and 5–8 compared in full; only documented corrective passages in sections 2–4 and 9–10 checked",
-        "terminology": "sections 1 and 5–8 terminology compared across all editions; other sections checked only in documented corrective passages",
-        "code": "sections 5–8 snippets checked statically across editions; TypeScript Codegen Hook example not compiled because generated module/configuration is not included",
+        "meaning": "sections 1 and 5–9 compared in full; only documented corrective passages in sections 2–4 and 10 checked",
+        "terminology": "sections 1 and 5–9 terminology compared across all editions; other sections checked only in documented corrective passages",
+        "code": "sections 5–8 snippets checked statically across editions; TypeScript examples not compiled; section 9 prose and links compared",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
@@ -29,13 +29,13 @@
     "post/graphql-vs-rest-api-overfetching-type-safety/index.de.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "d11138289e5ada61afa7c47f5324b5325e786287b47220e81f0520afa3f6d7e1",
-      "translationHash": "fe33d0a8fc5a8efb2826a4b5b61c887809a0802f4c7a183c207526671cc909e0",
-      "scope": "Partial AI review: sections 1, 5, 6, 7 and 8 compared in full; in sections 2–4, 9 and 10, only documented passages were checked.",
+      "sourceHash": "88f7b9d5b8937eef777445b300572589cdc666e69a04a7d4deb016f59ca3d055",
+      "translationHash": "6e6a30eed84d190dd99c2713ad91b5ae7b82940c32f9a1251fb194cd75e8bbcd",
+      "scope": "Partial AI review: sections 1 and 5–9 compared in full; in sections 2–4 and 10, only documented passages were checked.",
       "checks": {
-        "meaning": "sections 1 and 5–8 compared in full; only documented corrective passages in sections 2–4 and 9–10 checked",
-        "terminology": "sections 1 and 5–8 terminology compared across all editions; other sections checked only in documented corrective passages",
-        "code": "sections 5–8 snippets checked statically across editions; TypeScript Codegen Hook example not compiled because generated module/configuration is not included",
+        "meaning": "sections 1 and 5–9 compared in full; only documented corrective passages in sections 2–4 and 10 checked",
+        "terminology": "sections 1 and 5–9 terminology compared across all editions; other sections checked only in documented corrective passages",
+        "code": "sections 5–8 snippets checked statically across editions; TypeScript examples not compiled; section 9 prose and links compared",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
@@ -44,13 +44,13 @@
     "post/graphql-vs-rest-api-overfetching-type-safety/index.en.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "d11138289e5ada61afa7c47f5324b5325e786287b47220e81f0520afa3f6d7e1",
-      "translationHash": "67081622ff7f55896520fb1f39cb88de5eaf7630a4eaa84e032f11a75999cb43",
-      "scope": "Partial AI review: sections 1, 5, 6, 7 and 8 compared in full; in sections 2–4, 9 and 10, only documented passages were checked.",
+      "sourceHash": "88f7b9d5b8937eef777445b300572589cdc666e69a04a7d4deb016f59ca3d055",
+      "translationHash": "09f9e6ad3f217797db446e8d91cea387bcc4e02d9d3e7cfe0195058dd7d24ed4",
+      "scope": "Partial AI review: sections 1 and 5–9 compared in full; in sections 2–4 and 10, only documented passages were checked.",
       "checks": {
-        "meaning": "sections 1 and 5–8 compared in full; only documented corrective passages in sections 2–4 and 9–10 checked",
-        "terminology": "sections 1 and 5–8 terminology compared across all editions; other sections checked only in documented corrective passages",
-        "code": "sections 5–8 snippets checked statically across editions; TypeScript Codegen Hook example not compiled because generated module/configuration is not included",
+        "meaning": "sections 1 and 5–9 compared in full; only documented corrective passages in sections 2–4 and 10 checked",
+        "terminology": "sections 1 and 5–9 terminology compared across all editions; other sections checked only in documented corrective passages",
+        "code": "sections 5–8 snippets checked statically across editions; TypeScript examples not compiled; section 9 prose and links compared",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
@@ -59,13 +59,13 @@
     "post/graphql-vs-rest-api-overfetching-type-safety/index.es.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "d11138289e5ada61afa7c47f5324b5325e786287b47220e81f0520afa3f6d7e1",
-      "translationHash": "98b3752e75d51345edcc2f4fc1f4ec244f28375a2f5567646416ca454a40ae42",
-      "scope": "Partial AI review: sections 1, 5, 6, 7 and 8 compared in full; in sections 2–4, 9 and 10, only documented passages were checked.",
+      "sourceHash": "88f7b9d5b8937eef777445b300572589cdc666e69a04a7d4deb016f59ca3d055",
+      "translationHash": "22bc9f7e1a955d64fbaba27a479c86baca9641bf4fdebe3b8634a8c6ae1e117c",
+      "scope": "Partial AI review: sections 1 and 5–9 compared in full; in sections 2–4 and 10, only documented passages were checked.",
       "checks": {
-        "meaning": "sections 1 and 5–8 compared in full; only documented corrective passages in sections 2–4 and 9–10 checked",
-        "terminology": "sections 1 and 5–8 terminology compared across all editions; other sections checked only in documented corrective passages",
-        "code": "sections 5–8 snippets checked statically across editions; TypeScript Codegen Hook example not compiled because generated module/configuration is not included",
+        "meaning": "sections 1 and 5–9 compared in full; only documented corrective passages in sections 2–4 and 10 checked",
+        "terminology": "sections 1 and 5–9 terminology compared across all editions; other sections checked only in documented corrective passages",
+        "code": "sections 5–8 snippets checked statically across editions; TypeScript examples not compiled; section 9 prose and links compared",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
@@ -74,13 +74,13 @@
     "post/graphql-vs-rest-api-overfetching-type-safety/index.fr.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "d11138289e5ada61afa7c47f5324b5325e786287b47220e81f0520afa3f6d7e1",
-      "translationHash": "2cc60e12d51198697ec2a8768bfa767d0236dac1f4eed4c4637cf4ff9fa2ee3b",
-      "scope": "Partial AI review: sections 1, 5, 6, 7 and 8 compared in full; in sections 2–4, 9 and 10, only documented passages were checked.",
+      "sourceHash": "88f7b9d5b8937eef777445b300572589cdc666e69a04a7d4deb016f59ca3d055",
+      "translationHash": "7128a2a44919b044d153b1926a0953bf66683a21c08e0f21e5fef075806dac3b",
+      "scope": "Partial AI review: sections 1 and 5–9 compared in full; in sections 2–4 and 10, only documented passages were checked.",
       "checks": {
-        "meaning": "sections 1 and 5–8 compared in full; only documented corrective passages in sections 2–4 and 9–10 checked",
-        "terminology": "sections 1 and 5–8 terminology compared across all editions; other sections checked only in documented corrective passages",
-        "code": "sections 5–8 snippets checked statically across editions; TypeScript Codegen Hook example not compiled because generated module/configuration is not included",
+        "meaning": "sections 1 and 5–9 compared in full; only documented corrective passages in sections 2–4 and 10 checked",
+        "terminology": "sections 1 and 5–9 terminology compared across all editions; other sections checked only in documented corrective passages",
+        "code": "sections 5–8 snippets checked statically across editions; TypeScript examples not compiled; section 9 prose and links compared",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
@@ -89,13 +89,13 @@
     "post/graphql-vs-rest-api-overfetching-type-safety/index.hi.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "d11138289e5ada61afa7c47f5324b5325e786287b47220e81f0520afa3f6d7e1",
-      "translationHash": "d91e89923ddceb79e07e60f9bb56bf58a9c81653d5b4dad3d09f0540f01b5883",
-      "scope": "Partial AI review: sections 1, 5, 6, 7 and 8 compared in full; in sections 2–4, 9 and 10, only documented passages were checked.",
+      "sourceHash": "88f7b9d5b8937eef777445b300572589cdc666e69a04a7d4deb016f59ca3d055",
+      "translationHash": "588ff4f7964c2b9ab06b073969fe1ee1903e8271827995dc19eadede804143e0",
+      "scope": "Partial AI review: sections 1 and 5–9 compared in full; in sections 2–4 and 10, only documented passages were checked.",
       "checks": {
-        "meaning": "sections 1 and 5–8 compared in full; only documented corrective passages in sections 2–4 and 9–10 checked",
-        "terminology": "sections 1 and 5–8 terminology compared across all editions; other sections checked only in documented corrective passages",
-        "code": "sections 5–8 snippets checked statically across editions; TypeScript Codegen Hook example not compiled because generated module/configuration is not included",
+        "meaning": "sections 1 and 5–9 compared in full; only documented corrective passages in sections 2–4 and 10 checked",
+        "terminology": "sections 1 and 5–9 terminology compared across all editions; other sections checked only in documented corrective passages",
+        "code": "sections 5–8 snippets checked statically across editions; TypeScript examples not compiled; section 9 prose and links compared",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
@@ -104,13 +104,13 @@
     "post/graphql-vs-rest-api-overfetching-type-safety/index.id.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "d11138289e5ada61afa7c47f5324b5325e786287b47220e81f0520afa3f6d7e1",
-      "translationHash": "2edda4fd57c686fef63c8735730a6b86768dd361645b14d27b5923f5f93e7365",
-      "scope": "Partial AI review: sections 1, 5, 6, 7 and 8 compared in full; in sections 2–4, 9 and 10, only documented passages were checked.",
+      "sourceHash": "88f7b9d5b8937eef777445b300572589cdc666e69a04a7d4deb016f59ca3d055",
+      "translationHash": "638a2fb703c5027f2ade146111e68b98cf7e0fd26dbc5c0c875ca4b65d3079ee",
+      "scope": "Partial AI review: sections 1 and 5–9 compared in full; in sections 2–4 and 10, only documented passages were checked.",
       "checks": {
-        "meaning": "sections 1 and 5–8 compared in full; only documented corrective passages in sections 2–4 and 9–10 checked",
-        "terminology": "sections 1 and 5–8 terminology compared across all editions; other sections checked only in documented corrective passages",
-        "code": "sections 5–8 snippets checked statically across editions; TypeScript Codegen Hook example not compiled because generated module/configuration is not included",
+        "meaning": "sections 1 and 5–9 compared in full; only documented corrective passages in sections 2–4 and 10 checked",
+        "terminology": "sections 1 and 5–9 terminology compared across all editions; other sections checked only in documented corrective passages",
+        "code": "sections 5–8 snippets checked statically across editions; TypeScript examples not compiled; section 9 prose and links compared",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
@@ -119,13 +119,13 @@
     "post/graphql-vs-rest-api-overfetching-type-safety/index.ko.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "d11138289e5ada61afa7c47f5324b5325e786287b47220e81f0520afa3f6d7e1",
-      "translationHash": "a00e0b82e53ad55c6193f5d859b238cbda6ffa67fbce1ff7a2dbe677c6dfe159",
-      "scope": "Partial AI review: sections 1, 5, 6, 7 and 8 compared in full; in sections 2–4, 9 and 10, only documented passages were checked.",
+      "sourceHash": "88f7b9d5b8937eef777445b300572589cdc666e69a04a7d4deb016f59ca3d055",
+      "translationHash": "a575c3897cc475aa5131b058f864ac4cc6fa8d24a99e406add39bfeeb8422f5b",
+      "scope": "Partial AI review: sections 1 and 5–9 compared in full; in sections 2–4 and 10, only documented passages were checked.",
       "checks": {
-        "meaning": "sections 1 and 5–8 compared in full; only documented corrective passages in sections 2–4 and 9–10 checked",
-        "terminology": "sections 1 and 5–8 terminology compared across all editions; other sections checked only in documented corrective passages",
-        "code": "sections 5–8 snippets checked statically across editions; TypeScript Codegen Hook example not compiled because generated module/configuration is not included",
+        "meaning": "sections 1 and 5–9 compared in full; only documented corrective passages in sections 2–4 and 10 checked",
+        "terminology": "sections 1 and 5–9 terminology compared across all editions; other sections checked only in documented corrective passages",
+        "code": "sections 5–8 snippets checked statically across editions; TypeScript examples not compiled; section 9 prose and links compared",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
@@ -134,13 +134,13 @@
     "post/graphql-vs-rest-api-overfetching-type-safety/index.pt.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "d11138289e5ada61afa7c47f5324b5325e786287b47220e81f0520afa3f6d7e1",
-      "translationHash": "09efd5fad3317dc70e4e05179d2f0fae1d08b7a4c96556f89ae6e23655991e85",
-      "scope": "Partial AI review: sections 1, 5, 6, 7 and 8 compared in full; in sections 2–4, 9 and 10, only documented passages were checked.",
+      "sourceHash": "88f7b9d5b8937eef777445b300572589cdc666e69a04a7d4deb016f59ca3d055",
+      "translationHash": "b8b8df671c27159a861c557831259e51ea421304d6005d3544dae8fbbc6f5cb1",
+      "scope": "Partial AI review: sections 1 and 5–9 compared in full; in sections 2–4 and 10, only documented passages were checked.",
       "checks": {
-        "meaning": "sections 1 and 5–8 compared in full; only documented corrective passages in sections 2–4 and 9–10 checked",
-        "terminology": "sections 1 and 5–8 terminology compared across all editions; other sections checked only in documented corrective passages",
-        "code": "sections 5–8 snippets checked statically across editions; TypeScript Codegen Hook example not compiled because generated module/configuration is not included",
+        "meaning": "sections 1 and 5–9 compared in full; only documented corrective passages in sections 2–4 and 10 checked",
+        "terminology": "sections 1 and 5–9 terminology compared across all editions; other sections checked only in documented corrective passages",
+        "code": "sections 5–8 snippets checked statically across editions; TypeScript examples not compiled; section 9 prose and links compared",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
@@ -149,13 +149,13 @@
     "post/graphql-vs-rest-api-overfetching-type-safety/index.ru.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "d11138289e5ada61afa7c47f5324b5325e786287b47220e81f0520afa3f6d7e1",
-      "translationHash": "fab51e6f9825370569040d1ea356bbe75a78b855df9332feae0fa9c27025e8b8",
-      "scope": "Partial AI review: sections 1, 5, 6, 7 and 8 compared in full; in sections 2–4, 9 and 10, only documented passages were checked.",
+      "sourceHash": "88f7b9d5b8937eef777445b300572589cdc666e69a04a7d4deb016f59ca3d055",
+      "translationHash": "70ab61fc4a839b676af311b4c8ec29701d3024f6ce83ddc717d69ec26930b347",
+      "scope": "Partial AI review: sections 1 and 5–9 compared in full; in sections 2–4 and 10, only documented passages were checked.",
       "checks": {
-        "meaning": "sections 1 and 5–8 compared in full; only documented corrective passages in sections 2–4 and 9–10 checked",
-        "terminology": "sections 1 and 5–8 terminology compared across all editions; other sections checked only in documented corrective passages",
-        "code": "sections 5–8 snippets checked statically across editions; TypeScript Codegen Hook example not compiled because generated module/configuration is not included",
+        "meaning": "sections 1 and 5–9 compared in full; only documented corrective passages in sections 2–4 and 10 checked",
+        "terminology": "sections 1 and 5–9 terminology compared across all editions; other sections checked only in documented corrective passages",
+        "code": "sections 5–8 snippets checked statically across editions; TypeScript examples not compiled; section 9 prose and links compared",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
@@ -164,13 +164,13 @@
     "post/graphql-vs-rest-api-overfetching-type-safety/index.zh-cn.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "d11138289e5ada61afa7c47f5324b5325e786287b47220e81f0520afa3f6d7e1",
-      "translationHash": "518d51dc2fb3dfe321cbda773693ec9669b42827cf7e64cf759e89af8085c7d9",
-      "scope": "Partial AI review: sections 1, 5, 6, 7 and 8 compared in full; in sections 2–4, 9 and 10, only documented passages were checked.",
+      "sourceHash": "88f7b9d5b8937eef777445b300572589cdc666e69a04a7d4deb016f59ca3d055",
+      "translationHash": "0bd7ce3c0230205b841743d4b50de6710d8b4ffb95ae9431ca8113a85021bd85",
+      "scope": "Partial AI review: sections 1 and 5–9 compared in full; in sections 2–4 and 10, only documented passages were checked.",
       "checks": {
-        "meaning": "sections 1 and 5–8 compared in full; only documented corrective passages in sections 2–4 and 9–10 checked",
-        "terminology": "sections 1 and 5–8 terminology compared across all editions; other sections checked only in documented corrective passages",
-        "code": "sections 5–8 snippets checked statically across editions; TypeScript Codegen Hook example not compiled because generated module/configuration is not included",
+        "meaning": "sections 1 and 5–9 compared in full; only documented corrective passages in sections 2–4 and 10 checked",
+        "terminology": "sections 1 and 5–9 terminology compared across all editions; other sections checked only in documented corrective passages",
+        "code": "sections 5–8 snippets checked statically across editions; TypeScript examples not compiled; section 9 prose and links compared",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
@@ -179,13 +179,13 @@
     "post/graphql-vs-rest-api-overfetching-type-safety/index.zh-tw.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "d11138289e5ada61afa7c47f5324b5325e786287b47220e81f0520afa3f6d7e1",
-      "translationHash": "580c85790b450ed26b5d618c1b1e087593e311c680fdc437a50da60e514d90d5",
-      "scope": "Partial AI review: sections 1, 5, 6, 7 and 8 compared in full; in sections 2–4, 9 and 10, only documented passages were checked.",
+      "sourceHash": "88f7b9d5b8937eef777445b300572589cdc666e69a04a7d4deb016f59ca3d055",
+      "translationHash": "583458d3da05a733cba1f8a3707ddb37cd556f6065ad4488d3d6d1447d5d3cc0",
+      "scope": "Partial AI review: sections 1 and 5–9 compared in full; in sections 2–4 and 10, only documented passages were checked.",
       "checks": {
-        "meaning": "sections 1 and 5–8 compared in full; only documented corrective passages in sections 2–4 and 9–10 checked",
-        "terminology": "sections 1 and 5–8 terminology compared across all editions; other sections checked only in documented corrective passages",
-        "code": "sections 5–8 snippets checked statically across editions; TypeScript Codegen Hook example not compiled because generated module/configuration is not included",
+        "meaning": "sections 1 and 5–9 compared in full; only documented corrective passages in sections 2–4 and 10 checked",
+        "terminology": "sections 1 and 5–9 terminology compared across all editions; other sections checked only in documented corrective passages",
+        "code": "sections 5–8 snippets checked statically across editions; TypeScript examples not compiled; section 9 prose and links compared",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
@@ -202,7 +202,7 @@
       "6 (full: resolver role, field mappings, query/mutation execution order)",
       "7 (full: N+1 example, batching, batch-function limits, per-request cache scope)",
       "8 (full: Codegen plugin/preset, OpenAPI comparison, nullability, runtime limitations and Hook example)",
-      "9 (HTTP methods, normalized cache behavior, Relay fragments)",
+      "9 (full: HTTP transport qualification, Apollo cache identity/update limits, Relay fragments and links)",
       "10 (qualified comparison summary)",
       "3 (selected response shape and nullable/partial-error behavior)"
     ],
@@ -217,10 +217,11 @@
       "section 5 body compared across all editions; GraphQL schema and operation match the Japanese source; REST response keys structurally checked",
       "section 6 prose compared across all editions; resolver code statically matches; query-field parallelism and top-level mutation serial order checked against the GraphQL specification",
       "section 7 prose compared across all editions; DataLoader code matches; per-request cache guidance checked against official README",
-      "section 8 prose and TypeScript Hook example compared across all editions; query, variable and field access align; runtime type-validation limits retained"
+      "section 8 prose and TypeScript Hook example compared across all editions; query, variable and field access align; runtime type-validation limits retained",
+      "section 9 compared across all editions; Apollo default identity and keyFields customization checked against official docs; localized tree links and Relay claims checked"
     ],
     "notChecked": [
-      "complete line-by-line semantic and terminology review of every unchanged paragraph in sections 2–4 and 9–10",
+      "complete line-by-line semantic and terminology review of every unchanged paragraph in sections 2–4 and 10",
       "execution/compilation of TypeScript and resolver snippets",
       "browser, accessibility and visual inspection",
       "full-site integration and production deployment",
@@ -244,7 +245,8 @@
     "Reworded section 5 in all 13 editions to identify author_id as a property of the shown /posts/1 response, not a general REST limitation; replaced the unnatural forced-join phrasing with ordinary backend-side data composition.",
     "Compared section 6 in all 13 editions, including resolver signatures and parent-field mappings; no translation changes were needed. Confirmed the execution-order qualification against the September 2026 GraphQL specification.",
     "Compared section 7 in all 13 editions; the N+1 example, batch-function qualification and per-request cache guidance are aligned. Static DataLoader code is identical apart from comments; no prose edits were needed.",
-    "Compared section 8 in all 13 editions; plugin/preset requirements, OpenAPI comparison, nullability and compile-time-only limits align. Hook code is structurally consistent; no edits were needed."
+    "Compared section 8 in all 13 editions; plugin/preset requirements, OpenAPI comparison, nullability and compile-time-only limits align. Hook code is structurally consistent; no edits were needed.",
+    "Qualified Apollo cache identity in all editions: the default uses __typename plus id or _id and type-specific keyFields can change it. Removed an Indonesian-only unsupported claim that Relay is stricter and more performance-focused than Apollo."
   ],
   "sources": [
     "Roy Fielding, Architectural Styles and the Design of Network-based Software Architectures: https://ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm",
@@ -261,21 +263,22 @@
     "DataLoader, GitHub README: https://github.com/graphql/dataloader",
     "GraphQL Code Generator, React Apollo plugin: https://the-guild.dev/graphql/codegen/plugins/typescript/typescript-react-apollo",
     "OpenAPI Generator, Documentation: https://openapi-generator.tech/docs/what-is-openapi-generator/",
-    "GraphQL Specification, September 2026, Normal and Serial Execution: https://spec.graphql.org/September2026/#sec-Normal-and-Serial-Execution"
+    "GraphQL Specification, September 2026, Normal and Serial Execution: https://spec.graphql.org/September2026/#sec-Normal-and-Serial-Execution",
+    "Apollo Client, Cache configuration: https://www.apollographql.com/docs/react/caching/cache-configuration"
   ],
   "build": {
     "command": "hugo --contentDir .tmp/graphql-review-20261221/content --destination .tmp/graphql-review-20261221/public --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT --printPathWarnings --printI18nWarnings",
     "hugoVersion": "v0.139.0 extended",
     "exitCode": 0,
     "generatedArticlePages": 13,
-    "renderedChecks": "Hugo article-slice build rendered 13 localized routes; all 13 generated pages contain the updated section 5 /posts/1 example. Static checks confirm the GraphQL schema and operation match across locales.",
+    "renderedChecks": "Hugo article-slice build rendered 13 localized routes after section 9 corrections; all include qualified Apollo cache identity, and generated Indonesian HTML no longer contains the unsupported Relay comparison.",
     "warnings": [
       "Hugo reported missing Portuguese and Thai theme translation keys unrelated to this article.",
       "Isolated content-slice build does not verify full-site integration or deployed output."
     ]
   },
   "remainingScope": [
-    "Complete line-by-line comparison of all unchanged prose in all 13 editions, especially sections 2–4 and 9–10.",
+    "Complete line-by-line comparison of all unchanged prose in all 13 editions, especially sections 2–4 and 10.",
     "Compile or execute code snippets where a faithful harness is available; otherwise record exact limits and static findings.",
     "Check all source links and translated destinations after publication; the 39 live checks cover only the 3 internal links in this article.",
     "Run full-site integration checks, visual/accessibility review, deployment, and post-publication verification.",

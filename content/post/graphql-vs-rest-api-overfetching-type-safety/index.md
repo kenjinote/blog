@@ -304,7 +304,7 @@ GraphQL自体はHTTPを必須とせず、HTTP利用時の方式はサーバー�
 ### 正規化キャッシュ (Normalized Cache) とは
 
 Apollo Client などのスマートなGraphQLクライアントは、レスポンスとして受け取ったJSONの[木構造](https://kenji.blog/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/)をそのまま保存するのではなく、フラットなレコードのストアとして保存します。
-各オブジェクトは `__typename` （型名）と `id` （一意の識別子）の組み合わせ（例: `Post:1` ）をキーとして保存（正規化）されます。
+既定では、Apollo Clientは`__typename`と`id`または`_id`を組み合わせてオブジェクトのキャッシュIDを作ります（例: `Post:1`）。型ごとの`keyFields`設定でこの識別方法を変更できます。
 
 この仕組みにより、驚くべき恩恵が得られます。
 例えば、「投稿一覧」のクエリと、「投稿詳細」のクエリがあったとします。

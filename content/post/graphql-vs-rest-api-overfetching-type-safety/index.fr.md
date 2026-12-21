@@ -305,7 +305,7 @@ GraphQL n’impose pas HTTP ; le transport dépend du serveur et du client. Le p
 ### Qu'est-ce que le cache normalisé (Normalized Cache) ?
 
 Les clients GraphQL intelligents comme Apollo Client ne sauvegardent pas l'[arborescence JSON](https://kenji.blog/fr/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/) reçue en réponse telle quelle, mais la sauvegardent en tant que magasin d'enregistrements plats.
-Chaque objet est sauvegardé (normalisé) avec une clé combinant `__typename` (nom du type) et `id` (identifiant unique) (ex : `Post:1`).
+Par défaut, Apollo Client construit l’identifiant de cache d’un objet à partir de `__typename` et de son champ `id` ou `_id` (par exemple, `Post:1`). La configuration `keyFields` propre à un type peut modifier cette identification.
 
 Ce mécanisme offre des avantages étonnants.
 Par exemple, supposons qu'il y ait une requête "liste des articles" et une requête "détails de l'article".

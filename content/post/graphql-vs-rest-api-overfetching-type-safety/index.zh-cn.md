@@ -305,7 +305,7 @@ GraphQL 本身不要求使用 HTTP；传输行为取决于服务器和客户端�
 ### 什么是规范化缓存 (Normalized Cache)
 
 Apollo Client 等智能的 GraphQL 客户端，不会将作为响应接收到的 [JSON 树结构](https://kenji.blog/zh-cn/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/)原封不动地保存，而是将其作为扁平化的记录存储来进行保存。
-每个对象都会以 `__typename` （类型名）和 `id` （唯一标识符）的组合（例如: `Post:1` ）作为键进行保存（规范化）。
+默认情况下，Apollo Client 会根据 `__typename` 和对象的 `id` 或 `_id` 字段生成缓存 ID（例如 `Post:1`）。每种类型的 `keyFields` 配置可以更改这种标识方式。
 
 这种机制带来了令人惊叹的好处。
 例如，假设有一个“帖子列表”的查询和一个“帖子详情”的查询。

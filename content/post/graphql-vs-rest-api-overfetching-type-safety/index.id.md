@@ -306,7 +306,7 @@ Sebagai gantinya, pustaka klien dengan **Cache Sisi Klien** (Cache Ternormalisas
 
 Klien GraphQL cerdas seperti Apollo Client tidak sekadar menyimpan [struktur pohon (tree structure)](https://kenji.blog/id/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/) JSON yang diterima sebagai respons apa adanya, melainkan menyimpannya sebagai penyimpan record yang datar.
 
-Setiap objek disimpan (dinormalisasi) menggunakan kombinasi `__typename` (nama tipe) dan `id` (pengidentifikasi unik) sebagai kunci (contoh: `Post:1`).
+Secara default, Apollo Client membentuk ID cache objek dari `__typename` dan field `id` atau `_id` (misalnya, `Post:1`). Konfigurasi `keyFields` untuk tiap tipe dapat mengubah identifikasi ini.
 
 Mekanisme ini memberikan manfaat yang menakjubkan.
 
@@ -321,7 +321,6 @@ Jika respons mutation menyertakan objek berubah yang dapat diidentifikasi, Apoll
 
 ### Relay - Fragment dan Dependensi Data per Komponen
 
-**Relay**, yang dibuat oleh Facebook selaku pengembang React, menggunakan pendekatan yang bahkan lebih ketat dan berfokus pada performa daripada Apollo.
 
 Fragment Relay mendeklarasikan dependensi data tiap komponen, dan Relay Compiler menghasilkan operasi serta artefak yang menyertakannya. Ini memudahkan pelacakan dependensi dan penemuan pilihan field yang tidak terpakai, tetapi tidak menjamin semua field tak diperlukan otomatis dihapus saat komponen dihapus; fragment dan operasi tetap perlu dipelihara dan divalidasi.
 

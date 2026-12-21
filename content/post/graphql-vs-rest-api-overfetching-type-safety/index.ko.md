@@ -305,7 +305,7 @@ GraphQL 자체가 HTTP를 요구하지는 않으며 전송 방식은 서버와 �
 ### 정규화 캐시 (Normalized Cache) 란
 
 Apollo Client 등의 스마트한 GraphQL 클라이언트는 응답으로 받은 JSON의 [트리 구조](https://kenji.blog/ko/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/)를 그대로 저장하는 것이 아니라, 평탄한 레코드 스토어 형태로 저장합니다.
-각 객체는 `__typename` (타입명)과 `id` (고유 식별자)의 조합(예: `Post:1` )을 키로 저장(정규화)됩니다.
+기본적으로 Apollo Client는 `__typename`과 `id` 또는 `_id` 필드를 조합해 객체의 캐시 ID를 만듭니다(예: `Post:1`). 타입별 `keyFields` 설정으로 이 식별 방식을 변경할 수 있습니다.
 
 이러한 메커니즘을 통해 놀라운 혜택을 얻을 수 있습니다.
 예를 들어, "게시글 목록" 쿼리와 "게시글 상세" 쿼리가 있었다고 합시다.

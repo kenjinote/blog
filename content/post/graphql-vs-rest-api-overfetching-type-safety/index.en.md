@@ -305,7 +305,7 @@ Instead, within the GraphQL ecosystem, client libraries equipped with powerful *
 ### What is Normalized Cache?
 
 Smart GraphQL clients like Apollo Client don't just save the [tree structure](https://kenji.blog/en/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/) of the received JSON response as is, but save it as a flat store of records.
-Each object is saved (normalized) using a combination of `__typename` (type name) and `id` (unique identifier) as a key (e.g., `Post:1`).
+By default, Apollo Client derives an object’s cache ID from `__typename` and its `id` or `_id` field (for example, `Post:1`). A type’s `keyFields` configuration can change this identification.
 
 Through this mechanism, astonishing benefits can be achieved.
 For example, suppose there was a "post list" query and a "post details" query.
