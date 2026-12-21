@@ -3,567 +3,615 @@
   "reviews": {
     "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ar.md": {
       "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
-      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
-      "translationHash": "e0f9fe6befb231c87321e42dde0f3ba66dd1c039bcd5c3b0acc2bba057d06578",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "d6ae720efe133fc43c5974af984c04d5392355b7b2fd77d37bb9d01e279c2b3d",
+      "translationHash": "bd569c73a97ee94f71f9c3d8c9798275cc6473d448534b9d7237c9338f81c5a1",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the Japanese opening and Section 1 with all 12 extant translations. Corrected the claim that temperatures at a fixed depth prove >99% of Earth's volume is demagnetized, the claim that crust contributes <1% of the observed field, and wording that attributed a solid lodestone interior to Gilbert. Clarified that the outer-core geodynamo generates the dominant large-scale field while lithospheric rocks contribute local anomalies. English-only historical/navigation embellishments were removed or qualified. Several editions condense the section; only the recorded introduction and Section 1 are in scope."
+          "note": "Compared the Japanese opening and Section 1 with all 12 extant translations. Corrected the claim that temperatures at a fixed depth prove >99% of Earth's volume is demagnetized, the claim that crust contributes <1% of the observed field, and wording that attributed a solid lodestone interior to Gilbert. Clarified that the outer-core geodynamo generates the dominant large-scale field while lithospheric rocks contribute local anomalies. English-only historical/navigation embellishments were removed or qualified. Several editions condense the section; only the recorded introduction and Section 1 are in scope. Also compared Sections 8–9 and the conclusion across the Japanese source and all 12 translations. Added the previously absent planetary comparison and modern-field discussion to the 11 shorter translations. Corrected claims that Venus lacks a field because of slow rotation alone, that the SAA is an early reversal sign, and that present decline makes a reversal imminent. Compared Sections 6–7 of this current edition with the Japanese source: corrected the 1995 Glatzmaier–Roberts simulation duration to more than 40,000 years (Nature, 1995), removed claims that reversals are inevitable, restored the electric-field term in the Lorentz-force equation, and qualified the fixed magnetopause-distance claim. Revised Mars atmospheric-loss statements to reflect MAVEN evidence and avoid claiming that loss of a global field alone removed its oceans. Sections 2–5 remain outside this review. Also compared Section 5 across the current Japanese source and all 12 translations. Corrected the history to distinguish Brunhes’s 1906 report of reversed lava magnetization from Matsuyama’s 1929 study and inference about early Quaternary polarity. Removed unsupported claims of a world-first periodic-reversal hypothesis and widespread ridicule; qualified the English claims about specimen counts and locations. Sections 2–4 remain unreviewed."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Curie temperature versus hematite's Néel temperature, spontaneous magnetization versus paramagnetism, conducting liquid outer core, geodynamo, lithosphere, remanent magnetization, and local magnetic anomaly across the localized passages."
+          "note": "Checked Curie temperature versus hematite's Néel temperature, spontaneous magnetization versus paramagnetism, conducting liquid outer core, geodynamo, lithosphere, remanent magnetization, and local magnetic anomaly across the localized passages. In the newly aligned closing sections, checked intrinsic/global field, crustal remanent magnetization, South Atlantic Anomaly (SAA), polarity reversal, and planetary dynamo wording. Section 6 terminology now distinguishes a modeled reversal from a universal or inevitable mechanism. Section 7 distinguishes the intrinsic global field, magnetosphere, magnetopause, and atmospheric escape. In Section 5, checked Brunhes, Matsuyama, reversed polarity, the Matuyama/Matsuyama Chron, and the Matuyama–Brunhes boundary. Kept the roughly 774 ka age approximate."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the table conversions (iron 770 °C = 1,043 K; cobalt 1,115 °C = 1,388 K; nickel 358 °C = 631 K; magnetite 580 °C = 853 K; hematite about 680 °C = 953 K) and the stated NOAA field magnitudes and >95% main-field share against the cited sources. The core-temperature translation was aligned to the source's ~5,000–6,000 °C near-center range (about 5,300–6,300 K)."
+          "note": "Checked the table conversions (iron 770 °C = 1,043 K; cobalt 1,115 °C = 1,388 K; nickel 358 °C = 631 K; magnetite 580 °C = 853 K; hematite about 680 °C = 953 K) and the stated NOAA field magnitudes and >95% main-field share against the cited sources. The core-temperature translation was aligned to the source's ~5,000–6,000 °C near-center range (about 5,300–6,300 K). Checked the ~10% surface-field decline since the 1830s and the hundreds-to-thousands-of-years reversal timescale against USGS; removed unsupported precise reversal forecasts and interval-based “overdue” inference. For Section 7, checked the Lorentz-force expression F=q(E+v×B) in the current localized passage and verified that distance wording does not present the magnetopause as fixed. In Section 5, changed the Japanese TRM description so it does not claim that rock magnetization records field intensity with exact fidelity; the localized sections reviewed here discuss recorded direction."
         },
         "code": {
           "status": "checked",
-          "note": "No executable code occurs in the reviewed passages. Inspected and corrected the English Mermaid diagram labels so they no longer state that Gilbert claimed a solid lodestone interior or use an unsupported mantle/core temperature range. The article-only Hugo build passed; Mermaid was not visually checked in a browser."
+          "note": "No executable code occurs in the reviewed passages. Inspected and corrected the English Mermaid diagram labels so they no longer state that Gilbert claimed a solid lodestone interior or use an unsupported mantle/core temperature range. The article-only Hugo build passed; Mermaid was not visually checked in a browser. The added Sections 8–9 and conclusion contain no executable code; existing earlier Mermaid content remains outside this incremental visual review. The review found no executable code in Sections 6–7. Mermaid diagrams were inspected as text only; no browser or assistive-technology review was performed. No executable code occurs in Sections 5–7. Mermaid diagrams were checked as source text only, not visually rendered or tested with assistive technology."
         },
         "links": {
           "status": "checked",
-          "note": "Checked NASA's core-temperature description, NOAA/NCEI's field-source and World Magnetic Model descriptions, GFZ's lithospheric-field summary, and the AGU papers on Curie transitions and Gilbert's geomagnetism history. Relevant citations are present on Japanese, English, Simplified Chinese, and Traditional Chinese pages; NASA temperature citations were added to all localized introductions. Other article links and deployed routes were not audited."
+          "note": "Checked NASA's core-temperature description, NOAA/NCEI's field-source and World Magnetic Model descriptions, GFZ's lithospheric-field summary, and the AGU papers on Curie transitions and Gilbert's geomagnetism history. Relevant citations are present on Japanese, English, Simplified Chinese, and Traditional Chinese pages; NASA temperature citations were added to all localized introductions. Other article links and deployed routes were not audited. Checked the linked USGS reversal FAQ and NASA pages on the South Atlantic Anomaly, Venus, Ganymede, and Mars. The newly added localized links point to these primary institutional sources; deployed routes and all earlier article links remain unaudited. Checked Glatzmaier and Roberts, Nature (1995), https://www.nature.com/articles/377203a0; NASA MAVEN atmospheric-loss findings, https://www.nasa.gov/news-release/maven-maps-electric-currents-around-mars-that-are-fundamental-to-atmospheric-loss/; and NASA magnetopause overview, https://pwg.gsfc.nasa.gov/Education/wmpause.html. Added historical and stratigraphic source checks: Kono, “Motonori Matuyama and reversals of geomagnetic field” (2024), https://www.jstage.jst.go.jp/article/pjab/100/9/100_pjab.100.031/_html/-char/en; IUGS Chibanian GSSP, https://stratigraphy.org/gssps/chibanian."
         }
       },
-      "summary": "Compared the opening and Section 1 across the Japanese source and all 12 translations; corrected factual and translation overstatements about Curie temperatures, crustal magnetization, and Gilbert's terrella model. This is not a full-article review.",
+      "summary": "Reviewed the opening and Section 1, Section 5, Sections 6–7, and Sections 8–9 plus the conclusion against this translation. Corrected identified factual and translation overstatements. Sections 2–4 remain unreviewed; this is not a full-article review.",
       "limitations": [
-        "Partial content review only: the introduction and Section 1 were compared; the rest of the article and translations remains unreviewed.",
-        "Reviewer was Codex (AI); no native-language editor has signed off.",
-        "Localized editions differ in depth; most translations summarize the detailed explanation. This record covers only content present in the reviewed opening and Section 1.",
-        "The English Mermaid diagram was checked textually and through generated HTML, not visually in a browser or with assistive technology.",
+        "Partial content review only: the opening and Section 1, Section 5, Sections 6–7, and Sections 8–9 plus the conclusion were reviewed; Sections 2–4 remain unreviewed.",
+        "Reviewer was Codex (AI); no native-language editor has signed off on any translation.",
+        "Idiomatic quality and publication readiness still need native-language review.",
+        "Mermaid diagrams were not visually checked in a browser or with assistive technology.",
         "Full-site integration, deployment, and post-publication checks remain pending."
       ],
       "referencesChecked": [
-        "NASA Goddard, Earth's core temperature (up to 5,600 K): https://science.nasa.gov/svs/a-guide-to-cosmic-temperatures/",
-        "NOAA/NCEI, Sources of Magnetic Field (core field ~50,000 nT rms; lithospheric field ~150–200 nT rms): https://www.ngdc.noaa.gov/IAGA/vmod/papers/PositionPaperRevised_FLowes.pdf#page=2",
-        "NOAA/NCEI, World Magnetic Model (main field >95% of surface field strength): https://www.ncei.noaa.gov/products/world-magnetic-model",
-        "GFZ German Research Centre for Geosciences, Lithospheric Field (magnetic lithosphere thickness and local anomalies): https://www.gfz.de/en/section/geomagnetism/topics/sources-of-the-earths-magnetic-field/lithospheric-field",
-        "AGU, Measuring the Curie temperature (magnetite and hematite magnetic transition temperatures): https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2012GC004440",
-        "AGU Reviews of Geophysics, The study of Earth's magnetism (Gilbert and De Magnete): https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2006RG000198",
-        "AGU, Second-order magnetic phase transition (continuous vanishing of spontaneous magnetization): https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2005GL024199"
-      ]
+        "U.S. Geological Survey, Are we about to have a magnetic reversal? https://www.usgs.gov/faqs/are-we-about-have-a-magnetic-reversal",
+        "NASA Science, South Atlantic Anomaly 2015 through 2025 https://science.nasa.gov/svs/south-atlantic-anomaly-2015-through-2025/",
+        "NASA Science, 2020 Venus Flagship Mission Study Final Report (slow rotation is not relevant by itself; multiple possible explanations) https://science.nasa.gov/wp-content/uploads/2023/11/venus-flagship-mission.pdf",
+        "NASA Science, Ganymede (only known moon with its own magnetic field) https://science.nasa.gov/jupiter/jupiter-moons/ganymede/",
+        "NASA Science, Mars Facts (no current global field; ancient crustal magnetization) https://science.nasa.gov/mars/facts/?print=detailedfacts",
+        "Glatzmaier and Roberts, Nature (1995), https://www.nature.com/articles/377203a0",
+        "NASA MAVEN atmospheric-loss findings, https://www.nasa.gov/news-release/maven-maps-electric-currents-around-mars-that-are-fundamental-to-atmospheric-loss/",
+        "NASA, The Magnetopause, https://pwg.gsfc.nasa.gov/Education/wmpause.html",
+        "Kono, Motonori Matuyama and reversals of geomagnetic field (2024), https://www.jstage.jst.go.jp/article/pjab/100/9/100_pjab.100.031/_html/-char/en",
+        "IUGS, Chibanian GSSP, https://stratigraphy.org/gssps/chibanian"
+      ],
+      "scopeIncomplete": true
     },
     "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.de.md": {
       "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
-      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
-      "translationHash": "77828d29108e9a3fbf7f98372c91fa7819e9c9a4adac447194cfb289bd029e63",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "d6ae720efe133fc43c5974af984c04d5392355b7b2fd77d37bb9d01e279c2b3d",
+      "translationHash": "37896759656631734daa9b41ab719012b5838557f981a0edcbd8aa9ad9f9dd27",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the Japanese opening and Section 1 with all 12 extant translations. Corrected the claim that temperatures at a fixed depth prove >99% of Earth's volume is demagnetized, the claim that crust contributes <1% of the observed field, and wording that attributed a solid lodestone interior to Gilbert. Clarified that the outer-core geodynamo generates the dominant large-scale field while lithospheric rocks contribute local anomalies. English-only historical/navigation embellishments were removed or qualified. Several editions condense the section; only the recorded introduction and Section 1 are in scope."
+          "note": "Compared the Japanese opening and Section 1 with all 12 extant translations. Corrected the claim that temperatures at a fixed depth prove >99% of Earth's volume is demagnetized, the claim that crust contributes <1% of the observed field, and wording that attributed a solid lodestone interior to Gilbert. Clarified that the outer-core geodynamo generates the dominant large-scale field while lithospheric rocks contribute local anomalies. English-only historical/navigation embellishments were removed or qualified. Several editions condense the section; only the recorded introduction and Section 1 are in scope. Also compared Sections 8–9 and the conclusion across the Japanese source and all 12 translations. Added the previously absent planetary comparison and modern-field discussion to the 11 shorter translations. Corrected claims that Venus lacks a field because of slow rotation alone, that the SAA is an early reversal sign, and that present decline makes a reversal imminent. Compared Sections 6–7 of this current edition with the Japanese source: corrected the 1995 Glatzmaier–Roberts simulation duration to more than 40,000 years (Nature, 1995), removed claims that reversals are inevitable, restored the electric-field term in the Lorentz-force equation, and qualified the fixed magnetopause-distance claim. Revised Mars atmospheric-loss statements to reflect MAVEN evidence and avoid claiming that loss of a global field alone removed its oceans. Sections 2–5 remain outside this review. Also compared Section 5 across the current Japanese source and all 12 translations. Corrected the history to distinguish Brunhes’s 1906 report of reversed lava magnetization from Matsuyama’s 1929 study and inference about early Quaternary polarity. Removed unsupported claims of a world-first periodic-reversal hypothesis and widespread ridicule; qualified the English claims about specimen counts and locations. Sections 2–4 remain unreviewed."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Curie temperature versus hematite's Néel temperature, spontaneous magnetization versus paramagnetism, conducting liquid outer core, geodynamo, lithosphere, remanent magnetization, and local magnetic anomaly across the localized passages."
+          "note": "Checked Curie temperature versus hematite's Néel temperature, spontaneous magnetization versus paramagnetism, conducting liquid outer core, geodynamo, lithosphere, remanent magnetization, and local magnetic anomaly across the localized passages. In the newly aligned closing sections, checked intrinsic/global field, crustal remanent magnetization, South Atlantic Anomaly (SAA), polarity reversal, and planetary dynamo wording. Section 6 terminology now distinguishes a modeled reversal from a universal or inevitable mechanism. Section 7 distinguishes the intrinsic global field, magnetosphere, magnetopause, and atmospheric escape. In Section 5, checked Brunhes, Matsuyama, reversed polarity, the Matuyama/Matsuyama Chron, and the Matuyama–Brunhes boundary. Kept the roughly 774 ka age approximate."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the table conversions (iron 770 °C = 1,043 K; cobalt 1,115 °C = 1,388 K; nickel 358 °C = 631 K; magnetite 580 °C = 853 K; hematite about 680 °C = 953 K) and the stated NOAA field magnitudes and >95% main-field share against the cited sources. The core-temperature translation was aligned to the source's ~5,000–6,000 °C near-center range (about 5,300–6,300 K)."
+          "note": "Checked the table conversions (iron 770 °C = 1,043 K; cobalt 1,115 °C = 1,388 K; nickel 358 °C = 631 K; magnetite 580 °C = 853 K; hematite about 680 °C = 953 K) and the stated NOAA field magnitudes and >95% main-field share against the cited sources. The core-temperature translation was aligned to the source's ~5,000–6,000 °C near-center range (about 5,300–6,300 K). Checked the ~10% surface-field decline since the 1830s and the hundreds-to-thousands-of-years reversal timescale against USGS; removed unsupported precise reversal forecasts and interval-based “overdue” inference. For Section 7, checked the Lorentz-force expression F=q(E+v×B) in the current localized passage and verified that distance wording does not present the magnetopause as fixed. In Section 5, changed the Japanese TRM description so it does not claim that rock magnetization records field intensity with exact fidelity; the localized sections reviewed here discuss recorded direction."
         },
         "code": {
           "status": "checked",
-          "note": "No executable code occurs in the reviewed passages. Inspected and corrected the English Mermaid diagram labels so they no longer state that Gilbert claimed a solid lodestone interior or use an unsupported mantle/core temperature range. The article-only Hugo build passed; Mermaid was not visually checked in a browser."
+          "note": "No executable code occurs in the reviewed passages. Inspected and corrected the English Mermaid diagram labels so they no longer state that Gilbert claimed a solid lodestone interior or use an unsupported mantle/core temperature range. The article-only Hugo build passed; Mermaid was not visually checked in a browser. The added Sections 8–9 and conclusion contain no executable code; existing earlier Mermaid content remains outside this incremental visual review. The review found no executable code in Sections 6–7. Mermaid diagrams were inspected as text only; no browser or assistive-technology review was performed. No executable code occurs in Sections 5–7. Mermaid diagrams were checked as source text only, not visually rendered or tested with assistive technology."
         },
         "links": {
           "status": "checked",
-          "note": "Checked NASA's core-temperature description, NOAA/NCEI's field-source and World Magnetic Model descriptions, GFZ's lithospheric-field summary, and the AGU papers on Curie transitions and Gilbert's geomagnetism history. Relevant citations are present on Japanese, English, Simplified Chinese, and Traditional Chinese pages; NASA temperature citations were added to all localized introductions. Other article links and deployed routes were not audited."
+          "note": "Checked NASA's core-temperature description, NOAA/NCEI's field-source and World Magnetic Model descriptions, GFZ's lithospheric-field summary, and the AGU papers on Curie transitions and Gilbert's geomagnetism history. Relevant citations are present on Japanese, English, Simplified Chinese, and Traditional Chinese pages; NASA temperature citations were added to all localized introductions. Other article links and deployed routes were not audited. Checked the linked USGS reversal FAQ and NASA pages on the South Atlantic Anomaly, Venus, Ganymede, and Mars. The newly added localized links point to these primary institutional sources; deployed routes and all earlier article links remain unaudited. Checked Glatzmaier and Roberts, Nature (1995), https://www.nature.com/articles/377203a0; NASA MAVEN atmospheric-loss findings, https://www.nasa.gov/news-release/maven-maps-electric-currents-around-mars-that-are-fundamental-to-atmospheric-loss/; and NASA magnetopause overview, https://pwg.gsfc.nasa.gov/Education/wmpause.html. Added historical and stratigraphic source checks: Kono, “Motonori Matuyama and reversals of geomagnetic field” (2024), https://www.jstage.jst.go.jp/article/pjab/100/9/100_pjab.100.031/_html/-char/en; IUGS Chibanian GSSP, https://stratigraphy.org/gssps/chibanian."
         }
       },
-      "summary": "Compared the opening and Section 1 across the Japanese source and all 12 translations; corrected factual and translation overstatements about Curie temperatures, crustal magnetization, and Gilbert's terrella model. This is not a full-article review.",
+      "summary": "Reviewed the opening and Section 1, Section 5, Sections 6–7, and Sections 8–9 plus the conclusion against this translation. Corrected identified factual and translation overstatements. Sections 2–4 remain unreviewed; this is not a full-article review.",
       "limitations": [
-        "Partial content review only: the introduction and Section 1 were compared; the rest of the article and translations remains unreviewed.",
-        "Reviewer was Codex (AI); no native-language editor has signed off.",
-        "Localized editions differ in depth; most translations summarize the detailed explanation. This record covers only content present in the reviewed opening and Section 1.",
-        "The English Mermaid diagram was checked textually and through generated HTML, not visually in a browser or with assistive technology.",
+        "Partial content review only: the opening and Section 1, Section 5, Sections 6–7, and Sections 8–9 plus the conclusion were reviewed; Sections 2–4 remain unreviewed.",
+        "Reviewer was Codex (AI); no native-language editor has signed off on any translation.",
+        "Idiomatic quality and publication readiness still need native-language review.",
+        "Mermaid diagrams were not visually checked in a browser or with assistive technology.",
         "Full-site integration, deployment, and post-publication checks remain pending."
       ],
       "referencesChecked": [
-        "NASA Goddard, Earth's core temperature (up to 5,600 K): https://science.nasa.gov/svs/a-guide-to-cosmic-temperatures/",
-        "NOAA/NCEI, Sources of Magnetic Field (core field ~50,000 nT rms; lithospheric field ~150–200 nT rms): https://www.ngdc.noaa.gov/IAGA/vmod/papers/PositionPaperRevised_FLowes.pdf#page=2",
-        "NOAA/NCEI, World Magnetic Model (main field >95% of surface field strength): https://www.ncei.noaa.gov/products/world-magnetic-model",
-        "GFZ German Research Centre for Geosciences, Lithospheric Field (magnetic lithosphere thickness and local anomalies): https://www.gfz.de/en/section/geomagnetism/topics/sources-of-the-earths-magnetic-field/lithospheric-field",
-        "AGU, Measuring the Curie temperature (magnetite and hematite magnetic transition temperatures): https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2012GC004440",
-        "AGU Reviews of Geophysics, The study of Earth's magnetism (Gilbert and De Magnete): https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2006RG000198",
-        "AGU, Second-order magnetic phase transition (continuous vanishing of spontaneous magnetization): https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2005GL024199"
-      ]
+        "U.S. Geological Survey, Are we about to have a magnetic reversal? https://www.usgs.gov/faqs/are-we-about-have-a-magnetic-reversal",
+        "NASA Science, South Atlantic Anomaly 2015 through 2025 https://science.nasa.gov/svs/south-atlantic-anomaly-2015-through-2025/",
+        "NASA Science, 2020 Venus Flagship Mission Study Final Report (slow rotation is not relevant by itself; multiple possible explanations) https://science.nasa.gov/wp-content/uploads/2023/11/venus-flagship-mission.pdf",
+        "NASA Science, Ganymede (only known moon with its own magnetic field) https://science.nasa.gov/jupiter/jupiter-moons/ganymede/",
+        "NASA Science, Mars Facts (no current global field; ancient crustal magnetization) https://science.nasa.gov/mars/facts/?print=detailedfacts",
+        "Glatzmaier and Roberts, Nature (1995), https://www.nature.com/articles/377203a0",
+        "NASA MAVEN atmospheric-loss findings, https://www.nasa.gov/news-release/maven-maps-electric-currents-around-mars-that-are-fundamental-to-atmospheric-loss/",
+        "NASA, The Magnetopause, https://pwg.gsfc.nasa.gov/Education/wmpause.html",
+        "Kono, Motonori Matuyama and reversals of geomagnetic field (2024), https://www.jstage.jst.go.jp/article/pjab/100/9/100_pjab.100.031/_html/-char/en",
+        "IUGS, Chibanian GSSP, https://stratigraphy.org/gssps/chibanian"
+      ],
+      "scopeIncomplete": true
     },
     "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.en.md": {
       "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
-      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
-      "translationHash": "bf5877d41c28259c5068b12321f5581fa32fd4296e8faf3fa01207018ae57234",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "d6ae720efe133fc43c5974af984c04d5392355b7b2fd77d37bb9d01e279c2b3d",
+      "translationHash": "62e29b850c59280957e232df6e05a5820b678fa92e10306d5684c15fe01b439a",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the Japanese opening and Section 1 with all 12 extant translations. Corrected the claim that temperatures at a fixed depth prove >99% of Earth's volume is demagnetized, the claim that crust contributes <1% of the observed field, and wording that attributed a solid lodestone interior to Gilbert. Clarified that the outer-core geodynamo generates the dominant large-scale field while lithospheric rocks contribute local anomalies. English-only historical/navigation embellishments were removed or qualified. Several editions condense the section; only the recorded introduction and Section 1 are in scope."
+          "note": "Compared the Japanese opening and Section 1 with all 12 extant translations. Corrected the claim that temperatures at a fixed depth prove >99% of Earth's volume is demagnetized, the claim that crust contributes <1% of the observed field, and wording that attributed a solid lodestone interior to Gilbert. Clarified that the outer-core geodynamo generates the dominant large-scale field while lithospheric rocks contribute local anomalies. English-only historical/navigation embellishments were removed or qualified. Several editions condense the section; only the recorded introduction and Section 1 are in scope. Also compared Sections 8–9 and the conclusion across the Japanese source and all 12 translations. Added the previously absent planetary comparison and modern-field discussion to the 11 shorter translations. Corrected claims that Venus lacks a field because of slow rotation alone, that the SAA is an early reversal sign, and that present decline makes a reversal imminent. Compared Sections 6–7 of this current edition with the Japanese source: corrected the 1995 Glatzmaier–Roberts simulation duration to more than 40,000 years (Nature, 1995), removed claims that reversals are inevitable, restored the electric-field term in the Lorentz-force equation, and qualified the fixed magnetopause-distance claim. Revised Mars atmospheric-loss statements to reflect MAVEN evidence and avoid claiming that loss of a global field alone removed its oceans. Sections 2–5 remain outside this review. Also compared Section 5 across the current Japanese source and all 12 translations. Corrected the history to distinguish Brunhes’s 1906 report of reversed lava magnetization from Matsuyama’s 1929 study and inference about early Quaternary polarity. Removed unsupported claims of a world-first periodic-reversal hypothesis and widespread ridicule; qualified the English claims about specimen counts and locations. Sections 2–4 remain unreviewed."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Curie temperature versus hematite's Néel temperature, spontaneous magnetization versus paramagnetism, conducting liquid outer core, geodynamo, lithosphere, remanent magnetization, and local magnetic anomaly across the localized passages."
+          "note": "Checked Curie temperature versus hematite's Néel temperature, spontaneous magnetization versus paramagnetism, conducting liquid outer core, geodynamo, lithosphere, remanent magnetization, and local magnetic anomaly across the localized passages. In the newly aligned closing sections, checked intrinsic/global field, crustal remanent magnetization, South Atlantic Anomaly (SAA), polarity reversal, and planetary dynamo wording. Section 6 terminology now distinguishes a modeled reversal from a universal or inevitable mechanism. Section 7 distinguishes the intrinsic global field, magnetosphere, magnetopause, and atmospheric escape. In Section 5, checked Brunhes, Matsuyama, reversed polarity, the Matuyama/Matsuyama Chron, and the Matuyama–Brunhes boundary. Kept the roughly 774 ka age approximate."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the table conversions (iron 770 °C = 1,043 K; cobalt 1,115 °C = 1,388 K; nickel 358 °C = 631 K; magnetite 580 °C = 853 K; hematite about 680 °C = 953 K) and the stated NOAA field magnitudes and >95% main-field share against the cited sources. The core-temperature translation was aligned to the source's ~5,000–6,000 °C near-center range (about 5,300–6,300 K)."
+          "note": "Checked the table conversions (iron 770 °C = 1,043 K; cobalt 1,115 °C = 1,388 K; nickel 358 °C = 631 K; magnetite 580 °C = 853 K; hematite about 680 °C = 953 K) and the stated NOAA field magnitudes and >95% main-field share against the cited sources. The core-temperature translation was aligned to the source's ~5,000–6,000 °C near-center range (about 5,300–6,300 K). Checked the ~10% surface-field decline since the 1830s and the hundreds-to-thousands-of-years reversal timescale against USGS; removed unsupported precise reversal forecasts and interval-based “overdue” inference. For Section 7, checked the Lorentz-force expression F=q(E+v×B) in the current localized passage and verified that distance wording does not present the magnetopause as fixed. In Section 5, changed the Japanese TRM description so it does not claim that rock magnetization records field intensity with exact fidelity; the localized sections reviewed here discuss recorded direction."
         },
         "code": {
           "status": "checked",
-          "note": "No executable code occurs in the reviewed passages. Inspected and corrected the English Mermaid diagram labels so they no longer state that Gilbert claimed a solid lodestone interior or use an unsupported mantle/core temperature range. The article-only Hugo build passed; Mermaid was not visually checked in a browser."
+          "note": "No executable code occurs in the reviewed passages. Inspected and corrected the English Mermaid diagram labels so they no longer state that Gilbert claimed a solid lodestone interior or use an unsupported mantle/core temperature range. The article-only Hugo build passed; Mermaid was not visually checked in a browser. The added Sections 8–9 and conclusion contain no executable code; existing earlier Mermaid content remains outside this incremental visual review. The review found no executable code in Sections 6–7. Mermaid diagrams were inspected as text only; no browser or assistive-technology review was performed. No executable code occurs in Sections 5–7. Mermaid diagrams were checked as source text only, not visually rendered or tested with assistive technology."
         },
         "links": {
           "status": "checked",
-          "note": "Checked NASA's core-temperature description, NOAA/NCEI's field-source and World Magnetic Model descriptions, GFZ's lithospheric-field summary, and the AGU papers on Curie transitions and Gilbert's geomagnetism history. Relevant citations are present on Japanese, English, Simplified Chinese, and Traditional Chinese pages; NASA temperature citations were added to all localized introductions. Other article links and deployed routes were not audited."
+          "note": "Checked NASA's core-temperature description, NOAA/NCEI's field-source and World Magnetic Model descriptions, GFZ's lithospheric-field summary, and the AGU papers on Curie transitions and Gilbert's geomagnetism history. Relevant citations are present on Japanese, English, Simplified Chinese, and Traditional Chinese pages; NASA temperature citations were added to all localized introductions. Other article links and deployed routes were not audited. Checked the linked USGS reversal FAQ and NASA pages on the South Atlantic Anomaly, Venus, Ganymede, and Mars. The newly added localized links point to these primary institutional sources; deployed routes and all earlier article links remain unaudited. Checked Glatzmaier and Roberts, Nature (1995), https://www.nature.com/articles/377203a0; NASA MAVEN atmospheric-loss findings, https://www.nasa.gov/news-release/maven-maps-electric-currents-around-mars-that-are-fundamental-to-atmospheric-loss/; and NASA magnetopause overview, https://pwg.gsfc.nasa.gov/Education/wmpause.html. Added historical and stratigraphic source checks: Kono, “Motonori Matuyama and reversals of geomagnetic field” (2024), https://www.jstage.jst.go.jp/article/pjab/100/9/100_pjab.100.031/_html/-char/en; IUGS Chibanian GSSP, https://stratigraphy.org/gssps/chibanian."
         }
       },
-      "summary": "Compared the opening and Section 1 across the Japanese source and all 12 translations; corrected factual and translation overstatements about Curie temperatures, crustal magnetization, and Gilbert's terrella model. This is not a full-article review.",
+      "summary": "Reviewed the opening and Section 1, Section 5, Sections 6–7, and Sections 8–9 plus the conclusion against this translation. Corrected identified factual and translation overstatements. Sections 2–4 remain unreviewed; this is not a full-article review.",
       "limitations": [
-        "Partial content review only: the introduction and Section 1 were compared; the rest of the article and translations remains unreviewed.",
-        "Reviewer was Codex (AI); no native-language editor has signed off.",
-        "Localized editions differ in depth; most translations summarize the detailed explanation. This record covers only content present in the reviewed opening and Section 1.",
-        "The English Mermaid diagram was checked textually and through generated HTML, not visually in a browser or with assistive technology.",
+        "Partial content review only: the opening and Section 1, Section 5, Sections 6–7, and Sections 8–9 plus the conclusion were reviewed; Sections 2–4 remain unreviewed.",
+        "Reviewer was Codex (AI); no native-language editor has signed off on any translation.",
+        "Idiomatic quality and publication readiness still need native-language review.",
+        "Mermaid diagrams were not visually checked in a browser or with assistive technology.",
         "Full-site integration, deployment, and post-publication checks remain pending."
       ],
       "referencesChecked": [
-        "NASA Goddard, Earth's core temperature (up to 5,600 K): https://science.nasa.gov/svs/a-guide-to-cosmic-temperatures/",
-        "NOAA/NCEI, Sources of Magnetic Field (core field ~50,000 nT rms; lithospheric field ~150–200 nT rms): https://www.ngdc.noaa.gov/IAGA/vmod/papers/PositionPaperRevised_FLowes.pdf#page=2",
-        "NOAA/NCEI, World Magnetic Model (main field >95% of surface field strength): https://www.ncei.noaa.gov/products/world-magnetic-model",
-        "GFZ German Research Centre for Geosciences, Lithospheric Field (magnetic lithosphere thickness and local anomalies): https://www.gfz.de/en/section/geomagnetism/topics/sources-of-the-earths-magnetic-field/lithospheric-field",
-        "AGU, Measuring the Curie temperature (magnetite and hematite magnetic transition temperatures): https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2012GC004440",
-        "AGU Reviews of Geophysics, The study of Earth's magnetism (Gilbert and De Magnete): https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2006RG000198",
-        "AGU, Second-order magnetic phase transition (continuous vanishing of spontaneous magnetization): https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2005GL024199"
-      ]
+        "U.S. Geological Survey, Are we about to have a magnetic reversal? https://www.usgs.gov/faqs/are-we-about-have-a-magnetic-reversal",
+        "NASA Science, South Atlantic Anomaly 2015 through 2025 https://science.nasa.gov/svs/south-atlantic-anomaly-2015-through-2025/",
+        "NASA Science, 2020 Venus Flagship Mission Study Final Report (slow rotation is not relevant by itself; multiple possible explanations) https://science.nasa.gov/wp-content/uploads/2023/11/venus-flagship-mission.pdf",
+        "NASA Science, Ganymede (only known moon with its own magnetic field) https://science.nasa.gov/jupiter/jupiter-moons/ganymede/",
+        "NASA Science, Mars Facts (no current global field; ancient crustal magnetization) https://science.nasa.gov/mars/facts/?print=detailedfacts",
+        "Glatzmaier and Roberts, Nature (1995), https://www.nature.com/articles/377203a0",
+        "NASA MAVEN atmospheric-loss findings, https://www.nasa.gov/news-release/maven-maps-electric-currents-around-mars-that-are-fundamental-to-atmospheric-loss/",
+        "NASA, The Magnetopause, https://pwg.gsfc.nasa.gov/Education/wmpause.html",
+        "Kono, Motonori Matuyama and reversals of geomagnetic field (2024), https://www.jstage.jst.go.jp/article/pjab/100/9/100_pjab.100.031/_html/-char/en",
+        "IUGS, Chibanian GSSP, https://stratigraphy.org/gssps/chibanian"
+      ],
+      "scopeIncomplete": true
     },
     "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.es.md": {
       "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
-      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
-      "translationHash": "0b5ef0584fa39de587fdb81b975ee25417da5b7ada861237fd470e82bb984d6e",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "d6ae720efe133fc43c5974af984c04d5392355b7b2fd77d37bb9d01e279c2b3d",
+      "translationHash": "8b963f6d251e71e802d73738a9a1eba647aacc2cdad0af39a37a148bb1b426b8",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the Japanese opening and Section 1 with all 12 extant translations. Corrected the claim that temperatures at a fixed depth prove >99% of Earth's volume is demagnetized, the claim that crust contributes <1% of the observed field, and wording that attributed a solid lodestone interior to Gilbert. Clarified that the outer-core geodynamo generates the dominant large-scale field while lithospheric rocks contribute local anomalies. English-only historical/navigation embellishments were removed or qualified. Several editions condense the section; only the recorded introduction and Section 1 are in scope."
+          "note": "Compared the Japanese opening and Section 1 with all 12 extant translations. Corrected the claim that temperatures at a fixed depth prove >99% of Earth's volume is demagnetized, the claim that crust contributes <1% of the observed field, and wording that attributed a solid lodestone interior to Gilbert. Clarified that the outer-core geodynamo generates the dominant large-scale field while lithospheric rocks contribute local anomalies. English-only historical/navigation embellishments were removed or qualified. Several editions condense the section; only the recorded introduction and Section 1 are in scope. Also compared Sections 8–9 and the conclusion across the Japanese source and all 12 translations. Added the previously absent planetary comparison and modern-field discussion to the 11 shorter translations. Corrected claims that Venus lacks a field because of slow rotation alone, that the SAA is an early reversal sign, and that present decline makes a reversal imminent. Compared Sections 6–7 of this current edition with the Japanese source: corrected the 1995 Glatzmaier–Roberts simulation duration to more than 40,000 years (Nature, 1995), removed claims that reversals are inevitable, restored the electric-field term in the Lorentz-force equation, and qualified the fixed magnetopause-distance claim. Revised Mars atmospheric-loss statements to reflect MAVEN evidence and avoid claiming that loss of a global field alone removed its oceans. Sections 2–5 remain outside this review. Also compared Section 5 across the current Japanese source and all 12 translations. Corrected the history to distinguish Brunhes’s 1906 report of reversed lava magnetization from Matsuyama’s 1929 study and inference about early Quaternary polarity. Removed unsupported claims of a world-first periodic-reversal hypothesis and widespread ridicule; qualified the English claims about specimen counts and locations. Sections 2–4 remain unreviewed."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Curie temperature versus hematite's Néel temperature, spontaneous magnetization versus paramagnetism, conducting liquid outer core, geodynamo, lithosphere, remanent magnetization, and local magnetic anomaly across the localized passages."
+          "note": "Checked Curie temperature versus hematite's Néel temperature, spontaneous magnetization versus paramagnetism, conducting liquid outer core, geodynamo, lithosphere, remanent magnetization, and local magnetic anomaly across the localized passages. In the newly aligned closing sections, checked intrinsic/global field, crustal remanent magnetization, South Atlantic Anomaly (SAA), polarity reversal, and planetary dynamo wording. Section 6 terminology now distinguishes a modeled reversal from a universal or inevitable mechanism. Section 7 distinguishes the intrinsic global field, magnetosphere, magnetopause, and atmospheric escape. In Section 5, checked Brunhes, Matsuyama, reversed polarity, the Matuyama/Matsuyama Chron, and the Matuyama–Brunhes boundary. Kept the roughly 774 ka age approximate."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the table conversions (iron 770 °C = 1,043 K; cobalt 1,115 °C = 1,388 K; nickel 358 °C = 631 K; magnetite 580 °C = 853 K; hematite about 680 °C = 953 K) and the stated NOAA field magnitudes and >95% main-field share against the cited sources. The core-temperature translation was aligned to the source's ~5,000–6,000 °C near-center range (about 5,300–6,300 K)."
+          "note": "Checked the table conversions (iron 770 °C = 1,043 K; cobalt 1,115 °C = 1,388 K; nickel 358 °C = 631 K; magnetite 580 °C = 853 K; hematite about 680 °C = 953 K) and the stated NOAA field magnitudes and >95% main-field share against the cited sources. The core-temperature translation was aligned to the source's ~5,000–6,000 °C near-center range (about 5,300–6,300 K). Checked the ~10% surface-field decline since the 1830s and the hundreds-to-thousands-of-years reversal timescale against USGS; removed unsupported precise reversal forecasts and interval-based “overdue” inference. For Section 7, checked the Lorentz-force expression F=q(E+v×B) in the current localized passage and verified that distance wording does not present the magnetopause as fixed. In Section 5, changed the Japanese TRM description so it does not claim that rock magnetization records field intensity with exact fidelity; the localized sections reviewed here discuss recorded direction."
         },
         "code": {
           "status": "checked",
-          "note": "No executable code occurs in the reviewed passages. Inspected and corrected the English Mermaid diagram labels so they no longer state that Gilbert claimed a solid lodestone interior or use an unsupported mantle/core temperature range. The article-only Hugo build passed; Mermaid was not visually checked in a browser."
+          "note": "No executable code occurs in the reviewed passages. Inspected and corrected the English Mermaid diagram labels so they no longer state that Gilbert claimed a solid lodestone interior or use an unsupported mantle/core temperature range. The article-only Hugo build passed; Mermaid was not visually checked in a browser. The added Sections 8–9 and conclusion contain no executable code; existing earlier Mermaid content remains outside this incremental visual review. The review found no executable code in Sections 6–7. Mermaid diagrams were inspected as text only; no browser or assistive-technology review was performed. No executable code occurs in Sections 5–7. Mermaid diagrams were checked as source text only, not visually rendered or tested with assistive technology."
         },
         "links": {
           "status": "checked",
-          "note": "Checked NASA's core-temperature description, NOAA/NCEI's field-source and World Magnetic Model descriptions, GFZ's lithospheric-field summary, and the AGU papers on Curie transitions and Gilbert's geomagnetism history. Relevant citations are present on Japanese, English, Simplified Chinese, and Traditional Chinese pages; NASA temperature citations were added to all localized introductions. Other article links and deployed routes were not audited."
+          "note": "Checked NASA's core-temperature description, NOAA/NCEI's field-source and World Magnetic Model descriptions, GFZ's lithospheric-field summary, and the AGU papers on Curie transitions and Gilbert's geomagnetism history. Relevant citations are present on Japanese, English, Simplified Chinese, and Traditional Chinese pages; NASA temperature citations were added to all localized introductions. Other article links and deployed routes were not audited. Checked the linked USGS reversal FAQ and NASA pages on the South Atlantic Anomaly, Venus, Ganymede, and Mars. The newly added localized links point to these primary institutional sources; deployed routes and all earlier article links remain unaudited. Checked Glatzmaier and Roberts, Nature (1995), https://www.nature.com/articles/377203a0; NASA MAVEN atmospheric-loss findings, https://www.nasa.gov/news-release/maven-maps-electric-currents-around-mars-that-are-fundamental-to-atmospheric-loss/; and NASA magnetopause overview, https://pwg.gsfc.nasa.gov/Education/wmpause.html. Added historical and stratigraphic source checks: Kono, “Motonori Matuyama and reversals of geomagnetic field” (2024), https://www.jstage.jst.go.jp/article/pjab/100/9/100_pjab.100.031/_html/-char/en; IUGS Chibanian GSSP, https://stratigraphy.org/gssps/chibanian."
         }
       },
-      "summary": "Compared the opening and Section 1 across the Japanese source and all 12 translations; corrected factual and translation overstatements about Curie temperatures, crustal magnetization, and Gilbert's terrella model. This is not a full-article review.",
+      "summary": "Reviewed the opening and Section 1, Section 5, Sections 6–7, and Sections 8–9 plus the conclusion against this translation. Corrected identified factual and translation overstatements. Sections 2–4 remain unreviewed; this is not a full-article review.",
       "limitations": [
-        "Partial content review only: the introduction and Section 1 were compared; the rest of the article and translations remains unreviewed.",
-        "Reviewer was Codex (AI); no native-language editor has signed off.",
-        "Localized editions differ in depth; most translations summarize the detailed explanation. This record covers only content present in the reviewed opening and Section 1.",
-        "The English Mermaid diagram was checked textually and through generated HTML, not visually in a browser or with assistive technology.",
+        "Partial content review only: the opening and Section 1, Section 5, Sections 6–7, and Sections 8–9 plus the conclusion were reviewed; Sections 2–4 remain unreviewed.",
+        "Reviewer was Codex (AI); no native-language editor has signed off on any translation.",
+        "Idiomatic quality and publication readiness still need native-language review.",
+        "Mermaid diagrams were not visually checked in a browser or with assistive technology.",
         "Full-site integration, deployment, and post-publication checks remain pending."
       ],
       "referencesChecked": [
-        "NASA Goddard, Earth's core temperature (up to 5,600 K): https://science.nasa.gov/svs/a-guide-to-cosmic-temperatures/",
-        "NOAA/NCEI, Sources of Magnetic Field (core field ~50,000 nT rms; lithospheric field ~150–200 nT rms): https://www.ngdc.noaa.gov/IAGA/vmod/papers/PositionPaperRevised_FLowes.pdf#page=2",
-        "NOAA/NCEI, World Magnetic Model (main field >95% of surface field strength): https://www.ncei.noaa.gov/products/world-magnetic-model",
-        "GFZ German Research Centre for Geosciences, Lithospheric Field (magnetic lithosphere thickness and local anomalies): https://www.gfz.de/en/section/geomagnetism/topics/sources-of-the-earths-magnetic-field/lithospheric-field",
-        "AGU, Measuring the Curie temperature (magnetite and hematite magnetic transition temperatures): https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2012GC004440",
-        "AGU Reviews of Geophysics, The study of Earth's magnetism (Gilbert and De Magnete): https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2006RG000198",
-        "AGU, Second-order magnetic phase transition (continuous vanishing of spontaneous magnetization): https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2005GL024199"
-      ]
+        "U.S. Geological Survey, Are we about to have a magnetic reversal? https://www.usgs.gov/faqs/are-we-about-have-a-magnetic-reversal",
+        "NASA Science, South Atlantic Anomaly 2015 through 2025 https://science.nasa.gov/svs/south-atlantic-anomaly-2015-through-2025/",
+        "NASA Science, 2020 Venus Flagship Mission Study Final Report (slow rotation is not relevant by itself; multiple possible explanations) https://science.nasa.gov/wp-content/uploads/2023/11/venus-flagship-mission.pdf",
+        "NASA Science, Ganymede (only known moon with its own magnetic field) https://science.nasa.gov/jupiter/jupiter-moons/ganymede/",
+        "NASA Science, Mars Facts (no current global field; ancient crustal magnetization) https://science.nasa.gov/mars/facts/?print=detailedfacts",
+        "Glatzmaier and Roberts, Nature (1995), https://www.nature.com/articles/377203a0",
+        "NASA MAVEN atmospheric-loss findings, https://www.nasa.gov/news-release/maven-maps-electric-currents-around-mars-that-are-fundamental-to-atmospheric-loss/",
+        "NASA, The Magnetopause, https://pwg.gsfc.nasa.gov/Education/wmpause.html",
+        "Kono, Motonori Matuyama and reversals of geomagnetic field (2024), https://www.jstage.jst.go.jp/article/pjab/100/9/100_pjab.100.031/_html/-char/en",
+        "IUGS, Chibanian GSSP, https://stratigraphy.org/gssps/chibanian"
+      ],
+      "scopeIncomplete": true
     },
     "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.fr.md": {
       "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
-      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
-      "translationHash": "b66c0871b09a660e75d4b07a45c3578209d40e0e95c0666cf41feab13775142e",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "d6ae720efe133fc43c5974af984c04d5392355b7b2fd77d37bb9d01e279c2b3d",
+      "translationHash": "60191173f23d5372356de01143abdce8a698b92bfa616fa981549efdf99fb657",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the Japanese opening and Section 1 with all 12 extant translations. Corrected the claim that temperatures at a fixed depth prove >99% of Earth's volume is demagnetized, the claim that crust contributes <1% of the observed field, and wording that attributed a solid lodestone interior to Gilbert. Clarified that the outer-core geodynamo generates the dominant large-scale field while lithospheric rocks contribute local anomalies. English-only historical/navigation embellishments were removed or qualified. Several editions condense the section; only the recorded introduction and Section 1 are in scope."
+          "note": "Compared the Japanese opening and Section 1 with all 12 extant translations. Corrected the claim that temperatures at a fixed depth prove >99% of Earth's volume is demagnetized, the claim that crust contributes <1% of the observed field, and wording that attributed a solid lodestone interior to Gilbert. Clarified that the outer-core geodynamo generates the dominant large-scale field while lithospheric rocks contribute local anomalies. English-only historical/navigation embellishments were removed or qualified. Several editions condense the section; only the recorded introduction and Section 1 are in scope. Also compared Sections 8–9 and the conclusion across the Japanese source and all 12 translations. Added the previously absent planetary comparison and modern-field discussion to the 11 shorter translations. Corrected claims that Venus lacks a field because of slow rotation alone, that the SAA is an early reversal sign, and that present decline makes a reversal imminent. Compared Sections 6–7 of this current edition with the Japanese source: corrected the 1995 Glatzmaier–Roberts simulation duration to more than 40,000 years (Nature, 1995), removed claims that reversals are inevitable, restored the electric-field term in the Lorentz-force equation, and qualified the fixed magnetopause-distance claim. Revised Mars atmospheric-loss statements to reflect MAVEN evidence and avoid claiming that loss of a global field alone removed its oceans. Sections 2–5 remain outside this review. Also compared Section 5 across the current Japanese source and all 12 translations. Corrected the history to distinguish Brunhes’s 1906 report of reversed lava magnetization from Matsuyama’s 1929 study and inference about early Quaternary polarity. Removed unsupported claims of a world-first periodic-reversal hypothesis and widespread ridicule; qualified the English claims about specimen counts and locations. Sections 2–4 remain unreviewed."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Curie temperature versus hematite's Néel temperature, spontaneous magnetization versus paramagnetism, conducting liquid outer core, geodynamo, lithosphere, remanent magnetization, and local magnetic anomaly across the localized passages."
+          "note": "Checked Curie temperature versus hematite's Néel temperature, spontaneous magnetization versus paramagnetism, conducting liquid outer core, geodynamo, lithosphere, remanent magnetization, and local magnetic anomaly across the localized passages. In the newly aligned closing sections, checked intrinsic/global field, crustal remanent magnetization, South Atlantic Anomaly (SAA), polarity reversal, and planetary dynamo wording. Section 6 terminology now distinguishes a modeled reversal from a universal or inevitable mechanism. Section 7 distinguishes the intrinsic global field, magnetosphere, magnetopause, and atmospheric escape. In Section 5, checked Brunhes, Matsuyama, reversed polarity, the Matuyama/Matsuyama Chron, and the Matuyama–Brunhes boundary. Kept the roughly 774 ka age approximate."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the table conversions (iron 770 °C = 1,043 K; cobalt 1,115 °C = 1,388 K; nickel 358 °C = 631 K; magnetite 580 °C = 853 K; hematite about 680 °C = 953 K) and the stated NOAA field magnitudes and >95% main-field share against the cited sources. The core-temperature translation was aligned to the source's ~5,000–6,000 °C near-center range (about 5,300–6,300 K)."
+          "note": "Checked the table conversions (iron 770 °C = 1,043 K; cobalt 1,115 °C = 1,388 K; nickel 358 °C = 631 K; magnetite 580 °C = 853 K; hematite about 680 °C = 953 K) and the stated NOAA field magnitudes and >95% main-field share against the cited sources. The core-temperature translation was aligned to the source's ~5,000–6,000 °C near-center range (about 5,300–6,300 K). Checked the ~10% surface-field decline since the 1830s and the hundreds-to-thousands-of-years reversal timescale against USGS; removed unsupported precise reversal forecasts and interval-based “overdue” inference. For Section 7, checked the Lorentz-force expression F=q(E+v×B) in the current localized passage and verified that distance wording does not present the magnetopause as fixed. In Section 5, changed the Japanese TRM description so it does not claim that rock magnetization records field intensity with exact fidelity; the localized sections reviewed here discuss recorded direction."
         },
         "code": {
           "status": "checked",
-          "note": "No executable code occurs in the reviewed passages. Inspected and corrected the English Mermaid diagram labels so they no longer state that Gilbert claimed a solid lodestone interior or use an unsupported mantle/core temperature range. The article-only Hugo build passed; Mermaid was not visually checked in a browser."
+          "note": "No executable code occurs in the reviewed passages. Inspected and corrected the English Mermaid diagram labels so they no longer state that Gilbert claimed a solid lodestone interior or use an unsupported mantle/core temperature range. The article-only Hugo build passed; Mermaid was not visually checked in a browser. The added Sections 8–9 and conclusion contain no executable code; existing earlier Mermaid content remains outside this incremental visual review. The review found no executable code in Sections 6–7. Mermaid diagrams were inspected as text only; no browser or assistive-technology review was performed. No executable code occurs in Sections 5–7. Mermaid diagrams were checked as source text only, not visually rendered or tested with assistive technology."
         },
         "links": {
           "status": "checked",
-          "note": "Checked NASA's core-temperature description, NOAA/NCEI's field-source and World Magnetic Model descriptions, GFZ's lithospheric-field summary, and the AGU papers on Curie transitions and Gilbert's geomagnetism history. Relevant citations are present on Japanese, English, Simplified Chinese, and Traditional Chinese pages; NASA temperature citations were added to all localized introductions. Other article links and deployed routes were not audited."
+          "note": "Checked NASA's core-temperature description, NOAA/NCEI's field-source and World Magnetic Model descriptions, GFZ's lithospheric-field summary, and the AGU papers on Curie transitions and Gilbert's geomagnetism history. Relevant citations are present on Japanese, English, Simplified Chinese, and Traditional Chinese pages; NASA temperature citations were added to all localized introductions. Other article links and deployed routes were not audited. Checked the linked USGS reversal FAQ and NASA pages on the South Atlantic Anomaly, Venus, Ganymede, and Mars. The newly added localized links point to these primary institutional sources; deployed routes and all earlier article links remain unaudited. Checked Glatzmaier and Roberts, Nature (1995), https://www.nature.com/articles/377203a0; NASA MAVEN atmospheric-loss findings, https://www.nasa.gov/news-release/maven-maps-electric-currents-around-mars-that-are-fundamental-to-atmospheric-loss/; and NASA magnetopause overview, https://pwg.gsfc.nasa.gov/Education/wmpause.html. Added historical and stratigraphic source checks: Kono, “Motonori Matuyama and reversals of geomagnetic field” (2024), https://www.jstage.jst.go.jp/article/pjab/100/9/100_pjab.100.031/_html/-char/en; IUGS Chibanian GSSP, https://stratigraphy.org/gssps/chibanian."
         }
       },
-      "summary": "Compared the opening and Section 1 across the Japanese source and all 12 translations; corrected factual and translation overstatements about Curie temperatures, crustal magnetization, and Gilbert's terrella model. This is not a full-article review.",
+      "summary": "Reviewed the opening and Section 1, Section 5, Sections 6–7, and Sections 8–9 plus the conclusion against this translation. Corrected identified factual and translation overstatements. Sections 2–4 remain unreviewed; this is not a full-article review.",
       "limitations": [
-        "Partial content review only: the introduction and Section 1 were compared; the rest of the article and translations remains unreviewed.",
-        "Reviewer was Codex (AI); no native-language editor has signed off.",
-        "Localized editions differ in depth; most translations summarize the detailed explanation. This record covers only content present in the reviewed opening and Section 1.",
-        "The English Mermaid diagram was checked textually and through generated HTML, not visually in a browser or with assistive technology.",
+        "Partial content review only: the opening and Section 1, Section 5, Sections 6–7, and Sections 8–9 plus the conclusion were reviewed; Sections 2–4 remain unreviewed.",
+        "Reviewer was Codex (AI); no native-language editor has signed off on any translation.",
+        "Idiomatic quality and publication readiness still need native-language review.",
+        "Mermaid diagrams were not visually checked in a browser or with assistive technology.",
         "Full-site integration, deployment, and post-publication checks remain pending."
       ],
       "referencesChecked": [
-        "NASA Goddard, Earth's core temperature (up to 5,600 K): https://science.nasa.gov/svs/a-guide-to-cosmic-temperatures/",
-        "NOAA/NCEI, Sources of Magnetic Field (core field ~50,000 nT rms; lithospheric field ~150–200 nT rms): https://www.ngdc.noaa.gov/IAGA/vmod/papers/PositionPaperRevised_FLowes.pdf#page=2",
-        "NOAA/NCEI, World Magnetic Model (main field >95% of surface field strength): https://www.ncei.noaa.gov/products/world-magnetic-model",
-        "GFZ German Research Centre for Geosciences, Lithospheric Field (magnetic lithosphere thickness and local anomalies): https://www.gfz.de/en/section/geomagnetism/topics/sources-of-the-earths-magnetic-field/lithospheric-field",
-        "AGU, Measuring the Curie temperature (magnetite and hematite magnetic transition temperatures): https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2012GC004440",
-        "AGU Reviews of Geophysics, The study of Earth's magnetism (Gilbert and De Magnete): https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2006RG000198",
-        "AGU, Second-order magnetic phase transition (continuous vanishing of spontaneous magnetization): https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2005GL024199"
-      ]
+        "U.S. Geological Survey, Are we about to have a magnetic reversal? https://www.usgs.gov/faqs/are-we-about-have-a-magnetic-reversal",
+        "NASA Science, South Atlantic Anomaly 2015 through 2025 https://science.nasa.gov/svs/south-atlantic-anomaly-2015-through-2025/",
+        "NASA Science, 2020 Venus Flagship Mission Study Final Report (slow rotation is not relevant by itself; multiple possible explanations) https://science.nasa.gov/wp-content/uploads/2023/11/venus-flagship-mission.pdf",
+        "NASA Science, Ganymede (only known moon with its own magnetic field) https://science.nasa.gov/jupiter/jupiter-moons/ganymede/",
+        "NASA Science, Mars Facts (no current global field; ancient crustal magnetization) https://science.nasa.gov/mars/facts/?print=detailedfacts",
+        "Glatzmaier and Roberts, Nature (1995), https://www.nature.com/articles/377203a0",
+        "NASA MAVEN atmospheric-loss findings, https://www.nasa.gov/news-release/maven-maps-electric-currents-around-mars-that-are-fundamental-to-atmospheric-loss/",
+        "NASA, The Magnetopause, https://pwg.gsfc.nasa.gov/Education/wmpause.html",
+        "Kono, Motonori Matuyama and reversals of geomagnetic field (2024), https://www.jstage.jst.go.jp/article/pjab/100/9/100_pjab.100.031/_html/-char/en",
+        "IUGS, Chibanian GSSP, https://stratigraphy.org/gssps/chibanian"
+      ],
+      "scopeIncomplete": true
     },
     "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.hi.md": {
       "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
-      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
-      "translationHash": "7993a8bd7034fa90df0b274e86ac91d854120901784835751c1beafe40f915b9",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "d6ae720efe133fc43c5974af984c04d5392355b7b2fd77d37bb9d01e279c2b3d",
+      "translationHash": "ea95ed33d655030a354a5b3d5d9b9fabc50deff4b0f7006a00f8536cbcd53b5f",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the Japanese opening and Section 1 with all 12 extant translations. Corrected the claim that temperatures at a fixed depth prove >99% of Earth's volume is demagnetized, the claim that crust contributes <1% of the observed field, and wording that attributed a solid lodestone interior to Gilbert. Clarified that the outer-core geodynamo generates the dominant large-scale field while lithospheric rocks contribute local anomalies. English-only historical/navigation embellishments were removed or qualified. Several editions condense the section; only the recorded introduction and Section 1 are in scope."
+          "note": "Compared the Japanese opening and Section 1 with all 12 extant translations. Corrected the claim that temperatures at a fixed depth prove >99% of Earth's volume is demagnetized, the claim that crust contributes <1% of the observed field, and wording that attributed a solid lodestone interior to Gilbert. Clarified that the outer-core geodynamo generates the dominant large-scale field while lithospheric rocks contribute local anomalies. English-only historical/navigation embellishments were removed or qualified. Several editions condense the section; only the recorded introduction and Section 1 are in scope. Also compared Sections 8–9 and the conclusion across the Japanese source and all 12 translations. Added the previously absent planetary comparison and modern-field discussion to the 11 shorter translations. Corrected claims that Venus lacks a field because of slow rotation alone, that the SAA is an early reversal sign, and that present decline makes a reversal imminent. Compared Sections 6–7 of this current edition with the Japanese source: corrected the 1995 Glatzmaier–Roberts simulation duration to more than 40,000 years (Nature, 1995), removed claims that reversals are inevitable, restored the electric-field term in the Lorentz-force equation, and qualified the fixed magnetopause-distance claim. Revised Mars atmospheric-loss statements to reflect MAVEN evidence and avoid claiming that loss of a global field alone removed its oceans. Sections 2–5 remain outside this review. Also compared Section 5 across the current Japanese source and all 12 translations. Corrected the history to distinguish Brunhes’s 1906 report of reversed lava magnetization from Matsuyama’s 1929 study and inference about early Quaternary polarity. Removed unsupported claims of a world-first periodic-reversal hypothesis and widespread ridicule; qualified the English claims about specimen counts and locations. Sections 2–4 remain unreviewed."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Curie temperature versus hematite's Néel temperature, spontaneous magnetization versus paramagnetism, conducting liquid outer core, geodynamo, lithosphere, remanent magnetization, and local magnetic anomaly across the localized passages."
+          "note": "Checked Curie temperature versus hematite's Néel temperature, spontaneous magnetization versus paramagnetism, conducting liquid outer core, geodynamo, lithosphere, remanent magnetization, and local magnetic anomaly across the localized passages. In the newly aligned closing sections, checked intrinsic/global field, crustal remanent magnetization, South Atlantic Anomaly (SAA), polarity reversal, and planetary dynamo wording. Section 6 terminology now distinguishes a modeled reversal from a universal or inevitable mechanism. Section 7 distinguishes the intrinsic global field, magnetosphere, magnetopause, and atmospheric escape. In Section 5, checked Brunhes, Matsuyama, reversed polarity, the Matuyama/Matsuyama Chron, and the Matuyama–Brunhes boundary. Kept the roughly 774 ka age approximate."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the table conversions (iron 770 °C = 1,043 K; cobalt 1,115 °C = 1,388 K; nickel 358 °C = 631 K; magnetite 580 °C = 853 K; hematite about 680 °C = 953 K) and the stated NOAA field magnitudes and >95% main-field share against the cited sources. The core-temperature translation was aligned to the source's ~5,000–6,000 °C near-center range (about 5,300–6,300 K)."
+          "note": "Checked the table conversions (iron 770 °C = 1,043 K; cobalt 1,115 °C = 1,388 K; nickel 358 °C = 631 K; magnetite 580 °C = 853 K; hematite about 680 °C = 953 K) and the stated NOAA field magnitudes and >95% main-field share against the cited sources. The core-temperature translation was aligned to the source's ~5,000–6,000 °C near-center range (about 5,300–6,300 K). Checked the ~10% surface-field decline since the 1830s and the hundreds-to-thousands-of-years reversal timescale against USGS; removed unsupported precise reversal forecasts and interval-based “overdue” inference. For Section 7, checked the Lorentz-force expression F=q(E+v×B) in the current localized passage and verified that distance wording does not present the magnetopause as fixed. In Section 5, changed the Japanese TRM description so it does not claim that rock magnetization records field intensity with exact fidelity; the localized sections reviewed here discuss recorded direction."
         },
         "code": {
           "status": "checked",
-          "note": "No executable code occurs in the reviewed passages. Inspected and corrected the English Mermaid diagram labels so they no longer state that Gilbert claimed a solid lodestone interior or use an unsupported mantle/core temperature range. The article-only Hugo build passed; Mermaid was not visually checked in a browser."
+          "note": "No executable code occurs in the reviewed passages. Inspected and corrected the English Mermaid diagram labels so they no longer state that Gilbert claimed a solid lodestone interior or use an unsupported mantle/core temperature range. The article-only Hugo build passed; Mermaid was not visually checked in a browser. The added Sections 8–9 and conclusion contain no executable code; existing earlier Mermaid content remains outside this incremental visual review. The review found no executable code in Sections 6–7. Mermaid diagrams were inspected as text only; no browser or assistive-technology review was performed. No executable code occurs in Sections 5–7. Mermaid diagrams were checked as source text only, not visually rendered or tested with assistive technology."
         },
         "links": {
           "status": "checked",
-          "note": "Checked NASA's core-temperature description, NOAA/NCEI's field-source and World Magnetic Model descriptions, GFZ's lithospheric-field summary, and the AGU papers on Curie transitions and Gilbert's geomagnetism history. Relevant citations are present on Japanese, English, Simplified Chinese, and Traditional Chinese pages; NASA temperature citations were added to all localized introductions. Other article links and deployed routes were not audited."
+          "note": "Checked NASA's core-temperature description, NOAA/NCEI's field-source and World Magnetic Model descriptions, GFZ's lithospheric-field summary, and the AGU papers on Curie transitions and Gilbert's geomagnetism history. Relevant citations are present on Japanese, English, Simplified Chinese, and Traditional Chinese pages; NASA temperature citations were added to all localized introductions. Other article links and deployed routes were not audited. Checked the linked USGS reversal FAQ and NASA pages on the South Atlantic Anomaly, Venus, Ganymede, and Mars. The newly added localized links point to these primary institutional sources; deployed routes and all earlier article links remain unaudited. Checked Glatzmaier and Roberts, Nature (1995), https://www.nature.com/articles/377203a0; NASA MAVEN atmospheric-loss findings, https://www.nasa.gov/news-release/maven-maps-electric-currents-around-mars-that-are-fundamental-to-atmospheric-loss/; and NASA magnetopause overview, https://pwg.gsfc.nasa.gov/Education/wmpause.html. Added historical and stratigraphic source checks: Kono, “Motonori Matuyama and reversals of geomagnetic field” (2024), https://www.jstage.jst.go.jp/article/pjab/100/9/100_pjab.100.031/_html/-char/en; IUGS Chibanian GSSP, https://stratigraphy.org/gssps/chibanian."
         }
       },
-      "summary": "Compared the opening and Section 1 across the Japanese source and all 12 translations; corrected factual and translation overstatements about Curie temperatures, crustal magnetization, and Gilbert's terrella model. This is not a full-article review.",
+      "summary": "Reviewed the opening and Section 1, Section 5, Sections 6–7, and Sections 8–9 plus the conclusion against this translation. Corrected identified factual and translation overstatements. Sections 2–4 remain unreviewed; this is not a full-article review.",
       "limitations": [
-        "Partial content review only: the introduction and Section 1 were compared; the rest of the article and translations remains unreviewed.",
-        "Reviewer was Codex (AI); no native-language editor has signed off.",
-        "Localized editions differ in depth; most translations summarize the detailed explanation. This record covers only content present in the reviewed opening and Section 1.",
-        "The English Mermaid diagram was checked textually and through generated HTML, not visually in a browser or with assistive technology.",
+        "Partial content review only: the opening and Section 1, Section 5, Sections 6–7, and Sections 8–9 plus the conclusion were reviewed; Sections 2–4 remain unreviewed.",
+        "Reviewer was Codex (AI); no native-language editor has signed off on any translation.",
+        "Idiomatic quality and publication readiness still need native-language review.",
+        "Mermaid diagrams were not visually checked in a browser or with assistive technology.",
         "Full-site integration, deployment, and post-publication checks remain pending."
       ],
       "referencesChecked": [
-        "NASA Goddard, Earth's core temperature (up to 5,600 K): https://science.nasa.gov/svs/a-guide-to-cosmic-temperatures/",
-        "NOAA/NCEI, Sources of Magnetic Field (core field ~50,000 nT rms; lithospheric field ~150–200 nT rms): https://www.ngdc.noaa.gov/IAGA/vmod/papers/PositionPaperRevised_FLowes.pdf#page=2",
-        "NOAA/NCEI, World Magnetic Model (main field >95% of surface field strength): https://www.ncei.noaa.gov/products/world-magnetic-model",
-        "GFZ German Research Centre for Geosciences, Lithospheric Field (magnetic lithosphere thickness and local anomalies): https://www.gfz.de/en/section/geomagnetism/topics/sources-of-the-earths-magnetic-field/lithospheric-field",
-        "AGU, Measuring the Curie temperature (magnetite and hematite magnetic transition temperatures): https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2012GC004440",
-        "AGU Reviews of Geophysics, The study of Earth's magnetism (Gilbert and De Magnete): https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2006RG000198",
-        "AGU, Second-order magnetic phase transition (continuous vanishing of spontaneous magnetization): https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2005GL024199"
-      ]
+        "U.S. Geological Survey, Are we about to have a magnetic reversal? https://www.usgs.gov/faqs/are-we-about-have-a-magnetic-reversal",
+        "NASA Science, South Atlantic Anomaly 2015 through 2025 https://science.nasa.gov/svs/south-atlantic-anomaly-2015-through-2025/",
+        "NASA Science, 2020 Venus Flagship Mission Study Final Report (slow rotation is not relevant by itself; multiple possible explanations) https://science.nasa.gov/wp-content/uploads/2023/11/venus-flagship-mission.pdf",
+        "NASA Science, Ganymede (only known moon with its own magnetic field) https://science.nasa.gov/jupiter/jupiter-moons/ganymede/",
+        "NASA Science, Mars Facts (no current global field; ancient crustal magnetization) https://science.nasa.gov/mars/facts/?print=detailedfacts",
+        "Glatzmaier and Roberts, Nature (1995), https://www.nature.com/articles/377203a0",
+        "NASA MAVEN atmospheric-loss findings, https://www.nasa.gov/news-release/maven-maps-electric-currents-around-mars-that-are-fundamental-to-atmospheric-loss/",
+        "NASA, The Magnetopause, https://pwg.gsfc.nasa.gov/Education/wmpause.html",
+        "Kono, Motonori Matuyama and reversals of geomagnetic field (2024), https://www.jstage.jst.go.jp/article/pjab/100/9/100_pjab.100.031/_html/-char/en",
+        "IUGS, Chibanian GSSP, https://stratigraphy.org/gssps/chibanian"
+      ],
+      "scopeIncomplete": true
     },
     "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.id.md": {
       "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
-      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
-      "translationHash": "7b1485931d572e3af322756172592e64528bcd14ba9e0c62c7b1c87b412d448f",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "d6ae720efe133fc43c5974af984c04d5392355b7b2fd77d37bb9d01e279c2b3d",
+      "translationHash": "2bc9df11046744f546c07fc57eb59ba31fc97c349d4ec473b11ab74dfb28b941",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the Japanese opening and Section 1 with all 12 extant translations. Corrected the claim that temperatures at a fixed depth prove >99% of Earth's volume is demagnetized, the claim that crust contributes <1% of the observed field, and wording that attributed a solid lodestone interior to Gilbert. Clarified that the outer-core geodynamo generates the dominant large-scale field while lithospheric rocks contribute local anomalies. English-only historical/navigation embellishments were removed or qualified. Several editions condense the section; only the recorded introduction and Section 1 are in scope."
+          "note": "Compared the Japanese opening and Section 1 with all 12 extant translations. Corrected the claim that temperatures at a fixed depth prove >99% of Earth's volume is demagnetized, the claim that crust contributes <1% of the observed field, and wording that attributed a solid lodestone interior to Gilbert. Clarified that the outer-core geodynamo generates the dominant large-scale field while lithospheric rocks contribute local anomalies. English-only historical/navigation embellishments were removed or qualified. Several editions condense the section; only the recorded introduction and Section 1 are in scope. Also compared Sections 8–9 and the conclusion across the Japanese source and all 12 translations. Added the previously absent planetary comparison and modern-field discussion to the 11 shorter translations. Corrected claims that Venus lacks a field because of slow rotation alone, that the SAA is an early reversal sign, and that present decline makes a reversal imminent. Compared Sections 6–7 of this current edition with the Japanese source: corrected the 1995 Glatzmaier–Roberts simulation duration to more than 40,000 years (Nature, 1995), removed claims that reversals are inevitable, restored the electric-field term in the Lorentz-force equation, and qualified the fixed magnetopause-distance claim. Revised Mars atmospheric-loss statements to reflect MAVEN evidence and avoid claiming that loss of a global field alone removed its oceans. Sections 2–5 remain outside this review. Also compared Section 5 across the current Japanese source and all 12 translations. Corrected the history to distinguish Brunhes’s 1906 report of reversed lava magnetization from Matsuyama’s 1929 study and inference about early Quaternary polarity. Removed unsupported claims of a world-first periodic-reversal hypothesis and widespread ridicule; qualified the English claims about specimen counts and locations. Sections 2–4 remain unreviewed."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Curie temperature versus hematite's Néel temperature, spontaneous magnetization versus paramagnetism, conducting liquid outer core, geodynamo, lithosphere, remanent magnetization, and local magnetic anomaly across the localized passages."
+          "note": "Checked Curie temperature versus hematite's Néel temperature, spontaneous magnetization versus paramagnetism, conducting liquid outer core, geodynamo, lithosphere, remanent magnetization, and local magnetic anomaly across the localized passages. In the newly aligned closing sections, checked intrinsic/global field, crustal remanent magnetization, South Atlantic Anomaly (SAA), polarity reversal, and planetary dynamo wording. Section 6 terminology now distinguishes a modeled reversal from a universal or inevitable mechanism. Section 7 distinguishes the intrinsic global field, magnetosphere, magnetopause, and atmospheric escape. In Section 5, checked Brunhes, Matsuyama, reversed polarity, the Matuyama/Matsuyama Chron, and the Matuyama–Brunhes boundary. Kept the roughly 774 ka age approximate."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the table conversions (iron 770 °C = 1,043 K; cobalt 1,115 °C = 1,388 K; nickel 358 °C = 631 K; magnetite 580 °C = 853 K; hematite about 680 °C = 953 K) and the stated NOAA field magnitudes and >95% main-field share against the cited sources. The core-temperature translation was aligned to the source's ~5,000–6,000 °C near-center range (about 5,300–6,300 K)."
+          "note": "Checked the table conversions (iron 770 °C = 1,043 K; cobalt 1,115 °C = 1,388 K; nickel 358 °C = 631 K; magnetite 580 °C = 853 K; hematite about 680 °C = 953 K) and the stated NOAA field magnitudes and >95% main-field share against the cited sources. The core-temperature translation was aligned to the source's ~5,000–6,000 °C near-center range (about 5,300–6,300 K). Checked the ~10% surface-field decline since the 1830s and the hundreds-to-thousands-of-years reversal timescale against USGS; removed unsupported precise reversal forecasts and interval-based “overdue” inference. For Section 7, checked the Lorentz-force expression F=q(E+v×B) in the current localized passage and verified that distance wording does not present the magnetopause as fixed. In Section 5, changed the Japanese TRM description so it does not claim that rock magnetization records field intensity with exact fidelity; the localized sections reviewed here discuss recorded direction."
         },
         "code": {
           "status": "checked",
-          "note": "No executable code occurs in the reviewed passages. Inspected and corrected the English Mermaid diagram labels so they no longer state that Gilbert claimed a solid lodestone interior or use an unsupported mantle/core temperature range. The article-only Hugo build passed; Mermaid was not visually checked in a browser."
+          "note": "No executable code occurs in the reviewed passages. Inspected and corrected the English Mermaid diagram labels so they no longer state that Gilbert claimed a solid lodestone interior or use an unsupported mantle/core temperature range. The article-only Hugo build passed; Mermaid was not visually checked in a browser. The added Sections 8–9 and conclusion contain no executable code; existing earlier Mermaid content remains outside this incremental visual review. The review found no executable code in Sections 6–7. Mermaid diagrams were inspected as text only; no browser or assistive-technology review was performed. No executable code occurs in Sections 5–7. Mermaid diagrams were checked as source text only, not visually rendered or tested with assistive technology."
         },
         "links": {
           "status": "checked",
-          "note": "Checked NASA's core-temperature description, NOAA/NCEI's field-source and World Magnetic Model descriptions, GFZ's lithospheric-field summary, and the AGU papers on Curie transitions and Gilbert's geomagnetism history. Relevant citations are present on Japanese, English, Simplified Chinese, and Traditional Chinese pages; NASA temperature citations were added to all localized introductions. Other article links and deployed routes were not audited."
+          "note": "Checked NASA's core-temperature description, NOAA/NCEI's field-source and World Magnetic Model descriptions, GFZ's lithospheric-field summary, and the AGU papers on Curie transitions and Gilbert's geomagnetism history. Relevant citations are present on Japanese, English, Simplified Chinese, and Traditional Chinese pages; NASA temperature citations were added to all localized introductions. Other article links and deployed routes were not audited. Checked the linked USGS reversal FAQ and NASA pages on the South Atlantic Anomaly, Venus, Ganymede, and Mars. The newly added localized links point to these primary institutional sources; deployed routes and all earlier article links remain unaudited. Checked Glatzmaier and Roberts, Nature (1995), https://www.nature.com/articles/377203a0; NASA MAVEN atmospheric-loss findings, https://www.nasa.gov/news-release/maven-maps-electric-currents-around-mars-that-are-fundamental-to-atmospheric-loss/; and NASA magnetopause overview, https://pwg.gsfc.nasa.gov/Education/wmpause.html. Added historical and stratigraphic source checks: Kono, “Motonori Matuyama and reversals of geomagnetic field” (2024), https://www.jstage.jst.go.jp/article/pjab/100/9/100_pjab.100.031/_html/-char/en; IUGS Chibanian GSSP, https://stratigraphy.org/gssps/chibanian."
         }
       },
-      "summary": "Compared the opening and Section 1 across the Japanese source and all 12 translations; corrected factual and translation overstatements about Curie temperatures, crustal magnetization, and Gilbert's terrella model. This is not a full-article review.",
+      "summary": "Reviewed the opening and Section 1, Section 5, Sections 6–7, and Sections 8–9 plus the conclusion against this translation. Corrected identified factual and translation overstatements. Sections 2–4 remain unreviewed; this is not a full-article review.",
       "limitations": [
-        "Partial content review only: the introduction and Section 1 were compared; the rest of the article and translations remains unreviewed.",
-        "Reviewer was Codex (AI); no native-language editor has signed off.",
-        "Localized editions differ in depth; most translations summarize the detailed explanation. This record covers only content present in the reviewed opening and Section 1.",
-        "The English Mermaid diagram was checked textually and through generated HTML, not visually in a browser or with assistive technology.",
+        "Partial content review only: the opening and Section 1, Section 5, Sections 6–7, and Sections 8–9 plus the conclusion were reviewed; Sections 2–4 remain unreviewed.",
+        "Reviewer was Codex (AI); no native-language editor has signed off on any translation.",
+        "Idiomatic quality and publication readiness still need native-language review.",
+        "Mermaid diagrams were not visually checked in a browser or with assistive technology.",
         "Full-site integration, deployment, and post-publication checks remain pending."
       ],
       "referencesChecked": [
-        "NASA Goddard, Earth's core temperature (up to 5,600 K): https://science.nasa.gov/svs/a-guide-to-cosmic-temperatures/",
-        "NOAA/NCEI, Sources of Magnetic Field (core field ~50,000 nT rms; lithospheric field ~150–200 nT rms): https://www.ngdc.noaa.gov/IAGA/vmod/papers/PositionPaperRevised_FLowes.pdf#page=2",
-        "NOAA/NCEI, World Magnetic Model (main field >95% of surface field strength): https://www.ncei.noaa.gov/products/world-magnetic-model",
-        "GFZ German Research Centre for Geosciences, Lithospheric Field (magnetic lithosphere thickness and local anomalies): https://www.gfz.de/en/section/geomagnetism/topics/sources-of-the-earths-magnetic-field/lithospheric-field",
-        "AGU, Measuring the Curie temperature (magnetite and hematite magnetic transition temperatures): https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2012GC004440",
-        "AGU Reviews of Geophysics, The study of Earth's magnetism (Gilbert and De Magnete): https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2006RG000198",
-        "AGU, Second-order magnetic phase transition (continuous vanishing of spontaneous magnetization): https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2005GL024199"
-      ]
+        "U.S. Geological Survey, Are we about to have a magnetic reversal? https://www.usgs.gov/faqs/are-we-about-have-a-magnetic-reversal",
+        "NASA Science, South Atlantic Anomaly 2015 through 2025 https://science.nasa.gov/svs/south-atlantic-anomaly-2015-through-2025/",
+        "NASA Science, 2020 Venus Flagship Mission Study Final Report (slow rotation is not relevant by itself; multiple possible explanations) https://science.nasa.gov/wp-content/uploads/2023/11/venus-flagship-mission.pdf",
+        "NASA Science, Ganymede (only known moon with its own magnetic field) https://science.nasa.gov/jupiter/jupiter-moons/ganymede/",
+        "NASA Science, Mars Facts (no current global field; ancient crustal magnetization) https://science.nasa.gov/mars/facts/?print=detailedfacts",
+        "Glatzmaier and Roberts, Nature (1995), https://www.nature.com/articles/377203a0",
+        "NASA MAVEN atmospheric-loss findings, https://www.nasa.gov/news-release/maven-maps-electric-currents-around-mars-that-are-fundamental-to-atmospheric-loss/",
+        "NASA, The Magnetopause, https://pwg.gsfc.nasa.gov/Education/wmpause.html",
+        "Kono, Motonori Matuyama and reversals of geomagnetic field (2024), https://www.jstage.jst.go.jp/article/pjab/100/9/100_pjab.100.031/_html/-char/en",
+        "IUGS, Chibanian GSSP, https://stratigraphy.org/gssps/chibanian"
+      ],
+      "scopeIncomplete": true
     },
     "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ko.md": {
       "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
-      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
-      "translationHash": "65ee20b3c1e82bec53a0fa7e8b389e46077e2dcbf322229427e3da04d499a768",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "d6ae720efe133fc43c5974af984c04d5392355b7b2fd77d37bb9d01e279c2b3d",
+      "translationHash": "c829b80db900ceeaaec6d95454b9cb8d412e1b57c890e6d2cfa588508436d373",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the Japanese opening and Section 1 with all 12 extant translations. Corrected the claim that temperatures at a fixed depth prove >99% of Earth's volume is demagnetized, the claim that crust contributes <1% of the observed field, and wording that attributed a solid lodestone interior to Gilbert. Clarified that the outer-core geodynamo generates the dominant large-scale field while lithospheric rocks contribute local anomalies. English-only historical/navigation embellishments were removed or qualified. Several editions condense the section; only the recorded introduction and Section 1 are in scope."
+          "note": "Compared the Japanese opening and Section 1 with all 12 extant translations. Corrected the claim that temperatures at a fixed depth prove >99% of Earth's volume is demagnetized, the claim that crust contributes <1% of the observed field, and wording that attributed a solid lodestone interior to Gilbert. Clarified that the outer-core geodynamo generates the dominant large-scale field while lithospheric rocks contribute local anomalies. English-only historical/navigation embellishments were removed or qualified. Several editions condense the section; only the recorded introduction and Section 1 are in scope. Also compared Sections 8–9 and the conclusion across the Japanese source and all 12 translations. Added the previously absent planetary comparison and modern-field discussion to the 11 shorter translations. Corrected claims that Venus lacks a field because of slow rotation alone, that the SAA is an early reversal sign, and that present decline makes a reversal imminent. Compared Sections 6–7 of this current edition with the Japanese source: corrected the 1995 Glatzmaier–Roberts simulation duration to more than 40,000 years (Nature, 1995), removed claims that reversals are inevitable, restored the electric-field term in the Lorentz-force equation, and qualified the fixed magnetopause-distance claim. Revised Mars atmospheric-loss statements to reflect MAVEN evidence and avoid claiming that loss of a global field alone removed its oceans. Sections 2–5 remain outside this review. Also compared Section 5 across the current Japanese source and all 12 translations. Corrected the history to distinguish Brunhes’s 1906 report of reversed lava magnetization from Matsuyama’s 1929 study and inference about early Quaternary polarity. Removed unsupported claims of a world-first periodic-reversal hypothesis and widespread ridicule; qualified the English claims about specimen counts and locations. Sections 2–4 remain unreviewed."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Curie temperature versus hematite's Néel temperature, spontaneous magnetization versus paramagnetism, conducting liquid outer core, geodynamo, lithosphere, remanent magnetization, and local magnetic anomaly across the localized passages."
+          "note": "Checked Curie temperature versus hematite's Néel temperature, spontaneous magnetization versus paramagnetism, conducting liquid outer core, geodynamo, lithosphere, remanent magnetization, and local magnetic anomaly across the localized passages. In the newly aligned closing sections, checked intrinsic/global field, crustal remanent magnetization, South Atlantic Anomaly (SAA), polarity reversal, and planetary dynamo wording. Section 6 terminology now distinguishes a modeled reversal from a universal or inevitable mechanism. Section 7 distinguishes the intrinsic global field, magnetosphere, magnetopause, and atmospheric escape. In Section 5, checked Brunhes, Matsuyama, reversed polarity, the Matuyama/Matsuyama Chron, and the Matuyama–Brunhes boundary. Kept the roughly 774 ka age approximate."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the table conversions (iron 770 °C = 1,043 K; cobalt 1,115 °C = 1,388 K; nickel 358 °C = 631 K; magnetite 580 °C = 853 K; hematite about 680 °C = 953 K) and the stated NOAA field magnitudes and >95% main-field share against the cited sources. The core-temperature translation was aligned to the source's ~5,000–6,000 °C near-center range (about 5,300–6,300 K)."
+          "note": "Checked the table conversions (iron 770 °C = 1,043 K; cobalt 1,115 °C = 1,388 K; nickel 358 °C = 631 K; magnetite 580 °C = 853 K; hematite about 680 °C = 953 K) and the stated NOAA field magnitudes and >95% main-field share against the cited sources. The core-temperature translation was aligned to the source's ~5,000–6,000 °C near-center range (about 5,300–6,300 K). Checked the ~10% surface-field decline since the 1830s and the hundreds-to-thousands-of-years reversal timescale against USGS; removed unsupported precise reversal forecasts and interval-based “overdue” inference. For Section 7, checked the Lorentz-force expression F=q(E+v×B) in the current localized passage and verified that distance wording does not present the magnetopause as fixed. In Section 5, changed the Japanese TRM description so it does not claim that rock magnetization records field intensity with exact fidelity; the localized sections reviewed here discuss recorded direction."
         },
         "code": {
           "status": "checked",
-          "note": "No executable code occurs in the reviewed passages. Inspected and corrected the English Mermaid diagram labels so they no longer state that Gilbert claimed a solid lodestone interior or use an unsupported mantle/core temperature range. The article-only Hugo build passed; Mermaid was not visually checked in a browser."
+          "note": "No executable code occurs in the reviewed passages. Inspected and corrected the English Mermaid diagram labels so they no longer state that Gilbert claimed a solid lodestone interior or use an unsupported mantle/core temperature range. The article-only Hugo build passed; Mermaid was not visually checked in a browser. The added Sections 8–9 and conclusion contain no executable code; existing earlier Mermaid content remains outside this incremental visual review. The review found no executable code in Sections 6–7. Mermaid diagrams were inspected as text only; no browser or assistive-technology review was performed. No executable code occurs in Sections 5–7. Mermaid diagrams were checked as source text only, not visually rendered or tested with assistive technology."
         },
         "links": {
           "status": "checked",
-          "note": "Checked NASA's core-temperature description, NOAA/NCEI's field-source and World Magnetic Model descriptions, GFZ's lithospheric-field summary, and the AGU papers on Curie transitions and Gilbert's geomagnetism history. Relevant citations are present on Japanese, English, Simplified Chinese, and Traditional Chinese pages; NASA temperature citations were added to all localized introductions. Other article links and deployed routes were not audited."
+          "note": "Checked NASA's core-temperature description, NOAA/NCEI's field-source and World Magnetic Model descriptions, GFZ's lithospheric-field summary, and the AGU papers on Curie transitions and Gilbert's geomagnetism history. Relevant citations are present on Japanese, English, Simplified Chinese, and Traditional Chinese pages; NASA temperature citations were added to all localized introductions. Other article links and deployed routes were not audited. Checked the linked USGS reversal FAQ and NASA pages on the South Atlantic Anomaly, Venus, Ganymede, and Mars. The newly added localized links point to these primary institutional sources; deployed routes and all earlier article links remain unaudited. Checked Glatzmaier and Roberts, Nature (1995), https://www.nature.com/articles/377203a0; NASA MAVEN atmospheric-loss findings, https://www.nasa.gov/news-release/maven-maps-electric-currents-around-mars-that-are-fundamental-to-atmospheric-loss/; and NASA magnetopause overview, https://pwg.gsfc.nasa.gov/Education/wmpause.html. Added historical and stratigraphic source checks: Kono, “Motonori Matuyama and reversals of geomagnetic field” (2024), https://www.jstage.jst.go.jp/article/pjab/100/9/100_pjab.100.031/_html/-char/en; IUGS Chibanian GSSP, https://stratigraphy.org/gssps/chibanian."
         }
       },
-      "summary": "Compared the opening and Section 1 across the Japanese source and all 12 translations; corrected factual and translation overstatements about Curie temperatures, crustal magnetization, and Gilbert's terrella model. This is not a full-article review.",
+      "summary": "Reviewed the opening and Section 1, Section 5, Sections 6–7, and Sections 8–9 plus the conclusion against this translation. Corrected identified factual and translation overstatements. Sections 2–4 remain unreviewed; this is not a full-article review.",
       "limitations": [
-        "Partial content review only: the introduction and Section 1 were compared; the rest of the article and translations remains unreviewed.",
-        "Reviewer was Codex (AI); no native-language editor has signed off.",
-        "Localized editions differ in depth; most translations summarize the detailed explanation. This record covers only content present in the reviewed opening and Section 1.",
-        "The English Mermaid diagram was checked textually and through generated HTML, not visually in a browser or with assistive technology.",
+        "Partial content review only: the opening and Section 1, Section 5, Sections 6–7, and Sections 8–9 plus the conclusion were reviewed; Sections 2–4 remain unreviewed.",
+        "Reviewer was Codex (AI); no native-language editor has signed off on any translation.",
+        "Idiomatic quality and publication readiness still need native-language review.",
+        "Mermaid diagrams were not visually checked in a browser or with assistive technology.",
         "Full-site integration, deployment, and post-publication checks remain pending."
       ],
       "referencesChecked": [
-        "NASA Goddard, Earth's core temperature (up to 5,600 K): https://science.nasa.gov/svs/a-guide-to-cosmic-temperatures/",
-        "NOAA/NCEI, Sources of Magnetic Field (core field ~50,000 nT rms; lithospheric field ~150–200 nT rms): https://www.ngdc.noaa.gov/IAGA/vmod/papers/PositionPaperRevised_FLowes.pdf#page=2",
-        "NOAA/NCEI, World Magnetic Model (main field >95% of surface field strength): https://www.ncei.noaa.gov/products/world-magnetic-model",
-        "GFZ German Research Centre for Geosciences, Lithospheric Field (magnetic lithosphere thickness and local anomalies): https://www.gfz.de/en/section/geomagnetism/topics/sources-of-the-earths-magnetic-field/lithospheric-field",
-        "AGU, Measuring the Curie temperature (magnetite and hematite magnetic transition temperatures): https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2012GC004440",
-        "AGU Reviews of Geophysics, The study of Earth's magnetism (Gilbert and De Magnete): https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2006RG000198",
-        "AGU, Second-order magnetic phase transition (continuous vanishing of spontaneous magnetization): https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2005GL024199"
-      ]
+        "U.S. Geological Survey, Are we about to have a magnetic reversal? https://www.usgs.gov/faqs/are-we-about-have-a-magnetic-reversal",
+        "NASA Science, South Atlantic Anomaly 2015 through 2025 https://science.nasa.gov/svs/south-atlantic-anomaly-2015-through-2025/",
+        "NASA Science, 2020 Venus Flagship Mission Study Final Report (slow rotation is not relevant by itself; multiple possible explanations) https://science.nasa.gov/wp-content/uploads/2023/11/venus-flagship-mission.pdf",
+        "NASA Science, Ganymede (only known moon with its own magnetic field) https://science.nasa.gov/jupiter/jupiter-moons/ganymede/",
+        "NASA Science, Mars Facts (no current global field; ancient crustal magnetization) https://science.nasa.gov/mars/facts/?print=detailedfacts",
+        "Glatzmaier and Roberts, Nature (1995), https://www.nature.com/articles/377203a0",
+        "NASA MAVEN atmospheric-loss findings, https://www.nasa.gov/news-release/maven-maps-electric-currents-around-mars-that-are-fundamental-to-atmospheric-loss/",
+        "NASA, The Magnetopause, https://pwg.gsfc.nasa.gov/Education/wmpause.html",
+        "Kono, Motonori Matuyama and reversals of geomagnetic field (2024), https://www.jstage.jst.go.jp/article/pjab/100/9/100_pjab.100.031/_html/-char/en",
+        "IUGS, Chibanian GSSP, https://stratigraphy.org/gssps/chibanian"
+      ],
+      "scopeIncomplete": true
     },
     "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.pt.md": {
       "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
-      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
-      "translationHash": "41adf3597109e0f0d07187754b84e0fbf911d8138673e01f9c9eac7f89e0990b",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "d6ae720efe133fc43c5974af984c04d5392355b7b2fd77d37bb9d01e279c2b3d",
+      "translationHash": "a3ffd61c13ca46a7859c5ead94e2b065a05c6e3c0257301508153222e4578361",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the Japanese opening and Section 1 with all 12 extant translations. Corrected the claim that temperatures at a fixed depth prove >99% of Earth's volume is demagnetized, the claim that crust contributes <1% of the observed field, and wording that attributed a solid lodestone interior to Gilbert. Clarified that the outer-core geodynamo generates the dominant large-scale field while lithospheric rocks contribute local anomalies. English-only historical/navigation embellishments were removed or qualified. Several editions condense the section; only the recorded introduction and Section 1 are in scope."
+          "note": "Compared the Japanese opening and Section 1 with all 12 extant translations. Corrected the claim that temperatures at a fixed depth prove >99% of Earth's volume is demagnetized, the claim that crust contributes <1% of the observed field, and wording that attributed a solid lodestone interior to Gilbert. Clarified that the outer-core geodynamo generates the dominant large-scale field while lithospheric rocks contribute local anomalies. English-only historical/navigation embellishments were removed or qualified. Several editions condense the section; only the recorded introduction and Section 1 are in scope. Also compared Sections 8–9 and the conclusion across the Japanese source and all 12 translations. Added the previously absent planetary comparison and modern-field discussion to the 11 shorter translations. Corrected claims that Venus lacks a field because of slow rotation alone, that the SAA is an early reversal sign, and that present decline makes a reversal imminent. Compared Sections 6–7 of this current edition with the Japanese source: corrected the 1995 Glatzmaier–Roberts simulation duration to more than 40,000 years (Nature, 1995), removed claims that reversals are inevitable, restored the electric-field term in the Lorentz-force equation, and qualified the fixed magnetopause-distance claim. Revised Mars atmospheric-loss statements to reflect MAVEN evidence and avoid claiming that loss of a global field alone removed its oceans. Sections 2–5 remain outside this review. Also compared Section 5 across the current Japanese source and all 12 translations. Corrected the history to distinguish Brunhes’s 1906 report of reversed lava magnetization from Matsuyama’s 1929 study and inference about early Quaternary polarity. Removed unsupported claims of a world-first periodic-reversal hypothesis and widespread ridicule; qualified the English claims about specimen counts and locations. Sections 2–4 remain unreviewed."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Curie temperature versus hematite's Néel temperature, spontaneous magnetization versus paramagnetism, conducting liquid outer core, geodynamo, lithosphere, remanent magnetization, and local magnetic anomaly across the localized passages."
+          "note": "Checked Curie temperature versus hematite's Néel temperature, spontaneous magnetization versus paramagnetism, conducting liquid outer core, geodynamo, lithosphere, remanent magnetization, and local magnetic anomaly across the localized passages. In the newly aligned closing sections, checked intrinsic/global field, crustal remanent magnetization, South Atlantic Anomaly (SAA), polarity reversal, and planetary dynamo wording. Section 6 terminology now distinguishes a modeled reversal from a universal or inevitable mechanism. Section 7 distinguishes the intrinsic global field, magnetosphere, magnetopause, and atmospheric escape. In Section 5, checked Brunhes, Matsuyama, reversed polarity, the Matuyama/Matsuyama Chron, and the Matuyama–Brunhes boundary. Kept the roughly 774 ka age approximate."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the table conversions (iron 770 °C = 1,043 K; cobalt 1,115 °C = 1,388 K; nickel 358 °C = 631 K; magnetite 580 °C = 853 K; hematite about 680 °C = 953 K) and the stated NOAA field magnitudes and >95% main-field share against the cited sources. The core-temperature translation was aligned to the source's ~5,000–6,000 °C near-center range (about 5,300–6,300 K)."
+          "note": "Checked the table conversions (iron 770 °C = 1,043 K; cobalt 1,115 °C = 1,388 K; nickel 358 °C = 631 K; magnetite 580 °C = 853 K; hematite about 680 °C = 953 K) and the stated NOAA field magnitudes and >95% main-field share against the cited sources. The core-temperature translation was aligned to the source's ~5,000–6,000 °C near-center range (about 5,300–6,300 K). Checked the ~10% surface-field decline since the 1830s and the hundreds-to-thousands-of-years reversal timescale against USGS; removed unsupported precise reversal forecasts and interval-based “overdue” inference. For Section 7, checked the Lorentz-force expression F=q(E+v×B) in the current localized passage and verified that distance wording does not present the magnetopause as fixed. In Section 5, changed the Japanese TRM description so it does not claim that rock magnetization records field intensity with exact fidelity; the localized sections reviewed here discuss recorded direction."
         },
         "code": {
           "status": "checked",
-          "note": "No executable code occurs in the reviewed passages. Inspected and corrected the English Mermaid diagram labels so they no longer state that Gilbert claimed a solid lodestone interior or use an unsupported mantle/core temperature range. The article-only Hugo build passed; Mermaid was not visually checked in a browser."
+          "note": "No executable code occurs in the reviewed passages. Inspected and corrected the English Mermaid diagram labels so they no longer state that Gilbert claimed a solid lodestone interior or use an unsupported mantle/core temperature range. The article-only Hugo build passed; Mermaid was not visually checked in a browser. The added Sections 8–9 and conclusion contain no executable code; existing earlier Mermaid content remains outside this incremental visual review. The review found no executable code in Sections 6–7. Mermaid diagrams were inspected as text only; no browser or assistive-technology review was performed. No executable code occurs in Sections 5–7. Mermaid diagrams were checked as source text only, not visually rendered or tested with assistive technology."
         },
         "links": {
           "status": "checked",
-          "note": "Checked NASA's core-temperature description, NOAA/NCEI's field-source and World Magnetic Model descriptions, GFZ's lithospheric-field summary, and the AGU papers on Curie transitions and Gilbert's geomagnetism history. Relevant citations are present on Japanese, English, Simplified Chinese, and Traditional Chinese pages; NASA temperature citations were added to all localized introductions. Other article links and deployed routes were not audited."
+          "note": "Checked NASA's core-temperature description, NOAA/NCEI's field-source and World Magnetic Model descriptions, GFZ's lithospheric-field summary, and the AGU papers on Curie transitions and Gilbert's geomagnetism history. Relevant citations are present on Japanese, English, Simplified Chinese, and Traditional Chinese pages; NASA temperature citations were added to all localized introductions. Other article links and deployed routes were not audited. Checked the linked USGS reversal FAQ and NASA pages on the South Atlantic Anomaly, Venus, Ganymede, and Mars. The newly added localized links point to these primary institutional sources; deployed routes and all earlier article links remain unaudited. Checked Glatzmaier and Roberts, Nature (1995), https://www.nature.com/articles/377203a0; NASA MAVEN atmospheric-loss findings, https://www.nasa.gov/news-release/maven-maps-electric-currents-around-mars-that-are-fundamental-to-atmospheric-loss/; and NASA magnetopause overview, https://pwg.gsfc.nasa.gov/Education/wmpause.html. Added historical and stratigraphic source checks: Kono, “Motonori Matuyama and reversals of geomagnetic field” (2024), https://www.jstage.jst.go.jp/article/pjab/100/9/100_pjab.100.031/_html/-char/en; IUGS Chibanian GSSP, https://stratigraphy.org/gssps/chibanian."
         }
       },
-      "summary": "Compared the opening and Section 1 across the Japanese source and all 12 translations; corrected factual and translation overstatements about Curie temperatures, crustal magnetization, and Gilbert's terrella model. This is not a full-article review.",
+      "summary": "Reviewed the opening and Section 1, Section 5, Sections 6–7, and Sections 8–9 plus the conclusion against this translation. Corrected identified factual and translation overstatements. Sections 2–4 remain unreviewed; this is not a full-article review.",
       "limitations": [
-        "Partial content review only: the introduction and Section 1 were compared; the rest of the article and translations remains unreviewed.",
-        "Reviewer was Codex (AI); no native-language editor has signed off.",
-        "Localized editions differ in depth; most translations summarize the detailed explanation. This record covers only content present in the reviewed opening and Section 1.",
-        "The English Mermaid diagram was checked textually and through generated HTML, not visually in a browser or with assistive technology.",
+        "Partial content review only: the opening and Section 1, Section 5, Sections 6–7, and Sections 8–9 plus the conclusion were reviewed; Sections 2–4 remain unreviewed.",
+        "Reviewer was Codex (AI); no native-language editor has signed off on any translation.",
+        "Idiomatic quality and publication readiness still need native-language review.",
+        "Mermaid diagrams were not visually checked in a browser or with assistive technology.",
         "Full-site integration, deployment, and post-publication checks remain pending."
       ],
       "referencesChecked": [
-        "NASA Goddard, Earth's core temperature (up to 5,600 K): https://science.nasa.gov/svs/a-guide-to-cosmic-temperatures/",
-        "NOAA/NCEI, Sources of Magnetic Field (core field ~50,000 nT rms; lithospheric field ~150–200 nT rms): https://www.ngdc.noaa.gov/IAGA/vmod/papers/PositionPaperRevised_FLowes.pdf#page=2",
-        "NOAA/NCEI, World Magnetic Model (main field >95% of surface field strength): https://www.ncei.noaa.gov/products/world-magnetic-model",
-        "GFZ German Research Centre for Geosciences, Lithospheric Field (magnetic lithosphere thickness and local anomalies): https://www.gfz.de/en/section/geomagnetism/topics/sources-of-the-earths-magnetic-field/lithospheric-field",
-        "AGU, Measuring the Curie temperature (magnetite and hematite magnetic transition temperatures): https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2012GC004440",
-        "AGU Reviews of Geophysics, The study of Earth's magnetism (Gilbert and De Magnete): https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2006RG000198",
-        "AGU, Second-order magnetic phase transition (continuous vanishing of spontaneous magnetization): https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2005GL024199"
-      ]
+        "U.S. Geological Survey, Are we about to have a magnetic reversal? https://www.usgs.gov/faqs/are-we-about-have-a-magnetic-reversal",
+        "NASA Science, South Atlantic Anomaly 2015 through 2025 https://science.nasa.gov/svs/south-atlantic-anomaly-2015-through-2025/",
+        "NASA Science, 2020 Venus Flagship Mission Study Final Report (slow rotation is not relevant by itself; multiple possible explanations) https://science.nasa.gov/wp-content/uploads/2023/11/venus-flagship-mission.pdf",
+        "NASA Science, Ganymede (only known moon with its own magnetic field) https://science.nasa.gov/jupiter/jupiter-moons/ganymede/",
+        "NASA Science, Mars Facts (no current global field; ancient crustal magnetization) https://science.nasa.gov/mars/facts/?print=detailedfacts",
+        "Glatzmaier and Roberts, Nature (1995), https://www.nature.com/articles/377203a0",
+        "NASA MAVEN atmospheric-loss findings, https://www.nasa.gov/news-release/maven-maps-electric-currents-around-mars-that-are-fundamental-to-atmospheric-loss/",
+        "NASA, The Magnetopause, https://pwg.gsfc.nasa.gov/Education/wmpause.html",
+        "Kono, Motonori Matuyama and reversals of geomagnetic field (2024), https://www.jstage.jst.go.jp/article/pjab/100/9/100_pjab.100.031/_html/-char/en",
+        "IUGS, Chibanian GSSP, https://stratigraphy.org/gssps/chibanian"
+      ],
+      "scopeIncomplete": true
     },
     "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ru.md": {
       "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
-      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
-      "translationHash": "f4d860a14633c69d696620a8447573fe6a09184946d21767dfdaf87311006f4a",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "d6ae720efe133fc43c5974af984c04d5392355b7b2fd77d37bb9d01e279c2b3d",
+      "translationHash": "6f1a07d16be48af71921a04052d875cf9b0fe4e3d1a2ea1011d6ea830429509b",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the Japanese opening and Section 1 with all 12 extant translations. Corrected the claim that temperatures at a fixed depth prove >99% of Earth's volume is demagnetized, the claim that crust contributes <1% of the observed field, and wording that attributed a solid lodestone interior to Gilbert. Clarified that the outer-core geodynamo generates the dominant large-scale field while lithospheric rocks contribute local anomalies. English-only historical/navigation embellishments were removed or qualified. Several editions condense the section; only the recorded introduction and Section 1 are in scope."
+          "note": "Compared the Japanese opening and Section 1 with all 12 extant translations. Corrected the claim that temperatures at a fixed depth prove >99% of Earth's volume is demagnetized, the claim that crust contributes <1% of the observed field, and wording that attributed a solid lodestone interior to Gilbert. Clarified that the outer-core geodynamo generates the dominant large-scale field while lithospheric rocks contribute local anomalies. English-only historical/navigation embellishments were removed or qualified. Several editions condense the section; only the recorded introduction and Section 1 are in scope. Also compared Sections 8–9 and the conclusion across the Japanese source and all 12 translations. Added the previously absent planetary comparison and modern-field discussion to the 11 shorter translations. Corrected claims that Venus lacks a field because of slow rotation alone, that the SAA is an early reversal sign, and that present decline makes a reversal imminent. Compared Sections 6–7 of this current edition with the Japanese source: corrected the 1995 Glatzmaier–Roberts simulation duration to more than 40,000 years (Nature, 1995), removed claims that reversals are inevitable, restored the electric-field term in the Lorentz-force equation, and qualified the fixed magnetopause-distance claim. Revised Mars atmospheric-loss statements to reflect MAVEN evidence and avoid claiming that loss of a global field alone removed its oceans. Sections 2–5 remain outside this review. Also compared Section 5 across the current Japanese source and all 12 translations. Corrected the history to distinguish Brunhes’s 1906 report of reversed lava magnetization from Matsuyama’s 1929 study and inference about early Quaternary polarity. Removed unsupported claims of a world-first periodic-reversal hypothesis and widespread ridicule; qualified the English claims about specimen counts and locations. Sections 2–4 remain unreviewed."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Curie temperature versus hematite's Néel temperature, spontaneous magnetization versus paramagnetism, conducting liquid outer core, geodynamo, lithosphere, remanent magnetization, and local magnetic anomaly across the localized passages."
+          "note": "Checked Curie temperature versus hematite's Néel temperature, spontaneous magnetization versus paramagnetism, conducting liquid outer core, geodynamo, lithosphere, remanent magnetization, and local magnetic anomaly across the localized passages. In the newly aligned closing sections, checked intrinsic/global field, crustal remanent magnetization, South Atlantic Anomaly (SAA), polarity reversal, and planetary dynamo wording. Section 6 terminology now distinguishes a modeled reversal from a universal or inevitable mechanism. Section 7 distinguishes the intrinsic global field, magnetosphere, magnetopause, and atmospheric escape. In Section 5, checked Brunhes, Matsuyama, reversed polarity, the Matuyama/Matsuyama Chron, and the Matuyama–Brunhes boundary. Kept the roughly 774 ka age approximate."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the table conversions (iron 770 °C = 1,043 K; cobalt 1,115 °C = 1,388 K; nickel 358 °C = 631 K; magnetite 580 °C = 853 K; hematite about 680 °C = 953 K) and the stated NOAA field magnitudes and >95% main-field share against the cited sources. The core-temperature translation was aligned to the source's ~5,000–6,000 °C near-center range (about 5,300–6,300 K)."
+          "note": "Checked the table conversions (iron 770 °C = 1,043 K; cobalt 1,115 °C = 1,388 K; nickel 358 °C = 631 K; magnetite 580 °C = 853 K; hematite about 680 °C = 953 K) and the stated NOAA field magnitudes and >95% main-field share against the cited sources. The core-temperature translation was aligned to the source's ~5,000–6,000 °C near-center range (about 5,300–6,300 K). Checked the ~10% surface-field decline since the 1830s and the hundreds-to-thousands-of-years reversal timescale against USGS; removed unsupported precise reversal forecasts and interval-based “overdue” inference. For Section 7, checked the Lorentz-force expression F=q(E+v×B) in the current localized passage and verified that distance wording does not present the magnetopause as fixed. In Section 5, changed the Japanese TRM description so it does not claim that rock magnetization records field intensity with exact fidelity; the localized sections reviewed here discuss recorded direction."
         },
         "code": {
           "status": "checked",
-          "note": "No executable code occurs in the reviewed passages. Inspected and corrected the English Mermaid diagram labels so they no longer state that Gilbert claimed a solid lodestone interior or use an unsupported mantle/core temperature range. The article-only Hugo build passed; Mermaid was not visually checked in a browser."
+          "note": "No executable code occurs in the reviewed passages. Inspected and corrected the English Mermaid diagram labels so they no longer state that Gilbert claimed a solid lodestone interior or use an unsupported mantle/core temperature range. The article-only Hugo build passed; Mermaid was not visually checked in a browser. The added Sections 8–9 and conclusion contain no executable code; existing earlier Mermaid content remains outside this incremental visual review. The review found no executable code in Sections 6–7. Mermaid diagrams were inspected as text only; no browser or assistive-technology review was performed. No executable code occurs in Sections 5–7. Mermaid diagrams were checked as source text only, not visually rendered or tested with assistive technology."
         },
         "links": {
           "status": "checked",
-          "note": "Checked NASA's core-temperature description, NOAA/NCEI's field-source and World Magnetic Model descriptions, GFZ's lithospheric-field summary, and the AGU papers on Curie transitions and Gilbert's geomagnetism history. Relevant citations are present on Japanese, English, Simplified Chinese, and Traditional Chinese pages; NASA temperature citations were added to all localized introductions. Other article links and deployed routes were not audited."
+          "note": "Checked NASA's core-temperature description, NOAA/NCEI's field-source and World Magnetic Model descriptions, GFZ's lithospheric-field summary, and the AGU papers on Curie transitions and Gilbert's geomagnetism history. Relevant citations are present on Japanese, English, Simplified Chinese, and Traditional Chinese pages; NASA temperature citations were added to all localized introductions. Other article links and deployed routes were not audited. Checked the linked USGS reversal FAQ and NASA pages on the South Atlantic Anomaly, Venus, Ganymede, and Mars. The newly added localized links point to these primary institutional sources; deployed routes and all earlier article links remain unaudited. Checked Glatzmaier and Roberts, Nature (1995), https://www.nature.com/articles/377203a0; NASA MAVEN atmospheric-loss findings, https://www.nasa.gov/news-release/maven-maps-electric-currents-around-mars-that-are-fundamental-to-atmospheric-loss/; and NASA magnetopause overview, https://pwg.gsfc.nasa.gov/Education/wmpause.html. Added historical and stratigraphic source checks: Kono, “Motonori Matuyama and reversals of geomagnetic field” (2024), https://www.jstage.jst.go.jp/article/pjab/100/9/100_pjab.100.031/_html/-char/en; IUGS Chibanian GSSP, https://stratigraphy.org/gssps/chibanian."
         }
       },
-      "summary": "Compared the opening and Section 1 across the Japanese source and all 12 translations; corrected factual and translation overstatements about Curie temperatures, crustal magnetization, and Gilbert's terrella model. This is not a full-article review.",
+      "summary": "Reviewed the opening and Section 1, Section 5, Sections 6–7, and Sections 8–9 plus the conclusion against this translation. Corrected identified factual and translation overstatements. Sections 2–4 remain unreviewed; this is not a full-article review.",
       "limitations": [
-        "Partial content review only: the introduction and Section 1 were compared; the rest of the article and translations remains unreviewed.",
-        "Reviewer was Codex (AI); no native-language editor has signed off.",
-        "Localized editions differ in depth; most translations summarize the detailed explanation. This record covers only content present in the reviewed opening and Section 1.",
-        "The English Mermaid diagram was checked textually and through generated HTML, not visually in a browser or with assistive technology.",
+        "Partial content review only: the opening and Section 1, Section 5, Sections 6–7, and Sections 8–9 plus the conclusion were reviewed; Sections 2–4 remain unreviewed.",
+        "Reviewer was Codex (AI); no native-language editor has signed off on any translation.",
+        "Idiomatic quality and publication readiness still need native-language review.",
+        "Mermaid diagrams were not visually checked in a browser or with assistive technology.",
         "Full-site integration, deployment, and post-publication checks remain pending."
       ],
       "referencesChecked": [
-        "NASA Goddard, Earth's core temperature (up to 5,600 K): https://science.nasa.gov/svs/a-guide-to-cosmic-temperatures/",
-        "NOAA/NCEI, Sources of Magnetic Field (core field ~50,000 nT rms; lithospheric field ~150–200 nT rms): https://www.ngdc.noaa.gov/IAGA/vmod/papers/PositionPaperRevised_FLowes.pdf#page=2",
-        "NOAA/NCEI, World Magnetic Model (main field >95% of surface field strength): https://www.ncei.noaa.gov/products/world-magnetic-model",
-        "GFZ German Research Centre for Geosciences, Lithospheric Field (magnetic lithosphere thickness and local anomalies): https://www.gfz.de/en/section/geomagnetism/topics/sources-of-the-earths-magnetic-field/lithospheric-field",
-        "AGU, Measuring the Curie temperature (magnetite and hematite magnetic transition temperatures): https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2012GC004440",
-        "AGU Reviews of Geophysics, The study of Earth's magnetism (Gilbert and De Magnete): https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2006RG000198",
-        "AGU, Second-order magnetic phase transition (continuous vanishing of spontaneous magnetization): https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2005GL024199"
-      ]
+        "U.S. Geological Survey, Are we about to have a magnetic reversal? https://www.usgs.gov/faqs/are-we-about-have-a-magnetic-reversal",
+        "NASA Science, South Atlantic Anomaly 2015 through 2025 https://science.nasa.gov/svs/south-atlantic-anomaly-2015-through-2025/",
+        "NASA Science, 2020 Venus Flagship Mission Study Final Report (slow rotation is not relevant by itself; multiple possible explanations) https://science.nasa.gov/wp-content/uploads/2023/11/venus-flagship-mission.pdf",
+        "NASA Science, Ganymede (only known moon with its own magnetic field) https://science.nasa.gov/jupiter/jupiter-moons/ganymede/",
+        "NASA Science, Mars Facts (no current global field; ancient crustal magnetization) https://science.nasa.gov/mars/facts/?print=detailedfacts",
+        "Glatzmaier and Roberts, Nature (1995), https://www.nature.com/articles/377203a0",
+        "NASA MAVEN atmospheric-loss findings, https://www.nasa.gov/news-release/maven-maps-electric-currents-around-mars-that-are-fundamental-to-atmospheric-loss/",
+        "NASA, The Magnetopause, https://pwg.gsfc.nasa.gov/Education/wmpause.html",
+        "Kono, Motonori Matuyama and reversals of geomagnetic field (2024), https://www.jstage.jst.go.jp/article/pjab/100/9/100_pjab.100.031/_html/-char/en",
+        "IUGS, Chibanian GSSP, https://stratigraphy.org/gssps/chibanian"
+      ],
+      "scopeIncomplete": true
     },
     "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.zh-cn.md": {
       "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
-      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
-      "translationHash": "1507d6e09bf4055f8a9bad0efbf8ce39d07fc295870c8b99bfc83e23619cadca",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "d6ae720efe133fc43c5974af984c04d5392355b7b2fd77d37bb9d01e279c2b3d",
+      "translationHash": "44879f6d6014f18de36fb07a0fce8b298fcb4e65bd1e1fe9737e68f2812e7e04",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the Japanese opening and Section 1 with all 12 extant translations. Corrected the claim that temperatures at a fixed depth prove >99% of Earth's volume is demagnetized, the claim that crust contributes <1% of the observed field, and wording that attributed a solid lodestone interior to Gilbert. Clarified that the outer-core geodynamo generates the dominant large-scale field while lithospheric rocks contribute local anomalies. English-only historical/navigation embellishments were removed or qualified. Several editions condense the section; only the recorded introduction and Section 1 are in scope."
+          "note": "Compared the Japanese opening and Section 1 with all 12 extant translations. Corrected the claim that temperatures at a fixed depth prove >99% of Earth's volume is demagnetized, the claim that crust contributes <1% of the observed field, and wording that attributed a solid lodestone interior to Gilbert. Clarified that the outer-core geodynamo generates the dominant large-scale field while lithospheric rocks contribute local anomalies. English-only historical/navigation embellishments were removed or qualified. Several editions condense the section; only the recorded introduction and Section 1 are in scope. Also compared Sections 8–9 and the conclusion across the Japanese source and all 12 translations. Added the previously absent planetary comparison and modern-field discussion to the 11 shorter translations. Corrected claims that Venus lacks a field because of slow rotation alone, that the SAA is an early reversal sign, and that present decline makes a reversal imminent. Compared Sections 6–7 of this current edition with the Japanese source: corrected the 1995 Glatzmaier–Roberts simulation duration to more than 40,000 years (Nature, 1995), removed claims that reversals are inevitable, restored the electric-field term in the Lorentz-force equation, and qualified the fixed magnetopause-distance claim. Revised Mars atmospheric-loss statements to reflect MAVEN evidence and avoid claiming that loss of a global field alone removed its oceans. Sections 2–5 remain outside this review. Also compared Section 5 across the current Japanese source and all 12 translations. Corrected the history to distinguish Brunhes’s 1906 report of reversed lava magnetization from Matsuyama’s 1929 study and inference about early Quaternary polarity. Removed unsupported claims of a world-first periodic-reversal hypothesis and widespread ridicule; qualified the English claims about specimen counts and locations. Sections 2–4 remain unreviewed."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Curie temperature versus hematite's Néel temperature, spontaneous magnetization versus paramagnetism, conducting liquid outer core, geodynamo, lithosphere, remanent magnetization, and local magnetic anomaly across the localized passages."
+          "note": "Checked Curie temperature versus hematite's Néel temperature, spontaneous magnetization versus paramagnetism, conducting liquid outer core, geodynamo, lithosphere, remanent magnetization, and local magnetic anomaly across the localized passages. In the newly aligned closing sections, checked intrinsic/global field, crustal remanent magnetization, South Atlantic Anomaly (SAA), polarity reversal, and planetary dynamo wording. Section 6 terminology now distinguishes a modeled reversal from a universal or inevitable mechanism. Section 7 distinguishes the intrinsic global field, magnetosphere, magnetopause, and atmospheric escape. In Section 5, checked Brunhes, Matsuyama, reversed polarity, the Matuyama/Matsuyama Chron, and the Matuyama–Brunhes boundary. Kept the roughly 774 ka age approximate."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the table conversions (iron 770 °C = 1,043 K; cobalt 1,115 °C = 1,388 K; nickel 358 °C = 631 K; magnetite 580 °C = 853 K; hematite about 680 °C = 953 K) and the stated NOAA field magnitudes and >95% main-field share against the cited sources. The core-temperature translation was aligned to the source's ~5,000–6,000 °C near-center range (about 5,300–6,300 K)."
+          "note": "Checked the table conversions (iron 770 °C = 1,043 K; cobalt 1,115 °C = 1,388 K; nickel 358 °C = 631 K; magnetite 580 °C = 853 K; hematite about 680 °C = 953 K) and the stated NOAA field magnitudes and >95% main-field share against the cited sources. The core-temperature translation was aligned to the source's ~5,000–6,000 °C near-center range (about 5,300–6,300 K). Checked the ~10% surface-field decline since the 1830s and the hundreds-to-thousands-of-years reversal timescale against USGS; removed unsupported precise reversal forecasts and interval-based “overdue” inference. For Section 7, checked the Lorentz-force expression F=q(E+v×B) in the current localized passage and verified that distance wording does not present the magnetopause as fixed. In Section 5, changed the Japanese TRM description so it does not claim that rock magnetization records field intensity with exact fidelity; the localized sections reviewed here discuss recorded direction."
         },
         "code": {
           "status": "checked",
-          "note": "No executable code occurs in the reviewed passages. Inspected and corrected the English Mermaid diagram labels so they no longer state that Gilbert claimed a solid lodestone interior or use an unsupported mantle/core temperature range. The article-only Hugo build passed; Mermaid was not visually checked in a browser."
+          "note": "No executable code occurs in the reviewed passages. Inspected and corrected the English Mermaid diagram labels so they no longer state that Gilbert claimed a solid lodestone interior or use an unsupported mantle/core temperature range. The article-only Hugo build passed; Mermaid was not visually checked in a browser. The added Sections 8–9 and conclusion contain no executable code; existing earlier Mermaid content remains outside this incremental visual review. The review found no executable code in Sections 6–7. Mermaid diagrams were inspected as text only; no browser or assistive-technology review was performed. No executable code occurs in Sections 5–7. Mermaid diagrams were checked as source text only, not visually rendered or tested with assistive technology."
         },
         "links": {
           "status": "checked",
-          "note": "Checked NASA's core-temperature description, NOAA/NCEI's field-source and World Magnetic Model descriptions, GFZ's lithospheric-field summary, and the AGU papers on Curie transitions and Gilbert's geomagnetism history. Relevant citations are present on Japanese, English, Simplified Chinese, and Traditional Chinese pages; NASA temperature citations were added to all localized introductions. Other article links and deployed routes were not audited."
+          "note": "Checked NASA's core-temperature description, NOAA/NCEI's field-source and World Magnetic Model descriptions, GFZ's lithospheric-field summary, and the AGU papers on Curie transitions and Gilbert's geomagnetism history. Relevant citations are present on Japanese, English, Simplified Chinese, and Traditional Chinese pages; NASA temperature citations were added to all localized introductions. Other article links and deployed routes were not audited. Checked the linked USGS reversal FAQ and NASA pages on the South Atlantic Anomaly, Venus, Ganymede, and Mars. The newly added localized links point to these primary institutional sources; deployed routes and all earlier article links remain unaudited. Checked Glatzmaier and Roberts, Nature (1995), https://www.nature.com/articles/377203a0; NASA MAVEN atmospheric-loss findings, https://www.nasa.gov/news-release/maven-maps-electric-currents-around-mars-that-are-fundamental-to-atmospheric-loss/; and NASA magnetopause overview, https://pwg.gsfc.nasa.gov/Education/wmpause.html. Added historical and stratigraphic source checks: Kono, “Motonori Matuyama and reversals of geomagnetic field” (2024), https://www.jstage.jst.go.jp/article/pjab/100/9/100_pjab.100.031/_html/-char/en; IUGS Chibanian GSSP, https://stratigraphy.org/gssps/chibanian."
         }
       },
-      "summary": "Compared the opening and Section 1 across the Japanese source and all 12 translations; corrected factual and translation overstatements about Curie temperatures, crustal magnetization, and Gilbert's terrella model. This is not a full-article review.",
+      "summary": "Reviewed the opening and Section 1, Section 5, Sections 6–7, and Sections 8–9 plus the conclusion against this translation. Corrected identified factual and translation overstatements. Sections 2–4 remain unreviewed; this is not a full-article review.",
       "limitations": [
-        "Partial content review only: the introduction and Section 1 were compared; the rest of the article and translations remains unreviewed.",
-        "Reviewer was Codex (AI); no native-language editor has signed off.",
-        "Localized editions differ in depth; most translations summarize the detailed explanation. This record covers only content present in the reviewed opening and Section 1.",
-        "The English Mermaid diagram was checked textually and through generated HTML, not visually in a browser or with assistive technology.",
+        "Partial content review only: the opening and Section 1, Section 5, Sections 6–7, and Sections 8–9 plus the conclusion were reviewed; Sections 2–4 remain unreviewed.",
+        "Reviewer was Codex (AI); no native-language editor has signed off on any translation.",
+        "Idiomatic quality and publication readiness still need native-language review.",
+        "Mermaid diagrams were not visually checked in a browser or with assistive technology.",
         "Full-site integration, deployment, and post-publication checks remain pending."
       ],
       "referencesChecked": [
-        "NASA Goddard, Earth's core temperature (up to 5,600 K): https://science.nasa.gov/svs/a-guide-to-cosmic-temperatures/",
-        "NOAA/NCEI, Sources of Magnetic Field (core field ~50,000 nT rms; lithospheric field ~150–200 nT rms): https://www.ngdc.noaa.gov/IAGA/vmod/papers/PositionPaperRevised_FLowes.pdf#page=2",
-        "NOAA/NCEI, World Magnetic Model (main field >95% of surface field strength): https://www.ncei.noaa.gov/products/world-magnetic-model",
-        "GFZ German Research Centre for Geosciences, Lithospheric Field (magnetic lithosphere thickness and local anomalies): https://www.gfz.de/en/section/geomagnetism/topics/sources-of-the-earths-magnetic-field/lithospheric-field",
-        "AGU, Measuring the Curie temperature (magnetite and hematite magnetic transition temperatures): https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2012GC004440",
-        "AGU Reviews of Geophysics, The study of Earth's magnetism (Gilbert and De Magnete): https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2006RG000198",
-        "AGU, Second-order magnetic phase transition (continuous vanishing of spontaneous magnetization): https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2005GL024199"
-      ]
+        "U.S. Geological Survey, Are we about to have a magnetic reversal? https://www.usgs.gov/faqs/are-we-about-have-a-magnetic-reversal",
+        "NASA Science, South Atlantic Anomaly 2015 through 2025 https://science.nasa.gov/svs/south-atlantic-anomaly-2015-through-2025/",
+        "NASA Science, 2020 Venus Flagship Mission Study Final Report (slow rotation is not relevant by itself; multiple possible explanations) https://science.nasa.gov/wp-content/uploads/2023/11/venus-flagship-mission.pdf",
+        "NASA Science, Ganymede (only known moon with its own magnetic field) https://science.nasa.gov/jupiter/jupiter-moons/ganymede/",
+        "NASA Science, Mars Facts (no current global field; ancient crustal magnetization) https://science.nasa.gov/mars/facts/?print=detailedfacts",
+        "Glatzmaier and Roberts, Nature (1995), https://www.nature.com/articles/377203a0",
+        "NASA MAVEN atmospheric-loss findings, https://www.nasa.gov/news-release/maven-maps-electric-currents-around-mars-that-are-fundamental-to-atmospheric-loss/",
+        "NASA, The Magnetopause, https://pwg.gsfc.nasa.gov/Education/wmpause.html",
+        "Kono, Motonori Matuyama and reversals of geomagnetic field (2024), https://www.jstage.jst.go.jp/article/pjab/100/9/100_pjab.100.031/_html/-char/en",
+        "IUGS, Chibanian GSSP, https://stratigraphy.org/gssps/chibanian"
+      ],
+      "scopeIncomplete": true
     },
     "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.zh-tw.md": {
       "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
-      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
-      "translationHash": "9d08cfd271e53c2dfa788e81331c2bd6e5d3d18ff67394ad8033237867b23eda",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "d6ae720efe133fc43c5974af984c04d5392355b7b2fd77d37bb9d01e279c2b3d",
+      "translationHash": "95d374e6c8343a2a40b2f7244f0e8bdd3b8d7dcbde3b3a8c9a65c990958c7058",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the Japanese opening and Section 1 with all 12 extant translations. Corrected the claim that temperatures at a fixed depth prove >99% of Earth's volume is demagnetized, the claim that crust contributes <1% of the observed field, and wording that attributed a solid lodestone interior to Gilbert. Clarified that the outer-core geodynamo generates the dominant large-scale field while lithospheric rocks contribute local anomalies. English-only historical/navigation embellishments were removed or qualified. Several editions condense the section; only the recorded introduction and Section 1 are in scope."
+          "note": "Compared the Japanese opening and Section 1 with all 12 extant translations. Corrected the claim that temperatures at a fixed depth prove >99% of Earth's volume is demagnetized, the claim that crust contributes <1% of the observed field, and wording that attributed a solid lodestone interior to Gilbert. Clarified that the outer-core geodynamo generates the dominant large-scale field while lithospheric rocks contribute local anomalies. English-only historical/navigation embellishments were removed or qualified. Several editions condense the section; only the recorded introduction and Section 1 are in scope. Also compared Sections 8–9 and the conclusion across the Japanese source and all 12 translations. Added the previously absent planetary comparison and modern-field discussion to the 11 shorter translations. Corrected claims that Venus lacks a field because of slow rotation alone, that the SAA is an early reversal sign, and that present decline makes a reversal imminent. Compared Sections 6–7 of this current edition with the Japanese source: corrected the 1995 Glatzmaier–Roberts simulation duration to more than 40,000 years (Nature, 1995), removed claims that reversals are inevitable, restored the electric-field term in the Lorentz-force equation, and qualified the fixed magnetopause-distance claim. Revised Mars atmospheric-loss statements to reflect MAVEN evidence and avoid claiming that loss of a global field alone removed its oceans. Sections 2–5 remain outside this review. Also compared Section 5 across the current Japanese source and all 12 translations. Corrected the history to distinguish Brunhes’s 1906 report of reversed lava magnetization from Matsuyama’s 1929 study and inference about early Quaternary polarity. Removed unsupported claims of a world-first periodic-reversal hypothesis and widespread ridicule; qualified the English claims about specimen counts and locations. Sections 2–4 remain unreviewed."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Curie temperature versus hematite's Néel temperature, spontaneous magnetization versus paramagnetism, conducting liquid outer core, geodynamo, lithosphere, remanent magnetization, and local magnetic anomaly across the localized passages."
+          "note": "Checked Curie temperature versus hematite's Néel temperature, spontaneous magnetization versus paramagnetism, conducting liquid outer core, geodynamo, lithosphere, remanent magnetization, and local magnetic anomaly across the localized passages. In the newly aligned closing sections, checked intrinsic/global field, crustal remanent magnetization, South Atlantic Anomaly (SAA), polarity reversal, and planetary dynamo wording. Section 6 terminology now distinguishes a modeled reversal from a universal or inevitable mechanism. Section 7 distinguishes the intrinsic global field, magnetosphere, magnetopause, and atmospheric escape. In Section 5, checked Brunhes, Matsuyama, reversed polarity, the Matuyama/Matsuyama Chron, and the Matuyama–Brunhes boundary. Kept the roughly 774 ka age approximate."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the table conversions (iron 770 °C = 1,043 K; cobalt 1,115 °C = 1,388 K; nickel 358 °C = 631 K; magnetite 580 °C = 853 K; hematite about 680 °C = 953 K) and the stated NOAA field magnitudes and >95% main-field share against the cited sources. The core-temperature translation was aligned to the source's ~5,000–6,000 °C near-center range (about 5,300–6,300 K)."
+          "note": "Checked the table conversions (iron 770 °C = 1,043 K; cobalt 1,115 °C = 1,388 K; nickel 358 °C = 631 K; magnetite 580 °C = 853 K; hematite about 680 °C = 953 K) and the stated NOAA field magnitudes and >95% main-field share against the cited sources. The core-temperature translation was aligned to the source's ~5,000–6,000 °C near-center range (about 5,300–6,300 K). Checked the ~10% surface-field decline since the 1830s and the hundreds-to-thousands-of-years reversal timescale against USGS; removed unsupported precise reversal forecasts and interval-based “overdue” inference. For Section 7, checked the Lorentz-force expression F=q(E+v×B) in the current localized passage and verified that distance wording does not present the magnetopause as fixed. In Section 5, changed the Japanese TRM description so it does not claim that rock magnetization records field intensity with exact fidelity; the localized sections reviewed here discuss recorded direction."
         },
         "code": {
           "status": "checked",
-          "note": "No executable code occurs in the reviewed passages. Inspected and corrected the English Mermaid diagram labels so they no longer state that Gilbert claimed a solid lodestone interior or use an unsupported mantle/core temperature range. The article-only Hugo build passed; Mermaid was not visually checked in a browser."
+          "note": "No executable code occurs in the reviewed passages. Inspected and corrected the English Mermaid diagram labels so they no longer state that Gilbert claimed a solid lodestone interior or use an unsupported mantle/core temperature range. The article-only Hugo build passed; Mermaid was not visually checked in a browser. The added Sections 8–9 and conclusion contain no executable code; existing earlier Mermaid content remains outside this incremental visual review. The review found no executable code in Sections 6–7. Mermaid diagrams were inspected as text only; no browser or assistive-technology review was performed. No executable code occurs in Sections 5–7. Mermaid diagrams were checked as source text only, not visually rendered or tested with assistive technology."
         },
         "links": {
           "status": "checked",
-          "note": "Checked NASA's core-temperature description, NOAA/NCEI's field-source and World Magnetic Model descriptions, GFZ's lithospheric-field summary, and the AGU papers on Curie transitions and Gilbert's geomagnetism history. Relevant citations are present on Japanese, English, Simplified Chinese, and Traditional Chinese pages; NASA temperature citations were added to all localized introductions. Other article links and deployed routes were not audited."
+          "note": "Checked NASA's core-temperature description, NOAA/NCEI's field-source and World Magnetic Model descriptions, GFZ's lithospheric-field summary, and the AGU papers on Curie transitions and Gilbert's geomagnetism history. Relevant citations are present on Japanese, English, Simplified Chinese, and Traditional Chinese pages; NASA temperature citations were added to all localized introductions. Other article links and deployed routes were not audited. Checked the linked USGS reversal FAQ and NASA pages on the South Atlantic Anomaly, Venus, Ganymede, and Mars. The newly added localized links point to these primary institutional sources; deployed routes and all earlier article links remain unaudited. Checked Glatzmaier and Roberts, Nature (1995), https://www.nature.com/articles/377203a0; NASA MAVEN atmospheric-loss findings, https://www.nasa.gov/news-release/maven-maps-electric-currents-around-mars-that-are-fundamental-to-atmospheric-loss/; and NASA magnetopause overview, https://pwg.gsfc.nasa.gov/Education/wmpause.html. Added historical and stratigraphic source checks: Kono, “Motonori Matuyama and reversals of geomagnetic field” (2024), https://www.jstage.jst.go.jp/article/pjab/100/9/100_pjab.100.031/_html/-char/en; IUGS Chibanian GSSP, https://stratigraphy.org/gssps/chibanian."
         }
       },
-      "summary": "Compared the opening and Section 1 across the Japanese source and all 12 translations; corrected factual and translation overstatements about Curie temperatures, crustal magnetization, and Gilbert's terrella model. This is not a full-article review.",
+      "summary": "Reviewed the opening and Section 1, Section 5, Sections 6–7, and Sections 8–9 plus the conclusion against this translation. Corrected identified factual and translation overstatements. Sections 2–4 remain unreviewed; this is not a full-article review.",
       "limitations": [
-        "Partial content review only: the introduction and Section 1 were compared; the rest of the article and translations remains unreviewed.",
-        "Reviewer was Codex (AI); no native-language editor has signed off.",
-        "Localized editions differ in depth; most translations summarize the detailed explanation. This record covers only content present in the reviewed opening and Section 1.",
-        "The English Mermaid diagram was checked textually and through generated HTML, not visually in a browser or with assistive technology.",
+        "Partial content review only: the opening and Section 1, Section 5, Sections 6–7, and Sections 8–9 plus the conclusion were reviewed; Sections 2–4 remain unreviewed.",
+        "Reviewer was Codex (AI); no native-language editor has signed off on any translation.",
+        "Idiomatic quality and publication readiness still need native-language review.",
+        "Mermaid diagrams were not visually checked in a browser or with assistive technology.",
         "Full-site integration, deployment, and post-publication checks remain pending."
       ],
       "referencesChecked": [
-        "NASA Goddard, Earth's core temperature (up to 5,600 K): https://science.nasa.gov/svs/a-guide-to-cosmic-temperatures/",
-        "NOAA/NCEI, Sources of Magnetic Field (core field ~50,000 nT rms; lithospheric field ~150–200 nT rms): https://www.ngdc.noaa.gov/IAGA/vmod/papers/PositionPaperRevised_FLowes.pdf#page=2",
-        "NOAA/NCEI, World Magnetic Model (main field >95% of surface field strength): https://www.ncei.noaa.gov/products/world-magnetic-model",
-        "GFZ German Research Centre for Geosciences, Lithospheric Field (magnetic lithosphere thickness and local anomalies): https://www.gfz.de/en/section/geomagnetism/topics/sources-of-the-earths-magnetic-field/lithospheric-field",
-        "AGU, Measuring the Curie temperature (magnetite and hematite magnetic transition temperatures): https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2012GC004440",
-        "AGU Reviews of Geophysics, The study of Earth's magnetism (Gilbert and De Magnete): https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2006RG000198",
-        "AGU, Second-order magnetic phase transition (continuous vanishing of spontaneous magnetization): https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2005GL024199"
-      ]
+        "U.S. Geological Survey, Are we about to have a magnetic reversal? https://www.usgs.gov/faqs/are-we-about-have-a-magnetic-reversal",
+        "NASA Science, South Atlantic Anomaly 2015 through 2025 https://science.nasa.gov/svs/south-atlantic-anomaly-2015-through-2025/",
+        "NASA Science, 2020 Venus Flagship Mission Study Final Report (slow rotation is not relevant by itself; multiple possible explanations) https://science.nasa.gov/wp-content/uploads/2023/11/venus-flagship-mission.pdf",
+        "NASA Science, Ganymede (only known moon with its own magnetic field) https://science.nasa.gov/jupiter/jupiter-moons/ganymede/",
+        "NASA Science, Mars Facts (no current global field; ancient crustal magnetization) https://science.nasa.gov/mars/facts/?print=detailedfacts",
+        "Glatzmaier and Roberts, Nature (1995), https://www.nature.com/articles/377203a0",
+        "NASA MAVEN atmospheric-loss findings, https://www.nasa.gov/news-release/maven-maps-electric-currents-around-mars-that-are-fundamental-to-atmospheric-loss/",
+        "NASA, The Magnetopause, https://pwg.gsfc.nasa.gov/Education/wmpause.html",
+        "Kono, Motonori Matuyama and reversals of geomagnetic field (2024), https://www.jstage.jst.go.jp/article/pjab/100/9/100_pjab.100.031/_html/-char/en",
+        "IUGS, Chibanian GSSP, https://stratigraphy.org/gssps/chibanian"
+      ],
+      "scopeIncomplete": true
     }
   }
 }

@@ -112,7 +112,7 @@ flowchart LR
 
 Kühlt Magma unter die Curie-Temperatur ab, frieren magnetische Minerale die Richtung des damaligen Erdmagnetfeldes dauerhaft ein (<strong>thermoremanente Magnetisierung</strong>).
 
-1929 stellte der japanische Geophysiker <strong>Motonori Matsuyama</strong> fest, dass ältere Basaltschichten genau umgekehrt zur heutigen Richtung magnetisiert sind, und postulierte kühn die <strong>Umpolung des Erdmagnetfeldes</strong>. Die Epoche vor 774.000 bis 2,58 Millionen Jahren heißt heute <strong>Matsuyama-Epoche</strong>. Das symmetrische Muster magnetischer Streifen auf dem Meeresboden bewies in den 1960er Jahren die Plattentektonik.
+Der französische Physiker Bernard Brunhes berichtete 1906 über Lava in Frankreich, deren Magnetisierung der heutigen Feldrichtung entgegengesetzt war. 1929 untersuchte der japanische Geophysiker <strong>Motonori Matsuyama</strong> ältere Vulkanite und schloss, dass das Erdmagnetfeld im frühen Quartär umgekehrt gewesen war. Das belegt keine regelmäßige Periodizität der Umpolungen. Die Epoche vor 774.000 bis 2,58 Millionen Jahren heißt heute <strong>Matsuyama-Epoche</strong>. Das symmetrische Muster magnetischer Streifen auf dem Meeresboden bewies in den 1960er Jahren die Plattentektonik.
 
 2020 ratifizierte die IUGS das <strong>Chibanium (Chiba-Zeitalter)</strong>: Ein Sedimentprofil in Chiba (Japan) dokumentiert die letzte Umpolung (Matuyama-Brunhes-Grenze vor 774.000 Jahren) mit unübertroffener zeitlicher Auflösung.
 
@@ -120,14 +120,39 @@ Kühlt Magma unter die Curie-Temperatur ab, frieren magnetische Minerale die Ric
 
 ## 6. Chaos im Erdkern: Computersimulationen der Umpolung
 
-1995 simulierten Gary Glatzmaier und Paul Roberts den Geodynamo auf Supercomputern über 300.000 Jahre hinweg. Das Ergebnis: Ohne äußere Einwirkung bricht das Dipolfeld durch <strong>nichtlineare chaotische Fluktuationen</strong> im flüssigen Kern spontan um 80 bis 90 % ein, zerfällt in chaotische Multipole und organisiert sich innerhalb weniger Jahrtausende mit umgekehrter Polarität neu. Umpolungen sind eine natürliche Eigenschaft turbulenter Dynamos.
+1995 veröffentlichten Gary Glatzmaier und Paul Roberts eine dreidimensionale, selbstkonsistente Geodynamo-Simulation, in der das Magnetfeld über mehr als 40.000 Jahre erhalten blieb und sich schließlich umkehrte. Das Modell zeigt, dass eine Umpolung ohne äußeren Auslöser entstehen kann; es beweist nicht, dass Umpolungen unvermeidlich sind oder immer auf dieselbe Weise ablaufen.
 
 ---
 
 ## 7. Der kosmische Schutzschild: Warum die Erde lebt und der Mars starb
 
-Das Erdmagnetfeld wölbt sich zehntausende Kilometer weit in den Weltraum und bildet die <strong>Magnetosphäre</strong>. Durch die <strong>Lorentzkraft $\mathbf{F} = q(\mathbf{v} \times \mathbf{B})$</strong> werden die tödlichen, hochenergetischen Ionen des Überschall-Sonnenwinds abgelenkt. Eingefangene Teilchen bilden die <strong>Van-Allen-Strahlungsgürtel</strong> und erzeugen in den Polregionen das magische Leuchten der <strong>Polarlichter</strong>.
+Das Erdmagnetfeld beeinflusst die Wechselwirkung des Sonnenwinds mit der oberen Atmosphäre und bildet die <strong>Magnetosphäre</strong>. Für Teilchen mit Ladung $q$, Geschwindigkeit $\mathbf{v}$ und elektrischen sowie magnetischen Feldern $\mathbf{E}$ und $\mathbf{B}$ gilt die Lorentzkraft $\mathbf{F}=q(\mathbf{E}+\mathbf{v}\times\mathbf{B})$. Eingefangene Teilchen bilden die <strong>Van-Allen-Strahlungsgürtel</strong>; Teilchen, die in die Polarregionen gelangen, tragen zu <strong>Polarlichtern</strong> bei.
 
-Auf dem kleineren Nachbarplaneten <strong>Mars</strong> erlosch der Kern-Dynamo vor vier Milliarden Jahren durch rasche Abkühlung. Ohne Magnetschild riss der Sonnenwind fast die gesamte Atmosphäre und das Wasser des Planeten ins All und verwandelte ihn in eine eiskalte Wüste.
+Auf dem <strong>Mars</strong> gibt es kein globales, der Erde vergleichbares Eigenmagnetfeld. NASA-MAVEN-Messungen zeigen, dass Sonnenwind und Sonnenstrahlung zum Verlust von Atmosphärengasen beitragen. Die Entwicklung der Atmosphäre hat jedoch mehrere Ursachen; die Aussage, der Sonnenwind habe die Meere des Mars einfach ins All gerissen, ist nicht belegt. Teile des Wassers sind wahrscheinlich gefroren oder im Untergrund gespeichert.
 
 Das flüssige Eisenmeer tief unter unseren Füßen ist somit der unsichtbare Lebensretter unseres Planeten.
+
+
+---
+
+## 8. Vergleich von Planeten und Monden
+
+Der Vergleich zeigt, dass ein Dynamo nicht von einer einzigen Bedingung abhängt. Merkur besitzt ein schwaches globales Feld. Der Mars besitzt heute kein globales Feld, doch Teile seiner Kruste bewahren die Magnetisierung eines alten Feldes. Jupiter hat ein starkes Eigenfeld; Ganymed ist der einzige bekannte Mond mit einem eigenen Magnetfeld.
+
+Auch der Venus fehlt heute ein globales Eigenfeld wie das der Erde. Ihre langsame Rotation allein erklärt dies nicht. Als mögliche Ursachen werden unter anderem das Wachstum eines inneren Kerns, der Wärmefluss durch den Mantel und die Entstehungsgeschichte diskutiert. Die Frage ist offen.
+
+## 9. Heutige Änderungen und die Südatlantische Anomalie
+
+Seit Beginn der Messungen in den 1830er-Jahren ist die mittlere Stärke des Erdmagnetfelds an der Oberfläche um etwa 10 Prozent gesunken. Das Feld kann sich jedoch auch ohne Umpolung ändern. Der Rückgang allein zeigt daher keine unmittelbar bevorstehende Umpolung an. Die Abstände zwischen Umpolungen sind unregelmäßig.
+
+Die Südatlantische Anomalie (SAA) ist ein Gebiet schwächeren Feldes über Teilen Südamerikas und des Südatlantiks. Satelliten können dort stärkerer Strahlung ausgesetzt sein; Veränderungen der SAA belegen jedoch keinen Beginn einer Umpolung. NASA-Beobachtungen zeigen, dass sich ihre Form verändert und sich zwei schwächere Bereiche ausbilden.
+
+Geologische Befunde deuten darauf hin, dass eine Umpolung gewöhnlich Hunderte bis Tausende Jahre dauert. Aus dem heutigen Feld allein lässt sich der Zeitpunkt der nächsten Umpolung nicht vorhersagen. Das Magnetfeld ist ein Teil der Wechselwirkung der Erde mit dem Weltraum, aber nicht der einzige Einfluss auf Atmosphäre und Leben.
+
+Quellen: [USGS](https://www.usgs.gov/faqs/are-we-about-have-a-magnetic-reversal) · [NASA: Südatlantische Anomalie](https://science.nasa.gov/svs/south-atlantic-anomaly-2015-through-2025/) · [NASA: Venus-Studie](https://science.nasa.gov/wp-content/uploads/2023/11/venus-flagship-mission.pdf)
+
+## Schluss: Das veränderliche Erdmagnetfeld
+
+Das Feld, das einen Kompass ausrichtet, ist kein feststehender Dauermagnet. Es entsteht durch bewegte elektrisch leitende Flüssigkeit im äußeren Erdkern und verändert sich mit der Zeit. In Gesteinen gespeicherte Magnetisierung hält Teile dieser Geschichte fest.
+
+Geomagnetismus verbindet das Erdinnere mit der Weltraumumgebung. Für sein Verständnis müssen Messungen, geologische Aufzeichnungen und physikalische Modelle zusammengeführt und gesicherte Erkenntnisse von offenen Fragen getrennt werden.

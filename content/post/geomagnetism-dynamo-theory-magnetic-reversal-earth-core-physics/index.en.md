@@ -318,16 +318,9 @@ This permanent fossil imprint is known as <strong>Thermo-Remanent Magnetization 
 
 Similarly, in calm lacustrine or deep-ocean depositional environments, microscopic magnetic sediment grains settle like microscopic compass needles through the water column, aligning with the ambient field before becoming cemented into shale or mudstone. This is <strong>Detrital Remanent Magnetization (DRM)</strong>.
 
-### Motonori Matsuyama’s Unheeded Prophecy (1929)
-In 1906, French physicist <strong>Bernard Brunhes</strong> discovered basalt flows in the Massif Central of France magnetized in an orientation almost exactly opposite to today's geomagnetic field. 
+### Early evidence of geomagnetic reversals (1906–1929)
 
-The global significance of this phenomenon was illuminated in 1929 by Japanese geophysicist <strong>Motonori Matsuyama</strong> of Kyoto Imperial University. Matsuyama collected and analyzed hundreds of oriented basalt specimens from 36 locations across Japan, Korea, and Manchuria. He discovered that:
-1. All early Pleistocene basalts exhibited <strong>reversed polarity</strong> (pointing south and upward).
-2. All late Pleistocene and recent volcanic rocks exhibited <strong>normal polarity</strong> (pointing north and downward).
-
-Matsuyama drew the daring conclusion that <strong>the Earth's magnetic field itself had reversed its polarity in the early Quaternary epoch</strong>. At the time, Western geophysicists dismissed Matsuyama's hypothesis, assuming the results were artifacts of complex mineralogical self-reversal. 
-
-By the 1960s, the advent of precision potassium-argon ($^{40}\text{K}\text{-}^{40}\text{Ar}$) isotopic dating confirmed Matsuyama's conclusions: rocks of identical age worldwide recorded identical polarity flips. The modern normal polarity epoch was named the <strong>Brunhes Chron</strong> (0 to 774 ka), and the preceding reversed polarity epoch was immortalized as the <strong>Matsuyama Chron</strong> (774 ka to 2.58 Ma).
+In 1906, Bernard Brunhes reported lava in France whose magnetization was opposite to the direction of the present-day field. In 1929, the Japanese geophysicist <strong>Motonori Matsuyama</strong> studied older volcanic rocks and concluded that Earth’s field had reversed polarity in the early Quaternary. This was important early evidence for geomagnetic reversals; it did not establish a regular cycle. The reversed-polarity interval from about 2.58 million to 774,000 years ago is named the <strong>Matsuyama Chron</strong>.
 
 ### The Seafloor Spreading Tape Recorder
 The validation of magnetic reversals spurred the <strong>Plate Tectonics revolution</strong>. 
@@ -373,7 +366,7 @@ For decades, geophysicists wondered whether geomagnetic reversals required an ex
 
 In 1995, American computational geophysicists <strong>Gary Glatzmaier</strong> and <strong>Paul Roberts</strong> achieved a historic milestone: the first <strong>three-dimensional, self-consistent numerical computer simulation of the geodynamo</strong>. 
 
-Solving the coupled non-linear Navier-Stokes, energy transport, and magnetic induction equations on a massively parallel Cray supercomputer, Glatzmaier and Roberts simulated over 300,000 years of fluid time inside a rotating spherical shell.
+Solving the coupled non-linear Navier-Stokes, energy transport, and magnetic induction equations on a massively parallel Cray supercomputer, Glatzmaier and Roberts modeled a self-consistent geodynamo that maintained a magnetic field for more than 40,000 years inside a rotating spherical shell.
 
 Without any external perturbations or artificial parameter adjustments, the simulated geodynamo ran stably for tens of thousands of years, displaying a classic dipole field. Then, driven solely by the <strong>inherent, non-linear chaotic turbulence of core convection</strong>, a spontaneous reversal occurred:
 1. Convective thermal fluctuations near the Core-Mantle Boundary (CMB) gave birth to localized pockets of reversed magnetic flux.
@@ -381,13 +374,13 @@ Without any external perturbations or artificial parameter adjustments, the simu
 3. The dipole collapsed, leaving behind a complex, tangled <strong>multipolar magnetic field (quadrupole and octupole modes)</strong> at the surface, with compass needles pointing in erratic directions.
 4. Over a transitional interval of roughly 5,000 years, the reversed polarity components coalesced, self-organizing into a brand-new, powerful, stable <strong>reversed dipole</strong>.
 
-The simulation demonstrated that <strong>magnetic reversals are an intrinsic, unavoidable feature of chaotic magnetohydrodynamics in a turbulent fluid shell</strong>. Reversals are not cosmic accidents; they are natural phase instabilities of the planetary dynamo engine.
+The simulation showed that a reversal can occur in a self-consistent geodynamo model without an external trigger. It offered a possible mechanism for reversals; it did not establish that reversals are inevitable or that every reversal follows this pathway.
 
 ---
 
 ## 7. The Cosmic Shield: Magnetospheres and Planetary Habitability
 
-Why does geomagnetism matter to living organisms? Because without the geodynamo, life on the surface of our planet would be untenable.
+Earth’s magnetic field affects how the solar wind interacts with the upper atmosphere and is one factor in planetary atmospheric evolution. It does not by itself determine whether a planet is habitable.
 
 The Sun continuously blasts the Solar System with the <strong>Solar Wind</strong>—a supersonic stream of magnetized, high-energy plasma composed of ionized protons, alpha particles, and relativistic electrons ejected from the solar corona at velocities between <strong>$300\text{ and }800 \, \text{km/s}$</strong>.
 
@@ -419,84 +412,35 @@ $$\mathbf{F} = q (\mathbf{E} + \mathbf{v} \times \mathbf{B})$$
 Because the velocity vector $\mathbf{v}$ of solar wind particles is perpendicular to Earth's dipole field lines in the equatorial plane, the particles are deflected into helical trajectories along the magnetic boundary, unable to cross magnetic flux surfaces.
 
 1. <strong>The Bow Shock:</strong> Approximately 12 to 15 Earth radii ($R_E \approx 6,371 \, \text{km}$) upstream of Earth on the sunlit side, the supersonic solar wind collides with Earth's magnetic obstacle, creating a detached standing bow shock that decelerates the plasma to subsonic speeds.
-2. <strong>The Magnetopause:</strong> The standoff boundary where the dynamic ram pressure of the solar wind ($P_{\text{ram}} = \rho v^2$) balances the compressed magnetic energy density of Earth's magnetic field ($P_{\text{mag}} = \frac{B^2}{2\mu_0}$) is called the <strong>magnetopause</strong>, located approximately <strong>$10 \, R_E$ ($\sim 65,000 \, \text{km}$)</strong> above the surface.
+2. <strong>The Magnetopause:</strong> The <strong>magnetopause</strong> is the boundary where solar-wind pressure is balanced by the planetary magnetic field. Near the sunward side it is typically about <strong>$10 \ R_E$ from Earth’s center</strong>, but its position changes with solar-wind conditions.
 3. <strong>The Van Allen Radiation Belts:</strong> High-energy particles that penetrate the magnetosphere become trapped by magnetic mirroring forces, bouncing between the magnetic poles within doughnut-shaped toroidal zones discovered by James Van Allen in 1958.
 4. <strong>The Aurora:</strong> Particles accelerated down magnetic field lines into the upper polar ionosphere collide with oxygen and nitrogen atoms at altitudes of 100 to 400 kilometers. The de-excitation of these atmospheric gases produces the ethereal green and crimson curtains of the <strong>Northern and Southern Lights (Aurora Borealis and Australis)</strong>.
 
-### Mars vs. Earth: The Tragedy of a Dying Dynamo
-To witness what happens when a planetary dynamo dies, one need only look across the void at <strong>Mars</strong>.
+### Mars and atmospheric loss
 
-Four billion years ago, Mars was a warm, wet world cloaked in a dense carbon dioxide atmosphere, with broad river deltas, deep lake basins, and possibly a northern ocean. Remanent crustal magnetization mapped by NASA’s Mars Global Surveyor confirms that early Mars possessed a vigorous, global geodynamo.
+Mars has no global intrinsic magnetic field today. Remanent crustal magnetization mapped by NASA’s Mars Global Surveyor is evidence that early Mars had a global field, though the timing and causes of dynamo shutdown remain uncertain.
 
-However, Mars possesses only <strong>11% of the Earth's mass</strong>. Because smaller planetary bodies have a higher surface-area-to-volume ratio, Mars cooled far more rapidly than Earth. Within 500 million years of its formation, the Martian core crystallized or stratifying convection ceased, <strong>shutting down the Martian dynamo forever</strong>.
-
-Stripped of its protective magnetic shield, the Martian atmosphere was exposed to the unmitigated fury of the solar wind. For billions of years, solar wind ions slammed directly into the Martian exosphere, stripping away atmospheric gases via <strong>ion pick-up, sputtering, and photochemical escape</strong>. Atmospheric pressure plummeted from over 1 bar to a barren <strong>0.006 bar (6 millibars)</strong>, water boiled away into space or froze into permafrost, and Mars degraded into the hyper-arid, radiation-blasted frozen desert we observe today.
-
+Geological features and minerals indicate that liquid water was present on ancient Mars, which likely had a thicker atmosphere. NASA’s MAVEN mission has measured atmospheric escape and found that solar-wind interactions and solar radiation contribute to the loss of Martian atmospheric gases. The planet’s atmospheric evolution has multiple causes. The evidence does not support saying that the solar wind simply blew away its oceans; some water remains frozen or underground.
 ---
 
-## 8. Comparative Planetology: Dynamos Across the Solar System
+## 8. Comparing planets and moons
 
-A comparative survey of our planetary neighbors demonstrates that active dynamos are governed by precise planetary conditions:
+Comparisons across the Solar System show that a dynamo does not depend on a single condition. Mercury has a weak global field. Mars has no global field today, but parts of its crust preserve strong magnetization from an ancient field. Jupiter has a strong intrinsic field, and Ganymede is the only moon known to have its own magnetic field.
 
-| Celestial Body | Active Global Dipole? | Surface Magnetic Field | Energy Source & Core Physics |
-| :--- | :--- | :--- | :--- |
-| <strong>Mercury</strong> | <strong>Yes (Weak)</strong> | $\sim 300 \, \text{nT}$ ($0.01 \times \text{Earth}$) | Disproportionately gigantic iron core (75% of planetary radius). Maintained by a sluggish, partially solidified dynamo. |
-| <strong>Venus</strong> | <strong>No</strong> | $< 5 \, \text{nT}$ (Effectively zero) | Nearly identical to Earth in size and bulk composition. However, lacks plate tectonics (stagnant lid regime prevents core cooling) and rotates backwards extraordinarily slowly ($P_{\text{rot}} = 243 \text{ days}$), quenching helical convection. |
-| <strong>Earth</strong> | <strong>Yes (Vigorous)</strong> | $\sim 30,000\text{--}60,000 \, \text{nT}$ ($1.0 \times \text{Earth}$) | Vigorous thermal and compositional convection in liquid iron-nickel outer core, driven by plate-tectonic cooling and rapid rotation ($24 \text{ hours}$). |
-| <strong>Mars</strong> | <strong>No (Dead)</strong> | Fossil crustal patches only | Global dynamo quenched $\sim 4.0$ billion years ago due to rapid planetary cooling. |
-| <strong>Jupiter</strong> | <strong>Yes (Immense)</strong> | Up to $1,400,000 \, \text{nT}$ ($20\text{--}30 \times \text{Earth}$) | Internal pressures exceeding 4 million atmospheres compress molecular hydrogen into <strong>liquid metallic hydrogen</strong>—an ultra-conductive fluid that churns under rapid 10-hour rotation, driving the most powerful dynamo in the Solar System. |
-| <strong>Ganymede</strong> | <strong>Yes (Unique)</strong> | $\sim 700 \, \text{nT}$ | The only moon in the Solar System possessing an intrinsic dipole field, driven by a convective liquid iron-sulfur core deep beneath an icy mantle. |
+Venus also lacks an intrinsic global field like Earth's today. Its slow rotation alone is not an adequate explanation. Proposed possibilities include differences in inner-core growth, heat flow from the core through the mantle, and the planet's formation history; these remain open questions. A planet's interior and thermal history must be considered together.
 
----
+## 9. Present-day changes and the South Atlantic Anomaly
 
-## 9. The Modern Geomagnetic Field: The South Atlantic Anomaly and the Next Flip
+The average strength of Earth's surface field has declined by about 10% since measurements began in the 1830s. Field strength can vary without a reversal, so this decline alone does not show that a reversal is imminent. Reversal intervals are irregular; comparing the time since the last reversal with an average cannot establish that Earth is “overdue.”
 
-Today, geophysicists are monitoring rapid, unexpected changes in our modern magnetic field:
+The South Atlantic Anomaly (SAA), spanning parts of South America and the South Atlantic, is a region where Earth's field is weaker. Satellites passing through it can experience increased radiation-related risks to instruments. Changes in the SAA are not evidence that a reversal has begun. NASA observations show that its shape evolves, including the development of two weaker regions.
 
-```mermaid
-flowchart TD
-    subgraph MODERN_ANOMALY ["Modern Trends in the Geomagnetic Field"]
-        direction TB
-        DECAY["1. Global Dipole Decay\nTotal dipole field strength has declined by ~9-10% since 1840"]
-        
-        DRIFT["2. Acceleration of the Magnetic North Pole\nMoving from Canadian Arctic toward Siberia at ~55 km/year (historically ~15 km/year)"]
-        
-        SAA["3. The South Atlantic Anomaly (SAA)\nA vast region of dangerously weak magnetic field stretching from South America to Africa\nCaused by deep reverse-flux patches at the Core-Mantle Boundary"]
-        
-        IMPACTS["Technological Implications:\n- Spacecraft radiation damage & memory upsets\n- Grid vulnerabilities during coronal mass ejections\n- Re-calibration of navigation models (WMM)"]
+A reversal is not instantaneous: geological evidence indicates that it generally takes hundreds to thousands of years. The present field alone cannot predict when the next reversal will occur. Earth's magnetic field is one part of the planet's interaction with its space environment, but it is not the only factor affecting the atmosphere or life.
 
-        DECAY --> SAA
-        DRIFT --> IMPACTS
-        SAA --> IMPACTS
-    end
-```
+References: [USGS: Are we about to have a magnetic reversal?](https://www.usgs.gov/faqs/are-we-about-have-a-magnetic-reversal) · [NASA: South Atlantic Anomaly](https://science.nasa.gov/svs/south-atlantic-anomaly-2015-through-2025/) · [NASA: Venus Flagship Mission Study](https://science.nasa.gov/wp-content/uploads/2023/11/venus-flagship-mission.pdf)
 
-### The South Atlantic Anomaly (SAA)
-Since systematic geomagnetic monitoring began in the 1830s under Carl Friedrich Gauss, <strong>Earth's dipole field has decayed by approximately 10%</strong>. 
+## Conclusion: Earth's changing magnetic field
 
-The focal point of this decay is the <strong>South Atlantic Anomaly (SAA)</strong>, an expansive oceanic region spanning South America, the South Atlantic, and southern Africa where magnetic field strength is less than half the global average ($\sim 22,000 \, \text{nT}$). 
+The field that guides a compass is not a fixed permanent magnet. It is generated by moving electrically conducting fluid in the liquid outer core and changes in strength, shape, and direction over time. Magnetization preserved in rocks records this history and helps reveal processes deep inside Earth.
 
-Because the magnetic shield is thin in this region, the inner Van Allen radiation belt dips to altitudes of merely 200 kilometers. When satellites and the International Space Station (ISS) transit through the SAA, they are bombarded by intense trapped proton fluxes, triggering single-event upsets (SEUs) in computer memory, corrupting sensor data, and occasionally blinding astronomical instruments like the Hubble Space Telescope.
-
-Inverting surface and satellite magnetic data (from the ESA Swarm satellite constellation) down to the Core-Mantle Boundary reveals that the SAA is generated by a vast, growing <strong>reverse-flux patch</strong>—an area where magnetic flux lines from the outer core are pointed inward instead of outward.
-
-### Are We on the Verge of a Magnetic Reversal?
-Does the growth of the South Atlantic Anomaly and the acceleration of the North Magnetic Pole (racing from northern Canada toward Siberia at an unprecedented $55 \, \text{km/year}$) mean Earth is about to experience a full magnetic flip?
-
-Statistically, the average interval between geomagnetic reversals over the last 20 million years is approximately <strong>200,000 to 300,000 years</strong>. Since the last reversal (the Matuyama-Brunhes boundary) occurred <strong>774,000 years ago</strong>, Earth is geologically overdue. 
-
-However, paleomagnetic reconstructions show that the geomagnetic field frequently experiences "geomagnetic excursions"—temporary dips in dipole strength followed by a return to normal polarity without a full flip (such as the Laschamp Excursion 41,000 years ago). 
-
-Even if a true reversal begins tomorrow, geodynamo models and sediment cores indicate that <strong>the transition takes between 2,000 and 8,000 years to unfold</strong>. The field will not vanish into an apocalyptic zero; rather, it will decompose into an intricate multipolar web where compass needles point in different directions depending on your continent. 
-
-While a multipolar transition would pose significant engineering challenges for high-voltage power grids, satellite constellations, and global aviation, the geological fossil record reveals <strong>no correlation between past magnetic reversals and mass extinction events</strong>. Earth's thick, nitrogen-oxygen atmosphere (equivalent to 10 meters of water or 1 meter of lead) provides a formidable secondary radiation shield, ensuring the continuity of biological life.
-
----
-
-## Conclusion: The Living Heart of a Dynamic Planet
-
-The quiet oscillation of a compass needle is an intimate reminder of the dynamic engine operating beneath our feet.
-
-Earth is not a cold, inert rock tumbling blindly through the freezing vacuum of space. Deep within its core, a subterranean ocean of liquid metal spins, roars, and boils in the darkness, spinning dynamic currents of electricity that reach out tens of thousands of kilometers into the cosmos.
-
-This geodynamo is the living pulse of our world. It deflects the ionizing fury of the solar wind, protects the precious envelope of our atmosphere, guides migrating birds across trackless continents, and paints the polar night with the glowing hues of the aurora. In understanding the physics of geomagnetism, we uncover the grand, unified architecture of our planetary home—where subatomic electromagnetism and planetary thermodynamics intertwine to make life possible on Earth.
+Geomagnetism connects a planet's interior with its space environment. Understanding it means combining observations, geological records, and physical models while distinguishing established evidence from open questions.
