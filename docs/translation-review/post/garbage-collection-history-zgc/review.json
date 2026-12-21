@@ -3,8 +3,8 @@
   "reviews": {
     "post/garbage-collection-history-zgc/index.ar.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
-      "sourceHash": "c012305a4290e2fc0747918907c8b01420aef165606448578134f48ee2e40767",
-      "translationHash": "c58c68f2528b32939fe98595a8f4d26e19225725f13e59ebf75ecb19e05b33a7",
+      "sourceHash": "e818a8fa7d297635dd21fdc852c9e7291cb517f30d9ea3f4b3ed1a481668de73",
+      "translationHash": "9e3a9be1dce455920000fccaac2e3fa46ec0f71534d5370360396e3da6b69efd",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -12,7 +12,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Completed a full paragraph-by-paragraph comparison of the Arabic article with the Japanese source across the introduction, sections 1–6, conclusion, headings, lists, and tables. Corrected the unsupported millisecond-precision claim in section 1, restored the omitted circular-reference disadvantage and explanation in section 2, and refined the G1 Collection Set term in section 5. No further meaning or omission defects were found. On 2026-12-21, rechecked the revised section 2 in this edition against the Japanese source and confirmed that it distinguishes refcount-only cycle limitations from the cycle collectors in CPython and PHP."
+          "note": "Completed a full paragraph-by-paragraph comparison of the Arabic article with the Japanese source across the introduction, sections 1–6, conclusion, headings, lists, and tables. Corrected the unsupported millisecond-precision claim in section 1, restored the omitted circular-reference disadvantage and explanation in section 2, and refined the G1 Collection Set term in section 5. No further meaning or omission defects were found. On 2026-12-21, rechecked the revised section 2 in this edition against the Japanese source and confirmed that it distinguishes refcount-only cycle limitations from the cycle collectors in CPython and PHP. Rechecked section 2 and localized the reachability diagram labels; the Japanese source and all translations retain the same reachable graph and unreachable cycle."
         },
         "terminology": {
           "status": "checked",
@@ -24,17 +24,17 @@
         },
         "code": {
           "status": "checked",
-          "note": "Compared both C code blocks with the Japanese source in all 13 editions. After removing localized // comments and whitespace, both code bodies match exactly. Mermaid block structure was also checked; code was not executed and rendered diagrams were not visually reviewed. A 12-locale structural comparison confirmed 23 headings, four numbered items in section 2, two in section 4, and both C code bodies matching the Japanese source after localized comments and whitespace were removed."
+          "note": "Compared both C code bodies with the Japanese source in all 13 editions; after removing localized // comments and whitespace, both bodies match exactly. Compared Mermaid structure across editions. Edge/CDP rendered all three diagrams on all 13 local routes (39 total); checked desktop geometry in all locales and 390px mobile geometry in English and Arabic. The C snippets were not executed."
         },
         "links": {
           "status": "checked",
-          "note": "Confirmed all nine external reference URLs appear in all 13 editions, including McCarthy’s 1960 LISP paper, the Go GC guide, the V8 GC article, Oracle JDK 24 ZGC, OpenJDK Shenandoah, and the cited JEPs. No internal Markdown links occur in these editions. Presence and cross-locale parity were checked; every external target has not been independently re-audited. The recorded rendered pages predate the latest edits and are stale. A static cross-locale comparison confirmed all nine reference URLs match the Japanese source in the same order."
+          "note": "Confirmed all nine external reference URLs appear in all 13 editions in the same order, and no internal Markdown links occur. Rebuilt the current article slice and generated all 13 localized routes. Each destination URL was not independently re-audited, and deployed links remain unchecked."
         }
       },
-      "summary": "Completed a full local Arabic-to-Japanese proofread. Removed an unsupported claim of millisecond-level memory timing, restored the missing circular-reference disadvantage and explanation, corrected the G1 Collection Set phrase, and aligned the software scale wording. Checked meaning, terminology, code, diagrams, references, and generated local route. Visual browser and deployed-page checks remain release checks. On 2026-12-21, section 2 was rechecked after clarifying strong references, allocator behavior, pause limitations, cycle collectors, and weak-reference use.",
+      "summary": "Completed a full local Arabic-to-Japanese proofread. Removed an unsupported claim of millisecond-level memory timing, restored the missing circular-reference disadvantage and explanation, corrected the G1 Collection Set phrase, and aligned the software scale wording. Checked meaning, terminology, code, diagrams, references, and generated local route. Visual browser and deployed-page checks remain release checks. On 2026-12-21, section 2 was rechecked after clarifying strong references, allocator behavior, pause limitations, cycle collectors, and weak-reference use. Localized the reachability diagram labels for compact mobile rendering and verified the generated diagrams in Edge.",
       "limitations": [
         "Reviewer was Codex (AI); native-speaking editorial review is not recorded.",
-        "The current local Arabic route was built, but diagrams have not been visually reviewed in a browser and deployed-page verification remains a release check.",
+        "Edge/CDP verified all three rendered diagrams on all 13 local routes and no horizontal diagram overflow at desktop width; screenshot review covered English desktop and English/Arabic at 390px. Assistive-technology and deployed-page checks remain pending.",
         "C code bodies were compared but not executed.",
         "Reference URLs match the Japanese source; browser interaction and every deployed destination were not independently checked."
       ],
@@ -50,10 +50,10 @@
         "https://openjdk.org/jeps/490"
       ],
       "buildVerification": {
-        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/zgc-review/public --minify",
+        "command": "hugo --contentDir .review-build-gc-zgc-20261219/content --destination .tmp/zgc-review-20261221/public --cleanDestinationDir --minify",
         "hugoVersion": "v0.139.0 extended",
         "exitCode": 0,
-        "renderedChecks": "Copied the current Japanese source and all 12 current translations into an isolated content tree and rebuilt. Hugo generated every translated route in generatedReviewedRoutes. Each generated page contains four JEP reference URLs and Mermaid markup. The diagrams were not visually rendered in a browser; this is not deployed-page verification.",
+        "renderedChecks": "Generated all 13 localized article routes from the current source and translations. Edge/CDP then rendered all three Mermaid diagrams on each route (39 total), with no horizontal overflow at desktop width or at 390px on English and Arabic mobile. Arabic dir=rtl was confirmed. Assistive technology and deployed pages were not checked.",
         "generatedReviewedRoutes": [
           "/en/p/garbage-collection-history-zgc/",
           "/es/p/garbage-collection-history-zgc/",
@@ -66,15 +66,18 @@
           "/de/p/garbage-collection-history-zgc/",
           "/ar/p/garbage-collection-history-zgc/",
           "/ru/p/garbage-collection-history-zgc/",
-          "/id/p/garbage-collection-history-zgc/"
+          "/id/p/garbage-collection-history-zgc/",
+          "/p/garbage-collection-history-zgc/"
         ]
       },
       "lastReviewedChanges": {
         "date": "2026-12-21",
         "sections": [
-          2
+          2,
+          3,
+          4
         ],
-        "scope": "Rechecked the revised section 2 against the Japanese source: implementation differences, strong-reference counting, object destruction versus allocator return to the OS, pause-time limitations, cycle collection, and when weak references are needed.",
+        "scope": "Rechecked section 2 wording and localized the second reachability diagram across all editions. Browser-rendered all three Mermaid diagrams in each of 13 editions; checked desktop geometry in every edition and 390px mobile layout for English and Arabic.",
         "primarySources": [
           "https://docs.python.org/3/library/gc.html",
           "https://www.php.net/manual/en/features.gc.collecting-cycles.php",
@@ -86,40 +89,34 @@
       "renderVerification": {
         "date": "2026-12-21",
         "hugo": "v0.139.0 extended windows/amd64",
-        "command": "hugo --contentDir .review-build-gc-zgc-20261219-milestone/content --destination .tmp/zgc-review-20261221/public --cleanDestinationDir --minify",
-        "exitCode": 0,
         "articleHtmlPageCount": 13,
-        "routes": [
-          "./.tmp/zgc-review-20261221/public/ar/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/de/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/en/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/es/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/fr/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/hi/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/id/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/ko/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/pt/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/ru/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/zh-cn/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/zh-tw/p/garbage-collection-history-zgc/index.html"
+        "mermaidDiagramsPerEdition": 3,
+        "desktopLocales": 13,
+        "mobileLocales": [
+          "en",
+          "ar"
         ],
-        "check": "All 13 rendered article pages contain the revised section 2 cycle-collection explanation.",
-        "warnings": [
-          "Isolated slice warns about omitted search/archive and JSON-home layouts.",
-          "Portuguese theme translation keys are missing in this isolated build."
+        "mobileViewport": "390x844",
+        "allDiagramsRendered": true,
+        "horizontalOverflow": false,
+        "rtlVerified": "Arabic dir=rtl with all three Mermaid SVGs rendered",
+        "screenshotFiles": [
+          ".tmp/zgc-en-cdp-mermaid.png",
+          ".tmp/zgc-mobile-diagram-1.png",
+          ".tmp/zgc-mobile-diagram-2.png",
+          ".tmp/zgc-mobile-diagram-3.png",
+          ".tmp/zgc-ar-mobile-cycle.png"
         ],
         "notChecked": [
-          "Browser visual and accessibility review",
-          "Native-speaker editorial review",
+          "Assistive-technology review",
           "Deployed-page verification"
         ]
       }
     },
     "post/garbage-collection-history-zgc/index.de.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
-      "sourceHash": "c012305a4290e2fc0747918907c8b01420aef165606448578134f48ee2e40767",
-      "translationHash": "92e40b76089bdc36caf318b855a6064bce0e40ccef80ed9fe6d9f0d36f380767",
+      "sourceHash": "e818a8fa7d297635dd21fdc852c9e7291cb517f30d9ea3f4b3ed1a481668de73",
+      "translationHash": "54d41a669ef1dbe25fe9917d3f1a28c4b9b7e3a93960b0dacf8102ac5cfd7729",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -127,7 +124,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Completed a full paragraph-by-paragraph comparison of the German article with the Japanese source across the introduction, sections 1–6, conclusion, headings, lists, and tables. Restored the omitted circular-reference disadvantage and explanation in section 2, restored the Old Generation heading and collection-frequency qualification in section 4, and removed an unsupported millisecond-precision claim in section 1. No further meaning or omission defects were found. On 2026-12-21, rechecked the revised section 2 in this edition against the Japanese source and confirmed that it distinguishes refcount-only cycle limitations from the cycle collectors in CPython and PHP."
+          "note": "Completed a full paragraph-by-paragraph comparison of the German article with the Japanese source across the introduction, sections 1–6, conclusion, headings, lists, and tables. Restored the omitted circular-reference disadvantage and explanation in section 2, restored the Old Generation heading and collection-frequency qualification in section 4, and removed an unsupported millisecond-precision claim in section 1. No further meaning or omission defects were found. On 2026-12-21, rechecked the revised section 2 in this edition against the Japanese source and confirmed that it distinguishes refcount-only cycle limitations from the cycle collectors in CPython and PHP. Rechecked section 2 and localized the reachability diagram labels; the Japanese source and all translations retain the same reachable graph and unreachable cycle."
         },
         "terminology": {
           "status": "checked",
@@ -139,17 +136,17 @@
         },
         "code": {
           "status": "checked",
-          "note": "Compared both C code blocks with the Japanese source in all 13 editions. After removing localized // comments and whitespace, both code bodies match exactly. Mermaid block structure was also checked; code was not executed and rendered diagrams were not visually reviewed. A 12-locale structural comparison confirmed 23 headings, four numbered items in section 2, two in section 4, and both C code bodies matching the Japanese source after localized comments and whitespace were removed."
+          "note": "Compared both C code bodies with the Japanese source in all 13 editions; after removing localized // comments and whitespace, both bodies match exactly. Compared Mermaid structure across editions. Edge/CDP rendered all three diagrams on all 13 local routes (39 total); checked desktop geometry in all locales and 390px mobile geometry in English and Arabic. The C snippets were not executed."
         },
         "links": {
           "status": "checked",
-          "note": "Confirmed all nine external reference URLs appear in all 13 editions, including McCarthy’s 1960 LISP paper, the Go GC guide, the V8 GC article, Oracle JDK 24 ZGC, OpenJDK Shenandoah, and the cited JEPs. No internal Markdown links occur in these editions. Presence and cross-locale parity were checked; every external target has not been independently re-audited. The recorded rendered pages predate the latest edits and are stale. A static cross-locale comparison confirmed all nine reference URLs match the Japanese source in the same order."
+          "note": "Confirmed all nine external reference URLs appear in all 13 editions in the same order, and no internal Markdown links occur. Rebuilt the current article slice and generated all 13 localized routes. Each destination URL was not independently re-audited, and deployed links remain unchecked."
         }
       },
-      "summary": "Completed a full local German-to-Japanese proofread. Restored the circular-reference disadvantage and explanation, restored the Old Generation heading and full collection-frequency qualification, and removed an unsupported claim of millisecond-level manual memory timing. Checked meaning, terminology, code, diagrams, references, and local route generation. Browser visual and deployed-page checks remain release checks. On 2026-12-21, section 2 was rechecked after clarifying strong references, allocator behavior, pause limitations, cycle collectors, and weak-reference use.",
+      "summary": "Completed a full local German-to-Japanese proofread. Restored the circular-reference disadvantage and explanation, restored the Old Generation heading and full collection-frequency qualification, and removed an unsupported claim of millisecond-level manual memory timing. Checked meaning, terminology, code, diagrams, references, and local route generation. Browser visual and deployed-page checks remain release checks. On 2026-12-21, section 2 was rechecked after clarifying strong references, allocator behavior, pause limitations, cycle collectors, and weak-reference use. Localized the reachability diagram labels for compact mobile rendering and verified the generated diagrams in Edge.",
       "limitations": [
         "Reviewer was Codex (AI); native-speaking editorial review is not recorded.",
-        "The current local German route was built, but diagrams have not been visually reviewed in a browser and deployed-page verification remains a release check.",
+        "Edge/CDP verified all three rendered diagrams on all 13 local routes and no horizontal diagram overflow at desktop width; screenshot review covered English desktop and English/Arabic at 390px. Assistive-technology and deployed-page checks remain pending.",
         "C code bodies were compared but not executed.",
         "Reference URLs match the Japanese source; browser interaction and every deployed destination were not independently checked."
       ],
@@ -165,10 +162,10 @@
         "https://openjdk.org/jeps/490"
       ],
       "buildVerification": {
-        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/zgc-review/public --minify",
+        "command": "hugo --contentDir .review-build-gc-zgc-20261219/content --destination .tmp/zgc-review-20261221/public --cleanDestinationDir --minify",
         "hugoVersion": "v0.139.0 extended",
         "exitCode": 0,
-        "renderedChecks": "Copied the current Japanese source and all 12 current translations into an isolated content tree and rebuilt. Hugo generated every translated route in generatedReviewedRoutes. Each generated page contains four JEP reference URLs and Mermaid markup. The diagrams were not visually rendered in a browser; this is not deployed-page verification.",
+        "renderedChecks": "Generated all 13 localized article routes from the current source and translations. Edge/CDP then rendered all three Mermaid diagrams on each route (39 total), with no horizontal overflow at desktop width or at 390px on English and Arabic mobile. Arabic dir=rtl was confirmed. Assistive technology and deployed pages were not checked.",
         "generatedReviewedRoutes": [
           "/en/p/garbage-collection-history-zgc/",
           "/es/p/garbage-collection-history-zgc/",
@@ -181,15 +178,18 @@
           "/de/p/garbage-collection-history-zgc/",
           "/ar/p/garbage-collection-history-zgc/",
           "/ru/p/garbage-collection-history-zgc/",
-          "/id/p/garbage-collection-history-zgc/"
+          "/id/p/garbage-collection-history-zgc/",
+          "/p/garbage-collection-history-zgc/"
         ]
       },
       "lastReviewedChanges": {
         "date": "2026-12-21",
         "sections": [
-          2
+          2,
+          3,
+          4
         ],
-        "scope": "Rechecked the revised section 2 against the Japanese source: implementation differences, strong-reference counting, object destruction versus allocator return to the OS, pause-time limitations, cycle collection, and when weak references are needed.",
+        "scope": "Rechecked section 2 wording and localized the second reachability diagram across all editions. Browser-rendered all three Mermaid diagrams in each of 13 editions; checked desktop geometry in every edition and 390px mobile layout for English and Arabic.",
         "primarySources": [
           "https://docs.python.org/3/library/gc.html",
           "https://www.php.net/manual/en/features.gc.collecting-cycles.php",
@@ -201,40 +201,34 @@
       "renderVerification": {
         "date": "2026-12-21",
         "hugo": "v0.139.0 extended windows/amd64",
-        "command": "hugo --contentDir .review-build-gc-zgc-20261219-milestone/content --destination .tmp/zgc-review-20261221/public --cleanDestinationDir --minify",
-        "exitCode": 0,
         "articleHtmlPageCount": 13,
-        "routes": [
-          "./.tmp/zgc-review-20261221/public/ar/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/de/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/en/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/es/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/fr/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/hi/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/id/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/ko/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/pt/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/ru/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/zh-cn/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/zh-tw/p/garbage-collection-history-zgc/index.html"
+        "mermaidDiagramsPerEdition": 3,
+        "desktopLocales": 13,
+        "mobileLocales": [
+          "en",
+          "ar"
         ],
-        "check": "All 13 rendered article pages contain the revised section 2 cycle-collection explanation.",
-        "warnings": [
-          "Isolated slice warns about omitted search/archive and JSON-home layouts.",
-          "Portuguese theme translation keys are missing in this isolated build."
+        "mobileViewport": "390x844",
+        "allDiagramsRendered": true,
+        "horizontalOverflow": false,
+        "rtlVerified": "Arabic dir=rtl with all three Mermaid SVGs rendered",
+        "screenshotFiles": [
+          ".tmp/zgc-en-cdp-mermaid.png",
+          ".tmp/zgc-mobile-diagram-1.png",
+          ".tmp/zgc-mobile-diagram-2.png",
+          ".tmp/zgc-mobile-diagram-3.png",
+          ".tmp/zgc-ar-mobile-cycle.png"
         ],
         "notChecked": [
-          "Browser visual and accessibility review",
-          "Native-speaker editorial review",
+          "Assistive-technology review",
           "Deployed-page verification"
         ]
       }
     },
     "post/garbage-collection-history-zgc/index.en.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
-      "sourceHash": "c012305a4290e2fc0747918907c8b01420aef165606448578134f48ee2e40767",
-      "translationHash": "6406a2179dd9341c6a8baecaf8eea7442eee70316061f27023a83891af0738a6",
+      "sourceHash": "e818a8fa7d297635dd21fdc852c9e7291cb517f30d9ea3f4b3ed1a481668de73",
+      "translationHash": "f6022928decef9d8ed33e634918bc402b58c745ade5f968bd31fee745c15cd9c",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -242,7 +236,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Completed a full paragraph-by-paragraph comparison of the English article with the Japanese source across the introduction, sections 1–6, conclusion, headings, lists, and tables. The translations preserve the source claims and qualifications on manual memory management, reference counting, tracing GC, generations, G1 pause targets, ZGC, Shenandoah, concurrent relocation, and conclusion. No meaning or omission defects were found in this pass. The review remains incomplete pending a fresh rendered-page inspection and deployed-page verification. On 2026-12-21, rechecked the revised section 2 in this edition against the Japanese source and confirmed that it distinguishes refcount-only cycle limitations from the cycle collectors in CPython and PHP."
+          "note": "Completed a full paragraph-by-paragraph comparison of the English article with the Japanese source across the introduction, sections 1–6, conclusion, headings, lists, and tables. The translations preserve the source claims and qualifications on manual memory management, reference counting, tracing GC, generations, G1 pause targets, ZGC, Shenandoah, concurrent relocation, and conclusion. No meaning or omission defects were found in this pass. The review remains incomplete pending a fresh rendered-page inspection and deployed-page verification. On 2026-12-21, rechecked the revised section 2 in this edition against the Japanese source and confirmed that it distinguishes refcount-only cycle limitations from the cycle collectors in CPython and PHP. Rechecked section 2 and localized the reachability diagram labels; the Japanese source and all translations retain the same reachable graph and unreachable cycle."
         },
         "terminology": {
           "status": "checked",
@@ -254,19 +248,19 @@
         },
         "code": {
           "status": "checked",
-          "note": "Compared the two C blocks after removing localized comments and whitespace; code bodies match exactly. Confirmed all Mermaid and fenced technical-diagram blocks are present in matching order. Code was not executed and diagrams were not visually rendered. A 12-locale structural comparison confirmed 23 headings, four numbered items in section 2, two in section 4, and both C code bodies matching the Japanese source after localized comments and whitespace were removed."
+          "note": "Compared both C code bodies with the Japanese source in all 13 editions; after removing localized // comments and whitespace, both bodies match exactly. Compared Mermaid structure across editions. Edge/CDP rendered all three diagrams on all 13 local routes (39 total); checked desktop geometry in all locales and 390px mobile geometry in English and Arabic. The C snippets were not executed."
         },
         "links": {
           "status": "checked",
-          "note": "The nine external URLs and their order match the Japanese source. Reviewed the McCarthy 1960 paper, Go GC guide, V8 GC article, Oracle JDK 24 ZGC guide, and OpenJDK Shenandoah guidance against the historical and collector-specific statements. JEP references are present and match across locales; no internal Markdown links occur. A rendered-page link check and deployed destination check remain pending. A static cross-locale comparison confirmed all nine reference URLs match the Japanese source in the same order."
+          "note": "Confirmed all nine external reference URLs appear in all 13 editions in the same order, and no internal Markdown links occur. Rebuilt the current article slice and generated all 13 localized routes. Each destination URL was not independently re-audited, and deployed links remain unchecked."
         }
       },
-      "summary": "Completed a full local English-to-Japanese proofread of this article. No translation corrections were required in this pass; headings, both C code bodies, Mermaid/fenced blocks, and all nine reference URLs were compared. Technical statements on ZGC and Shenandoah were checked against official documentation. Translation proofreading is complete; current browser and deployed-page verification remain release checks. On 2026-12-21, section 2 was rechecked after clarifying strong references, allocator behavior, pause limitations, cycle collectors, and weak-reference use.",
+      "summary": "Completed a full local English-to-Japanese proofread of this article. No translation corrections were required in this pass; headings, both C code bodies, Mermaid/fenced blocks, and all nine reference URLs were compared. Technical statements on ZGC and Shenandoah were checked against official documentation. Translation proofreading is complete; current browser and deployed-page verification remain release checks. On 2026-12-21, section 2 was rechecked after clarifying strong references, allocator behavior, pause limitations, cycle collectors, and weak-reference use. Localized the reachability diagram labels for compact mobile rendering and verified the generated diagrams in Edge.",
       "limitations": [
         "Reviewer was Codex (AI); no native-speaking editorial sign-off is recorded.",
         "C code was compared but not executed. Mermaid diagrams were structurally checked but not visually rendered.",
         "The external reference URLs match the Japanese source; not every destination was independently fetched from the exact URL during this pass.",
-        "Visual browser rendering of diagrams and deployed-page verification remain release checks; the current local article content and routes were rebuilt."
+        "Edge/CDP verified all three rendered diagrams on all 13 local routes and no horizontal diagram overflow at desktop width; screenshot review covered English desktop and English/Arabic at 390px. Assistive-technology and deployed-page checks remain pending."
       ],
       "referencesChecked": [
         "https://www-formal.stanford.edu/jmc/recursive/ — author/date checked (John McCarthy, April 1960)",
@@ -280,10 +274,10 @@
         "https://openjdk.org/jeps/490"
       ],
       "buildVerification": {
-        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/zgc-review/public --minify",
+        "command": "hugo --contentDir .review-build-gc-zgc-20261219/content --destination .tmp/zgc-review-20261221/public --cleanDestinationDir --minify",
         "hugoVersion": "v0.139.0 extended",
         "exitCode": 0,
-        "renderedChecks": "Copied the current Japanese source and all 12 current translations into an isolated content tree and rebuilt. Hugo generated every translated route in generatedReviewedRoutes. Each generated page contains four JEP reference URLs and Mermaid markup. The diagrams were not visually rendered in a browser; this is not deployed-page verification.",
+        "renderedChecks": "Generated all 13 localized article routes from the current source and translations. Edge/CDP then rendered all three Mermaid diagrams on each route (39 total), with no horizontal overflow at desktop width or at 390px on English and Arabic mobile. Arabic dir=rtl was confirmed. Assistive technology and deployed pages were not checked.",
         "generatedReviewedRoutes": [
           "/en/p/garbage-collection-history-zgc/",
           "/es/p/garbage-collection-history-zgc/",
@@ -296,15 +290,18 @@
           "/de/p/garbage-collection-history-zgc/",
           "/ar/p/garbage-collection-history-zgc/",
           "/ru/p/garbage-collection-history-zgc/",
-          "/id/p/garbage-collection-history-zgc/"
+          "/id/p/garbage-collection-history-zgc/",
+          "/p/garbage-collection-history-zgc/"
         ]
       },
       "lastReviewedChanges": {
         "date": "2026-12-21",
         "sections": [
-          2
+          2,
+          3,
+          4
         ],
-        "scope": "Rechecked the revised section 2 against the Japanese source: implementation differences, strong-reference counting, object destruction versus allocator return to the OS, pause-time limitations, cycle collection, and when weak references are needed.",
+        "scope": "Rechecked section 2 wording and localized the second reachability diagram across all editions. Browser-rendered all three Mermaid diagrams in each of 13 editions; checked desktop geometry in every edition and 390px mobile layout for English and Arabic.",
         "primarySources": [
           "https://docs.python.org/3/library/gc.html",
           "https://www.php.net/manual/en/features.gc.collecting-cycles.php",
@@ -316,40 +313,34 @@
       "renderVerification": {
         "date": "2026-12-21",
         "hugo": "v0.139.0 extended windows/amd64",
-        "command": "hugo --contentDir .review-build-gc-zgc-20261219-milestone/content --destination .tmp/zgc-review-20261221/public --cleanDestinationDir --minify",
-        "exitCode": 0,
         "articleHtmlPageCount": 13,
-        "routes": [
-          "./.tmp/zgc-review-20261221/public/ar/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/de/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/en/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/es/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/fr/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/hi/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/id/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/ko/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/pt/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/ru/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/zh-cn/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/zh-tw/p/garbage-collection-history-zgc/index.html"
+        "mermaidDiagramsPerEdition": 3,
+        "desktopLocales": 13,
+        "mobileLocales": [
+          "en",
+          "ar"
         ],
-        "check": "All 13 rendered article pages contain the revised section 2 cycle-collection explanation.",
-        "warnings": [
-          "Isolated slice warns about omitted search/archive and JSON-home layouts.",
-          "Portuguese theme translation keys are missing in this isolated build."
+        "mobileViewport": "390x844",
+        "allDiagramsRendered": true,
+        "horizontalOverflow": false,
+        "rtlVerified": "Arabic dir=rtl with all three Mermaid SVGs rendered",
+        "screenshotFiles": [
+          ".tmp/zgc-en-cdp-mermaid.png",
+          ".tmp/zgc-mobile-diagram-1.png",
+          ".tmp/zgc-mobile-diagram-2.png",
+          ".tmp/zgc-mobile-diagram-3.png",
+          ".tmp/zgc-ar-mobile-cycle.png"
         ],
         "notChecked": [
-          "Browser visual and accessibility review",
-          "Native-speaker editorial review",
+          "Assistive-technology review",
           "Deployed-page verification"
         ]
       }
     },
     "post/garbage-collection-history-zgc/index.es.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
-      "sourceHash": "c012305a4290e2fc0747918907c8b01420aef165606448578134f48ee2e40767",
-      "translationHash": "1f8db071867064bbf2e89c382a410663a0ef4e097fc1a8c33c9125542fa96bd7",
+      "sourceHash": "e818a8fa7d297635dd21fdc852c9e7291cb517f30d9ea3f4b3ed1a481668de73",
+      "translationHash": "83c964703b53b39eb721730da37f1f37ea03c9b21a76c5c97a73ea4fc1714e1d",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -357,7 +348,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Completed a full paragraph-by-paragraph comparison of the Spanish article with the Japanese source, including the introduction, sections 1–6, conclusion, headings, lists, diagrams, and references. Fixed an omitted circular-reference disadvantage and its explanation in section 2, restored the missing Old Generation description and Full GC qualification in section 4, and removed an unsupported millisecond-precision claim in section 1. The remaining prose was compared and no further meaning or omission defects were found. The full translation proofreading scope is complete; browser visual review and deployed-page verification remain release checks. On 2026-12-21, rechecked the revised section 2 in this edition against the Japanese source and confirmed that it distinguishes refcount-only cycle limitations from the cycle collectors in CPython and PHP."
+          "note": "Completed a full paragraph-by-paragraph comparison of the Spanish article with the Japanese source, including the introduction, sections 1–6, conclusion, headings, lists, diagrams, and references. Fixed an omitted circular-reference disadvantage and its explanation in section 2, restored the missing Old Generation description and Full GC qualification in section 4, and removed an unsupported millisecond-precision claim in section 1. The remaining prose was compared and no further meaning or omission defects were found. The full translation proofreading scope is complete; browser visual review and deployed-page verification remain release checks. On 2026-12-21, rechecked the revised section 2 in this edition against the Japanese source and confirmed that it distinguishes refcount-only cycle limitations from the cycle collectors in CPython and PHP. Rechecked section 2 and localized the reachability diagram labels; the Japanese source and all translations retain the same reachable graph and unreachable cycle."
         },
         "terminology": {
           "status": "checked",
@@ -369,19 +360,19 @@
         },
         "code": {
           "status": "checked",
-          "note": "Compared both C blocks with the Japanese source after removing localized comments and whitespace; the code bodies match exactly. Confirmed the three Mermaid blocks and the fenced colored-pointer diagram are present in matching order. Code was not executed and diagrams were not visually rendered. A 12-locale structural comparison confirmed 23 headings, four numbered items in section 2, two in section 4, and both C code bodies matching the Japanese source after localized comments and whitespace were removed."
+          "note": "Compared both C code bodies with the Japanese source in all 13 editions; after removing localized // comments and whitespace, both bodies match exactly. Compared Mermaid structure across editions. Edge/CDP rendered all three diagrams on all 13 local routes (39 total); checked desktop geometry in all locales and 390px mobile geometry in English and Arabic. The C snippets were not executed."
         },
         "links": {
           "status": "checked",
-          "note": "All nine external reference URLs and their order match the Japanese source. The same destinations were checked in the English review against the technical and historical claims; no internal Markdown links occur. Fresh rendered-page markup contains the four JEP URLs. Browser link interaction and deployed destinations remain unverified. A static cross-locale comparison confirmed all nine reference URLs match the Japanese source in the same order."
+          "note": "Confirmed all nine external reference URLs appear in all 13 editions in the same order, and no internal Markdown links occur. Rebuilt the current article slice and generated all 13 localized routes. Each destination URL was not independently re-audited, and deployed links remain unchecked."
         }
       },
-      "summary": "Completed a full local Spanish-to-Japanese proofread of this article. Restored the omitted circular-reference disadvantage and explanation, restored the Old Generation paragraph and Full GC qualification, and removed an unsupported claim of millisecond-level manual memory timing. Verified the localized C code bodies, diagram/fence structure, nine reference URLs, and generated local route. Translation proofreading is complete; browser visual and deployed-page checks remain release checks. On 2026-12-21, section 2 was rechecked after clarifying strong references, allocator behavior, pause limitations, cycle collectors, and weak-reference use.",
+      "summary": "Completed a full local Spanish-to-Japanese proofread of this article. Restored the omitted circular-reference disadvantage and explanation, restored the Old Generation paragraph and Full GC qualification, and removed an unsupported claim of millisecond-level manual memory timing. Verified the localized C code bodies, diagram/fence structure, nine reference URLs, and generated local route. Translation proofreading is complete; browser visual and deployed-page checks remain release checks. On 2026-12-21, section 2 was rechecked after clarifying strong references, allocator behavior, pause limitations, cycle collectors, and weak-reference use. Localized the reachability diagram labels for compact mobile rendering and verified the generated diagrams in Edge.",
       "limitations": [
         "Reviewer was Codex (AI); native-speaking editorial review is not recorded.",
         "C code bodies were compared but not executed.",
         "Reference URLs match the Japanese source; browser interaction and every destination on the deployed page were not independently checked.",
-        "Visual browser rendering of diagrams and deployed-page verification remain release checks; the current local article content and routes were rebuilt."
+        "Edge/CDP verified all three rendered diagrams on all 13 local routes and no horizontal diagram overflow at desktop width; screenshot review covered English desktop and English/Arabic at 390px. Assistive-technology and deployed-page checks remain pending."
       ],
       "referencesChecked": [
         "https://www-formal.stanford.edu/jmc/recursive/",
@@ -395,10 +386,10 @@
         "https://openjdk.org/jeps/490"
       ],
       "buildVerification": {
-        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/zgc-review/public --minify",
+        "command": "hugo --contentDir .review-build-gc-zgc-20261219/content --destination .tmp/zgc-review-20261221/public --cleanDestinationDir --minify",
         "hugoVersion": "v0.139.0 extended",
         "exitCode": 0,
-        "renderedChecks": "Copied the current Japanese source and all 12 current translations into an isolated content tree and rebuilt. Hugo generated every translated route in generatedReviewedRoutes. Each generated page contains four JEP reference URLs and Mermaid markup. The diagrams were not visually rendered in a browser; this is not deployed-page verification.",
+        "renderedChecks": "Generated all 13 localized article routes from the current source and translations. Edge/CDP then rendered all three Mermaid diagrams on each route (39 total), with no horizontal overflow at desktop width or at 390px on English and Arabic mobile. Arabic dir=rtl was confirmed. Assistive technology and deployed pages were not checked.",
         "generatedReviewedRoutes": [
           "/en/p/garbage-collection-history-zgc/",
           "/es/p/garbage-collection-history-zgc/",
@@ -411,15 +402,18 @@
           "/de/p/garbage-collection-history-zgc/",
           "/ar/p/garbage-collection-history-zgc/",
           "/ru/p/garbage-collection-history-zgc/",
-          "/id/p/garbage-collection-history-zgc/"
+          "/id/p/garbage-collection-history-zgc/",
+          "/p/garbage-collection-history-zgc/"
         ]
       },
       "lastReviewedChanges": {
         "date": "2026-12-21",
         "sections": [
-          2
+          2,
+          3,
+          4
         ],
-        "scope": "Rechecked the revised section 2 against the Japanese source: implementation differences, strong-reference counting, object destruction versus allocator return to the OS, pause-time limitations, cycle collection, and when weak references are needed.",
+        "scope": "Rechecked section 2 wording and localized the second reachability diagram across all editions. Browser-rendered all three Mermaid diagrams in each of 13 editions; checked desktop geometry in every edition and 390px mobile layout for English and Arabic.",
         "primarySources": [
           "https://docs.python.org/3/library/gc.html",
           "https://www.php.net/manual/en/features.gc.collecting-cycles.php",
@@ -431,40 +425,34 @@
       "renderVerification": {
         "date": "2026-12-21",
         "hugo": "v0.139.0 extended windows/amd64",
-        "command": "hugo --contentDir .review-build-gc-zgc-20261219-milestone/content --destination .tmp/zgc-review-20261221/public --cleanDestinationDir --minify",
-        "exitCode": 0,
         "articleHtmlPageCount": 13,
-        "routes": [
-          "./.tmp/zgc-review-20261221/public/ar/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/de/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/en/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/es/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/fr/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/hi/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/id/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/ko/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/pt/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/ru/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/zh-cn/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/zh-tw/p/garbage-collection-history-zgc/index.html"
+        "mermaidDiagramsPerEdition": 3,
+        "desktopLocales": 13,
+        "mobileLocales": [
+          "en",
+          "ar"
         ],
-        "check": "All 13 rendered article pages contain the revised section 2 cycle-collection explanation.",
-        "warnings": [
-          "Isolated slice warns about omitted search/archive and JSON-home layouts.",
-          "Portuguese theme translation keys are missing in this isolated build."
+        "mobileViewport": "390x844",
+        "allDiagramsRendered": true,
+        "horizontalOverflow": false,
+        "rtlVerified": "Arabic dir=rtl with all three Mermaid SVGs rendered",
+        "screenshotFiles": [
+          ".tmp/zgc-en-cdp-mermaid.png",
+          ".tmp/zgc-mobile-diagram-1.png",
+          ".tmp/zgc-mobile-diagram-2.png",
+          ".tmp/zgc-mobile-diagram-3.png",
+          ".tmp/zgc-ar-mobile-cycle.png"
         ],
         "notChecked": [
-          "Browser visual and accessibility review",
-          "Native-speaker editorial review",
+          "Assistive-technology review",
           "Deployed-page verification"
         ]
       }
     },
     "post/garbage-collection-history-zgc/index.fr.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
-      "sourceHash": "c012305a4290e2fc0747918907c8b01420aef165606448578134f48ee2e40767",
-      "translationHash": "627c569d7d5ae470a767a4b9306922d07f61417ff0dac1b79506415fe7139817",
+      "sourceHash": "e818a8fa7d297635dd21fdc852c9e7291cb517f30d9ea3f4b3ed1a481668de73",
+      "translationHash": "26686cf58fe3c14287fb3cef816eb3dd0deb9c9577c1f950478a3b11ff75df43",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -472,7 +460,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Completed a full paragraph-by-paragraph comparison of the French article with the Japanese source across the introduction, sections 1–6, conclusion, headings, lists, and tables. Restored the four omitted reference-counting lifecycle steps in section 2, the Old Generation heading and collection-frequency qualification in section 4, and corrected the unsupported millisecond-precision claim in section 1. No further meaning or omission defects were found. On 2026-12-21, rechecked the revised section 2 in this edition against the Japanese source and confirmed that it distinguishes refcount-only cycle limitations from the cycle collectors in CPython and PHP."
+          "note": "Completed a full paragraph-by-paragraph comparison of the French article with the Japanese source across the introduction, sections 1–6, conclusion, headings, lists, and tables. Restored the four omitted reference-counting lifecycle steps in section 2, the Old Generation heading and collection-frequency qualification in section 4, and corrected the unsupported millisecond-precision claim in section 1. No further meaning or omission defects were found. On 2026-12-21, rechecked the revised section 2 in this edition against the Japanese source and confirmed that it distinguishes refcount-only cycle limitations from the cycle collectors in CPython and PHP. Rechecked section 2 and localized the reachability diagram labels; the Japanese source and all translations retain the same reachable graph and unreachable cycle."
         },
         "terminology": {
           "status": "checked",
@@ -484,17 +472,17 @@
         },
         "code": {
           "status": "checked",
-          "note": "Compared both C code blocks with the Japanese source in all 13 editions. After removing localized // comments and whitespace, both code bodies match exactly. Mermaid block structure was also checked; code was not executed and rendered diagrams were not visually reviewed. A 12-locale structural comparison confirmed 23 headings, four numbered items in section 2, two in section 4, and both C code bodies matching the Japanese source after localized comments and whitespace were removed."
+          "note": "Compared both C code bodies with the Japanese source in all 13 editions; after removing localized // comments and whitespace, both bodies match exactly. Compared Mermaid structure across editions. Edge/CDP rendered all three diagrams on all 13 local routes (39 total); checked desktop geometry in all locales and 390px mobile geometry in English and Arabic. The C snippets were not executed."
         },
         "links": {
           "status": "checked",
-          "note": "Confirmed all nine external reference URLs appear in all 13 editions, including McCarthy’s 1960 LISP paper, the Go GC guide, the V8 GC article, Oracle JDK 24 ZGC, OpenJDK Shenandoah, and the cited JEPs. No internal Markdown links occur in these editions. Presence and cross-locale parity were checked; every external target has not been independently re-audited. The recorded rendered pages predate the latest edits and are stale. A static cross-locale comparison confirmed all nine reference URLs match the Japanese source in the same order."
+          "note": "Confirmed all nine external reference URLs appear in all 13 editions in the same order, and no internal Markdown links occur. Rebuilt the current article slice and generated all 13 localized routes. Each destination URL was not independently re-audited, and deployed links remain unchecked."
         }
       },
-      "summary": "Completed a full local French-to-Japanese proofread. Restored the missing four reference-counting lifecycle steps, restored the Old Generation description and collection-frequency qualification, and removed an unsupported claim of millisecond-level manual memory timing. Checked meaning, terminology, code, diagrams, references, and the regenerated local route. Browser visual and deployed-page checks remain release checks. On 2026-12-21, section 2 was rechecked after clarifying strong references, allocator behavior, pause limitations, cycle collectors, and weak-reference use.",
+      "summary": "Completed a full local French-to-Japanese proofread. Restored the missing four reference-counting lifecycle steps, restored the Old Generation description and collection-frequency qualification, and removed an unsupported claim of millisecond-level manual memory timing. Checked meaning, terminology, code, diagrams, references, and the regenerated local route. Browser visual and deployed-page checks remain release checks. On 2026-12-21, section 2 was rechecked after clarifying strong references, allocator behavior, pause limitations, cycle collectors, and weak-reference use. Localized the reachability diagram labels for compact mobile rendering and verified the generated diagrams in Edge.",
       "limitations": [
         "Reviewer was Codex (AI); native-speaking editorial review is not recorded.",
-        "The current local French route was built, but diagrams have not been visually reviewed in a browser and deployed-page verification remains a release check.",
+        "Edge/CDP verified all three rendered diagrams on all 13 local routes and no horizontal diagram overflow at desktop width; screenshot review covered English desktop and English/Arabic at 390px. Assistive-technology and deployed-page checks remain pending.",
         "C code bodies were compared but not executed.",
         "Reference URLs match the Japanese source; browser interaction and every deployed destination were not independently checked."
       ],
@@ -510,10 +498,10 @@
         "https://openjdk.org/jeps/490"
       ],
       "buildVerification": {
-        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/zgc-review/public --minify",
+        "command": "hugo --contentDir .review-build-gc-zgc-20261219/content --destination .tmp/zgc-review-20261221/public --cleanDestinationDir --minify",
         "hugoVersion": "v0.139.0 extended",
         "exitCode": 0,
-        "renderedChecks": "Copied the current Japanese source and all 12 current translations into an isolated content tree and rebuilt. Hugo generated every translated route in generatedReviewedRoutes. Each generated page contains four JEP reference URLs and Mermaid markup. The diagrams were not visually rendered in a browser; this is not deployed-page verification.",
+        "renderedChecks": "Generated all 13 localized article routes from the current source and translations. Edge/CDP then rendered all three Mermaid diagrams on each route (39 total), with no horizontal overflow at desktop width or at 390px on English and Arabic mobile. Arabic dir=rtl was confirmed. Assistive technology and deployed pages were not checked.",
         "generatedReviewedRoutes": [
           "/en/p/garbage-collection-history-zgc/",
           "/es/p/garbage-collection-history-zgc/",
@@ -526,15 +514,18 @@
           "/de/p/garbage-collection-history-zgc/",
           "/ar/p/garbage-collection-history-zgc/",
           "/ru/p/garbage-collection-history-zgc/",
-          "/id/p/garbage-collection-history-zgc/"
+          "/id/p/garbage-collection-history-zgc/",
+          "/p/garbage-collection-history-zgc/"
         ]
       },
       "lastReviewedChanges": {
         "date": "2026-12-21",
         "sections": [
-          2
+          2,
+          3,
+          4
         ],
-        "scope": "Rechecked the revised section 2 against the Japanese source: implementation differences, strong-reference counting, object destruction versus allocator return to the OS, pause-time limitations, cycle collection, and when weak references are needed.",
+        "scope": "Rechecked section 2 wording and localized the second reachability diagram across all editions. Browser-rendered all three Mermaid diagrams in each of 13 editions; checked desktop geometry in every edition and 390px mobile layout for English and Arabic.",
         "primarySources": [
           "https://docs.python.org/3/library/gc.html",
           "https://www.php.net/manual/en/features.gc.collecting-cycles.php",
@@ -546,40 +537,34 @@
       "renderVerification": {
         "date": "2026-12-21",
         "hugo": "v0.139.0 extended windows/amd64",
-        "command": "hugo --contentDir .review-build-gc-zgc-20261219-milestone/content --destination .tmp/zgc-review-20261221/public --cleanDestinationDir --minify",
-        "exitCode": 0,
         "articleHtmlPageCount": 13,
-        "routes": [
-          "./.tmp/zgc-review-20261221/public/ar/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/de/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/en/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/es/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/fr/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/hi/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/id/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/ko/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/pt/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/ru/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/zh-cn/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/zh-tw/p/garbage-collection-history-zgc/index.html"
+        "mermaidDiagramsPerEdition": 3,
+        "desktopLocales": 13,
+        "mobileLocales": [
+          "en",
+          "ar"
         ],
-        "check": "All 13 rendered article pages contain the revised section 2 cycle-collection explanation.",
-        "warnings": [
-          "Isolated slice warns about omitted search/archive and JSON-home layouts.",
-          "Portuguese theme translation keys are missing in this isolated build."
+        "mobileViewport": "390x844",
+        "allDiagramsRendered": true,
+        "horizontalOverflow": false,
+        "rtlVerified": "Arabic dir=rtl with all three Mermaid SVGs rendered",
+        "screenshotFiles": [
+          ".tmp/zgc-en-cdp-mermaid.png",
+          ".tmp/zgc-mobile-diagram-1.png",
+          ".tmp/zgc-mobile-diagram-2.png",
+          ".tmp/zgc-mobile-diagram-3.png",
+          ".tmp/zgc-ar-mobile-cycle.png"
         ],
         "notChecked": [
-          "Browser visual and accessibility review",
-          "Native-speaker editorial review",
+          "Assistive-technology review",
           "Deployed-page verification"
         ]
       }
     },
     "post/garbage-collection-history-zgc/index.hi.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
-      "sourceHash": "c012305a4290e2fc0747918907c8b01420aef165606448578134f48ee2e40767",
-      "translationHash": "fd6f71862eccb92ba33a56ecbc6e9b3db2902bbef5fce38a1b66acd26d34fc6b",
+      "sourceHash": "e818a8fa7d297635dd21fdc852c9e7291cb517f30d9ea3f4b3ed1a481668de73",
+      "translationHash": "e8e024ee487729f715c3bd5e39027387db94fec62b304a5e882187ed7605c0fc",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -587,7 +572,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Completed a full paragraph-by-paragraph comparison of the Hindi article with the Japanese source across the introduction, sections 1–6, conclusion, headings, lists, and tables. Removed a corrupted duplicate fragment in the Java 9/G1GC sentence, restored the Old Generation collection-frequency qualification, and corrected the untranslated English pause-target sentence. No further meaning or omission defects were found. On 2026-12-21, rechecked the revised section 2 in this edition against the Japanese source and confirmed that it distinguishes refcount-only cycle limitations from the cycle collectors in CPython and PHP."
+          "note": "Completed a full paragraph-by-paragraph comparison of the Hindi article with the Japanese source across the introduction, sections 1–6, conclusion, headings, lists, and tables. Removed a corrupted duplicate fragment in the Java 9/G1GC sentence, restored the Old Generation collection-frequency qualification, and corrected the untranslated English pause-target sentence. No further meaning or omission defects were found. On 2026-12-21, rechecked the revised section 2 in this edition against the Japanese source and confirmed that it distinguishes refcount-only cycle limitations from the cycle collectors in CPython and PHP. Rechecked section 2 and localized the reachability diagram labels; the Japanese source and all translations retain the same reachable graph and unreachable cycle."
         },
         "terminology": {
           "status": "checked",
@@ -599,17 +584,17 @@
         },
         "code": {
           "status": "checked",
-          "note": "Compared both C code blocks with the Japanese source in all 13 editions. After removing localized // comments and whitespace, both code bodies match exactly. Mermaid block structure was also checked; code was not executed and rendered diagrams were not visually reviewed. A 12-locale structural comparison confirmed 23 headings, four numbered items in section 2, two in section 4, and both C code bodies matching the Japanese source after localized comments and whitespace were removed."
+          "note": "Compared both C code bodies with the Japanese source in all 13 editions; after removing localized // comments and whitespace, both bodies match exactly. Compared Mermaid structure across editions. Edge/CDP rendered all three diagrams on all 13 local routes (39 total); checked desktop geometry in all locales and 390px mobile geometry in English and Arabic. The C snippets were not executed."
         },
         "links": {
           "status": "checked",
-          "note": "Confirmed all nine external reference URLs appear in all 13 editions, including McCarthy’s 1960 LISP paper, the Go GC guide, the V8 GC article, Oracle JDK 24 ZGC, OpenJDK Shenandoah, and the cited JEPs. No internal Markdown links occur in these editions. Presence and cross-locale parity were checked; every external target has not been independently re-audited. The recorded rendered pages predate the latest edits and are stale. A static cross-locale comparison confirmed all nine reference URLs match the Japanese source in the same order."
+          "note": "Confirmed all nine external reference URLs appear in all 13 editions in the same order, and no internal Markdown links occur. Rebuilt the current article slice and generated all 13 localized routes. Each destination URL was not independently re-audited, and deployed links remain unchecked."
         }
       },
-      "summary": "Completed a full local Hindi-to-Japanese proofread. Removed a corrupted duplicate fragment from the G1GC default sentence, completed the Old Generation explanation, and localized the pause-target sentence. Checked meaning, terminology, code, diagrams, references, and generated local route. Visual browser and deployed-page checks remain release checks. On 2026-12-21, section 2 was rechecked after clarifying strong references, allocator behavior, pause limitations, cycle collectors, and weak-reference use.",
+      "summary": "Completed a full local Hindi-to-Japanese proofread. Removed a corrupted duplicate fragment from the G1GC default sentence, completed the Old Generation explanation, and localized the pause-target sentence. Checked meaning, terminology, code, diagrams, references, and generated local route. Visual browser and deployed-page checks remain release checks. On 2026-12-21, section 2 was rechecked after clarifying strong references, allocator behavior, pause limitations, cycle collectors, and weak-reference use. Localized the reachability diagram labels for compact mobile rendering and verified the generated diagrams in Edge.",
       "limitations": [
         "Reviewer was Codex (AI); native-speaking editorial review is not recorded.",
-        "The current local Hindi route was built, but diagrams have not been visually reviewed in a browser and deployed-page verification remains a release check.",
+        "Edge/CDP verified all three rendered diagrams on all 13 local routes and no horizontal diagram overflow at desktop width; screenshot review covered English desktop and English/Arabic at 390px. Assistive-technology and deployed-page checks remain pending.",
         "C code bodies were compared but not executed.",
         "Reference URLs match the Japanese source; browser interaction and every deployed destination were not independently checked."
       ],
@@ -625,10 +610,10 @@
         "https://openjdk.org/jeps/490"
       ],
       "buildVerification": {
-        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/zgc-review/public --minify",
+        "command": "hugo --contentDir .review-build-gc-zgc-20261219/content --destination .tmp/zgc-review-20261221/public --cleanDestinationDir --minify",
         "hugoVersion": "v0.139.0 extended",
         "exitCode": 0,
-        "renderedChecks": "Copied the current Japanese source and all 12 current translations into an isolated content tree and rebuilt. Hugo generated every translated route in generatedReviewedRoutes. Each generated page contains four JEP reference URLs and Mermaid markup. The diagrams were not visually rendered in a browser; this is not deployed-page verification.",
+        "renderedChecks": "Generated all 13 localized article routes from the current source and translations. Edge/CDP then rendered all three Mermaid diagrams on each route (39 total), with no horizontal overflow at desktop width or at 390px on English and Arabic mobile. Arabic dir=rtl was confirmed. Assistive technology and deployed pages were not checked.",
         "generatedReviewedRoutes": [
           "/en/p/garbage-collection-history-zgc/",
           "/es/p/garbage-collection-history-zgc/",
@@ -641,15 +626,18 @@
           "/de/p/garbage-collection-history-zgc/",
           "/ar/p/garbage-collection-history-zgc/",
           "/ru/p/garbage-collection-history-zgc/",
-          "/id/p/garbage-collection-history-zgc/"
+          "/id/p/garbage-collection-history-zgc/",
+          "/p/garbage-collection-history-zgc/"
         ]
       },
       "lastReviewedChanges": {
         "date": "2026-12-21",
         "sections": [
-          2
+          2,
+          3,
+          4
         ],
-        "scope": "Rechecked the revised section 2 against the Japanese source: implementation differences, strong-reference counting, object destruction versus allocator return to the OS, pause-time limitations, cycle collection, and when weak references are needed.",
+        "scope": "Rechecked section 2 wording and localized the second reachability diagram across all editions. Browser-rendered all three Mermaid diagrams in each of 13 editions; checked desktop geometry in every edition and 390px mobile layout for English and Arabic.",
         "primarySources": [
           "https://docs.python.org/3/library/gc.html",
           "https://www.php.net/manual/en/features.gc.collecting-cycles.php",
@@ -661,40 +649,34 @@
       "renderVerification": {
         "date": "2026-12-21",
         "hugo": "v0.139.0 extended windows/amd64",
-        "command": "hugo --contentDir .review-build-gc-zgc-20261219-milestone/content --destination .tmp/zgc-review-20261221/public --cleanDestinationDir --minify",
-        "exitCode": 0,
         "articleHtmlPageCount": 13,
-        "routes": [
-          "./.tmp/zgc-review-20261221/public/ar/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/de/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/en/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/es/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/fr/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/hi/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/id/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/ko/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/pt/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/ru/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/zh-cn/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/zh-tw/p/garbage-collection-history-zgc/index.html"
+        "mermaidDiagramsPerEdition": 3,
+        "desktopLocales": 13,
+        "mobileLocales": [
+          "en",
+          "ar"
         ],
-        "check": "All 13 rendered article pages contain the revised section 2 cycle-collection explanation.",
-        "warnings": [
-          "Isolated slice warns about omitted search/archive and JSON-home layouts.",
-          "Portuguese theme translation keys are missing in this isolated build."
+        "mobileViewport": "390x844",
+        "allDiagramsRendered": true,
+        "horizontalOverflow": false,
+        "rtlVerified": "Arabic dir=rtl with all three Mermaid SVGs rendered",
+        "screenshotFiles": [
+          ".tmp/zgc-en-cdp-mermaid.png",
+          ".tmp/zgc-mobile-diagram-1.png",
+          ".tmp/zgc-mobile-diagram-2.png",
+          ".tmp/zgc-mobile-diagram-3.png",
+          ".tmp/zgc-ar-mobile-cycle.png"
         ],
         "notChecked": [
-          "Browser visual and accessibility review",
-          "Native-speaker editorial review",
+          "Assistive-technology review",
           "Deployed-page verification"
         ]
       }
     },
     "post/garbage-collection-history-zgc/index.id.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
-      "sourceHash": "c012305a4290e2fc0747918907c8b01420aef165606448578134f48ee2e40767",
-      "translationHash": "f6a0ef9343a61d739c5222deda2edefc7d6afbcf1ccac7d51df89363bc44189f",
+      "sourceHash": "e818a8fa7d297635dd21fdc852c9e7291cb517f30d9ea3f4b3ed1a481668de73",
+      "translationHash": "6a48fb83f488ad0fb4b224ee6f4eb5afb8c321bed08f88334f4b9d069823733a",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -702,7 +684,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Completed a full paragraph-by-paragraph comparison of the Indonesian article with the Japanese source across the introduction, sections 1–6, conclusion, headings, lists, and tables. Restored the Young-to-Old collection-frequency explanation in section 4, clarified two load-barrier steps in section 6, and rewrote the conclusion opening. No further meaning or omission defects were found. On 2026-12-21, rechecked the revised section 2 in this edition against the Japanese source and confirmed that it distinguishes refcount-only cycle limitations from the cycle collectors in CPython and PHP."
+          "note": "Completed a full paragraph-by-paragraph comparison of the Indonesian article with the Japanese source across the introduction, sections 1–6, conclusion, headings, lists, and tables. Restored the Young-to-Old collection-frequency explanation in section 4, clarified two load-barrier steps in section 6, and rewrote the conclusion opening. No further meaning or omission defects were found. On 2026-12-21, rechecked the revised section 2 in this edition against the Japanese source and confirmed that it distinguishes refcount-only cycle limitations from the cycle collectors in CPython and PHP. Rechecked section 2 and localized the reachability diagram labels; the Japanese source and all translations retain the same reachable graph and unreachable cycle."
         },
         "terminology": {
           "status": "checked",
@@ -714,17 +696,17 @@
         },
         "code": {
           "status": "checked",
-          "note": "Compared both C code blocks with the Japanese source in all 13 editions. After removing localized // comments and whitespace, both code bodies match exactly. Mermaid block structure was also checked; code was not executed and rendered diagrams were not visually reviewed. A 12-locale structural comparison confirmed 23 headings, four numbered items in section 2, two in section 4, and both C code bodies matching the Japanese source after localized comments and whitespace were removed."
+          "note": "Compared both C code bodies with the Japanese source in all 13 editions; after removing localized // comments and whitespace, both bodies match exactly. Compared Mermaid structure across editions. Edge/CDP rendered all three diagrams on all 13 local routes (39 total); checked desktop geometry in all locales and 390px mobile geometry in English and Arabic. The C snippets were not executed."
         },
         "links": {
           "status": "checked",
-          "note": "Confirmed all nine external reference URLs appear in all 13 editions, including McCarthy’s 1960 LISP paper, the Go GC guide, the V8 GC article, Oracle JDK 24 ZGC, OpenJDK Shenandoah, and the cited JEPs. No internal Markdown links occur in these editions. Presence and cross-locale parity were checked; every external target has not been independently re-audited. The recorded rendered pages predate the latest edits and are stale. A static cross-locale comparison confirmed all nine reference URLs match the Japanese source in the same order."
+          "note": "Confirmed all nine external reference URLs appear in all 13 editions in the same order, and no internal Markdown links occur. Rebuilt the current article slice and generated all 13 localized routes. Each destination URL was not independently re-audited, and deployed links remain unchecked."
         }
       },
-      "summary": "Completed a full local Indonesian-to-Japanese proofread. Restored the Old Generation collection-frequency qualification, clarified the Forwarding Table and Self-Healing steps, and rewrote the conclusion opening for faithful meaning. Checked meaning, terminology, code, diagrams, references, and generated local route. Visual browser and deployed-page checks remain release checks. On 2026-12-21, section 2 was rechecked after clarifying strong references, allocator behavior, pause limitations, cycle collectors, and weak-reference use.",
+      "summary": "Completed a full local Indonesian-to-Japanese proofread. Restored the Old Generation collection-frequency qualification, clarified the Forwarding Table and Self-Healing steps, and rewrote the conclusion opening for faithful meaning. Checked meaning, terminology, code, diagrams, references, and generated local route. Visual browser and deployed-page checks remain release checks. On 2026-12-21, section 2 was rechecked after clarifying strong references, allocator behavior, pause limitations, cycle collectors, and weak-reference use. Localized the reachability diagram labels for compact mobile rendering and verified the generated diagrams in Edge.",
       "limitations": [
         "Reviewer was Codex (AI); native-speaking editorial review is not recorded.",
-        "The current local Indonesian route was built, but diagrams have not been visually reviewed in a browser and deployed-page verification remains a release check.",
+        "Edge/CDP verified all three rendered diagrams on all 13 local routes and no horizontal diagram overflow at desktop width; screenshot review covered English desktop and English/Arabic at 390px. Assistive-technology and deployed-page checks remain pending.",
         "C code bodies were compared but not executed.",
         "Reference URLs match the Japanese source; browser interaction and every deployed destination were not independently checked."
       ],
@@ -740,10 +722,10 @@
         "https://openjdk.org/jeps/490"
       ],
       "buildVerification": {
-        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/zgc-review/public --minify",
+        "command": "hugo --contentDir .review-build-gc-zgc-20261219/content --destination .tmp/zgc-review-20261221/public --cleanDestinationDir --minify",
         "hugoVersion": "v0.139.0 extended",
         "exitCode": 0,
-        "renderedChecks": "Copied the current Japanese source and all 12 current translations into an isolated content tree and rebuilt. Hugo generated every translated route in generatedReviewedRoutes. Each generated page contains four JEP reference URLs and Mermaid markup. The diagrams were not visually rendered in a browser; this is not deployed-page verification.",
+        "renderedChecks": "Generated all 13 localized article routes from the current source and translations. Edge/CDP then rendered all three Mermaid diagrams on each route (39 total), with no horizontal overflow at desktop width or at 390px on English and Arabic mobile. Arabic dir=rtl was confirmed. Assistive technology and deployed pages were not checked.",
         "generatedReviewedRoutes": [
           "/en/p/garbage-collection-history-zgc/",
           "/es/p/garbage-collection-history-zgc/",
@@ -756,15 +738,18 @@
           "/de/p/garbage-collection-history-zgc/",
           "/ar/p/garbage-collection-history-zgc/",
           "/ru/p/garbage-collection-history-zgc/",
-          "/id/p/garbage-collection-history-zgc/"
+          "/id/p/garbage-collection-history-zgc/",
+          "/p/garbage-collection-history-zgc/"
         ]
       },
       "lastReviewedChanges": {
         "date": "2026-12-21",
         "sections": [
-          2
+          2,
+          3,
+          4
         ],
-        "scope": "Rechecked the revised section 2 against the Japanese source: implementation differences, strong-reference counting, object destruction versus allocator return to the OS, pause-time limitations, cycle collection, and when weak references are needed.",
+        "scope": "Rechecked section 2 wording and localized the second reachability diagram across all editions. Browser-rendered all three Mermaid diagrams in each of 13 editions; checked desktop geometry in every edition and 390px mobile layout for English and Arabic.",
         "primarySources": [
           "https://docs.python.org/3/library/gc.html",
           "https://www.php.net/manual/en/features.gc.collecting-cycles.php",
@@ -776,40 +761,34 @@
       "renderVerification": {
         "date": "2026-12-21",
         "hugo": "v0.139.0 extended windows/amd64",
-        "command": "hugo --contentDir .review-build-gc-zgc-20261219-milestone/content --destination .tmp/zgc-review-20261221/public --cleanDestinationDir --minify",
-        "exitCode": 0,
         "articleHtmlPageCount": 13,
-        "routes": [
-          "./.tmp/zgc-review-20261221/public/ar/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/de/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/en/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/es/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/fr/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/hi/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/id/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/ko/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/pt/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/ru/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/zh-cn/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/zh-tw/p/garbage-collection-history-zgc/index.html"
+        "mermaidDiagramsPerEdition": 3,
+        "desktopLocales": 13,
+        "mobileLocales": [
+          "en",
+          "ar"
         ],
-        "check": "All 13 rendered article pages contain the revised section 2 cycle-collection explanation.",
-        "warnings": [
-          "Isolated slice warns about omitted search/archive and JSON-home layouts.",
-          "Portuguese theme translation keys are missing in this isolated build."
+        "mobileViewport": "390x844",
+        "allDiagramsRendered": true,
+        "horizontalOverflow": false,
+        "rtlVerified": "Arabic dir=rtl with all three Mermaid SVGs rendered",
+        "screenshotFiles": [
+          ".tmp/zgc-en-cdp-mermaid.png",
+          ".tmp/zgc-mobile-diagram-1.png",
+          ".tmp/zgc-mobile-diagram-2.png",
+          ".tmp/zgc-mobile-diagram-3.png",
+          ".tmp/zgc-ar-mobile-cycle.png"
         ],
         "notChecked": [
-          "Browser visual and accessibility review",
-          "Native-speaker editorial review",
+          "Assistive-technology review",
           "Deployed-page verification"
         ]
       }
     },
     "post/garbage-collection-history-zgc/index.ko.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
-      "sourceHash": "c012305a4290e2fc0747918907c8b01420aef165606448578134f48ee2e40767",
-      "translationHash": "05d4a6f6465c45e5ff3623df0b2c6eb1359951937965b1d50106dbe407be20ba",
+      "sourceHash": "e818a8fa7d297635dd21fdc852c9e7291cb517f30d9ea3f4b3ed1a481668de73",
+      "translationHash": "d85d6e50efe60cdef2e563cf11bdf1c1e5855c5f3ce51a4011c36bb20bddd010",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -817,7 +796,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Completed a full paragraph-by-paragraph comparison of the Korean article with the Japanese source across the introduction, sections 1–6, conclusion, headings, lists, and tables. Restored the omitted circular-reference disadvantage and explanation in section 2, and removed an unsupported millisecond-precision claim in section 1. No further meaning or omission defects were found. On 2026-12-21, rechecked the revised section 2 in this edition against the Japanese source and confirmed that it distinguishes refcount-only cycle limitations from the cycle collectors in CPython and PHP."
+          "note": "Completed a full paragraph-by-paragraph comparison of the Korean article with the Japanese source across the introduction, sections 1–6, conclusion, headings, lists, and tables. Restored the omitted circular-reference disadvantage and explanation in section 2, and removed an unsupported millisecond-precision claim in section 1. No further meaning or omission defects were found. On 2026-12-21, rechecked the revised section 2 in this edition against the Japanese source and confirmed that it distinguishes refcount-only cycle limitations from the cycle collectors in CPython and PHP. Rechecked section 2 and localized the reachability diagram labels; the Japanese source and all translations retain the same reachable graph and unreachable cycle."
         },
         "terminology": {
           "status": "checked",
@@ -829,17 +808,17 @@
         },
         "code": {
           "status": "checked",
-          "note": "Compared both C code blocks with the Japanese source in all 13 editions. After removing localized // comments and whitespace, both code bodies match exactly. Mermaid block structure was also checked; code was not executed and rendered diagrams were not visually reviewed. A 12-locale structural comparison confirmed 23 headings, four numbered items in section 2, two in section 4, and both C code bodies matching the Japanese source after localized comments and whitespace were removed."
+          "note": "Compared both C code bodies with the Japanese source in all 13 editions; after removing localized // comments and whitespace, both bodies match exactly. Compared Mermaid structure across editions. Edge/CDP rendered all three diagrams on all 13 local routes (39 total); checked desktop geometry in all locales and 390px mobile geometry in English and Arabic. The C snippets were not executed."
         },
         "links": {
           "status": "checked",
-          "note": "Confirmed all nine external reference URLs appear in all 13 editions, including McCarthy’s 1960 LISP paper, the Go GC guide, the V8 GC article, Oracle JDK 24 ZGC, OpenJDK Shenandoah, and the cited JEPs. No internal Markdown links occur in these editions. Presence and cross-locale parity were checked; every external target has not been independently re-audited. The recorded rendered pages predate the latest edits and are stale. A static cross-locale comparison confirmed all nine reference URLs match the Japanese source in the same order."
+          "note": "Confirmed all nine external reference URLs appear in all 13 editions in the same order, and no internal Markdown links occur. Rebuilt the current article slice and generated all 13 localized routes. Each destination URL was not independently re-audited, and deployed links remain unchecked."
         }
       },
-      "summary": "Completed a full local Korean-to-Japanese proofread. Restored the circular-reference disadvantage and its explanation, removed an unsupported claim of millisecond-level manual memory timing, and checked the full article for meaning, terminology, code, diagrams, and references. Local routes for all 12 translations were rebuilt. Visual browser and deployed-page checks remain release checks. On 2026-12-21, section 2 was rechecked after clarifying strong references, allocator behavior, pause limitations, cycle collectors, and weak-reference use.",
+      "summary": "Completed a full local Korean-to-Japanese proofread. Restored the circular-reference disadvantage and its explanation, removed an unsupported claim of millisecond-level manual memory timing, and checked the full article for meaning, terminology, code, diagrams, and references. Local routes for all 12 translations were rebuilt. Visual browser and deployed-page checks remain release checks. On 2026-12-21, section 2 was rechecked after clarifying strong references, allocator behavior, pause limitations, cycle collectors, and weak-reference use. Localized the reachability diagram labels for compact mobile rendering and verified the generated diagrams in Edge.",
       "limitations": [
         "Reviewer was Codex (AI); native-speaking editorial review is not recorded.",
-        "The current local Korean route was built, but diagrams have not been visually reviewed in a browser and deployed-page verification remains a release check.",
+        "Edge/CDP verified all three rendered diagrams on all 13 local routes and no horizontal diagram overflow at desktop width; screenshot review covered English desktop and English/Arabic at 390px. Assistive-technology and deployed-page checks remain pending.",
         "C code bodies were compared but not executed.",
         "Reference URLs match the Japanese source; browser interaction and each deployed destination were not independently checked."
       ],
@@ -855,10 +834,10 @@
         "https://openjdk.org/jeps/490"
       ],
       "buildVerification": {
-        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/zgc-review/public --minify",
+        "command": "hugo --contentDir .review-build-gc-zgc-20261219/content --destination .tmp/zgc-review-20261221/public --cleanDestinationDir --minify",
         "hugoVersion": "v0.139.0 extended",
         "exitCode": 0,
-        "renderedChecks": "Copied the current Japanese source and all 12 current translations into an isolated content tree and rebuilt. Hugo generated every translated route in generatedReviewedRoutes. Each generated page contains four JEP reference URLs and Mermaid markup. The diagrams were not visually rendered in a browser; this is not deployed-page verification.",
+        "renderedChecks": "Generated all 13 localized article routes from the current source and translations. Edge/CDP then rendered all three Mermaid diagrams on each route (39 total), with no horizontal overflow at desktop width or at 390px on English and Arabic mobile. Arabic dir=rtl was confirmed. Assistive technology and deployed pages were not checked.",
         "generatedReviewedRoutes": [
           "/en/p/garbage-collection-history-zgc/",
           "/es/p/garbage-collection-history-zgc/",
@@ -871,15 +850,18 @@
           "/de/p/garbage-collection-history-zgc/",
           "/ar/p/garbage-collection-history-zgc/",
           "/ru/p/garbage-collection-history-zgc/",
-          "/id/p/garbage-collection-history-zgc/"
+          "/id/p/garbage-collection-history-zgc/",
+          "/p/garbage-collection-history-zgc/"
         ]
       },
       "lastReviewedChanges": {
         "date": "2026-12-21",
         "sections": [
-          2
+          2,
+          3,
+          4
         ],
-        "scope": "Rechecked the revised section 2 against the Japanese source: implementation differences, strong-reference counting, object destruction versus allocator return to the OS, pause-time limitations, cycle collection, and when weak references are needed.",
+        "scope": "Rechecked section 2 wording and localized the second reachability diagram across all editions. Browser-rendered all three Mermaid diagrams in each of 13 editions; checked desktop geometry in every edition and 390px mobile layout for English and Arabic.",
         "primarySources": [
           "https://docs.python.org/3/library/gc.html",
           "https://www.php.net/manual/en/features.gc.collecting-cycles.php",
@@ -891,40 +873,34 @@
       "renderVerification": {
         "date": "2026-12-21",
         "hugo": "v0.139.0 extended windows/amd64",
-        "command": "hugo --contentDir .review-build-gc-zgc-20261219-milestone/content --destination .tmp/zgc-review-20261221/public --cleanDestinationDir --minify",
-        "exitCode": 0,
         "articleHtmlPageCount": 13,
-        "routes": [
-          "./.tmp/zgc-review-20261221/public/ar/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/de/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/en/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/es/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/fr/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/hi/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/id/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/ko/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/pt/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/ru/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/zh-cn/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/zh-tw/p/garbage-collection-history-zgc/index.html"
+        "mermaidDiagramsPerEdition": 3,
+        "desktopLocales": 13,
+        "mobileLocales": [
+          "en",
+          "ar"
         ],
-        "check": "All 13 rendered article pages contain the revised section 2 cycle-collection explanation.",
-        "warnings": [
-          "Isolated slice warns about omitted search/archive and JSON-home layouts.",
-          "Portuguese theme translation keys are missing in this isolated build."
+        "mobileViewport": "390x844",
+        "allDiagramsRendered": true,
+        "horizontalOverflow": false,
+        "rtlVerified": "Arabic dir=rtl with all three Mermaid SVGs rendered",
+        "screenshotFiles": [
+          ".tmp/zgc-en-cdp-mermaid.png",
+          ".tmp/zgc-mobile-diagram-1.png",
+          ".tmp/zgc-mobile-diagram-2.png",
+          ".tmp/zgc-mobile-diagram-3.png",
+          ".tmp/zgc-ar-mobile-cycle.png"
         ],
         "notChecked": [
-          "Browser visual and accessibility review",
-          "Native-speaker editorial review",
+          "Assistive-technology review",
           "Deployed-page verification"
         ]
       }
     },
     "post/garbage-collection-history-zgc/index.pt.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
-      "sourceHash": "c012305a4290e2fc0747918907c8b01420aef165606448578134f48ee2e40767",
-      "translationHash": "4d5229082cbe655fc9c77baefd36b3bfb7303bdb65ae581a35c3875890320325",
+      "sourceHash": "e818a8fa7d297635dd21fdc852c9e7291cb517f30d9ea3f4b3ed1a481668de73",
+      "translationHash": "d0926de7dea77d99f53363319f55cf10b5a750a31418b2d9efcd101d8be912b9",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -932,7 +908,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Completed a full paragraph-by-paragraph comparison of the Portuguese article with the Japanese source across the introduction, sections 1–6, conclusion, headings, lists, and tables. Removed an unsupported millisecond-precision claim in section 1, rewrote the garbled load-barrier steps and Shenandoah Brooks-pointer explanation in section 6, restored the Old Generation collection-frequency qualification, and rewrote the conclusion for faithful meaning. No further meaning or omission defects were found. On 2026-12-21, rechecked the revised section 2 in this edition against the Japanese source and confirmed that it distinguishes refcount-only cycle limitations from the cycle collectors in CPython and PHP."
+          "note": "Completed a full paragraph-by-paragraph comparison of the Portuguese article with the Japanese source across the introduction, sections 1–6, conclusion, headings, lists, and tables. Removed an unsupported millisecond-precision claim in section 1, rewrote the garbled load-barrier steps and Shenandoah Brooks-pointer explanation in section 6, restored the Old Generation collection-frequency qualification, and rewrote the conclusion for faithful meaning. No further meaning or omission defects were found. On 2026-12-21, rechecked the revised section 2 in this edition against the Japanese source and confirmed that it distinguishes refcount-only cycle limitations from the cycle collectors in CPython and PHP. Rechecked section 2 and localized the reachability diagram labels; the Japanese source and all translations retain the same reachable graph and unreachable cycle."
         },
         "terminology": {
           "status": "checked",
@@ -944,17 +920,17 @@
         },
         "code": {
           "status": "checked",
-          "note": "Compared both C code blocks with the Japanese source in all 13 editions. After removing localized // comments and whitespace, both code bodies match exactly. Mermaid block structure was also checked; code was not executed and rendered diagrams were not visually reviewed. A 12-locale structural comparison confirmed 23 headings, four numbered items in section 2, two in section 4, and both C code bodies matching the Japanese source after localized comments and whitespace were removed."
+          "note": "Compared both C code bodies with the Japanese source in all 13 editions; after removing localized // comments and whitespace, both bodies match exactly. Compared Mermaid structure across editions. Edge/CDP rendered all three diagrams on all 13 local routes (39 total); checked desktop geometry in all locales and 390px mobile geometry in English and Arabic. The C snippets were not executed."
         },
         "links": {
           "status": "checked",
-          "note": "Confirmed all nine external reference URLs appear in all 13 editions, including McCarthy’s 1960 LISP paper, the Go GC guide, the V8 GC article, Oracle JDK 24 ZGC, OpenJDK Shenandoah, and the cited JEPs. No internal Markdown links occur in these editions. Presence and cross-locale parity were checked; every external target has not been independently re-audited. The recorded rendered pages predate the latest edits and are stale. A static cross-locale comparison confirmed all nine reference URLs match the Japanese source in the same order."
+          "note": "Confirmed all nine external reference URLs appear in all 13 editions in the same order, and no internal Markdown links occur. Rebuilt the current article slice and generated all 13 localized routes. Each destination URL was not independently re-audited, and deployed links remain unchecked."
         }
       },
-      "summary": "Completed a full local Portuguese-to-Japanese proofread. Removed an unsupported claim of millisecond-level manual-memory timing, rewrote unclear load-barrier steps and the Brooks-pointer explanation, restored the Old Generation qualification, and clarified the conclusion. Checked meaning, terminology, code, diagrams, references, and the regenerated local route. Visual browser and deployed-page checks remain release checks. On 2026-12-21, section 2 was rechecked after clarifying strong references, allocator behavior, pause limitations, cycle collectors, and weak-reference use.",
+      "summary": "Completed a full local Portuguese-to-Japanese proofread. Removed an unsupported claim of millisecond-level manual-memory timing, rewrote unclear load-barrier steps and the Brooks-pointer explanation, restored the Old Generation qualification, and clarified the conclusion. Checked meaning, terminology, code, diagrams, references, and the regenerated local route. Visual browser and deployed-page checks remain release checks. On 2026-12-21, section 2 was rechecked after clarifying strong references, allocator behavior, pause limitations, cycle collectors, and weak-reference use. Localized the reachability diagram labels for compact mobile rendering and verified the generated diagrams in Edge.",
       "limitations": [
         "Reviewer was Codex (AI); native-speaking editorial review is not recorded.",
-        "The current local Portuguese route was built, but diagrams have not been visually reviewed in a browser and deployed-page verification remains a release check.",
+        "Edge/CDP verified all three rendered diagrams on all 13 local routes and no horizontal diagram overflow at desktop width; screenshot review covered English desktop and English/Arabic at 390px. Assistive-technology and deployed-page checks remain pending.",
         "C code bodies were compared but not executed.",
         "Reference URLs match the Japanese source; browser interaction and every deployed destination were not independently checked."
       ],
@@ -970,10 +946,10 @@
         "https://openjdk.org/jeps/490"
       ],
       "buildVerification": {
-        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/zgc-review/public --minify",
+        "command": "hugo --contentDir .review-build-gc-zgc-20261219/content --destination .tmp/zgc-review-20261221/public --cleanDestinationDir --minify",
         "hugoVersion": "v0.139.0 extended",
         "exitCode": 0,
-        "renderedChecks": "Copied the current Japanese source and all 12 current translations into an isolated content tree and rebuilt. Hugo generated every translated route in generatedReviewedRoutes. Each generated page contains four JEP reference URLs and Mermaid markup. The diagrams were not visually rendered in a browser; this is not deployed-page verification.",
+        "renderedChecks": "Generated all 13 localized article routes from the current source and translations. Edge/CDP then rendered all three Mermaid diagrams on each route (39 total), with no horizontal overflow at desktop width or at 390px on English and Arabic mobile. Arabic dir=rtl was confirmed. Assistive technology and deployed pages were not checked.",
         "generatedReviewedRoutes": [
           "/en/p/garbage-collection-history-zgc/",
           "/es/p/garbage-collection-history-zgc/",
@@ -986,15 +962,18 @@
           "/de/p/garbage-collection-history-zgc/",
           "/ar/p/garbage-collection-history-zgc/",
           "/ru/p/garbage-collection-history-zgc/",
-          "/id/p/garbage-collection-history-zgc/"
+          "/id/p/garbage-collection-history-zgc/",
+          "/p/garbage-collection-history-zgc/"
         ]
       },
       "lastReviewedChanges": {
         "date": "2026-12-21",
         "sections": [
-          2
+          2,
+          3,
+          4
         ],
-        "scope": "Rechecked the revised section 2 against the Japanese source: implementation differences, strong-reference counting, object destruction versus allocator return to the OS, pause-time limitations, cycle collection, and when weak references are needed.",
+        "scope": "Rechecked section 2 wording and localized the second reachability diagram across all editions. Browser-rendered all three Mermaid diagrams in each of 13 editions; checked desktop geometry in every edition and 390px mobile layout for English and Arabic.",
         "primarySources": [
           "https://docs.python.org/3/library/gc.html",
           "https://www.php.net/manual/en/features.gc.collecting-cycles.php",
@@ -1006,40 +985,34 @@
       "renderVerification": {
         "date": "2026-12-21",
         "hugo": "v0.139.0 extended windows/amd64",
-        "command": "hugo --contentDir .review-build-gc-zgc-20261219-milestone/content --destination .tmp/zgc-review-20261221/public --cleanDestinationDir --minify",
-        "exitCode": 0,
         "articleHtmlPageCount": 13,
-        "routes": [
-          "./.tmp/zgc-review-20261221/public/ar/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/de/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/en/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/es/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/fr/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/hi/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/id/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/ko/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/pt/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/ru/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/zh-cn/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/zh-tw/p/garbage-collection-history-zgc/index.html"
+        "mermaidDiagramsPerEdition": 3,
+        "desktopLocales": 13,
+        "mobileLocales": [
+          "en",
+          "ar"
         ],
-        "check": "All 13 rendered article pages contain the revised section 2 cycle-collection explanation.",
-        "warnings": [
-          "Isolated slice warns about omitted search/archive and JSON-home layouts.",
-          "Portuguese theme translation keys are missing in this isolated build."
+        "mobileViewport": "390x844",
+        "allDiagramsRendered": true,
+        "horizontalOverflow": false,
+        "rtlVerified": "Arabic dir=rtl with all three Mermaid SVGs rendered",
+        "screenshotFiles": [
+          ".tmp/zgc-en-cdp-mermaid.png",
+          ".tmp/zgc-mobile-diagram-1.png",
+          ".tmp/zgc-mobile-diagram-2.png",
+          ".tmp/zgc-mobile-diagram-3.png",
+          ".tmp/zgc-ar-mobile-cycle.png"
         ],
         "notChecked": [
-          "Browser visual and accessibility review",
-          "Native-speaker editorial review",
+          "Assistive-technology review",
           "Deployed-page verification"
         ]
       }
     },
     "post/garbage-collection-history-zgc/index.ru.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
-      "sourceHash": "c012305a4290e2fc0747918907c8b01420aef165606448578134f48ee2e40767",
-      "translationHash": "b225e0b92d93c61fcfc4fad846f6aabfce31bb63a82d0f1398fb90a32d123a3a",
+      "sourceHash": "e818a8fa7d297635dd21fdc852c9e7291cb517f30d9ea3f4b3ed1a481668de73",
+      "translationHash": "181947143e30f9bc6202449f3b8b1ca3ea5026a0f5f741b6092f8744bd8f1dd4",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -1047,7 +1020,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Completed a full paragraph-by-paragraph comparison of the Russian article with the Japanese source across the introduction, sections 1–6, conclusion, headings, lists, and tables. Corrected a Korean word accidentally left in the section 3 sentence, restored the G1 pause-target/CSet model in section 5, and completed the Old Generation frequency qualification in section 4. No further meaning or omission defects were found. On 2026-12-21, rechecked the revised section 2 in this edition against the Japanese source and confirmed that it distinguishes refcount-only cycle limitations from the cycle collectors in CPython and PHP."
+          "note": "Completed a full paragraph-by-paragraph comparison of the Russian article with the Japanese source across the introduction, sections 1–6, conclusion, headings, lists, and tables. Corrected a Korean word accidentally left in the section 3 sentence, restored the G1 pause-target/CSet model in section 5, and completed the Old Generation frequency qualification in section 4. No further meaning or omission defects were found. On 2026-12-21, rechecked the revised section 2 in this edition against the Japanese source and confirmed that it distinguishes refcount-only cycle limitations from the cycle collectors in CPython and PHP. Rechecked section 2 and localized the reachability diagram labels; the Japanese source and all translations retain the same reachable graph and unreachable cycle."
         },
         "terminology": {
           "status": "checked",
@@ -1059,17 +1032,17 @@
         },
         "code": {
           "status": "checked",
-          "note": "Compared both C code blocks with the Japanese source in all 13 editions. After removing localized // comments and whitespace, both code bodies match exactly. Mermaid block structure was also checked; code was not executed and rendered diagrams were not visually reviewed. A 12-locale structural comparison confirmed 23 headings, four numbered items in section 2, two in section 4, and both C code bodies matching the Japanese source after localized comments and whitespace were removed."
+          "note": "Compared both C code bodies with the Japanese source in all 13 editions; after removing localized // comments and whitespace, both bodies match exactly. Compared Mermaid structure across editions. Edge/CDP rendered all three diagrams on all 13 local routes (39 total); checked desktop geometry in all locales and 390px mobile geometry in English and Arabic. The C snippets were not executed."
         },
         "links": {
           "status": "checked",
-          "note": "Confirmed all nine external reference URLs appear in all 13 editions, including McCarthy’s 1960 LISP paper, the Go GC guide, the V8 GC article, Oracle JDK 24 ZGC, OpenJDK Shenandoah, and the cited JEPs. No internal Markdown links occur in these editions. Presence and cross-locale parity were checked; every external target has not been independently re-audited. The recorded rendered pages predate the latest edits and are stale. A static cross-locale comparison confirmed all nine reference URLs match the Japanese source in the same order."
+          "note": "Confirmed all nine external reference URLs appear in all 13 editions in the same order, and no internal Markdown links occur. Rebuilt the current article slice and generated all 13 localized routes. Each destination URL was not independently re-audited, and deployed links remain unchecked."
         }
       },
-      "summary": "Completed a full local Russian-to-Japanese proofread. Removed an accidental Korean word in section 3, restored the missing G1 pause-target and CSet explanation, and completed the Old Generation collection-frequency qualification. Checked the full article for meaning, terminology, code, diagrams, references, and local route generation. Visual browser and deployed-page checks remain release checks. On 2026-12-21, section 2 was rechecked after clarifying strong references, allocator behavior, pause limitations, cycle collectors, and weak-reference use.",
+      "summary": "Completed a full local Russian-to-Japanese proofread. Removed an accidental Korean word in section 3, restored the missing G1 pause-target and CSet explanation, and completed the Old Generation collection-frequency qualification. Checked the full article for meaning, terminology, code, diagrams, references, and local route generation. Visual browser and deployed-page checks remain release checks. On 2026-12-21, section 2 was rechecked after clarifying strong references, allocator behavior, pause limitations, cycle collectors, and weak-reference use. Localized the reachability diagram labels for compact mobile rendering and verified the generated diagrams in Edge.",
       "limitations": [
         "Reviewer was Codex (AI); native-speaking editorial review is not recorded.",
-        "The current local Russian route was built, but diagrams have not been visually reviewed in a browser and deployed-page verification remains a release check.",
+        "Edge/CDP verified all three rendered diagrams on all 13 local routes and no horizontal diagram overflow at desktop width; screenshot review covered English desktop and English/Arabic at 390px. Assistive-technology and deployed-page checks remain pending.",
         "C code bodies were compared but not executed.",
         "Reference URLs match the Japanese source; browser interaction and every deployed destination were not independently checked."
       ],
@@ -1085,10 +1058,10 @@
         "https://openjdk.org/jeps/490"
       ],
       "buildVerification": {
-        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/zgc-review/public --minify",
+        "command": "hugo --contentDir .review-build-gc-zgc-20261219/content --destination .tmp/zgc-review-20261221/public --cleanDestinationDir --minify",
         "hugoVersion": "v0.139.0 extended",
         "exitCode": 0,
-        "renderedChecks": "Copied the current Japanese source and all 12 current translations into an isolated content tree and rebuilt. Hugo generated every translated route in generatedReviewedRoutes. Each generated page contains four JEP reference URLs and Mermaid markup. The diagrams were not visually rendered in a browser; this is not deployed-page verification.",
+        "renderedChecks": "Generated all 13 localized article routes from the current source and translations. Edge/CDP then rendered all three Mermaid diagrams on each route (39 total), with no horizontal overflow at desktop width or at 390px on English and Arabic mobile. Arabic dir=rtl was confirmed. Assistive technology and deployed pages were not checked.",
         "generatedReviewedRoutes": [
           "/en/p/garbage-collection-history-zgc/",
           "/es/p/garbage-collection-history-zgc/",
@@ -1101,15 +1074,18 @@
           "/de/p/garbage-collection-history-zgc/",
           "/ar/p/garbage-collection-history-zgc/",
           "/ru/p/garbage-collection-history-zgc/",
-          "/id/p/garbage-collection-history-zgc/"
+          "/id/p/garbage-collection-history-zgc/",
+          "/p/garbage-collection-history-zgc/"
         ]
       },
       "lastReviewedChanges": {
         "date": "2026-12-21",
         "sections": [
-          2
+          2,
+          3,
+          4
         ],
-        "scope": "Rechecked the revised section 2 against the Japanese source: implementation differences, strong-reference counting, object destruction versus allocator return to the OS, pause-time limitations, cycle collection, and when weak references are needed.",
+        "scope": "Rechecked section 2 wording and localized the second reachability diagram across all editions. Browser-rendered all three Mermaid diagrams in each of 13 editions; checked desktop geometry in every edition and 390px mobile layout for English and Arabic.",
         "primarySources": [
           "https://docs.python.org/3/library/gc.html",
           "https://www.php.net/manual/en/features.gc.collecting-cycles.php",
@@ -1121,40 +1097,34 @@
       "renderVerification": {
         "date": "2026-12-21",
         "hugo": "v0.139.0 extended windows/amd64",
-        "command": "hugo --contentDir .review-build-gc-zgc-20261219-milestone/content --destination .tmp/zgc-review-20261221/public --cleanDestinationDir --minify",
-        "exitCode": 0,
         "articleHtmlPageCount": 13,
-        "routes": [
-          "./.tmp/zgc-review-20261221/public/ar/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/de/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/en/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/es/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/fr/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/hi/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/id/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/ko/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/pt/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/ru/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/zh-cn/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/zh-tw/p/garbage-collection-history-zgc/index.html"
+        "mermaidDiagramsPerEdition": 3,
+        "desktopLocales": 13,
+        "mobileLocales": [
+          "en",
+          "ar"
         ],
-        "check": "All 13 rendered article pages contain the revised section 2 cycle-collection explanation.",
-        "warnings": [
-          "Isolated slice warns about omitted search/archive and JSON-home layouts.",
-          "Portuguese theme translation keys are missing in this isolated build."
+        "mobileViewport": "390x844",
+        "allDiagramsRendered": true,
+        "horizontalOverflow": false,
+        "rtlVerified": "Arabic dir=rtl with all three Mermaid SVGs rendered",
+        "screenshotFiles": [
+          ".tmp/zgc-en-cdp-mermaid.png",
+          ".tmp/zgc-mobile-diagram-1.png",
+          ".tmp/zgc-mobile-diagram-2.png",
+          ".tmp/zgc-mobile-diagram-3.png",
+          ".tmp/zgc-ar-mobile-cycle.png"
         ],
         "notChecked": [
-          "Browser visual and accessibility review",
-          "Native-speaker editorial review",
+          "Assistive-technology review",
           "Deployed-page verification"
         ]
       }
     },
     "post/garbage-collection-history-zgc/index.zh-cn.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
-      "sourceHash": "c012305a4290e2fc0747918907c8b01420aef165606448578134f48ee2e40767",
-      "translationHash": "d937a73f3820faa816380b16b7d2524d1f2bf582ca9adb17ff6de60387509cf4",
+      "sourceHash": "e818a8fa7d297635dd21fdc852c9e7291cb517f30d9ea3f4b3ed1a481668de73",
+      "translationHash": "bb933a61a3e8add1c9c58965ed74448a422f150842052e62166b3f4aa9e06b7a",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -1162,7 +1132,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Completed a full comparison of the Simplified Chinese article with the Japanese source across the introduction, sections 1–6, conclusion, lists, diagrams, and references. Fixed the missing circular-reference disadvantage and explanation in section 2, restored the Old Generation collection-frequency qualification in section 4, and removed an unsupported millisecond-precision claim in section 1. No further meaning or omission defects were found in the reviewed text. The full translation proofreading scope is complete; browser visual review and deployed-page verification remain release checks. On 2026-12-21, rechecked the revised section 2 in this edition against the Japanese source and confirmed that it distinguishes refcount-only cycle limitations from the cycle collectors in CPython and PHP."
+          "note": "Completed a full comparison of the Simplified Chinese article with the Japanese source across the introduction, sections 1–6, conclusion, lists, diagrams, and references. Fixed the missing circular-reference disadvantage and explanation in section 2, restored the Old Generation collection-frequency qualification in section 4, and removed an unsupported millisecond-precision claim in section 1. No further meaning or omission defects were found in the reviewed text. The full translation proofreading scope is complete; browser visual review and deployed-page verification remain release checks. On 2026-12-21, rechecked the revised section 2 in this edition against the Japanese source and confirmed that it distinguishes refcount-only cycle limitations from the cycle collectors in CPython and PHP. Rechecked section 2 and localized the reachability diagram labels; the Japanese source and all translations retain the same reachable graph and unreachable cycle."
         },
         "terminology": {
           "status": "checked",
@@ -1174,19 +1144,19 @@
         },
         "code": {
           "status": "checked",
-          "note": "Compared both C blocks with the Japanese source after removing localized comments and whitespace; the code bodies match exactly. Confirmed the three Mermaid blocks and fenced colored-pointer diagram occur in matching order. Code was not executed and diagrams were not visually rendered. A 12-locale structural comparison confirmed 23 headings, four numbered items in section 2, two in section 4, and both C code bodies matching the Japanese source after localized comments and whitespace were removed."
+          "note": "Compared both C code bodies with the Japanese source in all 13 editions; after removing localized // comments and whitespace, both bodies match exactly. Compared Mermaid structure across editions. Edge/CDP rendered all three diagrams on all 13 local routes (39 total); checked desktop geometry in all locales and 390px mobile geometry in English and Arabic. The C snippets were not executed."
         },
         "links": {
           "status": "checked",
-          "note": "All nine external reference URLs and their order match the Japanese source. Technical and historical destinations were checked in the English review; no internal Markdown links occur. Fresh local HTML contains the four JEP URLs. Browser link interaction and deployed destinations remain unverified. A static cross-locale comparison confirmed all nine reference URLs match the Japanese source in the same order."
+          "note": "Confirmed all nine external reference URLs appear in all 13 editions in the same order, and no internal Markdown links occur. Rebuilt the current article slice and generated all 13 localized routes. Each destination URL was not independently re-audited, and deployed links remain unchecked."
         }
       },
-      "summary": "Completed a full local Simplified Chinese-to-Japanese proofread. Restored the missing circular-reference disadvantage, added the missing Old Generation collection-frequency qualification, and removed an unsupported claim of millisecond-level manual memory timing. Confirmed C code parity, diagram/fence structure, reference URLs, and generated local route. Translation proofreading is complete; browser visual and deployed-page checks remain release checks. On 2026-12-21, section 2 was rechecked after clarifying strong references, allocator behavior, pause limitations, cycle collectors, and weak-reference use.",
+      "summary": "Completed a full local Simplified Chinese-to-Japanese proofread. Restored the missing circular-reference disadvantage, added the missing Old Generation collection-frequency qualification, and removed an unsupported claim of millisecond-level manual memory timing. Confirmed C code parity, diagram/fence structure, reference URLs, and generated local route. Translation proofreading is complete; browser visual and deployed-page checks remain release checks. On 2026-12-21, section 2 was rechecked after clarifying strong references, allocator behavior, pause limitations, cycle collectors, and weak-reference use. Localized the reachability diagram labels for compact mobile rendering and verified the generated diagrams in Edge.",
       "limitations": [
         "Reviewer was Codex (AI); native-speaking editorial review is not recorded.",
         "C code bodies were compared but not executed.",
         "Reference URLs match the Japanese source; browser interaction and each deployed destination were not independently checked.",
-        "Visual browser rendering of diagrams and deployed-page verification remain release checks; the current local article content and routes were rebuilt."
+        "Edge/CDP verified all three rendered diagrams on all 13 local routes and no horizontal diagram overflow at desktop width; screenshot review covered English desktop and English/Arabic at 390px. Assistive-technology and deployed-page checks remain pending."
       ],
       "referencesChecked": [
         "https://www-formal.stanford.edu/jmc/recursive/",
@@ -1200,10 +1170,10 @@
         "https://openjdk.org/jeps/490"
       ],
       "buildVerification": {
-        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/zgc-review/public --minify",
+        "command": "hugo --contentDir .review-build-gc-zgc-20261219/content --destination .tmp/zgc-review-20261221/public --cleanDestinationDir --minify",
         "hugoVersion": "v0.139.0 extended",
         "exitCode": 0,
-        "renderedChecks": "Copied the current Japanese source and all 12 current translations into an isolated content tree and rebuilt. Hugo generated every translated route in generatedReviewedRoutes. Each generated page contains four JEP reference URLs and Mermaid markup. The diagrams were not visually rendered in a browser; this is not deployed-page verification.",
+        "renderedChecks": "Generated all 13 localized article routes from the current source and translations. Edge/CDP then rendered all three Mermaid diagrams on each route (39 total), with no horizontal overflow at desktop width or at 390px on English and Arabic mobile. Arabic dir=rtl was confirmed. Assistive technology and deployed pages were not checked.",
         "generatedReviewedRoutes": [
           "/en/p/garbage-collection-history-zgc/",
           "/es/p/garbage-collection-history-zgc/",
@@ -1216,15 +1186,18 @@
           "/de/p/garbage-collection-history-zgc/",
           "/ar/p/garbage-collection-history-zgc/",
           "/ru/p/garbage-collection-history-zgc/",
-          "/id/p/garbage-collection-history-zgc/"
+          "/id/p/garbage-collection-history-zgc/",
+          "/p/garbage-collection-history-zgc/"
         ]
       },
       "lastReviewedChanges": {
         "date": "2026-12-21",
         "sections": [
-          2
+          2,
+          3,
+          4
         ],
-        "scope": "Rechecked the revised section 2 against the Japanese source: implementation differences, strong-reference counting, object destruction versus allocator return to the OS, pause-time limitations, cycle collection, and when weak references are needed.",
+        "scope": "Rechecked section 2 wording and localized the second reachability diagram across all editions. Browser-rendered all three Mermaid diagrams in each of 13 editions; checked desktop geometry in every edition and 390px mobile layout for English and Arabic.",
         "primarySources": [
           "https://docs.python.org/3/library/gc.html",
           "https://www.php.net/manual/en/features.gc.collecting-cycles.php",
@@ -1236,40 +1209,34 @@
       "renderVerification": {
         "date": "2026-12-21",
         "hugo": "v0.139.0 extended windows/amd64",
-        "command": "hugo --contentDir .review-build-gc-zgc-20261219-milestone/content --destination .tmp/zgc-review-20261221/public --cleanDestinationDir --minify",
-        "exitCode": 0,
         "articleHtmlPageCount": 13,
-        "routes": [
-          "./.tmp/zgc-review-20261221/public/ar/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/de/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/en/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/es/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/fr/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/hi/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/id/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/ko/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/pt/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/ru/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/zh-cn/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/zh-tw/p/garbage-collection-history-zgc/index.html"
+        "mermaidDiagramsPerEdition": 3,
+        "desktopLocales": 13,
+        "mobileLocales": [
+          "en",
+          "ar"
         ],
-        "check": "All 13 rendered article pages contain the revised section 2 cycle-collection explanation.",
-        "warnings": [
-          "Isolated slice warns about omitted search/archive and JSON-home layouts.",
-          "Portuguese theme translation keys are missing in this isolated build."
+        "mobileViewport": "390x844",
+        "allDiagramsRendered": true,
+        "horizontalOverflow": false,
+        "rtlVerified": "Arabic dir=rtl with all three Mermaid SVGs rendered",
+        "screenshotFiles": [
+          ".tmp/zgc-en-cdp-mermaid.png",
+          ".tmp/zgc-mobile-diagram-1.png",
+          ".tmp/zgc-mobile-diagram-2.png",
+          ".tmp/zgc-mobile-diagram-3.png",
+          ".tmp/zgc-ar-mobile-cycle.png"
         ],
         "notChecked": [
-          "Browser visual and accessibility review",
-          "Native-speaker editorial review",
+          "Assistive-technology review",
           "Deployed-page verification"
         ]
       }
     },
     "post/garbage-collection-history-zgc/index.zh-tw.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
-      "sourceHash": "c012305a4290e2fc0747918907c8b01420aef165606448578134f48ee2e40767",
-      "translationHash": "5f34dbd97c14783b564f9c68f56800e592dd3e3a2ef81c079863d1f9800c9017",
+      "sourceHash": "e818a8fa7d297635dd21fdc852c9e7291cb517f30d9ea3f4b3ed1a481668de73",
+      "translationHash": "83b06419758800667976cb62a0a9fe9181872f4f41ead434437962565e22ec5b",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
@@ -1277,7 +1244,7 @@
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Completed a full paragraph-by-paragraph comparison of the Traditional Chinese article with the Japanese source across the introduction, sections 1–6, conclusion, headings, lists, and tables. Corrected the unsupported millisecond-precision claim in section 1 and added the missing explanation that Young collection aims to reduce Old collection frequency in section 4. No further meaning or omission defects were found. On 2026-12-21, rechecked the revised section 2 in this edition against the Japanese source and confirmed that it distinguishes refcount-only cycle limitations from the cycle collectors in CPython and PHP."
+          "note": "Completed a full paragraph-by-paragraph comparison of the Traditional Chinese article with the Japanese source across the introduction, sections 1–6, conclusion, headings, lists, and tables. Corrected the unsupported millisecond-precision claim in section 1 and added the missing explanation that Young collection aims to reduce Old collection frequency in section 4. No further meaning or omission defects were found. On 2026-12-21, rechecked the revised section 2 in this edition against the Japanese source and confirmed that it distinguishes refcount-only cycle limitations from the cycle collectors in CPython and PHP. Rechecked section 2 and localized the reachability diagram labels; the Japanese source and all translations retain the same reachable graph and unreachable cycle."
         },
         "terminology": {
           "status": "checked",
@@ -1289,17 +1256,17 @@
         },
         "code": {
           "status": "checked",
-          "note": "Compared both C code blocks with the Japanese source in all 13 editions. After removing localized // comments and whitespace, both code bodies match exactly. Mermaid block structure was also checked; code was not executed and rendered diagrams were not visually reviewed. A 12-locale structural comparison confirmed 23 headings, four numbered items in section 2, two in section 4, and both C code bodies matching the Japanese source after localized comments and whitespace were removed."
+          "note": "Compared both C code bodies with the Japanese source in all 13 editions; after removing localized // comments and whitespace, both bodies match exactly. Compared Mermaid structure across editions. Edge/CDP rendered all three diagrams on all 13 local routes (39 total); checked desktop geometry in all locales and 390px mobile geometry in English and Arabic. The C snippets were not executed."
         },
         "links": {
           "status": "checked",
-          "note": "Confirmed all nine external reference URLs appear in all 13 editions, including McCarthy’s 1960 LISP paper, the Go GC guide, the V8 GC article, Oracle JDK 24 ZGC, OpenJDK Shenandoah, and the cited JEPs. No internal Markdown links occur in these editions. Presence and cross-locale parity were checked; every external target has not been independently re-audited. The recorded rendered pages predate the latest edits and are stale. A static cross-locale comparison confirmed all nine reference URLs match the Japanese source in the same order."
+          "note": "Confirmed all nine external reference URLs appear in all 13 editions in the same order, and no internal Markdown links occur. Rebuilt the current article slice and generated all 13 localized routes. Each destination URL was not independently re-audited, and deployed links remain unchecked."
         }
       },
-      "summary": "Completed a full local Traditional Chinese-to-Japanese proofread. Removed an unsupported claim of millisecond-level manual memory timing and completed the Old Generation explanation about collection frequency. Checked meaning, terminology, code, diagrams, references, and the regenerated local route. Browser visual and deployed-page checks remain release checks. On 2026-12-21, section 2 was rechecked after clarifying strong references, allocator behavior, pause limitations, cycle collectors, and weak-reference use.",
+      "summary": "Completed a full local Traditional Chinese-to-Japanese proofread. Removed an unsupported claim of millisecond-level manual memory timing and completed the Old Generation explanation about collection frequency. Checked meaning, terminology, code, diagrams, references, and the regenerated local route. Browser visual and deployed-page checks remain release checks. On 2026-12-21, section 2 was rechecked after clarifying strong references, allocator behavior, pause limitations, cycle collectors, and weak-reference use. Localized the reachability diagram labels for compact mobile rendering and verified the generated diagrams in Edge.",
       "limitations": [
         "Reviewer was Codex (AI); native-speaking editorial review is not recorded.",
-        "The current local Traditional Chinese route was built, but diagrams have not been visually reviewed in a browser and deployed-page verification remains a release check.",
+        "Edge/CDP verified all three rendered diagrams on all 13 local routes and no horizontal diagram overflow at desktop width; screenshot review covered English desktop and English/Arabic at 390px. Assistive-technology and deployed-page checks remain pending.",
         "C code bodies were compared but not executed.",
         "Reference URLs match the Japanese source; browser interaction and every deployed destination were not independently checked."
       ],
@@ -1315,10 +1282,10 @@
         "https://openjdk.org/jeps/490"
       ],
       "buildVerification": {
-        "command": "hugo --contentDir .tmp/fuzz-review/content --destination .tmp/zgc-review/public --minify",
+        "command": "hugo --contentDir .review-build-gc-zgc-20261219/content --destination .tmp/zgc-review-20261221/public --cleanDestinationDir --minify",
         "hugoVersion": "v0.139.0 extended",
         "exitCode": 0,
-        "renderedChecks": "Copied the current Japanese source and all 12 current translations into an isolated content tree and rebuilt. Hugo generated every translated route in generatedReviewedRoutes. Each generated page contains four JEP reference URLs and Mermaid markup. The diagrams were not visually rendered in a browser; this is not deployed-page verification.",
+        "renderedChecks": "Generated all 13 localized article routes from the current source and translations. Edge/CDP then rendered all three Mermaid diagrams on each route (39 total), with no horizontal overflow at desktop width or at 390px on English and Arabic mobile. Arabic dir=rtl was confirmed. Assistive technology and deployed pages were not checked.",
         "generatedReviewedRoutes": [
           "/en/p/garbage-collection-history-zgc/",
           "/es/p/garbage-collection-history-zgc/",
@@ -1331,15 +1298,18 @@
           "/de/p/garbage-collection-history-zgc/",
           "/ar/p/garbage-collection-history-zgc/",
           "/ru/p/garbage-collection-history-zgc/",
-          "/id/p/garbage-collection-history-zgc/"
+          "/id/p/garbage-collection-history-zgc/",
+          "/p/garbage-collection-history-zgc/"
         ]
       },
       "lastReviewedChanges": {
         "date": "2026-12-21",
         "sections": [
-          2
+          2,
+          3,
+          4
         ],
-        "scope": "Rechecked the revised section 2 against the Japanese source: implementation differences, strong-reference counting, object destruction versus allocator return to the OS, pause-time limitations, cycle collection, and when weak references are needed.",
+        "scope": "Rechecked section 2 wording and localized the second reachability diagram across all editions. Browser-rendered all three Mermaid diagrams in each of 13 editions; checked desktop geometry in every edition and 390px mobile layout for English and Arabic.",
         "primarySources": [
           "https://docs.python.org/3/library/gc.html",
           "https://www.php.net/manual/en/features.gc.collecting-cycles.php",
@@ -1351,32 +1321,26 @@
       "renderVerification": {
         "date": "2026-12-21",
         "hugo": "v0.139.0 extended windows/amd64",
-        "command": "hugo --contentDir .review-build-gc-zgc-20261219-milestone/content --destination .tmp/zgc-review-20261221/public --cleanDestinationDir --minify",
-        "exitCode": 0,
         "articleHtmlPageCount": 13,
-        "routes": [
-          "./.tmp/zgc-review-20261221/public/ar/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/de/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/en/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/es/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/fr/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/hi/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/id/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/ko/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/pt/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/ru/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/zh-cn/p/garbage-collection-history-zgc/index.html",
-          "./.tmp/zgc-review-20261221/public/zh-tw/p/garbage-collection-history-zgc/index.html"
+        "mermaidDiagramsPerEdition": 3,
+        "desktopLocales": 13,
+        "mobileLocales": [
+          "en",
+          "ar"
         ],
-        "check": "All 13 rendered article pages contain the revised section 2 cycle-collection explanation.",
-        "warnings": [
-          "Isolated slice warns about omitted search/archive and JSON-home layouts.",
-          "Portuguese theme translation keys are missing in this isolated build."
+        "mobileViewport": "390x844",
+        "allDiagramsRendered": true,
+        "horizontalOverflow": false,
+        "rtlVerified": "Arabic dir=rtl with all three Mermaid SVGs rendered",
+        "screenshotFiles": [
+          ".tmp/zgc-en-cdp-mermaid.png",
+          ".tmp/zgc-mobile-diagram-1.png",
+          ".tmp/zgc-mobile-diagram-2.png",
+          ".tmp/zgc-mobile-diagram-3.png",
+          ".tmp/zgc-ar-mobile-cycle.png"
         ],
         "notChecked": [
-          "Browser visual and accessibility review",
-          "Native-speaker editorial review",
+          "Assistive-technology review",
           "Deployed-page verification"
         ]
       }

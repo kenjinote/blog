@@ -139,10 +139,12 @@ John McCarthyの1960年のLISP論文には、初期の自動メモリ管理方�
 
 ```mermaid
 graph TD;
-    Root["GC Root"] --> Obj1["Object 1 (Marked)"];
-    Root --> Obj2["Object 2 (Marked)"];
-    Obj1 --> Obj3["Object 3 (Marked)"];
-    Obj4["Object 4 (Unmarked / Garbage)"] --> Obj5["Object 5 (Unmarked / Garbage)"];
+    Root["
+GCルート
+"] --> Obj1["1"];
+    Root --> Obj2["2"];
+    Obj1 --> Obj3["3"];
+    Obj4["4"] --> Obj5["5"];
     Obj5 --> Obj4;
 ```
 *(上記図のObj4とObj5は循環参照していますが、GC Rootから到達できないため、まとめてGarbageとして回収されます。)*

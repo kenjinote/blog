@@ -139,10 +139,12 @@ John McCarthy 於 1960 年發表的 LISP 論文，描述了一種早期的自動
 
 ```mermaid
 graph TD;
-    Root["GC Root"] --> Obj1["Object 1 (Marked)"];
-    Root --> Obj2["Object 2 (Marked)"];
-    Obj1 --> Obj3["Object 3 (Marked)"];
-    Obj4["Object 4 (Unmarked / Garbage)"] --> Obj5["Object 5 (Unmarked / Garbage)"];
+    Root["
+GC 根節點
+"] --> Obj1["1"];
+    Root --> Obj2["2"];
+    Obj1 --> Obj3["3"];
+    Obj4["4"] --> Obj5["5"];
     Obj5 --> Obj4;
 ```
 *(上圖的 Obj4 與 Obj5 雖然循環參考，但因為無法從 GC Root 抵達，所以會一併作為 Garbage 被回收。)*

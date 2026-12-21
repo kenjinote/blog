@@ -4,8 +4,60 @@
   "updatedAt": "2026-12-21",
   "status": "in_progress",
   "editions": 14,
-  "source": "index.md",
-  "translations": 12,
+  "source": {
+    "path": "index.md",
+    "sha256": "e818a8fa7d297635dd21fdc852c9e7291cb517f30d9ea3f4b3ed1a481668de73"
+  },
+  "translations": {
+    "index.ar.md": {
+      "path": "index.ar.md",
+      "sha256": "9e3a9be1dce455920000fccaac2e3fa46ec0f71534d5370360396e3da6b69efd"
+    },
+    "index.es.md": {
+      "path": "index.es.md",
+      "sha256": "83c964703b53b39eb721730da37f1f37ea03c9b21a76c5c97a73ea4fc1714e1d"
+    },
+    "index.zh-cn.md": {
+      "path": "index.zh-cn.md",
+      "sha256": "bb933a61a3e8add1c9c58965ed74448a422f150842052e62166b3f4aa9e06b7a"
+    },
+    "index.de.md": {
+      "path": "index.de.md",
+      "sha256": "54d41a669ef1dbe25fe9917d3f1a28c4b9b7e3a93960b0dacf8102ac5cfd7729"
+    },
+    "index.hi.md": {
+      "path": "index.hi.md",
+      "sha256": "e8e024ee487729f715c3bd5e39027387db94fec62b304a5e882187ed7605c0fc"
+    },
+    "index.pt.md": {
+      "path": "index.pt.md",
+      "sha256": "d0926de7dea77d99f53363319f55cf10b5a750a31418b2d9efcd101d8be912b9"
+    },
+    "index.id.md": {
+      "path": "index.id.md",
+      "sha256": "6a48fb83f488ad0fb4b224ee6f4eb5afb8c321bed08f88334f4b9d069823733a"
+    },
+    "index.fr.md": {
+      "path": "index.fr.md",
+      "sha256": "26686cf58fe3c14287fb3cef816eb3dd0deb9c9577c1f950478a3b11ff75df43"
+    },
+    "index.ko.md": {
+      "path": "index.ko.md",
+      "sha256": "d85d6e50efe60cdef2e563cf11bdf1c1e5855c5f3ce51a4011c36bb20bddd010"
+    },
+    "index.en.md": {
+      "path": "index.en.md",
+      "sha256": "f6022928decef9d8ed33e634918bc402b58c745ade5f968bd31fee745c15cd9c"
+    },
+    "index.zh-tw.md": {
+      "path": "index.zh-tw.md",
+      "sha256": "83b06419758800667976cb62a0a9fe9181872f4f41ead434437962565e22ec5b"
+    },
+    "index.ru.md": {
+      "path": "index.ru.md",
+      "sha256": "181947143e30f9bc6202449f3b8b1ca3ea5026a0f5f741b6092f8744bd8f1dd4"
+    }
+  },
   "completed": [
     "Corrected high-risk technical overclaims across source and 12 translations",
     "Verified 2 C code bodies match source across all translations after comment removal",
@@ -15,11 +67,35 @@
     "Corrected section 3’s overbroad claim that Mark & Sweep underlies almost all advanced collectors; distinguished Go mark-sweep from V8 Major GC mark-compact and added primary references in all editions.",
     "Completed a full local paragraph-by-paragraph meaning and terminology comparison for all 12 translations; rechecked section 2 on 2026-12-21 and updated current source/translation SHA-256 records in review.json.",
     "Cross-checked section 2 against official Python, PHP, Swift, and C++ documentation; clarified cycle collector behavior and weak-reference design by implementation.",
-    "Rebuilt the isolated article slice on 2026-12-21; Hugo succeeded and rendered all 13 localized article routes, each containing the revised section 2 cycle-collection explanation."
+    "Rebuilt the isolated article slice on 2026-12-21; Hugo succeeded and rendered all 13 localized article routes, each containing the revised section 2 cycle-collection explanation.",
+    "Localized the reachability Mermaid diagram in all 13 editions to use compact numeric node labels; preserved meaning in the surrounding text and captions.",
+    "Rebuilt current content and used Edge/CDP to verify all 3 Mermaid diagrams render in all 13 editions (39 diagrams), no desktop overflow, and no overflow at 390px in English and Arabic with Arabic RTL."
   ],
   "pending": [
-    "Review rendered diagrams and browser/accessibility output",
+    "Complete assistive-technology/accessibility review; Edge screenshot review covered English desktop and English/Arabic mobile, and CDP checked all 39 diagrams and mobile overflow.",
     "Obtain native-speaker review where available",
     "Publish and check deployed pages"
-  ]
+  ],
+  "renderVerification": {
+    "date": "2026-12-21",
+    "browser": "Microsoft Edge headless with Chrome DevTools Protocol",
+    "desktopLocales": 13,
+    "mermaidPerEdition": 3,
+    "renderedDiagramCount": 39,
+    "mobileLocales": [
+      "en",
+      "ar"
+    ],
+    "viewport": "390x844",
+    "horizontalOverflow": false,
+    "rtl": "Arabic dir=rtl",
+    "visualFiles": [
+      ".tmp/zgc-en-cdp-mermaid.png",
+      ".tmp/zgc-mobile-diagram-1.png",
+      ".tmp/zgc-mobile-diagram-2.png",
+      ".tmp/zgc-mobile-diagram-3.png",
+      ".tmp/zgc-ar-mobile-cycle.png"
+    ],
+    "scope": "Local output only; no assistive-technology or deployed-page check."
+  }
 }

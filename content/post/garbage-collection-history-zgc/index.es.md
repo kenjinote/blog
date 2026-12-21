@@ -139,10 +139,12 @@ Como sugiere su nombre, el algoritmo consta de dos fases.
 
 ```mermaid
 graph TD;
-    Root["Raíz de GC"] --> Obj1["Objeto 1 (Marcado)"];
-    Root --> Obj2["Objeto 2 (Marcado)"];
-    Obj1 --> Obj3["Objeto 3 (Marcado)"];
-    Obj4["Objeto 4 (No marcado / Basura)"] --> Obj5["Objeto 5 (No marcado / Basura)"];
+    Root["
+Raíz de GC
+"] --> Obj1["1"];
+    Root --> Obj2["2"];
+    Obj1 --> Obj3["3"];
+    Obj4["4"] --> Obj5["5"];
     Obj5 --> Obj4;
 ```
 *(En la figura anterior, Obj4 y Obj5 tienen una referencia circular, pero como no se pueden alcanzar desde la Raíz de GC, se recolectan juntos como basura.)*

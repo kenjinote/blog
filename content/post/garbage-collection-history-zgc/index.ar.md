@@ -139,10 +139,12 @@ graph TD;
 
 ```mermaid
 graph TD;
-    Root["GC Root"] --> Obj1["Object 1 (Marked)"];
-    Root --> Obj2["Object 2 (Marked)"];
-    Obj1 --> Obj3["Object 3 (Marked)"];
-    Obj4["Object 4 (Unmarked / Garbage)"] --> Obj5["Object 5 (Unmarked / Garbage)"];
+    Root["
+جذر GC
+"] --> Obj1["1"];
+    Root --> Obj2["2"];
+    Obj1 --> Obj3["3"];
+    Obj4["4"] --> Obj5["5"];
     Obj5 --> Obj4;
 ```
 *(الكائنات Obj4 و Obj5 في الشكل أعلاه يشيران إلى بعضهما البعض بشكل دائري، ولكن نظرًا لأنه لا يمكن الوصول إليهما من GC Root، فسيتم جمعهما معًا كـ Garbage.)*
