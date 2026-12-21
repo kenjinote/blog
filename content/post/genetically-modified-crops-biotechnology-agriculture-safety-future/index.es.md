@@ -73,7 +73,7 @@ El organismo convierte β-caroteno en vitamina A, pero la cantidad disponible de
 
 ```mermaid
 flowchart LR
-GGPP["GGPP"] -- "psy" --> PHY["Fitoeno"]
+GGPP["Difosfato de geranilgeranilo (GGPP)"] -- "psy" --> PHY["Fitoeno"]
 PHY -- "crtI" --> LYCO["Licopeno"]
 LYCO -- "enzimas del arroz" --> BETA["β-caroteno"]
 BETA --> VITA["Vitamina A; disponibilidad ligada a la dieta"]

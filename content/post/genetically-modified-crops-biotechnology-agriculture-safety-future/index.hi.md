@@ -81,7 +81,7 @@ flowchart TD
 
 ```mermaid
 flowchart LR
-GGPP["GGPP"] -- "psy" --> PHY["फाइटोइन"]
+GGPP["जेरानिलजेरानिल डाइफॉस्फेट (GGPP)"] -- "psy" --> PHY["फाइटोइन"]
 PHY -- "crtI" --> LYCO["लाइकोपीन"]
 LYCO -- "चावल के एंजाइम" --> BETA["β-कैरोटीन"]
 BETA --> VITA["विटामिन A; उपलब्धता आहार पर निर्भर"]

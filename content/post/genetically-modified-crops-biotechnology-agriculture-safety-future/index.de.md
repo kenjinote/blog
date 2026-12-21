@@ -74,7 +74,7 @@ Der Körper wandelt β-Carotin in Vitamin A um; die verfügbare Menge hängt auc
 
 ```mermaid
 flowchart LR
-GGPP["GGPP"] -- "psy" --> PHY["Phytoen"]
+GGPP["Geranylgeranyldiphosphat (GGPP)"] -- "psy" --> PHY["Phytoen"]
 PHY -- "crtI" --> LYCO["Lycopin"]
 LYCO -- "Reis-Enzyme" --> BETA["β-Carotin"]
 BETA --> VITA["Vitamin A; Verfügbarkeit hängt von der Ernährung ab"]

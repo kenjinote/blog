@@ -73,7 +73,7 @@ Tubuh mengubah β-karoten menjadi vitamin A, tetapi jumlah yang tersedia dipenga
 
 ```mermaid
 flowchart LR
-GGPP["GGPP"] -- "psy" --> PHY["Fitoena"]
+GGPP["Difosfat geranilgeranil (GGPP)"] -- "psy" --> PHY["Fitoena"]
 PHY -- "crtI" --> LYCO["Likopena"]
 LYCO -- "enzim padi" --> BETA["β-karoten"]
 BETA --> VITA["Vitamin A; ketersediaan dipengaruhi pola makan"]

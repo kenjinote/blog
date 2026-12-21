@@ -81,7 +81,7 @@ flowchart TD
 
 ```mermaid
 flowchart LR
-GGPP["GGPP"] -- "psy" --> PHY["파이토엔"]
+GGPP["제라닐제라닐 이인산 (GGPP)"] -- "psy" --> PHY["파이토엔"]
 PHY -- "crtI" --> LYCO["라이코펜"]
 LYCO -- "벼 효소" --> BETA["β-카로틴"]
 BETA --> VITA["비타민 A; 이용량은 식단에 좌우됨"]

@@ -73,7 +73,7 @@ flowchart TD
 
 ```mermaid
 flowchart LR
-GGPP["GGPP"] -- "psy" --> PHY["Фитоен"]
+GGPP["Геранилгеранилдифосфат (GGPP)"] -- "psy" --> PHY["Фитоен"]
 PHY -- "crtI" --> LYCO["Ликопин"]
 LYCO -- "ферменты риса" --> BETA["β-каротин"]
 BETA --> VITA["Витамин A; доступность зависит от рациона"]

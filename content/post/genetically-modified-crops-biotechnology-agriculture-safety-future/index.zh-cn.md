@@ -81,7 +81,7 @@ flowchart TD
 
 ```mermaid
 flowchart LR
-GGPP["GGPP"] -- "psy" --> PHY["八氢番茄红素"]
+GGPP["牻牛儿基牻牛儿基二磷酸（GGPP）"] -- "psy" --> PHY["八氢番茄红素"]
 PHY -- "crtI" --> LYCO["番茄红素"]
 LYCO -- "水稻酶" --> BETA["β-胡萝卜素"]
 BETA --> VITA["维生素A；可利用量受饮食影响"]

@@ -81,7 +81,7 @@ flowchart TD
 
 ```mermaid
 flowchart LR
-GGPP["GGPP"] -- "psy" --> PHY["فيتوين"]
+GGPP["جيرانيـل جيرانيـل ثنائي الفوسفات (GGPP)"] -- "psy" --> PHY["فيتوين"]
 PHY -- "crtI" --> LYCO["ليكوبين"]
 LYCO -- "إنزيمات الأرز" --> BETA["β-كاروتين"]
 BETA --> VITA["فيتامين A؛ الاستفادة تتأثر بالغذاء"]
