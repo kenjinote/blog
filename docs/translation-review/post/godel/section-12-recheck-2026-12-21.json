@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "article": "post/godel",
+  "reviewedAt": "2026-12-21",
+  "reviewer": "Codex (AI)",
+  "scope": "Section 12 only: compared current Japanese source and all twelve translations for late-life events, cause-of-death wording, attribution, dates, terminology and references. Article remains partially reviewed.",
+  "sectionHashMethod": "SHA-256 of exact UTF-8 substring from # 12. up to (excluding) # 13.",
+  "source": {
+    "fullFileSha256": "5bf0df0ad638661af7e1f2342121f8f02ad0ec0aae251eb7f6ac38e54fc5f50c",
+    "path": "content/post/godel/index.md",
+    "sectionSha256": "5ac66ead5b1814d777b13a19c67a565ed062d752b6f344ab7b5079904af00029"
+  },
+  "translations": {
+    "index.hi.md": {
+      "fullFileSha256": "ade9a7f5df2294b3e368caa44d5d68708eee878e01f76809f54d6a40114e8b26",
+      "sectionSha256": "b7a3458b19e35ec423a6cbf5eb5526ba4eb047f18c865f7d99f976825bf2c95f"
+    },
+    "index.ru.md": {
+      "fullFileSha256": "4a650b78aee4267bb9c23b97e8a0f3ecee3afca9bccce0fcc2b88bd0d05f9ef9",
+      "sectionSha256": "c58ad5c909258edad7085f5ceb5a4f25dee6335ac136afc46a93c4fc0c39b522"
+    },
+    "index.ko.md": {
+      "fullFileSha256": "7cb16d8ebf9277e1455c4c119cd68b4c475aa2fefc9b6595c8d7e6455aa24e8b",
+      "sectionSha256": "d1a0ac2338c7ea1c61ecdb15a64ac647138553497b7022d8b53f0cbfdb1a4c70"
+    },
+    "index.fr.md": {
+      "fullFileSha256": "d898909986c5785df153ac24f63b19ea7ed13f9a00b44a0fcc967ee8d45f9c3a",
+      "sectionSha256": "c4074b72194b1d44442e3ccb48d5bf33374d67b2736a70219468cd95e09de54c"
+    },
+    "index.zh-cn.md": {
+      "fullFileSha256": "e6649ed6799982112404a86b4f508a31a4b44074d70f78a8700329cf173d57d2",
+      "sectionSha256": "c8c22f7f598a7c84b81b24d939b6889ec8dee4f42781a1f784de77223b0ff880"
+    },
+    "index.es.md": {
+      "fullFileSha256": "54a7c413cc8c1159428f551a61e675b7c03a92ecb49e3405b39659d90c33d374",
+      "sectionSha256": "da1b61f0ea6ea24d0574889bbaa9c2237c9c0871906180660e41f510b177059c"
+    },
+    "index.de.md": {
+      "fullFileSha256": "c974c9ffd6412785eded8b6eda3bd7c616878191c142fa538994fb16a22f0eec",
+      "sectionSha256": "5b3f87cd9dedd0cf9ad46032aaa4732c476eb5bb270fb2a30dee74cf47e00040"
+    },
+    "index.zh-tw.md": {
+      "fullFileSha256": "eb76fd87f5785bbf312b7f3a7d631bca7a3b7dfa52c2ea5fe30b7e8ab43ec526",
+      "sectionSha256": "eaa3b4e14651bb6714a742bfdd272a132b1b45b6cbeef9eda9ec2ee018b468b3"
+    },
+    "index.ar.md": {
+      "fullFileSha256": "475085455893f8c38d2d0c89b01f8ca091163ace498ff412fbe2ff892cf6468f",
+      "sectionSha256": "b594a460aa737e0b06a076bf76754cf4c2fbea083fcd08c866ba6dd709175036"
+    },
+    "index.id.md": {
+      "fullFileSha256": "84bfe6ad4a5017d499f6c0840d8c0ce68af64a9eb0f27c6886c97f07476cd7eb",
+      "sectionSha256": "b85780c1c3214392cc0e6aa7af174fd12cd991e9aff82c1f52c36cccce1c7791"
+    },
+    "index.en.md": {
+      "fullFileSha256": "ee9a2810fb554d4d5f347450781dcb6ed5d304e3cd04ee5a8a8be6718818c249",
+      "sectionSha256": "ec95d68a67d060820094563a25bde58dbd4a225ca36e13aca0988ddff0a3ead6"
+    },
+    "index.pt.md": {
+      "fullFileSha256": "08f8cb30bc094c5eb59a704713d70e613c95863918c13304f08894b42e3af54f",
+      "sectionSha256": "abf7e215410a238d6d745a06ac39b1a63d8f1ef9c3575ae34aa305fdda3b9dd6"
+    }
+  },
+  "findings": [
+    "Kept the IAS biographical account of digestive illness and refusal to eat separate from the SEP report of the death-certificate wording.",
+    "Added a MacTutor citation for the account that Adele was hospitalized and Gödel then refused food.",
+    "Avoided including an age because IAS and SEP give different ages; the date and Princeton location are consistent.",
+    "Added links to all three sources in each edition."
+  ],
+  "references": [
+    {
+      "url": "https://www.ias.edu/kurt-g%C3%B6del-life-work-and-legacy",
+      "checked": "IAS biographical account says digestive ailments and particularly refusal to eat led to death; gives Jan. 14, 1978, Princeton."
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/goedel/",
+      "checked": "SEP gives death date and quotes the death-certificate wording; age differs from IAS and was omitted."
+    },
+    {
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Godel/",
+      "checked": "MacTutor biography records the poisoning belief, refusal to eat and death in hospital; consulted for support of Adele hospitalization narrative."
+    }
+  ],
+  "checks": {
+    "meaning": "Compared the events and source attributions across all 13 editions.",
+    "links": "Three source links present in each of 13 section sources; missing link occurrences: 0",
+    "terminology": "Checked ulcer, digestive ailments, refusal to eat, starvation/inanition and personality-disorder phrasing.",
+    "code": "No code or diagrams.",
+    "mathematics": "No formulas."
+  },
+  "buildVerification": {
+    "sourceLinkFailures": [],
+    "command": "hugo --contentDir .tmp/godel-review-sections1-3-20261221/content --destination .tmp/godel-review-sections1-3-20261221/public --cleanDestinationDir --minify --logLevel warn",
+    "articleRoutes": 13,
+    "warnings": [
+      "Isolated slice omits search, archive and JSON-home layouts.",
+      "Existing Portuguese theme translation-key warnings."
+    ],
+    "notChecked": [
+      "Browser rendering",
+      "Full-site integration",
+      "Native-language review",
+      "Deployed pages"
+    ],
+    "hugo": "v0.139.0 extended",
+    "exitCode": 0
+  },
+  "scopeIncomplete": true,
+  "remaining": [
+    "Rereview section 13 across all editions.",
+    "Inspect rendered output and article-wide citations and links.",
+    "Obtain native-language review and verify deployed pages after publication."
+  ],
+  "currentVersionHashMethod": "SHA-256 over canonical UTF-8 text (leading BOM removed; CRLF normalized to LF)."
+}

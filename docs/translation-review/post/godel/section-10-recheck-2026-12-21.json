@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "article": "post/godel",
+  "reviewedAt": "2026-12-21",
+  "reviewer": "Codex (AI)",
+  "scope": "Section 10 only: compared the Japanese source and all twelve current translations for Gödel’s mathematical Platonism, the higher-order modal ontological argument, its conditional conclusion, the manuscript/Scott distinction, and the 2025 formal study. The article remains partially reviewed.",
+  "sectionHashMethod": "SHA-256 over the exact UTF-8 substring beginning at the # 10. heading and ending immediately before the # 11. heading.",
+  "source": {
+    "path": "content/post/godel/index.md",
+    "fullFileSha256": "5bf0df0ad638661af7e1f2342121f8f02ad0ec0aae251eb7f6ac38e54fc5f50c",
+    "sectionSha256": "259d871974e4fe05f017056728e1b29fd2ab0f46c4b7a2bc076be8399207d308"
+  },
+  "translations": {
+    "index.ar.md": {
+      "fullFileSha256": "475085455893f8c38d2d0c89b01f8ca091163ace498ff412fbe2ff892cf6468f",
+      "sectionSha256": "3f831e6d83c37b3dd52b694354b924a7356e187bb3b20975c8ec744b989ae004"
+    },
+    "index.de.md": {
+      "fullFileSha256": "c974c9ffd6412785eded8b6eda3bd7c616878191c142fa538994fb16a22f0eec",
+      "sectionSha256": "f4d5225cd33f9daa13fecacc567744679becb4cb1f53e23e5886606c2ddd20df"
+    },
+    "index.en.md": {
+      "fullFileSha256": "ee9a2810fb554d4d5f347450781dcb6ed5d304e3cd04ee5a8a8be6718818c249",
+      "sectionSha256": "13503498b4bb99ed3f230e12a23e32f7aac4ad9b24bb5c78cb431cea7c20457c"
+    },
+    "index.es.md": {
+      "fullFileSha256": "54a7c413cc8c1159428f551a61e675b7c03a92ecb49e3405b39659d90c33d374",
+      "sectionSha256": "356fadfba1496c4391e6660a0e5172ea8522d4895c4f43decaf3f0fc901ff40b"
+    },
+    "index.fr.md": {
+      "fullFileSha256": "d898909986c5785df153ac24f63b19ea7ed13f9a00b44a0fcc967ee8d45f9c3a",
+      "sectionSha256": "ccc47336f003a046a91a64733869a209d5908f210b6148851ab72726b7b80649"
+    },
+    "index.hi.md": {
+      "fullFileSha256": "ade9a7f5df2294b3e368caa44d5d68708eee878e01f76809f54d6a40114e8b26",
+      "sectionSha256": "27bf68a6313278a39956df0556362de8942620319ff79f2bd17129bc807f8d9e"
+    },
+    "index.id.md": {
+      "fullFileSha256": "84bfe6ad4a5017d499f6c0840d8c0ce68af64a9eb0f27c6886c97f07476cd7eb",
+      "sectionSha256": "cdcda1935a9d2e3dc0bf61f54291c975a84747bf4e0cb7b0c8888c8b4c2f1f15"
+    },
+    "index.ko.md": {
+      "fullFileSha256": "7cb16d8ebf9277e1455c4c119cd68b4c475aa2fefc9b6595c8d7e6455aa24e8b",
+      "sectionSha256": "9e935c295a3ea899509f855de9ce1f134eb229208c7e7beff2ca388220a074b3"
+    },
+    "index.pt.md": {
+      "fullFileSha256": "08f8cb30bc094c5eb59a704713d70e613c95863918c13304f08894b42e3af54f",
+      "sectionSha256": "3cfd92207b54ec4293c1f8d7488a675b674f1f547b819577e8bf6a3709eb243d"
+    },
+    "index.ru.md": {
+      "fullFileSha256": "4a650b78aee4267bb9c23b97e8a0f3ecee3afca9bccce0fcc2b88bd0d05f9ef9",
+      "sectionSha256": "f0df35f2d1885e7e624f78f54ff488733477d5e170ddf76a677e4f73015c2af9"
+    },
+    "index.zh-cn.md": {
+      "fullFileSha256": "e6649ed6799982112404a86b4f508a31a4b44074d70f78a8700329cf173d57d2",
+      "sectionSha256": "5b09966aea69f6eb0f9854ea17bf2335b15d2cf59d39b94e94bb1f3e19ebbd37"
+    },
+    "index.zh-tw.md": {
+      "fullFileSha256": "eb76fd87f5785bbf312b7f3a7d631bca7a3b7dfa52c2ea5fe30b7e8ab43ec526",
+      "sectionSha256": "440ac30cdaf89b77fa33c4c1e6f853407fd6e867c8f3480b972b530cfaa0702d"
+    }
+  },
+  "findings": [
+    "Kept the argument’s conclusion explicitly conditional on the stated premises and modal principles, and treated acceptance of the possibility premise and positive-property definition as separate philosophical questions.",
+    "Preserved the distinction between Gödel’s unpublished manuscript dated around 1970 and Dana Scott’s different variant.",
+    "Scoped the 2025 inconsistency result to Gödel’s axioms and definitions as presented in the 1970 manuscript; stated that modified systems and Scott’s variant are analyzed separately.",
+    "Found no unsupported assertion that the formal derivation establishes an unconditional theological conclusion."
+  ],
+  "references": [
+    {
+      "url": "https://link.springer.com/article/10.1007/s00605-025-02078-x",
+      "checked": "Benzmüller and Scott (2025): manuscript history, Gödel/Scott variant distinction, formal study, and inconsistency in the presented 1970 axioms."
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/ontological-arguments/#Gode",
+      "checked": "SEP overview of Gödel’s ontological argument and its modal/higher-order form."
+    }
+  ],
+  "checks": {
+    "meaning": "Compared the philosophical claims and the 2025 inconsistency qualification across all thirteen editions.",
+    "terminology": "Checked mathematical Platonism, higher-order modal logic, positive properties, possibility premise, manuscript and variant wording.",
+    "mathematics": "No displayed formula; checked the formal conclusion’s conditional framing.",
+    "code": "No code or diagram in section 10.",
+    "links": "The 2025 study and SEP references are present in all thirteen generated article routes."
+  },
+  "buildVerification": {
+    "command": "hugo --contentDir .tmp/godel-review-sections1-3-20261221/content --destination .tmp/godel-review-sections1-3-20261221/public --cleanDestinationDir --minify --logLevel warn",
+    "hugo": "v0.139.0 extended",
+    "exitCode": 0,
+    "articleRoutes": 13,
+    "linkFailures": 0,
+    "warnings": [
+      "The isolated content slice omits search, archives, and JSON-home layouts.",
+      "Existing Portuguese theme translation-key warnings."
+    ],
+    "notChecked": [
+      "Full-site integration",
+      "Screen-reader accessibility",
+      "Deployed pages"
+    ]
+  },
+  "scopeIncomplete": true,
+  "remaining": [
+    "Rereview sections 11–13 in all twelve translations.",
+    "Inspect rendered diagrams and complete article-wide citations and links checks.",
+    "Obtain native-language review and verify deployed pages after publication."
+  ],
+  "currentVersionHashMethod": "SHA-256 over canonical UTF-8 text (leading BOM removed; CRLF normalized to LF)."
+}

@@ -48,7 +48,7 @@ void process_data() {
 }
 ```
 
-La mayor ventaja de este enfoque es el "control" y el "rendimiento". Los programadores podían saber exactamente, a nivel de milisegundos, cuándo y dónde se asignaba la memoria y cuándo se liberaba. En los primeros sistemas informáticos con estrictas limitaciones de hardware, este control absoluto era esencial.
+La mayor ventaja de este enfoque es el "control" y el "rendimiento". Los programadores solicitan explícitamente la asignación y la liberación de memoria. En los primeros sistemas informáticos con estrictas limitaciones de hardware, este control explícito era especialmente importante.
 
 ### Los tres grandes pecados causados por la gestión manual
 
@@ -80,14 +80,16 @@ Para hacer frente a estos problemas, se introdujeron en C++ conceptos como RAII 
 
 El primer enfoque importante para superar las limitaciones de la gestión manual de memoria es el "conteo de referencias". Hoy en día, todavía se usa ampliamente en lenguajes como Python, PHP, Objective-C/Swift (ARC: Automatic Reference Counting) y `std::shared_ptr` de C++.
 
+Los detalles de implementación varían. CPython y PHP usan recolectores de ciclos además del conteo de referencias. ARC de Swift/Objective-C y `std::shared_ptr` de C++ funcionan de otra manera; sus modelos de propiedad tampoco son idénticos.
+
 ### Principio básico del conteo de referencias
 
-El mecanismo del conteo de referencias es muy simple. En el área del encabezado de cada objeto se incluye un contador (recuento de referencias) que indica "desde cuántas variables (punteros) se está referenciando a sí mismo en la actualidad".
+Lo siguiente es un modelo simplificado. Se cuentan las referencias fuertes, no el número de variables. La ubicación y actualización del contador dependen de la implementación; puede estar en la cabecera del objeto o en un bloque de control de propiedad compartida.
 
 - Cuando se crea un nuevo objeto y se asigna a una variable, el recuento se establece en `1`.
 - Cuando otra variable comienza a referenciar a ese objeto, el recuento aumenta en `+1`.
 - Cuando la variable sale de su alcance o se pierde la referencia, el recuento disminuye en `-1`.
-- En el momento en que el recuento llega a `0`, se determina que ese objeto "no está referenciado por nadie" y la memoria se libera de inmediato.
+- Cuando el contador de referencias fuertes llega a `0`, ya no quedan referencias fuertes propietarias y, normalmente, se destruye el objeto. El momento y la forma en que el asignador devuelve memoria al sistema operativo dependen del asignador.
 
 ```mermaid
 graph TD;
@@ -100,11 +102,13 @@ graph TD;
 
 **Ventajas:**
 1. **Liberación determinista:** Como la memoria se libera en el instante en que las referencias llegan a cero, es fácil predecir el ciclo de vida de los recursos.
-2. **Dispersión del tiempo de pausa (Pause Time):** Dado que la carga de liberar la memoria se distribuye a lo largo de la ejecución del programa, es poco probable que se produzcan pausas enormes como el "Stop-The-World (STW)" que se describe más adelante.
+2. **Efecto en el tiempo de pausa (Pause Time):** El conteo de referencias normalmente no requiere una fase STW que recorra todo el montón. Sin embargo, las actualizaciones del contador y la destrucción al llegar a cero ocurren durante la operación; las liberaciones en cascada pueden causar una pausa larga.
 
+**Desventajas:**
 1. **Sobrecoste de actualización del contador:** Añadir o eliminar una referencia requiere actualizar el contador. Si varios hilos comparten un objeto, pueden ser necesarias operaciones atómicas u otra sincronización, cuyo coste puede afectar al rendimiento.
+2. **Referencias circulares:** El conteo de referencias por sí solo no puede recuperar un ciclo que ya no sea accesible desde fuera. Hace falta un recolector de ciclos o diseñar la propiedad para romper los ciclos de referencias fuertes.
 
-Para resolver las referencias circulares, los desarrolladores deben utilizar explícitamente "referencias débiles (Weak References)", lo que significa, después de todo, que "los desarrolladores deben ser conscientes de las dependencias de memoria", por lo que no podría llamarse una automatización completa.
+CPython y PHP también usan recolectores de ciclos. Con ARC de Swift/Objective-C y `std::shared_ptr` de C++, puede ser necesario usar referencias débiles, como `std::weak_ptr`, para romper ciclos de referencias fuertes.
 
 ---
 
@@ -135,10 +139,12 @@ Como sugiere su nombre, el algoritmo consta de dos fases.
 
 ```mermaid
 graph TD;
-    Root["Raíz de GC"] --> Obj1["Objeto 1 (Marcado)"];
-    Root --> Obj2["Objeto 2 (Marcado)"];
-    Obj1 --> Obj3["Objeto 3 (Marcado)"];
-    Obj4["Objeto 4 (No marcado / Basura)"] --> Obj5["Objeto 5 (No marcado / Basura)"];
+    Root["
+Raíz de GC
+"] --> Obj1["1"];
+    Root --> Obj2["2"];
+    Obj1 --> Obj3["3"];
+    Obj4["4"] --> Obj5["5"];
     Obj5 --> Obj4;
 ```
 *(En la figura anterior, Obj4 y Obj5 tienen una referencia circular, pero como no se pueden alcanzar desde la Raíz de GC, se recolectan juntos como basura.)*
@@ -177,9 +183,11 @@ Basándose en esta hipótesis, el GC generacional divide lógicamente la memoria
    Aquí es donde se colocan inicialmente los objetos recién creados. El espacio Young se divide a su vez en el "Espacio Eden" y dos "Espacios Survivor (From/To)".
    Los objetos se asignan primero a Eden. Cuando Eden se llena, se produce un **Minor GC**.
    En el Minor GC, Mark & Copy se ejecuta solo dentro del espacio Young. Los objetos sobrevivientes se mueven al espacio Survivor, y solo los objetos que sobreviven a varios Minor GC allí (es decir, han envejecido) son promovidos (Promotion) al espacio Old como "objetos longevos".
-   Como hay hay muchos objetos de vida corta, quedan muy pocos objetos sobrevivientes en el espacio Young, por lo que la copia se completa rápidamente y el tiempo STW se puede mantener extremadamente corto.
+   Como hay muchos objetos de vida corta, quedan muy pocos objetos sobrevivientes en el espacio Young, por lo que la copia se completa rápidamente y el tiempo STW se puede mantener extremadamente corto.
 
-El área donde se colocan los objetos longevos. En los recolectores generacionales clásicos, que se recoja la generación Old o todo el heap depende de la ocupación, el espacio disponible y las condiciones del recolector. La regla «Old se llena y entonces hay Full GC» es una simplificación; el significado y los desencadenantes de Major GC y Full GC varían según el recolector.
+2. **Generación antigua (Old Generation / Tenured):**
+   Es el área donde se colocan los objetos longevos. En los recolectores generacionales clásicos, que se recoja la generación Old o todo el heap depende de la ocupación, el espacio disponible y las condiciones específicas del recolector. La regla «Old se llena y entonces hay Full GC» es una simplificación; el significado y los desencadenantes de Major GC y Full GC varían según el recolector.
+   Un Full GC puede tardar. El GC generacional recupera los objetos de vida corta en Young y busca reducir la frecuencia de recolección de Old, aunque la frecuencia real depende de la aplicación y del comportamiento del recolector.
 
 ```mermaid
 graph TD;

@@ -17,7 +17,7 @@ tags: ['GitHub Actions', 'CI/CD', 'C++', 'CMake']
 
 ## 1. C++ 프로젝트에서 CI/CD의 의미와 특유의 과제
 
-웹 애플리케이션이나 스크립트 언어를 사용한 개발에서는 단일 [Docker](https://kenji.blog/ko/p/docker-container-namespace-[cgroups](https://kenji.blog/ko/p/docker-container-namespace-cgroups-layers/)-layers/) 컨테이너에서의 테스트 및 빌드로 충분한 경우가 대부분입니다. 그러나 C++는 네이티브로 컴파일되는 언어이며, 실행 환경의 하드웨어 아키텍처나 운영 체제에 강하게 의존합니다.
+웹 애플리케이션이나 스크립트 언어를 사용한 개발에서는 단일 [Docker](https://kenji.blog/ko/p/docker-container-namespace-cgroups-layers/) 컨테이너에서의 테스트 및 빌드로 충분한 경우가 대부분입니다. 그러나 C++는 네이티브로 컴파일되는 언어이며, 실행 환경의 하드웨어 아키텍처나 운영 체제에 강하게 의존합니다.
 
 C++ 프로젝트에 CI/CD를 도입할 때 직면하는 주요 과제는 다음과 같습니다.
 
@@ -46,7 +46,7 @@ sequenceDiagram
     activate Action
     Action->>Action: "린트 및 정적 분석 (Clang-Tidy)"
     
-    rect rgb("200, 220, 240")
+    rect rgb(200, 220, 240)
     note right of Action: "크로스 플랫폼 매트릭스 빌드"
     Action->>Action: "Ubuntu 빌드 (GCC/Clang)"
     Action->>Action: "Windows 빌드 (MSVC)"
@@ -54,7 +54,7 @@ sequenceDiagram
     end
     
     Action->>Action: "CTest 실행 (ASAN/UBSAN 포함)"
-    Action->>Action: "커버리지 리포트 생성"
+    Action->>Action: "커버리지 리포트 생성 (PR/main only)"
     
     alt "태그가 Push된 경우 (예: v1.0.0)"
         Action->>Action: "CPack으로 바이너리 패키징"
@@ -128,8 +128,8 @@ install(TARGETS MyApplication CalculatorLib
 )
 
 # CPack을 통한 패키징 설정
-set(CPACK_PROJECT_NAME ${PROJECT_NAME})
-set(CPACK_PROJECT_VERSION ${PROJECT_VERSION})
+set(CPACK_PACKAGE_NAME ${PROJECT_NAME})
+set(CPACK_PACKAGE_VERSION ${PROJECT_VERSION})
 set(CPACK_GENERATOR "ZIP;TGZ")
 if(WIN32)
     set(CPACK_GENERATOR "ZIP")
@@ -140,7 +140,7 @@ include(CPack)
 **중요한 포인트:**
 - `CMAKE_CXX_EXTENSIONS OFF`: GNU 확장 등 비표준 기능에 대한 의존성을 방지하고 크로스 플랫폼성을 보장합니다.
 - **경고 엄격화 (`-Werror` / `/WX`)**: CI 환경에서 컴파일러 경고를 에러로 취급하여 코드 품질을 강제로 높게 유지합니다.
-- **GNUInstallDirs**: OS별 표준 설치 경로(`/usr/local/bin`이나 `C:\Program Files` 등)를 자동으로 해결합니다.
+- **GNUInstallDirs**: `bin`, `lib` 같은 표준 상대 설치 하위 디렉터리를 정의합니다. 설치 prefix는 별도 설정이며, CMake의 기본값은 Unix에서 `/usr/local`, Windows에서 `C:/Program Files/${PROJECT_NAME}`입니다.
 
 ## 4. [GitHub Actions](https://kenji.blog/ko/p/cicd-pipeline-github-actions-best-practices/)의 기초와 매트릭스 전략
 
@@ -152,8 +152,8 @@ graph TD
     A["워크플로우 트리거"] --> B["매트릭스 작업 평가"]
     B --> C["Ubuntu (GCC)"]
     B --> D["Ubuntu (Clang)"]
-    B --> E["Windows Server 2022 (MSVC)"]
-    B --> F["macOS 14 (Apple Clang)"]
+    B --> E["Windows (MSVC)"]
+    B --> F["macOS (Apple Clang)"]
 ```
 
 아래에 매트릭스 빌드의 기본이 되는 YAML의 작업 정의를 보여줍니다.
@@ -196,7 +196,7 @@ jobs:
 
 $$ S(N) = \frac{1}{(1 - P) + \frac{P}{N}} $$
 
-C++ 빌드 프로세스에서 소스 코드의 각 번역 단위(Translation Unit: `.cpp` 파일) 컴파일은 완전히 독립적이며 병렬화가 가능합니다. 반면, CMake 구성이나 최종 바이너리 링크 단계는 기본적으로 직렬 실행(병렬화 불가)이 됩니다.
+의존성과 생성 파일이 허용하면 각 번역 단위(`.cpp` 파일)를 보통 병렬 컴파일할 수 있습니다. CMake 구성은 일반적으로 빌드 전에 수행되고, 개별 타깃의 링크는 대체로 순차 작업이지만 독립 타깃은 병렬로 빌드하고 링크할 수 있습니다.
 
 만약 프로젝트의 전체 빌드 시간 중 80%가 컴파일 단계($P = 0.8$), 20%가 직렬 단계($1 - P = 0.2$)라고 가정합시다.
 GitHub 호스팅 러너의 CPU 수는 저장소 공개 여부, 요금제, 러너 레이블에 따라 다릅니다. 아래 계산은 예시로 $N = 2$를 사용합니다. 선택한 러너의 CPU 수는 [공식 러너 사양](https://docs.github.com/en/actions/reference/runners/github-hosted-runners)에서 확인하세요.
@@ -214,11 +214,13 @@ $$ S(2) = \frac{1}{0.2 + \frac{0.8}{2}} = \frac{1}{0.2 + 0.4} = \frac{1}{0.6} \a
 
 $$ C_{total} = \sum_{i=1}^{M} \left( T_i \times R_i \right) $$
 
-빌드 시간을 단축하는 것은 피드백 루프를 가속화할 뿐만 아니라, 프로젝트의 운영 비용(특히 비공개 저장소의 경우)을 직접적으로 절감하는 결과로 이어집니다. 더 빠른 속도를 원한다면 `ccache`를 도입하여 컴파일 결과를 캐시하는 방법이 효과적입니다.
+이는 정확한 청구액이 아닌 간략한 추정치이며 $M$은 작업 수입니다. 과금 시간은 작업별로 다음 분까지 올림 처리되고, 요율과 포함 사용량은 러너 종류와 플랜에 따라 다릅니다. 최신 조건은 [공식 요금표](https://docs.github.com/en/billing/reference/actions-runner-pricing)를 확인하세요.
+
+빌드 시간을 단축하는 것은 피드백 루프를 가속화할 뿐만 아니라, 프로젝트의 운영 비용(특히 비공개 저장소의 경우)을 직접적으로 절감하는 결과로 이어집니다. 더 빠른 속도를 원한다면 `ccache`를 도입하여 컴파일 결과를 캐시하는 방법이 효과적입니다. CI 실행 간에 `ccache` 결과를 재사용하려면 GitHub Actions 캐시나 이에 준하는 저장소에 캐시 디렉터리를 저장하고 복원하세요.
 
 ## 6. 자동 테스트와 새니타이저(Sanitizers)의 통합
 
-C++에서 버그를 미연에 방지하기 위해서는 단위 테스트 외에 메모리 누수나 미정의 동작을 실행 시에 감지하는 "새니타이저"의 도입을 강력히 권장합니다. Google이 개발한 AddressSanitizer (ASAN) 및 UndefinedBehaviorSanitizer (UBSAN)를 사용합니다.
+C++에서 버그를 미연에 방지하기 위해서는 단위 테스트 외에 메모리 누수나 미정의 동작을 실행 시에 감지하는 "새니타이저"의 도입을 강력히 권장합니다. Clang 및 GCC와 같은 컴파일러 도구 체인에서 지원하는 AddressSanitizer (ASAN)와 UndefinedBehaviorSanitizer (UBSAN)를 사용합니다.
 
 CMake에서 새니타이저를 활성화하는 옵션을 추가합니다.
 
@@ -433,7 +435,6 @@ jobs:
     needs: [build-and-test, static-analysis]
     if: startsWith(github.ref, 'refs/tags/v')
     permissions:
-      actions: read
       contents: write
     steps:
     - name: "Download Release Packages"
@@ -482,7 +483,8 @@ jobs:
       uses: codecov/codecov-action@v7
       with:
         files: build/coverage.info
-        fail_ci_if_error: false```
+        fail_ci_if_error: false
+```
 
 ## 10. 더 높은 수준의 [CI/CD](https://kenji.blog/ko/p/cicd-pipeline-github-actions-best-practices/)를 향하여 (정적 분석과 포맷팅)
 

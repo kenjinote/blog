@@ -33,9 +33,11 @@ Lors de la conception d'une API REST, il est idéal de satisfaire aux contrainte
 
 Grâce à ces principes, REST a construit une base extrêmement solide à l'échelle du Web. Cependant, avec la diversité des appareils modernes et les exigences complexes des interfaces utilisateur, il est confronté aux défis décrits ci-dessous.
 
+REST comporte aussi la contrainte facultative Code-on-Demand : le serveur peut étendre les fonctions du client en lui envoyant du code exécutable.
+
 ## 2. Le problème de sur-récupération et sous-récupération
 
-Les problèmes les plus notables de l'API REST sont la **sur-récupération** (Overfetching) et la **sous-récupération** (Underfetching). Ceux-ci résultent du fait que REST renvoie des structures de données fixes par unité de "ressource".
+Le sur-fetching et le sous-fetching ne sont pas des conséquences inévitables de REST : leur fréquence dépend de la conception de l’API, notamment des représentations renvoyées par les points de terminaison et de la manière dont les données liées sont exposées. Une API REST peut aussi proposer une sélection de champs ou intégrer des données associées.
 
 ### Sur-récupération (Overfetching)
 
@@ -43,7 +45,7 @@ La sur-récupération est le phénomène où le serveur envoie plus de données 
 
 Par exemple, supposons qu'il y ait un écran affichant une liste avec seulement le "nom" et "l'image de profil" de l'utilisateur. Lorsqu'on interroge le point de terminaison `/users` avec une API REST, on reçoit souvent un JSON contenant une grande quantité de données qui ne seront pas du tout utilisées sur cet écran, telles que l'adresse e-mail, la date de création et les informations détaillées du profil. Dans des environnements où la bande passante est limitée, comme les réseaux mobiles, ce transfert de données inutile est une cause directe de baisse de performances.
 
-### Sous-récupération (Underfetching) et requêtes N+1
+### Sous-récupération (Underfetching) et requêtes multiples
 
 D'autre part, la sous-récupération est le phénomène où la réponse d'un seul point de terminaison ne fournit pas suffisamment de données pour construire l'interface utilisateur, nécessitant ainsi des requêtes supplémentaires.
 
@@ -53,8 +55,7 @@ Par exemple, supposons que sur la page de détails d'un article de blog, vous de
 2. Utiliser le `author_id` récupéré pour obtenir les informations de l'auteur via `/users/{author_id}`
 3. Envoyer une requête à `/posts/1/comments` pour obtenir les commentaires de l'article
 
-En conséquence, la latence du réseau s'accumule, retardant l'affichage initial. Cela conduit au **problème des requêtes N+1** dans la construction de l'interface utilisateur.
-
+L’exemple ci-dessus illustre le sous-fetching et plusieurs requêtes ; il ne constitue pas à lui seul un schéma N+1. N+1 désigne généralement une opération qui récupère une liste de N éléments, puis effectue une requête de données associées pour chacun d’eux.
 ## 3. Qu'est-ce que GraphQL ? Son approche innovante
 
 **GraphQL** est un langage de requête pour les API développé par Facebook (aujourd'hui Meta) en 2012 et rendu open source en 2015, ainsi qu'un environnement d'exécution côté serveur pour l'exécuter.
@@ -62,10 +63,10 @@ En conséquence, la latence du réseau s'accumule, retardant l'affichage initial
 ### Concepts de base de GraphQL
 
 1. **Point de terminaison unique** : Au lieu de fournir plusieurs URL (points de terminaison) par ressource comme dans REST, GraphQL utilise généralement un seul point de terminaison, `/graphql`.
-2. **Récupération déclarative des données** : Le client décrit exactement quelle structure de données il a besoin sous forme de requête et la demande au serveur. Le serveur renvoie un JSON correspondant parfaitement à la structure demandée.
+2. **Récupération déclarative des données** : En cas d’exécution réussie, l’objet `data` suit la forme de la requête sélectionnée ; la nullabilité du schéma et les erreurs peuvent toutefois produire des valeurs null ou des données partielles accompagnées de `errors`.
 3. **Typage fort (piloté par le schéma)** : Les spécifications de l'API sont strictement typées et définies par le GraphQL Schema Definition Language (SDL).
 
-Cela permet au client de récupérer "les données nécessaires, et uniquement celles-ci", éliminant ainsi drastiquement la sur-récupération et la sous-récupération.
+GraphQL permet au client de choisir les champs et la forme de la réponse, ainsi que de demander des données liées dans une seule opération. Cela peut réduire les champs superflus dans les réponses de l’API et les allers-retours supplémentaires du client pour certains écrans. Cela ne garantit toutefois pas une baisse du travail côté serveur ni du nombre d’accès à la base de données : la conception des résolveurs et des sources de données peut encore entraîner des requêtes N+1 ou un traitement coûteux.
 
 ## 4. Comparaison d'architecture (REST vs GraphQL)
 
@@ -98,11 +99,10 @@ sequenceDiagram
     G->>DB: "Résoudre l'auteur"
     G->>DB: "Résoudre les commentaires"
     DB-->>G: "Toutes les données agrégées"
-    G-->>C: "Réponse (Exactement les données demandées)"
+    G-->>C: "Réponse (Champs sélectionnés ; erreurs possibles)"
 ```
 
-Dans REST, de multiples allers-retours se produisent entre le client et le serveur, tandis qu'avec GraphQL, on peut voir que toutes les structures de données nécessaires sont résolues et renvoyées en une seule requête.
-
+Ce schéma compte les requêtes du client vers l’API. Une seule requête GraphQL ne signifie pas un seul appel de résolveur ni une seule requête à la base de données. Selon l’implémentation, plusieurs appels en aval peuvent être déclenchés, y compris des requêtes N+1 en l’absence de regroupement ou d’une autre optimisation.
 ## 5. Comparaison du développement piloté par le schéma et de la structure des données
 
 L'une des plus grandes caractéristiques de GraphQL est le **développement piloté par le schéma** (Schema-Driven Development). Les ingénieurs front-end et back-end se mettent d'abord d'accord sur et définissent le schéma GraphQL (SDL). Ce schéma devient un "contrat", permettant aux deux parties de procéder au développement en parallèle.
@@ -155,14 +155,15 @@ Réponse de `/posts/1` :
   "author_id": "123"
 }
 ```
-À ce moment-là, même si on ne veut connaître que le nom de `author`, REST ne fournit que `author_id`. Il faut alors effectuer une requête séparée pour les détails de l'utilisateur, ou le back-end doit fournir un point de terminaison dédié (ex: `/posts/1?include=author`) joignant les données de force.
+Dans cet exemple, la réponse de `/posts/1` ne contient que `author_id`. Si le client a seulement besoin du nom de `author`, il doit récupérer les détails de l’utilisateur séparément ou utiliser un point de terminaison dédié qui regroupe les données associées côté serveur (par exemple : `/posts/1?include=author`).
 
 **Dans le cas de GraphQL**
 
 Requête envoyée par le client :
 ```graphql
-query GetPostDetails {
-  post(id: "1") {
+query GetPostDetails($id: ID!) {
+  post(id: $id) {
+    id
     title
     content
     author {
@@ -178,29 +179,7 @@ query GetPostDetails {
 }
 ```
 
-Réponse du serveur :
-```json
-{
-  "data": {
-    "post": {
-      "title": "Introduction à GraphQL",
-      "content": "GraphQL est formidable...",
-      "author": {
-        "name": "Taro Yamada"
-      },
-      "comments": [
-        {
-          "body": "C'était très utile !",
-          "author": {
-            "name": "Hanako Sato"
-          }
-        }
-      ]
-    }
-  }
-}
-```
-Ainsi, un JSON correspondant exactement à la structure demandée est renvoyé en une seule requête. Aucun champ inutile (comme l'email) n'est inclus.
+En cas de succès, `data` suit les champs sélectionnés et n’inclut pas les champs non demandés. La nullabilité et les erreurs d’exécution peuvent néanmoins modifier les valeurs ou la réponse entière.
 
 ## 6. Implémentation des résolveurs et rôle du back-end
 
@@ -234,7 +213,7 @@ const resolvers = {
 };
 ```
 
-De cette façon, les résolveurs sont appelés en chaîne, parcourant le graphe de données. Les développeurs back-end n'ont pas à penser "quoi retourner pour quelle URL", mais peuvent se concentrer sur "comment fournir les données pour ce champ de ce type".
+L’exécution de GraphQL appelle les résolveurs des champs sélectionnés, sans imposer l’ordre du texte source. Les champs frères d’une query peuvent être exécutés en parallèle, tandis que les champs de premier niveau d’une mutation sont exécutés en série.
 
 ## 7. Le problème N+1 du back-end et sa solution (DataLoader)
 
@@ -249,7 +228,9 @@ Si on a 100 ou 1000 éléments, cela met une charge énorme sur la base de donn�
 
 ### Traitement par lots et mise en cache avec DataLoader
 
-DataLoader utilise la boucle d'événements JavaScript (file de microtâches) pour regrouper les requêtes de récupération de clés générées dans un seul cycle en une seule requête (batching).
+
+
+DataLoader transmet à une fonction de regroupement les appels load réunis avant le dispatch. Le fait qu’elle exécute une seule requête en base et les données récupérées dépendent de son implémentation.
 
 ```typescript
 import DataLoader from 'dataloader';
@@ -259,7 +240,7 @@ const userLoader = new DataLoader(async (userIds) => {
   // Un tableau d'identifiants comme [1, 2, 3] est passé
   // Récupérer tout en une fois avec une seule requête IN
   const users = await db.User.find({ id: { $in: userIds } });
-  
+
   // Il est nécessaire de renvoyer un tableau correspondant à l'ordre de userIds
   const userMap = users.reduce((acc, user) => {
     acc[user.id] = user;
@@ -279,19 +260,19 @@ const resolvers = {
 };
 ```
 
-Ainsi, dans l'exemple précédent, la requête pour récupérer l'auteur est optimisée à une seule exécution : `SELECT * FROM users WHERE id IN (?, ?, ...)`. L'adoption de DataLoader est pratiquement indispensable pour faire évoluer GraphQL dans un environnement de production.
+Regrouper les identifiants des auteurs peut ramener la recherche associée à une requête `IN`, mais le travail réel dépend de la fonction de regroupement et de la source de données. DataLoader atténue couramment les schémas N+1 sans être une exigence GraphQL ; des jointures, des API groupées ou d’autres conceptions peuvent mieux convenir. DataLoader mémorisant les valeurs dans une instance, les loaders sont généralement créés pour chaque requête. Ne partagez pas une instance entre utilisateurs ou requêtes lorsque les données sont propres à l’utilisateur.
 
-## 8. La sécurité ultime du typage apportée par GraphQL Code Generator
+## 8. Vérification des types à la compilation avec GraphQL Code Generator
 
-Le système de types de GraphQL (schéma) offre d'énormes avantages pour le développement front-end. En utilisant des outils tels que **GraphQL Code Generator**, il est possible de générer automatiquement des définitions de types TypeScript et des Hooks personnalisés (pour React) à partir du schéma.
+Les plugins ou presets configurés de Codegen lisent le schéma et les documents d’opération afin de générer les types TypeScript des opérations. Des hooks React peuvent aussi être générés, mais cela nécessite un plugin ou preset client compatible.
 
-Bien qu'il soit également possible de générer des types à partir de Swagger (OpenAPI) pour les API REST, GraphQL est nettement supérieur car le client peut générer des définitions de types "sous la forme spécifiée dans la requête".
+Les outils OpenAPI peuvent aussi générer des types client pour REST. GraphQL Codegen peut déduire les types de résultat des opérations à partir du schéma et des champs sélectionnés, ce qui peut fournir des types plus précis champ par champ. Cela dépend de l’exactitude du schéma et de la configuration, pas de GraphQL seul.
 
 1. Charger le **fichier de schéma** et la **chaîne de requête écrite par le client (fichier .graphql)**.
-2. GraphQL Code Gen génère un type TypeScript (Interface) qui correspond parfaitement à la réponse de cette requête.
+2. Le type généré reflète les champs sélectionnés et leur nullabilité dans le schéma.
 
 ```typescript
-// Exemple d'utilisation des Hooks générés automatiquement (Apollo Client)
+  // Exemple supposant une configuration Codegen avec le plugin typescript-react-apollo
 import { useGetPostDetailsQuery } from '../generated/graphql';
 
 const PostPage = ({ postId }: { postId: string }) => {
@@ -301,9 +282,9 @@ const PostPage = ({ postId }: { postId: string }) => {
 
   if (loading) return <p>Chargement...</p>;
   if (error) return <p>Erreur</p>;
-  
+
   // Le type de data est inféré de manière stricte comme spécifié dans la requête !
-  // data.post.title est reconnu comme un type string
+  // Si post existe, title est de type string ; data ou post peut être absent ou null.
   // Si on essaie d'accéder à un champ non inclus dans la requête (comme email), cela produira une erreur de compilation TS
   return (
     <div>
@@ -314,18 +295,17 @@ const PostPage = ({ postId }: { postId: string }) => {
 };
 ```
 
-Grâce à cela, il est possible d'éviter presque tous les bugs liés aux "propriétés undefined lors de l'exécution provoquant des plantages" grâce à l'analyse statique (à la compilation), ce qui améliore considérablement l'expérience développeur (DX) front-end.
-
+Les types générés aident à la compilation à partir du schéma et des opérations, mais ne valident pas les réponses à l’exécution. Les valeurs nullables, les erreurs réseau ou serveur et les fichiers générés désynchronisés peuvent encore poser problème ; la génération de types ne permet donc pas d’éviter presque toutes les erreurs d’exécution.
 ## 9. Stratégies de cache avancées : Apollo Client et Relay
 
-L'un des avantages de l'API REST est la facilité d'utilisation de la mise en cache standard HTTP (ETag, Cache-Control, etc.). GraphQL utilisant généralement un point de terminaison unique et des requêtes POST, la mise en cache au niveau HTTP est difficile (bien qu'il existe des méthodes telles que les requêtes persistantes).
+GraphQL n’impose pas HTTP ; le transport dépend du serveur et du client. Le projet GraphQL-over-HTTP exige POST et autorise éventuellement d’autres méthodes telles que GET ; GET ne doit pas exécuter de mutation. Un point de terminaison unique et l’usage fréquent de POST peuvent compliquer le cache HTTP habituel, selon le transport et le déploiement.
 
 À la place, l'écosystème GraphQL a vu l'évolution de bibliothèques clientes dotées d'un **cache côté client** puissant (cache normalisé). Les plus représentatives sont **Apollo Client** et **Relay**.
 
 ### Qu'est-ce que le cache normalisé (Normalized Cache) ?
 
-Les clients GraphQL intelligents comme Apollo Client ne sauvegardent pas l'arborescence JSON reçue en réponse telle quelle, mais la sauvegardent en tant que magasin d'enregistrements plats.
-Chaque objet est sauvegardé (normalisé) avec une clé combinant `__typename` (nom du type) et `id` (identifiant unique) (ex : `Post:1`).
+Les clients GraphQL intelligents comme Apollo Client ne sauvegardent pas l'[arborescence JSON](https://kenji.blog/fr/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/) reçue en réponse telle quelle, mais la sauvegardent en tant que magasin d'enregistrements plats.
+Par défaut, Apollo Client construit l’identifiant de cache d’un objet à partir de `__typename` et de son champ `id` ou `_id` (par exemple, `Post:1`). La configuration `keyFields` propre à un type peut modifier cette identification.
 
 Ce mécanisme offre des avantages étonnants.
 Par exemple, supposons qu'il y ait une requête "liste des articles" et une requête "détails de l'article".
@@ -334,12 +314,11 @@ Par exemple, supposons qu'il y ait une requête "liste des articles" et une requ
 3. Apollo Client met à jour automatiquement les données de `Post:1` dans le magasin.
 4. Ainsi, les informations du même `Post:1` affiché sur l'écran "liste des articles" **sont automatiquement re-rendues et synchronisées avec le dernier état**.
 
-Les ingénieurs n'ont plus à écrire de code pour mettre à jour manuellement la gestion d'état (comme [Redux](https://kenji.blog/fr/p/state-management-history-redux-context-recoil-zustand/)), et la cohérence des données sur l'ensemble de l'interface utilisateur est garantie par la bibliothèque. C'est là que GraphQL possède un avantage décisif sur REST pour la construction de SPA (Single Page Applications) complexes.
+Lorsqu’une mutation renvoie un objet modifié identifiable, Apollo peut mettre à jour les champs associés au même identifiant de cache et notifier les requêtes qui lisent ces données. Les listes, leur ordre et les suppressions ne sont toutefois pas nécessairement mis à jour automatiquement ; une mise à jour explicite ou une nouvelle requête peut être nécessaire.
 
-### Relay - Le client GraphQL ultime dont Facebook est fier
+### Relay - Fragments et dépendances de données par composant
 
-**Relay**, créé par Facebook (le créateur de React), adopte une approche encore plus stricte et axée sur les performances qu'Apollo.
-Il définit les données requises pour chaque composant en tant que **Fragment**, que le composant parent agrège et envoie au serveur sous forme d'une requête unique et massive. Les dépendances de données étant encapsulées par composant, on peut mettre en place une architecture extrêmement avancée, éliminant totalement des problèmes tels que "des champs inutiles restent dans la requête même après la suppression du composant".
+Les fragments Relay déclarent les dépendances de données de chaque composant, et le Relay Compiler génère des opérations et artefacts qui les incluent. Cela facilite le suivi des dépendances et le repérage des sélections inutilisées, sans garantir que tout champ inutile soit automatiquement supprimé après la suppression d’un composant ; les fragments et opérations doivent être entretenus et vérifiés.
 
 ## 10. Faut-il adopter GraphQL ? (Compromis et conclusion)
 
@@ -347,13 +326,13 @@ Bien que nous ayons décrit les puissants avantages de GraphQL jusqu'à présent
 
 **Inconvénients / Obstacles à l'adoption de GraphQL**
 * **Coût d'apprentissage** : Un changement de paradigme est requis pour le back-end et le front-end, impliquant une courbe d'apprentissage.
-* **Implémentation complexe du back-end** : Des implémentations défensives côté serveur sont indispensables, telles que la conception de DataLoader pour éviter le problème N+1, le réglage des performances pour les requêtes complexes (requêtes récursives et hiérarchiques profondes), ou la limitation de taux basée sur la complexité des requêtes (Complexity).
+* **Implémentation complexe du back-end** : Selon l’exposition de l’API et les formes de requête autorisées, des protections côté serveur peuvent être nécessaires, comme le batching (par exemple avec DataLoader) pour limiter le N+1, des contrôles de performance pour les requêtes profondes ou récursives et des limites de débit selon leur complexité.
 * **Excessif pour des API simples** : Pour les applications à petite échelle avec des exigences simples de mise à jour et de récupération de données, et une faible complexité d'interface utilisateur, la simplicité de REST l'emporte.
 
 ### Résumé
 
-L'API REST reste une excellente architecture et continue d'être un choix solide pour les API publiques ou les communications entre services (microservices).
+L'API REST reste une excellente architecture et continue d'être un choix solide pour les API publiques ou les communications entre services ([microservices](https://kenji.blog/fr/p/microservices-architecture-bff-api-gateway/)).
 
-Cependant, dans les applications web et mobiles modernes, hautement interactives avec des exigences de données complexes, **GraphQL** offre une DX et une UX inégalées grâce à "l'éradication de la sur-récupération/sous-récupération", un "développement front-end sécurisé grâce à une inférence de type forte" et une "automatisation de la gestion d'état via le cache normalisé".
+GraphQL peut permettre au client de choisir les champs de réponse et de regrouper des données liées dans une opération ; son écosystème propose aussi la génération de types et des caches normalisés. Ces fonctions ne réduisent pas automatiquement les requêtes ou le travail serveur, n’empêchent pas les erreurs d’exécution et ne garantissent pas la cohérence de toutes les vues : cela dépend de la conception de l’API et du client.
 
 L'évaluation prudente des compétences de l'équipe de développement, de la complexité du produit et de l'évolutivité future pour sélectionner l'architecture d'API optimale restera l'une des décisions les plus critiques dans le développement logiciel moderne.

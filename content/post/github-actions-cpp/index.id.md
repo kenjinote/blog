@@ -17,7 +17,7 @@ Pada artikel ini, kita akan membahas secara sangat detail tentang cara memanfaat
 
 ## 1. Signifikansi dan Tantangan Khusus CI/CD pada Proyek C++
 
-Dalam pengembangan aplikasi Web atau yang menggunakan bahasa skrip, sering kali menguji atau membangun di atas sebuah kontainer [Docker](https://kenji.blog/id/p/docker-container-namespace-[cgroups](https://kenji.blog/id/p/docker-container-namespace-cgroups-layers/)-layers/) tunggal sudah cukup. Namun, C++ adalah bahasa yang dikompilasi secara native dan sangat bergantung pada arsitektur perangkat keras dan sistem operasi dari lingkungan eksekusinya.
+Dalam pengembangan aplikasi Web atau yang menggunakan bahasa skrip, sering kali menguji atau membangun di atas sebuah kontainer [Docker](https://kenji.blog/id/p/docker-container-namespace-cgroups-layers/) tunggal sudah cukup. Namun, C++ adalah bahasa yang dikompilasi secara native dan sangat bergantung pada arsitektur perangkat keras dan sistem operasi dari lingkungan eksekusinya.
 
 Berikut adalah tantangan utama yang dihadapi ketika menerapkan CI/CD ke dalam proyek C++:
 
@@ -46,7 +46,7 @@ sequenceDiagram
     activate Action
     Action->>Action: "Lint & Analisis Statis (Clang-Tidy)"
     
-    rect rgb("200, 220, 240")
+    rect rgb(200, 220, 240)
     note right of Action: "Matrix Build Lintas Platform"
     Action->>Action: "Build di Ubuntu (GCC/Clang)"
     Action->>Action: "Build di Windows (MSVC)"
@@ -54,7 +54,7 @@ sequenceDiagram
     end
     
     Action->>Action: "Jalankan CTest (dengan ASAN/UBSAN)"
-    Action->>Action: "Buat Laporan Cakupan"
+    Action->>Action: "Buat Laporan Cakupan (PR/main only)"
     
     alt "Jika Tag di-push (mis., v1.0.0)"
         Action->>Action: "Paketkan Binary dengan CPack"
@@ -128,8 +128,8 @@ install(TARGETS MyApplication CalculatorLib
 )
 
 # Pengaturan Pemaketan dengan CPack
-set(CPACK_PROJECT_NAME ${PROJECT_NAME})
-set(CPACK_PROJECT_VERSION ${PROJECT_VERSION})
+set(CPACK_PACKAGE_NAME ${PROJECT_NAME})
+set(CPACK_PACKAGE_VERSION ${PROJECT_VERSION})
 set(CPACK_GENERATOR "ZIP;TGZ")
 if(WIN32)
     set(CPACK_GENERATOR "ZIP")
@@ -140,7 +140,7 @@ include(CPack)
 **Poin Penting:**
 - `CMAKE_CXX_EXTENSIONS OFF`: Mencegah ketergantungan pada fitur non-standar seperti ekstensi GNU dan memastikan kemampuan lintas platform (cross-platform).
 - **Memperketat Peringatan (`-Werror` / `/WX`)**: Secara paksa menjaga kualitas kode agar tetap tinggi dengan memperlakukan peringatan kompiler sebagai kesalahan (error) di lingkungan CI.
-- **GNUInstallDirs**: Secara otomatis menyelesaikan jalur instalasi standar untuk setiap OS (misalnya, `/usr/local/bin` atau `C:\Program Files`).
+- **GNUInstallDirs**: Mendefinisikan subdirektori instalasi relatif standar seperti `bin` dan `lib`. Prefix instalasi diatur terpisah; nilai default CMake adalah `/usr/local` di Unix dan `C:/Program Files/${PROJECT_NAME}` di Windows.
 
 ## 4. Dasar-dasar [GitHub Actions](https://kenji.blog/id/p/cicd-pipeline-github-actions-best-practices/) dan Strategi Matriks
 
@@ -152,8 +152,8 @@ graph TD
     A["Picu Alur Kerja"] --> B["Evaluasi Pekerjaan Matriks"]
     B --> C["Ubuntu (GCC)"]
     B --> D["Ubuntu (Clang)"]
-    B --> E["Windows Server 2022 (MSVC)"]
-    B --> F["macOS 14 (Apple Clang)"]
+    B --> E["Windows (MSVC)"]
+    B --> F["macOS (Apple Clang)"]
 ```
 
 Di bawah ini adalah contoh definisi tugas (job) YAML dasar untuk matrix build.
@@ -196,7 +196,7 @@ Hukum Amdahl mendefinisikan peningkatan kecepatan maksimum teoritis $S(N)$ saat 
 
 $$ S(N) = \frac{1}{(1 - P) + \frac{P}{N}} $$
 
-Dalam proses build C++, kompilasi dari setiap unit terjemahan (Translation Unit: file `.cpp`) dari kode sumber sepenuhnya independen dan dapat diparalelkan. Di sisi lain, konfigurasi CMake dan fase penautan (link) binary akhir pada dasarnya dieksekusi secara serial (tidak dapat diparalelkan).
+Unit terjemahan (`.cpp`) biasanya dapat dikompilasi secara paralel jika dependensi dan file hasil generasi memungkinkan. Konfigurasi CMake umumnya berlangsung sebelum build; linking satu target biasanya berurutan, sedangkan target independen dapat dibangun dan di-link secara paralel.
 
 Misalkan, dari total waktu build proyek, 80% adalah fase kompilasi ($P = 0.8$) dan 20% adalah fase serial ($1 - P = 0.2$).
 Jumlah CPU pada runner yang di-host GitHub berbeda menurut visibilitas repositori, paket, dan label runner. Perhitungan berikut memakai $N = 2$ sebagai contoh; periksa [spesifikasi runner resmi](https://docs.github.com/en/actions/reference/runners/github-hosted-runners) untuk runner yang dipilih.
@@ -214,11 +214,13 @@ Selain itu, kita juga harus mempertimbangkan perhitungan biaya. Total biaya [Git
 
 $$ C_{total} = \sum_{i=1}^{M} \left( T_i \times R_i \right) $$
 
-Mengurangi waktu build tidak hanya mempercepat putaran umpan balik (feedback loop) tetapi juga secara langsung mengurangi biaya operasional proyek (terutama untuk repositori privat). Jika Anda menginginkan lebih banyak peningkatan kecepatan, memperkenalkan `ccache` untuk men-cache (cache) hasil kompilasi adalah pendekatan yang efektif.
+Ini perkiraan sederhana, bukan tagihan pasti; $M$ adalah jumlah pekerjaan. Waktu yang ditagihkan dibulatkan ke menit berikutnya untuk setiap pekerjaan; tarif dan kuota bergantung pada jenis runner dan paket. Lihat [harga resmi](https://docs.github.com/en/billing/reference/actions-runner-pricing) untuk ketentuan terbaru.
+
+Mengurangi waktu build tidak hanya mempercepat putaran umpan balik (feedback loop) tetapi juga secara langsung mengurangi biaya operasional proyek (terutama untuk repositori privat). Jika Anda menginginkan lebih banyak peningkatan kecepatan, memperkenalkan `ccache` untuk men-cache (cache) hasil kompilasi adalah pendekatan yang efektif. Agar hasil `ccache` dapat digunakan kembali antar-run CI, simpan dan pulihkan direktori cache-nya dengan cache GitHub Actions atau mekanisme setara.
 
 ## 6. Integrasi Pengujian Otomatis dan Pembersih (Sanitizers)
 
-Untuk mencegah bug pada C++ sebelum terjadi, sangat disarankan untuk menggunakan "Sanitizers" (Pembersih) yang dapat mendeteksi kebocoran memori dan perilaku tak terdefinisi pada saat eksekusi (runtime), selain pengujian unit (unit test). Kita akan menggunakan AddressSanitizer (ASAN) dan UndefinedBehaviorSanitizer (UBSAN) yang dikembangkan oleh Google.
+Untuk mencegah bug pada C++ sebelum terjadi, sangat disarankan untuk menggunakan "Sanitizers" (Pembersih) yang dapat mendeteksi kebocoran memori dan perilaku tak terdefinisi pada saat eksekusi (runtime), selain pengujian unit (unit test). Kita akan menggunakan AddressSanitizer (ASAN) dan UndefinedBehaviorSanitizer (UBSAN), yang didukung oleh toolchain compiler seperti Clang dan GCC.
 
 Tambahkan opsi untuk mengaktifkan sanitizers di CMake.
 
@@ -432,7 +434,6 @@ jobs:
     needs: [build-and-test, static-analysis]
     if: startsWith(github.ref, 'refs/tags/v')
     permissions:
-      actions: read
       contents: write
     steps:
     - name: "Download Release Packages"
@@ -481,7 +482,8 @@ jobs:
       uses: codecov/codecov-action@v7
       with:
         files: build/coverage.info
-        fail_ci_if_error: false```
+        fail_ci_if_error: false
+```
 
 ## 10. Menuju [CI/CD](https://kenji.blog/id/p/cicd-pipeline-github-actions-best-practices/) yang Lebih Lanjut (Analisis Statis dan Pemformatan)
 

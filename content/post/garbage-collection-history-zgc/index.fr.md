@@ -48,7 +48,7 @@ void process_data() {
 }
 ```
 
-Le plus grand avantage de cette approche réside dans sa "contrôlabilité" et ses "performances". Le programmeur savait exactement quand et où la mémoire était allouée et libérée, à la milliseconde près. Dans les premiers systèmes informatiques soumis à de fortes contraintes matérielles, ce contrôle absolu était essentiel.
+Le plus grand avantage de cette approche réside dans sa "contrôlabilité" et ses "performances". Le programmeur décide explicitement quand la mémoire est allouée et libérée. Dans les premiers systèmes informatiques soumis à de fortes contraintes matérielles, ce contrôle explicite était essentiel.
 
 ### Les 3 péchés capitaux causés par la gestion manuelle
 
@@ -80,9 +80,16 @@ Pour faire face à ces problèmes, des concepts tels que RAII (Resource Acquisit
 
 La première grande approche pour surmonter les limites de la gestion manuelle de la mémoire fut le "comptage de références". Il est encore largement utilisé aujourd'hui dans Python, PHP, Objective-C/Swift (ARC : Automatic Reference Counting), ou encore le `std::shared_ptr` du C++.
 
+Les détails d’implémentation varient. CPython et PHP utilisent un collecteur de cycles en plus du comptage de références. ARC de Swift/Objective-C et `std::shared_ptr` de C++ ont d’autres mécanismes, et leurs modèles de propriété ne sont pas identiques.
+
 ### Principe fondamental du comptage de références
 
-Le mécanisme du comptage de références est très simple. Dans la zone d'en-tête de chaque objet, on maintient un compteur (compteur de références) indiquant "par combien de variables (pointeurs) cet objet est-il actuellement référencé ?".
+La description qui suit est un modèle simplifié. Ce sont les références fortes qui sont comptées, et non le nombre de variables. L’emplacement et la mise à jour du compteur dépendent de l’implémentation : il peut se trouver dans l’en-tête de l’objet ou dans un bloc de contrôle de propriété partagée.
+
+- Lorsqu’un objet est créé et affecté à une variable, le compteur est fixé à `1`.
+- Lorsqu’une autre variable commence à référencer cet objet, le compteur augmente de `+1`.
+- Lorsqu’une variable sort de sa portée ou que la référence est supprimée, le compteur diminue de `-1`.
+- Quand le nombre de références fortes atteint `0`, il ne reste plus de référence forte propriétaire et l’objet est normalement détruit. Le moment et la manière dont la mémoire est rendue au système d’exploitation dépendent de l’allocateur.
 
 ```mermaid
 graph TD;
@@ -95,13 +102,13 @@ graph TD;
 
 **Avantages :**
 1. **Libération déterministe :** La mémoire étant libérée au moment précis où le nombre de références tombe à zéro, le cycle de vie des ressources est facile à prévoir.
-2. **Répartition du temps de pause (Pause Time) :** La charge de la libération de la mémoire étant répartie sur l'ensemble de l'exécution du programme, il est peu probable que des temps de pause gigantesques comme le "Stop-The-World (STW)" (décrit plus loin) se produisent.
+2. **Effet sur le temps de pause (Pause Time) :** Le comptage de références ne nécessite généralement pas de phase STW parcourant tout le tas. Toutefois, les mises à jour du compteur et la destruction à zéro ont lieu pendant l’opération ; des libérations en cascade peuvent provoquer une longue pause.
 
 **Inconvénients :**
 1. **Surcoût de la mise à jour du compteur :** L’ajout ou la suppression d’une référence nécessite une mise à jour du compteur. Lorsqu’un objet est partagé entre plusieurs threads, des opérations atomiques ou une autre synchronisation peuvent être nécessaires, avec un coût pour les performances.
-2. **Le défaut fatal des références circulaires (Circular Reference) :** C'est sa plus grande faiblesse. Si un objet A référence un objet B, et que l'objet B référence l'objet A, même si A et B deviennent inaccessibles de n'importe où dans le programme, puisqu'ils se référencent mutuellement, leurs compteurs ne tomberont jamais à `0`, ce qui entraîne une fuite de mémoire permanente.
+2. **Références circulaires :** Le comptage de références seul ne peut pas récupérer un cycle qui n’est plus accessible de l’extérieur. Il faut un collecteur de cycles ou concevoir la propriété de manière à rompre les cycles de références fortes.
 
-Pour résoudre les références circulaires, les développeurs doivent utiliser explicitement des "références faibles (Weak Reference)", mais en fin de compte, cela signifie que "les développeurs doivent rester conscients des dépendances de la mémoire", ce qui ne peut être considéré comme une automatisation complète.
+CPython et PHP utilisent aussi un collecteur de cycles. Avec ARC de Swift/Objective-C et `std::shared_ptr` de C++, des références faibles, comme `std::weak_ptr`, peuvent être nécessaires pour rompre les cycles de références fortes.
 
 ---
 
@@ -132,10 +139,12 @@ Comme son nom l'indique, l'algorithme se compose de deux phases.
 
 ```mermaid
 graph TD;
-    Root["GC Root"] --> Obj1["Object 1 (Marked)"];
-    Root --> Obj2["Object 2 (Marked)"];
-    Obj1 --> Obj3["Object 3 (Marked)"];
-    Obj4["Object 4 (Unmarked / Garbage)"] --> Obj5["Object 5 (Unmarked / Garbage)"];
+    Root["
+Racine GC
+"] --> Obj1["1"];
+    Root --> Obj2["2"];
+    Obj1 --> Obj3["3"];
+    Obj4["4"] --> Obj5["5"];
     Obj5 --> Obj4;
 ```
 *(Dans le schéma ci-dessus, Obj4 et Obj5 ont une référence circulaire, mais comme ils ne sont pas accessibles depuis le GC Root, ils sont récupérés ensemble en tant que Garbage.)*
@@ -176,7 +185,9 @@ Sur la base de cette hypothèse, le GC générationnel divise logiquement la mé
    Le Minor GC exécute un marquage et une copie uniquement dans l'espace Young. Les objets survivants sont déplacés vers l'espace Survivor, et seuls les objets qui survivent à plusieurs Minor GC (qui vieillissent) sont promus (Promotion) vers l'espace Old en tant qu'"objets à longue durée de vie".
    Comme la plupart des objets sont éphémères, très peu d'objets survivent dans l'espace Young, la copie est extrêmement rapide, et le temps de STW est maintenu très court.
 
-La zone où sont placés les objets à longue durée de vie. Dans les GC générationnels classiques, la collecte de l’ancienne génération ou de tout le tas dépend de son occupation, de l’espace disponible et des conditions propres au collecteur. La règle « l’ancienne génération est pleine, donc Full GC » est une simplification ; le sens et les déclencheurs de Major GC et Full GC varient selon le collecteur.
+2. **Ancienne génération (Old Generation / Tenured) :**
+   C’est la zone où sont placés les objets à longue durée de vie. Dans les GC générationnels classiques, la collecte de l’ancienne génération ou de tout le tas dépend de son occupation, de l’espace disponible et des conditions propres au collecteur. La règle « l’ancienne génération est pleine, donc Full GC » est une simplification ; le sens et les déclencheurs de Major GC et Full GC varient selon le collecteur.
+   Un Full GC peut prendre du temps. Le GC générationnel récupère les objets éphémères dans Young et vise à réduire la fréquence de collecte de Old, mais la fréquence réelle dépend de l’application et du comportement du collecteur.
 
 ```mermaid
 graph TD;

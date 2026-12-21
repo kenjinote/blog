@@ -1,10 +1,10 @@
 {
   "version": 1,
   "article": "post/central-limit-theorem",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-21",
   "reviewer": "Codex (AI)",
   "kind": "ai",
-  "status": "full_scope_ai_review_complete_target_build_verified_pending_full_site_integration_publication_and_postpublication_check",
+  "status": "full_scope_ai_review_complete_full_site_build_verified_pending_publication_and_postpublication_check",
   "source": {
     "file": "post/central-limit-theorem/index.md",
     "hash": "3c9f641bcb5fa75c09f5e22349b492bcb8be4829782c3265b166e0c0e0fac3c6",
@@ -226,15 +226,30 @@
     ],
     "supplementalCodeCheck": "All 13 translation Python ASTs match the source. Executed the Japanese source block with CPython, NumPy, and Matplotlib Agg; it completed with only the expected non-interactive plt.show warning.",
     "supplementalMathCheck": "Compared all four display equations across Japanese and 13 translations. Equations 2–4 are identical; equation 1 differs only in localized wording for n tending to infinity.",
-    "fullSiteAttempt": "Earlier full-site build was interrupted after memory use reached approximately 8 GB; no new full-site attempt was made in this pass."
+    "fullSiteAttempt": "Earlier full-site build was interrupted after memory use reached approximately 8 GB; no new full-site attempt was made in this pass.",
+    "fullSiteIntegration": {
+      "commit": "975813c3297be2357226a452f080f1158911a9bb",
+      "hugoVersion": "v0.139.0 extended",
+      "command": "hugo --source <clean worktree at commit> --destination <fresh output directory> --minify",
+      "localeCount": 14,
+      "generatedHTMLPages": 91570,
+      "priorityArticleRoutes": 42,
+      "routeCheck": "All 3 priority articles present in ja, ar, de, en, es, fr, hi, id, ko, pt, ru, th, zh-cn and zh-tw.",
+      "thaiCheck": "Central Limit Theorem Thai page has lang=th-TH and Thai body text.",
+      "notes": [
+        "Full-site build completed and emitted the 14-locale page summary.",
+        "Hugo warned about missing search/archive layouts and Portuguese theme strings; these warnings were not fatal.",
+        "Browser visual/accessibility and deployed-page checks remain pending."
+      ]
+    }
   },
   "integration": {
-    "status": "reviewed_on_pushed_branch_not_published",
-    "note": "Article, translations, and evidence are committed in the current C: workspace and pushed to origin/codex/review-all-translations. The review branch is not a production publication."
+    "status": "full_site_built_on_draft_pr_not_published",
+    "note": "Full-site Hugo build at 975813c3297be2357226a452f080f1158911a9bb produced 91,570 HTML index pages across 14 configured languages; all 42 priority article routes including Thai were verified. This is not a production deployment."
   },
   "publication": {
     "status": "not_published",
-    "postPublicationChecks": "Pending integration into the publication branch, deployment, and verification of deployed localized pages."
+    "postPublicationChecks": "Pending review, merge, deployment, and verification of deployed localized pages."
   },
   "buildVerification": {
     "date": "2026-12-17",

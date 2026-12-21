@@ -71,6 +71,8 @@ La sismologie révèle que sous le manteau rigide se trouve :
 
 À plus de 1,3 million d'atmosphères, ce métal en fusion possède une viscosité cinétique d'environ $10^{-6} \, \text{m}^2/\text{s}$, <strong>identique à celle de l'eau du robinet</strong>. Le noyau externe est un océan d'électricité liquide agité de violents tourbillons.
 
+
+La comparaison avec l’eau est approximative : $10^{-6}\,\mathrm{m^2/s}$ est une estimation de la viscosité cinématique moléculaire, et non une mesure directe dans le noyau. Le transport effectif dû à la turbulence peut différer.
 ---
 
 ## 3. Magnétohydrodynamique et auto-excitation dynamo
@@ -83,6 +85,8 @@ où $\eta = \frac{1}{\mu_0 \sigma}$ est la diffusivité magnétique.
 
 Sans écoulement fluide ($\mathbf{u} = 0$), le champ magnétique terrestre s'éteindrait par effet Joule en <strong>20 000 ans</strong>. Mais comme le nombre de Reynolds magnétique $R_m \sim 100 \text{ à } 1000 \gg 1$, le <strong>théorème d'Alfvén du gel des lignes de champ</strong> s'applique : les lignes de force magnétiques sont transportées et étirées par le fluide, amplifiant le champ sans relâche.
 
+
+Les quelque 20 000 ans sont une estimation du temps de décroissance libre fondée sur une conductivité et une échelle terrestre données. L’amplification inductive dépend de l’écoulement et des conditions aux limites ; le mouvement seul ne garantit pas une dynamo auto-entretenue.
 ---
 
 ## 4. Le cycle $\alpha$-$\omega$ : L'orchestration par la rotation terrestre
@@ -102,13 +106,15 @@ flowchart LR
 1. <strong>Effet $\omega$ :</strong> Les variations de vitesse de rotation dans le noyau étirent le champ polaire nord-sud pour forger un gigantesque <strong>champ toroïdal</strong> circulaire interne de plusieurs centaines de Gauss.
 2. <strong>Effet $\alpha$ :</strong> Les panaches ascendants chauds subissent la <strong>force de Coriolis</strong> et forment des vortex en tire-bouchon (<strong>colonnes de Taylor</strong>). Ces tourbillons hélicoïdaux tordent le champ toroïdal à 90 degrés, régénérant le <strong>champ dipolaire polaire</strong> macroscopique.
 
+
+Le cycle α–ω est un schéma conceptuel de la théorie de champ moyen. L’écoulement et le champ réels du noyau sont tridimensionnels et plus complexes ; la force de Coriolis ne fait pas simplement tourner chaque ligne de champ de 90 degrés. Plusieurs mécanismes de dynamo sont étudiés et leurs rôles relatifs restent un sujet de recherche.
 ---
 
 ## 5. La mémoire des roches : Inversions magnétiques et le Chibanien
 
 En se refroidissant sous le point de Curie, les minéraux magnétiques de la lave figent l'orientation du champ magnétique terrestre de l'époque (<strong>aimantation thermorémanente</strong>).
 
-En 1929, le chercheur japonais <strong>Motonori Matsuyama</strong> découvrit que les basaltes anciens étaient polarisés en sens inverse et affirma que <strong>le champ magnétique terrestre s'était totalement inversé dans le passé</strong>. La période inverse comprise entre 774 000 ans et 2,58 millions d'années porte le nom officiel d'<strong>époque de Matsuyama</strong>. Les bandes magnétiques symétriques des fonds océaniques prouvèrent par la suite la tectonique des plaques.
+En 1906, Bernard Brunhes décrivit des laves françaises dont l’aimantation était opposée à celle du champ actuel. En 1929, le géophysicien japonais <strong>Motonori Matsuyama</strong> étudia des roches volcaniques plus anciennes et conclut que le champ terrestre avait eu une polarité inverse au début du Quaternaire. Cela ne démontre pas une périodicité fixe des inversions. La période inverse comprise entre 774 000 ans et 2,58 millions d'années porte le nom officiel d'<strong>époque de Matsuyama</strong>. Les bandes magnétiques symétriques des fonds océaniques prouvèrent par la suite la tectonique des plaques.
 
 En 2020, l'Union internationale des sciences géologiques a ratifié le <strong>Chibanien (âge de Chiba)</strong> : une coupe géologique à Chiba (Japon) qui conserve avec une résolution exceptionnelle l'enregistrement sédimentaire de la dernière inversion (frontière Matuyama-Brunhes il y a 774 000 ans).
 
@@ -116,14 +122,39 @@ En 2020, l'Union internationale des sciences géologiques a ratifié le <strong>
 
 ## 6. Les simulations numériques du chaos magnétique
 
-En 1995, Gary Glatzmaier et Paul Roberts modélisèrent la géodynamo sur supercalculateur sur plus de 300 000 ans. Ils montrèrent que sous l'effet de <strong>turbulences hydrodynamiques non linéaires</strong>, le dipôle principal peut spontanément s'effondrer de 80 %, transiter par un état multipolaire complexe pendant quelques millénaires, puis s'auto-organiser dans une polarité inverse. Les inversions sont inhérentes au chaos de la géodynamo.
+En 1995, Gary Glatzmaier et Paul Roberts ont publié une simulation tridimensionnelle et auto-cohérente de la géodynamo, dans laquelle le champ magnétique s’est maintenu pendant plus de 40 000 ans avant de s’inverser. Le modèle montre qu’une inversion peut se produire sans déclencheur externe ; il ne prouve pas que les inversions soient inévitables ni qu’elles suivent toutes le même mécanisme.
 
 ---
 
 ## 7. Le bouclier spatial : Pourquoi la Terre vit et Mars est morte
 
-Dans l'espace, la <strong>force de Lorentz $\mathbf{F} = q(\mathbf{v} \times \mathbf{B})$</strong> dévie le vent solaire supersonique, créant la <strong>magnétopause</strong> à environ 65 000 km de la Terre. Les particules piégées forment les <strong>ceintures de radiation de Van Allen</strong>, et celles guidées vers les pôles illuminent le ciel des <strong>aurores polaires</strong>.
+Le champ magnétique terrestre modifie l’interaction du vent solaire avec la haute atmosphère et forme la <strong>magnétosphère</strong>. Pour une particule de charge $q$ et de vitesse $\mathbf{v}$, la force de Lorentz s’écrit $\mathbf{F}=q(\mathbf{E}+\mathbf{v}\times\mathbf{B})$. Certaines particules sont piégées dans les <strong>ceintures de radiation de Van Allen</strong> ; celles qui atteignent les régions polaires contribuent aux <strong>aurores</strong>. La position de la magnétopause varie avec les conditions du vent solaire.
 
-Sur <strong>Mars</strong>, plus petite, le noyau s'est refroidi rapidement et la dynamo s'est éteinte il y a 4 milliards d'années. Privée de bouclier magnétique, la planète a vu son atmosphère et ses océans balayés par le vent solaire, la transformant en désert glacé.
+<strong>Mars</strong> ne possède pas de champ magnétique intrinsèque global comparable à celui de la Terre. Les mesures de MAVEN indiquent que le vent solaire et le rayonnement solaire contribuent à la perte de gaz atmosphériques, mais l’évolution de l’atmosphère a plusieurs causes. On ne peut pas affirmer que le vent solaire a directement emporté les océans martiens ; une partie de l’eau peut subsister sous forme de glace ou dans le sous-sol.
 
 L'océan de fer en fusion qui tourbillonne sous nos pieds est le cœur battant qui préserve la vie sur Terre.
+
+
+---
+
+## 8. Comparer les planètes et les lunes
+
+La comparaison montre qu’une dynamo ne dépend pas d’une seule condition. Mercure possède un faible champ global. Mars n’a plus de champ global aujourd’hui, mais certaines régions de sa croûte conservent l’aimantation d’un champ ancien. Jupiter possède un champ propre puissant, et Ganymède est la seule lune connue à avoir son propre champ magnétique.
+
+Vénus ne possède pas non plus de champ global propre comparable à celui de la Terre. Sa rotation lente ne suffit pas, à elle seule, à l’expliquer. Plusieurs hypothèses portent notamment sur la croissance du noyau interne, le flux thermique à travers le manteau et l’histoire de formation de la planète. La question reste ouverte.
+
+## 9. Changements actuels et anomalie de l’Atlantique Sud
+
+Depuis le début des mesures dans les années 1830, l’intensité moyenne du champ à la surface de la Terre a diminué d’environ 10 %. Le champ peut toutefois varier sans inversion : cette baisse ne prouve donc pas qu’une inversion soit imminente. Les intervalles entre inversions sont irréguliers.
+
+L’anomalie de l’Atlantique Sud (SAA) est une région de champ plus faible au-dessus de parties de l’Amérique du Sud et de l’Atlantique Sud. Les satellites qui la traversent peuvent subir davantage de risques liés aux radiations pour leurs instruments, mais son évolution ne prouve pas qu’une inversion ait commencé. Les observations de la NASA montrent que sa forme change, avec l’apparition de deux zones plus faibles.
+
+D’après les archives géologiques, une inversion dure généralement des centaines à des milliers d’années. Le champ actuel ne permet pas, à lui seul, d’en prévoir la date. Le champ magnétique participe aux interactions entre la Terre et l’environnement spatial, sans être le seul facteur qui agit sur l’atmosphère ou la vie.
+
+Sources : [USGS](https://www.usgs.gov/faqs/are-we-about-have-a-magnetic-reversal) · [NASA : anomalie de l’Atlantique Sud](https://science.nasa.gov/svs/south-atlantic-anomaly-2015-through-2025/) · [NASA : étude sur Vénus](https://science.nasa.gov/wp-content/uploads/2023/11/venus-flagship-mission.pdf)
+
+## Conclusion : le champ magnétique changeant de la Terre
+
+Le champ qui oriente une boussole n’est pas un aimant permanent immuable. Il est produit par le mouvement d’un fluide conducteur dans le noyau externe liquide et évolue dans le temps. L’aimantation conservée dans les roches enregistre une partie de cette histoire.
+
+Le géomagnétisme relie l’intérieur d’une planète à son environnement spatial. Pour le comprendre, il faut rapprocher observations, archives géologiques et modèles physiques, tout en distinguant les résultats établis des questions encore ouvertes.

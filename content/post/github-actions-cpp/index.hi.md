@@ -17,7 +17,7 @@ tags: ['GitHub Actions', 'CI/CD', 'C++', 'CMake']
 
 ## 1. C++ प्रोजेक्ट्स में CI/CD का महत्व और विशिष्ट चुनौतियाँ
 
-वेब एप्लिकेशन और स्क्रिप्टिंग भाषाओं के विकास में, एक सिंगल [Docker](https://kenji.blog/hi/p/docker-container-namespace-[cgroups](https://kenji.blog/hi/p/docker-container-namespace-cgroups-layers/)-layers/) कंटेनर पर परीक्षण और निर्माण (build) ज्यादातर मामलों में पर्याप्त होता है। हालांकि, C++ एक मूल रूप से संकलित (natively compiled) भाषा है, जो निष्पादन वातावरण (execution environment) के हार्डवेयर आर्किटेक्चर और ऑपरेटिंग सिस्टम पर अत्यधिक निर्भर करती है।
+वेब एप्लिकेशन और स्क्रिप्टिंग भाषाओं के विकास में, एक सिंगल [Docker](https://kenji.blog/hi/p/docker-container-namespace-cgroups-layers/) कंटेनर पर परीक्षण और निर्माण (build) ज्यादातर मामलों में पर्याप्त होता है। हालांकि, C++ एक मूल रूप से संकलित (natively compiled) भाषा है, जो निष्पादन वातावरण (execution environment) के हार्डवेयर आर्किटेक्चर और ऑपरेटिंग सिस्टम पर अत्यधिक निर्भर करती है।
 
 C++ प्रोजेक्ट में CI/CD को लागू करते समय सामने आने वाली मुख्य चुनौतियाँ निम्नलिखित हैं:
 
@@ -46,7 +46,7 @@ sequenceDiagram
     activate Action
     Action->>Action: "लिंट और स्थिर विश्लेषण (Clang-Tidy)"
     
-    rect rgb("200, 220, 240")
+    rect rgb(200, 220, 240)
     note right of Action: "क्रॉस-प्लेटफॉर्म मैट्रिक्स बिल्ड"
     Action->>Action: "Ubuntu (GCC/Clang) पर बिल्ड करें"
     Action->>Action: "Windows (MSVC) पर बिल्ड करें"
@@ -54,7 +54,7 @@ sequenceDiagram
     end
     
     Action->>Action: "CTest चलाएं (ASAN/UBSAN के साथ)"
-    Action->>Action: "कवरेज रिपोर्ट जनरेट करें"
+    Action->>Action: "कवरेज रिपोर्ट जनरेट करें (PR/main only)"
     
     alt "अगर टैग पुश किया गया (उदा., v1.0.0)"
         Action->>Action: "CPack के साथ बाइनरी पैक करें"
@@ -128,8 +128,8 @@ install(TARGETS MyApplication CalculatorLib
 )
 
 # CPack द्वारा पैकेजिंग सेटिंग
-set(CPACK_PROJECT_NAME ${PROJECT_NAME})
-set(CPACK_PROJECT_VERSION ${PROJECT_VERSION})
+set(CPACK_PACKAGE_NAME ${PROJECT_NAME})
+set(CPACK_PACKAGE_VERSION ${PROJECT_VERSION})
 set(CPACK_GENERATOR "ZIP;TGZ")
 if(WIN32)
     set(CPACK_GENERATOR "ZIP")
@@ -140,7 +140,7 @@ include(CPack)
 **महत्वपूर्ण बिंदु:**
 - `CMAKE_CXX_EXTENSIONS OFF`: GNU एक्सटेंशन जैसी गैर-मानक विशेषताओं पर निर्भरता को रोकता है, जिससे क्रॉस-प्लेटफॉर्म संगतता (cross-platform compatibility) सुनिश्चित होती है।
 - **चेतावनी को सख्त करना (`-Werror` / `/WX`)**: CI वातावरण में कंपाइलर चेतावनियों को त्रुटियों के रूप में मानकर, उच्च कोड गुणवत्ता को सख्ती से बनाए रखा जाता है।
-- **GNUInstallDirs**: OS के अनुसार मानक इंस्टॉलेशन पथ (जैसे `/usr/local/bin` या `C:\Program Files`) को स्वचालित रूप से हल करता है।
+- **GNUInstallDirs**: `bin` और `lib` जैसे मानक सापेक्ष इंस्टॉलेशन उपनिर्देशिका तय करता है। इंस्टॉलेशन prefix अलग सेटिंग है; CMake का डिफ़ॉल्ट Unix पर `/usr/local` और Windows पर `C:/Program Files/${PROJECT_NAME}` है।
 
 ## 4. [GitHub Actions](https://kenji.blog/hi/p/cicd-pipeline-github-actions-best-practices/) की मूल बातें और मैट्रिक्स रणनीति
 
@@ -152,8 +152,8 @@ graph TD
     A["वर्कफ़्लो ट्रिगर करें"] --> B["मैट्रिक्स जॉब मूल्यांकन"]
     B --> C["Ubuntu (GCC)"]
     B --> D["Ubuntu (Clang)"]
-    B --> E["Windows Server 2022 (MSVC)"]
-    B --> F["macOS 14 (Apple Clang)"]
+    B --> E["Windows (MSVC)"]
+    B --> F["macOS (Apple Clang)"]
 ```
 
 नीचे YAML जॉब परिभाषा दी गई है जो मैट्रिक्स बिल्ड के लिए आधार के रूप में कार्य करती है।
@@ -196,7 +196,7 @@ jobs:
 
 $$ S(N) = \frac{1}{(1 - P) + \frac{P}{N}} $$
 
-C++ बिल्ड प्रक्रिया में, स्रोत कोड के प्रत्येक अनुवाद इकाई (Translation Unit: `.cpp` फ़ाइल) का संकलन (compilation) पूरी तरह से स्वतंत्र है और इसे समानांतर किया जा सकता है। दूसरी ओर, CMake कॉन्फ़िगरेशन और अंतिम बाइनरी का लिंक चरण मूल रूप से क्रमिक (समानांतर करने योग्य नहीं) होते हैं।
+अनुवाद इकाइयों (`.cpp` फ़ाइलों) को आम तौर पर समानांतर संकलित किया जा सकता है, यदि निर्भरताएँ और जनरेट की गई फ़ाइलें इसकी अनुमति दें। CMake कॉन्फ़िगरेशन सामान्यतः बिल्ड से पहले होता है; एक लक्ष्य का लिंक अक्सर क्रमिक होता है, जबकि स्वतंत्र लक्ष्यों को समानांतर बिल्ड और लिंक किया जा सकता है।
 
 मान लीजिए कि कुल प्रोजेक्ट बिल्ड समय का 80% संकलन चरण ($P = 0.8$) है और 20% क्रमिक चरण ($1 - P = 0.2$) है।
 GitHub-hosted runner में CPU की संख्या repository की visibility, plan और runner label के अनुसार बदलती है। नीचे की गणना में उदाहरण के लिए $N = 2$ लिया गया है। चुने गए runner की CPU संख्या [आधिकारिक runner specifications](https://docs.github.com/en/actions/reference/runners/github-hosted-runners) में जाँचें।
@@ -214,11 +214,13 @@ $$ S(2) = \frac{1}{0.2 + \frac{0.8}{2}} = \frac{1}{0.2 + 0.4} = \frac{1}{0.6} \a
 
 $$ C_{total} = \sum_{i=1}^{M} \left( T_i \times R_i \right) $$
 
-बिल्ड समय कम करने से न केवल फीडबैक लूप तेज़ होता है, बल्कि प्रोजेक्ट की परिचालन लागत (विशेष रूप से निजी रिपॉजिटरी के लिए) भी सीधे कम होती है। यदि आप इसे और तेज़ करना चाहते हैं, तो संकलन परिणामों को कैश करने के लिए `ccache` का उपयोग करना एक प्रभावी तरीका है।
+यह सरल अनुमान है, सटीक बिल नहीं; $M$ जॉब की संख्या है। हर जॉब का बिल योग्य समय अगले पूरे मिनट तक राउंड होता है और दरें तथा शामिल उपयोग रनर प्रकार व प्लान पर निर्भर करते हैं। मौजूदा शर्तों के लिए [आधिकारिक मूल्य](https://docs.github.com/en/billing/reference/actions-runner-pricing) देखें।
+
+बिल्ड समय कम करने से न केवल फीडबैक लूप तेज़ होता है, बल्कि प्रोजेक्ट की परिचालन लागत (विशेष रूप से निजी रिपॉजिटरी के लिए) भी सीधे कम होती है। यदि आप इसे और तेज़ करना चाहते हैं, तो संकलन परिणामों को कैश करने के लिए `ccache` का उपयोग करना एक प्रभावी तरीका है। CI रन के बीच `ccache` परिणामों का पुनः उपयोग करने के लिए उसका कैश डायरेक्टरी GitHub Actions कैश या किसी समकक्ष तंत्र से सहेजें और पुनर्स्थापित करें।
 
 ## 6. स्वचालित परीक्षण और सैनिटाइज़र (Sanitizers) का एकीकरण
 
-C++ में बग्स को रोकने के लिए, यूनिट परीक्षणों के अलावा, रनटाइम पर मेमोरी लीक और अपरिभाषित व्यवहार का पता लगाने वाले "सैनिटाइज़र" को शामिल करने की दृढ़ता से अनुशंसा की जाती है। हम Google द्वारा विकसित AddressSanitizer (ASAN) और UndefinedBehaviorSanitizer (UBSAN) का उपयोग करेंगे।
+C++ में बग्स को रोकने के लिए, यूनिट परीक्षणों के अलावा, रनटाइम पर मेमोरी लीक और अपरिभाषित व्यवहार का पता लगाने वाले "सैनिटाइज़र" को शामिल करने की दृढ़ता से अनुशंसा की जाती है। हम AddressSanitizer (ASAN) और UndefinedBehaviorSanitizer (UBSAN) का उपयोग करेंगे; Clang और GCC जैसे कंपाइलर टूलचेन इन्हें समर्थन देते हैं।
 
 CMake में सैनिटाइज़र को सक्षम करने के लिए एक विकल्प जोड़ें।
 
@@ -432,7 +434,6 @@ jobs:
     needs: [build-and-test, static-analysis]
     if: startsWith(github.ref, 'refs/tags/v')
     permissions:
-      actions: read
       contents: write
     steps:
     - name: "Download Release Packages"
@@ -481,7 +482,8 @@ jobs:
       uses: codecov/codecov-action@v7
       with:
         files: build/coverage.info
-        fail_ci_if_error: false```
+        fail_ci_if_error: false
+```
 
 ## 10. अधिक उन्नत [CI/CD](https://kenji.blog/hi/p/cicd-pipeline-github-actions-best-practices/) की ओर (स्थिर विश्लेषण और स्वरूपण)
 

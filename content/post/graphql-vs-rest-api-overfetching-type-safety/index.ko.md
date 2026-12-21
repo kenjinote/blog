@@ -33,9 +33,11 @@ REST API를 설계할 때, 다음의 제약을 충족하는 것이 이상적입�
 
 이러한 원칙으로 인해, REST는 Web 스케일에서 매우 견고한 기반을 구축했습니다. 하지만 현대의 다양한 기기나 복잡한 UI 요구사항에 있어서는 아래에 서술할 과제에 직면하고 있습니다.
 
+REST에는 서버가 실행 가능한 코드를 보내 클라이언트 기능을 확장할 수 있는 선택적 제약인 Code-on-Demand도 있습니다.
+
 ## 2. 오버페칭과 언더페칭 문제
 
-REST API의 가장 두드러진 과제는 **오버페칭** (Overfetching)과 **언더페칭** (Underfetching)입니다. 이는 REST가 "리소스" 단위로 고정된 데이터 구조를 반환하는 데 기인합니다.
+오버페칭과 언더페칭은 REST의 필연적인 특성이 아닙니다. 발생 가능성은 엔드포인트가 반환하는 표현과 관련 데이터를 제공하는 방식 등 API 설계에 따라 달라집니다. REST API에서도 필드 선택이나 관련 데이터 포함 기능을 제공할 수 있습니다.
 
 ### 오버페칭 (Overfetching)
 
@@ -43,7 +45,7 @@ REST API의 가장 두드러진 과제는 **오버페칭** (Overfetching)과 **�
 
 예를 들어, 사용자의 "이름"과 "아이콘 이미지"만을 목록으로 표시하는 화면이 있다고 합시다. REST API로 `/users` 엔드포인트를 호출하면, 많은 경우 이메일 주소, 생성 일시, 상세한 프로필 정보 등 그 화면에서는 전혀 사용하지 않는 대량의 데이터가 포함된 JSON이 반환됩니다. 모바일 회선 등 대역폭이 제한된 환경에서는 이 쓸모없는 데이터 전송이 성능 저하의 직접적인 원인이 됩니다.
 
-### 언더페칭 (Underfetching)과 N+1 요청
+### 언더페칭(Underfetching)과 여러 요청
 
 반면 언더페칭이란, 1개의 엔드포인트로부터의 응답만으로는 UI를 구축하는 데 충분한 데이터를 얻을 수 없어, 추가 요청이 필요해지는 현상입니다.
 
@@ -53,8 +55,7 @@ REST API의 가장 두드러진 과제는 **오버페칭** (Overfetching)과 **�
 2. 가져온 `author_id` 를 사용하여 `/users/{author_id}` 에서 작성자 정보를 가져옴
 3. 기사의 댓글을 가져오기 위해 `/posts/1/comments` 에 요청
 
-그 결과, 네트워크 지연 시간이 누적되어 초기 표시가 지연됩니다. 이것이 UI 구축에서의 **N+1 요청 문제** 로 이어집니다.
-
+위 예시는 언더페칭으로 여러 요청이 필요한 상황이며, 그 자체로 N+1 패턴은 아닙니다. 일반적으로 N+1은 N개 항목의 목록을 한 번 가져온 뒤 각 항목의 관련 데이터를 한 번씩 추가로 가져오는 형태를 뜻합니다.
 ## 3. GraphQL이란? 그 혁신적인 접근 방식
 
 **GraphQL** 은 2012년에 Facebook(현 Meta)에서 개발되어 2015년에 오픈소스로 공개된 API용 쿼리 언어, 그리고 이를 실행하기 위한 서버 사이드 런타임입니다.
@@ -62,10 +63,10 @@ REST API의 가장 두드러진 과제는 **오버페칭** (Overfetching)과 **�
 ### GraphQL의 핵심 개념
 
 1. **단일 엔드포인트** : REST처럼 리소스마다 여러 URL(엔드포인트)을 준비하는 것이 아니라, GraphQL에서는 통상 `/graphql` 이라는 단일 엔드포인트만 사용합니다.
-2. **선언적 데이터 페칭** : 클라이언트는 어떤 데이터 구조가 필요한지를 정확하게 쿼리로 기술하여 서버에 요청합니다. 서버는 요청된 구조와 완전히 일치하는 JSON을 반환합니다.
+2. **선언적 데이터 페칭** : 실행에 성공하면 `data` 객체는 선택한 쿼리 형태를 따르지만, 스키마의 nullability와 실행 오류로 값이 null이 되거나 `errors`와 함께 일부 데이터만 반환될 수 있습니다.
 3. **강한 타입 지정 (스키마 주도)** : API 사양은 GraphQL Schema Definition Language (SDL)에 의해 엄격하게 타입이 지정되어 정의됩니다.
 
-이를 통해 클라이언트는 "필요한 데이터를, 필요한 만큼만" 가져올 수 있게 되어, 오버페칭과 언더페칭이 극적으로 해소됩니다.
+GraphQL에서는 클라이언트가 응답의 필드와 형태를 선택하고 하나의 작업에서 관련 데이터를 요청할 수 있습니다. 따라서 일부 화면에서는 API 응답의 불필요한 필드와 클라이언트의 추가 왕복 요청을 줄일 수 있습니다. 하지만 백엔드 작업량이나 데이터베이스 접근 횟수가 줄어든다는 보장은 없습니다. 리졸버와 데이터 소스의 설계에 따라 N+1 쿼리나 비용이 큰 작업이 남을 수 있습니다.
 
 ## 4. 아키텍처 비교 (REST vs GraphQL)
 
@@ -98,11 +99,10 @@ sequenceDiagram
     G->>DB: "Resolve Author"
     G->>DB: "Resolve Comments"
     DB-->>G: "All Data Aggregated"
-    G-->>C: "Response (Exactly Requested Data)"
+    G-->>C: "응답 (선택된 필드; 오류가 포함될 수 있음)"
 ```
 
-REST에서는 클라이언트와 서버 간에 여러 번의 라운드 트립이 발생하지만, GraphQL에서는 1번의 요청으로 필요한 데이터 구조를 모두 해결하여 반환한다는 것을 알 수 있습니다.
-
+이 다이어그램은 클라이언트에서 API로 보내는 요청을 셉니다. GraphQL 요청 한 번이 리졸버 호출이나 데이터베이스 접근 한 번을 뜻하지는 않습니다. 구현에 따라 여러 하위 호출이 발생할 수 있고, 배치 처리 등 최적화가 없으면 N+1 쿼리도 생길 수 있습니다.
 ## 5. 스키마 주도 개발과 데이터 구조의 비교
 
 GraphQL의 가장 큰 특징 중 하나는 **스키마 주도 개발** (Schema-Driven Development)입니다. 프론트엔드와 백엔드 엔지니어는 먼저 GraphQL 스키마(SDL)를 합의하여 정의합니다. 이 스키마가 "계약"이 되어, 양측이 병행하여 개발을 진행할 수 있습니다.
@@ -155,14 +155,15 @@ type Query {
   "author_id": "123"
 }
 ```
-이때, 실제로는 `author` 의 이름만 알고 싶은데도 REST에서는 `author_id` 만 얻을 수 있어, 별도로 사용자 세부 정보를 조회하거나 백엔드 측에서 억지로 결합한 전용 엔드포인트(예: `/posts/1?include=author`)를 준비하는 등의 대응이 필요해집니다.
+이 예시에서 `/posts/1` 응답에는 `author_id`만 포함됩니다. 클라이언트가 `author`의 이름만 필요하더라도 사용자 세부 정보를 별도로 조회하거나, 관련 데이터를 백엔드에서 결합해 반환하는 전용 엔드포인트(예: `/posts/1?include=author`)를 사용해야 합니다.
 
 **GraphQL인 경우**
 
 클라이언트가 전송하는 쿼리:
 ```graphql
-query GetPostDetails {
-  post(id: "1") {
+query GetPostDetails($id: ID!) {
+  post(id: $id) {
+    id
     title
     content
     author {
@@ -178,29 +179,7 @@ query GetPostDetails {
 }
 ```
 
-서버로부터의 응답:
-```json
-{
-  "data": {
-    "post": {
-      "title": "GraphQL 도입",
-      "content": "GraphQL은 훌륭하다...",
-      "author": {
-        "name": "야마다 타로"
-      },
-      "comments": [
-        {
-          "body": "매우 참고가 되었습니다!",
-          "author": {
-            "name": "사토 하나코"
-          }
-        }
-      ]
-    }
-  }
-}
-```
-이와 같이 요청한 구조와 완전히 일치하는 JSON이 1번의 요청으로 반환됩니다. 불필요한 필드(이메일 등)는 전혀 포함되지 않습니다.
+성공하면 `data`는 선택한 필드를 따르며 요청하지 않은 필드는 포함하지 않습니다. 다만 nullability와 실행 오류가 값이나 전체 응답에 영향을 줄 수 있습니다.
 
 ## 6. 리졸버 구현과 백엔드의 역할
 
@@ -234,7 +213,7 @@ const resolvers = {
 };
 ```
 
-이와 같이 리졸버는 데이터 그래프를 따라가듯 연쇄적으로 호출됩니다. 백엔드 구현자는 "어떤 URL에서 무엇을 반환할지"를 생각하는 것이 아니라, "이 타입의 이 필드에는 어떻게 데이터를 넣을지"에 집중할 수 있습니다.
+GraphQL 실행은 선택된 필드의 리졸버를 호출하지만 호출 순서가 소스 코드 순서로 고정되지는 않습니다. query의 형제 필드는 병렬 실행될 수 있고 mutation의 최상위 필드는 직렬 실행됩니다.
 
 ## 7. 백엔드의 N+1 문제와 그 해결책 (DataLoader)
 
@@ -249,7 +228,9 @@ const resolvers = {
 
 ### DataLoader에 의한 배치 처리와 캐시
 
-DataLoader는 JavaScript의 이벤트 루프(마이크로태스크 큐)를 활용하여, 1번의 틱 내에서 발생한 키 조회 요청을 배치화하여 1개의 쿼리로 묶어줍니다.
+
+
+DataLoader는 dispatch 전에 모인 load 호출을 배치 함수에 전달합니다. 하나의 DB 쿼리로 처리할지, 무엇을 가져올지는 배치 함수 구현에 달려 있습니다.
 
 ```typescript
 import DataLoader from 'dataloader';
@@ -259,7 +240,7 @@ const userLoader = new DataLoader(async (userIds) => {
   // [1, 2, 3] 과 같은 ID 배열이 전달됩니다
   // 1번의 IN 쿼리로 한꺼번에 조회
   const users = await db.User.find({ id: { $in: userIds } });
-  
+
   // userIds 의 순서에 대응하는 배열을 반환해야 합니다
   const userMap = users.reduce((acc, user) => {
     acc[user.id] = user;
@@ -279,19 +260,19 @@ const resolvers = {
 };
 ```
 
-이를 통해 앞선 예제에서도 작성자를 조회하는 쿼리는 `SELECT * FROM users WHERE id IN (?, ?, ...)` 라는 1번으로 최적화됩니다. GraphQL을 실제 서비스 환경에서 스케일링하기 위해서는 DataLoader의 도입이 사실상 필수적이라고 할 수 있습니다.
+이 예시에서 작성자 ID를 묶으면 관련 조회를 하나의 `IN` 쿼리로 줄일 수 있지만 실제 DB 작업은 배치 함수와 데이터 소스에 따라 달라집니다. DataLoader는 N+1을 완화하는 일반적인 방법이지 GraphQL의 필수 요소는 아니며, JOIN이나 일괄 조회 API가 더 적절할 수도 있습니다. DataLoader는 인스턴스 안에서 값을 메모이제이션하므로 보통 요청마다 loader를 생성합니다. 사용자별 데이터라면 하나의 인스턴스를 여러 사용자나 요청에서 공유하지 마세요.
 
-## 8. GraphQL Code Generator가 가져다주는 궁극의 타입 안정성
+## 8. GraphQL Code Generator를 통한 컴파일 시점 타입 지원
 
-GraphQL의 타입 시스템(스키마)은 프론트엔드 개발에 막대한 이점을 가져다줍니다. **GraphQL Code Generator** 와 같은 도구를 사용하면 스키마로부터 TypeScript의 타입 정의나 데이터 페칭용 커스텀 Hooks(React의 경우)를 자동 생성할 수 있습니다.
+설정된 Codegen 플러그인 또는 preset은 스키마와 operation 문서를 읽어 TypeScript operation 타입을 생성합니다. React Hook도 생성할 수 있지만, 호환되는 클라이언트 플러그인 또는 preset 설정이 필요합니다.
 
-REST API에서는 Swagger(OpenAPI)에서 타입을 생성하는 것도 가능하지만, GraphQL의 경우 클라이언트가 "쿼리에서 지정한 형태"의 타입 정의까지 생성할 수 있다는 점이 압도적으로 뛰어납니다.
+OpenAPI 도구도 REST용 클라이언트 타입을 생성할 수 있습니다. GraphQL Codegen은 스키마와 선택한 쿼리 필드에서 operation 결과 타입을 추론해 더 세밀한 필드 단위 타입을 제공할 수 있습니다. 이는 GraphQL 자체보다 스키마 정확도와 도구 설정에 달려 있습니다.
 
 1. **스키마 파일** 과 **클라이언트가 작성한 쿼리 문자열 (.graphql 파일)** 을 읽어 들인다.
-2. GraphQL Code Gen이 해당 쿼리의 응답과 완전히 일치하는 TypeScript 타입(Interface)을 생성한다.
+2. 생성 타입은 선택한 필드와 스키마의 nullability를 반영합니다.
 
 ```typescript
-// 자동 생성된 Hooks의 사용 예 (Apollo Client)
+// typescript-react-apollo 플러그인을 설정한 Codegen 예시
 import { useGetPostDetailsQuery } from '../generated/graphql';
 
 const PostPage = ({ postId }: { postId: string }) => {
@@ -301,9 +282,9 @@ const PostPage = ({ postId }: { postId: string }) => {
 
   if (loading) return <p>Loading...</p>;
   if (error) return <p>Error</p>;
-  
+
   // data 의 타입은 쿼리에서 지정한 대로 엄격하게 추론됩니다!
-  // data.post.title 은 string 타입으로 인식됩니다
+  // post가 존재할 때 title은 string이며 data나 post 자체는 없거나 null일 수 있습니다.
   // 만약 쿼리에 포함되지 않은 필드(email 등)에 접근하려고 하면, TS 컴파일 에러가 발생합니다
   return (
     <div>
@@ -314,18 +295,17 @@ const PostPage = ({ postId }: { postId: string }) => {
 };
 ```
 
-이를 통해 "런타임에 프로퍼티가 undefined여서 크래시가 발생한다"와 같은 버그를 정적 분석(컴파일 시) 단계에서 거의 방지할 수 있게 되어, 프론트엔드의 DX(Developer Experience)가 비약적으로 향상됩니다.
-
+생성된 타입은 스키마와 operation 문서를 바탕으로 컴파일 시점 검사를 돕지만 런타임 응답을 검증하지는 않습니다. null 가능 값, 네트워크·서버 오류, 동기화되지 않은 생성 파일로 문제가 생길 수 있어 타입 생성만으로 런타임 오류를 거의 없앨 수는 없습니다.
 ## 9. 고도의 캐시 전략: Apollo Client와 Relay
 
-REST API의 장점 중 하나는 HTTP의 표준적인 캐싱(ETag, Cache-Control 등)을 이용하기 쉽다는 점이었습니다. GraphQL은 원칙적으로 모두 POST 요청으로 단일 엔드포인트를 이용하기 때문에, HTTP 레벨의 캐싱이 어렵습니다(Persisted Queries 등의 기법은 있습니다만).
+GraphQL 자체가 HTTP를 요구하지는 않으며 전송 방식은 서버와 클라이언트 구현에 따라 달라집니다. GraphQL-over-HTTP 초안은 POST 지원을 요구하고 GET 같은 다른 방식은 선택 사항으로 둡니다. GET으로 mutation을 실행해서는 안 됩니다. 단일 엔드포인트와 일반적인 POST 사용은 HTTP 캐싱을 어렵게 만들 수 있습니다.
 
 대신, GraphQL 생태계에서는 강력한 **클라이언트 사이드 캐시** (정규화 캐시)를 갖춘 클라이언트 라이브러리가 발전했습니다. 대표적인 것이 **Apollo Client** 와 **Relay** 입니다.
 
 ### 정규화 캐시 (Normalized Cache) 란
 
-Apollo Client 등의 스마트한 GraphQL 클라이언트는 응답으로 받은 JSON의 트리 구조를 그대로 저장하는 것이 아니라, 평탄한 레코드 스토어 형태로 저장합니다.
-각 객체는 `__typename` (타입명)과 `id` (고유 식별자)의 조합(예: `Post:1` )을 키로 저장(정규화)됩니다.
+Apollo Client 등의 스마트한 GraphQL 클라이언트는 응답으로 받은 JSON의 [트리 구조](https://kenji.blog/ko/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/)를 그대로 저장하는 것이 아니라, 평탄한 레코드 스토어 형태로 저장합니다.
+기본적으로 Apollo Client는 `__typename`과 `id` 또는 `_id` 필드를 조합해 객체의 캐시 ID를 만듭니다(예: `Post:1`). 타입별 `keyFields` 설정으로 이 식별 방식을 변경할 수 있습니다.
 
 이러한 메커니즘을 통해 놀라운 혜택을 얻을 수 있습니다.
 예를 들어, "게시글 목록" 쿼리와 "게시글 상세" 쿼리가 있었다고 합시다.
@@ -334,12 +314,11 @@ Apollo Client 등의 스마트한 GraphQL 클라이언트는 응답으로 받은
 3. Apollo Client는 스토어 내의 `Post:1` 데이터를 자동으로 업데이트합니다.
 4. 그러면 "게시글 목록" 화면에 표시되어 있던 동일한 `Post:1` 정보도 **자동으로 리렌더링되어 최신 상태로 동기화** 되는 것입니다.
 
-엔지니어가 수동으로 상태 관리([Redux](https://kenji.blog/ko/p/state-management-history-redux-context-recoil-zustand/) 등)를 업데이트하는 코드를 작성할 필요가 없어지며, UI 전체의 데이터 일관성이 라이브러리에 의해 보장됩니다. 이것은 복잡한 SPA(Single Page Application)를 구축함에 있어 REST에 비해 GraphQL이 결정적인 우위를 가지는 부분입니다.
+mutation 응답에 식별 가능한 변경 객체가 있으면 Apollo는 같은 캐시 ID의 필드를 갱신하고 해당 데이터를 읽는 쿼리에 알릴 수 있습니다. 목록 추가·삭제·정렬 변경은 자동 처리되지 않을 수 있어 명시적인 캐시 갱신이나 재조회가 필요할 수 있습니다.
 
-### Relay - Facebook이 자랑하는 궁극의 GraphQL 클라이언트
+### Relay - Fragment와 컴포넌트 단위 데이터 의존성
 
-React의 개발사인 Facebook이 만든 **Relay** 는 Apollo보다 더욱 엄격하고 성능에 특화된 접근 방식을 취합니다.
-컴포넌트마다 필요한 데이터를 **Fragment(프래그먼트)** 로 정의하고, 부모 컴포넌트가 이를 집약하여 1개의 거대한 쿼리로 서버에 전송합니다. 데이터의 의존 관계가 컴포넌트 단위로 캡슐화되기 때문에, "컴포넌트를 삭제했는데 쿼리에 불필요한 필드가 계속 남아 있다"와 같은 문제를 완전히 배제할 수 있는, 매우 고도화된 아키텍처를 구현할 수 있습니다.
+Relay fragment는 컴포넌트별 데이터 의존성을 선언하며 Relay Compiler는 이를 포함하는 operation과 산출물을 생성합니다. 의존성 추적과 미사용 필드 발견에 도움이 되지만, 컴포넌트 삭제 후 불필요한 필드가 모두 자동 제거된다는 보장은 없습니다. fragment와 operation을 관리하고 검증해야 합니다.
 
 ## 10. GraphQL을 도입해야 할까? (트레이드오프와 결론)
 
@@ -347,13 +326,13 @@ React의 개발사인 Facebook이 만든 **Relay** 는 Apollo보다 더욱 엄�
 
 **GraphQL의 단점 / 도입의 장벽**
 * **학습 비용** : 백엔드, 프론트엔드 모두 패러다임 전환이 요구되며 학습 곡선의 장벽이 있습니다.
-* **복잡한 백엔드 구현** : N+1 문제를 회피하는 DataLoader 설계, 복잡한 쿼리(재귀적이고 깊은 계층의 요청)에 대한 성능 튜닝, 쿼리 복잡도(Complexity)에 따른 속도 제한(Rate Limit) 등 서버 측의 방어적인 구현이 필수적입니다.
+* **복잡한 백엔드 구현**: API의 공개 범위와 허용하는 쿼리 형태에 따라 N+1을 줄이기 위한 배치 처리(DataLoader 등), 깊거나 재귀적인 쿼리의 성능 제어, 쿼리 복잡도 기반 rate limit 같은 서버 측 방어 조치가 필요할 수 있습니다.
 * **단순한 API에는 과도함** : 데이터의 업데이트 및 조회 요구사항이 단순하고 UI의 복잡성이 낮은 소규모 애플리케이션이라면 REST의 단순함이 더 유리합니다.
 
 ### 요약
 
-REST API는 여전히 훌륭한 아키텍처이며, 퍼블릭 API나 서비스 간 통신(마이크로서비스) 등에서 강력한 선택지로 남을 것입니다.
+REST API는 여전히 훌륭한 아키텍처이며, 퍼블릭 API나 서비스 간 통신([마이크로서비스](https://kenji.blog/ko/p/microservices-architecture-bff-api-gateway/)) 등에서 강력한 선택지로 남을 것입니다.
 
-반면, 고도로 상호작용적이고 데이터 요구사항이 복잡한 모던 Web 및 모바일 애플리케이션에서 **GraphQL** 은 "오버페칭/언더페칭 근절", "강력한 타입 추론을 통한 안전한 프론트엔드 개발", "정규화 캐시를 통한 상태 관리 자동화"라는 압도적인 DX와 UX를 제공합니다.
+GraphQL은 클라이언트가 응답 필드를 선택하고 관련 데이터를 한 작업으로 요청하도록 할 수 있으며 타입 생성과 정규화 캐시도 제공합니다. 이런 기능이 네트워크 요청이나 백엔드 작업을 자동으로 줄이거나 런타임 오류를 막고 모든 뷰의 일관성을 보장하지는 않습니다. 결과는 API와 클라이언트 설계에 달려 있습니다.
 
 개발팀의 스킬셋, 제품의 복잡도, 미래의 스케일을 신중하게 평가하여 최적의 API 아키텍처를 선택하는 것이 현대 소프트웨어 개발에서 가장 중요한 의사결정 중 하나가 될 것입니다.

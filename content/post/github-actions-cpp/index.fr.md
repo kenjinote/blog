@@ -17,7 +17,7 @@ Cet article explique en détail comment utiliser GitHub Actions pour construire 
 
 ## 1. L'importance du CI/CD dans les projets C++ et ses défis spécifiques
 
-Pour les applications Web et le développement avec des langages de script, les tests et les builds sur un seul conteneur [Docker](https://kenji.blog/fr/p/docker-container-namespace-[cgroups](https://kenji.blog/fr/p/docker-container-namespace-cgroups-layers/)-layers/) sont souvent suffisants. Cependant, C++ est un langage compilé nativement, fortement dépendant de l'architecture matérielle et du système d'exploitation de l'environnement d'exécution.
+Pour les applications Web et le développement avec des langages de script, les tests et les builds sur un seul conteneur [Docker](https://kenji.blog/fr/p/docker-container-namespace-cgroups-layers/) sont souvent suffisants. Cependant, C++ est un langage compilé nativement, fortement dépendant de l'architecture matérielle et du système d'exploitation de l'environnement d'exécution.
 
 Lors de l'introduction du CI/CD dans un projet C++, les principaux défis rencontrés sont les suivants :
 
@@ -46,7 +46,7 @@ sequenceDiagram
     activate Action
     Action->>Action: "Lint et analyse statique (Clang-Tidy)"
     
-    rect rgb("200, 220, 240")
+    rect rgb(200, 220, 240)
     note right of Action: "Build matriciel multiplateforme"
     Action->>Action: "Build sur Ubuntu (GCC/Clang)"
     Action->>Action: "Build sur Windows (MSVC)"
@@ -54,7 +54,7 @@ sequenceDiagram
     end
     
     Action->>Action: "Exécution de CTest (avec ASAN/UBSAN)"
-    Action->>Action: "Génération du rapport de couverture"
+    Action->>Action: "Génération du rapport de couverture (PR/main only)"
     
     alt "Si un Tag est poussé (ex: v1.0.0)"
         Action->>Action: "Empaquetage des binaires avec CPack"
@@ -128,8 +128,8 @@ install(TARGETS MyApplication CalculatorLib
 )
 
 # Configuration de l'empaquetage avec CPack
-set(CPACK_PROJECT_NAME ${PROJECT_NAME})
-set(CPACK_PROJECT_VERSION ${PROJECT_VERSION})
+set(CPACK_PACKAGE_NAME ${PROJECT_NAME})
+set(CPACK_PACKAGE_VERSION ${PROJECT_VERSION})
 set(CPACK_GENERATOR "ZIP;TGZ")
 if(WIN32)
     set(CPACK_GENERATOR "ZIP")
@@ -140,7 +140,7 @@ include(CPack)
 **Points importants :**
 - `CMAKE_CXX_EXTENSIONS OFF` : Empêche la dépendance aux fonctionnalités non standard telles que les extensions GNU et garantit la compatibilité multiplateforme.
 - **Application stricte des avertissements (`-Werror` / `/WX`)** : Traiter les avertissements du compilateur comme des erreurs dans l'environnement CI permet de maintenir obligatoirement un code de haute qualité.
-- **GNUInstallDirs** : Résout automatiquement les chemins d'installation standards spécifiques au système d'exploitation (comme `/usr/local/bin` ou `C:\Program Files`).
+- **GNUInstallDirs** : Définit des sous-répertoires d’installation relatifs standard, tels que `bin` et `lib`. Le préfixe d’installation est distinct ; par défaut, CMake utilise `/usr/local` sous Unix et `C:/Program Files/${PROJECT_NAME}` sous Windows.
 
 ## 4. Bases des [GitHub Actions](https://kenji.blog/fr/p/cicd-pipeline-github-actions-best-practices/) et stratégie de matrice
 
@@ -152,8 +152,8 @@ graph TD
     A["Déclenchement du workflow"] --> B["Évaluation du Job Matriciel"]
     B --> C["Ubuntu (GCC)"]
     B --> D["Ubuntu (Clang)"]
-    B --> E["Windows Server 2022 (MSVC)"]
-    B --> F["macOS 14 (Apple Clang)"]
+    B --> E["Windows (MSVC)"]
+    B --> F["macOS (Apple Clang)"]
 ```
 
 Voici la définition de job YAML de base pour un build matriciel :
@@ -196,7 +196,7 @@ La loi d'Amdahl définit le taux d'amélioration théorique maximal de la vitess
 
 $$ S(N) = \frac{1}{(1 - P) + \frac{P}{N}} $$
 
-Dans le processus de build C++, la compilation de chaque unité de traduction (fichiers `.cpp`) du code source est complètement indépendante et peut être parallélisée. En revanche, la phase de configuration de CMake et la phase finale d'édition de liens du binaire sont fondamentalement exécutées en série (non parallélisables).
+Les unités de traduction (`.cpp`) peuvent généralement être compilées en parallèle si les dépendances et les fichiers générés le permettent. La configuration de CMake précède normalement le build ; l’édition de liens d’une cible est souvent séquentielle, mais des cibles indépendantes peuvent être construites et liées en parallèle.
 
 Supposons que sur le temps total de build du projet, 80 % correspondent à la phase de compilation ($P = 0.8$) et 20 % à la phase en série ($1 - P = 0.2$).
 Le nombre de CPU des runners hébergés par GitHub dépend de la visibilité du dépôt, de l’offre et du libellé du runner. Le calcul ci-dessous prend $N = 2$ comme exemple ; consultez les [spécifications officielles des runners](https://docs.github.com/en/actions/reference/runners/github-hosted-runners) du runner choisi.
@@ -214,11 +214,13 @@ De plus, considérons le calcul du coût. Le coût d'utilisation global de [GitH
 
 $$ C_{total} = \sum_{i=1}^{M} \left( T_i \times R_i \right) $$
 
-La réduction du temps de build ne permet pas seulement d'accélérer la boucle de rétroaction, elle réduit aussi directement les coûts d'exploitation du projet (surtout pour les dépôts privés). Pour obtenir des accélérations supplémentaires, l'introduction de `ccache` pour mettre en cache les résultats de la compilation est une approche efficace.
+Il s’agit d’une estimation simplifiée, pas d’une facture exacte ; $M$ désigne le nombre de jobs. Le temps facturable est arrondi à la minute supérieure pour chaque job ; les tarifs et quotas inclus dépendent du runner et du forfait. Consultez la [tarification officielle](https://docs.github.com/en/billing/reference/actions-runner-pricing).
+
+La réduction du temps de build ne permet pas seulement d'accélérer la boucle de rétroaction, elle réduit aussi directement les coûts d'exploitation du projet (surtout pour les dépôts privés). Pour obtenir des accélérations supplémentaires, l'introduction de `ccache` pour mettre en cache les résultats de la compilation est une approche efficace. Pour réutiliser les résultats de `ccache` entre les exécutions CI, conservez et restaurez son répertoire de cache avec le cache GitHub Actions ou un mécanisme équivalent.
 
 ## 6. Intégration des tests automatisés et des Sanitizers (Assainisseurs)
 
-Pour prévenir les bugs en C++, en plus des tests unitaires, il est fortement recommandé d'introduire des "Sanitizers" pour détecter à l'exécution les fuites de mémoire et les comportements indéfinis. Nous utiliserons AddressSanitizer (ASAN) et UndefinedBehaviorSanitizer (UBSAN) développés par Google.
+Pour prévenir les bugs en C++, en plus des tests unitaires, il est fortement recommandé d'introduire des "Sanitizers" pour détecter à l'exécution les fuites de mémoire et les comportements indéfinis. Nous utiliserons AddressSanitizer (ASAN) et UndefinedBehaviorSanitizer (UBSAN), pris en charge par des chaînes d’outils de compilation comme Clang et GCC.
 
 Nous allons ajouter une option à CMake pour activer les sanitizers.
 
@@ -433,7 +435,6 @@ jobs:
     needs: [build-and-test, static-analysis]
     if: startsWith(github.ref, 'refs/tags/v')
     permissions:
-      actions: read
       contents: write
     steps:
     - name: "Download Release Packages"
@@ -482,7 +483,8 @@ jobs:
       uses: codecov/codecov-action@v7
       with:
         files: build/coverage.info
-        fail_ci_if_error: false```
+        fail_ci_if_error: false
+```
 
 ## 10. Vers un [CI/CD](https://kenji.blog/fr/p/cicd-pipeline-github-actions-best-practices/) plus avancé (Analyse statique et Formatage)
 

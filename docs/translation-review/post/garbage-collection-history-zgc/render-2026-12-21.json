@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "article": "post/garbage-collection-history-zgc",
+  "builtAt": "2026-12-21",
+  "reviewer": "Codex (AI)",
+  "command": "hugo --contentDir .review-build-gc-zgc-20261219-milestone/content --destination .tmp/zgc-review-20261221/public --cleanDestinationDir --minify",
+  "hugo": "v0.139.0 extended windows/amd64",
+  "exitCode": 0,
+  "articleHtmlPages": 13,
+  "mermaidDiagramsPerEdition": 3,
+  "browser": "Microsoft Edge headless with Chrome DevTools Protocol",
+  "desktopLocales": 13,
+  "mobileLocales": [
+    "en",
+    "ar"
+  ],
+  "mobileViewport": "390x844",
+  "renderedDiagramCount": 39,
+  "horizontalOverflow": false,
+  "rtlVerified": "Arabic dir=rtl; all diagrams rendered",
+  "visualFiles": [
+    ".tmp/zgc-en-cdp-mermaid.png",
+    ".tmp/zgc-mobile-diagram-1.png",
+    ".tmp/zgc-mobile-diagram-2.png",
+    ".tmp/zgc-mobile-diagram-3.png",
+    ".tmp/zgc-ar-mobile-cycle.png"
+  ],
+  "warnings": [
+    "The isolated article slice warns about omitted search/archive/JSON-home layouts.",
+    "Portuguese theme translation-key warnings remain."
+  ],
+  "notChecked": [
+    "Assistive-technology review",
+    "Deployed-page verification"
+  ]
+}

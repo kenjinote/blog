@@ -1,4 +1,4 @@
----
+﻿---
 title: "Sains Tanaman Transgenik dan Penyuntingan Genom: Prinsip Molekuler, Biosafety, Regulasi Internasional, dan Ketahanan Pangan Masa Depan"
 slug: "genetically-modified-crops-biotechnology-agriculture-safety-future"
 date: "2026-10-04T00:00:00+09:00"
@@ -11,140 +11,176 @@ draft: false
 eyecatch: "eyecatch.jpg"
 image: eyecatch.jpg
 ---
-## Pendahuluan: Cakrawala Bioteknologi Pertanian
+## Pendahuluan: Bioteknologi tanaman dalam konteks
 
-Peradaban manusia dibangun di atas modifikasi genetik tanaman. Sejak revolusi pertanian neolitikum 10.000 tahun lalu, manusia telah melakukan seleksi buatan terhadap rumput liar: menghilangkan sifat perontokan biji spontan, memperbesar biomassa yang dapat dimakan, dan menekan kadar racun alami. Jagung modern berevolusi dari teosinte liar yang hanya memiliki 5–12 biji keras melalui seleksi berkelanjutan pada gen pengatur morfologi (*tb1*, *tga1*).
+Tanaman budidaya telah berubah selama ribuan tahun melalui seleksi, persilangan, dan praktik pertanian. Domestikasi mengubah sifat tanaman dan frekuensi varian genetik, tetapi bukan penulisan ulang genom secara sengaja dalam pengertian modern; hasilnya juga berbeda menurut tanaman dan lingkungan.
 
-Pada akhir abad ke-20, teknologi DNA rekombinan (rDNA) mendobrak batasan reproduksi antarspesies untuk mentransfer gen fungsional. Memasuki abad ke-21, kemunculan teknologi nuclease terarah—seperti CRISPR-Cas9, penyuntingan basa, dan prime editing—memberikan kemampuan presisi tingkat nukleotida tunggal untuk menulis ulang kode genetik tanaman secara langsung.
+Teknik DNA rekombinan dan kemudian penyuntingan genom memberi cara yang berbeda untuk meneliti dan mengembangkan sifat. Hasil penyuntingan bergantung pada target, alat, perbaikan sel, dan seleksi tanaman. Metode yang terarah tidak berarti setiap perubahan sepenuhnya presisi atau bebas dari efek yang tidak disengaja.
 
-Namun, bioteknologi pertanian kerap menghadapi kontroversi publik. Isu "Frankenfood", monopoli paten benih korporasi multinasional, kekhawatiran aliran gen, dan evolusi gulma resisten telah menciptakan jurang pemisah antara konsensus ilmiah dan persepsi risiko masyarakat.
+Teknologi ini menimbulkan pertanyaan tentang mekanisme biologis, keamanan tiap produk, dampak lingkungan, ekonomi, dan regulasi. Pandangan publik tidak dapat dijelaskan oleh pengetahuan saja. Artikel ini membahas bukti, konteks, dan keterbatasan tanpa menggeneralisasi manfaat atau risiko untuk semua produk.
 
 ```mermaid
 flowchart TD
-    BIO["Bioteknologi Tanaman Pertanian"]
-    BIO --> M1["Biologi Molekuler & Biokimia: Agrobacterium, EPSPS, Cry, CRISPR"]
-    BIO --> M2["Evaluasi Keamanan & Ekologi: Kesetaraan Substansial, Aliran Gen"]
-    BIO --> M3["Hukum, Masyarakat & Ekonomi: Regulasi Produk vs Proses, Hak Paten"]
-    BIO --> M4["Ketahanan Pangan 2050: 9,7 Miliar Jiwa, Padi C4, Adaptasi Iklim"]
-    
-    M1 & M2 & M3 & M4 --> TOTAL["Pertanian Berkelanjutan Berbasis Sains"]
+    BIO["Ikhtisar"]
+    BIO --> M1["Mekanisme molekuler"]
+    BIO --> M2["Keamanan produk dan lingkungan"]
+    BIO --> M3["Ekonomi dan regulasi"]
+    BIO --> M4["Pertanian dan iklim"]
+    M1 & M2 & M3 & M4 --> S["Bukti, konteks, dan batasan"]
 ```
 
 ---
 
-## Bab 1: Sejarah Pemuliaan dan Prinsip DNA Rekombinan
+## Bab 1: Sejarah pemuliaan tanaman dan prinsip DNA rekombinan
 
-### 1.1 Dari Domestikasi hingga Keterbatasan Mutagenesis
-Pemuliaan ilmiah abad ke-20 memanfaatkan hukum Mendel dan heterosis (hibrida F1). Namun, persilangan konvensional dibatasi oleh sawar seksual dan "linkage drag" (terikutnya gen yang tidak diinginkan). Pemuliaan mutasi melalui radiasi atau zat kimia (EMS) menghasilkan ribuan varietas, tetapi prosesnya bersifat acak dan merusak genom secara tidak terkendali.
+### 1.1 Domestikasi, persilangan, dan mutasi terinduksi
+Sejak pertanian dimulai, manusia memilih tanaman dengan sifat yang diinginkan. Jagung didomestikasi dari teosinte; perubahan pada regulator transkripsi *tga1* berperan penting dalam menampakkan biji yang sebelumnya tertutup gluma keras, bersama perubahan genetik lainnya. Dalam persilangan, pemulia menyeleksi sifat yang diinginkan dari keturunan; linkage drag dapat terjadi, tetapi tidak selalu. Pemuliaan mutasi menginduksi variasi dengan radiasi atau bahan kimia lalu menyeleksi varian berguna; metode ini tidak menargetkan mutasi tertentu sejak awal dan bukan berarti merusak seluruh genom. ([studi *tga1*](https://www.nature.com/articles/nature03863); [basis data varietas mutan FAO/IAEA](https://nucleus.iaea.org/Sites/Mvd/SitePages/Home.Aspx))
 
-### 1.2 Perangkat Molekuler Teknologi rDNA
-Rekayasa genetika bertumpu pada:
-- **Endonuklease Restriksi**: Enzim pemotong urutan palindromik spesifik.
-- **DNA Ligase**: Enzim penyambung ikatan fosfodiester.
-- **Vektor Kloning**: Plasmid untuk replikasi otonom dan transfer gen.
+### 1.2 Perangkat DNA rekombinan
+Enzim restriksi mengenali dan memotong urutan DNA tertentu; ligase menyambungkan ujung DNA. Situs pengenalan dan kofaktor berbeda menurut enzim. Pada 1973, Cohen, Chang, Boyer, dan Helling melaporkan plasmid rekombinan yang dirakit dari fragmen plasmid berbeda lalu dimasukkan ke *E. coli*. ([artikel asli](https://pmc.ncbi.nlm.nih.gov/articles/PMC427208/))
 
-### 1.3 Sistem Transformasi Tanaman: Agrobacterium dan Penembakan Partikel
-1. **Agrobacterium tumefaciens**: Memanfaatkan plasmid Ti yang dilumpuhkan; gen virulensi (*vir*) mentransfer T-DNA untai tunggal ke dalam inti sel tanaman untuk berintegrasi ke dalam kromosom.
-2. **Biolistik (Gene Gun)**: Mikroproyektil emas atau tungsten berbalut DNA ditembakkan dengan gas helium bertekanan tinggi (1.500 psi) menembus dinding sel, sangat penting untuk serealia monokotil dan genom kloroplas.
+### 1.3 Pemindahan DNA ke tanaman
+Transformasi *Agrobacterium* menggunakan vektor T-DNA yang direkayasa; DNA yang ditransfer dapat berintegrasi secara acak ke genom tanaman dan prosesnya tidak hanya melalui satu jalur sederhana. Metode ini dilaporkan pada padi pada 1994, tetapi efisiensinya bergantung pada varietas dan kondisi. Biolistik memasukkan DNA yang menempel pada partikel logam; parameter dan hasilnya bergantung pada protokol, dan metode ini juga digunakan untuk transformasi plastida. ([transformasi padi](https://onlinelibrary.wiley.com/doi/10.1046/j.1365-313X.1994.6020271.x); [biolistik](https://doi.org/10.1080/02726358708904533))
 
-### 1.4 Struktur Kaset Ekspresi Tanaman
-- **Promotor**: Konstitutif (CaMV 35S, Ubiquitin-1) atau spesifik jaringan.
-- **Gen Sasaran**: Urutan pengkode yang dioptimalkan kodonnya.
-- **Terminator**: Sinyal poliadenilasi (*nos*, *rbcS*).
-- **Penanda Seleksi**: Gen resistensi antibiotik (*nptII*) atau herbisida (*bar*).
+### 1.4 Kaset ekspresi
+Kaset dapat memuat promotor, urutan pengkode, wilayah terminator/pemrosesan RNA, dan penanda seleksi. Optimasi kodon tidak dengan sendirinya menjamin ekspresi yang lebih tinggi; beberapa desain memungkinkan penanda dihapus kemudian, tetapi hal ini tidak berlaku universal.
 
 ---
 
 ## Bab 2: Biokimia Sifat Transgenik Utama
 
 ### 2.1 Toleransi Herbisida: Glifosat dan Glufosinat
-- **Toleransi Glifosat (Roundup Ready)**: Glifosat menghambat enzim EPSPS pada jalur sikimat, menghentikan sintesis asam amino aromatik (Phe, Tyr, Trp). Enzim bakteri **CP4-EPSPS** dari *Agrobacterium* sp. CP4 tidak dihambat oleh glifosat, menjaga metabolisme tanaman tetap normal.
-- **Toleransi Glufosinat (LibertyLink)**: Glufosinat menghambat glutamin sintetase, memicu penumpukan amonia yang mematikan. Gen *pat*/*bar* menghasilkan enzim fosfinotrisin asetiltransferase yang menetralkan herbisida.
+- **Glifosat** menghambat EPSPS pada jalur sikimat dengan berikatan di lokasi PEP; penghambatannya kompetitif terhadap PEP dan uncompetitive (akompetitif) terhadap S3P. CP4-EPSPS dari *Agrobacterium* sp. CP4 kurang sensitif terhadap glifosat sehingga tanaman dapat toleran bila digunakan sesuai ketentuan produk, bukan kebal sepenuhnya.
+- **Glufosinat** menghambat glutamin sintetase (GS), yang dapat menyebabkan akumulasi amonia dan mengganggu metabolisme tanaman. PAT yang dikodekan oleh *pat* atau *bar* mengasetilasi fosfinotrisin menjadi produk yang tidak menghambat GS. *pat* terkait dengan *Streptomyces viridochromogenes* dan *bar* dengan *S. hygroscopicus*.
 
 ### 2.2 Ketahanan Hama: Protein Cry dari Bacillus thuringiensis
 1. **Pelarutan Basa**: Kristal protoksin (130 kDa) hanya larut dalam usus tengah larva lepidoptera yang bersifat basa kuat (pH 9,0–11,0).
 2. **Aktivasi Proteolitik**: Protease serangga memotong protoksin menjadi toksin aktif 65 kDa.
 3. **Pengikatan Reseptor & Pembentukan Pori**: Toksin berikatan dengan reseptor cadherin pada mikrovili, membentuk pori 1–2 nm yang menyebabkan lisis sel osmotik dan kematian ulat.
-4. **Keamanan bagi Mamalia**: Saluran pencernaan mamalia tidak memiliki reseptor cadherin spesifik dan asam lambung (pH 1–2) mencerna protein Cry dengan pepsin dalam hitungan detik.
+4. **Penilaian keamanan**: Dampak protein Cry bergantung pada jenis protein dan spesies sasaran. Setiap tanaman Bt dinilai secara kasus per kasus, termasuk toksisitas dan alergenisitas protein yang dimasukkan, komposisi pangan, paparan, serta dampak lingkungan yang relevan. Selektivitas terhadap hama tertentu tidak berarti risikonya nol bagi semua organisme.
 
 ### 2.3 Ketahanan Virus dan Biofortifikasi
-- **Pepaya Rainbow**: Ketahanan terhadap virus bintik cincin (PRSV) melalui pembungkaman RNA (RNAi).
-- **Beras Emas (Golden Rice)**: Rekayasa jalur biosintesis β-karoten dalam endosperma beras menggunakan gen fitoen sintase (*psy*) dan desaturase (*crtI*) untuk mengatasi defisiensi vitamin A.
+- **Pepaya Rainbow dan SunUp** mengekspresikan gen protein selubung PRSV dan menunjukkan ketahanan terhadap beberapa isolat Hawaii. Pembungkaman gen pascatranskripsi yang bergantung pada kemiripan sekuens berperan; ini bukan kekebalan penuh terhadap semua galur.
+- **Beras Emas** dikembangkan agar endosperma menghasilkan β-karoten, provitamin A. Varian *psy* berbeda antara galur awal dan Golden Rice 2; *crtI* berasal dari bakteri. Penilaian keamanan pangan tidak dengan sendirinya membuktikan penurunan defisiensi pada populasi; dampaknya juga bergantung pada konsumsi dan bioavailabilitas.
+
+### 2.5 Toleransi kekeringan: jagung MON 87460
+Jagung komersial MON 87460 (DroughtGard) mengekspresikan gen *cspB* dari bakteri tanah *Bacillus subtilis*. Protein CSPB pengikat RNA diperkirakan membantu menstabilkan RNA dan mendukung fungsi sel saat stres, tetapi mekanisme rinci toleransi kekeringan pada tanaman ini belum sepenuhnya dipastikan. ([penilaian Badan Inspeksi Pangan Kanada](https://inspection.canada.ca/en/plant-varieties/plants-novel-traits/approved-under-review/decision-documents/dd2010-82))
+
+Dalam uji lapangan 2009–2011, hasil biji rata-rata 6% lebih tinggi daripada kontrol konvensional pada kondisi air terbatas. Hal ini berkaitan dengan pertumbuhan daun dan penggunaan air yang lebih rendah sekitar fase keluarnya rambut tongkol, serta perubahan pertumbuhan tongkol dan jumlah biji. Tidak ada perbedaan yang konsisten pada kondisi cukup air. MON 87460 tetap dapat mengalami kehilangan hasil saat kekurangan air, khususnya pada tahap peka seperti pembungaan dan pengisian biji. Bukti tersebut tidak menunjukkan bahwa fotosintesis selalu dipertahankan atau kerusakan akibat kekeringan selalu dicegah. ([studi lapangan](https://pubmed.ncbi.nlm.nih.gov/25210866/))
 
 ---
 
 ## Bab 3: Perbedaan Mendasar: GMO Tradisional vs CRISPR
 
-### 3.1 Presisi Lokus Terarah vs Penyisipan Acak
-CRISPR-Cas9 menggunakan RNA pemandu (sgRNA) untuk memotong DNA pada lokus spesifik di samping motif PAM (NGG), memungkinkan mutasi terarah tanpa menyisipkan DNA asing permanen.
+## Bab 3: Penyuntingan Genom Terarah
+### 3.1 Perubahan terarah
+Penyuntingan genom menargetkan wilayah tertentu, tetapi hasil perbaikannya tidak selalu dapat diprediksi sepenuhnya. Urutan varian kecil kadang tidak cukup untuk memastikan cara pembuatannya; hal itu tidak berarti analisis atau penelusuran asal selalu mustahil.
+### 3.2 ZFN, TALEN, dan CRISPR-Cas
+ZFN dan TALEN mengenali target dengan protein, sedangkan CRISPR-Cas memakai RNA pemandu. SpCas9 umumnya memerlukan PAM seperti NGG; Cas lain memiliki persyaratan berbeda.
+### 3.3 Kategori SDN dan regulasi
+SDN-1 tidak memakai cetakan perbaikan, SDN-2 memakai cetakan pendek, dan SDN-3 mengarahkan penyisipan fragmen DNA lebih besar. DNA asing dan status regulasi bergantung pada metode pengiriman, produk akhir, dan yurisdiksi. Jepang menerbitkan notifikasi tomat tinggi GABA dan ikan dengan bagian dapat dimakan lebih banyak; perubahan komposisi saja tidak membuktikan manfaat kesehatan.
 
-```mermaid
-flowchart LR
-    SGRNA["RNA pemandu (sgRNA: 20 nt target)"] --> TARGET["Lokus target DNA genomik"]
-    CAS9["Nuklease Cas9 (Mengenali PAM)"] --> TARGET
-    TARGET --> DSB["Pemutusan untai ganda (DSB)"]
-    DSB --> NHEJ["SDN-1: Non-Homologous End Joining<br/>Knockout gen (Bebas DNA asing)"]
-    DSB --> HDR["SDN-2 / SDN-3: Perbaikan terarah homologi<br/>Penggantian presisi / Penyisipan gen"]
-```
-
-### 3.2 Klasifikasi SDN
-- **SDN-1**: Perbaikan NHEJ menghasilkan delesi kecil. **Tidak mengandung DNA asing**, setara secara biologis dengan mutasi alami spontan.
-- **SDN-2**: Penggantian beberapa nukleotida terarah menggunakan templat donor pendek.
-- **SDN-3**: Penyisipan kaset gen asing lengkap (diatur sebagai GMO konvensional).
-
-### 3.3 Contoh Komersial
-- **Tomat High-GABA (Sanatech Seed)**: Inaktivasi domain autoinhibisi enzim glutamat dekarboksilase meningkatkan kadar GABA hingga lima kali lipat.
-- **Jamur Anti-Pencokelatan dan Gandum Hipoalergenik**: Penghilangan gen polifenol oksidase (*PPO*) dan protein gliadin penyebab alergi.
-
----
+### 3.4 Penyuntingan Basa dan Prime Editing
+Penyunting basa umumnya menargetkan perubahan C→T atau A→G tanpa sengaja membuat patahan untai ganda; nick satu untai, perubahan tetangga dalam jendela edit, dan efek di luar target tetap mungkin. Prime editing menggabungkan Cas9 nickase, transkriptase balik, dan pegRNA untuk membuat substitusi, insersi, atau delesi; efisiensi serta produk samping berbeda menurut organisme dan target.
+### 3.5 Contoh dan Batasan
+Jepang menerbitkan notifikasi tomat tinggi GABA dan ikan hasil penyuntingan dengan perubahan pertumbuhan atau porsi yang dapat dimakan; kenaikan suatu komponen tidak membuktikan manfaat klinis. Pada 2016, USDA-APHIS menyatakan jamur anti-pencokelatan yang dijelaskan dalam pengajuan tertentu tidak diatur berdasarkan aturan hama tanaman yang saat itu dikelola badan tersebut; ini bukan persetujuan keamanan global. Riset pengurangan alergen tertentu tidak membuktikan pangan bebas alergen atau aman bagi semua pasien; penyakit celiac bukan alergi gandum biasa.
 
 ## Bab 4: Tren Budidaya Global dan Dampak Sosial-Ekonomi
-- **Luas Lahan**: Lebih dari 190 juta hektar di 29 negara (AS 71,5 juta ha, Brasil 52,8 juta ha, Argentina 24 juta ha, India 11,9 juta ha). Sebanyak 78% kedelai dan 76% kapas dunia adalah tanaman bioteknologi.
-- **Dampak Finansial & Lingkungan**: Pendapatan petani kumulatif mencapai $261 miliar, pengurangan penggunaan pestisida sebesar 748 juta kg, dan penyerapan 23 juta ton CO2 per tahun melalui pertanian tanpa olah tanah (no-till).
-- **Monopoli Benih**: Konsentrasi hak paten oleh empat raksasa agrokimi memunculkan perdebatan kedaulatan pangan.
+ISAAA melaporkan bahwa pada 2024 lebih dari 20 tanaman bioteknologi/GM dibudidayakan di 31 negara; Amerika Serikat mencatat area terbesar, 79,9 juta hektar. Angka ini berasal dari seri data tertentu dan tidak dapat langsung dibandingkan dengan estimasi yang memakai definisi atau cakupan tanaman berbeda. ([ISAAA Brief 57](https://isaaa.org/resources/publications/briefs/57/); [ringkasan ISAAA 2024](https://www.isaaa.org/kc/cropbiotechupdate/article/default.asp?ID=21764))
+
+Untuk 1996–2020, PG Economics memperkirakan kenaikan kumulatif pendapatan petani sebesar US$261,3 miliar; laporan itu mengatribusikan 72% pada kenaikan hasil/produksi dan 28% pada penghematan biaya. Untuk periode yang sama, laporan memperkirakan penggunaan bahan aktif pestisida 748,6 juta kg (7,2%) lebih rendah serta EIQ 17,3% lebih rendah dibandingkan skenario tanaman konvensional yang dimodelkan. Angka tersebut merupakan estimasi berdasarkan metode dan asumsi laporan, bukan dampak universal yang diukur di semua tempat. Tanpa olah tanah tidak terbatas pada sistem GM, dan dampak karbon serta tanah bergantung pada lokasi dan pengelolaan. ([laporan PG Economics](https://pgeconomics.co.uk/pdf/Globalimpactbiotechcropsfinalreportoctober2022.pdf); [analisis pestisida yang ditelaah sejawat](https://pmc.ncbi.nlm.nih.gov/articles/PMC9578716/))
+
+Konsentrasi pasar benih berbeda menurut tanaman, negara, tahun, dan definisi pasar. Aturan untuk menanam kembali benih hasil panen bergantung pada hukum nasional, perlindungan varietas atau paten, dan syarat pembelian; tidak ada larangan tunggal yang berlaku bagi semua petani dan benih GM. ([OECD](https://www.oecd.org/en/publications/concentration-in-seed-markets_9789264308367-en.html); [FAQ UPOV](https://www.upov.int/en/plant-variety-protection/learn/faqs/))
 
 ---
 
 ## Bab 5: Penilaian Keamanan Pangan dan Konsensus Ilmiah
-- **Prinsip Kesetaraan Substansial**: Membandingkan varietas bioteknologi dengan galur konvensional yang memiliki rekam jejak aman (Codex, WHO, FAO).
-- **Uji Toksisitas**: Uji toksisitas oral akut, penelusuran homologi alergen, dan uji pencernaan pepsin cairan lambung (<2 menit).
+**Kesetaraan Substansial**: Setiap pangan dinilai satu per satu dengan pembanding konvensional yang sesuai, termasuk perubahan yang disengaja maupun tidak disengaja. Perbandingan ini bukan jaminan otomatis bahwa risiko tidak ada.
+**Toksisitas dan alergenisitas**: Data serta pengujian tambahan bergantung pada produk dan sifatnya. Penilaian alergenisitas menggabungkan beberapa bukti; pencarian sekuens atau uji pepsin saja tidak dapat memastikan alergi. Tidak ada aturan universal bahwa protein harus terurai sempurna dalam dua menit.
+**Membaca bukti**: Laporan National Academies AS tahun 2016 tidak menemukan bukti kuat bahwa risiko kesehatan manusia berbeda antara tanaman rekayasa genetika yang tersedia saat itu dan tanaman konvensional, sambil mengakui keterbatasan dalam mendeteksi efek halus atau jangka panjang. WHO menekankan penilaian tiap pangan secara kasus per kasus, bukan generalisasi untuk semua pangan GM.
 - **Cara menafsirkan dua studi yang sering dikutip**: Royal Society menilai studi kentang Pusztai memiliki kelemahan metodologis dan tidak mendukung kesimpulan; artikel Séralini ditarik pada 2013 karena datanya dinilai tidak konklusif dan kesimpulannya tidak andal. Hal ini bukan bukti penipuan dan tidak dapat digeneralisasi untuk semua pangan transgenik.
 
 ---
 
 ## Bab 6: Penilaian Risiko Ekologis dan Biosafety
-- **Protokol Cartagena**: Peraturan internasional perpindahan lintas batas organisme hasil modifikasi hidup (LMO).
-- **Fauna Non-Target**: Penelitian lapangan membantah bahaya serbuk sari Bt terhadap ulat kupu-kupu Monarch di alam bebas.
-- **Strategi Refuge**: Kewajiban menanam blok tanaman non-Bt (5–20%) untuk mempertahankan alel rentan pada populasi serangga hama guna mencegah resistensi.
+- **Protokol Cartagena**: Prosedur persetujuan berdasarkan informasi awal umumnya berlaku sebelum perpindahan lintas batas pertama yang disengaja untuk pelepasan LMO ke lingkungan negara pengimpor. Pangan/pakan, pemrosesan, transit, dan penggunaan tertutup memiliki ketentuan atau pengecualian berbeda.
+- **Organisme non-target**: Penilaian di AS memperkirakan risiko terhadap populasi kupu-kupu monarch dari serbuk sari beberapa event jagung Bt rendah atau dapat diabaikan dalam kondisi yang diteliti. Ini bukan kesimpulan umum untuk semua event, serangga, atau wilayah.
+- **Aliran gen**: Persilangan bergantung pada spesies tanaman, kerabat yang kompatibel, dan lokasi. Tanaman canola liar dan persilangan telah ditemukan; frekuensi serta dampak ekologisnya perlu dinilai terpisah. Jarak isolasi berbeda-beda.
+- **Pengelolaan resistensi**: Penggunaan berulang herbisida dengan cara kerja serupa dapat menyeleksi gulma resisten. Refuge non-Bt dapat memperlambat resistensi dengan asumsi tertentu, tetapi tidak menjamin pencegahan; ketentuan berbeda menurut sifat, hama, dan wilayah.
+
+## Bab 7: Perbandingan Sistem Regulasi
+
+### 7.1 Amerika Serikat: kewenangan tiap lembaga
+Kerangka Koordinasi federal tahun 1986 membagi pengawasan menurut tujuan penggunaan dan undang-undang yang berlaku. USDA-APHIS menangani organisme hasil rekayasa tertentu yang dapat berisiko bagi kesehatan tanaman. FDA terutama bertanggung jawab atas keamanan pangan dan pakan; konsultasi varietas tanaman baru bersifat sukarela dan tidak ada persetujuan awal FDA yang berlaku umum untuk semua varietas baru. EPA mengatur pelindung yang diproduksi tanaman (PIP), seperti protein Bt tertentu, berdasarkan hukum pestisida. Karena itu, menyebut seluruh sistem AS sekadar “berbasis produk” kurang tepat.
+
+Pengadilan federal membatalkan aturan SECURE USDA tahun 2020 pada 2 Desember 2024. APHIS melanjutkan kembali perizinan dan proses terkait pada 2025. Aturan yang dibatalkan itu tidak boleh disebut masih berlaku atau sebagai pengecualian umum bagi semua tanaman SDN-1.
+
+### 7.2 Uni Eropa: hukum GMO saat ini dan Regulasi NGT 2026
+Hukum GMO Uni Eropa, termasuk Directive 2001/18/EC, juga mempertimbangkan metode yang digunakan untuk memperoleh organisme. Pada 2018, Mahkamah Uni Eropa memutuskan bahwa organisme dari teknik mutagenesis baru pada umumnya tercakup hukum GMO, dengan pengecualian bagi teknik yang telah lama digunakan secara konvensional dan memiliki rekam jejak keamanan panjang.
+
+Regulasi (EU) 2026/1388 mulai berlaku pada 16 Juli 2026 dan akan diterapkan mulai 17 Juli 2028. Sampai saat itu, tanaman serta pangan/pakan yang tercakup dan dihasilkan melalui mutagenesis terarah atau cisgenesis tetap tunduk pada aturan GMO yang berlaku. Regulasi baru membentuk kategori berbeda untuk NGT tertentu; bukan berarti semua tanaman SDN-1 sudah dikecualikan.
+
+### 7.3 Jepang: keputusan lingkungan, pangan, dan label terpisah
+Menurut Undang-Undang Cartagena Jepang, klasifikasi organisme hasil penyuntingan genom antara lain bergantung pada apakah asam nukleat yang diproses di luar organisme masih tersisa setelah penyuntingan. Organisme tanpa sisa asam nukleat tersebut dianggap berada di luar cakupan LMO undang-undang itu. Untuk urusan pertanian dan lingkungan, otoritas meminta informasi dari pengembang dan meninjaunya sebelum dipublikasikan; hal ini bukan kewajiban hukum pemberitahuan awal yang seragam bagi setiap organisme hasil penyuntingan.
+
+Dalam prosedur keamanan pangan Jepang saat ini, pengembang berkonsultasi dengan Badan Urusan Konsumen sebelum pemberitahuan; produk yang diwajibkan untuk diberitahukan harus dilaporkan sebelum dipasarkan. Pangan yang tercakup dalam aturan DNA rekombinan memerlukan penilaian keamanan. Pelabelan merupakan sistem terpisah: pangan hasil penyuntingan yang diklasifikasikan di luar teknologi DNA rekombinan tidak termasuk label GMO wajib; informasi tambahan dari perusahaan bersifat sukarela.
+
+Aturan dapat berubah; periksa sumber resmi untuk keputusan tiap produk: [APHIS dan SECURE](https://www.aphis.usda.gov/biotechnology/court-vacatur-2020-biotechnology-regulations), [FDA](https://www.fda.gov/food/food-new-plant-varieties/programs-food-new-plant-varieties), [EPA](https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/overview-plant-incorporated-protectants), [Komisi Eropa](https://food.ec.europa.eu/plants/new-genomic-techniques/legislation-plants_en), [MAFF Jepang](https://www.maff.go.jp/j/syouan/nouan/carta/tetuduki/nbt_tetuzuki.html), dan [CAA Jepang](https://www.caa.go.jp/policies/policy/standards_evaluation/bio/genome_edited_food/), [CAA genome-editing food labeling](https://www.caa.go.jp/policies/policy/food_labeling/quality/genome/assets/food_labeling_cms201_240401_03.pdf)。
 
 ---
 
-## Bab 7: Perbandingan Regulasi Internasional
-- **Amerika Serikat (Berbasis Produk)**: Regulasi terkoordinasi USDA, FDA, EPA; tanaman SDN-1 dibebaskan dari aturan GMO di bawah aturan SECURE.
-- **Uni Eropa (Berbasis Proses)**: Direktif 2001/18/EC dengan prinsip kehati-hatian; proposal 2023 untuk menderegulasi tanaman NGT-1.
-- **Jepang**: Notifikasi transparan sebelum komersialisasi tanaman SDN-1 tanpa aturan kaku GMO.
+## Bab 8: Psikologi Konsumen, Pelabelan, dan Komunikasi Sains
+
+### 8.1 Persepsi risiko tidak hanya ditentukan oleh probabilitas
+Orang juga mempertimbangkan tingkat keparahan dampak, pilihan dan kendali yang dirasakan, kebiasaan, kepercayaan pada lembaga, serta pembagian manfaat dan beban. Riset persepsi risiko menggambarkan faktor-faktor ini; riset itu tidak membuktikan bahwa orang yang khawatir umumnya tidak rasional atau bias. Dalam pembahasan pangan hasil rekayasa genetika, bukti keamanan produk tertentu perlu dibedakan dari isu kepercayaan, etika, dan kebijakan pertanian.
+
+### 8.2 Bahasa bernada dan klaim “Non-GMO”
+Istilah merendahkan seperti “Frankenfood” dapat menyederhanakan teknologi kompleks menjadi gambaran menyeramkan atau tidak alami. Semua pihak sebaiknya tidak menebak motif lawan atau menuduh organisasi dan perusahaan melakukan pelanggaran tanpa bukti. Klaim “Non-GMO” menjelaskan produk menurut standar label/verifikasi tertentu dan bahan yang dicakup; klaim itu sendiri tidak membuktikan bahwa produk lebih aman daripada pangan sebanding.
+
+### 8.3 Label sukarela di Jepang
+Aturan label GMO sukarela Jepang berubah mulai 1 April 2023. Untuk kedelai, jagung, dan pangan olahannya, pengelolaan pemisahan yang menjaga campuran tak disengaja pada atau di bawah 5% dapat dinyatakan. Klaim “bukan hasil rekayasa genetika” memerlukan catatan pemisahan dan verifikasi ilmiah bahwa kedelai atau jagung yang dicakup tidak mengandung tanaman GMO. Aturan 5% tidak berlaku seragam bagi semua tanaman lain.
+
+### 8.4 Komunikasi sains dengan konteks
+Pengetahuan dapat memengaruhi sikap, tetapi tidak menentukannya sendiri; konteks sosial dan kelembagaan juga berperan. Komunikasi sebaiknya membuka ruang pertanyaan serta menjelaskan bukti, batas, ketidakpastian, manfaat, dan peran regulasi. Efek “backfire” bukan aturan umum: eksperimen koreksi tidak menemukan peningkatan ketergantungan pada informasi keliru dalam kondisi biasa; hasilnya beragam ketika skeptisisme terhadap koreksi sengaja ditimbulkan.
+
+Sumber: [persepsi risiko](https://doi.org/10.1126/science.3563507), [risiko dan perasaan](https://doi.org/10.1111/j.0272-4332.2004.00433.x), [pengetahuan dan sikap](https://doi.org/10.1177/0963662504042690), [eksperimen koreksi](https://pmc.ncbi.nlm.nih.gov/articles/PMC10317933/), [aturan label Jepang](https://www.caa.go.jp/policies/policy/food_labeling/quality/genetically_modified/)。
 
 ---
 
-## Bab 8: Persepsi Konsumen dan Komunikasi Risiko
-- **Bias Kognitif**: Esensialisme intuitif (penolakan terhadap hal "tidak alami") dan bias risiko nol.
-- **Komersialisasi Ketakutan**: Label "Non-GMO" pada komoditas yang tidak pernah memiliki varietas transgenik (garam, air).
-- **Dialog Partisipatif**: Beralih dari model defisit pengetahuan menuju komunikasi empatik berbasis nilai bersama.
+## Bab 9: Iklim, Ketahanan Pangan, dan Riset Pertanian
+
+### 9.1 Populasi dan permintaan pangan
+PBB memproyeksikan sekitar 9,7 miliar penduduk pada 2050. Proyeksi FAO tahun 2017 memperkirakan bahwa untuk memenuhi permintaan, produksi pangan, pakan, dan biofuel pada 2050 perlu sekitar 50% lebih tinggi dibanding 2012. Angka berubah menurut tahun dasar dan ukuran yang digunakan; ini bukan target minimum produksi yang berlaku universal.
+
+### 9.2 Dampak iklim pada tanaman
+IPCC menilai perubahan iklim telah memengaruhi produksi tanaman, sementara panas ekstrem dan kekeringan meningkatkan risiko hasil panen. Dampak berbeda menurut tanaman, wilayah, tahap pertumbuhan, air, tanah, dan adaptasi. Satu ambang suhu tidak menggambarkan kerusakan panas saat berbunga pada semua tanaman; jangan pula menggeneralisasi persentase tetap lahan irigasi yang menjadi tidak dapat ditanami akibat salinitas.
+
+### 9.3 Padi C4: sasaran dan status riset
+Peneliti berupaya memasukkan jalur biokimia dan anatomi daun yang terkait fotosintesis C4 ke tanaman C3 seperti padi. Kenaikan hasil dan efisiensi air yang dipaparkan Proyek Padi C4 adalah sasaran atau prediksi, bukan hasil umum yang telah dicapai oleh padi C4 lengkap. Prototipe metabolik dan anatomi parsial telah dilaporkan; menggabungkan sifat tersebut secara stabil dan membuktikan manfaat agronomis di lapangan masih menjadi tantangan.
+
+### 9.4 Pupuk nitrogen dan fiksasi biologis
+Produksi amonia memakai sekitar 2% konsumsi energi final dunia dan menjadi dasar pupuk nitrogen mineral. Pengelolaan nitrogen yang buruk juga berdampak pada iklim dan mutu air. Peneliti menguji pemindahan mekanisme simbiosis legum-rhizobium ke serealia dan penggunaan mikroba pemfiksasi nitrogen. Serealia belum menjadi bebas pupuk; hasil produk mikroba berbeda menurut tanaman, tanah, iklim, pengelolaan, dan rancangan uji.
+
+### 9.5 Adaptasi terhadap kekeringan dan salinitas
+Sifat stomata, akar, serta transport ion diteliti melalui pemuliaan dan rekayasa genetika. Toleransi bergantung pada lingkungan dan tahap pertumbuhan serta dapat mengurangi hasil atau pertumbuhan. Satu gen tidak otomatis membuat tanaman tahan kekeringan atau siap diairi air laut; kinerja lapangan dan dampak lingkungan perlu diuji.
+
+Sumber: [proyeksi populasi PBB](https://www.un.org/en/desa/world-population-reach-8-billion-15-november-2022), [FAO](https://www.fao.org/3/i6583e/i6583e.pdf), [IPCC](https://www.ipcc.ch/report/ar6/wg2/chapter/chapter-5/), [sasaran Proyek Padi C4](https://c4rice.com/project-goal/), [pembaruan proyek](https://c4rice.com/our-news/), dan [IEA tentang amonia](https://www.iea.org/reports/ammonia-technology-roadmap/executive-summary).
 
 ---
 
-## Bab 9: Perubahan Iklim dan Ketahanan Pangan 2050
-- **Tantangan 2050**: Memenuhi kebutuhan pangan 9,7 miliar jiwa dengan peningkatan produksi 50–70% tanpa deforestasi (intensifikasi berkelanjutan).
-- **Konsorsium Padi C4**: Memindahkan jalur fotosintesis C4 jagung ke dalam padi untuk menaikkan hasil panen 50% dan menghemat air hingga separuh.
-- **Fiksasi Nitrogen Mandiri**: Rekayasa bakteri tanah (Pivot Bio) untuk menyalurkan nitrogen langsung ke akar serealia.
+## Bab 10: Penyuntingan Genom dan Molecular Farming
 
----
+### 10.1 Domestikasi de novo tanaman liar
+Peneliti menggunakan CRISPR untuk menyunting beberapa lokus terkait domestikasi pada tomat liar, dengan tujuan menambahkan sifat budidaya sambil mempertahankan sebagian ciri liar yang berguna. Dua studi pada 2018 melaporkan perubahan pada sifat seperti ukuran dan jumlah buah serta arsitektur tanaman. Pada aksesi yang diuji, sebagian keturunan hasil penyuntingan juga mempertahankan ketahanan terhadap penyakit atau toleransi garam. Ini merupakan bukti konsep, bukan bukti bahwa varietas komersial yang setara dengan tomat modern selesai dibuat dalam satu generasi. Hasil, mutu, dan kestabilan masih perlu diuji melalui pemuliaan dan uji lapangan lanjutan.
 
-## Bab 10: Biologi Sintetik dan Domestikasi De Novo
-- **Domestikasi De Novo**: Penyuntingan CRISPR secara simultan pada 6–10 gen spesies liar (*Solanum pimpinellifolium*) menghasilkan tanaman komersial tangguh hanya dalam satu generasi.
-- **Molecular Farming**: Pemanfaatan tanaman sebagai bioreaktor untuk memproduksi vaksin, antibodi, dan protein susu bebas ternak.
+### 10.2 Molecular farming: produksi protein dalam tanaman
+Molecular farming menggunakan tanaman atau sel tanaman untuk menghasilkan protein farmasi atau pangan. Ini salah satu platform produksi yang mungkin, tetapi tidak otomatis lebih cepat atau lebih murah daripada metode yang ada. Pemurnian, konsistensi manufaktur, penilaian keamanan dan efektivitas, persetujuan regulasi, serta peningkatan skala tetap menjadi tantangan.
 
+Kanada mengizinkan Covifenz, vaksin COVID-19 yang dibuat dengan partikel mirip virus dari tanaman, pada 2022; izin tersebut dibatalkan atas permintaan sponsor pada Maret 2023. Kemampuan memproduksi sesuatu di tanaman dan ketersediaan produk secara berkelanjutan adalah dua hal berbeda. Antibodi dan protein pangan yang diproduksi di tanaman juga memerlukan penilaian khusus untuk setiap produk.
+
+Sumber: [domestikasi de novo tomat liar (Zsögön et al., 2018)](https://www.nature.com/articles/nbt.4272), [penyuntingan tomat liar (Li et al., 2018)](https://www.nature.com/articles/nbt.4273), dan [Health Canada: status izin Covifenz](https://covid-vaccine.canada.ca/covifenz/product-details).
 ---
 
 ## Kesimpulan: Akal Sehat Ilmiah dan Keberlanjutan Bumi
-Bioteknologi tanaman merupakan kelanjutan yang disempurnakan secara molekuler dari pemuliaan tanaman tradisional. Dalam menghadapi krisis iklim abad ke-21, ia adalah instrumen paling ampuh untuk menjamin ketahanan pangan global sekaligus melestarikan ekosistem bumi.
+
+Bioteknologi tanaman menyediakan metode untuk meneliti dan mengembangkan sifat yang mungkin sulit dicapai melalui pendekatan pemuliaan lain. Namun, karakteristik dan manfaat yang dihasilkan bergantung pada tanaman, sifat, lingkungan, dan kondisi budidaya. Karena itu, keamanan dan dampak lingkungan perlu dinilai untuk setiap produk dan tujuan penggunaannya, lalu dipantau setelah diperkenalkan. Tantangan ketahanan pangan, iklim, dan keberlanjutan memerlukan gabungan pemuliaan tanaman, praktik pertanian, akses yang adil, dan perlindungan ekosistem.

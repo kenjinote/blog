@@ -46,7 +46,7 @@ sequenceDiagram
     activate Action
     Action->>Action: "Lint & Static Analysis (Clang-Tidy)"
     
-    rect rgb("200, 220, 240")
+    rect rgb(200, 220, 240)
     note right of Action: "Cross-Platform Matrix Build"
     Action->>Action: "Build on Ubuntu (GCC/Clang)"
     Action->>Action: "Build on Windows (MSVC)"
@@ -54,7 +54,7 @@ sequenceDiagram
     end
     
     Action->>Action: "Run CTest (with ASAN/UBSAN)"
-    Action->>Action: "Generate Coverage Report"
+    Action->>Action: "Generate Coverage Report (PR/main only)"
     
     alt "If Tag pushed (e.g., v1.0.0)"
         Action->>Action: "Package Binaries with CPack"
@@ -128,8 +128,8 @@ install(TARGETS MyApplication CalculatorLib
 )
 
 # CPackによるパッケージング設定
-set(CPACK_PROJECT_NAME ${PROJECT_NAME})
-set(CPACK_PROJECT_VERSION ${PROJECT_VERSION})
+set(CPACK_PACKAGE_NAME ${PROJECT_NAME})
+set(CPACK_PACKAGE_VERSION ${PROJECT_VERSION})
 set(CPACK_GENERATOR "ZIP;TGZ")
 if(WIN32)
     set(CPACK_GENERATOR "ZIP")
@@ -140,7 +140,7 @@ include(CPack)
 **重要なポイント:**
 - `CMAKE_CXX_EXTENSIONS OFF`: GNU拡張などの非標準機能への依存を防ぎ、クロスプラットフォーム性を担保します。
 - **警告の厳格化 (`-Werror` / `/WX`)**: CI環境でコンパイラ警告をエラーとして扱うことで、コード品質を強制的に高く保ちます。
-- **GNUInstallDirs**: OSごとの標準的なインストールパス（`/usr/local/bin` や `C:\Program Files`）を自動的に解決します。
+- **GNUInstallDirs**: 標準的な相対インストール先（`bin`、`lib` など）を定義します。インストールprefixは別の設定で、CMakeの既定値はUnixで`/usr/local`、Windowsで`C:/Program Files/${PROJECT_NAME}`です。
 
 ## 4. [GitHub Actions](https://kenji.blog/p/cicd-pipeline-github-actions-best-practices/)の基礎とマトリックス戦略
 
@@ -152,8 +152,8 @@ graph TD
     A["Trigger Workflow"] --> B["Matrix Job Evaluation"]
     B --> C["Ubuntu (GCC)"]
     B --> D["Ubuntu (Clang)"]
-    B --> E["Windows Server 2022 (MSVC)"]
-    B --> F["macOS 14 (Apple Clang)"]
+    B --> E["Windows (MSVC)"]
+    B --> F["macOS (Apple Clang)"]
 ```
 
 以下にマトリックスビルドの基本となるYAMLのジョブ定義を示します。
@@ -196,7 +196,7 @@ Amdahlの法則は、プログラムの中で並列化可能な部分の割合�
 
 $$ S(N) = \frac{1}{(1 - P) + \frac{P}{N}} $$
 
-C++のビルドプロセスにおいて、ソースコードの各翻訳単位（Translation Unit: `.cpp` ファイル）のコンパイルは完全に独立しており、並列化が可能です。一方、CMakeのコンフィギュレーションや、最終的なバイナリのリンクフェーズは基本的に直列実行（並列化不可）となります。
+各翻訳単位（`.cpp` ファイル）は、依存関係や生成処理の制約がなければ並列にコンパイルできます。CMakeの構成処理は通常ビルド前に行われ、個々のターゲットのリンクは直列処理になることが多い一方、独立したターゲットは並行してビルド・リンクできる場合があります。
 
 仮に、プロジェクトの全体ビルド時間のうち、80%がコンパイルフェーズ（$P = 0.8$）、20%が直列フェーズ（$1 - P = 0.2$）であるとします。
 GitHubホストランナーのCPU数は、リポジトリの公開範囲、プラン、ランナーラベルによって異なります。以下では例として $N = 2$ とします。実際のCPU数は[公式のランナー仕様](https://docs.github.com/en/actions/reference/runners/github-hosted-runners)で確認してください。
@@ -214,11 +214,13 @@ $$ S(2) = \frac{1}{0.2 + \frac{0.8}{2}} = \frac{1}{0.2 + 0.4} = \frac{1}{0.6} \a
 
 $$ C_{total} = \sum_{i=1}^{M} \left( T_i \times R_i \right) $$
 
-ビルド時間を短縮することは、フィードバックループを高速化するだけでなく、プロジェクトの運用コスト（特にプライベートリポジトリの場合）を直接的に削減することにもつながります。さらに高速化を求める場合は、`ccache` を導入してコンパイル結果をキャッシュする手法が有効です。
+これは簡易見積もりで、正確な請求額ではありません。$M$ はジョブ数です。課金時間はジョブごとに分単位で切り上げられ、単価や含まれる利用枠はランナー種別やプランで異なります。最新条件は[公式料金表](https://docs.github.com/en/billing/reference/actions-runner-pricing)を確認してください。
+
+ビルド時間を短縮することは、フィードバックループを高速化するだけでなく、プロジェクトの運用コスト（特にプライベートリポジトリの場合）を直接的に削減することにもつながります。さらに高速化を求める場合は、`ccache` を導入してコンパイル結果をキャッシュする手法が有効です。 CI実行間で `ccache` の結果を再利用するには、キャッシュディレクトリをGitHub Actionsのキャッシュなどに保存・復元してください。
 
 ## 6. 自動テストとサニタイザー（Sanitizers）の統合
 
-C++においてバグを未然に防ぐためには、単体テストに加えて、メモリリークや未定義動作を実行時に検出する「サニタイザー」の導入が強く推奨されます。Googleが開発した AddressSanitizer (ASAN) や UndefinedBehaviorSanitizer (UBSAN) を使用します。
+C++においてバグを未然に防ぐためには、単体テストに加えて、メモリリークや未定義動作を実行時に検出する「サニタイザー」の導入が強く推奨されます。AddressSanitizer (ASan) と UndefinedBehaviorSanitizer (UBSan) を使います。これらの検査機能はClangやGCCなどのコンパイラツールチェーンから利用できます。
 
 CMakeでサニタイザーを有効にするオプションを追加します。
 
@@ -432,7 +434,6 @@ jobs:
     needs: [build-and-test, static-analysis]
     if: startsWith(github.ref, 'refs/tags/v')
     permissions:
-      actions: read
       contents: write
     steps:
     - name: "Download Release Packages"
@@ -481,7 +482,8 @@ jobs:
       uses: codecov/codecov-action@v7
       with:
         files: build/coverage.info
-        fail_ci_if_error: false```
+        fail_ci_if_error: false
+```
 
 ## 10. さらに高度な[CI/CD](https://kenji.blog/p/cicd-pipeline-github-actions-best-practices/)に向けて（静的解析とフォーマット）
 
