@@ -140,6 +140,12 @@ Laporan PG Economics memperkirakan kenaikan kumulatif pendapatan petani sebesar 
 
 Tanaman toleran herbisida dapat memengaruhi pengendalian gulma dan pilihan olah tanah. Namun, penerapan olah tanah konservasi atau tanpa bajak juga bergantung pada tanaman, wilayah, pengelolaan, dan tekanan gulma. Tanpa olah tanah bukan praktik khusus sistem GM; dampak karbon tanah dan gas rumah kaca pun bergantung pada kondisi setempat.
 
+### 4.4 Konsentrasi agribisnis dan kedaulatan benih
+
+Pembahasan konsentrasi pasar benih dan sifat tanaman perlu menyebut tanaman, negara, tahun, serta apakah benih simpanan petani termasuk dalam pasar. Analisis OECD tahun 2018 yang terutama memakai data 2016 menemukan tingkat konsentrasi berbeda menurut tanaman dan negara; pasar sifat GM dapat lebih terkonsentrasi daripada pasar benih. Analisis itu tidak mendukung klaim global terkini bahwa empat perusahaan menguasai sebagian besar benih dan pestisida. ([OECD](https://www.oecd.org/en/publications/concentration-in-seed-markets_9789264308367-en.html))
+
+Hak menanam kembali benih hasil panen bergantung pada hukum nasional, cakupan perlindungan varietas atau paten, syarat pembelian, dan jenis tanaman. Pengecualian benih simpanan petani dalam UPOV bersifat opsional bagi anggota dengan syarat tertentu; tidak ada satu aturan untuk semua petani atau benih GM. Mahkamah Agung AS memutus perkara tertentu tentang perbanyakan benih berpaten tanpa izin. Harga, pilihan, varietas lokal, dan otonomi petani tetap menjadi isu kebijakan, tetapi adopsi GM saja tidak berarti semua petani wajib membeli benih dan pestisida dari satu perusahaan setiap tahun. ([FAQ UPOV](https://www.upov.int/en/plant-variety-protection/learn/faqs/), [putusan AS](https://www.govinfo.gov/content/pkg/USREPORTS-569/pdf/USREPORTS-569-278.pdf))
+
 ### 7.1 Amerika Serikat: kewenangan tiap lembaga
 Kerangka Koordinasi federal tahun 1986 membagi pengawasan menurut tujuan penggunaan dan undang-undang yang berlaku. USDA-APHIS menangani organisme hasil rekayasa tertentu yang dapat berisiko bagi kesehatan tanaman. FDA terutama bertanggung jawab atas keamanan pangan dan pakan; konsultasi varietas tanaman baru bersifat sukarela dan tidak ada persetujuan awal FDA yang berlaku umum untuk semua varietas baru. EPA mengatur pelindung yang diproduksi tanaman (PIP), seperti protein Bt tertentu, berdasarkan hukum pestisida. Karena itu, menyebut seluruh sistem AS sekadar “berbasis produk” kurang tepat.
 

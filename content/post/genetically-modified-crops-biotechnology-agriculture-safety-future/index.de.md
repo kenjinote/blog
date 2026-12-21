@@ -141,6 +141,12 @@ Der Bericht von PG Economics schätzt für 1996–2020 einen kumulierten Einkomm
 
 Herbizidtolerante Kulturen können Unkrautbekämpfung und Bodenbearbeitung beeinflussen. Ob konservierende oder pfluglose Verfahren eingesetzt werden, hängt aber auch von Kultur, Region, Betrieb und Unkrautdruck ab. Pflugloser Anbau ist nicht auf GM-Systeme beschränkt; Kohlenstoff- und Treibhausgasbilanzen hängen von Boden, Klima und Bewirtschaftung ab.
 
+### 4.4 Konzentration im Agrargeschäft und Saatgutsouveränität
+
+Aussagen zur Konzentration auf Saatgut- und Merkmalsmärkten müssen Kultur, Land und Jahr sowie die Einbeziehung von Nachbausaatgut angeben. Eine 2018 veröffentlichte OECD-Analyse, überwiegend auf Daten von 2016 gestützt, fand je nach Kultur und Land unterschiedliche Konzentrationsgrade; Märkte für GM-Merkmale konnten stärker konzentriert sein als Saatgutmärkte. Sie belegt keine aktuelle globale Behauptung, vier Unternehmen kontrollierten den Großteil von Saatgut und Pestiziden. ([OECD](https://www.oecd.org/en/publications/concentration-in-seed-markets_9789264308367-en.html))
+
+Ob Erntegut erneut ausgesät werden darf, hängt von nationalem Recht, Sortenschutz oder Patenten, Kaufbedingungen und Kultur ab. Die UPOV-Ausnahme für Nachbausaatgut ist für Mitgliedstaaten unter bestimmten Bedingungen optional; es gibt keine einheitliche Regel für alle Landwirte oder GM-Saaten. Der US Supreme Court entschied in einem konkreten Fall über die nicht genehmigte Vermehrung patentierten Saatguts. Sorgen um Preise, Auswahl, lokale Sorten und bäuerliche Autonomie sind wichtige politische Themen; GM-Anbau allein bedeutet aber nicht, dass alle jedes Jahr Saatgut und Pestizide bei einem Unternehmen kaufen müssen. ([UPOV-FAQ](https://www.upov.int/en/plant-variety-protection/learn/faqs/), [US-Urteil](https://www.govinfo.gov/content/pkg/USREPORTS-569/pdf/USREPORTS-569-278.pdf))
+
 ### 7.1 USA: Zuständigkeiten der Behörden
 Der 1986 geschaffene Coordinated Framework verteilt die Aufsicht nach Verwendungszweck und gesetzlicher Zuständigkeit. USDA-APHIS erfasst bestimmte veränderte Organismen mit möglichen Risiken für die Pflanzengesundheit. Die FDA ist hauptsächlich für die Sicherheit von Lebens- und Futtermitteln zuständig; ihre Beratung zu neuen Pflanzensorten ist freiwillig, und es gibt keine allgemeine FDA-Vorabzulassung für jede neue Sorte. Die EPA reguliert pflanzeneigene Schutzstoffe (PIPs), etwa bestimmte Bt-Proteine, nach dem Pestizidrecht. Das US-System pauschal als rein „produktbasiert“ zu bezeichnen, greift daher zu kurz.
 

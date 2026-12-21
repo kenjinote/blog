@@ -140,6 +140,12 @@ O relatório da PG Economics estima que, entre 1996 e 2020, a renda agrícola ac
 
 Culturas tolerantes a herbicidas podem influenciar o controle de plantas daninhas e o preparo do solo, mas a adoção de plantio direto ou conservação também depende da cultura, região, manejo e pressão de plantas daninhas. O plantio direto não é exclusivo de sistemas GM; carbono do solo e gases de efeito estufa variam conforme solo, clima e manejo.
 
+### 4.4 Concentração do agronegócio e soberania das sementes
+
+Discussões sobre concentração nos mercados de sementes e características devem indicar cultura, país, ano e se incluem sementes guardadas pelos agricultores. Uma análise da OCDE publicada em 2018, baseada sobretudo em dados de 2016, encontrou variação por cultura e país; mercados de características GM podiam ser mais concentrados que mercados de sementes. Ela não sustenta uma afirmação global atual de que quatro empresas controlem a maior parte das sementes e dos pesticidas. ([OCDE](https://www.oecd.org/en/publications/concentration-in-seed-markets_9789264308367-en.html))
+
+A possibilidade de replantar sementes colhidas depende da legislação nacional, da proteção de cultivares ou patentes, do contrato de compra e da cultura. A exceção da UPOV para sementes guardadas na fazenda é opcional aos membros sob certas condições; não há uma regra única para todos. A Suprema Corte dos EUA julgou um caso específico de propagação não autorizada de sementes patenteadas. Preços, opções, variedades locais e autonomia dos agricultores são questões políticas relevantes, mas adotar culturas GM não significa, por si só, que todos tenham de comprar sementes e pesticidas de uma empresa todo ano. ([FAQ da UPOV](https://www.upov.int/en/plant-variety-protection/learn/faqs/), [decisão dos EUA](https://www.govinfo.gov/content/pkg/USREPORTS-569/pdf/USREPORTS-569-278.pdf))
+
 ### 7.1 Estados Unidos: competências das agências
 A estrutura federal coordenada de 1986 distribui a supervisão conforme o uso e as leis aplicáveis. O USDA-APHIS trata de certos organismos modificados que podem representar riscos à saúde vegetal. A FDA tem responsabilidade principal pela segurança de alimentos e rações; sua consulta sobre novas variedades é voluntária, e não há aprovação prévia geral da FDA para toda nova variedade. A EPA regula protetores incorporados às plantas (PIP), como certas proteínas Bt, sob leis de pesticidas. Portanto, descrever todo o sistema dos EUA simplesmente como “baseado no produto” é impreciso.
 
