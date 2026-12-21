@@ -36,6 +36,15 @@ flowchart TD
 ### 1.1 Domestikation, Kreuzungszüchtung und induzierte Mutationen
 Seit Beginn des Ackerbaus haben Menschen Pflanzen nach gewünschten Merkmalen ausgewählt. Mais wurde aus Teosinte domestiziert; eine Veränderung des Transkriptionsregulators *tga1* war wichtig für die Freilegung zuvor hart umhüllter Körner, neben weiteren genetischen Veränderungen. Bei Kreuzungen wählen Züchter gewünschte Merkmale aus Nachkommen aus. Linkage Drag kann auftreten, ist aber nicht unvermeidlich. Mutationszüchtung erzeugt mit Strahlung oder Chemikalien Variation und selektiert daraus nützliche Varianten; sie zielt nicht auf eine vorab bestimmte Mutation und bedeutet keine Zerstörung des gesamten Genoms. ([*tga1*-Studie](https://www.nature.com/articles/nature03863); [FAO/IAEA-Mutant-Variety-Datenbank](https://nucleus.iaea.org/Sites/Mvd/SitePages/Home.Aspx))
 
+```mermaid
+flowchart TD
+ WILD["Wildpflanzen"] --> SEL["Domestikation und Selektion: Ernte- und Kornmerkmale"]
+ SEL --> CROSS["Kreuzung: Auswahl aus kompatiblem Zuchtmaterial"]
+ CROSS --> MUT["Mutationszüchtung: Auswahl induzierter Varianten"]
+ MUT --> RDNA["Rekombinante DNA: entworfene DNA-Konstruktion einführen"]
+ RDNA --> EDIT["Genomeditierung: Zielstellen ändern; Ergebnisse hängen von der Methode ab"]
+```
+
 ### 1.2 Werkzeuge der rekombinanten DNA
 Restriktionsenzyme erkennen und schneiden bestimmte DNA-Sequenzen; DNA-Ligasen verbinden DNA-Enden. Erkennungsstellen und benötigte Cofaktoren unterscheiden sich je nach Enzym. Cohen, Chang, Boyer und Helling beschrieben 1973 rekombinante Plasmide aus Fragmenten verschiedener Plasmide, die in *E. coli* eingeführt wurden. ([Originalarbeit](https://pmc.ncbi.nlm.nih.gov/articles/PMC427208/))
 
@@ -98,6 +107,15 @@ Kristalline Endotoxine von *Bacillus thuringiensis* (Cry-Proteine) besitzen eine
 2. **Proteolytische Spaltung**: Insektendarm-Proteasen spalten das Protoxin in das aktive 65-kDa-Toxin.
 3. **Rezeptorbindung & Porenbildung**: Das Toxin bindet an Cadherin-Rezeptoren auf den Mikrovilli-Membranen, bildet oligomere Poren (1–2 nm) und führt zur osmotischen Lyse der Darmzellen und zum Tod der Larve.
 4. **Sicherheitsbewertung**: Die Wirkung von Cry-Proteinen hängt von Protein und Zielart ab. Jede Bt-Pflanze wird einzeln auf Toxizität und Allergenität des eingeführten Proteins, Zusammensetzung, Exposition und relevante Umwelteffekte geprüft. Selektivität für Zielschädlinge bedeutet keine absolute Risikofreiheit für alle Organismen.
+
+```mermaid
+flowchart TD
+ INGEST["Empfindliche Schmetterlingslarven fressen Bt-Pflanzengewebe"] --> PROCESS["Cry-Aktivierung variiert je nach Toxin, Insekt und Darmbedingungen"]
+ PROCESS --> BIND["Aktives Cry kann an Rezeptoren im Darm empfindlicher Insekten binden"]
+ BIND --> MODE["Beispielweg: Oligomerbildung und Membranporen"]
+ MODE --> EFFECT["Darmstörungen können Fressen stoppen und empfindliche Larven töten"]
+ MAMMAL["Aufnahme durch Säugetiere: Protein, Zusammensetzung und Exposition einzeln bewerten"]
+```
 
 ### 2.3 Virusresistenz und Biofortifikation
 - **Rainbow- und SunUp-Papaya**: Sie exprimieren ein PRSV-Hüllproteingen und zeigten Resistenz gegen mehrere hawaiianische PRSV-Isolate. Sequenzabhängiges posttranskriptionelles Gene Silencing trägt dazu bei; eine vollständige Resistenz gegen alle Virusvarianten ist damit nicht gemeint.

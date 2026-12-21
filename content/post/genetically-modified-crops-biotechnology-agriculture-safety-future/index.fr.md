@@ -36,6 +36,15 @@ flowchart TD
 ### 1.1 Domestication, croisements et mutations induites
 Depuis les débuts de l’agriculture, les humains sélectionnent des plantes présentant des caractères recherchés. Le maïs a été domestiqué à partir de la téosinte ; une variation du régulateur de transcription *tga1* a joué un rôle important dans l’exposition de grains auparavant enfermés dans des glumes dures, parmi d’autres changements génétiques. En sélection par croisement, les caractères souhaités sont choisis parmi la descendance ; le linkage drag peut se produire, sans être inévitable. La sélection par mutation induit de la variation par rayonnements ou agents chimiques, puis sélectionne des variants utiles ; elle ne cible pas une mutation à l’avance et ne détruit pas uniformément tout le génome. ([étude de *tga1*](https://www.nature.com/articles/nature03863) ; [base FAO/AIEA des variétés mutantes](https://nucleus.iaea.org/Sites/Mvd/SitePages/Home.Aspx))
 
+```mermaid
+flowchart TD
+ WILD["Plantes sauvages"] --> SEL["Domestication et sélection : caractères de récolte et des grains"]
+ SEL --> CROSS["Croisements : sélection de matériel compatible"]
+ CROSS --> MUT["Mutagenèse : sélection de variations induites"]
+ MUT --> RDNA["ADN recombinant : introduire une construction conçue"]
+ RDNA --> EDIT["Édition du génome : modifier des sites ciblés ; résultat selon la méthode"]
+```
+
 ### 1.2 Outils de l’ADN recombinant
 Les enzymes de restriction reconnaissent et coupent des séquences précises ; les ligases relient des extrémités d’ADN. Les sites reconnus et les cofacteurs diffèrent selon l’enzyme. En 1973, Cohen, Chang, Boyer et Helling ont décrit des plasmides recombinants assemblés à partir de fragments de plasmides distincts puis introduits dans *E. coli*. ([article original](https://pmc.ncbi.nlm.nih.gov/articles/PMC427208/))
 
@@ -97,6 +106,15 @@ Les gènes introduits *pat* et *bar* codent la PAT. Avec l’acétyl-CoA, elle N
 2. **Activation protéolytique** : Des protéases d'insectes clivent le protoxine en toxine active de 65 kDa.
 3. **Liaison aux récepteurs & Pores lytiques** : La toxine se lie aux récepteurs cadhérines des microvillosités, formant des pores oligomériques de 1–2 nm provoquant la lyse osmotique et la mort de la larve.
 4. **Évaluation de la sécurité** : L’effet des protéines Cry dépend de la protéine et de l’espèce cible. Chaque plante Bt est évaluée au cas par cas, notamment pour la toxicité et l’allergénicité de la protéine introduite, la composition, l’exposition et les effets environnementaux pertinents. La sélectivité pour certains ravageurs ne signifie pas un risque nul pour tous les organismes.
+
+```mermaid
+flowchart TD
+ INGEST["Des larves sensibles de lépidoptères consomment du tissu Bt"] --> PROCESS["L’activation de Cry varie selon la toxine, l’insecte et l’intestin"]
+ PROCESS --> BIND["Cry activée peut se lier aux récepteurs intestinaux d’insectes sensibles"]
+ BIND --> MODE["Voie représentative : oligomérisation et pores membranaires"]
+ MODE --> EFFECT["Un trouble intestinal peut arrêter l’alimentation et tuer des larves sensibles"]
+ MAMMAL["Exposition alimentaire des mammifères : évaluer au cas par cas protéine, composition et exposition"]
+```
 
 ### 2.3 Résistance virale et biofortification
 - **Papayes Rainbow et SunUp** : elles expriment un gène de protéine de capside du PRSV et ont montré une résistance à plusieurs isolats hawaïens. Le silençage post-transcriptionnel dépendant de la séquence y contribue ; cela ne signifie pas une immunité complète contre toutes les souches.

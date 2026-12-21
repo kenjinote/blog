@@ -36,6 +36,15 @@ flowchart TD
 ### 1.1 Domestikasi, persilangan, dan mutasi terinduksi
 Sejak pertanian dimulai, manusia memilih tanaman dengan sifat yang diinginkan. Jagung didomestikasi dari teosinte; perubahan pada regulator transkripsi *tga1* berperan penting dalam menampakkan biji yang sebelumnya tertutup gluma keras, bersama perubahan genetik lainnya. Dalam persilangan, pemulia menyeleksi sifat yang diinginkan dari keturunan; linkage drag dapat terjadi, tetapi tidak selalu. Pemuliaan mutasi menginduksi variasi dengan radiasi atau bahan kimia lalu menyeleksi varian berguna; metode ini tidak menargetkan mutasi tertentu sejak awal dan bukan berarti merusak seluruh genom. ([studi *tga1*](https://www.nature.com/articles/nature03863); [basis data varietas mutan FAO/IAEA](https://nucleus.iaea.org/Sites/Mvd/SitePages/Home.Aspx))
 
+```mermaid
+flowchart TD
+ WILD["Tumbuhan liar"] --> SEL["Domestikasi dan seleksi: sifat panen dan biji"]
+ SEL --> CROSS["Persilangan: seleksi bahan pemuliaan yang kompatibel"]
+ CROSS --> MUT["Pemuliaan mutasi: seleksi variasi yang diinduksi"]
+ MUT --> RDNA["DNA rekombinan: memasukkan konstruksi DNA yang dirancang"]
+ RDNA --> EDIT["Penyuntingan genom: mengubah lokasi target; hasil bergantung pada metode"]
+```
+
 ### 1.2 Perangkat DNA rekombinan
 Enzim restriksi mengenali dan memotong urutan DNA tertentu; ligase menyambungkan ujung DNA. Situs pengenalan dan kofaktor berbeda menurut enzim. Pada 1973, Cohen, Chang, Boyer, dan Helling melaporkan plasmid rekombinan yang dirakit dari fragmen plasmid berbeda lalu dimasukkan ke *E. coli*. ([artikel asli](https://pmc.ncbi.nlm.nih.gov/articles/PMC427208/))
 
@@ -97,6 +106,15 @@ Gen *pat* dan *bar* yang dimasukkan mengode PAT. Dengan asetil-KoA, PAT mengaset
 2. **Aktivasi Proteolitik**: Protease serangga memotong protoksin menjadi toksin aktif 65 kDa.
 3. **Pengikatan Reseptor & Pembentukan Pori**: Toksin berikatan dengan reseptor cadherin pada mikrovili, membentuk pori 1–2 nm yang menyebabkan lisis sel osmotik dan kematian ulat.
 4. **Penilaian keamanan**: Dampak protein Cry bergantung pada jenis protein dan spesies sasaran. Setiap tanaman Bt dinilai secara kasus per kasus, termasuk toksisitas dan alergenisitas protein yang dimasukkan, komposisi pangan, paparan, serta dampak lingkungan yang relevan. Selektivitas terhadap hama tertentu tidak berarti risikonya nol bagi semua organisme.
+
+```mermaid
+flowchart TD
+ INGEST["Larva Lepidoptera yang rentan memakan jaringan tanaman Bt"] --> PROCESS["Aktivasi Cry bergantung pada toksin, serangga, dan kondisi usus"]
+ PROCESS --> BIND["Cry aktif dapat mengikat reseptor usus serangga yang rentan"]
+ BIND --> MODE["Jalur representatif: oligomerisasi dan pori membran"]
+ MODE --> EFFECT["Gangguan usus dapat menghentikan makan dan membunuh larva rentan"]
+ MAMMAL["Paparan pangan mamalia: nilai protein, komposisi, dan paparan per kasus"]
+```
 
 ### 2.3 Ketahanan Virus dan Biofortifikasi
 - **Pepaya Rainbow dan SunUp** mengekspresikan gen protein selubung PRSV dan menunjukkan ketahanan terhadap beberapa isolat Hawaii. Pembungkaman gen pascatranskripsi yang bergantung pada kemiripan sekuens berperan; ini bukan kekebalan penuh terhadap semua galur.

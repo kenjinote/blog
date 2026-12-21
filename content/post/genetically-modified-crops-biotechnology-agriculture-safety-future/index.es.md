@@ -36,6 +36,15 @@ flowchart TD
 ### 1.1 Domesticación, cruzamiento y mutaciones inducidas
 Desde el inicio de la agricultura, las personas han seleccionado plantas por rasgos deseados. El maíz se domesticó a partir del teocintle; un cambio en el regulador de transcripción *tga1* fue importante para exponer granos antes cubiertos por glumas duras, junto con otros cambios genéticos. En los cruzamientos se seleccionan rasgos entre la descendencia; el arrastre por ligamiento puede ocurrir, pero no es inevitable. El mejoramiento por mutación induce variación con radiación o sustancias químicas y luego selecciona variantes útiles; no dirige de antemano una mutación concreta ni equivale a destruir todo el genoma. ([estudio de *tga1*](https://www.nature.com/articles/nature03863); [base de variedades mutantes FAO/OIEA](https://nucleus.iaea.org/Sites/Mvd/SitePages/Home.Aspx))
 
+```mermaid
+flowchart TD
+ WILD["Plantas silvestres"] --> SEL["Domesticación y selección: rasgos de cosecha y grano"]
+ SEL --> CROSS["Cruces: selección de material compatible"]
+ CROSS --> MUT["Mutagénesis: selección de variación inducida"]
+ MUT --> RDNA["ADN recombinante: introducir una construcción diseñada"]
+ RDNA --> EDIT["Edición genómica: cambiar sitios diana; el resultado depende del método"]
+```
+
 ### 1.2 Herramientas del ADN recombinante
 Las enzimas de restricción reconocen y cortan secuencias concretas; las ligasas unen extremos de ADN. Los sitios de reconocimiento y cofactores varían según la enzima. En 1973, Cohen, Chang, Boyer y Helling describieron plásmidos recombinantes formados con fragmentos de distintos plásmidos e introducidos en *E. coli*. ([artículo original](https://pmc.ncbi.nlm.nih.gov/articles/PMC427208/))
 
@@ -97,6 +106,15 @@ Los genes introducidos *pat* y *bar* codifican PAT. Con acetil-CoA, PAT N-acetil
 2. **Activación proteolítica**: Proteasas del insecto cortan la protoxina rindiendo la toxina activa de 65 kDa.
 3. **Unión a receptores y poros líticos**: La toxina se une a receptores cadherina y forma poros oligoméricos de 1–2 nm que causan lisis coloidosmótica, perforación intestinal y muerte del insecto.
 4. **Evaluación de seguridad**: El efecto de las proteínas Cry depende de la proteína y de la especie objetivo. Cada planta Bt se evalúa por separado, incluida la toxicidad y alergenicidad de la proteína introducida, la composición, la exposición y los posibles efectos ambientales. La selectividad frente a ciertas plagas no significa riesgo cero para todos los organismos.
+
+```mermaid
+flowchart TD
+ INGEST["Larvas sensibles de lepidópteros consumen tejido Bt"] --> PROCESS["La activación de Cry varía según toxina, insecto y condiciones intestinales"]
+ PROCESS --> BIND["Cry activo puede unirse a receptores intestinales de insectos sensibles"]
+ BIND --> MODE["Vía representativa: oligomerización y poros de membrana"]
+ MODE --> EFFECT["El daño intestinal puede detener la alimentación y matar larvas sensibles"]
+ MAMMAL["Exposición dietaria de mamíferos: evaluar proteína, composición y exposición caso por caso"]
+```
 
 ### 2.3 Resistencia viral y biofortificación
 - **Papayas Rainbow y SunUp**: expresan un gen de la proteína de la cápside del PRSV y mostraron resistencia a varios aislados de Hawái. Participa el silenciamiento génico postranscripcional dependiente de secuencia; no implica inmunidad completa frente a todas las cepas.
