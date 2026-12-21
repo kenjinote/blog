@@ -181,6 +181,12 @@ GF --> ISO["Langkah koeksistensi sesuai tanaman dan kondisi lokal"]
 RES --> REF["Refugia dan langkah pengelolaan resistensi lain"]
 ```
 
+### 6.2 Serangga non-target: serbuk sari jagung Bt dan kupu-kupu monarch
+
+Studi laboratorium tahun 1999 melaporkan dampak pada larva monarch yang memakan milkweed berlapis serbuk sari jagung Bt, sehingga mendorong penilaian lanjutan atas risiko bagi organisme non-target. Riset AS berikutnya menunjukkan kadar dan toksisitas racun dalam serbuk sari berbeda antar-event Bt; jumlah dan waktu paparan juga bervariasi menurut lokasi. Penilaian AS atas event komersial utama menyimpulkan risiko pada tingkat populasi rendah atau dapat diabaikan dalam kondisi yang diteliti. Ini bukan berarti serbuk sari Bt tidak berbahaya bagi semua serangga atau tidak berisiko pada setiap tanaman dan wilayah. ([EPA](https://www3.epa.gov/pesticides/chem_search/reg_actions/pip/regofbtcrops.htm), [National Academies](https://www.nationalacademies.org/read/10258/chapter/7))
+
+Tanaman Bt dapat mengurangi insektisida spektrum luas pada sebagian sistem produksi. Dampak pada organisme non-target dan keanekaragaman hayati bergantung pada tanaman, hama sasaran, wilayah, habitat, dan cara pengendalian alternatif; tidak ada bukti peningkatan yang seragam di semua lahan.
+
 ### 7.1 Amerika Serikat: kewenangan tiap lembaga
 Kerangka Koordinasi federal tahun 1986 membagi pengawasan menurut tujuan penggunaan dan undang-undang yang berlaku. USDA-APHIS menangani organisme hasil rekayasa tertentu yang dapat berisiko bagi kesehatan tanaman. FDA terutama bertanggung jawab atas keamanan pangan dan pakan; konsultasi varietas tanaman baru bersifat sukarela dan tidak ada persetujuan awal FDA yang berlaku umum untuk semua varietas baru. EPA mengatur pelindung yang diproduksi tanaman (PIP), seperti protein Bt tertentu, berdasarkan hukum pestisida. Karena itu, menyebut seluruh sistem AS sekadar “berbasis produk” kurang tepat.
 

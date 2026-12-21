@@ -181,6 +181,12 @@ GF --> ISO["Medidas de coexistência conforme cultura e condições locais"]
 RES --> REF["Áreas de refúgio e outras medidas de manejo da resistência"]
 ```
 
+### 6.2 Insetos não alvo: pólen de milho Bt e borboletas-monarca
+
+Um estudo de laboratório de 1999 relatou efeitos em larvas de monarca que comeram serralha com pólen de milho Bt, motivando avaliações adicionais de riscos a organismos não alvo. Pesquisas posteriores nos EUA mostraram que teor e toxicidade da toxina no pólen variam entre eventos Bt; quantidade e época de exposição também variam conforme o local. Avaliações americanas de eventos comerciais importantes consideraram baixo ou insignificante o risco populacional nas condições estudadas. Isso não significa que o pólen Bt seja inofensivo a todo inseto ou que não haja risco em toda cultura e região. ([EPA](https://www3.epa.gov/pesticides/chem_search/reg_actions/pip/regofbtcrops.htm), [National Academies](https://www.nationalacademies.org/read/10258/chapter/7))
+
+Culturas Bt podem reduzir inseticidas de amplo espectro em alguns sistemas. Os efeitos sobre organismos não alvo e biodiversidade dependem da cultura, praga, região, habitat e alternativas de controle; não demonstram aumento uniforme da biodiversidade em todas as propriedades.
+
 ### 7.1 Estados Unidos: competências das agências
 A estrutura federal coordenada de 1986 distribui a supervisão conforme o uso e as leis aplicáveis. O USDA-APHIS trata de certos organismos modificados que podem representar riscos à saúde vegetal. A FDA tem responsabilidade principal pela segurança de alimentos e rações; sua consulta sobre novas variedades é voluntária, e não há aprovação prévia geral da FDA para toda nova variedade. A EPA regula protetores incorporados às plantas (PIP), como certas proteínas Bt, sob leis de pesticidas. Portanto, descrever todo o sistema dos EUA simplesmente como “baseado no produto” é impreciso.
 

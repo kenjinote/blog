@@ -181,6 +181,12 @@ GF --> ISO["Medidas de coexistencia según cultivo y condiciones locales"]
 RES --> REF["Refugios y otras medidas de manejo de resistencia"]
 ```
 
+### 6.2 Insectos no objetivo: polen de maíz Bt y mariposas monarca
+
+Un estudio de laboratorio de 1999 observó efectos en larvas de monarca que comieron algodoncillo cubierto de polen de maíz Bt, lo que impulsó más evaluaciones de riesgos para organismos no objetivo. Estudios posteriores en EE. UU. mostraron que la cantidad y toxicidad de la toxina del polen varían entre eventos Bt, al igual que la exposición y su momento según el lugar. Las evaluaciones estadounidenses de eventos comerciales importantes consideraron bajo o insignificante el riesgo poblacional en las condiciones estudiadas. Esto no significa que el polen Bt sea inocuo para todos los insectos ni que no haya riesgo en cualquier cultivo o región. ([EPA](https://www3.epa.gov/pesticides/chem_search/reg_actions/pip/regofbtcrops.htm), [National Academies](https://www.nationalacademies.org/read/10258/chapter/7))
+
+Los cultivos Bt pueden reducir insecticidas de amplio espectro en algunos sistemas. Los efectos sobre organismos no objetivo y biodiversidad dependen del cultivo, la plaga, la región, el hábitat y las alternativas; no demuestran una mejora uniforme en todas las explotaciones.
+
 ### 7.1 Estados Unidos: competencias de las agencias
 El marco coordinado federal de 1986 distribuye la supervisión según el uso previsto y las leyes aplicables. USDA-APHIS regula ciertos organismos modificados que pueden implicar riesgos para la salud vegetal. FDA tiene la responsabilidad principal sobre la inocuidad de alimentos y piensos; su consulta sobre nuevas variedades es voluntaria y no existe una aprobación previa general de FDA para toda variedad nueva. EPA regula los protectores incorporados a las plantas (PIP), como algunas proteínas Bt, conforme a las leyes sobre plaguicidas. Por ello, describir todo el sistema estadounidense simplemente como «basado en el producto» resulta impreciso.
 

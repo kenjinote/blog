@@ -182,6 +182,12 @@ GF --> ISO["Koexistenzmaßnahmen nach Kultur und lokalen Bedingungen"]
 RES --> REF["Refugien und weitere Resistenzmaßnahmen"]
 ```
 
+### 6.2 Nichtzielinsekten: Bt-Maispollen und Monarchfalter
+
+Eine Laborstudie von 1999 berichtete Wirkungen auf Monarchfalterlarven, die mit Bt-Maispollen bestäubte Seidenpflanzen fraßen, und regte weitere Risikoprüfungen an. Spätere US-Forschung zeigte, dass Toxingehalt und Toxizität des Pollens je nach Bt-Event variieren; auch Expositionsmenge und -zeitpunkt unterscheiden sich örtlich. US-Bewertungen wichtiger kommerzieller Events stuften das Populationsrisiko unter den untersuchten Bedingungen als gering oder vernachlässigbar ein. Das bedeutet weder, dass Bt-Pollen für jedes Insekt harmlos ist, noch dass in allen Kulturen und Regionen kein Risiko besteht. ([EPA](https://www3.epa.gov/pesticides/chem_search/reg_actions/pip/regofbtcrops.htm), [National Academies](https://www.nationalacademies.org/read/10258/chapter/7))
+
+Bt-Kulturen können in manchen Anbausystemen den Einsatz breit wirkender Insektizide senken. Die Folgen für Nichtzielorganismen und Biodiversität hängen jedoch von Kultur, Zielschädling, Region, Lebensraum und Alternativen ab; ein allgemeiner Zuwachs der Biodiversität auf allen Betrieben ist damit nicht belegt.
+
 ### 7.1 USA: Zuständigkeiten der Behörden
 Der 1986 geschaffene Coordinated Framework verteilt die Aufsicht nach Verwendungszweck und gesetzlicher Zuständigkeit. USDA-APHIS erfasst bestimmte veränderte Organismen mit möglichen Risiken für die Pflanzengesundheit. Die FDA ist hauptsächlich für die Sicherheit von Lebens- und Futtermitteln zuständig; ihre Beratung zu neuen Pflanzensorten ist freiwillig, und es gibt keine allgemeine FDA-Vorabzulassung für jede neue Sorte. Die EPA reguliert pflanzeneigene Schutzstoffe (PIPs), etwa bestimmte Bt-Proteine, nach dem Pestizidrecht. Das US-System pauschal als rein „produktbasiert“ zu bezeichnen, greift daher zu kurz.
 

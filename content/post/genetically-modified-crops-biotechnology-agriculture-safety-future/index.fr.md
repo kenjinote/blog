@@ -181,6 +181,12 @@ GF --> ISO["Mesures de coexistence selon la culture et le contexte local"]
 RES --> REF["Refuges et autres mesures de gestion des résistances"]
 ```
 
+### 6.2 Insectes non ciblés : pollen de maïs Bt et monarques
+
+Une étude de laboratoire de 1999 a signalé des effets sur des chenilles de monarques ayant consommé de l’asclépiade saupoudrée de pollen de maïs Bt, ce qui a conduit à évaluer davantage les risques pour les organismes non ciblés. Des travaux américains ultérieurs ont montré que la teneur en toxine et la toxicité du pollen varient selon l’événement Bt ; l’exposition et sa période varient aussi selon le lieu. Les évaluations américaines d’événements commerciaux majeurs ont jugé le risque pour les populations faible ou négligeable dans les conditions étudiées. Cela ne signifie ni que le pollen Bt est inoffensif pour tous les insectes ni que tout risque est absent partout. ([EPA](https://www3.epa.gov/pesticides/chem_search/reg_actions/pip/regofbtcrops.htm), [National Academies](https://www.nationalacademies.org/read/10258/chapter/7))
+
+Les cultures Bt peuvent réduire les insecticides à large spectre dans certains systèmes. Les effets sur les organismes non ciblés et la biodiversité dépendent de la culture, du ravageur, de la région, de l’habitat et des solutions de remplacement ; ils ne prouvent pas une amélioration uniforme dans toutes les exploitations.
+
 ### 7.1 États-Unis : compétences des agences
 Le cadre fédéral coordonné de 1986 répartit la surveillance selon l’usage prévu et les lois applicables. USDA-APHIS traite certains organismes modifiés susceptibles de présenter un risque pour la santé des plantes. La FDA assume la responsabilité principale de la sécurité des aliments et des aliments pour animaux ; sa consultation sur les nouvelles variétés est volontaire et il n’existe pas d’autorisation préalable générale de la FDA pour toute nouvelle variété. L’EPA réglemente les protecteurs incorporés aux plantes (PIP), comme certaines protéines Bt, selon les lois sur les pesticides. Résumer l’ensemble du système américain comme « fondé sur le produit » est donc inexact.
 
