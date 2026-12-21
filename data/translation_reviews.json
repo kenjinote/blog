@@ -71542,6 +71542,138 @@
       "evidenceHash": "0b86176ad2671b6e568e34bb998c1faf5b7345f96008cfb6ccb377c47e4f9eb2",
       "scopeIncomplete": true
     },
+    "post/graphql-vs-rest-api-overfetching-type-safety/index.ar.md": {
+      "source": "post/graphql-vs-rest-api-overfetching-type-safety/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "1167dd5b916aa60356e6425cabf0f2c04e99f2a4257d4a61054cb89e5579690b",
+      "translationHash": "3c0bdee8c38f993e33daeda17e6f8210686e7f2208fabba577615aba7d82838d",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/graphql-vs-rest-api-overfetching-type-safety/progress.json",
+      "evidenceHash": "3495fb5e751d778f5bb6baa55af07753919c17d017feab4856ae8c97b1fedcdf"
+    },
+    "post/graphql-vs-rest-api-overfetching-type-safety/index.de.md": {
+      "source": "post/graphql-vs-rest-api-overfetching-type-safety/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "1167dd5b916aa60356e6425cabf0f2c04e99f2a4257d4a61054cb89e5579690b",
+      "translationHash": "d3f5264aba30e58e3e0c0dce5f0dc07b012c4fa776529d4b1088d3bc7ff0cc6a",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/graphql-vs-rest-api-overfetching-type-safety/progress.json",
+      "evidenceHash": "3495fb5e751d778f5bb6baa55af07753919c17d017feab4856ae8c97b1fedcdf"
+    },
+    "post/graphql-vs-rest-api-overfetching-type-safety/index.en.md": {
+      "source": "post/graphql-vs-rest-api-overfetching-type-safety/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "1167dd5b916aa60356e6425cabf0f2c04e99f2a4257d4a61054cb89e5579690b",
+      "translationHash": "8f342fe8d5c369399620995d4f6805becf2a9976d2cb34b27a25d007ba6da996",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/graphql-vs-rest-api-overfetching-type-safety/progress.json",
+      "evidenceHash": "3495fb5e751d778f5bb6baa55af07753919c17d017feab4856ae8c97b1fedcdf"
+    },
+    "post/graphql-vs-rest-api-overfetching-type-safety/index.es.md": {
+      "source": "post/graphql-vs-rest-api-overfetching-type-safety/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "1167dd5b916aa60356e6425cabf0f2c04e99f2a4257d4a61054cb89e5579690b",
+      "translationHash": "3e115110ce86281942d373a7237a762739bb21de51f1b5700a4be43bfa906167",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/graphql-vs-rest-api-overfetching-type-safety/progress.json",
+      "evidenceHash": "3495fb5e751d778f5bb6baa55af07753919c17d017feab4856ae8c97b1fedcdf"
+    },
+    "post/graphql-vs-rest-api-overfetching-type-safety/index.fr.md": {
+      "source": "post/graphql-vs-rest-api-overfetching-type-safety/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "1167dd5b916aa60356e6425cabf0f2c04e99f2a4257d4a61054cb89e5579690b",
+      "translationHash": "c2a7233c98b5d6b661bd2ff0d1e340ec7e879ae49e33e96439078da73b90c98a",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/graphql-vs-rest-api-overfetching-type-safety/progress.json",
+      "evidenceHash": "3495fb5e751d778f5bb6baa55af07753919c17d017feab4856ae8c97b1fedcdf"
+    },
+    "post/graphql-vs-rest-api-overfetching-type-safety/index.hi.md": {
+      "source": "post/graphql-vs-rest-api-overfetching-type-safety/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "1167dd5b916aa60356e6425cabf0f2c04e99f2a4257d4a61054cb89e5579690b",
+      "translationHash": "57cd3b8b3d725d251ab4b95c2a4c0c9a3a7f578eb299c312dd39ee4e4452ec63",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/graphql-vs-rest-api-overfetching-type-safety/progress.json",
+      "evidenceHash": "3495fb5e751d778f5bb6baa55af07753919c17d017feab4856ae8c97b1fedcdf"
+    },
+    "post/graphql-vs-rest-api-overfetching-type-safety/index.id.md": {
+      "source": "post/graphql-vs-rest-api-overfetching-type-safety/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "1167dd5b916aa60356e6425cabf0f2c04e99f2a4257d4a61054cb89e5579690b",
+      "translationHash": "d71d81c5335531580850544db26009f4a495a116273f642f20c573a886c39654",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/graphql-vs-rest-api-overfetching-type-safety/progress.json",
+      "evidenceHash": "3495fb5e751d778f5bb6baa55af07753919c17d017feab4856ae8c97b1fedcdf"
+    },
+    "post/graphql-vs-rest-api-overfetching-type-safety/index.ko.md": {
+      "source": "post/graphql-vs-rest-api-overfetching-type-safety/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "1167dd5b916aa60356e6425cabf0f2c04e99f2a4257d4a61054cb89e5579690b",
+      "translationHash": "bc211558b142941eaec1e58c5631dcf4a0ff5fd3d81e12a6b47d33093f5d1bae",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/graphql-vs-rest-api-overfetching-type-safety/progress.json",
+      "evidenceHash": "3495fb5e751d778f5bb6baa55af07753919c17d017feab4856ae8c97b1fedcdf"
+    },
+    "post/graphql-vs-rest-api-overfetching-type-safety/index.pt.md": {
+      "source": "post/graphql-vs-rest-api-overfetching-type-safety/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "1167dd5b916aa60356e6425cabf0f2c04e99f2a4257d4a61054cb89e5579690b",
+      "translationHash": "9ba062c08961f8e0e94ac9e414fc12315e468f6f10e25ced52b24877fdfb85c6",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/graphql-vs-rest-api-overfetching-type-safety/progress.json",
+      "evidenceHash": "3495fb5e751d778f5bb6baa55af07753919c17d017feab4856ae8c97b1fedcdf"
+    },
+    "post/graphql-vs-rest-api-overfetching-type-safety/index.ru.md": {
+      "source": "post/graphql-vs-rest-api-overfetching-type-safety/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "1167dd5b916aa60356e6425cabf0f2c04e99f2a4257d4a61054cb89e5579690b",
+      "translationHash": "f6c8c9150fff2f5d8a8b7a4190e2dabf7d8c4635280a81f4e382e357c6a41991",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/graphql-vs-rest-api-overfetching-type-safety/progress.json",
+      "evidenceHash": "3495fb5e751d778f5bb6baa55af07753919c17d017feab4856ae8c97b1fedcdf"
+    },
+    "post/graphql-vs-rest-api-overfetching-type-safety/index.zh-cn.md": {
+      "source": "post/graphql-vs-rest-api-overfetching-type-safety/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "1167dd5b916aa60356e6425cabf0f2c04e99f2a4257d4a61054cb89e5579690b",
+      "translationHash": "b2d3cb539e1e0bc182430de67473de8348d0cb4802219bc892fccb6041f1646c",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/graphql-vs-rest-api-overfetching-type-safety/progress.json",
+      "evidenceHash": "3495fb5e751d778f5bb6baa55af07753919c17d017feab4856ae8c97b1fedcdf"
+    },
+    "post/graphql-vs-rest-api-overfetching-type-safety/index.zh-tw.md": {
+      "source": "post/graphql-vs-rest-api-overfetching-type-safety/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "1167dd5b916aa60356e6425cabf0f2c04e99f2a4257d4a61054cb89e5579690b",
+      "translationHash": "ff9fdc1c7cfbb0df1f3bedd3d90c58641ed9a401a03b36674ff9969cead7a3a1",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/graphql-vs-rest-api-overfetching-type-safety/progress.json",
+      "evidenceHash": "3495fb5e751d778f5bb6baa55af07753919c17d017feab4856ae8c97b1fedcdf"
+    },
     "post/ケプラー予想をわかりやすく解説/index.ar.md": {
       "source": "post/ケプラー予想をわかりやすく解説/index.md",
       "sourceHash": "122aa67652cb1095c036a11fd5df090bd21f738c6d7ebb3562a4b9b7ee52ed69",
@@ -95339,5 +95471,5 @@
       "scopeIncomplete": false
     }
   },
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }
