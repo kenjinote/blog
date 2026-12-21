@@ -1,10 +1,10 @@
 {
   "version": 1,
   "article": "post/cross-site-scripting-xss-csrf-security",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-21",
   "reviewer": "Codex (AI)",
   "kind": "ai",
-  "status": "full_scope_ai_review_integrated_unpublished",
+  "status": "full_scope_ai_review_complete_full_site_build_verified_pending_publication_and_postpublication_check",
   "source": {
     "file": "post/cross-site-scripting-xss-csrf-security/index.md",
     "hash": "2515096a2a52b3ca6c95aff831b547d2bcbb9bd6e7aeaba71dc614ce9ff94770",
@@ -222,15 +222,31 @@
       "Article-only build warns about missing search, archives and JSON home layouts.",
       "Portuguese theme translation warnings remain.",
       "No browser visual, assistive-technology or deployed-page review was performed."
-    ]
+    ],
+    "fullSiteIntegration": {
+      "commit": "975813c3297be2357226a452f080f1158911a9bb",
+      "hugoVersion": "v0.139.0 extended",
+      "command": "hugo --source <clean worktree at commit> --destination <fresh output directory> --minify",
+      "localeCount": 14,
+      "generatedHTMLPages": 91570,
+      "priorityArticleRoutes": 42,
+      "routeCheck": "All 3 priority articles present in ja, ar, de, en, es, fr, hi, id, ko, pt, ru, th, zh-cn and zh-tw.",
+      "thaiCheck": "Central Limit Theorem Thai page has lang=th-TH and Thai body text.",
+      "notes": [
+        "Full-site build completed and emitted the 14-locale page summary.",
+        "Hugo warned about missing search/archive layouts and Portuguese theme strings; these warnings were not fatal.",
+        "Browser visual/accessibility and deployed-page checks remain pending."
+      ]
+    }
   },
   "integration": {
-    "status": "pushed_review_branch_unpublished",
-    "reason": "The article source, translations, and review evidence are committed on codex/review-all-translations; production publication has not occurred."
+    "status": "full_site_built_on_draft_pr_not_published",
+    "reason": "The article source, translations, and review evidence are committed on codex/review-all-translations; production publication has not occurred.",
+    "note": "Full-site Hugo build at 975813c3297be2357226a452f080f1158911a9bb produced 91,570 HTML index pages across 14 configured languages; all 42 priority article routes including Thai were verified. This is not a production deployment."
   },
   "publication": {
     "status": "not_published",
-    "postPublicationChecks": "Pending integration into the publication branch, deployment, and deployed-page verification."
+    "postPublicationChecks": "Pending review, merge, deployment, and verification of deployed localized pages."
   },
   "sectionReviews": {
     "csp": {
