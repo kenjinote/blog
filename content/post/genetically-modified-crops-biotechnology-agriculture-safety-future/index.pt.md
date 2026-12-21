@@ -166,6 +166,21 @@ Os dois estudos aparecem em debates sobre segurança de alimentos GM; resultados
 - **Estudo de Pusztai com batata GM:** os resultados de alimentação de ratos foram publicados como carta de pesquisa em *The Lancet* em 1999. A Royal Society apontou falhas de desenho, execução e análise, recomendou não tirar conclusões e não encontrou evidência convincente de efeitos adversos das batatas testadas. Um estudo não permite generalizar para todos os alimentos GM. A revisão não estabeleceu que o artigo foi retirado nem que deficiência de proteína, sozinha, explicava os resultados. ([Royal Society](https://royalsociety.org/-/media/policy/publications/1999/10092.pdf#page=1), [PubMed](https://pubmed.ncbi.nlm.nih.gov/10533866/))
 - **Estudo de Séralini com milho NK603:** o artigo de 2012 relatou tumores e mortalidade em ratos que receberam NK603 e/ou Roundup. A revista o retratou em 2013 porque o editor considerou os dados inconclusivos e as conclusões não confiáveis. A EFSA avaliou que os grupos eram pequenos demais para concluir sobre câncer ou mortalidade de longo prazo. Essas críticas não provam que o milho GM causou os tumores nem caracterizam uma constatação de fraude. ([Aviso de retratação](https://www.prnewswire.com/news-releases/elsevier-announces-article-retraction-from-journal-food-and-chemical-toxicology-233754901.html), [EFSA](https://www.efsa.europa.eu/en/press/news/121128))
 
+### 6.1 Protocolo de Cartagena e biodiversidade
+
+O Protocolo de Cartagena estabelece um marco internacional para tratar possíveis efeitos à biodiversidade decorrentes do movimento transfronteiriço de organismos vivos modificados (OVMs). O procedimento de acordo prévio informado geralmente se aplica antes do primeiro movimento intencional para introdução do OVM no ambiente da Parte importadora. Há regras ou exceções distintas para uso direto como alimento ou ração, processamento, trânsito e uso confinado. O controle nacional de cultivo e importação depende da cultura, finalidade e legislação. ([Artigo 7](https://www.cbd.int/biosafety/articles.shtml?a=cpb-07), [FAQ](https://bch.cbd.int/protocol/cpb_faq.shtml))
+
+```mermaid
+flowchart TD
+BIO["Questões centrais da avaliação de risco ambiental"]
+BIO --> NT["Efeitos em organismos não alvo e exposição real"]
+BIO --> GF["Fluxo gênico por pólen/sementes e possibilidade de cruzamento"]
+BIO --> RES["Evolução de resistência de plantas daninhas e pragas"]
+NT --> MON["Pólen de milho Bt: avaliar por característica e região"]
+GF --> ISO["Medidas de coexistência conforme cultura e condições locais"]
+RES --> REF["Áreas de refúgio e outras medidas de manejo da resistência"]
+```
+
 ### 7.1 Estados Unidos: competências das agências
 A estrutura federal coordenada de 1986 distribui a supervisão conforme o uso e as leis aplicáveis. O USDA-APHIS trata de certos organismos modificados que podem representar riscos à saúde vegetal. A FDA tem responsabilidade principal pela segurança de alimentos e rações; sua consulta sobre novas variedades é voluntária, e não há aprovação prévia geral da FDA para toda nova variedade. A EPA regula protetores incorporados às plantas (PIP), como certas proteínas Bt, sob leis de pesticidas. Portanto, descrever todo o sistema dos EUA simplesmente como “baseado no produto” é impreciso.
 

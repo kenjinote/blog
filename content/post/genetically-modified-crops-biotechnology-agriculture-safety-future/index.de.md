@@ -167,6 +167,21 @@ Beide Studien werden in Debatten über die Sicherheit von GM-Lebensmitteln zitie
 - **Pusztais GM-Kartoffelstudie:** Die Rattenfütterung wurde 1999 als Forschungsbrief in *The Lancet* veröffentlicht. Die Royal Society beanstandete mehrere Aspekte von Planung, Durchführung und Analyse, riet von Schlussfolgerungen ab und fand keine überzeugenden Hinweise auf schädliche Wirkungen der getesteten Kartoffeln. Eine einzelne Studie könne keine allgemeinen Aussagen über GM-Lebensmittel tragen. Die Prüfung belegte weder eine Rücknahme des Artikels noch Proteinmangel als alleinige Erklärung. ([Royal Society](https://royalsociety.org/-/media/policy/publications/1999/10092.pdf#page=1), [PubMed](https://pubmed.ncbi.nlm.nih.gov/10533866/))
 - **Séralinis NK603-Maisstudie:** Der Artikel von 2012 berichtete Tumore und Todesfälle bei Ratten nach NK603-Mais und/oder Roundup. Die Zeitschrift zog ihn 2013 zurück, weil die Daten laut Herausgeber nicht schlüssig und die Schlussfolgerungen nicht zuverlässig seien. EFSA hielt die Gruppen für zu klein, um Langzeit-Krebsrisiko oder Sterblichkeit zu beurteilen. Das belegt weder, dass GM-Mais die Tumore verursachte, noch einen Betrug. ([Rücknahmehinweis](https://www.prnewswire.com/news-releases/elsevier-announces-article-retraction-from-journal-food-and-chemical-toxicology-233754901.html), [EFSA](https://www.efsa.europa.eu/en/press/news/121128))
 
+### 6.1 Cartagena-Protokoll und Biodiversität
+
+Das Cartagena-Protokoll schafft einen internationalen Rahmen, um mögliche Auswirkungen des grenzüberschreitenden Transports lebender veränderter Organismen (LMOs) auf die Biodiversität zu behandeln. Das Verfahren der vorherigen Zustimmung nach Inkenntnissetzung gilt grundsätzlich vor der ersten beabsichtigten Verbringung zur absichtlichen Freisetzung in die Umwelt des Einfuhrstaats. Für Lebens- oder Futtermittel, Verarbeitung, Transit und eingeschlossene Nutzung gelten andere Regeln oder Ausnahmen. Nationale Anbau- und Einfuhrkontrollen richten sich nach Kultur, Zweck und Landesrecht. ([Artikel 7](https://www.cbd.int/biosafety/articles.shtml?a=cpb-07), [FAQ](https://bch.cbd.int/protocol/cpb_faq.shtml))
+
+```mermaid
+flowchart TD
+BIO["Zentrale Fragen der Umwelt-Risikobewertung"]
+BIO --> NT["Nichtzielwirkungen und tatsächliche Exposition"]
+BIO --> GF["Genfluss über Pollen/Saat und Kreuzbarkeit"]
+BIO --> RES["Resistenzentwicklung bei Unkräutern und Schädlingen"]
+NT --> MON["Bt-Maispollen: Bewertung nach Merkmal und Region"]
+GF --> ISO["Koexistenzmaßnahmen nach Kultur und lokalen Bedingungen"]
+RES --> REF["Refugien und weitere Resistenzmaßnahmen"]
+```
+
 ### 7.1 USA: Zuständigkeiten der Behörden
 Der 1986 geschaffene Coordinated Framework verteilt die Aufsicht nach Verwendungszweck und gesetzlicher Zuständigkeit. USDA-APHIS erfasst bestimmte veränderte Organismen mit möglichen Risiken für die Pflanzengesundheit. Die FDA ist hauptsächlich für die Sicherheit von Lebens- und Futtermitteln zuständig; ihre Beratung zu neuen Pflanzensorten ist freiwillig, und es gibt keine allgemeine FDA-Vorabzulassung für jede neue Sorte. Die EPA reguliert pflanzeneigene Schutzstoffe (PIPs), etwa bestimmte Bt-Proteine, nach dem Pestizidrecht. Das US-System pauschal als rein „produktbasiert“ zu bezeichnen, greift daher zu kurz.
 

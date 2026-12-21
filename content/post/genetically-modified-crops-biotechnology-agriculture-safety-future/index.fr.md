@@ -166,6 +166,21 @@ Ces études sont citées dans les débats sur l’innocuité des aliments GM ; l
 - **Étude de Pusztai sur la pomme de terre GM :** les résultats d’alimentation de rats ont paru comme lettre de recherche dans *The Lancet* en 1999. La Royal Society a relevé plusieurs défauts de conception, d’exécution et d’analyse, déconseillé toute conclusion et n’a trouvé aucun élément convaincant d’effets nocifs des pommes de terre testées. Une seule étude ne permet pas de généraliser à tous les aliments GM. L’examen n’a établi ni le retrait de l’article ni que le manque de protéines expliquait seul les résultats. ([Royal Society](https://royalsociety.org/-/media/policy/publications/1999/10092.pdf#page=1), [PubMed](https://pubmed.ncbi.nlm.nih.gov/10533866/))
 - **Étude de Séralini sur le maïs NK603 :** l’article de 2012 a signalé tumeurs et mortalité chez des rats recevant du maïs NK603 et/ou du Roundup. La revue l’a retiré en 2013, son rédacteur jugeant les données non concluantes et les conclusions peu fiables. L’EFSA a estimé les groupes trop petits pour conclure sur le cancer ou la mortalité à long terme. Ces critiques ne prouvent ni que le maïs GM a causé les tumeurs ni une fraude. ([Avis de retrait](https://www.prnewswire.com/news-releases/elsevier-announces-article-retraction-from-journal-food-and-chemical-toxicology-233754901.html), [EFSA](https://www.efsa.europa.eu/en/press/news/121128))
 
+### 6.1 Protocole de Cartagena et biodiversité
+
+Le Protocole de Cartagena fournit un cadre international pour traiter les effets potentiels sur la biodiversité des mouvements transfrontières d’organismes vivants modifiés (OVM). La procédure d’accord préalable en connaissance de cause s’applique en général avant le premier mouvement intentionnel destiné à introduire l’OVM dans l’environnement de la Partie importatrice. Des dispositions ou exceptions distinctes concernent l’alimentation humaine ou animale, la transformation, le transit et l’utilisation en milieu confiné. Les contrôles nationaux dépendent de la culture, de l’usage et du droit du pays. ([Article 7](https://www.cbd.int/biosafety/articles.shtml?a=cpb-07), [FAQ](https://bch.cbd.int/protocol/cpb_faq.shtml))
+
+```mermaid
+flowchart TD
+BIO["Questions clés de l’évaluation des risques environnementaux"]
+BIO --> NT["Effets sur les organismes non ciblés et exposition réelle"]
+BIO --> GF["Flux de gènes par pollen/graines et possibilité de croisement"]
+BIO --> RES["Évolution des résistances des adventices et ravageurs"]
+NT --> MON["Pollen de maïs Bt : évaluer selon le caractère et la région"]
+GF --> ISO["Mesures de coexistence selon la culture et le contexte local"]
+RES --> REF["Refuges et autres mesures de gestion des résistances"]
+```
+
 ### 7.1 États-Unis : compétences des agences
 Le cadre fédéral coordonné de 1986 répartit la surveillance selon l’usage prévu et les lois applicables. USDA-APHIS traite certains organismes modifiés susceptibles de présenter un risque pour la santé des plantes. La FDA assume la responsabilité principale de la sécurité des aliments et des aliments pour animaux ; sa consultation sur les nouvelles variétés est volontaire et il n’existe pas d’autorisation préalable générale de la FDA pour toute nouvelle variété. L’EPA réglemente les protecteurs incorporés aux plantes (PIP), comme certaines protéines Bt, selon les lois sur les pesticides. Résumer l’ensemble du système américain comme « fondé sur le produit » est donc inexact.
 

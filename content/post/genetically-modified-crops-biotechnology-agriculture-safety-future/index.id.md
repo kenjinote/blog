@@ -166,6 +166,21 @@ Kedua studi sering disebut dalam perdebatan keamanan pangan GM; hasil dan batasa
 - **Studi kentang GM Pusztai:** hasil pemberian pakan kepada tikus diterbitkan sebagai surat penelitian di *The Lancet* pada 1999. Royal Society menilai desain, pelaksanaan, dan analisisnya memiliki beberapa kelemahan, menyatakan kesimpulan tidak semestinya ditarik, dan tidak menemukan bukti meyakinkan tentang dampak buruk kentang yang diuji. Satu studi tidak dapat digeneralisasi ke semua pangan GM. Tinjauan itu tidak membuktikan artikel ditarik atau kekurangan protein menjadi satu-satunya penjelasan. ([Royal Society](https://royalsociety.org/-/media/policy/publications/1999/10092.pdf#page=1), [PubMed](https://pubmed.ncbi.nlm.nih.gov/10533866/))
 - **Studi jagung NK603 Séralini:** artikel 2012 melaporkan tumor dan kematian pada tikus yang diberi NK603 dan/atau Roundup. Jurnal menariknya pada 2013 setelah editor menilai datanya tidak konklusif dan kesimpulannya tidak dapat diandalkan. EFSA menilai kelompok perlakuan terlalu kecil untuk menyimpulkan kanker atau kematian jangka panjang. Kritik ini tidak membuktikan jagung GM menyebabkan tumor ataupun adanya penipuan. ([Pemberitahuan penarikan](https://www.prnewswire.com/news-releases/elsevier-announces-article-retraction-from-journal-food-and-chemical-toxicology-233754901.html), [EFSA](https://www.efsa.europa.eu/en/press/news/121128))
 
+### 6.1 Protokol Cartagena dan keanekaragaman hayati
+
+Protokol Cartagena menyediakan kerangka internasional untuk menangani kemungkinan dampak perpindahan lintas batas organisme hidup termodifikasi (LMO) terhadap keanekaragaman hayati. Prosedur Persetujuan Atas Dasar Informasi Awal umumnya berlaku sebelum perpindahan lintas batas pertama yang disengaja untuk pelepasan ke lingkungan Pihak pengimpor. Ketentuan atau pengecualian lain berlaku bagi LMO untuk pangan/pakan langsung, pemrosesan, transit, atau penggunaan terkendali. Pengawasan budidaya dan impor domestik bergantung pada tanaman, tujuan, dan aturan nasional. ([Pasal 7](https://www.cbd.int/biosafety/articles.shtml?a=cpb-07), [FAQ](https://bch.cbd.int/protocol/cpb_faq.shtml))
+
+```mermaid
+flowchart TD
+BIO["Pokok penilaian risiko lingkungan"]
+BIO --> NT["Dampak pada organisme non-target dan paparan nyata"]
+BIO --> GF["Aliran gen lewat serbuk sari/benih dan kemungkinan persilangan"]
+BIO --> RES["Evolusi resistensi gulma dan hama dalam praktik pengelolaan"]
+NT --> MON["Serbuk sari jagung Bt: nilai menurut sifat dan wilayah"]
+GF --> ISO["Langkah koeksistensi sesuai tanaman dan kondisi lokal"]
+RES --> REF["Refugia dan langkah pengelolaan resistensi lain"]
+```
+
 ### 7.1 Amerika Serikat: kewenangan tiap lembaga
 Kerangka Koordinasi federal tahun 1986 membagi pengawasan menurut tujuan penggunaan dan undang-undang yang berlaku. USDA-APHIS menangani organisme hasil rekayasa tertentu yang dapat berisiko bagi kesehatan tanaman. FDA terutama bertanggung jawab atas keamanan pangan dan pakan; konsultasi varietas tanaman baru bersifat sukarela dan tidak ada persetujuan awal FDA yang berlaku umum untuk semua varietas baru. EPA mengatur pelindung yang diproduksi tanaman (PIP), seperti protein Bt tertentu, berdasarkan hukum pestisida. Karena itu, menyebut seluruh sistem AS sekadar “berbasis produk” kurang tepat.
 
