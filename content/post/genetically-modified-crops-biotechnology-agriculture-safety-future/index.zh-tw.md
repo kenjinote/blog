@@ -168,6 +168,12 @@ Codex指引將重組DNA植物來源食品與適當的傳統對照食品比較，
 
 美國國家科學院等機構的2016年報告未找到可靠證據，顯示當時上市的基改作物與傳統育種作物在人類健康風險上有所不同；報告也承認，細微或長期影響可能難以偵測。世界衛生組織指出，目前上市的GM食品已接受安全評估，但仍應逐一評估各種食品。這些結論不能解讀為對所有作物和性狀的無條件安全保證。([美國國家科學院2016年報告](https://www.nationalacademies.org/news/genetically-engineered-crops-experiences-and-prospects-new-report)、[世界衛生組織](https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods))
 
+### 5.4 普斯陶伊與塞拉利尼研究能說明什麼、不能說明什麼
+
+這兩項研究常出現在GM食品安全討論中，應區分結果與限制：
+- **普斯陶伊的GM馬鈴薯研究：**大鼠餵食結果於1999年以研究通訊形式刊於《刺胳針》。英國皇家學會指出設計、執行和分析有多項問題，認為不應據此下結論，也未找到受測馬鈴薯造成不良影響的有力證據。單一動物、產品、基因和轉殖方法的研究不能推論所有GM食品。該審查未證明論文遭撤稿，也未證明蛋白質不足是結果的唯一解釋。([英國皇家學會](https://royalsociety.org/-/media/policy/publications/1999/10092.pdf#page=1)、[PubMed](https://pubmed.ncbi.nlm.nih.gov/10533866/))
+- **塞拉利尼的NK603玉米研究：**2012年論文報告，接受NK603玉米和／或Roundup的大鼠出現腫瘤與死亡。期刊於2013年撤稿，編輯認為資料不足以得出結論、論文結論不可靠。EFSA指出，各處理組樣本數太少，無法對長期致癌性或死亡率下結論。這些批評不證明腫瘤由GM玉米造成，也不等同於認定研究造假。([撤稿通知](https://www.prnewswire.com/news-releases/elsevier-announces-article-retraction-from-journal-food-and-chemical-toxicology-233754901.html)、[EFSA評估](https://www.efsa.europa.eu/en/press/news/121128))
+
 ### 7.1 美國：各機關依法律權限監管
 1986年建立的聯邦協調架構，依產品用途及各機關的法定權限分配監管職責。USDA-APHIS依植物保護法管理可能危害植物健康的部分基因改造生物。FDA主要負責食品與飼料安全；其新品種諮詢屬自願性質，並沒有適用所有新品種的一般性FDA上市前核准。EPA依農藥法規監管植物內生保護物質（PIP），例如某些Bt蛋白。因此，將美國整套制度簡單稱為「產物導向」並不精確。
 

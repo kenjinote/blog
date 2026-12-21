@@ -168,6 +168,12 @@ Codex指南将重组DNA植物来源食品与适当的传统对照食品比较，
 
 美国国家科学院等机构的2016年报告没有发现可靠证据表明，当时上市的转基因作物与传统育种作物在人类健康风险上存在差异；报告同时承认，微小或长期影响可能难以检出。世界卫生组织指出，目前上市的GM食品经过了安全评估，但每种食品仍应逐案评估。这些结论不能被解读为对所有作物和性状的无条件安全保证。([美国国家科学院2016年报告](https://www.nationalacademies.org/news/genetically-engineered-crops-experiences-and-prospects-new-report)，[世界卫生组织](https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods))
 
+### 5.4 普斯陶伊和塞拉利尼研究能说明什么、不能说明什么
+
+这两项研究常出现在GM食品安全讨论中，应区分结果与局限：
+- **普斯陶伊的GM马铃薯研究：**大鼠喂养结果于1999年以研究通讯形式发表于《柳叶刀》。英国皇家学会指出设计、实施和分析存在多项问题，认为不应据此得出结论，也未发现测试马铃薯造成不良影响的有力证据。一项动物、产品、基因和转化方法的研究不能推广到所有GM食品。该评估没有证明论文被撤稿，也没有证明蛋白质不足是结果的唯一解释。([英国皇家学会](https://royalsociety.org/-/media/policy/publications/1999/10092.pdf#page=1)，[PubMed](https://pubmed.ncbi.nlm.nih.gov/10533866/))
+- **塞拉利尼的NK603玉米研究：**2012年论文报告，接受NK603玉米和/或Roundup的大鼠出现肿瘤和死亡。期刊于2013年撤稿，编辑认为数据不足以得出结论、论文结论不可靠。EFSA指出，各处理组样本量太小，无法对长期致癌性或死亡率作结论。这些批评并不证明肿瘤由GM玉米导致，也不等于认定研究造假。([撤稿通知](https://www.prnewswire.com/news-releases/elsevier-announces-article-retraction-from-journal-food-and-chemical-toxicology-233754901.html)，[EFSA评估](https://www.efsa.europa.eu/en/press/news/121128))
+
 ### 7.1 美国：各机构按法定职责监管
 1986年建立的联邦协调框架按照产品用途和各机构的法定权限分配监管职责。USDA-APHIS依据植物保护法管理可能危害植物健康的部分基因改造生物。FDA主要负责食品和饲料安全；其新品种咨询是自愿的，并不存在适用于所有新品种的一般性FDA上市前审批。EPA依据农药法规监管植物内生保护物质（PIP），例如某些Bt蛋白。因此，把美国整个制度简单概括为“产品导向”并不准确。
 

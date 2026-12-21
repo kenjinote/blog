@@ -168,6 +168,12 @@ Codex 지침은 재조합 DNA 식물 유래 식품을 적절한 기존 식품과
 
 미국 National Academies의 2016년 보고서는 당시 상업적으로 판매되던 유전자변형 작물과 관행 육종 작물 사이에 인체 건강 위험 차이가 있다는 근거를 찾지 못했다. 동시에 미묘하거나 장기적인 영향을 감지하는 데 한계가 있음을 밝혔다. WHO는 현재 시장에 유통되는 GM 식품이 안전성 평가를 통과했다고 설명하면서도 식품별 평가를 강조한다. 이를 모든 작물과 형질에 대한 무조건적 안전 보증으로 해석해서는 안 된다. ([National Academies 2016](https://www.nationalacademies.org/news/genetically-engineered-crops-experiences-and-prospects-new-report), [WHO](https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods))
 
+### 5.4 푸츠타이와 세랄리니 연구가 보여주는 것과 보여주지 못하는 것
+
+두 연구는 GM 식품 안전성 논쟁에서 자주 인용되지만 결과와 한계를 구분해야 한다.
+- **푸츠타이의 GM 감자 연구:** 쥐 먹이 실험 결과는 1999년 *The Lancet* 연구 서신으로 발표되었다. Royal Society는 설계·수행·분석의 여러 문제를 지적하고 결론을 내려서는 안 된다고 했으며, 시험한 감자의 유해 영향을 뒷받침하는 설득력 있는 증거를 찾지 못했다. 한 연구를 모든 GM 식품에 일반화할 수 없다. 이 검토는 논문이 철회되었다거나 단백질 부족만이 결과를 설명한다고 입증하지 않았다. ([Royal Society](https://royalsociety.org/-/media/policy/publications/1999/10092.pdf#page=1), [PubMed](https://pubmed.ncbi.nlm.nih.gov/10533866/))
+- **NK603 옥수수에 관한 세랄리니 연구:** 2012년 논문은 NK603 및/또는 Roundup을 투여한 쥐에서 종양과 사망을 보고했다. 편집자가 자료는 결론을 뒷받침하지 못하고 결론은 신뢰하기 어렵다고 판단해 학술지가 2013년 철회했다. EFSA는 장기 발암성이나 사망률을 결론내리기엔 처리군이 너무 작다고 지적했다. 이는 GM 옥수수가 종양을 일으켰다는 증거나 연구 부정행위 판정이 아니다. ([철회 공지](https://www.prnewswire.com/news-releases/elsevier-announces-article-retraction-from-journal-food-and-chemical-toxicology-233754901.html), [EFSA](https://www.efsa.europa.eu/en/press/news/121128))
+
 ### 7.1 미국: 기관별 법적 관할
 1986년 연방 협력 체계는 용도와 각 기관의 법적 권한에 따라 감독을 나눈다. USDA-APHIS는 식물 건강에 위험을 줄 수 있는 일부 유전자변형 생물을 식물보호법에 따라 다룬다. FDA는 식품·사료 안전을 주로 담당하며, 신규 식물 품종 상담은 자발적이고 모든 신규 품종에 일률적인 FDA 사전승인 제도가 있는 것은 아니다. EPA는 Bt 단백질 등 식물이 만들어 내는 식물 내재성 보호물질(PIP)을 농약 법령에 따라 규제한다. 따라서 미국 체계 전체를 단순히 ‘산물 중심’이라고 부르는 것은 부정확하다.
 
