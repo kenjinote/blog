@@ -98,7 +98,7 @@ sequenceDiagram
     G->>DB: "Resolve Author"
     G->>DB: "Resolve Comments"
     DB-->>G: "All Data Aggregated"
-    G-->>C: "Response (Exactly Requested Data)"
+    G-->>C: "応答（選択したフィールド。エラーを含む場合あり）"
 ```
 
 この図が数えているのはクライアントからAPIへのリクエストです。GraphQLの1リクエストが、サーバー内のリゾルバ呼び出しやデータベースアクセス1回だけを意味するわけではありません。実装によっては複数の下流呼び出しが発生し、バッチ処理などの対策がなければN+1も起こり得ます。

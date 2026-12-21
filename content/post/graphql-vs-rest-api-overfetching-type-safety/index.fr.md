@@ -99,7 +99,7 @@ sequenceDiagram
     G->>DB: "Résoudre l'auteur"
     G->>DB: "Résoudre les commentaires"
     DB-->>G: "Toutes les données agrégées"
-    G-->>C: "Réponse (Exactement les données demandées)"
+    G-->>C: "Réponse (Champs sélectionnés ; erreurs possibles)"
 ```
 
 Ce schéma compte les requêtes du client vers l’API. Une seule requête GraphQL ne signifie pas un seul appel de résolveur ni une seule requête à la base de données. Selon l’implémentation, plusieurs appels en aval peuvent être déclenchés, y compris des requêtes N+1 en l’absence de regroupement ou d’une autre optimisation.

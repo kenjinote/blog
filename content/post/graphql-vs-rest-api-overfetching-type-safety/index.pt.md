@@ -99,7 +99,7 @@ sequenceDiagram
     G->>DB: "Resolve Author"
     G->>DB: "Resolve Comments"
     DB-->>G: "All Data Aggregated"
-    G-->>C: "Response (Exactly Requested Data)"
+    G-->>C: "Resposta (Campos selecionados; pode incluir erros)"
 ```
 
 Este diagrama conta as requisições do cliente para a API. Uma requisição GraphQL não significa uma única execução de resolver ou uma única consulta ao banco de dados. Dependendo da implementação, ela pode acionar várias chamadas downstream, inclusive consultas N+1 se não houver batching ou outra otimização.

@@ -99,7 +99,7 @@ sequenceDiagram
     G->>DB: "Resolve Author"
     G->>DB: "Resolve Comments"
     DB-->>G: "All Data Aggregated"
-    G-->>C: "Response (Exactly Requested Data)"
+    G-->>C: "응답 (선택된 필드; 오류가 포함될 수 있음)"
 ```
 
 이 다이어그램은 클라이언트에서 API로 보내는 요청을 셉니다. GraphQL 요청 한 번이 리졸버 호출이나 데이터베이스 접근 한 번을 뜻하지는 않습니다. 구현에 따라 여러 하위 호출이 발생할 수 있고, 배치 처리 등 최적화가 없으면 N+1 쿼리도 생길 수 있습니다.

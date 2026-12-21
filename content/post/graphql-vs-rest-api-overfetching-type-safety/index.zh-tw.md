@@ -63,7 +63,7 @@ REST 也包含可選的 Code-on-Demand 限制：伺服器可傳送可執行程�
 ### GraphQL 的核心概念
 
 1. **單一端點** ：不同於 REST 為每個資源準備多個 URL（端點），GraphQL 通常僅使用 `/graphql` 這一個單一端點。
-2. 執行成功時，`data` 物件會遵循所選查詢的結構；但 schema 的可為 null 狀態與執行錯誤可能造成 null 值，或回傳帶有 `errors` 的部分資料。
+2. **宣告式資料擷取**：執行成功時，`data` 物件會遵循所選查詢的結構；但 schema 的可為 null 狀態與執行錯誤可能造成 null 值，或回傳帶有 `errors` 的部分資料。
 3. **強型別（結構描述驅動）** ：API 的規格由 GraphQL Schema Definition Language (SDL) 嚴格定義了型別。
 
 GraphQL 讓客戶端選擇回應欄位與結構，並在一次操作中要求相關資料。因此，對某些畫面而言，它可以減少 API 回應中的多餘欄位，以及客戶端額外的往返請求。但這不保證後端工作量或資料庫存取次數會減少：解析器與資料來源的設計仍可能造成 N+1 查詢或高成本處理。
@@ -99,7 +99,7 @@ sequenceDiagram
     G->>DB: "Resolve Author"
     G->>DB: "Resolve Comments"
     DB-->>G: "All Data Aggregated"
-    G-->>C: "Response (Exactly Requested Data)"
+    G-->>C: "Response (Selected Fields; Errors Possible)"
 ```
 
 此圖計算的是客戶端到 API 的請求。一次 GraphQL 請求不代表只會呼叫一次解析器或資料庫。依實作方式而定，它可能觸發多個下游呼叫；若沒有批次處理或其他最佳化，也可能出現 N+1 查詢。

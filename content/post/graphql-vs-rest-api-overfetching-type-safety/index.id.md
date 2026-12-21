@@ -99,7 +99,7 @@ sequenceDiagram
     G->>DB: "Selesaikan Penulis"
     G->>DB: "Selesaikan Komentar"
     DB-->>G: "Semua Data Dikumpulkan"
-    G-->>C: "Respons (Data Sesuai yang Diminta)"
+    G-->>C: "Respons (Field yang dipilih; mungkin ada error)"
 ```
 
 Diagram ini menghitung permintaan dari klien ke API. Satu permintaan GraphQL tidak berarti hanya satu pemanggilan resolver atau satu kueri database. Bergantung pada implementasinya, permintaan tersebut dapat memicu beberapa panggilan downstream, termasuk kueri N+1 jika batching atau optimisasi lain tidak digunakan.

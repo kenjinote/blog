@@ -99,7 +99,7 @@ sequenceDiagram
     G->>DB: "Resolve Author"
     G->>DB: "Resolve Comments"
     DB-->>G: "All Data Aggregated"
-    G-->>C: "Response (Exactly Requested Data)"
+    G-->>C: "Response (Selected Fields; Errors Possible)"
 ```
 
 यह चित्र क्लाइंट से API तक के अनुरोध गिनता है। एक GraphQL अनुरोध का अर्थ एक resolver या एक database call नहीं है। कार्यान्वयन के अनुसार इससे कई downstream calls हो सकती हैं, और batching या अन्य optimization न होने पर N+1 queries भी हो सकती हैं।

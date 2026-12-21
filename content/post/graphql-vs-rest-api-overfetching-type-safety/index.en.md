@@ -99,7 +99,7 @@ sequenceDiagram
     G->>DB: "Resolve Author"
     G->>DB: "Resolve Comments"
     DB-->>G: "All Data Aggregated"
-    G-->>C: "Response (Exactly Requested Data)"
+    G-->>C: "Response (Selected Fields; Errors Possible)"
 ```
 
 This diagram counts requests from the client to the API. A single GraphQL request does not mean a single resolver or database call: depending on the implementation, it can trigger multiple downstream calls, including N+1 queries unless batching or another optimization is used.
