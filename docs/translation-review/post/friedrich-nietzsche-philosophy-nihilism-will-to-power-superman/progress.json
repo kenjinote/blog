@@ -88,14 +88,15 @@
     "Compared the English Chapter 3 with the Japanese source; removed the biological-incapacity description of ressentiment, restored the inability-to-retaliate meaning, and clarified Nietzsche’s account of meaningless suffering, bad conscience, ascetic explanation, and self-denial. Added SEP Nietzsche reference.",
     "Completed the English Introduction and Chapters 1–3 sentence-level comparison on 2026-12-21; restored Wagner/Tribschen context and expanded the Madman, master/slave morality, and ressentiment explanations.",
     "Completed current English and German Introduction/Chapters 1–3 sentence-level reviews; expanded omitted biography, Wagner context, Madman passage, moral-genealogy details, and ressentiment explanation.",
-    "Rechecked the Spanish Introduction and Chapters 1–3; restored biographical/Wagner context and expanded the Madman passage and moral-genealogy detail. Spanish full-article scope remains incomplete."
+    "Rechecked the Spanish Introduction and Chapters 1–3; restored biographical/Wagner context and expanded the Madman passage and moral-genealogy detail. Spanish full-article scope remains incomplete.",
+    "Rechecked the French Introduction and Chapters 1–3; restored biographical/Wagner context and expanded the Madman passage and moral-genealogy details. French full-article scope remains incomplete."
   ],
   "build": {
     "command": "hugo --contentDir <isolated Nietzsche content> --destination <isolated output> --minify",
     "hugoVersion": "v0.139.0 extended",
     "exitCode": 0,
     "generatedArticleRoutes": 13,
-    "renderedChecks": "Generated Japanese and all 12 translations after current Spanish edits.",
+    "renderedChecks": "Generated Japanese and all 12 translations after current French edits.",
     "limitations": [
       "Article-only layout and Portuguese theme-string warnings remain.",
       "No browser visual, accessibility, full-site, or deployed-page check was performed."
@@ -182,6 +183,18 @@
       "scope": "Spanish Introduction and Chapters 1–3 compared paragraph by paragraph with Japanese.",
       "localesChanged": [
         "es"
+      ],
+      "pendingLocales": [],
+      "findings": [
+        "Added Carl Ludwig Nietzsche’s name and Wagner’s Gesamtkunstwerk/Germanic-myth context.",
+        "Expanded the Madman passage, master/slave morality, and ressentiment examples."
+      ]
+    },
+    "frenchIntroductionChapters1to3": {
+      "reviewedAt": "2026-12-21",
+      "scope": "French Introduction and Chapters 1–3 compared paragraph by paragraph with Japanese.",
+      "localesChanged": [
+        "fr"
       ],
       "pendingLocales": [],
       "findings": [
