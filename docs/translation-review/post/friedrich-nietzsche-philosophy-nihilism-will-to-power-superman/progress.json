@@ -14,7 +14,7 @@
     "findings": [
       "The English edition lacked the Japanese Chapter 7 section on the Apollonian and Dionysian; that section has now been translated and inserted.",
       "The English chapter numbering now matches Japanese Chapters 8–10 for the masterworks, reception, and contemporary relevance.",
-      "After the earlier additions, all 12 translated editions now contain headings for Japanese Chapters 1–10 (English also has an added conclusion). This is structural coverage only: non-English body text remains substantially abridged, and sentence-level meaning and coverage still require review.",
+      "Heading parity alone does not show full prose coverage. At this checkpoint, English and German have current sentence-level reviews; the other ten translations still require full review and substantive coverage-gap resolution.",
       "German wording that implied Nietzsche exposed philosophical traditions “as dynamite and fate” was clarified; the sentence now separates his self-description from his critique.",
       "German wording that attributed a lack of capacity for action to the oppressed was corrected to the source meaning: inability to retaliate directly.",
       "German claims about the posthumous Will to Power compilation were made more precise, and German chapters on the Apollonian/Dionysian drives and the major works were added.",
@@ -86,17 +86,18 @@
     "Compared the English introduction and Chapter 1 with the Japanese source; corrected the active-nihilism chart, softened overclaiming about Nietzsche’s critique, restored contemporary AI/biotechnology context and the Lou von Salomé episode, qualified the possibly anecdotal horse story, and described The Will to Power as a posthumous note compilation. Added and checked SEP and Nietzsche Source references.",
     "Compared the English introduction and Chapters 1–2 with the Japanese source; corrected overclaiming and gaps in the death-of-God/nihilism discussion, restored Lou von Salomé and contemporary AI/biotechnology coverage, qualified the horse-collapse story, clarified the posthumous Will to Power compilation, and repaired the active-nihilism table. Added SEP, Cambridge, and Nietzsche Source references.",
     "Compared the English Chapter 3 with the Japanese source; removed the biological-incapacity description of ressentiment, restored the inability-to-retaliate meaning, and clarified Nietzsche’s account of meaningless suffering, bad conscience, ascetic explanation, and self-denial. Added SEP Nietzsche reference.",
-    "Completed the English Introduction and Chapters 1–3 sentence-level comparison on 2026-12-21; restored Wagner/Tribschen context and expanded the Madman, master/slave morality, and ressentiment explanations."
+    "Completed the English Introduction and Chapters 1–3 sentence-level comparison on 2026-12-21; restored Wagner/Tribschen context and expanded the Madman, master/slave morality, and ressentiment explanations.",
+    "Completed current English and German Introduction/Chapters 1–3 sentence-level reviews; expanded omitted biography, Wagner context, Madman passage, moral-genealogy details, and ressentiment explanation."
   ],
   "build": {
     "command": "hugo --contentDir <isolated Nietzsche content> --destination <isolated output> --minify",
     "hugoVersion": "v0.139.0 extended",
     "exitCode": 0,
     "generatedArticleRoutes": 13,
-    "renderedChecks": "Generated Japanese and all 12 translated routes after current English edits; no page-generation failure.",
+    "renderedChecks": "Generated the Japanese page and all 12 translations after current English and German edits.",
     "limitations": [
-      "Article-only build warns about absent search/archive/JSON home layouts and Portuguese theme strings.",
-      "No current browser visual, accessibility, full-site, or deployed-page check was performed."
+      "Article-only build emitted absent search/archive/JSON-home layout and Portuguese theme-string warnings.",
+      "No browser visual, accessibility, full-site, or deployed-page checks were performed."
     ]
   },
   "integration": {
@@ -108,11 +109,10 @@
   },
   "remaining": [
     "Full sentence-level meaning and terminology review of the eleven remaining translations.",
-    "Confirm and document omissions in the 11 non-English editions; expand or otherwise resolve substantive coverage gaps.",
+    "Confirm and document omissions in the ten remaining non-English editions; expand or otherwise resolve substantive coverage gaps.",
     "Inspect Mermaid diagrams and verify internal/external links.",
     "Run cumulative/full-site integration build and post-publication checks.",
     "Obtain native-language editor review where available.",
-    "Complete a full sentence-level comparison of the German edition and verify the Mermaid diagram.",
     "Complete a full sentence-level comparison of the Spanish edition and verify its Mermaid diagram.",
     "Complete a full sentence-level comparison of the French edition and verify its Mermaid diagram.",
     "Complete a full sentence-level comparison of the Russian edition and verify its Mermaid diagram.",
@@ -162,11 +162,18 @@
       ],
       "pendingLocales": [],
       "findings": [
-        "Added the father’s name (Carl Ludwig Nietzsche) omitted from the English biography.",
-        "Restored the source’s account of Wagner’s Gesamtkunstwerk, Germanic myth, and hoped-for revival of Greek tragedy.",
-        "Expanded the Madman passage to preserve the horizon, unchained-earth, falling, and up/down imagery.",
-        "Expanded master/slave morality to preserve primary self-affirmation, secondary 'bad', inability to retaliate, and the revaluation of weakness and poverty.",
-        "Clarified ressentiment as inward hostility turning toward imagined revenge and value reversal."
+        "Added father Carl Ludwig Nietzsche; restored Wagner’s Gesamtkunstwerk/Germanic-myth context; expanded the Madman quotation and master/slave morality and ressentiment explanations."
+      ]
+    },
+    "germanIntroductionChapters1to3": {
+      "reviewedAt": "2026-12-21",
+      "scope": "German Introduction and Chapters 1–3 compared paragraph by paragraph with the current Japanese source.",
+      "localesChanged": [
+        "de"
+      ],
+      "pendingLocales": [],
+      "findings": [
+        "Aligned Chapter 1 heading; added father Carl Ludwig Nietzsche and Wagner’s Gesamtkunstwerk/Germanic-myth context; expanded the Madman passage and moral-genealogy/ressentiment explanations."
       ]
     }
   }

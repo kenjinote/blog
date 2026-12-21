@@ -89905,10 +89905,10 @@
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "sourceHash": "41ce414246b8155461cd29ab4d7cb1a6fd57141bb69b52b6ac03d8075f110e24",
-      "translationHash": "3156cc95f117c5e5a4a5c024d0fec9aa24f8eb6550e70268442af29efd5ceb0f",
+      "translationHash": "cfeb96e9bf37469837ae27372a3b2309d47fbffbf2760ecde02fa515f47c7402",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/review.json",
-      "evidenceHash": "912f4710b505e788da3e659d01d40cb486403249ac3b9fa03576a29a669f8160",
+      "evidenceHash": "9f9f4cb0e5dc11215b1b725f3393b3df0b50586741f35e455ed7540ead48b5bd",
       "scopeIncomplete": false
     },
     "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.de.md": {
@@ -89916,11 +89916,11 @@
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "sourceHash": "41ce414246b8155461cd29ab4d7cb1a6fd57141bb69b52b6ac03d8075f110e24",
-      "translationHash": "23c7778114295fc310cd7f1cf9428c70d4acb755dfef6daa85f4a12ce8036eba",
+      "translationHash": "4e4d49d6a04c359bece6af52be1247ccf4bd42a2ef360339394f81a55c510859",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/review.json",
-      "evidenceHash": "0f7c2d57929c4073054a2f0c99f3451d9e9e43eeff4c75eb200bea6e3da01df2",
-      "scopeIncomplete": true
+      "evidenceHash": "60728c721c6daafe5a10321b648bda18d128a5118d7db7dafdccfff3946a98db",
+      "scopeIncomplete": false
     },
     "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.es.md": {
       "source": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ja.md",
