@@ -69,8 +69,28 @@ Eine Expressionskassette kann Promotor, codierende Sequenz, Terminator-/RNA-Vera
 ## Kapitel 2: Biochemische Wirkmechanismen transgener Pflanzen
 
 ### 2.1 Herbizidtoleranz: Glyphosat und Glufosinat
-- **Glyphosat** hemmt EPSPS im Shikimatweg. Es bindet an die PEP-Bindungsstelle; die Hemmung ist kompetitiv gegenüber PEP und unkompetitiv gegenüber S3P. Das bakterielle CP4-EPSPS aus *Agrobacterium* sp. CP4 ist weniger empfindlich gegenüber Glyphosat und ermöglicht Toleranz bei Anwendung nach den zugelassenen Bedingungen, keine vollständige Immunität.
-- **Glufosinat** hemmt die Glutaminsynthetase (GS), wodurch Ammoniak ansteigen und der pflanzliche Stoffwechsel gestört werden kann. PAT, codiert durch *pat* oder *bar*, acetyliert Phosphinothricin zu einem Produkt, das GS nicht hemmt. *pat* stammt von *Streptomyces viridochromogenes*, *bar* von *S. hygroscopicus*.
+
+Herbizidtolerante Kulturen können die Unkrautbekämpfung unter zugelassenen Anwendungsbedingungen vereinfachen. Die Wirkung hängt von Kultur, Unkraut, Produkt und Anwendung ab; wiederholte Nutzung derselben Wirkungsweise kann resistente Unkräuter selektieren.
+
+#### ① Glyphosattoleranz
+
+Glyphosat hemmt EPSPS im Shikimatweg, den Pflanzen und viele Mikroorganismen zur Synthese aromatischer Aminosäuren nutzen. EPSPS verwendet S3P und PEP als Substrate. Glyphosat bindet an der PEP-Bindungsstelle und hemmt kompetitiv gegenüber PEP, aber unkompetitiv gegenüber S3P. Tieren fehlt der Shikimatweg; sie beziehen aromatische Aminosäuren aus der Nahrung. ([Strukturstudie](https://pmc.ncbi.nlm.nih.gov/articles/PMC2665107/))
+
+Roundup-Ready-Kulturen exprimieren CP4-EPSPS aus *Agrobacterium* sp. Stamm CP4. Das Enzym reagiert weniger empfindlich auf Glyphosat und kann seine Aktivität bewahren. Dadurch toleriert die Kultur Glyphosat bei zugelassener Anwendung, ist aber nicht vollständig immun. ([CP4-EPSPS-Studie](https://pmc.ncbi.nlm.nih.gov/articles/PMC6333898/))
+
+```mermaid
+flowchart TD
+PEP["Phosphoenolpyruvat (PEP)"] & S3P["Shikimat-3-phosphat (S3P)"] --> ENZEPSPS-Enzym
+GLY["Glyphosat"] -. "bindet an PEP-Stelle und hemmt" .-> ENZ
+ENZ -- "Hemmung stört den Weg" --> ARO["weniger Synthese aromatischer Aminosäuren"]
+CP4["eingeführtes CP4-EPSPS"] -- "weniger glyphosatempfindlich" --> BYPASS["Toleranz bei zugelassener Anwendung"]
+```
+
+#### ② Glufosinattoleranz
+
+Glufosinat ist mit dem mikrobiellen Phosphinothricin (PPT) verwandt und hemmt die Glutaminsynthetase (GS), die an der pflanzlichen Stickstoffassimilation beteiligt ist. Dadurch können Ammoniak ansteigen und Glutamin sinken. ([EPA-Bewertung zu PAT](https://archive.epa.gov/scipoly/sap/meetings/web/pdf/pipinertenvironmentalriskassessment11-18-05.pdf#page=2))
+
+Die eingeführten Gene *pat* und *bar* codieren PAT. Das Enzym nutzt Acetyl-CoA, um PPT zu N-acetylieren und in ein GS nicht hemmendes Produkt umzuwandeln. *pat* stammt von *Streptomyces viridochromogenes*, *bar* von *S. hygroscopicus*. ([FAO-Bewertung](https://www.fao.org/fileadmin/user_upload/gmfp/docs/A1081-GM-AppR-SD1.pdf#page=10))
 
 ### 2.2 Insektenresistenz: Bt-Cry-Proteine
 Kristalline Endotoxine von *Bacillus thuringiensis* (Cry-Proteine) besitzen eine strikte Wirtsspezifität:

@@ -68,17 +68,29 @@ DNA를 입힌 금·텅스텐 등의 입자를 식물 조직으로 가속하는 �
 
 ## 제2장: 주요 GM 형질의 생화학적 작용 기전
 
-### 2.1 제초제 내성: 글리포세이트 및 글루포시네이트
-- **글리포세이트**는 시키메이트 경로의 EPSPS를 억제합니다. PEP 결합 부위에 결합하며 PEP에 대해서는 경쟁적, S3P에 대해서는 비경쟁적 억제를 보입니다. *Agrobacterium* sp. CP4 유래 CP4-EPSPS는 글리포세이트에 덜 민감해 등록된 사용 조건에서 작물의 내성을 돕지만 완전한 면역을 뜻하지는 않습니다.
-- **글루포시네이트**는 글루타민 합성효소(GS)를 억제해 암모니아 축적과 식물 대사 교란을 일으킬 수 있습니다. *pat* 또는 *bar*가 만드는 PAT는 포스피노트리신을 아세틸화하여 GS를 억제하지 않는 물질로 바꿉니다. *pat*은 *Streptomyces viridochromogenes*, *bar*는 *S. hygroscopicus*에서 유래했습니다.
+### 2.1 제초제 내성: 글리포세이트와 글루포시네이트
+
+제초제 내성 작물은 등록된 사용 조건에서 특정 제초제에 견뎌 잡초 관리를 단순화할 수 있다. 효과는 작물·잡초·제품·살포 조건에 따라 다르며, 같은 작용기전에 반복 의존하면 저항성 잡초가 선택될 수 있다.
+
+#### ① 글리포세이트 내성
+
+글리포세이트는 식물과 여러 미생물이 방향족 아미노산을 합성하는 시킴산 경로의 EPSPS를 억제한다. EPSPS는 S3P와 PEP를 기질로 사용한다. 글리포세이트는 PEP 결합 부위에 결합해 PEP에 대해서는 경쟁적, S3P에 대해서는 불경쟁적으로 억제한다. 동물에는 이 경로가 없어 방향족 아미노산을 먹이에서 얻는다. ([구조 연구](https://pmc.ncbi.nlm.nih.gov/articles/PMC2665107/))
+
+Roundup Ready 작물은 *Agrobacterium* sp. CP4 균주의 CP4-EPSPS를 발현한다. 이 효소는 글리포세이트에 덜 민감하고 활성을 유지할 수 있어 등록 조건에 따른 살포를 견디게 한다. 완전한 면역을 뜻하지는 않는다. ([CP4-EPSPS 연구](https://pmc.ncbi.nlm.nih.gov/articles/PMC6333898/))
 
 ```mermaid
 flowchart TD
-    PEP["포스포에놀피루브산 (PEP)"] & S3P["시키메이트-3-인산 (S3P)"] --> ENZ{"EPSPS 효소"}
-    GLY["글리포세이트"] -. "PEP 부위에 결합해 억제" .-> ENZ
-    ENZ -- "억제되면 경로가 저해됨" --> ARO["방향족 아미노산 합성 저하"]
-    CP4["도입된 CP4-EPSPS"] -- "글리포세이트에 덜 민감" --> BYPASS["등록 사용 조건에서 작물 내성"]
+PEP["포스포엔올피루브산 (PEP)"] & S3P["시킴산-3-인산 (S3P)"] --> ENZEPSPS 효소
+GLY["글리포세이트"] -. "PEP 부위에 결합해 억제" .-> ENZ
+ENZ -- "억제로 경로가 교란됨" --> ARO["방향족 아미노산 합성 감소"]
+CP4["도입된 CP4-EPSPS"] -- "글리포세이트에 덜 민감" --> BYPASS["등록 사용 조건에서 작물이 내성"]
 ```
+
+#### ② 글루포시네이트 내성
+
+글루포시네이트는 미생물 물질 포스피노트리신(PPT)과 관련되며 식물의 질소 동화에 관여하는 글루타민 합성효소(GS)를 억제한다. 이로 인해 암모니아가 축적되고 글루타민이 줄 수 있다. ([EPA PAT 평가](https://archive.epa.gov/scipoly/sap/meetings/web/pdf/pipinertenvironmentalriskassessment11-18-05.pdf#page=2))
+
+도입된 *pat*와 *bar* 유전자는 PAT를 암호화한다. PAT는 아세틸-CoA를 사용해 PPT를 N-아세틸화하고 GS를 억제하지 않는 물질로 바꾼다. *pat*는 *Streptomyces viridochromogenes*, *bar*는 *S. hygroscopicus* 유래다. ([FAO 평가](https://www.fao.org/fileadmin/user_upload/gmfp/docs/A1081-GM-AppR-SD1.pdf#page=10))
 
 ### 2.2 해충 저항성: 바실러스 튜링겐시스(Bt) Cry 단백질
 1. **알칼리 장내 용해**: 불활성 프로톡신(130 kDa)이 나비목 유충의 강알칼리성 중장(pH 9.0~11.0)에서 용해됩니다.

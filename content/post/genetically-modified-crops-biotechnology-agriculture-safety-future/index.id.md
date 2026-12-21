@@ -68,9 +68,29 @@ Kaset dapat memuat promotor, urutan pengkode, wilayah terminator/pemrosesan RNA,
 
 ## Bab 2: Biokimia Sifat Transgenik Utama
 
-### 2.1 Toleransi Herbisida: Glifosat dan Glufosinat
-- **Glifosat** menghambat EPSPS pada jalur sikimat dengan berikatan di lokasi PEP; penghambatannya kompetitif terhadap PEP dan uncompetitive (akompetitif) terhadap S3P. CP4-EPSPS dari *Agrobacterium* sp. CP4 kurang sensitif terhadap glifosat sehingga tanaman dapat toleran bila digunakan sesuai ketentuan produk, bukan kebal sepenuhnya.
-- **Glufosinat** menghambat glutamin sintetase (GS), yang dapat menyebabkan akumulasi amonia dan mengganggu metabolisme tanaman. PAT yang dikodekan oleh *pat* atau *bar* mengasetilasi fosfinotrisin menjadi produk yang tidak menghambat GS. *pat* terkait dengan *Streptomyces viridochromogenes* dan *bar* dengan *S. hygroscopicus*.
+### 2.1 Toleransi herbisida: glifosat dan glufosinat
+
+Tanaman toleran herbisida dapat memudahkan pengendalian gulma dalam kondisi penggunaan terdaftar. Efektivitasnya bergantung pada tanaman, gulma, produk, dan aplikasi; ketergantungan berulang pada satu cara kerja dapat menyeleksi gulma resisten.
+
+#### ① Toleransi glifosat
+
+Glifosat menghambat EPSPS pada jalur shikimat yang digunakan tanaman dan banyak mikroorganisme untuk membuat asam amino aromatik. EPSPS memakai S3P dan PEP sebagai substrat. Glifosat berikatan di situs PEP: penghambatannya kompetitif terhadap PEP dan unkompetitif terhadap S3P. Hewan tidak memiliki jalur ini dan memperoleh asam amino dari makanan. ([Studi struktur](https://pmc.ncbi.nlm.nih.gov/articles/PMC2665107/))
+
+Tanaman Roundup Ready mengekspresikan CP4-EPSPS dari *Agrobacterium* sp. strain CP4. Enzim ini kurang peka terhadap glifosat dan dapat mempertahankan aktivitas, sehingga tanaman toleran saat herbisida digunakan sesuai ketentuan terdaftar; bukan berarti kebal sepenuhnya. ([Studi CP4-EPSPS](https://pmc.ncbi.nlm.nih.gov/articles/PMC6333898/))
+
+```mermaid
+flowchart TD
+PEP["Fosfoenolpiruvat (PEP)"] & S3P["Shikimat-3-fosfat (S3P)"] --> ENZEnzim EPSPS
+GLY["Glifosat"] -. "berikatan di situs PEP dan menghambat" .-> ENZ
+ENZ -- "penghambatan mengganggu jalur" --> ARO["sintesis asam amino aromatik menurun"]
+CP4["CP4-EPSPS yang dimasukkan"] -- "kurang peka terhadap glifosat" --> BYPASS["Tanaman toleran pada penggunaan terdaftar"]
+```
+
+#### ② Toleransi glufosinat
+
+Glufosinat berkaitan dengan fosfinotrisin (PPT) mikroba dan menghambat glutamin sintetase (GS), yang terlibat dalam asimilasi nitrogen tanaman. Hal ini dapat meningkatkan amonia dan menurunkan glutamin. ([Penilaian PAT oleh EPA](https://archive.epa.gov/scipoly/sap/meetings/web/pdf/pipinertenvironmentalriskassessment11-18-05.pdf#page=2))
+
+Gen *pat* dan *bar* yang dimasukkan mengode PAT. Dengan asetil-KoA, PAT mengasetilasi PPT menjadi produk yang tidak menghambat GS. *pat* berasal dari *Streptomyces viridochromogenes* dan *bar* dari *S. hygroscopicus*. ([Penilaian FAO](https://www.fao.org/fileadmin/user_upload/gmfp/docs/A1081-GM-AppR-SD1.pdf#page=10))
 
 ### 2.2 Ketahanan Hama: Protein Cry dari Bacillus thuringiensis
 1. **Pelarutan Basa**: Kristal protoksin (130 kDa) hanya larut dalam usus tengah larva lepidoptera yang bersifat basa kuat (pH 9,0–11,0).

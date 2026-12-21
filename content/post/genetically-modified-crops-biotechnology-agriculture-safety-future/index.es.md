@@ -69,8 +69,28 @@ Un casete puede contener promotor, secuencia codificante, región terminadora/pr
 ## Capítulo 2: Mecanismos bioquímicos de los rasgos transgénicos
 
 ### 2.1 Tolerancia a herbicidas: glifosato y glufosinato
-- **Glifosato**: inhibe EPSPS en la vía del shikimato. Se une al sitio de PEP; la inhibición es competitiva respecto de PEP y acompetitiva respecto de S3P. CP4-EPSPS, de *Agrobacterium* sp. CP4, es menos sensible al glifosato y permite tolerancia cuando se aplica según las condiciones autorizadas; no confiere inmunidad completa.
-- **Glufosinato**: inhibe la glutamina sintetasa (GS), lo que puede acumular amoníaco y alterar el metabolismo vegetal. PAT, codificada por *pat* o *bar*, acetila la fosfinotricina y la convierte en un producto que no inhibe GS. *pat* se asocia con *Streptomyces viridochromogenes* y *bar* con *S. hygroscopicus*.
+
+Los cultivos tolerantes pueden facilitar el control de malezas bajo las condiciones de uso autorizadas. La eficacia depende del cultivo, la maleza, el producto y la aplicación; depender repetidamente del mismo mecanismo puede seleccionar malezas resistentes.
+
+#### ① Tolerancia al glifosato
+
+El glifosato inhibe EPSPS, enzima de la ruta del shikimato que plantas y muchos microorganismos usan para sintetizar aminoácidos aromáticos. EPSPS utiliza S3P y PEP. El glifosato se une al sitio de PEP: compite con PEP y es no competitivo respecto de S3P. Los animales carecen de esta ruta y obtienen esos aminoácidos de la dieta. ([Estudio estructural](https://pmc.ncbi.nlm.nih.gov/articles/PMC2665107/))
+
+Los cultivos Roundup Ready expresan CP4-EPSPS de *Agrobacterium* sp. cepa CP4. Esta enzima es menos sensible al glifosato y puede conservar actividad, por lo que el cultivo lo tolera bajo condiciones autorizadas; no es inmune por completo. ([Estudio de CP4-EPSPS](https://pmc.ncbi.nlm.nih.gov/articles/PMC6333898/))
+
+```mermaid
+flowchart TD
+PEP["Fosfoenolpiruvato (PEP)"] & S3P["Shikimato-3-fosfato (S3P)"] --> ENZEnzima EPSPS
+GLY["Glifosato"] -. "se une al sitio PEP e inhibe" .-> ENZ
+ENZ -- "la inhibición altera la ruta" --> ARO["menor síntesis de aminoácidos aromáticos"]
+CP4["CP4-EPSPS introducida"] -- "menos sensible al glifosato" --> BYPASS["Tolerancia bajo uso autorizado"]
+```
+
+#### ② Tolerancia al glufosinato
+
+El glufosinato se relaciona con la fosfinotricina (PPT) microbiana e inhibe la glutamina sintetasa (GS), que participa en la asimilación de nitrógeno vegetal. Puede acumularse amoníaco y disminuir la glutamina. ([Evaluación de PAT de EPA](https://archive.epa.gov/scipoly/sap/meetings/web/pdf/pipinertenvironmentalriskassessment11-18-05.pdf#page=2))
+
+Los genes introducidos *pat* y *bar* codifican PAT. Con acetil-CoA, PAT N-acetila PPT y lo convierte en un producto que no inhibe GS. *pat* se asocia con *Streptomyces viridochromogenes* y *bar* con *S. hygroscopicus*. ([Evaluación de FAO](https://www.fao.org/fileadmin/user_upload/gmfp/docs/A1081-GM-AppR-SD1.pdf#page=10))
 
 ### 2.2 Resistencia a insectos: Proteínas Cry de Bacillus thuringiensis
 1. **Solubilización alcalina**: Las protoxinas cristalinas (130 kDa) se solubilizan únicamente en el intestino alcalino (pH 9,0–11,0) de las orugas diana.

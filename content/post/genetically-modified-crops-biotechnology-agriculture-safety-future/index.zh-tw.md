@@ -68,17 +68,29 @@ CALLUS --> SELECT["篩選並評估轉殖細胞"]
 
 ## 第2章：主要基改性狀的生物化學作用機轉
 
-### 2.1 抗除草劑性狀：草甘膦與草銨膦
-- **草甘膦**：抑制莽草酸途徑中的EPSPS，並結合在PEP結合位點；相對於PEP是競爭性抑制，相對於S3P則為反競爭性抑制。來自 *Agrobacterium* sp. CP4 的 CP4-EPSPS 對草甘膦敏感性較低，使作物在依登記條件施用時具有耐受性，並非完全免疫。
-- **草銨膦**：抑制麩醯胺酸合成酶（GS），可能造成氨累積並干擾植物代謝。*pat* 或 *bar* 編碼的PAT會乙醯化草銨膦中的膦絲菌素，使其轉化為不抑制GS的產物。*pat* 與 *Streptomyces viridochromogenes* 有關，*bar* 與 *S. hygroscopicus* 有關。
+### 2.1 除草劑耐受：嘉磷塞與固殺草
+
+耐除草劑作物可在登記使用條件下耐受特定除草劑，因而簡化雜草管理。效果取決於作物、雜草、藥劑及施用條件；反覆依賴相同作用機制可能選出抗性雜草。
+
+#### ① 嘉磷塞耐受
+
+嘉磷塞抑制EPSPS。此酵素位於莽草酸途徑，植物和許多微生物利用該途徑合成芳香族胺基酸。EPSPS以S3P與PEP為受質。嘉磷塞結合PEP結合位點：相對於PEP為競爭性抑制，相對於S3P為反競爭性抑制。動物沒有莽草酸途徑，須從食物取得芳香族胺基酸。([EPSPS結構研究](https://pmc.ncbi.nlm.nih.gov/articles/PMC2665107/))
+
+Roundup Ready等作物表現來自*Agrobacterium* sp. CP4菌株的CP4-EPSPS。此酵素對嘉磷塞較不敏感且可維持活性，使作物在登記條件下耐受施藥；這不代表完全免疫。([CP4-EPSPS研究](https://pmc.ncbi.nlm.nih.gov/articles/PMC6333898/))
 
 ```mermaid
 flowchart TD
-    PEP["磷酸烯醇式丙酮酸 (PEP)"] & S3P["莽草酸-3-磷酸 (S3P)"] --> ENZ{"EPSPS酵素"}
-    GLY["草甘膦"] -. "結合PEP位點並抑制" .-> ENZ
-    ENZ -- "受抑後途徑受阻" --> ARO["芳香族胺基酸合成下降"]
-    CP4["導入的CP4-EPSPS"] -- "對草甘膦敏感性較低" --> BYPASS["依登記條件施用時作物耐受"]
+PEP["磷酸烯醇丙酮酸（PEP）"] & S3P["莽草酸-3-磷酸（S3P）"] --> ENZEPSPS酵素
+GLY["嘉磷塞"] -. "結合PEP位點並抑制" .-> ENZ
+ENZ -- "受抑制後途徑受阻" --> ARO["芳香族胺基酸合成降低"]
+CP4["導入的CP4-EPSPS"] -- "對嘉磷塞較不敏感" --> BYPASS["作物耐受登記條件下的施用"]
 ```
+
+#### ② 固殺草耐受
+
+固殺草與微生物產生的膦絲菌素（PPT）相關，並抑制植物氮同化所需的麩醯胺合成酶（GS），可能造成氨累積及麩醯胺下降。([EPA的PAT評估](https://archive.epa.gov/scipoly/sap/meetings/web/pdf/pipinertenvironmentalriskassessment11-18-05.pdf#page=2))
+
+導入的*pat*與*bar*基因編碼PAT。PAT利用乙醯輔酶A將PPT進行N-乙醯化，轉成不會抑制GS的產物。*pat*與*Streptomyces viridochromogenes*有關，*bar*與*S. hygroscopicus*有關。([FAO評估](https://www.fao.org/fileadmin/user_upload/gmfp/docs/A1081-GM-AppR-SD1.pdf#page=10))
 
 ### 2.2 抗蟲性狀：蘇雲金芽孢桿菌（Bt）Cry晶體蛋白
 1. **鹼性腸道溶解**：無活性的晶體原毒素（約130 kDa）僅在鱗翅目昆蟲特有的強鹼性中腸（pH 9.0–11.0）中溶解。

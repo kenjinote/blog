@@ -68,17 +68,29 @@ CALLUS --> SELECT["筛选并评估转化细胞"]
 
 ## 第2章：主要转基因性状的生物化学作用机理
 
-### 2.1 耐除草剂性状：草甘膦与草铵膦
-- **草甘膦**：抑制莽草酸途径中的EPSPS，并结合在PEP结合位点；相对于PEP是竞争性抑制，相对于S3P则为反竞争性抑制。来自 *Agrobacterium* sp. CP4 的 CP4-EPSPS 对草甘膦敏感性较低，使作物在按登记条件施用时表现出耐受性，并非完全免疫。
-- **草铵膦**：抑制谷氨酰胺合成酶（GS），可能造成氨积累并扰乱植物代谢。*pat* 或 *bar* 编码的PAT会乙酰化草铵膦中的膦丝菌素，使其转化为不抑制GS的产物。*pat* 与 *Streptomyces viridochromogenes* 相关，*bar* 与 *S. hygroscopicus* 相关。
+### 2.1 除草剂耐受：草甘膦与草铵膦
+
+耐除草剂作物可在登记的使用条件下耐受特定除草剂，从而简化杂草管理。效果取决于作物、杂草、制剂和施用条件；反复依赖同一作用机制可能选择出抗性杂草。
+
+#### ① 草甘膦耐受
+
+草甘膦抑制EPSPS。该酶属于莽草酸途径，植物和许多微生物利用此途径合成芳香族氨基酸。EPSPS以S3P和PEP为底物。草甘膦结合PEP结合位点：相对于PEP为竞争性抑制，相对于S3P为反竞争性抑制。动物没有莽草酸途径，需从食物获得芳香族氨基酸。([EPSPS结构研究](https://pmc.ncbi.nlm.nih.gov/articles/PMC2665107/))
+
+Roundup Ready等作物表达来自*Agrobacterium* sp. CP4菌株的CP4-EPSPS。该酶对草甘膦不太敏感，能较好维持活性，使作物在登记条件下耐受施药；这并非完全免疫。([CP4-EPSPS研究](https://pmc.ncbi.nlm.nih.gov/articles/PMC6333898/))
 
 ```mermaid
 flowchart TD
-    PEP["磷酸烯醇式丙酮酸 (PEP)"] & S3P["莽草酸-3-磷酸 (S3P)"] --> ENZ{"EPSPS酶"}
-    GLY["草甘膦"] -. "结合PEP位点并抑制" .-> ENZ
-    ENZ -- "受抑后途径受阻" --> ARO["芳香族氨基酸合成下降"]
-    CP4["导入的CP4-EPSPS"] -- "对草甘膦敏感性较低" --> BYPASS["按登记条件施用时作物耐受"]
+PEP["磷酸烯醇式丙酮酸（PEP）"] & S3P["莽草酸-3-磷酸（S3P）"] --> ENZEPSPS酶
+GLY["草甘膦"] -. "结合PEP位点并抑制" .-> ENZ
+ENZ -- "受抑制后途径受阻" --> ARO["芳香族氨基酸合成减少"]
+CP4["导入的CP4-EPSPS"] -- "对草甘膦较不敏感" --> BYPASS["作物耐受登记条件下的使用"]
 ```
+
+#### ② 草铵膦耐受
+
+草铵膦与微生物产生的膦丝菌素（PPT）相关，并抑制植物氮同化过程中的谷氨酰胺合成酶（GS），可能导致氨积累、谷氨酰胺减少。([EPA的PAT评估](https://archive.epa.gov/scipoly/sap/meetings/web/pdf/pipinertenvironmentalriskassessment11-18-05.pdf#page=2))
+
+导入的*pat*和*bar*基因编码PAT。PAT利用乙酰辅酶A对PPT进行N-乙酰化，将其转化为不抑制GS的产物。*pat*与*Streptomyces viridochromogenes*有关，*bar*与*S. hygroscopicus*有关。([FAO评估](https://www.fao.org/fileadmin/user_upload/gmfp/docs/A1081-GM-AppR-SD1.pdf#page=10))
 
 ### 2.2 抗虫性状：苏云金芽孢杆菌（Bt）Cry晶体蛋白
 1. **碱性肠道溶解**：无活性的晶体原毒素（约130 kDa）仅在鳞翅目昆虫特有的强碱性中肠（pH 9.0–11.0）中溶解。

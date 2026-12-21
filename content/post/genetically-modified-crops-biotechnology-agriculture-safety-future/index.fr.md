@@ -69,8 +69,28 @@ Une cassette peut comprendre un promoteur, une séquence codante, une région de
 ## Chapitre 2 : Biochimie des caractères transgéniques majeurs
 
 ### 2.1 Tolérance aux herbicides : glyphosate et glufosinate
-- **Glyphosate** : il inhibe l’EPSPS de la voie du shikimate et se lie au site de fixation du PEP ; l’inhibition est compétitive vis-à-vis du PEP et incompétitive vis-à-vis du S3P. CP4-EPSPS, issu d’*Agrobacterium* sp. CP4, est moins sensible au glyphosate et permet une tolérance dans les conditions d’emploi autorisées, sans immunité complète.
-- **Glufosinate** : il inhibe la glutamine synthétase (GS), ce qui peut entraîner une accumulation d’ammoniac et perturber le métabolisme végétal. La PAT codée par *pat* ou *bar* acétyle la phosphinothricine en un produit qui n’inhibe pas la GS. *pat* est associé à *Streptomyces viridochromogenes* et *bar* à *S. hygroscopicus*.
+
+Les cultures tolérantes peuvent simplifier le désherbage dans les conditions d’utilisation autorisées. L’efficacité dépend de la culture, des adventices, du produit et de l’application ; la dépendance répétée à un même mode d’action peut sélectionner des adventices résistantes.
+
+#### ① Tolérance au glyphosate
+
+Le glyphosate inhibe l’EPSPS de la voie du shikimate, utilisée par les plantes et de nombreux microorganismes pour synthétiser les acides aminés aromatiques. L’EPSPS utilise le S3P et le PEP. Le glyphosate se lie au site du PEP : il est compétitif vis-à-vis du PEP et incompétitif vis-à-vis du S3P. Les animaux n’ont pas cette voie et obtiennent ces acides aminés par l’alimentation. ([Étude structurale](https://pmc.ncbi.nlm.nih.gov/articles/PMC2665107/))
+
+Les cultures Roundup Ready expriment CP4-EPSPS d’*Agrobacterium* sp. souche CP4. Cette enzyme est moins sensible au glyphosate et peut conserver son activité ; la culture le tolère donc dans les conditions autorisées, sans en être totalement immunisée. ([Étude CP4-EPSPS](https://pmc.ncbi.nlm.nih.gov/articles/PMC6333898/))
+
+```mermaid
+flowchart TD
+PEP["Phosphoénolpyruvate (PEP)"] & S3P["Shikimate-3-phosphate (S3P)"] --> ENZEnzyme EPSPS
+GLY["Glyphosate"] -. "se lie au site PEP et inhibe" .-> ENZ
+ENZ -- "l’inhibition perturbe la voie" --> ARO["réduction de la synthèse d’acides aminés aromatiques"]
+CP4["CP4-EPSPS introduite"] -- "moins sensible au glyphosate" --> BYPASS["Tolérance dans les conditions autorisées"]
+```
+
+#### ② Tolérance au glufosinate
+
+Le glufosinate est apparenté à la phosphinothricine (PPT) microbienne et inhibe la glutamine synthétase (GS), impliquée dans l’assimilation de l’azote par les plantes. Cela peut entraîner une accumulation d’ammoniac et une baisse de glutamine. ([Évaluation EPA de PAT](https://archive.epa.gov/scipoly/sap/meetings/web/pdf/pipinertenvironmentalriskassessment11-18-05.pdf#page=2))
+
+Les gènes introduits *pat* et *bar* codent la PAT. Avec l’acétyl-CoA, elle N-acétyle le PPT et le transforme en produit qui n’inhibe pas la GS. *pat* est associé à *Streptomyces viridochromogenes* et *bar* à *S. hygroscopicus*. ([Évaluation FAO](https://www.fao.org/fileadmin/user_upload/gmfp/docs/A1081-GM-AppR-SD1.pdf#page=10))
 
 ### 2.2 Résistance aux insectes : Toxines Cry de Bacillus thuringiensis
 1. **Solubilisation** : Les cristaux de protoxine (130 kDa) se dissolvent uniquement dans le tube digestif alcalin (pH 9,0–11,0) des insectes cibles.
