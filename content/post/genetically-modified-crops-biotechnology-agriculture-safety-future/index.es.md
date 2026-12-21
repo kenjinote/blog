@@ -131,10 +131,22 @@ Las normas pueden cambiar; consulte las autoridades para cada producto. Fuentes:
 
 ---
 
-## Capítulo 8: Aceptación social, psicología del consumidor y mitos
-- **Sesgos cognitivos**: Esencialismo psicológico intuitivo y aversión a riesgos tecnológicos percibidos como involuntarios.
-- **Marketing del miedo**: Comercialización de etiquetas «Non-GMO» en productos químicamente incapaces de contener OGM (sal, agua).
-- **Superación del modelo de déficit**: Comunicación empática basada en valores compartidos en lugar de imposiciones técnicas unidireccionales.
+## Capítulo 8: Psicología del consumidor, etiquetado y comunicación científica
+
+### 8.1 La percepción del riesgo no depende solo de la probabilidad
+Las personas también consideran la gravedad posible, si pueden elegir o controlar el riesgo, la familiaridad, la confianza institucional y cómo se distribuyen beneficios y cargas. La investigación describe estos factores; no demuestra que quienes expresan preocupación sean irracionales o estén sesgados en general. En los alimentos modificados genéticamente conviene separar las pruebas de seguridad de un producto concreto de las cuestiones de confianza, ética y política agrícola.
+
+### 8.2 Lenguaje cargado y declaraciones «sin OMG»
+Términos despectivos como «Frankenfood» pueden reducir una tecnología compleja a asociaciones con lo monstruoso o antinatural. Todas las partes deberían evitar atribuir motivos o acusar de mala conducta a organizaciones y empresas sin pruebas. Una declaración «sin OMG» describe un producto según una norma de etiquetado o verificación y los ingredientes cubiertos; por sí sola no demuestra que sea más seguro que un producto comparable.
+
+### 8.3 Etiquetado voluntario en Japón
+Las normas japonesas de etiquetado voluntario cambiaron con efecto desde el 1 de abril de 2023. Para soja, maíz y sus alimentos derivados, puede indicarse una gestión adecuada de segregación si la mezcla involuntaria se mantiene en el 5 % o menos. La declaración «no modificado genéticamente» requiere registros de segregación y verificación científica de que la soja o el maíz cubiertos no contienen cultivos OMG. La regla del 5 % no se aplica de forma uniforme a todos los demás cultivos.
+
+### 8.4 Comunicar la ciencia con contexto
+El conocimiento puede influir en las actitudes, pero no las determina por sí solo; también importa el contexto social e institucional. La comunicación debe permitir preguntas y explicar pruebas, límites, incertidumbre, beneficios y regulación, sin suponer que la información unilateral resolverá todas las inquietudes. El «efecto contraproducente» no es una regla general: en experimentos de corrección no aumentó la dependencia de información errónea en condiciones habituales; los resultados fueron mixtos cuando se provocó escepticismo hacia la corrección.
+
+
+Fuentes: [percepción del riesgo](https://doi.org/10.1126/science.3563507), [riesgo y emoción](https://doi.org/10.1111/j.0272-4332.2004.00433.x), [conocimiento y actitudes](https://doi.org/10.1177/0963662504042690), [experimentos sobre correcciones](https://pmc.ncbi.nlm.nih.gov/articles/PMC10317933/) y [reglas de etiquetado de la CAA de Japón](https://www.caa.go.jp/policies/policy/food_labeling/quality/genetically_modified/).
 
 ---
 

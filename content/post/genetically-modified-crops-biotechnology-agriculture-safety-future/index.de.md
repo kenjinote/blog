@@ -131,10 +131,21 @@ Die Regeln können sich ändern; produktspezifische Entscheidungen sind bei den 
 
 ---
 
-## Kapitel 8: Verbraucherpsychologie und Risikokommunikation
-- **Kognitive Verzerrungen**: Intuitiver Essentialismus (Ablehnung des „Unnatürlichen“) und Null-Risiko-Verzerrung schüren Skepsis.
-- **Kommerzialisierte Angst**: „Ohne Gentechnik“-Labels auf Produkten ohne jegliches GM-Pendant (Salz, Mineralwasser) monetarisieren Verunsicherung.
-- **Dialog statt Belehrung**: Abkehr vom wissenschaftlichen Defizitmodell hin zu wertebasiertem, transparentem Risikodialog.
+## Kapitel 8: Verbraucherpsychologie, Kennzeichnung und Wissenschaftskommunikation
+
+### 8.1 Risikowahrnehmung hängt nicht nur von Wahrscheinlichkeit ab
+Menschen berücksichtigen auch mögliche Schadensschwere, Freiwilligkeit und Kontrolle, Vertrautheit, Vertrauen in Institutionen sowie die Verteilung von Nutzen und Lasten. Die Forschung zur Risikowahrnehmung beschreibt solche Faktoren; sie belegt nicht, dass Menschen mit Bedenken generell irrational oder voreingenommen sind. Bei gentechnisch veränderten Lebensmitteln sind Sicherheitsbelege zu einem konkreten Produkt von Fragen zu Vertrauen, Ethik und Agrarpolitik zu unterscheiden.
+
+### 8.2 Wertende Sprache und „Ohne Gentechnik“-Angaben
+Abwertende Begriffe wie „Frankenfood“ können eine komplexe Technik auf Bilder des Unnatürlichen verengen. Alle Seiten sollten Motive nicht unterstellen und Organisationen oder Unternehmen ohne Belege keines Fehlverhaltens beschuldigen. Eine „Ohne Gentechnik“-Angabe beschreibt ein Produkt nach einem bestimmten Kennzeichnungs- oder Prüfstandard und dessen Zutaten. Sie beweist für sich allein keinen Sicherheitsvorteil.
+
+### 8.3 Freiwillige Kennzeichnung in Japan
+Japans freiwillige Kennzeichnungsregeln wurden mit Wirkung zum 1. April 2023 geändert. Bei Soja, Mais und daraus hergestellten Lebensmitteln kann eine geeignete getrennte Erzeugung und Verteilung angegeben werden, wenn unbeabsichtigte Beimischungen höchstens 5 % betragen. Die Angabe „nicht gentechnisch verändert“ erfordert zusätzlich zu den Nachweisen der Trennung eine wissenschaftliche Prüfung, dass die betroffene Soja- oder Maiszutat keine GVO enthält. Die 5%-Regel gilt nicht einheitlich für alle anderen Kulturpflanzen.
+
+### 8.4 Wissenschaft mit Kontext vermitteln
+Wissen kann Einstellungen beeinflussen, bestimmt sie aber nicht allein; auch soziale und institutionelle Zusammenhänge sind relevant. Gute Kommunikation lädt zu Fragen ein und erklärt Belege, Grenzen, Unsicherheit, Nutzen und Regulierung, statt anzunehmen, einseitige Information löse alle Bedenken. Ein „Backfire-Effekt“ ist keine allgemeine Regel: In Korrektur-Experimenten stieg die Abhängigkeit von Fehlinformation unter normalen Bedingungen nicht; bei gezielt erzeugter Skepsis waren die Ergebnisse gemischt.
+
+Quellen: [Risikowahrnehmung](https://doi.org/10.1126/science.3563507), [Risiko und Gefühle](https://doi.org/10.1111/j.0272-4332.2004.00433.x), [Wissen und Einstellungen](https://doi.org/10.1177/0963662504042690), [Experimente zu Korrekturen](https://pmc.ncbi.nlm.nih.gov/articles/PMC10317933/) und [japanische Kennzeichnungsregeln](https://www.caa.go.jp/policies/policy/food_labeling/quality/genetically_modified/).
 
 ---
 

@@ -130,10 +130,22 @@ Les règles évoluent ; vérifier les décisions applicables à chaque produit a
 
 ---
 
-## Chapitre 8 : Psychologie du consommateur et rejet sociétal
-- **Biais cognitifs** : Essentialisme psychologique (rejet de l'artifice), heuristique d'affect et biais du risque zéro.
-- **Marketing de la peur** : Exploitation commerciale des labels « Sans OGM » sur des denrées non concernées (sel, eau).
-- **Évolution de la communication** : Abandon du modèle du déficit au profit d'un dialogue participatif fondé sur les valeurs éthiques et la transparence.
+## Chapitre 8 : Psychologie du consommateur, étiquetage et communication scientifique
+
+### 8.1 La perception du risque ne dépend pas seulement de sa probabilité
+Les personnes tiennent aussi compte de la gravité possible, du choix et du contrôle qu’elles perçoivent, de la familiarité, de la confiance envers les institutions et de la répartition des bénéfices et des charges. La recherche décrit ces facteurs ; elle ne prouve pas que les personnes inquiètes sont généralement irrationnelles ou biaisées. Pour les aliments génétiquement modifiés, il faut distinguer les preuves de sécurité d’un produit précis des questions de confiance, d’éthique et de politique agricole.
+
+### 8.2 Langage péjoratif et mentions « sans OGM »
+Des termes péjoratifs comme « Frankenfood » peuvent réduire une technique complexe à des associations avec le monstrueux ou l’artificiel. Chaque camp devrait éviter de prêter des intentions à l’autre ou d’accuser sans preuve des organisations ou des entreprises. Une mention « sans OGM » décrit un produit selon une norme d’étiquetage ou de vérification et les ingrédients concernés ; elle ne prouve pas, à elle seule, qu’il est plus sûr qu’un produit comparable.
+
+### 8.3 Étiquetage volontaire au Japon
+Les règles japonaises d’étiquetage volontaire ont changé le 1er avril 2023. Pour le soja, le maïs et leurs produits transformés, une gestion appropriée de la séparation peut être indiquée si le mélange involontaire ne dépasse pas 5 %. La mention « non génétiquement modifié » exige des documents sur la séparation ainsi qu’une vérification scientifique de l’absence d’OGM dans le soja ou le maïs concerné. Le seuil de 5 % ne s’applique pas uniformément aux autres cultures.
+
+### 8.4 Communiquer la science avec son contexte
+Les connaissances peuvent influencer les attitudes, sans les déterminer à elles seules ; le contexte social et institutionnel compte aussi. La communication devrait accueillir les questions et expliquer les preuves, les limites, l’incertitude, les bénéfices et le rôle de la réglementation, sans supposer qu’une information unilatérale répondra à toute inquiétude. L’« effet boomerang » n’est pas une règle générale : des expériences de correction n’ont pas constaté d’augmentation de la dépendance à la désinformation dans des conditions ordinaires ; les résultats étaient mixtes lorsque le scepticisme envers la correction était provoqué.
+
+
+Sources : [perception du risque](https://doi.org/10.1126/science.3563507), [risque et émotion](https://doi.org/10.1111/j.0272-4332.2004.00433.x), [connaissances et attitudes](https://doi.org/10.1177/0963662504042690), [expériences sur les corrections](https://pmc.ncbi.nlm.nih.gov/articles/PMC10317933/) et [règles japonaises d’étiquetage](https://www.caa.go.jp/policies/policy/food_labeling/quality/genetically_modified/).
 
 ---
 

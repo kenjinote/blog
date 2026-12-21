@@ -130,10 +130,21 @@ As regras podem mudar; consulte as autoridades para decisões sobre cada produto
 
 ---
 
-## Capítulo 8: Percepção pública e comunicação de riscos
-- **Vieses cognitivos**: Essencialismo psicológico intuitivo e aversão aos riscos considerados artificiais.
-- **Monetização do medo**: Uso de rótulos "Livre de Transgênicos" em produtos que nunca tiveram equivalente GM (sal, água mineral).
-- **Diálogo empático**: Superação do modelo do déficit de informação através de debates abertos e éticos sobre sustentabilidade.
+## Capítulo 8: Psicologia do consumidor, rotulagem e comunicação científica
+
+### 8.1 A percepção de risco não depende apenas da probabilidade
+As pessoas também consideram a gravidade possível, se podem escolher ou controlar o risco, a familiaridade, a confiança nas instituições e a distribuição de benefícios e custos. A pesquisa sobre percepção de risco descreve esses fatores; não demonstra que pessoas preocupadas sejam, em geral, irracionais ou tendenciosas. Em alimentos geneticamente modificados, é importante separar as evidências de segurança de um produto específico de questões de confiança, ética e política agrícola.
+
+### 8.2 Linguagem carregada e alegações “Non-GMO”
+Termos depreciativos como “Frankenfood” podem reduzir uma tecnologia complexa a imagens de monstruosidade ou artificialidade. Todos os lados devem evitar presumir motivos ou acusar organizações e empresas de conduta imprópria sem provas. Uma alegação “Non-GMO” descreve um produto segundo determinado padrão de rotulagem ou verificação e os ingredientes abrangidos; por si só, não prova que seja mais seguro que um alimento comparável.
+
+### 8.3 Rotulagem voluntária no Japão
+As regras japonesas de rotulagem voluntária de OGM mudaram em 1º de abril de 2023. Para soja, milho e alimentos derivados, pode-se informar a gestão adequada de segregação quando a mistura não intencional é mantida em até 5%. A alegação “não geneticamente modificado” exige registros de segregação e verificação científica de que a soja ou o milho abrangidos não contêm culturas OGM. A regra de 5% não se aplica uniformemente a todas as demais culturas.
+
+### 8.4 Comunicar ciência com contexto
+O conhecimento pode influenciar atitudes, mas não as determina sozinho; o contexto social e institucional também importa. A comunicação deve acolher perguntas e explicar evidências, limites, incerteza, benefícios e o papel da regulação, sem presumir que informação unilateral resolverá todas as preocupações. O “efeito rebote” não é uma regra geral: experimentos de correção não observaram maior dependência de desinformação em condições comuns; os resultados foram mistos quando se induziu ceticismo em relação à correção.
+
+Fontes: [percepção de risco](https://doi.org/10.1126/science.3563507), [risco e emoção](https://doi.org/10.1111/j.0272-4332.2004.00433.x), [conhecimento e atitudes](https://doi.org/10.1177/0963662504042690), [experimentos sobre correções](https://pmc.ncbi.nlm.nih.gov/articles/PMC10317933/) e [regras japonesas de rotulagem](https://www.caa.go.jp/policies/policy/food_labeling/quality/genetically_modified/)。
 
 ---
 

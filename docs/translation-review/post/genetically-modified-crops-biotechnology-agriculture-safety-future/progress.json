@@ -3,94 +3,94 @@
   "article": "post/genetically-modified-crops-biotechnology-agriculture-safety-future",
   "updatedAt": "2026-12-22",
   "reviewer": "Codex (AI)",
-  "status": "partial_sections_1_1_to_1_4_2_1_to_2_5_3_1_to_3_5_4_1_to_4_4_5_1_to_5_4_6_1_to_6_4_and_7_1_to_7_3_reviewed_article_scope_incomplete",
-  "scope": "Compared Japanese Sections 1.1–1.4, 2.1–2.4, 3.1–3.5, 4.1–4.4, 5.1–5.4, and 6.1–6.4 with English and all 11 other translations. Chapter 1 corrections qualified maize domestication genetics, cross-breeding barriers/linkage drag, induced mutation breeding, the 1973 recombinant-plasmid experiment, restriction enzymes/ligase, Agrobacterium transfer and integration, monocot transformation, biolistic protocols, and expression cassette claims. Chapter 4 corrections updated dated adoption data and qualified economic/environmental estimates, no-till/carbon claims, market concentration, and seed-saving rules. Other documented corrections cover herbicide mechanisms/tolerance, PRSV resistance, Golden Rice nutrition, genome-editing claims, food-safety assessment, Cartagena AIA scope, monarch-butterfly risk, gene flow, weed resistance, and Bt refuge assumptions. Chapters 2.5, 7–10, the introduction/conclusion, remaining content, native-speaker review, and publication checks remain incomplete. Section 2.5 was also checked: MON 87460’s RNA-chaperone mechanism is presented as expected rather than fully resolved, field-yield evidence is limited to water-stress conditions and trial contexts, and persistent stomatal/photosynthetic protection is not claimed. Chapter 7.1–7.3 was also compared across all 13 editions and updated for current U.S., EU, and Japanese regulatory status; obsolete 7.4 claims were removed. Chapters 8–10, the introduction/conclusion, remaining content, native-speaker review, visual/accessibility review, deployment, and post-publication checks remain pending.",
+  "status": "partial_sections_1_1_to_1_4_2_1_to_2_5_3_1_to_3_5_4_1_to_4_4_5_1_to_5_4_6_1_to_6_4_7_1_to_7_3_and_8_1_to_8_4_reviewed_article_scope_incomplete",
+  "scope": "Compared Japanese Sections 1.1–1.4, 2.1–2.5, 3.1–3.5, 4.1–4.4, 5.1–5.4, 6.1–6.4, 7.1–7.3, and 8.1–8.4 with the English edition and all 11 other language editions. Verified and corrected claims in breeding history, trait mechanisms, genome editing, adoption/economic data, food safety, ecology, current U.S./EU/Japan regulation, consumer risk perception, Japanese labeling rules, and science communication. The article remains incomplete: Chapters 9–10, the introduction, conclusion, and any other undocumented content remain unreviewed. Native-speaker, visual/accessibility, deployment, and post-publication checks remain pending.",
   "source": {
     "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ja.md",
-    "hash": "27cdda571bafe49859022d091e757e8f065dbfdcaa423df06517b59b7cd9eb80",
+    "hash": "47efee4071ad14bcc5da319a417c423a2f543242a79069e8fd658bc3a548e14e",
     "editions": 1
   },
   "translations": {
     "ar": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ar.md",
-      "hash": "a5c75bfb92ca3177d3419fbe9b91004d4c80acc681292346936c4885bdddbe29",
+      "hash": "aa2cd35d9530735f46aed1d9c8adbd0dba33d511618898bbf7ef4eefed83db0e",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "de": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.de.md",
-      "hash": "903a9adc281497a7ef89d8ad6707227eaf1061672aa10a14b3d4d2ad6e8a4fb3",
+      "hash": "2e2d16a5d926667129195e53d322b62f38fbc8c414573f3cf0d44e8ae15ba477",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "en": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.en.md",
-      "hash": "a205ba79900b5b5998cb9d25f789b87b7ed7c40293030eed6a4a7341f6bb308e",
+      "hash": "ec0f568acb915a66b9b999d91decf5d2be163a250a4542d01f3af39b9bb8af0c",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "es": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.es.md",
-      "hash": "3cd4550dc6068c95142d52ce88070435ae91e37c351af72fa535c8051e863970",
+      "hash": "40e29ea2cd961a71814ab0bbf3aecd84206a4639974df0f3769f63456ee8c531",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "fr": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.fr.md",
-      "hash": "2227801ddcf086674cd5747af0262bb1d0c65561950f9388abbdb17f9924633b",
+      "hash": "a54d32ddaf04a126e607d51de823dc5aee67292e9af07c33f5990dfaf89f8d92",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "hi": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.hi.md",
-      "hash": "ea5af5bbc295f787efc90230905e987e9494cb1612e8b0a0f41a44a36407a8d2",
+      "hash": "5f07d70e77623f94f68454c551a6dc8a924daf562f5542b5296ae38b5d1ff793",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "id": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.id.md",
-      "hash": "102d593c1f1926fe49e462e325cae99dbe5206989fabcbf2ac79ec95aa9932ec",
+      "hash": "54451759d4d1f4147d0e23275b6f67ba987e9fa8f7b0caf301f09de33e775767",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "ko": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ko.md",
-      "hash": "e1f8e7a8e198dd5dbb1a20d40935b657938923cb13ac25b94e510ef970ee4143",
+      "hash": "dd98d7fb7943ee0446f8d9522c0497f04340d2f7e9d5098855be4b33ced77690",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "pt": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.pt.md",
-      "hash": "d5f29c4da5add6523233d78d0a6c3e0942ea1ac8b46b634c2fd50c170bf74fc3",
+      "hash": "243fe29bfb92e9bf63325224d2c841e471dc80b55c69a865d4cdc19ccaa1dbfe",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "ru": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ru.md",
-      "hash": "c43b2cd6e35fb58cf839b8dce45260e9fa13a708df1298a27cab8af1a11148b3",
+      "hash": "d5bbf6bdaaf0c7e216f65be123f2d6de4f526257a6998358419a226a841732e2",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "zh-cn": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.zh-cn.md",
-      "hash": "7703bc24a6c62fd6537ac607a188413722cdcd23d2a1122c884c60a95e88c559",
+      "hash": "f18faada2cfd0131fffe53791c874b98cace2372bbb7e98d6c8cb0cb50516f3b",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "zh-tw": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.zh-tw.md",
-      "hash": "af2a8e61621a79be75e682633288b723d40fe8a794bcf412e0d9cc5829041a46",
+      "hash": "5c4c38eb56508c73fc4e3560a4a883766cc67d94a27bd36d111cc65e594909f4",
       "status": "scope_incomplete",
       "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
@@ -99,22 +99,22 @@
   "sectionReview": {
     "reviewedAt": "2026-12-22",
     "reviewer": "Codex (AI)",
-    "status": "partial_sections_1_1_to_1_4_2_1_to_2_5_3_1_to_3_5_4_1_to_4_4_5_1_to_5_4_6_1_to_6_4_and_7_1_to_7_3_reviewed",
-    "scope": "Compared Japanese Chapters 1–7 and all 12 translations only for the sections listed in evidence. Chapter 7 covered current U.S. agency roles/SECURE vacatur, EU Regulation 2026/1388 and 2028 application date, and Japanese environment/food/labeling distinctions. The whole article remains incomplete; chapters 8–10, introduction/conclusion, native-speaker, visual/accessibility, deployment, and post-publication checks are pending.",
-    "sourceHash": "27cdda571bafe49859022d091e757e8f065dbfdcaa423df06517b59b7cd9eb80",
+    "status": "partial_sections_1_1_to_1_4_2_1_to_2_5_3_1_to_3_5_4_1_to_4_4_5_1_to_5_4_6_1_to_6_4_7_1_to_7_3_and_8_1_to_8_4_reviewed",
+    "scope": "Compared Japanese Sections 1.1–1.4, 2.1–2.5, 3.1–3.5, 4.1–4.4, 5.1–5.4, 6.1–6.4, 7.1–7.3, and 8.1–8.4 with all 12 translations. Other article content remains unreviewed; native-speaker review, visual/accessibility review, production deployment, and post-publication checks remain pending.",
+    "sourceHash": "47efee4071ad14bcc5da319a417c423a2f543242a79069e8fd658bc3a548e14e",
     "translationHashes": {
-      "ar": "a5c75bfb92ca3177d3419fbe9b91004d4c80acc681292346936c4885bdddbe29",
-      "de": "903a9adc281497a7ef89d8ad6707227eaf1061672aa10a14b3d4d2ad6e8a4fb3",
-      "en": "a205ba79900b5b5998cb9d25f789b87b7ed7c40293030eed6a4a7341f6bb308e",
-      "es": "3cd4550dc6068c95142d52ce88070435ae91e37c351af72fa535c8051e863970",
-      "fr": "2227801ddcf086674cd5747af0262bb1d0c65561950f9388abbdb17f9924633b",
-      "hi": "ea5af5bbc295f787efc90230905e987e9494cb1612e8b0a0f41a44a36407a8d2",
-      "id": "102d593c1f1926fe49e462e325cae99dbe5206989fabcbf2ac79ec95aa9932ec",
-      "ko": "e1f8e7a8e198dd5dbb1a20d40935b657938923cb13ac25b94e510ef970ee4143",
-      "pt": "d5f29c4da5add6523233d78d0a6c3e0942ea1ac8b46b634c2fd50c170bf74fc3",
-      "ru": "c43b2cd6e35fb58cf839b8dce45260e9fa13a708df1298a27cab8af1a11148b3",
-      "zh-cn": "7703bc24a6c62fd6537ac607a188413722cdcd23d2a1122c884c60a95e88c559",
-      "zh-tw": "af2a8e61621a79be75e682633288b723d40fe8a794bcf412e0d9cc5829041a46"
+      "ar": "aa2cd35d9530735f46aed1d9c8adbd0dba33d511618898bbf7ef4eefed83db0e",
+      "de": "2e2d16a5d926667129195e53d322b62f38fbc8c414573f3cf0d44e8ae15ba477",
+      "en": "ec0f568acb915a66b9b999d91decf5d2be163a250a4542d01f3af39b9bb8af0c",
+      "es": "40e29ea2cd961a71814ab0bbf3aecd84206a4639974df0f3769f63456ee8c531",
+      "fr": "a54d32ddaf04a126e607d51de823dc5aee67292e9af07c33f5990dfaf89f8d92",
+      "hi": "5f07d70e77623f94f68454c551a6dc8a924daf562f5542b5296ae38b5d1ff793",
+      "id": "54451759d4d1f4147d0e23275b6f67ba987e9fa8f7b0caf301f09de33e775767",
+      "ko": "dd98d7fb7943ee0446f8d9522c0497f04340d2f7e9d5098855be4b33ced77690",
+      "pt": "243fe29bfb92e9bf63325224d2c841e471dc80b55c69a865d4cdc19ccaa1dbfe",
+      "ru": "d5bbf6bdaaf0c7e216f65be123f2d6de4f526257a6998358419a226a841732e2",
+      "zh-cn": "f18faada2cfd0131fffe53791c874b98cace2372bbb7e98d6c8cb0cb50516f3b",
+      "zh-tw": "5c4c38eb56508c73fc4e3560a4a883766cc67d94a27bd36d111cc65e594909f4"
     },
     "referencesChecked": [
       "https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods",

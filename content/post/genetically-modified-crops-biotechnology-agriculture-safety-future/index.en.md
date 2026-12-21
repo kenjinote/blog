@@ -312,19 +312,29 @@ Rules and procedures can change, so check the relevant authority for a product-s
 
 ---
 
-## Chapter 8: Consumer Psychology, Ethics, and Risk Communication
+## Chapter 8: Consumer Psychology, Labeling, and Science Communication
 
-### 8.1 Cognitive Biases Driving Public Fear
-Consumer aversion to GM food stems from deep-rooted cognitive psychology:
-- **Intuitive Essentialism**: Human cognition naturally attributes an unalterable "essence" to living species; cross-species gene transfer is perceived as an ontological violation of natural order.
-- **Affect Heuristic and Dread Risk**: People accept familiar, voluntary risks (e.g., driving or alcohol) but react with intense dread to invisible, involuntary technological risks.
-- **Zero-Risk Bias**: Demanding impossible absolute guarantees ("100% zero risk") prevents rational risk-benefit evaluations.
+### 8.1 Risk Perception Is Not Determined by Probability Alone
+People assess risks using more than statistical likelihood. Perceived severity, voluntariness, control, familiarity, trust in institutions, and how benefits and burdens are distributed can also matter. Risk-perception research describes these influences; it does not establish that people with concerns are irrational or biased as a group.
 
-### 8.2 The "Frankenfood" Propaganda and Fear-Based Marketing
-Tabloid media and advocacy campaigns commercialized fear. Food corporations capitalized on this anxiety through "Non-GMO Project" butterfly labels on products that never possessed a GM counterpart (e.g., salt, water, and blueberries), institutionalizing scientific distrust for commercial gain.
+For genetically engineered foods, discussions should distinguish evidence about the safety of a particular crop, trait, and use from questions about labeling, trust in companies or regulators, ethics, and agricultural policy. Concerns differ among people and communities.
 
-### 8.3 Overcoming the Information Deficit Model
-Early scientific communication failed by adopting the **Deficit Model**—assuming public skepticism arose merely from a lack of scientific literacy. Psychological research demonstrates that bombarding anxious citizens with technical data triggers a defensive "backfire effect." Modern risk communication emphasizes empathetic, values-based deliberation that acknowledges legitimate ethical and societal concerns while demystifying molecular facts.
+### 8.2 Loaded Language and “Non-GMO” Claims
+Derogatory terms such as “Frankenfood” can frame a complex technology through associations with monstrosity or unnaturalness and can narrow debate. Advocates on any side should avoid assuming opponents’ motives or accusing organizations and businesses of misconduct without evidence.
+
+A “Non-GMO” or similar claim describes a product under a particular labeling or verification standard and its covered ingredients. The claim alone does not prove that the food is safer than a comparable food. Readers should check which ingredients the claim covers and what standard was used.
+
+### 8.3 Japan’s Voluntary “Not Genetically Modified” Label
+Japan revised its voluntary GMO labeling rules effective April 1, 2023. For soybeans, maize, and foods made from them, identity-preserved handling that keeps unintended admixture at or below 5% can be described as having appropriate segregation management. The claim “not genetically modified” requires records supporting segregation as well as scientific verification that the covered soybean or maize contains no GM crop. The same 5% rule does not apply uniformly to every other covered crop.
+
+These rules clarify what a label means; they are not a comparative safety assessment of GM and non-GM foods. Check the current rule for the crop and wording in question.
+
+### 8.4 Communicating Science with Context
+Scientific knowledge can influence attitudes, but knowledge alone does not determine them. Research finds a more complex relationship than a simple “knowledge deficit” account, with social and institutional context also relevant. Communication should therefore invite questions and explain evidence, limits, uncertainty, benefits, and the role of regulation rather than assuming that one-way information will resolve every concern.
+
+A “backfire effect,” in which a correction strengthens a misconception, is not a general rule. In experiments on corrections, researchers found no increase in reliance on misinformation under ordinary conditions; results were mixed in a condition designed to create skepticism toward the correction. This does not establish that the same effect occurs for concerns about GM foods.
+
+Sources: [risk perception (Slovic, 1987)](https://doi.org/10.1126/science.3563507), [risk and affect (Slovic et al., 2004)](https://doi.org/10.1111/j.0272-4332.2004.00433.x), [knowledge and attitudes toward science (Sturgis & Allum, 2004)](https://doi.org/10.1177/0963662504042690), [experiments on corrections and backfire (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10317933/), and [Japan CAA GMO labeling rules](https://www.caa.go.jp/policies/policy/food_labeling/quality/genetically_modified/).
 
 ---
 

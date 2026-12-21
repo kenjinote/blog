@@ -130,10 +130,21 @@ Aturan dapat berubah; periksa sumber resmi untuk keputusan tiap produk: [APHIS d
 
 ---
 
-## Bab 8: Persepsi Konsumen dan Komunikasi Risiko
-- **Bias Kognitif**: Esensialisme intuitif (penolakan terhadap hal "tidak alami") dan bias risiko nol.
-- **Komersialisasi Ketakutan**: Label "Non-GMO" pada komoditas yang tidak pernah memiliki varietas transgenik (garam, air).
-- **Dialog Partisipatif**: Beralih dari model defisit pengetahuan menuju komunikasi empatik berbasis nilai bersama.
+## Bab 8: Psikologi Konsumen, Pelabelan, dan Komunikasi Sains
+
+### 8.1 Persepsi risiko tidak hanya ditentukan oleh probabilitas
+Orang juga mempertimbangkan tingkat keparahan dampak, pilihan dan kendali yang dirasakan, kebiasaan, kepercayaan pada lembaga, serta pembagian manfaat dan beban. Riset persepsi risiko menggambarkan faktor-faktor ini; riset itu tidak membuktikan bahwa orang yang khawatir umumnya tidak rasional atau bias. Dalam pembahasan pangan hasil rekayasa genetika, bukti keamanan produk tertentu perlu dibedakan dari isu kepercayaan, etika, dan kebijakan pertanian.
+
+### 8.2 Bahasa bernada dan klaim “Non-GMO”
+Istilah merendahkan seperti “Frankenfood” dapat menyederhanakan teknologi kompleks menjadi gambaran menyeramkan atau tidak alami. Semua pihak sebaiknya tidak menebak motif lawan atau menuduh organisasi dan perusahaan melakukan pelanggaran tanpa bukti. Klaim “Non-GMO” menjelaskan produk menurut standar label/verifikasi tertentu dan bahan yang dicakup; klaim itu sendiri tidak membuktikan bahwa produk lebih aman daripada pangan sebanding.
+
+### 8.3 Label sukarela di Jepang
+Aturan label GMO sukarela Jepang berubah mulai 1 April 2023. Untuk kedelai, jagung, dan pangan olahannya, pengelolaan pemisahan yang menjaga campuran tak disengaja pada atau di bawah 5% dapat dinyatakan. Klaim “bukan hasil rekayasa genetika” memerlukan catatan pemisahan dan verifikasi ilmiah bahwa kedelai atau jagung yang dicakup tidak mengandung tanaman GMO. Aturan 5% tidak berlaku seragam bagi semua tanaman lain.
+
+### 8.4 Komunikasi sains dengan konteks
+Pengetahuan dapat memengaruhi sikap, tetapi tidak menentukannya sendiri; konteks sosial dan kelembagaan juga berperan. Komunikasi sebaiknya membuka ruang pertanyaan serta menjelaskan bukti, batas, ketidakpastian, manfaat, dan peran regulasi. Efek “backfire” bukan aturan umum: eksperimen koreksi tidak menemukan peningkatan ketergantungan pada informasi keliru dalam kondisi biasa; hasilnya beragam ketika skeptisisme terhadap koreksi sengaja ditimbulkan.
+
+Sumber: [persepsi risiko](https://doi.org/10.1126/science.3563507), [risiko dan perasaan](https://doi.org/10.1111/j.0272-4332.2004.00433.x), [pengetahuan dan sikap](https://doi.org/10.1177/0963662504042690), [eksperimen koreksi](https://pmc.ncbi.nlm.nih.gov/articles/PMC10317933/), [aturan label Jepang](https://www.caa.go.jp/policies/policy/food_labeling/quality/genetically_modified/)。
 
 ---
 
