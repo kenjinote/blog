@@ -223,13 +223,15 @@
       "section 10 compared across all editions; server-side defenses qualified by API exposure and permitted query shapes; DataLoader described as one batching option",
       "section 2 compared in full across all editions; the unrelated C-pointers link on “email address” was removed",
       "sections 3–4 prose and Mermaid flow compared across all 13 editions; all request endpoints, actors and response claims checked",
-      "corrected section 4 response caption in all editions to avoid promising an exact response when GraphQL can return partial data or errors"
+      "corrected section 4 response caption in all editions to avoid promising an exact response when GraphQL can return partial data or errors",
+      "re-ran Hugo v0.139.0 article-slice build after section 3–4 edits; exit 0 and 13 article routes rendered",
+      "confirmed all 13 rendered HTML pages contain the revised Mermaid response caption"
     ],
     "notChecked": [
       "execution/compilation of TypeScript and resolver snippets",
       "browser, accessibility and visual inspection",
-      "full-site integration and production deployment",
-      "native-speaker/domain-expert review"
+      "native-speaker/domain-expert review",
+      "full-site integration, deployment and post-publication verification"
     ]
   },
   "findings": [
@@ -278,7 +280,7 @@
     "hugoVersion": "v0.139.0 extended",
     "exitCode": 0,
     "generatedArticlePages": 13,
-    "renderedChecks": "Hugo article-slice build rendered 13 localized routes; each contains the 2 relevant localized internal destinations, and the removed C-pointers link is absent.",
+    "renderedChecks": "Rebuilt the isolated article slice after the section 3–4 updates. All 13 localized article routes were generated and each rendered Mermaid response caption was present in HTML. This does not verify full-site integration or deployment.",
     "warnings": [
       "Hugo reported missing Portuguese and Thai theme translation keys unrelated to this article.",
       "Isolated content-slice build does not verify full-site integration or deployed output."
