@@ -39,8 +39,27 @@ Desde el inicio de la agricultura, las personas han seleccionado plantas por ras
 ### 1.2 Herramientas del ADN recombinante
 Las enzimas de restricción reconocen y cortan secuencias concretas; las ligasas unen extremos de ADN. Los sitios de reconocimiento y cofactores varían según la enzima. En 1973, Cohen, Chang, Boyer y Helling describieron plásmidos recombinantes formados con fragmentos de distintos plásmidos e introducidos en *E. coli*. ([artículo original](https://pmc.ncbi.nlm.nih.gov/articles/PMC427208/))
 
-### 1.3 Transferencia de ADN a plantas
-La transformación con *Agrobacterium* usa vectores T-DNA modificados; el ADN transferido puede integrarse al azar en el genoma vegetal y la integración no sigue una única vía simple. El método se describió en arroz en 1994, pero la eficiencia depende de la variedad y las condiciones. La biobalística introduce ADN unido a partículas metálicas; los parámetros y resultados varían según el protocolo y también se ha usado para transformar plastidios. ([transformación de arroz](https://onlinelibrary.wiley.com/doi/10.1046/j.1365-313X.1994.6020271.x); [biobalística](https://doi.org/10.1080/02726358708904533))
+### 1.3 Métodos de transferencia de ADN a plantas: Agrobacterium y biolística
+
+Dos métodos representativos para introducir ADN en plantas son la transferencia mediada por *Agrobacterium* y el bombardeo de partículas. Su disponibilidad y eficiencia dependen de la especie, variedad, tejido y protocolo.
+
+#### ① Transformación mediada por *Agrobacterium tumefaciens*
+
+Algunas cepas de *Agrobacterium* transfieren T-DNA de un plásmido Ti a células vegetales y pueden causar agalla de la corona. Para transformar se usan cepas y vectores desarmados, sin las regiones tumorígenas, y se coloca el gen de interés entre los bordes del T-DNA. Los productos de genes *vir* ayudan a formar y transferir T-DNA monocatenario. Este llega al núcleo y puede integrarse al azar en el genoma; la integración no sigue una sola vía simple. ([Gelvin 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3355731/), [van Kregten et al. 2016](https://www.nature.com/articles/nplants2016164))
+
+Los primeros trabajos se centraron mucho en dicotiledóneas, pero la transformación de arroz mediada por *Agrobacterium* se publicó en 1994. Hoy se usa en muchos cultivos, también monocotiledóneos. La eficiencia depende de la variedad y las condiciones experimentales; no es uniformemente alta ni produce siempre pocas copias. ([Hiei et al. 1994](https://onlinelibrary.wiley.com/doi/10.1046/j.1365-313X.1994.6020271.x))
+
+```mermaid
+flowchart LR
+AGRO["Agrobacterium modificado"] --> TDNA["Formación y transferencia de T-DNA"]
+TDNA --> NUC["Entrada al núcleo e integración aleatoria"]
+NUC --> CALLUS["Cultivo de tejidos y regeneración"]
+CALLUS --> SELECT["Selección y evaluación de células transformadas"]
+```
+
+#### ② Bombardeo de partículas (pistola génica)
+
+Es un método físico que acelera partículas, a menudo de oro o tungsteno y recubiertas de ADN, hacia tejido vegetal. Sanford y colaboradores describieron una forma temprana en 1987. Las partículas, el equipo y las condiciones dependen del protocolo, por lo que no hay un tamaño ni presión universal. La integración varía y puede producir inserciones complejas. También se ha usado ampliamente para transformar plastidios, incluidos cloroplastos. ([Sanford et al. 1987](https://doi.org/10.1080/02726358708904533), [Ye et al. 1990](https://pubmed.ncbi.nlm.nih.gov/2103474/))
 
 ### 1.4 Casetes de expresión
 Un casete puede contener promotor, secuencia codificante, región terminadora/procesadora de ARN y marcador de selección. La optimización de codones no garantiza por sí sola mayor expresión; algunos diseños permiten retirar marcadores después, pero no es universal.

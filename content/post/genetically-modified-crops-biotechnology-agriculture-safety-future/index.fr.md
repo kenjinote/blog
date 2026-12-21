@@ -39,8 +39,27 @@ Depuis les débuts de l’agriculture, les humains sélectionnent des plantes pr
 ### 1.2 Outils de l’ADN recombinant
 Les enzymes de restriction reconnaissent et coupent des séquences précises ; les ligases relient des extrémités d’ADN. Les sites reconnus et les cofacteurs diffèrent selon l’enzyme. En 1973, Cohen, Chang, Boyer et Helling ont décrit des plasmides recombinants assemblés à partir de fragments de plasmides distincts puis introduits dans *E. coli*. ([article original](https://pmc.ncbi.nlm.nih.gov/articles/PMC427208/))
 
-### 1.3 Transfert d’ADN dans les plantes
-La transformation par *Agrobacterium* utilise des vecteurs T-DNA modifiés ; l’ADN transféré peut s’intégrer de façon aléatoire au génome végétal, par des mécanismes qui ne se réduisent pas à une seule voie. La méthode a été décrite chez le riz en 1994, mais son efficacité dépend du cultivar et des conditions. Le bombardement de particules introduit de l’ADN fixé sur des particules métalliques ; paramètres et résultats varient selon le protocole, et la méthode sert aussi à transformer des plastes. ([transformation du riz](https://onlinelibrary.wiley.com/doi/10.1046/j.1365-313X.1994.6020271.x) ; [bombardement de particules](https://doi.org/10.1080/02726358708904533))
+### 1.3 Méthodes de transfert d’ADN dans les plantes : Agrobacterium et biolistique
+
+Deux méthodes représentatives d’introduction d’ADN dans les plantes sont le transfert médié par *Agrobacterium* et le bombardement de particules. Leur disponibilité et leur efficacité dépendent de l’espèce, de la variété, du tissu et du protocole.
+
+#### ① Transformation médiée par *Agrobacterium tumefaciens*
+
+Certaines souches d’*Agrobacterium* transfèrent le T-DNA d’un plasmide Ti dans les cellules végétales et peuvent provoquer la galle du collet. La transformation emploie des souches et vecteurs désarmés, privés des régions tumorales ; le gène d’intérêt est placé entre les bordures du T-DNA. Les produits des gènes *vir* contribuent à former et transférer le T-DNA simple brin. Celui-ci atteint le noyau et peut s’intégrer au hasard au génome ; le mécanisme ne se réduit pas à une voie unique. ([Gelvin 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3355731/), [van Kregten et al. 2016](https://www.nature.com/articles/nplants2016164))
+
+Les premiers travaux portaient surtout sur les dicotylédones, mais la transformation du riz par *Agrobacterium* a été publiée en 1994. La méthode est maintenant utilisée sur de nombreuses cultures, y compris des monocotylédones. Son efficacité dépend toujours de la variété et des conditions expérimentales ; elle n’est pas uniformément élevée ni à faible nombre de copies. ([Hiei et al. 1994](https://onlinelibrary.wiley.com/doi/10.1046/j.1365-313X.1994.6020271.x))
+
+```mermaid
+flowchart LR
+AGRO["Agrobacterium modifié"] --> TDNA["Formation et transfert du T-DNA"]
+TDNA --> NUC["Entrée dans le noyau et intégration aléatoire"]
+NUC --> CALLUS["Culture de tissus et régénération"]
+CALLUS --> SELECT["Sélection et évaluation des cellules transformées"]
+```
+
+#### ② Bombardement de particules (canon à gènes)
+
+Cette méthode physique accélère vers le tissu végétal des particules, souvent d’or ou de tungstène, recouvertes d’ADN. Sanford et ses collègues en ont décrit une première forme en 1987. Particules, appareil et conditions varient selon le protocole ; aucune taille ni pression n’est universelle. L’intégration est variable et peut produire des insertions complexes. La méthode a aussi largement servi à transformer les plastes, dont les chloroplastes. ([Sanford et al. 1987](https://doi.org/10.1080/02726358708904533), [Ye et al. 1990](https://pubmed.ncbi.nlm.nih.gov/2103474/))
 
 ### 1.4 Cassettes d’expression
 Une cassette peut comprendre un promoteur, une séquence codante, une région de terminaison/traitement de l’ARN et un marqueur de sélection. L’optimisation des codons ne garantit pas à elle seule une expression plus élevée ; certains dispositifs permettent ensuite d’éliminer un marqueur, mais ce n’est pas universel.

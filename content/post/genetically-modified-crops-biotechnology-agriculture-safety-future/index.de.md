@@ -39,8 +39,27 @@ Seit Beginn des Ackerbaus haben Menschen Pflanzen nach gewünschten Merkmalen au
 ### 1.2 Werkzeuge der rekombinanten DNA
 Restriktionsenzyme erkennen und schneiden bestimmte DNA-Sequenzen; DNA-Ligasen verbinden DNA-Enden. Erkennungsstellen und benötigte Cofaktoren unterscheiden sich je nach Enzym. Cohen, Chang, Boyer und Helling beschrieben 1973 rekombinante Plasmide aus Fragmenten verschiedener Plasmide, die in *E. coli* eingeführt wurden. ([Originalarbeit](https://pmc.ncbi.nlm.nih.gov/articles/PMC427208/))
 
-### 1.3 DNA-Übertragung in Pflanzen
-Bei der Agrobacterium-Methode werden veränderte T-DNA-Vektoren genutzt. Übertragene DNA kann zufällig in das Pflanzengenom integrieren; die Integration folgt nicht nur einem einzigen Weg. Die Methode wurde 1994 auch für Reis beschrieben, ihre Effizienz hängt jedoch von Sorte und Bedingungen ab. Bei der Partikelbombardierung wird DNA an Metallpartikeln in Pflanzengewebe eingebracht; Einstellungen und Ergebnisse variieren je nach Protokoll. Die Methode wurde auch zur Plastidentransformation eingesetzt. ([Reistransformation](https://onlinelibrary.wiley.com/doi/10.1046/j.1365-313X.1994.6020271.x); [Partikelbombardierung](https://doi.org/10.1080/02726358708904533))
+### 1.3 DNA-Transfer in Pflanzenzellen: Agrobacterium und Partikelbeschuss
+
+Zwei typische Verfahren zur DNA-Einbringung in Pflanzen sind der Agrobacterium-vermittelte Transfer und der Partikelbeschuss. Verfügbarkeit und Effizienz hängen von Art, Sorte, Gewebe und Protokoll ab.
+
+#### ① Agrobacterium-vermittelte Transformation
+
+Einige *Agrobacterium*-Stämme übertragen T-DNA aus einem Ti-Plasmid in Pflanzenzellen und können Wurzelhalsgallen verursachen. Für die Transformation nutzt man entschärfte Stämme und Vektoren ohne tumorbildende Bereiche; das Zielgen wird zwischen T-DNA-Grenzsequenzen platziert. *vir*-Genprodukte unterstützen Bildung und Transport einzelsträngiger T-DNA. Sie gelangt in den Zellkern und kann zufällig ins Pflanzengenom integrieren; der Mechanismus ist kein einzelner einfacher Weg. ([Gelvin 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3355731/), [van Kregten et al. 2016](https://www.nature.com/articles/nplants2016164))
+
+Frühe Arbeiten konzentrierten sich stark auf Zweikeimblättrige. Die Agrobacterium-vermittelte Transformation von Reis wurde jedoch 1994 berichtet; heute wird das Verfahren bei vielen Kulturen einschließlich Einkeimblättriger verwendet. Die Effizienz hängt weiterhin von Sorte und Versuchsbedingungen ab und ist nicht durchweg hoch oder niedrig kopiert. ([Hiei et al. 1994](https://onlinelibrary.wiley.com/doi/10.1046/j.1365-313X.1994.6020271.x))
+
+```mermaid
+flowchart LR
+AGRO["Verändertes Agrobacterium"] --> TDNA["T-DNA-Bildung und Transfer"]
+TDNA --> NUC["Kerneintritt und zufällige Integration"]
+NUC --> CALLUS["Gewebekultur und Regeneration"]
+CALLUS --> SELECT["Auswahl und Prüfung transformierter Zellen"]
+```
+
+#### ② Partikelbeschuss (Genkanone)
+
+Bei diesem physikalischen Verfahren werden DNA-beschichtete Partikel, oft aus Gold oder Wolfram, in Pflanzengewebe beschleunigt. Sanford und Kollegen beschrieben 1987 eine frühe Form. Partikel, Gerät und Bedingungen variieren; ein bestimmter Durchmesser oder Druck ist daher kein allgemeiner Standard. Einbringung und Integration verlaufen unterschiedlich und können komplexe Insertionsstrukturen erzeugen. Das Verfahren wurde auch häufig zur Plastidentransformation, etwa von Chloroplasten, eingesetzt. ([Sanford et al. 1987](https://doi.org/10.1080/02726358708904533), [Ye et al. 1990](https://pubmed.ncbi.nlm.nih.gov/2103474/))
 
 ### 1.4 Expressionskassetten
 Eine Expressionskassette kann Promotor, codierende Sequenz, Terminator-/RNA-Verarbeitungsregion und Selektionsmarker enthalten. Codonoptimierung garantiert für sich allein keine höhere Expression; Marker können in manchen Konstrukten später entfernt werden, dies ist jedoch nicht für alle Linien üblich.

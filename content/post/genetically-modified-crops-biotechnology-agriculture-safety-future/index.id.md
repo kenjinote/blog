@@ -39,8 +39,27 @@ Sejak pertanian dimulai, manusia memilih tanaman dengan sifat yang diinginkan. J
 ### 1.2 Perangkat DNA rekombinan
 Enzim restriksi mengenali dan memotong urutan DNA tertentu; ligase menyambungkan ujung DNA. Situs pengenalan dan kofaktor berbeda menurut enzim. Pada 1973, Cohen, Chang, Boyer, dan Helling melaporkan plasmid rekombinan yang dirakit dari fragmen plasmid berbeda lalu dimasukkan ke *E. coli*. ([artikel asli](https://pmc.ncbi.nlm.nih.gov/articles/PMC427208/))
 
-### 1.3 Pemindahan DNA ke tanaman
-Transformasi *Agrobacterium* menggunakan vektor T-DNA yang direkayasa; DNA yang ditransfer dapat berintegrasi secara acak ke genom tanaman dan prosesnya tidak hanya melalui satu jalur sederhana. Metode ini dilaporkan pada padi pada 1994, tetapi efisiensinya bergantung pada varietas dan kondisi. Biolistik memasukkan DNA yang menempel pada partikel logam; parameter dan hasilnya bergantung pada protokol, dan metode ini juga digunakan untuk transformasi plastida. ([transformasi padi](https://onlinelibrary.wiley.com/doi/10.1046/j.1365-313X.1994.6020271.x); [biolistik](https://doi.org/10.1080/02726358708904533))
+### 1.3 Metode memasukkan DNA ke sel tanaman: Agrobacterium dan bombardemen partikel
+
+Dua metode yang umum untuk memasukkan DNA ke tanaman ialah transfer melalui *Agrobacterium* dan bombardemen partikel. Ketersediaan serta efisiensinya bergantung pada spesies, kultivar, jaringan, dan protokol.
+
+#### ① Transformasi melalui *Agrobacterium tumefaciens*
+
+Sebagian strain *Agrobacterium* memindahkan T-DNA dari plasmid Ti ke sel tanaman dan dapat menyebabkan crown gall. Transformasi memakai strain dan vektor yang telah dihilangkan bagian pemicu tumor; gen sasaran ditempatkan di antara batas T-DNA. Produk gen *vir* membantu membentuk dan memindahkan T-DNA untai tunggal. T-DNA masuk ke inti dan dapat berintegrasi secara acak ke genom; mekanismenya bukan satu jalur sederhana. ([Gelvin 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3355731/), [van Kregten dkk. 2016](https://www.nature.com/articles/nplants2016164))
+
+Riset awal banyak berfokus pada dikotil, tetapi transformasi padi melalui *Agrobacterium* dilaporkan pada 1994. Kini metode ini digunakan pada banyak tanaman, termasuk monokotil. Efisiensi tetap bergantung pada kultivar dan kondisi eksperimen; hasilnya tidak selalu berefisiensi tinggi atau berjumlah salinan rendah. ([Hiei dkk. 1994](https://onlinelibrary.wiley.com/doi/10.1046/j.1365-313X.1994.6020271.x))
+
+```mermaid
+flowchart LR
+AGRO["Agrobacterium yang direkayasa"] --> TDNA["Pembentukan dan transfer T-DNA"]
+TDNA --> NUC["Masuk ke inti dan integrasi acak"]
+NUC --> CALLUS["Kultur jaringan dan regenerasi"]
+CALLUS --> SELECT["Seleksi dan evaluasi sel transforman"]
+```
+
+#### ② Bombardemen partikel (gene gun)
+
+Metode fisik ini mempercepat partikel, sering kali emas atau tungsten berlapis DNA, ke jaringan tanaman. Sanford dan kolega melaporkan bentuk awalnya pada 1987. Jenis partikel, alat, dan kondisinya bervariasi menurut protokol sehingga ukuran atau tekanan tunggal bukan standar universal. Hasil integrasi juga beragam dan dapat berupa sisipan kompleks. Metode ini banyak dipakai untuk transformasi plastida, termasuk kloroplas. ([Sanford dkk. 1987](https://doi.org/10.1080/02726358708904533), [Ye dkk. 1990](https://pubmed.ncbi.nlm.nih.gov/2103474/))
 
 ### 1.4 Kaset ekspresi
 Kaset dapat memuat promotor, urutan pengkode, wilayah terminator/pemrosesan RNA, dan penanda seleksi. Optimasi kodon tidak dengan sendirinya menjamin ekspresi yang lebih tinggi; beberapa desain memungkinkan penanda dihapus kemudian, tetapi hal ini tidak berlaku universal.
