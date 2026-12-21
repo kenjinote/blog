@@ -1,7 +1,7 @@
 {
   "version": 1,
   "article": "post/history-of-unicode-encoding",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "reviewer": "Codex (AI)",
   "kind": "ai",
   "status": "full_scope_ai_review_complete_full_site_build_verified_pending_publication_and_postpublication_check",
@@ -15,7 +15,7 @@
       "reviewedAt": "2026-12-16",
       "reviewer": "Codex (AI)",
       "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
-      "translationHash": "744a39c2ae4b42b87184114a39c7f4206a72d6026c49777c7ab4d3872a8be47c",
+      "translationHash": "e15bf08d569684cca786802c45822f32cba9c409297bb798f2303d93a365b4af",
       "checks": {
         "meaning": "checked",
         "terminology": "checked",
@@ -201,7 +201,8 @@
     "Confirmed the 722-carrier-emoji historical set: 114 were present by Unicode 5.2, and 608 were added in Unicode 6.0 in 2010.",
     "Confirmed JavaScript String.length counts UTF-16 code units; a ZWJ sequence may be one extended grapheme cluster despite multiple code points.",
     "Corrected Arabic wording from a mistaken noun to the proper phrase for the decoding method; advanced that edition’s lastmod date.",
-    "Supplemental fact check on 2026-12-19: decoded the Shift_JIS example to こんにちは and verified the Windows-1252/ISO-8859-1 difference; confirmed U+0000–U+10FFFF equals 1,114,112 code-space positions and the 722/114/608 carrier-emoji history against official Unicode sources."
+    "Supplemental fact check on 2026-12-19: decoded the Shift_JIS example to こんにちは and verified the Windows-1252/ISO-8859-1 difference; confirmed U+0000–U+10FFFF equals 1,114,112 code-space positions and the 722/114/608 carrier-emoji history against official Unicode sources.",
+    "Reconciled the Arabic edition progress hash with the already-reviewed text. The Dec 16 wording change correctly refers to the decoder method; the Japanese source and English edition express the same distinction. The review.json and global ledger already contained the current Arabic hash."
   ],
   "sources": [
     "Unicode FAQ UTF-8/UTF-16/UTF-32/BOM: https://www.unicode.org/faq/utf_bom.html",
