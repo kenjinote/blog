@@ -130,6 +130,10 @@ A concentração varia conforme cultura, país, ano e definição do mercado. A 
 
 O relatório e o resumo da ISAAA informam que, em 2024, mais de 20 culturas biotecnológicas/GM foram cultivadas em 31 países. Os Estados Unidos registraram a maior área, 79,9 milhões de hectares. O número pertence a uma série específica de relatórios de 2024 e não deve ser comparado diretamente a estimativas com definições ou cobertura de culturas diferentes. As áreas e participações de 2019 citadas adiante são dados históricos, não taxas atuais. ([ISAAA Brief 57](https://isaaa.org/resources/publications/briefs/57/), [resumo de 2024 por cultura e país](https://www.isaaa.org/kc/cropbiotechupdate/article/default.asp?ID=21764))
 
+### 4.2 Principais países produtores
+
+O resumo da ISAAA de 2024 lista Brasil, Argentina, Índia e Canadá depois dos Estados Unidos entre os principais produtores. Área, composição de culturas e proporções de adoção devem ser associadas a um ano e a uma série de dados específicos. A posição em um ano não prova que uma característica seja indispensável à agricultura de um país nem explica suas motivações políticas. Tratar a Europa como um padrão único oculta diferenças entre países, culturas e usos aprovados. ([Resumo da ISAAA de 2024](https://www.isaaa.org/kc/cropbiotechupdate/article/default.asp?ID=21764))
+
 ### 7.1 Estados Unidos: competências das agências
 A estrutura federal coordenada de 1986 distribui a supervisão conforme o uso e as leis aplicáveis. O USDA-APHIS trata de certos organismos modificados que podem representar riscos à saúde vegetal. A FDA tem responsabilidade principal pela segurança de alimentos e rações; sua consulta sobre novas variedades é voluntária, e não há aprovação prévia geral da FDA para toda nova variedade. A EPA regula protetores incorporados às plantas (PIP), como certas proteínas Bt, sob leis de pesticidas. Portanto, descrever todo o sistema dos EUA simplesmente como “baseado no produto” é impreciso.
 

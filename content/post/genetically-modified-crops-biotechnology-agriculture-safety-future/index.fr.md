@@ -130,6 +130,10 @@ La concentration varie selon la culture, le pays, l'année et la définition du 
 
 Le rapport et le résumé de l’ISAAA indiquent qu’en 2024, plus de 20 cultures biotechnologiques/GM étaient cultivées dans 31 pays. Les États-Unis ont déclaré la plus grande superficie, soit 79,9 millions d’hectares. Ce chiffre appartient à une série de rapports précise pour 2024 ; il ne se compare pas directement à des estimations fondées sur d’autres définitions ou ensembles de cultures. Les superficies et parts de 2019 présentées ensuite sont historiques, et non des taux actuels. ([ISAAA Brief 57](https://isaaa.org/resources/publications/briefs/57/), [résumé 2024 par culture et pays](https://www.isaaa.org/kc/cropbiotechupdate/article/default.asp?ID=21764))
 
+### 4.2 Principaux pays producteurs
+
+Le résumé 2024 de l’ISAAA cite le Brésil, l’Argentine, l’Inde et le Canada après les États-Unis parmi les principaux pays producteurs. Les superficies, les cultures et les taux d’adoption doivent être rattachés à une année et à une série de données précises. Un classement annuel ne prouve pas qu’un caractère soit indispensable à l’agriculture d’un pays et n’explique pas ses choix politiques. Regrouper l’Europe masque les différences entre pays, cultures et usages autorisés. ([Résumé 2024 de l’ISAAA](https://www.isaaa.org/kc/cropbiotechupdate/article/default.asp?ID=21764))
+
 ### 7.1 États-Unis : compétences des agences
 Le cadre fédéral coordonné de 1986 répartit la surveillance selon l’usage prévu et les lois applicables. USDA-APHIS traite certains organismes modifiés susceptibles de présenter un risque pour la santé des plantes. La FDA assume la responsabilité principale de la sécurité des aliments et des aliments pour animaux ; sa consultation sur les nouvelles variétés est volontaire et il n’existe pas d’autorisation préalable générale de la FDA pour toute nouvelle variété. L’EPA réglemente les protecteurs incorporés aux plantes (PIP), comme certaines protéines Bt, selon les lois sur les pesticides. Résumer l’ensemble du système américain comme « fondé sur le produit » est donc inexact.
 
