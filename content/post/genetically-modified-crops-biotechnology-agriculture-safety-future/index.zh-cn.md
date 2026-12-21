@@ -154,6 +154,10 @@ PG Economics报告估算，1996—2020年农户收入累计增加2,613亿美元�
 
 收获后的种子能否再次播种，取决于国家法律、品种权或专利范围、购买合同和作物。UPOV允许成员国在一定条件下自行设置农户留种例外，并非适用于所有农户或GM种子的统一规则。美国最高法院曾就未经许可繁殖专利种子的个案作出裁决。种子价格、选择、地方品种和农户自主权都是重要政策议题，但采用GM作物本身并不意味着所有农户每年都必须向同一家公司购买种子和农药。([UPOV常见问题](https://www.upov.int/en/plant-variety-protection/learn/faqs/)，[美国判决](https://www.govinfo.gov/content/pkg/USREPORTS-569/pdf/USREPORTS-569-278.pdf))
 
+### 5.1 实质等同性与逐案评估
+
+Codex指南将重组DNA植物来源食品与适当的传统对照食品比较，并考察预期和非预期变化。比较是安全评估的起点；食品相似并不自动意味着安全，也不能证明风险为零。毒性、潜在致敏性、营养重要成分以及导入遗传物质的稳定性等，都要依据具体产品的数据评估。([Codex植物食品指南](https://www.who.int/docs/default-source/food-safety/food-genetically-modified/cxg-045e.pdf)，[世界卫生组织说明](https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods))
+
 ### 7.1 美国：各机构按法定职责监管
 1986年建立的联邦协调框架按照产品用途和各机构的法定权限分配监管职责。USDA-APHIS依据植物保护法管理可能危害植物健康的部分基因改造生物。FDA主要负责食品和饲料安全；其新品种咨询是自愿的，并不存在适用于所有新品种的一般性FDA上市前审批。EPA依据农药法规监管植物内生保护物质（PIP），例如某些Bt蛋白。因此，把美国整个制度简单概括为“产品导向”并不准确。
 

@@ -154,6 +154,10 @@ PG Economics報告估計，1996至2020年農場收入累計增加2,613億美元�
 
 收成種子能否再次播種，取決於國家法律、品種權或專利範圍、購買契約與作物。UPOV允許會員國在特定條件下自行設置農民留種例外，並非適用所有農民或GM種子的統一規則。美國最高法院曾就未經許可繁殖專利種子的個案作出裁決。種子價格、選擇、地方品種與農民自主權都是重要政策議題，但採用GM作物本身不代表所有農民每年都必須向同一家公司購買種子和農藥。([UPOV常見問題](https://www.upov.int/en/plant-variety-protection/learn/faqs/)、[美國判決](https://www.govinfo.gov/content/pkg/USREPORTS-569/pdf/USREPORTS-569-278.pdf))
 
+### 5.1 實質等同性與逐案評估
+
+Codex指引將重組DNA植物來源食品與適當的傳統對照食品比較，並檢視預期及非預期變化。比較是安全評估的起點；食品相似不會自動代表安全，也不能證明風險為零。毒性、潛在致敏性、營養上重要的成分，以及導入遺傳物質的穩定性等，均須依個別產品資料評估。([Codex植物食品指引](https://www.who.int/docs/default-source/food-safety/food-genetically-modified/cxg-045e.pdf)、[世界衛生組織說明](https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods))
+
 ### 7.1 美國：各機關依法律權限監管
 1986年建立的聯邦協調架構，依產品用途及各機關的法定權限分配監管職責。USDA-APHIS依植物保護法管理可能危害植物健康的部分基因改造生物。FDA主要負責食品與飼料安全；其新品種諮詢屬自願性質，並沒有適用所有新品種的一般性FDA上市前核准。EPA依農藥法規監管植物內生保護物質（PIP），例如某些Bt蛋白。因此，將美國整套制度簡單稱為「產物導向」並不精確。
 
