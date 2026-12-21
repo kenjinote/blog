@@ -34,7 +34,12 @@ flowchart TD
 ## Capítulo 1: Historia del fitomejoramiento y principios del ADN recombinante
 
 ### 1.1 Domesticación, cruzamiento y mutaciones inducidas
-Desde el inicio de la agricultura, las personas han seleccionado plantas por rasgos deseados. El maíz se domesticó a partir del teocintle; un cambio en el regulador de transcripción *tga1* fue importante para exponer granos antes cubiertos por glumas duras, junto con otros cambios genéticos. En los cruzamientos se seleccionan rasgos entre la descendencia; el arrastre por ligamiento puede ocurrir, pero no es inevitable. El mejoramiento por mutación induce variación con radiación o sustancias químicas y luego selecciona variantes útiles; no dirige de antemano una mutación concreta ni equivale a destruir todo el genoma. ([estudio de *tga1*](https://www.nature.com/articles/nature03863); [base de variedades mutantes FAO/OIEA](https://nucleus.iaea.org/Sites/Mvd/SitePages/Home.Aspx))
+
+Desde el inicio de la agricultura, las personas han seleccionado plantas por rasgos como el rendimiento, el sabor y la facilidad de cosecha. El maíz se domesticó a partir del teosinte; un cambio en el regulador de la transcripción *tga1* fue importante para dejar expuestos los granos antes cubiertos por glumas duras. Sin embargo, la domesticación no se debió a un solo gen, sino a múltiples cambios genéticos y a la selección acumulada. ([Wang et al., Nature 2005](https://www.nature.com/articles/nature03863))
+
+En el cruzamiento, los mejoradores aparean líneas parentales y seleccionan rasgos deseados entre la descendencia. La heterosis, por la que un híbrido F1 puede superar a sus progenitores en algunos rasgos, contribuyó a mejorar la productividad de ciertos cultivos. La transferencia de genes por cruzamiento suele estar limitada a especies y materiales reproductivos compatibles, aunque los cruces amplios y técnicas como el rescate de embriones pueden superar algunas barreras. Puede arrastrarse una región cercana no deseada junto con un gen útil (arrastre de ligamiento), pero no es inevitable ni requiere siempre un número fijo de años para eliminarla.
+
+La mejora por mutación induce variación genética mediante radiación o sustancias químicas y luego selecciona variantes útiles de una población. No dirige de antemano una mutación concreta; la selección y, cuando hace falta, el cruzamiento y la evaluación forman parte del proceso. No equivale a destruir uniformemente todo el genoma: pueden descartarse plantas con cambios no deseados. La base FAO/IAEA registra variedades mutantes que los países participantes notificaron como liberadas oficialmente. ([Base de variedades mutantes FAO/IAEA](https://nucleus.iaea.org/Sites/Mvd/SitePages/Home.Aspx))
 
 ```mermaid
 flowchart TD

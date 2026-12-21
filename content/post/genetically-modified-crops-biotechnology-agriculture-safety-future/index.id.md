@@ -34,7 +34,12 @@ flowchart TD
 ## Bab 1: Sejarah pemuliaan tanaman dan prinsip DNA rekombinan
 
 ### 1.1 Domestikasi, persilangan, dan mutasi terinduksi
-Sejak pertanian dimulai, manusia memilih tanaman dengan sifat yang diinginkan. Jagung didomestikasi dari teosinte; perubahan pada regulator transkripsi *tga1* berperan penting dalam menampakkan biji yang sebelumnya tertutup gluma keras, bersama perubahan genetik lainnya. Dalam persilangan, pemulia menyeleksi sifat yang diinginkan dari keturunan; linkage drag dapat terjadi, tetapi tidak selalu. Pemuliaan mutasi menginduksi variasi dengan radiasi atau bahan kimia lalu menyeleksi varian berguna; metode ini tidak menargetkan mutasi tertentu sejak awal dan bukan berarti merusak seluruh genom. ([studi *tga1*](https://www.nature.com/articles/nature03863); [basis data varietas mutan FAO/IAEA](https://nucleus.iaea.org/Sites/Mvd/SitePages/Home.Aspx))
+
+Sejak pertanian dimulai, manusia menyeleksi tanaman berdasarkan sifat seperti hasil panen, rasa, dan kemudahan panen. Jagung didomestikasi dari teosinte; perubahan pada pengatur transkripsi *tga1* berperan penting dalam membuka biji yang sebelumnya tertutup gluma keras. Namun domestikasi bukan hasil satu gen saja, melainkan akumulasi berbagai perubahan genetik dan seleksi. ([Wang et al., Nature 2005](https://www.nature.com/articles/nature03863))
+
+Dalam persilangan, pemulia mengawinkan galur induk lalu menyeleksi sifat yang diinginkan pada keturunannya. Heterosis, ketika hibrida F1 dapat melampaui induknya pada sifat tertentu, berkontribusi pada peningkatan produktivitas beberapa tanaman. Pemindahan gen lewat persilangan umumnya terbatas pada spesies dan bahan pemuliaan yang kompatibel, meski persilangan jauh dan teknik seperti penyelamatan embrio kadang dapat mengatasi hambatan. Wilayah yang tidak diinginkan di dekat gen sasaran dapat ikut terbawa (linkage drag), tetapi hal itu tidak selalu terjadi dan pengurangannya tidak memerlukan jangka waktu tetap.
+
+Pemuliaan mutasi menghasilkan variasi genetik dengan radiasi atau bahan kimia, lalu menyeleksi varian berguna dari populasi pemuliaan. Metode ini tidak menargetkan mutasi tertentu sebelumnya; seleksi, serta persilangan dan evaluasi bila diperlukan, merupakan bagian proses. Ini bukan penghancuran seragam seluruh genom: tanaman dengan perubahan yang tidak diinginkan dapat disisihkan. Basis data FAO/IAEA mencatat varietas mutan yang dilaporkan telah dirilis secara resmi oleh negara peserta. ([Basis data Varietas Mutan FAO/IAEA](https://nucleus.iaea.org/Sites/Mvd/SitePages/Home.Aspx))
 
 ```mermaid
 flowchart TD

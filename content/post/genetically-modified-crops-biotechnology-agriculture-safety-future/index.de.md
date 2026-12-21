@@ -34,7 +34,12 @@ flowchart TD
 ## Kapitel 1: Züchtungsgeschichte und molekulare Grundlagen der Gentechnik
 
 ### 1.1 Domestikation, Kreuzungszüchtung und induzierte Mutationen
-Seit Beginn des Ackerbaus haben Menschen Pflanzen nach gewünschten Merkmalen ausgewählt. Mais wurde aus Teosinte domestiziert; eine Veränderung des Transkriptionsregulators *tga1* war wichtig für die Freilegung zuvor hart umhüllter Körner, neben weiteren genetischen Veränderungen. Bei Kreuzungen wählen Züchter gewünschte Merkmale aus Nachkommen aus. Linkage Drag kann auftreten, ist aber nicht unvermeidlich. Mutationszüchtung erzeugt mit Strahlung oder Chemikalien Variation und selektiert daraus nützliche Varianten; sie zielt nicht auf eine vorab bestimmte Mutation und bedeutet keine Zerstörung des gesamten Genoms. ([*tga1*-Studie](https://www.nature.com/articles/nature03863); [FAO/IAEA-Mutant-Variety-Datenbank](https://nucleus.iaea.org/Sites/Mvd/SitePages/Home.Aspx))
+
+Seit Beginn des Ackerbaus haben Menschen Pflanzen nach Merkmalen wie Ertrag, Geschmack und leichterer Ernte ausgewählt. Mais wurde aus Teosinte domestiziert; eine Veränderung am Transkriptionsregulator *tga1* war wichtig dafür, dass zuvor hart umhüllte Körner frei auf dem Kolben liegen. Die Domestikation beruhte jedoch nicht auf einem einzelnen Gen, sondern auf vielen genetischen Veränderungen und fortgesetzter Selektion. ([Wang et al., Nature 2005](https://www.nature.com/articles/nature03863))
+
+Bei Kreuzungen paaren Züchter Elternlinien und wählen gewünschte Merkmale unter den Nachkommen aus. Heterosis, bei der ein F1-Hybrid seine Eltern in bestimmten Merkmalen übertreffen kann, trug bei einigen Kulturen zu Ertragssteigerungen bei. Genübertragung durch Kreuzung ist meist auf kompatible Arten und Zuchtmaterialien beschränkt; weite Kreuzungen und Verfahren wie Embryonenrettung können Barrieren teilweise überwinden. Unerwünschte benachbarte Bereiche können zusammen mit einem Zielgen übertragen werden (Kopplungsschleppen); das ist möglich, aber nicht unvermeidlich, und seine Auflösung dauert nicht stets eine feste Zahl von Jahren.
+
+Mutationszüchtung erzeugt mit Strahlung oder Chemikalien genetische Variation und selektiert daraus nützliche Varianten. Eine bestimmte Mutation wird nicht im Voraus gezielt; Selektion und bei Bedarf Kreuzung und Bewertung gehören zum Verfahren. Das bedeutet keine gleichmäßige Zerstörung des gesamten Genoms: Pflanzen mit unerwünschten Veränderungen können ausgesondert werden. Die FAO/IAEA-Datenbank verzeichnet Mutanten-Sorten, die teilnehmende Länder als offiziell freigegeben gemeldet haben. ([FAO/IAEA Mutant Variety Database](https://nucleus.iaea.org/Sites/Mvd/SitePages/Home.Aspx))
 
 ```mermaid
 flowchart TD
