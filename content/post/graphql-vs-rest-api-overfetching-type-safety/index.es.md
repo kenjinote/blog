@@ -63,10 +63,11 @@ El ejemplo anterior muestra underfetching y varias solicitudes; no constituye po
 ### Conceptos centrales de GraphQL
 
 1. **Un único endpoint**: En lugar de preparar múltiples URLs (endpoints) para cada recurso como en REST, GraphQL generalmente usa solo un único endpoint, como `/graphql`.
-2. **Recuperación de datos declarativa**: El cliente describe exactamente qué estructura de datos necesita como una consulta, y la solicita al servidor. El servidor devuelve un JSON que coincide exactamente con la estructura solicitada.
+2. **Recuperación de datos declarativa**: Si la ejecución se completa correctamente, el objeto `data` sigue la forma de la consulta seleccionada; aun así, la nulabilidad del esquema y los errores pueden producir valores null o datos parciales junto con `errors`.
 3. **Fuertemente tipado (Basado en esquemas)**: Las especificaciones de la API están tipadas de manera estricta y definidas mediante GraphQL Schema Definition Language (SDL).
 
 GraphQL permite que el cliente elija los campos y la forma de la respuesta, y solicite datos relacionados en una sola operación. Esto puede reducir los datos sobrantes en las respuestas de la API y los viajes adicionales desde el cliente en algunas pantallas. Sin embargo, no garantiza menos trabajo en el backend ni menos accesos a la base de datos: el diseño de los resolvers y las fuentes de datos todavía puede generar consultas N+1 o trabajo costoso.
+
 ## 4. Comparación de arquitecturas (REST vs GraphQL)
 
 El diagrama a continuación ilustra la diferencia en el flujo de peticiones entre REST y GraphQL al obtener el "artículo", "autor" y "comentarios" mencionados anteriormente.
@@ -178,30 +179,7 @@ query GetPostDetails($id: ID!) {
 }
 ```
 
-Respuesta del servidor:
-```json
-{
-  "data": {
-    "post": {
-      "id": "1",
-      "title": "Introducción a GraphQL",
-      "content": "GraphQL es maravilloso...",
-      "author": {
-        "name": "Juan Pérez"
-      },
-      "comments": [
-        {
-          "body": "¡Me fue de mucha ayuda!",
-          "author": {
-            "name": "María García"
-          }
-        }
-      ]
-    }
-  }
-}
-```
-De esta manera, el JSON que coincide perfectamente con la estructura solicitada se devuelve en una sola petición. No se incluye en absoluto ningún campo innecesario (como el email).
+Si la ejecución tiene éxito, `data` sigue los campos seleccionados y no incluye los no solicitados. La nulabilidad y los errores de ejecución pueden modificar los valores o la respuesta completa.
 
 ## 6. Implementación de Resolvers y el papel del backend
 
@@ -282,19 +260,19 @@ const resolvers = {
 };
 ```
 
-Agrupar los identificadores de autores puede convertir la búsqueda relacionada en una consulta `IN`, pero el trabajo real depende de la función de batching y de la fuente de datos. DataLoader mitiga patrones N+1, pero no es un requisito de GraphQL; según el sistema, pueden convenir más los JOIN, las API masivas u otros diseños.
+Agrupar los identificadores de autores puede convertir la búsqueda relacionada en una consulta `IN`, pero el trabajo real depende de la función de batching y de la fuente de datos. DataLoader mitiga patrones N+1, pero no es un requisito de GraphQL; según el sistema, pueden convenir más los JOIN, las API masivas u otros diseños. Como DataLoader memoriza valores dentro de cada instancia, normalmente se crea un loader por solicitud. No compartas una instancia entre usuarios o solicitudes cuando los datos sean específicos del usuario.
 
 ## 8. Tipos en tiempo de compilación con GraphQL Code Generator
 
-El sistema de tipos de GraphQL (esquema) proporciona enormes ventajas para el desarrollo del frontend. Utilizando herramientas como **GraphQL Code Generator**, se pueden generar automáticamente las definiciones de tipos de TypeScript o Custom Hooks para la obtención de datos (en el caso de React) a partir del esquema.
+Los plugins o presets configurados de Codegen leen el esquema y los documentos de operaciones para generar tipos de operación de TypeScript. También se pueden generar hooks de React, pero hace falta configurar un plugin o preset compatible con el cliente.
 
-En las API REST también es posible generar tipos desde Swagger (OpenAPI), pero en el caso de GraphQL, la gran ventaja es que se puede generar la definición de tipos exactamente en la "forma especificada por la consulta" del cliente.
+Las herramientas de OpenAPI también pueden generar tipos de cliente para REST. GraphQL Codegen puede derivar tipos de resultado de las operaciones a partir del esquema y de los campos seleccionados, lo que puede ofrecer tipos más precisos por campo. Esto depende de la exactitud del esquema y de la configuración, no de GraphQL por sí solo.
 
 1. Se carga el **archivo de esquema** y la **cadena de consulta escrita por el cliente (archivo .graphql)**.
-2. GraphQL Code Gen genera el tipo de TypeScript (Interface) que coincide perfectamente con la respuesta de esa consulta.
+2. El tipo generado refleja los campos seleccionados y su nulabilidad según el esquema.
 
 ```typescript
-// Ejemplo de uso de Hooks generados automáticamente (Apollo Client)
+  // Ejemplo con Codegen configurado con el plugin typescript-react-apollo
 import { useGetPostDetailsQuery } from '../generated/graphql';
 
 const PostPage = ({ postId }: { postId: string }) => {
@@ -318,7 +296,6 @@ const PostPage = ({ postId }: { postId: string }) => {
 ```
 
 Los tipos generados ayudan durante la compilación a partir del esquema y las operaciones, pero no validan respuestas en tiempo de ejecución. Los valores anulables, los errores de red o del servidor y los archivos desactualizados pueden seguir causando problemas; generar tipos no elimina casi por completo los fallos de ejecución.
-
 ## 9. Estrategias avanzadas de caché: Apollo Client y Relay
 
 GraphQL no exige HTTP; el transporte depende de la implementación del servidor y el cliente. El borrador GraphQL-over-HTTP exige POST y permite opcionalmente otros métodos como GET; GET no debe ejecutar mutations. Un endpoint único y el uso frecuente de POST pueden dificultar la caché HTTP, aunque depende del transporte y el despliegue.

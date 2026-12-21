@@ -63,10 +63,11 @@ L’exemple ci-dessus illustre le sous-fetching et plusieurs requêtes ; il ne c
 ### Concepts de base de GraphQL
 
 1. **Point de terminaison unique** : Au lieu de fournir plusieurs URL (points de terminaison) par ressource comme dans REST, GraphQL utilise généralement un seul point de terminaison, `/graphql`.
-2. **Récupération déclarative des données** : Le client décrit exactement quelle structure de données il a besoin sous forme de requête et la demande au serveur. Le serveur renvoie un JSON correspondant parfaitement à la structure demandée.
+2. **Récupération déclarative des données** : En cas d’exécution réussie, l’objet `data` suit la forme de la requête sélectionnée ; la nullabilité du schéma et les erreurs peuvent toutefois produire des valeurs null ou des données partielles accompagnées de `errors`.
 3. **Typage fort (piloté par le schéma)** : Les spécifications de l'API sont strictement typées et définies par le GraphQL Schema Definition Language (SDL).
 
 GraphQL permet au client de choisir les champs et la forme de la réponse, ainsi que de demander des données liées dans une seule opération. Cela peut réduire les champs superflus dans les réponses de l’API et les allers-retours supplémentaires du client pour certains écrans. Cela ne garantit toutefois pas une baisse du travail côté serveur ni du nombre d’accès à la base de données : la conception des résolveurs et des sources de données peut encore entraîner des requêtes N+1 ou un traitement coûteux.
+
 ## 4. Comparaison d'architecture (REST vs GraphQL)
 
 Le schéma suivant illustre la différence de flux de requêtes entre REST et GraphQL lors de la récupération de "l'article", "l'auteur" et "les commentaires" mentionnés précédemment.
@@ -178,30 +179,7 @@ query GetPostDetails($id: ID!) {
 }
 ```
 
-Réponse du serveur :
-```json
-{
-  "data": {
-    "post": {
-      "id": "1",
-      "title": "Introduction à GraphQL",
-      "content": "GraphQL est formidable...",
-      "author": {
-        "name": "Taro Yamada"
-      },
-      "comments": [
-        {
-          "body": "C'était très utile !",
-          "author": {
-            "name": "Hanako Sato"
-          }
-        }
-      ]
-    }
-  }
-}
-```
-Ainsi, un JSON correspondant exactement à la structure demandée est renvoyé en une seule requête. Aucun champ inutile (comme l'email) n'est inclus.
+En cas de succès, `data` suit les champs sélectionnés et n’inclut pas les champs non demandés. La nullabilité et les erreurs d’exécution peuvent néanmoins modifier les valeurs ou la réponse entière.
 
 ## 6. Implémentation des résolveurs et rôle du back-end
 
@@ -282,19 +260,19 @@ const resolvers = {
 };
 ```
 
-Regrouper les identifiants des auteurs peut ramener la recherche associée à une requête `IN`, mais le travail réel dépend de la fonction de regroupement et de la source de données. DataLoader atténue couramment les schémas N+1 sans être une exigence GraphQL ; des jointures, des API groupées ou d’autres conceptions peuvent mieux convenir.
+Regrouper les identifiants des auteurs peut ramener la recherche associée à une requête `IN`, mais le travail réel dépend de la fonction de regroupement et de la source de données. DataLoader atténue couramment les schémas N+1 sans être une exigence GraphQL ; des jointures, des API groupées ou d’autres conceptions peuvent mieux convenir. DataLoader mémorisant les valeurs dans une instance, les loaders sont généralement créés pour chaque requête. Ne partagez pas une instance entre utilisateurs ou requêtes lorsque les données sont propres à l’utilisateur.
 
 ## 8. Vérification des types à la compilation avec GraphQL Code Generator
 
-Le système de types de GraphQL (schéma) offre d'énormes avantages pour le développement front-end. En utilisant des outils tels que **GraphQL Code Generator**, il est possible de générer automatiquement des définitions de types TypeScript et des Hooks personnalisés (pour React) à partir du schéma.
+Les plugins ou presets configurés de Codegen lisent le schéma et les documents d’opération afin de générer les types TypeScript des opérations. Des hooks React peuvent aussi être générés, mais cela nécessite un plugin ou preset client compatible.
 
-Bien qu'il soit également possible de générer des types à partir de Swagger (OpenAPI) pour les API REST, GraphQL est nettement supérieur car le client peut générer des définitions de types "sous la forme spécifiée dans la requête".
+Les outils OpenAPI peuvent aussi générer des types client pour REST. GraphQL Codegen peut déduire les types de résultat des opérations à partir du schéma et des champs sélectionnés, ce qui peut fournir des types plus précis champ par champ. Cela dépend de l’exactitude du schéma et de la configuration, pas de GraphQL seul.
 
 1. Charger le **fichier de schéma** et la **chaîne de requête écrite par le client (fichier .graphql)**.
-2. GraphQL Code Gen génère un type TypeScript (Interface) qui correspond parfaitement à la réponse de cette requête.
+2. Le type généré reflète les champs sélectionnés et leur nullabilité dans le schéma.
 
 ```typescript
-// Exemple d'utilisation des Hooks générés automatiquement (Apollo Client)
+  // Exemple supposant une configuration Codegen avec le plugin typescript-react-apollo
 import { useGetPostDetailsQuery } from '../generated/graphql';
 
 const PostPage = ({ postId }: { postId: string }) => {
@@ -318,7 +296,6 @@ const PostPage = ({ postId }: { postId: string }) => {
 ```
 
 Les types générés aident à la compilation à partir du schéma et des opérations, mais ne valident pas les réponses à l’exécution. Les valeurs nullables, les erreurs réseau ou serveur et les fichiers générés désynchronisés peuvent encore poser problème ; la génération de types ne permet donc pas d’éviter presque toutes les erreurs d’exécution.
-
 ## 9. Stratégies de cache avancées : Apollo Client et Relay
 
 GraphQL n’impose pas HTTP ; le transport dépend du serveur et du client. Le projet GraphQL-over-HTTP exige POST et autorise éventuellement d’autres méthodes telles que GET ; GET ne doit pas exécuter de mutation. Un point de terminaison unique et l’usage fréquent de POST peuvent compliquer le cache HTTP habituel, selon le transport et le déploiement.

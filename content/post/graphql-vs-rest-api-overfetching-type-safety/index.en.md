@@ -63,10 +63,11 @@ The example above illustrates underfetching and multiple requests; it is not its
 ### Core Concepts of GraphQL
 
 1. **Single Endpoint**: Instead of preparing multiple URLs (endpoints) for each resource like REST, GraphQL usually uses only a single endpoint, `/graphql`.
-2. **Declarative Data Fetching**: The client accurately describes what data structure is needed as a query and requests it from the server. The server returns JSON that exactly matches the requested structure.
+2. **Declarative Data Fetching**: On successful execution, the `data` object follows the selected query shape, but schema nullability and execution errors can produce null values or partial data with an `errors` entry.
 3. **Strong Typing (Schema-Driven)**: API specifications are strictly typed and defined by the GraphQL Schema Definition Language (SDL).
 
 GraphQL lets clients choose the fields and response shape and request related data in one operation. This can reduce overfetching in API responses and extra client round trips for some screens. It does not guarantee less backend work or fewer database accesses: resolver and data-source design can still cause N+1 queries or expensive work.
+
 ## 4. Architecture Comparison (REST vs GraphQL)
 
 The diagram below illustrates the difference in request flows between REST and GraphQL when fetching the aforementioned "article," "author," and "comments."
@@ -178,30 +179,7 @@ query GetPostDetails($id: ID!) {
 }
 ```
 
-Response from the server:
-```json
-{
-  "data": {
-    "post": {
-      "id": "1",
-      "title": "Introduction to GraphQL",
-      "content": "GraphQL is wonderful...",
-      "author": {
-        "name": "Taro Yamada"
-      },
-      "comments": [
-        {
-          "body": "This was very helpful!",
-          "author": {
-            "name": "Hanako Sato"
-          }
-        }
-      ]
-    }
-  }
-}
-```
-In this way, JSON that perfectly matches the requested structure is returned in a single request. Unnecessary fields (like email) are not included at all.
+On success, `data` follows the selected fields and excludes unrequested fields. Nullability and execution errors can still change field values or the overall response.
 
 ## 6. Implementing Resolvers and the Backend's Role
 
@@ -282,19 +260,19 @@ const resolvers = {
 };
 ```
 
-Batching the author IDs can turn the related lookup into one `IN` query, but actual database work depends on the batch function and data source. DataLoader is a common way to mitigate N+1 patterns, not a GraphQL requirement; joins, bulk APIs, or other designs may fit a system better.
+Batching the author IDs can turn the related lookup into one `IN` query, but actual database work depends on the batch function and data source. DataLoader is a common way to mitigate N+1 patterns, not a GraphQL requirement; joins, bulk APIs, or other designs may fit a system better. Because DataLoader memoizes values within an instance, loaders are typically created per request. Do not share one instance across users or requests when data is user-specific.
 
 ## 8. Compile-time Type Support with GraphQL Code Generator
 
-The GraphQL type system (schema) brings immense benefits to frontend development. By using tools like **GraphQL Code Generator**, you can auto-generate TypeScript type definitions and custom hooks for data fetching (in the case of React) from the schema.
+Configured Codegen plugins or presets read the schema and operation documents to generate TypeScript operation types. React hooks can also be generated, but that requires a compatible client plugin or preset.
 
-With REST APIs, it is possible to generate types from Swagger (OpenAPI), but with GraphQL, it is overwhelmingly superior because you can generate type definitions up to the "shape specified by the client in the query."
+OpenAPI tooling can also generate client types for REST. GraphQL Codegen can derive operation result types from the schema and selected query fields, which may provide more precise field-level types. This depends on schema accuracy and tool configuration, not on GraphQL alone.
 
 1. Read the **schema file** and the **query string written by the client (.graphql file)**.
-2. GraphQL Code Gen generates a TypeScript type (Interface) that exactly matches the response of that query.
+2. The generated type reflects the selected fields and their nullability in the schema.
 
 ```typescript
-// Example usage of auto-generated Hooks (Apollo Client)
+// Example assumes Codegen is configured with the typescript-react-apollo plugin
 import { useGetPostDetailsQuery } from '../generated/graphql';
 
 const PostPage = ({ postId }: { postId: string }) => {
@@ -318,7 +296,6 @@ const PostPage = ({ postId }: { postId: string }) => {
 ```
 
 Generated types provide compile-time help based on the schema and operation documents; they do not validate responses at runtime. Nullable values, network or server errors, and generated files out of sync with the schema can still cause problems, so code generation alone does not nearly eliminate runtime failures.
-
 ## 9. Advanced Caching Strategy: Apollo Client and Relay
 
 GraphQL itself does not require HTTP; transport behavior depends on the server and client. The GraphQL-over-HTTP draft requires servers to support POST and makes other methods such as GET optional; GET must not execute mutations. A single endpoint and frequent POST use can make ordinary HTTP caching harder, but details depend on transport and deployment.

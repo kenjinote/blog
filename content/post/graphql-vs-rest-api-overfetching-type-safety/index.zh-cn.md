@@ -63,10 +63,11 @@ REST 还包含可选的 Code-on-Demand 约束：服务器可以发送可执行�
 ### GraphQL 的核心概念
 
 1. **单一端点** : 与 REST 为每个资源准备多个 URL（端点）不同，GraphQL 通常仅使用 `/graphql` 这样一个单一的端点。
-2. **声明式数据获取** : 客户端准确地以查询的方式描述需要怎样的数据结构，并向服务器发起请求。服务器则返回与请求结构完全一致的 JSON。
+2. **声明式数据获取** : 执行成功时，`data` 对象会遵循所选查询的结构；但 schema 的可空性和执行错误可能导致 null 值，或返回带有 `errors` 的部分数据。
 3. **强类型（模式驱动）** : API 的规范通过 GraphQL 模式定义语言（SDL，Schema Definition Language）进行严格的类型定义。
 
 GraphQL 允许客户端选择响应字段和结构，并在一次操作中请求相关数据。因此，对于某些页面，它可以减少 API 响应中的多余字段以及客户端额外的往返请求。但这并不保证后端工作量或数据库访问次数会减少：解析器和数据源的设计仍可能产生 N+1 查询或高成本处理。
+
 ## 4. 架构比较（REST vs GraphQL）
 
 下图展示了在获取前述的“文章”、“作者”、“评论”时，REST 与 GraphQL 在请求流程上的差异。
@@ -178,30 +179,7 @@ query GetPostDetails($id: ID!) {
 }
 ```
 
-来自服务器的响应:
-```json
-{
-  "data": {
-    "post": {
-      "id": "1",
-      "title": "GraphQL的引入",
-      "content": "GraphQL非常出色...",
-      "author": {
-        "name": "山田 太郎"
-      },
-      "comments": [
-        {
-          "body": "非常有参考价值！",
-          "author": {
-            "name": "佐藤 花子"
-          }
-        }
-      ]
-    }
-  }
-}
-```
-就像这样，1 次请求就会返回与要求的结构完全一致的 JSON。其中绝不会包含无用的字段（如 email 等）。
+成功时，`data` 遵循所选字段且不包含未请求字段。不过，可空性和执行错误仍可能改变字段值或整个响应。
 
 ## 6. 解析器的实现与后端的作用
 
@@ -282,19 +260,19 @@ const resolvers = {
 };
 ```
 
-批量处理作者 ID 后，相关查询可能合并成一次 `IN` 查询，但实际数据库工作取决于批处理函数和数据源。DataLoader 是缓解 N+1 的常见方式，并非 GraphQL 必需组件；JOIN 或批量 API 也可能更合适。
+批量处理作者 ID 后，相关查询可能合并成一次 `IN` 查询，但实际数据库工作取决于批处理函数和数据源。DataLoader 是缓解 N+1 的常见方式，并非 GraphQL 必需组件；JOIN 或批量 API 也可能更合适。 DataLoader 会在实例内记忆化数据，因此通常应为每个请求创建 loader。如果数据与用户有关，不要在多个用户或请求之间共享同一个实例。
 
 ## 8. 使用 GraphQL Code Generator 进行编译时类型检查
 
-GraphQL 的类型系统（模式）为前端开发带来了绝大的优势。通过使用像 **GraphQL Code Generator** 这样的工具，可以根据模式自动生成 TypeScript 的类型定义以及用于数据获取的自定义 Hooks（在 React 中）。
+已配置的 Codegen 插件或 preset 会读取 schema 和 operation 文档，生成 TypeScript operation 类型。也可以生成 React Hooks，但需要配置兼容的客户端插件或 preset。
 
-在 REST API 中，也可以从 Swagger（OpenAPI）生成类型，但在 GraphQL 中，甚至能够生成客户端“在查询中指定的形式”的类型定义，这一点具有压倒性的优势。
+OpenAPI 工具也可以为 REST 生成客户端类型。GraphQL Codegen 能根据 schema 和所选查询字段推导 operation 结果类型，从而提供更精确的字段级类型。这取决于 schema 是否准确以及工具配置，而非 GraphQL 本身。
 
 1. 读入 **模式文件** 和 **客户端编写的查询字符串（.graphql 文件）** 。
-2. GraphQL Code Gen 会生成与该查询的响应完全一致的 TypeScript 类型（Interface）。
+2. 生成的类型会反映所选字段及其在 schema 中的可空性。
 
 ```typescript
-// 自动生成的 Hooks 的使用示例 (Apollo Client)
+  // 此示例假设 Codegen 已配置 typescript-react-apollo 插件
 import { useGetPostDetailsQuery } from '../generated/graphql';
 
 const PostPage = ({ postId }: { postId: string }) => {
@@ -318,7 +296,6 @@ const PostPage = ({ postId }: { postId: string }) => {
 ```
 
 生成类型依据 schema 和 operation 文档提供编译时帮助，但不会在运行时验证响应。可空值、网络或服务器错误，以及与 schema 不同步的生成文件仍可能带来问题，因此仅靠类型生成无法几乎消除运行时错误。
-
 ## 9. 高级的缓存策略: Apollo Client 与 Relay
 
 GraphQL 本身不要求使用 HTTP；传输行为取决于服务器和客户端实现。GraphQL-over-HTTP 草案要求服务器支持 POST，并允许可选支持 GET 等方法；GET 不得执行 mutation。单一端点和常用 POST 可能让常规 HTTP 缓存更难使用，具体取决于传输与部署。

@@ -63,10 +63,11 @@ REST 也包含可選的 Code-on-Demand 限制：伺服器可傳送可執行程�
 ### GraphQL 的核心概念
 
 1. **單一端點** ：不同於 REST 為每個資源準備多個 URL（端點），GraphQL 通常僅使用 `/graphql` 這一個單一端點。
-2. **宣告式資料獲取** ：客戶端準確地以查詢的形式描述需要什麼樣的資料結構，並向伺服器發出請求。伺服器則返回與請求結構完全一致的 JSON。
+2. 執行成功時，`data` 物件會遵循所選查詢的結構；但 schema 的可為 null 狀態與執行錯誤可能造成 null 值，或回傳帶有 `errors` 的部分資料。
 3. **強型別（結構描述驅動）** ：API 的規格由 GraphQL Schema Definition Language (SDL) 嚴格定義了型別。
 
 GraphQL 讓客戶端選擇回應欄位與結構，並在一次操作中要求相關資料。因此，對某些畫面而言，它可以減少 API 回應中的多餘欄位，以及客戶端額外的往返請求。但這不保證後端工作量或資料庫存取次數會減少：解析器與資料來源的設計仍可能造成 N+1 查詢或高成本處理。
+
 ## 4. 架構比較（REST vs GraphQL）
 
 下圖展示了前述獲取「文章」、「作者」、「留言」時，REST 與 GraphQL 請求流程的差異。
@@ -178,30 +179,7 @@ query GetPostDetails($id: ID!) {
 }
 ```
 
-來自伺服器的回應：
-```json
-{
-  "data": {
-    "post": {
-      "id": "1",
-      "title": "GraphQL的導入",
-      "content": "GraphQL非常棒...",
-      "author": {
-        "name": "山田 太郎"
-      },
-      "comments": [
-        {
-          "body": "非常有參考價值！",
-          "author": {
-            "name": "佐藤 花子"
-          }
-        }
-      ]
-    }
-  }
-}
-```
-像這樣，與請求結構完全一致的 JSON 會在 1 次請求中返回。完全不會包含無用的欄位（如 email 等）。
+成功時，`data` 會依照所選欄位呈現，且不包含未要求的欄位。不過，可為 null 狀態與執行錯誤仍可能改變欄位值或整體回應。
 
 ## 6. 解析器的實作與後端的角色
 
@@ -282,19 +260,19 @@ const resolvers = {
 };
 ```
 
-批次處理作者 ID 後，相關查詢可能合併為一次 `IN` 查詢，但實際資料庫工作取決於批次函式與資料來源。DataLoader 是緩解 N+1 的常見作法，並非 GraphQL 必要功能；JOIN 或批次 API 也可能更適合。
+批次處理作者 ID 後，相關查詢可能合併為一次 `IN` 查詢，但實際資料庫工作取決於批次函式與資料來源。DataLoader 是緩解 N+1 的常見作法，並非 GraphQL 必要功能；JOIN 或批次 API 也可能更適合。 DataLoader 會在單一實例中記憶化資料，因此通常應為每個請求建立 loader。若資料與使用者相關，請勿在多個使用者或請求之間共用同一實例。
 
 ## 8. 使用 GraphQL Code Generator 進行編譯時型別檢查
 
-GraphQL 的型別系統（結構描述），為前端開發帶來了極大的好處。透過使用如 **GraphQL Code Generator** 這樣的工具，可以從結構描述自動產生 TypeScript 的型別定義以及用於資料獲取的自訂 Hooks（在 React 的情況下）。
+已設定的 Codegen 外掛或 preset 會讀取 schema 與 operation 文件，產生 TypeScript operation 型別。也可以產生 React Hooks，但需要設定相容的客戶端外掛或 preset。
 
-在 REST API 中，也可以從 Swagger（OpenAPI）產生型別，但在 GraphQL 的情況下，甚至能產生客戶端「在查詢中指定的形狀」的型別定義，這一點擁有壓倒性的優勢。
+OpenAPI 工具也能為 REST 產生客戶端型別。GraphQL Codegen 可根據 schema 與所選查詢欄位推導 operation 結果型別，因此可能提供更精確的欄位層級型別。這取決於 schema 是否準確及工具設定，而非 GraphQL 本身。
 
 1. 讀取 **結構描述檔案** 與 **客戶端撰寫的查詢字串（.graphql 檔案）**。
-2. GraphQL Code Gen 會產生與該查詢回應完全一致的 TypeScript 型別（Interface）。
+2. 產生的型別會反映所選欄位及其在 schema 中的可為 null 狀態。
 
 ```typescript
-// 自動產生的 Hooks 使用範例 (Apollo Client)
+  // 此範例假設 Codegen 已設定 typescript-react-apollo 外掛
 import { useGetPostDetailsQuery } from '../generated/graphql';
 
 const PostPage = ({ postId }: { postId: string }) => {
@@ -318,7 +296,6 @@ const PostPage = ({ postId }: { postId: string }) => {
 ```
 
 產生的型別根據 schema 與 operation 文件提供編譯時期協助，但不會在執行時驗證回應。可為 null 的值、網路或伺服器錯誤，以及與 schema 不同步的產生檔案仍可能造成問題，因此單靠型別產生無法幾乎消除執行時錯誤。
-
 ## 9. 進階的快取策略：Apollo Client 與 Relay
 
 GraphQL 本身不要求使用 HTTP；傳輸行為取決於伺服器與客戶端實作。GraphQL-over-HTTP 草案要求伺服器支援 POST，並允許選擇性支援 GET 等方法；GET 不得執行 mutation。單一端點與常見 POST 用法可能讓一般 HTTP 快取較難使用，實際情況取決於傳輸與部署。

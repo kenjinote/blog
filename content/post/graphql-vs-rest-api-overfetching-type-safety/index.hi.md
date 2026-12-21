@@ -63,10 +63,11 @@ REST में वैकल्पिक Code-on-Demand constraint भी है,
 ### GraphQL के मूल सिद्धांत
 
 1. **सिंगल एंडपॉइंट**: REST की तरह प्रति संसाधन कई URL (एंडपॉइंट) होने के बजाय, GraphQL आमतौर पर `/graphql` नामक केवल एक सिंगल एंडपॉइंट का उपयोग करता है।
-2. **डिक्लेरेटिव डेटा फ़ेचिंग**: क्लाइंट सटीक रूप से क्वेरी के रूप में वर्णन करता है कि किस डेटा संरचना की आवश्यकता है और सर्वर से अनुरोध करता है। सर्वर एक JSON लौटाता है जो अनुरोधित संरचना से पूरी तरह मेल खाता है।
+2. **डिक्लेरेटिव डेटा फ़ेचिंग**: सफल execution में `data` object चयनित query के आकार का अनुसरण करता है, लेकिन schema nullability और execution errors से null values या `errors` के साथ partial data मिल सकता है।
 3. **मजबूत टाइपिंग (स्कीमा-संचालित)**: API विनिर्देश सख्ती से टाइप किए जाते हैं और GraphQL Schema Definition Language (SDL) का उपयोग करके परिभाषित किए जाते हैं।
 
 GraphQL में क्लाइंट उत्तर के फ़ील्ड और आकार चुन सकता है तथा एक ऑपरेशन में संबंधित डेटा माँग सकता है। इससे कुछ स्क्रीन के लिए API उत्तर में अनावश्यक डेटा और क्लाइंट के अतिरिक्त अनुरोध कम हो सकते हैं। लेकिन इससे बैकएंड का काम या डेटाबेस एक्सेस कम होने की गारंटी नहीं मिलती: resolver और data source का डिज़ाइन अब भी N+1 queries या महँगा काम पैदा कर सकता है।
+
 ## 4. आर्किटेक्चर की तुलना (REST बनाम GraphQL)
 
 नीचे दिया गया आरेख पहले बताए गए "लेख", "लेखक", और "टिप्पणियाँ" प्राप्त करते समय REST और GraphQL के अनुरोध प्रवाह के बीच के अंतर को दर्शाता है।
@@ -178,30 +179,7 @@ query GetPostDetails($id: ID!) {
 }
 ```
 
-सर्वर से प्रतिक्रिया:
-```json
-{
-  "data": {
-    "post": {
-      "id": "1",
-      "title": "GraphQL का परिचय",
-      "content": "GraphQL अद्भुत है...",
-      "author": {
-        "name": "राम कुमार"
-      },
-      "comments": [
-        {
-          "body": "यह बहुत उपयोगी था!",
-          "author": {
-            "name": "सीता शर्मा"
-          }
-        }
-      ]
-    }
-  }
-}
-```
-इस प्रकार, जो JSON अनुरोधित संरचना से पूरी तरह मेल खाता है वह एक ही अनुरोध में वापस आ जाता है। अनावश्यक फ़ील्ड (जैसे कि ईमेल) बिल्कुल शामिल नहीं हैं।
+सफलता पर `data` चुने गए fields का अनुसरण करता है और न माँगे गए fields शामिल नहीं करता। Nullability और execution errors फिर भी values या पूरी response को बदल सकते हैं।
 
 ## 6. रिज़ॉल्वर का कार्यान्वयन और बैकएंड की भूमिका
 
@@ -282,19 +260,19 @@ const resolvers = {
 };
 ```
 
-इस उदाहरण में लेखक IDs को बैच करने से संबंधित खोज एक `IN` क्वेरी में बदल सकती है, लेकिन वास्तविक डेटाबेस काम batch function और data source पर निर्भर करता है। DataLoader N+1 पैटर्न कम करने का आम तरीका है, GraphQL की अनिवार्य सुविधा नहीं; joins या bulk APIs बेहतर हो सकते हैं।
+इस उदाहरण में लेखक IDs को बैच करने से संबंधित खोज एक `IN` क्वेरी में बदल सकती है, लेकिन वास्तविक डेटाबेस काम batch function और data source पर निर्भर करता है। DataLoader N+1 पैटर्न कम करने का आम तरीका है, GraphQL की अनिवार्य सुविधा नहीं; joins या bulk APIs बेहतर हो सकते हैं। DataLoader एक instance के भीतर values को memoize करता है, इसलिए आम तौर पर हर request के लिए loader बनाया जाता है। User-specific data के लिए एक instance को users या requests के बीच साझा न करें।
 
 ## 8. GraphQL Code Generator के साथ compile-time type सहायता
 
-GraphQL की टाइप प्रणाली (स्कीमा) फ्रंटएंड विकास के लिए अत्यधिक लाभ लाती है। **GraphQL Code Generator** जैसे टूल का उपयोग करके, आप स्कीमा से टाइपस्क्रिप्ट प्रकार की परिभाषाएँ और डेटा फ़ेचिंग (React के मामले में) के लिए कस्टम हुक स्वचालित रूप से उत्पन्न कर सकते हैं।
+Configured Codegen plugins या presets schema और operation documents पढ़कर TypeScript operation types बनाते हैं। React hooks भी बनाए जा सकते हैं, लेकिन इसके लिए compatible client plugin या preset की configuration चाहिए।
 
-REST API के साथ Swagger (OpenAPI) से प्रकार उत्पन्न करना भी संभव है, लेकिन GraphQL के मामले में, यह इस मायने में कहीं बेहतर है कि यह क्लाइंट द्वारा "क्वेरी में निर्दिष्ट किए गए आकार" में प्रकार की परिभाषाएँ उत्पन्न कर सकता है।
+OpenAPI टूल REST के लिए भी client types बना सकते हैं। GraphQL Codegen schema और चुने गए query fields से operation result types निकाल सकता है, जिससे field-स्तर पर अधिक सटीक types मिल सकते हैं। यह schema की शुद्धता और tool configuration पर निर्भर है, केवल GraphQL पर नहीं।
 
 1. **स्कीमा फ़ाइल** और **क्लाइंट द्वारा लिखी गई क्वेरी स्ट्रिंग (.graphql फ़ाइल)** को पढ़ें।
-2. GraphQL Code Gen TypeScript प्रकार (इंटरफ़ेस) उत्पन्न करता है जो उस क्वेरी की प्रतिक्रिया से पूरी तरह मेल खाता है।
+2. Generated type चुने गए fields और schema की nullability को दर्शाता है।
 
 ```typescript
-// ऑटो-जेनरेटेड हुक्स के उपयोग का उदाहरण (Apollo Client)
+  // यह उदाहरण typescript-react-apollo plugin वाले Codegen config को मानता है
 import { useGetPostDetailsQuery } from '../generated/graphql';
 
 const PostPage = ({ postId }: { postId: string }) => {
@@ -318,7 +296,6 @@ const PostPage = ({ postId }: { postId: string }) => {
 ```
 
 Generated types schema और operation दस्तावेज़ों के आधार पर compile time पर मदद करते हैं, लेकिन runtime response की जाँच नहीं करते। Nullable values, network/server errors और schema से पीछे रह गए generated files समस्याएँ पैदा कर सकते हैं; code generation अकेले runtime failures लगभग समाप्त नहीं करता।
-
 ## 9. उन्नत कैशिंग रणनीति: Apollo Client और Relay
 
 GraphQL स्वयं HTTP अनिवार्य नहीं करता; transport server और client implementation पर निर्भर है। GraphQL-over-HTTP draft में server को POST support करना आवश्यक है और GET जैसे अन्य methods वैकल्पिक हैं; GET से mutation नहीं चलाना चाहिए। एक endpoint और अक्सर POST का उपयोग सामान्य HTTP caching को कठिन बना सकता है, लेकिन यह transport और deployment पर निर्भर करता है।

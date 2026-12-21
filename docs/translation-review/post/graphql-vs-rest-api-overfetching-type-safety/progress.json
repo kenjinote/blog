@@ -7,20 +7,20 @@
   "status": "partial_scope_ai_review_in_progress",
   "source": {
     "file": "post/graphql-vs-rest-api-overfetching-type-safety/index.md",
-    "hash": "25b93595b8f128526b90810e1633885d1bc709af3b9813b3b6060980adb50d95",
+    "hash": "b2eedfc27e4b1e2bc0b23afbeaf0da6fb9b0b25936dde90726cf3adf6215fe3d",
     "editions": 1
   },
   "translations": {
     "post/graphql-vs-rest-api-overfetching-type-safety/index.ar.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "25b93595b8f128526b90810e1633885d1bc709af3b9813b3b6060980adb50d95",
-      "translationHash": "e82f010cf386c956abacd0164b15456131140b4ba09f1cae353081612e2dc571",
-      "scope": "Partial comparison of translated passages changed in sections 1–10; not a complete line-by-line review of the full edition.",
+      "sourceHash": "b2eedfc27e4b1e2bc0b23afbeaf0da6fb9b0b25936dde90726cf3adf6215fe3d",
+      "translationHash": "a414fce8023b98d85201213876d0fd5260d7635895c9ff5b227b5096cf190ced",
+      "scope": "Partial AI comparison of corrected and affected passages across sections 1–10; the full edition has not been compared line by line.",
       "checks": {
-        "meaning": "checked for corrected technical claims only",
+        "meaning": "checked corrected technical claims, including response nullability/partial errors, Codegen configuration limits, DataLoader request scope, and section structure; unchanged prose remains unreviewed",
         "terminology": "checked in corrected passages only",
-        "code": "checked static consistency of section 5 operation, response ID and section 8 variables; code examples not executed",
+        "code": "statically checked section 5 operation/response ID against section 8 Hook variables; Codegen hook plugin assumption documented; snippets not executed",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
@@ -29,13 +29,13 @@
     "post/graphql-vs-rest-api-overfetching-type-safety/index.de.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "25b93595b8f128526b90810e1633885d1bc709af3b9813b3b6060980adb50d95",
-      "translationHash": "4c9a55b3057f19bf3fad271c20c0869d26150ba27cc1086f289f285612dfc916",
-      "scope": "Partial comparison of translated passages changed in sections 1–10; not a complete line-by-line review of the full edition.",
+      "sourceHash": "b2eedfc27e4b1e2bc0b23afbeaf0da6fb9b0b25936dde90726cf3adf6215fe3d",
+      "translationHash": "adb5812931119fc4e857080ce231c2d378c875ef33039c8a2b8e4c4bca31c35b",
+      "scope": "Partial AI comparison of corrected and affected passages across sections 1–10; the full edition has not been compared line by line.",
       "checks": {
-        "meaning": "checked for corrected technical claims only",
+        "meaning": "checked corrected technical claims, including response nullability/partial errors, Codegen configuration limits, DataLoader request scope, and section structure; unchanged prose remains unreviewed",
         "terminology": "checked in corrected passages only",
-        "code": "checked static consistency of section 5 operation, response ID and section 8 variables; code examples not executed",
+        "code": "statically checked section 5 operation/response ID against section 8 Hook variables; Codegen hook plugin assumption documented; snippets not executed",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
@@ -44,13 +44,13 @@
     "post/graphql-vs-rest-api-overfetching-type-safety/index.en.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "25b93595b8f128526b90810e1633885d1bc709af3b9813b3b6060980adb50d95",
-      "translationHash": "408389c3c9da2f5c5c229eee2535597ca1049a31a72a230728b72626f724d83c",
-      "scope": "Partial comparison of translated passages changed in sections 1–10; not a complete line-by-line review of the full edition.",
+      "sourceHash": "b2eedfc27e4b1e2bc0b23afbeaf0da6fb9b0b25936dde90726cf3adf6215fe3d",
+      "translationHash": "089d8c427f260d81ed2db63933c16b45e7b8855b372df46750a2420e7f372157",
+      "scope": "Partial AI comparison of corrected and affected passages across sections 1–10; the full edition has not been compared line by line.",
       "checks": {
-        "meaning": "checked for corrected technical claims only",
+        "meaning": "checked corrected technical claims, including response nullability/partial errors, Codegen configuration limits, DataLoader request scope, and section structure; unchanged prose remains unreviewed",
         "terminology": "checked in corrected passages only",
-        "code": "checked static consistency of section 5 operation, response ID and section 8 variables; code examples not executed",
+        "code": "statically checked section 5 operation/response ID against section 8 Hook variables; Codegen hook plugin assumption documented; snippets not executed",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
@@ -59,13 +59,13 @@
     "post/graphql-vs-rest-api-overfetching-type-safety/index.es.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "25b93595b8f128526b90810e1633885d1bc709af3b9813b3b6060980adb50d95",
-      "translationHash": "2c5ad7c785b95c546cf5ef1fdbb4caed87816dfe1a2ae96cddca6f825d07e172",
-      "scope": "Partial comparison of translated passages changed in sections 1–10; not a complete line-by-line review of the full edition.",
+      "sourceHash": "b2eedfc27e4b1e2bc0b23afbeaf0da6fb9b0b25936dde90726cf3adf6215fe3d",
+      "translationHash": "50196f2429523037a744621e9dbe85846891d8854c3a6e6ca6251e85ad505186",
+      "scope": "Partial AI comparison of corrected and affected passages across sections 1–10; the full edition has not been compared line by line.",
       "checks": {
-        "meaning": "checked for corrected technical claims only",
+        "meaning": "checked corrected technical claims, including response nullability/partial errors, Codegen configuration limits, DataLoader request scope, and section structure; unchanged prose remains unreviewed",
         "terminology": "checked in corrected passages only",
-        "code": "checked static consistency of section 5 operation, response ID and section 8 variables; code examples not executed",
+        "code": "statically checked section 5 operation/response ID against section 8 Hook variables; Codegen hook plugin assumption documented; snippets not executed",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
@@ -74,13 +74,13 @@
     "post/graphql-vs-rest-api-overfetching-type-safety/index.fr.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "25b93595b8f128526b90810e1633885d1bc709af3b9813b3b6060980adb50d95",
-      "translationHash": "71920152541d72b2feaab1a70489ef78098b01dd0264db7f98cad495b7b4cf77",
-      "scope": "Partial comparison of translated passages changed in sections 1–10; not a complete line-by-line review of the full edition.",
+      "sourceHash": "b2eedfc27e4b1e2bc0b23afbeaf0da6fb9b0b25936dde90726cf3adf6215fe3d",
+      "translationHash": "75c07ea93e2958e23b32814157246ce89e8a96259be383fa63279ed9dcc21f0c",
+      "scope": "Partial AI comparison of corrected and affected passages across sections 1–10; the full edition has not been compared line by line.",
       "checks": {
-        "meaning": "checked for corrected technical claims only",
+        "meaning": "checked corrected technical claims, including response nullability/partial errors, Codegen configuration limits, DataLoader request scope, and section structure; unchanged prose remains unreviewed",
         "terminology": "checked in corrected passages only",
-        "code": "checked static consistency of section 5 operation, response ID and section 8 variables; code examples not executed",
+        "code": "statically checked section 5 operation/response ID against section 8 Hook variables; Codegen hook plugin assumption documented; snippets not executed",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
@@ -89,13 +89,13 @@
     "post/graphql-vs-rest-api-overfetching-type-safety/index.hi.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "25b93595b8f128526b90810e1633885d1bc709af3b9813b3b6060980adb50d95",
-      "translationHash": "cee78a46eae88e545380046576e514ee718150bb022f7c689066df371f50e2b3",
-      "scope": "Partial comparison of translated passages changed in sections 1–10; not a complete line-by-line review of the full edition.",
+      "sourceHash": "b2eedfc27e4b1e2bc0b23afbeaf0da6fb9b0b25936dde90726cf3adf6215fe3d",
+      "translationHash": "a27418e7aa8b45a7b069f2871ce4bbc082e2c0483a2617b52aa03675f46e1ba7",
+      "scope": "Partial AI comparison of corrected and affected passages across sections 1–10; the full edition has not been compared line by line.",
       "checks": {
-        "meaning": "checked for corrected technical claims only",
+        "meaning": "checked corrected technical claims, including response nullability/partial errors, Codegen configuration limits, DataLoader request scope, and section structure; unchanged prose remains unreviewed",
         "terminology": "checked in corrected passages only",
-        "code": "checked static consistency of section 5 operation, response ID and section 8 variables; code examples not executed",
+        "code": "statically checked section 5 operation/response ID against section 8 Hook variables; Codegen hook plugin assumption documented; snippets not executed",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
@@ -104,13 +104,13 @@
     "post/graphql-vs-rest-api-overfetching-type-safety/index.id.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "25b93595b8f128526b90810e1633885d1bc709af3b9813b3b6060980adb50d95",
-      "translationHash": "1a8ddc013235f6562b4a4f022a0a9b4726cc30c5e9f5bff39e696ce08eb7efba",
-      "scope": "Partial comparison of translated passages changed in sections 1–10; not a complete line-by-line review of the full edition.",
+      "sourceHash": "b2eedfc27e4b1e2bc0b23afbeaf0da6fb9b0b25936dde90726cf3adf6215fe3d",
+      "translationHash": "1240f1d4dfeea3e1e4c390d700b353e760d5090d29bc050a521840fbc9f9df68",
+      "scope": "Partial AI comparison of corrected and affected passages across sections 1–10; the full edition has not been compared line by line.",
       "checks": {
-        "meaning": "checked for corrected technical claims only",
+        "meaning": "checked corrected technical claims, including response nullability/partial errors, Codegen configuration limits, DataLoader request scope, and section structure; unchanged prose remains unreviewed",
         "terminology": "checked in corrected passages only",
-        "code": "checked static consistency of section 5 operation, response ID and section 8 variables; code examples not executed",
+        "code": "statically checked section 5 operation/response ID against section 8 Hook variables; Codegen hook plugin assumption documented; snippets not executed",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
@@ -119,13 +119,13 @@
     "post/graphql-vs-rest-api-overfetching-type-safety/index.ko.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "25b93595b8f128526b90810e1633885d1bc709af3b9813b3b6060980adb50d95",
-      "translationHash": "34d72d1e985cef60e549ce65b5847b885df010614bf1ac6f9727a09a082d8393",
-      "scope": "Partial comparison of translated passages changed in sections 1–10; not a complete line-by-line review of the full edition.",
+      "sourceHash": "b2eedfc27e4b1e2bc0b23afbeaf0da6fb9b0b25936dde90726cf3adf6215fe3d",
+      "translationHash": "be9b22868cff58fe36c295907cc71d20038ba8d3d2145b2ed8a3e781461e0a35",
+      "scope": "Partial AI comparison of corrected and affected passages across sections 1–10; the full edition has not been compared line by line.",
       "checks": {
-        "meaning": "checked for corrected technical claims only",
+        "meaning": "checked corrected technical claims, including response nullability/partial errors, Codegen configuration limits, DataLoader request scope, and section structure; unchanged prose remains unreviewed",
         "terminology": "checked in corrected passages only",
-        "code": "checked static consistency of section 5 operation, response ID and section 8 variables; code examples not executed",
+        "code": "statically checked section 5 operation/response ID against section 8 Hook variables; Codegen hook plugin assumption documented; snippets not executed",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
@@ -134,13 +134,13 @@
     "post/graphql-vs-rest-api-overfetching-type-safety/index.pt.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "25b93595b8f128526b90810e1633885d1bc709af3b9813b3b6060980adb50d95",
-      "translationHash": "20b6b885c270fe4714e5a0495451e6d08c25d11abbc2ece5d2a757b050758d7f",
-      "scope": "Partial comparison of translated passages changed in sections 1–10; not a complete line-by-line review of the full edition.",
+      "sourceHash": "b2eedfc27e4b1e2bc0b23afbeaf0da6fb9b0b25936dde90726cf3adf6215fe3d",
+      "translationHash": "4e80fb48ba6837c0389a4a97dfaedc0047a8f1533d5f1adb255828c0a76289b5",
+      "scope": "Partial AI comparison of corrected and affected passages across sections 1–10; the full edition has not been compared line by line.",
       "checks": {
-        "meaning": "checked for corrected technical claims only",
+        "meaning": "checked corrected technical claims, including response nullability/partial errors, Codegen configuration limits, DataLoader request scope, and section structure; unchanged prose remains unreviewed",
         "terminology": "checked in corrected passages only",
-        "code": "checked static consistency of section 5 operation, response ID and section 8 variables; code examples not executed",
+        "code": "statically checked section 5 operation/response ID against section 8 Hook variables; Codegen hook plugin assumption documented; snippets not executed",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
@@ -149,13 +149,13 @@
     "post/graphql-vs-rest-api-overfetching-type-safety/index.ru.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "25b93595b8f128526b90810e1633885d1bc709af3b9813b3b6060980adb50d95",
-      "translationHash": "cf5c495157e22099d48cb32b5b7bca92a6954b2b9d6c7de696eb8d8e6b5d21ca",
-      "scope": "Partial comparison of translated passages changed in sections 1–10; not a complete line-by-line review of the full edition.",
+      "sourceHash": "b2eedfc27e4b1e2bc0b23afbeaf0da6fb9b0b25936dde90726cf3adf6215fe3d",
+      "translationHash": "dae932f29e06301f2943cf08b1213858865c0d1510fc1fbc4ab4604dc9918be6",
+      "scope": "Partial AI comparison of corrected and affected passages across sections 1–10; the full edition has not been compared line by line.",
       "checks": {
-        "meaning": "checked for corrected technical claims only",
+        "meaning": "checked corrected technical claims, including response nullability/partial errors, Codegen configuration limits, DataLoader request scope, and section structure; unchanged prose remains unreviewed",
         "terminology": "checked in corrected passages only",
-        "code": "checked static consistency of section 5 operation, response ID and section 8 variables; code examples not executed",
+        "code": "statically checked section 5 operation/response ID against section 8 Hook variables; Codegen hook plugin assumption documented; snippets not executed",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
@@ -164,13 +164,13 @@
     "post/graphql-vs-rest-api-overfetching-type-safety/index.zh-cn.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "25b93595b8f128526b90810e1633885d1bc709af3b9813b3b6060980adb50d95",
-      "translationHash": "0b1b45a0c482f03766800457a2b5493c4e184dafb6a3185703859641805b9da7",
-      "scope": "Partial comparison of translated passages changed in sections 1–10; not a complete line-by-line review of the full edition.",
+      "sourceHash": "b2eedfc27e4b1e2bc0b23afbeaf0da6fb9b0b25936dde90726cf3adf6215fe3d",
+      "translationHash": "050fccea18a03c82e4d4561b7a595539d4c7f595123979c54dec3403c5cdd027",
+      "scope": "Partial AI comparison of corrected and affected passages across sections 1–10; the full edition has not been compared line by line.",
       "checks": {
-        "meaning": "checked for corrected technical claims only",
+        "meaning": "checked corrected technical claims, including response nullability/partial errors, Codegen configuration limits, DataLoader request scope, and section structure; unchanged prose remains unreviewed",
         "terminology": "checked in corrected passages only",
-        "code": "checked static consistency of section 5 operation, response ID and section 8 variables; code examples not executed",
+        "code": "statically checked section 5 operation/response ID against section 8 Hook variables; Codegen hook plugin assumption documented; snippets not executed",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
@@ -179,13 +179,13 @@
     "post/graphql-vs-rest-api-overfetching-type-safety/index.zh-tw.md": {
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "25b93595b8f128526b90810e1633885d1bc709af3b9813b3b6060980adb50d95",
-      "translationHash": "07dc6418f2929fc18d189993fd5797d4d559a9e3ad4033bcc731e9536e296797",
-      "scope": "Partial comparison of translated passages changed in sections 1–10; not a complete line-by-line review of the full edition.",
+      "sourceHash": "b2eedfc27e4b1e2bc0b23afbeaf0da6fb9b0b25936dde90726cf3adf6215fe3d",
+      "translationHash": "7af0519f35bdbe8d549df4d4c9fd044f032d6e95bda5cf02878382f1b24c3e41",
+      "scope": "Partial AI comparison of corrected and affected passages across sections 1–10; the full edition has not been compared line by line.",
       "checks": {
-        "meaning": "checked for corrected technical claims only",
+        "meaning": "checked corrected technical claims, including response nullability/partial errors, Codegen configuration limits, DataLoader request scope, and section structure; unchanged prose remains unreviewed",
         "terminology": "checked in corrected passages only",
-        "code": "checked static consistency of section 5 operation, response ID and section 8 variables; code examples not executed",
+        "code": "statically checked section 5 operation/response ID against section 8 Hook variables; Codegen hook plugin assumption documented; snippets not executed",
         "mathematics": "no display or inline math delimiters found; no mathematical proof review applicable",
         "links": "all 3 source internal destinations represented in every translation; 39 localized URLs returned HTTP 206 to ranged GET requests",
         "structure": "sections 1–10 occur once; 16 fenced-code markers and 1 Mermaid block in each edition"
@@ -200,17 +200,19 @@
       "2–4 (REST/GraphQL claims, N+1 terminology, request-count scope)",
       "5 (GraphQL query variable, selected ID and response example alignment)",
       "6 (resolver execution order)",
-      "7 (DataLoader batching and necessity claims)",
-      "8 (compile-time type-generation limits and query-variable consistency)",
+      "7 (DataLoader batching and necessity claims; per-request cache scope)",
+      "8 (compile-time type-generation limits, plugin/preset dependence and query-variable consistency)",
       "9 (HTTP methods, normalized cache behavior, Relay fragments)",
-      "10 (qualified comparison summary)"
+      "10 (qualified comparison summary)",
+      "3 (selected response shape and nullable/partial-error behavior)"
     ],
     "checks": [
       "AI comparison of changed passages across Japanese source and 12 translations",
       "static GraphQL query/Hook variable consistency",
       "internal URL parity and 39 HTTP reachability responses",
-      "section/code/Mermaid structure",
-      "article-slice Hugo rendering"
+      "sections 1–10 sequential numbering; 14 code-fence markers and 1 Mermaid block per edition",
+      "article-slice Hugo rendering",
+      "official GraphQL, Code Generator, Apollo and DataLoader documentation checked for added qualifications"
     ],
     "notChecked": [
       "complete line-by-line semantic and terminology review of every unchanged paragraph",
@@ -228,7 +230,11 @@
     "Clarified that generated types help at compile time and do not validate runtime responses or eliminate nullable/error states.",
     "Corrected GraphQL-over-HTTP method claims, normalized-cache list-update guarantees, and absolute Relay field-removal claims.",
     "Aligned the section 5 GraphQL operation and response ID with section 8 Hook variables; corrected nullable type commentary.",
-    "Restored the three internal links from the Japanese source in all 12 translations and removed a spurious German link embedded in the translation of statelessness."
+    "Restored the three internal links from the Japanese source in all 12 translations and removed a spurious German link embedded in the translation of statelessness.",
+    "Qualified the selected GraphQL response shape: nullable fields and execution errors can produce null or partial data alongside errors.",
+    "Qualified Codegen output by plugin/preset configuration, documented the assumed React Apollo plugin for the Hook example, and noted that OpenAPI can also generate REST client types.",
+    "Documented DataLoader instance memoization and the usual per-request instance scope to avoid cross-user cache sharing.",
+    "Restored sequential section numbering 1–10 and detached the architecture-comparison heading that had been joined to the preceding paragraph in all 13 editions."
   ],
   "sources": [
     "Roy Fielding, Architectural Styles and the Design of Network-based Software Architectures: https://ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm",
@@ -240,17 +246,21 @@
     "Apollo Client, Caching overview: https://www.apollographql.com/docs/react/caching/overview",
     "Apollo Client, Mutations: https://www.apollographql.com/docs/react/data/mutations",
     "Relay, Fragments: https://relay.dev/docs/guided-tour/rendering/fragments/",
-    "Relay, Compiler: https://relay.dev/docs/en/graphql-in-relay/"
+    "Relay, Compiler: https://relay.dev/docs/en/graphql-in-relay/",
+    "GraphQL, Response: https://graphql.org/learn/response/",
+    "DataLoader, GitHub README: https://github.com/graphql/dataloader",
+    "GraphQL Code Generator, React Apollo plugin: https://the-guild.dev/graphql/codegen/plugins/typescript/typescript-react-apollo",
+    "OpenAPI Generator, Documentation: https://openapi-generator.tech/docs/what-is-openapi-generator/"
   ],
   "build": {
     "command": "hugo --contentDir .tmp/graphql-review-20261221/content --destination .tmp/graphql-review-20261221/public --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT --printPathWarnings --printI18nWarnings",
     "hugoVersion": "v0.139.0 extended",
     "exitCode": 0,
     "generatedArticlePages": 13,
-    "renderedChecks": "All 13 source/translation article routes exist. HTML text extraction confirms the corrected query operation and variable token on each route; each generated route contains all 3 expected localized internal hrefs.",
+    "renderedChecks": "Current source slice rendered 13 localized routes. Each route contains 10 article sections and the GraphQL operation and generated Hook code; structural checks confirm sequential section numbering.",
     "warnings": [
-      "Portuguese theme translation warnings unrelated to the article content.",
-      "This isolated content-slice build does not verify full-site integration or deployed output."
+      "Hugo reported missing Portuguese and Thai theme translation keys unrelated to this article.",
+      "Isolated content-slice build does not verify full-site integration or deployed output."
     ]
   },
   "remainingScope": [

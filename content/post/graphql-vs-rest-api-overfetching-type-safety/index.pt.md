@@ -63,10 +63,11 @@ O **GraphQL** é uma linguagem de consulta para APIs e um ambiente de execução
 ### Conceitos Principais do GraphQL
 
 1. **Ponto de Extremidade Único** (Single Endpoint): Em vez de fornecer vários URLs (endpoints) para cada recurso, como no REST, o GraphQL normalmente usa apenas um único endpoint chamado `/graphql`.
-2. **Busca de Dados Declarativa** (Declarative Data Fetching): O cliente descreve exatamente qual estrutura de dados precisa como uma consulta e a solicita ao servidor. O servidor retorna um JSON que corresponde perfeitamente à estrutura solicitada.
+2. **Busca de Dados Declarativa** (Declarative Data Fetching): Quando a execução é bem-sucedida, o objeto `data` segue o formato da consulta selecionada, mas a nulabilidade do esquema e erros podem produzir valores null ou dados parciais com uma entrada `errors`.
 3. **Tipagem Forte (Orientado a Esquema)**: As especificações da API são rigorosamente tipadas e definidas pela GraphQL Schema Definition Language (SDL).
 
 O GraphQL permite que o cliente escolha os campos e o formato da resposta e solicite dados relacionados em uma única operação. Isso pode reduzir dados desnecessários nas respostas da API e viagens adicionais do cliente em algumas telas. Porém, não garante menos trabalho no backend nem menos acessos ao banco de dados: o desenho dos resolvers e das fontes de dados ainda pode causar consultas N+1 ou processamento caro.
+
 ## 4. Comparação de Arquiteturas (REST vs GraphQL)
 
 O diagrama a seguir ilustra a diferença no fluxo de solicitações entre REST e GraphQL ao buscar o "artigo", "autor" e "comentários" mencionados anteriormente.
@@ -178,30 +179,7 @@ query GetPostDetails($id: ID!) {
 }
 ```
 
-Resposta do servidor:
-```json
-{
-  "data": {
-    "post": {
-      "id": "1",
-      "title": "Introdução ao GraphQL",
-      "content": "GraphQL é incrível...",
-      "author": {
-        "name": "Taro Yamada"
-      },
-      "comments": [
-        {
-          "body": "Foi muito útil!",
-          "author": {
-            "name": "Hanako Sato"
-          }
-        }
-      ]
-    }
-  }
-}
-```
-Dessa forma, um JSON que corresponde exatamente à estrutura solicitada é retornado em uma única solicitação. Nenhum campo desnecessário (como email, etc.) é incluído.
+Em caso de sucesso, `data` segue os campos selecionados e não inclui os que não foram solicitados. A nulabilidade e erros de execução ainda podem alterar valores ou a resposta inteira.
 
 ## 6. Implementação de Resolvers e o Papel do Back-end
 
@@ -282,19 +260,19 @@ const resolvers = {
 };
 ```
 
-Agrupar os IDs dos autores pode reduzir a busca relacionada a uma consulta `IN`, mas o trabalho real depende da função de batch e da fonte de dados. DataLoader é uma forma comum de atenuar N+1, não um requisito do GraphQL; JOINs ou APIs em lote podem ser mais adequados.
+Agrupar os IDs dos autores pode reduzir a busca relacionada a uma consulta `IN`, mas o trabalho real depende da função de batch e da fonte de dados. DataLoader é uma forma comum de atenuar N+1, não um requisito do GraphQL; JOINs ou APIs em lote podem ser mais adequados. Como o DataLoader memoriza valores dentro de uma instância, os loaders normalmente são criados por solicitação. Não compartilhe uma instância entre usuários ou solicitações quando os dados forem específicos do usuário.
 
 ## 8. Suporte a Tipos em Tempo de Compilação com GraphQL Code Generator
 
-O sistema de tipos do GraphQL (esquema) traz benefícios enormes para o desenvolvimento front-end. Ao usar ferramentas como o **GraphQL Code Generator**, você pode gerar automaticamente definições de tipo TypeScript e Hooks personalizados (no caso do React) para busca de dados a partir do esquema.
+Os plugins ou presets configurados do Codegen leem o esquema e os documentos das operações para gerar tipos de operação em TypeScript. Também é possível gerar hooks do React, mas isso exige um plugin ou preset de cliente compatível.
 
-Embora também seja possível gerar tipos do Swagger (OpenAPI) nas APIs REST, o GraphQL é muito superior porque pode gerar definições de tipo na "forma exata especificada pela consulta" do cliente.
+Ferramentas OpenAPI também podem gerar tipos de cliente para REST. O GraphQL Codegen pode derivar tipos de resultado das operações a partir do esquema e dos campos selecionados, oferecendo tipos mais precisos por campo. Isso depende da exatidão do esquema e da configuração das ferramentas, não apenas do GraphQL.
 
 1. Lê o **arquivo de esquema** e a **string de consulta escrita pelo cliente (arquivo .graphql)**.
-2. O GraphQL Code Gen gera tipos TypeScript (Interfaces) que correspondem perfeitamente à resposta dessa consulta.
+2. O tipo gerado reflete os campos selecionados e sua nulabilidade no esquema.
 
 ```typescript
-// Exemplo de uso de Hooks gerados automaticamente (Apollo Client)
+  // Exemplo que pressupõe o plugin typescript-react-apollo configurado no Codegen
 import { useGetPostDetailsQuery } from '../generated/graphql';
 
 const PostPage = ({ postId }: { postId: string }) => {
@@ -318,7 +296,6 @@ const PostPage = ({ postId }: { postId: string }) => {
 ```
 
 Os tipos gerados ajudam na verificação em tempo de compilação com base no esquema e nas operações, mas não validam respostas em runtime. Valores anuláveis, erros de rede/servidor e arquivos gerados desatualizados ainda podem causar problemas; geração de tipos não elimina quase todos os erros de execução.
-
 ## 9. Estratégias Avançadas de Cache: Apollo Client e Relay
 
 O GraphQL não exige HTTP; o transporte depende da implementação do servidor e do cliente. O rascunho GraphQL-over-HTTP exige suporte a POST e permite opcionalmente métodos como GET; GET não deve executar mutations. Um endpoint único e o uso frequente de POST podem dificultar o cache HTTP, dependendo do transporte e da implantação.

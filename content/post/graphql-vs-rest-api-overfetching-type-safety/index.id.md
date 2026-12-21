@@ -63,10 +63,11 @@ Contoh di atas menunjukkan underfetching dan beberapa permintaan; contoh itu sen
 ### Konsep Inti GraphQL
 
 1. **Endpoint Tunggal**: Alih-alih menyediakan beberapa URL (endpoint) untuk setiap sumber daya seperti REST, GraphQL biasanya hanya menggunakan satu endpoint yaitu `/graphql`.
-2. **Pengambilan Data Deklaratif**: Klien mendeskripsikan dengan tepat struktur data apa yang dibutuhkan sebagai sebuah kueri dan memintanya dari server. Server mengembalikan JSON yang benar-benar sesuai dengan struktur yang diminta.
+2. **Pengambilan Data Deklaratif**: Jika eksekusi berhasil, objek `data` mengikuti bentuk kueri yang dipilih, tetapi nullability skema dan kesalahan eksekusi dapat menghasilkan nilai null atau data parsial bersama entri `errors`.
 3. **Pengetikan Kuat (Berbasis Skema)**: Spesifikasi API didefinisikan dengan pengetikan yang ketat menggunakan GraphQL Schema Definition Language (SDL).
 
 GraphQL memungkinkan klien memilih field dan bentuk respons serta meminta data terkait dalam satu operasi. Ini dapat mengurangi field berlebih dalam respons API dan perjalanan bolak-balik tambahan dari klien untuk beberapa tampilan. Namun, GraphQL tidak menjamin berkurangnya pekerjaan backend atau akses database: desain resolver dan sumber data tetap dapat menimbulkan kueri N+1 atau pekerjaan yang mahal.
+
 ## 4. Perbandingan Arsitektur (REST vs GraphQL)
 
 Diagram berikut menunjukkan perbedaan alur permintaan antara REST dan GraphQL ketika mengambil "artikel", "penulis", dan "komentar" seperti yang disebutkan sebelumnya.
@@ -178,30 +179,7 @@ query GetPostDetails($id: ID!) {
 }
 ```
 
-Respons dari server:
-```json
-{
-  "data": {
-    "post": {
-      "id": "1",
-      "title": "Pengenalan GraphQL",
-      "content": "GraphQL itu luar biasa...",
-      "author": {
-        "name": "Taro Yamada"
-      },
-      "comments": [
-        {
-          "body": "Sangat bermanfaat!",
-          "author": {
-            "name": "Hanako Sato"
-          }
-        }
-      ]
-    }
-  }
-}
-```
-Seperti ini, JSON yang benar-benar cocok dengan struktur yang diminta akan dikembalikan dalam satu permintaan. Kolom yang tidak perlu (seperti email) tidak akan disertakan sama sekali.
+Saat berhasil, `data` mengikuti field yang dipilih dan tidak menyertakan field yang tidak diminta. Nullability dan kesalahan eksekusi tetap dapat mengubah nilai atau keseluruhan respons.
 
 ## 6. Implementasi Resolver dan Peran Backend
 
@@ -282,19 +260,19 @@ const resolvers = {
 };
 ```
 
-Penggabungan ID penulis dapat membuat pencarian terkait menjadi satu kueri `IN`, tetapi pekerjaan database bergantung pada fungsi batch dan sumber data. DataLoader adalah cara umum untuk mengurangi pola N+1, bukan persyaratan GraphQL; JOIN atau API bulk mungkin lebih sesuai.
+Penggabungan ID penulis dapat membuat pencarian terkait menjadi satu kueri `IN`, tetapi pekerjaan database bergantung pada fungsi batch dan sumber data. DataLoader adalah cara umum untuk mengurangi pola N+1, bukan persyaratan GraphQL; JOIN atau API bulk mungkin lebih sesuai. Karena DataLoader melakukan memoization dalam satu instance, loader biasanya dibuat untuk setiap permintaan. Jangan berbagi satu instance antar pengguna atau permintaan jika datanya spesifik bagi pengguna.
 
 ## 8. Dukungan Tipe Saat Kompilasi dengan GraphQL Code Generator
 
-Sistem tipe (skema) GraphQL membawa manfaat yang luar biasa untuk pengembangan frontend. Dengan menggunakan alat seperti **GraphQL Code Generator**, Anda dapat secara otomatis menghasilkan definisi tipe TypeScript atau custom Hooks untuk pengambilan data (dalam kasus React) dari skema tersebut.
+Plugin atau preset Codegen yang dikonfigurasi membaca skema dan dokumen operasi untuk menghasilkan tipe operasi TypeScript. React hook juga dapat dihasilkan, tetapi memerlukan konfigurasi plugin atau preset klien yang sesuai.
 
-Dalam REST API, Anda juga mungkin menghasilkan tipe dari Swagger (OpenAPI), tetapi dalam GraphQL hal ini jauh lebih unggul karena ia bahkan dapat menghasilkan definisi tipe untuk "bentuk yang ditentukan dalam kueri" oleh klien.
+Alat OpenAPI juga dapat menghasilkan tipe klien untuk REST. GraphQL Codegen dapat menurunkan tipe hasil operasi dari skema dan field kueri yang dipilih, sehingga tipe per field bisa lebih presisi. Hal ini bergantung pada ketepatan skema dan konfigurasi alat, bukan GraphQL saja.
 
 1. Memuat **file skema** dan **string kueri yang ditulis oleh klien (file .graphql)**.
-2. GraphQL Code Gen akan menghasilkan tipe (Interface) TypeScript yang benar-benar cocok dengan respons dari kueri tersebut.
+2. Tipe yang dihasilkan mencerminkan field yang dipilih dan nullability-nya dalam skema.
 
 ```typescript
-// Contoh penggunaan Hooks yang dihasilkan secara otomatis (Apollo Client)
+  // Contoh ini mengasumsikan konfigurasi Codegen dengan plugin typescript-react-apollo
 import { useGetPostDetailsQuery } from '../generated/graphql';
 
 const PostPage = ({ postId }: { postId: string }) => {
@@ -318,7 +296,6 @@ const PostPage = ({ postId }: { postId: string }) => {
 ```
 
 Tipe hasil generasi membantu pemeriksaan compile-time berdasarkan skema dan dokumen operasi, tetapi tidak memvalidasi respons saat runtime. Nilai nullable, kesalahan jaringan/server, dan file generasi yang tidak sinkron masih dapat menimbulkan masalah; code generation saja tidak hampir sepenuhnya mencegah kegagalan runtime.
-
 ## 9. Strategi Caching Lanjutan: Apollo Client dan Relay
 
 GraphQL tidak mewajibkan HTTP; transport bergantung pada server dan klien. Draf GraphQL-over-HTTP mewajibkan server mendukung POST dan mengizinkan metode lain seperti GET secara opsional; GET tidak boleh menjalankan mutation. Satu endpoint dan penggunaan POST dapat menyulitkan caching HTTP biasa, bergantung pada transport dan deployment.

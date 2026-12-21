@@ -63,10 +63,11 @@ REST에는 서버가 실행 가능한 코드를 보내 클라이언트 기능을
 ### GraphQL의 핵심 개념
 
 1. **단일 엔드포인트** : REST처럼 리소스마다 여러 URL(엔드포인트)을 준비하는 것이 아니라, GraphQL에서는 통상 `/graphql` 이라는 단일 엔드포인트만 사용합니다.
-2. **선언적 데이터 페칭** : 클라이언트는 어떤 데이터 구조가 필요한지를 정확하게 쿼리로 기술하여 서버에 요청합니다. 서버는 요청된 구조와 완전히 일치하는 JSON을 반환합니다.
+2. **선언적 데이터 페칭** : 실행에 성공하면 `data` 객체는 선택한 쿼리 형태를 따르지만, 스키마의 nullability와 실행 오류로 값이 null이 되거나 `errors`와 함께 일부 데이터만 반환될 수 있습니다.
 3. **강한 타입 지정 (스키마 주도)** : API 사양은 GraphQL Schema Definition Language (SDL)에 의해 엄격하게 타입이 지정되어 정의됩니다.
 
 GraphQL에서는 클라이언트가 응답의 필드와 형태를 선택하고 하나의 작업에서 관련 데이터를 요청할 수 있습니다. 따라서 일부 화면에서는 API 응답의 불필요한 필드와 클라이언트의 추가 왕복 요청을 줄일 수 있습니다. 하지만 백엔드 작업량이나 데이터베이스 접근 횟수가 줄어든다는 보장은 없습니다. 리졸버와 데이터 소스의 설계에 따라 N+1 쿼리나 비용이 큰 작업이 남을 수 있습니다.
+
 ## 4. 아키텍처 비교 (REST vs GraphQL)
 
 아래 그림은 앞서 언급한 "기사", "작성자", "댓글"을 가져올 때 REST와 GraphQL의 요청 흐름의 차이를 나타냅니다.
@@ -178,30 +179,7 @@ query GetPostDetails($id: ID!) {
 }
 ```
 
-서버로부터의 응답:
-```json
-{
-  "data": {
-    "post": {
-      "id": "1",
-      "title": "GraphQL 도입",
-      "content": "GraphQL은 훌륭하다...",
-      "author": {
-        "name": "야마다 타로"
-      },
-      "comments": [
-        {
-          "body": "매우 참고가 되었습니다!",
-          "author": {
-            "name": "사토 하나코"
-          }
-        }
-      ]
-    }
-  }
-}
-```
-이와 같이 요청한 구조와 완전히 일치하는 JSON이 1번의 요청으로 반환됩니다. 불필요한 필드(이메일 등)는 전혀 포함되지 않습니다.
+성공하면 `data`는 선택한 필드를 따르며 요청하지 않은 필드는 포함하지 않습니다. 다만 nullability와 실행 오류가 값이나 전체 응답에 영향을 줄 수 있습니다.
 
 ## 6. 리졸버 구현과 백엔드의 역할
 
@@ -282,19 +260,19 @@ const resolvers = {
 };
 ```
 
-이 예시에서 작성자 ID를 묶으면 관련 조회를 하나의 `IN` 쿼리로 줄일 수 있지만 실제 DB 작업은 배치 함수와 데이터 소스에 따라 달라집니다. DataLoader는 N+1을 완화하는 일반적인 방법이지 GraphQL의 필수 요소는 아니며, JOIN이나 일괄 조회 API가 더 적절할 수도 있습니다.
+이 예시에서 작성자 ID를 묶으면 관련 조회를 하나의 `IN` 쿼리로 줄일 수 있지만 실제 DB 작업은 배치 함수와 데이터 소스에 따라 달라집니다. DataLoader는 N+1을 완화하는 일반적인 방법이지 GraphQL의 필수 요소는 아니며, JOIN이나 일괄 조회 API가 더 적절할 수도 있습니다. DataLoader는 인스턴스 안에서 값을 메모이제이션하므로 보통 요청마다 loader를 생성합니다. 사용자별 데이터라면 하나의 인스턴스를 여러 사용자나 요청에서 공유하지 마세요.
 
 ## 8. GraphQL Code Generator를 통한 컴파일 시점 타입 지원
 
-GraphQL의 타입 시스템(스키마)은 프론트엔드 개발에 막대한 이점을 가져다줍니다. **GraphQL Code Generator** 와 같은 도구를 사용하면 스키마로부터 TypeScript의 타입 정의나 데이터 페칭용 커스텀 Hooks(React의 경우)를 자동 생성할 수 있습니다.
+설정된 Codegen 플러그인 또는 preset은 스키마와 operation 문서를 읽어 TypeScript operation 타입을 생성합니다. React Hook도 생성할 수 있지만, 호환되는 클라이언트 플러그인 또는 preset 설정이 필요합니다.
 
-REST API에서는 Swagger(OpenAPI)에서 타입을 생성하는 것도 가능하지만, GraphQL의 경우 클라이언트가 "쿼리에서 지정한 형태"의 타입 정의까지 생성할 수 있다는 점이 압도적으로 뛰어납니다.
+OpenAPI 도구도 REST용 클라이언트 타입을 생성할 수 있습니다. GraphQL Codegen은 스키마와 선택한 쿼리 필드에서 operation 결과 타입을 추론해 더 세밀한 필드 단위 타입을 제공할 수 있습니다. 이는 GraphQL 자체보다 스키마 정확도와 도구 설정에 달려 있습니다.
 
 1. **스키마 파일** 과 **클라이언트가 작성한 쿼리 문자열 (.graphql 파일)** 을 읽어 들인다.
-2. GraphQL Code Gen이 해당 쿼리의 응답과 완전히 일치하는 TypeScript 타입(Interface)을 생성한다.
+2. 생성 타입은 선택한 필드와 스키마의 nullability를 반영합니다.
 
 ```typescript
-// 자동 생성된 Hooks의 사용 예 (Apollo Client)
+// typescript-react-apollo 플러그인을 설정한 Codegen 예시
 import { useGetPostDetailsQuery } from '../generated/graphql';
 
 const PostPage = ({ postId }: { postId: string }) => {
@@ -318,7 +296,6 @@ const PostPage = ({ postId }: { postId: string }) => {
 ```
 
 생성된 타입은 스키마와 operation 문서를 바탕으로 컴파일 시점 검사를 돕지만 런타임 응답을 검증하지는 않습니다. null 가능 값, 네트워크·서버 오류, 동기화되지 않은 생성 파일로 문제가 생길 수 있어 타입 생성만으로 런타임 오류를 거의 없앨 수는 없습니다.
-
 ## 9. 고도의 캐시 전략: Apollo Client와 Relay
 
 GraphQL 자체가 HTTP를 요구하지는 않으며 전송 방식은 서버와 클라이언트 구현에 따라 달라집니다. GraphQL-over-HTTP 초안은 POST 지원을 요구하고 GET 같은 다른 방식은 선택 사항으로 둡니다. GET으로 mutation을 실행해서는 안 됩니다. 단일 엔드포인트와 일반적인 POST 사용은 HTTP 캐싱을 어렵게 만들 수 있습니다.
