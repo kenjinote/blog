@@ -35,7 +35,7 @@ Gracias a estos principios, REST ha construido una base muy sólida a la escala 
 
 ## 2. El problema del Overfetching y Underfetching
 
-Los problemas más notables de la API REST son el **overfetching** (sobrebúsqueda) y el **underfetching** (subbúsqueda). Estos se derivan de que REST devuelve estructuras de datos fijas por unidad de "recurso".
+El overfetching y el underfetching no son consecuencias inevitables de REST; su frecuencia depende del diseño de la API, incluidas las representaciones que devuelven los endpoints y la forma de exponer los datos relacionados. Una API REST también puede ofrecer selección de campos o incluir datos relacionados.
 
 ### Overfetching (Sobrebúsqueda)
 
@@ -43,7 +43,7 @@ El overfetching es el fenómeno por el cual el servidor envía más datos de los
 
 Por ejemplo, supongamos que hay una pantalla que solo muestra una lista con el "nombre" y la "imagen de icono" del usuario. Al llamar al endpoint `/users` en una API REST, a menudo se devuelve un JSON que contiene una gran cantidad de datos que no se utilizan en absoluto en esa pantalla, como la dirección de correo electrónico, la fecha de creación y la información detallada del perfil. En entornos con ancho de banda limitado, como redes móviles, esta transferencia de datos innecesaria es una causa directa de degradación del rendimiento.
 
-### Underfetching (Subbúsqueda) y el problema de N+1 consultas
+### Underfetching y múltiples solicitudes
 
 Por otro lado, el underfetching es un fenómeno en el que la respuesta de un solo endpoint no proporciona los datos suficientes para construir la UI, lo que requiere solicitudes adicionales.
 
@@ -53,8 +53,7 @@ Por ejemplo, supongamos que en la página de detalles de una publicación de blo
 2. Usar el `author_id` obtenido para recuperar la información del autor en `/users/{author_id}`
 3. Hacer una solicitud a `/posts/1/comments` para obtener los comentarios del artículo
 
-Como resultado, se acumula latencia en la red y la visualización inicial se retrasa. Esto lleva al **problema de N+1 solicitudes** en la construcción de la UI.
-
+El ejemplo anterior muestra underfetching y varias solicitudes; no constituye por sí solo un patrón N+1. N+1 suele referirse a una operación que obtiene una lista de N elementos y, después, realiza una consulta de datos relacionados por cada elemento.
 ## 3. ¿Qué es GraphQL? Su enfoque innovador
 
 **GraphQL** es un lenguaje de consultas para APIs y un entorno de ejecución del lado del servidor para ejecutarlas, desarrollado por Facebook (ahora Meta) en 2012 y de código abierto en 2015.
@@ -65,8 +64,7 @@ Como resultado, se acumula latencia en la red y la visualización inicial se ret
 2. **Recuperación de datos declarativa**: El cliente describe exactamente qué estructura de datos necesita como una consulta, y la solicita al servidor. El servidor devuelve un JSON que coincide exactamente con la estructura solicitada.
 3. **Fuertemente tipado (Basado en esquemas)**: Las especificaciones de la API están tipadas de manera estricta y definidas mediante GraphQL Schema Definition Language (SDL).
 
-Esto permite a los clientes recuperar "solo los datos necesarios, en la cantidad necesaria", resolviendo drásticamente los problemas de overfetching y underfetching.
-
+GraphQL permite que el cliente elija los campos y la forma de la respuesta, y solicite datos relacionados en una sola operación. Esto puede reducir los datos sobrantes en las respuestas de la API y los viajes adicionales desde el cliente en algunas pantallas. Sin embargo, no garantiza menos trabajo en el backend ni menos accesos a la base de datos: el diseño de los resolvers y las fuentes de datos todavía puede generar consultas N+1 o trabajo costoso.
 ## 4. Comparación de arquitecturas (REST vs GraphQL)
 
 El diagrama a continuación ilustra la diferencia en el flujo de peticiones entre REST y GraphQL al obtener el "artículo", "autor" y "comentarios" mencionados anteriormente.
@@ -101,8 +99,7 @@ sequenceDiagram
     G-->>C: "Respuesta (Datos solicitados exactamente)"
 ```
 
-Se puede observar que en REST se producen múltiples viajes de ida y vuelta (round trips) entre el cliente y el servidor, mientras que en GraphQL, se resuelven y devuelven todas las estructuras de datos necesarias en una sola petición.
-
+Este diagrama cuenta las solicitudes del cliente a la API. Una única solicitud GraphQL no implica una sola ejecución de resolver ni una sola consulta a la base de datos. Según la implementación, puede activar varias llamadas posteriores, incluidas consultas N+1 si no se usa batching u otra optimización.
 ## 5. Desarrollo basado en esquemas y comparación de estructuras de datos
 
 Una de las características más importantes de GraphQL es el **desarrollo basado en esquemas** (Schema-Driven Development). Los ingenieros de frontend y backend primero acuerdan y definen un esquema de GraphQL (SDL). Este esquema se convierte en el "contrato", permitiendo a ambas partes avanzar en el desarrollo en paralelo.

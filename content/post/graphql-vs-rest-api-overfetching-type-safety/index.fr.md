@@ -35,7 +35,7 @@ Grâce à ces principes, REST a construit une base extrêmement solide à l'éch
 
 ## 2. Le problème de sur-récupération et sous-récupération
 
-Les problèmes les plus notables de l'API REST sont la **sur-récupération** (Overfetching) et la **sous-récupération** (Underfetching). Ceux-ci résultent du fait que REST renvoie des structures de données fixes par unité de "ressource".
+Le sur-fetching et le sous-fetching ne sont pas des conséquences inévitables de REST : leur fréquence dépend de la conception de l’API, notamment des représentations renvoyées par les points de terminaison et de la manière dont les données liées sont exposées. Une API REST peut aussi proposer une sélection de champs ou intégrer des données associées.
 
 ### Sur-récupération (Overfetching)
 
@@ -43,7 +43,7 @@ La sur-récupération est le phénomène où le serveur envoie plus de données 
 
 Par exemple, supposons qu'il y ait un écran affichant une liste avec seulement le "nom" et "l'image de profil" de l'utilisateur. Lorsqu'on interroge le point de terminaison `/users` avec une API REST, on reçoit souvent un JSON contenant une grande quantité de données qui ne seront pas du tout utilisées sur cet écran, telles que l'adresse e-mail, la date de création et les informations détaillées du profil. Dans des environnements où la bande passante est limitée, comme les réseaux mobiles, ce transfert de données inutile est une cause directe de baisse de performances.
 
-### Sous-récupération (Underfetching) et requêtes N+1
+### Sous-récupération (Underfetching) et requêtes multiples
 
 D'autre part, la sous-récupération est le phénomène où la réponse d'un seul point de terminaison ne fournit pas suffisamment de données pour construire l'interface utilisateur, nécessitant ainsi des requêtes supplémentaires.
 
@@ -53,8 +53,7 @@ Par exemple, supposons que sur la page de détails d'un article de blog, vous de
 2. Utiliser le `author_id` récupéré pour obtenir les informations de l'auteur via `/users/{author_id}`
 3. Envoyer une requête à `/posts/1/comments` pour obtenir les commentaires de l'article
 
-En conséquence, la latence du réseau s'accumule, retardant l'affichage initial. Cela conduit au **problème des requêtes N+1** dans la construction de l'interface utilisateur.
-
+L’exemple ci-dessus illustre le sous-fetching et plusieurs requêtes ; il ne constitue pas à lui seul un schéma N+1. N+1 désigne généralement une opération qui récupère une liste de N éléments, puis effectue une requête de données associées pour chacun d’eux.
 ## 3. Qu'est-ce que GraphQL ? Son approche innovante
 
 **GraphQL** est un langage de requête pour les API développé par Facebook (aujourd'hui Meta) en 2012 et rendu open source en 2015, ainsi qu'un environnement d'exécution côté serveur pour l'exécuter.
@@ -65,8 +64,7 @@ En conséquence, la latence du réseau s'accumule, retardant l'affichage initial
 2. **Récupération déclarative des données** : Le client décrit exactement quelle structure de données il a besoin sous forme de requête et la demande au serveur. Le serveur renvoie un JSON correspondant parfaitement à la structure demandée.
 3. **Typage fort (piloté par le schéma)** : Les spécifications de l'API sont strictement typées et définies par le GraphQL Schema Definition Language (SDL).
 
-Cela permet au client de récupérer "les données nécessaires, et uniquement celles-ci", éliminant ainsi drastiquement la sur-récupération et la sous-récupération.
-
+GraphQL permet au client de choisir les champs et la forme de la réponse, ainsi que de demander des données liées dans une seule opération. Cela peut réduire les champs superflus dans les réponses de l’API et les allers-retours supplémentaires du client pour certains écrans. Cela ne garantit toutefois pas une baisse du travail côté serveur ni du nombre d’accès à la base de données : la conception des résolveurs et des sources de données peut encore entraîner des requêtes N+1 ou un traitement coûteux.
 ## 4. Comparaison d'architecture (REST vs GraphQL)
 
 Le schéma suivant illustre la différence de flux de requêtes entre REST et GraphQL lors de la récupération de "l'article", "l'auteur" et "les commentaires" mentionnés précédemment.
@@ -101,8 +99,7 @@ sequenceDiagram
     G-->>C: "Réponse (Exactement les données demandées)"
 ```
 
-Dans REST, de multiples allers-retours se produisent entre le client et le serveur, tandis qu'avec GraphQL, on peut voir que toutes les structures de données nécessaires sont résolues et renvoyées en une seule requête.
-
+Ce schéma compte les requêtes du client vers l’API. Une seule requête GraphQL ne signifie pas un seul appel de résolveur ni une seule requête à la base de données. Selon l’implémentation, plusieurs appels en aval peuvent être déclenchés, y compris des requêtes N+1 en l’absence de regroupement ou d’une autre optimisation.
 ## 5. Comparaison du développement piloté par le schéma et de la structure des données
 
 L'une des plus grandes caractéristiques de GraphQL est le **développement piloté par le schéma** (Schema-Driven Development). Les ingénieurs front-end et back-end se mettent d'abord d'accord sur et définissent le schéma GraphQL (SDL). Ce schéma devient un "contrat", permettant aux deux parties de procéder au développement en parallèle.

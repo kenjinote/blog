@@ -35,7 +35,7 @@ These principles have built a very solid foundation for REST at web scale. Howev
 
 ## 2. Overfetching and Underfetching Problems
 
-The most prominent challenges of REST APIs are **overfetching** and **underfetching**. These stem from REST returning a fixed data structure on a per-"resource" basis.
+Overfetching and underfetching are not inherent requirements of REST; their likelihood depends on API design, including the representations returned by endpoints and how related data is exposed. A REST API can also support field selection or embedding related data.
 
 ### Overfetching
 
@@ -43,7 +43,7 @@ Overfetching is a phenomenon where the server sends more data than the client ne
 
 For example, suppose there is a screen that only lists the user's "name" and "icon image". When you hit the `/users` endpoint with a REST API, in many cases, a JSON containing a large amount of data not used on that screen at all, such as email addresses, creation dates, and detailed profile information, is returned. In environments with limited bandwidth like mobile networks, this unnecessary data transfer is a direct cause of performance degradation.
 
-### Underfetching and N+1 Requests
+### Underfetching and Multiple Requests
 
 On the other hand, underfetching is a phenomenon where the response from a single endpoint does not provide enough data to build the UI, requiring additional requests.
 
@@ -53,8 +53,7 @@ For example, suppose you need to display "article body", "author information", a
 2. Fetch author information with `/users/{author_id}` using the obtained `author_id`
 3. Request `/posts/1/comments` to fetch comments for the article
 
-As a result, network latency accumulates, and the initial display is delayed. This leads to the **N+1 requests problem** in UI construction.
-
+The example above illustrates underfetching and multiple requests; it is not itself an N+1 pattern. N+1 usually means one operation fetches a list of N items, followed by one related-data fetch for each item.
 ## 3. What is GraphQL? Its Innovative Approach
 
 **GraphQL** is a query language for APIs, developed by Facebook (now Meta) in 2012 and open-sourced in 2015, and a server-side runtime for executing it.
@@ -65,8 +64,7 @@ As a result, network latency accumulates, and the initial display is delayed. Th
 2. **Declarative Data Fetching**: The client accurately describes what data structure is needed as a query and requests it from the server. The server returns JSON that exactly matches the requested structure.
 3. **Strong Typing (Schema-Driven)**: API specifications are strictly typed and defined by the GraphQL Schema Definition Language (SDL).
 
-This allows clients to get "exactly the data they need, no more, no less," drastically eliminating overfetching and underfetching.
-
+GraphQL lets clients choose the fields and response shape and request related data in one operation. This can reduce overfetching in API responses and extra client round trips for some screens. It does not guarantee less backend work or fewer database accesses: resolver and data-source design can still cause N+1 queries or expensive work.
 ## 4. Architecture Comparison (REST vs GraphQL)
 
 The diagram below illustrates the difference in request flows between REST and GraphQL when fetching the aforementioned "article," "author," and "comments."
@@ -101,8 +99,7 @@ sequenceDiagram
     G-->>C: "Response (Exactly Requested Data)"
 ```
 
-You can see that while REST requires multiple round trips between the client and server, GraphQL resolves and returns all the necessary data structures in a single request.
-
+This diagram counts requests from the client to the API. A single GraphQL request does not mean a single resolver or database call: depending on the implementation, it can trigger multiple downstream calls, including N+1 queries unless batching or another optimization is used.
 ## 5. Schema-Driven Development and Data Structure Comparison
 
 One of the biggest features of GraphQL is **Schema-Driven Development**. Frontend and backend engineers first agree on and define a GraphQL schema (SDL). This schema acts as a "contract," allowing both sides to proceed with development in parallel.

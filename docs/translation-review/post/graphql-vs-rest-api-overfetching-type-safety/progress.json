@@ -1,0 +1,248 @@
+{
+  "version": 1,
+  "article": "post/graphql-vs-rest-api-overfetching-type-safety",
+  "updatedAt": "2026-12-21",
+  "reviewer": "Codex (AI)",
+  "kind": "ai",
+  "status": "partial_scope_ai_review_in_progress",
+  "source": {
+    "file": "post/graphql-vs-rest-api-overfetching-type-safety/index.md",
+    "hash": "e3d9e9c55191c1abcb0dbc458c6d0d607c95b1b125586c4ebc0733b5c7907486",
+    "editions": 1
+  },
+  "translations": {
+    "post/graphql-vs-rest-api-overfetching-type-safety/index.ar.md": {
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e3d9e9c55191c1abcb0dbc458c6d0d607c95b1b125586c4ebc0733b5c7907486",
+      "translationHash": "7e7dfc0d4b889d596e0913bb53d5d98d212c758964d5e4bc7c5c9c3d0491ff77",
+      "scope": "Sections 2–4 only: corrections to REST over/underfetching framing, the N+1 definition, GraphQL response-shape benefits and limits, and client-to-API versus backend/database request counts.",
+      "checks": {
+        "meaning": "checked for the listed changed passages only",
+        "terminology": "checked for the listed changed passages only",
+        "mathematics": "not_checked",
+        "code": "not_checked",
+        "links": "not_checked",
+        "remaining_article_sections": "5–10 not checked in this pass"
+      }
+    },
+    "post/graphql-vs-rest-api-overfetching-type-safety/index.de.md": {
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e3d9e9c55191c1abcb0dbc458c6d0d607c95b1b125586c4ebc0733b5c7907486",
+      "translationHash": "20414c6b574a9779860e8404e0c85c8c71ed0805c8de6ba097ec587dd39efa60",
+      "scope": "Sections 2–4 only: corrections to REST over/underfetching framing, the N+1 definition, GraphQL response-shape benefits and limits, and client-to-API versus backend/database request counts.",
+      "checks": {
+        "meaning": "checked for the listed changed passages only",
+        "terminology": "checked for the listed changed passages only",
+        "mathematics": "not_checked",
+        "code": "not_checked",
+        "links": "not_checked",
+        "remaining_article_sections": "5–10 not checked in this pass"
+      }
+    },
+    "post/graphql-vs-rest-api-overfetching-type-safety/index.en.md": {
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e3d9e9c55191c1abcb0dbc458c6d0d607c95b1b125586c4ebc0733b5c7907486",
+      "translationHash": "b90cfe2497b11068cabd0b52bbcbfd13b71a38d563fa57c9fa252ba5c2f63fe6",
+      "scope": "Sections 2–4 only: corrections to REST over/underfetching framing, the N+1 definition, GraphQL response-shape benefits and limits, and client-to-API versus backend/database request counts.",
+      "checks": {
+        "meaning": "checked for the listed changed passages only",
+        "terminology": "checked for the listed changed passages only",
+        "mathematics": "not_checked",
+        "code": "not_checked",
+        "links": "not_checked",
+        "remaining_article_sections": "5–10 not checked in this pass"
+      }
+    },
+    "post/graphql-vs-rest-api-overfetching-type-safety/index.es.md": {
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e3d9e9c55191c1abcb0dbc458c6d0d607c95b1b125586c4ebc0733b5c7907486",
+      "translationHash": "01f0777d702a7d8e85d225ff6c2b03808b570ae5a4d0c2ddcadc9b539e8defa1",
+      "scope": "Sections 2–4 only: corrections to REST over/underfetching framing, the N+1 definition, GraphQL response-shape benefits and limits, and client-to-API versus backend/database request counts.",
+      "checks": {
+        "meaning": "checked for the listed changed passages only",
+        "terminology": "checked for the listed changed passages only",
+        "mathematics": "not_checked",
+        "code": "not_checked",
+        "links": "not_checked",
+        "remaining_article_sections": "5–10 not checked in this pass"
+      }
+    },
+    "post/graphql-vs-rest-api-overfetching-type-safety/index.fr.md": {
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e3d9e9c55191c1abcb0dbc458c6d0d607c95b1b125586c4ebc0733b5c7907486",
+      "translationHash": "b1514b19339f710f2470b73a210a42dc19030a6b1c9bb5172d01d7905a6c7499",
+      "scope": "Sections 2–4 only: corrections to REST over/underfetching framing, the N+1 definition, GraphQL response-shape benefits and limits, and client-to-API versus backend/database request counts.",
+      "checks": {
+        "meaning": "checked for the listed changed passages only",
+        "terminology": "checked for the listed changed passages only",
+        "mathematics": "not_checked",
+        "code": "not_checked",
+        "links": "not_checked",
+        "remaining_article_sections": "5–10 not checked in this pass"
+      }
+    },
+    "post/graphql-vs-rest-api-overfetching-type-safety/index.hi.md": {
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e3d9e9c55191c1abcb0dbc458c6d0d607c95b1b125586c4ebc0733b5c7907486",
+      "translationHash": "a893116ff7d793edcdaa1cb61531c4587e8281d93f775b4b0047d149eb9b1de5",
+      "scope": "Sections 2–4 only: corrections to REST over/underfetching framing, the N+1 definition, GraphQL response-shape benefits and limits, and client-to-API versus backend/database request counts.",
+      "checks": {
+        "meaning": "checked for the listed changed passages only",
+        "terminology": "checked for the listed changed passages only",
+        "mathematics": "not_checked",
+        "code": "not_checked",
+        "links": "not_checked",
+        "remaining_article_sections": "5–10 not checked in this pass"
+      }
+    },
+    "post/graphql-vs-rest-api-overfetching-type-safety/index.id.md": {
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e3d9e9c55191c1abcb0dbc458c6d0d607c95b1b125586c4ebc0733b5c7907486",
+      "translationHash": "98cada0db97cc3e98f1cb9a1195bee4bd2e985eae146b5d991f73180c42212cb",
+      "scope": "Sections 2–4 only: corrections to REST over/underfetching framing, the N+1 definition, GraphQL response-shape benefits and limits, and client-to-API versus backend/database request counts.",
+      "checks": {
+        "meaning": "checked for the listed changed passages only",
+        "terminology": "checked for the listed changed passages only",
+        "mathematics": "not_checked",
+        "code": "not_checked",
+        "links": "not_checked",
+        "remaining_article_sections": "5–10 not checked in this pass"
+      }
+    },
+    "post/graphql-vs-rest-api-overfetching-type-safety/index.ko.md": {
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e3d9e9c55191c1abcb0dbc458c6d0d607c95b1b125586c4ebc0733b5c7907486",
+      "translationHash": "f477568b9d7a365d022dad6c87aa92aaa4c4f01050c718e94ab2730fefcec904",
+      "scope": "Sections 2–4 only: corrections to REST over/underfetching framing, the N+1 definition, GraphQL response-shape benefits and limits, and client-to-API versus backend/database request counts.",
+      "checks": {
+        "meaning": "checked for the listed changed passages only",
+        "terminology": "checked for the listed changed passages only",
+        "mathematics": "not_checked",
+        "code": "not_checked",
+        "links": "not_checked",
+        "remaining_article_sections": "5–10 not checked in this pass"
+      }
+    },
+    "post/graphql-vs-rest-api-overfetching-type-safety/index.pt.md": {
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e3d9e9c55191c1abcb0dbc458c6d0d607c95b1b125586c4ebc0733b5c7907486",
+      "translationHash": "e29666e8face5073853e4c0936732419a906946ea72b7981f04241c8f0845377",
+      "scope": "Sections 2–4 only: corrections to REST over/underfetching framing, the N+1 definition, GraphQL response-shape benefits and limits, and client-to-API versus backend/database request counts.",
+      "checks": {
+        "meaning": "checked for the listed changed passages only",
+        "terminology": "checked for the listed changed passages only",
+        "mathematics": "not_checked",
+        "code": "not_checked",
+        "links": "not_checked",
+        "remaining_article_sections": "5–10 not checked in this pass"
+      }
+    },
+    "post/graphql-vs-rest-api-overfetching-type-safety/index.ru.md": {
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e3d9e9c55191c1abcb0dbc458c6d0d607c95b1b125586c4ebc0733b5c7907486",
+      "translationHash": "416159fce32f7e76def53b0d3dab1af9e7a6bcf15608cb60cad5451e0e2e4c0c",
+      "scope": "Sections 2–4 only: corrections to REST over/underfetching framing, the N+1 definition, GraphQL response-shape benefits and limits, and client-to-API versus backend/database request counts.",
+      "checks": {
+        "meaning": "checked for the listed changed passages only",
+        "terminology": "checked for the listed changed passages only",
+        "mathematics": "not_checked",
+        "code": "not_checked",
+        "links": "not_checked",
+        "remaining_article_sections": "5–10 not checked in this pass"
+      }
+    },
+    "post/graphql-vs-rest-api-overfetching-type-safety/index.zh-cn.md": {
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e3d9e9c55191c1abcb0dbc458c6d0d607c95b1b125586c4ebc0733b5c7907486",
+      "translationHash": "69eb924cefc6f2289c4bd92d28b81b84245dbd726d9f0ab41ccd875c8cd1a30f",
+      "scope": "Sections 2–4 only: corrections to REST over/underfetching framing, the N+1 definition, GraphQL response-shape benefits and limits, and client-to-API versus backend/database request counts.",
+      "checks": {
+        "meaning": "checked for the listed changed passages only",
+        "terminology": "checked for the listed changed passages only",
+        "mathematics": "not_checked",
+        "code": "not_checked",
+        "links": "not_checked",
+        "remaining_article_sections": "5–10 not checked in this pass"
+      }
+    },
+    "post/graphql-vs-rest-api-overfetching-type-safety/index.zh-tw.md": {
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "e3d9e9c55191c1abcb0dbc458c6d0d607c95b1b125586c4ebc0733b5c7907486",
+      "translationHash": "ff204248909ecaa43bd75146267edf282ed3073ad7b2c4194e7717b9ca7b656e",
+      "scope": "Sections 2–4 only: corrections to REST over/underfetching framing, the N+1 definition, GraphQL response-shape benefits and limits, and client-to-API versus backend/database request counts.",
+      "checks": {
+        "meaning": "checked for the listed changed passages only",
+        "terminology": "checked for the listed changed passages only",
+        "mathematics": "not_checked",
+        "code": "not_checked",
+        "links": "not_checked",
+        "remaining_article_sections": "5–10 not checked in this pass"
+      }
+    }
+  },
+  "scope": {
+    "editions": 13,
+    "translations": 12,
+    "reviewedSections": [
+      "2",
+      "3",
+      "4"
+    ],
+    "checks": [
+      "meaning and technical terminology in changed passages"
+    ],
+    "notChecked": [
+      "full-article meaning and translation fidelity",
+      "mathematics",
+      "code",
+      "all links",
+      "sections 5–10",
+      "native-speaker review"
+    ]
+  },
+  "findings": [
+    "Clarified that overfetching and underfetching are API-design tradeoffs rather than inevitable properties of REST.",
+    "Corrected the three-request example: it illustrates underfetching/multiple round trips, not an N+1 pattern; defined N+1 as a list fetch followed by one related-data fetch per item.",
+    "Qualified GraphQL benefits: clients can select response fields and combine data in one operation, but this does not guarantee reduced backend work or database calls.",
+    "Clarified that the diagram counts client-to-API requests and that one GraphQL request may cause multiple resolver or downstream/database calls."
+  ],
+  "sources": [
+    "GraphQL, Execution: https://graphql.org/learn/execution/",
+    "GraphQL over HTTP, Current Working Draft: https://http-spec.graphql.org/draft/",
+    "Apollo, Data loaders under the hood: https://www.apollographql.com/tutorials/dataloaders-typescript/03-data-loaders-under-the-hood"
+  ],
+  "build": {
+    "command": "hugo --contentDir .tmp/graphql-review-20261221/content --destination .tmp/graphql-review-20261221/public --minify --disableKinds home,section,taxonomy,term,RSS,sitemap,robotsTXT --printPathWarnings --printI18nWarnings",
+    "hugoVersion": "v0.139.0 extended",
+    "exitCode": 0,
+    "generatedArticlePages": 13,
+    "renderedChecks": "Isolated article content-slice build completed and generated the Japanese source route plus all 12 translation routes.",
+    "warnings": [
+      "Portuguese theme translation warnings unrelated to the changed article text.",
+      "This build does not verify full-site integration, browser/accessibility rendering, or deployment."
+    ]
+  },
+  "remainingScope": [
+    "Review the complete meaning, terminology, code, math and links in sections 1 and 5–10 across all 13 editions.",
+    "Correct remaining claims about DataLoader, generated type safety, HTTP methods, normalized cache behavior and Relay in all editions.",
+    "Recheck all internal/external links and code examples across languages.",
+    "Run focused structural/content checks, full integration checks where feasible, and verify all deployed language pages after publication.",
+    "AI review only; native-speaker and domain-expert review has not been performed."
+  ],
+  "publication": {
+    "status": "not_published",
+    "postPublicationChecks": "Pending integration, deployment and verification of deployed localized pages."
+  }
+}

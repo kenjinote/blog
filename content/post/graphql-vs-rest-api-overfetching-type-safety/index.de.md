@@ -35,7 +35,7 @@ Mit diesen Prinzipien hat REST ein sehr starkes Fundament im Maßstab des Webs g
 
 ## 2. Overfetching und Underfetching
 
-Die auffälligsten Probleme von REST-APIs sind **Overfetching** und **Underfetching**. Diese resultieren aus der Tatsache, dass REST eine feste Datenstruktur pro „Ressourcen“-Einheit zurückgibt.
+Overfetching und Underfetching sind keine zwangsläufigen Eigenschaften von REST. Wie häufig sie auftreten, hängt vom API-Design ab, etwa von den durch Endpunkte gelieferten Darstellungen und davon, wie zugehörige Daten bereitgestellt werden. Auch eine REST-API kann Feldauswahl oder eingebettete verknüpfte Daten anbieten.
 
 ### Overfetching
 
@@ -43,7 +43,7 @@ Overfetching ist ein Phänomen, bei dem mehr Daten vom Server gesendet werden, a
 
 Angenommen, es gibt einen Bildschirm, der nur den „Namen“ und das „Profilbild“ eines Benutzers in einer Liste anzeigt. Wenn Sie den Endpunkt `/users` in einer REST-API aufrufen, erhalten Sie oft ein JSON-Objekt, das eine große Menge an Daten enthält, die auf diesem Bildschirm überhaupt nicht verwendet werden, wie z. B. E-Mail-Adresse, Erstellungsdatum und detaillierte Profilinformationen. In Umgebungen mit begrenzter Bandbreite, wie z. B. bei mobilen Verbindungen, ist diese unnötige Datenübertragung eine direkte Ursache für Leistungseinbußen.
 
-### Underfetching und N+1-Anfragen
+### Underfetching und mehrere Anfragen
 
 Underfetching ist hingegen ein Phänomen, bei dem die Antwort von einem einzigen Endpunkt nicht genügend Daten liefert, um die Benutzeroberfläche aufzubauen, wodurch zusätzliche Anfragen erforderlich werden.
 
@@ -53,8 +53,7 @@ Angenommen, Sie müssen den „Text des Artikels“, „Informationen zum Autor�
 2. Rufen Sie die Autoreninformationen mit `/users/{author_id}` ab, wobei Sie die abgerufene `author_id` verwenden.
 3. Senden Sie eine Anfrage an `/posts/1/comments`, um die Kommentare des Artikels abzurufen.
 
-Dies führt zu einer Anhäufung von Netzwerklatenz, wodurch sich die anfängliche Anzeige verzögert. Dies führt zum **N+1-Anfragen-Problem** beim Aufbau von Benutzeroberflächen.
-
+Das obige Beispiel zeigt Underfetching und mehrere Anfragen, ist aber für sich genommen kein N+1-Muster. N+1 bezeichnet üblicherweise einen Vorgang, der eine Liste mit N Einträgen abruft, gefolgt von je einem Abruf zugehöriger Daten für jeden Eintrag.
 ## 3. Was ist GraphQL? Sein innovativer Ansatz
 
 **GraphQL** ist eine Abfragesprache (Query Language) für APIs und eine serverseitige Laufzeitumgebung zur Ausführung, die 2012 von Facebook (jetzt Meta) entwickelt und 2015 als Open Source veröffentlicht wurde.
@@ -65,8 +64,7 @@ Dies führt zu einer Anhäufung von Netzwerklatenz, wodurch sich die anfänglich
 2. **Deklaratives Data-Fetching**: Der Client beschreibt genau als Anfrage (Query), welche Datenstruktur benötigt wird, und fordert diese beim Server an. Der Server gibt ein JSON zurück, das exakt mit der angeforderten Struktur übereinstimmt.
 3. **Starke Typisierung (Schema-gesteuert)**: Die API-Spezifikationen werden durch die GraphQL Schema Definition Language (SDL) strikt typisiert und definiert.
 
-Dadurch können Clients „genau die Daten abrufen, die sie benötigen, und nur so viel wie nötig“, was Overfetching und Underfetching drastisch reduziert.
-
+Mit GraphQL können Clients die Felder und die Form der Antwort auswählen sowie verknüpfte Daten in einer Operation anfordern. Das kann überflüssige Felder in API-Antworten und zusätzliche Client-Roundtrips für manche Ansichten verringern. Weniger Backend-Arbeit oder Datenbankzugriffe sind dadurch jedoch nicht garantiert: Die Gestaltung von Resolvern und Datenquellen kann weiterhin N+1-Abfragen oder aufwendige Verarbeitung verursachen.
 ## 4. Vergleich der Architekturen (REST vs. GraphQL)
 
 Das folgende Diagramm zeigt den Unterschied im Request-Flow zwischen REST und GraphQL, wenn der oben erwähnte „Artikel“, „Autor“ und „Kommentare“ abgerufen werden.
@@ -101,8 +99,7 @@ sequenceDiagram
     G-->>C: "Response (Exactly Requested Data)"
 ```
 
-Man kann erkennen, dass REST mehrere Roundtrips zwischen Client und Server erfordert, während GraphQL alle benötigten Datenstrukturen in einer einzigen Anfrage auflöst und zurückgibt.
-
+Dieses Diagramm zählt Anfragen vom Client an die API. Eine einzelne GraphQL-Anfrage bedeutet nicht, dass nur ein Resolver oder Datenbankaufruf erfolgt. Je nach Implementierung können mehrere nachgelagerte Aufrufe entstehen, einschließlich N+1-Abfragen, wenn keine Batchverarbeitung oder andere Optimierung eingesetzt wird.
 ## 5. Schema-gesteuerte Entwicklung und Vergleich von Datenstrukturen
 
 Eines der größten Merkmale von GraphQL ist die **Schema-gesteuerte Entwicklung** (Schema-Driven Development). Frontend- und Backend-Ingenieure vereinbaren und definieren zunächst ein GraphQL-Schema (SDL). Dieses Schema dient als „Vertrag“, sodass beide Seiten parallel entwickeln können.

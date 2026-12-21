@@ -35,7 +35,7 @@ Prinsip-prinsip ini telah memungkinkan REST untuk membangun fondasi yang sangat 
 
 ## 2. Masalah Overfetching dan Underfetching
 
-Tantangan paling menonjol dari REST API adalah **Overfetching** dan **Underfetching**. Hal ini disebabkan oleh kenyataan bahwa REST mengembalikan struktur data tetap berdasarkan unit "sumber daya" (resource).
+Overfetching dan underfetching bukan konsekuensi yang pasti dari REST; kemungkinannya bergantung pada desain API, termasuk representasi yang dikembalikan endpoint dan cara data terkait disediakan. API REST juga dapat mendukung pemilihan field atau penyertaan data terkait.
 
 ### Overfetching
 
@@ -43,7 +43,7 @@ Overfetching adalah fenomena di mana lebih banyak data yang dikirim dari server 
 
 Misalnya, ada layar yang hanya menampilkan daftar "nama" dan "gambar ikon" pengguna. Ketika mengakses endpoint `/users` dengan REST API, dalam banyak kasus, JSON yang dikembalikan akan berisi sejumlah besar data yang sama sekali tidak digunakan pada layar tersebut, seperti alamat email, waktu pembuatan, dan informasi profil terperinci. Di lingkungan dengan bandwidth terbatas seperti jaringan seluler, transfer data yang sia-sia ini menjadi penyebab langsung dari penurunan performa.
 
-### Underfetching dan Permintaan N+1
+### Underfetching dan Beberapa Permintaan
 
 Di sisi lain, underfetching adalah fenomena di mana respons dari satu endpoint saja tidak menyediakan data yang cukup untuk membangun UI, sehingga diperlukan permintaan tambahan.
 
@@ -53,8 +53,7 @@ Misalnya, pada halaman detail sebuah artikel blog, Anda perlu menampilkan "isi a
 2. Mengambil informasi penulis melalui `/users/{author_id}` menggunakan `author_id` yang diperoleh sebelumnya
 3. Mengirim permintaan ke `/posts/1/comments` untuk mengambil komentar pada artikel
 
-Akibatnya, latensi jaringan akan menumpuk dan tampilan awal menjadi tertunda. Hal ini mengarah pada masalah **Permintaan N+1** (N+1 Request Problem) dalam pembangunan UI.
-
+Contoh di atas menunjukkan underfetching dan beberapa permintaan; contoh itu sendiri bukan pola N+1. N+1 biasanya berarti satu operasi mengambil daftar berisi N item, lalu mengambil data terkait satu kali untuk setiap item.
 ## 3. Apa itu GraphQL? Pendekatan Inovatifnya
 
 **GraphQL** adalah bahasa kueri untuk API dan runtime sisi server untuk mengeksekusinya, yang dikembangkan oleh Facebook (sekarang Meta) pada tahun 2012 dan dijadikan open source pada tahun 2015.
@@ -65,8 +64,7 @@ Akibatnya, latensi jaringan akan menumpuk dan tampilan awal menjadi tertunda. Ha
 2. **Pengambilan Data Deklaratif**: Klien mendeskripsikan dengan tepat struktur data apa yang dibutuhkan sebagai sebuah kueri dan memintanya dari server. Server mengembalikan JSON yang benar-benar sesuai dengan struktur yang diminta.
 3. **Pengetikan Kuat (Berbasis Skema)**: Spesifikasi API didefinisikan dengan pengetikan yang ketat menggunakan GraphQL Schema Definition Language (SDL).
 
-Hal ini memungkinkan klien untuk mengambil "hanya data yang dibutuhkan, dan sebanyak yang dibutuhkan", yang secara dramatis mengatasi masalah overfetching dan underfetching.
-
+GraphQL memungkinkan klien memilih field dan bentuk respons serta meminta data terkait dalam satu operasi. Ini dapat mengurangi field berlebih dalam respons API dan perjalanan bolak-balik tambahan dari klien untuk beberapa tampilan. Namun, GraphQL tidak menjamin berkurangnya pekerjaan backend atau akses database: desain resolver dan sumber data tetap dapat menimbulkan kueri N+1 atau pekerjaan yang mahal.
 ## 4. Perbandingan Arsitektur (REST vs GraphQL)
 
 Diagram berikut menunjukkan perbedaan alur permintaan antara REST dan GraphQL ketika mengambil "artikel", "penulis", dan "komentar" seperti yang disebutkan sebelumnya.
@@ -101,8 +99,7 @@ sequenceDiagram
     G-->>C: "Respons (Data Sesuai yang Diminta)"
 ```
 
-Anda dapat melihat bahwa REST membutuhkan beberapa perjalanan bolak-balik (round trip) antara klien dan server, sementara GraphQL menyelesaikan dan mengembalikan semua struktur data yang diperlukan dalam satu permintaan.
-
+Diagram ini menghitung permintaan dari klien ke API. Satu permintaan GraphQL tidak berarti hanya satu pemanggilan resolver atau satu kueri database. Bergantung pada implementasinya, permintaan tersebut dapat memicu beberapa panggilan downstream, termasuk kueri N+1 jika batching atau optimisasi lain tidak digunakan.
 ## 5. Pengembangan Berbasis Skema dan Perbandingan Struktur Data
 
 Salah satu fitur terbesar dari GraphQL adalah **Pengembangan Berbasis Skema** (Schema-Driven Development). Insinyur frontend dan backend pertama-tama menyepakati dan mendefinisikan skema GraphQL (SDL). Skema ini bertindak sebagai "kontrak", memungkinkan kedua belah pihak untuk melanjutkan pengembangan secara paralel.

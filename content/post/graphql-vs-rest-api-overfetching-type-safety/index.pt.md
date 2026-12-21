@@ -35,7 +35,7 @@ Esses princípios permitiram que o REST construísse uma base muito forte em esc
 
 ## 2. O Problema do Overfetching e Underfetching
 
-Os desafios mais notáveis das APIs REST são o **overfetching** (buscar dados em excesso) e o **underfetching** (buscar dados insuficientes). Isso ocorre porque o REST retorna uma estrutura de dados fixa por unidade de "recurso".
+Overfetching e underfetching não são consequências inevitáveis do REST; sua ocorrência depende do desenho da API, incluindo as representações retornadas pelos endpoints e a forma como os dados relacionados são expostos. Uma API REST também pode oferecer seleção de campos ou incluir dados relacionados.
 
 ### Overfetching
 
@@ -43,7 +43,7 @@ Overfetching é o fenômeno em que mais dados são enviados do servidor do que o
 
 Por exemplo, suponha que haja uma tela que lista apenas o "nome" e a "imagem de ícone" de um usuário. Ao atingir o endpoint `/users` com uma API REST, você frequentemente receberá um JSON que inclui muitos dados que não serão usados de forma alguma nessa tela, como endereços de e-mail, datas de criação e informações detalhadas do perfil. Em ambientes com largura de banda limitada, como redes móveis, essa transferência de dados desnecessária é uma causa direta de degradação do desempenho.
 
-### Underfetching e Requisições N+1
+### Underfetching e várias requisições
 
 Por outro lado, o underfetching é o fenômeno em que a resposta de um único endpoint não fornece dados suficientes para construir a UI, exigindo solicitações adicionais.
 
@@ -53,8 +53,7 @@ Por exemplo, na página de detalhes de um artigo de blog, você pode precisar ex
 2. Usar o `author_id` obtido para buscar as informações do autor usando `/users/{author_id}`
 3. Enviar uma requisição para `/posts/1/comments` para buscar os comentários do artigo
 
-Como resultado, a latência da rede se acumula, atrasando a exibição inicial. Isso leva ao **problema de requisições N+1** na construção de UI.
-
+O exemplo acima ilustra underfetching e várias requisições; por si só, não é um padrão N+1. N+1 geralmente significa uma operação que busca uma lista de N itens, seguida por uma busca de dados relacionados para cada item.
 ## 3. O Que É GraphQL? Sua Abordagem Inovadora
 
 O **GraphQL** é uma linguagem de consulta para APIs e um ambiente de execução no lado do servidor para executá-la, desenvolvida pelo Facebook (atualmente Meta) em 2012 e de código aberto em 2015.
@@ -65,8 +64,7 @@ O **GraphQL** é uma linguagem de consulta para APIs e um ambiente de execução
 2. **Busca de Dados Declarativa** (Declarative Data Fetching): O cliente descreve exatamente qual estrutura de dados precisa como uma consulta e a solicita ao servidor. O servidor retorna um JSON que corresponde perfeitamente à estrutura solicitada.
 3. **Tipagem Forte (Orientado a Esquema)**: As especificações da API são rigorosamente tipadas e definidas pela GraphQL Schema Definition Language (SDL).
 
-Isso permite que o cliente busque "os dados necessários, na quantidade necessária", eliminando drasticamente o overfetching e o underfetching.
-
+O GraphQL permite que o cliente escolha os campos e o formato da resposta e solicite dados relacionados em uma única operação. Isso pode reduzir dados desnecessários nas respostas da API e viagens adicionais do cliente em algumas telas. Porém, não garante menos trabalho no backend nem menos acessos ao banco de dados: o desenho dos resolvers e das fontes de dados ainda pode causar consultas N+1 ou processamento caro.
 ## 4. Comparação de Arquiteturas (REST vs GraphQL)
 
 O diagrama a seguir ilustra a diferença no fluxo de solicitações entre REST e GraphQL ao buscar o "artigo", "autor" e "comentários" mencionados anteriormente.
@@ -101,8 +99,7 @@ sequenceDiagram
     G-->>C: "Response (Exactly Requested Data)"
 ```
 
-Com o REST, ocorrem várias idas e vindas (round trips) entre o cliente e o servidor, enquanto o GraphQL resolve e retorna toda a estrutura de dados necessária em uma única solicitação.
-
+Este diagrama conta as requisições do cliente para a API. Uma requisição GraphQL não significa uma única execução de resolver ou uma única consulta ao banco de dados. Dependendo da implementação, ela pode acionar várias chamadas downstream, inclusive consultas N+1 se não houver batching ou outra otimização.
 ## 5. Desenvolvimento Orientado a Esquema e Comparação de Estruturas de Dados
 
 Uma das maiores características do GraphQL é o **desenvolvimento orientado a esquema** (Schema-Driven Development). Os engenheiros de front-end e back-end primeiro concordam e definem o esquema GraphQL (SDL). Esse esquema se torna um "contrato", permitindo que ambos os lados desenvolvam em paralelo.
