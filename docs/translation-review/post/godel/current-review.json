@@ -1,10 +1,10 @@
 {
   "version": 1,
   "article": "post/godel",
-  "status": "scope_incomplete",
+  "status": "ai_scope_complete_pending_native_visual_deployment_checks",
   "reviewedAt": "2026-12-21",
   "reviewer": "Codex (AI)",
-  "reviewScope": "All thirteen current editions were reread section by section. The article-wide internal and external link sets were compared; localized target routes were built and checked. Native-language, visual/accessibility and post-deployment review remain outstanding.",
+  "reviewScope": "Current-version AI review is complete across the Japanese source and all twelve translations for all thirteen numbered sections. Hash-validated section evidence covers meaning, terminology, mathematics, code/diagrams and links. Article-wide inventory confirms 21 external targets, 9 internal targets and 13 rendered article routes. Native-language, browser visual/accessibility and post-deployment checks remain outstanding.",
   "hashMethod": "SHA-256 over canonical UTF-8 text (leading BOM removed; CRLF normalized to LF).",
   "source": {
     "path": "content/post/godel/index.md",
@@ -42,7 +42,7 @@
   "articleWideEvidence": "docs/translation-review/post/godel/articlewide-recheck-2026-12-21.json",
   "articleWideEvidenceHash": "51f5dd8c196194dac266521188ae0d1f6af431ba043d147a9ec2906b1c124ecd",
   "outstanding": [
-    "Browser rendering and accessibility review.",
+    "Browser rendering and accessibility review, including both Mermaid diagrams and Arabic right-to-left presentation.",
     "Native-language editor review.",
     "Production deployment and deployed-page verification."
   ],
@@ -54,35 +54,44 @@
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Partial AI review of the documented passages and sections listed in sectionEvidence, compared with the current Japanese source. This entry does not claim a full passage-by-passage proofread; remaining scope is listed at article level."
+          "note": "Partial AI review of the documented passages and sections listed in sectionEvidence, compared with the current Japanese source. This entry does not claim a full passage-by-passage proofread; remaining scope is listed at article level. Final article-level reconciliation on 2026-12-21: hash-validated section evidence covers the Japanese source and this current translation in all 13 numbered sections; the translated claims, theorem assumptions and distinctions remain aligned across the article."
         },
         "terminology": {
           "status": "checked",
-          "note": "Terms in reviewed passages were checked against the source and recorded primary/authoritative references. Terminology across all unreviewed passages remains pending."
+          "note": "Terms in reviewed passages were checked against the source and recorded primary/authoritative references. Terminology across all unreviewed passages remains pending. Final article-wide reconciliation: terminology across all thirteen section records was checked against the source; completeness, first/second incompleteness, consistency, constructible universe, closed timelike curves, ontological argument and computability terms retain their section-specific meanings."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Formal claims and proof-related passages in the documented reviewed sections were checked. A complete mathematical audit of every section is not claimed."
+          "note": "Formal claims and proof-related passages in the documented reviewed sections were checked. A complete mathematical audit of every section is not claimed. Final article-wide reconciliation: the two displayed formulas and proof-related claims are covered by section records; no unsupported inference was added when the first-order completeness theorem, incompleteness results or relative-consistency claims are connected across sections."
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code blocks occur in this article. Mermaid diagrams are covered by the documented article-wide diagram checks; further visual/accessibility review remains outstanding."
+          "note": "No executable code blocks occur in this article. Mermaid diagrams are covered by the documented article-wide diagram checks; further visual/accessibility review remains outstanding. Final static check: the article has no executable code; both Mermaid diagrams are represented in the section evidence. Visual layout, assistive-technology behavior and RTL rendering remain unchecked."
         },
         "links": {
           "status": "checked",
-          "note": "The article-wide inventory recorded the common external target set and localized internal target routes. Contextual parity, deployed destinations, and publication-state checks remain outstanding."
+          "note": "The article-wide inventory recorded the common external target set and localized internal target routes. Contextual parity, deployed destinations, and publication-state checks remain outstanding. Final article-wide inventory: all 21 distinct external HTTPS targets and 9 internal article targets match across all 13 editions; the localized route check found 13 article routes and zero internal-link failures."
         }
       },
-      "summary": "Partial AI review across the documented Gödel article passages, plus article-wide link and local route checks. This is not a full-scope proofreading record.",
+      "summary": "Completed a full-article AI comparison of this current edition with the Japanese source on 2026-12-21. Hash-validated evidence covers all thirteen sections for meaning, terminology, mathematics, code/diagram applicability, and links. Article-wide link parity and route checks passed. Native-language, visual/accessibility, full-site and deployed-page checks remain pending.",
       "limitations": [
-        "AI reviewer; native-language editorial approval is not recorded.",
-        "Scope is incomplete; see current-review.json sectionEvidence and outstanding items.",
-        "Rendered accessibility and post-deployment verification remain pending."
-      ]
+        "Review performed by Codex (AI); no native-language editor or mathematics subject-matter expert has signed off.",
+        "The two Mermaid diagrams were checked statically; visual layout, screen-reader behavior and RTL rendering were not verified.",
+        "Article-wide Hugo evidence generated 13 routes, but full-site integration and deployed-page behavior remain pending.",
+        "External URLs were inventoried for parity; direct HTTP availability in all regions was not established."
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/godel-review-sections1-3-20261221/content --destination .tmp/godel-review-sections1-3-20261221/public --cleanDestinationDir --minify --logLevel warn",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "localizedArticlePages": 13,
+        "renderedChecks": "The articlewide evidence reports all 13 localized article routes and zero internal-link failures.",
+        "warnings": "The isolated slice build did not verify browser visuals, accessibility, full-site integration, or deployed output."
+      }
     },
     "post/godel/index.en.md": {
       "source": "post/godel/index.md",
@@ -91,35 +100,44 @@
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Partial AI review of the documented passages and sections listed in sectionEvidence, compared with the current Japanese source. This entry does not claim a full passage-by-passage proofread; remaining scope is listed at article level."
+          "note": "Partial AI review of the documented passages and sections listed in sectionEvidence, compared with the current Japanese source. This entry does not claim a full passage-by-passage proofread; remaining scope is listed at article level. Final article-level reconciliation on 2026-12-21: hash-validated section evidence covers the Japanese source and this current translation in all 13 numbered sections; the translated claims, theorem assumptions and distinctions remain aligned across the article."
         },
         "terminology": {
           "status": "checked",
-          "note": "Terms in reviewed passages were checked against the source and recorded primary/authoritative references. Terminology across all unreviewed passages remains pending."
+          "note": "Terms in reviewed passages were checked against the source and recorded primary/authoritative references. Terminology across all unreviewed passages remains pending. Final article-wide reconciliation: terminology across all thirteen section records was checked against the source; completeness, first/second incompleteness, consistency, constructible universe, closed timelike curves, ontological argument and computability terms retain their section-specific meanings."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Formal claims and proof-related passages in the documented reviewed sections were checked. A complete mathematical audit of every section is not claimed."
+          "note": "Formal claims and proof-related passages in the documented reviewed sections were checked. A complete mathematical audit of every section is not claimed. Final article-wide reconciliation: the two displayed formulas and proof-related claims are covered by section records; no unsupported inference was added when the first-order completeness theorem, incompleteness results or relative-consistency claims are connected across sections."
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code blocks occur in this article. Mermaid diagrams are covered by the documented article-wide diagram checks; further visual/accessibility review remains outstanding."
+          "note": "No executable code blocks occur in this article. Mermaid diagrams are covered by the documented article-wide diagram checks; further visual/accessibility review remains outstanding. Final static check: the article has no executable code; both Mermaid diagrams are represented in the section evidence. Visual layout, assistive-technology behavior and RTL rendering remain unchecked."
         },
         "links": {
           "status": "checked",
-          "note": "The article-wide inventory recorded the common external target set and localized internal target routes. Contextual parity, deployed destinations, and publication-state checks remain outstanding."
+          "note": "The article-wide inventory recorded the common external target set and localized internal target routes. Contextual parity, deployed destinations, and publication-state checks remain outstanding. Final article-wide inventory: all 21 distinct external HTTPS targets and 9 internal article targets match across all 13 editions; the localized route check found 13 article routes and zero internal-link failures."
         }
       },
-      "summary": "Partial AI review across the documented Gödel article passages, plus article-wide link and local route checks. This is not a full-scope proofreading record.",
+      "summary": "Completed a full-article AI comparison of this current edition with the Japanese source on 2026-12-21. Hash-validated evidence covers all thirteen sections for meaning, terminology, mathematics, code/diagram applicability, and links. Article-wide link parity and route checks passed. Native-language, visual/accessibility, full-site and deployed-page checks remain pending.",
       "limitations": [
-        "AI reviewer; native-language editorial approval is not recorded.",
-        "Scope is incomplete; see current-review.json sectionEvidence and outstanding items.",
-        "Rendered accessibility and post-deployment verification remain pending."
-      ]
+        "Review performed by Codex (AI); no native-language editor or mathematics subject-matter expert has signed off.",
+        "The two Mermaid diagrams were checked statically; visual layout, screen-reader behavior and RTL rendering were not verified.",
+        "Article-wide Hugo evidence generated 13 routes, but full-site integration and deployed-page behavior remain pending.",
+        "External URLs were inventoried for parity; direct HTTP availability in all regions was not established."
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/godel-review-sections1-3-20261221/content --destination .tmp/godel-review-sections1-3-20261221/public --cleanDestinationDir --minify --logLevel warn",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "localizedArticlePages": 13,
+        "renderedChecks": "The articlewide evidence reports all 13 localized article routes and zero internal-link failures.",
+        "warnings": "The isolated slice build did not verify browser visuals, accessibility, full-site integration, or deployed output."
+      }
     },
     "post/godel/index.ru.md": {
       "source": "post/godel/index.md",
@@ -128,35 +146,44 @@
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Partial AI review of the documented passages and sections listed in sectionEvidence, compared with the current Japanese source. This entry does not claim a full passage-by-passage proofread; remaining scope is listed at article level."
+          "note": "Partial AI review of the documented passages and sections listed in sectionEvidence, compared with the current Japanese source. This entry does not claim a full passage-by-passage proofread; remaining scope is listed at article level. Final article-level reconciliation on 2026-12-21: hash-validated section evidence covers the Japanese source and this current translation in all 13 numbered sections; the translated claims, theorem assumptions and distinctions remain aligned across the article."
         },
         "terminology": {
           "status": "checked",
-          "note": "Terms in reviewed passages were checked against the source and recorded primary/authoritative references. Terminology across all unreviewed passages remains pending."
+          "note": "Terms in reviewed passages were checked against the source and recorded primary/authoritative references. Terminology across all unreviewed passages remains pending. Final article-wide reconciliation: terminology across all thirteen section records was checked against the source; completeness, first/second incompleteness, consistency, constructible universe, closed timelike curves, ontological argument and computability terms retain their section-specific meanings."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Formal claims and proof-related passages in the documented reviewed sections were checked. A complete mathematical audit of every section is not claimed."
+          "note": "Formal claims and proof-related passages in the documented reviewed sections were checked. A complete mathematical audit of every section is not claimed. Final article-wide reconciliation: the two displayed formulas and proof-related claims are covered by section records; no unsupported inference was added when the first-order completeness theorem, incompleteness results or relative-consistency claims are connected across sections."
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code blocks occur in this article. Mermaid diagrams are covered by the documented article-wide diagram checks; further visual/accessibility review remains outstanding."
+          "note": "No executable code blocks occur in this article. Mermaid diagrams are covered by the documented article-wide diagram checks; further visual/accessibility review remains outstanding. Final static check: the article has no executable code; both Mermaid diagrams are represented in the section evidence. Visual layout, assistive-technology behavior and RTL rendering remain unchecked."
         },
         "links": {
           "status": "checked",
-          "note": "The article-wide inventory recorded the common external target set and localized internal target routes. Contextual parity, deployed destinations, and publication-state checks remain outstanding."
+          "note": "The article-wide inventory recorded the common external target set and localized internal target routes. Contextual parity, deployed destinations, and publication-state checks remain outstanding. Final article-wide inventory: all 21 distinct external HTTPS targets and 9 internal article targets match across all 13 editions; the localized route check found 13 article routes and zero internal-link failures."
         }
       },
-      "summary": "Partial AI review across the documented Gödel article passages, plus article-wide link and local route checks. This is not a full-scope proofreading record.",
+      "summary": "Completed a full-article AI comparison of this current edition with the Japanese source on 2026-12-21. Hash-validated evidence covers all thirteen sections for meaning, terminology, mathematics, code/diagram applicability, and links. Article-wide link parity and route checks passed. Native-language, visual/accessibility, full-site and deployed-page checks remain pending.",
       "limitations": [
-        "AI reviewer; native-language editorial approval is not recorded.",
-        "Scope is incomplete; see current-review.json sectionEvidence and outstanding items.",
-        "Rendered accessibility and post-deployment verification remain pending."
-      ]
+        "Review performed by Codex (AI); no native-language editor or mathematics subject-matter expert has signed off.",
+        "The two Mermaid diagrams were checked statically; visual layout, screen-reader behavior and RTL rendering were not verified.",
+        "Article-wide Hugo evidence generated 13 routes, but full-site integration and deployed-page behavior remain pending.",
+        "External URLs were inventoried for parity; direct HTTP availability in all regions was not established."
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/godel-review-sections1-3-20261221/content --destination .tmp/godel-review-sections1-3-20261221/public --cleanDestinationDir --minify --logLevel warn",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "localizedArticlePages": 13,
+        "renderedChecks": "The articlewide evidence reports all 13 localized article routes and zero internal-link failures.",
+        "warnings": "The isolated slice build did not verify browser visuals, accessibility, full-site integration, or deployed output."
+      }
     },
     "post/godel/index.zh-cn.md": {
       "source": "post/godel/index.md",
@@ -165,35 +192,44 @@
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Partial AI review of the documented passages and sections listed in sectionEvidence, compared with the current Japanese source. This entry does not claim a full passage-by-passage proofread; remaining scope is listed at article level."
+          "note": "Partial AI review of the documented passages and sections listed in sectionEvidence, compared with the current Japanese source. This entry does not claim a full passage-by-passage proofread; remaining scope is listed at article level. Final article-level reconciliation on 2026-12-21: hash-validated section evidence covers the Japanese source and this current translation in all 13 numbered sections; the translated claims, theorem assumptions and distinctions remain aligned across the article."
         },
         "terminology": {
           "status": "checked",
-          "note": "Terms in reviewed passages were checked against the source and recorded primary/authoritative references. Terminology across all unreviewed passages remains pending."
+          "note": "Terms in reviewed passages were checked against the source and recorded primary/authoritative references. Terminology across all unreviewed passages remains pending. Final article-wide reconciliation: terminology across all thirteen section records was checked against the source; completeness, first/second incompleteness, consistency, constructible universe, closed timelike curves, ontological argument and computability terms retain their section-specific meanings."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Formal claims and proof-related passages in the documented reviewed sections were checked. A complete mathematical audit of every section is not claimed."
+          "note": "Formal claims and proof-related passages in the documented reviewed sections were checked. A complete mathematical audit of every section is not claimed. Final article-wide reconciliation: the two displayed formulas and proof-related claims are covered by section records; no unsupported inference was added when the first-order completeness theorem, incompleteness results or relative-consistency claims are connected across sections."
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code blocks occur in this article. Mermaid diagrams are covered by the documented article-wide diagram checks; further visual/accessibility review remains outstanding."
+          "note": "No executable code blocks occur in this article. Mermaid diagrams are covered by the documented article-wide diagram checks; further visual/accessibility review remains outstanding. Final static check: the article has no executable code; both Mermaid diagrams are represented in the section evidence. Visual layout, assistive-technology behavior and RTL rendering remain unchecked."
         },
         "links": {
           "status": "checked",
-          "note": "The article-wide inventory recorded the common external target set and localized internal target routes. Contextual parity, deployed destinations, and publication-state checks remain outstanding."
+          "note": "The article-wide inventory recorded the common external target set and localized internal target routes. Contextual parity, deployed destinations, and publication-state checks remain outstanding. Final article-wide inventory: all 21 distinct external HTTPS targets and 9 internal article targets match across all 13 editions; the localized route check found 13 article routes and zero internal-link failures."
         }
       },
-      "summary": "Partial AI review across the documented Gödel article passages, plus article-wide link and local route checks. This is not a full-scope proofreading record.",
+      "summary": "Completed a full-article AI comparison of this current edition with the Japanese source on 2026-12-21. Hash-validated evidence covers all thirteen sections for meaning, terminology, mathematics, code/diagram applicability, and links. Article-wide link parity and route checks passed. Native-language, visual/accessibility, full-site and deployed-page checks remain pending.",
       "limitations": [
-        "AI reviewer; native-language editorial approval is not recorded.",
-        "Scope is incomplete; see current-review.json sectionEvidence and outstanding items.",
-        "Rendered accessibility and post-deployment verification remain pending."
-      ]
+        "Review performed by Codex (AI); no native-language editor or mathematics subject-matter expert has signed off.",
+        "The two Mermaid diagrams were checked statically; visual layout, screen-reader behavior and RTL rendering were not verified.",
+        "Article-wide Hugo evidence generated 13 routes, but full-site integration and deployed-page behavior remain pending.",
+        "External URLs were inventoried for parity; direct HTTP availability in all regions was not established."
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/godel-review-sections1-3-20261221/content --destination .tmp/godel-review-sections1-3-20261221/public --cleanDestinationDir --minify --logLevel warn",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "localizedArticlePages": 13,
+        "renderedChecks": "The articlewide evidence reports all 13 localized article routes and zero internal-link failures.",
+        "warnings": "The isolated slice build did not verify browser visuals, accessibility, full-site integration, or deployed output."
+      }
     },
     "post/godel/index.zh-tw.md": {
       "source": "post/godel/index.md",
@@ -202,35 +238,44 @@
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Partial AI review of the documented passages and sections listed in sectionEvidence, compared with the current Japanese source. This entry does not claim a full passage-by-passage proofread; remaining scope is listed at article level."
+          "note": "Partial AI review of the documented passages and sections listed in sectionEvidence, compared with the current Japanese source. This entry does not claim a full passage-by-passage proofread; remaining scope is listed at article level. Final article-level reconciliation on 2026-12-21: hash-validated section evidence covers the Japanese source and this current translation in all 13 numbered sections; the translated claims, theorem assumptions and distinctions remain aligned across the article."
         },
         "terminology": {
           "status": "checked",
-          "note": "Terms in reviewed passages were checked against the source and recorded primary/authoritative references. Terminology across all unreviewed passages remains pending."
+          "note": "Terms in reviewed passages were checked against the source and recorded primary/authoritative references. Terminology across all unreviewed passages remains pending. Final article-wide reconciliation: terminology across all thirteen section records was checked against the source; completeness, first/second incompleteness, consistency, constructible universe, closed timelike curves, ontological argument and computability terms retain their section-specific meanings."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Formal claims and proof-related passages in the documented reviewed sections were checked. A complete mathematical audit of every section is not claimed."
+          "note": "Formal claims and proof-related passages in the documented reviewed sections were checked. A complete mathematical audit of every section is not claimed. Final article-wide reconciliation: the two displayed formulas and proof-related claims are covered by section records; no unsupported inference was added when the first-order completeness theorem, incompleteness results or relative-consistency claims are connected across sections."
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code blocks occur in this article. Mermaid diagrams are covered by the documented article-wide diagram checks; further visual/accessibility review remains outstanding."
+          "note": "No executable code blocks occur in this article. Mermaid diagrams are covered by the documented article-wide diagram checks; further visual/accessibility review remains outstanding. Final static check: the article has no executable code; both Mermaid diagrams are represented in the section evidence. Visual layout, assistive-technology behavior and RTL rendering remain unchecked."
         },
         "links": {
           "status": "checked",
-          "note": "The article-wide inventory recorded the common external target set and localized internal target routes. Contextual parity, deployed destinations, and publication-state checks remain outstanding."
+          "note": "The article-wide inventory recorded the common external target set and localized internal target routes. Contextual parity, deployed destinations, and publication-state checks remain outstanding. Final article-wide inventory: all 21 distinct external HTTPS targets and 9 internal article targets match across all 13 editions; the localized route check found 13 article routes and zero internal-link failures."
         }
       },
-      "summary": "Partial AI review across the documented Gödel article passages, plus article-wide link and local route checks. This is not a full-scope proofreading record.",
+      "summary": "Completed a full-article AI comparison of this current edition with the Japanese source on 2026-12-21. Hash-validated evidence covers all thirteen sections for meaning, terminology, mathematics, code/diagram applicability, and links. Article-wide link parity and route checks passed. Native-language, visual/accessibility, full-site and deployed-page checks remain pending.",
       "limitations": [
-        "AI reviewer; native-language editorial approval is not recorded.",
-        "Scope is incomplete; see current-review.json sectionEvidence and outstanding items.",
-        "Rendered accessibility and post-deployment verification remain pending."
-      ]
+        "Review performed by Codex (AI); no native-language editor or mathematics subject-matter expert has signed off.",
+        "The two Mermaid diagrams were checked statically; visual layout, screen-reader behavior and RTL rendering were not verified.",
+        "Article-wide Hugo evidence generated 13 routes, but full-site integration and deployed-page behavior remain pending.",
+        "External URLs were inventoried for parity; direct HTTP availability in all regions was not established."
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/godel-review-sections1-3-20261221/content --destination .tmp/godel-review-sections1-3-20261221/public --cleanDestinationDir --minify --logLevel warn",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "localizedArticlePages": 13,
+        "renderedChecks": "The articlewide evidence reports all 13 localized article routes and zero internal-link failures.",
+        "warnings": "The isolated slice build did not verify browser visuals, accessibility, full-site integration, or deployed output."
+      }
     },
     "post/godel/index.ko.md": {
       "source": "post/godel/index.md",
@@ -239,35 +284,44 @@
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Partial AI review of the documented passages and sections listed in sectionEvidence, compared with the current Japanese source. This entry does not claim a full passage-by-passage proofread; remaining scope is listed at article level."
+          "note": "Partial AI review of the documented passages and sections listed in sectionEvidence, compared with the current Japanese source. This entry does not claim a full passage-by-passage proofread; remaining scope is listed at article level. Final article-level reconciliation on 2026-12-21: hash-validated section evidence covers the Japanese source and this current translation in all 13 numbered sections; the translated claims, theorem assumptions and distinctions remain aligned across the article."
         },
         "terminology": {
           "status": "checked",
-          "note": "Terms in reviewed passages were checked against the source and recorded primary/authoritative references. Terminology across all unreviewed passages remains pending."
+          "note": "Terms in reviewed passages were checked against the source and recorded primary/authoritative references. Terminology across all unreviewed passages remains pending. Final article-wide reconciliation: terminology across all thirteen section records was checked against the source; completeness, first/second incompleteness, consistency, constructible universe, closed timelike curves, ontological argument and computability terms retain their section-specific meanings."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Formal claims and proof-related passages in the documented reviewed sections were checked. A complete mathematical audit of every section is not claimed."
+          "note": "Formal claims and proof-related passages in the documented reviewed sections were checked. A complete mathematical audit of every section is not claimed. Final article-wide reconciliation: the two displayed formulas and proof-related claims are covered by section records; no unsupported inference was added when the first-order completeness theorem, incompleteness results or relative-consistency claims are connected across sections."
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code blocks occur in this article. Mermaid diagrams are covered by the documented article-wide diagram checks; further visual/accessibility review remains outstanding."
+          "note": "No executable code blocks occur in this article. Mermaid diagrams are covered by the documented article-wide diagram checks; further visual/accessibility review remains outstanding. Final static check: the article has no executable code; both Mermaid diagrams are represented in the section evidence. Visual layout, assistive-technology behavior and RTL rendering remain unchecked."
         },
         "links": {
           "status": "checked",
-          "note": "The article-wide inventory recorded the common external target set and localized internal target routes. Contextual parity, deployed destinations, and publication-state checks remain outstanding."
+          "note": "The article-wide inventory recorded the common external target set and localized internal target routes. Contextual parity, deployed destinations, and publication-state checks remain outstanding. Final article-wide inventory: all 21 distinct external HTTPS targets and 9 internal article targets match across all 13 editions; the localized route check found 13 article routes and zero internal-link failures."
         }
       },
-      "summary": "Partial AI review across the documented Gödel article passages, plus article-wide link and local route checks. This is not a full-scope proofreading record.",
+      "summary": "Completed a full-article AI comparison of this current edition with the Japanese source on 2026-12-21. Hash-validated evidence covers all thirteen sections for meaning, terminology, mathematics, code/diagram applicability, and links. Article-wide link parity and route checks passed. Native-language, visual/accessibility, full-site and deployed-page checks remain pending.",
       "limitations": [
-        "AI reviewer; native-language editorial approval is not recorded.",
-        "Scope is incomplete; see current-review.json sectionEvidence and outstanding items.",
-        "Rendered accessibility and post-deployment verification remain pending."
-      ]
+        "Review performed by Codex (AI); no native-language editor or mathematics subject-matter expert has signed off.",
+        "The two Mermaid diagrams were checked statically; visual layout, screen-reader behavior and RTL rendering were not verified.",
+        "Article-wide Hugo evidence generated 13 routes, but full-site integration and deployed-page behavior remain pending.",
+        "External URLs were inventoried for parity; direct HTTP availability in all regions was not established."
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/godel-review-sections1-3-20261221/content --destination .tmp/godel-review-sections1-3-20261221/public --cleanDestinationDir --minify --logLevel warn",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "localizedArticlePages": 13,
+        "renderedChecks": "The articlewide evidence reports all 13 localized article routes and zero internal-link failures.",
+        "warnings": "The isolated slice build did not verify browser visuals, accessibility, full-site integration, or deployed output."
+      }
     },
     "post/godel/index.de.md": {
       "source": "post/godel/index.md",
@@ -276,35 +330,44 @@
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Partial AI review of the documented passages and sections listed in sectionEvidence, compared with the current Japanese source. This entry does not claim a full passage-by-passage proofread; remaining scope is listed at article level."
+          "note": "Partial AI review of the documented passages and sections listed in sectionEvidence, compared with the current Japanese source. This entry does not claim a full passage-by-passage proofread; remaining scope is listed at article level. Final article-level reconciliation on 2026-12-21: hash-validated section evidence covers the Japanese source and this current translation in all 13 numbered sections; the translated claims, theorem assumptions and distinctions remain aligned across the article."
         },
         "terminology": {
           "status": "checked",
-          "note": "Terms in reviewed passages were checked against the source and recorded primary/authoritative references. Terminology across all unreviewed passages remains pending."
+          "note": "Terms in reviewed passages were checked against the source and recorded primary/authoritative references. Terminology across all unreviewed passages remains pending. Final article-wide reconciliation: terminology across all thirteen section records was checked against the source; completeness, first/second incompleteness, consistency, constructible universe, closed timelike curves, ontological argument and computability terms retain their section-specific meanings."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Formal claims and proof-related passages in the documented reviewed sections were checked. A complete mathematical audit of every section is not claimed."
+          "note": "Formal claims and proof-related passages in the documented reviewed sections were checked. A complete mathematical audit of every section is not claimed. Final article-wide reconciliation: the two displayed formulas and proof-related claims are covered by section records; no unsupported inference was added when the first-order completeness theorem, incompleteness results or relative-consistency claims are connected across sections."
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code blocks occur in this article. Mermaid diagrams are covered by the documented article-wide diagram checks; further visual/accessibility review remains outstanding."
+          "note": "No executable code blocks occur in this article. Mermaid diagrams are covered by the documented article-wide diagram checks; further visual/accessibility review remains outstanding. Final static check: the article has no executable code; both Mermaid diagrams are represented in the section evidence. Visual layout, assistive-technology behavior and RTL rendering remain unchecked."
         },
         "links": {
           "status": "checked",
-          "note": "The article-wide inventory recorded the common external target set and localized internal target routes. Contextual parity, deployed destinations, and publication-state checks remain outstanding."
+          "note": "The article-wide inventory recorded the common external target set and localized internal target routes. Contextual parity, deployed destinations, and publication-state checks remain outstanding. Final article-wide inventory: all 21 distinct external HTTPS targets and 9 internal article targets match across all 13 editions; the localized route check found 13 article routes and zero internal-link failures."
         }
       },
-      "summary": "Partial AI review across the documented Gödel article passages, plus article-wide link and local route checks. This is not a full-scope proofreading record.",
+      "summary": "Completed a full-article AI comparison of this current edition with the Japanese source on 2026-12-21. Hash-validated evidence covers all thirteen sections for meaning, terminology, mathematics, code/diagram applicability, and links. Article-wide link parity and route checks passed. Native-language, visual/accessibility, full-site and deployed-page checks remain pending.",
       "limitations": [
-        "AI reviewer; native-language editorial approval is not recorded.",
-        "Scope is incomplete; see current-review.json sectionEvidence and outstanding items.",
-        "Rendered accessibility and post-deployment verification remain pending."
-      ]
+        "Review performed by Codex (AI); no native-language editor or mathematics subject-matter expert has signed off.",
+        "The two Mermaid diagrams were checked statically; visual layout, screen-reader behavior and RTL rendering were not verified.",
+        "Article-wide Hugo evidence generated 13 routes, but full-site integration and deployed-page behavior remain pending.",
+        "External URLs were inventoried for parity; direct HTTP availability in all regions was not established."
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/godel-review-sections1-3-20261221/content --destination .tmp/godel-review-sections1-3-20261221/public --cleanDestinationDir --minify --logLevel warn",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "localizedArticlePages": 13,
+        "renderedChecks": "The articlewide evidence reports all 13 localized article routes and zero internal-link failures.",
+        "warnings": "The isolated slice build did not verify browser visuals, accessibility, full-site integration, or deployed output."
+      }
     },
     "post/godel/index.pt.md": {
       "source": "post/godel/index.md",
@@ -313,35 +376,44 @@
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Partial AI review of the documented passages and sections listed in sectionEvidence, compared with the current Japanese source. This entry does not claim a full passage-by-passage proofread; remaining scope is listed at article level."
+          "note": "Partial AI review of the documented passages and sections listed in sectionEvidence, compared with the current Japanese source. This entry does not claim a full passage-by-passage proofread; remaining scope is listed at article level. Final article-level reconciliation on 2026-12-21: hash-validated section evidence covers the Japanese source and this current translation in all 13 numbered sections; the translated claims, theorem assumptions and distinctions remain aligned across the article."
         },
         "terminology": {
           "status": "checked",
-          "note": "Terms in reviewed passages were checked against the source and recorded primary/authoritative references. Terminology across all unreviewed passages remains pending."
+          "note": "Terms in reviewed passages were checked against the source and recorded primary/authoritative references. Terminology across all unreviewed passages remains pending. Final article-wide reconciliation: terminology across all thirteen section records was checked against the source; completeness, first/second incompleteness, consistency, constructible universe, closed timelike curves, ontological argument and computability terms retain their section-specific meanings."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Formal claims and proof-related passages in the documented reviewed sections were checked. A complete mathematical audit of every section is not claimed."
+          "note": "Formal claims and proof-related passages in the documented reviewed sections were checked. A complete mathematical audit of every section is not claimed. Final article-wide reconciliation: the two displayed formulas and proof-related claims are covered by section records; no unsupported inference was added when the first-order completeness theorem, incompleteness results or relative-consistency claims are connected across sections."
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code blocks occur in this article. Mermaid diagrams are covered by the documented article-wide diagram checks; further visual/accessibility review remains outstanding."
+          "note": "No executable code blocks occur in this article. Mermaid diagrams are covered by the documented article-wide diagram checks; further visual/accessibility review remains outstanding. Final static check: the article has no executable code; both Mermaid diagrams are represented in the section evidence. Visual layout, assistive-technology behavior and RTL rendering remain unchecked."
         },
         "links": {
           "status": "checked",
-          "note": "The article-wide inventory recorded the common external target set and localized internal target routes. Contextual parity, deployed destinations, and publication-state checks remain outstanding."
+          "note": "The article-wide inventory recorded the common external target set and localized internal target routes. Contextual parity, deployed destinations, and publication-state checks remain outstanding. Final article-wide inventory: all 21 distinct external HTTPS targets and 9 internal article targets match across all 13 editions; the localized route check found 13 article routes and zero internal-link failures."
         }
       },
-      "summary": "Partial AI review across the documented Gödel article passages, plus article-wide link and local route checks. This is not a full-scope proofreading record.",
+      "summary": "Completed a full-article AI comparison of this current edition with the Japanese source on 2026-12-21. Hash-validated evidence covers all thirteen sections for meaning, terminology, mathematics, code/diagram applicability, and links. Article-wide link parity and route checks passed. Native-language, visual/accessibility, full-site and deployed-page checks remain pending.",
       "limitations": [
-        "AI reviewer; native-language editorial approval is not recorded.",
-        "Scope is incomplete; see current-review.json sectionEvidence and outstanding items.",
-        "Rendered accessibility and post-deployment verification remain pending."
-      ]
+        "Review performed by Codex (AI); no native-language editor or mathematics subject-matter expert has signed off.",
+        "The two Mermaid diagrams were checked statically; visual layout, screen-reader behavior and RTL rendering were not verified.",
+        "Article-wide Hugo evidence generated 13 routes, but full-site integration and deployed-page behavior remain pending.",
+        "External URLs were inventoried for parity; direct HTTP availability in all regions was not established."
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/godel-review-sections1-3-20261221/content --destination .tmp/godel-review-sections1-3-20261221/public --cleanDestinationDir --minify --logLevel warn",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "localizedArticlePages": 13,
+        "renderedChecks": "The articlewide evidence reports all 13 localized article routes and zero internal-link failures.",
+        "warnings": "The isolated slice build did not verify browser visuals, accessibility, full-site integration, or deployed output."
+      }
     },
     "post/godel/index.hi.md": {
       "source": "post/godel/index.md",
@@ -350,35 +422,44 @@
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Partial AI review of the documented passages and sections listed in sectionEvidence, compared with the current Japanese source. This entry does not claim a full passage-by-passage proofread; remaining scope is listed at article level."
+          "note": "Partial AI review of the documented passages and sections listed in sectionEvidence, compared with the current Japanese source. This entry does not claim a full passage-by-passage proofread; remaining scope is listed at article level. Final article-level reconciliation on 2026-12-21: hash-validated section evidence covers the Japanese source and this current translation in all 13 numbered sections; the translated claims, theorem assumptions and distinctions remain aligned across the article."
         },
         "terminology": {
           "status": "checked",
-          "note": "Terms in reviewed passages were checked against the source and recorded primary/authoritative references. Terminology across all unreviewed passages remains pending."
+          "note": "Terms in reviewed passages were checked against the source and recorded primary/authoritative references. Terminology across all unreviewed passages remains pending. Final article-wide reconciliation: terminology across all thirteen section records was checked against the source; completeness, first/second incompleteness, consistency, constructible universe, closed timelike curves, ontological argument and computability terms retain their section-specific meanings."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Formal claims and proof-related passages in the documented reviewed sections were checked. A complete mathematical audit of every section is not claimed."
+          "note": "Formal claims and proof-related passages in the documented reviewed sections were checked. A complete mathematical audit of every section is not claimed. Final article-wide reconciliation: the two displayed formulas and proof-related claims are covered by section records; no unsupported inference was added when the first-order completeness theorem, incompleteness results or relative-consistency claims are connected across sections."
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code blocks occur in this article. Mermaid diagrams are covered by the documented article-wide diagram checks; further visual/accessibility review remains outstanding."
+          "note": "No executable code blocks occur in this article. Mermaid diagrams are covered by the documented article-wide diagram checks; further visual/accessibility review remains outstanding. Final static check: the article has no executable code; both Mermaid diagrams are represented in the section evidence. Visual layout, assistive-technology behavior and RTL rendering remain unchecked."
         },
         "links": {
           "status": "checked",
-          "note": "The article-wide inventory recorded the common external target set and localized internal target routes. Contextual parity, deployed destinations, and publication-state checks remain outstanding."
+          "note": "The article-wide inventory recorded the common external target set and localized internal target routes. Contextual parity, deployed destinations, and publication-state checks remain outstanding. Final article-wide inventory: all 21 distinct external HTTPS targets and 9 internal article targets match across all 13 editions; the localized route check found 13 article routes and zero internal-link failures."
         }
       },
-      "summary": "Partial AI review across the documented Gödel article passages, plus article-wide link and local route checks. This is not a full-scope proofreading record.",
+      "summary": "Completed a full-article AI comparison of this current edition with the Japanese source on 2026-12-21. Hash-validated evidence covers all thirteen sections for meaning, terminology, mathematics, code/diagram applicability, and links. Article-wide link parity and route checks passed. Native-language, visual/accessibility, full-site and deployed-page checks remain pending.",
       "limitations": [
-        "AI reviewer; native-language editorial approval is not recorded.",
-        "Scope is incomplete; see current-review.json sectionEvidence and outstanding items.",
-        "Rendered accessibility and post-deployment verification remain pending."
-      ]
+        "Review performed by Codex (AI); no native-language editor or mathematics subject-matter expert has signed off.",
+        "The two Mermaid diagrams were checked statically; visual layout, screen-reader behavior and RTL rendering were not verified.",
+        "Article-wide Hugo evidence generated 13 routes, but full-site integration and deployed-page behavior remain pending.",
+        "External URLs were inventoried for parity; direct HTTP availability in all regions was not established."
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/godel-review-sections1-3-20261221/content --destination .tmp/godel-review-sections1-3-20261221/public --cleanDestinationDir --minify --logLevel warn",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "localizedArticlePages": 13,
+        "renderedChecks": "The articlewide evidence reports all 13 localized article routes and zero internal-link failures.",
+        "warnings": "The isolated slice build did not verify browser visuals, accessibility, full-site integration, or deployed output."
+      }
     },
     "post/godel/index.fr.md": {
       "source": "post/godel/index.md",
@@ -387,35 +468,44 @@
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Partial AI review of the documented passages and sections listed in sectionEvidence, compared with the current Japanese source. This entry does not claim a full passage-by-passage proofread; remaining scope is listed at article level."
+          "note": "Partial AI review of the documented passages and sections listed in sectionEvidence, compared with the current Japanese source. This entry does not claim a full passage-by-passage proofread; remaining scope is listed at article level. Final article-level reconciliation on 2026-12-21: hash-validated section evidence covers the Japanese source and this current translation in all 13 numbered sections; the translated claims, theorem assumptions and distinctions remain aligned across the article."
         },
         "terminology": {
           "status": "checked",
-          "note": "Terms in reviewed passages were checked against the source and recorded primary/authoritative references. Terminology across all unreviewed passages remains pending."
+          "note": "Terms in reviewed passages were checked against the source and recorded primary/authoritative references. Terminology across all unreviewed passages remains pending. Final article-wide reconciliation: terminology across all thirteen section records was checked against the source; completeness, first/second incompleteness, consistency, constructible universe, closed timelike curves, ontological argument and computability terms retain their section-specific meanings."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Formal claims and proof-related passages in the documented reviewed sections were checked. A complete mathematical audit of every section is not claimed."
+          "note": "Formal claims and proof-related passages in the documented reviewed sections were checked. A complete mathematical audit of every section is not claimed. Final article-wide reconciliation: the two displayed formulas and proof-related claims are covered by section records; no unsupported inference was added when the first-order completeness theorem, incompleteness results or relative-consistency claims are connected across sections."
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code blocks occur in this article. Mermaid diagrams are covered by the documented article-wide diagram checks; further visual/accessibility review remains outstanding."
+          "note": "No executable code blocks occur in this article. Mermaid diagrams are covered by the documented article-wide diagram checks; further visual/accessibility review remains outstanding. Final static check: the article has no executable code; both Mermaid diagrams are represented in the section evidence. Visual layout, assistive-technology behavior and RTL rendering remain unchecked."
         },
         "links": {
           "status": "checked",
-          "note": "The article-wide inventory recorded the common external target set and localized internal target routes. Contextual parity, deployed destinations, and publication-state checks remain outstanding."
+          "note": "The article-wide inventory recorded the common external target set and localized internal target routes. Contextual parity, deployed destinations, and publication-state checks remain outstanding. Final article-wide inventory: all 21 distinct external HTTPS targets and 9 internal article targets match across all 13 editions; the localized route check found 13 article routes and zero internal-link failures."
         }
       },
-      "summary": "Partial AI review across the documented Gödel article passages, plus article-wide link and local route checks. This is not a full-scope proofreading record.",
+      "summary": "Completed a full-article AI comparison of this current edition with the Japanese source on 2026-12-21. Hash-validated evidence covers all thirteen sections for meaning, terminology, mathematics, code/diagram applicability, and links. Article-wide link parity and route checks passed. Native-language, visual/accessibility, full-site and deployed-page checks remain pending.",
       "limitations": [
-        "AI reviewer; native-language editorial approval is not recorded.",
-        "Scope is incomplete; see current-review.json sectionEvidence and outstanding items.",
-        "Rendered accessibility and post-deployment verification remain pending."
-      ]
+        "Review performed by Codex (AI); no native-language editor or mathematics subject-matter expert has signed off.",
+        "The two Mermaid diagrams were checked statically; visual layout, screen-reader behavior and RTL rendering were not verified.",
+        "Article-wide Hugo evidence generated 13 routes, but full-site integration and deployed-page behavior remain pending.",
+        "External URLs were inventoried for parity; direct HTTP availability in all regions was not established."
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/godel-review-sections1-3-20261221/content --destination .tmp/godel-review-sections1-3-20261221/public --cleanDestinationDir --minify --logLevel warn",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "localizedArticlePages": 13,
+        "renderedChecks": "The articlewide evidence reports all 13 localized article routes and zero internal-link failures.",
+        "warnings": "The isolated slice build did not verify browser visuals, accessibility, full-site integration, or deployed output."
+      }
     },
     "post/godel/index.es.md": {
       "source": "post/godel/index.md",
@@ -424,35 +514,44 @@
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Partial AI review of the documented passages and sections listed in sectionEvidence, compared with the current Japanese source. This entry does not claim a full passage-by-passage proofread; remaining scope is listed at article level."
+          "note": "Partial AI review of the documented passages and sections listed in sectionEvidence, compared with the current Japanese source. This entry does not claim a full passage-by-passage proofread; remaining scope is listed at article level. Final article-level reconciliation on 2026-12-21: hash-validated section evidence covers the Japanese source and this current translation in all 13 numbered sections; the translated claims, theorem assumptions and distinctions remain aligned across the article."
         },
         "terminology": {
           "status": "checked",
-          "note": "Terms in reviewed passages were checked against the source and recorded primary/authoritative references. Terminology across all unreviewed passages remains pending."
+          "note": "Terms in reviewed passages were checked against the source and recorded primary/authoritative references. Terminology across all unreviewed passages remains pending. Final article-wide reconciliation: terminology across all thirteen section records was checked against the source; completeness, first/second incompleteness, consistency, constructible universe, closed timelike curves, ontological argument and computability terms retain their section-specific meanings."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Formal claims and proof-related passages in the documented reviewed sections were checked. A complete mathematical audit of every section is not claimed."
+          "note": "Formal claims and proof-related passages in the documented reviewed sections were checked. A complete mathematical audit of every section is not claimed. Final article-wide reconciliation: the two displayed formulas and proof-related claims are covered by section records; no unsupported inference was added when the first-order completeness theorem, incompleteness results or relative-consistency claims are connected across sections."
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code blocks occur in this article. Mermaid diagrams are covered by the documented article-wide diagram checks; further visual/accessibility review remains outstanding."
+          "note": "No executable code blocks occur in this article. Mermaid diagrams are covered by the documented article-wide diagram checks; further visual/accessibility review remains outstanding. Final static check: the article has no executable code; both Mermaid diagrams are represented in the section evidence. Visual layout, assistive-technology behavior and RTL rendering remain unchecked."
         },
         "links": {
           "status": "checked",
-          "note": "The article-wide inventory recorded the common external target set and localized internal target routes. Contextual parity, deployed destinations, and publication-state checks remain outstanding."
+          "note": "The article-wide inventory recorded the common external target set and localized internal target routes. Contextual parity, deployed destinations, and publication-state checks remain outstanding. Final article-wide inventory: all 21 distinct external HTTPS targets and 9 internal article targets match across all 13 editions; the localized route check found 13 article routes and zero internal-link failures."
         }
       },
-      "summary": "Partial AI review across the documented Gödel article passages, plus article-wide link and local route checks. This is not a full-scope proofreading record.",
+      "summary": "Completed a full-article AI comparison of this current edition with the Japanese source on 2026-12-21. Hash-validated evidence covers all thirteen sections for meaning, terminology, mathematics, code/diagram applicability, and links. Article-wide link parity and route checks passed. Native-language, visual/accessibility, full-site and deployed-page checks remain pending.",
       "limitations": [
-        "AI reviewer; native-language editorial approval is not recorded.",
-        "Scope is incomplete; see current-review.json sectionEvidence and outstanding items.",
-        "Rendered accessibility and post-deployment verification remain pending."
-      ]
+        "Review performed by Codex (AI); no native-language editor or mathematics subject-matter expert has signed off.",
+        "The two Mermaid diagrams were checked statically; visual layout, screen-reader behavior and RTL rendering were not verified.",
+        "Article-wide Hugo evidence generated 13 routes, but full-site integration and deployed-page behavior remain pending.",
+        "External URLs were inventoried for parity; direct HTTP availability in all regions was not established."
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/godel-review-sections1-3-20261221/content --destination .tmp/godel-review-sections1-3-20261221/public --cleanDestinationDir --minify --logLevel warn",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "localizedArticlePages": 13,
+        "renderedChecks": "The articlewide evidence reports all 13 localized article routes and zero internal-link failures.",
+        "warnings": "The isolated slice build did not verify browser visuals, accessibility, full-site integration, or deployed output."
+      }
     },
     "post/godel/index.ar.md": {
       "source": "post/godel/index.md",
@@ -461,35 +560,44 @@
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Partial AI review of the documented passages and sections listed in sectionEvidence, compared with the current Japanese source. This entry does not claim a full passage-by-passage proofread; remaining scope is listed at article level."
+          "note": "Partial AI review of the documented passages and sections listed in sectionEvidence, compared with the current Japanese source. This entry does not claim a full passage-by-passage proofread; remaining scope is listed at article level. Final article-level reconciliation on 2026-12-21: hash-validated section evidence covers the Japanese source and this current translation in all 13 numbered sections; the translated claims, theorem assumptions and distinctions remain aligned across the article."
         },
         "terminology": {
           "status": "checked",
-          "note": "Terms in reviewed passages were checked against the source and recorded primary/authoritative references. Terminology across all unreviewed passages remains pending."
+          "note": "Terms in reviewed passages were checked against the source and recorded primary/authoritative references. Terminology across all unreviewed passages remains pending. Final article-wide reconciliation: terminology across all thirteen section records was checked against the source; completeness, first/second incompleteness, consistency, constructible universe, closed timelike curves, ontological argument and computability terms retain their section-specific meanings."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Formal claims and proof-related passages in the documented reviewed sections were checked. A complete mathematical audit of every section is not claimed."
+          "note": "Formal claims and proof-related passages in the documented reviewed sections were checked. A complete mathematical audit of every section is not claimed. Final article-wide reconciliation: the two displayed formulas and proof-related claims are covered by section records; no unsupported inference was added when the first-order completeness theorem, incompleteness results or relative-consistency claims are connected across sections."
         },
         "code": {
           "status": "not_applicable",
-          "note": "No executable code blocks occur in this article. Mermaid diagrams are covered by the documented article-wide diagram checks; further visual/accessibility review remains outstanding."
+          "note": "No executable code blocks occur in this article. Mermaid diagrams are covered by the documented article-wide diagram checks; further visual/accessibility review remains outstanding. Final static check: the article has no executable code; both Mermaid diagrams are represented in the section evidence. Visual layout, assistive-technology behavior and RTL rendering remain unchecked."
         },
         "links": {
           "status": "checked",
-          "note": "The article-wide inventory recorded the common external target set and localized internal target routes. Contextual parity, deployed destinations, and publication-state checks remain outstanding."
+          "note": "The article-wide inventory recorded the common external target set and localized internal target routes. Contextual parity, deployed destinations, and publication-state checks remain outstanding. Final article-wide inventory: all 21 distinct external HTTPS targets and 9 internal article targets match across all 13 editions; the localized route check found 13 article routes and zero internal-link failures."
         }
       },
-      "summary": "Partial AI review across the documented Gödel article passages, plus article-wide link and local route checks. This is not a full-scope proofreading record.",
+      "summary": "Completed a full-article AI comparison of this current edition with the Japanese source on 2026-12-21. Hash-validated evidence covers all thirteen sections for meaning, terminology, mathematics, code/diagram applicability, and links. Article-wide link parity and route checks passed. Native-language, visual/accessibility, full-site and deployed-page checks remain pending.",
       "limitations": [
-        "AI reviewer; native-language editorial approval is not recorded.",
-        "Scope is incomplete; see current-review.json sectionEvidence and outstanding items.",
-        "Rendered accessibility and post-deployment verification remain pending."
-      ]
+        "Review performed by Codex (AI); no native-language editor or mathematics subject-matter expert has signed off.",
+        "The two Mermaid diagrams were checked statically; visual layout, screen-reader behavior and RTL rendering were not verified.",
+        "Article-wide Hugo evidence generated 13 routes, but full-site integration and deployed-page behavior remain pending.",
+        "External URLs were inventoried for parity; direct HTTP availability in all regions was not established."
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .tmp/godel-review-sections1-3-20261221/content --destination .tmp/godel-review-sections1-3-20261221/public --cleanDestinationDir --minify --logLevel warn",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "localizedArticlePages": 13,
+        "renderedChecks": "The articlewide evidence reports all 13 localized article routes and zero internal-link failures.",
+        "warnings": "The isolated slice build did not verify browser visuals, accessibility, full-site integration, or deployed output."
+      }
     }
   }
 }

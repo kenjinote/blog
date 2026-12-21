@@ -90040,8 +90040,8 @@
       "translationHash": "475085455893f8c38d2d0c89b01f8ca091163ace498ff412fbe2ff892cf6468f",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/godel/current-review.json",
-      "evidenceHash": "e99b6e6fdd318cee9f309bb115b1d14c7bf08ac251f019f0a115be906746dd8c",
-      "scopeIncomplete": true
+      "evidenceHash": "5306c2d9cd1a68eb81ba792d0767f50f5d0e55e9479b5e62e401f52b30c07e33",
+      "scopeIncomplete": false
     },
     "post/godel/index.de.md": {
       "source": "post/godel/index.md",
@@ -90051,8 +90051,8 @@
       "translationHash": "c974c9ffd6412785eded8b6eda3bd7c616878191c142fa538994fb16a22f0eec",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/godel/current-review.json",
-      "evidenceHash": "76e6151af64efea44e79696d3cf9b1fad38138d0a7890b8a15bf96b9bb587326",
-      "scopeIncomplete": true
+      "evidenceHash": "02749cc073110454306e65cf1c0d6fb394ac363dafce38825895e7e6f3067de4",
+      "scopeIncomplete": false
     },
     "post/godel/index.en.md": {
       "source": "post/godel/index.md",
@@ -90062,8 +90062,8 @@
       "translationHash": "ee9a2810fb554d4d5f347450781dcb6ed5d304e3cd04ee5a8a8be6718818c249",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/godel/current-review.json",
-      "evidenceHash": "6ccd242ab71850cb4a1ed63de16ebdf4e5d82d8251e94a7b4a43077acf6cfdf1",
-      "scopeIncomplete": true
+      "evidenceHash": "d771f9d4b451ab5f4e3fa33e25f85c78a20d592410be2340c2ff02525a77921c",
+      "scopeIncomplete": false
     },
     "post/godel/index.es.md": {
       "source": "post/godel/index.md",
@@ -90073,8 +90073,8 @@
       "translationHash": "54a7c413cc8c1159428f551a61e675b7c03a92ecb49e3405b39659d90c33d374",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/godel/current-review.json",
-      "evidenceHash": "e9704e2ff180881e3825355585a051d433b6abb83aa36d07326378c354b676de",
-      "scopeIncomplete": true
+      "evidenceHash": "0a7963a63f6c37cf9418e1c559c6f4462d27105819b225f89f2a2921421e4533",
+      "scopeIncomplete": false
     },
     "post/godel/index.fr.md": {
       "source": "post/godel/index.md",
@@ -90084,8 +90084,8 @@
       "translationHash": "d898909986c5785df153ac24f63b19ea7ed13f9a00b44a0fcc967ee8d45f9c3a",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/godel/current-review.json",
-      "evidenceHash": "ece8dfc9ab8d57d0bc7edd42c427875dd204c0b2c80fe4862a8e176f111840d6",
-      "scopeIncomplete": true
+      "evidenceHash": "315111cef9cead797f30b360f1195d2357563a615587bce69a5da30a76c17fb2",
+      "scopeIncomplete": false
     },
     "post/godel/index.hi.md": {
       "source": "post/godel/index.md",
@@ -90095,8 +90095,8 @@
       "translationHash": "ade9a7f5df2294b3e368caa44d5d68708eee878e01f76809f54d6a40114e8b26",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/godel/current-review.json",
-      "evidenceHash": "d8a2c69c50374ccf5bb28d4738c862ad07a0fd7465f92210bcb6465fcd1e1d91",
-      "scopeIncomplete": true
+      "evidenceHash": "2c7e57c7dd59751e602c621513df86189e8801999030d02f8f7a762490c013b6",
+      "scopeIncomplete": false
     },
     "post/godel/index.id.md": {
       "source": "post/godel/index.md",
@@ -90106,8 +90106,8 @@
       "translationHash": "84bfe6ad4a5017d499f6c0840d8c0ce68af64a9eb0f27c6886c97f07476cd7eb",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/godel/current-review.json",
-      "evidenceHash": "695368f3fe816821193f76143b2e577f2824c5cbe5c558f5a5479964c7cdf70d",
-      "scopeIncomplete": true
+      "evidenceHash": "0e0fb776cfaf34e7172ed408596643a90976dd2f267ae416323a64aa86079008",
+      "scopeIncomplete": false
     },
     "post/godel/index.ko.md": {
       "source": "post/godel/index.md",
@@ -90117,8 +90117,8 @@
       "translationHash": "7cb16d8ebf9277e1455c4c119cd68b4c475aa2fefc9b6595c8d7e6455aa24e8b",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/godel/current-review.json",
-      "evidenceHash": "59ca405afbd2a49ad588b82c2f4c716e8ee32c70888a6b2c554f89a3a4585e5d",
-      "scopeIncomplete": true
+      "evidenceHash": "b47843cdd0a4abca978ffc89c9751b00f32496c6f6bd2a0fa6974c6347e497db",
+      "scopeIncomplete": false
     },
     "post/godel/index.pt.md": {
       "source": "post/godel/index.md",
@@ -90128,8 +90128,8 @@
       "translationHash": "08f8cb30bc094c5eb59a704713d70e613c95863918c13304f08894b42e3af54f",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/godel/current-review.json",
-      "evidenceHash": "640254b5b776e7649c5c308732ce3a5a8bab3941a9242113ecc7e93a6a3cd8ee",
-      "scopeIncomplete": true
+      "evidenceHash": "a5534e88d2a71ae2b463971e2948455c1d4c8273aaf2d7d62a942f484d5b0c24",
+      "scopeIncomplete": false
     },
     "post/godel/index.ru.md": {
       "source": "post/godel/index.md",
@@ -90139,8 +90139,8 @@
       "translationHash": "4a650b78aee4267bb9c23b97e8a0f3ecee3afca9bccce0fcc2b88bd0d05f9ef9",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/godel/current-review.json",
-      "evidenceHash": "fc7cc315418a34039193d4da5114ab16bc89c5c97534348a315488e7646956fd",
-      "scopeIncomplete": true
+      "evidenceHash": "7d128ebf882234261bbd46ecd2d88a892a2a197fcd91bf969a527b865789a76e",
+      "scopeIncomplete": false
     },
     "post/godel/index.zh-cn.md": {
       "source": "post/godel/index.md",
@@ -90150,8 +90150,8 @@
       "translationHash": "e6649ed6799982112404a86b4f508a31a4b44074d70f78a8700329cf173d57d2",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/godel/current-review.json",
-      "evidenceHash": "cea95b879169cdb8339011f622a9e51bf4b6fc12379748b647b8d211f87482ca",
-      "scopeIncomplete": true
+      "evidenceHash": "efa629426130ad6ffc7a53906b02de7dda779a1eac89e34bda50b96aec42d7ea",
+      "scopeIncomplete": false
     },
     "post/godel/index.zh-tw.md": {
       "source": "post/godel/index.md",
@@ -90161,8 +90161,8 @@
       "translationHash": "eb76fd87f5785bbf312b7f3a7d631bca7a3b7dfa52c2ea5fe30b7e8ab43ec526",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/godel/current-review.json",
-      "evidenceHash": "b55d65bc29286fb6d54be4e76353e6b9abb70a2ce0d2276830f571592e3e1226",
-      "scopeIncomplete": true
+      "evidenceHash": "9e356e9b4ccf0dda93b599ca69cb97871737740ae47613686c5deaf1178bd90a",
+      "scopeIncomplete": false
     },
     "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.en.md": {
       "source": "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.ja.md",
