@@ -17,7 +17,7 @@ tags: ['GitHub Actions', 'CI/CD', 'C++', 'CMake']
 
 ## 1. C++项目中CI/CD的意义与特有问题
 
-在Web应用程序或使用脚本语言的开发中，通常在单个[Docker](https://kenji.blog/zh-cn/p/docker-container-namespace-[cgroups](https://kenji.blog/zh-cn/p/docker-container-namespace-cgroups-layers/)-layers/)容器上进行测试和构建就足够了。然而，C++作为一种本地编译语言，强烈依赖于运行环境的硬件架构和操作系统。
+在Web应用程序或使用脚本语言的开发中，通常在单个[Docker](https://kenji.blog/zh-cn/p/docker-container-namespace-cgroups-layers/)容器上进行测试和构建就足够了。然而，C++作为一种本地编译语言，强烈依赖于运行环境的硬件架构和操作系统。
 
 在为C++项目引入[CI/CD](/zh-cn/p/cicd-pipeline-github-actions-best-practices/)时，面临的主要挑战如下：
 
@@ -46,7 +46,7 @@ sequenceDiagram
     activate Action
     Action->>Action: "代码检查与静态分析 (Clang-Tidy)"
     
-    rect rgb("200, 220, 240")
+    rect rgb(200, 220, 240)
     note right of Action: "跨平台矩阵构建"
     Action->>Action: "在Ubuntu上构建 (GCC/Clang)"
     Action->>Action: "在Windows上构建 (MSVC)"
@@ -54,7 +54,7 @@ sequenceDiagram
     end
     
     Action->>Action: "运行CTest (使用ASAN/UBSAN)"
-    Action->>Action: "生成覆盖率报告"
+    Action->>Action: "生成覆盖率报告 (PR/main only)"
     
     alt "如果推送了标签 (例如 v1.0.0)"
         Action->>Action: "使用CPack打包二进制文件"
@@ -128,8 +128,8 @@ install(TARGETS MyApplication CalculatorLib
 )
 
 # CPackによるパッケージング設定
-set(CPACK_PROJECT_NAME ${PROJECT_NAME})
-set(CPACK_PROJECT_VERSION ${PROJECT_VERSION})
+set(CPACK_PACKAGE_NAME ${PROJECT_NAME})
+set(CPACK_PACKAGE_VERSION ${PROJECT_VERSION})
 set(CPACK_GENERATOR "ZIP;TGZ")
 if(WIN32)
     set(CPACK_GENERATOR "ZIP")
@@ -140,7 +140,7 @@ include(CPack)
 **要点：**
 - `CMAKE_CXX_EXTENSIONS OFF`：防止依赖如GNU扩展等非标准功能，保证跨平台性。
 - **严格警告 (`-Werror` / `/WX`)**：在CI环境中将编译器警告视为错误，强制保持高质量的代码。
-- **GNUInstallDirs** ：自动解析各个操作系统的标准安装路径（如 `/usr/local/bin` 或 `C:\Program Files`）。
+- **GNUInstallDirs**：定义 `bin`、`lib` 等标准相对安装子目录。安装前缀由另一项设置决定；CMake在Unix上的默认值是`/usr/local`，在Windows上是`C:/Program Files/${PROJECT_NAME}`。
 
 ## 4. [GitHub Actions](https://kenji.blog/zh-cn/p/cicd-pipeline-github-actions-best-practices/)基础与矩阵策略
 
@@ -152,8 +152,8 @@ graph TD
     A["触发工作流"] --> B["评估矩阵作业"]
     B --> C["Ubuntu (GCC)"]
     B --> D["Ubuntu (Clang)"]
-    B --> E["Windows Server 2022 (MSVC)"]
-    B --> F["macOS 14 (Apple Clang)"]
+    B --> E["Windows (MSVC)"]
+    B --> F["macOS (Apple Clang)"]
 ```
 
 下面展示了作为矩阵构建基础的YAML作业（Job）定义：
@@ -196,7 +196,7 @@ jobs:
 
 $$ S(N) = \frac{1}{(1 - P) + \frac{P}{N}} $$
 
-在C++的构建过程中，源代码中各个翻译单元（Translation Unit，即 `.cpp` 文件）的编译是完全独立的，因此可以并行化。另一方面，CMake的配置（Configuration）以及最终的二进制链接阶段，基本上是串行执行的（不可并行化）。
+如果依赖关系和生成文件允许，各个翻译单元（`.cpp`文件）通常可以并行编译。CMake配置一般在构建前完成；单个目标的链接通常是串行步骤，但互不依赖的多个目标可以并行构建和链接。
 
 假设项目的整体构建时间中，80%为编译阶段（$P = 0.8$），20%为串行阶段（$1 - P = 0.2$）。
 GitHub 托管运行器的 CPU 数量会因仓库公开状态、套餐和运行器标签而异。以下计算以 $N = 2$ 为例；实际选择的运行器规格请查阅[官方运行器说明](https://docs.github.com/en/actions/reference/runners/github-hosted-runners)。
@@ -214,11 +214,13 @@ $$ S(2) = \frac{1}{0.2 + \frac{0.8}{2}} = \frac{1}{0.2 + 0.4} = \frac{1}{0.6} \a
 
 $$ C_{total} = \sum_{i=1}^{M} \left( T_i \times R_i \right) $$
 
-缩短构建时间不仅可以加快反馈循环，还能直接降低项目的运营成本（特别是在私有仓库的情况下）。如果需要进一步提速，引入 `ccache` 来缓存编译结果是一种有效的方法。
+这只是简化估算，并非准确账单；$M$表示作业数量。每个作业的计费时长向上取整到整分钟，费率和套餐额度取决于运行器类型及计划。当前条件请见[官方价格表](https://docs.github.com/en/billing/reference/actions-runner-pricing)。
+
+缩短构建时间不仅可以加快反馈循环，还能直接降低项目的运营成本（特别是在私有仓库的情况下）。如果需要进一步提速，引入 `ccache` 来缓存编译结果是一种有效的方法。 若要在多次CI运行之间复用`ccache`结果，请通过GitHub Actions缓存或同类机制保存并恢复其缓存目录。
 
 ## 6. 自动化测试与Sanitizers集成
 
-在C++中，为了防患于未然，强烈建议在单元测试之外，引入能在运行时检测内存泄漏和未定义行为的“Sanitizer”。我们可以使用Google开发的AddressSanitizer (ASAN) 和 UndefinedBehaviorSanitizer (UBSAN)。
+在C++中，为了防患于未然，强烈建议在单元测试之外，引入能在运行时检测内存泄漏和未定义行为的“Sanitizer”。我们将使用AddressSanitizer (ASAN) 和 UndefinedBehaviorSanitizer (UBSAN)；Clang和GCC等编译器工具链均支持这些检测器。
 
 在CMake中添加启用Sanitizer的选项：
 
@@ -432,7 +434,6 @@ jobs:
     needs: [build-and-test, static-analysis]
     if: startsWith(github.ref, 'refs/tags/v')
     permissions:
-      actions: read
       contents: write
     steps:
     - name: "Download Release Packages"
@@ -481,7 +482,8 @@ jobs:
       uses: codecov/codecov-action@v7
       with:
         files: build/coverage.info
-        fail_ci_if_error: false```
+        fail_ci_if_error: false
+```
 
 ## 10. 迈向更高级的[CI/CD](https://kenji.blog/zh-cn/p/cicd-pipeline-github-actions-best-practices/)（静态分析与格式化）
 

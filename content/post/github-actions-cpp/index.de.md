@@ -46,7 +46,7 @@ sequenceDiagram
     activate Action
     Action->>Action: "Lint & statische Analyse (Clang-Tidy)"
     
-    rect rgb("200, 220, 240")
+    rect rgb(200, 220, 240)
     note right of Action: "Plattformübergreifender Matrix-Build"
     Action->>Action: "Build auf Ubuntu (GCC/Clang)"
     Action->>Action: "Build auf Windows (MSVC)"
@@ -54,7 +54,7 @@ sequenceDiagram
     end
     
     Action->>Action: "CTest ausführen (mit ASAN/UBSAN)"
-    Action->>Action: "Coverage-Bericht generieren"
+    Action->>Action: "Coverage-Bericht generieren (PR/main only)"
     
     alt "Wenn ein Tag gepusht wird (z.B. v1.0.0)"
         Action->>Action: "Binärdateien mit CPack paketieren"
@@ -128,8 +128,8 @@ install(TARGETS MyApplication CalculatorLib
 )
 
 # Paketierungskonfiguration mit CPack
-set(CPACK_PROJECT_NAME ${PROJECT_NAME})
-set(CPACK_PROJECT_VERSION ${PROJECT_VERSION})
+set(CPACK_PACKAGE_NAME ${PROJECT_NAME})
+set(CPACK_PACKAGE_VERSION ${PROJECT_VERSION})
 set(CPACK_GENERATOR "ZIP;TGZ")
 if(WIN32)
     set(CPACK_GENERATOR "ZIP")
@@ -140,7 +140,7 @@ include(CPack)
 **Wichtige Punkte:**
 - `CMAKE_CXX_EXTENSIONS OFF`: Verhindert die Abhängigkeit von nicht-standardkonformen Funktionen wie GNU-Erweiterungen und gewährleistet plattformübergreifende Kompatibilität.
 - **Striktes Warnungs-Handling (`-Werror` / `/WX`)**: Indem Compiler-Warnungen in der CI-Umgebung als Fehler behandelt werden, wird eine hohe Codequalität erzwungen.
-- **GNUInstallDirs**: Löst automatisch betriebssystemspezifische Standard-Installationspfade (wie `/usr/local/bin` oder `C:\Program Files`) auf.
+- **GNUInstallDirs**: Definiert standardmäßige relative Installationsunterverzeichnisse wie `bin` und `lib`. Das Installationspräfix ist separat; CMake verwendet standardmäßig `/usr/local` unter Unix und `C:/Program Files/${PROJECT_NAME}` unter Windows.
 
 ## 4. Grundlagen von [GitHub Actions](https://kenji.blog/de/p/cicd-pipeline-github-actions-best-practices/) und die Matrix-Strategie
 
@@ -152,8 +152,8 @@ graph TD
     A["Workflow auslösen"] --> B["Matrix-Job-Evaluierung"]
     B --> C["Ubuntu (GCC)"]
     B --> D["Ubuntu (Clang)"]
-    B --> E["Windows Server 2022 (MSVC)"]
-    B --> F["macOS 14 (Apple Clang)"]
+    B --> E["Windows (MSVC)"]
+    B --> F["macOS (Apple Clang)"]
 ```
 
 Im Folgenden ist die grundlegende Job-Definition in YAML für einen Matrix-Build dargestellt:
@@ -196,7 +196,7 @@ Das Amdahlsche Gesetz definiert die theoretische maximale Geschwindigkeitssteige
 
 $$ S(N) = \frac{1}{(1 - P) + \frac{P}{N}} $$
 
-Im C++-Buildprozess ist die Kompilierung jeder Übersetzungseinheit (Translation Unit: `.cpp`-Datei) völlig unabhängig und kann parallelisiert werden. Andererseits sind die CMake-Konfiguration und die finale Link-Phase der Binärdatei im Wesentlichen sequenzielle Prozesse (nicht parallelisierbar).
+Einzelne Übersetzungseinheiten (`.cpp`-Dateien) lassen sich parallel kompilieren, sofern Abhängigkeiten und generierte Dateien dies zulassen. Die CMake-Konfiguration erfolgt normalerweise vor dem Build; einzelne Targets werden meist seriell gelinkt, unabhängige Targets können jedoch parallel gebaut und gelinkt werden.
 
 Angenommen, 80 % der gesamten Build-Zeit des Projekts entfallen auf die Kompilierungsphase ($P = 0.8$) und 20 % auf die sequenzielle Phase ($1 - P = 0.2$).
 Die CPU-Anzahl von GitHub-hosted Runnern hängt von Repository-Sichtbarkeit, Tarif und Runner-Label ab. Die folgende Rechnung verwendet $N = 2$ als Beispiel. Prüfe die [offiziellen Runner-Spezifikationen](https://docs.github.com/en/actions/reference/runners/github-hosted-runners) für den gewählten Runner.
@@ -214,11 +214,13 @@ Darüber hinaus berücksichtigen wir die Kostenberechnung. Die Gesamtkosten $C_{
 
 $$ C_{total} = \sum_{i=1}^{M} \left( T_i \times R_i \right) $$
 
-Die Reduzierung der Build-Zeit beschleunigt nicht nur die Feedback-Schleife, sondern führt auch direkt zu einer Senkung der Betriebskosten des Projekts (insbesondere bei privaten Repositories). Wenn noch mehr Geschwindigkeit gefordert ist, ist die Einführung von `ccache` zum Cachen der Kompilierungsergebnisse eine effektive Methode.
+Dies ist eine vereinfachte Schätzung, keine genaue Rechnung; $M$ ist die Jobanzahl. Abrechenbare Zeit wird pro Job auf die nächste Minute aufgerundet, Preise und enthaltenes Guthaben hängen von Runner-Typ und Tarif ab. Aktuelle Bedingungen finden Sie in der [offiziellen Preisliste](https://docs.github.com/en/billing/reference/actions-runner-pricing).
+
+Die Reduzierung der Build-Zeit beschleunigt nicht nur die Feedback-Schleife, sondern führt auch direkt zu einer Senkung der Betriebskosten des Projekts (insbesondere bei privaten Repositories). Wenn noch mehr Geschwindigkeit gefordert ist, ist die Einführung von `ccache` zum Cachen der Kompilierungsergebnisse eine effektive Methode. Um `ccache`-Ergebnisse zwischen CI-Läufen wiederzuverwenden, speichern und laden Sie das Cache-Verzeichnis über den GitHub-Actions-Cache oder einen vergleichbaren Speicher.
 
 ## 6. Automatisierte Tests und Integration von Sanitizers
 
-Um Fehler in C++ präventiv zu vermeiden, wird dringend empfohlen, neben Unit-Tests sogenannte "Sanitizer" einzuführen, die Speicherlecks und undefiniertes Verhalten zur Laufzeit erkennen. Wir verwenden den von Google entwickelten AddressSanitizer (ASAN) und den UndefinedBehaviorSanitizer (UBSAN).
+Um Fehler in C++ präventiv zu vermeiden, wird dringend empfohlen, neben Unit-Tests sogenannte "Sanitizer" einzuführen, die Speicherlecks und undefiniertes Verhalten zur Laufzeit erkennen. Wir verwenden AddressSanitizer (ASAN) und UndefinedBehaviorSanitizer (UBSAN), die von Compiler-Toolchains wie Clang und GCC unterstützt werden.
 
 Fügen Sie eine Option in CMake hinzu, um die Sanitizer zu aktivieren.
 
@@ -432,7 +434,6 @@ jobs:
     needs: [build-and-test, static-analysis]
     if: startsWith(github.ref, 'refs/tags/v')
     permissions:
-      actions: read
       contents: write
     steps:
     - name: "Download Release Packages"
@@ -481,7 +482,8 @@ jobs:
       uses: codecov/codecov-action@v7
       with:
         files: build/coverage.info
-        fail_ci_if_error: false```
+        fail_ci_if_error: false
+```
 
 ## 10. Auf dem Weg zu fortgeschrittenerem [CI/CD](https://kenji.blog/de/p/cicd-pipeline-github-actions-best-practices/) (Statische Analyse und Formatierung)
 

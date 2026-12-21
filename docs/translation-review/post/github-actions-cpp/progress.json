@@ -1,12 +1,12 @@
 {
   "version": 1,
   "article": "post/github-actions-cpp",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-21",
   "reviewer": "Codex (AI)",
   "status": "partial_review_scope_incomplete",
   "source": {
     "file": "post/github-actions-cpp/index.md",
-    "hash": "9ff3e868f8d16726da680df1efe79396f6fbbdec2330a148074304ee6dfe4a35",
+    "hash": "f00e62c1c201e2cf9b23e1eb15f03c486d3de04fa50fef84567dfd886093bc2f",
     "editions": 1
   },
   "structureAudit": {
@@ -16,66 +16,66 @@
     "translationFiles": 12,
     "finding": "All 12 existing translations have matching counts of 19 headings, 12 fenced blocks, and 3 display-math blocks; display equations match the Japanese source."
   },
-  "reviewedScope": "Corrected and compared the runner-CPU and Amdahl passages, action versions, release workflow and permissions, relevant metadata, and selected links in the Japanese source and all 12 translations.",
+  "reviewedScope": "Corrected and compared the runner-CPU and Amdahl passages, action versions, release workflow and permissions, relevant metadata, and selected links in the Japanese source and all 12 translations. Rechecked the complete workflow YAML in Section 9 and compared the prose in Sections 10 and Conclusion across all 12 translations; the release job no longer requests actions:read for same-run artifact download. Corrected the malformed closing Markdown fence after the Section 9 YAML block in all editions, restoring Sections 10 and Conclusion to normal prose rendering; parsed the corrected workflow YAML. Reviewed Section 8 release prose and heading links across all 12 locales; removed the unrelated automata link from the English heading. Compared Section 7 coverage prose, CMake flags, lcov exclusions, and Codecov report path across all 12 translations; parsed the coverage YAML blocks and found no discrepancy in this scope. Rechecked Section 6 sanitizer attribution, Russian CTest failure-log wording, English heading link, CMake flags, and Ubuntu CTest environment across all 12 translations. Compared the Section 4 matrix-strategy prose and job definitions across all 12 translations; aligned the diagram OS labels with windows-latest/macos-latest and removed an unrelated Arabic API link. Compared Section 3 CMake project setup, install-directory explanation, CPack settings, and prose across all 12 translations; replaced ineffective CPACK_PROJECT_* variables with documented CPACK_PACKAGE_* variables. Compared Section 2 architecture prose and the sequence diagram across all 12 translations; corrected Mermaid rect color syntax and indicated coverage reports run only for pull requests or pushes to main. Compared Section 1 meaning and terminology across all 12 translations and checked its linked target articles; repaired malformed Docker URLs in Arabic, English, Spanish, French, Hindi, Indonesian, Korean, Portuguese, Russian, Simplified Chinese, and Traditional Chinese, plus the unrelated Arabic Windows API link. Completed the Section 5 article-wide semantic/math/code comparison across all 12 translations; qualified target parallelism, cost estimates, per-job billing rounding, and persistence needed for ccache reuse.",
   "translations": {
     "ar": {
       "file": "post/github-actions-cpp/index.ar.md",
-      "hash": "568f575ed08283a307170b0a4ed65e29d66433b0beca5716fecb5968fb7aff4f",
+      "hash": "ae4201b8c46975579ccdd0f86675049bca2d9e7db1e795eb4cd1fb7a8035d87b",
       "status": "partial_scope_reviewed"
     },
     "de": {
       "file": "post/github-actions-cpp/index.de.md",
-      "hash": "2f394b6b31e3199b1f9c3f2857d619e5e4a2d9a5d400239daef736aed7d44115",
+      "hash": "8f37f73eb915aafc281950546519660018badd8aad5a0d8149b5942e847adbde",
       "status": "partial_scope_reviewed"
     },
     "en": {
       "file": "post/github-actions-cpp/index.en.md",
-      "hash": "241f2730acef765b77fba03ebd58563ca8576cce4da1bee7e84bac5789a65a89",
+      "hash": "dfad0942e4cd880398bf4f039f64f08913306c5705a913a762d02efd3babb311",
       "status": "partial_scope_reviewed"
     },
     "es": {
       "file": "post/github-actions-cpp/index.es.md",
-      "hash": "61351e8a202744a1bee5f084466b4ddfc9df6faaacc66a1c9ea6ec314e3d48b1",
+      "hash": "7e290784a395cbd5f0db5c823a549b89417d54f439f3b16dc30aecc30d14e372",
       "status": "partial_scope_reviewed"
     },
     "fr": {
       "file": "post/github-actions-cpp/index.fr.md",
-      "hash": "0761ba6ff7d6a5a7652c4d269ac751021257cd73fd6f0715e0e0942bb89da048",
+      "hash": "933e84bc212087e9820def004ea7be7821d97bb48c6bfc9c18fcec2e5c250a81",
       "status": "partial_scope_reviewed"
     },
     "hi": {
       "file": "post/github-actions-cpp/index.hi.md",
-      "hash": "fdccb8786e4da62ce9792a707771869ef651bec18808f104cb24f5cf7fcd2f2c",
+      "hash": "ba0d9c94544e70484e4fddf8746edc5aedd82102d206eb303768b466345ba2fc",
       "status": "partial_scope_reviewed"
     },
     "id": {
       "file": "post/github-actions-cpp/index.id.md",
-      "hash": "a8d12308c5abc51b1d0e52ba8c90cd72191fc8de0de04b2f2bc4d7c1e05672e5",
+      "hash": "5f0b513eac5bcf7863f9c71f80f27afd0d198e6c0409ccf2f103459bff479a46",
       "status": "partial_scope_reviewed"
     },
     "ko": {
       "file": "post/github-actions-cpp/index.ko.md",
-      "hash": "07b8f04783df71233c77ada626df5c1f4456a7160559a7eb3f8d873db1471f32",
+      "hash": "a4b7e35c52b907847a1c2ef5b39e50707b610839e926b66d36f54be895730321",
       "status": "partial_scope_reviewed"
     },
     "pt": {
       "file": "post/github-actions-cpp/index.pt.md",
-      "hash": "bd4b5daeccb801bbafd036841d871d189e2f3ccd200cdb74911fd7d2e434c513",
+      "hash": "da5776ebbde6c66b046ace3f1718632765d9928e3f35e8a8c616cf6def89e8cf",
       "status": "partial_scope_reviewed"
     },
     "ru": {
       "file": "post/github-actions-cpp/index.ru.md",
-      "hash": "dfc385684ee260f1ac3a24103cf4925dec536822e4ae9485399657c10360253c",
+      "hash": "24d30d2bf6af7ccd9a7531dfc7027be300a3d98a38133dc5ba454fd2c0b32f75",
       "status": "partial_scope_reviewed"
     },
     "zh-cn": {
       "file": "post/github-actions-cpp/index.zh-cn.md",
-      "hash": "2ecce7c566fc05a0dc4e6aad48121ba20cdd8bf5567aa1616c1b729d5a893b07",
+      "hash": "99bb34b6d197a26ffc002ff601ad8ced0efc6960517f234c180620f37fd077ca",
       "status": "partial_scope_reviewed"
     },
     "zh-tw": {
       "file": "post/github-actions-cpp/index.zh-tw.md",
-      "hash": "74258bb10f371b8e90a730a1d263490af78bc36241498013a0887e7c37105195",
+      "hash": "1c24680fd13ea27ceeb6219059f28552ecf45c528970bd2ab11b2d341dbc75ef",
       "status": "partial_scope_reviewed"
     }
   },
@@ -86,16 +86,35 @@
     "Updated action references to actions/checkout@v7, codecov/codecov-action@v7, softprops/action-gh-release@v3, actions/upload-artifact@v7, and actions/download-artifact@v8.",
     "Split release publishing into a tag-only job with contents:write, kept build jobs read-only, transferred uniquely named OS/compiler artifacts, and made package names unique.",
     "Removed two Arabic links that led generic CI/CMake terms to an unrelated Windows-path article.",
-    "Added the promised Clang-Tidy job to the integrated workflow and made release publishing depend on both matrix build/test and static-analysis success."
+    "Added the promised Clang-Tidy job to the integrated workflow and made release publishing depend on both matrix build/test and static-analysis success.",
+    "Removed redundant actions:read from the release job in the Japanese source and all 12 translations. The official download-artifact README states a token is needed for a different repository or workflow run; this example downloads artifacts from its current run. contents:write remains scoped to the release job.",
+    "Fixed the Section 9 closing fence in all 13 editions. Before this fix, the closing backticks were attached to the final YAML line, so Markdown did not close the fenced block and following sections could render as code.",
+    "Removed a malformed English heading link in Section 8: “Automated Binary Delivery” had “Automate” linked to an unrelated automata/formal-language article.",
+    "Section 7 coverage claims and both code examples were compared across all editions. The GNU compiler guard, coverage flags, lcov filters, and build/coverage.info upload path align; YAML parsed successfully.",
+    "Corrected the inaccurate claim that Google developed both ASan and UBSan; the text now says compiler toolchains such as Clang and GCC support them.",
+    "Removed an unrelated automata/formal-language link from the English Section 6 heading.",
+    "Corrected the Russian translation of ctest --output-on-failure, which had said detailed logs were shown for tests that did not fail.",
+    "Changed fixed Windows Server 2022 and macOS 14 labels in the matrix diagram to generic Windows/macOS labels, matching the windows-latest and macos-latest matrix entries.",
+    "Removed an unrelated Arabic link from the generic phrase Linux-specific API. The fail-fast: false explanation agrees with GitHub Actions documentation: it prevents failing matrix jobs from cancelling the other queued or running jobs.",
+    "Corrected the CPack example in all editions to set CPACK_PACKAGE_NAME and CPACK_PACKAGE_VERSION; CPack documents these as the package name and full version inputs.",
+    "Clarified that GNUInstallDirs defines relative install subdirectories (such as bin/lib), while CMAKE_INSTALL_PREFIX separately supplies the default prefix.",
+    "Corrected the Mermaid background rectangle from quoted rgb arguments to documented rect rgb(200, 220, 240) syntax.",
+    "Marked the coverage-report step as PR/main-only in the diagram, matching the Section 9 coverage job condition; tag pushes still run build/test and release jobs without the coverage job.",
+    "Fixed malformed translated Docker links whose URL contained a nested [cgroups](...) Markdown link; replaced each with the valid localized docker-container-namespace-cgroups-layers URL. Repointed the Arabic Windows API link from an unrelated ChatGPT API article to the existing localized Win32 API article.",
+    "Qualified translation-unit parallelism by dependencies/generated-file constraints and clarified that independent targets may run concurrently even though linking a single target is usually serial.",
+    "Documented the cost formula as a simplified estimate across M jobs; added per-job billing rounding and runner/plan-dependent rates with an official pricing link.",
+    "Clarified that ccache results need persistent cache storage to be reused between CI runs."
   ],
   "remainingWork": [
-    "Full semantic and terminology comparison of all remaining article sections in every locale.",
     "Check all remaining external/internal links and their deployed destinations.",
     "Rendered-page, accessibility, and native-language review.",
-    "The workflow was statically inspected but has not been executed; verify its YAML and behavior on the intended GitHub runner/plan before adopting it."
+    "Workflow examples were statically inspected but not executed; verify behavior on the intended GitHub runner/plan before adoption."
   ],
   "limitations": [
     "This record is deliberately partial and does not mark any translation fully current.",
-    "Examples were not executed and generated pages were not inspected."
+    "Reviewer was Codex (AI); no native-language editor has signed off.",
+    "Only Sections 9–10 and the Conclusion, the complete workflow permission block, and the previously recorded passages/links have been rechecked; Sections 1–8 remain outside this pass.",
+    "Workflow examples were inspected statically but not executed; no cross-platform build or release was run.",
+    "No rendered or deployed-page review was performed, and links outside the recorded scope remain unchecked."
   ]
 }

@@ -80,14 +80,16 @@ To address these problems, concepts like RAII (Resource Acquisition Is Initializ
 
 The first major approach to overcome the limitations of manual memory management was "reference counting." It is still widely used today in Python, PHP, Objective-C/Swift (ARC: Automatic Reference Counting), and C++'s `std::shared_ptr`.
 
+Implementation details vary. CPython and PHP use cycle collectors in addition to reference counting. Swift/Objective-C ARC and C++ `std::shared_ptr` have different mechanics, and their ownership models are not identical.
+
 ### Basic Principles of Reference Counting
 
-The mechanism of reference counting is very simple. In the header region of each object, it maintains a counter (reference count) indicating "how many variables (pointers) are currently referencing this object."
+The following is a simplified model. It is strong references that are counted, not the number of variables. Where and how the counter is maintained depends on the implementation; it may be in an object header or a control block for shared ownership.
 
 - When an object is newly created and assigned to a variable, the count is set to `1`.
 - When another variable starts referencing the object, the count is incremented by `+1`.
 - When a reference is lost, such as a variable going out of scope, the count is decremented by `-1`.
-- The moment the count reaches `0`, it is certain that the object is "not referenced from anywhere," so the memory is immediately freed.
+- When the strong-reference count reaches `0`, no owning strong references remain, and the object is normally destroyed. When and how memory is returned to the operating system depends on the allocator.
 
 ```mermaid
 graph TD;
@@ -100,13 +102,13 @@ graph TD;
 
 **Pros:**
 1. **Deterministic Deallocation:** Memory is freed the exact moment references drop to zero, making the resource lifecycle easy to predict.
-2. **Distribution of Pause Time:** The overhead of freeing memory is spread across the entire execution of the program, making it less likely to cause massive pause times like "Stop-The-World (STW)," which we will discuss later.
+2. **Effect on Pause Time:** Reference counting does not normally require a stop-the-world phase that scans the entire heap. However, counter updates and destruction at zero happen during the operation; cascading deallocations can cause a long pause.
 
 **Cons:**
 1. **Counter Update Overhead:** Adding or dropping a reference requires counter bookkeeping. When an object is shared across threads, atomic operations or other synchronization may be needed, and this management cost can affect performance.
-2. **The Fatal Flaw of Circular References:** This is its greatest weakness. If Object A references Object B, and Object B references Object A, even if neither A nor B is accessible from anywhere else in the program, their counts will never reach `0` because they reference each other, resulting in a permanent memory leak.
+2. **Circular References:** Reference counting alone cannot reclaim a cycle that is no longer reachable from outside. A cycle collector or an ownership design that breaks strong-reference cycles is needed.
 
-To resolve circular references, developers had to explicitly use "Weak References," but this meant that "developers still had to be aware of memory dependencies," which ultimately meant it wasn't a completely automated solution.
+CPython and PHP use cycle collectors as well. With Swift/Objective-C ARC and C++ `std::shared_ptr`, weak references (such as `std::weak_ptr`) may be needed to break cycles of strong references.
 
 ---
 
@@ -137,10 +139,12 @@ As the name suggests, the algorithm consists of two phases:
 
 ```mermaid
 graph TD;
-    Root["GC Root"] --> Obj1["Object 1 (Marked)"];
-    Root --> Obj2["Object 2 (Marked)"];
-    Obj1 --> Obj3["Object 3 (Marked)"];
-    Obj4["Object 4 (Unmarked / Garbage)"] --> Obj5["Object 5 (Unmarked / Garbage)"];
+    Root["
+GC Root
+"] --> Obj1["1"];
+    Root --> Obj2["2"];
+    Obj1 --> Obj3["3"];
+    Obj4["4"] --> Obj5["5"];
     Obj5 --> Obj4;
 ```
 *(In the diagram above, Obj4 and Obj5 have a circular reference, but since they cannot be reached from the GC Root, they are collected together as Garbage.)*

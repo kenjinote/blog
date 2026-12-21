@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "article": "post/godel",
+  "reviewedAt": "2026-12-21",
+  "reviewer": "Codex (AI)",
+  "scope": "Section 5 only: compared the Japanese source and all twelve current translations for the first theorem, its assumptions, the Gödel sentence, its displayed formalization, Gödel numbering, and citations. The article remains partially reviewed.",
+  "sectionHashMethod": "SHA-256 over the exact UTF-8 substring beginning at the # 5. heading and ending immediately before the # 6. heading.",
+  "source": {
+    "path": "content/post/godel/index.md",
+    "fullFileSha256": "5bf0df0ad638661af7e1f2342121f8f02ad0ec0aae251eb7f6ac38e54fc5f50c",
+    "sectionSha256": "74407997b875843f0011114b9e63ef0f4bbefb59546003529f7a91e8d28d227f"
+  },
+  "translations": {
+    "index.ar.md": {
+      "fullFileSha256": "475085455893f8c38d2d0c89b01f8ca091163ace498ff412fbe2ff892cf6468f",
+      "sectionSha256": "b98f4671e8e08b55a4f7dee58edb234aaba3faff02491252e94e3e5c7108a76b"
+    },
+    "index.de.md": {
+      "fullFileSha256": "c974c9ffd6412785eded8b6eda3bd7c616878191c142fa538994fb16a22f0eec",
+      "sectionSha256": "1e20da557e9bcf1cacb9e5e6d710fa7deebcecb52245bb581678f3bc61492ddc"
+    },
+    "index.en.md": {
+      "fullFileSha256": "ee9a2810fb554d4d5f347450781dcb6ed5d304e3cd04ee5a8a8be6718818c249",
+      "sectionSha256": "14ffab5950c6e85bc22a2a93cb4e64783a2ee48272841fbaf620d08a3b0c7bf2"
+    },
+    "index.es.md": {
+      "fullFileSha256": "54a7c413cc8c1159428f551a61e675b7c03a92ecb49e3405b39659d90c33d374",
+      "sectionSha256": "bae06625a17e2e7bcacf07b12f651aed808da6ad8d730d33a968648ed7eb2718"
+    },
+    "index.fr.md": {
+      "fullFileSha256": "d898909986c5785df153ac24f63b19ea7ed13f9a00b44a0fcc967ee8d45f9c3a",
+      "sectionSha256": "e35891e2e11e24976cb793666eb036b1fadcededef3dde08c5048c01c756b777"
+    },
+    "index.hi.md": {
+      "fullFileSha256": "ade9a7f5df2294b3e368caa44d5d68708eee878e01f76809f54d6a40114e8b26",
+      "sectionSha256": "260e6661397768415a2c8a0b9cbd3951827e57889e95304e342eb4c59494af1c"
+    },
+    "index.id.md": {
+      "fullFileSha256": "84bfe6ad4a5017d499f6c0840d8c0ce68af64a9eb0f27c6886c97f07476cd7eb",
+      "sectionSha256": "cc6b3f1439a2aeddf1957eef68ef5ced2c55ed7428ed11c341ca443d15228198"
+    },
+    "index.ko.md": {
+      "fullFileSha256": "7cb16d8ebf9277e1455c4c119cd68b4c475aa2fefc9b6595c8d7e6455aa24e8b",
+      "sectionSha256": "ae056c9b9eb092ebd04d674ea98e50bd41c3268f72acd83069a226fec2d58288"
+    },
+    "index.pt.md": {
+      "fullFileSha256": "08f8cb30bc094c5eb59a704713d70e613c95863918c13304f08894b42e3af54f",
+      "sectionSha256": "3192e68364595bacba90a6abff54ae4fa9fcfcfd707de1312e0fafefccd92828"
+    },
+    "index.ru.md": {
+      "fullFileSha256": "4a650b78aee4267bb9c23b97e8a0f3ecee3afca9bccce0fcc2b88bd0d05f9ef9",
+      "sectionSha256": "00531d6fa2b9a9c89f499f542232f161a7f4659302500eec0b54ba60c8b013cd"
+    },
+    "index.zh-cn.md": {
+      "fullFileSha256": "e6649ed6799982112404a86b4f508a31a4b44074d70f78a8700329cf173d57d2",
+      "sectionSha256": "021e64ceda447cb51c12be46f36632574560c4a017113c25ce6ebf5c772b71a8"
+    },
+    "index.zh-tw.md": {
+      "fullFileSha256": "eb76fd87f5785bbf312b7f3a7d631bca7a3b7dfa52c2ea5fe30b7e8ab43ec526",
+      "sectionSha256": "2728cfc1a77f20f38b4131d723ca809cb42412ddb43be83688d48ac5485a0f3d"
+    }
+  },
+  "findings": [
+    "Corrected the theorem statement to distinguish Gödel’s 1931 ω-consistency assumption for independence of his constructed sentence from Rosser’s 1936 consistency-only result for a different sentence.",
+    "Removed the unsupported general claim that a stronger soundness assumption is needed to establish truth of the Gödel sentence; the section now avoids conflating truth of a particular Gödel sentence with the independence proof assumptions.",
+    "Clarified the displayed G_T equivalence as a shorthand for an arithmetized construction formalized using the diagonal lemma.",
+    "Restored omitted historical and Gödel-numbering explanation in Simplified and Traditional Chinese, and aligned all thirteen Mermaid diagrams to the theorem assumptions.",
+    "Added citations to Gödel’s 1931 paper, Rosser’s 1936 paper, and the SEP discussion of Gödel’s proof, Rosser’s improvement, and Gödel numbering."
+  ],
+  "references": [
+    {
+      "url": "https://plato.stanford.edu/entries/goedel-incompleteness/",
+      "checked": "SEP sections 2.4–2.5: diagonal lemma, formalized equivalence, consistency/1-consistency assumptions and when the Gödel sentence is true."
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/goedel-incompleteness/",
+      "checked": "SEP section 2.5 Rosser improvement: 1936 construction gives an independent sentence from consistency plus Robinson arithmetic Q."
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/goedel-incompleteness/sup1.html",
+      "checked": "SEP Gödel Numbering supplement: natural-number coding of terms/formulas/proofs and prime-power coding used originally by Gödel."
+    },
+    {
+      "url": "https://link.springer.com/article/10.1007/BF01700692",
+      "checked": "Publisher bibliographic record for Gödel’s 1931 paper; full text not accessed."
+    },
+    {
+      "url": "https://doi.org/10.2307/2269028",
+      "checked": "JSTOR bibliographic record for Rosser, Extensions of Some Theorems of Gödel and Church (1936); full text not accessed."
+    }
+  ],
+  "checks": {
+    "meaning": "Compared the theorem and Rosser improvement across the Japanese source and all twelve translations.",
+    "terminology": "Checked consistency, ω-consistency, effective axiomatization, independence, Gödel sentence, diagonal lemma, and Gödel numbering.",
+    "mathematics": "Reviewed the displayed arithmetized equivalence and each Mermaid statement against the stated theorem assumptions.",
+    "code": "No code in section 5.",
+    "links": "Three shared external references and each locale’s incompleteness-theorems link are present in all thirteen generated article pages."
+  },
+  "buildVerification": {
+    "command": "hugo --contentDir .tmp/godel-review-sections1-3-20261221/content --destination .tmp/godel-review-sections1-3-20261221/public --cleanDestinationDir --minify --logLevel warn",
+    "hugo": "v0.139.0 extended",
+    "exitCode": 0,
+    "articleRoutes": 13,
+    "linkFailures": 0,
+    "warnings": [
+      "The isolated content slice omits search, archives, and JSON-home layouts.",
+      "Existing Portuguese theme translation-key warnings."
+    ],
+    "notChecked": [
+      "Browser-rendered Mermaid diagrams and math",
+      "Full-site integration",
+      "Screen-reader accessibility",
+      "Deployed pages"
+    ]
+  },
+  "scopeIncomplete": true,
+  "remaining": [
+    "Rereview sections 6–13 in all twelve translations.",
+    "Complete article-wide formula, citation, link, and diagram checks.",
+    "Obtain native-language review and check rendered and deployed pages after publication."
+  ],
+  "currentVersionHashMethod": "SHA-256 over canonical UTF-8 text (leading BOM removed; CRLF normalized to LF)."
+}

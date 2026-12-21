@@ -48,7 +48,7 @@ void process_data() {
 }
 ```
 
-Keuntungan terbesar dari pendekatan ini adalah "kontrolabilitas" dan "kinerja". Pemrogram dapat dengan tepat mengetahui kapan dan di mana memori dialokasikan dan kapan dibebaskan, hingga skala milidetik. Dalam sistem komputer awal dengan kendala perangkat keras yang ketat, kontrol mutlak ini sangat penting.
+Keuntungan terbesar dari pendekatan ini adalah "kontrolabilitas" dan "kinerja". Pemrogram secara eksplisit menentukan kapan memori dialokasikan dan dibebaskan. Dalam sistem komputer awal dengan kendala perangkat keras yang ketat, kontrol eksplisit ini sangat penting.
 
 ### 3 Dosa Besar yang Disebabkan oleh Manajemen Manual
 
@@ -80,14 +80,16 @@ Untuk mengatasi masalah ini, C++ memperkenalkan konsep seperti RAII (Resource Ac
 
 Pendekatan besar pertama untuk mengatasi keterbatasan manajemen memori manual adalah "Penghitungan Referensi" (Reference Counting). Bahkan hari ini, ini banyak digunakan dalam Python, PHP, Objective-C/Swift (ARC: Automatic Reference Counting), `std::shared_ptr` pada C++, dll.
 
+Detail implementasi berbeda-beda. CPython dan PHP menggunakan pengumpul siklus selain penghitungan referensi. ARC di Swift/Objective-C dan `std::shared_ptr` di C++ memiliki mekanisme berbeda, dan model kepemilikannya tidak sama.
+
 ### Prinsip Dasar Penghitungan Referensi
 
-Mekanisme penghitungan referensi sangat sederhana. Area header setiap objek memiliki penghitung (jumlah referensi) yang menunjukkan "berapa banyak variabel (pointer) yang saat ini merujuk kepadanya".
+Penjelasan berikut adalah model sederhana. Yang dihitung adalah referensi kuat, bukan jumlah variabel. Lokasi dan cara pembaruan penghitung bergantung pada implementasi; penghitung dapat berada di header objek atau blok kontrol untuk kepemilikan bersama.
 
 - Saat objek baru dibuat dan ditugaskan ke variabel, hitungan disetel ke `1`.
 - Ketika variabel lain mulai mereferensikan objek tersebut, hitungan ditambah `+1`.
 - Saat variabel keluar dari cakupan (scope) atau referensinya dihapus, hitungan dikurangi `-1`.
-- Pada saat hitungan mencapai `0`, dipastikan bahwa objek tersebut "tidak direferensikan dari mana pun", jadi memori tersebut segera dibebaskan.
+- Saat jumlah referensi kuat mencapai `0`, tidak ada lagi referensi kuat yang memiliki objek tersebut dan objek biasanya dihancurkan. Kapan dan bagaimana memori dikembalikan ke sistem operasi bergantung pada allocator.
 
 ```mermaid
 graph TD;
@@ -100,11 +102,13 @@ graph TD;
 
 **Kelebihan:**
 1. **Pembebasan Deterministik:** Karena memori dibebaskan segera setelah referensi mencapai nol, siklus hidup sumber daya mudah diprediksi.
-2. **Distribusi Waktu Henti (Pause Time):** Karena beban pembebasan memori didistribusikan ke seluruh eksekusi program, waktu henti yang sangat besar seperti "Stop-The-World (STW)" (dibahas nanti) lebih kecil kemungkinannya terjadi.
+2. **Dampak pada Waktu Jeda (Pause Time):** Penghitungan referensi biasanya tidak memerlukan fase STW yang memindai seluruh heap. Namun, pembaruan penghitung dan penghancuran saat nilainya nol berlangsung di dalam operasi; dealokasi berantai dapat menyebabkan jeda panjang.
 
+**Kekurangan:**
 1. **Overhead Pembaruan Penghitung:** Menambahkan atau melepas referensi memerlukan pembaruan penghitung. Jika objek dibagikan oleh beberapa utas, operasi atomik atau sinkronisasi lain mungkin diperlukan dan biayanya dapat memengaruhi kinerja.
+2. **Referensi Melingkar:** Penghitungan referensi saja tidak dapat mengambil kembali siklus yang sudah tidak dapat dijangkau dari luar. Diperlukan pengumpul siklus atau rancangan kepemilikan yang memutus siklus referensi kuat.
 
-Untuk menyelesaikan referensi melingkar, pengembang harus secara eksplisit menggunakan "Referensi Lemah (Weak Reference)", tetapi bagaimanapun, ini tidak sepenuhnya otomatis karena "pengembang harus sadar akan ketergantungan memori."
+CPython dan PHP juga menggunakan pengumpul siklus. Pada ARC Swift/Objective-C dan `std::shared_ptr` C++, referensi lemah seperti `std::weak_ptr` mungkin diperlukan untuk memutus siklus referensi kuat.
 
 ---
 
@@ -135,10 +139,12 @@ Seperti namanya, algoritma ini terdiri dari dua fase.
 
 ```mermaid
 graph TD;
-    Root["GC Root"] --> Obj1["Object 1 (Marked)"];
-    Root --> Obj2["Object 2 (Marked)"];
-    Obj1 --> Obj3["Object 3 (Marked)"];
-    Obj4["Object 4 (Unmarked / Garbage)"] --> Obj5["Object 5 (Unmarked / Garbage)"];
+    Root["
+Akar GC
+"] --> Obj1["1"];
+    Root --> Obj2["2"];
+    Obj1 --> Obj3["3"];
+    Obj4["4"] --> Obj5["5"];
     Obj5 --> Obj4;
 ```
 *(Obj4 dan Obj5 pada gambar di atas memiliki referensi melingkar, tetapi karena tidak dapat dijangkau dari GC Root, mereka dikumpulkan secara bersamaan sebagai Garbage.)*
@@ -180,7 +186,7 @@ Berdasarkan hipotesis ini, GC Generasional secara logis membagi memori heap.
    Karena banyak objek berumur pendek, hanya sedikit objek yang selamat di area Young, yang memungkinkan proses penyalinan selesai dengan sangat cepat dan waktu STW tetap sangat pendek.
 
 2. **Generasi Old (Old Generation / Tenured):**
-   Area untuk objek yang berumur panjang. Pada GC generasional klasik, pengumpulan generasi Old atau seluruh heap bergantung pada tingkat penggunaan, ruang kosong, dan kondisi khusus kolektor. Aturan “Old penuh lalu Full GC” adalah penyederhanaan; arti dan pemicu Major GC serta Full GC berbeda-beda menurut kolektor. Full GC dapat memakan waktu dan frekuensi sebenarnya bergantung pada aplikasi serta kolektor.
+   Area untuk objek yang berumur panjang. Pada GC generasional klasik, pengumpulan generasi Old atau seluruh heap bergantung pada tingkat penggunaan, ruang kosong, dan kondisi khusus kolektor. Aturan “Old penuh lalu Full GC” adalah penyederhanaan; arti dan pemicu Major GC serta Full GC berbeda-beda menurut kolektor. Full GC dapat memakan waktu. GC generasional mengumpulkan objek berumur pendek di area Young untuk mengurangi frekuensi pengumpulan di area Old, tetapi frekuensi sebenarnya bergantung pada aplikasi dan perilaku kolektor.
 
 ```mermaid
 graph TD;
@@ -267,8 +273,8 @@ Saat referensi objek dimuat, kode JIT/kompiler menerapkan load barrier untuk mem
 1. Utas aplikasi memuat (load) sebuah pointer.
 2. Ia memeriksa "warna (metadata)" dari pointer tersebut.
 3. Jika objek sedang "dipindahkan ke lokasi lain oleh GC (atau telah dipindahkan tetapi pointer masih menunjuk ke alamat lama)", maka load barrier akan melakukan intervensi.
-4. Merujuk ke "Forwarding Table" (tabel penerusan) yang dikelola oleh ZGC dan mendapatkan alamat baru yang benar.
-5. Memperbarui pointer itu sendiri ke alamat baru (Self-Healing) dan mengembalikan objek dari alamat baru tersebut ke aplikasi.
+4. Barrier membaca Forwarding Table (tabel penerusan) yang dikelola ZGC untuk memperoleh alamat baru yang benar.
+5. Pointer itu sendiri diperbarui ke alamat baru (Self-Healing), lalu objek pada alamat baru dikembalikan kepada aplikasi.
 
 Mekanisme pemulihan mandiri ini memungkinkan thread aplikasi mengakses objek yang benar saat thread GC memindahkan objek. Panduan Oracle menyatakan jeda ZGC tidak bergantung pada ukuran heap, tetapi itu tidak berarti jedanya sama untuk setiap ukuran; pemrosesan root dan beban kerja tetap berpengaruh. Panduan Shenandoah OpenJDK juga menyebut pemindaian dan pembaruan root sebagai penentu utama jeda.
 
@@ -285,7 +291,7 @@ Setiap kali aplikasi membaca atau menulis pada sebuah objek, hal itu akan selalu
 
 ## Kesimpulan: Masa Depan Manajemen Memori
 
-Dimulai dengan era kekacauan dari `malloc/free` di bahasa C, Mark and Sweep yang lahir dari LISP, GC Generasional yang menopang dunia enterprise, G1GC yang mengendalikan heap berukuran besar, dan ZGC serta Shenandoah yang mencapai kelambatan (latensi) sangat rendah.
+Perjalanan GC dimulai pada era pengelolaan manual yang kacau dengan `malloc/free` di C, lalu berlanjut melalui Mark and Sweep yang lahir bersama LISP dan GC generasional yang menopang aplikasi enterprise. Setelah G1GC mengatasi heap berukuran besar, ZGC dan Shenandoah hadir untuk mencapai latensi yang sangat rendah.
 
 Sejarah garbage collection juga mencerminkan upaya mengelola kompleksitas perangkat lunak. GC modern memanfaatkan kemajuan perangkat keras dan algoritma untuk menjalankan sebagian besar pekerjaan secara konkuren dan menjaga jeda tetap singkat. Jeda singkat masih dapat terjadi untuk pemrosesan root dan koordinasi, sehingga tidak tepat menyebut GC modern sepenuhnya konkuren dan tanpa jeda.
 

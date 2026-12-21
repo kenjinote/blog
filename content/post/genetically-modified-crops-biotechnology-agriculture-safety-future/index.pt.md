@@ -11,140 +11,345 @@ draft: false
 eyecatch: "eyecatch.jpg"
 image: eyecatch.jpg
 ---
-## Introdução: O horizonte da biotecnologia agrícola
+## Introdução: A biotecnologia vegetal em contexto
 
-A civilização humana depende da evolução genética das plantas. Há 10.000 anos, os primeiros agricultores iniciaram a seleção artificial de gramíneas silvestres, suprimindo a dispersão espontânea de sementes, aumentando o tamanho das partes comestíveis e eliminando compostos amargos tóxicos.
+As culturas agrícolas mudaram ao longo de milênios por seleção, cruzamentos e práticas agrícolas. A domesticação alterou características das plantas e a frequência de variantes genéticas, mas não foi uma reescrita deliberada do genoma no sentido atual; seus resultados também variaram entre culturas e ambientes.
 
-Na década de 1970, a tecnologia do DNA recombinante (rDNA) permitiu a transferência de genes específicos além das barreiras biológicas de espécies. No século XXI, as ferramentas de edição de genoma com nucleases sítio-dirigidas (CRISPR-Cas9, edição de bases e prime editing) inauguraram a capacidade de reescrever o código genético nativo com precisão cirúrgica de nucleotídeo único.
+As técnicas de DNA recombinante e, mais tarde, a edição genômica ofereceram maneiras diferentes de estudar e desenvolver características. O resultado de uma edição depende do alvo, da ferramenta, do reparo celular e da seleção das plantas. Um método direcionado não significa que toda alteração seja perfeitamente precisa ou livre de efeitos não intencionais.
 
-Contudo, a biotecnologia agrícola tem sido alvo de intensas controvérsias sociais. O receio popular em relação a "Frankenfoods", debates sobre a concentração de patentes de sementes e preocupações sobre o fluxo gênico criaram um abismo entre o consenso científico e a percepção de risco pelo público.
+Essas tecnologias levantam questões sobre mecanismos biológicos, segurança de cada produto, efeitos ambientais, economia e regulação. As opiniões públicas não são explicadas apenas pelo conhecimento. Este artigo examina evidências, contexto e limites sem generalizar benefícios ou riscos para todos os produtos.
 
 ```mermaid
 flowchart TD
-    BIO["Panorama da Biotecnologia Vegetal"]
-    BIO --> M1["Biologia Molecular & Bioquímica: Agrobacterium, EPSPS, Cry, CRISPR"]
-    BIO --> M2["Biossegurança & Meio Ambiente: Equivalência substancial, Fluxo gênico"]
-    BIO --> M3["Sociedade & Direito: Produto vs Processo, Propriedade Intelectual"]
-    BIO --> M4["Segurança Alimentar 2050: 9,7 bilhões de habitantes, Arroz C4"]
-    
-    M1 & M2 & M3 & M4 --> TOTAL["Agricultura Sustentável Baseada na Ciência"]
+    BIO["Visão geral"]
+    BIO --> M1["Mecanismos moleculares"]
+    BIO --> M2["Segurança do produto e ambiente"]
+    BIO --> M3["Economia e regulação"]
+    BIO --> M4["Agricultura e clima"]
+    M1 & M2 & M3 & M4 --> S["Evidências, contexto e limites"]
 ```
 
 ---
 
-## Capítulo 1: Histórico do melhoramento e princípios do DNA recombinante
+## Capítulo 1: História do melhoramento e princípios do DNA recombinante
 
-### 1.1 Da domesticação tradicional à mutagênese induzida
-A transição do teosinto silvestre para o milho moderno (*Zea mays*) envolveu a seleção contínua de mutações genéticas estruturais (*tb1*, *tga1*). No século XX, o melhoramento científico explorou o vigor híbrido (heterose), porém permaneceu restrito à compatibilidade sexual e ao arrasto por ligação gênica (*linkage drag*). A mutagênese física e química (radiação e EMS) gerou milhares de linhagens, mas tratava-se de um processo destrutivo aleatório no genoma.
+### 1.1 Domesticação, cruzamentos e mutações induzidas
+Desde o início da agricultura, as pessoas selecionam plantas com características desejadas. O milho foi domesticado a partir do teosinto; uma alteração no regulador de transcrição *tga1* foi importante para expor grãos antes cobertos por glumas duras, junto com outras mudanças genéticas. No cruzamento, selecionam-se características desejadas na descendência; o arrasto por ligação pode ocorrer, mas não é inevitável. O melhoramento por mutação induz variação por radiação ou agentes químicos e seleciona variantes úteis; não visa previamente uma mutação específica nem representa destruição uniforme de todo o genoma. ([estudo de *tga1*](https://www.nature.com/articles/nature03863); [base FAO/IAEA de variedades mutantes](https://nucleus.iaea.org/Sites/Mvd/SitePages/Home.Aspx))
 
-### 1.2 O conjunto de ferramentas moleculares do rDNA
-A engenharia genética clássica apoia-se em:
-- **Endonucleases de restrição**: Enzimas bacterianas que clivam sequências palindrômicas específicas.
-- **DNA ligase**: Restauração enzimática das ligações fosfodiéster.
-- **Vetores de clonagem**: Plasmídeos para replicação autônoma e transferência de genes.
+```mermaid
+flowchart TD
+ WILD["Plantas silvestres"] --> SEL["Domesticação e seleção: traços de colheita e grãos"]
+ SEL --> CROSS["Cruzamentos: seleção de material compatível"]
+ CROSS --> MUT["Mutagênese: seleção de variação induzida"]
+ MUT --> RDNA["DNA recombinante: introduzir uma construção planejada"]
+ RDNA --> EDIT["Edição genômica: alterar locais-alvo; resultados dependem do método"]
+```
 
-### 1.3 Sistemas de transformação: Agrobacterium e biobalística
-1. **Agrobacterium tumefaciens**: Utiliza o plasmídeo Ti desarmado; genes de virulência (*vir*) transferem o T-DNA de fita simples para integração no núcleo da célula vegetal.
-2. **Biobalística (Arma de genes)**: Microprojéteis de ouro ou tungstênio acelerados por gás hélio em alta pressão penetram a parede celular, técnica indispensável para cereais monocotiledôneos e cloroplastos.
+### 1.2 Ferramentas do DNA recombinante
+Enzimas de restrição reconhecem e cortam sequências específicas; ligases unem extremidades de DNA. Os sítios de reconhecimento e cofatores variam conforme a enzima. Em 1973, Cohen, Chang, Boyer e Helling descreveram plasmídeos recombinantes montados com fragmentos de plasmídeos distintos e introduzidos em *E. coli*. ([artigo original](https://pmc.ncbi.nlm.nih.gov/articles/PMC427208/))
 
-### 1.4 Arquitetura dos cassetes de expressão
-- **Promotores**: Constitutivos (CaMV 35S, Ubiquitina-1) ou tecido-específicos.
-- **Gene de interesse**: Sequência codificadora otimizada para códons vegetais.
-- **Terminadores**: Sinais de poliadenilação (*nos*, *rbcS*).
-- **Marcadores de seleção**: Resistência a antibióticos (*nptII*) ou herbicidas (*bar*).
+### 1.3 Métodos de transferência de DNA para plantas: Agrobacterium e biobalística
+
+Dois métodos representativos para introduzir DNA em plantas são a transferência mediada por *Agrobacterium* e o bombardeamento de partículas. A disponibilidade e a eficiência dependem da espécie, cultivar, tecido e protocolo.
+
+#### ① Transformação mediada por *Agrobacterium tumefaciens*
+
+Algumas linhagens de *Agrobacterium* transferem T-DNA de um plasmídeo Ti para células vegetais e podem causar galha-do-colo. A transformação usa linhagens e vetores desarmados, sem regiões causadoras de tumor, e posiciona o gene de interesse entre as bordas do T-DNA. Produtos dos genes *vir* ajudam a formar e transferir T-DNA de fita simples. Ele chega ao núcleo e pode integrar-se aleatoriamente ao genoma; o mecanismo não é uma via única e simples. ([Gelvin 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3355731/), [van Kregten et al. 2016](https://www.nature.com/articles/nplants2016164))
+
+Os primeiros estudos focaram bastante em dicotiledôneas, mas a transformação de arroz mediada por *Agrobacterium* foi relatada em 1994. Hoje o método é usado em muitas culturas, inclusive monocotiledôneas. A eficiência depende da cultivar e das condições experimentais; não é sempre alta nem resulta necessariamente em poucas cópias. ([Hiei et al. 1994](https://onlinelibrary.wiley.com/doi/10.1046/j.1365-313X.1994.6020271.x))
+
+```mermaid
+flowchart LR
+AGRO["Agrobacterium modificado"] --> TDNA["Formação e transferência de T-DNA"]
+TDNA --> NUC["Entrada no núcleo e integração aleatória"]
+NUC --> CALLUS["Cultura de tecidos e regeneração"]
+CALLUS --> SELECT["Seleção e avaliação de células transformadas"]
+```
+
+#### ② Bombardeamento de partículas (gene gun)
+
+Este método físico acelera partículas, geralmente de ouro ou tungstênio revestidas com DNA, contra o tecido vegetal. Sanford e colegas descreveram uma forma inicial em 1987. Partículas, equipamento e condições variam conforme o protocolo; não há tamanho ou pressão universal. A integração também varia e pode gerar inserções complexas. O método foi amplamente usado para transformar plastídios, inclusive cloroplastos. ([Sanford et al. 1987](https://doi.org/10.1080/02726358708904533), [Ye et al. 1990](https://pubmed.ncbi.nlm.nih.gov/2103474/))
+
+### 1.4 Cassetes de expressão
+Um cassete pode conter promotor, sequência codificadora, região terminadora/de processamento de RNA e marcador de seleção. A otimização de códons não garante, por si só, maior expressão; alguns projetos permitem remover marcadores posteriormente, mas isso não é universal.
 
 ---
 
 ## Capítulo 2: Bioquímica das características transgênicas
 
-### 2.1 Tolerância a herbicidas: Glifosato e Glufosinato
-- **Glifosato (Roundup Ready)**: O herbicida inibe competitivamente a enzima EPSPS na rota do chiquimato, paralisando a síntese de aminoácidos aromáticos (Phe, Tyr, Trp). A enzima bacteriana **CP4-EPSPS** de *Agrobacterium* sp. CP4 não é inibida pelo glifosato, mantendo o metabolismo vegetal normal.
-- **Glufosinato (LibertyLink)**: O composto inibe a glutamina sintetase, provocando o acúmulo letal de amônia. O gene *pat*/*bar* expressa a enzima fosfinotricina acetiltransferase, que acetila e neutraliza o herbicida.
+### 2.1 Tolerância a herbicidas: glifosato e glufosinato
+
+Culturas tolerantes podem facilitar o controle de plantas daninhas nas condições de uso registradas. O desempenho depende da cultura, da planta daninha, do produto e da aplicação; a dependência repetida de um mesmo mecanismo pode selecionar plantas resistentes.
+
+#### ① Tolerância ao glifosato
+
+O glifosato inibe a EPSPS da via do shikimato, usada por plantas e muitos microrganismos para sintetizar aminoácidos aromáticos. A EPSPS usa S3P e PEP como substratos. O glifosato se liga ao sítio de PEP: é competitivo em relação ao PEP e incompetitivo em relação ao S3P. Animais não possuem essa via e obtêm esses aminoácidos da dieta. ([Estudo estrutural](https://pmc.ncbi.nlm.nih.gov/articles/PMC2665107/))
+
+Culturas Roundup Ready expressam CP4-EPSPS da linhagem CP4 de *Agrobacterium* sp. A enzima é menos sensível ao glifosato e pode manter atividade, permitindo tolerância sob condições registradas, mas não imunidade completa. ([Estudo de CP4-EPSPS](https://pmc.ncbi.nlm.nih.gov/articles/PMC6333898/))
+
+```mermaid
+flowchart TD
+PEP["Fosfoenolpiruvato (PEP)"] & S3P["Shikimato-3-fosfato (S3P)"] --> ENZEnzima EPSPS
+GLY["Glifosato"] -. "liga-se ao sítio PEP e inibe" .-> ENZ
+ENZ -- "a inibição interrompe a via" --> ARO["menor síntese de aminoácidos aromáticos"]
+CP4["CP4-EPSPS introduzida"] -- "menos sensível ao glifosato" --> BYPASS["Cultura tolera o uso registrado"]
+```
+
+#### ② Tolerância ao glufosinato
+
+O glufosinato relaciona-se à fosfinotricina (PPT) microbiana e inibe a glutamina sintetase (GS), envolvida na assimilação de nitrogênio pela planta. Isso pode acumular amônia e reduzir glutamina. ([Avaliação da PAT pela EPA](https://archive.epa.gov/scipoly/sap/meetings/web/pdf/pipinertenvironmentalriskassessment11-18-05.pdf#page=2))
+
+Os genes introduzidos *pat* e *bar* codificam PAT. Com acetil-CoA, a PAT N-acetila o PPT e o transforma em produto que não inibe a GS. *pat* está associado a *Streptomyces viridochromogenes* e *bar* a *S. hygroscopicus*. ([Avaliação da FAO](https://www.fao.org/fileadmin/user_upload/gmfp/docs/A1081-GM-AppR-SD1.pdf#page=10))
 
 ### 2.2 Resistência a insetos: Proteínas Cry de Bacillus thuringiensis
 1. **Solubilização alcalina**: Cristais de protoxina dissolvem-se unicamente no intestino alcalino (pH 9,0–11,0) de lagartas-alvo.
 2. **Ativação proteolítica**: Proteases intestinais clivam a protoxina liberando a toxina ativa de 65 kDa.
 3. **Ligação a receptores e poros**: A toxina liga-se a receptores de caderina nas microvilosidades, formando poros oligoméricos de 1–2 nm que causam lise celular coloidosmótica e morte larval.
-4. **Segurança para mamíferos**: Ausência absoluta de receptores de caderina específicos em mamíferos e degradação ultrarrápida pela pepsina ácida gástrica em menos de 30 segundos.
+4. **Avaliação de segurança**: O efeito das proteínas Cry depende da proteína e da espécie-alvo. Cada planta Bt é avaliada caso a caso, incluindo a toxicidade e alergenicidade da proteína introduzida, a composição, a exposição e os efeitos ambientais relevantes. A seletividade para certas pragas não significa risco nulo para todos os organismos.
+
+```mermaid
+flowchart TD
+ INGEST["Larvas sensíveis de lepidópteros ingerem tecido de plantas Bt"] --> PROCESS["A ativação de Cry varia conforme toxina, inseto e condições intestinais"]
+ PROCESS --> BIND["Cry ativo pode ligar-se a receptores intestinais de insetos sensíveis"]
+ BIND --> MODE["Via representativa: oligomerização e poros na membrana"]
+ MODE --> EFFECT["A disfunção intestinal pode interromper a alimentação e matar larvas sensíveis"]
+ MAMMAL["Exposição alimentar de mamíferos: avaliar proteína, composição e exposição caso a caso"]
+```
 
 ### 2.3 Resistência viral e biofortificação
-- **Mamão Rainbow**: Resistência ao vírus da mancha anelar (PRSV) via interferência de RNA (RNAi).
-- **Arroz Dourado (Golden Rice)**: Introdução dos genes de fitoeno sintase (*psy*) e fitoeno dessaturase bacteriana (*crtI*) no endosperma para biossíntese de β-caroteno contra a hipovitaminose A.
+- **Mamão Rainbow e SunUp**: expressam um gene da proteína do capsídeo do PRSV e mostraram resistência a vários isolados havaianos. O silenciamento gênico pós-transcricional dependente de sequência contribui para isso; não significa imunidade completa a todas as estirpes.
+- **Arroz Dourado**: foi desenvolvido para produzir β-caroteno, precursor da vitamina A, no endosperma. A variante de *psy* difere entre as primeiras linhagens e o Golden Rice 2; *crtI* é de origem bacteriana. Uma avaliação de segurança não prova, por si só, redução da deficiência numa população; o efeito também depende do consumo e da biodisponibilidade.
+
+Fontes: [Primary PRSV study](https://www.microbiologyresearch.org/content/journal/jgv/10.1099/0022-1317-82-11-2827); [PRSV review](https://pmc.ncbi.nlm.nih.gov/articles/PMC6640413/).
+
+### 2.4 Biofortificação: Arroz Dourado
+
+A deficiência de vitamina A é um problema de saúde pública em partes da África e do Sudeste Asiático. O endosperma do arroz polido contém pouquíssimo β-caroteno, uma provitamina A. A OMS estima que 250 mil a 500 mil crianças com deficiência ficam cegas a cada ano. ([OMS](https://www.who.int/data/nutrition/nlis/info/vitamin-a-deficiency))
+
+O Arroz Dourado foi desenvolvido para produzir β-caroteno no endosperma. As primeiras linhagens usaram *psy* do narciso e *crtI* de *Pantoea ananatis* (antes *Erwinia uredovora*). O Arroz Dourado 2 usou *psy* do milho para elevar os carotenoides. CrtI conduz reações do fitoeno em direção ao licopeno; enzimas próprias do arroz podem depois converter o licopeno em β-caroteno. ([Estudo inicial](https://pubmed.ncbi.nlm.nih.gov/11880581/), [estudo do Arroz Dourado 2](https://www.nature.com/articles/nbt1082))
+
+O organismo converte β-caroteno em vitamina A, mas a quantidade disponível depende também do preparo e da dieta. A Health Canada não avaliou se o GR2E reduz a deficiência em uma população. É uma fonte potencial, não um tratamento comprovado nem uma quantidade fixa garantida por porção. ([Avaliação do GR2E](https://www.canada.ca/en/health-canada/services/food-nutrition/genetically-modified-foods-other-novel-foods/approved-products/golden-rice-gr2e.html))
+
+```mermaid
+flowchart LR
+GGPP["Difosfato de geranilgeranila (GGPP)"] -- "psy" --> PHY["Fitoeno"]
+PHY -- "crtI" --> LYCO["Licopeno"]
+LYCO -- "enzimas do arroz" --> BETA["β-caroteno"]
+BETA --> VITA["Vitamina A; disponibilidade depende da dieta"]
+```
+
+### 2.5 Tolerância à seca: milho MON 87460
+O milho comercial MON 87460 (DroughtGard) expressa o gene *cspB* da bactéria do solo *Bacillus subtilis*. A proteína CSPB, que se liga ao RNA, deve ajudar a estabilizá-lo e a apoiar a função celular sob estresse; porém, o mecanismo detalhado de tolerância à seca nessa cultura ainda não está completamente estabelecido. ([avaliação da Agência Canadense de Inspeção de Alimentos](https://inspection.canada.ca/en/plant-varieties/plants-novel-traits/approved-under-review/decision-documents/dd2010-82))
+
+Em ensaios de campo realizados de 2009 a 2011, o rendimento médio de grãos foi 6% maior que o do controle convencional sob disponibilidade limitada de água. Isso se associou a menor crescimento foliar e uso de água perto da emissão dos estilos-estigmas, além de mudanças no crescimento da espiga e no número de grãos. Não houve diferença consistente com irrigação suficiente. O MON 87460 também pode perder rendimento quando falta água, sobretudo em fases sensíveis como florescimento e enchimento dos grãos. Os dados não demonstram manutenção permanente da fotossíntese nem prevenção total dos danos da seca. ([estudo de campo](https://pubmed.ncbi.nlm.nih.gov/25210866/))
 
 ---
 
 ## Capítulo 3: Diferenciação: Transgênicos vs Edição Genômica CRISPR
 
-### 3.1 Precisão cirúrgica versus inserção aleatória
-A tecnologia CRISPR-Cas9 introduz quebras de fita dupla (DSBs) direcionadas por um RNA guia (sgRNA) em sítios PAM específicos, permitindo mutações sítio-dirigidas sem a presença obrigatória de DNA exógeno.
+## Capítulo 3: Edição direcionada do genoma
+### 3.1 Alteração dirigida
+A edição genômica visa regiões escolhidas, mas não garante resultados de reparo totalmente previsíveis. Às vezes, a sequência de uma variante pequena não revela por si só como foi produzida; isso não torna sempre impossível analisá-la ou rastrear sua origem.
 
-```mermaid
-flowchart LR
-    SGRNA["RNA guia (sgRNA: alvo de 20 nt)"] --> TARGET["Lócus alvo no DNA vegetal"]
-    CAS9["Nuclease Cas9 (Reconhecimento PAM)"] --> TARGET
-    TARGET --> DSB["Quebra de fita dupla dirigida (DSB)"]
-    DSB --> NHEJ["SDN-1: Junção de extremidades não-homólogas<br/>Nocaute gênico (Sem DNA exógeno)"]
-    DSB --> HDR["SDN-2 / SDN-3: Reparo direcionado por homologia<br/>Substituição precisa de bases / Inserção"]
-```
+Fontes: [EFSA plant genome-editing assessment](https://www.efsa.europa.eu/en/news/existing-guidance-appropriate-assessment-genome-editing-plants).
 
-### 3.2 A classificação SDN
-- **SDN-1**: Reparo por NHEJ que gera pequenas inserções ou deleções (*indels*). **Não contém DNA exógeno**, sendo equivalente às mutações naturais.
-- **SDN-2**: Edição precisa de nucleotídeos guiada por molde homólogo de reparo.
-- **SDN-3**: Inserção de cassetes gênicos completos (regulamentada como transgênico tradicional).
+### 3.2 ZFN, TALEN e CRISPR-Cas
+ZFN e TALEN reconhecem alvos por proteínas; CRISPR-Cas usa RNA guia. SpCas9 costuma exigir um PAM como NGG; outros Cas têm requisitos diferentes.
 
-### 3.3 Aplicações comerciais
-- **Tomate High-GABA (Sanatech Seed)**: Nocaute do domínio autoinibidor da enzima GAD, aumentando em cinco vezes o teor do aminoácido calmante e hipotensor GABA.
-- **Cogumelos sem escurecimento enzimático e trigo hipoalergênico**: Supressão de polifenol oxidases (*PPO*) e gliadinas alergênicas.
+Fontes: [Jinek et al. (2012)](https://pubmed.ncbi.nlm.nih.gov/22745249/).
 
----
+### 3.3 Categorias SDN e regulação
+SDN-1 não usa molde de reparo, SDN-2 usa um molde curto e SDN-3 direciona a inserção de um fragmento de DNA maior. DNA exógeno e regulação dependem da entrega, do produto final e da jurisdição. O Japão publica notificações de tomate com mais GABA e peixes com maior porção comestível; alterar um componente não comprova por si só benefício à saúde.
+
+Fontes: [Japan MHLW notification list](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/bio/genomed/newpage_00010.html).
+
+### 3.4 Edição de bases e prime editing
+Editores de bases geralmente visam mudanças C→T ou A→G sem provocar intencionalmente uma quebra de dupla fita; nick de fita simples, alterações acompanhantes na janela e efeitos fora do alvo ainda podem ocorrer. Prime editing combina Cas9 nickase, transcriptase reversa e pegRNA para inserir substituições, inserções ou deleções, com eficiência e subprodutos variáveis conforme organismo e alvo.
+
+Fontes: [Komor et al. (2016)](https://www.nature.com/articles/nature17946); [Anzalone et al. (2019)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6907074/); [Plant prime-editing review](https://academic.oup.com/jxb/article/75/17/5344/7609109).
+
+### 3.5 Exemplos e limites
+O Japão publica notificações de tomate com mais GABA e peixes editados com características alteradas de crescimento ou porção comestível; aumentar um componente não comprova benefício clínico. Em 2016, o USDA-APHIS considerou que um cogumelo anti-escurecimento descrito em pedido específico não era regulado pelas regras de pragas vegetais então administradas pela agência; isso não foi aprovação mundial de segurança. Pesquisas para reduzir certos alérgenos não provam que o alimento seja livre de alérgenos ou seguro para todos; doença celíaca não é uma alergia comum ao trigo.
+
+Fontes: [USDA-APHIS response](https://www.aphis.usda.gov/sites/default/files/15-321-01_air_response_signed.pdf#page=1).
 
 ## Capítulo 4: Panorama global e impactos socioeconômicos
-- **Adoção global**: 190 milhões de hectares cultivados (EUA 71,5 Mha, Brasil 52,8 Mha, Argentina 24 Mha, Índia 11,9 Mha). 78% da soja e 76% do algodão mundiais são transgênicos.
-- **Dividendos ambientais**: 261 bilhões de dólares em renda agrícola adicional, redução de 748 milhões de kg de pesticidas e fixação de 23 milhões de toneladas de carbono por ano via plantio direto.
-- **Desafios monopolistas**: Quatro grandes corporações controlam as patentes de sementes e insumos, restringindo o direito tradicional dos agricultores de guardar sementes para o plantio subsequente.
+Segundo a ISAAA, em 2024 mais de 20 culturas biotecnológicas/GM foram cultivadas em 31 países; os Estados Unidos registraram a maior área, 79,9 milhões de hectares. O valor pertence a uma série de dados específica e não deve ser comparado diretamente a estimativas com definições ou cobertura de culturas diferentes. ([ISAAA Brief 57](https://isaaa.org/resources/publications/briefs/57/); [resumo da ISAAA de 2024](https://www.isaaa.org/kc/cropbiotechupdate/article/default.asp?ID=21764))
+
+Para 1996–2020, a PG Economics estimou um aumento acumulado de US$ 261,3 bilhões na renda agrícola, atribuindo 72% a ganhos de produção/rendimento e 28% à redução de custos. No mesmo período, estimou 748,6 milhões de kg (7,2%) a menos de ingredientes ativos de pesticidas e EIQ 17,3% menor em comparação com um cenário convencional modelado. São estimativas dependentes dos métodos e pressupostos do relatório, não efeitos universais medidos em todos os lugares. O plantio direto não é exclusivo de sistemas GM, e os resultados de solo e carbono dependem do local e do manejo. ([relatório da PG Economics](https://pgeconomics.co.uk/pdf/Globalimpactbiotechcropsfinalreportoctober2022.pdf); [análise revisada por pares sobre pesticidas](https://pmc.ncbi.nlm.nih.gov/articles/PMC9578716/))
+
+A concentração varia conforme cultura, país, ano e definição do mercado. A possibilidade de replantar sementes colhidas depende da legislação nacional, da proteção de variedades ou patentes e dos termos de compra; não há uma proibição única aplicável a todos os agricultores e sementes GM. ([OCDE](https://www.oecd.org/en/publications/concentration-in-seed-markets_9789264308367-en.html); [FAQ da UPOV](https://www.upov.int/en/plant-variety-protection/learn/faqs/))
 
 ---
 
 ## Capítulo 5: Avaliação de segurança alimentar e consenso científico
-- **Equivalência substancial**: Comparação analítica da variedade biotecnológica com a linhagem convencional segura (Codex, OMS, FAO).
-- **Protocolos de ensaio**: Toxicidade oral aguda, alinhamentos de bioinformática com bancos de alérgenos e cinética de digestão gástrica em pepsina (<2 minutos).
+**Equivalência substancial**: Cada alimento é avaliado caso a caso em comparação com um equivalente convencional adequado, considerando alterações intencionais e não intencionais. A comparação não garante automaticamente ausência de risco.
+**Toxicidade e alergenicidade**: Os dados e ensaios adicionais dependem do produto e da característica. A avaliação de alergenicidade combina várias evidências; uma pesquisa de sequências ou um ensaio com pepsina não prevê sozinho uma alergia. Não existe uma regra universal de degradação completa em dois minutos.
+**Leitura das evidências**: O relatório de 2016 das National Academies dos EUA não encontrou evidências fundamentadas de diferenças nos riscos para a saúde entre as culturas geneticamente modificadas então disponíveis e as convencionais, mas reconheceu limites para detetar efeitos subtis ou de longo prazo. A OMS recomenda avaliar cada alimento caso a caso, sem generalizar para todos os alimentos GM.
 - **Como interpretar dois estudos frequentemente citados**: A Royal Society considerou que o estudo de Pusztai tinha falhas metodológicas e não permitia tirar conclusões; o artigo de Séralini foi retratado em 2013 porque os dados foram considerados inconclusivos e as conclusões, pouco fiáveis. Isso não demonstra fraude nem permite generalizar sobre todos os alimentos GM.
 
 ---
 
 ## Capítulo 6: Avaliação de riscos ecológicos e biossegurança
-- **Protocolo de Cartagena**: Regras vinculantes sobre a movimentação transfronteiriça de organismos vivos modificados (OVM).
-- **Fauna não-alvo**: Pesquisas de campo refutaram a toxicidade a campo do pólen Bt sobre a borboleta-monarca.
-- **Áreas de refúgio**: Obrigação agronômica de manter parcelas não-Bt (5–20%) para preservar alelos de suscetibilidade em populações de insetos-praga.
+- **Protocolo de Cartagena**: O procedimento de acordo prévio informado aplica-se, em regra, antes do primeiro movimento transfronteiriço intencional de um OVM destinado à introdução deliberada no ambiente do país importador. Alimentos/rações, processamento, trânsito e uso confinado têm regras ou exceções próprias.
+- **Organismos não alvo**: Avaliações dos EUA estimaram baixo ou insignificante, nas condições estudadas, o risco para populações de monarcas associado ao pólen de certos eventos de milho Bt. Isso não é uma conclusão universal para todos os eventos, insetos ou regiões.
+- **Fluxo gênico**: O cruzamento depende da espécie, de parentes compatíveis e do local. Plantas espontâneas e cruzamentos de canola foram documentados; frequência e efeitos ecológicos devem ser avaliados separadamente. As distâncias de isolamento variam.
+- **Gestão da resistência**: O uso repetido de herbicidas com modos de ação semelhantes pode selecionar plantas daninhas resistentes. Refúgios sem Bt podem retardar a resistência sob certas premissas, mas não a impedem com garantia; exigências variam conforme característica, praga e região.
+
+## Capítulo 7: Comparação dos sistemas regulatórios
+
+### 4.1 Indicadores de adoção da ISAAA
+
+O relatório e o resumo da ISAAA informam que, em 2024, mais de 20 culturas biotecnológicas/GM foram cultivadas em 31 países. Os Estados Unidos registraram a maior área, 79,9 milhões de hectares. O número pertence a uma série específica de relatórios de 2024 e não deve ser comparado diretamente a estimativas com definições ou cobertura de culturas diferentes. As áreas e participações de 2019 citadas adiante são dados históricos, não taxas atuais. ([ISAAA Brief 57](https://isaaa.org/resources/publications/briefs/57/), [resumo de 2024 por cultura e país](https://www.isaaa.org/kc/cropbiotechupdate/article/default.asp?ID=21764))
+
+### 4.2 Principais países produtores
+
+O resumo da ISAAA de 2024 lista Brasil, Argentina, Índia e Canadá depois dos Estados Unidos entre os principais produtores. Área, composição de culturas e proporções de adoção devem ser associadas a um ano e a uma série de dados específicos. A posição em um ano não prova que uma característica seja indispensável à agricultura de um país nem explica suas motivações políticas. Tratar a Europa como um padrão único oculta diferenças entre países, culturas e usos aprovados. ([Resumo da ISAAA de 2024](https://www.isaaa.org/kc/cropbiotechupdate/article/default.asp?ID=21764))
+
+### 4.3 Avaliação da produtividade, economia e plantio direto
+
+O relatório da PG Economics estima que, entre 1996 e 2020, a renda agrícola acumulada aumentou US$ 261,3 bilhões: atribui 72% a ganhos de produtividade/produção, incluindo a soja de segunda safra na América do Sul, e 28% à redução de custos. Em comparação com um cenário modelado de culturas convencionais, estima também 748,6 milhões de kg a menos de ingrediente ativo (7,2%) e redução de 17,3% no EIQ. São estimativas conforme os métodos e pressupostos do relatório, não efeitos universais medidos nem números de consenso independente. ([Relatório da PG Economics](https://pgeconomics.co.uk/pdf/Globalimpactbiotechcropsfinalreportoctober2022.pdf), [análise revisada por pares sobre pesticidas](https://pmc.ncbi.nlm.nih.gov/articles/PMC9578716/))
+
+Culturas tolerantes a herbicidas podem influenciar o controle de plantas daninhas e o preparo do solo, mas a adoção de plantio direto ou conservação também depende da cultura, região, manejo e pressão de plantas daninhas. O plantio direto não é exclusivo de sistemas GM; carbono do solo e gases de efeito estufa variam conforme solo, clima e manejo.
+
+### 4.4 Concentração do agronegócio e soberania das sementes
+
+Discussões sobre concentração nos mercados de sementes e características devem indicar cultura, país, ano e se incluem sementes guardadas pelos agricultores. Uma análise da OCDE publicada em 2018, baseada sobretudo em dados de 2016, encontrou variação por cultura e país; mercados de características GM podiam ser mais concentrados que mercados de sementes. Ela não sustenta uma afirmação global atual de que quatro empresas controlem a maior parte das sementes e dos pesticidas. ([OCDE](https://www.oecd.org/en/publications/concentration-in-seed-markets_9789264308367-en.html))
+
+A possibilidade de replantar sementes colhidas depende da legislação nacional, da proteção de cultivares ou patentes, do contrato de compra e da cultura. A exceção da UPOV para sementes guardadas na fazenda é opcional aos membros sob certas condições; não há uma regra única para todos. A Suprema Corte dos EUA julgou um caso específico de propagação não autorizada de sementes patenteadas. Preços, opções, variedades locais e autonomia dos agricultores são questões políticas relevantes, mas adotar culturas GM não significa, por si só, que todos tenham de comprar sementes e pesticidas de uma empresa todo ano. ([FAQ da UPOV](https://www.upov.int/en/plant-variety-protection/learn/faqs/), [decisão dos EUA](https://www.govinfo.gov/content/pkg/USREPORTS-569/pdf/USREPORTS-569-278.pdf))
+
+### 5.1 Equivalência substancial e avaliação caso a caso
+
+A diretriz do Codex compara um alimento derivado de planta com DNA recombinante a um equivalente convencional apropriado, considerando mudanças intencionais e não intencionais. A comparação inicia a avaliação de segurança; não declara automaticamente que o alimento é seguro por ser semelhante nem prova risco zero. Toxicidade, possível alergenicidade, componentes nutricionalmente importantes e estabilidade do material genético introduzido são avaliados com dados específicos do produto. ([Diretriz do Codex](https://www.who.int/docs/default-source/food-safety/food-genetically-modified/cxg-045e.pdf), [visão geral da OMS](https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods))
+
+### 5.2 Avaliação de toxicidade, alergenicidade e composição
+
+As evidências e os estudos adicionais dependem da característica introduzida, do uso alimentar previsto e do conhecimento disponível. Não há uma bateria idêntica de testes de toxicidade aguda obrigatória para todo alimento GM, nem uma sequência uniforme de ensaios como a dos medicamentos.
+
+A possível alergenicidade de uma nova proteína é avaliada por várias evidências: organismo de origem, semelhança com alérgenos conhecidos e propriedades como digestibilidade e estabilidade ao calor. Buscas por similaridade de sequência e testes de digestão com pepsina são indícios, não previsores definitivos isolados. Não existe regra universal que exija degradação completa de toda proteína em dois minutos a pH 1,2. Quando pertinente, também se comparam nutrientes e compostos tóxicos ou antinutricionais próprios da cultura. ([Diretriz do Codex](https://www.who.int/docs/default-source/food-safety/food-genetically-modified/cxg-045e.pdf))
+
+### 5.3 Como interpretar as evidências científicas
+
+O relatório de 2016 das National Academies dos EUA não encontrou evidências fundamentadas de diferença nos riscos à saúde humana entre culturas geneticamente modificadas então disponíveis comercialmente e culturas obtidas por melhoramento convencional. Também reconheceu limites para detectar efeitos sutis ou de longo prazo. A OMS informa que alimentos GM atualmente comercializados passaram por avaliações de segurança, mas ressalta que cada alimento deve ser avaliado caso a caso. Isso não é uma garantia incondicional para todas as culturas e características. ([National Academies 2016](https://www.nationalacademies.org/news/genetically-engineered-crops-experiences-and-prospects-new-report), [OMS](https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods))
+
+### 5.4 O que os estudos de Pusztai e Séralini podem — e não podem — mostrar
+
+Os dois estudos aparecem em debates sobre segurança de alimentos GM; resultados e limitações devem ser separados:
+- **Estudo de Pusztai com batata GM:** os resultados de alimentação de ratos foram publicados como carta de pesquisa em *The Lancet* em 1999. A Royal Society apontou falhas de desenho, execução e análise, recomendou não tirar conclusões e não encontrou evidência convincente de efeitos adversos das batatas testadas. Um estudo não permite generalizar para todos os alimentos GM. A revisão não estabeleceu que o artigo foi retirado nem que deficiência de proteína, sozinha, explicava os resultados. ([Royal Society](https://royalsociety.org/-/media/policy/publications/1999/10092.pdf#page=1), [PubMed](https://pubmed.ncbi.nlm.nih.gov/10533866/))
+- **Estudo de Séralini com milho NK603:** o artigo de 2012 relatou tumores e mortalidade em ratos que receberam NK603 e/ou Roundup. A revista o retratou em 2013 porque o editor considerou os dados inconclusivos e as conclusões não confiáveis. A EFSA avaliou que os grupos eram pequenos demais para concluir sobre câncer ou mortalidade de longo prazo. Essas críticas não provam que o milho GM causou os tumores nem caracterizam uma constatação de fraude. ([Aviso de retratação](https://www.prnewswire.com/news-releases/elsevier-announces-article-retraction-from-journal-food-and-chemical-toxicology-233754901.html), [EFSA](https://www.efsa.europa.eu/en/press/news/121128))
+
+### 6.1 Protocolo de Cartagena e biodiversidade
+
+O Protocolo de Cartagena estabelece um marco internacional para tratar possíveis efeitos à biodiversidade decorrentes do movimento transfronteiriço de organismos vivos modificados (OVMs). O procedimento de acordo prévio informado geralmente se aplica antes do primeiro movimento intencional para introdução do OVM no ambiente da Parte importadora. Há regras ou exceções distintas para uso direto como alimento ou ração, processamento, trânsito e uso confinado. O controle nacional de cultivo e importação depende da cultura, finalidade e legislação. ([Artigo 7](https://www.cbd.int/biosafety/articles.shtml?a=cpb-07), [FAQ](https://bch.cbd.int/protocol/cpb_faq.shtml))
+
+```mermaid
+flowchart TD
+BIO["Questões centrais da avaliação de risco ambiental"]
+BIO --> NT["Efeitos em organismos não alvo e exposição real"]
+BIO --> GF["Fluxo gênico por pólen/sementes e possibilidade de cruzamento"]
+BIO --> RES["Evolução de resistência de plantas daninhas e pragas"]
+NT --> MON["Pólen de milho Bt: avaliar por característica e região"]
+GF --> ISO["Medidas de coexistência conforme cultura e condições locais"]
+RES --> REF["Áreas de refúgio e outras medidas de manejo da resistência"]
+```
+
+### 6.2 Insetos não alvo: pólen de milho Bt e borboletas-monarca
+
+Um estudo de laboratório de 1999 relatou efeitos em larvas de monarca que comeram serralha com pólen de milho Bt, motivando avaliações adicionais de riscos a organismos não alvo. Pesquisas posteriores nos EUA mostraram que teor e toxicidade da toxina no pólen variam entre eventos Bt; quantidade e época de exposição também variam conforme o local. Avaliações americanas de eventos comerciais importantes consideraram baixo ou insignificante o risco populacional nas condições estudadas. Isso não significa que o pólen Bt seja inofensivo a todo inseto ou que não haja risco em toda cultura e região. ([EPA](https://www3.epa.gov/pesticides/chem_search/reg_actions/pip/regofbtcrops.htm), [National Academies](https://www.nationalacademies.org/read/10258/chapter/7))
+
+Culturas Bt podem reduzir inseticidas de amplo espectro em alguns sistemas. Os efeitos sobre organismos não alvo e biodiversidade dependem da cultura, praga, região, habitat e alternativas de controle; não demonstram aumento uniforme da biodiversidade em todas as propriedades.
+
+### 6.3 Fluxo gênico e cruzamento
+
+A ocorrência e a relevância do fluxo gênico por pólen ou sementes dependem da biologia da cultura, de parentes silvestres compatíveis, da ecologia local e das práticas de cultivo e transporte. Onde não há parentes silvestres compatíveis, não ocorre fluxo para essas espécies; cruzamento com variedades não GM da mesma cultura e mistura de sementes são possibilidades distintas. A soja exige contexto regional porque sua parente silvestre *Glycine soja* ocorre em partes do leste asiático, inclusive no Japão.
+
+A canola (*Brassica napus*) pode cruzar com outras canolas cultivadas e alguns parentes silvestres; sementes derramadas no transporte podem originar plantas ferais. A frequência do fluxo e os efeitos ecológicos de uma tolerância a herbicidas estabelecida são questões separadas. Distâncias de isolamento e medidas de coexistência variam com cultura, região, uso e regras nacionais; não há uma distância legal única para todos os plantios. ([Avaliação de canola da USDA-APHIS](https://www.aphis.usda.gov/sites/default/files/17_32101p_dea.pdf#page=74))
+
+### 6.4 Plantas daninhas resistentes a herbicidas e manejo da resistência a Bt
+
+#### ① Plantas daninhas resistentes a herbicidas
+
+A dependência repetida do mesmo herbicida ou de poucos mecanismos de ação pode selecionar plantas daninhas resistentes. Há registros de resistência ao glifosato em áreas com culturas tolerantes; no caruru-palmeri, o aumento de cópias do gene EPSPS é um mecanismo identificado. A resistência é moldada pelo manejo e pela pressão de seleção, não apenas por uma característica da cultura. Empilhar tolerâncias não a impede por si só; o manejo integrado pode combinar mecanismos de ação distintos, rotação de culturas, plantas de cobertura e controle mecânico. ([National Academies 2016](https://www.nationalacademies.org/read/23395/chapter/7))
+
+#### ② Resistência a Bt e áreas de refúgio
+
+Refúgios sem Bt fornecem insetos suscetíveis que podem cruzar com resistentes e retardar a disseminação da resistência. Um modelo simplificado de alta dose/refúgio pressupõe, entre outros pontos, resistência rara e recessiva, controle suficiente dos heterozigotos por Bt e cruzamento entre insetos suscetíveis do refúgio e sobreviventes resistentes. Os resultados mudam se essas premissas, a praga ou a característica forem diferentes.
+
+Tamanho, posição e cultura do refúgio variam conforme praga, característica Bt e regra local. As exigências atuais da EPA dos EUA incluem proporções como 5%, 10%, 20% ou 50%, conforme cultura e característica. O refúgio não garante prevenção permanente; depende de projeto adequado, cumprimento e monitoramento. ([Requisitos da EPA](https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated), [documento da EPA](https://www.epa.gov/sites/default/files/2018-07/documents/position_paper_07132018.pdf))
+
+### 7.1 Estados Unidos: competências das agências
+A estrutura federal coordenada de 1986 distribui a supervisão conforme o uso e as leis aplicáveis. O USDA-APHIS trata de certos organismos modificados que podem representar riscos à saúde vegetal. A FDA tem responsabilidade principal pela segurança de alimentos e rações; sua consulta sobre novas variedades é voluntária, e não há aprovação prévia geral da FDA para toda nova variedade. A EPA regula protetores incorporados às plantas (PIP), como certas proteínas Bt, sob leis de pesticidas. Portanto, descrever todo o sistema dos EUA simplesmente como “baseado no produto” é impreciso.
+
+Um tribunal federal anulou a regra SECURE de 2020 do USDA em 2 de dezembro de 2024. A APHIS retomou em 2025 as permissões e procedimentos relacionados. A regra anulada não deve ser descrita como vigente nem como uma isenção geral para todas as plantas SDN-1.
+
+### 7.2 União Europeia: legislação vigente e Regulamento NGT de 2026
+A legislação europeia sobre OGM, incluindo a Diretiva 2001/18/CE, também considera os métodos usados para obter os organismos. Em 2018, o Tribunal de Justiça da União Europeia decidiu que organismos obtidos por novas técnicas de mutagênese estão, em geral, sujeitos à legislação de OGM, com exceção de técnicas usadas convencionalmente e com longo histórico de segurança.
+
+O Regulamento (UE) 2026/1388 entrou em vigor em 16 de julho de 2026 e será aplicado a partir de 17 de julho de 2028. Até lá, plantas e produtos alimentares ou rações abrangidos, obtidos por mutagênese direcionada e cisgênese, continuam sujeitos às regras atuais de OGM. O novo regulamento cria categorias distintas para certas plantas NGT; isso não significa que todas as plantas SDN-1 já estejam isentas.
+
+### 7.3 Japão: decisões distintas sobre ambiente, alimentos e rotulagem
+Pela Lei de Cartagena do Japão, a classificação de um organismo editado depende, em parte, de permanecer ou não ácido nucleico processado fora do organismo. Organismos sem esse ácido nucleico residual são tratados como fora do escopo da lei para organismos vivos modificados. Em assuntos agrícolas e ambientais, as autoridades solicitam informações aos desenvolvedores e as analisam antes da publicação; isso não cria uma obrigação legal uniforme de notificação prévia para todo organismo editado.
+
+No procedimento japonês atual de higiene alimentar, os desenvolvedores consultam a Agência de Assuntos do Consumidor antes da notificação; os produtos sujeitos à notificação devem ser comunicados antes da comercialização. Alimentos abrangidos pelas regras de DNA recombinante exigem avaliação de segurança. A rotulagem é um sistema separado: alimentos editados classificados fora da tecnologia de DNA recombinante não estão sujeitos à rotulagem obrigatória de OGM; informações adicionais das empresas são voluntárias.
+
+As regras podem mudar; consulte as autoridades para decisões sobre cada produto. Fontes: [APHIS e SECURE](https://www.aphis.usda.gov/biotechnology/court-vacatur-2020-biotechnology-regulations), [FDA](https://www.fda.gov/food/food-new-plant-varieties/programs-food-new-plant-varieties), [EPA](https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/overview-plant-incorporated-protectants), [Comissão Europeia](https://food.ec.europa.eu/plants/new-genomic-techniques/legislation-plants_en), [MAFF do Japão](https://www.maff.go.jp/j/syouan/nouan/carta/tetuduki/nbt_tetuzuki.html) e [Agência de Assuntos do Consumidor do Japão](https://www.caa.go.jp/policies/policy/standards_evaluation/bio/genome_edited_food/), [CAA genome-editing food labeling](https://www.caa.go.jp/policies/policy/food_labeling/quality/genome/assets/food_labeling_cms201_240401_03.pdf).
 
 ---
 
-## Capítulo 7: Regulação internacional comparada
-- **EUA e Brasil (Foco no Produto)**: Análise baseada nas características biológicas do produto final; isenção desregulamentada para cultivares SDN-1.
-- **União Europeia (Foco no Processo)**: Diretiva 2001/18/CE orientada pelo princípio da precaução; projeto de lei de 2023 propondo a flexibilização das plantas NGT-1.
-- **Japão**: Notificação prévia de linhagens SDN-1 com garantia de transparência pública.
+Fontes: [USDA-APHIS regulations](https://www.aphis.usda.gov/web/biotechnology/regulations).
+
+## Capítulo 8: Psicologia do consumidor, rotulagem e comunicação científica
+
+### 8.1 A percepção de risco não depende apenas da probabilidade
+As pessoas também consideram a gravidade possível, se podem escolher ou controlar o risco, a familiaridade, a confiança nas instituições e a distribuição de benefícios e custos. A pesquisa sobre percepção de risco descreve esses fatores; não demonstra que pessoas preocupadas sejam, em geral, irracionais ou tendenciosas. Em alimentos geneticamente modificados, é importante separar as evidências de segurança de um produto específico de questões de confiança, ética e política agrícola.
+
+### 8.2 Linguagem carregada e alegações “Non-GMO”
+Termos depreciativos como “Frankenfood” podem reduzir uma tecnologia complexa a imagens de monstruosidade ou artificialidade. Todos os lados devem evitar presumir motivos ou acusar organizações e empresas de conduta imprópria sem provas. Uma alegação “Non-GMO” descreve um produto segundo determinado padrão de rotulagem ou verificação e os ingredientes abrangidos; por si só, não prova que seja mais seguro que um alimento comparável.
+
+### 8.3 Rotulagem voluntária no Japão
+As regras japonesas de rotulagem voluntária de OGM mudaram em 1º de abril de 2023. Para soja, milho e alimentos derivados, pode-se informar a gestão adequada de segregação quando a mistura não intencional é mantida em até 5%. A alegação “não geneticamente modificado” exige registros de segregação e verificação científica de que a soja ou o milho abrangidos não contêm culturas OGM. A regra de 5% não se aplica uniformemente a todas as demais culturas.
+
+### 8.4 Comunicar ciência com contexto
+O conhecimento pode influenciar atitudes, mas não as determina sozinho; o contexto social e institucional também importa. A comunicação deve acolher perguntas e explicar evidências, limites, incerteza, benefícios e o papel da regulação, sem presumir que informação unilateral resolverá todas as preocupações. O “efeito rebote” não é uma regra geral: experimentos de correção não observaram maior dependência de desinformação em condições comuns; os resultados foram mistos quando se induziu ceticismo em relação à correção.
+
+Fontes: [percepção de risco](https://doi.org/10.1126/science.3563507), [risco e emoção](https://doi.org/10.1111/j.0272-4332.2004.00433.x), [conhecimento e atitudes](https://doi.org/10.1177/0963662504042690), [experimentos sobre correções](https://pmc.ncbi.nlm.nih.gov/articles/PMC10317933/) e [regras japonesas de rotulagem](https://www.caa.go.jp/policies/policy/food_labeling/quality/genetically_modified/)。
 
 ---
 
-## Capítulo 8: Percepção pública e comunicação de riscos
-- **Vieses cognitivos**: Essencialismo psicológico intuitivo e aversão aos riscos considerados artificiais.
-- **Monetização do medo**: Uso de rótulos "Livre de Transgênicos" em produtos que nunca tiveram equivalente GM (sal, água mineral).
-- **Diálogo empático**: Superação do modelo do déficit de informação através de debates abertos e éticos sobre sustentabilidade.
+## Capítulo 9: Clima, segurança alimentar e pesquisa agrícola
+
+### 9.1 População e projeções de demanda por alimentos
+A ONU projeta cerca de 9,7 bilhões de habitantes em 2050. Uma projeção da FAO de 2017 estimou que, para atender à demanda, a produção de alimentos, rações e biocombustíveis em 2050 precisaria ser cerca de 50% maior que em 2012. Os valores variam conforme o ano-base e a medida; não são uma meta mínima universal de produção.
+
+### 9.2 Efeitos do clima nas culturas
+O IPCC avalia que a mudança climática já afeta a produção agrícola e que extremos como calor e seca aumentam os riscos de rendimento. Os efeitos variam conforme cultura, região, estágio de crescimento, água, solo e adaptação. Um único limite de temperatura não descreve danos pelo calor na floração de todas as culturas; também não se deve generalizar uma proporção fixa de terras irrigadas inviabilizadas pela salinidade.
+
+### 9.3 Arroz C4: objetivos e estágio da pesquisa
+Pesquisadores tentam introduzir vias bioquímicas e características anatômicas da fotossíntese C4 em culturas C3, como o arroz. Os ganhos de rendimento e uso da água descritos pelo Projeto C4 Rice são objetivos ou previsões, não resultados gerais já alcançados por um arroz C4 completo. Há protótipos metabólicos e anatômicos parciais; combinar os traços de forma estável e demonstrar benefícios agronômicos em campo ainda é um desafio.
+
+### 9.4 Fertilizantes nitrogenados e fixação biológica
+A produção de amônia consome cerca de 2% da energia final global e é a base dos fertilizantes minerais de nitrogênio. O manejo inadequado do nitrogênio também pode afetar o clima e a água. Pesquisas estudam transferir aos cereais mecanismos de simbiose entre leguminosas e rizóbios e usar microrganismos fixadores de nitrogênio. Isso ainda não tornou os cereais independentes de fertilizantes; os resultados de produtos microbianos variam conforme cultura, solo, clima, manejo e desenho dos ensaios.
+
+### 9.5 Adaptação à seca e à salinidade
+Características de estômatos, raízes e transporte de íons são estudadas no melhoramento e na engenharia genética. A tolerância depende do ambiente e do estágio de crescimento e pode envolver perdas de rendimento. Um gene específico não torna automaticamente uma cultura resistente à seca ou apta à irrigação com água do mar; é necessário avaliar o desempenho no campo e os efeitos ambientais.
+
+Fontes: [projeções da ONU](https://www.un.org/en/desa/world-population-reach-8-billion-15-november-2022), [FAO](https://www.fao.org/3/i6583e/i6583e.pdf), [IPCC](https://www.ipcc.ch/report/ar6/wg2/chapter/chapter-5/), [objetivos do Projeto C4 Rice](https://c4rice.com/project-goal/), [atualizações do projeto](https://c4rice.com/our-news/) e [IEA sobre amônia](https://www.iea.org/reports/ammonia-technology-roadmap/executive-summary)。
 
 ---
 
-## Capítulo 9: Mudanças climáticas e segurança alimentar em 2050
-- **Desafio de 2050**: Aumentar a oferta alimentar em 50–70% sem expandir desmatamentos (intensificação sustentável).
-- **Arroz C4**: Consórcio internacional para transferir a fotossíntese C4 do milho para o arroz, elevando a produtividade em 50% e duplicando o aproveitamento de água.
-- **Fixação biológica de nitrogênio**: Modificação de microrganismos de solo (Pivot Bio) para fornecer nitrogênio diretamente às raízes de cereais, eliminando fertilizantes poluentes.
+## Capítulo 10: Edição do genoma e agricultura molecular
 
----
+### 10.1 Domesticação de novo de plantas silvestres
+Pesquisadores usaram CRISPR para editar vários loci ligados à domesticação em tomates silvestres, buscando acrescentar características de cultivo e conservar algumas características úteis das plantas silvestres. Dois estudos de 2018 relataram mudanças em aspectos como tamanho e número dos frutos e arquitetura da planta. Em alguns acessos testados, a descendência editada também manteve resistência a doenças ou tolerância ao sal. São provas de conceito, não evidência de que uma variedade comercial equivalente aos tomates modernos tenha sido concluída em uma geração. Produtividade, qualidade e estabilidade ainda exigem melhoramento e avaliações de campo.
 
-## Capítulo 10: Biologia sintética e domesticação de novo
-- **Domesticação de novo**: Edição CRISPR simultânea de 6 a 10 genes em parentes silvestres (*Solanum pimpinellifolium*), criando plantas produtivas e ultrarresistentes em uma única geração.
-- **Agricultura molecular**: Síntese de vacinas, anticorpos terapêuticos e proteínas animais a partir de biofábricas vegetais.
+### 10.2 Agricultura molecular: produção de proteínas em plantas
+A agricultura molecular usa plantas ou células vegetais para produzir proteínas farmacêuticas ou alimentícias. É uma plataforma possível, mas não é automaticamente mais rápida ou barata que os métodos existentes. Purificação, consistência de fabricação, avaliação de segurança e eficácia, aprovação regulatória e ampliação da escala continuam sendo desafios.
 
+O Canadá autorizou em 2022 a Covifenz, vacina contra COVID-19 feita com partículas semelhantes a vírus produzidas em plantas; a autorização foi cancelada a pedido do patrocinador em março de 2023. Demonstrar que a produção em plantas é possível e manter um produto disponível são questões distintas. Anticorpos e proteínas alimentícias produzidos em plantas também precisam de avaliação específica para cada produto.
+
+Fontes: [domesticação de novo do tomate silvestre (Zsögön et al., 2018)](https://www.nature.com/articles/nbt.4272), [edição de tomates silvestres (Li et al., 2018)](https://www.nature.com/articles/nbt.4273) e [Health Canada: situação da autorização da Covifenz](https://covid-vaccine.canada.ca/covifenz/product-details).
 ---
 
 ## Conclusão: Razão científica e sustentabilidade planetária
-A biotecnologia agrícola é o aprimoramento refinado da domesticação histórica de plantas. Perante o desafio climático do século XXI, ela constitui o instrumento mais seguro e decisivo para erradicar a fome e regenerar os ecossistemas globais.
+
+A biotecnologia vegetal oferece métodos para estudar e desenvolver características que podem ser difíceis de obter por outras abordagens de melhoramento. As características e os benefícios resultantes, porém, dependem da cultura, do traço, do ambiente e das condições de cultivo. Por isso, a segurança e os efeitos ambientais devem ser avaliados para cada produto e uso previsto, com acompanhamento após a introdução. Os desafios de segurança alimentar, clima e sustentabilidade exigem combinar melhoramento vegetal, práticas agrícolas, acesso equitativo e proteção dos ecossistemas.

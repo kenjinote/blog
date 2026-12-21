@@ -33,9 +33,11 @@ tags:
 
 憑藉這些原則，REST 在 Web 規模上建立了一個非常堅固的基礎。然而，在現代多樣化的設備與複雜的 UI 需求下，正面臨著以下將要敘述的課題。
 
+REST 也包含可選的 Code-on-Demand 限制：伺服器可傳送可執行程式碼來擴充客戶端功能。
+
 ## 2. 過度獲取與獲取不足問題
 
-REST API 最顯著的課題是 **過度獲取** （Overfetching）與 **獲取不足** （Underfetching）。這些是由於 REST 以「資源」為單位，返回固定資料結構所引起的。
+過度獲取與獲取不足並非 REST 必然會有的問題；發生機率取決於 API 設計，包括端點回傳的資料表示方式，以及相關資料的提供方式。REST API 也能支援欄位選擇或內嵌相關資料。
 
 ### 過度獲取（Overfetching）
 
@@ -43,7 +45,7 @@ REST API 最顯著的課題是 **過度獲取** （Overfetching）與 **獲取�
 
 例如，假設有一個僅列表顯示使用者的「名字」與「頭像圖片」的畫面。當使用 REST API 呼叫 `/users` 端點時，通常會返回包含電子郵件地址、建立時間、詳細個人資料等在該畫面中完全用不到的大量資料的 JSON。在行動網路等頻寬受限的環境中，這種無謂的資料傳輸會成為效能下降的直接原因。
 
-### 獲取不足（Underfetching）與 N+1 請求
+### 獲取不足（Underfetching）與多個請求
 
 另一方面，獲取不足是指僅靠來自一個端點的回應，無法獲得構建 UI 足夠的資料，從而需要發送額外請求的現象。
 
@@ -53,8 +55,7 @@ REST API 最顯著的課題是 **過度獲取** （Overfetching）與 **獲取�
 2. 使用取得的 `author_id` 透過 `/users/{author_id}` 取得作者資訊
 3. 為了取得文章的留言，向 `/posts/1/comments` 發送請求
 
-結果，網路延遲不斷累積，導致初始顯示延遲。這就導致了構建 UI 時的 **N+1 請求問題**。
-
+上述例子說明了獲取不足與多次請求的情況，本身並不是 N+1 模式。N+1 通常指先以一次操作取得包含 N 個項目的清單，再為每個項目各自取得一次相關資料。
 ## 3. GraphQL 是什麼？其創新的方法
 
 **GraphQL** 是由 Facebook（現為 Meta）於 2012 年開發，並在 2015 年開源的針對 API 的查詢語言，以及用於執行它的伺服器端執行環境。
@@ -62,10 +63,10 @@ REST API 最顯著的課題是 **過度獲取** （Overfetching）與 **獲取�
 ### GraphQL 的核心概念
 
 1. **單一端點** ：不同於 REST 為每個資源準備多個 URL（端點），GraphQL 通常僅使用 `/graphql` 這一個單一端點。
-2. **宣告式資料獲取** ：客戶端準確地以查詢的形式描述需要什麼樣的資料結構，並向伺服器發出請求。伺服器則返回與請求結構完全一致的 JSON。
+2. **宣告式資料擷取**：執行成功時，`data` 物件會遵循所選查詢的結構；但 schema 的可為 null 狀態與執行錯誤可能造成 null 值，或回傳帶有 `errors` 的部分資料。
 3. **強型別（結構描述驅動）** ：API 的規格由 GraphQL Schema Definition Language (SDL) 嚴格定義了型別。
 
-藉此，客戶端變得能夠「只獲取所需數量的必要資料」，徹底解決了過度獲取與獲取不足的問題。
+GraphQL 讓客戶端選擇回應欄位與結構，並在一次操作中要求相關資料。因此，對某些畫面而言，它可以減少 API 回應中的多餘欄位，以及客戶端額外的往返請求。但這不保證後端工作量或資料庫存取次數會減少：解析器與資料來源的設計仍可能造成 N+1 查詢或高成本處理。
 
 ## 4. 架構比較（REST vs GraphQL）
 
@@ -98,11 +99,10 @@ sequenceDiagram
     G->>DB: "Resolve Author"
     G->>DB: "Resolve Comments"
     DB-->>G: "All Data Aggregated"
-    G-->>C: "Response (Exactly Requested Data)"
+    G-->>C: "Response (Selected Fields; Errors Possible)"
 ```
 
-REST 中，客戶端與伺服器之間會發生多次來回傳輸，而 GraphQL 中可以看出，只需 1 次請求即可解析並返回所有所需的資料結構。
-
+此圖計算的是客戶端到 API 的請求。一次 GraphQL 請求不代表只會呼叫一次解析器或資料庫。依實作方式而定，它可能觸發多個下游呼叫；若沒有批次處理或其他最佳化，也可能出現 N+1 查詢。
 ## 5. 結構描述驅動開發與資料結構的比較
 
 GraphQL 最大的特點之一是 **結構描述驅動開發** （Schema-Driven Development）。前端與後端工程師首先會商議並定義 GraphQL 結構描述 (SDL)。這個結構描述成為了「契約」，雙方就可以並行推進開發工作。
@@ -155,14 +155,15 @@ type Query {
   "author_id": "123"
 }
 ```
-此時，實際上只想知道 `author` 的名字，但在 REST 中只能取得 `author_id`，需要另外查詢使用者詳情，或者在後端準備一個強制結合的專用端點（例如：`/posts/1?include=author`）等應對方式。
+在這個範例中，`/posts/1` 的回應只包含 `author_id`。如果客戶端只需要 `author` 的名稱，就必須另外取得使用者詳情，或使用一個在後端合併相關資料的專用端點（例如：`/posts/1?include=author`）。
 
 **在 GraphQL 的情況下**
 
 客戶端發送的查詢：
 ```graphql
-query GetPostDetails {
-  post(id: "1") {
+query GetPostDetails($id: ID!) {
+  post(id: $id) {
+    id
     title
     content
     author {
@@ -178,29 +179,7 @@ query GetPostDetails {
 }
 ```
 
-來自伺服器的回應：
-```json
-{
-  "data": {
-    "post": {
-      "title": "GraphQL的導入",
-      "content": "GraphQL非常棒...",
-      "author": {
-        "name": "山田 太郎"
-      },
-      "comments": [
-        {
-          "body": "非常有參考價值！",
-          "author": {
-            "name": "佐藤 花子"
-          }
-        }
-      ]
-    }
-  }
-}
-```
-像這樣，與請求結構完全一致的 JSON 會在 1 次請求中返回。完全不會包含無用的欄位（如 email 等）。
+成功時，`data` 會依照所選欄位呈現，且不包含未要求的欄位。不過，可為 null 狀態與執行錯誤仍可能改變欄位值或整體回應。
 
 ## 6. 解析器的實作與後端的角色
 
@@ -234,7 +213,7 @@ const resolvers = {
 };
 ```
 
-像這樣，解析器會如同遍歷資料圖般地連鎖呼叫。後端實作者不需要考慮「在哪個 URL 返回什麼」，而是能夠集中精力處理「該如何把資料放進這個型別的這個欄位中」。
+GraphQL 執行時會呼叫所選欄位的解析器，但順序不一定依照原始文字。query 的同層欄位可以平行執行，而 mutation 的最上層欄位會依序執行。
 
 ## 7. 後端的 N+1 問題與其解決方案（DataLoader）
 
@@ -249,7 +228,9 @@ const resolvers = {
 
 ### 透過 DataLoader 進行批次處理與快取
 
-DataLoader 活用了 JavaScript 的事件迴圈（微任務佇列），將 1 個 Tick 內發生的鍵值獲取請求批次化，合併為 1 個查詢。
+
+
+DataLoader 會把 dispatch 前收集到的 load 呼叫交給批次函式。是否只執行一次資料庫查詢以及取得哪些資料，取決於函式的實作。
 
 ```typescript
 import DataLoader from 'dataloader';
@@ -259,7 +240,7 @@ const userLoader = new DataLoader(async (userIds) => {
   // 會傳入如 [1, 2, 3] 的 ID 陣列
   // 透過 1 次 IN 查詢統一取得
   const users = await db.User.find({ id: { $in: userIds } });
-  
+
   // 必須返回與 userIds 順序對應的陣列
   const userMap = users.reduce((acc, user) => {
     acc[user.id] = user;
@@ -279,19 +260,19 @@ const resolvers = {
 };
 ```
 
-藉此，即使是剛才的例子，查詢作者的查詢也將被優化為只有 1 次 `SELECT * FROM users WHERE id IN (?, ?, ...)`。要在實際營運環境中擴展 GraphQL，可以說導入 DataLoader 是事實上必須的。
+批次處理作者 ID 後，相關查詢可能合併為一次 `IN` 查詢，但實際資料庫工作取決於批次函式與資料來源。DataLoader 是緩解 N+1 的常見作法，並非 GraphQL 必要功能；JOIN 或批次 API 也可能更適合。 DataLoader 會在單一實例中記憶化資料，因此通常應為每個請求建立 loader。若資料與使用者相關，請勿在多個使用者或請求之間共用同一實例。
 
-## 8. GraphQL Code Generator 所帶來的極致型別安全
+## 8. 使用 GraphQL Code Generator 進行編譯時型別檢查
 
-GraphQL 的型別系統（結構描述），為前端開發帶來了極大的好處。透過使用如 **GraphQL Code Generator** 這樣的工具，可以從結構描述自動產生 TypeScript 的型別定義以及用於資料獲取的自訂 Hooks（在 React 的情況下）。
+已設定的 Codegen 外掛或 preset 會讀取 schema 與 operation 文件，產生 TypeScript operation 型別。也可以產生 React Hooks，但需要設定相容的客戶端外掛或 preset。
 
-在 REST API 中，也可以從 Swagger（OpenAPI）產生型別，但在 GraphQL 的情況下，甚至能產生客戶端「在查詢中指定的形狀」的型別定義，這一點擁有壓倒性的優勢。
+OpenAPI 工具也能為 REST 產生客戶端型別。GraphQL Codegen 可根據 schema 與所選查詢欄位推導 operation 結果型別，因此可能提供更精確的欄位層級型別。這取決於 schema 是否準確及工具設定，而非 GraphQL 本身。
 
 1. 讀取 **結構描述檔案** 與 **客戶端撰寫的查詢字串（.graphql 檔案）**。
-2. GraphQL Code Gen 會產生與該查詢回應完全一致的 TypeScript 型別（Interface）。
+2. 產生的型別會反映所選欄位及其在 schema 中的可為 null 狀態。
 
 ```typescript
-// 自動產生的 Hooks 使用範例 (Apollo Client)
+  // 此範例假設 Codegen 已設定 typescript-react-apollo 外掛
 import { useGetPostDetailsQuery } from '../generated/graphql';
 
 const PostPage = ({ postId }: { postId: string }) => {
@@ -301,9 +282,9 @@ const PostPage = ({ postId }: { postId: string }) => {
 
   if (loading) return <p>Loading...</p>;
   if (error) return <p>Error</p>;
-  
+
   // data 的型別會嚴格地推斷為查詢中所指定的樣子！
-  // data.post.title 會被識別為 string 型別
+  // post 存在時 title 為 string；data 或 post 本身可能不存在或為 null。
   // 如果嘗試存取未包含在查詢中的欄位（如 email 等），就會產生 TS 編譯錯誤
   return (
     <div>
@@ -314,18 +295,17 @@ const PostPage = ({ postId }: { postId: string }) => {
 };
 ```
 
-藉此，可以在靜態分析（編譯時）幾乎防止「執行時因屬性為 undefined 而崩潰」這類錯誤，讓前端的 DX（開發者體驗）大幅提升。
-
+產生的型別根據 schema 與 operation 文件提供編譯時期協助，但不會在執行時驗證回應。可為 null 的值、網路或伺服器錯誤，以及與 schema 不同步的產生檔案仍可能造成問題，因此單靠型別產生無法幾乎消除執行時錯誤。
 ## 9. 進階的快取策略：Apollo Client 與 Relay
 
-REST API 的長處之一，是易於利用 HTTP 標準的快取機制（如 ETag、Cache-Control 等）。因為 GraphQL 原則上全部透過 POST 請求利用單一端點，因此 HTTP 層級的快取非常困難（雖然有 Persisted Queries 等手法）。
+GraphQL 本身不要求使用 HTTP；傳輸行為取決於伺服器與客戶端實作。GraphQL-over-HTTP 草案要求伺服器支援 POST，並允許選擇性支援 GET 等方法；GET 不得執行 mutation。單一端點與常見 POST 用法可能讓一般 HTTP 快取較難使用，實際情況取決於傳輸與部署。
 
 取而代之的是，在 GraphQL 生態系統中，具備強大 **客戶端快取** （正規化快取）的客戶端函式庫得到了進化。代表性的是 **Apollo Client** 與 **Relay**。
 
 ### 正規化快取 (Normalized Cache) 是什麼
 
-像 Apollo Client 這樣聰明的 GraphQL 客戶端，並不會將作為回應接收到的 JSON 樹狀結構原封不動地儲存，而是將其儲存為扁平的記錄儲存庫。
-每個物件會以 `__typename` （型別名稱）與 `id` （唯一識別碼）的組合（例如：`Post:1`）作為鍵值被儲存（正規化）。
+像 Apollo Client 這樣聰明的 GraphQL 客戶端，並不會將作為回應接收到的 [JSON 樹狀結構](https://kenji.blog/zh-tw/p/tree-graph-data-structures-search-dfs-bfs-dijkstra/)原封不動地儲存，而是將其儲存為扁平的記錄儲存庫。
+預設情況下，Apollo Client 會根據 `__typename` 和物件的 `id` 或 `_id` 欄位產生快取 ID（例如 `Post:1`）。各型別的 `keyFields` 設定可以變更這種識別方式。
 
 這個機制帶來了驚人的好處。
 例如，假設有一個「文章列表」的查詢，與一個「文章詳情」的查詢。
@@ -334,12 +314,11 @@ REST API 的長處之一，是易於利用 HTTP 標準的快取機制（如 ETag
 3. Apollo Client 會自動更新儲存庫內的 `Post:1` 資料。
 4. 於是，「文章列表」畫面中顯示的相同 `Post:1` 的資訊，也 **會自動重新渲染，並同步為最新狀態**。
 
-工程師不再需要手動撰寫狀態管理（如 [Redux](https://kenji.blog/zh-tw/p/state-management-history-redux-context-recoil-zustand/) 等）的更新程式碼，整個 UI 的資料一致性由函式庫來保證。在建構複雜的 SPA（單頁應用程式）時，這是 GraphQL 相對於 REST 具有決定性優勢的部分。
+若 mutation 回應包含可識別的已修改物件，Apollo 可以更新相同快取 ID 的欄位，並通知讀取該資料的查詢。不過，清單成員、排序與刪除不一定會自動更新；可能需要明確更新快取或重新擷取資料。
 
-### Relay - Facebook 引以為傲的終極 GraphQL 客戶端
+### Relay：Fragment 與元件層級的資料相依性
 
-由 React 的開發者 Facebook 所製作的 **Relay**，採取了比 Apollo 更嚴格、更專注於效能的方法。
-它將各個元件所需的資料定義為 **Fragment（片段）**，並由父元件將其彙整，作為一個巨大的查詢發送給伺服器。由於資料的依賴關係被封裝在元件層級，因此能夠徹底排除「刪除了元件，但查詢中卻殘留著不必要欄位」這類問題，實現極度進階的架構。
+Relay fragment 宣告各元件的資料相依性，Relay Compiler 會產生包含這些 fragment 的操作與產物。這有助於追蹤相依性並找出未使用的欄位選取，但不保證刪除元件後所有多餘欄位都會自動移除；仍需維護並檢查 fragment 與操作。
 
 ## 10. 應該採用 GraphQL 嗎？（權衡與結論）
 
@@ -347,13 +326,13 @@ REST API 的長處之一，是易於利用 HTTP 標準的快取機制（如 ETag
 
 **GraphQL 的缺點 / 導入的門檻**
 * **學習成本** ：後端與前端都要求典範轉移，存在著學習曲線的障礙。
-* **複雜的後端實作** ：必須進行伺服器端的防禦性實作，例如迴避 N+1 問題的 DataLoader 設計、針對複雜查詢（遞迴且深層結構的請求）的效能調校、基於查詢複雜度（Complexity）的速率限制等。
+* **複雜的後端實作**：視 API 的公開範圍與允許的查詢形式而定，可能需要伺服器端防護措施，例如以批次處理（如 DataLoader）緩解 N+1、控制深層或遞迴查詢的效能，以及依查詢複雜度設定速率限制。
 * **對於簡單的 API 而言過於沉重** ：如果資料的更新與獲取需求簡單，且 UI 複雜度較低的小型應用程式，REST 的簡單性會更勝一籌。
 
 ### 總結
 
-REST API 依然是個出色的架構，在公開 API 與服務間通訊（微服務）等領域，將持續作為強而有力的選項。
+REST API 依然是個出色的架構，在公開 API 與服務間通訊（[微服務](https://kenji.blog/zh-tw/p/microservices-architecture-bff-api-gateway/)）等領域，將持續作為強而有力的選項。
 
-另一方面，在高度互動且資料需求複雜的現代 Web 與行動應用程式中，**GraphQL** 提供了「消滅過度獲取 / 獲取不足」、「透過強大型別推斷實現安全的前端開發」、「透過正規化快取實現狀態管理自動化」等壓倒性的 DX 與 UX。
+GraphQL 可以讓客戶端選擇回應欄位，並在一次操作中要求相關資料；其生態系也提供型別產生與正規化快取。這些功能不會自動減少網路請求或後端工作、避免執行時錯誤，也不保證所有畫面始終一致；效果取決於 API 與客戶端設計。
 
 謹慎評估開發團隊的技能組合、產品的複雜度以及未來的規模擴展，並選擇最適合的 API 架構，將是現代軟體開發中最重要決策之一。

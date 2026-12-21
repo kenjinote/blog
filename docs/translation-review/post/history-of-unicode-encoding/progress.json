@@ -1,10 +1,10 @@
 {
   "version": 1,
   "article": "post/history-of-unicode-encoding",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-22",
   "reviewer": "Codex (AI)",
   "kind": "ai",
-  "status": "full_scope_ai_review_complete_on_pushed_branch_pending_publication",
+  "status": "full_scope_ai_review_complete_full_site_build_verified_pending_publication_and_postpublication_check",
   "source": {
     "file": "post/history-of-unicode-encoding/index.md",
     "hash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
@@ -15,7 +15,7 @@
       "reviewedAt": "2026-12-16",
       "reviewer": "Codex (AI)",
       "sourceHash": "189e520a5bc0d003cbb80cade44dc0625034260a85595fefdf370311a5196d4c",
-      "translationHash": "744a39c2ae4b42b87184114a39c7f4206a72d6026c49777c7ab4d3872a8be47c",
+      "translationHash": "e15bf08d569684cca786802c45822f32cba9c409297bb798f2303d93a365b4af",
       "checks": {
         "meaning": "checked",
         "terminology": "checked",
@@ -201,7 +201,8 @@
     "Confirmed the 722-carrier-emoji historical set: 114 were present by Unicode 5.2, and 608 were added in Unicode 6.0 in 2010.",
     "Confirmed JavaScript String.length counts UTF-16 code units; a ZWJ sequence may be one extended grapheme cluster despite multiple code points.",
     "Corrected Arabic wording from a mistaken noun to the proper phrase for the decoding method; advanced that edition’s lastmod date.",
-    "Supplemental fact check on 2026-12-19: decoded the Shift_JIS example to こんにちは and verified the Windows-1252/ISO-8859-1 difference; confirmed U+0000–U+10FFFF equals 1,114,112 code-space positions and the 722/114/608 carrier-emoji history against official Unicode sources."
+    "Supplemental fact check on 2026-12-19: decoded the Shift_JIS example to こんにちは and verified the Windows-1252/ISO-8859-1 difference; confirmed U+0000–U+10FFFF equals 1,114,112 code-space positions and the 722/114/608 carrier-emoji history against official Unicode sources.",
+    "Reconciled the Arabic edition progress hash with the already-reviewed text. The Dec 16 wording change correctly refers to the decoder method; the Japanese source and English edition express the same distinction. The review.json and global ledger already contained the current Arabic hash."
   ],
   "sources": [
     "Unicode FAQ UTF-8/UTF-16/UTF-32/BOM: https://www.unicode.org/faq/utf_bom.html",
@@ -222,14 +223,29 @@
       "Article-only build warns about missing search, archives and JSON home layouts.",
       "Portuguese theme translation warnings remain.",
       "No browser visual, assistive-technology, full-site or deployed-page review was performed."
-    ]
+    ],
+    "fullSiteIntegration": {
+      "commit": "975813c3297be2357226a452f080f1158911a9bb",
+      "hugoVersion": "v0.139.0 extended",
+      "command": "hugo --source <clean worktree at commit> --destination <fresh output directory> --minify",
+      "localeCount": 14,
+      "generatedHTMLPages": 91570,
+      "priorityArticleRoutes": 42,
+      "routeCheck": "All 3 priority articles present in ja, ar, de, en, es, fr, hi, id, ko, pt, ru, th, zh-cn and zh-tw.",
+      "thaiCheck": "Central Limit Theorem Thai page has lang=th-TH and Thai body text.",
+      "notes": [
+        "Full-site build completed and emitted the 14-locale page summary.",
+        "Hugo warned about missing search/archive layouts and Portuguese theme strings; these warnings were not fatal.",
+        "Browser visual/accessibility and deployed-page checks remain pending."
+      ]
+    }
   },
   "integration": {
-    "status": "integrated_on_pushed_review_branch_unpublished",
-    "note": "Article and translations are committed on codex/review-all-translations; this is not production publication."
+    "status": "full_site_built_on_draft_pr_not_published",
+    "note": "Full-site Hugo build at 975813c3297be2357226a452f080f1158911a9bb produced 91,570 HTML index pages across 14 configured languages; all 42 priority article routes including Thai were verified. This is not a production deployment."
   },
   "publication": {
     "status": "not_published",
-    "postPublicationChecks": "Pending integration into the publication branch, deployment, and deployed-page verification."
+    "postPublicationChecks": "Pending review, merge, deployment, and verification of deployed localized pages."
   }
 }

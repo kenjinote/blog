@@ -17,11 +17,11 @@ tags: ['GitHub Actions', 'CI/CD', 'C++', 'CMake']
 
 ## 1. أهمية CI/CD في مشاريع C++ والتحديات الخاصة بها
 
-في تطوير تطبيقات الويب أو باستخدام لغات السكربت، غالباً ما يكون الاختبار والبناء على حاوية [Docker](https://kenji.blog/ar/p/docker-container-namespace-[cgroups](https://kenji.blog/ar/p/docker-container-namespace-cgroups-layers/)-layers/) واحدة كافياً. ومع ذلك، فإن C++ هي لغة تُترجم محليًا (natively compiled) وتعتمد بشكل كبير على معمارية الأجهزة ونظام التشغيل في بيئة التنفيذ.
+في تطوير تطبيقات الويب أو باستخدام لغات السكربت، غالباً ما يكون الاختبار والبناء على حاوية [Docker](https://kenji.blog/ar/p/docker-container-namespace-cgroups-layers/) واحدة كافياً. ومع ذلك، فإن C++ هي لغة تُترجم محليًا (natively compiled) وتعتمد بشكل كبير على معمارية الأجهزة ونظام التشغيل في بيئة التنفيذ.
 
 عند تقديم CI/CD إلى مشاريع C++، فإن التحديات الرئيسية التي نواجهها هي كالتالي:
 
-1. **تنوع المنصات**: تختلف واجهات برمجة التطبيقات (مثل Windows [API](/ar/p/chatgpt-gemini-claude-api-comparison/)، POSIX، إلخ) باختلاف أنظمة التشغيل مثل Windows وLinux وmacOS. من الشائع جدًا أن يعمل الكود في بيئة التطوير المحلية للمطور (مثل macOS) ولكنه يواجه أخطاء ترجمة (Compile Errors) على Linux أو Windows.
+1. **تنوع المنصات**: تختلف واجهات برمجة التطبيقات (مثل [Windows API](/ar/p/modern-cpp-win32-api-safe-handling/)، POSIX، إلخ) باختلاف أنظمة التشغيل مثل Windows وLinux وmacOS. من الشائع جدًا أن يعمل الكود في بيئة التطوير المحلية للمطور (مثل macOS) ولكنه يواجه أخطاء ترجمة (Compile Errors) على Linux أو Windows.
 2. **اختلافات المترجمات (Compilers)**: المترجمات الرئيسية مثل Microsoft Visual C++ (MSVC) وGNU Compiler Collection (GCC) وClang تختلف في درجة تنفيذها وتفسيرها لمعايير C++ (C++17، C++20، C++23) وصرامة تحذيراتها.
 3. **وقت البناء**: في مشاريع C++ الكبيرة، ليس من النادر أن يستغرق البناء من عشرات الدقائق إلى عدة ساعات. تتطلب بيئة CI استراتيجيات تخزين مؤقت (Caching) وتوازي (Parallelization) للبناء بكفاءة باستخدام موارد حوسبة محدودة.
 4. **إدارة التبعيات**: لا تمتلك C++ مدير حزم قياسي مطلق مثل npm أو pip. من الضروري حل المكتبات بشكل صحيح في كل مرة على بيئة CI باستخدام أدوات مثل vcpkg، Conan، أو `FetchContent` في CMake.
@@ -46,7 +46,7 @@ sequenceDiagram
     activate Action
     Action->>Action: "فحص الكود والتحليل الثابت (Clang-Tidy)"
     
-    rect rgb("200, 220, 240")
+    rect rgb(200, 220, 240)
     note right of Action: "بناء مصفوفي متعدد المنصات"
     Action->>Action: "البناء على Ubuntu (GCC/Clang)"
     Action->>Action: "البناء على Windows (MSVC)"
@@ -54,7 +54,7 @@ sequenceDiagram
     end
     
     Action->>Action: "تشغيل CTest (مع ASAN/UBSAN)"
-    Action->>Action: "إنشاء تقرير التغطية"
+    Action->>Action: "إنشاء تقرير التغطية (PR/main only)"
     
     alt "إذا تم دفع علامة (مثال، v1.0.0)"
         Action->>Action: "تغليف الثنائيات مع CPack"
@@ -128,8 +128,8 @@ install(TARGETS MyApplication CalculatorLib
 )
 
 # إعدادات التغليف باستخدام CPack
-set(CPACK_PROJECT_NAME ${PROJECT_NAME})
-set(CPACK_PROJECT_VERSION ${PROJECT_VERSION})
+set(CPACK_PACKAGE_NAME ${PROJECT_NAME})
+set(CPACK_PACKAGE_VERSION ${PROJECT_VERSION})
 set(CPACK_GENERATOR "ZIP;TGZ")
 if(WIN32)
     set(CPACK_GENERATOR "ZIP")
@@ -140,7 +140,7 @@ include(CPack)
 **النقاط المهمة:**
 - `CMAKE_CXX_EXTENSIONS OFF`: يمنع الاعتماد على ميزات غير قياسية مثل امتدادات GNU، مما يضمن التوافق عبر المنصات.
 - **صرامة التحذيرات (`-Werror` / `/WX`)**: من خلال التعامل مع تحذيرات المترجم كأخطاء في بيئة CI، فإننا نفرض جودة كود عالية بشكل صارم.
-- **GNUInstallDirs**: يحل مسارات التثبيت القياسية لكل نظام تشغيل (مثل `/usr/local/bin` أو `C:\Program Files`) تلقائيًا.
+- **GNUInstallDirs**: يعرّف أدلة تثبيت فرعية قياسية نسبية مثل `bin` و`lib`. بادئة التثبيت إعداد منفصل؛ والقيمة الافتراضية في CMake هي `/usr/local` على Unix و`C:/Program Files/${PROJECT_NAME}` على Windows.
 
 ## 4. أساسيات [GitHub Actions](https://kenji.blog/ar/p/cicd-pipeline-github-actions-best-practices/) واستراتيجية المصفوفة
 
@@ -152,8 +152,8 @@ graph TD
     A["بدء مسار العمل"] --> B["تقييم مهمة المصفوفة"]
     B --> C["Ubuntu (GCC)"]
     B --> D["Ubuntu (Clang)"]
-    B --> E["Windows Server 2022 (MSVC)"]
-    B --> F["macOS 14 (Apple Clang)"]
+    B --> E["Windows (MSVC)"]
+    B --> F["macOS (Apple Clang)"]
 ```
 
 فيما يلي تعريف وظيفة YAML الأساسي لبناء مصفوفة.
@@ -185,7 +185,7 @@ jobs:
             cpp_compiler: clang++
 ```
 
-الخيار `fail-fast: false` مهم جداً. على سبيل المثال، إذا تم استخدام واجهة برمجة تطبيقات ([API](/ar/p/chatgpt-gemini-claude-api-comparison/)) خاصة بنظام Linux بالخطأ، فسيفشل البناء على Ubuntu، ولكننا نريد أيضًا معرفة ما إذا كان البناء على Windows سينجح في نفس الوقت.
+الخيار `fail-fast: false` مهم جداً. على سبيل المثال، إذا تم استخدام واجهة برمجة تطبيقات (API) خاصة بنظام Linux بالخطأ، فسيفشل البناء على Ubuntu، ولكننا نريد أيضًا معرفة ما إذا كان البناء على Windows سينجح في نفس الوقت.
 
 ## 5. تكاليف البناء وتحسين المعالجة المتوازية باستخدام قانون أمدال
 
@@ -196,7 +196,7 @@ jobs:
 
 $$ S(N) = \frac{1}{(1 - P) + \frac{P}{N}} $$
 
-في عملية بناء C++، تكون ترجمة كل وحدة ترجمة (Translation Unit: ملف `.cpp`) في الكود المصدري مستقلة تمامًا، مما يجعل التوازي ممكنًا. من ناحية أخرى، فإن تكوين CMake ومرحلة ربط الثنائيات النهائية (Linking Phase) تكون بشكل أساسي تسلسلية (لا يمكن موازنتها).
+يمكن عادةً ترجمة وحدات الترجمة (ملفات `.cpp`) بالتوازي إذا سمحت الاعتماديات وعمليات التوليد بذلك. يسبق إعداد CMake البناء عادةً؛ ويكون ربط الهدف الواحد غالبًا متسلسلًا، بينما يمكن بناء الأهداف المستقلة وربطها بالتوازي.
 
 بافتراض أن 80٪ من وقت البناء الإجمالي للمشروع هو مرحلة الترجمة ($P = 0.8$) و 20٪ هو المرحلة التسلسلية ($1 - P = 0.2$).
 يختلف عدد وحدات CPU في runners المستضافة من GitHub حسب علنية المستودع والخطة وتسميّة runner. يستخدم الحساب التالي $N = 2$ كمثال؛ راجع [المواصفات الرسمية للـ runners](https://docs.github.com/en/actions/reference/runners/github-hosted-runners) لمعرفة مواصفات runner الذي تختاره.
@@ -214,11 +214,13 @@ $$ S(2) = \frac{1}{0.2 + \frac{0.8}{2}} = \frac{1}{0.2 + 0.4} = \frac{1}{0.6} \a
 
 $$ C_{total} = \sum_{i=1}^{M} \left( T_i \times R_i \right) $$
 
-لا يؤدي تقليل وقت البناء إلى تسريع حلقة الملاحظات فحسب، بل يؤدي أيضًا بشكل مباشر إلى تقليل تكاليف تشغيل المشروع (خاصة بالنسبة للمستودعات الخاصة). إذا كانت هناك حاجة إلى سرعات أعلى، فإن تطبيق `ccache` للتخزين المؤقت لنتائج الترجمة يُعد طريقة فعالة.
+هذا تقدير مبسط وليس فاتورة دقيقة، ويمثل $M$ عدد المهام. تُقرَّب مدة الفوترة لكل مهمة إلى الدقيقة التالية، وتختلف الأسعار والرصيد المشمول حسب نوع runner والخطة. راجع [جدول الأسعار الرسمي](https://docs.github.com/en/billing/reference/actions-runner-pricing) للشروط الحالية.
+
+لا يؤدي تقليل وقت البناء إلى تسريع حلقة الملاحظات فحسب، بل يؤدي أيضًا بشكل مباشر إلى تقليل تكاليف تشغيل المشروع (خاصة بالنسبة للمستودعات الخاصة). إذا كانت هناك حاجة إلى سرعات أعلى، فإن تطبيق `ccache` للتخزين المؤقت لنتائج الترجمة يُعد طريقة فعالة. لإعادة استخدام نتائج `ccache` بين تشغيلات CI، احفظ دليل التخزين المؤقت واستعده باستخدام ذاكرة التخزين المؤقت في GitHub Actions أو آلية مماثلة.
 
 ## 6. الاختبار الآلي ودمج المطهرات (Sanitizers)
 
-لمنع الأخطاء بشكل استباقي في C++، يوصى بشدة بتقديم "المطهرات" (Sanitizers) التي تكتشف تسرب الذاكرة والسلوكيات غير المحددة أثناء وقت التشغيل (Runtime)، بالإضافة إلى اختبار الوحدة (Unit Testing). سنستخدم AddressSanitizer (ASAN) و UndefinedBehaviorSanitizer (UBSAN) التي طورتها جوجل.
+لمنع الأخطاء بشكل استباقي في C++، يوصى بشدة بتقديم "المطهرات" (Sanitizers) التي تكتشف تسرب الذاكرة والسلوكيات غير المحددة أثناء وقت التشغيل (Runtime)، بالإضافة إلى اختبار الوحدة (Unit Testing). سنستخدم AddressSanitizer (ASAN) و UndefinedBehaviorSanitizer (UBSAN)، وهما مدعومان ضمن سلاسل أدوات المترجم مثل Clang وGCC.
 
 نضيف خيارًا في CMake لتفعيل المطهرات.
 
@@ -432,7 +434,6 @@ jobs:
     needs: [build-and-test, static-analysis]
     if: startsWith(github.ref, 'refs/tags/v')
     permissions:
-      actions: read
       contents: write
     steps:
     - name: "Download Release Packages"
@@ -481,7 +482,8 @@ jobs:
       uses: codecov/codecov-action@v7
       with:
         files: build/coverage.info
-        fail_ci_if_error: false```
+        fail_ci_if_error: false
+```
 
 ## 10. نحو [CI/CD](https://kenji.blog/ar/p/cicd-pipeline-github-actions-best-practices/) أكثر تقدمًا (التحليل الثابت والتنسيق)
 

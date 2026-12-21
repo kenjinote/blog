@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "article": "post/godel",
+  "reviewedAt": "2026-12-21",
+  "reviewer": "Codex (AI)",
+  "scope": "Section 13 only: compared the current Japanese conclusion and all twelve translations for claims, theorem names, terminology, qualification and parity. No edits were needed. Article-wide checks remain incomplete.",
+  "sectionHashMethod": "SHA-256 of exact UTF-8 substring from # 13. through end of file.",
+  "source": {
+    "fullFileSha256": "5bf0df0ad638661af7e1f2342121f8f02ad0ec0aae251eb7f6ac38e54fc5f50c",
+    "path": "content/post/godel/index.md",
+    "sectionSha256": "9529148f541ae04c533893e5a877ddcc1ec5f56c6654e3edcffa1231c4f15ac8"
+  },
+  "translations": {
+    "index.zh-cn.md": {
+      "sectionSha256": "880f9b539cec3a9a90956a6fb483b26b52bb9d39418bb1a7a1d3d7b860443e0b",
+      "fullFileSha256": "e6649ed6799982112404a86b4f508a31a4b44074d70f78a8700329cf173d57d2"
+    },
+    "index.es.md": {
+      "sectionSha256": "98532dfcb068c6dce01efccce449bdde64da9dd43bfd1182d2cc90bc58e72af5",
+      "fullFileSha256": "54a7c413cc8c1159428f551a61e675b7c03a92ecb49e3405b39659d90c33d374"
+    },
+    "index.de.md": {
+      "sectionSha256": "e7a36bc6547b6ced424d7493691bef2562ca194f0bb7b55814eb418801b90db2",
+      "fullFileSha256": "c974c9ffd6412785eded8b6eda3bd7c616878191c142fa538994fb16a22f0eec"
+    },
+    "index.ko.md": {
+      "sectionSha256": "fe4a3fbeb3f9c4b02690448d3ce40074efae1eb2bea1936a60f4f82080baf722",
+      "fullFileSha256": "7cb16d8ebf9277e1455c4c119cd68b4c475aa2fefc9b6595c8d7e6455aa24e8b"
+    },
+    "index.en.md": {
+      "sectionSha256": "0cb2bf382c3310218c224a6f3dea3a334cfa74d8f0272ef9b573230d5a695dd8",
+      "fullFileSha256": "ee9a2810fb554d4d5f347450781dcb6ed5d304e3cd04ee5a8a8be6718818c249"
+    },
+    "index.fr.md": {
+      "sectionSha256": "36da09d224eeb72ff81e9295ac09c401ca332c512836bd1882ba9c2233c83103",
+      "fullFileSha256": "d898909986c5785df153ac24f63b19ea7ed13f9a00b44a0fcc967ee8d45f9c3a"
+    },
+    "index.ru.md": {
+      "sectionSha256": "07238be69c92b3b567c04817d095d552347678bc49e94be0d8c133f218042376",
+      "fullFileSha256": "4a650b78aee4267bb9c23b97e8a0f3ecee3afca9bccce0fcc2b88bd0d05f9ef9"
+    },
+    "index.pt.md": {
+      "sectionSha256": "39e38c9b47b1b1129e2d140ba49a37b32ceea7bd89d06949414e30f4f7a025ac",
+      "fullFileSha256": "08f8cb30bc094c5eb59a704713d70e613c95863918c13304f08894b42e3af54f"
+    },
+    "index.ar.md": {
+      "sectionSha256": "c384ff6dd4a93640c35c7078451cb5d408264eda9e67a8dd6d8590816d55d286",
+      "fullFileSha256": "475085455893f8c38d2d0c89b01f8ca091163ace498ff412fbe2ff892cf6468f"
+    },
+    "index.hi.md": {
+      "sectionSha256": "e908b8a03a36ca726e14f8ed74c49e982059261b84bfe50605d0a57c3ff421f7",
+      "fullFileSha256": "ade9a7f5df2294b3e368caa44d5d68708eee878e01f76809f54d6a40114e8b26"
+    },
+    "index.id.md": {
+      "sectionSha256": "bf13651dd15311ea5bd84f6493200cbed14f1c27977ae30fb4a0d71f7a7826b6",
+      "fullFileSha256": "84bfe6ad4a5017d499f6c0840d8c0ce68af64a9eb0f27c6886c97f07476cd7eb"
+    },
+    "index.zh-tw.md": {
+      "sectionSha256": "dcc87c4650342ef47bb90b206057a570d7460ce1ddf1f7e7a5af4245199bbd3b",
+      "fullFileSha256": "eb76fd87f5785bbf312b7f3a7d631bca7a3b7dfa52c2ea5fe30b7e8ab43ec526"
+    }
+  },
+  "findings": [
+    "All 13 editions preserve the distinction between theorem assumptions and philosophical interpretation.",
+    "The conclusion correctly names the completeness theorem, relative-consistency results in set theory, general relativity and philosophy of mathematics without making a claim beyond the article.",
+    "No formulas, code, diagrams or references in this section."
+  ],
+  "checks": {
+    "mathematics": "No formulas.",
+    "terminology": "Checked completeness, relative consistency, formal systems and mathematical proof.",
+    "code": "No code or diagrams.",
+    "meaning": "Compared the conclusion across all 13 editions.",
+    "links": "No links in section."
+  },
+  "buildVerification": {
+    "command": "hugo --contentDir .tmp/godel-review-sections1-3-20261221/content --destination .tmp/godel-review-sections1-3-20261221/public --cleanDestinationDir --minify --logLevel warn",
+    "warnings": [
+      "Isolated slice omits search, archive and JSON-home layouts.",
+      "Existing Portuguese theme translation-key warnings."
+    ],
+    "hugo": "v0.139.0 extended",
+    "notChecked": [
+      "Browser rendering",
+      "Full-site integration",
+      "Native-language review",
+      "Deployed pages"
+    ],
+    "articleRoutes": 13,
+    "exitCode": 0
+  },
+  "scopeIncomplete": true,
+  "remaining": [
+    "Complete article-wide link and citation audit.",
+    "Inspect rendered output and perform cross-section checks.",
+    "Obtain native-language review and verify deployed pages after publication."
+  ],
+  "currentVersionHashMethod": "SHA-256 over canonical UTF-8 text (leading BOM removed; CRLF normalized to LF)."
+}
