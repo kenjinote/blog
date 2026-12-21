@@ -109,10 +109,25 @@ La concentración varía según cultivo, país, año y definición del mercado. 
 - **Flujo génico**: El cruzamiento depende de la especie, los parientes compatibles y el lugar. En colza se han documentado plantas espontáneas y cruzamientos; la frecuencia y las consecuencias ecológicas deben evaluarse por separado. Las distancias de aislamiento varían.
 - **Gestión de resistencias**: El uso repetido de herbicidas con modos de acción similares puede seleccionar malas hierbas resistentes. Los refugios no Bt pueden retrasar la resistencia bajo ciertos supuestos, pero no la impiden con garantía; los requisitos varían según rasgo, plaga y región.
 
-## Capítulo 7: Regulación internacional comparada
-- **Estados Unidos (Enfoque en el Producto)**: Supervisión coordinada USDA, FDA, EPA; exención de plantas SDN-1 bajo la norma SECURE.
-- **Unión Europea (Enfoque en el Proceso)**: Directiva 2001/18/CE; propuesta de reforma en 2023 para flexibilizar plantas NGT-1.
-- **Japón (Vía Híbrida)**: Notificación previa simplificada para SDN-1 manteniendo transparencia en registros públicos.
+## Capítulo 7: Comparación de los sistemas regulatorios
+
+### 7.1 Estados Unidos: competencias de las agencias
+El marco coordinado federal de 1986 distribuye la supervisión según el uso previsto y las leyes aplicables. USDA-APHIS regula ciertos organismos modificados que pueden implicar riesgos para la salud vegetal. FDA tiene la responsabilidad principal sobre la inocuidad de alimentos y piensos; su consulta sobre nuevas variedades es voluntaria y no existe una aprobación previa general de FDA para toda variedad nueva. EPA regula los protectores incorporados a las plantas (PIP), como algunas proteínas Bt, conforme a las leyes sobre plaguicidas. Por ello, describir todo el sistema estadounidense simplemente como «basado en el producto» resulta impreciso.
+
+Un tribunal federal anuló la norma SECURE de USDA de 2020 el 2 de diciembre de 2024. APHIS reanudó en 2025 los permisos y procedimientos relacionados. La norma anulada no debe presentarse como vigente ni como una exención general para todas las plantas SDN-1.
+
+### 7.2 Unión Europea: legislación vigente y Reglamento NGT de 2026
+La legislación europea sobre OMG, incluida la Directiva 2001/18/CE, también considera los métodos de obtención. En 2018, el Tribunal de Justicia de la Unión Europea resolvió que, en general, los organismos obtenidos mediante técnicas nuevas de mutagénesis entran en la legislación sobre OMG, con una excepción para técnicas usadas convencionalmente y con un largo historial de seguridad.
+
+El Reglamento (UE) 2026/1388 entró en vigor el 16 de julio de 2026 y se aplicará desde el 17 de julio de 2028. Hasta entonces, las plantas y los alimentos o piensos cubiertos obtenidos mediante mutagénesis dirigida y cisgénesis siguen sujetos a las normas actuales sobre OMG. El nuevo reglamento crea categorías diferenciadas para ciertas plantas NGT; no significa que todas las plantas SDN-1 ya estén exentas.
+
+### 7.3 Japón: decisiones separadas sobre medio ambiente, alimentos y etiquetado
+Según la Ley de Cartagena de Japón, la clasificación de un organismo editado depende en parte de si permanece ácido nucleico procesado fuera del organismo. Los organismos sin dicho ácido nucleico residual se consideran fuera del alcance de la ley para organismos vivos modificados. En asuntos agrícolas y ambientales, las autoridades solicitan información a los desarrolladores, la revisan antes de publicarla y no imponen por ello una obligación legal uniforme de notificación previa para todo organismo editado.
+
+En el procedimiento japonés vigente para alimentos, los desarrolladores consultan a la Agencia de Asuntos del Consumidor antes de la notificación; los productos que deban notificarse se declaran antes de su comercialización. Los alimentos sujetos a las normas sobre ADN recombinante requieren evaluación de seguridad. El etiquetado es un sistema separado: los alimentos editados clasificados fuera de la tecnología de ADN recombinante no están sujetos al etiquetado obligatorio de OMG; la información adicional de las empresas es voluntaria.
+
+
+Las normas pueden cambiar; consulte las autoridades para cada producto. Fuentes: [APHIS y SECURE](https://www.aphis.usda.gov/biotechnology/court-vacatur-2020-biotechnology-regulations), [FDA](https://www.fda.gov/food/food-new-plant-varieties/programs-food-new-plant-varieties), [EPA](https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/overview-plant-incorporated-protectants), [Comisión Europea](https://food.ec.europa.eu/plants/new-genomic-techniques/legislation-plants_en), [MAFF de Japón](https://www.maff.go.jp/j/syouan/nouan/carta/tetuduki/nbt_tetuzuki.html) y [CAA de Japón](https://www.caa.go.jp/policies/policy/standards_evaluation/bio/genome_edited_food/), [CAA genome-editing food labeling](https://www.caa.go.jp/policies/policy/food_labeling/quality/genome/assets/food_labeling_cms201_240401_03.pdf).
 
 ---
 

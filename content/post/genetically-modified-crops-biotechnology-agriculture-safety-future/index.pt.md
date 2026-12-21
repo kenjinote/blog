@@ -109,10 +109,24 @@ A concentração varia conforme cultura, país, ano e definição do mercado. A 
 - **Fluxo gênico**: O cruzamento depende da espécie, de parentes compatíveis e do local. Plantas espontâneas e cruzamentos de canola foram documentados; frequência e efeitos ecológicos devem ser avaliados separadamente. As distâncias de isolamento variam.
 - **Gestão da resistência**: O uso repetido de herbicidas com modos de ação semelhantes pode selecionar plantas daninhas resistentes. Refúgios sem Bt podem retardar a resistência sob certas premissas, mas não a impedem com garantia; exigências variam conforme característica, praga e região.
 
-## Capítulo 7: Regulação internacional comparada
-- **EUA e Brasil (Foco no Produto)**: Análise baseada nas características biológicas do produto final; isenção desregulamentada para cultivares SDN-1.
-- **União Europeia (Foco no Processo)**: Diretiva 2001/18/CE orientada pelo princípio da precaução; projeto de lei de 2023 propondo a flexibilização das plantas NGT-1.
-- **Japão**: Notificação prévia de linhagens SDN-1 com garantia de transparência pública.
+## Capítulo 7: Comparação dos sistemas regulatórios
+
+### 7.1 Estados Unidos: competências das agências
+A estrutura federal coordenada de 1986 distribui a supervisão conforme o uso e as leis aplicáveis. O USDA-APHIS trata de certos organismos modificados que podem representar riscos à saúde vegetal. A FDA tem responsabilidade principal pela segurança de alimentos e rações; sua consulta sobre novas variedades é voluntária, e não há aprovação prévia geral da FDA para toda nova variedade. A EPA regula protetores incorporados às plantas (PIP), como certas proteínas Bt, sob leis de pesticidas. Portanto, descrever todo o sistema dos EUA simplesmente como “baseado no produto” é impreciso.
+
+Um tribunal federal anulou a regra SECURE de 2020 do USDA em 2 de dezembro de 2024. A APHIS retomou em 2025 as permissões e procedimentos relacionados. A regra anulada não deve ser descrita como vigente nem como uma isenção geral para todas as plantas SDN-1.
+
+### 7.2 União Europeia: legislação vigente e Regulamento NGT de 2026
+A legislação europeia sobre OGM, incluindo a Diretiva 2001/18/CE, também considera os métodos usados para obter os organismos. Em 2018, o Tribunal de Justiça da União Europeia decidiu que organismos obtidos por novas técnicas de mutagênese estão, em geral, sujeitos à legislação de OGM, com exceção de técnicas usadas convencionalmente e com longo histórico de segurança.
+
+O Regulamento (UE) 2026/1388 entrou em vigor em 16 de julho de 2026 e será aplicado a partir de 17 de julho de 2028. Até lá, plantas e produtos alimentares ou rações abrangidos, obtidos por mutagênese direcionada e cisgênese, continuam sujeitos às regras atuais de OGM. O novo regulamento cria categorias distintas para certas plantas NGT; isso não significa que todas as plantas SDN-1 já estejam isentas.
+
+### 7.3 Japão: decisões distintas sobre ambiente, alimentos e rotulagem
+Pela Lei de Cartagena do Japão, a classificação de um organismo editado depende, em parte, de permanecer ou não ácido nucleico processado fora do organismo. Organismos sem esse ácido nucleico residual são tratados como fora do escopo da lei para organismos vivos modificados. Em assuntos agrícolas e ambientais, as autoridades solicitam informações aos desenvolvedores e as analisam antes da publicação; isso não cria uma obrigação legal uniforme de notificação prévia para todo organismo editado.
+
+No procedimento japonês atual de higiene alimentar, os desenvolvedores consultam a Agência de Assuntos do Consumidor antes da notificação; os produtos sujeitos à notificação devem ser comunicados antes da comercialização. Alimentos abrangidos pelas regras de DNA recombinante exigem avaliação de segurança. A rotulagem é um sistema separado: alimentos editados classificados fora da tecnologia de DNA recombinante não estão sujeitos à rotulagem obrigatória de OGM; informações adicionais das empresas são voluntárias.
+
+As regras podem mudar; consulte as autoridades para decisões sobre cada produto. Fontes: [APHIS e SECURE](https://www.aphis.usda.gov/biotechnology/court-vacatur-2020-biotechnology-regulations), [FDA](https://www.fda.gov/food/food-new-plant-varieties/programs-food-new-plant-varieties), [EPA](https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/overview-plant-incorporated-protectants), [Comissão Europeia](https://food.ec.europa.eu/plants/new-genomic-techniques/legislation-plants_en), [MAFF do Japão](https://www.maff.go.jp/j/syouan/nouan/carta/tetuduki/nbt_tetuzuki.html) e [Agência de Assuntos do Consumidor do Japão](https://www.caa.go.jp/policies/policy/standards_evaluation/bio/genome_edited_food/), [CAA genome-editing food labeling](https://www.caa.go.jp/policies/policy/food_labeling/quality/genome/assets/food_labeling_cms201_240401_03.pdf).
 
 ---
 

@@ -117,10 +117,24 @@ PG Economics估計，1996至2020年農民收入累計增加2,613億美元，其�
 - **基因流動**：雜交取決於作物、可交配近緣種及當地條件。已有油菜逸生植株及雜交紀錄；發生頻率與生態後果應分別評估。隔離要求因地而異。
 - **抗性管理**：反覆使用作用機制相近的除草劑可能選擇出抗性雜草。非Bt庇護區在特定假設下可延緩害蟲抗性，但不能保證永久阻止；面積與要求隨性狀、害蟲及地區而異。
 
-## 第7章：各國監管法規與標示制度比較
-- **美國（產物導向監管）**：USDA、FDA、EPA協同監管最終產物的屬性，SDN-1基因編輯作物在SECURE法規下獲得普遍豁免。
-- **歐盟（過程導向監管）**：堅守2001/18/EC指令與預防原則；面對氣候壓力，歐盟委員會於2023年正式提交放寬NGT-1植物監管的立法草案。
-- **日本（透明申報制）**：基改作物依據卡塔赫納法嚴審，SDN-1基因編輯品種經科學資訊核驗後直接登錄資訊公開名錄，高效銜接市場。
+## 第7章：監管制度比較
+
+### 7.1 美國：各機關依法律權限監管
+1986年建立的聯邦協調架構，依產品用途及各機關的法定權限分配監管職責。USDA-APHIS依植物保護法管理可能危害植物健康的部分基因改造生物。FDA主要負責食品與飼料安全；其新品種諮詢屬自願性質，並沒有適用所有新品種的一般性FDA上市前核准。EPA依農藥法規監管植物內生保護物質（PIP），例如某些Bt蛋白。因此，將美國整套制度簡單稱為「產物導向」並不精確。
+
+聯邦法院於2024年12月2日撤銷了USDA的2020年SECURE規則。APHIS於2025年恢復許可及相關程序。因此，不應把已撤銷的規則稱為現行法規，也不應說它概括豁免所有SDN-1作物。
+
+### 7.2 歐盟：現行基改法規與2026年NGT規則
+歐盟基改法規（包括指令2001/18/EC）也會考量生物的取得方式。歐盟法院於2018年裁定，較新的誘變技術所得生物通常適用基改法規；傳統上已使用且具有長期安全紀錄的技術則屬例外。
+
+歐盟規則2026/1388於2026年7月16日生效，並將自2028年7月17日起適用。在此之前，範圍內透過定向誘變及順式基因技術取得的植物及其食品、飼料仍適用現行基改法規。新規則為某些NGT植物建立不同類別，並不表示所有SDN-1植物現在都已豁免。
+
+### 7.3 日本：環境、食品與標示分開判斷
+依日本《卡塔赫納法》，基因編輯生物是否受管制，部分取決於編輯後是否仍有在生物體外處理的核酸殘留。沒有此類殘留核酸的生物，被歸類為不屬於該法所稱活體改造生物的範圍。農業與環境主管機關會向開發者索取資料，審查後公開；這不代表法律要求所有基因編輯生物一律事前申報。
+
+依日本現行食品衛生程序，開發者須在申報前與消費者廳事前諮詢；經判定須申報的產品必須在上市前申報。屬於重組DNA技術範圍的食品需要安全性審查。標示制度另行處理：被歸為不屬於重組DNA技術的基因編輯食品，不屬於強制基改標示範圍；業者額外提供資訊則屬自願。
+
+法規可能變動，個別產品請查閱主管機關最新說明。來源：[APHIS與SECURE](https://www.aphis.usda.gov/biotechnology/court-vacatur-2020-biotechnology-regulations)、[FDA](https://www.fda.gov/food/food-new-plant-varieties/programs-food-new-plant-varieties)、[EPA](https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/overview-plant-incorporated-protectants)、[歐盟執委會](https://food.ec.europa.eu/plants/new-genomic-techniques/legislation-plants_en)、[日本農林水產省](https://www.maff.go.jp/j/syouan/nouan/carta/tetuduki/nbt_tetuzuki.html)及[日本消費者廳](https://www.caa.go.jp/policies/policy/standards_evaluation/bio/genome_edited_food/), [CAA genome-editing food labeling](https://www.caa.go.jp/policies/policy/food_labeling/quality/genome/assets/food_labeling_cms201_240401_03.pdf)。
 
 ---
 

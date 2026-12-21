@@ -291,22 +291,24 @@ Non-Bt refuges are a resistance-management measure: they produce susceptible ins
 
 Refuge size, placement, and crop composition vary with target pest, Bt trait, and local regulation. Current U.S. EPA requirements include different proportions, such as 5%, 10%, 20%, or 50%, depending on crop and trait. A refuge does not guarantee that resistance will be prevented indefinitely; it is one part of resistance management that also depends on design, compliance, and monitoring. ([Current EPA refuge requirements](https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated); [EPA resistance-management paper](https://www.epa.gov/sites/default/files/2018-07/documents/position_paper_07132018.pdf))
 
-## Chapter 7: Comparative International Regulations
+## Chapter 7: Comparing Regulatory Systems
 
-### 7.1 The US Product-Based Coordinated Framework
-The United States regulates biotechnology through the 1986 Coordinated Framework:
-- **USDA-APHIS**: Evaluates potential agricultural plant pest risks.
-- **FDA**: Ensures food and nutritional safety.
-- **EPA**: Regulates Plant-Incorporated Protectants (PIPs) under pesticide statutes.
-The US operates on a **product-based philosophy**: regulation evaluates the biological properties of the final organism rather than the process used to create it. Under the revised SECURE Rule, SDN-1 genome-edited crops that could have been achieved via conventional breeding are exempt from burdensome GMO oversight.
+### 7.1 United States: Agency Roles Under Existing Statutes
+The 1986 Coordinated Framework assigns oversight according to intended use and each agency's statutory authority. USDA-APHIS addresses certain engineered organisms that may pose plant-health risks under the Plant Protection Act. FDA has primary responsibility for food and feed safety; its plant biotechnology consultation is voluntary, and there is no class-wide FDA premarket approval requirement for new plant varieties. EPA regulates plant-incorporated protectants (PIPs), such as pesticidal substances produced by Bt crops, under pesticide statutes. Because jurisdiction depends on the product and its use, describing the entire U.S. system as simply “product-based” is an oversimplification.
 
-### 7.2 The European Union's Precautionary Process-Based Model
-The EU enforces **Directive 2001/18/EC**, reflecting a **process-based philosophy** where any artificial genetic intervention triggers sweeping GMO mandates regardless of final composition. In 2018, the European Court of Justice (ECJ) ruled that genome-edited organisms are legally GMOs. However, facing climate instability and food inflation, the European Commission proposed a landmark legislative deregulation in July 2023 to exempt NGT-1 (SDN-1) plants from traditional GMO strictures.
+A federal district court vacated USDA's 2020 SECURE rule on December 2, 2024. APHIS restarted permitting, “Am I Regulated” requests, and related processes in 2025. The vacated rule should therefore not be described as current law or as a blanket exemption for SDN-1 crops.
 
-### 7.3 The Japanese Regulatory Pathway
-Japan utilizes a balanced regulatory approach:
-- Transgenic GMOs require rigorous environmental approvals under the domestic Cartagena Act and food safety certification under the Food Sanitation Act.
-- For genome-edited organisms (SDN-1), Japan implemented a forward-looking notification framework: developers submit pre-market scientific dossiers demonstrating target specificity and the complete absence of foreign vector sequences, maintaining transparency via a public registry.
+### 7.2 European Union: Current GMO Law and the 2026 NGT Regulation
+EU GMO legislation, including Directive 2001/18/EC, defines its scope with regard to how organisms are obtained. In 2018, the Court of Justice of the European Union held that organisms obtained through newer mutagenesis techniques generally fall under GMO legislation, while techniques conventionally used in several applications with a long safety record are exempt.
+
+Regulation (EU) 2026/1388 entered into force on July 16, 2026, and will apply from July 17, 2028. Until then, plants and food or feed from the covered targeted-mutagenesis and cisgenesis techniques remain subject to the existing GMO rules. The new regulation creates differentiated categories for certain NGT plants; it does not mean that all SDN-1 plants are already exempt.
+
+### 7.3 Japan: Separate Environmental, Food, and Labeling Decisions
+Under Japan's Cartagena Act, whether a genome-edited organism is a regulated living modified organism depends in part on whether nucleic acid processed outside the organism remains. Organisms without such remaining nucleic acid are treated as outside that Act's LMO scope. For agricultural and environmental matters, authorities request information from developers and use prior consultation and expert review before making information public; this is not a blanket statutory premarket notification requirement for every genome-edited organism.
+
+Under Japan’s current food-hygiene procedure, developers consult the Consumer Affairs Agency before notification; products determined to require notification must be notified before marketing. Foods that fall under recombinant-DNA rules require a safety review. Labeling is a separate system: genome-edited foods classified outside recombinant-DNA technology are outside mandatory GMO labeling, while additional information from businesses is voluntary.
+
+Rules and procedures can change, so check the relevant authority for a product-specific decision. Sources: [USDA-APHIS](https://www.aphis.usda.gov/web/biotechnology/regulations), [SECURE rule vacatur and resumed processes](https://www.aphis.usda.gov/biotechnology/court-vacatur-2020-biotechnology-regulations), [FDA](https://www.fda.gov/food/food-new-plant-varieties/programs-food-new-plant-varieties), [EPA](https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/overview-plant-incorporated-protectants), [European Commission](https://food.ec.europa.eu/plants/new-genomic-techniques/legislation-plants_en), [Japan MAFF](https://www.maff.go.jp/j/syouan/nouan/carta/tetuduki/nbt_tetuzuki.html), and [Japan CAA](https://www.caa.go.jp/policies/policy/standards_evaluation/bio/genome_edited_food/), [CAA genome-editing food labeling](https://www.caa.go.jp/policies/policy/food_labeling/quality/genome/assets/food_labeling_cms201_240401_03.pdf).
 
 ---
 

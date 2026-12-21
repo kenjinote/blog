@@ -117,10 +117,24 @@ PG Economics는 1996~2020년 농가 소득 증가 누계를 2,613억 달러로 �
 - **유전자 흐름**: 교잡은 작물, 교배 가능한 근연종, 지역 조건에 따라 달라집니다. 유채의 야생화 개체와 교잡 사례가 보고되었으며, 발생 빈도와 생태적 결과는 따로 평가해야 합니다. 격리 거리는 지역별로 다릅니다.
 - **저항성 관리**: 비슷한 작용기작의 제초제를 반복 사용하면 저항성 잡초가 선택될 수 있습니다. 비-Bt 피난처는 특정 가정 아래 저항성의 확산을 늦출 수 있지만 영구 차단을 보장하지 않으며, 면적과 요건은 형질·해충·지역마다 다릅니다.
 
-## 제7장: 국제 규제 제도 및 표시제 비교
-- **미국 (산물 중심)**: USDA, FDA, EPA 협력 체계; SDN-1 게놈편집 작물 규제 면제(SECURE 규정).
-- **EU (과정 중심)**: 2001/18/EC 지침과 사전예방원칙; 2023년 NGT-1 완화 법안 추진.
-- **일본**: 카르타헤나법 엄격 심사 및 SDN-1 사전 신고 정보공개 제도 운용.
+## 제7장: 규제 제도 비교
+
+### 7.1 미국: 기관별 법적 관할
+1986년 연방 협력 체계는 용도와 각 기관의 법적 권한에 따라 감독을 나눈다. USDA-APHIS는 식물 건강에 위험을 줄 수 있는 일부 유전자변형 생물을 식물보호법에 따라 다룬다. FDA는 식품·사료 안전을 주로 담당하며, 신규 식물 품종 상담은 자발적이고 모든 신규 품종에 일률적인 FDA 사전승인 제도가 있는 것은 아니다. EPA는 Bt 단백질 등 식물이 만들어 내는 식물 내재성 보호물질(PIP)을 농약 법령에 따라 규제한다. 따라서 미국 체계 전체를 단순히 ‘산물 중심’이라고 부르는 것은 부정확하다.
+
+연방 법원은 2024년 12월 2일 USDA의 2020년 SECURE 규정을 무효화했다. APHIS는 2025년에 허가와 관련 절차를 재개했다. 따라서 무효화된 규정을 현행법이나 모든 SDN-1 작물의 포괄적 면제로 설명해서는 안 된다.
+
+### 7.2 유럽연합: 현행 GMO 법과 2026년 NGT 규정
+EU의 GMO 법령(지침 2001/18/EC 포함)은 생물을 만든 방법도 고려한다. EU 사법재판소는 2018년 새로운 돌연변이 유발 기술로 얻은 생물은 원칙적으로 GMO 법 적용 대상이라고 판단했으며, 전통적으로 사용되고 안전 이력이 긴 기술은 예외로 두었다.
+
+규정 (EU) 2026/1388은 2026년 7월 16일 발효되었고 2028년 7월 17일부터 적용된다. 그때까지 대상이 되는 표적 돌연변이 유발 및 시스제네시스 유래 식물과 식품·사료는 기존 GMO 규칙을 따른다. 새 규정은 일부 NGT 식물을 구분하는 체계를 만들며, 모든 SDN-1 식물이 이미 면제되었다는 뜻은 아니다.
+
+### 7.3 일본: 환경·식품·표시를 각각 판단
+일본 카르타헤나법에서 유전자편집 생물의 규제 여부는 편집 후 생물 밖에서 가공한 핵산이 남아 있는지 등에 따라 판단한다. 그러한 외래 핵산이 남지 않은 생물은 이 법의 유전자변형생물체 범위 밖으로 정리된다. 농업·환경 분야에서는 당국이 개발자에게 정보를 요청하고 공개 전에 검토한다. 이것이 모든 유전자편집 생물에 일률적인 법정 사전신고 의무가 있다는 뜻은 아니다.
+
+현재 일본 식품위생 절차에서는 신고 전에 소비자청과 사전상담을 하며, 신고 대상으로 판단된 품목은 판매 전에 신고해야 한다. 재조합 DNA 기술에 해당하는 식품은 안전성 심사가 필요하다. 표시 제도는 별개다. 재조합 DNA 기술에 해당하지 않는 것으로 분류된 유전자편집 식품은 의무 GMO 표시 대상이 아니며, 사업자의 추가 정보 제공은 자율적이다.
+
+제도는 바뀔 수 있으므로 품목별 판단은 공식 안내를 확인한다. 출처: [APHIS와 SECURE](https://www.aphis.usda.gov/biotechnology/court-vacatur-2020-biotechnology-regulations), [FDA](https://www.fda.gov/food/food-new-plant-varieties/programs-food-new-plant-varieties), [EPA](https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/overview-plant-incorporated-protectants), [유럽연합 집행위원회](https://food.ec.europa.eu/plants/new-genomic-techniques/legislation-plants_en), [일본 농림수산성](https://www.maff.go.jp/j/syouan/nouan/carta/tetuduki/nbt_tetuzuki.html), [일본 소비자청](https://www.caa.go.jp/policies/policy/standards_evaluation/bio/genome_edited_food/), [CAA genome-editing food labeling](https://www.caa.go.jp/policies/policy/food_labeling/quality/genome/assets/food_labeling_cms201_240401_03.pdf)。
 
 ---
 

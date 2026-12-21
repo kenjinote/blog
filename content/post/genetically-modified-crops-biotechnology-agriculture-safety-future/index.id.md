@@ -109,10 +109,24 @@ Konsentrasi pasar benih berbeda menurut tanaman, negara, tahun, dan definisi pas
 - **Aliran gen**: Persilangan bergantung pada spesies tanaman, kerabat yang kompatibel, dan lokasi. Tanaman canola liar dan persilangan telah ditemukan; frekuensi serta dampak ekologisnya perlu dinilai terpisah. Jarak isolasi berbeda-beda.
 - **Pengelolaan resistensi**: Penggunaan berulang herbisida dengan cara kerja serupa dapat menyeleksi gulma resisten. Refuge non-Bt dapat memperlambat resistensi dengan asumsi tertentu, tetapi tidak menjamin pencegahan; ketentuan berbeda menurut sifat, hama, dan wilayah.
 
-## Bab 7: Perbandingan Regulasi Internasional
-- **Amerika Serikat (Berbasis Produk)**: Regulasi terkoordinasi USDA, FDA, EPA; tanaman SDN-1 dibebaskan dari aturan GMO di bawah aturan SECURE.
-- **Uni Eropa (Berbasis Proses)**: Direktif 2001/18/EC dengan prinsip kehati-hatian; proposal 2023 untuk menderegulasi tanaman NGT-1.
-- **Jepang**: Notifikasi transparan sebelum komersialisasi tanaman SDN-1 tanpa aturan kaku GMO.
+## Bab 7: Perbandingan Sistem Regulasi
+
+### 7.1 Amerika Serikat: kewenangan tiap lembaga
+Kerangka Koordinasi federal tahun 1986 membagi pengawasan menurut tujuan penggunaan dan undang-undang yang berlaku. USDA-APHIS menangani organisme hasil rekayasa tertentu yang dapat berisiko bagi kesehatan tanaman. FDA terutama bertanggung jawab atas keamanan pangan dan pakan; konsultasi varietas tanaman baru bersifat sukarela dan tidak ada persetujuan awal FDA yang berlaku umum untuk semua varietas baru. EPA mengatur pelindung yang diproduksi tanaman (PIP), seperti protein Bt tertentu, berdasarkan hukum pestisida. Karena itu, menyebut seluruh sistem AS sekadar “berbasis produk” kurang tepat.
+
+Pengadilan federal membatalkan aturan SECURE USDA tahun 2020 pada 2 Desember 2024. APHIS melanjutkan kembali perizinan dan proses terkait pada 2025. Aturan yang dibatalkan itu tidak boleh disebut masih berlaku atau sebagai pengecualian umum bagi semua tanaman SDN-1.
+
+### 7.2 Uni Eropa: hukum GMO saat ini dan Regulasi NGT 2026
+Hukum GMO Uni Eropa, termasuk Directive 2001/18/EC, juga mempertimbangkan metode yang digunakan untuk memperoleh organisme. Pada 2018, Mahkamah Uni Eropa memutuskan bahwa organisme dari teknik mutagenesis baru pada umumnya tercakup hukum GMO, dengan pengecualian bagi teknik yang telah lama digunakan secara konvensional dan memiliki rekam jejak keamanan panjang.
+
+Regulasi (EU) 2026/1388 mulai berlaku pada 16 Juli 2026 dan akan diterapkan mulai 17 Juli 2028. Sampai saat itu, tanaman serta pangan/pakan yang tercakup dan dihasilkan melalui mutagenesis terarah atau cisgenesis tetap tunduk pada aturan GMO yang berlaku. Regulasi baru membentuk kategori berbeda untuk NGT tertentu; bukan berarti semua tanaman SDN-1 sudah dikecualikan.
+
+### 7.3 Jepang: keputusan lingkungan, pangan, dan label terpisah
+Menurut Undang-Undang Cartagena Jepang, klasifikasi organisme hasil penyuntingan genom antara lain bergantung pada apakah asam nukleat yang diproses di luar organisme masih tersisa setelah penyuntingan. Organisme tanpa sisa asam nukleat tersebut dianggap berada di luar cakupan LMO undang-undang itu. Untuk urusan pertanian dan lingkungan, otoritas meminta informasi dari pengembang dan meninjaunya sebelum dipublikasikan; hal ini bukan kewajiban hukum pemberitahuan awal yang seragam bagi setiap organisme hasil penyuntingan.
+
+Dalam prosedur keamanan pangan Jepang saat ini, pengembang berkonsultasi dengan Badan Urusan Konsumen sebelum pemberitahuan; produk yang diwajibkan untuk diberitahukan harus dilaporkan sebelum dipasarkan. Pangan yang tercakup dalam aturan DNA rekombinan memerlukan penilaian keamanan. Pelabelan merupakan sistem terpisah: pangan hasil penyuntingan yang diklasifikasikan di luar teknologi DNA rekombinan tidak termasuk label GMO wajib; informasi tambahan dari perusahaan bersifat sukarela.
+
+Aturan dapat berubah; periksa sumber resmi untuk keputusan tiap produk: [APHIS dan SECURE](https://www.aphis.usda.gov/biotechnology/court-vacatur-2020-biotechnology-regulations), [FDA](https://www.fda.gov/food/food-new-plant-varieties/programs-food-new-plant-varieties), [EPA](https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/overview-plant-incorporated-protectants), [Komisi Eropa](https://food.ec.europa.eu/plants/new-genomic-techniques/legislation-plants_en), [MAFF Jepang](https://www.maff.go.jp/j/syouan/nouan/carta/tetuduki/nbt_tetuzuki.html), dan [CAA Jepang](https://www.caa.go.jp/policies/policy/standards_evaluation/bio/genome_edited_food/), [CAA genome-editing food labeling](https://www.caa.go.jp/policies/policy/food_labeling/quality/genome/assets/food_labeling_cms201_240401_03.pdf)。
 
 ---
 

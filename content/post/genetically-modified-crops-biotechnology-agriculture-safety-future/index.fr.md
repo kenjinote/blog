@@ -109,10 +109,24 @@ La concentration varie selon la culture, le pays, l'année et la définition du 
 - **Flux de gènes** : Les croisements dépendent de l’espèce, des apparentés compatibles et du lieu. Des repousses et des croisements de colza ont été documentés ; leur fréquence et leurs effets écologiques doivent être évalués séparément. Les distances d’isolement varient.
 - **Gestion de la résistance** : La répétition d’herbicides aux modes d’action similaires peut sélectionner des adventices résistantes. Les refuges non-Bt peuvent ralentir la résistance sous certaines hypothèses, sans la prévenir à coup sûr ; les exigences varient selon le caractère, le ravageur et la région.
 
-## Chapitre 7 : Régulations internationales comparées
-- **États-Unis (Approche Produit)** : Cadre coordonné USDA, FDA, EPA ; exemption réglementaire des plantes éditées SDN-1.
-- **Union Européenne (Approche Processus)** : Directive 2001/18/CE ; proposition législative historique de la Commission européenne en 2023 pour déréguler les plantes NGT-1.
-- **Japon (Voie Hybride)** : Enregistrement transparent préalable des variétés SDN-1 sans le statut restrictif d'OGM.
+## Chapitre 7 : Comparaison des systèmes réglementaires
+
+### 7.1 États-Unis : compétences des agences
+Le cadre fédéral coordonné de 1986 répartit la surveillance selon l’usage prévu et les lois applicables. USDA-APHIS traite certains organismes modifiés susceptibles de présenter un risque pour la santé des plantes. La FDA assume la responsabilité principale de la sécurité des aliments et des aliments pour animaux ; sa consultation sur les nouvelles variétés est volontaire et il n’existe pas d’autorisation préalable générale de la FDA pour toute nouvelle variété. L’EPA réglemente les protecteurs incorporés aux plantes (PIP), comme certaines protéines Bt, selon les lois sur les pesticides. Résumer l’ensemble du système américain comme « fondé sur le produit » est donc inexact.
+
+Un tribunal fédéral a annulé la règle SECURE de l’USDA de 2020 le 2 décembre 2024. L’APHIS a repris en 2025 les procédures de permis et les démarches connexes. Cette règle annulée ne doit pas être présentée comme actuellement en vigueur ni comme une exemption générale des plantes SDN-1.
+
+### 7.2 Union européenne : droit actuel et règlement NGT de 2026
+La législation européenne sur les OGM, dont la directive 2001/18/CE, tient aussi compte des méthodes d’obtention. En 2018, la Cour de justice de l’Union européenne a jugé que les organismes issus de nouvelles techniques de mutagenèse relèvent en principe du droit sur les OGM, avec une exception pour les techniques utilisées de façon conventionnelle et bénéficiant d’un long historique de sécurité.
+
+Le règlement (UE) 2026/1388 est entré en vigueur le 16 juillet 2026 et s’appliquera à partir du 17 juillet 2028. D’ici là, les plantes et produits alimentaires ou aliments pour animaux couverts, issus de la mutagenèse ciblée et de la cisgenèse, restent soumis aux règles actuelles sur les OGM. Le nouveau règlement crée des catégories distinctes pour certaines plantes NGT ; il ne signifie pas que toutes les plantes SDN-1 sont déjà exemptées.
+
+### 7.3 Japon : décisions distinctes pour l’environnement, l’alimentation et l’étiquetage
+Au titre de la loi japonaise de Cartagena, le classement d’un organisme édité dépend notamment de la présence éventuelle d’acide nucléique traité à l’extérieur de l’organisme après l’édition. Les organismes sans acide nucléique externe résiduel sont considérés comme hors du champ de cette loi sur les organismes vivants modifiés. Pour l’agriculture et l’environnement, les autorités demandent des informations aux développeurs et les examinent avant publication ; cela ne crée pas une obligation légale uniforme de notification préalable pour chaque organisme édité.
+
+Dans la procédure japonaise actuelle sur les aliments, les développeurs consultent l’Agence de la consommation avant la notification ; les produits soumis à cette obligation doivent être déclarés avant leur mise sur le marché. Les aliments relevant de la technologie de l’ADN recombinant nécessitent une évaluation de sécurité. L’étiquetage est distinct : les aliments édités classés hors de cette technologie ne relèvent pas de l’étiquetage obligatoire des OGM ; les informations supplémentaires des entreprises sont volontaires.
+
+Les règles évoluent ; vérifier les décisions applicables à chaque produit auprès des autorités. Sources : [APHIS et SECURE](https://www.aphis.usda.gov/biotechnology/court-vacatur-2020-biotechnology-regulations), [FDA](https://www.fda.gov/food/food-new-plant-varieties/programs-food-new-plant-varieties), [EPA](https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/overview-plant-incorporated-protectants), [Commission européenne](https://food.ec.europa.eu/plants/new-genomic-techniques/legislation-plants_en), [MAFF du Japon](https://www.maff.go.jp/j/syouan/nouan/carta/tetuduki/nbt_tetuzuki.html) et [Agence japonaise de la consommation](https://www.caa.go.jp/policies/policy/standards_evaluation/bio/genome_edited_food/), [CAA genome-editing food labeling](https://www.caa.go.jp/policies/policy/food_labeling/quality/genome/assets/food_labeling_cms201_240401_03.pdf).
 
 ---
 

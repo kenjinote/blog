@@ -110,10 +110,24 @@ Die Marktkonzentration unterscheidet sich nach Kultur, Land, Jahr und Marktdefin
 - **Genfluss**: Kreuzungen hängen von Pflanzenart, kompatiblen Verwandten und Standort ab. Bei Raps wurden Auskreuzung und verwilderte Pflanzen dokumentiert; Häufigkeit und ökologische Folgen sind gesondert zu bewerten. Abstandsregeln sind nicht überall gleich.
 - **Resistenzmanagement**: Wiederholter Einsatz ähnlicher Herbizide kann resistente Unkräuter selektieren. Nicht-Bt-Refugien können die Resistenzentwicklung unter bestimmten Annahmen verlangsamen, verhindern sie aber nicht garantiert. Größe und Auflagen unterscheiden sich nach Bt-Merkmal, Schädling und Region.
 
-## Kapitel 7: Internationale Regulierungssysteme im Vergleich
-- **USA (Produktansatz)**: Coordinated Framework (USDA, FDA, EPA) bewertet Eigenschaften des Endprodukts; SDN-1-Pflanzen sind weitgehend von GVO-Auflagen befreit.
-- **EU (Prozessansatz)**: Richtlinie 2001/18/EG und Vorsorgeprinzip. Nach dem EuGH-Urteil 2018 legte die EU-Kommission 2023 einen Gesetzentwurf zur Deregulierung von NGT-1-Pflanzen vor.
-- **Japan (Transparenzmodell)**: Strenge GVO-Kontrollen nach dem Cartagena-Gesetz bei gleichzeitiger unbürokratischer Vorab-Meldepflicht für SDN-1.
+## Kapitel 7: Regulierungssysteme im Vergleich
+
+### 7.1 USA: Zuständigkeiten der Behörden
+Der 1986 geschaffene Coordinated Framework verteilt die Aufsicht nach Verwendungszweck und gesetzlicher Zuständigkeit. USDA-APHIS erfasst bestimmte veränderte Organismen mit möglichen Risiken für die Pflanzengesundheit. Die FDA ist hauptsächlich für die Sicherheit von Lebens- und Futtermitteln zuständig; ihre Beratung zu neuen Pflanzensorten ist freiwillig, und es gibt keine allgemeine FDA-Vorabzulassung für jede neue Sorte. Die EPA reguliert pflanzeneigene Schutzstoffe (PIPs), etwa bestimmte Bt-Proteine, nach dem Pestizidrecht. Das US-System pauschal als rein „produktbasiert“ zu bezeichnen, greift daher zu kurz.
+
+Ein Bundesgericht hob die SECURE-Regel des USDA von 2020 am 2. Dezember 2024 auf. APHIS nahm 2025 Genehmigungs- und damit verbundene Verfahren wieder auf. Die aufgehobene Regel ist daher nicht als geltendes Recht oder als pauschale Ausnahme für SDN-1-Pflanzen darzustellen.
+
+### 7.2 EU: geltendes GMO-Recht und NGT-Verordnung 2026
+Das EU-Gentechnikrecht, einschließlich der Richtlinie 2001/18/EG, berücksichtigt auch die Verfahren, mit denen Organismen erzeugt werden. Der Gerichtshof der Europäischen Union entschied 2018, dass Organismen aus neueren Mutageneseverfahren grundsätzlich unter das GMO-Recht fallen; für traditionell verwendete Verfahren mit langer Sicherheitsbilanz gilt eine Ausnahme.
+
+Die Verordnung (EU) 2026/1388 trat am 16. Juli 2026 in Kraft und gilt ab dem 17. Juli 2028. Bis dahin bleiben Pflanzen und daraus hergestellte Lebens- und Futtermittel aus den erfassten gezielten Mutagenese- und Cisgeneseverfahren dem bisherigen GMO-Recht unterstellt. Die neue Verordnung schafft abgestufte Kategorien für bestimmte NGT-Pflanzen; sie befreit nicht bereits jetzt alle SDN-1-Pflanzen.
+
+### 7.3 Japan: getrennte Umwelt-, Lebensmittel- und Kennzeichnungsregeln
+Nach Japans Cartagena-Gesetz hängt die Einstufung eines genom-editierten Organismus unter anderem davon ab, ob nach der Bearbeitung außerhalb des Organismus verarbeitete Nukleinsäure verbleibt. Organismen ohne solche verbliebene Nukleinsäure gelten als außerhalb des LMO-Geltungsbereichs dieses Gesetzes. Für Landwirtschaft und Umwelt bitten Behörden Entwickler um Informationen und prüfen diese vor der Veröffentlichung; daraus folgt keine einheitliche gesetzliche Vorabmeldepflicht für jeden genom-editierten Organismus.
+
+Nach dem aktuellen japanischen Verfahren konsultieren Entwickler vor der Meldung die Verbraucherbehörde. Für Produkte, für die eine Meldung erforderlich ist, muss diese vor dem Inverkehrbringen erfolgen. Lebensmittel im Anwendungsbereich der rekombinanten DNA-Technik benötigen eine Sicherheitsprüfung. Die Kennzeichnung ist getrennt geregelt: Als nicht unter die rekombinante DNA-Technik fallend eingestufte genom-editierte Lebensmittel unterliegen nicht der verpflichtenden GVO-Kennzeichnung; zusätzliche Verbraucherinformationen durch Unternehmen sind freiwillig.
+
+Die Regeln können sich ändern; produktspezifische Entscheidungen sind bei den Behörden zu prüfen. Quellen: [APHIS und SECURE](https://www.aphis.usda.gov/biotechnology/court-vacatur-2020-biotechnology-regulations), [FDA](https://www.fda.gov/food/food-new-plant-varieties/programs-food-new-plant-varieties), [EPA](https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/overview-plant-incorporated-protectants), [Europäische Kommission](https://food.ec.europa.eu/plants/new-genomic-techniques/legislation-plants_en), [MAFF Japan](https://www.maff.go.jp/j/syouan/nouan/carta/tetuduki/nbt_tetuzuki.html) und [japanische Verbraucherbehörde](https://www.caa.go.jp/policies/policy/standards_evaluation/bio/genome_edited_food/), [CAA genome-editing food labeling](https://www.caa.go.jp/policies/policy/food_labeling/quality/genome/assets/food_labeling_cms201_240401_03.pdf).
 
 ---
 

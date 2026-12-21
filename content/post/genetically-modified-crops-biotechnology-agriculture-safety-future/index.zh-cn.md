@@ -117,10 +117,24 @@ PG Economics估算，1996—2020年农户收入累计增加2,613亿美元，其�
 - **基因流动**：杂交取决于作物、可交配近缘种和当地条件。已有油菜逸生植株及杂交的记录；发生频率与生态后果应分别评估。隔离要求因地而异。
 - **抗性治理**：反复使用作用机制相近的除草剂可能选择出抗性杂草。非Bt庇护区在特定假设下可延缓害虫抗性，但不能保证永久阻止；面积和要求随性状、害虫及地区而变。
 
-## 第7章：各国法律法规与标识制度比较
-- **美国（产品导向监管）**：USDA、FDA、EPA协同监管最终产物的属性，SDN-1基因编辑作物在SECURE法规下获得普遍豁免。
-- **欧盟（过程导向监管）**：坚守2001/18/EC指令与预防原则；面对气候压力，欧盟委员会于2023年正式提交放松NGT-1植物监管的立法草案。
-- **日本（透明申报制）**：转基因作物依据卡塔赫纳法严审，SDN-1基因编辑品种经科学信息核验后直接登录信息公开名录，高效衔接市场。
+## 第7章：监管制度比较
+
+### 7.1 美国：各机构按法定职责监管
+1986年建立的联邦协调框架按照产品用途和各机构的法定权限分配监管职责。USDA-APHIS依据植物保护法管理可能危害植物健康的部分基因改造生物。FDA主要负责食品和饲料安全；其新品种咨询是自愿的，并不存在适用于所有新品种的一般性FDA上市前审批。EPA依据农药法规监管植物内生保护物质（PIP），例如某些Bt蛋白。因此，把美国整个制度简单概括为“产品导向”并不准确。
+
+联邦法院于2024年12月2日撤销了USDA的2020年SECURE规则。APHIS于2025年恢复许可及相关程序。因此，不应把已撤销的规则称为现行法规，也不应称其普遍豁免所有SDN-1作物。
+
+### 7.2 欧盟：现行转基因法规与2026年NGT法规
+欧盟转基因法规（包括指令2001/18/EC）也考虑生物体的获得方式。欧盟法院2018年裁定，较新的诱变技术所得生物通常适用转基因法规；传统上已使用且安全记录悠久的技术属于例外。
+
+欧盟法规2026/1388于2026年7月16日生效，并将自2028年7月17日起适用。在此之前，范围内通过定向诱变和顺式基因技术获得的植物及其食品、饲料仍适用现行转基因法规。新法规为某些NGT植物设立不同类别，并不表示所有SDN-1植物现在都已豁免。
+
+### 7.3 日本：环境、食品和标签分别判断
+根据日本《卡塔赫纳法》，基因编辑生物的监管分类部分取决于编辑后是否仍含有在生物体外加工的核酸。没有此类残留核酸的生物被归为不属于该法所称活体改性生物的范围。农业和环境领域的主管部门会向开发者索取资料、审查后公开；这不等于法律要求所有基因编辑生物都必须统一事前申报。
+
+按照日本现行食品卫生程序，开发者须在申报前与消费者厅进行事前咨询；经判断需要申报的产品必须在上市前申报。属于重组DNA技术范围的食品需要进行安全性审查。标签制度另行处理：被归为不属于重组DNA技术的基因编辑食品不属于强制转基因标签范围，企业额外提供信息则属自愿。
+
+法规可能变化，具体产品应查阅主管部门最新说明。来源：[APHIS和SECURE](https://www.aphis.usda.gov/biotechnology/court-vacatur-2020-biotechnology-regulations)、[FDA](https://www.fda.gov/food/food-new-plant-varieties/programs-food-new-plant-varieties)、[EPA](https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/overview-plant-incorporated-protectants)、[欧盟委员会](https://food.ec.europa.eu/plants/new-genomic-techniques/legislation-plants_en)、[日本农林水产省](https://www.maff.go.jp/j/syouan/nouan/carta/tetuduki/nbt_tetuzuki.html)和[日本消费者厅](https://www.caa.go.jp/policies/policy/standards_evaluation/bio/genome_edited_food/), [CAA genome-editing food labeling](https://www.caa.go.jp/policies/policy/food_labeling/quality/genome/assets/food_labeling_cms201_240401_03.pdf)。
 
 ---
 
