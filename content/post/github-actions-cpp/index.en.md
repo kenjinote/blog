@@ -196,7 +196,7 @@ Amdahl's law defines the theoretical maximum speedup $S(N)$ when using $N$ proce
 
 $$ S(N) = \frac{1}{(1 - P) + \frac{P}{N}} $$
 
-In the C++ build process, compiling each translation unit (`.cpp` file) of the source code is completely independent and can be parallelized. On the other hand, CMake configuration and the final binary linking phase are fundamentally executed serially (cannot be parallelized).
+Separate translation units (`.cpp` files) can usually be compiled in parallel when dependencies and generated-file constraints allow it. CMake configuration normally happens before the build; linking an individual target is usually serial, while independent targets can be built and linked concurrently.
 
 Suppose that out of the total build time of a project, 80% is the compilation phase ($P = 0.8$) and 20% is the serial phase ($1 - P = 0.2$).
 GitHub-hosted runner CPU counts vary by repository visibility, plan, and runner label. The calculation below uses $N = 2$ as an example; check the [official runner specifications](https://docs.github.com/en/actions/reference/runners/github-hosted-runners) for the runner you select.
@@ -214,7 +214,9 @@ Furthermore, let's consider cost calculations. The total usage cost $C_{total}$ 
 
 $$ C_{total} = \sum_{i=1}^{M} \left( T_i \times R_i \right) $$
 
-Reducing build times not only speeds up the feedback loop but also directly leads to reduced operating costs for the project (especially for private repositories). For further speedups, introducing `ccache` to cache compilation results is an effective technique.
+This is a simplified estimate, not an exact bill; $M$ is the number of jobs. Billable time is rounded up to the next minute for each job, and rates and included usage depend on runner type and plan. See the [official pricing](https://docs.github.com/en/billing/reference/actions-runner-pricing) for current terms.
+
+Reducing build times not only speeds up the feedback loop but also directly leads to reduced operating costs for the project (especially for private repositories). For further speedups, introducing `ccache` to cache compilation results is an effective technique. To reuse `ccache` results across CI runs, persist its cache directory with the GitHub Actions cache or equivalent storage.
 
 ## 6. Integrating Automated Testing and Sanitizers
 

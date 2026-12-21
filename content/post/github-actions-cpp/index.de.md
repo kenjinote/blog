@@ -196,7 +196,7 @@ Das Amdahlsche Gesetz definiert die theoretische maximale Geschwindigkeitssteige
 
 $$ S(N) = \frac{1}{(1 - P) + \frac{P}{N}} $$
 
-Im C++-Buildprozess ist die Kompilierung jeder Übersetzungseinheit (Translation Unit: `.cpp`-Datei) völlig unabhängig und kann parallelisiert werden. Andererseits sind die CMake-Konfiguration und die finale Link-Phase der Binärdatei im Wesentlichen sequenzielle Prozesse (nicht parallelisierbar).
+Einzelne Übersetzungseinheiten (`.cpp`-Dateien) lassen sich parallel kompilieren, sofern Abhängigkeiten und generierte Dateien dies zulassen. Die CMake-Konfiguration erfolgt normalerweise vor dem Build; einzelne Targets werden meist seriell gelinkt, unabhängige Targets können jedoch parallel gebaut und gelinkt werden.
 
 Angenommen, 80 % der gesamten Build-Zeit des Projekts entfallen auf die Kompilierungsphase ($P = 0.8$) und 20 % auf die sequenzielle Phase ($1 - P = 0.2$).
 Die CPU-Anzahl von GitHub-hosted Runnern hängt von Repository-Sichtbarkeit, Tarif und Runner-Label ab. Die folgende Rechnung verwendet $N = 2$ als Beispiel. Prüfe die [offiziellen Runner-Spezifikationen](https://docs.github.com/en/actions/reference/runners/github-hosted-runners) für den gewählten Runner.
@@ -214,7 +214,9 @@ Darüber hinaus berücksichtigen wir die Kostenberechnung. Die Gesamtkosten $C_{
 
 $$ C_{total} = \sum_{i=1}^{M} \left( T_i \times R_i \right) $$
 
-Die Reduzierung der Build-Zeit beschleunigt nicht nur die Feedback-Schleife, sondern führt auch direkt zu einer Senkung der Betriebskosten des Projekts (insbesondere bei privaten Repositories). Wenn noch mehr Geschwindigkeit gefordert ist, ist die Einführung von `ccache` zum Cachen der Kompilierungsergebnisse eine effektive Methode.
+Dies ist eine vereinfachte Schätzung, keine genaue Rechnung; $M$ ist die Jobanzahl. Abrechenbare Zeit wird pro Job auf die nächste Minute aufgerundet, Preise und enthaltenes Guthaben hängen von Runner-Typ und Tarif ab. Aktuelle Bedingungen finden Sie in der [offiziellen Preisliste](https://docs.github.com/en/billing/reference/actions-runner-pricing).
+
+Die Reduzierung der Build-Zeit beschleunigt nicht nur die Feedback-Schleife, sondern führt auch direkt zu einer Senkung der Betriebskosten des Projekts (insbesondere bei privaten Repositories). Wenn noch mehr Geschwindigkeit gefordert ist, ist die Einführung von `ccache` zum Cachen der Kompilierungsergebnisse eine effektive Methode. Um `ccache`-Ergebnisse zwischen CI-Läufen wiederzuverwenden, speichern und laden Sie das Cache-Verzeichnis über den GitHub-Actions-Cache oder einen vergleichbaren Speicher.
 
 ## 6. Automatisierte Tests und Integration von Sanitizers
 

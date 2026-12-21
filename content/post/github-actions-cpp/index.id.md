@@ -196,7 +196,7 @@ Hukum Amdahl mendefinisikan peningkatan kecepatan maksimum teoritis $S(N)$ saat 
 
 $$ S(N) = \frac{1}{(1 - P) + \frac{P}{N}} $$
 
-Dalam proses build C++, kompilasi dari setiap unit terjemahan (Translation Unit: file `.cpp`) dari kode sumber sepenuhnya independen dan dapat diparalelkan. Di sisi lain, konfigurasi CMake dan fase penautan (link) binary akhir pada dasarnya dieksekusi secara serial (tidak dapat diparalelkan).
+Unit terjemahan (`.cpp`) biasanya dapat dikompilasi secara paralel jika dependensi dan file hasil generasi memungkinkan. Konfigurasi CMake umumnya berlangsung sebelum build; linking satu target biasanya berurutan, sedangkan target independen dapat dibangun dan di-link secara paralel.
 
 Misalkan, dari total waktu build proyek, 80% adalah fase kompilasi ($P = 0.8$) dan 20% adalah fase serial ($1 - P = 0.2$).
 Jumlah CPU pada runner yang di-host GitHub berbeda menurut visibilitas repositori, paket, dan label runner. Perhitungan berikut memakai $N = 2$ sebagai contoh; periksa [spesifikasi runner resmi](https://docs.github.com/en/actions/reference/runners/github-hosted-runners) untuk runner yang dipilih.
@@ -214,7 +214,9 @@ Selain itu, kita juga harus mempertimbangkan perhitungan biaya. Total biaya [Git
 
 $$ C_{total} = \sum_{i=1}^{M} \left( T_i \times R_i \right) $$
 
-Mengurangi waktu build tidak hanya mempercepat putaran umpan balik (feedback loop) tetapi juga secara langsung mengurangi biaya operasional proyek (terutama untuk repositori privat). Jika Anda menginginkan lebih banyak peningkatan kecepatan, memperkenalkan `ccache` untuk men-cache (cache) hasil kompilasi adalah pendekatan yang efektif.
+Ini perkiraan sederhana, bukan tagihan pasti; $M$ adalah jumlah pekerjaan. Waktu yang ditagihkan dibulatkan ke menit berikutnya untuk setiap pekerjaan; tarif dan kuota bergantung pada jenis runner dan paket. Lihat [harga resmi](https://docs.github.com/en/billing/reference/actions-runner-pricing) untuk ketentuan terbaru.
+
+Mengurangi waktu build tidak hanya mempercepat putaran umpan balik (feedback loop) tetapi juga secara langsung mengurangi biaya operasional proyek (terutama untuk repositori privat). Jika Anda menginginkan lebih banyak peningkatan kecepatan, memperkenalkan `ccache` untuk men-cache (cache) hasil kompilasi adalah pendekatan yang efektif. Agar hasil `ccache` dapat digunakan kembali antar-run CI, simpan dan pulihkan direktori cache-nya dengan cache GitHub Actions atau mekanisme setara.
 
 ## 6. Integrasi Pengujian Otomatis dan Pembersih (Sanitizers)
 

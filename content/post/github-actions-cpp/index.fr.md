@@ -196,7 +196,7 @@ La loi d'Amdahl définit le taux d'amélioration théorique maximal de la vitess
 
 $$ S(N) = \frac{1}{(1 - P) + \frac{P}{N}} $$
 
-Dans le processus de build C++, la compilation de chaque unité de traduction (fichiers `.cpp`) du code source est complètement indépendante et peut être parallélisée. En revanche, la phase de configuration de CMake et la phase finale d'édition de liens du binaire sont fondamentalement exécutées en série (non parallélisables).
+Les unités de traduction (`.cpp`) peuvent généralement être compilées en parallèle si les dépendances et les fichiers générés le permettent. La configuration de CMake précède normalement le build ; l’édition de liens d’une cible est souvent séquentielle, mais des cibles indépendantes peuvent être construites et liées en parallèle.
 
 Supposons que sur le temps total de build du projet, 80 % correspondent à la phase de compilation ($P = 0.8$) et 20 % à la phase en série ($1 - P = 0.2$).
 Le nombre de CPU des runners hébergés par GitHub dépend de la visibilité du dépôt, de l’offre et du libellé du runner. Le calcul ci-dessous prend $N = 2$ comme exemple ; consultez les [spécifications officielles des runners](https://docs.github.com/en/actions/reference/runners/github-hosted-runners) du runner choisi.
@@ -214,7 +214,9 @@ De plus, considérons le calcul du coût. Le coût d'utilisation global de [GitH
 
 $$ C_{total} = \sum_{i=1}^{M} \left( T_i \times R_i \right) $$
 
-La réduction du temps de build ne permet pas seulement d'accélérer la boucle de rétroaction, elle réduit aussi directement les coûts d'exploitation du projet (surtout pour les dépôts privés). Pour obtenir des accélérations supplémentaires, l'introduction de `ccache` pour mettre en cache les résultats de la compilation est une approche efficace.
+Il s’agit d’une estimation simplifiée, pas d’une facture exacte ; $M$ désigne le nombre de jobs. Le temps facturable est arrondi à la minute supérieure pour chaque job ; les tarifs et quotas inclus dépendent du runner et du forfait. Consultez la [tarification officielle](https://docs.github.com/en/billing/reference/actions-runner-pricing).
+
+La réduction du temps de build ne permet pas seulement d'accélérer la boucle de rétroaction, elle réduit aussi directement les coûts d'exploitation du projet (surtout pour les dépôts privés). Pour obtenir des accélérations supplémentaires, l'introduction de `ccache` pour mettre en cache les résultats de la compilation est une approche efficace. Pour réutiliser les résultats de `ccache` entre les exécutions CI, conservez et restaurez son répertoire de cache avec le cache GitHub Actions ou un mécanisme équivalent.
 
 ## 6. Intégration des tests automatisés et des Sanitizers (Assainisseurs)
 

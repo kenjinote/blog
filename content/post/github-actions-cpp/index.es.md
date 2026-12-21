@@ -196,7 +196,7 @@ La Ley de Amdahl define el aumento de velocidad máximo teórico $S(N)$ al utili
 
 $$ S(N) = \frac{1}{(1 - P) + \frac{P}{N}} $$
 
-En el proceso de construcción de C++, la compilación de cada unidad de traducción (archivos `.cpp`) es completamente independiente y se puede paralelizar. Por otro lado, la configuración de CMake y la fase final de enlace de los binarios son básicamente de ejecución secuencial (no paralelizables).
+Las unidades de traducción (`.cpp`) suelen poder compilarse en paralelo cuando las dependencias y los archivos generados lo permiten. La configuración de CMake normalmente ocurre antes del build; el enlace de un objetivo suele ser secuencial, aunque los objetivos independientes pueden construirse y enlazarse en paralelo.
 
 Supongamos que del tiempo total de construcción del proyecto, el 80% corresponde a la fase de compilación ($P = 0.8$) y el 20% a la fase secuencial ($1 - P = 0.2$).
 La cantidad de CPU de los runners alojados por GitHub depende de la visibilidad del repositorio, el plan y la etiqueta del runner. El cálculo siguiente usa $N = 2$ como ejemplo; consulta las [especificaciones oficiales de los runners](https://docs.github.com/en/actions/reference/runners/github-hosted-runners) del runner que elijas.
@@ -214,7 +214,9 @@ Además, consideremos el cálculo de costos. El costo total de usar [GitHub Acti
 
 $$ C_{total} = \sum_{i=1}^{M} \left( T_i \times R_i \right) $$
 
-Reducir el tiempo de construcción no solo acelera el ciclo de retroalimentación, sino que también reduce directamente el costo operativo del proyecto (especialmente en el caso de repositorios privados). Si buscas una aceleración aún mayor, introducir `ccache` para almacenar en caché los resultados de la compilación es un enfoque eficaz.
+Es una estimación simplificada, no una factura exacta; $M$ es el número de jobs. El tiempo facturable se redondea al minuto siguiente por job, y las tarifas y el uso incluido dependen del runner y del plan. Consulta los [precios oficiales](https://docs.github.com/en/billing/reference/actions-runner-pricing) para ver las condiciones actuales.
+
+Reducir el tiempo de construcción no solo acelera el ciclo de retroalimentación, sino que también reduce directamente el costo operativo del proyecto (especialmente en el caso de repositorios privados). Si buscas una aceleración aún mayor, introducir `ccache` para almacenar en caché los resultados de la compilación es un enfoque eficaz. Para reutilizar resultados de `ccache` entre ejecuciones de CI, guarda y restaura su directorio de caché con la caché de GitHub Actions u otro mecanismo equivalente.
 
 ## 6. Pruebas automatizadas e integración de Sanitizers
 

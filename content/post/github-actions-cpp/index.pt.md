@@ -196,7 +196,7 @@ A Lei de Amdahl define que, quando a proporção da parte paralelizada de um pro
 
 $$ S(N) = \frac{1}{(1 - P) + \frac{P}{N}} $$
 
-No processo de build do C++, a compilação de cada unidade de tradução (Translation Unit: arquivos `.cpp`) do código-fonte é totalmente independente e pode ser paralelizada. Por outro lado, a configuração do CMake e a fase de vinculação (linkagem) do binário final geralmente são executadas em série (não podem ser paralelizadas).
+Unidades de tradução (`.cpp`) geralmente podem ser compiladas em paralelo quando as dependências e os arquivos gerados permitem. A configuração do CMake costuma ocorrer antes do build; a linkagem de um alvo é normalmente sequencial, mas alvos independentes podem ser compilados e vinculados em paralelo.
 
 Suponha que, de todo o tempo de build do projeto, 80% seja a fase de compilação ($P = 0.8$) e 20% seja a fase serial ($1 - P = 0.2$).
 A quantidade de CPUs dos runners hospedados pelo GitHub varia conforme a visibilidade do repositório, o plano e o rótulo do runner. O cálculo abaixo usa $N = 2$ como exemplo; consulte as [especificações oficiais dos runners](https://docs.github.com/en/actions/reference/runners/github-hosted-runners) para o runner escolhido.
@@ -214,7 +214,9 @@ Além disso, também consideramos os custos. O custo de utilização do [GitHub 
 
 $$ C_{total} = \sum_{i=1}^{M} \left( T_i \times R_i \right) $$
 
-Reduzir o tempo de build não apenas acelera o ciclo de feedback, mas também leva diretamente à redução dos custos operacionais do projeto (especialmente para repositórios privados). Se precisar de mais velocidade, é válido adotar o `ccache` para fazer cache dos resultados de compilação.
+Esta é uma estimativa simplificada, não uma fatura exata; $M$ é o número de jobs. O tempo faturável é arredondado para o minuto seguinte em cada job, e tarifas e uso incluído dependem do runner e do plano. Consulte os [preços oficiais](https://docs.github.com/en/billing/reference/actions-runner-pricing).
+
+Reduzir o tempo de build não apenas acelera o ciclo de feedback, mas também leva diretamente à redução dos custos operacionais do projeto (especialmente para repositórios privados). Se precisar de mais velocidade, é válido adotar o `ccache` para fazer cache dos resultados de compilação. Para reutilizar resultados do `ccache` entre execuções de CI, persista e restaure seu diretório de cache com o cache do GitHub Actions ou mecanismo equivalente.
 
 ## 6. Testes Automatizados e Integração de Sanitizers
 
