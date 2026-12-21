@@ -27,16 +27,32 @@ Cet article explore la mécanique de ces milieux singuliers : de l'effet Janssen
 
 ---
 
-## 1. Un système athermique et dissipatif
+## 1. Le « quatrième état » de la matière : nature athermique et dissipation
 
-Dans un fluide classique, l'agitation thermique $k_B T$ pilote la diffusion brownienne. Pour un grain de sable de quartz d'un millimètre ($m \approx 1.3\,\text{mg}$), l'énergie requise pour le hisser de son propre diamètre est :
-$$\Delta E_g = m g h \approx 1.28 \times 10^{-8}\,\text{J}$$
-Le rapport avec l'énergie thermique ambiante ($k_B T \approx 4.14 \times 10^{-21}\,\text{J}$) excède <strong>$3 \times 10^{12}$</strong>.
+### 1.1 Fluctuations thermiques négligeables à l’échelle du grain
 
-Cette comparaison montre qu’à l’échelle d’un grain, les fluctuations thermiques sont généralement négligeables pour réarranger des grains d’environ 1 mm. Elle ne signifie toutefois pas que la température thermodynamique, ni toute grandeur appelée « température effective », soit égale au zéro absolu. Dans les systèmes granulaires entraînés, une température granulaire peut plutôt décrire les fluctuations de vitesse ; son sens et sa valeur dépendent de l’état du système et de la définition retenue.（[Baldassarri et al. (2005)](https://arxiv.org/abs/cond-mat/0501488); [Bi et al. (2015)](https://arxiv.org/abs/1404.1854)）
+En thermodynamique, l’énergie thermique $k_B T$ des fluides moléculaires et des milieux continus comme l’eau et l’air est proportionnelle à la température absolue $T$. À température ambiante ($300\,\text{K}$), $k_B T$ vaut environ $4.14 \times 10^{-21}\,\text{J}$ ; $k_B$ est la constante de Boltzmann. Cette énergie entraîne le mouvement brownien des molécules et contribue notamment à la diffusion.
 
----
+Considérons un grain de quartz courant de diamètre $d = 1\,\text{mm}$ et de masse volumique $\rho = 2.5 \times 10^3\,\text{kg/m}^3$. Sa masse $m$ vaut :
+$$m = \frac{\pi}{6} \rho d^3 \approx \frac{3.1416}{6} \times (2500) \times (10^{-3})^3 \approx 1.31 \times 10^{-6}\,\text{kg} = 1.31\,\text{mg}$$
 
+L’énergie potentielle gravitationnelle $\Delta E_g$ nécessaire pour élever ce grain d’une hauteur égale à son diamètre ($h = 1\,\text{mm}$) vaut :
+$$\Delta E_g = m g h = (1.31 \times 10^{-6}\,\text{kg}) \times (9.8\,\text{m/s}^2) \times (10^{-3}\,\text{m}) \approx 1.28 \times 10^{-8}\,\text{J}$$
+
+Le rapport entre cette énergie et l’énergie thermique est :
+$$\frac{\Delta E_g}{k_B T} \approx \frac{1.28 \times 10^{-8}}{4.14 \times 10^{-21}} \approx 3.1 \times 10^{12}$$
+
+Cette comparaison montre que, pour des grains d’environ 1 mm, les fluctuations thermiques sont généralement négligeables à l’échelle du grain pour provoquer des réarrangements. Cela ne signifie pas que la température thermodynamique, ni toute grandeur appelée « température effective », soit égale au zéro absolu. Dans les systèmes granulaires entraînés, la température granulaire peut plutôt décrire les fluctuations de vitesse ; son sens et sa valeur dépendent de l’état du système et de la définition retenue ([Baldassarri et al. (2005)](https://arxiv.org/abs/cond-mat/0501488) ; [Bi et al. (2015)](https://arxiv.org/abs/1404.1854)).
+
+```mermaid
+flowchart TD
+    subgraph ComparaisonThermodynamique["Systèmes moléculaires et matière granulaire"]
+        Moleculaire["Systèmes moléculaires (eau et gaz)<br>Énergie thermique k_B T ≫ gravité<br>Mouvement brownien spontané et entropie"]
+        Granulaire["Matière granulaire (sable et grains)<br>Gravité mgh ≫ k_B T (rapport de 10^12)<br>Réarrangement thermique négligeable à l’échelle du grain"]
+    end
+    Moleculaire --> Equilibre["Régime de thermodynamique d’équilibre"]
+    Granulaire --> HorsEquilibre["Hors équilibre, dissipation par frottement et blocage métastable"]
+```
 
 ### 1.2 Dissipation d’énergie lors des collisions inélastiques
 
@@ -106,7 +122,7 @@ La dépendance en $D^{5/2}$ est cohérente avec une aire effective de l’ordre 
 Quand l’ouverture devient petite par rapport aux grains, des arches temporaires ou persistantes peuvent l’obstruer et arrêter l’écoulement. La probabilité de blocage dépend de plus que du rapport des tailles : la forme et le frottement des grains, la géométrie de l’orifice, la déformabilité et les vibrations comptent aussi. Il n’existe donc pas de valeur critique universelle unique de $D/d$ ([Wang et al. (2021)](https://arxiv.org/abs/2102.00958)).
 
 ---
-## 6. Jamming : modèles et domaine de validité
+## 6. Transition de blocage : modèles et domaine de validité
 
 Le jamming décrit le moment où un ensemble désordonné de particules peut porter des contraintes et résister à l’écoulement sans cristalliser. Liu et Nagel ont proposé un diagramme de phase conceptuel, défini par la densité, la contrainte et la température, afin de comparer le jamming des matériaux granulaires, des colloïdes, des mousses et des émulsions. Ce diagramme sert de cadre de comparaison ; il ne démontre ni un mécanisme commun ni une transition thermodynamique identique pour tous les systèmes. Assimiler le sable à température ambiante à $T=0$ est une limite de modélisation athérmique où les fluctuations thermiques sont négligées ([Liu et Nagel (1998)](https://www.nature.com/articles/23819)).
 
