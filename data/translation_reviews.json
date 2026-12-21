@@ -88344,133 +88344,133 @@
       "source": "post/garbage-collection-history-zgc/index.md",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e818a8fa7d297635dd21fdc852c9e7291cb517f30d9ea3f4b3ed1a481668de73",
-      "translationHash": "9e3a9be1dce455920000fccaac2e3fa46ec0f71534d5370360396e3da6b69efd",
+      "sourceHash": "9fed31f00a1bfb6d8df8b75c2988d98fbd6872449d0c013a4fc7b8f1c26d231e",
+      "translationHash": "2d4dd3099bc91cda02d59e1bc8da153c6cf24bc58281e12edef47611df00e975",
       "reviewKind": "ai",
       "scopeIncomplete": false,
       "evidence": "docs/translation-review/post/garbage-collection-history-zgc/review.json",
-      "evidenceHash": "1d85a53e19370296ed7aab1c82bd5fd4b02f7b5cb2315fd9fc6e08a9ce038076"
+      "evidenceHash": "3409888917b77ed174d731dd6e26a2807b39618680a8887d2393d2f81a607173"
     },
     "post/garbage-collection-history-zgc/index.de.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e818a8fa7d297635dd21fdc852c9e7291cb517f30d9ea3f4b3ed1a481668de73",
-      "translationHash": "54d41a669ef1dbe25fe9917d3f1a28c4b9b7e3a93960b0dacf8102ac5cfd7729",
+      "sourceHash": "9fed31f00a1bfb6d8df8b75c2988d98fbd6872449d0c013a4fc7b8f1c26d231e",
+      "translationHash": "77e3d5d71d5f5a6f14b4394aaa5e9a477abf1c4b9853f0de5aec05c9d5f13713",
       "reviewKind": "ai",
       "scopeIncomplete": false,
       "evidence": "docs/translation-review/post/garbage-collection-history-zgc/review.json",
-      "evidenceHash": "1d85a53e19370296ed7aab1c82bd5fd4b02f7b5cb2315fd9fc6e08a9ce038076"
+      "evidenceHash": "a9fecd1822b0fabbb4cad1957b88416016d1f1981c24204da1d454b643400201"
     },
     "post/garbage-collection-history-zgc/index.en.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e818a8fa7d297635dd21fdc852c9e7291cb517f30d9ea3f4b3ed1a481668de73",
-      "translationHash": "f6022928decef9d8ed33e634918bc402b58c745ade5f968bd31fee745c15cd9c",
+      "sourceHash": "9fed31f00a1bfb6d8df8b75c2988d98fbd6872449d0c013a4fc7b8f1c26d231e",
+      "translationHash": "1809e2e48dc6b6f4e8f468bc7a5cb4a81757201e61dad2e8894c8c49f35e8c4e",
       "reviewKind": "ai",
       "scopeIncomplete": false,
       "evidence": "docs/translation-review/post/garbage-collection-history-zgc/review.json",
-      "evidenceHash": "1d85a53e19370296ed7aab1c82bd5fd4b02f7b5cb2315fd9fc6e08a9ce038076"
+      "evidenceHash": "24794409c2925bb1f376d51b6fc2f3734e2d41ac3f5470ddf743f8168f63830b"
     },
     "post/garbage-collection-history-zgc/index.es.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e818a8fa7d297635dd21fdc852c9e7291cb517f30d9ea3f4b3ed1a481668de73",
-      "translationHash": "83c964703b53b39eb721730da37f1f37ea03c9b21a76c5c97a73ea4fc1714e1d",
+      "sourceHash": "9fed31f00a1bfb6d8df8b75c2988d98fbd6872449d0c013a4fc7b8f1c26d231e",
+      "translationHash": "d10f3001ad9ff524b0f3394bf5b44ff2cbf1f84ef22796e8ef34adeb67d303cf",
       "reviewKind": "ai",
       "scopeIncomplete": false,
       "evidence": "docs/translation-review/post/garbage-collection-history-zgc/review.json",
-      "evidenceHash": "1d85a53e19370296ed7aab1c82bd5fd4b02f7b5cb2315fd9fc6e08a9ce038076"
+      "evidenceHash": "5b33f064c237c421043424d8da53a395619583871418812f5f6f5a626eee5334"
     },
     "post/garbage-collection-history-zgc/index.fr.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e818a8fa7d297635dd21fdc852c9e7291cb517f30d9ea3f4b3ed1a481668de73",
-      "translationHash": "26686cf58fe3c14287fb3cef816eb3dd0deb9c9577c1f950478a3b11ff75df43",
+      "sourceHash": "9fed31f00a1bfb6d8df8b75c2988d98fbd6872449d0c013a4fc7b8f1c26d231e",
+      "translationHash": "dc458d803cbc89c9fc4aaf1e498ae1fc0b8f741e6ccbdffeba349bab63bc1716",
       "reviewKind": "ai",
       "scopeIncomplete": false,
       "evidence": "docs/translation-review/post/garbage-collection-history-zgc/review.json",
-      "evidenceHash": "1d85a53e19370296ed7aab1c82bd5fd4b02f7b5cb2315fd9fc6e08a9ce038076"
+      "evidenceHash": "681ae949ce1b307c40c4cc7e34324efc95f97f0a6313bb33fe63ad96c924e0ad"
     },
     "post/garbage-collection-history-zgc/index.hi.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e818a8fa7d297635dd21fdc852c9e7291cb517f30d9ea3f4b3ed1a481668de73",
-      "translationHash": "e8e024ee487729f715c3bd5e39027387db94fec62b304a5e882187ed7605c0fc",
+      "sourceHash": "9fed31f00a1bfb6d8df8b75c2988d98fbd6872449d0c013a4fc7b8f1c26d231e",
+      "translationHash": "22691c1b980a95929311f594bd1b3c5f3a0821f784344db293c163264758ebdd",
       "reviewKind": "ai",
       "scopeIncomplete": false,
       "evidence": "docs/translation-review/post/garbage-collection-history-zgc/review.json",
-      "evidenceHash": "1d85a53e19370296ed7aab1c82bd5fd4b02f7b5cb2315fd9fc6e08a9ce038076"
+      "evidenceHash": "5a7547458bae78fd7491563870d380c361e683bd7a19ca6f332e13366998cbba"
     },
     "post/garbage-collection-history-zgc/index.id.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e818a8fa7d297635dd21fdc852c9e7291cb517f30d9ea3f4b3ed1a481668de73",
-      "translationHash": "6a48fb83f488ad0fb4b224ee6f4eb5afb8c321bed08f88334f4b9d069823733a",
+      "sourceHash": "9fed31f00a1bfb6d8df8b75c2988d98fbd6872449d0c013a4fc7b8f1c26d231e",
+      "translationHash": "636fdefeda60e3682bcadd7a17d9ebb51af76f693b52bd8c302f8ab78ecb4dad",
       "reviewKind": "ai",
       "scopeIncomplete": false,
       "evidence": "docs/translation-review/post/garbage-collection-history-zgc/review.json",
-      "evidenceHash": "1d85a53e19370296ed7aab1c82bd5fd4b02f7b5cb2315fd9fc6e08a9ce038076"
+      "evidenceHash": "2a204738ee9248017fb40e1aa36a5493b0c84ad6bfe241fb35a476747aebdcb3"
     },
     "post/garbage-collection-history-zgc/index.ko.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e818a8fa7d297635dd21fdc852c9e7291cb517f30d9ea3f4b3ed1a481668de73",
-      "translationHash": "d85d6e50efe60cdef2e563cf11bdf1c1e5855c5f3ce51a4011c36bb20bddd010",
+      "sourceHash": "9fed31f00a1bfb6d8df8b75c2988d98fbd6872449d0c013a4fc7b8f1c26d231e",
+      "translationHash": "8c9663cbd601738dbad5586b64d9e5501e19c0f85c4910b6f2cfa4b2a50c0482",
       "reviewKind": "ai",
       "scopeIncomplete": false,
       "evidence": "docs/translation-review/post/garbage-collection-history-zgc/review.json",
-      "evidenceHash": "1d85a53e19370296ed7aab1c82bd5fd4b02f7b5cb2315fd9fc6e08a9ce038076"
+      "evidenceHash": "d6c64068b6e7fead002e5305150bd482cd840a26192cc238d23c0b5226b72852"
     },
     "post/garbage-collection-history-zgc/index.pt.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e818a8fa7d297635dd21fdc852c9e7291cb517f30d9ea3f4b3ed1a481668de73",
-      "translationHash": "d0926de7dea77d99f53363319f55cf10b5a750a31418b2d9efcd101d8be912b9",
+      "sourceHash": "9fed31f00a1bfb6d8df8b75c2988d98fbd6872449d0c013a4fc7b8f1c26d231e",
+      "translationHash": "f4069fea3798fad4e6cc53fa2e7dabadb482e6fa4800b6145096d66178ffa35f",
       "reviewKind": "ai",
       "scopeIncomplete": false,
       "evidence": "docs/translation-review/post/garbage-collection-history-zgc/review.json",
-      "evidenceHash": "1d85a53e19370296ed7aab1c82bd5fd4b02f7b5cb2315fd9fc6e08a9ce038076"
+      "evidenceHash": "0247235860f7f8c913c5ec87d87d1bf64e984a208a50e909f7b978e485987fb4"
     },
     "post/garbage-collection-history-zgc/index.ru.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e818a8fa7d297635dd21fdc852c9e7291cb517f30d9ea3f4b3ed1a481668de73",
-      "translationHash": "181947143e30f9bc6202449f3b8b1ca3ea5026a0f5f741b6092f8744bd8f1dd4",
+      "sourceHash": "9fed31f00a1bfb6d8df8b75c2988d98fbd6872449d0c013a4fc7b8f1c26d231e",
+      "translationHash": "8991abe2ba707ad4b1a03a1f110b8c68dc4842016662fa5861e002d10f77d2fd",
       "reviewKind": "ai",
       "scopeIncomplete": false,
       "evidence": "docs/translation-review/post/garbage-collection-history-zgc/review.json",
-      "evidenceHash": "1d85a53e19370296ed7aab1c82bd5fd4b02f7b5cb2315fd9fc6e08a9ce038076"
+      "evidenceHash": "cda3fdf810047fce2694f9492c5f04489daf70a38208e90ceee4728b4ce7892e"
     },
     "post/garbage-collection-history-zgc/index.zh-cn.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e818a8fa7d297635dd21fdc852c9e7291cb517f30d9ea3f4b3ed1a481668de73",
-      "translationHash": "bb933a61a3e8add1c9c58965ed74448a422f150842052e62166b3f4aa9e06b7a",
+      "sourceHash": "9fed31f00a1bfb6d8df8b75c2988d98fbd6872449d0c013a4fc7b8f1c26d231e",
+      "translationHash": "6e82760e0f42a27d5348e309421c1de75241906ebed57154ceaced5747ef4781",
       "reviewKind": "ai",
       "scopeIncomplete": false,
       "evidence": "docs/translation-review/post/garbage-collection-history-zgc/review.json",
-      "evidenceHash": "1d85a53e19370296ed7aab1c82bd5fd4b02f7b5cb2315fd9fc6e08a9ce038076"
+      "evidenceHash": "9246c07e09908b249dee2874a892b3b38e819838bdac103590374eb342aa9b2b"
     },
     "post/garbage-collection-history-zgc/index.zh-tw.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "e818a8fa7d297635dd21fdc852c9e7291cb517f30d9ea3f4b3ed1a481668de73",
-      "translationHash": "83b06419758800667976cb62a0a9fe9181872f4f41ead434437962565e22ec5b",
+      "sourceHash": "9fed31f00a1bfb6d8df8b75c2988d98fbd6872449d0c013a4fc7b8f1c26d231e",
+      "translationHash": "5305ddebca697df5813af10f093e0838f80642eed6b9ac6bf10da070d7449757",
       "reviewKind": "ai",
       "scopeIncomplete": false,
       "evidence": "docs/translation-review/post/garbage-collection-history-zgc/review.json",
-      "evidenceHash": "1d85a53e19370296ed7aab1c82bd5fd4b02f7b5cb2315fd9fc6e08a9ce038076"
+      "evidenceHash": "bbf311ecaaaa13e19f2e032251734de8cee8eef5c2961071de61691badf3fe05"
     },
     "post/history-of-japan-comprehensive-guide/index.ar.md": {
       "source": "post/history-of-japan-comprehensive-guide/index.md",
@@ -90040,7 +90040,7 @@
       "translationHash": "475085455893f8c38d2d0c89b01f8ca091163ace498ff412fbe2ff892cf6468f",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/godel/current-review.json",
-      "evidenceHash": "42f9431b81c2552e03372fdb918cb34d422ac811de7c3a158348f307a2b228ee",
+      "evidenceHash": "e99b6e6fdd318cee9f309bb115b1d14c7bf08ac251f019f0a115be906746dd8c",
       "scopeIncomplete": true
     },
     "post/godel/index.de.md": {
@@ -90051,7 +90051,7 @@
       "translationHash": "c974c9ffd6412785eded8b6eda3bd7c616878191c142fa538994fb16a22f0eec",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/godel/current-review.json",
-      "evidenceHash": "42f9431b81c2552e03372fdb918cb34d422ac811de7c3a158348f307a2b228ee",
+      "evidenceHash": "76e6151af64efea44e79696d3cf9b1fad38138d0a7890b8a15bf96b9bb587326",
       "scopeIncomplete": true
     },
     "post/godel/index.en.md": {
@@ -90062,7 +90062,7 @@
       "translationHash": "ee9a2810fb554d4d5f347450781dcb6ed5d304e3cd04ee5a8a8be6718818c249",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/godel/current-review.json",
-      "evidenceHash": "42f9431b81c2552e03372fdb918cb34d422ac811de7c3a158348f307a2b228ee",
+      "evidenceHash": "6ccd242ab71850cb4a1ed63de16ebdf4e5d82d8251e94a7b4a43077acf6cfdf1",
       "scopeIncomplete": true
     },
     "post/godel/index.es.md": {
@@ -90073,7 +90073,7 @@
       "translationHash": "54a7c413cc8c1159428f551a61e675b7c03a92ecb49e3405b39659d90c33d374",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/godel/current-review.json",
-      "evidenceHash": "42f9431b81c2552e03372fdb918cb34d422ac811de7c3a158348f307a2b228ee",
+      "evidenceHash": "e9704e2ff180881e3825355585a051d433b6abb83aa36d07326378c354b676de",
       "scopeIncomplete": true
     },
     "post/godel/index.fr.md": {
@@ -90084,7 +90084,7 @@
       "translationHash": "d898909986c5785df153ac24f63b19ea7ed13f9a00b44a0fcc967ee8d45f9c3a",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/godel/current-review.json",
-      "evidenceHash": "42f9431b81c2552e03372fdb918cb34d422ac811de7c3a158348f307a2b228ee",
+      "evidenceHash": "ece8dfc9ab8d57d0bc7edd42c427875dd204c0b2c80fe4862a8e176f111840d6",
       "scopeIncomplete": true
     },
     "post/godel/index.hi.md": {
@@ -90095,7 +90095,7 @@
       "translationHash": "ade9a7f5df2294b3e368caa44d5d68708eee878e01f76809f54d6a40114e8b26",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/godel/current-review.json",
-      "evidenceHash": "42f9431b81c2552e03372fdb918cb34d422ac811de7c3a158348f307a2b228ee",
+      "evidenceHash": "d8a2c69c50374ccf5bb28d4738c862ad07a0fd7465f92210bcb6465fcd1e1d91",
       "scopeIncomplete": true
     },
     "post/godel/index.id.md": {
@@ -90106,7 +90106,7 @@
       "translationHash": "84bfe6ad4a5017d499f6c0840d8c0ce68af64a9eb0f27c6886c97f07476cd7eb",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/godel/current-review.json",
-      "evidenceHash": "42f9431b81c2552e03372fdb918cb34d422ac811de7c3a158348f307a2b228ee",
+      "evidenceHash": "695368f3fe816821193f76143b2e577f2824c5cbe5c558f5a5479964c7cdf70d",
       "scopeIncomplete": true
     },
     "post/godel/index.ko.md": {
@@ -90117,7 +90117,7 @@
       "translationHash": "7cb16d8ebf9277e1455c4c119cd68b4c475aa2fefc9b6595c8d7e6455aa24e8b",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/godel/current-review.json",
-      "evidenceHash": "42f9431b81c2552e03372fdb918cb34d422ac811de7c3a158348f307a2b228ee",
+      "evidenceHash": "59ca405afbd2a49ad588b82c2f4c716e8ee32c70888a6b2c554f89a3a4585e5d",
       "scopeIncomplete": true
     },
     "post/godel/index.pt.md": {
@@ -90128,7 +90128,7 @@
       "translationHash": "08f8cb30bc094c5eb59a704713d70e613c95863918c13304f08894b42e3af54f",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/godel/current-review.json",
-      "evidenceHash": "42f9431b81c2552e03372fdb918cb34d422ac811de7c3a158348f307a2b228ee",
+      "evidenceHash": "640254b5b776e7649c5c308732ce3a5a8bab3941a9242113ecc7e93a6a3cd8ee",
       "scopeIncomplete": true
     },
     "post/godel/index.ru.md": {
@@ -90139,7 +90139,7 @@
       "translationHash": "4a650b78aee4267bb9c23b97e8a0f3ecee3afca9bccce0fcc2b88bd0d05f9ef9",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/godel/current-review.json",
-      "evidenceHash": "42f9431b81c2552e03372fdb918cb34d422ac811de7c3a158348f307a2b228ee",
+      "evidenceHash": "fc7cc315418a34039193d4da5114ab16bc89c5c97534348a315488e7646956fd",
       "scopeIncomplete": true
     },
     "post/godel/index.zh-cn.md": {
@@ -90150,7 +90150,7 @@
       "translationHash": "e6649ed6799982112404a86b4f508a31a4b44074d70f78a8700329cf173d57d2",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/godel/current-review.json",
-      "evidenceHash": "42f9431b81c2552e03372fdb918cb34d422ac811de7c3a158348f307a2b228ee",
+      "evidenceHash": "cea95b879169cdb8339011f622a9e51bf4b6fc12379748b647b8d211f87482ca",
       "scopeIncomplete": true
     },
     "post/godel/index.zh-tw.md": {
@@ -90161,7 +90161,7 @@
       "translationHash": "eb76fd87f5785bbf312b7f3a7d631bca7a3b7dfa52c2ea5fe30b7e8ab43ec526",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/godel/current-review.json",
-      "evidenceHash": "42f9431b81c2552e03372fdb918cb34d422ac811de7c3a158348f307a2b228ee",
+      "evidenceHash": "b55d65bc29286fb6d54be4e76353e6b9abb70a2ce0d2276830f571592e3e1226",
       "scopeIncomplete": true
     }
   },

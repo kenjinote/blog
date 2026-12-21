@@ -45,5 +45,451 @@
     "Browser rendering and accessibility review.",
     "Native-language editor review.",
     "Production deployment and deployed-page verification."
-  ]
+  ],
+  "reviews": {
+    "post/godel/index.id.md": {
+      "source": "post/godel/index.md",
+      "sourceHash": "5bf0df0ad638661af7e1f2342121f8f02ad0ec0aae251eb7f6ac38e54fc5f50c",
+      "translationHash": "84bfe6ad4a5017d499f6c0840d8c0ce68af64a9eb0f27c6886c97f07476cd7eb",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Partial AI review of the documented passages and sections listed in sectionEvidence, compared with the current Japanese source. This entry does not claim a full passage-by-passage proofread; remaining scope is listed at article level."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Terms in reviewed passages were checked against the source and recorded primary/authoritative references. Terminology across all unreviewed passages remains pending."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Formal claims and proof-related passages in the documented reviewed sections were checked. A complete mathematical audit of every section is not claimed."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks occur in this article. Mermaid diagrams are covered by the documented article-wide diagram checks; further visual/accessibility review remains outstanding."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The article-wide inventory recorded the common external target set and localized internal target routes. Contextual parity, deployed destinations, and publication-state checks remain outstanding."
+        }
+      },
+      "summary": "Partial AI review across the documented Gödel article passages, plus article-wide link and local route checks. This is not a full-scope proofreading record.",
+      "limitations": [
+        "AI reviewer; native-language editorial approval is not recorded.",
+        "Scope is incomplete; see current-review.json sectionEvidence and outstanding items.",
+        "Rendered accessibility and post-deployment verification remain pending."
+      ]
+    },
+    "post/godel/index.en.md": {
+      "source": "post/godel/index.md",
+      "sourceHash": "5bf0df0ad638661af7e1f2342121f8f02ad0ec0aae251eb7f6ac38e54fc5f50c",
+      "translationHash": "ee9a2810fb554d4d5f347450781dcb6ed5d304e3cd04ee5a8a8be6718818c249",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Partial AI review of the documented passages and sections listed in sectionEvidence, compared with the current Japanese source. This entry does not claim a full passage-by-passage proofread; remaining scope is listed at article level."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Terms in reviewed passages were checked against the source and recorded primary/authoritative references. Terminology across all unreviewed passages remains pending."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Formal claims and proof-related passages in the documented reviewed sections were checked. A complete mathematical audit of every section is not claimed."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks occur in this article. Mermaid diagrams are covered by the documented article-wide diagram checks; further visual/accessibility review remains outstanding."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The article-wide inventory recorded the common external target set and localized internal target routes. Contextual parity, deployed destinations, and publication-state checks remain outstanding."
+        }
+      },
+      "summary": "Partial AI review across the documented Gödel article passages, plus article-wide link and local route checks. This is not a full-scope proofreading record.",
+      "limitations": [
+        "AI reviewer; native-language editorial approval is not recorded.",
+        "Scope is incomplete; see current-review.json sectionEvidence and outstanding items.",
+        "Rendered accessibility and post-deployment verification remain pending."
+      ]
+    },
+    "post/godel/index.ru.md": {
+      "source": "post/godel/index.md",
+      "sourceHash": "5bf0df0ad638661af7e1f2342121f8f02ad0ec0aae251eb7f6ac38e54fc5f50c",
+      "translationHash": "4a650b78aee4267bb9c23b97e8a0f3ecee3afca9bccce0fcc2b88bd0d05f9ef9",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Partial AI review of the documented passages and sections listed in sectionEvidence, compared with the current Japanese source. This entry does not claim a full passage-by-passage proofread; remaining scope is listed at article level."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Terms in reviewed passages were checked against the source and recorded primary/authoritative references. Terminology across all unreviewed passages remains pending."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Formal claims and proof-related passages in the documented reviewed sections were checked. A complete mathematical audit of every section is not claimed."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks occur in this article. Mermaid diagrams are covered by the documented article-wide diagram checks; further visual/accessibility review remains outstanding."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The article-wide inventory recorded the common external target set and localized internal target routes. Contextual parity, deployed destinations, and publication-state checks remain outstanding."
+        }
+      },
+      "summary": "Partial AI review across the documented Gödel article passages, plus article-wide link and local route checks. This is not a full-scope proofreading record.",
+      "limitations": [
+        "AI reviewer; native-language editorial approval is not recorded.",
+        "Scope is incomplete; see current-review.json sectionEvidence and outstanding items.",
+        "Rendered accessibility and post-deployment verification remain pending."
+      ]
+    },
+    "post/godel/index.zh-cn.md": {
+      "source": "post/godel/index.md",
+      "sourceHash": "5bf0df0ad638661af7e1f2342121f8f02ad0ec0aae251eb7f6ac38e54fc5f50c",
+      "translationHash": "e6649ed6799982112404a86b4f508a31a4b44074d70f78a8700329cf173d57d2",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Partial AI review of the documented passages and sections listed in sectionEvidence, compared with the current Japanese source. This entry does not claim a full passage-by-passage proofread; remaining scope is listed at article level."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Terms in reviewed passages were checked against the source and recorded primary/authoritative references. Terminology across all unreviewed passages remains pending."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Formal claims and proof-related passages in the documented reviewed sections were checked. A complete mathematical audit of every section is not claimed."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks occur in this article. Mermaid diagrams are covered by the documented article-wide diagram checks; further visual/accessibility review remains outstanding."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The article-wide inventory recorded the common external target set and localized internal target routes. Contextual parity, deployed destinations, and publication-state checks remain outstanding."
+        }
+      },
+      "summary": "Partial AI review across the documented Gödel article passages, plus article-wide link and local route checks. This is not a full-scope proofreading record.",
+      "limitations": [
+        "AI reviewer; native-language editorial approval is not recorded.",
+        "Scope is incomplete; see current-review.json sectionEvidence and outstanding items.",
+        "Rendered accessibility and post-deployment verification remain pending."
+      ]
+    },
+    "post/godel/index.zh-tw.md": {
+      "source": "post/godel/index.md",
+      "sourceHash": "5bf0df0ad638661af7e1f2342121f8f02ad0ec0aae251eb7f6ac38e54fc5f50c",
+      "translationHash": "eb76fd87f5785bbf312b7f3a7d631bca7a3b7dfa52c2ea5fe30b7e8ab43ec526",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Partial AI review of the documented passages and sections listed in sectionEvidence, compared with the current Japanese source. This entry does not claim a full passage-by-passage proofread; remaining scope is listed at article level."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Terms in reviewed passages were checked against the source and recorded primary/authoritative references. Terminology across all unreviewed passages remains pending."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Formal claims and proof-related passages in the documented reviewed sections were checked. A complete mathematical audit of every section is not claimed."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks occur in this article. Mermaid diagrams are covered by the documented article-wide diagram checks; further visual/accessibility review remains outstanding."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The article-wide inventory recorded the common external target set and localized internal target routes. Contextual parity, deployed destinations, and publication-state checks remain outstanding."
+        }
+      },
+      "summary": "Partial AI review across the documented Gödel article passages, plus article-wide link and local route checks. This is not a full-scope proofreading record.",
+      "limitations": [
+        "AI reviewer; native-language editorial approval is not recorded.",
+        "Scope is incomplete; see current-review.json sectionEvidence and outstanding items.",
+        "Rendered accessibility and post-deployment verification remain pending."
+      ]
+    },
+    "post/godel/index.ko.md": {
+      "source": "post/godel/index.md",
+      "sourceHash": "5bf0df0ad638661af7e1f2342121f8f02ad0ec0aae251eb7f6ac38e54fc5f50c",
+      "translationHash": "7cb16d8ebf9277e1455c4c119cd68b4c475aa2fefc9b6595c8d7e6455aa24e8b",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Partial AI review of the documented passages and sections listed in sectionEvidence, compared with the current Japanese source. This entry does not claim a full passage-by-passage proofread; remaining scope is listed at article level."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Terms in reviewed passages were checked against the source and recorded primary/authoritative references. Terminology across all unreviewed passages remains pending."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Formal claims and proof-related passages in the documented reviewed sections were checked. A complete mathematical audit of every section is not claimed."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks occur in this article. Mermaid diagrams are covered by the documented article-wide diagram checks; further visual/accessibility review remains outstanding."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The article-wide inventory recorded the common external target set and localized internal target routes. Contextual parity, deployed destinations, and publication-state checks remain outstanding."
+        }
+      },
+      "summary": "Partial AI review across the documented Gödel article passages, plus article-wide link and local route checks. This is not a full-scope proofreading record.",
+      "limitations": [
+        "AI reviewer; native-language editorial approval is not recorded.",
+        "Scope is incomplete; see current-review.json sectionEvidence and outstanding items.",
+        "Rendered accessibility and post-deployment verification remain pending."
+      ]
+    },
+    "post/godel/index.de.md": {
+      "source": "post/godel/index.md",
+      "sourceHash": "5bf0df0ad638661af7e1f2342121f8f02ad0ec0aae251eb7f6ac38e54fc5f50c",
+      "translationHash": "c974c9ffd6412785eded8b6eda3bd7c616878191c142fa538994fb16a22f0eec",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Partial AI review of the documented passages and sections listed in sectionEvidence, compared with the current Japanese source. This entry does not claim a full passage-by-passage proofread; remaining scope is listed at article level."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Terms in reviewed passages were checked against the source and recorded primary/authoritative references. Terminology across all unreviewed passages remains pending."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Formal claims and proof-related passages in the documented reviewed sections were checked. A complete mathematical audit of every section is not claimed."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks occur in this article. Mermaid diagrams are covered by the documented article-wide diagram checks; further visual/accessibility review remains outstanding."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The article-wide inventory recorded the common external target set and localized internal target routes. Contextual parity, deployed destinations, and publication-state checks remain outstanding."
+        }
+      },
+      "summary": "Partial AI review across the documented Gödel article passages, plus article-wide link and local route checks. This is not a full-scope proofreading record.",
+      "limitations": [
+        "AI reviewer; native-language editorial approval is not recorded.",
+        "Scope is incomplete; see current-review.json sectionEvidence and outstanding items.",
+        "Rendered accessibility and post-deployment verification remain pending."
+      ]
+    },
+    "post/godel/index.pt.md": {
+      "source": "post/godel/index.md",
+      "sourceHash": "5bf0df0ad638661af7e1f2342121f8f02ad0ec0aae251eb7f6ac38e54fc5f50c",
+      "translationHash": "08f8cb30bc094c5eb59a704713d70e613c95863918c13304f08894b42e3af54f",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Partial AI review of the documented passages and sections listed in sectionEvidence, compared with the current Japanese source. This entry does not claim a full passage-by-passage proofread; remaining scope is listed at article level."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Terms in reviewed passages were checked against the source and recorded primary/authoritative references. Terminology across all unreviewed passages remains pending."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Formal claims and proof-related passages in the documented reviewed sections were checked. A complete mathematical audit of every section is not claimed."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks occur in this article. Mermaid diagrams are covered by the documented article-wide diagram checks; further visual/accessibility review remains outstanding."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The article-wide inventory recorded the common external target set and localized internal target routes. Contextual parity, deployed destinations, and publication-state checks remain outstanding."
+        }
+      },
+      "summary": "Partial AI review across the documented Gödel article passages, plus article-wide link and local route checks. This is not a full-scope proofreading record.",
+      "limitations": [
+        "AI reviewer; native-language editorial approval is not recorded.",
+        "Scope is incomplete; see current-review.json sectionEvidence and outstanding items.",
+        "Rendered accessibility and post-deployment verification remain pending."
+      ]
+    },
+    "post/godel/index.hi.md": {
+      "source": "post/godel/index.md",
+      "sourceHash": "5bf0df0ad638661af7e1f2342121f8f02ad0ec0aae251eb7f6ac38e54fc5f50c",
+      "translationHash": "ade9a7f5df2294b3e368caa44d5d68708eee878e01f76809f54d6a40114e8b26",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Partial AI review of the documented passages and sections listed in sectionEvidence, compared with the current Japanese source. This entry does not claim a full passage-by-passage proofread; remaining scope is listed at article level."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Terms in reviewed passages were checked against the source and recorded primary/authoritative references. Terminology across all unreviewed passages remains pending."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Formal claims and proof-related passages in the documented reviewed sections were checked. A complete mathematical audit of every section is not claimed."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks occur in this article. Mermaid diagrams are covered by the documented article-wide diagram checks; further visual/accessibility review remains outstanding."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The article-wide inventory recorded the common external target set and localized internal target routes. Contextual parity, deployed destinations, and publication-state checks remain outstanding."
+        }
+      },
+      "summary": "Partial AI review across the documented Gödel article passages, plus article-wide link and local route checks. This is not a full-scope proofreading record.",
+      "limitations": [
+        "AI reviewer; native-language editorial approval is not recorded.",
+        "Scope is incomplete; see current-review.json sectionEvidence and outstanding items.",
+        "Rendered accessibility and post-deployment verification remain pending."
+      ]
+    },
+    "post/godel/index.fr.md": {
+      "source": "post/godel/index.md",
+      "sourceHash": "5bf0df0ad638661af7e1f2342121f8f02ad0ec0aae251eb7f6ac38e54fc5f50c",
+      "translationHash": "d898909986c5785df153ac24f63b19ea7ed13f9a00b44a0fcc967ee8d45f9c3a",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Partial AI review of the documented passages and sections listed in sectionEvidence, compared with the current Japanese source. This entry does not claim a full passage-by-passage proofread; remaining scope is listed at article level."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Terms in reviewed passages were checked against the source and recorded primary/authoritative references. Terminology across all unreviewed passages remains pending."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Formal claims and proof-related passages in the documented reviewed sections were checked. A complete mathematical audit of every section is not claimed."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks occur in this article. Mermaid diagrams are covered by the documented article-wide diagram checks; further visual/accessibility review remains outstanding."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The article-wide inventory recorded the common external target set and localized internal target routes. Contextual parity, deployed destinations, and publication-state checks remain outstanding."
+        }
+      },
+      "summary": "Partial AI review across the documented Gödel article passages, plus article-wide link and local route checks. This is not a full-scope proofreading record.",
+      "limitations": [
+        "AI reviewer; native-language editorial approval is not recorded.",
+        "Scope is incomplete; see current-review.json sectionEvidence and outstanding items.",
+        "Rendered accessibility and post-deployment verification remain pending."
+      ]
+    },
+    "post/godel/index.es.md": {
+      "source": "post/godel/index.md",
+      "sourceHash": "5bf0df0ad638661af7e1f2342121f8f02ad0ec0aae251eb7f6ac38e54fc5f50c",
+      "translationHash": "54a7c413cc8c1159428f551a61e675b7c03a92ecb49e3405b39659d90c33d374",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Partial AI review of the documented passages and sections listed in sectionEvidence, compared with the current Japanese source. This entry does not claim a full passage-by-passage proofread; remaining scope is listed at article level."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Terms in reviewed passages were checked against the source and recorded primary/authoritative references. Terminology across all unreviewed passages remains pending."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Formal claims and proof-related passages in the documented reviewed sections were checked. A complete mathematical audit of every section is not claimed."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks occur in this article. Mermaid diagrams are covered by the documented article-wide diagram checks; further visual/accessibility review remains outstanding."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The article-wide inventory recorded the common external target set and localized internal target routes. Contextual parity, deployed destinations, and publication-state checks remain outstanding."
+        }
+      },
+      "summary": "Partial AI review across the documented Gödel article passages, plus article-wide link and local route checks. This is not a full-scope proofreading record.",
+      "limitations": [
+        "AI reviewer; native-language editorial approval is not recorded.",
+        "Scope is incomplete; see current-review.json sectionEvidence and outstanding items.",
+        "Rendered accessibility and post-deployment verification remain pending."
+      ]
+    },
+    "post/godel/index.ar.md": {
+      "source": "post/godel/index.md",
+      "sourceHash": "5bf0df0ad638661af7e1f2342121f8f02ad0ec0aae251eb7f6ac38e54fc5f50c",
+      "translationHash": "475085455893f8c38d2d0c89b01f8ca091163ace498ff412fbe2ff892cf6468f",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Partial AI review of the documented passages and sections listed in sectionEvidence, compared with the current Japanese source. This entry does not claim a full passage-by-passage proofread; remaining scope is listed at article level."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Terms in reviewed passages were checked against the source and recorded primary/authoritative references. Terminology across all unreviewed passages remains pending."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Formal claims and proof-related passages in the documented reviewed sections were checked. A complete mathematical audit of every section is not claimed."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code blocks occur in this article. Mermaid diagrams are covered by the documented article-wide diagram checks; further visual/accessibility review remains outstanding."
+        },
+        "links": {
+          "status": "checked",
+          "note": "The article-wide inventory recorded the common external target set and localized internal target routes. Contextual parity, deployed destinations, and publication-state checks remain outstanding."
+        }
+      },
+      "summary": "Partial AI review across the documented Gödel article passages, plus article-wide link and local route checks. This is not a full-scope proofreading record.",
+      "limitations": [
+        "AI reviewer; native-language editorial approval is not recorded.",
+        "Scope is incomplete; see current-review.json sectionEvidence and outstanding items.",
+        "Rendered accessibility and post-deployment verification remain pending."
+      ]
+    }
+  }
 }
