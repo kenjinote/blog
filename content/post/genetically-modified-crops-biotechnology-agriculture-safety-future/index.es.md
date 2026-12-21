@@ -88,9 +88,11 @@ Los editores de bases suelen buscar cambios C→T o A→G sin provocar intencion
 Japón publica notificaciones de tomate con más GABA y peces editados con rasgos de crecimiento o porción comestible modificados; un aumento de un componente no demuestra beneficio clínico. En 2016, USDA-APHIS determinó que un hongo anti-pardeamiento descrito en una solicitud concreta no estaba regulado por las normas fitosanitarias que administraba entonces; no fue una aprobación mundial de seguridad. Reducir ciertos alérgenos no demuestra que el alimento sea libre de alérgenos o seguro para todos; la celiaquía no es una alergia común al trigo.
 
 ## Capítulo 4: Estadísticas globales y repercusiones socioeconómicas
-- **Superficie cultivada**: Más de 190 millones de hectáreas en 29 países (EE. UU. 71,5 Mha, Brasil 52,8 Mha, Argentina 24 Mha, India 11,9 Mha).
-- **Beneficios**: 261.000 millones de dólares en ingresos agrícolas acumulados, reducción de 748 millones de kg de plaguicidas y captura de 23 millones de toneladas de CO2 al año mediante siembra directa (no-till).
-- **Retos estructurales**: Concentración oligopólica del mercado de semillas en cuatro conglomerados multinacionales.
+ISAAA informa que en 2024 se cultivaron más de 20 cultivos biotecnológicos/GM en 31 países; Estados Unidos registró la mayor superficie, 79,9 millones de hectáreas. La cifra corresponde a una serie de datos concreta y no debe compararse directamente con estimaciones que usan otras definiciones o incluyen otros cultivos. ([ISAAA Brief 57](https://isaaa.org/resources/publications/briefs/57/); [resumen de ISAAA de 2024](https://www.isaaa.org/kc/cropbiotechupdate/article/default.asp?ID=21764))
+
+PG Economics estimó para 1996–2020 un aumento acumulado de ingresos agrícolas de 261.300 millones de dólares: atribuyó el 72 % a mayores rendimientos/producción y el 28 % a menores costes. Para el mismo periodo estimó 748,6 millones de kg (7,2 %) menos de ingredientes activos de plaguicidas y un EIQ un 17,3 % menor frente a un escenario convencional modelizado. Son estimaciones sujetas al método y los supuestos del informe, no efectos medidos universalmente. La siembra directa no es exclusiva de sistemas GM, y los resultados sobre carbono y suelo dependen del lugar y del manejo. ([informe de PG Economics](https://pgeconomics.co.uk/pdf/Globalimpactbiotechcropsfinalreportoctober2022.pdf); [análisis revisado por pares sobre plaguicidas](https://pmc.ncbi.nlm.nih.gov/articles/PMC9578716/))
+
+La concentración varía según cultivo, país, año y definición del mercado. Las reglas para volver a sembrar semillas cosechadas dependen de la legislación nacional, la protección de variedades o patentes y las condiciones de compra; no existe una prohibición única aplicable a todos los agricultores y semillas GM. ([OCDE](https://www.oecd.org/en/publications/concentration-in-seed-markets_9789264308367-en.html); [FAQ de UPOV](https://www.upov.int/en/plant-variety-protection/learn/faqs/))
 
 ---
 

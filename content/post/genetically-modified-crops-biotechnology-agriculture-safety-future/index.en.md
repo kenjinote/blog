@@ -221,28 +221,20 @@ Research also aims to reduce selected allergen proteins in wheat and soy, but re
 ## Chapter 4: Global Cultivation Trends and Socioeconomic Impacts
 
 ### 4.1 ISAAA Adoption Metrics
-According to the International Service for the Acquisition of Agri-biotech Applications (ISAAA), biotech crops represent the most rapidly adopted agricultural technology in modern history:
-- **Acreage Expansion**: Cultivation surged from 1.7 million hectares in 1996 to over 190.4 million hectares across 29 nations by 2019—a **112-fold increase**.
-- **Market Penetration**: Globally, **78% of all soybeans, 76% of all cotton, 30% of all maize, and 29% of all canola** are genetically modified. In primary export breadbaskets, adoption exceeds 90–95%.
+ISAAA's 2024 report and its public summary state that more than 20 biotech/GM crops were cultivated in 31 countries in 2024, with the United States reporting the largest area at 79.9 million hectares. This figure comes from a particular 2024 reporting series; it should not be compared directly with estimates using different definitions or crop coverage. The 2019 area and crop shares below are historical figures, not current adoption rates. ([ISAAA Brief 57](https://isaaa.org/resources/publications/briefs/57/); [ISAAA's 2024 crop and country summary](https://www.isaaa.org/kc/cropbiotechupdate/article/default.asp?ID=21764))
 
 ### 4.2 Leading Adopter Nations
-Biotech cultivation is heavily concentrated in the Western Hemisphere and select Asian economies:
-1. **United States (71.5M ha)**: Global pioneer; 95% of soybeans and 93% of corn are biotech varieties.
-2. **Brazil (52.8M ha)**: Extensive double-cropping (*safrinha*) systems rely entirely on insect-resistant, herbicide-tolerant stacked varieties.
-3. **Argentina (24.0M ha)**: Transgenic soybeans underpin agricultural exports and no-till conservation systems across the Pampas.
-4. **Canada (12.5M ha)**: Dominant producer of transgenic canola and soybean.
-5. **India (11.9M ha)**: Adoption of Bt cotton exceeds 95%, transforming India into the world's leading cotton producer.
+ISAAA's 2024 summary lists Brazil, Argentina, India, and Canada after the United States among the leading adopters. Country area, crop mix, and adoption shares should be tied to a named year and data series. Rankings for a given year do not establish that a trait is indispensable to a country's farming system or explain a country's policy motives. Grouping Europe as a single regulatory or cultivation pattern also obscures differences among countries, crops, and approved uses. ([ISAAA's 2024 summary](https://www.isaaa.org/kc/cropbiotechupdate/article/default.asp?ID=21764))
 
 ### 4.3 Quantifiable Economic and Environmental Dividends
-A 25-year comprehensive meta-analysis by PG Economics (Brookes & Barfoot) documents profound socio-economic and ecological benefits:
-- **Farm Income Gains**: Accumulated global farm income benefits reached **$261.3 billion**, with 55% resulting from reduced production costs and 45% from direct yield gains.
-- **Pesticide Reductions**: Biotech crops reduced global pesticide active ingredient applications by **748.6 million kilograms (-7.2%)**, reducing the environmental impact quotient (EIQ) by 17.3%.
-- **Soil Conservation & Carbon Sequestration**: Herbicide tolerance facilitated the widespread adoption of conservation zero-tillage (no-till) agriculture. Eliminating mechanical plowing reduces soil erosion, conserves moisture, slashes tractor diesel fuel consumption, and sequesters **23 million metric tons of CO2 annually** within soil organic matter—equivalent to removing 15 million automobiles from the road.
+PG Economics' report, *GM crop impact: 1996–2020*, models changes in farm income and pesticide use. It estimates cumulative farm-income gains of $261.3 billion, attributing 72% to yield/production gains (including second-crop soybeans in South America) and 28% to lower costs—not 55% and 45%. For the same period, it estimates that active-ingredient use was cumulatively 748.6 million kg (7.2%) lower and the Environmental Impact Quotient (EIQ) 17.3% lower than a modeled conventional-crop counterfactual. These are estimates under that report's methods and assumptions, not universal measured effects or an independent consensus figure. ([PG Economics report](https://pgeconomics.co.uk/pdf/Globalimpactbiotechcropsfinalreportoctober2022.pdf); [peer-reviewed pesticide-use analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC9578716/))
+
+Herbicide-tolerant crops can affect weed-control and tillage choices, but adoption of no-till or conservation tillage also depends on crop, region, farm management, and weed pressure. No-till is not exclusive to GM systems, and soil-carbon and greenhouse-gas outcomes depend on soil, climate, and management. A single annual carbon-sequestration value should therefore not be presented as a general effect of GM crops.
 
 ### 4.4 Structural Agribusiness Monopolies and Seed Sovereignty
-The commercial success of GM crops has simultaneously exacerbated socioeconomic tensions:
-- **Big Ag Consolidation**: Four multinational conglomerates (Bayer, Corteva, Syngenta, and BASF) control over 60% of the proprietary commercial seed and agrochemical markets.
-- **Intellectual Property and Farm-Saved Seed**: Restrictive technology licensing agreements prohibit farmers from saving seed for replanting. Farmers must purchase new seed annually, raising input costs and sparking resistance regarding farmer autonomy and food sovereignty in the Global South.
+Claims about concentration in seed and trait markets need to specify crop, country, commercial seed versus markets that include farm-saved seed, and the year studied. An OECD analysis published in 2018, using mainly 2016 data, found that concentration varied by crop and country and that GM-trait markets could be more concentrated than seed markets. It does not support a single current global figure that four firms control most seed patents and agrochemicals. ([OECD, *Concentration in Seed Markets*](https://www.oecd.org/en/publications/concentration-in-seed-markets_9789264308367-en.html))
+
+Whether harvested seed may be replanted depends on national law, the scope of plant-variety or patent protection, purchase terms, and the crop. The UPOV Convention makes a farm-saved-seed exception optional for member countries under specified conditions; there is no single rule applying to every farmer or GM seed. The U.S. Supreme Court has ruled on unauthorized propagation of patented seed in a specific case. Concerns about seed prices, choice, local varieties, and farmer autonomy remain relevant policy debates, but GM adoption alone does not mean that every farmer must buy seed and associated pesticides from one company each year. ([UPOV FAQ](https://www.upov.int/en/plant-variety-protection/learn/faqs/); [U.S. Supreme Court decision](https://www.govinfo.gov/content/pkg/USREPORTS-569/pdf/USREPORTS-569-278.pdf))
 
 ---
 
