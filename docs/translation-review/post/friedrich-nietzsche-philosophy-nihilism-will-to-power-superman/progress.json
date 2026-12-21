@@ -1,12 +1,12 @@
 {
   "version": 1,
   "article": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-21",
   "reviewer": "Codex (AI)",
   "status": "partial_review_incomplete_scope",
   "source": {
     "file": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ja.md",
-    "hash": "531cbdbadea3d630d3bcdf8d50f0734731172a8961033068e9be72770190871d"
+    "hash": "41ce414246b8155461cd29ab4d7cb1a6fd57141bb69b52b6ac03d8075f110e24"
   },
   "structuralAudit": {
     "method": "Compared top-level and subsection Markdown headings across the Japanese edition and all 12 translations; this is a coverage screen, not a sentence-level translation review.",
@@ -85,18 +85,18 @@
     "Corrected Traditional Chinese semantic issues and added source-aligned chapters 7–10; recorded a targeted review against exact source and translation hashes.",
     "Compared the English introduction and Chapter 1 with the Japanese source; corrected the active-nihilism chart, softened overclaiming about Nietzsche’s critique, restored contemporary AI/biotechnology context and the Lou von Salomé episode, qualified the possibly anecdotal horse story, and described The Will to Power as a posthumous note compilation. Added and checked SEP and Nietzsche Source references.",
     "Compared the English introduction and Chapters 1–2 with the Japanese source; corrected overclaiming and gaps in the death-of-God/nihilism discussion, restored Lou von Salomé and contemporary AI/biotechnology coverage, qualified the horse-collapse story, clarified the posthumous Will to Power compilation, and repaired the active-nihilism table. Added SEP, Cambridge, and Nietzsche Source references.",
-    "Compared the English Chapter 3 with the Japanese source; removed the biological-incapacity description of ressentiment, restored the inability-to-retaliate meaning, and clarified Nietzsche’s account of meaningless suffering, bad conscience, ascetic explanation, and self-denial. Added SEP Nietzsche reference."
+    "Compared the English Chapter 3 with the Japanese source; removed the biological-incapacity description of ressentiment, restored the inability-to-retaliate meaning, and clarified Nietzsche’s account of meaningless suffering, bad conscience, ascetic explanation, and self-denial. Added SEP Nietzsche reference.",
+    "Completed the English Introduction and Chapters 1–3 sentence-level comparison on 2026-12-21; restored Wagner/Tribschen context and expanded the Madman, master/slave morality, and ressentiment explanations."
   ],
   "build": {
-    "command": "hugo --contentDir .tmp/nietzsche-review-continuation-20261219d/content --destination .tmp/nietzsche-review-continuation-20261219d/public --minify",
+    "command": "hugo --contentDir <isolated Nietzsche content> --destination <isolated output> --minify",
     "hugoVersion": "v0.139.0 extended",
     "exitCode": 0,
-    "generatedTranslatedArticlePages": 12,
-    "renderedChecks": "English article generated; edited Chapter 3 paragraphs and the new SEP link are present in rendered HTML.",
+    "generatedArticleRoutes": 13,
+    "renderedChecks": "Generated Japanese and all 12 translated routes after current English edits; no page-generation failure.",
     "limitations": [
-      "Article-only build warns about absent search/archive/JSON home layouts.",
-      "Portuguese theme translation warnings remain.",
-      "No Mermaid visual, browser, full-site, assistive-technology, or deployed-page check was performed."
+      "Article-only build warns about absent search/archive/JSON home layouts and Portuguese theme strings.",
+      "No current browser visual, accessibility, full-site, or deployed-page check was performed."
     ]
   },
   "integration": {
@@ -107,7 +107,7 @@
     "postPublicationChecks": "Pending release, deployment, and deployed-page verification."
   },
   "remaining": [
-    "Full sentence-level meaning and terminology review of all 12 translations.",
+    "Full sentence-level meaning and terminology review of the eleven remaining translations.",
     "Confirm and document omissions in the 11 non-English editions; expand or otherwise resolve substantive coverage gaps.",
     "Inspect Mermaid diagrams and verify internal/external links.",
     "Run cumulative/full-site integration build and post-publication checks.",
@@ -122,8 +122,7 @@
     "Complete a full sentence-level comparison of the Korean edition and verify its Mermaid diagrams.",
     "Complete a full sentence-level comparison of the Portuguese edition and verify its Mermaid diagram.",
     "Complete a full sentence-level comparison of the Simplified Chinese edition and verify its Mermaid diagram.",
-    "Complete a full sentence-level comparison of the Traditional Chinese edition and verify its Mermaid diagram.",
-    "Complete sentence-level comparison of the English introduction and Chapters 1–3 (current pass) and Chapters 4–10."
+    "Complete a full sentence-level comparison of the Traditional Chinese edition and verify its Mermaid diagram."
   ],
   "sectionReviews": {
     "chapter4": {
@@ -153,6 +152,21 @@
       "sources": [
         "https://www.gutenberg.org/files/4363/4363-h/4363-h.htm",
         "https://plato.stanford.edu/archives/spr2024/entries/nietzsche-life-works/"
+      ]
+    },
+    "englishIntroductionChapters1to3": {
+      "reviewedAt": "2026-12-21",
+      "scope": "English Introduction and Chapters 1–3 compared paragraph by paragraph with the current Japanese source.",
+      "localesChanged": [
+        "en"
+      ],
+      "pendingLocales": [],
+      "findings": [
+        "Added the father’s name (Carl Ludwig Nietzsche) omitted from the English biography.",
+        "Restored the source’s account of Wagner’s Gesamtkunstwerk, Germanic myth, and hoped-for revival of Greek tragedy.",
+        "Expanded the Madman passage to preserve the horizon, unchained-earth, falling, and up/down imagery.",
+        "Expanded master/slave morality to preserve primary self-affirmation, secondary 'bad', inability to retaliate, and the revaluation of weakness and poverty.",
+        "Clarified ressentiment as inward hostility turning toward imagined revenge and value reversal."
       ]
     }
   }
