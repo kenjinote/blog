@@ -71,6 +71,8 @@ La sismologie révèle que sous le manteau rigide se trouve :
 
 À plus de 1,3 million d'atmosphères, ce métal en fusion possède une viscosité cinétique d'environ $10^{-6} \, \text{m}^2/\text{s}$, <strong>identique à celle de l'eau du robinet</strong>. Le noyau externe est un océan d'électricité liquide agité de violents tourbillons.
 
+
+La comparaison avec l’eau est approximative : $10^{-6}\,\mathrm{m^2/s}$ est une estimation de la viscosité cinématique moléculaire, et non une mesure directe dans le noyau. Le transport effectif dû à la turbulence peut différer.
 ---
 
 ## 3. Magnétohydrodynamique et auto-excitation dynamo
@@ -83,6 +85,8 @@ où $\eta = \frac{1}{\mu_0 \sigma}$ est la diffusivité magnétique.
 
 Sans écoulement fluide ($\mathbf{u} = 0$), le champ magnétique terrestre s'éteindrait par effet Joule en <strong>20 000 ans</strong>. Mais comme le nombre de Reynolds magnétique $R_m \sim 100 \text{ à } 1000 \gg 1$, le <strong>théorème d'Alfvén du gel des lignes de champ</strong> s'applique : les lignes de force magnétiques sont transportées et étirées par le fluide, amplifiant le champ sans relâche.
 
+
+Les quelque 20 000 ans sont une estimation du temps de décroissance libre fondée sur une conductivité et une échelle terrestre données. L’amplification inductive dépend de l’écoulement et des conditions aux limites ; le mouvement seul ne garantit pas une dynamo auto-entretenue.
 ---
 
 ## 4. Le cycle $\alpha$-$\omega$ : L'orchestration par la rotation terrestre
@@ -102,6 +106,8 @@ flowchart LR
 1. <strong>Effet $\omega$ :</strong> Les variations de vitesse de rotation dans le noyau étirent le champ polaire nord-sud pour forger un gigantesque <strong>champ toroïdal</strong> circulaire interne de plusieurs centaines de Gauss.
 2. <strong>Effet $\alpha$ :</strong> Les panaches ascendants chauds subissent la <strong>force de Coriolis</strong> et forment des vortex en tire-bouchon (<strong>colonnes de Taylor</strong>). Ces tourbillons hélicoïdaux tordent le champ toroïdal à 90 degrés, régénérant le <strong>champ dipolaire polaire</strong> macroscopique.
 
+
+Le cycle α–ω est un schéma conceptuel de la théorie de champ moyen. L’écoulement et le champ réels du noyau sont tridimensionnels et plus complexes ; la force de Coriolis ne fait pas simplement tourner chaque ligne de champ de 90 degrés. Plusieurs mécanismes de dynamo sont étudiés et leurs rôles relatifs restent un sujet de recherche.
 ---
 
 ## 5. La mémoire des roches : Inversions magnétiques et le Chibanien

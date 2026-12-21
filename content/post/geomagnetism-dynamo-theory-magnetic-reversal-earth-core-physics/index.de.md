@@ -71,6 +71,8 @@ Seismologische Forschungen zeigen den Aufbau der Erde:
 
 Unter Drücken von bis zu 3,3 Millionen Atmosphären ist das flüssige Eisen keineswegs zähflüssig. Moderne Experimente belegen, dass seine kinematische Viskosität bei etwa $10^{-6} \, \text{m}^2/\text{s}$ liegt – <strong>es fließt so leicht wie gewöhnliches Leitungswasser</strong>. Der äußere Kern ist ein riesiger, elektrisch hochgradig leitfähiger Ozean aus flüssigem Metall.
 
+
+Der Vergleich mit Wasser ist nur eine Größenordnung: $10^{-6}\,\mathrm{m^2/s}$ ist eine geschätzte molekulare kinematische Viskosität, keine Messung vor Ort. Der effektive Transport durch Turbulenz kann davon abweichen.
 ---
 
 ## 3. Magnetohydrodynamik und die Dynamotheorie
@@ -87,6 +89,8 @@ $$R_m = \frac{U L}{\eta} \sim 100 \text{ bis } 1000 \gg 1$$
 
 Nach <strong>Alfvéns Theorem der eingefrorenen Feldlinien</strong> sind die magnetischen Feldlinien fest an die Flüssigkeit gekoppelt. Strömungen dehnen und verdrehen die Feldlinien und verstärken das Magnetfeld kontinuierlich.
 
+
+Die freie Abklingzeit von etwa 20.000 Jahren ist eine Schätzung für angenommene Leitfähigkeit und Erdgeometrie. Induktive Verstärkung hängt von Strömung und Randbedingungen ab; Bewegung allein garantiert keinen selbsterhaltenden Dynamo.
 ---
 
 ## 4. Der $\alpha$-$\omega$-Zyklus: Die Rolle der Erdrotation
@@ -106,6 +110,8 @@ flowchart LR
 1. <strong>$\omega$-Effekt:</strong> Scherräume der differenziellen Rotation im Erdkern wickeln das nord-südliche poloidale Feld um die Drehachse auf und erzeugen ein hunderte Gauß starkes <strong>toroidales Feld</strong> im Kerninneren.
 2. <strong>$\alpha$-Effekt:</strong> Aufsteigende heiße Metallströme werden durch die <strong>Corioliskraft</strong> der Erdrotation korkenzieherartig verdrillt (Taylor-Säulen). Diese helikalen Wirbel heben und verdrehen toroidale Feldlinien um 90 Grad und regenerieren so das makroskopische <strong>poloidale Dipolfeld</strong>.
 
+
+Der α–ω-Zyklus ist ein konzeptionelles Bild der mittleren Dynamotheorie. Die tatsächliche Strömung und das Magnetfeld im Kern sind dreidimensional und komplexer; die Corioliskraft dreht nicht einfach jede Feldlinie um einen festen Winkel von 90 Grad. Mehrere Antriebsmodelle werden untersucht, ihre Bedeutung ist weiterhin Gegenstand der Forschung.
 ---
 
 ## 5. Das Geheimnis der Steine: Umpolung und das Chibanium

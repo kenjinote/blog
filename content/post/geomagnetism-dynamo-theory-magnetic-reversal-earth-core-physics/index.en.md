@@ -138,6 +138,8 @@ This is essentially <strong>identical to the viscosity of room-temperature liqui
 
 The outer core is a turbulent, low-viscosity, roaring subterranean ocean of liquid metal, 2,260 kilometers thick, wrapping around a crystalline inner core roughly the size of the Moon, and churning under the twin forces of heat dissipation and planetary rotation.
 
+
+The water comparison is approximate: $10^{-6}\,\mathrm{m^2/s}$ is an estimated molecular kinematic viscosity, not an in-situ measurement. Effective transport by turbulence may differ.
 ---
 
 ## 3. Mathematical Foundations of Dynamo Theory: Magnetohydrodynamics (MHD)
@@ -221,6 +223,8 @@ $$R_m \approx \frac{(10^{-4} \, \text{m/s}) \times (10^6 \, \text{m})}{1.5 \, \t
 
 Because $R_m \gg 1$, advective terms dominate over diffusion. Under this condition, <strong>Alfvén’s Frozen-In Flux Theorem</strong> (formulated by Hannes Alfvén in 1942) applies: <strong>magnetic field lines behave as if they are physical elastic threads frozen into the fluid parcel</strong>. Where the fluid flows, the magnetic field lines must follow, twisting and amplifying the magnetic field.
 
+
+The roughly 20,000-year free-decay time is an estimate for assumed conductivity and Earth-scale geometry. Inductive amplification depends on the flow and boundary conditions; motion alone does not guarantee a self-sustaining dynamo.
 ---
 
 ## 4. The Self-Sustaining Dynamo Cycle: The $\alpha$-$\omega$ Engine
@@ -285,6 +289,8 @@ $$\text{Poloidal Field} \xrightarrow{\omega\text{-Effect}} \text{Toroidal Field}
 
 This coupled non-linear feedback loop constitutes the <strong>$\alpha$-$\omega$ dynamo</strong>. It maintains Earth's magnetic heartbeat across astronomical epochs.
 
+
+The α–ω loop is a conceptual mean-field picture. The actual core flow and magnetic field are three-dimensional and more complex; the Coriolis force does not simply turn every field line through a fixed 90 degrees. Several dynamo mechanisms are studied, and their relative roles remain an active research topic.
 ---
 
 ## 5. Reading the Stones: Paleomagnetism and the Discovery of Magnetic Reversals

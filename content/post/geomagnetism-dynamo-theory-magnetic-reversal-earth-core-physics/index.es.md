@@ -71,6 +71,8 @@ La sismología moderna ha determinado la estructura interna:
 
 A más de un millón de atmósferas, el hierro fundido posee una viscosidad de apenas $10^{-6} \, \text{m}^2/\text{s}$, <strong>prácticamente idéntica a la del agua líquida</strong>. El núcleo externo es un turbulento océano metálico ultraconductor en incesante agitación.
 
+
+La comparación con el agua es aproximada: $10^{-6}\,\mathrm{m^2/s}$ es una estimación de la viscosidad cinemática molecular, no una medición directa en el núcleo. El transporte efectivo por turbulencia puede diferir.
 ---
 
 ## 3. Magnetohidrodinámica y el dínamo autoexcitado
@@ -83,6 +85,8 @@ donde $\eta = \frac{1}{\mu_0 \sigma}$ representa la difusividad magnética.
 
 Sin fluidos en movimiento, el campo magnético terrestre se disiparía por resistencia eléctrica en unos <strong>20.000 años</strong>. Con un número de Reynolds magnético $R_m \sim 100 \text{ a } 1000 \gg 1$, rige el <strong>teorema de las líneas congeladas de Alfvén</strong>: las líneas de fuerza magnética viajan atrapadas por el fluido, estirándose y amplificándose continuamente.
 
+
+Los aproximadamente 20.000 años son una estimación del tiempo de decaimiento libre bajo ciertos valores de conductividad y escala terrestre. La amplificación inductiva depende del flujo y de las condiciones de contorno; el movimiento por sí solo no garantiza un dinamo autosostenido.
 ---
 
 ## 4. El ciclo $\alpha$-$\omega$: La fuerza motriz de la rotación
@@ -102,6 +106,8 @@ flowchart LR
 1. <strong>Efecto $\omega$:</strong> La rotación diferencial enrolla las líneas poloidales norte-sur, generando un potente <strong>campo toroidal</strong> interno de cientos de gauss.
 2. <strong>Efecto $\alpha$:</strong> El calor del núcleo interno genera penachos ascendentes que la <strong>fuerza de Coriolis</strong> retuerce en vórtices helicoidales (<strong>columnas de Taylor</strong>). Estos remolinos retuercen el campo toroidal en bucles verticales, reconstruyendo el <strong>campo dipolar poloidal</strong>.
 
+
+El ciclo α–ω es un esquema conceptual de la teoría de campo medio. El flujo y el campo reales del núcleo son tridimensionales y más complejos; la fuerza de Coriolis no gira simplemente cada línea de campo un ángulo fijo de 90°. Se estudian varios mecanismos del dinamo y su importancia relativa sigue siendo un tema de investigación.
 ---
 
 ## 5. El registro geológico: Inversiones magnéticas y el Chibaniense

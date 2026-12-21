@@ -71,6 +71,8 @@ Metode seismologi mengungkap struktur interior Bumi:
 
 Pada tekanan jutaan atmosfer, besi cair di inti luar memiliki viskositas kinematik sekitar $10^{-6} \, \text{m}^2/\text{s}$, <strong>sama encernya dengan air keran biasa</strong>. Inti luar adalah samudra logam cair penghantar listrik yang terus bergolak hebat.
 
+
+Perbandingan dengan air hanya perkiraan: $10^{-6}\,\mathrm{m^2/s}$ adalah estimasi viskositas kinematik molekuler, bukan hasil pengukuran langsung di inti. Transport efektif akibat turbulensi dapat berbeda.
 ---
 
 ## 3. Magnetohidrodinamika dan Teori Dinamo
@@ -83,6 +85,8 @@ dengan difusivitas magnetik $\eta = \frac{1}{\mu_0 \sigma}$.
 
 Jika fluida berhenti bergerak, medan magnet Bumi akan punah akibat disipasi Ohm dalam waktu <strong>20.000 tahun</strong>. Namun karena bilangan Reynolds magnetik $R_m \sim 100\text{–}1000 \gg 1$, berlaku <strong>teorema pembekuan garis gaya magnet Alfvén</strong>: garis-garis magnetik terikat pada fluida, ditarik, dipelintir, dan terus diperkuat.
 
+
+Waktu peluruhan bebas sekitar 20.000 tahun merupakan perkiraan dengan asumsi konduktivitas dan skala Bumi tertentu. Penguatan induktif bergantung pada aliran dan kondisi batas; gerakan saja tidak menjamin dinamo yang bertahan sendiri.
 ---
 
 ## 4. Siklus $\alpha$-$\omega$: Peran Rotasi Planet
@@ -102,6 +106,8 @@ flowchart LR
 1. <strong>Efek $\omega$:</strong> Rotasi diferensial meregangkan garis gaya utara-selatan mengitari sumbu rotasi, menciptakan <strong>medan toroidal</strong> horizontal ratusan Gauss di dalam inti.
 2. <strong>Efek $\alpha$:</strong> Aliran apung panas mengalami <strong>gaya Coriolis</strong> dan membentuk pusaran spiral pembuka tutup botol (<strong>kolom Taylor</strong>). Pusaran ini memuntir medan toroidal sebesar 90 derajat, meregenerasi <strong>medan dipol poloidal</strong> utara-selatan.
 
+
+Siklus α–ω adalah gambaran konseptual teori medan rata-rata. Aliran dan medan nyata di inti bersifat tiga dimensi dan lebih rumit; gaya Coriolis tidak begitu saja memutar setiap garis medan sebesar tepat 90°. Berbagai mekanisme dinamo masih diteliti.
 ---
 
 ## 5. Rekaman Fosil Batuan: Pembalikan Kutub dan Tahap Chibanian

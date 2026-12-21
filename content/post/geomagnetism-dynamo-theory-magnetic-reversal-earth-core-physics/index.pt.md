@@ -71,6 +71,8 @@ A sismologia revelou a estrutura interna da Terra:
 
 Sob milhões de atmosferas de pressão, o ferro líquido possui uma viscosidade de $10^{-6} \, \text{m}^2/\text{s}$, <strong>idêntica à da água potável</strong>. O núcleo externo é um tempestuoso mar metálico condutor em contínua agitação.
 
+
+A comparação com a água é aproximada: $10^{-6}\,\mathrm{m^2/s}$ é uma estimativa da viscosidade cinemática molecular, não uma medição direta no núcleo. O transporte efetivo da turbulência pode ser diferente.
 ---
 
 ## 3. Magnetohidrodinâmica e o dínamo autoexcitado
@@ -83,6 +85,8 @@ onde $\eta = \frac{1}{\mu_0 \sigma}$ é a difusividade magnética.
 
 Se a convecção parasse, o campo magnético extinguir-se-ia por calor de Joule em <strong>20.000 anos</strong>. Com um número de Reynolds magnético $R_m \sim 100 \text{ a } 1000 \gg 1$, o <strong>teorema das linhas congeladas de Alfvén</strong> garante que as linhas de força viajam arrastadas pelo fluido, sendo constantemente esticadas e revigoradas.
 
+
+Os cerca de 20.000 anos são uma estimativa do tempo de decaimento livre para determinados valores de condutividade e escala terrestre. A amplificação indutiva depende do escoamento e das condições de contorno; o movimento, por si só, não garante um dínamo autossustentado.
 ---
 
 ## 4. O ciclo $\alpha$-$\omega$: A rotação planetária como gerador
@@ -102,6 +106,8 @@ flowchart LR
 1. <strong>Efeito $\omega$:</strong> A rotação diferencial estica as linhas de campo norte-sul ao longo do equador, formando um gigantesco <strong>campo toroidal</strong> interno de centenas de gauss.
 2. <strong>Efeito $\alpha$:</strong> O calor ascensional sofre a <strong>força de Coriolis</strong>, formando vórtices helicoidais em saca-rolhas (<strong>colunas de Taylor</strong>). Estes redemoinhos torcem o campo toroidal em laços verticais, restaurando o <strong>campo dipolar poloidal</strong>.
 
+
+O ciclo α–ω é um esquema conceptual da teoria de campo médio. O escoamento e o campo reais do núcleo são tridimensionais e mais complexos; a força de Coriolis não roda simplesmente cada linha de campo num ângulo fixo de 90°. Vários mecanismos de dínamo continuam a ser estudados.
 ---
 
 ## 5. Memória das rochas: Inversões magnéticas e o Chibaniano

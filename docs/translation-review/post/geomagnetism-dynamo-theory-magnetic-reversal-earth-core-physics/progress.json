@@ -1,98 +1,98 @@
 {
   "version": 1,
   "article": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "reviewer": "Codex (AI)",
-  "status": "partial_sections_1_5_6_7_8_9_and_conclusion_reviewed_article_scope_incomplete_publication_checks_pending",
-  "scope": "Compared the Japanese opening and Section 1, Section 5, Sections 6–7, and Sections 8–9 plus the conclusion against all 12 translations. Sections 2–4 remain unreviewed.",
+  "status": "ai_scope_complete_pending_native_visual_deployment_checks",
+  "scope": "Compared the complete Japanese article with all 12 translations, including all nine sections, equations, code/diagrams, and links. AI content review is complete; native-language, visual/accessibility, full-site, deployment, and post-publication checks remain pending.",
   "source": {
     "file": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
-    "hash": "d6ae720efe133fc43c5974af984c04d5392355b7b2fd77d37bb9d01e279c2b3d",
+    "hash": "f54018015b3af8e6d0eb15e076efa5bbc05535f8ad498f61cfe87eba774e13d9",
     "editions": 1
   },
   "translations": {
     "ar": {
       "file": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ar.md",
-      "hash": "bd569c73a97ee94f71f9c3d8c9798275cc6473d448534b9d7237c9338f81c5a1",
-      "status": "scope_incomplete",
-      "reviewedAt": "2026-12-21",
+      "hash": "7a32b1b75603ac4cb7044f92cf315969db9714dac68f2ccafd9d37074d8bf40c",
+      "status": "ai_scope_complete_pending_native_visual_deployment_checks",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "de": {
       "file": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.de.md",
-      "hash": "37896759656631734daa9b41ab719012b5838557f981a0edcbd8aa9ad9f9dd27",
-      "status": "scope_incomplete",
-      "reviewedAt": "2026-12-21",
+      "hash": "814eb34b92477d110ecc4589ba2b50a6d0b83763f8459fe9307bc6d58bab91c0",
+      "status": "ai_scope_complete_pending_native_visual_deployment_checks",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "en": {
       "file": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.en.md",
-      "hash": "62e29b850c59280957e232df6e05a5820b678fa92e10306d5684c15fe01b439a",
-      "status": "scope_incomplete",
-      "reviewedAt": "2026-12-21",
+      "hash": "4c97a26b3050598d7fff84297544cbc9652db64622f9988d956e034d9a357766",
+      "status": "ai_scope_complete_pending_native_visual_deployment_checks",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "es": {
       "file": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.es.md",
-      "hash": "8b963f6d251e71e802d73738a9a1eba647aacc2cdad0af39a37a148bb1b426b8",
-      "status": "scope_incomplete",
-      "reviewedAt": "2026-12-21",
+      "hash": "f133487bf1ab207f91aae052b83458e8040afeb9f6efbc19ea55f51b7b9fc311",
+      "status": "ai_scope_complete_pending_native_visual_deployment_checks",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "fr": {
       "file": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.fr.md",
-      "hash": "60191173f23d5372356de01143abdce8a698b92bfa616fa981549efdf99fb657",
-      "status": "scope_incomplete",
-      "reviewedAt": "2026-12-21",
+      "hash": "9eb05c9104eef196eda4603c49819c2683b67ccd58bcac8af32a3f9e42530793",
+      "status": "ai_scope_complete_pending_native_visual_deployment_checks",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "hi": {
       "file": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.hi.md",
-      "hash": "ea95ed33d655030a354a5b3d5d9b9fabc50deff4b0f7006a00f8536cbcd53b5f",
-      "status": "scope_incomplete",
-      "reviewedAt": "2026-12-21",
+      "hash": "e1cb4611abe18975be07a9f941434cdcbe5672c2bbd38aca446bd3e3ebf2ee29",
+      "status": "ai_scope_complete_pending_native_visual_deployment_checks",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "id": {
       "file": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.id.md",
-      "hash": "2bc9df11046744f546c07fc57eb59ba31fc97c349d4ec473b11ab74dfb28b941",
-      "status": "scope_incomplete",
-      "reviewedAt": "2026-12-21",
+      "hash": "dfc90f09267caf12b10d5fce173c9063b5e87a44e07583370b2134f373dce1da",
+      "status": "ai_scope_complete_pending_native_visual_deployment_checks",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "ko": {
       "file": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ko.md",
-      "hash": "c829b80db900ceeaaec6d95454b9cb8d412e1b57c890e6d2cfa588508436d373",
-      "status": "scope_incomplete",
-      "reviewedAt": "2026-12-21",
+      "hash": "1bcbfe68669fc6e175077a94f0cce8be33acc305a2f2de009cb4c94147896bdf",
+      "status": "ai_scope_complete_pending_native_visual_deployment_checks",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "pt": {
       "file": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.pt.md",
-      "hash": "a3ffd61c13ca46a7859c5ead94e2b065a05c6e3c0257301508153222e4578361",
-      "status": "scope_incomplete",
-      "reviewedAt": "2026-12-21",
+      "hash": "2878806b767eb759da52264c9d922cd4a7425c42601e28f7ffa884fa2f5b741d",
+      "status": "ai_scope_complete_pending_native_visual_deployment_checks",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "ru": {
       "file": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ru.md",
-      "hash": "6f1a07d16be48af71921a04052d875cf9b0fe4e3d1a2ea1011d6ea830429509b",
-      "status": "scope_incomplete",
-      "reviewedAt": "2026-12-21",
+      "hash": "e3b9ae2c8a09207eec0f426f68c74b2f8ea437847e8a1524bbc4f11255d7dbb2",
+      "status": "ai_scope_complete_pending_native_visual_deployment_checks",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "zh-cn": {
       "file": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.zh-cn.md",
-      "hash": "44879f6d6014f18de36fb07a0fce8b298fcb4e65bd1e1fe9737e68f2812e7e04",
-      "status": "scope_incomplete",
-      "reviewedAt": "2026-12-21",
+      "hash": "bb991252d36b7ffb62b040e1bf939a60cf36668ae91345308eb4c6baf4bd46e0",
+      "status": "ai_scope_complete_pending_native_visual_deployment_checks",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     },
     "zh-tw": {
       "file": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.zh-tw.md",
-      "hash": "95d374e6c8343a2a40b2f7244f0e8bdd3b8d7dcbde3b3a8c9a65c990958c7058",
-      "status": "scope_incomplete",
-      "reviewedAt": "2026-12-21",
+      "hash": "fb210662b8431e29a9f04ccb9392d0f4dbdb660a03ddb5b2b7af5de2edf23266",
+      "status": "ai_scope_complete_pending_native_visual_deployment_checks",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)"
     }
   },
@@ -137,20 +137,20 @@
       "reviewer": "Codex (AI)",
       "status": "section_reviewed",
       "scope": "Compared Sections 6–7 across the Japanese source and all 12 translations. Corrected the 1995 simulation duration and reversal certainty; corrected Lorentz force and magnetopause wording; qualified Mars atmospheric-loss and water claims using NASA/Nature sources.",
-      "sourceHash": "d6ae720efe133fc43c5974af984c04d5392355b7b2fd77d37bb9d01e279c2b3d",
+      "sourceHash": "f54018015b3af8e6d0eb15e076efa5bbc05535f8ad498f61cfe87eba774e13d9",
       "translationHashes": {
-        "ar": "bd569c73a97ee94f71f9c3d8c9798275cc6473d448534b9d7237c9338f81c5a1",
-        "de": "37896759656631734daa9b41ab719012b5838557f981a0edcbd8aa9ad9f9dd27",
-        "en": "62e29b850c59280957e232df6e05a5820b678fa92e10306d5684c15fe01b439a",
-        "es": "8b963f6d251e71e802d73738a9a1eba647aacc2cdad0af39a37a148bb1b426b8",
-        "fr": "60191173f23d5372356de01143abdce8a698b92bfa616fa981549efdf99fb657",
-        "hi": "ea95ed33d655030a354a5b3d5d9b9fabc50deff4b0f7006a00f8536cbcd53b5f",
-        "id": "2bc9df11046744f546c07fc57eb59ba31fc97c349d4ec473b11ab74dfb28b941",
-        "ko": "c829b80db900ceeaaec6d95454b9cb8d412e1b57c890e6d2cfa588508436d373",
-        "pt": "a3ffd61c13ca46a7859c5ead94e2b065a05c6e3c0257301508153222e4578361",
-        "ru": "6f1a07d16be48af71921a04052d875cf9b0fe4e3d1a2ea1011d6ea830429509b",
-        "zh-cn": "44879f6d6014f18de36fb07a0fce8b298fcb4e65bd1e1fe9737e68f2812e7e04",
-        "zh-tw": "95d374e6c8343a2a40b2f7244f0e8bdd3b8d7dcbde3b3a8c9a65c990958c7058"
+        "ar": "7a32b1b75603ac4cb7044f92cf315969db9714dac68f2ccafd9d37074d8bf40c",
+        "de": "814eb34b92477d110ecc4589ba2b50a6d0b83763f8459fe9307bc6d58bab91c0",
+        "en": "4c97a26b3050598d7fff84297544cbc9652db64622f9988d956e034d9a357766",
+        "es": "f133487bf1ab207f91aae052b83458e8040afeb9f6efbc19ea55f51b7b9fc311",
+        "fr": "9eb05c9104eef196eda4603c49819c2683b67ccd58bcac8af32a3f9e42530793",
+        "hi": "e1cb4611abe18975be07a9f941434cdcbe5672c2bbd38aca446bd3e3ebf2ee29",
+        "id": "dfc90f09267caf12b10d5fce173c9063b5e87a44e07583370b2134f373dce1da",
+        "ko": "1bcbfe68669fc6e175077a94f0cce8be33acc305a2f2de009cb4c94147896bdf",
+        "pt": "2878806b767eb759da52264c9d922cd4a7425c42601e28f7ffa884fa2f5b741d",
+        "ru": "e3b9ae2c8a09207eec0f426f68c74b2f8ea437847e8a1524bbc4f11255d7dbb2",
+        "zh-cn": "bb991252d36b7ffb62b040e1bf939a60cf36668ae91345308eb4c6baf4bd46e0",
+        "zh-tw": "fb210662b8431e29a9f04ccb9392d0f4dbdb660a03ddb5b2b7af5de2edf23266"
       },
       "referencesChecked": [
         "https://www.nature.com/articles/377203a0",
@@ -163,24 +163,50 @@
       "reviewer": "Codex (AI)",
       "status": "section_reviewed",
       "scope": "Compared Section 5 across all 12 translations; corrected Brunhes/Matsuyama chronology and overstatements about periodicity and priority; checked Chibanian age and GSSP against IUGS. Clarified TRM wording in Japanese.",
-      "sourceHash": "d6ae720efe133fc43c5974af984c04d5392355b7b2fd77d37bb9d01e279c2b3d",
+      "sourceHash": "f54018015b3af8e6d0eb15e076efa5bbc05535f8ad498f61cfe87eba774e13d9",
       "translationHashes": {
-        "ar": "bd569c73a97ee94f71f9c3d8c9798275cc6473d448534b9d7237c9338f81c5a1",
-        "de": "37896759656631734daa9b41ab719012b5838557f981a0edcbd8aa9ad9f9dd27",
-        "en": "62e29b850c59280957e232df6e05a5820b678fa92e10306d5684c15fe01b439a",
-        "es": "8b963f6d251e71e802d73738a9a1eba647aacc2cdad0af39a37a148bb1b426b8",
-        "fr": "60191173f23d5372356de01143abdce8a698b92bfa616fa981549efdf99fb657",
-        "hi": "ea95ed33d655030a354a5b3d5d9b9fabc50deff4b0f7006a00f8536cbcd53b5f",
-        "id": "2bc9df11046744f546c07fc57eb59ba31fc97c349d4ec473b11ab74dfb28b941",
-        "ko": "c829b80db900ceeaaec6d95454b9cb8d412e1b57c890e6d2cfa588508436d373",
-        "pt": "a3ffd61c13ca46a7859c5ead94e2b065a05c6e3c0257301508153222e4578361",
-        "ru": "6f1a07d16be48af71921a04052d875cf9b0fe4e3d1a2ea1011d6ea830429509b",
-        "zh-cn": "44879f6d6014f18de36fb07a0fce8b298fcb4e65bd1e1fe9737e68f2812e7e04",
-        "zh-tw": "95d374e6c8343a2a40b2f7244f0e8bdd3b8d7dcbde3b3a8c9a65c990958c7058"
+        "ar": "7a32b1b75603ac4cb7044f92cf315969db9714dac68f2ccafd9d37074d8bf40c",
+        "de": "814eb34b92477d110ecc4589ba2b50a6d0b83763f8459fe9307bc6d58bab91c0",
+        "en": "4c97a26b3050598d7fff84297544cbc9652db64622f9988d956e034d9a357766",
+        "es": "f133487bf1ab207f91aae052b83458e8040afeb9f6efbc19ea55f51b7b9fc311",
+        "fr": "9eb05c9104eef196eda4603c49819c2683b67ccd58bcac8af32a3f9e42530793",
+        "hi": "e1cb4611abe18975be07a9f941434cdcbe5672c2bbd38aca446bd3e3ebf2ee29",
+        "id": "dfc90f09267caf12b10d5fce173c9063b5e87a44e07583370b2134f373dce1da",
+        "ko": "1bcbfe68669fc6e175077a94f0cce8be33acc305a2f2de009cb4c94147896bdf",
+        "pt": "2878806b767eb759da52264c9d922cd4a7425c42601e28f7ffa884fa2f5b741d",
+        "ru": "e3b9ae2c8a09207eec0f426f68c74b2f8ea437847e8a1524bbc4f11255d7dbb2",
+        "zh-cn": "bb991252d36b7ffb62b040e1bf939a60cf36668ae91345308eb4c6baf4bd46e0",
+        "zh-tw": "fb210662b8431e29a9f04ccb9392d0f4dbdb660a03ddb5b2b7af5de2edf23266"
       },
       "referencesChecked": [
         "https://www.jstage.jst.go.jp/article/pjab/100/9/100_pjab.100.031/_html/-char/en",
         "https://stratigraphy.org/gssps/chibanian"
+      ]
+    },
+    "sections2_4": {
+      "reviewedAt": "2026-12-22",
+      "reviewer": "Codex (AI)",
+      "status": "section_reviewed",
+      "scope": "Compared Sections 2–4 across all 12 translations. Qualified viscosity and decay-time estimates; checked induction equation, magnetic Reynolds number, terms, and units; described α–ω as a conceptual mean-field model rather than a literal fixed-angle mechanism.",
+      "sourceHash": "f54018015b3af8e6d0eb15e076efa5bbc05535f8ad498f61cfe87eba774e13d9",
+      "translationHashes": {
+        "ar": "7a32b1b75603ac4cb7044f92cf315969db9714dac68f2ccafd9d37074d8bf40c",
+        "de": "814eb34b92477d110ecc4589ba2b50a6d0b83763f8459fe9307bc6d58bab91c0",
+        "en": "4c97a26b3050598d7fff84297544cbc9652db64622f9988d956e034d9a357766",
+        "es": "f133487bf1ab207f91aae052b83458e8040afeb9f6efbc19ea55f51b7b9fc311",
+        "fr": "9eb05c9104eef196eda4603c49819c2683b67ccd58bcac8af32a3f9e42530793",
+        "hi": "e1cb4611abe18975be07a9f941434cdcbe5672c2bbd38aca446bd3e3ebf2ee29",
+        "id": "dfc90f09267caf12b10d5fce173c9063b5e87a44e07583370b2134f373dce1da",
+        "ko": "1bcbfe68669fc6e175077a94f0cce8be33acc305a2f2de009cb4c94147896bdf",
+        "pt": "2878806b767eb759da52264c9d922cd4a7425c42601e28f7ffa884fa2f5b741d",
+        "ru": "e3b9ae2c8a09207eec0f426f68c74b2f8ea437847e8a1524bbc4f11255d7dbb2",
+        "zh-cn": "bb991252d36b7ffb62b040e1bf939a60cf36668ae91345308eb4c6baf4bd46e0",
+        "zh-tw": "fb210662b8431e29a9f04ccb9392d0f4dbdb660a03ddb5b2b7af5de2edf23266"
+      },
+      "referencesChecked": [
+        "https://www.nature.com/articles/33905",
+        "https://www.nature.com/articles/s43017-022-00264-1",
+        "https://academic.oup.com/gji/article/204/2/868/593636"
       ]
     }
   },
@@ -215,8 +241,8 @@
     "postPublicationChecks": "Pending publication and verification of deployed localized pages."
   },
   "remaining": [
-    "Review Sections 2–4 of this article against all 12 translations.",
-    "Obtain native-language review where available.",
-    "Run full-site integration, visual/accessibility, deployment, and post-publication checks."
+    "Obtain native-language editor review for all 12 translations.",
+    "Visually and accessibly inspect localized Mermaid diagrams.",
+    "Run full-site integration, production deployment, and post-publication checks."
   ]
 }
