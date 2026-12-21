@@ -46,7 +46,10 @@ flowchart TD
 ```
 
 ### 1.2 Herramientas del ADN recombinante
-Las enzimas de restricción reconocen y cortan secuencias concretas; las ligasas unen extremos de ADN. Los sitios de reconocimiento y cofactores varían según la enzima. En 1973, Cohen, Chang, Boyer y Helling describieron plásmidos recombinantes formados con fragmentos de distintos plásmidos e introducidos en *E. coli*. ([artículo original](https://pmc.ncbi.nlm.nih.gov/articles/PMC427208/))
+
+La tecnología de ADN recombinante permitió unir fragmentos de ADN in vitro y crear moléculas que pueden replicarse y mantenerse en células. Las enzimas de restricción reconocen y cortan secuencias concretas; los sitios de reconocimiento y los extremos que generan varían, y no todas reconocen secuencias palindrómicas. Las ligasas unen covalentemente los extremos del ADN; según la enzima, pueden usar ATP o NAD+ como cofactor. Los plásmidos y fagos pueden servir de vectores para llevar ADN a células hospedadoras y permitir su replicación o mantenimiento.
+
+En 1973, Stanley Cohen, Annie Chang, Herbert Boyer y Robert Helling unieron in vitro fragmentos cortados por enzimas de restricción procedentes de plásmidos distintos e introdujeron plásmidos recombinantes funcionales en *E. coli*. El experimento mostró que se podía combinar material genético de distintos orígenes y mantenerlo en bacterias; no significó que ya existiera una tecnología general para transferir cualquier gen individual exactamente según lo diseñado. ([Cohen et al., PNAS 1973](https://pmc.ncbi.nlm.nih.gov/articles/PMC427208/))
 
 ### 1.3 Métodos de transferencia de ADN a plantas: Agrobacterium y biolística
 

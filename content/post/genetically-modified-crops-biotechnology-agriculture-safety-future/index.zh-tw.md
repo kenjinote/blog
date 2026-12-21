@@ -46,7 +46,10 @@ flowchart TD
 ```
 
 ### 1.2 重組DNA工具
-限制酶辨識並切割特定DNA序列，連接酶則連接DNA末端；辨識位點與所需輔因子會因酵素而異。1973年，Cohen、Chang、Boyer與Helling報告了由不同質體片段組裝、再導入 *E. coli* 的重組質體。([原始論文](https://pmc.ncbi.nlm.nih.gov/articles/PMC427208/))
+
+重組DNA技術使研究者能在體外連接DNA片段，並建構可在細胞中複製和維持的分子。限制酶辨識並切割特定DNA序列；不同酵素的辨識位置和切割末端各異，也並非都辨識回文序列。DNA連接酶以共價鍵連接DNA末端；所需輔因子依酵素而異，可以是ATP或NAD+。質體和噬菌體可作為載體，將DNA帶入宿主細胞並使其複製或維持。
+
+1973年，Stanley Cohen、Annie Chang、Herbert Boyer和Robert Helling在體外連接來自不同質體的限制酶切片段，再將具功能的重組質體導入大腸桿菌（*E. coli*）。這項實驗顯示，可以組合不同來源的遺傳物質並在細菌中維持；這不代表當時已能依設計精確轉移任意單一基因。([Cohen等，PNAS 1973](https://pmc.ncbi.nlm.nih.gov/articles/PMC427208/))
 
 ### 1.3 植物細胞DNA導入方法：農桿菌與粒子轟擊
 

@@ -46,7 +46,10 @@ flowchart TD
 ```
 
 ### 1.2 重组DNA工具
-限制性内切酶识别并切割特定DNA序列，连接酶连接DNA末端；识别位点和所需辅因子因酶而异。1973年，Cohen、Chang、Boyer和Helling报告了由不同质粒片段组装并导入 *E. coli* 的重组质粒。([原始论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC427208/))
+
+重组DNA技术使研究者能够在体外连接DNA片段，并构建可在细胞中复制和维持的分子。限制酶识别并切割特定DNA序列；不同酶的识别位点和切割末端各异，也并非都识别回文序列。DNA连接酶以共价键连接DNA末端；所需辅因子因酶而异，可以是ATP或NAD+。质粒和噬菌体可作载体，将DNA带入宿主细胞并使其复制或维持。
+
+1973年，Stanley Cohen、Annie Chang、Herbert Boyer和Robert Helling在体外连接来自不同质粒的限制酶切片段，再将有功能的重组质粒导入大肠杆菌（*E. coli*）。这一实验表明，可以组合不同来源的遗传物质并在细菌中维持；它并不意味着当时已经能按设计精确转移任意单个基因。([Cohen等，PNAS 1973](https://pmc.ncbi.nlm.nih.gov/articles/PMC427208/))
 
 ### 1.3 植物细胞DNA导入方法：农杆菌与粒子轰击
 

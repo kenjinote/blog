@@ -46,7 +46,10 @@ flowchart TD
 ```
 
 ### 1.2 Perangkat DNA rekombinan
-Enzim restriksi mengenali dan memotong urutan DNA tertentu; ligase menyambungkan ujung DNA. Situs pengenalan dan kofaktor berbeda menurut enzim. Pada 1973, Cohen, Chang, Boyer, dan Helling melaporkan plasmid rekombinan yang dirakit dari fragmen plasmid berbeda lalu dimasukkan ke *E. coli*. ([artikel asli](https://pmc.ncbi.nlm.nih.gov/articles/PMC427208/))
+
+Teknologi DNA rekombinan memungkinkan fragmen DNA disambungkan secara in vitro untuk membuat molekul yang dapat bereplikasi dan dipertahankan di dalam sel. Enzim restriksi mengenali dan memotong urutan DNA tertentu; lokasi pengenalan dan ujung yang dihasilkan berbeda-beda, dan tidak semua enzim mengenali urutan palindromik. DNA ligase menyambungkan ujung DNA dengan ikatan kovalen; kofaktornya dapat berupa ATP atau NAD+, bergantung pada enzim. Plasmid dan fag dapat menjadi vektor untuk membawa DNA ke sel inang agar direplikasi atau dipertahankan.
+
+Pada 1973, Stanley Cohen, Annie Chang, Herbert Boyer, dan Robert Helling menyambungkan secara in vitro fragmen hasil pemotongan enzim restriksi dari plasmid yang berbeda, lalu memasukkan plasmid rekombinan yang berfungsi ke *E. coli*. Eksperimen ini menunjukkan bahwa materi genetik dari sumber berbeda dapat digabungkan dan dipertahankan pada bakteri; eksperimen tersebut tidak berarti teknologi umum untuk memindahkan setiap gen tunggal persis sesuai rancangan sudah selesai dibuat. ([Cohen et al., PNAS 1973](https://pmc.ncbi.nlm.nih.gov/articles/PMC427208/))
 
 ### 1.3 Metode memasukkan DNA ke sel tanaman: Agrobacterium dan bombardemen partikel
 

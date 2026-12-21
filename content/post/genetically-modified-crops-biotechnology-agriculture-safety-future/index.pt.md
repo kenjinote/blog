@@ -46,7 +46,10 @@ flowchart TD
 ```
 
 ### 1.2 Ferramentas do DNA recombinante
-Enzimas de restrição reconhecem e cortam sequências específicas; ligases unem extremidades de DNA. Os sítios de reconhecimento e cofatores variam conforme a enzima. Em 1973, Cohen, Chang, Boyer e Helling descreveram plasmídeos recombinantes montados com fragmentos de plasmídeos distintos e introduzidos em *E. coli*. ([artigo original](https://pmc.ncbi.nlm.nih.gov/articles/PMC427208/))
+
+A tecnologia de DNA recombinante tornou possível unir fragmentos de DNA in vitro e criar moléculas que podem se replicar e ser mantidas em células. Enzimas de restrição reconhecem e cortam sequências específicas; os sítios de reconhecimento e as extremidades produzidas variam, e nem todas reconhecem sequências palindrômicas. DNA ligases unem covalentemente as extremidades do DNA; conforme a enzima, o cofator pode ser ATP ou NAD+. Plasmídeos e fagos podem atuar como vetores para levar DNA a células hospedeiras e permitir sua replicação ou manutenção.
+
+Em 1973, Stanley Cohen, Annie Chang, Herbert Boyer e Robert Helling uniram in vitro fragmentos cortados por enzimas de restrição provenientes de plasmídeos diferentes e introduziram plasmídeos recombinantes funcionais em *E. coli*. O experimento mostrou que material genético de origens distintas podia ser combinado e mantido em bactérias; não significou que já existia uma tecnologia geral para transferir qualquer gene individual exatamente como projetado. ([Cohen et al., PNAS 1973](https://pmc.ncbi.nlm.nih.gov/articles/PMC427208/))
 
 ### 1.3 Métodos de transferência de DNA para plantas: Agrobacterium e biobalística
 

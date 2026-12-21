@@ -46,7 +46,10 @@ flowchart TD
 ```
 
 ### 1.2 Werkzeuge der rekombinanten DNA
-Restriktionsenzyme erkennen und schneiden bestimmte DNA-Sequenzen; DNA-Ligasen verbinden DNA-Enden. Erkennungsstellen und benötigte Cofaktoren unterscheiden sich je nach Enzym. Cohen, Chang, Boyer und Helling beschrieben 1973 rekombinante Plasmide aus Fragmenten verschiedener Plasmide, die in *E. coli* eingeführt wurden. ([Originalarbeit](https://pmc.ncbi.nlm.nih.gov/articles/PMC427208/))
+
+Die rekombinante DNA-Technik ermöglichte es, DNA-Fragmente in vitro zu verbinden und Moleküle zu erzeugen, die in Zellen repliziert und erhalten werden können. Restriktionsenzyme erkennen und schneiden bestimmte DNA-Sequenzen; Erkennungsstellen und erzeugte Enden variieren, und nicht alle Enzyme erkennen palindromische Sequenzen. DNA-Ligasen verbinden DNA-Enden kovalent; als Cofaktor dienen je nach Enzym ATP oder NAD+. Plasmide und Phagen können DNA als Vektoren in Wirtszellen transportieren, wo sie repliziert oder erhalten wird.
+
+1973 verbanden Stanley Cohen, Annie Chang, Herbert Boyer und Robert Helling in vitro Restriktionsfragmente aus verschiedenen Plasmiden und brachten funktionelle rekombinante Plasmide in *E. coli* ein. Das Experiment zeigte, dass Erbmaterial unterschiedlicher Herkunft kombiniert und in Bakterien erhalten werden kann; es bedeutete nicht, dass bereits eine allgemeine Technik zum exakt geplanten Transfer jedes einzelnen Gens verfügbar war. ([Cohen et al., PNAS 1973](https://pmc.ncbi.nlm.nih.gov/articles/PMC427208/))
 
 ### 1.3 DNA-Transfer in Pflanzenzellen: Agrobacterium und Partikelbeschuss
 

@@ -46,7 +46,10 @@ flowchart TD
 ```
 
 ### 1.2 Outils de l’ADN recombinant
-Les enzymes de restriction reconnaissent et coupent des séquences précises ; les ligases relient des extrémités d’ADN. Les sites reconnus et les cofacteurs diffèrent selon l’enzyme. En 1973, Cohen, Chang, Boyer et Helling ont décrit des plasmides recombinants assemblés à partir de fragments de plasmides distincts puis introduits dans *E. coli*. ([article original](https://pmc.ncbi.nlm.nih.gov/articles/PMC427208/))
+
+La technologie de l’ADN recombinant a permis d’assembler in vitro des fragments d’ADN et de créer des molécules capables de se répliquer et de se maintenir dans des cellules. Les enzymes de restriction reconnaissent et coupent des séquences précises ; leurs sites de reconnaissance et les extrémités produites varient, et toutes ne reconnaissent pas des séquences palindromiques. Les ligases relient les extrémités de l’ADN par des liaisons covalentes ; selon l’enzyme, leur cofacteur peut être l’ATP ou le NAD+. Des plasmides et des phages peuvent servir de vecteurs pour transporter l’ADN dans des cellules hôtes et permettre sa réplication ou son maintien.
+
+En 1973, Stanley Cohen, Annie Chang, Herbert Boyer et Robert Helling ont assemblé in vitro des fragments coupés par des enzymes de restriction provenant de plasmides distincts, puis introduit des plasmides recombinants fonctionnels dans *E. coli*. L’expérience a montré qu’il était possible de combiner du matériel génétique d’origines différentes et de le maintenir dans des bactéries ; elle ne signifiait pas qu’une technologie générale permettant de transférer exactement comme prévu n’importe quel gène unique était déjà au point. ([Cohen et al., PNAS 1973](https://pmc.ncbi.nlm.nih.gov/articles/PMC427208/))
 
 ### 1.3 Méthodes de transfert d’ADN dans les plantes : Agrobacterium et biolistique
 
