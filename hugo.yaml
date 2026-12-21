@@ -106,6 +106,14 @@ languages:
         params:
             sidebar:
                 subtitle: blog kenjinote
+    th:
+        languageName: ไทย
+        languageCode: th-TH
+        title: kenji.blog
+        weight: 14
+        params:
+            sidebar:
+                subtitle: บล็อกของ kenjinote
 
 
 services:
