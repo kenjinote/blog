@@ -193,6 +193,18 @@ A ocorrência e a relevância do fluxo gênico por pólen ou sementes dependem d
 
 A canola (*Brassica napus*) pode cruzar com outras canolas cultivadas e alguns parentes silvestres; sementes derramadas no transporte podem originar plantas ferais. A frequência do fluxo e os efeitos ecológicos de uma tolerância a herbicidas estabelecida são questões separadas. Distâncias de isolamento e medidas de coexistência variam com cultura, região, uso e regras nacionais; não há uma distância legal única para todos os plantios. ([Avaliação de canola da USDA-APHIS](https://www.aphis.usda.gov/sites/default/files/17_32101p_dea.pdf#page=74))
 
+### 6.4 Plantas daninhas resistentes a herbicidas e manejo da resistência a Bt
+
+#### ① Plantas daninhas resistentes a herbicidas
+
+A dependência repetida do mesmo herbicida ou de poucos mecanismos de ação pode selecionar plantas daninhas resistentes. Há registros de resistência ao glifosato em áreas com culturas tolerantes; no caruru-palmeri, o aumento de cópias do gene EPSPS é um mecanismo identificado. A resistência é moldada pelo manejo e pela pressão de seleção, não apenas por uma característica da cultura. Empilhar tolerâncias não a impede por si só; o manejo integrado pode combinar mecanismos de ação distintos, rotação de culturas, plantas de cobertura e controle mecânico. ([National Academies 2016](https://www.nationalacademies.org/read/23395/chapter/7))
+
+#### ② Resistência a Bt e áreas de refúgio
+
+Refúgios sem Bt fornecem insetos suscetíveis que podem cruzar com resistentes e retardar a disseminação da resistência. Um modelo simplificado de alta dose/refúgio pressupõe, entre outros pontos, resistência rara e recessiva, controle suficiente dos heterozigotos por Bt e cruzamento entre insetos suscetíveis do refúgio e sobreviventes resistentes. Os resultados mudam se essas premissas, a praga ou a característica forem diferentes.
+
+Tamanho, posição e cultura do refúgio variam conforme praga, característica Bt e regra local. As exigências atuais da EPA dos EUA incluem proporções como 5%, 10%, 20% ou 50%, conforme cultura e característica. O refúgio não garante prevenção permanente; depende de projeto adequado, cumprimento e monitoramento. ([Requisitos da EPA](https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated), [documento da EPA](https://www.epa.gov/sites/default/files/2018-07/documents/position_paper_07132018.pdf))
+
 ### 7.1 Estados Unidos: competências das agências
 A estrutura federal coordenada de 1986 distribui a supervisão conforme o uso e as leis aplicáveis. O USDA-APHIS trata de certos organismos modificados que podem representar riscos à saúde vegetal. A FDA tem responsabilidade principal pela segurança de alimentos e rações; sua consulta sobre novas variedades é voluntária, e não há aprovação prévia geral da FDA para toda nova variedade. A EPA regula protetores incorporados às plantas (PIP), como certas proteínas Bt, sob leis de pesticidas. Portanto, descrever todo o sistema dos EUA simplesmente como “baseado no produto” é impreciso.
 

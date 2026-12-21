@@ -193,6 +193,18 @@ Que haya flujo génico por polen o semillas y que sea relevante depende de la bi
 
 La colza (*Brassica napus*) puede cruzarse con otras colzas cultivadas y algunos parientes silvestres; semillas derramadas pueden originar plantas espontáneas. La frecuencia del flujo y el impacto ecológico de una tolerancia a herbicidas establecida son cuestiones distintas. El aislamiento y la coexistencia varían por cultivo, región, uso y normas nacionales; no hay una distancia legal única para todas las plantaciones. ([Evaluación de colza de USDA-APHIS](https://www.aphis.usda.gov/sites/default/files/17_32101p_dea.pdf#page=74))
 
+### 6.4 Malezas resistentes a herbicidas y manejo de resistencia Bt
+
+#### ① Malezas resistentes a herbicidas
+
+Depender repetidamente del mismo herbicida o de pocos mecanismos de acción puede seleccionar malezas resistentes. Se han documentado malezas resistentes al glifosato donde se cultivan variedades tolerantes; en el amaranto de Palmer se identificó como mecanismo el aumento de copias del gen EPSPS. La resistencia depende del manejo y la presión de selección, no solo del rasgo del cultivo. Apilar tolerancias no la evita por sí solo: el manejo integrado combina mecanismos de acción adecuados, rotación de cultivos, cultivos de cobertura y control mecánico. ([National Academies 2016](https://www.nationalacademies.org/read/23395/chapter/7))
+
+#### ② Resistencia a Bt y refugios
+
+Los refugios sin Bt aportan insectos susceptibles que pueden aparearse con resistentes y ralentizar la propagación de resistencia. Un modelo simplificado de dosis alta/refugio supone, entre otras cosas, que la resistencia es rara y recesiva, Bt controla suficientemente a los heterocigotos y los insectos susceptibles del refugio se aparean con los supervivientes resistentes. Si cambian esos supuestos, la plaga o el rasgo, cambian los resultados.
+
+Tamaño, ubicación y cultivo del refugio dependen de la plaga, el rasgo Bt y la regulación local. Los requisitos actuales de la EPA de EE. UU. varían según cultivo y rasgo, con proporciones como 5 %, 10 %, 20 % o 50 %. El refugio no garantiza evitar resistencia para siempre; forma parte de una gestión que requiere diseño, cumplimiento y vigilancia. ([Requisitos EPA](https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated), [documento EPA](https://www.epa.gov/sites/default/files/2018-07/documents/position_paper_07132018.pdf))
+
 ### 7.1 Estados Unidos: competencias de las agencias
 El marco coordinado federal de 1986 distribuye la supervisión según el uso previsto y las leyes aplicables. USDA-APHIS regula ciertos organismos modificados que pueden implicar riesgos para la salud vegetal. FDA tiene la responsabilidad principal sobre la inocuidad de alimentos y piensos; su consulta sobre nuevas variedades es voluntaria y no existe una aprobación previa general de FDA para toda variedad nueva. EPA regula los protectores incorporados a las plantas (PIP), como algunas proteínas Bt, conforme a las leyes sobre plaguicidas. Por ello, describir todo el sistema estadounidense simplemente como «basado en el producto» resulta impreciso.
 

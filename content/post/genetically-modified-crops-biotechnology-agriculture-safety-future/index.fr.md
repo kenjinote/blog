@@ -193,6 +193,18 @@ L’existence et l’importance d’un flux de gènes par le pollen ou les grain
 
 Le colza (*Brassica napus*) peut se croiser avec d’autres colzas cultivés et certains parents sauvages ; des graines perdues pendant le transport peuvent donner des repousses férales. La fréquence du flux et les effets écologiques d’une tolérance aux herbicides établie sont deux questions distinctes. Distances d’isolement et mesures de coexistence varient selon culture, région, usage et droit national ; aucune distance légale unique ne vaut partout. ([Évaluation du colza par l’USDA-APHIS](https://www.aphis.usda.gov/sites/default/files/17_32101p_dea.pdf#page=74))
 
+### 6.4 Adventices résistantes aux herbicides et gestion de la résistance à Bt
+
+#### ① Adventices résistantes aux herbicides
+
+Le recours répété au même herbicide ou à peu de modes d’action peut sélectionner des adventices résistantes. Des résistances au glyphosate ont été documentées là où sont cultivées des variétés tolérantes ; chez l’amarante de Palmer, l’augmentation du nombre de copies du gène EPSPS est un mécanisme connu. La résistance dépend de la gestion et de la pression de sélection, pas du seul caractère de la culture. Empiler les tolérances ne suffit pas : la gestion intégrée combine, selon le contexte, modes d’action appropriés, rotation des cultures, couverts et moyens mécaniques. ([National Academies 2016](https://www.nationalacademies.org/read/23395/chapter/7))
+
+#### ② Résistance à Bt et refuges
+
+Les refuges non-Bt fournissent des insectes sensibles pouvant s’accoupler avec des individus résistants et ralentir la propagation. Un modèle simplifié « forte dose-refuge » suppose notamment une résistance rare et récessive, le contrôle des hétérozygotes par Bt et l’accouplement entre insectes sensibles du refuge et survivants résistants. Les résultats changent si ces hypothèses, le ravageur ou le caractère diffèrent.
+
+La taille, l’emplacement et la culture du refuge dépendent du ravageur, du caractère Bt et des règles locales. Les exigences actuelles de l’EPA américaine varient, par exemple, de 5 % à 50 % selon culture et caractère. Le refuge ne garantit pas une prévention permanente ; il s’inscrit dans une gestion qui demande conception, respect et surveillance. ([Exigences EPA](https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated), [document EPA](https://www.epa.gov/sites/default/files/2018-07/documents/position_paper_07132018.pdf))
+
 ### 7.1 États-Unis : compétences des agences
 Le cadre fédéral coordonné de 1986 répartit la surveillance selon l’usage prévu et les lois applicables. USDA-APHIS traite certains organismes modifiés susceptibles de présenter un risque pour la santé des plantes. La FDA assume la responsabilité principale de la sécurité des aliments et des aliments pour animaux ; sa consultation sur les nouvelles variétés est volontaire et il n’existe pas d’autorisation préalable générale de la FDA pour toute nouvelle variété. L’EPA réglemente les protecteurs incorporés aux plantes (PIP), comme certaines protéines Bt, selon les lois sur les pesticides. Résumer l’ensemble du système américain comme « fondé sur le produit » est donc inexact.
 

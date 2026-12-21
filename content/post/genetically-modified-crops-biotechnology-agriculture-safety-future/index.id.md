@@ -193,6 +193,18 @@ Terjadinya aliran gen melalui serbuk sari atau benih, serta arti dampaknya, berg
 
 Kanola (*Brassica napus*) dapat bersilang dengan kanola budidaya lain dan beberapa kerabat liar; benih yang tumpah saat diangkut dapat tumbuh menjadi tanaman feral. Frekuensi aliran gen dan dampak ekologis jika sifat toleransi herbisida menetap adalah dua hal berbeda. Jarak isolasi dan langkah koeksistensi bervariasi menurut tanaman, wilayah, tujuan, dan aturan nasional; tidak ada satu jarak wajib secara hukum untuk semua penanaman. ([Penilaian kanola USDA-APHIS](https://www.aphis.usda.gov/sites/default/files/17_32101p_dea.pdf#page=74))
 
+### 6.4 Gulma resisten herbisida dan pengelolaan resistensi Bt
+
+#### ① Gulma resisten herbisida
+
+Ketergantungan berulang pada herbisida yang sama atau sedikit cara kerja dapat menyeleksi gulma resisten. Gulma resisten glifosat ditemukan di wilayah penanaman tanaman toleran; pada Palmer amaranth, peningkatan jumlah salinan gen EPSPS merupakan salah satu mekanisme resistensi. Resistensi dipengaruhi praktik pengendalian dan tekanan seleksi, bukan sifat tanaman saja. Tumpukan toleransi herbisida tidak mencegah resistensi dengan sendirinya; pengelolaan terpadu dapat memadukan cara kerja berbeda, rotasi tanaman, tanaman penutup, dan pengendalian mekanis. ([National Academies 2016](https://www.nationalacademies.org/read/23395/chapter/7))
+
+#### ② Resistensi hama Bt dan refugia
+
+Refugia non-Bt menyediakan serangga rentan yang dapat kawin dengan serangga resisten dan memperlambat penyebaran resistensi. Model sederhana dosis-tinggi/refugia mengasumsikan, antara lain, resistensi jarang dan resesif, Bt cukup mengendalikan heterozigot, serta serangga rentan dari refugia kawin dengan penyintas resisten. Hasilnya berubah jika asumsi, hama, atau sifatnya berbeda.
+
+Ukuran, lokasi, dan tanaman refugia bergantung pada hama sasaran, sifat Bt, dan aturan lokal. Persyaratan EPA AS saat ini bervariasi menurut tanaman dan sifat, misalnya 5%, 10%, 20%, atau 50%. Refugia bukan jaminan pencegahan permanen; efektivitasnya bergantung pada rancangan, kepatuhan, dan pemantauan. ([Persyaratan EPA](https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated), [makalah EPA](https://www.epa.gov/sites/default/files/2018-07/documents/position_paper_07132018.pdf))
+
 ### 7.1 Amerika Serikat: kewenangan tiap lembaga
 Kerangka Koordinasi federal tahun 1986 membagi pengawasan menurut tujuan penggunaan dan undang-undang yang berlaku. USDA-APHIS menangani organisme hasil rekayasa tertentu yang dapat berisiko bagi kesehatan tanaman. FDA terutama bertanggung jawab atas keamanan pangan dan pakan; konsultasi varietas tanaman baru bersifat sukarela dan tidak ada persetujuan awal FDA yang berlaku umum untuk semua varietas baru. EPA mengatur pelindung yang diproduksi tanaman (PIP), seperti protein Bt tertentu, berdasarkan hukum pestisida. Karena itu, menyebut seluruh sistem AS sekadar “berbasis produk” kurang tepat.
 

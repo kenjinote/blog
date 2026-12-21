@@ -194,6 +194,18 @@ Ob Genfluss über Pollen oder Saatgut stattfindet und ob er relevant ist, hängt
 
 Raps (*Brassica napus*) kann sich mit anderem Kulturraps und einigen Wildverwandten kreuzen; verschüttete Samen können verwilderte Pflanzen begründen. Häufigkeit des Genflusses und ökologische Folgen einer etablierten Herbizidtoleranz sind getrennt zu bewerten. Abstände und Koexistenzmaßnahmen richten sich nach Kultur, Region, Nutzung und Landesrecht; ein allgemeiner gesetzlicher Mindestabstand gilt nicht überall. ([USDA-APHIS-Rapsbewertung](https://www.aphis.usda.gov/sites/default/files/17_32101p_dea.pdf#page=74))
 
+### 6.4 Herbizidresistente Unkräuter und Resistenzmanagement bei Bt
+
+#### ① Herbizidresistente Unkräuter
+
+Wiederholte Nutzung desselben Herbizids oder weniger Wirkmechanismen kann resistente Unkräuter selektieren. Glyphosatresistente Arten wurden in Anbaugebieten glyphosattoleranter Kulturen dokumentiert; bei Palmer-Amaranth zählt eine erhöhte Kopienzahl des EPSPS-Gens zu den Mechanismen. Resistenz hängt von Bekämpfung und Selektionsdruck ab, nicht allein vom Kulturmerkmal. Mehrfach tolerante Kulturen verhindern Resistenz nicht von selbst. Integriertes Unkrautmanagement kombiniert geeignete Wirkmechanismen, Fruchtfolge, Zwischenfrüchte und mechanische Verfahren. ([National Academies 2016](https://www.nationalacademies.org/read/23395/chapter/7))
+
+#### ② Bt-Resistenz und Refugien
+
+Nicht-Bt-Refugien liefern empfindliche Insekten, die sich mit resistenten Tieren aus Bt-Beständen paaren können und so die Ausbreitung bremsen. Ein vereinfachtes Hochdosis-Refugium-Modell setzt unter anderem seltene, rezessive Resistenz, ausreichende Wirkung bei Heterozygoten und Paarung zwischen Refugiumstieren und resistenten Überlebenden voraus. Fallen diese Bedingungen weg oder ändern sich Schädling und Merkmal, ändern sich die Ergebnisse.
+
+Größe, Lage und Kultur im Refugium richten sich nach Schädling, Bt-Merkmal und örtlicher Regelung. Die aktuellen US-EPA-Vorgaben reichen je nach Kultur und Merkmal beispielsweise von 5 % bis 50 %. Ein Refugium verhindert Resistenz nicht dauerhaft garantiert; es ist Teil eines Managements mit geeigneter Planung, Einhaltung und Überwachung. ([EPA-Anforderungen](https://www.epa.gov/regulation-biotechnology-under-tsca-and-fifra/insect-resistance-management-bt-plant-incorporated), [EPA-Papier](https://www.epa.gov/sites/default/files/2018-07/documents/position_paper_07132018.pdf))
+
 ### 7.1 USA: Zuständigkeiten der Behörden
 Der 1986 geschaffene Coordinated Framework verteilt die Aufsicht nach Verwendungszweck und gesetzlicher Zuständigkeit. USDA-APHIS erfasst bestimmte veränderte Organismen mit möglichen Risiken für die Pflanzengesundheit. Die FDA ist hauptsächlich für die Sicherheit von Lebens- und Futtermitteln zuständig; ihre Beratung zu neuen Pflanzensorten ist freiwillig, und es gibt keine allgemeine FDA-Vorabzulassung für jede neue Sorte. Die EPA reguliert pflanzeneigene Schutzstoffe (PIPs), etwa bestimmte Bt-Proteine, nach dem Pestizidrecht. Das US-System pauschal als rein „produktbasiert“ zu bezeichnen, greift daher zu kurz.
 
