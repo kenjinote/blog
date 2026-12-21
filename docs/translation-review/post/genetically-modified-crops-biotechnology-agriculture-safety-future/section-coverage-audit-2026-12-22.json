@@ -5,7 +5,7 @@
   "reviewer": "Codex (AI)",
   "scope": "Structural comparison of numbered headings, unique external URL destinations, fenced blocks and Mermaid blocks in the Japanese source and 12 editions after restoring 10 missing reference destinations in the 11 non-English translations. Added the two omitted Mermaid diagrams to every non-English edition; link and heading parity remain as previously recorded.",
   "source": {
-    "file": "content/post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ja.md",
+    "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ja.md",
     "sha256": "d8f9728731ece6964f19a8f1550529868f243c311f0ba6e475bc3da82f622d84",
     "sectionIds": [
       "1.1",
@@ -56,6 +56,57 @@
     "mermaidCount": 7
   },
   "editions": {
+    "en": {
+      "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.en.md",
+      "sha256": "14c8b96d0256f1105e79ea9c526973da2e33673856db20bf910a56fd2d2fe254",
+      "sectionIds": [
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4",
+        "2.1",
+        "2.2",
+        "2.3",
+        "2.4",
+        "2.5",
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "3.5",
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.4",
+        "5.1",
+        "5.2",
+        "5.3",
+        "5.4",
+        "6.1",
+        "6.2",
+        "6.3",
+        "6.4",
+        "7.1",
+        "7.2",
+        "7.3",
+        "8.1",
+        "8.2",
+        "8.3",
+        "8.4",
+        "9.1",
+        "9.2",
+        "9.3",
+        "9.4",
+        "9.5",
+        "10.1",
+        "10.2"
+      ],
+      "sectionCount": 40,
+      "uniqueSectionCount": 40,
+      "externalUrlCount": 71,
+      "fenceCount": 14,
+      "mermaidCount": 7
+    },
     "ar": {
       "file": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ar.md",
       "sha256": "d175e5ea7cb72f3e0c7221b218c249dac50df4b37b23dc555497d753b1232f03",
@@ -621,9 +672,9 @@
   "finding": {
     "sourceSectionCount": 40,
     "editionsWithMatchingNumberedHeadings": [
+      "en",
       "ar",
       "de",
-      "en",
       "es",
       "fr",
       "hi",
@@ -637,9 +688,9 @@
     "editionsWithMissingNumberedHeadings": {},
     "sourceExternalUrlCount": 71,
     "editionsWithAllSourceUrlDestinations": [
+      "en",
       "ar",
       "de",
-      "en",
       "es",
       "fr",
       "hi",
@@ -667,6 +718,10 @@
     "sourceFenceCount": 14,
     "sourceMermaidCount": 7,
     "editionFenceAndMermaidCounts": {
+      "en": {
+        "fences": 14,
+        "mermaid": 7
+      },
       "ar": {
         "fences": 14,
         "mermaid": 7

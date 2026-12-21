@@ -178,18 +178,18 @@
     "finding": "All 40 numbered sections are present in each edition. All 10 source external URL destinations that were absent in each of 11 non-English editions were restored. Fence/diagram and semantic parity remain unverified.",
     "sourceHash": "d8f9728731ece6964f19a8f1550529868f243c311f0ba6e475bc3da82f622d84",
     "translationHashes": {
-      "ar": "727cdf943a9d6f57b250b5b17d62542bd43da1dec89105528a6463221d94217d",
-      "de": "77f53908502fdfd43fc28a44e7a50f84547e72d16f03b4502ea25a276d5a3abe",
       "en": "14c8b96d0256f1105e79ea9c526973da2e33673856db20bf910a56fd2d2fe254",
-      "es": "083a90a4e5faf317d6cbdaaccb60e02363076a6e007959ca3219170231a9fda8",
-      "fr": "b834ec973557f9db5967140e11cf39af996b84bcb2dd0b2f39dfa122eb9c1605",
-      "hi": "7697374447421cd7cc30482438b6614214f1feb5c0ea1ce73bc3cb3a84f5ff1a",
-      "id": "bb3a38e3ba7e0c41825c508f203d2e22f519b2459a6cff518fac684e0ef57459",
-      "ko": "017052cb8d6d64784fe2a592347aacb64568e1b1d6a06931145b3a88364f995a",
-      "pt": "7bb3ced002398dedbaafcd29b97b695530dc99f22781dfd01fe3af3a843962db",
-      "ru": "51192c1fe8f21490e27fd6ab3e392e4e9bba63a0d63c8faabc3c71e4b95a3b88",
-      "zh-cn": "0feb9a4d10bc81784c92d8b33db31d77e9c51377750f934cb525e460ba3c786b",
-      "zh-tw": "8127a6024721d1962c41814dfd105475d9fe873f4ed8cb60b77cae04a598495b"
+      "ar": "d175e5ea7cb72f3e0c7221b218c249dac50df4b37b23dc555497d753b1232f03",
+      "de": "00cc120c7e7b9a92f0c1c805ff178d0fa4dde3cdad032c18b7c350cbe9afe87a",
+      "es": "062820874447366d861eb16db4687b95921de51df3baf3ea6d7d1a9f7954dde4",
+      "fr": "8a03084099d71d15419e99e55c4613787366c6fabd2dd9828b542ebf387fcfd1",
+      "hi": "d0e73b89e3eb8f8b41094c72418c8cb6475b9a7bceaa7a91cd208b22aa42b63f",
+      "id": "cf4919186bfbd496138def7099b63da949617479f20bb71ad8049b2892406a19",
+      "ko": "4287792eee9a17d0a78780ca21d7792601a41bccfeec7b59cdc076652d59a3e5",
+      "pt": "b8fd59c89a0c69fbd8e8bf29784d90d80f51666d84f3cbd7b22aac0f66ffa3a9",
+      "ru": "a898564e392099a1e1238b73d97e5f0871838734f5f0aee00e568d662d24f9a7",
+      "zh-cn": "f80301c81ce28e7fbfa73aca01d27ecffa9c17efba0c5e877b73b36d538de7ab",
+      "zh-tw": "d5c5911f3f7cebbcff338c0b4d2402c14914f44cc3db99cfede19cf43d60cc45"
     }
   }
 }
