@@ -151,6 +151,12 @@ Ob Erntegut erneut ausgesät werden darf, hängt von nationalem Recht, Sortensch
 
 Die Codex-Leitlinie vergleicht ein Lebensmittel aus einer Pflanze mit rekombinanter DNA mit einem geeigneten konventionellen Gegenstück und berücksichtigt beabsichtigte wie unbeabsichtigte Veränderungen. Der Vergleich ist ein Ausgangspunkt der Sicherheitsbewertung, keine automatische Sicherheitsfeststellung bei Ähnlichkeit und kein Beweis für Nullrisiko. Toxizität, mögliche Allergenität, ernährungsrelevante Bestandteile und Stabilität des eingeführten Erbmaterials werden anhand produktspezifischer Daten beurteilt. ([Codex-Leitlinie](https://www.who.int/docs/default-source/food-safety/food-genetically-modified/cxg-045e.pdf), [WHO-Übersicht](https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods))
 
+### 5.2 Bewertung von Toxizität, Allergenität und Zusammensetzung
+
+Welche Belege und Zusatzprüfungen nötig sind, hängt vom eingeführten Merkmal, der vorgesehenen Verwendung als Lebensmittel und dem vorhandenen Wissen ab. Es gibt keine identische Serie akuter Toxizitätstests für jedes GM-Lebensmittel und keine einheitliche, arzneimittelähnliche Studienfolge.
+
+Eine mögliche Allergenität neu gebildeter Proteine wird anhand mehrerer Hinweise bewertet: Herkunftsorganismus, Ähnlichkeit zu bekannten Allergenen sowie Eigenschaften wie Verdaulichkeit und Hitzestabilität. Sequenzsuchen und Pepsin-Verdauung sind Hinweise, keine allein entscheidenden Allergietests. Eine allgemeine Vorschrift, jedes Protein müsse bei pH 1,2 binnen zwei Minuten vollständig abgebaut sein, gibt es nicht. Nährstoffe sowie relevante pflanzenspezifische toxische oder antinutritive Stoffe werden ebenfalls verglichen. ([Codex-Leitlinie](https://www.who.int/docs/default-source/food-safety/food-genetically-modified/cxg-045e.pdf))
+
 ### 7.1 USA: Zuständigkeiten der Behörden
 Der 1986 geschaffene Coordinated Framework verteilt die Aufsicht nach Verwendungszweck und gesetzlicher Zuständigkeit. USDA-APHIS erfasst bestimmte veränderte Organismen mit möglichen Risiken für die Pflanzengesundheit. Die FDA ist hauptsächlich für die Sicherheit von Lebens- und Futtermitteln zuständig; ihre Beratung zu neuen Pflanzensorten ist freiwillig, und es gibt keine allgemeine FDA-Vorabzulassung für jede neue Sorte. Die EPA reguliert pflanzeneigene Schutzstoffe (PIPs), etwa bestimmte Bt-Proteine, nach dem Pestizidrecht. Das US-System pauschal als rein „produktbasiert“ zu bezeichnen, greift daher zu kurz.
 

@@ -150,6 +150,12 @@ La posibilidad de volver a sembrar semillas cosechadas depende de la legislació
 
 La guía del Codex compara un alimento derivado de una planta con ADN recombinante con un equivalente convencional apropiado, y considera cambios previstos e imprevistos. La comparación inicia la evaluación de seguridad; no declara automáticamente que un alimento sea seguro por ser similar ni demuestra riesgo cero. La toxicidad, la posible alergenicidad, los componentes nutricionalmente importantes y la estabilidad del material genético introducido se evalúan con datos específicos del producto. ([Guía del Codex](https://www.who.int/docs/default-source/food-safety/food-genetically-modified/cxg-045e.pdf), [visión general de la OMS](https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods))
 
+### 5.2 Evaluación de toxicidad, alergenicidad y composición
+
+Las pruebas necesarias dependen del rasgo introducido, del uso alimentario previsto y del conocimiento disponible. No existe una batería idéntica de pruebas de toxicidad aguda obligatoria para todos los alimentos GM ni una secuencia uniforme de ensayos como la de los medicamentos.
+
+La posible alergenicidad de una proteína nueva se valora con varias evidencias: organismo de origen, similitud con alérgenos conocidos y propiedades como digestibilidad y estabilidad al calor. Las búsquedas de secuencias y pruebas de digestión con pepsina aportan indicios, pero no predicen por sí solas la alergia. Tampoco hay una regla universal que exija degradar toda proteína por completo en dos minutos a pH 1,2. Cuando corresponde, se comparan nutrientes y compuestos tóxicos o antinutricionales propios del cultivo. ([Guía del Codex](https://www.who.int/docs/default-source/food-safety/food-genetically-modified/cxg-045e.pdf))
+
 ### 7.1 Estados Unidos: competencias de las agencias
 El marco coordinado federal de 1986 distribuye la supervisión según el uso previsto y las leyes aplicables. USDA-APHIS regula ciertos organismos modificados que pueden implicar riesgos para la salud vegetal. FDA tiene la responsabilidad principal sobre la inocuidad de alimentos y piensos; su consulta sobre nuevas variedades es voluntaria y no existe una aprobación previa general de FDA para toda variedad nueva. EPA regula los protectores incorporados a las plantas (PIP), como algunas proteínas Bt, conforme a las leyes sobre plaguicidas. Por ello, describir todo el sistema estadounidense simplemente como «basado en el producto» resulta impreciso.
 
