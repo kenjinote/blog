@@ -126,6 +126,10 @@ La concentración varía según cultivo, país, año y definición del mercado. 
 
 ## Capítulo 7: Comparación de los sistemas regulatorios
 
+### 4.1 Indicadores de adopción de ISAAA
+
+El informe y el resumen de ISAAA indican que en 2024 se cultivaron más de 20 cultivos biotecnológicos/GM en 31 países. Estados Unidos registró la mayor superficie, 79,9 millones de hectáreas. La cifra pertenece a una serie concreta de informes de 2024 y no debe compararse directamente con estimaciones basadas en otras definiciones o coberturas de cultivos. Las superficies y proporciones de 2019 que aparecen después son datos históricos, no tasas actuales. ([ISAAA Brief 57](https://isaaa.org/resources/publications/briefs/57/), [resumen de 2024 por cultivo y país](https://www.isaaa.org/kc/cropbiotechupdate/article/default.asp?ID=21764))
+
 ### 7.1 Estados Unidos: competencias de las agencias
 El marco coordinado federal de 1986 distribuye la supervisión según el uso previsto y las leyes aplicables. USDA-APHIS regula ciertos organismos modificados que pueden implicar riesgos para la salud vegetal. FDA tiene la responsabilidad principal sobre la inocuidad de alimentos y piensos; su consulta sobre nuevas variedades es voluntaria y no existe una aprobación previa general de FDA para toda variedad nueva. EPA regula los protectores incorporados a las plantas (PIP), como algunas proteínas Bt, conforme a las leyes sobre plaguicidas. Por ello, describir todo el sistema estadounidense simplemente como «basado en el producto» resulta impreciso.
 

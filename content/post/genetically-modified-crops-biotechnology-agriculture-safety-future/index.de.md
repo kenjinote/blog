@@ -127,6 +127,10 @@ Die Marktkonzentration unterscheidet sich nach Kultur, Land, Jahr und Marktdefin
 
 ## Kapitel 7: Regulierungssysteme im Vergleich
 
+### 4.1 ISAAA-Kennzahlen zur Verbreitung
+
+Laut ISAAA-Bericht und Zusammenfassung wurden 2024 in 31 Ländern mehr als 20 Biotech-/GV-Kulturen angebaut. Die USA meldeten mit 79,9 Millionen Hektar die größte Fläche. Der Wert gehört zu einer bestimmten Berichtsreihe für 2024 und ist nicht direkt mit Schätzungen anderer Definitionen oder Kulturpflanzen-Abdeckungen vergleichbar. Die später genannten Flächen und Anteile von 2019 sind historische Werte, keine aktuellen Anbauraten. ([ISAAA Brief 57](https://isaaa.org/resources/publications/briefs/57/), [Zusammenfassung nach Kultur und Land für 2024](https://www.isaaa.org/kc/cropbiotechupdate/article/default.asp?ID=21764))
+
 ### 7.1 USA: Zuständigkeiten der Behörden
 Der 1986 geschaffene Coordinated Framework verteilt die Aufsicht nach Verwendungszweck und gesetzlicher Zuständigkeit. USDA-APHIS erfasst bestimmte veränderte Organismen mit möglichen Risiken für die Pflanzengesundheit. Die FDA ist hauptsächlich für die Sicherheit von Lebens- und Futtermitteln zuständig; ihre Beratung zu neuen Pflanzensorten ist freiwillig, und es gibt keine allgemeine FDA-Vorabzulassung für jede neue Sorte. Die EPA reguliert pflanzeneigene Schutzstoffe (PIPs), etwa bestimmte Bt-Proteine, nach dem Pestizidrecht. Das US-System pauschal als rein „produktbasiert“ zu bezeichnen, greift daher zu kurz.
 

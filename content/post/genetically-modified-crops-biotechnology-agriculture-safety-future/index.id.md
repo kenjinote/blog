@@ -126,6 +126,10 @@ Konsentrasi pasar benih berbeda menurut tanaman, negara, tahun, dan definisi pas
 
 ## Bab 7: Perbandingan Sistem Regulasi
 
+### 4.1 Indikator adopsi menurut ISAAA
+
+Laporan dan ringkasan ISAAA menyatakan bahwa lebih dari 20 tanaman biotek/GM dibudidayakan di 31 negara pada 2024. Amerika Serikat melaporkan area terbesar, 79,9 juta hektare. Angka ini berasal dari rangkaian pelaporan tertentu untuk 2024 dan tidak dapat dibandingkan langsung dengan estimasi yang memakai definisi atau cakupan tanaman berbeda. Luas dan pangsa tanaman tahun 2019 yang disebut kemudian adalah data historis, bukan tingkat adopsi terkini. ([ISAAA Brief 57](https://isaaa.org/resources/publications/briefs/57/), [ringkasan 2024 menurut tanaman dan negara](https://www.isaaa.org/kc/cropbiotechupdate/article/default.asp?ID=21764))
+
 ### 7.1 Amerika Serikat: kewenangan tiap lembaga
 Kerangka Koordinasi federal tahun 1986 membagi pengawasan menurut tujuan penggunaan dan undang-undang yang berlaku. USDA-APHIS menangani organisme hasil rekayasa tertentu yang dapat berisiko bagi kesehatan tanaman. FDA terutama bertanggung jawab atas keamanan pangan dan pakan; konsultasi varietas tanaman baru bersifat sukarela dan tidak ada persetujuan awal FDA yang berlaku umum untuk semua varietas baru. EPA mengatur pelindung yang diproduksi tanaman (PIP), seperti protein Bt tertentu, berdasarkan hukum pestisida. Karena itu, menyebut seluruh sistem AS sekadar “berbasis produk” kurang tepat.
 
