@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "article": "post/godel",
+  "reviewedAt": "2026-12-21",
+  "reviewer": "Codex (AI)",
+  "scope": "Section 11 only: reread Japanese source and all twelve current translations for Turing, Church and Penrose claims, terms, references and localized links. Article remains partially reviewed.",
+  "sectionHashMethod": "SHA-256 of UTF-8 substring from # 11. up to (excluding) # 12.",
+  "source": {
+    "sectionSha256": "1a05f9c784bb332ea935e8b6fe1dcb2d4ec8bb0184da882712feb5b475245746",
+    "path": "content/post/godel/index.md",
+    "fullFileSha256": "5bf0df0ad638661af7e1f2342121f8f02ad0ec0aae251eb7f6ac38e54fc5f50c"
+  },
+  "translations": {
+    "index.zh-tw.md": {
+      "fullFileSha256": "eb76fd87f5785bbf312b7f3a7d631bca7a3b7dfa52c2ea5fe30b7e8ab43ec526",
+      "sectionSha256": "2f9533ea507400c1c6bd9135cd0b1a0b33f6e1b0951db499230f64d2ffbfc5ff"
+    },
+    "index.fr.md": {
+      "fullFileSha256": "d898909986c5785df153ac24f63b19ea7ed13f9a00b44a0fcc967ee8d45f9c3a",
+      "sectionSha256": "5f988d0754948a032b2d6f376c1c0582d22ace47f99d033549d8ce3015f6252e"
+    },
+    "index.hi.md": {
+      "fullFileSha256": "ade9a7f5df2294b3e368caa44d5d68708eee878e01f76809f54d6a40114e8b26",
+      "sectionSha256": "d7c7bdfa3c1fde6994ae48fd359fbd6a3a64ae1fbe5aeb3e258a402aed8e73d3"
+    },
+    "index.ru.md": {
+      "fullFileSha256": "4a650b78aee4267bb9c23b97e8a0f3ecee3afca9bccce0fcc2b88bd0d05f9ef9",
+      "sectionSha256": "898617cd0648afc95e58412fa35e5998771e78f49635dccfb4cd990e589def56"
+    },
+    "index.ko.md": {
+      "fullFileSha256": "7cb16d8ebf9277e1455c4c119cd68b4c475aa2fefc9b6595c8d7e6455aa24e8b",
+      "sectionSha256": "b5de399162d09345517c7a9174f6874496bff28e48810727399e70365f873ad7"
+    },
+    "index.en.md": {
+      "fullFileSha256": "ee9a2810fb554d4d5f347450781dcb6ed5d304e3cd04ee5a8a8be6718818c249",
+      "sectionSha256": "aba2b7c1651287bca1531f1401a0985b02ea80496b9b54270e8c1a8fbf4928d8"
+    },
+    "index.zh-cn.md": {
+      "fullFileSha256": "e6649ed6799982112404a86b4f508a31a4b44074d70f78a8700329cf173d57d2",
+      "sectionSha256": "81307c307b109d652fd95fd484936a0b1d561e4744a7c6d17c99f46b743939be"
+    },
+    "index.ar.md": {
+      "fullFileSha256": "475085455893f8c38d2d0c89b01f8ca091163ace498ff412fbe2ff892cf6468f",
+      "sectionSha256": "4a8a791cb0f5ee056fdcead43a13d662d48955d9c8c86ca5c1729880adb1603f"
+    },
+    "index.pt.md": {
+      "fullFileSha256": "08f8cb30bc094c5eb59a704713d70e613c95863918c13304f08894b42e3af54f",
+      "sectionSha256": "b1a92c4ad3961b8ba8f71e34d92c7e6670aa6e6943dbd6eba33104ddd73e6b8f"
+    },
+    "index.de.md": {
+      "fullFileSha256": "c974c9ffd6412785eded8b6eda3bd7c616878191c142fa538994fb16a22f0eec",
+      "sectionSha256": "af2af95f7796925dd35152f6be1029748acd36c01835401f2799aaa731da9e4d"
+    },
+    "index.id.md": {
+      "fullFileSha256": "84bfe6ad4a5017d499f6c0840d8c0ce68af64a9eb0f27c6886c97f07476cd7eb",
+      "sectionSha256": "334f42d7fdf18471821fd88055d8f0bac5bc977bae916b2139a6c4597e89e852"
+    },
+    "index.es.md": {
+      "fullFileSha256": "54a7c413cc8c1159428f551a61e675b7c03a92ecb49e3405b39659d90c33d374",
+      "sectionSha256": "f2c3ee46192bb0ae7e533b14c3c73d024de2a869f02e84842980cfbeb878e6cd"
+    }
+  },
+  "findings": [
+    "Clarified in translations that a disputed Penrose premise concerns whether human reasoners can recognize the truth of the modeled system Gödel sentence, rather than describing this simply as system soundness.",
+    "Changed translation conclusions to refer to human thought being computable.",
+    "Kept Turing and Church results distinct from Gödel incompleteness.",
+    "Added the localized Turing article link to all twelve translated headings; the internal target set now matches the Japanese edition."
+  ],
+  "references": [
+    {
+      "url": "https://www.cs.virginia.edu/~robins/Turing_Paper_1936.pdf",
+      "checked": "Turing 1936 section 11 distinguishes the Entscheidungsproblem result from Gödel incompleteness."
+    },
+    {
+      "url": "https://ics.uci.edu/~lopes/teaching/inf212W12/readings/church.pdf",
+      "checked": "Church 1936 primary paper metadata and result."
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/goedel-incompleteness/",
+      "checked": "SEP discussion of Lucas-Penrose argument, conditional Gödel-sentence truth and objections."
+    }
+  ],
+  "checks": {
+    "meaning": "Compared claims about Turing, Church, Entscheidungsproblem and Penrose across 13 editions.",
+    "terminology": "Checked computability, undecidability, consistency, soundness and Gödel sentence wording.",
+    "code": "No code or diagrams.",
+    "links": "Generated article routes; links not separately parsed.",
+    "mathematics": "No formulas."
+  },
+  "buildVerification": {
+    "articleRoutes": 13,
+    "warnings": [
+      "Isolated slice omits search, archive and JSON-home layouts.",
+      "Existing Portuguese theme translation-key warnings."
+    ],
+    "notChecked": [
+      "Browser rendering",
+      "Full-site integration",
+      "Native-language review",
+      "Deployed pages"
+    ],
+    "hugo": "v0.139.0 extended",
+    "exitCode": 0,
+    "command": "hugo --contentDir .tmp/godel-review-sections1-3-20261221/content --destination .tmp/godel-review-sections1-3-20261221/public --cleanDestinationDir --minify --logLevel warn"
+  },
+  "scopeIncomplete": true,
+  "remaining": [
+    "Rereview sections 12-13 across all editions.",
+    "Inspect rendered output and article-wide citations and links.",
+    "Obtain native-language review and verify deployed pages after publication."
+  ],
+  "currentVersionHashMethod": "SHA-256 over canonical UTF-8 text (leading BOM removed; CRLF normalized to LF)."
+}

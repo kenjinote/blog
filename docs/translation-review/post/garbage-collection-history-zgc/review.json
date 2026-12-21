@@ -3,20 +3,20 @@
   "reviews": {
     "post/garbage-collection-history-zgc/index.ar.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
-      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
-      "translationHash": "ce52564e037d69e879f6cbb47de4608fd8e6f87e617c4673bba34f6f74d31f18",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "9fed31f00a1bfb6d8df8b75c2988d98fbd6872449d0c013a4fc7b8f1c26d231e",
+      "translationHash": "2d4dd3099bc91cda02d59e1bc8da153c6cf24bc58281e12edef47611df00e975",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the Japanese source and this edition in the corrected high-risk passages: manual-memory ownership framing, reference-count synchronization cost, generational collection terminology, card-table scanning scope, G1 pause-target guarantee, and ZGC/Shenandoah pause behavior and limits. Full prose-by-prose review of every section is still pending. On 2026-12-19, section 6 and the conclusion were revised in the source and all 12 translations: G1 pause behavior is no longer described as proportional to heap size; the unsupported fixed 0–10 ms Shenandoah figure was removed in favor of OpenJDK guidance on root-set work; concurrent relocation is distinguished from zero-pause operation. Section 3 was also revised in all 12 translations to remove unsupported ranges of several seconds to tens of minutes and the blanket claim that early GCs always stopped every thread; the wording now matches the source’s qualified description of simple STW implementations and workload-dependent pause duration. Full paragraph-by-paragraph review remains pending. Also corrected section 3: the former claim that McCarthy’s Mark & Sweep underlies almost all advanced collectors was too broad. It now describes Mark & Sweep as one tracing algorithm and distinguishes Go’s mark-sweep from V8 Major GC’s mark-compact, with primary references."
+          "note": "Completed a full paragraph-by-paragraph comparison of the Arabic article with the Japanese source across the introduction, sections 1–6, conclusion, headings, lists, and tables. Corrected the unsupported millisecond-precision claim in section 1, restored the omitted circular-reference disadvantage and explanation in section 2, and refined the G1 Collection Set term in section 5. No further meaning or omission defects were found. On 2026-12-21, rechecked the revised section 2 in this edition against the Japanese source and confirmed that it distinguishes refcount-only cycle limitations from the cycle collectors in CPython and PHP. Rechecked section 2 and localized the reachability diagram labels; the Japanese source and all translations retain the same reachable graph and unreachable cycle. Rechecked the latest Japanese and Arabic conclusion and corrected the Arabic mistranslation of modern garbage-collection algorithms as universities."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked localized terminology in the revised passages for reference counting, Old/Young generations, Major/Full GC, card table and write barrier, pause targets, colored pointers, load barriers, and collector-specific behavior. Remaining article sections have not all received a full terminology pass. Section 6 now uses consistent wording for concurrent relocation, stop-the-world pauses, and root-set scanning/updating; brief pauses are not described as eliminated. Section 3 terminology was aligned on simple stop-the-world implementations and pause duration. Section 3 now distinguishes tracing GC as a category from the specific Mark & Sweep and Mark-Compact algorithms."
+          "note": "Reviewed terminology throughout, including allocation/deallocation, reference counting/circular references, tracing GC, mark-sweep/mark-compact, Young/Old generations, card table/write barrier, G1 regions/pause targets/Collection Set, colored pointers/load barriers, Brooks pointer, concurrent relocation, and root-set processing. Corrected the Collection Set wording and made the software scale statement match the source."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -24,21 +24,19 @@
         },
         "code": {
           "status": "checked",
-          "note": "Compared both C code blocks with the Japanese source in all 13 editions. After removing localized // comments and whitespace, both code bodies match exactly. Mermaid block structure was also checked; code was not executed and rendered diagrams were not visually reviewed."
+          "note": "Compared both C code bodies with the Japanese source in all 13 editions; after removing localized // comments and whitespace, both bodies match exactly. Compared Mermaid structure across editions. Edge/CDP rendered all three diagrams on all 13 local routes (39 total); checked desktop geometry in all locales and 390px mobile geometry in English and Arabic. The C snippets were not executed."
         },
         "links": {
           "status": "checked",
-          "note": "Confirmed all nine external reference URLs appear in all 13 editions, including McCarthy’s 1960 LISP paper, the Go GC guide, the V8 GC article, Oracle JDK 24 ZGC, OpenJDK Shenandoah, and the cited JEPs. No internal Markdown links occur in these editions. Presence and cross-locale parity were checked; every external target has not been independently re-audited. The recorded rendered pages predate the latest edits and are stale."
+          "note": "Confirmed all nine external reference URLs appear in all 13 editions in the same order, and no internal Markdown links occur. Rebuilt the current article slice and generated all 13 localized routes. Each destination URL was not independently re-audited, and deployed links remain unchecked."
         }
       },
-      "summary": "Partial AI review of the ar edition: corrected and cross-checked high-risk GC explanations across all 13 editions, including Java 24 ZGC/Shenandoah performance qualifications and matching C code bodies and references. This is not a full-article proofreading sign-off; unreviewed prose, internal link targets, rendered-page inspection, and native-speaker review remain open. Section 6 and the conclusion were revised across all editions to qualify GC pause behavior and remove zero-pause claims; these changes do not complete line-by-line review. A section 3 divergence about historical STW duration and blanket thread stopping was corrected across all translations; this remains a targeted pass, not complete proofreading. Section 3’s overbroad Mark & Sweep history claim was corrected and the Go and V8 algorithm descriptions are now distinguished with primary-source references.",
+      "summary": "Completed a full local Arabic-to-Japanese proofread. Removed an unsupported claim of millisecond-level memory timing, restored the missing circular-reference disadvantage and explanation, corrected the G1 Collection Set phrase, and aligned the software scale wording. Checked meaning, terminology, code, diagrams, references, and generated local route. Visual browser and deployed-page checks remain release checks. On 2026-12-21, section 2 was rechecked after clarifying strong references, allocator behavior, pause limitations, cycle collectors, and weak-reference use. Localized the reachability diagram labels for compact mobile rendering and verified the generated diagrams in Edge. Corrected an Arabic mistranslation in the conclusion (modern GC algorithms, not universities) and refreshed hashes against current source and translation files.",
       "limitations": [
-        "This is a partial technical review. Every paragraph in all sections has not been compared line by line with the source; the ledger entry remains scope-incomplete.",
-        "Reviewer was Codex (AI); native-speaking editorial review has not been completed.",
-        "C code bodies were compared but not executed. Mermaid diagrams were structurally checked but not visually reviewed in the browser.",
-        "Nine external reference URLs were checked for cross-locale presence and parity; every destination has not yet been independently re-audited.",
-        "The article has not been published from this review milestone; deployed-page and post-publication checks remain pending.",
-        "The 2026-12-19 rendered article build predates the latest section 6 edits and is stale; generated-page review must be repeated."
+        "Reviewer was Codex (AI); native-speaking editorial review is not recorded.",
+        "Edge/CDP verified all three rendered diagrams on all 13 local routes and no horizontal diagram overflow at desktop width; screenshot review covered English desktop and English/Arabic at 390px. Assistive-technology and deployed-page checks remain pending.",
+        "C code bodies were compared but not executed.",
+        "Reference URLs match the Japanese source; browser interaction and every deployed destination were not independently checked."
       ],
       "referencesChecked": [
         "https://www-formal.stanford.edu/jmc/recursive/",
@@ -50,24 +48,72 @@
         "https://openjdk.org/jeps/189",
         "https://openjdk.org/jeps/439",
         "https://openjdk.org/jeps/490"
-      ]
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir <isolated ZGC article content> --destination <isolated output> --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "renderedChecks": "Generated all 13 localized article routes. Confirmed the corrected Arabic phrase appears in the rendered Arabic route. Existing search/archive layout and Portuguese theme-string warnings remain; diagrams were not browser-rendered in this build."
+      },
+      "lastReviewedChanges": {
+        "date": "2026-12-21",
+        "sections": [
+          2,
+          3,
+          4
+        ],
+        "scope": "Rechecked section 2 wording and localized the second reachability diagram across all editions. Browser-rendered all three Mermaid diagrams in each of 13 editions; checked desktop geometry in every edition and 390px mobile layout for English and Arabic.",
+        "primarySources": [
+          "https://docs.python.org/3/library/gc.html",
+          "https://www.php.net/manual/en/features.gc.collecting-cycles.php",
+          "https://docs.swift.org/latest/documentation/the-swift-programming-language/automaticreferencecounting/",
+          "https://eel.is/c%2B%2Bdraft/util.smartptr.shared.general",
+          "https://eel.is/c%2B%2Bdraft/util.smartptr.weak.general"
+        ]
+      },
+      "renderVerification": {
+        "date": "2026-12-21",
+        "hugo": "v0.139.0 extended windows/amd64",
+        "articleHtmlPageCount": 13,
+        "mermaidDiagramsPerEdition": 3,
+        "desktopLocales": 13,
+        "mobileLocales": [
+          "en",
+          "ar"
+        ],
+        "mobileViewport": "390x844",
+        "allDiagramsRendered": true,
+        "horizontalOverflow": false,
+        "rtlVerified": "Arabic dir=rtl with all three Mermaid SVGs rendered",
+        "screenshotFiles": [
+          ".tmp/zgc-en-cdp-mermaid.png",
+          ".tmp/zgc-mobile-diagram-1.png",
+          ".tmp/zgc-mobile-diagram-2.png",
+          ".tmp/zgc-mobile-diagram-3.png",
+          ".tmp/zgc-ar-mobile-cycle.png"
+        ],
+        "notChecked": [
+          "Assistive-technology review",
+          "Deployed-page verification"
+        ]
+      }
     },
     "post/garbage-collection-history-zgc/index.de.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
-      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
-      "translationHash": "7aa2296a1fab27295be2a581462e6bb493ceefd93346b1bc2f92c7cd19f434a4",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "9fed31f00a1bfb6d8df8b75c2988d98fbd6872449d0c013a4fc7b8f1c26d231e",
+      "translationHash": "77e3d5d71d5f5a6f14b4394aaa5e9a477abf1c4b9853f0de5aec05c9d5f13713",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the Japanese source and this edition in the corrected high-risk passages: manual-memory ownership framing, reference-count synchronization cost, generational collection terminology, card-table scanning scope, G1 pause-target guarantee, and ZGC/Shenandoah pause behavior and limits. Full prose-by-prose review of every section is still pending. On 2026-12-19, section 6 and the conclusion were revised in the source and all 12 translations: G1 pause behavior is no longer described as proportional to heap size; the unsupported fixed 0–10 ms Shenandoah figure was removed in favor of OpenJDK guidance on root-set work; concurrent relocation is distinguished from zero-pause operation. Section 3 was also revised in all 12 translations to remove unsupported ranges of several seconds to tens of minutes and the blanket claim that early GCs always stopped every thread; the wording now matches the source’s qualified description of simple STW implementations and workload-dependent pause duration. Full paragraph-by-paragraph review remains pending. Also corrected section 3: the former claim that McCarthy’s Mark & Sweep underlies almost all advanced collectors was too broad. It now describes Mark & Sweep as one tracing algorithm and distinguishes Go’s mark-sweep from V8 Major GC’s mark-compact, with primary references."
+          "note": "Completed a full paragraph-by-paragraph comparison of the German article with the Japanese source across the introduction, sections 1–6, conclusion, headings, lists, and tables. Restored the omitted circular-reference disadvantage and explanation in section 2, restored the Old Generation heading and collection-frequency qualification in section 4, and removed an unsupported millisecond-precision claim in section 1. No further meaning or omission defects were found. On 2026-12-21, rechecked the revised section 2 in this edition against the Japanese source and confirmed that it distinguishes refcount-only cycle limitations from the cycle collectors in CPython and PHP. Rechecked section 2 and localized the reachability diagram labels; the Japanese source and all translations retain the same reachable graph and unreachable cycle."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked localized terminology in the revised passages for reference counting, Old/Young generations, Major/Full GC, card table and write barrier, pause targets, colored pointers, load barriers, and collector-specific behavior. Remaining article sections have not all received a full terminology pass. Section 6 now uses consistent wording for concurrent relocation, stop-the-world pauses, and root-set scanning/updating; brief pauses are not described as eliminated. Section 3 terminology was aligned on simple stop-the-world implementations and pause duration. Section 3 now distinguishes tracing GC as a category from the specific Mark & Sweep and Mark-Compact algorithms."
+          "note": "Reviewed terminology throughout, including memory allocation/deallocation, reference counting and circular references, tracing GC, mark-sweep/mark-compact, Young/Old generations, card table/write barrier, G1 regions and pause targets, colored pointers/load barriers, Brooks pointer, concurrent relocation, and root-set processing. Terms are consistent with the source scope after the targeted corrections."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -75,21 +121,19 @@
         },
         "code": {
           "status": "checked",
-          "note": "Compared both C code blocks with the Japanese source in all 13 editions. After removing localized // comments and whitespace, both code bodies match exactly. Mermaid block structure was also checked; code was not executed and rendered diagrams were not visually reviewed."
+          "note": "Compared both C code bodies with the Japanese source in all 13 editions; after removing localized // comments and whitespace, both bodies match exactly. Compared Mermaid structure across editions. Edge/CDP rendered all three diagrams on all 13 local routes (39 total); checked desktop geometry in all locales and 390px mobile geometry in English and Arabic. The C snippets were not executed."
         },
         "links": {
           "status": "checked",
-          "note": "Confirmed all nine external reference URLs appear in all 13 editions, including McCarthy’s 1960 LISP paper, the Go GC guide, the V8 GC article, Oracle JDK 24 ZGC, OpenJDK Shenandoah, and the cited JEPs. No internal Markdown links occur in these editions. Presence and cross-locale parity were checked; every external target has not been independently re-audited. The recorded rendered pages predate the latest edits and are stale."
+          "note": "Confirmed all nine external reference URLs appear in all 13 editions in the same order, and no internal Markdown links occur. Rebuilt the current article slice and generated all 13 localized routes. Each destination URL was not independently re-audited, and deployed links remain unchecked."
         }
       },
-      "summary": "Partial AI review of the de edition: corrected and cross-checked high-risk GC explanations across all 13 editions, including Java 24 ZGC/Shenandoah performance qualifications and matching C code bodies and references. This is not a full-article proofreading sign-off; unreviewed prose, internal link targets, rendered-page inspection, and native-speaker review remain open. Section 6 and the conclusion were revised across all editions to qualify GC pause behavior and remove zero-pause claims; these changes do not complete line-by-line review. A section 3 divergence about historical STW duration and blanket thread stopping was corrected across all translations; this remains a targeted pass, not complete proofreading. Section 3’s overbroad Mark & Sweep history claim was corrected and the Go and V8 algorithm descriptions are now distinguished with primary-source references.",
+      "summary": "Completed a full local German-to-Japanese proofread. Restored the circular-reference disadvantage and explanation, restored the Old Generation heading and full collection-frequency qualification, and removed an unsupported claim of millisecond-level manual memory timing. Checked meaning, terminology, code, diagrams, references, and local route generation. Browser visual and deployed-page checks remain release checks. On 2026-12-21, section 2 was rechecked after clarifying strong references, allocator behavior, pause limitations, cycle collectors, and weak-reference use. Localized the reachability diagram labels for compact mobile rendering and verified the generated diagrams in Edge.",
       "limitations": [
-        "This is a partial technical review. Every paragraph in all sections has not been compared line by line with the source; the ledger entry remains scope-incomplete.",
-        "Reviewer was Codex (AI); native-speaking editorial review has not been completed.",
-        "C code bodies were compared but not executed. Mermaid diagrams were structurally checked but not visually reviewed in the browser.",
-        "Nine external reference URLs were checked for cross-locale presence and parity; every destination has not yet been independently re-audited.",
-        "The article has not been published from this review milestone; deployed-page and post-publication checks remain pending.",
-        "The 2026-12-19 rendered article build predates the latest section 6 edits and is stale; generated-page review must be repeated."
+        "Reviewer was Codex (AI); native-speaking editorial review is not recorded.",
+        "Edge/CDP verified all three rendered diagrams on all 13 local routes and no horizontal diagram overflow at desktop width; screenshot review covered English desktop and English/Arabic at 390px. Assistive-technology and deployed-page checks remain pending.",
+        "C code bodies were compared but not executed.",
+        "Reference URLs match the Japanese source; browser interaction and every deployed destination were not independently checked."
       ],
       "referencesChecked": [
         "https://www-formal.stanford.edu/jmc/recursive/",
@@ -101,24 +145,87 @@
         "https://openjdk.org/jeps/189",
         "https://openjdk.org/jeps/439",
         "https://openjdk.org/jeps/490"
-      ]
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .review-build-gc-zgc-20261219/content --destination .tmp/zgc-review-20261221/public --cleanDestinationDir --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "renderedChecks": "Generated all 13 localized article routes from the current source and translations. Edge/CDP then rendered all three Mermaid diagrams on each route (39 total), with no horizontal overflow at desktop width or at 390px on English and Arabic mobile. Arabic dir=rtl was confirmed. Assistive technology and deployed pages were not checked.",
+        "generatedReviewedRoutes": [
+          "/en/p/garbage-collection-history-zgc/",
+          "/es/p/garbage-collection-history-zgc/",
+          "/zh-cn/p/garbage-collection-history-zgc/",
+          "/ko/p/garbage-collection-history-zgc/",
+          "/pt/p/garbage-collection-history-zgc/",
+          "/zh-tw/p/garbage-collection-history-zgc/",
+          "/hi/p/garbage-collection-history-zgc/",
+          "/fr/p/garbage-collection-history-zgc/",
+          "/de/p/garbage-collection-history-zgc/",
+          "/ar/p/garbage-collection-history-zgc/",
+          "/ru/p/garbage-collection-history-zgc/",
+          "/id/p/garbage-collection-history-zgc/",
+          "/p/garbage-collection-history-zgc/"
+        ]
+      },
+      "lastReviewedChanges": {
+        "date": "2026-12-21",
+        "sections": [
+          2,
+          3,
+          4
+        ],
+        "scope": "Rechecked section 2 wording and localized the second reachability diagram across all editions. Browser-rendered all three Mermaid diagrams in each of 13 editions; checked desktop geometry in every edition and 390px mobile layout for English and Arabic.",
+        "primarySources": [
+          "https://docs.python.org/3/library/gc.html",
+          "https://www.php.net/manual/en/features.gc.collecting-cycles.php",
+          "https://docs.swift.org/latest/documentation/the-swift-programming-language/automaticreferencecounting/",
+          "https://eel.is/c%2B%2Bdraft/util.smartptr.shared.general",
+          "https://eel.is/c%2B%2Bdraft/util.smartptr.weak.general"
+        ]
+      },
+      "renderVerification": {
+        "date": "2026-12-21",
+        "hugo": "v0.139.0 extended windows/amd64",
+        "articleHtmlPageCount": 13,
+        "mermaidDiagramsPerEdition": 3,
+        "desktopLocales": 13,
+        "mobileLocales": [
+          "en",
+          "ar"
+        ],
+        "mobileViewport": "390x844",
+        "allDiagramsRendered": true,
+        "horizontalOverflow": false,
+        "rtlVerified": "Arabic dir=rtl with all three Mermaid SVGs rendered",
+        "screenshotFiles": [
+          ".tmp/zgc-en-cdp-mermaid.png",
+          ".tmp/zgc-mobile-diagram-1.png",
+          ".tmp/zgc-mobile-diagram-2.png",
+          ".tmp/zgc-mobile-diagram-3.png",
+          ".tmp/zgc-ar-mobile-cycle.png"
+        ],
+        "notChecked": [
+          "Assistive-technology review",
+          "Deployed-page verification"
+        ]
+      }
     },
     "post/garbage-collection-history-zgc/index.en.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
-      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
-      "translationHash": "7927f00a4232908c373314052a5fa7285cabd347b3b822a37e9ef1e12ac19e0b",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "9fed31f00a1bfb6d8df8b75c2988d98fbd6872449d0c013a4fc7b8f1c26d231e",
+      "translationHash": "1809e2e48dc6b6f4e8f468bc7a5cb4a81757201e61dad2e8894c8c49f35e8c4e",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the Japanese source and this edition in the corrected high-risk passages: manual-memory ownership framing, reference-count synchronization cost, generational collection terminology, card-table scanning scope, G1 pause-target guarantee, and ZGC/Shenandoah pause behavior and limits. Full prose-by-prose review of every section is still pending. On 2026-12-19, section 6 and the conclusion were revised in the source and all 12 translations: G1 pause behavior is no longer described as proportional to heap size; the unsupported fixed 0–10 ms Shenandoah figure was removed in favor of OpenJDK guidance on root-set work; concurrent relocation is distinguished from zero-pause operation. Section 3 was also revised in all 12 translations to remove unsupported ranges of several seconds to tens of minutes and the blanket claim that early GCs always stopped every thread; the wording now matches the source’s qualified description of simple STW implementations and workload-dependent pause duration. Full paragraph-by-paragraph review remains pending. Also corrected section 3: the former claim that McCarthy’s Mark & Sweep underlies almost all advanced collectors was too broad. It now describes Mark & Sweep as one tracing algorithm and distinguishes Go’s mark-sweep from V8 Major GC’s mark-compact, with primary references."
+          "note": "Completed a full paragraph-by-paragraph comparison of the English article with the Japanese source across the introduction, sections 1–6, conclusion, headings, lists, and tables. The translations preserve the source claims and qualifications on manual memory management, reference counting, tracing GC, generations, G1 pause targets, ZGC, Shenandoah, concurrent relocation, and conclusion. No meaning or omission defects were found in this pass. The review remains incomplete pending a fresh rendered-page inspection and deployed-page verification. On 2026-12-21, rechecked the revised section 2 in this edition against the Japanese source and confirmed that it distinguishes refcount-only cycle limitations from the cycle collectors in CPython and PHP. Rechecked section 2 and localized the reachability diagram labels; the Japanese source and all translations retain the same reachable graph and unreachable cycle."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked localized terminology in the revised passages for reference counting, Old/Young generations, Major/Full GC, card table and write barrier, pause targets, colored pointers, load barriers, and collector-specific behavior. Remaining article sections have not all received a full terminology pass. Section 6 now uses consistent wording for concurrent relocation, stop-the-world pauses, and root-set scanning/updating; brief pauses are not described as eliminated. Section 3 terminology was aligned on simple stop-the-world implementations and pause duration. Section 3 now distinguishes tracing GC as a category from the specific Mark & Sweep and Mark-Compact algorithms."
+          "note": "Reviewed terminology throughout all sections, including allocation/deallocation, reference counting, reachability, mark-sweep/mark-compact, generations, card table/write barrier, regions, collection set, colored pointers, load barrier, Brooks pointer, and stop-the-world/root-set language. No terminology mismatch requiring an edit was found."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -126,50 +233,111 @@
         },
         "code": {
           "status": "checked",
-          "note": "Compared both C code blocks with the Japanese source in all 13 editions. After removing localized // comments and whitespace, both code bodies match exactly. Mermaid block structure was also checked; code was not executed and rendered diagrams were not visually reviewed."
+          "note": "Compared both C code bodies with the Japanese source in all 13 editions; after removing localized // comments and whitespace, both bodies match exactly. Compared Mermaid structure across editions. Edge/CDP rendered all three diagrams on all 13 local routes (39 total); checked desktop geometry in all locales and 390px mobile geometry in English and Arabic. The C snippets were not executed."
         },
         "links": {
           "status": "checked",
-          "note": "Confirmed all nine external reference URLs appear in all 13 editions, including McCarthy’s 1960 LISP paper, the Go GC guide, the V8 GC article, Oracle JDK 24 ZGC, OpenJDK Shenandoah, and the cited JEPs. No internal Markdown links occur in these editions. Presence and cross-locale parity were checked; every external target has not been independently re-audited. The recorded rendered pages predate the latest edits and are stale."
+          "note": "Confirmed all nine external reference URLs appear in all 13 editions in the same order, and no internal Markdown links occur. Rebuilt the current article slice and generated all 13 localized routes. Each destination URL was not independently re-audited, and deployed links remain unchecked."
         }
       },
-      "summary": "Partial AI review of the en edition: corrected and cross-checked high-risk GC explanations across all 13 editions, including Java 24 ZGC/Shenandoah performance qualifications and matching C code bodies and references. This is not a full-article proofreading sign-off; unreviewed prose, internal link targets, rendered-page inspection, and native-speaker review remain open. Section 6 and the conclusion were revised across all editions to qualify GC pause behavior and remove zero-pause claims; these changes do not complete line-by-line review. A section 3 divergence about historical STW duration and blanket thread stopping was corrected across all translations; this remains a targeted pass, not complete proofreading. Section 3’s overbroad Mark & Sweep history claim was corrected and the Go and V8 algorithm descriptions are now distinguished with primary-source references.",
+      "summary": "Completed a full local English-to-Japanese proofread of this article. No translation corrections were required in this pass; headings, both C code bodies, Mermaid/fenced blocks, and all nine reference URLs were compared. Technical statements on ZGC and Shenandoah were checked against official documentation. Translation proofreading is complete; current browser and deployed-page verification remain release checks. On 2026-12-21, section 2 was rechecked after clarifying strong references, allocator behavior, pause limitations, cycle collectors, and weak-reference use. Localized the reachability diagram labels for compact mobile rendering and verified the generated diagrams in Edge.",
       "limitations": [
-        "This is a partial technical review. Every paragraph in all sections has not been compared line by line with the source; the ledger entry remains scope-incomplete.",
-        "Reviewer was Codex (AI); native-speaking editorial review has not been completed.",
-        "C code bodies were compared but not executed. Mermaid diagrams were structurally checked but not visually reviewed in the browser.",
-        "Nine external reference URLs were checked for cross-locale presence and parity; every destination has not yet been independently re-audited.",
-        "The article has not been published from this review milestone; deployed-page and post-publication checks remain pending.",
-        "The 2026-12-19 rendered article build predates the latest section 6 edits and is stale; generated-page review must be repeated."
+        "Reviewer was Codex (AI); no native-speaking editorial sign-off is recorded.",
+        "C code was compared but not executed. Mermaid diagrams were structurally checked but not visually rendered.",
+        "The external reference URLs match the Japanese source; not every destination was independently fetched from the exact URL during this pass.",
+        "Edge/CDP verified all three rendered diagrams on all 13 local routes and no horizontal diagram overflow at desktop width; screenshot review covered English desktop and English/Arabic at 390px. Assistive-technology and deployed-page checks remain pending."
       ],
       "referencesChecked": [
-        "https://www-formal.stanford.edu/jmc/recursive/",
-        "https://go.dev/doc/gc-guide",
-        "https://v8.dev/blog/trash-talk",
-        "https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html",
-        "https://wiki.openjdk.org/display/shenandoah/Main",
+        "https://www-formal.stanford.edu/jmc/recursive/ — author/date checked (John McCarthy, April 1960)",
+        "https://go.dev/doc/gc-guide — Go mark-sweep context checked",
+        "https://v8.dev/blog/trash-talk — V8 Major GC mark-compact context checked",
+        "https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html — JDK 24 ZGC pause and generational status checked",
+        "https://wiki.openjdk.org/display/shenandoah/Main — root-set pause behavior checked via OpenJDK guidance",
         "https://openjdk.org/jeps/333",
         "https://openjdk.org/jeps/189",
         "https://openjdk.org/jeps/439",
         "https://openjdk.org/jeps/490"
-      ]
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .review-build-gc-zgc-20261219/content --destination .tmp/zgc-review-20261221/public --cleanDestinationDir --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "renderedChecks": "Generated all 13 localized article routes from the current source and translations. Edge/CDP then rendered all three Mermaid diagrams on each route (39 total), with no horizontal overflow at desktop width or at 390px on English and Arabic mobile. Arabic dir=rtl was confirmed. Assistive technology and deployed pages were not checked.",
+        "generatedReviewedRoutes": [
+          "/en/p/garbage-collection-history-zgc/",
+          "/es/p/garbage-collection-history-zgc/",
+          "/zh-cn/p/garbage-collection-history-zgc/",
+          "/ko/p/garbage-collection-history-zgc/",
+          "/pt/p/garbage-collection-history-zgc/",
+          "/zh-tw/p/garbage-collection-history-zgc/",
+          "/hi/p/garbage-collection-history-zgc/",
+          "/fr/p/garbage-collection-history-zgc/",
+          "/de/p/garbage-collection-history-zgc/",
+          "/ar/p/garbage-collection-history-zgc/",
+          "/ru/p/garbage-collection-history-zgc/",
+          "/id/p/garbage-collection-history-zgc/",
+          "/p/garbage-collection-history-zgc/"
+        ]
+      },
+      "lastReviewedChanges": {
+        "date": "2026-12-21",
+        "sections": [
+          2,
+          3,
+          4
+        ],
+        "scope": "Rechecked section 2 wording and localized the second reachability diagram across all editions. Browser-rendered all three Mermaid diagrams in each of 13 editions; checked desktop geometry in every edition and 390px mobile layout for English and Arabic.",
+        "primarySources": [
+          "https://docs.python.org/3/library/gc.html",
+          "https://www.php.net/manual/en/features.gc.collecting-cycles.php",
+          "https://docs.swift.org/latest/documentation/the-swift-programming-language/automaticreferencecounting/",
+          "https://eel.is/c%2B%2Bdraft/util.smartptr.shared.general",
+          "https://eel.is/c%2B%2Bdraft/util.smartptr.weak.general"
+        ]
+      },
+      "renderVerification": {
+        "date": "2026-12-21",
+        "hugo": "v0.139.0 extended windows/amd64",
+        "articleHtmlPageCount": 13,
+        "mermaidDiagramsPerEdition": 3,
+        "desktopLocales": 13,
+        "mobileLocales": [
+          "en",
+          "ar"
+        ],
+        "mobileViewport": "390x844",
+        "allDiagramsRendered": true,
+        "horizontalOverflow": false,
+        "rtlVerified": "Arabic dir=rtl with all three Mermaid SVGs rendered",
+        "screenshotFiles": [
+          ".tmp/zgc-en-cdp-mermaid.png",
+          ".tmp/zgc-mobile-diagram-1.png",
+          ".tmp/zgc-mobile-diagram-2.png",
+          ".tmp/zgc-mobile-diagram-3.png",
+          ".tmp/zgc-ar-mobile-cycle.png"
+        ],
+        "notChecked": [
+          "Assistive-technology review",
+          "Deployed-page verification"
+        ]
+      }
     },
     "post/garbage-collection-history-zgc/index.es.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
-      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
-      "translationHash": "cc9fafc04ce2bf8c0d5be094ea4eb4900e88ce8f6866bea2f6bedcd994c09613",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "9fed31f00a1bfb6d8df8b75c2988d98fbd6872449d0c013a4fc7b8f1c26d231e",
+      "translationHash": "d10f3001ad9ff524b0f3394bf5b44ff2cbf1f84ef22796e8ef34adeb67d303cf",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the Japanese source and this edition in the corrected high-risk passages: manual-memory ownership framing, reference-count synchronization cost, generational collection terminology, card-table scanning scope, G1 pause-target guarantee, and ZGC/Shenandoah pause behavior and limits. Full prose-by-prose review of every section is still pending. On 2026-12-19, section 6 and the conclusion were revised in the source and all 12 translations: G1 pause behavior is no longer described as proportional to heap size; the unsupported fixed 0–10 ms Shenandoah figure was removed in favor of OpenJDK guidance on root-set work; concurrent relocation is distinguished from zero-pause operation. Section 3 was also revised in all 12 translations to remove unsupported ranges of several seconds to tens of minutes and the blanket claim that early GCs always stopped every thread; the wording now matches the source’s qualified description of simple STW implementations and workload-dependent pause duration. Full paragraph-by-paragraph review remains pending. Also corrected section 3: the former claim that McCarthy’s Mark & Sweep underlies almost all advanced collectors was too broad. It now describes Mark & Sweep as one tracing algorithm and distinguishes Go’s mark-sweep from V8 Major GC’s mark-compact, with primary references."
+          "note": "Completed a full paragraph-by-paragraph comparison of the Spanish article with the Japanese source, including the introduction, sections 1–6, conclusion, headings, lists, diagrams, and references. Fixed an omitted circular-reference disadvantage and its explanation in section 2, restored the missing Old Generation description and Full GC qualification in section 4, and removed an unsupported millisecond-precision claim in section 1. The remaining prose was compared and no further meaning or omission defects were found. The full translation proofreading scope is complete; browser visual review and deployed-page verification remain release checks. On 2026-12-21, rechecked the revised section 2 in this edition against the Japanese source and confirmed that it distinguishes refcount-only cycle limitations from the cycle collectors in CPython and PHP. Rechecked section 2 and localized the reachability diagram labels; the Japanese source and all translations retain the same reachable graph and unreachable cycle."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked localized terminology in the revised passages for reference counting, Old/Young generations, Major/Full GC, card table and write barrier, pause targets, colored pointers, load barriers, and collector-specific behavior. Remaining article sections have not all received a full terminology pass. Section 6 now uses consistent wording for concurrent relocation, stop-the-world pauses, and root-set scanning/updating; brief pauses are not described as eliminated. Section 3 terminology was aligned on simple stop-the-world implementations and pause duration. Section 3 now distinguishes tracing GC as a category from the specific Mark & Sweep and Mark-Compact algorithms."
+          "note": "Reviewed terminology throughout the complete article, including allocation and deallocation, reference counting and circular references, tracing GC, mark-sweep/mark-compact, generations, card tables/write barriers, G1 regions and pause targets, colored pointers/load barriers, Brooks pointers, and root-set processing. Corrected the missing Old Generation heading and used consistent Young/Old naming."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -177,21 +345,19 @@
         },
         "code": {
           "status": "checked",
-          "note": "Compared both C code blocks with the Japanese source in all 13 editions. After removing localized // comments and whitespace, both code bodies match exactly. Mermaid block structure was also checked; code was not executed and rendered diagrams were not visually reviewed."
+          "note": "Compared both C code bodies with the Japanese source in all 13 editions; after removing localized // comments and whitespace, both bodies match exactly. Compared Mermaid structure across editions. Edge/CDP rendered all three diagrams on all 13 local routes (39 total); checked desktop geometry in all locales and 390px mobile geometry in English and Arabic. The C snippets were not executed."
         },
         "links": {
           "status": "checked",
-          "note": "Confirmed all nine external reference URLs appear in all 13 editions, including McCarthy’s 1960 LISP paper, the Go GC guide, the V8 GC article, Oracle JDK 24 ZGC, OpenJDK Shenandoah, and the cited JEPs. No internal Markdown links occur in these editions. Presence and cross-locale parity were checked; every external target has not been independently re-audited. The recorded rendered pages predate the latest edits and are stale."
+          "note": "Confirmed all nine external reference URLs appear in all 13 editions in the same order, and no internal Markdown links occur. Rebuilt the current article slice and generated all 13 localized routes. Each destination URL was not independently re-audited, and deployed links remain unchecked."
         }
       },
-      "summary": "Partial AI review of the es edition: corrected and cross-checked high-risk GC explanations across all 13 editions, including Java 24 ZGC/Shenandoah performance qualifications and matching C code bodies and references. This is not a full-article proofreading sign-off; unreviewed prose, internal link targets, rendered-page inspection, and native-speaker review remain open. Section 6 and the conclusion were revised across all editions to qualify GC pause behavior and remove zero-pause claims; these changes do not complete line-by-line review. A section 3 divergence about historical STW duration and blanket thread stopping was corrected across all translations; this remains a targeted pass, not complete proofreading. Section 3’s overbroad Mark & Sweep history claim was corrected and the Go and V8 algorithm descriptions are now distinguished with primary-source references.",
+      "summary": "Completed a full local Spanish-to-Japanese proofread of this article. Restored the omitted circular-reference disadvantage and explanation, restored the Old Generation paragraph and Full GC qualification, and removed an unsupported claim of millisecond-level manual memory timing. Verified the localized C code bodies, diagram/fence structure, nine reference URLs, and generated local route. Translation proofreading is complete; browser visual and deployed-page checks remain release checks. On 2026-12-21, section 2 was rechecked after clarifying strong references, allocator behavior, pause limitations, cycle collectors, and weak-reference use. Localized the reachability diagram labels for compact mobile rendering and verified the generated diagrams in Edge.",
       "limitations": [
-        "This is a partial technical review. Every paragraph in all sections has not been compared line by line with the source; the ledger entry remains scope-incomplete.",
-        "Reviewer was Codex (AI); native-speaking editorial review has not been completed.",
-        "C code bodies were compared but not executed. Mermaid diagrams were structurally checked but not visually reviewed in the browser.",
-        "Nine external reference URLs were checked for cross-locale presence and parity; every destination has not yet been independently re-audited.",
-        "The article has not been published from this review milestone; deployed-page and post-publication checks remain pending.",
-        "The 2026-12-19 rendered article build predates the latest section 6 edits and is stale; generated-page review must be repeated."
+        "Reviewer was Codex (AI); native-speaking editorial review is not recorded.",
+        "C code bodies were compared but not executed.",
+        "Reference URLs match the Japanese source; browser interaction and every destination on the deployed page were not independently checked.",
+        "Edge/CDP verified all three rendered diagrams on all 13 local routes and no horizontal diagram overflow at desktop width; screenshot review covered English desktop and English/Arabic at 390px. Assistive-technology and deployed-page checks remain pending."
       ],
       "referencesChecked": [
         "https://www-formal.stanford.edu/jmc/recursive/",
@@ -203,24 +369,87 @@
         "https://openjdk.org/jeps/189",
         "https://openjdk.org/jeps/439",
         "https://openjdk.org/jeps/490"
-      ]
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .review-build-gc-zgc-20261219/content --destination .tmp/zgc-review-20261221/public --cleanDestinationDir --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "renderedChecks": "Generated all 13 localized article routes from the current source and translations. Edge/CDP then rendered all three Mermaid diagrams on each route (39 total), with no horizontal overflow at desktop width or at 390px on English and Arabic mobile. Arabic dir=rtl was confirmed. Assistive technology and deployed pages were not checked.",
+        "generatedReviewedRoutes": [
+          "/en/p/garbage-collection-history-zgc/",
+          "/es/p/garbage-collection-history-zgc/",
+          "/zh-cn/p/garbage-collection-history-zgc/",
+          "/ko/p/garbage-collection-history-zgc/",
+          "/pt/p/garbage-collection-history-zgc/",
+          "/zh-tw/p/garbage-collection-history-zgc/",
+          "/hi/p/garbage-collection-history-zgc/",
+          "/fr/p/garbage-collection-history-zgc/",
+          "/de/p/garbage-collection-history-zgc/",
+          "/ar/p/garbage-collection-history-zgc/",
+          "/ru/p/garbage-collection-history-zgc/",
+          "/id/p/garbage-collection-history-zgc/",
+          "/p/garbage-collection-history-zgc/"
+        ]
+      },
+      "lastReviewedChanges": {
+        "date": "2026-12-21",
+        "sections": [
+          2,
+          3,
+          4
+        ],
+        "scope": "Rechecked section 2 wording and localized the second reachability diagram across all editions. Browser-rendered all three Mermaid diagrams in each of 13 editions; checked desktop geometry in every edition and 390px mobile layout for English and Arabic.",
+        "primarySources": [
+          "https://docs.python.org/3/library/gc.html",
+          "https://www.php.net/manual/en/features.gc.collecting-cycles.php",
+          "https://docs.swift.org/latest/documentation/the-swift-programming-language/automaticreferencecounting/",
+          "https://eel.is/c%2B%2Bdraft/util.smartptr.shared.general",
+          "https://eel.is/c%2B%2Bdraft/util.smartptr.weak.general"
+        ]
+      },
+      "renderVerification": {
+        "date": "2026-12-21",
+        "hugo": "v0.139.0 extended windows/amd64",
+        "articleHtmlPageCount": 13,
+        "mermaidDiagramsPerEdition": 3,
+        "desktopLocales": 13,
+        "mobileLocales": [
+          "en",
+          "ar"
+        ],
+        "mobileViewport": "390x844",
+        "allDiagramsRendered": true,
+        "horizontalOverflow": false,
+        "rtlVerified": "Arabic dir=rtl with all three Mermaid SVGs rendered",
+        "screenshotFiles": [
+          ".tmp/zgc-en-cdp-mermaid.png",
+          ".tmp/zgc-mobile-diagram-1.png",
+          ".tmp/zgc-mobile-diagram-2.png",
+          ".tmp/zgc-mobile-diagram-3.png",
+          ".tmp/zgc-ar-mobile-cycle.png"
+        ],
+        "notChecked": [
+          "Assistive-technology review",
+          "Deployed-page verification"
+        ]
+      }
     },
     "post/garbage-collection-history-zgc/index.fr.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
-      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
-      "translationHash": "e768b5f263a871dea63a976a180bf7877371d2809e1fb1055295091a4ff789d8",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "9fed31f00a1bfb6d8df8b75c2988d98fbd6872449d0c013a4fc7b8f1c26d231e",
+      "translationHash": "dc458d803cbc89c9fc4aaf1e498ae1fc0b8f741e6ccbdffeba349bab63bc1716",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the Japanese source and this edition in the corrected high-risk passages: manual-memory ownership framing, reference-count synchronization cost, generational collection terminology, card-table scanning scope, G1 pause-target guarantee, and ZGC/Shenandoah pause behavior and limits. Full prose-by-prose review of every section is still pending. On 2026-12-19, section 6 and the conclusion were revised in the source and all 12 translations: G1 pause behavior is no longer described as proportional to heap size; the unsupported fixed 0–10 ms Shenandoah figure was removed in favor of OpenJDK guidance on root-set work; concurrent relocation is distinguished from zero-pause operation. Section 3 was also revised in all 12 translations to remove unsupported ranges of several seconds to tens of minutes and the blanket claim that early GCs always stopped every thread; the wording now matches the source’s qualified description of simple STW implementations and workload-dependent pause duration. Full paragraph-by-paragraph review remains pending. Also corrected section 3: the former claim that McCarthy’s Mark & Sweep underlies almost all advanced collectors was too broad. It now describes Mark & Sweep as one tracing algorithm and distinguishes Go’s mark-sweep from V8 Major GC’s mark-compact, with primary references."
+          "note": "Completed a full paragraph-by-paragraph comparison of the French article with the Japanese source across the introduction, sections 1–6, conclusion, headings, lists, and tables. Restored the four omitted reference-counting lifecycle steps in section 2, the Old Generation heading and collection-frequency qualification in section 4, and corrected the unsupported millisecond-precision claim in section 1. No further meaning or omission defects were found. On 2026-12-21, rechecked the revised section 2 in this edition against the Japanese source and confirmed that it distinguishes refcount-only cycle limitations from the cycle collectors in CPython and PHP. Rechecked section 2 and localized the reachability diagram labels; the Japanese source and all translations retain the same reachable graph and unreachable cycle."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked localized terminology in the revised passages for reference counting, Old/Young generations, Major/Full GC, card table and write barrier, pause targets, colored pointers, load barriers, and collector-specific behavior. Remaining article sections have not all received a full terminology pass. Section 6 now uses consistent wording for concurrent relocation, stop-the-world pauses, and root-set scanning/updating; brief pauses are not described as eliminated. Section 3 terminology was aligned on simple stop-the-world implementations and pause duration. Section 3 now distinguishes tracing GC as a category from the specific Mark & Sweep and Mark-Compact algorithms."
+          "note": "Reviewed terminology throughout, including allocation/deallocation, reference counting and circular references, tracing GC, mark-sweep/mark-compact, Young/Old generations, card table/write barrier, G1 regions and pause targets, colored pointers/load barriers, Brooks pointer, concurrent relocation, and root-set processing. Restored the four reference-counting steps and the Old Generation explanation."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -228,21 +457,19 @@
         },
         "code": {
           "status": "checked",
-          "note": "Compared both C code blocks with the Japanese source in all 13 editions. After removing localized // comments and whitespace, both code bodies match exactly. Mermaid block structure was also checked; code was not executed and rendered diagrams were not visually reviewed."
+          "note": "Compared both C code bodies with the Japanese source in all 13 editions; after removing localized // comments and whitespace, both bodies match exactly. Compared Mermaid structure across editions. Edge/CDP rendered all three diagrams on all 13 local routes (39 total); checked desktop geometry in all locales and 390px mobile geometry in English and Arabic. The C snippets were not executed."
         },
         "links": {
           "status": "checked",
-          "note": "Confirmed all nine external reference URLs appear in all 13 editions, including McCarthy’s 1960 LISP paper, the Go GC guide, the V8 GC article, Oracle JDK 24 ZGC, OpenJDK Shenandoah, and the cited JEPs. No internal Markdown links occur in these editions. Presence and cross-locale parity were checked; every external target has not been independently re-audited. The recorded rendered pages predate the latest edits and are stale."
+          "note": "Confirmed all nine external reference URLs appear in all 13 editions in the same order, and no internal Markdown links occur. Rebuilt the current article slice and generated all 13 localized routes. Each destination URL was not independently re-audited, and deployed links remain unchecked."
         }
       },
-      "summary": "Partial AI review of the fr edition: corrected and cross-checked high-risk GC explanations across all 13 editions, including Java 24 ZGC/Shenandoah performance qualifications and matching C code bodies and references. This is not a full-article proofreading sign-off; unreviewed prose, internal link targets, rendered-page inspection, and native-speaker review remain open. Section 6 and the conclusion were revised across all editions to qualify GC pause behavior and remove zero-pause claims; these changes do not complete line-by-line review. A section 3 divergence about historical STW duration and blanket thread stopping was corrected across all translations; this remains a targeted pass, not complete proofreading. Section 3’s overbroad Mark & Sweep history claim was corrected and the Go and V8 algorithm descriptions are now distinguished with primary-source references.",
+      "summary": "Completed a full local French-to-Japanese proofread. Restored the missing four reference-counting lifecycle steps, restored the Old Generation description and collection-frequency qualification, and removed an unsupported claim of millisecond-level manual memory timing. Checked meaning, terminology, code, diagrams, references, and the regenerated local route. Browser visual and deployed-page checks remain release checks. On 2026-12-21, section 2 was rechecked after clarifying strong references, allocator behavior, pause limitations, cycle collectors, and weak-reference use. Localized the reachability diagram labels for compact mobile rendering and verified the generated diagrams in Edge.",
       "limitations": [
-        "This is a partial technical review. Every paragraph in all sections has not been compared line by line with the source; the ledger entry remains scope-incomplete.",
-        "Reviewer was Codex (AI); native-speaking editorial review has not been completed.",
-        "C code bodies were compared but not executed. Mermaid diagrams were structurally checked but not visually reviewed in the browser.",
-        "Nine external reference URLs were checked for cross-locale presence and parity; every destination has not yet been independently re-audited.",
-        "The article has not been published from this review milestone; deployed-page and post-publication checks remain pending.",
-        "The 2026-12-19 rendered article build predates the latest section 6 edits and is stale; generated-page review must be repeated."
+        "Reviewer was Codex (AI); native-speaking editorial review is not recorded.",
+        "Edge/CDP verified all three rendered diagrams on all 13 local routes and no horizontal diagram overflow at desktop width; screenshot review covered English desktop and English/Arabic at 390px. Assistive-technology and deployed-page checks remain pending.",
+        "C code bodies were compared but not executed.",
+        "Reference URLs match the Japanese source; browser interaction and every deployed destination were not independently checked."
       ],
       "referencesChecked": [
         "https://www-formal.stanford.edu/jmc/recursive/",
@@ -254,24 +481,87 @@
         "https://openjdk.org/jeps/189",
         "https://openjdk.org/jeps/439",
         "https://openjdk.org/jeps/490"
-      ]
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .review-build-gc-zgc-20261219/content --destination .tmp/zgc-review-20261221/public --cleanDestinationDir --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "renderedChecks": "Generated all 13 localized article routes from the current source and translations. Edge/CDP then rendered all three Mermaid diagrams on each route (39 total), with no horizontal overflow at desktop width or at 390px on English and Arabic mobile. Arabic dir=rtl was confirmed. Assistive technology and deployed pages were not checked.",
+        "generatedReviewedRoutes": [
+          "/en/p/garbage-collection-history-zgc/",
+          "/es/p/garbage-collection-history-zgc/",
+          "/zh-cn/p/garbage-collection-history-zgc/",
+          "/ko/p/garbage-collection-history-zgc/",
+          "/pt/p/garbage-collection-history-zgc/",
+          "/zh-tw/p/garbage-collection-history-zgc/",
+          "/hi/p/garbage-collection-history-zgc/",
+          "/fr/p/garbage-collection-history-zgc/",
+          "/de/p/garbage-collection-history-zgc/",
+          "/ar/p/garbage-collection-history-zgc/",
+          "/ru/p/garbage-collection-history-zgc/",
+          "/id/p/garbage-collection-history-zgc/",
+          "/p/garbage-collection-history-zgc/"
+        ]
+      },
+      "lastReviewedChanges": {
+        "date": "2026-12-21",
+        "sections": [
+          2,
+          3,
+          4
+        ],
+        "scope": "Rechecked section 2 wording and localized the second reachability diagram across all editions. Browser-rendered all three Mermaid diagrams in each of 13 editions; checked desktop geometry in every edition and 390px mobile layout for English and Arabic.",
+        "primarySources": [
+          "https://docs.python.org/3/library/gc.html",
+          "https://www.php.net/manual/en/features.gc.collecting-cycles.php",
+          "https://docs.swift.org/latest/documentation/the-swift-programming-language/automaticreferencecounting/",
+          "https://eel.is/c%2B%2Bdraft/util.smartptr.shared.general",
+          "https://eel.is/c%2B%2Bdraft/util.smartptr.weak.general"
+        ]
+      },
+      "renderVerification": {
+        "date": "2026-12-21",
+        "hugo": "v0.139.0 extended windows/amd64",
+        "articleHtmlPageCount": 13,
+        "mermaidDiagramsPerEdition": 3,
+        "desktopLocales": 13,
+        "mobileLocales": [
+          "en",
+          "ar"
+        ],
+        "mobileViewport": "390x844",
+        "allDiagramsRendered": true,
+        "horizontalOverflow": false,
+        "rtlVerified": "Arabic dir=rtl with all three Mermaid SVGs rendered",
+        "screenshotFiles": [
+          ".tmp/zgc-en-cdp-mermaid.png",
+          ".tmp/zgc-mobile-diagram-1.png",
+          ".tmp/zgc-mobile-diagram-2.png",
+          ".tmp/zgc-mobile-diagram-3.png",
+          ".tmp/zgc-ar-mobile-cycle.png"
+        ],
+        "notChecked": [
+          "Assistive-technology review",
+          "Deployed-page verification"
+        ]
+      }
     },
     "post/garbage-collection-history-zgc/index.hi.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
-      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
-      "translationHash": "686ac23207622b182b26a0500fa08648fef6cbeaef6c59a5afeb9b75ce303723",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "9fed31f00a1bfb6d8df8b75c2988d98fbd6872449d0c013a4fc7b8f1c26d231e",
+      "translationHash": "22691c1b980a95929311f594bd1b3c5f3a0821f784344db293c163264758ebdd",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the Japanese source and this edition in the corrected high-risk passages: manual-memory ownership framing, reference-count synchronization cost, generational collection terminology, card-table scanning scope, G1 pause-target guarantee, and ZGC/Shenandoah pause behavior and limits. Full prose-by-prose review of every section is still pending. On 2026-12-19, section 6 and the conclusion were revised in the source and all 12 translations: G1 pause behavior is no longer described as proportional to heap size; the unsupported fixed 0–10 ms Shenandoah figure was removed in favor of OpenJDK guidance on root-set work; concurrent relocation is distinguished from zero-pause operation. Section 3 was also revised in all 12 translations to remove unsupported ranges of several seconds to tens of minutes and the blanket claim that early GCs always stopped every thread; the wording now matches the source’s qualified description of simple STW implementations and workload-dependent pause duration. Full paragraph-by-paragraph review remains pending. Also corrected section 3: the former claim that McCarthy’s Mark & Sweep underlies almost all advanced collectors was too broad. It now describes Mark & Sweep as one tracing algorithm and distinguishes Go’s mark-sweep from V8 Major GC’s mark-compact, with primary references."
+          "note": "Completed a full paragraph-by-paragraph comparison of the Hindi article with the Japanese source across the introduction, sections 1–6, conclusion, headings, lists, and tables. Removed a corrupted duplicate fragment in the Java 9/G1GC sentence, restored the Old Generation collection-frequency qualification, and corrected the untranslated English pause-target sentence. No further meaning or omission defects were found. On 2026-12-21, rechecked the revised section 2 in this edition against the Japanese source and confirmed that it distinguishes refcount-only cycle limitations from the cycle collectors in CPython and PHP. Rechecked section 2 and localized the reachability diagram labels; the Japanese source and all translations retain the same reachable graph and unreachable cycle."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked localized terminology in the revised passages for reference counting, Old/Young generations, Major/Full GC, card table and write barrier, pause targets, colored pointers, load barriers, and collector-specific behavior. Remaining article sections have not all received a full terminology pass. Section 6 now uses consistent wording for concurrent relocation, stop-the-world pauses, and root-set scanning/updating; brief pauses are not described as eliminated. Section 3 terminology was aligned on simple stop-the-world implementations and pause duration. Section 3 now distinguishes tracing GC as a category from the specific Mark & Sweep and Mark-Compact algorithms."
+          "note": "Reviewed terminology throughout, including allocation/deallocation, reference counting/circular references, tracing GC, mark-sweep/mark-compact, Young/Old generations, card table/write barrier, G1 regions/pause targets/CSet, colored pointers/load barriers, Brooks pointer, concurrent relocation, and root-set processing. Corrected the G1 sentence and localized the pause-target qualification."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -279,21 +569,19 @@
         },
         "code": {
           "status": "checked",
-          "note": "Compared both C code blocks with the Japanese source in all 13 editions. After removing localized // comments and whitespace, both code bodies match exactly. Mermaid block structure was also checked; code was not executed and rendered diagrams were not visually reviewed."
+          "note": "Compared both C code bodies with the Japanese source in all 13 editions; after removing localized // comments and whitespace, both bodies match exactly. Compared Mermaid structure across editions. Edge/CDP rendered all three diagrams on all 13 local routes (39 total); checked desktop geometry in all locales and 390px mobile geometry in English and Arabic. The C snippets were not executed."
         },
         "links": {
           "status": "checked",
-          "note": "Confirmed all nine external reference URLs appear in all 13 editions, including McCarthy’s 1960 LISP paper, the Go GC guide, the V8 GC article, Oracle JDK 24 ZGC, OpenJDK Shenandoah, and the cited JEPs. No internal Markdown links occur in these editions. Presence and cross-locale parity were checked; every external target has not been independently re-audited. The recorded rendered pages predate the latest edits and are stale."
+          "note": "Confirmed all nine external reference URLs appear in all 13 editions in the same order, and no internal Markdown links occur. Rebuilt the current article slice and generated all 13 localized routes. Each destination URL was not independently re-audited, and deployed links remain unchecked."
         }
       },
-      "summary": "Partial AI review of the hi edition: corrected and cross-checked high-risk GC explanations across all 13 editions, including Java 24 ZGC/Shenandoah performance qualifications and matching C code bodies and references. This is not a full-article proofreading sign-off; unreviewed prose, internal link targets, rendered-page inspection, and native-speaker review remain open. Section 6 and the conclusion were revised across all editions to qualify GC pause behavior and remove zero-pause claims; these changes do not complete line-by-line review. A section 3 divergence about historical STW duration and blanket thread stopping was corrected across all translations; this remains a targeted pass, not complete proofreading. Section 3’s overbroad Mark & Sweep history claim was corrected and the Go and V8 algorithm descriptions are now distinguished with primary-source references.",
+      "summary": "Completed a full local Hindi-to-Japanese proofread. Removed a corrupted duplicate fragment from the G1GC default sentence, completed the Old Generation explanation, and localized the pause-target sentence. Checked meaning, terminology, code, diagrams, references, and generated local route. Visual browser and deployed-page checks remain release checks. On 2026-12-21, section 2 was rechecked after clarifying strong references, allocator behavior, pause limitations, cycle collectors, and weak-reference use. Localized the reachability diagram labels for compact mobile rendering and verified the generated diagrams in Edge.",
       "limitations": [
-        "This is a partial technical review. Every paragraph in all sections has not been compared line by line with the source; the ledger entry remains scope-incomplete.",
-        "Reviewer was Codex (AI); native-speaking editorial review has not been completed.",
-        "C code bodies were compared but not executed. Mermaid diagrams were structurally checked but not visually reviewed in the browser.",
-        "Nine external reference URLs were checked for cross-locale presence and parity; every destination has not yet been independently re-audited.",
-        "The article has not been published from this review milestone; deployed-page and post-publication checks remain pending.",
-        "The 2026-12-19 rendered article build predates the latest section 6 edits and is stale; generated-page review must be repeated."
+        "Reviewer was Codex (AI); native-speaking editorial review is not recorded.",
+        "Edge/CDP verified all three rendered diagrams on all 13 local routes and no horizontal diagram overflow at desktop width; screenshot review covered English desktop and English/Arabic at 390px. Assistive-technology and deployed-page checks remain pending.",
+        "C code bodies were compared but not executed.",
+        "Reference URLs match the Japanese source; browser interaction and every deployed destination were not independently checked."
       ],
       "referencesChecked": [
         "https://www-formal.stanford.edu/jmc/recursive/",
@@ -305,24 +593,87 @@
         "https://openjdk.org/jeps/189",
         "https://openjdk.org/jeps/439",
         "https://openjdk.org/jeps/490"
-      ]
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .review-build-gc-zgc-20261219/content --destination .tmp/zgc-review-20261221/public --cleanDestinationDir --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "renderedChecks": "Generated all 13 localized article routes from the current source and translations. Edge/CDP then rendered all three Mermaid diagrams on each route (39 total), with no horizontal overflow at desktop width or at 390px on English and Arabic mobile. Arabic dir=rtl was confirmed. Assistive technology and deployed pages were not checked.",
+        "generatedReviewedRoutes": [
+          "/en/p/garbage-collection-history-zgc/",
+          "/es/p/garbage-collection-history-zgc/",
+          "/zh-cn/p/garbage-collection-history-zgc/",
+          "/ko/p/garbage-collection-history-zgc/",
+          "/pt/p/garbage-collection-history-zgc/",
+          "/zh-tw/p/garbage-collection-history-zgc/",
+          "/hi/p/garbage-collection-history-zgc/",
+          "/fr/p/garbage-collection-history-zgc/",
+          "/de/p/garbage-collection-history-zgc/",
+          "/ar/p/garbage-collection-history-zgc/",
+          "/ru/p/garbage-collection-history-zgc/",
+          "/id/p/garbage-collection-history-zgc/",
+          "/p/garbage-collection-history-zgc/"
+        ]
+      },
+      "lastReviewedChanges": {
+        "date": "2026-12-21",
+        "sections": [
+          2,
+          3,
+          4
+        ],
+        "scope": "Rechecked section 2 wording and localized the second reachability diagram across all editions. Browser-rendered all three Mermaid diagrams in each of 13 editions; checked desktop geometry in every edition and 390px mobile layout for English and Arabic.",
+        "primarySources": [
+          "https://docs.python.org/3/library/gc.html",
+          "https://www.php.net/manual/en/features.gc.collecting-cycles.php",
+          "https://docs.swift.org/latest/documentation/the-swift-programming-language/automaticreferencecounting/",
+          "https://eel.is/c%2B%2Bdraft/util.smartptr.shared.general",
+          "https://eel.is/c%2B%2Bdraft/util.smartptr.weak.general"
+        ]
+      },
+      "renderVerification": {
+        "date": "2026-12-21",
+        "hugo": "v0.139.0 extended windows/amd64",
+        "articleHtmlPageCount": 13,
+        "mermaidDiagramsPerEdition": 3,
+        "desktopLocales": 13,
+        "mobileLocales": [
+          "en",
+          "ar"
+        ],
+        "mobileViewport": "390x844",
+        "allDiagramsRendered": true,
+        "horizontalOverflow": false,
+        "rtlVerified": "Arabic dir=rtl with all three Mermaid SVGs rendered",
+        "screenshotFiles": [
+          ".tmp/zgc-en-cdp-mermaid.png",
+          ".tmp/zgc-mobile-diagram-1.png",
+          ".tmp/zgc-mobile-diagram-2.png",
+          ".tmp/zgc-mobile-diagram-3.png",
+          ".tmp/zgc-ar-mobile-cycle.png"
+        ],
+        "notChecked": [
+          "Assistive-technology review",
+          "Deployed-page verification"
+        ]
+      }
     },
     "post/garbage-collection-history-zgc/index.id.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
-      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
-      "translationHash": "a22d6aa8104989aaa9de14750bc64f25142a18722f8bc50bdef185c8c83586ab",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "9fed31f00a1bfb6d8df8b75c2988d98fbd6872449d0c013a4fc7b8f1c26d231e",
+      "translationHash": "636fdefeda60e3682bcadd7a17d9ebb51af76f693b52bd8c302f8ab78ecb4dad",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the Japanese source and this edition in the corrected high-risk passages: manual-memory ownership framing, reference-count synchronization cost, generational collection terminology, card-table scanning scope, G1 pause-target guarantee, and ZGC/Shenandoah pause behavior and limits. Full prose-by-prose review of every section is still pending. On 2026-12-19, section 6 and the conclusion were revised in the source and all 12 translations: G1 pause behavior is no longer described as proportional to heap size; the unsupported fixed 0–10 ms Shenandoah figure was removed in favor of OpenJDK guidance on root-set work; concurrent relocation is distinguished from zero-pause operation. Section 3 was also revised in all 12 translations to remove unsupported ranges of several seconds to tens of minutes and the blanket claim that early GCs always stopped every thread; the wording now matches the source’s qualified description of simple STW implementations and workload-dependent pause duration. Full paragraph-by-paragraph review remains pending. Also corrected section 3: the former claim that McCarthy’s Mark & Sweep underlies almost all advanced collectors was too broad. It now describes Mark & Sweep as one tracing algorithm and distinguishes Go’s mark-sweep from V8 Major GC’s mark-compact, with primary references."
+          "note": "Completed a full paragraph-by-paragraph comparison of the Indonesian article with the Japanese source across the introduction, sections 1–6, conclusion, headings, lists, and tables. Restored the Young-to-Old collection-frequency explanation in section 4, clarified two load-barrier steps in section 6, and rewrote the conclusion opening. No further meaning or omission defects were found. On 2026-12-21, rechecked the revised section 2 in this edition against the Japanese source and confirmed that it distinguishes refcount-only cycle limitations from the cycle collectors in CPython and PHP. Rechecked section 2 and localized the reachability diagram labels; the Japanese source and all translations retain the same reachable graph and unreachable cycle."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked localized terminology in the revised passages for reference counting, Old/Young generations, Major/Full GC, card table and write barrier, pause targets, colored pointers, load barriers, and collector-specific behavior. Remaining article sections have not all received a full terminology pass. Section 6 now uses consistent wording for concurrent relocation, stop-the-world pauses, and root-set scanning/updating; brief pauses are not described as eliminated. Section 3 terminology was aligned on simple stop-the-world implementations and pause duration. Section 3 now distinguishes tracing GC as a category from the specific Mark & Sweep and Mark-Compact algorithms."
+          "note": "Reviewed terminology throughout, including allocation/deallocation, reference counting and cycles, tracing GC, mark-sweep/mark-compact, Young/Old generations, card table/write barrier, G1 regions/pause targets/CSet, colored pointers/load barriers, Brooks pointer, concurrent relocation, and root-set processing. Clarified Forwarding Table and Self-Healing steps."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -330,21 +681,19 @@
         },
         "code": {
           "status": "checked",
-          "note": "Compared both C code blocks with the Japanese source in all 13 editions. After removing localized // comments and whitespace, both code bodies match exactly. Mermaid block structure was also checked; code was not executed and rendered diagrams were not visually reviewed."
+          "note": "Compared both C code bodies with the Japanese source in all 13 editions; after removing localized // comments and whitespace, both bodies match exactly. Compared Mermaid structure across editions. Edge/CDP rendered all three diagrams on all 13 local routes (39 total); checked desktop geometry in all locales and 390px mobile geometry in English and Arabic. The C snippets were not executed."
         },
         "links": {
           "status": "checked",
-          "note": "Confirmed all nine external reference URLs appear in all 13 editions, including McCarthy’s 1960 LISP paper, the Go GC guide, the V8 GC article, Oracle JDK 24 ZGC, OpenJDK Shenandoah, and the cited JEPs. No internal Markdown links occur in these editions. Presence and cross-locale parity were checked; every external target has not been independently re-audited. The recorded rendered pages predate the latest edits and are stale."
+          "note": "Confirmed all nine external reference URLs appear in all 13 editions in the same order, and no internal Markdown links occur. Rebuilt the current article slice and generated all 13 localized routes. Each destination URL was not independently re-audited, and deployed links remain unchecked."
         }
       },
-      "summary": "Partial AI review of the id edition: corrected and cross-checked high-risk GC explanations across all 13 editions, including Java 24 ZGC/Shenandoah performance qualifications and matching C code bodies and references. This is not a full-article proofreading sign-off; unreviewed prose, internal link targets, rendered-page inspection, and native-speaker review remain open. Section 6 and the conclusion were revised across all editions to qualify GC pause behavior and remove zero-pause claims; these changes do not complete line-by-line review. A section 3 divergence about historical STW duration and blanket thread stopping was corrected across all translations; this remains a targeted pass, not complete proofreading. Section 3’s overbroad Mark & Sweep history claim was corrected and the Go and V8 algorithm descriptions are now distinguished with primary-source references.",
+      "summary": "Completed a full local Indonesian-to-Japanese proofread. Restored the Old Generation collection-frequency qualification, clarified the Forwarding Table and Self-Healing steps, and rewrote the conclusion opening for faithful meaning. Checked meaning, terminology, code, diagrams, references, and generated local route. Visual browser and deployed-page checks remain release checks. On 2026-12-21, section 2 was rechecked after clarifying strong references, allocator behavior, pause limitations, cycle collectors, and weak-reference use. Localized the reachability diagram labels for compact mobile rendering and verified the generated diagrams in Edge.",
       "limitations": [
-        "This is a partial technical review. Every paragraph in all sections has not been compared line by line with the source; the ledger entry remains scope-incomplete.",
-        "Reviewer was Codex (AI); native-speaking editorial review has not been completed.",
-        "C code bodies were compared but not executed. Mermaid diagrams were structurally checked but not visually reviewed in the browser.",
-        "Nine external reference URLs were checked for cross-locale presence and parity; every destination has not yet been independently re-audited.",
-        "The article has not been published from this review milestone; deployed-page and post-publication checks remain pending.",
-        "The 2026-12-19 rendered article build predates the latest section 6 edits and is stale; generated-page review must be repeated."
+        "Reviewer was Codex (AI); native-speaking editorial review is not recorded.",
+        "Edge/CDP verified all three rendered diagrams on all 13 local routes and no horizontal diagram overflow at desktop width; screenshot review covered English desktop and English/Arabic at 390px. Assistive-technology and deployed-page checks remain pending.",
+        "C code bodies were compared but not executed.",
+        "Reference URLs match the Japanese source; browser interaction and every deployed destination were not independently checked."
       ],
       "referencesChecked": [
         "https://www-formal.stanford.edu/jmc/recursive/",
@@ -356,24 +705,87 @@
         "https://openjdk.org/jeps/189",
         "https://openjdk.org/jeps/439",
         "https://openjdk.org/jeps/490"
-      ]
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .review-build-gc-zgc-20261219/content --destination .tmp/zgc-review-20261221/public --cleanDestinationDir --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "renderedChecks": "Generated all 13 localized article routes from the current source and translations. Edge/CDP then rendered all three Mermaid diagrams on each route (39 total), with no horizontal overflow at desktop width or at 390px on English and Arabic mobile. Arabic dir=rtl was confirmed. Assistive technology and deployed pages were not checked.",
+        "generatedReviewedRoutes": [
+          "/en/p/garbage-collection-history-zgc/",
+          "/es/p/garbage-collection-history-zgc/",
+          "/zh-cn/p/garbage-collection-history-zgc/",
+          "/ko/p/garbage-collection-history-zgc/",
+          "/pt/p/garbage-collection-history-zgc/",
+          "/zh-tw/p/garbage-collection-history-zgc/",
+          "/hi/p/garbage-collection-history-zgc/",
+          "/fr/p/garbage-collection-history-zgc/",
+          "/de/p/garbage-collection-history-zgc/",
+          "/ar/p/garbage-collection-history-zgc/",
+          "/ru/p/garbage-collection-history-zgc/",
+          "/id/p/garbage-collection-history-zgc/",
+          "/p/garbage-collection-history-zgc/"
+        ]
+      },
+      "lastReviewedChanges": {
+        "date": "2026-12-21",
+        "sections": [
+          2,
+          3,
+          4
+        ],
+        "scope": "Rechecked section 2 wording and localized the second reachability diagram across all editions. Browser-rendered all three Mermaid diagrams in each of 13 editions; checked desktop geometry in every edition and 390px mobile layout for English and Arabic.",
+        "primarySources": [
+          "https://docs.python.org/3/library/gc.html",
+          "https://www.php.net/manual/en/features.gc.collecting-cycles.php",
+          "https://docs.swift.org/latest/documentation/the-swift-programming-language/automaticreferencecounting/",
+          "https://eel.is/c%2B%2Bdraft/util.smartptr.shared.general",
+          "https://eel.is/c%2B%2Bdraft/util.smartptr.weak.general"
+        ]
+      },
+      "renderVerification": {
+        "date": "2026-12-21",
+        "hugo": "v0.139.0 extended windows/amd64",
+        "articleHtmlPageCount": 13,
+        "mermaidDiagramsPerEdition": 3,
+        "desktopLocales": 13,
+        "mobileLocales": [
+          "en",
+          "ar"
+        ],
+        "mobileViewport": "390x844",
+        "allDiagramsRendered": true,
+        "horizontalOverflow": false,
+        "rtlVerified": "Arabic dir=rtl with all three Mermaid SVGs rendered",
+        "screenshotFiles": [
+          ".tmp/zgc-en-cdp-mermaid.png",
+          ".tmp/zgc-mobile-diagram-1.png",
+          ".tmp/zgc-mobile-diagram-2.png",
+          ".tmp/zgc-mobile-diagram-3.png",
+          ".tmp/zgc-ar-mobile-cycle.png"
+        ],
+        "notChecked": [
+          "Assistive-technology review",
+          "Deployed-page verification"
+        ]
+      }
     },
     "post/garbage-collection-history-zgc/index.ko.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
-      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
-      "translationHash": "088d1d30636a8c150945c082b21b657e74a3613f1b434c1b673bc14b5b2a453e",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "9fed31f00a1bfb6d8df8b75c2988d98fbd6872449d0c013a4fc7b8f1c26d231e",
+      "translationHash": "8c9663cbd601738dbad5586b64d9e5501e19c0f85c4910b6f2cfa4b2a50c0482",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the Japanese source and this edition in the corrected high-risk passages: manual-memory ownership framing, reference-count synchronization cost, generational collection terminology, card-table scanning scope, G1 pause-target guarantee, and ZGC/Shenandoah pause behavior and limits. Full prose-by-prose review of every section is still pending. On 2026-12-19, section 6 and the conclusion were revised in the source and all 12 translations: G1 pause behavior is no longer described as proportional to heap size; the unsupported fixed 0–10 ms Shenandoah figure was removed in favor of OpenJDK guidance on root-set work; concurrent relocation is distinguished from zero-pause operation. Section 3 was also revised in all 12 translations to remove unsupported ranges of several seconds to tens of minutes and the blanket claim that early GCs always stopped every thread; the wording now matches the source’s qualified description of simple STW implementations and workload-dependent pause duration. Full paragraph-by-paragraph review remains pending. Also corrected section 3: the former claim that McCarthy’s Mark & Sweep underlies almost all advanced collectors was too broad. It now describes Mark & Sweep as one tracing algorithm and distinguishes Go’s mark-sweep from V8 Major GC’s mark-compact, with primary references."
+          "note": "Completed a full paragraph-by-paragraph comparison of the Korean article with the Japanese source across the introduction, sections 1–6, conclusion, headings, lists, and tables. Restored the omitted circular-reference disadvantage and explanation in section 2, and removed an unsupported millisecond-precision claim in section 1. No further meaning or omission defects were found. On 2026-12-21, rechecked the revised section 2 in this edition against the Japanese source and confirmed that it distinguishes refcount-only cycle limitations from the cycle collectors in CPython and PHP. Rechecked section 2 and localized the reachability diagram labels; the Japanese source and all translations retain the same reachable graph and unreachable cycle."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked localized terminology in the revised passages for reference counting, Old/Young generations, Major/Full GC, card table and write barrier, pause targets, colored pointers, load barriers, and collector-specific behavior. Remaining article sections have not all received a full terminology pass. Section 6 now uses consistent wording for concurrent relocation, stop-the-world pauses, and root-set scanning/updating; brief pauses are not described as eliminated. Section 3 terminology was aligned on simple stop-the-world implementations and pause duration. Section 3 now distinguishes tracing GC as a category from the specific Mark & Sweep and Mark-Compact algorithms."
+          "note": "Reviewed terminology throughout the article, including allocation/deallocation, reference counting and circular references, tracing GC, mark-sweep/mark-compact, Young/Old generations, card table/write barrier, G1 regions and pause targets, colored pointers/load barriers, Brooks pointer, and root-set processing. The section 2 disadvantage heading and terminology now match the source scope."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -381,21 +793,19 @@
         },
         "code": {
           "status": "checked",
-          "note": "Compared both C code blocks with the Japanese source in all 13 editions. After removing localized // comments and whitespace, both code bodies match exactly. Mermaid block structure was also checked; code was not executed and rendered diagrams were not visually reviewed."
+          "note": "Compared both C code bodies with the Japanese source in all 13 editions; after removing localized // comments and whitespace, both bodies match exactly. Compared Mermaid structure across editions. Edge/CDP rendered all three diagrams on all 13 local routes (39 total); checked desktop geometry in all locales and 390px mobile geometry in English and Arabic. The C snippets were not executed."
         },
         "links": {
           "status": "checked",
-          "note": "Confirmed all nine external reference URLs appear in all 13 editions, including McCarthy’s 1960 LISP paper, the Go GC guide, the V8 GC article, Oracle JDK 24 ZGC, OpenJDK Shenandoah, and the cited JEPs. No internal Markdown links occur in these editions. Presence and cross-locale parity were checked; every external target has not been independently re-audited. The recorded rendered pages predate the latest edits and are stale."
+          "note": "Confirmed all nine external reference URLs appear in all 13 editions in the same order, and no internal Markdown links occur. Rebuilt the current article slice and generated all 13 localized routes. Each destination URL was not independently re-audited, and deployed links remain unchecked."
         }
       },
-      "summary": "Partial AI review of the ko edition: corrected and cross-checked high-risk GC explanations across all 13 editions, including Java 24 ZGC/Shenandoah performance qualifications and matching C code bodies and references. This is not a full-article proofreading sign-off; unreviewed prose, internal link targets, rendered-page inspection, and native-speaker review remain open. Section 6 and the conclusion were revised across all editions to qualify GC pause behavior and remove zero-pause claims; these changes do not complete line-by-line review. A section 3 divergence about historical STW duration and blanket thread stopping was corrected across all translations; this remains a targeted pass, not complete proofreading. Section 3’s overbroad Mark & Sweep history claim was corrected and the Go and V8 algorithm descriptions are now distinguished with primary-source references.",
+      "summary": "Completed a full local Korean-to-Japanese proofread. Restored the circular-reference disadvantage and its explanation, removed an unsupported claim of millisecond-level manual memory timing, and checked the full article for meaning, terminology, code, diagrams, and references. Local routes for all 12 translations were rebuilt. Visual browser and deployed-page checks remain release checks. On 2026-12-21, section 2 was rechecked after clarifying strong references, allocator behavior, pause limitations, cycle collectors, and weak-reference use. Localized the reachability diagram labels for compact mobile rendering and verified the generated diagrams in Edge.",
       "limitations": [
-        "This is a partial technical review. Every paragraph in all sections has not been compared line by line with the source; the ledger entry remains scope-incomplete.",
-        "Reviewer was Codex (AI); native-speaking editorial review has not been completed.",
-        "C code bodies were compared but not executed. Mermaid diagrams were structurally checked but not visually reviewed in the browser.",
-        "Nine external reference URLs were checked for cross-locale presence and parity; every destination has not yet been independently re-audited.",
-        "The article has not been published from this review milestone; deployed-page and post-publication checks remain pending.",
-        "The 2026-12-19 rendered article build predates the latest section 6 edits and is stale; generated-page review must be repeated."
+        "Reviewer was Codex (AI); native-speaking editorial review is not recorded.",
+        "Edge/CDP verified all three rendered diagrams on all 13 local routes and no horizontal diagram overflow at desktop width; screenshot review covered English desktop and English/Arabic at 390px. Assistive-technology and deployed-page checks remain pending.",
+        "C code bodies were compared but not executed.",
+        "Reference URLs match the Japanese source; browser interaction and each deployed destination were not independently checked."
       ],
       "referencesChecked": [
         "https://www-formal.stanford.edu/jmc/recursive/",
@@ -407,24 +817,87 @@
         "https://openjdk.org/jeps/189",
         "https://openjdk.org/jeps/439",
         "https://openjdk.org/jeps/490"
-      ]
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .review-build-gc-zgc-20261219/content --destination .tmp/zgc-review-20261221/public --cleanDestinationDir --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "renderedChecks": "Generated all 13 localized article routes from the current source and translations. Edge/CDP then rendered all three Mermaid diagrams on each route (39 total), with no horizontal overflow at desktop width or at 390px on English and Arabic mobile. Arabic dir=rtl was confirmed. Assistive technology and deployed pages were not checked.",
+        "generatedReviewedRoutes": [
+          "/en/p/garbage-collection-history-zgc/",
+          "/es/p/garbage-collection-history-zgc/",
+          "/zh-cn/p/garbage-collection-history-zgc/",
+          "/ko/p/garbage-collection-history-zgc/",
+          "/pt/p/garbage-collection-history-zgc/",
+          "/zh-tw/p/garbage-collection-history-zgc/",
+          "/hi/p/garbage-collection-history-zgc/",
+          "/fr/p/garbage-collection-history-zgc/",
+          "/de/p/garbage-collection-history-zgc/",
+          "/ar/p/garbage-collection-history-zgc/",
+          "/ru/p/garbage-collection-history-zgc/",
+          "/id/p/garbage-collection-history-zgc/",
+          "/p/garbage-collection-history-zgc/"
+        ]
+      },
+      "lastReviewedChanges": {
+        "date": "2026-12-21",
+        "sections": [
+          2,
+          3,
+          4
+        ],
+        "scope": "Rechecked section 2 wording and localized the second reachability diagram across all editions. Browser-rendered all three Mermaid diagrams in each of 13 editions; checked desktop geometry in every edition and 390px mobile layout for English and Arabic.",
+        "primarySources": [
+          "https://docs.python.org/3/library/gc.html",
+          "https://www.php.net/manual/en/features.gc.collecting-cycles.php",
+          "https://docs.swift.org/latest/documentation/the-swift-programming-language/automaticreferencecounting/",
+          "https://eel.is/c%2B%2Bdraft/util.smartptr.shared.general",
+          "https://eel.is/c%2B%2Bdraft/util.smartptr.weak.general"
+        ]
+      },
+      "renderVerification": {
+        "date": "2026-12-21",
+        "hugo": "v0.139.0 extended windows/amd64",
+        "articleHtmlPageCount": 13,
+        "mermaidDiagramsPerEdition": 3,
+        "desktopLocales": 13,
+        "mobileLocales": [
+          "en",
+          "ar"
+        ],
+        "mobileViewport": "390x844",
+        "allDiagramsRendered": true,
+        "horizontalOverflow": false,
+        "rtlVerified": "Arabic dir=rtl with all three Mermaid SVGs rendered",
+        "screenshotFiles": [
+          ".tmp/zgc-en-cdp-mermaid.png",
+          ".tmp/zgc-mobile-diagram-1.png",
+          ".tmp/zgc-mobile-diagram-2.png",
+          ".tmp/zgc-mobile-diagram-3.png",
+          ".tmp/zgc-ar-mobile-cycle.png"
+        ],
+        "notChecked": [
+          "Assistive-technology review",
+          "Deployed-page verification"
+        ]
+      }
     },
     "post/garbage-collection-history-zgc/index.pt.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
-      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
-      "translationHash": "38b1c76b73e2259cf32460a51a9c8944d427b934e36e43e7e78b115d31a7ecb7",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "9fed31f00a1bfb6d8df8b75c2988d98fbd6872449d0c013a4fc7b8f1c26d231e",
+      "translationHash": "f4069fea3798fad4e6cc53fa2e7dabadb482e6fa4800b6145096d66178ffa35f",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the Japanese source and this edition in the corrected high-risk passages: manual-memory ownership framing, reference-count synchronization cost, generational collection terminology, card-table scanning scope, G1 pause-target guarantee, and ZGC/Shenandoah pause behavior and limits. Full prose-by-prose review of every section is still pending. On 2026-12-19, section 6 and the conclusion were revised in the source and all 12 translations: G1 pause behavior is no longer described as proportional to heap size; the unsupported fixed 0–10 ms Shenandoah figure was removed in favor of OpenJDK guidance on root-set work; concurrent relocation is distinguished from zero-pause operation. Section 3 was also revised in all 12 translations to remove unsupported ranges of several seconds to tens of minutes and the blanket claim that early GCs always stopped every thread; the wording now matches the source’s qualified description of simple STW implementations and workload-dependent pause duration. Full paragraph-by-paragraph review remains pending. Also corrected section 3: the former claim that McCarthy’s Mark & Sweep underlies almost all advanced collectors was too broad. It now describes Mark & Sweep as one tracing algorithm and distinguishes Go’s mark-sweep from V8 Major GC’s mark-compact, with primary references."
+          "note": "Completed a full paragraph-by-paragraph comparison of the Portuguese article with the Japanese source across the introduction, sections 1–6, conclusion, headings, lists, and tables. Removed an unsupported millisecond-precision claim in section 1, rewrote the garbled load-barrier steps and Shenandoah Brooks-pointer explanation in section 6, restored the Old Generation collection-frequency qualification, and rewrote the conclusion for faithful meaning. No further meaning or omission defects were found. On 2026-12-21, rechecked the revised section 2 in this edition against the Japanese source and confirmed that it distinguishes refcount-only cycle limitations from the cycle collectors in CPython and PHP. Rechecked section 2 and localized the reachability diagram labels; the Japanese source and all translations retain the same reachable graph and unreachable cycle."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked localized terminology in the revised passages for reference counting, Old/Young generations, Major/Full GC, card table and write barrier, pause targets, colored pointers, load barriers, and collector-specific behavior. Remaining article sections have not all received a full terminology pass. Section 6 now uses consistent wording for concurrent relocation, stop-the-world pauses, and root-set scanning/updating; brief pauses are not described as eliminated. Section 3 terminology was aligned on simple stop-the-world implementations and pause duration. Section 3 now distinguishes tracing GC as a category from the specific Mark & Sweep and Mark-Compact algorithms."
+          "note": "Reviewed terminology throughout, including allocation/deallocation, reference counting and cycles, tracing GC, mark-sweep/mark-compact, Young/Old generations, card table/write barrier, G1 regions/pause targets/CSet, colored pointers/load barriers, Brooks pointer, concurrent relocation, and root-set processing. Rewrote unclear terms and sentences in the load-barrier and Brooks-pointer explanations."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -432,21 +905,19 @@
         },
         "code": {
           "status": "checked",
-          "note": "Compared both C code blocks with the Japanese source in all 13 editions. After removing localized // comments and whitespace, both code bodies match exactly. Mermaid block structure was also checked; code was not executed and rendered diagrams were not visually reviewed."
+          "note": "Compared both C code bodies with the Japanese source in all 13 editions; after removing localized // comments and whitespace, both bodies match exactly. Compared Mermaid structure across editions. Edge/CDP rendered all three diagrams on all 13 local routes (39 total); checked desktop geometry in all locales and 390px mobile geometry in English and Arabic. The C snippets were not executed."
         },
         "links": {
           "status": "checked",
-          "note": "Confirmed all nine external reference URLs appear in all 13 editions, including McCarthy’s 1960 LISP paper, the Go GC guide, the V8 GC article, Oracle JDK 24 ZGC, OpenJDK Shenandoah, and the cited JEPs. No internal Markdown links occur in these editions. Presence and cross-locale parity were checked; every external target has not been independently re-audited. The recorded rendered pages predate the latest edits and are stale."
+          "note": "Confirmed all nine external reference URLs appear in all 13 editions in the same order, and no internal Markdown links occur. Rebuilt the current article slice and generated all 13 localized routes. Each destination URL was not independently re-audited, and deployed links remain unchecked."
         }
       },
-      "summary": "Partial AI review of the pt edition: corrected and cross-checked high-risk GC explanations across all 13 editions, including Java 24 ZGC/Shenandoah performance qualifications and matching C code bodies and references. This is not a full-article proofreading sign-off; unreviewed prose, internal link targets, rendered-page inspection, and native-speaker review remain open. Section 6 and the conclusion were revised across all editions to qualify GC pause behavior and remove zero-pause claims; these changes do not complete line-by-line review. A section 3 divergence about historical STW duration and blanket thread stopping was corrected across all translations; this remains a targeted pass, not complete proofreading. Section 3’s overbroad Mark & Sweep history claim was corrected and the Go and V8 algorithm descriptions are now distinguished with primary-source references.",
+      "summary": "Completed a full local Portuguese-to-Japanese proofread. Removed an unsupported claim of millisecond-level manual-memory timing, rewrote unclear load-barrier steps and the Brooks-pointer explanation, restored the Old Generation qualification, and clarified the conclusion. Checked meaning, terminology, code, diagrams, references, and the regenerated local route. Visual browser and deployed-page checks remain release checks. On 2026-12-21, section 2 was rechecked after clarifying strong references, allocator behavior, pause limitations, cycle collectors, and weak-reference use. Localized the reachability diagram labels for compact mobile rendering and verified the generated diagrams in Edge.",
       "limitations": [
-        "This is a partial technical review. Every paragraph in all sections has not been compared line by line with the source; the ledger entry remains scope-incomplete.",
-        "Reviewer was Codex (AI); native-speaking editorial review has not been completed.",
-        "C code bodies were compared but not executed. Mermaid diagrams were structurally checked but not visually reviewed in the browser.",
-        "Nine external reference URLs were checked for cross-locale presence and parity; every destination has not yet been independently re-audited.",
-        "The article has not been published from this review milestone; deployed-page and post-publication checks remain pending.",
-        "The 2026-12-19 rendered article build predates the latest section 6 edits and is stale; generated-page review must be repeated."
+        "Reviewer was Codex (AI); native-speaking editorial review is not recorded.",
+        "Edge/CDP verified all three rendered diagrams on all 13 local routes and no horizontal diagram overflow at desktop width; screenshot review covered English desktop and English/Arabic at 390px. Assistive-technology and deployed-page checks remain pending.",
+        "C code bodies were compared but not executed.",
+        "Reference URLs match the Japanese source; browser interaction and every deployed destination were not independently checked."
       ],
       "referencesChecked": [
         "https://www-formal.stanford.edu/jmc/recursive/",
@@ -458,24 +929,87 @@
         "https://openjdk.org/jeps/189",
         "https://openjdk.org/jeps/439",
         "https://openjdk.org/jeps/490"
-      ]
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .review-build-gc-zgc-20261219/content --destination .tmp/zgc-review-20261221/public --cleanDestinationDir --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "renderedChecks": "Generated all 13 localized article routes from the current source and translations. Edge/CDP then rendered all three Mermaid diagrams on each route (39 total), with no horizontal overflow at desktop width or at 390px on English and Arabic mobile. Arabic dir=rtl was confirmed. Assistive technology and deployed pages were not checked.",
+        "generatedReviewedRoutes": [
+          "/en/p/garbage-collection-history-zgc/",
+          "/es/p/garbage-collection-history-zgc/",
+          "/zh-cn/p/garbage-collection-history-zgc/",
+          "/ko/p/garbage-collection-history-zgc/",
+          "/pt/p/garbage-collection-history-zgc/",
+          "/zh-tw/p/garbage-collection-history-zgc/",
+          "/hi/p/garbage-collection-history-zgc/",
+          "/fr/p/garbage-collection-history-zgc/",
+          "/de/p/garbage-collection-history-zgc/",
+          "/ar/p/garbage-collection-history-zgc/",
+          "/ru/p/garbage-collection-history-zgc/",
+          "/id/p/garbage-collection-history-zgc/",
+          "/p/garbage-collection-history-zgc/"
+        ]
+      },
+      "lastReviewedChanges": {
+        "date": "2026-12-21",
+        "sections": [
+          2,
+          3,
+          4
+        ],
+        "scope": "Rechecked section 2 wording and localized the second reachability diagram across all editions. Browser-rendered all three Mermaid diagrams in each of 13 editions; checked desktop geometry in every edition and 390px mobile layout for English and Arabic.",
+        "primarySources": [
+          "https://docs.python.org/3/library/gc.html",
+          "https://www.php.net/manual/en/features.gc.collecting-cycles.php",
+          "https://docs.swift.org/latest/documentation/the-swift-programming-language/automaticreferencecounting/",
+          "https://eel.is/c%2B%2Bdraft/util.smartptr.shared.general",
+          "https://eel.is/c%2B%2Bdraft/util.smartptr.weak.general"
+        ]
+      },
+      "renderVerification": {
+        "date": "2026-12-21",
+        "hugo": "v0.139.0 extended windows/amd64",
+        "articleHtmlPageCount": 13,
+        "mermaidDiagramsPerEdition": 3,
+        "desktopLocales": 13,
+        "mobileLocales": [
+          "en",
+          "ar"
+        ],
+        "mobileViewport": "390x844",
+        "allDiagramsRendered": true,
+        "horizontalOverflow": false,
+        "rtlVerified": "Arabic dir=rtl with all three Mermaid SVGs rendered",
+        "screenshotFiles": [
+          ".tmp/zgc-en-cdp-mermaid.png",
+          ".tmp/zgc-mobile-diagram-1.png",
+          ".tmp/zgc-mobile-diagram-2.png",
+          ".tmp/zgc-mobile-diagram-3.png",
+          ".tmp/zgc-ar-mobile-cycle.png"
+        ],
+        "notChecked": [
+          "Assistive-technology review",
+          "Deployed-page verification"
+        ]
+      }
     },
     "post/garbage-collection-history-zgc/index.ru.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
-      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
-      "translationHash": "e4b1a407693f2c869a7097f88b61c2109498f17f1e35aaba6ceee61aee83e02e",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "9fed31f00a1bfb6d8df8b75c2988d98fbd6872449d0c013a4fc7b8f1c26d231e",
+      "translationHash": "8991abe2ba707ad4b1a03a1f110b8c68dc4842016662fa5861e002d10f77d2fd",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the Japanese source and this edition in the corrected high-risk passages: manual-memory ownership framing, reference-count synchronization cost, generational collection terminology, card-table scanning scope, G1 pause-target guarantee, and ZGC/Shenandoah pause behavior and limits. Full prose-by-prose review of every section is still pending. On 2026-12-19, section 6 and the conclusion were revised in the source and all 12 translations: G1 pause behavior is no longer described as proportional to heap size; the unsupported fixed 0–10 ms Shenandoah figure was removed in favor of OpenJDK guidance on root-set work; concurrent relocation is distinguished from zero-pause operation. Section 3 was also revised in all 12 translations to remove unsupported ranges of several seconds to tens of minutes and the blanket claim that early GCs always stopped every thread; the wording now matches the source’s qualified description of simple STW implementations and workload-dependent pause duration. Full paragraph-by-paragraph review remains pending. Also corrected section 3: the former claim that McCarthy’s Mark & Sweep underlies almost all advanced collectors was too broad. It now describes Mark & Sweep as one tracing algorithm and distinguishes Go’s mark-sweep from V8 Major GC’s mark-compact, with primary references."
+          "note": "Completed a full paragraph-by-paragraph comparison of the Russian article with the Japanese source across the introduction, sections 1–6, conclusion, headings, lists, and tables. Corrected a Korean word accidentally left in the section 3 sentence, restored the G1 pause-target/CSet model in section 5, and completed the Old Generation frequency qualification in section 4. No further meaning or omission defects were found. On 2026-12-21, rechecked the revised section 2 in this edition against the Japanese source and confirmed that it distinguishes refcount-only cycle limitations from the cycle collectors in CPython and PHP. Rechecked section 2 and localized the reachability diagram labels; the Japanese source and all translations retain the same reachable graph and unreachable cycle."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked localized terminology in the revised passages for reference counting, Old/Young generations, Major/Full GC, card table and write barrier, pause targets, colored pointers, load barriers, and collector-specific behavior. Remaining article sections have not all received a full terminology pass. Section 6 now uses consistent wording for concurrent relocation, stop-the-world pauses, and root-set scanning/updating; brief pauses are not described as eliminated. Section 3 terminology was aligned on simple stop-the-world implementations and pause duration. Section 3 now distinguishes tracing GC as a category from the specific Mark & Sweep and Mark-Compact algorithms."
+          "note": "Reviewed terminology throughout, including manual memory management, reference counting and cycles, tracing GC, mark-sweep/mark-compact, Young/Old generations, card table/write barrier, G1 regions, pause targets and CSet, colored pointers/load barriers, Brooks pointer, concurrent relocation, and root-set processing. Removed the foreign-language artifact and aligned the section 4 and 5 terminology with the source."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -483,21 +1017,19 @@
         },
         "code": {
           "status": "checked",
-          "note": "Compared both C code blocks with the Japanese source in all 13 editions. After removing localized // comments and whitespace, both code bodies match exactly. Mermaid block structure was also checked; code was not executed and rendered diagrams were not visually reviewed."
+          "note": "Compared both C code bodies with the Japanese source in all 13 editions; after removing localized // comments and whitespace, both bodies match exactly. Compared Mermaid structure across editions. Edge/CDP rendered all three diagrams on all 13 local routes (39 total); checked desktop geometry in all locales and 390px mobile geometry in English and Arabic. The C snippets were not executed."
         },
         "links": {
           "status": "checked",
-          "note": "Confirmed all nine external reference URLs appear in all 13 editions, including McCarthy’s 1960 LISP paper, the Go GC guide, the V8 GC article, Oracle JDK 24 ZGC, OpenJDK Shenandoah, and the cited JEPs. No internal Markdown links occur in these editions. Presence and cross-locale parity were checked; every external target has not been independently re-audited. The recorded rendered pages predate the latest edits and are stale."
+          "note": "Confirmed all nine external reference URLs appear in all 13 editions in the same order, and no internal Markdown links occur. Rebuilt the current article slice and generated all 13 localized routes. Each destination URL was not independently re-audited, and deployed links remain unchecked."
         }
       },
-      "summary": "Partial AI review of the ru edition: corrected and cross-checked high-risk GC explanations across all 13 editions, including Java 24 ZGC/Shenandoah performance qualifications and matching C code bodies and references. This is not a full-article proofreading sign-off; unreviewed prose, internal link targets, rendered-page inspection, and native-speaker review remain open. Section 6 and the conclusion were revised across all editions to qualify GC pause behavior and remove zero-pause claims; these changes do not complete line-by-line review. A section 3 divergence about historical STW duration and blanket thread stopping was corrected across all translations; this remains a targeted pass, not complete proofreading. Section 3’s overbroad Mark & Sweep history claim was corrected and the Go and V8 algorithm descriptions are now distinguished with primary-source references.",
+      "summary": "Completed a full local Russian-to-Japanese proofread. Removed an accidental Korean word in section 3, restored the missing G1 pause-target and CSet explanation, and completed the Old Generation collection-frequency qualification. Checked the full article for meaning, terminology, code, diagrams, references, and local route generation. Visual browser and deployed-page checks remain release checks. On 2026-12-21, section 2 was rechecked after clarifying strong references, allocator behavior, pause limitations, cycle collectors, and weak-reference use. Localized the reachability diagram labels for compact mobile rendering and verified the generated diagrams in Edge.",
       "limitations": [
-        "This is a partial technical review. Every paragraph in all sections has not been compared line by line with the source; the ledger entry remains scope-incomplete.",
-        "Reviewer was Codex (AI); native-speaking editorial review has not been completed.",
-        "C code bodies were compared but not executed. Mermaid diagrams were structurally checked but not visually reviewed in the browser.",
-        "Nine external reference URLs were checked for cross-locale presence and parity; every destination has not yet been independently re-audited.",
-        "The article has not been published from this review milestone; deployed-page and post-publication checks remain pending.",
-        "The 2026-12-19 rendered article build predates the latest section 6 edits and is stale; generated-page review must be repeated."
+        "Reviewer was Codex (AI); native-speaking editorial review is not recorded.",
+        "Edge/CDP verified all three rendered diagrams on all 13 local routes and no horizontal diagram overflow at desktop width; screenshot review covered English desktop and English/Arabic at 390px. Assistive-technology and deployed-page checks remain pending.",
+        "C code bodies were compared but not executed.",
+        "Reference URLs match the Japanese source; browser interaction and every deployed destination were not independently checked."
       ],
       "referencesChecked": [
         "https://www-formal.stanford.edu/jmc/recursive/",
@@ -509,24 +1041,87 @@
         "https://openjdk.org/jeps/189",
         "https://openjdk.org/jeps/439",
         "https://openjdk.org/jeps/490"
-      ]
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .review-build-gc-zgc-20261219/content --destination .tmp/zgc-review-20261221/public --cleanDestinationDir --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "renderedChecks": "Generated all 13 localized article routes from the current source and translations. Edge/CDP then rendered all three Mermaid diagrams on each route (39 total), with no horizontal overflow at desktop width or at 390px on English and Arabic mobile. Arabic dir=rtl was confirmed. Assistive technology and deployed pages were not checked.",
+        "generatedReviewedRoutes": [
+          "/en/p/garbage-collection-history-zgc/",
+          "/es/p/garbage-collection-history-zgc/",
+          "/zh-cn/p/garbage-collection-history-zgc/",
+          "/ko/p/garbage-collection-history-zgc/",
+          "/pt/p/garbage-collection-history-zgc/",
+          "/zh-tw/p/garbage-collection-history-zgc/",
+          "/hi/p/garbage-collection-history-zgc/",
+          "/fr/p/garbage-collection-history-zgc/",
+          "/de/p/garbage-collection-history-zgc/",
+          "/ar/p/garbage-collection-history-zgc/",
+          "/ru/p/garbage-collection-history-zgc/",
+          "/id/p/garbage-collection-history-zgc/",
+          "/p/garbage-collection-history-zgc/"
+        ]
+      },
+      "lastReviewedChanges": {
+        "date": "2026-12-21",
+        "sections": [
+          2,
+          3,
+          4
+        ],
+        "scope": "Rechecked section 2 wording and localized the second reachability diagram across all editions. Browser-rendered all three Mermaid diagrams in each of 13 editions; checked desktop geometry in every edition and 390px mobile layout for English and Arabic.",
+        "primarySources": [
+          "https://docs.python.org/3/library/gc.html",
+          "https://www.php.net/manual/en/features.gc.collecting-cycles.php",
+          "https://docs.swift.org/latest/documentation/the-swift-programming-language/automaticreferencecounting/",
+          "https://eel.is/c%2B%2Bdraft/util.smartptr.shared.general",
+          "https://eel.is/c%2B%2Bdraft/util.smartptr.weak.general"
+        ]
+      },
+      "renderVerification": {
+        "date": "2026-12-21",
+        "hugo": "v0.139.0 extended windows/amd64",
+        "articleHtmlPageCount": 13,
+        "mermaidDiagramsPerEdition": 3,
+        "desktopLocales": 13,
+        "mobileLocales": [
+          "en",
+          "ar"
+        ],
+        "mobileViewport": "390x844",
+        "allDiagramsRendered": true,
+        "horizontalOverflow": false,
+        "rtlVerified": "Arabic dir=rtl with all three Mermaid SVGs rendered",
+        "screenshotFiles": [
+          ".tmp/zgc-en-cdp-mermaid.png",
+          ".tmp/zgc-mobile-diagram-1.png",
+          ".tmp/zgc-mobile-diagram-2.png",
+          ".tmp/zgc-mobile-diagram-3.png",
+          ".tmp/zgc-ar-mobile-cycle.png"
+        ],
+        "notChecked": [
+          "Assistive-technology review",
+          "Deployed-page verification"
+        ]
+      }
     },
     "post/garbage-collection-history-zgc/index.zh-cn.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
-      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
-      "translationHash": "0f58be5f93f5babf13f521f25388d20830c3d1699086c0ef4f5a5c65926d1d70",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "9fed31f00a1bfb6d8df8b75c2988d98fbd6872449d0c013a4fc7b8f1c26d231e",
+      "translationHash": "6e82760e0f42a27d5348e309421c1de75241906ebed57154ceaced5747ef4781",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the Japanese source and this edition in the corrected high-risk passages: manual-memory ownership framing, reference-count synchronization cost, generational collection terminology, card-table scanning scope, G1 pause-target guarantee, and ZGC/Shenandoah pause behavior and limits. Full prose-by-prose review of every section is still pending. On 2026-12-19, section 6 and the conclusion were revised in the source and all 12 translations: G1 pause behavior is no longer described as proportional to heap size; the unsupported fixed 0–10 ms Shenandoah figure was removed in favor of OpenJDK guidance on root-set work; concurrent relocation is distinguished from zero-pause operation. Section 3 was also revised in all 12 translations to remove unsupported ranges of several seconds to tens of minutes and the blanket claim that early GCs always stopped every thread; the wording now matches the source’s qualified description of simple STW implementations and workload-dependent pause duration. Full paragraph-by-paragraph review remains pending. Also corrected section 3: the former claim that McCarthy’s Mark & Sweep underlies almost all advanced collectors was too broad. It now describes Mark & Sweep as one tracing algorithm and distinguishes Go’s mark-sweep from V8 Major GC’s mark-compact, with primary references."
+          "note": "Completed a full comparison of the Simplified Chinese article with the Japanese source across the introduction, sections 1–6, conclusion, lists, diagrams, and references. Fixed the missing circular-reference disadvantage and explanation in section 2, restored the Old Generation collection-frequency qualification in section 4, and removed an unsupported millisecond-precision claim in section 1. No further meaning or omission defects were found in the reviewed text. The full translation proofreading scope is complete; browser visual review and deployed-page verification remain release checks. On 2026-12-21, rechecked the revised section 2 in this edition against the Japanese source and confirmed that it distinguishes refcount-only cycle limitations from the cycle collectors in CPython and PHP. Rechecked section 2 and localized the reachability diagram labels; the Japanese source and all translations retain the same reachable graph and unreachable cycle."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked localized terminology in the revised passages for reference counting, Old/Young generations, Major/Full GC, card table and write barrier, pause targets, colored pointers, load barriers, and collector-specific behavior. Remaining article sections have not all received a full terminology pass. Section 6 now uses consistent wording for concurrent relocation, stop-the-world pauses, and root-set scanning/updating; brief pauses are not described as eliminated. Section 3 terminology was aligned on simple stop-the-world implementations and pause duration. Section 3 now distinguishes tracing GC as a category from the specific Mark & Sweep and Mark-Compact algorithms."
+          "note": "Reviewed terminology throughout, including manual allocation, reference counting/circular references, tracing GC, mark-sweep and mark-compact, Young/Old generations, card table/write barrier, G1 regions and pause target, colored pointers/load barriers, Brooks pointer, and root-set processing. Repaired the missing disadvantage heading and Old Generation qualification."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -534,21 +1129,19 @@
         },
         "code": {
           "status": "checked",
-          "note": "Compared both C code blocks with the Japanese source in all 13 editions. After removing localized // comments and whitespace, both code bodies match exactly. Mermaid block structure was also checked; code was not executed and rendered diagrams were not visually reviewed."
+          "note": "Compared both C code bodies with the Japanese source in all 13 editions; after removing localized // comments and whitespace, both bodies match exactly. Compared Mermaid structure across editions. Edge/CDP rendered all three diagrams on all 13 local routes (39 total); checked desktop geometry in all locales and 390px mobile geometry in English and Arabic. The C snippets were not executed."
         },
         "links": {
           "status": "checked",
-          "note": "Confirmed all nine external reference URLs appear in all 13 editions, including McCarthy’s 1960 LISP paper, the Go GC guide, the V8 GC article, Oracle JDK 24 ZGC, OpenJDK Shenandoah, and the cited JEPs. No internal Markdown links occur in these editions. Presence and cross-locale parity were checked; every external target has not been independently re-audited. The recorded rendered pages predate the latest edits and are stale."
+          "note": "Confirmed all nine external reference URLs appear in all 13 editions in the same order, and no internal Markdown links occur. Rebuilt the current article slice and generated all 13 localized routes. Each destination URL was not independently re-audited, and deployed links remain unchecked."
         }
       },
-      "summary": "Partial AI review of the zh-cn edition: corrected and cross-checked high-risk GC explanations across all 13 editions, including Java 24 ZGC/Shenandoah performance qualifications and matching C code bodies and references. This is not a full-article proofreading sign-off; unreviewed prose, internal link targets, rendered-page inspection, and native-speaker review remain open. Section 6 and the conclusion were revised across all editions to qualify GC pause behavior and remove zero-pause claims; these changes do not complete line-by-line review. A section 3 divergence about historical STW duration and blanket thread stopping was corrected across all translations; this remains a targeted pass, not complete proofreading. Section 3’s overbroad Mark & Sweep history claim was corrected and the Go and V8 algorithm descriptions are now distinguished with primary-source references.",
+      "summary": "Completed a full local Simplified Chinese-to-Japanese proofread. Restored the missing circular-reference disadvantage, added the missing Old Generation collection-frequency qualification, and removed an unsupported claim of millisecond-level manual memory timing. Confirmed C code parity, diagram/fence structure, reference URLs, and generated local route. Translation proofreading is complete; browser visual and deployed-page checks remain release checks. On 2026-12-21, section 2 was rechecked after clarifying strong references, allocator behavior, pause limitations, cycle collectors, and weak-reference use. Localized the reachability diagram labels for compact mobile rendering and verified the generated diagrams in Edge.",
       "limitations": [
-        "This is a partial technical review. Every paragraph in all sections has not been compared line by line with the source; the ledger entry remains scope-incomplete.",
-        "Reviewer was Codex (AI); native-speaking editorial review has not been completed.",
-        "C code bodies were compared but not executed. Mermaid diagrams were structurally checked but not visually reviewed in the browser.",
-        "Nine external reference URLs were checked for cross-locale presence and parity; every destination has not yet been independently re-audited.",
-        "The article has not been published from this review milestone; deployed-page and post-publication checks remain pending.",
-        "The 2026-12-19 rendered article build predates the latest section 6 edits and is stale; generated-page review must be repeated."
+        "Reviewer was Codex (AI); native-speaking editorial review is not recorded.",
+        "C code bodies were compared but not executed.",
+        "Reference URLs match the Japanese source; browser interaction and each deployed destination were not independently checked.",
+        "Edge/CDP verified all three rendered diagrams on all 13 local routes and no horizontal diagram overflow at desktop width; screenshot review covered English desktop and English/Arabic at 390px. Assistive-technology and deployed-page checks remain pending."
       ],
       "referencesChecked": [
         "https://www-formal.stanford.edu/jmc/recursive/",
@@ -560,24 +1153,87 @@
         "https://openjdk.org/jeps/189",
         "https://openjdk.org/jeps/439",
         "https://openjdk.org/jeps/490"
-      ]
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .review-build-gc-zgc-20261219/content --destination .tmp/zgc-review-20261221/public --cleanDestinationDir --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "renderedChecks": "Generated all 13 localized article routes from the current source and translations. Edge/CDP then rendered all three Mermaid diagrams on each route (39 total), with no horizontal overflow at desktop width or at 390px on English and Arabic mobile. Arabic dir=rtl was confirmed. Assistive technology and deployed pages were not checked.",
+        "generatedReviewedRoutes": [
+          "/en/p/garbage-collection-history-zgc/",
+          "/es/p/garbage-collection-history-zgc/",
+          "/zh-cn/p/garbage-collection-history-zgc/",
+          "/ko/p/garbage-collection-history-zgc/",
+          "/pt/p/garbage-collection-history-zgc/",
+          "/zh-tw/p/garbage-collection-history-zgc/",
+          "/hi/p/garbage-collection-history-zgc/",
+          "/fr/p/garbage-collection-history-zgc/",
+          "/de/p/garbage-collection-history-zgc/",
+          "/ar/p/garbage-collection-history-zgc/",
+          "/ru/p/garbage-collection-history-zgc/",
+          "/id/p/garbage-collection-history-zgc/",
+          "/p/garbage-collection-history-zgc/"
+        ]
+      },
+      "lastReviewedChanges": {
+        "date": "2026-12-21",
+        "sections": [
+          2,
+          3,
+          4
+        ],
+        "scope": "Rechecked section 2 wording and localized the second reachability diagram across all editions. Browser-rendered all three Mermaid diagrams in each of 13 editions; checked desktop geometry in every edition and 390px mobile layout for English and Arabic.",
+        "primarySources": [
+          "https://docs.python.org/3/library/gc.html",
+          "https://www.php.net/manual/en/features.gc.collecting-cycles.php",
+          "https://docs.swift.org/latest/documentation/the-swift-programming-language/automaticreferencecounting/",
+          "https://eel.is/c%2B%2Bdraft/util.smartptr.shared.general",
+          "https://eel.is/c%2B%2Bdraft/util.smartptr.weak.general"
+        ]
+      },
+      "renderVerification": {
+        "date": "2026-12-21",
+        "hugo": "v0.139.0 extended windows/amd64",
+        "articleHtmlPageCount": 13,
+        "mermaidDiagramsPerEdition": 3,
+        "desktopLocales": 13,
+        "mobileLocales": [
+          "en",
+          "ar"
+        ],
+        "mobileViewport": "390x844",
+        "allDiagramsRendered": true,
+        "horizontalOverflow": false,
+        "rtlVerified": "Arabic dir=rtl with all three Mermaid SVGs rendered",
+        "screenshotFiles": [
+          ".tmp/zgc-en-cdp-mermaid.png",
+          ".tmp/zgc-mobile-diagram-1.png",
+          ".tmp/zgc-mobile-diagram-2.png",
+          ".tmp/zgc-mobile-diagram-3.png",
+          ".tmp/zgc-ar-mobile-cycle.png"
+        ],
+        "notChecked": [
+          "Assistive-technology review",
+          "Deployed-page verification"
+        ]
+      }
     },
     "post/garbage-collection-history-zgc/index.zh-tw.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
-      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
-      "translationHash": "f96a9ae79cb2b3651aa0375e4a0f7ff6e91d6051443a7de7479f30c1277b91d5",
-      "reviewedAt": "2026-12-19",
+      "sourceHash": "9fed31f00a1bfb6d8df8b75c2988d98fbd6872449d0c013a4fc7b8f1c26d231e",
+      "translationHash": "5305ddebca697df5813af10f093e0838f80642eed6b9ac6bf10da070d7449757",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the Japanese source and this edition in the corrected high-risk passages: manual-memory ownership framing, reference-count synchronization cost, generational collection terminology, card-table scanning scope, G1 pause-target guarantee, and ZGC/Shenandoah pause behavior and limits. Full prose-by-prose review of every section is still pending. On 2026-12-19, section 6 and the conclusion were revised in the source and all 12 translations: G1 pause behavior is no longer described as proportional to heap size; the unsupported fixed 0–10 ms Shenandoah figure was removed in favor of OpenJDK guidance on root-set work; concurrent relocation is distinguished from zero-pause operation. Section 3 was also revised in all 12 translations to remove unsupported ranges of several seconds to tens of minutes and the blanket claim that early GCs always stopped every thread; the wording now matches the source’s qualified description of simple STW implementations and workload-dependent pause duration. Full paragraph-by-paragraph review remains pending. Also corrected section 3: the former claim that McCarthy’s Mark & Sweep underlies almost all advanced collectors was too broad. It now describes Mark & Sweep as one tracing algorithm and distinguishes Go’s mark-sweep from V8 Major GC’s mark-compact, with primary references."
+          "note": "Completed a full paragraph-by-paragraph comparison of the Traditional Chinese article with the Japanese source across the introduction, sections 1–6, conclusion, headings, lists, and tables. Corrected the unsupported millisecond-precision claim in section 1 and added the missing explanation that Young collection aims to reduce Old collection frequency in section 4. No further meaning or omission defects were found. On 2026-12-21, rechecked the revised section 2 in this edition against the Japanese source and confirmed that it distinguishes refcount-only cycle limitations from the cycle collectors in CPython and PHP. Rechecked section 2 and localized the reachability diagram labels; the Japanese source and all translations retain the same reachable graph and unreachable cycle."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked localized terminology in the revised passages for reference counting, Old/Young generations, Major/Full GC, card table and write barrier, pause targets, colored pointers, load barriers, and collector-specific behavior. Remaining article sections have not all received a full terminology pass. Section 6 now uses consistent wording for concurrent relocation, stop-the-world pauses, and root-set scanning/updating; brief pauses are not described as eliminated. Section 3 terminology was aligned on simple stop-the-world implementations and pause duration. Section 3 now distinguishes tracing GC as a category from the specific Mark & Sweep and Mark-Compact algorithms."
+          "note": "Reviewed terminology throughout the article, including memory allocation, reference counting and cycles, tracing GC, mark-sweep/mark-compact, Young/Old generations, card table/write barrier, G1 regions and pause targets, colored pointers/load barriers, Brooks pointer, and root-set processing. Young and Old collection behavior is now fully aligned with the source."
         },
         "mathematics": {
           "status": "not_applicable",
@@ -585,21 +1241,19 @@
         },
         "code": {
           "status": "checked",
-          "note": "Compared both C code blocks with the Japanese source in all 13 editions. After removing localized // comments and whitespace, both code bodies match exactly. Mermaid block structure was also checked; code was not executed and rendered diagrams were not visually reviewed."
+          "note": "Compared both C code bodies with the Japanese source in all 13 editions; after removing localized // comments and whitespace, both bodies match exactly. Compared Mermaid structure across editions. Edge/CDP rendered all three diagrams on all 13 local routes (39 total); checked desktop geometry in all locales and 390px mobile geometry in English and Arabic. The C snippets were not executed."
         },
         "links": {
           "status": "checked",
-          "note": "Confirmed all nine external reference URLs appear in all 13 editions, including McCarthy’s 1960 LISP paper, the Go GC guide, the V8 GC article, Oracle JDK 24 ZGC, OpenJDK Shenandoah, and the cited JEPs. No internal Markdown links occur in these editions. Presence and cross-locale parity were checked; every external target has not been independently re-audited. The recorded rendered pages predate the latest edits and are stale."
+          "note": "Confirmed all nine external reference URLs appear in all 13 editions in the same order, and no internal Markdown links occur. Rebuilt the current article slice and generated all 13 localized routes. Each destination URL was not independently re-audited, and deployed links remain unchecked."
         }
       },
-      "summary": "Partial AI review of the zh-tw edition: corrected and cross-checked high-risk GC explanations across all 13 editions, including Java 24 ZGC/Shenandoah performance qualifications and matching C code bodies and references. This is not a full-article proofreading sign-off; unreviewed prose, internal link targets, rendered-page inspection, and native-speaker review remain open. Section 6 and the conclusion were revised across all editions to qualify GC pause behavior and remove zero-pause claims; these changes do not complete line-by-line review. A section 3 divergence about historical STW duration and blanket thread stopping was corrected across all translations; this remains a targeted pass, not complete proofreading. Section 3’s overbroad Mark & Sweep history claim was corrected and the Go and V8 algorithm descriptions are now distinguished with primary-source references.",
+      "summary": "Completed a full local Traditional Chinese-to-Japanese proofread. Removed an unsupported claim of millisecond-level manual memory timing and completed the Old Generation explanation about collection frequency. Checked meaning, terminology, code, diagrams, references, and the regenerated local route. Browser visual and deployed-page checks remain release checks. On 2026-12-21, section 2 was rechecked after clarifying strong references, allocator behavior, pause limitations, cycle collectors, and weak-reference use. Localized the reachability diagram labels for compact mobile rendering and verified the generated diagrams in Edge.",
       "limitations": [
-        "This is a partial technical review. Every paragraph in all sections has not been compared line by line with the source; the ledger entry remains scope-incomplete.",
-        "Reviewer was Codex (AI); native-speaking editorial review has not been completed.",
-        "C code bodies were compared but not executed. Mermaid diagrams were structurally checked but not visually reviewed in the browser.",
-        "Nine external reference URLs were checked for cross-locale presence and parity; every destination has not yet been independently re-audited.",
-        "The article has not been published from this review milestone; deployed-page and post-publication checks remain pending.",
-        "The 2026-12-19 rendered article build predates the latest section 6 edits and is stale; generated-page review must be repeated."
+        "Reviewer was Codex (AI); native-speaking editorial review is not recorded.",
+        "Edge/CDP verified all three rendered diagrams on all 13 local routes and no horizontal diagram overflow at desktop width; screenshot review covered English desktop and English/Arabic at 390px. Assistive-technology and deployed-page checks remain pending.",
+        "C code bodies were compared but not executed.",
+        "Reference URLs match the Japanese source; browser interaction and every deployed destination were not independently checked."
       ],
       "referencesChecked": [
         "https://www-formal.stanford.edu/jmc/recursive/",
@@ -611,7 +1265,70 @@
         "https://openjdk.org/jeps/189",
         "https://openjdk.org/jeps/439",
         "https://openjdk.org/jeps/490"
-      ]
+      ],
+      "buildVerification": {
+        "command": "hugo --contentDir .review-build-gc-zgc-20261219/content --destination .tmp/zgc-review-20261221/public --cleanDestinationDir --minify",
+        "hugoVersion": "v0.139.0 extended",
+        "exitCode": 0,
+        "renderedChecks": "Generated all 13 localized article routes from the current source and translations. Edge/CDP then rendered all three Mermaid diagrams on each route (39 total), with no horizontal overflow at desktop width or at 390px on English and Arabic mobile. Arabic dir=rtl was confirmed. Assistive technology and deployed pages were not checked.",
+        "generatedReviewedRoutes": [
+          "/en/p/garbage-collection-history-zgc/",
+          "/es/p/garbage-collection-history-zgc/",
+          "/zh-cn/p/garbage-collection-history-zgc/",
+          "/ko/p/garbage-collection-history-zgc/",
+          "/pt/p/garbage-collection-history-zgc/",
+          "/zh-tw/p/garbage-collection-history-zgc/",
+          "/hi/p/garbage-collection-history-zgc/",
+          "/fr/p/garbage-collection-history-zgc/",
+          "/de/p/garbage-collection-history-zgc/",
+          "/ar/p/garbage-collection-history-zgc/",
+          "/ru/p/garbage-collection-history-zgc/",
+          "/id/p/garbage-collection-history-zgc/",
+          "/p/garbage-collection-history-zgc/"
+        ]
+      },
+      "lastReviewedChanges": {
+        "date": "2026-12-21",
+        "sections": [
+          2,
+          3,
+          4
+        ],
+        "scope": "Rechecked section 2 wording and localized the second reachability diagram across all editions. Browser-rendered all three Mermaid diagrams in each of 13 editions; checked desktop geometry in every edition and 390px mobile layout for English and Arabic.",
+        "primarySources": [
+          "https://docs.python.org/3/library/gc.html",
+          "https://www.php.net/manual/en/features.gc.collecting-cycles.php",
+          "https://docs.swift.org/latest/documentation/the-swift-programming-language/automaticreferencecounting/",
+          "https://eel.is/c%2B%2Bdraft/util.smartptr.shared.general",
+          "https://eel.is/c%2B%2Bdraft/util.smartptr.weak.general"
+        ]
+      },
+      "renderVerification": {
+        "date": "2026-12-21",
+        "hugo": "v0.139.0 extended windows/amd64",
+        "articleHtmlPageCount": 13,
+        "mermaidDiagramsPerEdition": 3,
+        "desktopLocales": 13,
+        "mobileLocales": [
+          "en",
+          "ar"
+        ],
+        "mobileViewport": "390x844",
+        "allDiagramsRendered": true,
+        "horizontalOverflow": false,
+        "rtlVerified": "Arabic dir=rtl with all three Mermaid SVGs rendered",
+        "screenshotFiles": [
+          ".tmp/zgc-en-cdp-mermaid.png",
+          ".tmp/zgc-mobile-diagram-1.png",
+          ".tmp/zgc-mobile-diagram-2.png",
+          ".tmp/zgc-mobile-diagram-3.png",
+          ".tmp/zgc-ar-mobile-cycle.png"
+        ],
+        "notChecked": [
+          "Assistive-technology review",
+          "Deployed-page verification"
+        ]
+      }
     }
   }
 }

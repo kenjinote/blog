@@ -8,129 +8,139 @@ categories: ["mathematics", "biography"]
 tags: ["Kurt Gödel", "Teorema Ketidaklengkapan", "Matematika", "Logika", "Sejarah"]
 ---
 
-# 1. Pendahuluan: Raksasa Intelektual dan Pergeseran Paradigma dalam Matematika
+# 1. Pendahuluan: Kehidupan dan Karya Gödel
+[Kurt Gödel](https://kenji.blog/id/p/godel/) adalah salah satu ahli logika terkemuka abad ke-20. **[Teorema ketidaklengkapan](/id/p/godels-incompleteness-theorems/)** yang diterbitkannya pada 1931 menunjukkan batas penting tentang apa yang dapat dibuktikan dalam sistem formal yang mampu menyatakan aritmetika yang memadai. Teorema itu sangat memengaruhi logika matematika dan fondasi matematika, tetapi bukan berarti kebenaran dalam matematika atau sains telah runtuh.
 
-[Kurt Gödel](https://kenji.blog/id/p/godel/) adalah salah satu ahli logika terbesar dalam sejarah, sering disejajarkan dengan Aristoteles dan [Gottfried Leibniz](https://kenji.blog/id/p/leibniz/). **Teorema Ketidaklengkapan** yang ia terbitkan pada tahun 1931 mengungkap keterbatasan inheren dalam fondasi absolut matematika, memberikan kejutan yang tak terukur bagi seluruh ilmu pengetahuan. Teorema ini menunjukkan kesenjangan yang tak terhindarkan antara "apa yang bisa kita buktikan" dan "apa yang benar," menghancurkan mimpi tentang kepastian mutlak yang dipegang oleh para matematikawan pada masa itu.
+Karya Gödel juga mencakup filsafat, ilmu komputer, dan kosmologi. Artikel ini memperkenalkan kehidupan dan karya matematisnya, hubungannya dengan Albert Einstein, serta peristiwa pada tahun-tahun terakhir hidupnya.
 
-Pencapaian Gödel jauh melampaui sekadar pembuktian matematis belaka, menjangkau ke dalam filsafat, ilmu komputer, dan bahkan kosmologi. Dalam artikel ini, kita mendalami secara mendalam jejak jenius ini yang mengubah sejarah matematika selamanya, menjelajahi detail prestasi matematisnya, persahabatan mendalamnya dengan Albert Einstein, dan akhir tragis di tahun-tahun terakhirnya dari berbagai sudut pandang.
 
 # 2. Krisis dalam Matematika dan Program [Hilbert](https://kenji.blog/id/p/hilbert/)
 
-Untuk benar-benar menghargai nilai karya Gödel, penting untuk memahami secara rinci "krisis fondasi" yang dihadapi dunia matematika pada saat itu. Pada akhir abad ke-19, teori himpunan tak terhingga, yang didirikan oleh [Georg Cantor](https://kenji.blog/id/p/cantor/), membawa perspektif yang sepenuhnya baru dan alat yang kuat bagi matematika. Namun, tak lama kemudian ditemukan bahwa teori ini menyimpan paradoks referensi diri yang parah, seperti "[Paradoks Russell](/id/p/russells-paradox/)."
+Untuk memahami latar karya Gödel, kita perlu mengingat perdebatan tentang fondasi matematika pada zamannya. Pada akhir abad ke-19, teori himpunan yang dikembangkan [Georg Cantor](https://kenji.blog/id/p/cantor/) membawa sudut pandang dan alat baru yang kuat. Namun, pembentukan himpunan tanpa pembatasan tertentu dapat menimbulkan kontradiksi, seperti [paradoks Russell](/id/p/russells-paradox/).
 
-[Paradoks Russell](/id/p/russells-paradox/) mempertimbangkan "himpunan semua himpunan yang tidak memuat dirinya sendiri sebagai anggota." Jika himpunan ini memuat dirinya sendiri, ia bertentangan dengan definisinya sendiri; jika ia tidak memuat dirinya sendiri, ia harus berdasarkan definisi menjadi anggota dirinya sendiri, yang lagi-lagi berujung pada kontradiksi. Penemuan ini mengekspos kerapuhan ekstrem dari fondasi matematika pada masa itu, yang sangat bergantung pada penalaran intuitif.
+Ini menunjukkan masalah pembentukan himpunan tanpa batasan; tidak berarti bahwa fondasi matematika secara keseluruhan hanya bertumpu pada intuisi. Russell kemudian membahas paradoks ini di antara kontradiksi yang hendak diatasi oleh teori tipenya dalam artikelnya tahun 1908, [Mathematical Logic as Based on the Theory of Types](https://www.jstor.org/stable/2369948).
 
-Untuk mengatasi ini, matematikawan hebat Jerman [David Hilbert](https://kenji.blog/id/p/hilbert/) mengusulkan "Program [Hilbert](https://kenji.blog/id/p/hilbert/)." Ini bertujuan untuk pendekatan formalistik guna menurunkan semua teorema matematika dari sekumpulan kecil aksioma dan aturan inferensi mekanis. Tujuan utamanya adalah membuktikan secara matematis, dalam jumlah langkah yang terbatas, bahwa sistem aksioma tersebut sama sekali tidak akan pernah mengarah pada kontradiksi (konsistensi) dan bahwa setiap proposisi yang benar dapat dibuktikan di dalam sistem tersebut (kelengkapan). Jika berhasil, matematika akan berdiri di atas fondasi yang sangat kokoh. Para matematikawan pada saat itu sangat percaya pada keberhasilan program ini, menganggap formalisasi matematika yang lengkap hanyalah masalah waktu.
+David Hilbert mengusulkan program untuk memformalkan matematika dan membuktikan konsistensi sistem formal dengan metode finitistik. Kemampuan suatu sistem untuk memutuskan pernyataan dan persoalan kelengkapan juga menjadi pokok kajian fondasi matematika. Namun, program Hilbert tidak tepat jika diringkas sekadar sebagai upaya membuktikan setiap pernyataan benar dari aksioma satu sistem.
 
 # 3. Kehidupan Awal dan Filsafat Lingkaran Wina
 
-[Kurt Gödel](https://kenji.blog/id/p/godel/) lahir pada 28 April 1906, di Brünn, Moravia (sekarang Brno, Republik Ceko), di Kekaisaran Austro-Hungaria. Sebagai seorang anak, ia sangat ingin tahu, terus-menerus menanyakan alasan di balik segalanya, sehingga ia mendapat julukan "Tuan Mengapa" (Herr Warum) dari keluarganya. Meskipun ia sakit-sakitan, pernah menderita demam rematik, ia menunjukkan bakat luar biasa dalam studinya dan secara konsisten meraih nilai tertinggi.
+[Kurt Gödel](https://kenji.blog/id/p/godel/) lahir pada 28 April 1906 di Brünn (sekarang Brno, Republik Ceko), yang saat itu berada di Moravia, bagian dari Kekaisaran Austro-Hungaria. Semasa kecil, ia dikenal dengan julukan “Tuan Mengapa” (Herr Warum) karena rasa ingin tahunya. Ia pulih dari demam rematik pada usia enam tahun; setelah membaca buku kedokteran pada usia delapan tahun, ia yakin jantungnya lemah dan terus mencemaskan kesehatannya sepanjang hidup.
 
-Pada tahun 1924, Gödel masuk ke Universitas Wina. Ia awalnya mengambil jurusan fisika teoritis tetapi sangat tergerak oleh kuliah Philipp Furtwängler tentang teori bilangan dan beralih ke matematika. Ia juga mulai menghadiri pertemuan "Lingkaran Wina," yang dipimpin oleh filsuf Moritz Schlick dan beranggotakan Rudolf Carnap.
+Pada 1924, Gödel masuk Universitas Wina dengan niat belajar fisika. Setelah mengikuti kuliah teori bilangan Philipp Furtwängler, ia beralih ke matematika. Sebagai mahasiswa, ia menghadiri pertemuan kelompok yang kelak menjadi Lingkaran Wina dan diterima sebagai anggota pada 1926. Lingkaran itu dipimpin filsuf Moritz Schlick dan mencakup Rudolf Carnap.
 
-Lingkaran Wina menganjurkan positivisme logis, berusaha mengabaikan proposisi metafisik sebagai hal yang tidak masuk akal dan mengurangi semua pengetahuan ilmiah menjadi pengalaman dan logika. Berinteraksi dalam lingkungan ini memberi Gödel apresiasi yang mendalam terhadap ketegasan dan pentingnya logika. Namun, Gödel sendiri tidak pernah setuju dengan sikap anti-metafisik mereka, yang kemudian mengembangkan keyakinan kuat pada "platonisme matematis." Ia percaya bahwa objek matematika tidak diciptakan oleh aktivitas mental manusia tetapi ada secara objektif dan independen dari dunia fisik, dan bahwa para matematikawan hanya "menemukannya."
+Lingkaran Wina membahas bahasa, makna, hubungan logis, dan fondasi matematika, serta turut membentuk positivisme logis. Gödel tidak sependapat dengan sikap anti-metafisiknya dan kemudian mendukung platonisme matematis: objek matematika ada secara objektif dan ditemukan, bukan diciptakan, oleh matematikawan.
+
+Sumber berbeda mengenai tahun mulai kuliah: profil IAS tahun 2006 menyebut 1923, sedangkan Universitas Wina dan Stanford Encyclopedia of Philosophy menyebut 1924. Artikel ini mengikuti dua sumber terakhir.
+
+Sumber: [biografi IAS](https://www.ias.edu/kurt-g%C3%B6del-life-work-and-legacy), [profil Universitas Wina](https://geschichte.univie.ac.at/en/persons/kurt-godel), [pameran Lingkaran Wina](https://online-ausstellungen.wienbibliothek.at/wiener-kreis/en/biografien/kurt-goedel-2/), [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/goedel/).
 
 # 4. Teorema Kelengkapan Logika Orde Pertama
 
-Pada tahun 1930, dalam disertasi doktoralnya yang diajukan ke Universitas Wina, Gödel dengan cemerlang membuktikan "Teorema Kelengkapan Logika Orde Pertama." Logika orde pertama adalah sistem logis di mana kuantor (untuk semua, terdapat) hanya dapat diterapkan pada variabel, bukan pada predikat.
+Gödel membuktikan teorema kelengkapan logika orde pertama dalam disertasi doktoralnya pada 1929. Ia menerbitkan hasil tersebut pada 1930 dengan judul Die Vollständigkeit der Axiome des logischen Funktionenkalküls. Dalam logika orde pertama, kuantor mengikat variabel individu, bukan variabel predikat.
 
-Dalam makalah ini, Gödel menunjukkan bahwa dalam logika orde pertama, "sebuah proposisi yang secara logis selalu benar (rumus logis yang valid) niscaya dapat dibuktikan dari aksioma dalam jumlah langkah yang terbatas." Ini menandakan keberhasilan sebagian dari Program [Hilbert](https://kenji.blog/id/p/hilbert/), menjamin bahwa aturan inferensi sistem logis itu cukup kuat. Banyak matematikawan menaruh harapan tinggi bahwa ini dapat berfungsi sebagai batu loncatan untuk juga membuktikan kelengkapan teori bilangan (aritmatika). Namun, makalah yang diterbitkan Gödel pada tahun berikutnya akan menghancurkan harapan itu sepenuhnya.
+Gödel menunjukkan bahwa setiap rumus yang valid secara logis dalam logika orde pertama memiliki bukti formal yang berhingga. Ini adalah kelengkapan semantik logika itu sendiri, bukan kelengkapan suatu teori aritmetika. Teorema ketidaklengkapan tahun 1931 membahas teori formal yang mampu menyatakan aritmetika secukupnya dan memenuhi syarat konsistensi serta aksiomatisasi efektif yang relevan. Ketidaklengkapan teori tersebut tidak bertentangan dengan kelengkapan semantik logika orde pertama.
 
-# 5. Kejutan Teorema Ketidaklengkapan Pertama dan Penomoran Gödel
+Sumber: Gödel, [Die Vollständigkeit der Axiome des logischen Funktionenkalküls (1930)](https://link.springer.com/article/10.1007/BF01696781); Gödel, [Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I (1931)](https://link.springer.com/article/10.1007/BF01700692); [SEP: Gödel, The Completeness Theorem](https://plato.stanford.edu/entries/goedel/#2.1); [SEP: Gödel Incompleteness Theorems](https://plato.stanford.edu/entries/goedel-incompleteness/).
 
-Pada tahun 1931, Gödel menerbitkan makalah "Tentang Proposisi Formal yang Tak Dapat Diputuskan dari Principia Mathematica dan Sistem Terkait I." Makalah ini menyajikan **Teorema Ketidaklengkapan Pertama**, yang bersinar cemerlang dalam sejarah sains.
+# 5. Kejutan [Teorema Ketidaklengkapan Pertama](https://kenji.blog/id/p/godels-incompleteness-theorems/) dan Penomoran Gödel
 
-Teorema Ketidaklengkapan Pertama dapat dinyatakan sebagai berikut: "Dalam sistem aksiomatik formal yang konsisten mana pun yang mampu mengekspresikan aritmatika dasar, selalu ada proposisi yang benar tetapi tidak dapat dibuktikan atau dibantah di dalam sistem tersebut."
+Pada 1931, Gödel menerbitkan makalah “On Formally Undecidable Propositions of Principia Mathematica and Related Systems.” Makalah ini membuktikan teorema ketaklengkapan pertama.
 
-Dinyatakan secara matematis, untuk proposisi $G$ tertentu, hal berikut ini berlaku:
+Dalam rumusan modern yang mencakup perbaikan Rosser, teorema pertama menyatakan bahwa setiap teori formal yang konsisten, teraksiomatisasi secara efektif, dan memiliki aritmetika yang cukup memuat sebuah kalimat yang tidak dapat dibuktikan maupun disangkal oleh teori itu. Dalam argumen 1931, Gödel mengasumsikan konsistensi-ω untuk menunjukkan bahwa kalimat Gödel yang dibangunnya independen. Pada 1936, Rosser menunjukkan bahwa independensi dapat diperoleh hanya dari konsistensi dengan membangun kalimat lain. Lihat [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/goedel-incompleteness/) untuk penjelasan lebih lanjut.
 
-$$ G \iff \neg \text{Prov}( \lceil G \rceil ) $$
+Hubungan formal yang digunakan untuk membangun kalimat Gödel $G_T$ sering diringkas sebagai berikut:
 
-Di sini, $\text{Prov}$ mewakili predikat "dapat dibuktikan di dalam sistem," dan $\lceil G \rceil$ menunjukkan nomor Gödel dari proposisi $G$. Dengan kata lain, proposisi $G$ secara referensi mandiri menegaskan, "Saya sendiri tidak dapat dibuktikan dalam sistem ini." Jika $G$ dapat dibuktikan, sistem tersebut telah membuktikan proposisi yang salah (yang mengklaim tidak dapat dibuktikan), yang berujung pada kontradiksi. Oleh karena itu, selama sistem tersebut konsisten, $G$ tidak dapat dibuktikan, dan karena persis seperti yang diklaimnya, ia adalah "benar."
+$$ G_T \iff \neg \text{Prov}_T( \lceil G_T \rceil ) $$
+
+Di sini, $\text{Prov}_T$ adalah predikat keterbuktian yang diaritmetisasi untuk teori $T$, dan $\lceil G_T \rceil$ adalah bilangan Gödel dari $G_T$. Rumus ini merupakan singkatan dari konstruksi aritmetis yang diformalkan. Lebih tepatnya, lemma diagonal menghasilkan kalimat yang hubungannya dengan predikat keterbuktian dapat diformalkan di dalam teori.
 
 ```mermaid
 flowchart TD
-    A["Sistem Aksiomatik Formal"] -->|"Deduksi Logis"| B["Kebenaran yang Dapat Dibuktikan"]
-    A -->|"Hubungan Independen"| C["Kebenaran yang Tak Dapat Diputuskan (Proposisi Gödel)"]
-    A -->|"Analisis Metamatematis"| D["Penolakan Kelengkapan"]
-    C -->|"Struktur Referensi Diri"| E["Proposisi: 'Saya tidak dapat dibuktikan'"]
-    E -->|"Penomoran Gödel"| F["Konversi ke Representasi Aritmatika"]
+    A["Teori T dengan aritmetika yang cukup (konsisten-ω)"] -->|"Dibangun melalui diagonalisasi"| B["Kalimat Gödel G_T"]
+    B -->|"Di bawah asumsi pembuktian 1931"| C["Baik G_T maupun negasinya tidak dapat dibuktikan dalam T"]
+    C -->|"Perbaikan Rosser pada 1936"| D["Kalimat independen lain hanya memerlukan konsistensi"]
 ```
 
-Untuk membuktikan teorema yang menakjubkan ini, Gödel menemukan teknik terobosan yang dikenal sebagai "Penomoran Gödel". Ini adalah metode untuk mengubah simbol, rumus logika, dan keseluruhan langkah pembuktian menjadi satu bilangan asli yang sangat besar, dengan memanfaatkan keunikan faktorisasi prima. Hal ini memungkinkan proposisi metamatematika (seperti "rumus logika tertentu dapat dibuktikan") diperlakukan murni sebagai sifat aritmatika dari bilangan asli. "Lemma Diagonal" ini, yang memungkinkan sistem logika untuk berbicara tentang batas-batasnya sendiri (referensi diri), dianggap sebagai salah satu teknik pembuktian paling indah dalam sejarah matematika.
+Penomoran Gödel mengodekan simbol, rumus, dan bukti sebagai bilangan asli. Gödel menggunakan faktorisasi prima dalam pengodeannya, sehingga hubungan metamatematis seperti keterbuktian dapat diperlakukan sebagai sifat aritmetis bilangan.
 
-# 6. Teorema Ketidaklengkapan Kedua dan Akhir Impian [Hilbert](https://kenji.blog/id/p/hilbert/)
+Sumber: Gödel, [On Formally Undecidable Propositions of Principia Mathematica and Related Systems (1931)](https://link.springer.com/article/10.1007/BF01700692); Rosser, [Extensions of Some Theorems of Gödel and Church (1936)](https://doi.org/10.2307/2269028); [Stanford Encyclopedia of Philosophy: Gödel’s Incompleteness Theorems](https://plato.stanford.edu/entries/goedel-incompleteness/).
 
-Sebagai konsekuensi langsung dari Teorema Ketidaklengkapan Pertama, Gödel menurunkan **Teorema Ketidaklengkapan Kedua** yang bahkan lebih kuat. Ini menyatakan: "Sebuah sistem aksiomatik formal yang konsisten dan mampu mengekspresikan aritmatika tidak dapat membuktikan konsistensinya sendiri di dalam sistem itu sendiri."
+# 6. [Teorema Ketidaklengkapan Kedua](https://kenji.blog/id/p/godels-incompleteness-theorems/) dan Akhir Impian [Hilbert](https://kenji.blog/id/p/hilbert/)
 
-Dinyatakan secara matematis, adalah sebagai berikut:
+Teorema ketidaklengkapan kedua menyatakan bahwa teori formal konsisten $F$ yang memiliki aritmetika cukup tidak dapat membuktikan kalimat standar $\mathrm{Con}(F)$ yang menyatakan konsistensinya sendiri, dengan syarat predikat keterbuktian yang diaritimatisasi memenuhi kondisi derivabilitas yang diperlukan teorema tersebut.
 
-$$ \text{Con}(F) \implies \neg \text{Prov}( \lceil \text{Con}(F) \rceil ) $$
+$$ F \nvdash \mathrm{Con}(F) $$
 
-Di sini, $\text{Con}(F)$ adalah rumus logis yang mewakili bahwa sistem aksioma $F$ konsisten. Jika sistem $F$ dapat membuktikan konsistensinya sendiri, sistem itu sebenarnya tidak konsisten.
+Ini adalah pernyataan metateoretis: “$F$ tidak membuktikan $\mathrm{Con}(F)$.” Hasilnya bergantung pada cara keterbuktian dan kalimat konsistensi diformalkan, sehingga kondisi derivabilitas yang sesuai sangat penting. Pernyataan singkat bahwa teori akan tidak konsisten jika membuktikan konsistensinya sendiri mengabaikan kondisi tersebut.
 
-Teorema Ketidaklengkapan Kedua adalah hukuman mati mutlak bagi Program [Hilbert](https://kenji.blog/id/p/hilbert/). Impian besar [Hilbert](https://kenji.blog/id/p/hilbert/) untuk membuktikan konsistensi matematika sepenuhnya dari dalam matematika itu sendiri terbukti mustahil secara prinsip. Kebenaran yang mendalam telah ditetapkan di sini: matematika tidak dapat menjamin keamanan fondasinya sendiri dengan kekuatannya sendiri.
+Hal ini membatasi program konsistensi Hilbert untuk aritmetika, tetapi tidak menutup kemungkinan membuktikan konsistensi $F$ dalam teori eksternal yang lebih kuat.
 
-# 7. Kontribusi terhadap Hipotesis Kontinum dan Semesta yang Dapat Dikonstruksi (L)
+Sumber: [Stanford Encyclopedia of Philosophy: Gödel’s Incompleteness Theorems, §3.2](https://plato.stanford.edu/entries/goedel-incompleteness/#3.2).
 
-Bahkan setelah teorema ketidaklengkapan, pencarian intelektual Gödel tidak berhenti. Ia memecahkan "[Hipotesis Kontinum](/id/p/continuum-hypothesis/)," masalah yang lama belum terpecahkan dalam teori himpunan dan yang pertama dari 23 masalah [Hilbert](https://kenji.blog/id/p/hilbert/). Diusulkan oleh Cantor, hipotesis ini mengemukakan bahwa "tidak ada himpunan yang kardinalitasnya berada di antara bilangan bulat (tak terhingga yang dapat dihitung) dan bilangan riil (kontinum)."
+# 7. Kontribusi terhadap [Hipotesis Kontinum](https://kenji.blog/id/p/continuum-hypothesis/) dan Semesta yang Dapat Dikonstruksi (L)
 
-$$ 2^{\aleph_0} = \aleph_1 $$
+Setelah **teorema ketidaklengkapan**, Gödel melanjutkan penelitian teori himpunan. Hipotesis Kontinuum (CH), masalah pertama Hilbert, menyatakan bahwa tidak ada kardinalitas yang terletak ketat di antara tak hingga terhitung $\aleph_0$ dan kardinalitas bilangan real $2^{\aleph_0}$. Ini setara dengan $2^{\aleph_0}=\aleph_1$.
 
-Pada tahun 1940, Gödel memperkenalkan konsep revolusioner "Semesta yang dapat dikonstruksi (L)." Ini adalah model yang dibangun dengan mengumpulkan secara sistematis hanya elemen-elemen yang dapat didefinisikan secara logis dari himpunan yang ada. Gödel membuktikan bahwa jika teori himpunan Zermelo-Fraenkel (ZF) konsisten, maka sistem yang diperoleh dengan menambahkan Aksioma Pilihan (AC) dan [Hipotesis Kontinum](/id/p/continuum-hypothesis/) Umum (GCH) ke dalamnya juga konsisten. Ini menunjukkan bahwa [hipotesis kontinum](/id/p/continuum-hypothesis/) tidak bertentangan dengan aksioma matematika saat ini. Kemudian, pada tahun 1963, Paul Cohen menggunakan teknik yang disebut *forcing* untuk membuktikan bahwa "negasi dari [hipotesis kontinum](/id/p/continuum-hypothesis/)" juga konsisten, sehingga secara definitif menetapkan bahwa [hipotesis kontinum](/id/p/continuum-hypothesis/) adalah proposisi independen dari ZFC.
+Alam semesta konstruktibel $L$ dibangun melalui tahapan ordinal: pada tahap penerus, ia mengumpulkan himpunan bagian yang dapat didefinisikan atas tahap sebelumnya; pada tahap limit, ia mengambil gabungan tahap-tahap terdahulu.
+
+Dengan menggunakan alam semesta konstruktibel $L$, Gödel menunjukkan bahwa jika ZF konsisten, sistem yang diperoleh dengan menambahkan aksioma pilihan (AC) dan Hipotesis Kontinuum Umum (GCH) juga konsisten. Ini adalah hasil konsistensi relatif, bukan bukti CH itu sendiri.
+
+Pada 1963, Paul Cohen menggunakan forcing untuk menunjukkan bahwa jika ZFC konsisten, ZFC yang ditambah negasi CH juga konsisten. Jika digabungkan, hasil Gödel dan Cohen menunjukkan bahwa CH independen dari ZFC, dengan asumsi ZFC konsisten.
+
+Sumber primer: Gödel (1938), [The Consistency of the Axiom of Choice and of the Generalized Continuum-Hypothesis](https://pmc.ncbi.nlm.nih.gov/articles/PMC1077160/); Gödel (1940), [The Consistency of the Continuum Hypothesis](https://press.princeton.edu/books/paperback/9780691079271/consistency-of-the-continuum-hypothesis); Cohen (1963), [The Independence of the Continuum Hypothesis](https://pmc.ncbi.nlm.nih.gov/articles/PMC221287/).
 
 # 8. Pengasingan ke Amerika dan Persahabatan dengan Einstein
 
-Ketika Adolf Hitler merebut kekuasaan di Jerman pada tahun 1933, situasi politik di Eropa memburuk dengan cepat. Menyusul aneksasi Austria (Anschluss) oleh Nazi Jerman pada tahun 1938, situasi di Universitas Wina berubah total, dan Gödel menghadapi ancaman wajib militer yang akan segera terjadi. Bersama istrinya Adele, ia melakukan perjalanan yang melelahkan, melintasi Uni Soviet melalui Kereta Api Trans-Siberia dan melintasi Samudra Pasifik untuk mencari suaka di Amerika Serikat.
+Setelah Anschluss 1938, ketika Jerman Nazi mencaplok Austria, Gödel khawatir akan diwajibkan masuk dinas militer dan mengajukan visa Amerika Serikat. Ia dan istrinya, Adele, berangkat pada akhir 1939, menempuh perjalanan dengan Kereta Api Trans-Siberia dan kapal, lalu tiba di San Francisco pada 4 Maret 1940. Mereka menetap di Princeton, tempat Gödel melanjutkan pekerjaannya di Institute for Advanced Study (IAS).
 
-Ia menetap di Institute for Advanced Study (IAS) di Princeton, New Jersey. Di sinilah Gödel mengembangkan ikatan intelektual yang mendalam dengan Albert Einstein, fisikawan terbesar abad ke-20. Seorang ahli logika dan seorang fisikawan, Gödel yang introvert dan neurotik, serta Einstein yang ceria dan ekstrovert. Meskipun kepribadian dan bidang penelitian mereka sangat berbeda, mereka menjadi pemandangan legendaris di Princeton, berjalan bersama ke Institut hampir setiap hari, berbincang mendalam dalam bahasa Jerman.
+Di Princeton, Gödel menjalin persahabatan erat dengan Albert Einstein. Mereka sering berjalan bersama menuju dan pulang dari Institut, sambil berbicara dalam bahasa Jerman tentang relativitas dan filsafat. Ucapan terkenal yang dikaitkan dengan Einstein—bahwa satu-satunya alasan ia pergi ke Institut adalah untuk berjalan pulang bersama Gödel—tidak didukung di sini oleh sumber primer yang dapat diandalkan, sehingga tidak dikutip.
 
-Di tahun-tahun terakhirnya, Einstein dikenal pernah berucap, "Saya pergi ke Institut hanya demi hak istimewa bisa berjalan pulang bersama Gödel." Keduanya terlibat dalam diskusi mendalam tentang ketidaklengkapan mekanika kuantum, sifat fundamental waktu, serta politik dan filsafat.
+Sumber: [biografi Institute for Advanced Study](https://www.ias.edu/kurt-g%C3%B6del-life-work-and-legacy) dan [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/goedel/).
 
-# 9. Metrik Gödel: Penemuan Semesta dengan Waktu Mundur
+# 9. Metrik Gödel: Alam Semesta Berotasi dengan Kurva Waktu Tertutup
 
-Terinspirasi oleh interaksinya dengan Einstein, Gödel membenamkan dirinya dalam studi relativitas umum. Pada tahun 1949, untuk ulang tahun Einstein yang ke-70, Gödel mempersembahkan kepadanya sebuah solusi pasti untuk persamaan medan Einstein, yang kemudian dikenal sebagai "Metrik Gödel" atau semesta Gödel.
+Gödel mempelajari relativitas umum ketika ia dan Einstein sama-sama terkait dengan Institute for Advanced Study. Pada 1949, makalahnya “An Example of a New Type of Cosmological Solutions of Einstein’s Field Equations of Gravitation” terbit dalam edisi khusus Reviews of Modern Physics yang didedikasikan untuk ulang tahun Einstein ke-70. Makalah itu menyajikan solusi eksak yang menggambarkan alam semesta berotasi.
 
-Model kosmologis ini menggambarkan alam semesta yang berputar secara keseluruhan dan memiliki konstanta kosmologis negatif yang sesuai. Fitur yang paling menakjubkan adalah bahwa di alam semesta ini, ada "kurva mirip waktu tertutup". Artinya, ia membuktikan secara matematis bahwa perjalanan waktu ke masa lalu secara teoritis mungkin dilakukan tanpa materi yang melebihi kecepatan cahaya.
+Model kosmologis ini memiliki rotasi global dan konstanta kosmologis negatif, serta memuat kurva mirip-waktu tertutup. Dalam solusi khusus relativitas umum ini, lintasan mirip-waktu dapat kembali ke masa lalunya sendiri. Hal itu tidak membuktikan bahwa perjalanan waktu mungkin secara fisik di alam semesta kita.
 
-Einstein sendiri tidak bisa menyembunyikan kebingungan dan keterkejutannya bahwa teorinya sendiri mengizinkan perjalanan waktu ke masa lalu, tetapi penalaran matematis Gödel sempurna. Dari hasil ini, Gödel menarik kesimpulan filosofis bahwa "konsep waktu bukanlah realitas fisik yang objektif, melainkan sekadar ilusi subjektif manusia," dengan demikian menawarkan pertahanan terhadap idealisme Kantian berdasarkan fisika.
+Gödel menghubungkan solusi ini dengan pertanyaan filosofis tentang berlalunya waktu secara objektif. Keberadaan kurva mirip-waktu tertutup tidak dengan sendirinya membuktikan bahwa waktu adalah ilusi subjektif; itu merupakan tafsiran filosofis, bukan kesimpulan fisika yang diturunkan dari solusi tersebut saja.
 
 ```mermaid
 flowchart LR
-    A["Persamaan Medan Relativitas Umum"] -->|"Penerapan Model Alam Semesta Berputar"| B["Penurunan Metrik Gödel"]
-    B -->|"Distorsi Ekstrem Ruang-Waktu"| C["Eksistensi Kurva Waktu Tertutup"]
-    C -->|"Pembentukan Loop Kausalitas"| D["Kemungkinan Perjalanan Waktu ke Masa Lalu"]
-    D -->|"Interpretasi Filosofis"| E["Penolakan Realitas Waktu Objektif"]
+    A["Persamaan medan Einstein"] -->|"Menyusun solusi yang berotasi"| B["Solusi alam semesta berotasi Gödel"]
+    B -->|"Ruang-waktu yang ditentukan solusi"| C["Kurva waktu tertutup ada"]
+    C -->|"Di dalam solusi ini"| D["Lintasan mirip waktu dapat kembali ke peristiwa yang lebih awal"]
+    D -->|"Batas kesimpulan"| E["Solusi ini saja tidak membuktikan hal tersebut di alam semesta kita ataupun perjalanan waktu yang dapat diwujudkan"]
 ```
+
+Sumber: Gödel, [An Example of a New Type of Cosmological Solutions of Einstein’s Field Equations of Gravitation (1949)](https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.21.447); Ellis and Hájek, [Contributions of K. Gödel to Relativity and Cosmology](https://doi.org/10.1017/9781316716939.004).
 
 # 10. Filsafat dan Bukti Ontologis tentang Keberadaan Tuhan
 
-Gödel bukan sekadar matematikawan murni tetapi juga pemikir filosofis yang mendalam. Ia sangat mendukung Platonisme, seperti yang disebutkan sebelumnya, dan sangat mengabdikan diri pada filsafat [Gottfried Leibniz](https://kenji.blog/id/p/leibniz/). Ia percaya bahwa dunia dibangun secara logis dan rasional seutuhnya, dan bahwa tidak ada yang namanya kebetulan.
+Gödel membela Platonisme matematika: baginya, kebenaran matematika bersifat objektif dan tidak bergantung pada definisi atau konstruksi kita.
 
-Salah satu puncak penjelajahan filosofisnya adalah formalisasi "Bukti Ontologis Keberadaan Tuhan" dalam istilah-istilah logika. Dengan menggunakan logika modal (logika yang berurusan dengan keniscayaan dan kemungkinan), Gödel secara ketat merekonstruksi pembuktian Tuhan yang dicoba oleh Anselmus dan Leibniz ke dalam format matematis. Ia mengaksiomakan konsep "sifat-sifat positif" dan berusaha membuktikan secara matematis bahwa entitas yang memiliki semua sifat positif (Tuhan), jika ia ada di dunia yang mungkin, pasti juga ada di semua dunia yang niscaya.
+Dengan mengambil inspirasi dari argumen yang terkait dengan Anselmus, Leibniz, dan pemikir lain, ia memformalkan argumen ontologis dalam logika modal orde tinggi menggunakan aksioma tentang “sifat positif”. Kesimpulan formalnya adalah bahwa, berdasarkan premis dan prinsip modal yang digunakan, suatu entitas yang memenuhi definisi “serupa Tuhan” ada secara niscaya.
 
-Bukti tersebut mencakup rumus-rumus dalam logika modal seperti:
+Kesimpulan itu bergantung pada aksioma dan asumsi modal yang dipakai. Apakah premis kemungkinan dan definisi “sifat positif” dapat diterima merupakan pertanyaan terpisah. Gödel tidak menerbitkan argumen itu sendiri; sebuah manuskrip sekitar tahun 1970 dan versi berbeda yang disusun Dana Scott kemudian dipelajari dan diterbitkan.
 
-$$ P( \text{God} ) \implies \Box \exists x \; \text{God}(x) $$
+Sebuah studi formal pada 2025 melaporkan bahwa aksioma dan definisi Gödel dalam manuskrip 1970 tidak konsisten sebagaimana disajikan; studi tersebut membahas sistem yang telah dimodifikasi dan versi Scott yang berbeda secara terpisah.
 
-Di sini, $\Box$ menunjukkan "niscaya benar bahwa." Semasa hidupnya, ia menyimpan bukti ini dalam buku catatan pribadinya dan tidak pernah menerbitkannya, tetapi bukti tersebut ditemukan setelah kematiannya dan memicu perdebatan besar di titik temu antara logika dan teologi.
+Sumber: [kajian atas versi Gödel dan Scott (2025)](https://link.springer.com/article/10.1007/s00605-025-02078-x) dan [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/ontological-arguments/#Gode).
 
-# 11. Warisan untuk Turing dan Ilmu Komputer
+# 11. Warisan untuk [Turing](/id/p/turing/) dan Ilmu Komputer
 
-[Teorema ketidaklengkapan Gödel](/id/p/godels-incompleteness-theorems/) dan gagasan tentang penomoran Gödel berdampak langsung dan mendalam pada kelahiran teori komputasi. Matematikawan Inggris [Alan Turing](https://kenji.blog/id/p/turing/) menerapkan logika Gödel untuk menyusun model komputasi abstrak yang dikenal sebagai "Mesin Turing," dan membuktikan bahwa ada masalah yang tidak dapat diselesaikan oleh algoritma apa pun (*[Halting Problem](https://kenji.blog/id/p/turing-machine-computability/)* atau [Masalah Penghentian](/id/p/halting-problem/)). Sekitar waktu yang sama, Alonzo Church mencapai kesimpulan serupa menggunakan [kalkulus lambda](/id/p/lambda-calculus-functional-programming/).
+Teorema ketidaklengkapan Gödel merupakan bagian dari latar historis teori komputabilitas. Namun, Turing tidak sekadar menerapkan logika Gödel untuk menciptakan mesin Turing. Ia merumuskan model komputasinya sendiri dan, dalam makalah tahun 1936, menunjukkan bahwa Entscheidungsproblem tidak memiliki solusi umum. Turing secara eksplisit membedakan hasil ini dari hasil Gödel tentang pernyataan yang independen dalam suatu sistem formal. Pada masa yang hampir sama, Alonzo Church memperoleh hasil ketakterputusan terkait dengan kalkulus lambda. Lihat juga [masalah penghentian](/id/p/halting-problem/) dan [kalkulus lambda](/id/p/lambda-calculus-functional-programming/).
 
-Saat ini, teorema Gödel juga sering dikutip dalam perdebatan mengenai batas-batas kecerdasan buatan (AI). Fisikawan Roger Penrose mengusulkan "Argumen Penrose-Gödel," yang menyatakan bahwa "meskipun mesin (AI) mengikuti algoritma dan dengan demikian terikat oleh teorema ketidaklengkapan, intuisi manusia dapat melihat kebenaran, yang berarti bahwa kesadaran manusia didasarkan pada proses yang tidak dapat dikomputasi." Perdebatan tentang apakah AI benar-benar dapat melampaui kecerdasan manusia terus memicu diskusi yang intens hingga hari ini.
+Roger Penrose kemudian mengembangkan argumen yang mengaitkan ketidaklengkapan dengan pertanyaan apakah pemikiran manusia dapat dikomputasi. Premisnya diperdebatkan, termasuk konsistensi sistem formal yang dimodelkan dan apakah manusia dapat mengenali kebenaran kalimat Gödel-nya. Teorema ketidaklengkapan saja tidak membuktikan bahwa pemikiran manusia tidak dapat dikomputasi ataupun menetapkan batas tertentu bagi AI.
 
-# 12. Paranoia di Masa Tua dan Akhir yang Tragis
+Sumber: [Turing (1936), *On Computable Numbers*](https://www.cs.virginia.edu/~robins/Turing_Paper_1936.pdf), [Church (1936), *An Unsolvable Problem of Elementary Number Theory*](https://ics.uci.edu/~lopes/teaching/inf212W12/readings/church.pdf), dan [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/goedel-incompleteness/).
 
-Meskipun memiliki kecerdasan logika yang luar biasa, pikiran Gödel sangat rapuh. Sepanjang hidupnya, ia menderita hipokondria dan paranoia yang parah. Terutama di tahun-tahun terakhirnya, ia tersiksa oleh ketakutan obsesif bahwa "seseorang berusaha meracuniku."
+# 12. Tahun-Tahun Terakhir dan Kematian
 
-Ia hanya akan memakan makanan yang disiapkan dan dicicipi sendiri oleh istrinya Adele, yang sangat ia percayai. Namun, pada akhir tahun 1977, Adele jatuh sakit parah dan harus dirawat di rumah sakit dalam waktu yang lama, meninggalkan Gödel tanpa seorang pun yang mengurus makanannya. Lumpuh oleh teror akan diracuni, ia menolak makan sama sekali. Pada tanggal 14 Januari 1978, ia meninggal dunia di tempat tidurnya di Rumah Sakit Princeton.
-
-Penyebab resmi kematiannya adalah "kekurangan gizi dan kelaparan yang disebabkan oleh gangguan kepribadian." Konon, pada saat kematiannya, berat badannya hanya 29 kg. Akal logika terbesar dalam sejarah manusia menemui akhir yang sangat tragis, nyawanya direnggut oleh ketakutan yang paling tidak masuk akal.
+Setelah mengalami pendarahan parah akibat ulkus duodenum, Gödel menjalani diet yang sangat ketat dan kehilangan banyak berat badan. Pada tahun-tahun terakhirnya, ia yakin bahwa dirinya akan diracun, sehingga istrinya, Adele, mencicipi makanannya. Setelah Adele dirawat di rumah sakit, Gödel menolak makan, sebagaimana dicatat dalam [biografi MacTutor](https://mathshistory.st-andrews.ac.uk/Biographies/Godel/). [Biografi Institute for Advanced Study](https://www.ias.edu/kurt-g%C3%B6del-life-work-and-legacy) menyatakan bahwa gangguan pencernaan dan terutama penolakannya untuk makan berujung pada kematiannya, serta mencatat tanggal 14 Januari 1978 di Princeton. Secara terpisah, [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/goedel/) melaporkan bahwa surat kematiannya mencatat “kelaparan dan kelemahan akibat gangguan kepribadian.” Ini adalah laporan tentang isi surat kematian, yang dibedakan dari uraian biografis mengenai peristiwanya.
 
 # 13. Kesimpulan: Pencari Kebenaran Abadi
 
-[Kurt Gödel](https://kenji.blog/id/p/godel/) adalah seorang jenius eksentrik yang mencapai paradoks tertinggi: membuktikan secara matematis batasan-batasan kecerdasan itu sendiri. Dengan menyajikan kebenaran mendalam bahwa "kita tidak dapat membuktikan segala sesuatunya secara logis sampai tuntas," ia secara paradoks memberikan perluasan tak terbatas ke alam pengetahuan manusia.
+Karya Gödel memperjelas batas tentang apa yang dapat dibuktikan dalam sistem formal yang mampu menyatakan aritmetika yang memadai, dan meninggalkan pengaruh besar pada logika serta fondasi matematika. Teorema kelengkapannya, hasil konsistensi relatif dalam teori himpunan, kajiannya tentang relativitas umum, dan sumbangannya pada filsafat matematika terus dibahas dalam bidang-bidang yang berbeda.
 
-Pencapaiannya, yang mencakup matematika, logika, filsafat, fisika, dan ilmu komputer, telah melampaui batas-batas disiplin ilmu untuk menjadi fondasi ilmu pengetahuan modern. Selama umat manusia terus mencari pengetahuan, cahaya cemerlang yang ditinggalkan oleh Gödel—seorang pria yang menatap tanpa henti ke dalam jurang logika dan kebenaran alam semesta—tidak akan pernah pudar.
+Untuk memahami karya-karya tersebut, asumsi setiap teorema perlu dibedakan dari penafsiran filosofis yang dibangun di atasnya. Karya Gödel tetap menjadi titik awal penting untuk memikirkan kekuatan sekaligus batas pembuktian matematika.

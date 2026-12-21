@@ -1,24 +1,101 @@
 {
   "version": 1,
   "article": "post/garbage-collection-history-zgc",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-21",
   "status": "in_progress",
   "editions": 14,
-  "source": "index.md",
-  "translations": 12,
+  "source": {
+    "path": "index.md",
+    "sha256": "9fed31f00a1bfb6d8df8b75c2988d98fbd6872449d0c013a4fc7b8f1c26d231e"
+  },
+  "translations": {
+    "index.ar.md": {
+      "path": "index.ar.md",
+      "sha256": "2d4dd3099bc91cda02d59e1bc8da153c6cf24bc58281e12edef47611df00e975"
+    },
+    "index.de.md": {
+      "path": "index.de.md",
+      "sha256": "77e3d5d71d5f5a6f14b4394aaa5e9a477abf1c4b9853f0de5aec05c9d5f13713"
+    },
+    "index.en.md": {
+      "path": "index.en.md",
+      "sha256": "1809e2e48dc6b6f4e8f468bc7a5cb4a81757201e61dad2e8894c8c49f35e8c4e"
+    },
+    "index.es.md": {
+      "path": "index.es.md",
+      "sha256": "d10f3001ad9ff524b0f3394bf5b44ff2cbf1f84ef22796e8ef34adeb67d303cf"
+    },
+    "index.fr.md": {
+      "path": "index.fr.md",
+      "sha256": "dc458d803cbc89c9fc4aaf1e498ae1fc0b8f741e6ccbdffeba349bab63bc1716"
+    },
+    "index.hi.md": {
+      "path": "index.hi.md",
+      "sha256": "22691c1b980a95929311f594bd1b3c5f3a0821f784344db293c163264758ebdd"
+    },
+    "index.id.md": {
+      "path": "index.id.md",
+      "sha256": "636fdefeda60e3682bcadd7a17d9ebb51af76f693b52bd8c302f8ab78ecb4dad"
+    },
+    "index.ko.md": {
+      "path": "index.ko.md",
+      "sha256": "8c9663cbd601738dbad5586b64d9e5501e19c0f85c4910b6f2cfa4b2a50c0482"
+    },
+    "index.pt.md": {
+      "path": "index.pt.md",
+      "sha256": "f4069fea3798fad4e6cc53fa2e7dabadb482e6fa4800b6145096d66178ffa35f"
+    },
+    "index.ru.md": {
+      "path": "index.ru.md",
+      "sha256": "8991abe2ba707ad4b1a03a1f110b8c68dc4842016662fa5861e002d10f77d2fd"
+    },
+    "index.zh-cn.md": {
+      "path": "index.zh-cn.md",
+      "sha256": "6e82760e0f42a27d5348e309421c1de75241906ebed57154ceaced5747ef4781"
+    },
+    "index.zh-tw.md": {
+      "path": "index.zh-tw.md",
+      "sha256": "5305ddebca697df5813af10f093e0838f80642eed6b9ac6bf10da070d7449757"
+    }
+  },
   "completed": [
     "Corrected high-risk technical overclaims across source and 12 translations",
     "Verified 2 C code bodies match source across all translations after comment removal",
     "Confirmed nine primary-reference URLs appear across all 13 editions.",
     "Confirmed no internal Markdown links occur in the 13 editions; the six listed external reference URLs were present in the prior generated pages.",
     "Corrected section 3 in all 12 translations: removed unsupported quantified historical STW durations and the blanket claim that early collectors always stopped all application threads; retained the source’s collector/heap/application qualification.",
-    "Corrected section 3’s overbroad claim that Mark & Sweep underlies almost all advanced collectors; distinguished Go mark-sweep from V8 Major GC mark-compact and added primary references in all editions."
+    "Corrected section 3’s overbroad claim that Mark & Sweep underlies almost all advanced collectors; distinguished Go mark-sweep from V8 Major GC mark-compact and added primary references in all editions.",
+    "Completed a full local paragraph-by-paragraph meaning and terminology comparison for all 12 translations; rechecked section 2 on 2026-12-21 and updated current source/translation SHA-256 records in review.json.",
+    "Cross-checked section 2 against official Python, PHP, Swift, and C++ documentation; clarified cycle collector behavior and weak-reference design by implementation.",
+    "Rebuilt the isolated article slice on 2026-12-21; Hugo succeeded and rendered all 13 localized article routes, each containing the revised section 2 cycle-collection explanation.",
+    "Localized the reachability Mermaid diagram in all 13 editions to use compact numeric node labels; preserved meaning in the surrounding text and captions.",
+    "Rebuilt current content and used Edge/CDP to verify all 3 Mermaid diagrams render in all 13 editions (39 diagrams), no desktop overflow, and no overflow at 390px in English and Arabic with Arabic RTL."
   ],
   "pending": [
-    "Complete full line-by-line prose and terminology review in every edition",
-    "Review rendered diagrams and browser/accessibility output",
+    "Complete assistive-technology/accessibility review; Edge screenshot review covered English desktop and English/Arabic mobile, and CDP checked all 39 diagrams and mobile overflow.",
     "Obtain native-speaker review where available",
-    "Publish and check deployed pages",
-    "Rerun the isolated article build and render checks after the 2026-12-19 section 6/conclusion edits; prior HTML evidence is stale."
-  ]
+    "Publish and check deployed pages"
+  ],
+  "renderVerification": {
+    "date": "2026-12-21",
+    "browser": "Microsoft Edge headless with Chrome DevTools Protocol",
+    "desktopLocales": 13,
+    "mermaidPerEdition": 3,
+    "renderedDiagramCount": 39,
+    "mobileLocales": [
+      "en",
+      "ar"
+    ],
+    "viewport": "390x844",
+    "horizontalOverflow": false,
+    "rtl": "Arabic dir=rtl",
+    "visualFiles": [
+      ".tmp/zgc-en-cdp-mermaid.png",
+      ".tmp/zgc-mobile-diagram-1.png",
+      ".tmp/zgc-mobile-diagram-2.png",
+      ".tmp/zgc-mobile-diagram-3.png",
+      ".tmp/zgc-ar-mobile-cycle.png"
+    ],
+    "scope": "Local output only; no assistive-technology or deployed-page check."
+  }
 }

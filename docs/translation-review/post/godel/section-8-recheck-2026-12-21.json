@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "article": "post/godel",
+  "reviewedAt": "2026-12-21",
+  "reviewer": "Codex (AI)",
+  "scope": "Section 8 only: compared the Japanese source and all twelve current translations for the 1938 Anschluss context, visa and 1939–40 travel chronology, Princeton/I.A.S. work, Einstein friendship, and the attribution caveat. The article remains partially reviewed.",
+  "sectionHashMethod": "SHA-256 over the exact UTF-8 substring beginning at the # 8. heading and ending immediately before the # 9. heading.",
+  "source": {
+    "path": "content/post/godel/index.md",
+    "fullFileSha256": "5bf0df0ad638661af7e1f2342121f8f02ad0ec0aae251eb7f6ac38e54fc5f50c",
+    "sectionSha256": "e32ff7d56b167fa30507b28bc108ffd164f30178ee61d88377c76d782f07e538"
+  },
+  "translations": {
+    "index.ar.md": {
+      "fullFileSha256": "475085455893f8c38d2d0c89b01f8ca091163ace498ff412fbe2ff892cf6468f",
+      "sectionSha256": "c0845f606decd3a89d763a23457957ea8bece7025fc1f009ac17948c72fdd0d3"
+    },
+    "index.de.md": {
+      "fullFileSha256": "c974c9ffd6412785eded8b6eda3bd7c616878191c142fa538994fb16a22f0eec",
+      "sectionSha256": "2bd8c72ae3830e2be27e6f831189570df3fbfbfc3cfe4104ad2a76363de80bdd"
+    },
+    "index.en.md": {
+      "fullFileSha256": "ee9a2810fb554d4d5f347450781dcb6ed5d304e3cd04ee5a8a8be6718818c249",
+      "sectionSha256": "432c6f45399e0219de5a6e4d46134d12ec44c0f7d726b325f6d77f3da90e2e7e"
+    },
+    "index.es.md": {
+      "fullFileSha256": "54a7c413cc8c1159428f551a61e675b7c03a92ecb49e3405b39659d90c33d374",
+      "sectionSha256": "000103f3455e23d73d5983090dd684eab0e723e68c50cc517dcb92303475b49e"
+    },
+    "index.fr.md": {
+      "fullFileSha256": "d898909986c5785df153ac24f63b19ea7ed13f9a00b44a0fcc967ee8d45f9c3a",
+      "sectionSha256": "21c356727d004be0effbbcf4c86bca84fdcf7a1bb7f8781b9738fe85cf1491f5"
+    },
+    "index.hi.md": {
+      "fullFileSha256": "ade9a7f5df2294b3e368caa44d5d68708eee878e01f76809f54d6a40114e8b26",
+      "sectionSha256": "2e81001b91ef26c821680251d8fbc2b7b2b3d76088580d65b8e2d4bc04632958"
+    },
+    "index.id.md": {
+      "fullFileSha256": "84bfe6ad4a5017d499f6c0840d8c0ce68af64a9eb0f27c6886c97f07476cd7eb",
+      "sectionSha256": "628d8637c0900fdc5ce486b2975052c149271cde84a10146006df79bccd6d66b"
+    },
+    "index.ko.md": {
+      "fullFileSha256": "7cb16d8ebf9277e1455c4c119cd68b4c475aa2fefc9b6595c8d7e6455aa24e8b",
+      "sectionSha256": "c478cf72cd45dbd91afdf979edc88b6c7069a0c364845c6719a56bfeb57603f6"
+    },
+    "index.pt.md": {
+      "fullFileSha256": "08f8cb30bc094c5eb59a704713d70e613c95863918c13304f08894b42e3af54f",
+      "sectionSha256": "22b82e343099db43d7fc624592ca2cd0b5aee4272268c12d29330ee8ffc850c3"
+    },
+    "index.ru.md": {
+      "fullFileSha256": "4a650b78aee4267bb9c23b97e8a0f3ecee3afca9bccce0fcc2b88bd0d05f9ef9",
+      "sectionSha256": "c2c5f42abbed47bc2a10fe208f79a11024bdfba11b337b2b03ba2cab0298cacb"
+    },
+    "index.zh-cn.md": {
+      "fullFileSha256": "e6649ed6799982112404a86b4f508a31a4b44074d70f78a8700329cf173d57d2",
+      "sectionSha256": "113112af7ea785026431b20abd36b89a3282aaed4513595b277212047f56e407"
+    },
+    "index.zh-tw.md": {
+      "fullFileSha256": "eb76fd87f5785bbf312b7f3a7d631bca7a3b7dfa52c2ea5fe30b7e8ab43ec526",
+      "sectionSha256": "4fad2edafab010bd145f57b6b6fd40a2bbc0737a2b6cd58819238380ab1849db"
+    }
+  },
+  "findings": [
+    "Checked the visa application, late-1939 departure, Trans-Siberian route, March 4, 1940 San Francisco arrival, and Princeton/I.A.S. setting against the Institute for Advanced Study biography.",
+    "Aligned Japanese and Korean descriptions to state that Gödel and Einstein walked to and from the Institute.",
+    "Kept the Einstein saying as an explicitly unverified attribution rather than presenting it as a direct quotation or established fact."
+  ],
+  "references": [
+    {
+      "url": "https://www.ias.edu/kurt-g%C3%B6del-life-work-and-legacy",
+      "checked": "IAS biography reports Gödel’s visa application, late-1939 departure by Trans-Siberian railway and ship, arrival in San Francisco on March 4, 1940, and settlement in Princeton."
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/goedel/",
+      "checked": "SEP biographical entry used for context on Gödel’s life and association with the Institute for Advanced Study."
+    }
+  ],
+  "checks": {
+    "meaning": "Compared the travel, Princeton, Einstein-friendship, and quote-attribution claims across all thirteen editions.",
+    "terminology": "Checked the Anschluss, U.S. visa, Trans-Siberian railway, Institute for Advanced Study, and relativity terminology.",
+    "mathematics": "No formulas in section 8.",
+    "code": "No code in section 8.",
+    "links": "The IAS and SEP references are present in all thirteen generated article pages."
+  },
+  "buildVerification": {
+    "command": "hugo --contentDir .tmp/godel-review-sections1-3-20261221/content --destination .tmp/godel-review-sections1-3-20261221/public --cleanDestinationDir --minify --logLevel warn",
+    "hugo": "v0.139.0 extended",
+    "exitCode": 0,
+    "articleRoutes": 13,
+    "linkFailures": 0,
+    "warnings": [
+      "The isolated content slice omits search, archives, and JSON-home layouts.",
+      "Existing Portuguese theme translation-key warnings."
+    ],
+    "notChecked": [
+      "Full-site integration",
+      "Screen-reader accessibility",
+      "Deployed pages"
+    ]
+  },
+  "scopeIncomplete": true,
+  "remaining": [
+    "Rereview sections 9–13 in all twelve translations.",
+    "Complete article-wide citation, internal-link, and diagram checks.",
+    "Obtain native-language review and verify deployed pages after publication."
+  ],
+  "currentVersionHashMethod": "SHA-256 over canonical UTF-8 text (leading BOM removed; CRLF normalized to LF)."
+}

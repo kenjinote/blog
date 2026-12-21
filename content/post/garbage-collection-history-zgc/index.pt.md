@@ -48,7 +48,7 @@ void process_data() {
 }
 ```
 
-A maior vantagem dessa abordagem era o "controle" e a "performance". Os programadores podiam saber exatamente quando e onde a memória era alocada e quando era liberada, na precisão de milissegundos. Nos primeiros sistemas de computadores com severas restrições de hardware, esse controle absoluto era essencial.
+A maior vantagem dessa abordagem é o controle e o desempenho. Os programadores definem explicitamente quando a memória é alocada e liberada. Nos primeiros sistemas computacionais, sujeitos a fortes limitações de hardware, esse controle era especialmente importante.
 
 ### Os 3 Grandes Pecados Causados Pelo Gerenciamento Manual
 
@@ -80,14 +80,16 @@ Para lidar com esses problemas, conceitos como RAII (Resource Acquisition Is Ini
 
 A primeira grande abordagem para superar as limitações do gerenciamento manual de memória foi a "Contagem de Referências". Até hoje é amplamente utilizada em Python, PHP, Objective-C/Swift (ARC: Automatic Reference Counting) e `std::shared_ptr` de C++.
 
+Os detalhes de implementação variam. CPython e PHP usam coletores de ciclos além da contagem de referências. ARC de Swift/Objective-C e `std::shared_ptr` de C++ têm mecanismos diferentes, e seus modelos de propriedade não são idênticos.
+
 ### O Princípio Básico da Contagem de Referências
 
-O mecanismo de contagem de referências é muito simples. O cabeçalho de cada objeto possui um contador (contagem de referências) que indica "por quantas variáveis (ponteiros) este objeto está sendo referenciado atualmente".
+A descrição a seguir é um modelo simplificado. São contadas referências fortes, não a quantidade de variáveis. O local e a forma de atualização do contador dependem da implementação; ele pode ficar no cabeçalho do objeto ou em um bloco de controle de propriedade compartilhada.
 
 - Quando um objeto é recém-criado e atribuído a uma variável, o contador é definido como `1`.
 - Quando outra variável começa a referenciar o objeto, o contador é incrementado em `+1`.
 - Quando uma variável sai de escopo e a referência é perdida, o contador é decrementado em `-1`.
-- No momento em que o contador chega a `0`, é determinado que o objeto "não é mais referenciado por ninguém", e a memória é liberada imediatamente.
+- Quando a contagem de referências fortes chega a `0`, não restam referências fortes proprietárias e o objeto normalmente é destruído. Quando e como a memória é devolvida ao sistema operacional depende do alocador.
 
 ```mermaid
 graph TD;
@@ -100,13 +102,13 @@ graph TD;
 
 **Vantagens:**
 1. **Liberação Determinística:** Como a memória é liberada no instante em que as referências chegam a zero, o ciclo de vida dos recursos é fácil de prever.
-2. **Distribuição do Tempo de Pausa (Pause Time):** Como a carga da liberação de memória é distribuída ao longo da execução do programa, grandes tempos de pausa, como o "Stop-The-World (STW)" discutido posteriormente, são menos propensos a ocorrer.
+2. **Efeito no tempo de pausa (Pause Time):** A contagem de referências normalmente não exige uma fase STW que percorra todo o heap. Porém, as atualizações do contador e a destruição ao chegar a zero ocorrem durante a operação; liberações em cascata podem causar uma pausa longa.
 
 **Desvantagens:**
 1. **Sobrecarga de Atualização do Contador (Overhead):** Adicionar ou remover uma referência exige atualizar o contador. Se um objeto for compartilhado entre threads, operações atômicas ou outra sincronização podem ser necessárias, e esse custo pode afetar o desempenho.
-2. **Falha Fatal de Referência Circular (Circular Reference):** Essa é a maior fraqueza. Se o Objeto A referencia o Objeto B, e o Objeto B referencia o Objeto A, mesmo que nem A nem B estejam acessíveis de qualquer lugar do programa, os contadores nunca chegarão a `0` porque eles continuam referenciando um ao outro, resultando em um vazamento de memória permanente.
+2. **Referências circulares:** A contagem de referências sozinha não consegue recuperar um ciclo que deixou de ser alcançável externamente. É necessário um coletor de ciclos ou um desenho de propriedade que rompa ciclos de referências fortes.
 
-Para resolver a referência circular, os desenvolvedores precisam usar explicitamente "Referências Fracas (Weak References)", mas isso significa que "os desenvolvedores ainda devem estar cientes das dependências de memória", o que falha em ser uma automação completa.
+CPython e PHP também usam coletores de ciclos. Com ARC de Swift/Objective-C e `std::shared_ptr` de C++, referências fracas, como `std::weak_ptr`, podem ser necessárias para romper ciclos de referências fortes.
 
 ---
 
@@ -137,10 +139,12 @@ Como o nome sugere, o algoritmo consiste em duas fases.
 
 ```mermaid
 graph TD;
-    Root["Raiz do GC (GC Root)"] --> Obj1["Objeto 1 (Marcado)"];
-    Root --> Obj2["Objeto 2 (Marcado)"];
-    Obj1 --> Obj3["Objeto 3 (Marcado)"];
-    Obj4["Objeto 4 (Não Marcado / Lixo)"] --> Obj5["Objeto 5 (Não Marcado / Lixo)"];
+    Root["
+Raiz do GC
+"] --> Obj1["1"];
+    Root --> Obj2["2"];
+    Obj1 --> Obj3["3"];
+    Obj4["4"] --> Obj5["5"];
     Obj5 --> Obj4;
 ```
 *(No diagrama acima, os Objetos 4 e 5 possuem referência circular, mas como não podem ser alcançados pela Raiz do GC, eles são recuperados juntos como Lixo.)*
@@ -182,7 +186,7 @@ Com base nesta hipótese, o GC Geracional divide o heap logicamente em geraçõe
    Como existem muitos objetos de vida curta, pouquíssimos objetos sobrevivem na Geração Jovem. As cópias são completadas de forma extremamente rápida, mantendo o tempo de STW extremamente curto.
 
 2. **Geração Antiga (Old Generation / Tenured):**
-   É a área dos objetos longevos. Em coletores geracionais clássicos, a coleta da geração Old ou de todo o heap depende da ocupação, do espaço livre e das condições do coletor. A regra “Old cheia, então ocorre Full GC” é uma simplificação; o significado e os gatilhos de Major GC e Full GC variam conforme o coletor. Um Full GC pode levar tempo. O GC geracional busca reduzir a frequência de coleta da geração Old, mas a frequência real depende da aplicação e do coletor.
+   É a área dos objetos longevos. Em coletores geracionais clássicos, a coleta da geração Old ou de todo o heap depende da ocupação, do espaço livre e das condições do coletor. A regra “Old cheia, então ocorre Full GC” é uma simplificação; o significado e os gatilhos de Major GC e Full GC variam conforme o coletor. Um Full GC pode levar tempo. O GC geracional recupera objetos de vida curta na geração Young e busca reduzir a frequência de coleta da geração Old; a frequência real depende da aplicação e do comportamento do coletor.
 
 ```mermaid
 graph TD;
@@ -263,29 +267,28 @@ Nas configurações de 64 bits compatíveis, o esquema de ponteiros coloridos do
 
 Ao carregar uma referência de objeto, o código gerado pelo JIT/compilador aplica uma barreira de leitura para verificar os metadados do ponteiro. Ela usa instruções de máquina; não é uma pequena instrução assembly inserida dinamicamente em cada leitura do código-fonte.
 
-**Como Funciona a Barreira de Leitura:**
-1. As threads da aplicação leem os ponteiros.
-2. As "Cores (metadados)" do ponteiro são checadas.
-3. Se o objeto encontra-se no status "sendo transportado pelas re-posições (ou já posicionado numa outra via, porém o seu apontador em curso exibe ainda a localização antiga)" devido ao GC, é momento de intervenção da Barreira de Leitura.
-4. Ele adquire/checa o atual Endereço de repasse (Forwarding Table) gerenciado pelo ZGC para descobrir sua localidade definitiva correta.
-5. O ponteiro é diretamente atualizado em endereço com destino na nova localidade (Tratativa própria do método chamada: Auto-Cura / Self-Healing) entregando perfeitamente às aplicações, seus objetos nos novos endereços.
+**Como funciona a barreira de leitura:**
+1. A thread da aplicação lê um ponteiro.
+2. A barreira verifica a cor (metadados) desse ponteiro.
+3. Se o objeto estiver sendo movido pelo GC, ou já tiver sido movido enquanto o ponteiro ainda aponta para o endereço antigo, a barreira de leitura intervém.
+4. A barreira consulta a tabela de encaminhamento (Forwarding Table) mantida pelo ZGC e obtém o novo endereço correto.
+5. O próprio ponteiro é atualizado para o novo endereço (autocorreção, ou Self-Healing), e a aplicação recebe o objeto nesse endereço.
 
 Esse mecanismo de autocorreção permite que as threads da aplicação acessem o objeto correto enquanto as threads de GC o realocam. O guia da Oracle diz que as pausas do ZGC independem do tamanho do heap, mas isso não significa pausas idênticas para qualquer tamanho; processamento das raízes e carga também influenciam. O guia do Shenandoah no OpenJDK igualmente destaca que a varredura e atualização das raízes determinam grande parte das pausas.
 
 ### A Tecnologia Central de Shenandoah: Ponteiros de Brooks (Brooks Pointers)
 
-Liderado pela Red Hat, o Shenandoah GC também é hábil a desempenhar Reposicionamento Concorrente na mesma finalidade, entretanto emprega diferente estratégia de abordagem em uso.
+O Shenandoah GC, desenvolvido principalmente pela Red Hat, também realiza a realocação concorrente, mas usa uma abordagem diferente.
 
-Shenandoah acrescenta à cabeça do espaço total de todos os objetos os assim chamados **Ponteiros de Brooks (Brooks Pointer)** a título referencial de transferência (Forwarding).
-Quando em repouso habitual, o local aponta de fato "para ele mesmo". Ao acontecer porém do GC engatilhar a transição/cópia dos objetos em área nova, esse tal antigo ponteiro Brooks da velha versão de objetos sofre de substituição, a reescrita (Atômica), informando destarte agora, em nova localidade o local exato rumo ao "endereço recém construído aos objetos na nova zona".
+O Shenandoah coloca antes do cabeçalho de cada objeto um ponteiro de encaminhamento chamado **ponteiro de Brooks (Brooks Pointer)**. Em condições normais, esse ponteiro aponta para o próprio objeto. Quando o GC começa a copiá-lo para uma nova região, o ponteiro de Brooks do objeto antigo é atualizado atomicamente para apontar para o novo objeto.
 
-Por decorrência destas ações durante os processamentos de leitura ou gravação conduzidos pelos objetos das aplicações, as mesmas fazem sempre travessias contínuas mediando a estes trânsitos aos ponteiros Brooks (Barreira de leitura - barreira de escrita); este mecanismo proporciona o redirecionamento com total acessibilidade contínua – transparente a seu novo local (seja nas instâncias ou processos da própria ação da transição em acontecimento).
+Quando a aplicação lê ou grava um objeto, o acesso passa pelo ponteiro de Brooks, por meio de barreiras de leitura e escrita. Assim, mesmo durante a realocação, o acesso é direcionado de forma transparente ao novo objeto.
 
 ---
 
 ## Conclusão: O Futuro do Gerenciamento de Memória
 
-Com os tempos conturbados e o caótico histórico propiciado no surgimento pelas tratativas de C por meio dos comandos `malloc/free`, e vindo depois os métodos primórdios criados baseados aos Mark-and-Sweep do LISP; então percorremos e vimos a expansões das épocas gloriosas ao mercado pelas versões suportadas Geracionais. Mais tarde amadurecendo-nos às capacidades monumentais das demandas gerando respostas em Heaps enormes (G1GC), culminamos destarte sobre inovações estupendas em limitações aos atrasos baixos extremos da contemporaneidade do mundo: Shenandoah e ZGC.
+A história começou na era caótica do gerenciamento manual com `malloc/free` em C, passou pelo Mark & Sweep introduzido com o LISP e pelo GC geracional que sustentou aplicações corporativas, avançou para o G1GC, voltado a heaps grandes, e chegou ao ZGC e ao Shenandoah, projetados para baixa latência.
 
 A história da coleta de lixo também reflete o esforço para lidar com a complexidade do software. Os coletores modernos aproveitam avanços de hardware e algoritmos para executar grande parte do trabalho em paralelo e manter as pausas curtas. Pausas breves ainda podem ocorrer para processar raízes e coordenar threads; portanto, não é correto dizer que já existe um GC totalmente concorrente e sem pausas.
 

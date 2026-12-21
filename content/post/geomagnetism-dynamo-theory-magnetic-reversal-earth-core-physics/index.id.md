@@ -71,6 +71,8 @@ Metode seismologi mengungkap struktur interior Bumi:
 
 Pada tekanan jutaan atmosfer, besi cair di inti luar memiliki viskositas kinematik sekitar $10^{-6} \, \text{m}^2/\text{s}$, <strong>sama encernya dengan air keran biasa</strong>. Inti luar adalah samudra logam cair penghantar listrik yang terus bergolak hebat.
 
+
+Perbandingan dengan air hanya perkiraan: $10^{-6}\,\mathrm{m^2/s}$ adalah estimasi viskositas kinematik molekuler, bukan hasil pengukuran langsung di inti. Transport efektif akibat turbulensi dapat berbeda.
 ---
 
 ## 3. Magnetohidrodinamika dan Teori Dinamo
@@ -83,6 +85,8 @@ dengan difusivitas magnetik $\eta = \frac{1}{\mu_0 \sigma}$.
 
 Jika fluida berhenti bergerak, medan magnet Bumi akan punah akibat disipasi Ohm dalam waktu <strong>20.000 tahun</strong>. Namun karena bilangan Reynolds magnetik $R_m \sim 100\text{–}1000 \gg 1$, berlaku <strong>teorema pembekuan garis gaya magnet Alfvén</strong>: garis-garis magnetik terikat pada fluida, ditarik, dipelintir, dan terus diperkuat.
 
+
+Waktu peluruhan bebas sekitar 20.000 tahun merupakan perkiraan dengan asumsi konduktivitas dan skala Bumi tertentu. Penguatan induktif bergantung pada aliran dan kondisi batas; gerakan saja tidak menjamin dinamo yang bertahan sendiri.
 ---
 
 ## 4. Siklus $\alpha$-$\omega$: Peran Rotasi Planet
@@ -102,13 +106,15 @@ flowchart LR
 1. <strong>Efek $\omega$:</strong> Rotasi diferensial meregangkan garis gaya utara-selatan mengitari sumbu rotasi, menciptakan <strong>medan toroidal</strong> horizontal ratusan Gauss di dalam inti.
 2. <strong>Efek $\alpha$:</strong> Aliran apung panas mengalami <strong>gaya Coriolis</strong> dan membentuk pusaran spiral pembuka tutup botol (<strong>kolom Taylor</strong>). Pusaran ini memuntir medan toroidal sebesar 90 derajat, meregenerasi <strong>medan dipol poloidal</strong> utara-selatan.
 
+
+Siklus α–ω adalah gambaran konseptual teori medan rata-rata. Aliran dan medan nyata di inti bersifat tiga dimensi dan lebih rumit; gaya Coriolis tidak begitu saja memutar setiap garis medan sebesar tepat 90°. Berbagai mekanisme dinamo masih diteliti.
 ---
 
 ## 5. Rekaman Fosil Batuan: Pembalikan Kutub dan Tahap Chibanian
 
 Ketika lava mendingin melintasi titik Curie, mineral magnetik merekam arah medan magnet saat itu (<strong>magnetisasi sisa termal</strong>).
 
-Pada tahun 1929, geofisikawan Jepang <strong>Motonori Matsuyama</strong> menemukan basal purba dengan arah magnet terbalik dan mengusulkan bahwa <strong>medan magnet Bumi berbalik arah secara berkala</strong>. Zaman terbalik antara 774 ribu hingga 2,58 juta tahun lalu dinamai <strong>Zaman Matsuyama</strong>. Pola belang magnetik simetris di dasar laut kemudian membuktikan kebenaran tektonik lempeng.
+Pada 1906, Bernard Brunhes melaporkan lava di Prancis yang kemagnetannya berlawanan dengan arah medan saat ini. Pada 1929, geofisikawan Jepang <strong>Motonori Matsuyama</strong> meneliti batuan vulkanik yang lebih tua dan menyimpulkan bahwa medan Bumi berpolaritas terbalik pada awal Kuarter. Hal ini tidak membuktikan bahwa pembalikan terjadi secara berkala dengan interval tetap. Zaman terbalik antara 774 ribu hingga 2,58 juta tahun lalu dinamai <strong>Zaman Matsuyama</strong>. Pola belang magnetik simetris di dasar laut kemudian membuktikan kebenaran tektonik lempeng.
 
 Pada tahun 2020, IUGS meresmikan kala <strong>Chibanian (Kala Chiba)</strong> di Prefektur Chiba, Jepang, yang merekam pembalikan kutub terakhir (batas Matuyama-Brunhes 774.000 tahun lalu) dengan resolusi stratigrafi sempurna.
 
@@ -116,14 +122,39 @@ Pada tahun 2020, IUGS meresmikan kala <strong>Chibanian (Kala Chiba)</strong> di
 
 ## 6. Simulasi Komputer: Dinamika Kaos Pembalikan
 
-Pada tahun 1995, Gary Glatzmaier dan Paul Roberts menyimulasikan geodinamo di superkomputer selama 300.000 tahun. Terbukti bahwa <strong>turbulensi non-linear fluida inti</strong> dapat menyebabkan dipol runtuh spontan hingga 80-90%, memicu fase multipol acak sebelum mengorganisasi diri kembali ke polaritas terbalik.
+Pada 1995, Gary Glatzmaier dan Paul Roberts menerbitkan simulasi geodinamo tiga dimensi yang konsisten-mandiri. Model mempertahankan medan magnet selama lebih dari 40.000 tahun dan kemudian menghasilkan pembalikan. Simulasi ini menunjukkan bahwa pembalikan dapat terjadi tanpa pemicu eksternal; simulasi ini tidak membuktikan bahwa pembalikan selalu terjadi atau selalu melalui mekanisme yang sama.
 
 ---
 
 ## 7. Perisai Pelindung Kehidupan: Magnetosfer
 
-Di luar angkasa, <strong>gaya Lorentz $\mathbf{F} = q(\mathbf{v} \times \mathbf{B})$</strong> menangkis angin matahari supersonik pada jarak 65.000 km dari permukaan Bumi. Partikel yang tertangkap membentuk <strong>sabuk radiasi Van Allen</strong> dan menciptakan pemandangan indah <strong>aurora</strong> di kutub.
+Medan magnet Bumi mengubah interaksi angin matahari dengan atmosfer atas dan membentuk <strong>magnetosfer</strong>. Untuk partikel bermuatan $q$ dengan kecepatan $\mathbf{v}$, gaya Lorentz adalah $\mathbf{F}=q(\mathbf{E}+\mathbf{v}\times\mathbf{B})$. Sebagian partikel terperangkap dalam <strong>sabuk radiasi Van Allen</strong>; partikel yang mencapai wilayah kutub berkontribusi pada <strong>aurora</strong>. Letak magnetopause berubah mengikuti kondisi angin matahari.
 
-Di <strong>Mars</strong>, yang bermassa lebih kecil, intinya mendingin cepat dan dinamonya mati 4 miliar tahun lalu. Tanpa perisai magnet, angin matahari mengikis atmosfer dan airnya ke angkasa, mengubah Mars menjadi gurun beku.
+<strong>Mars</strong> tidak memiliki medan magnet intrinsik global seperti Bumi. Pengamatan MAVEN menunjukkan bahwa angin dan radiasi Matahari berkontribusi pada hilangnya gas atmosfer, tetapi evolusi atmosfer Mars memiliki banyak penyebab. Tidak tepat menyatakan bahwa angin matahari langsung menyapu laut Mars ke angkasa; sebagian air mungkin masih membeku atau tersimpan di bawah permukaan.
 
 Samudra besi cair yang bergolak di kedalaman ribuan kilometer di bawah kaki kita adalah perisai pelindung utama kelangsungan hidup di Bumi.
+
+
+---
+
+## 8. Perbandingan planet dan satelit
+
+Perbandingan ini menunjukkan bahwa dinamo tidak bergantung pada satu syarat saja. Merkurius memiliki medan global yang lemah. Mars kini tidak memiliki medan global, tetapi sebagian keraknya menyimpan magnetisasi dari medan purba. Jupiter memiliki medan intrinsik yang kuat, sedangkan Ganimede adalah satu-satunya satelit yang diketahui memiliki medan magnet sendiri.
+
+Venus juga tidak memiliki medan global intrinsik seperti Bumi saat ini. Rotasinya yang lambat saja tidak cukup menjelaskan hal itu. Ada beberapa hipotesis mengenai pertumbuhan inti dalam, aliran panas melalui mantel, dan sejarah pembentukan planet; penyebabnya masih menjadi pertanyaan terbuka.
+
+## 9. Perubahan saat ini dan Anomali Atlantik Selatan
+
+Sejak pengukuran dimulai pada 1830-an, kekuatan rata-rata medan di permukaan Bumi turun sekitar 10%. Medan dapat berubah tanpa pembalikan kutub, sehingga penurunan ini saja tidak menunjukkan bahwa pembalikan akan segera terjadi. Jarak waktu antar-pembalikan juga tidak teratur.
+
+Anomali Atlantik Selatan (SAA) adalah wilayah medan yang lebih lemah di atas sebagian Amerika Selatan dan Atlantik Selatan. Satelit yang melintasinya dapat menghadapi risiko radiasi lebih besar pada instrumen, tetapi perubahan SAA bukan bukti bahwa pembalikan telah dimulai. Pengamatan NASA menunjukkan bentuknya berubah dan terbentuk dua wilayah lemah.
+
+Catatan geologi menunjukkan bahwa pembalikan biasanya berlangsung ratusan hingga ribuan tahun. Medan saat ini saja tidak dapat memperkirakan kapan pembalikan berikutnya terjadi. Medan magnet merupakan salah satu bagian interaksi Bumi dengan lingkungan antariksa, tetapi bukan satu-satunya faktor yang memengaruhi atmosfer atau kehidupan.
+
+Sumber: [USGS](https://www.usgs.gov/faqs/are-we-about-have-a-magnetic-reversal) · [NASA: Anomali Atlantik Selatan](https://science.nasa.gov/svs/south-atlantic-anomaly-2015-through-2025/) · [NASA: studi Venus](https://science.nasa.gov/wp-content/uploads/2023/11/venus-flagship-mission.pdf)
+
+## Kesimpulan: medan magnet Bumi yang berubah
+
+Medan yang mengarahkan kompas bukan magnet permanen yang tetap. Medan itu dihasilkan oleh gerakan fluida penghantar listrik di inti luar yang cair dan berubah seiring waktu. Magnetisasi yang tersimpan dalam batuan merekam sebagian sejarah tersebut.
+
+Geomagnetisme menghubungkan bagian dalam planet dengan lingkungan antariksa. Untuk memahaminya, pengamatan, catatan geologi, dan model fisika perlu dipadukan sambil membedakan bukti yang mapan dari pertanyaan yang masih terbuka.

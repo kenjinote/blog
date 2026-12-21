@@ -15,14 +15,11 @@ tags:
 math: true
 draft: false
 ---
-## 1. Introduction: Aristotle's Marvel and a 2,300-Year-Old Biomechanical Enigma
+## 1. From an Ancient Comparison to Modern Adhesion Mechanics
 
-In the fourth century BCE, the Greek philosopher and naturalist Aristotle (384–322 BCE) recorded a striking observation in Book IX, Chapter 9 of his *Historia Animalium* (*History of Animals*) regarding a small Mediterranean lizard—the gecko (known in ancient Greek as *Askalaros* or *Ascalabotes*):
+In Book IX, Chapter 9 of *Historia Animalium*, Aristotle (384–322 BCE) describes a woodpecker running up and down a tree, even head-down, and compares it to a gecko-lizard. The subject is the woodpecker; this is not a direct account of a gecko running upside down. We cite it here as an ancient comparison ([English translation of *Historia Animalium*, Book IX, Chapter 9](https://penelope.uchicago.edu/aristotle/histanimals9.html)).
 
-> "The gecko can run up and down a tree in any way, <strong>even with its head downwards</strong>."
-> — Aristotle, *Historia Animalium* (c. 350 BCE)
-
-The <strong>Tokay gecko (*Gekko gecko*)</strong>, native to Southeast Asia and Indonesia, can reach about $25\text{–}35\,\text{cm}$ in length and $50\text{–}100\,\text{g}$ in mass. Climbing speed and gait vary by species and experimental conditions. For example, a study of a different species, *Hemidactylus garnotii*, measured vertical climbing at up to $0.77\,\text{m/s}$ with a stride frequency of $15\,\text{Hz}$. Gecko toe attachment and release also occur on a millisecond timescale, but these measurements should not be treated as constants for every species or setting ([vertical-climbing study](https://pubmed.ncbi.nlm.nih.gov/16391348/), [study of gecko toe adhesion](https://pmc.ncbi.nlm.nih.gov/articles/PMC1748224/)).
+The Tokay gecko (*Gekko gecko*) is a large gecko, and body size varies by sex and individual. A vertical-climbing study of another species, *Hemidactylus garnotii*, reported a maximum speed of $0.77\,	ext{m/s}$ and a stride frequency of $15\,	ext{Hz}$. Another study reports typical gecko step intervals of about $20\,	ext{ms}$; speed and gait vary by species and conditions, so these measurements are not universal ([vertical climbing](https://pubmed.ncbi.nlm.nih.gov/16391348/), [toe adhesion and detachment](https://pmc.ncbi.nlm.nih.gov/articles/PMC1748224/)).
 
 Gecko toe pads use dry adhesion through keratinous setae rather than a liquid glue. The often-cited estimate of roughly $130\,\text{kgf}$ assumes that about 6.5 million setae on a Tokay gecko all engage at their maximum force at once. It is a theoretical extrapolation, not a demonstration that a gecko can carry that load; actual force depends on how many setae contact the surface and their orientation ([Autumn & Peattie, 2002](https://academic.oup.com/icb/article-abstract/42/6/1081/698253)).
 
@@ -30,71 +27,27 @@ How can geckos climb vertical surfaces and rapidly switch between attachment and
 
 ---
 
-## 2. The Seven Historical Hypotheses Ruled Out by Decisive Experiments (Autumn et al., 2000 & 2002)
+## 2. Evaluating Adhesion Hypotheses Against Experiments
 
-Between the early 19th century and the dawn of the 21st century, naturalists, anatomists, and physicists proposed <strong>seven distinct physical mechanisms</strong> to explain gecko adhesion. Through a series of ingenious experiments—beginning with Wolf-Dietrich Dellit's landmark 1934 physiological experiments in Germany, continuing with Rodolfo Ruibal and Vera Ernst's 1965 electron microscopy of lizard setae, and culminating in the breakthrough studies led by <strong>Kellar Autumn</strong> (Lewis & Clark College), <strong>Robert J. Full</strong> (UC Berkeley), <strong>Thomas W. Kenny</strong> (Stanford University), <strong>Ronald Fearing</strong> (UC Berkeley), and <strong>Jacob N. Israelachvili</strong> (UC Santa Barbara) in *Nature* (2000) and *Proceedings of the National Academy of Sciences* (*PNAS*, 2002)—six of these hypotheses were definitively falsified, leaving only one universal quantum-mechanical interaction standing.
+Explanations for gecko attachment have included suction, secretions, simple friction, mechanical interlocking, electrostatics, and capillary forces. The 2000 and 2002 studies tested specific predictions; they did not prove that every other force makes no contribution under all surfaces, humidity levels, or movements.
 
-### 2.1 Experimental Refutation of Six Classical Mechanisms and the Capillary vs. Van der Waals Showdown
+In 2000, a single seta, properly oriented and preloaded normal to the surface before sliding about 5 μm, produced a mean maximum adhesive force of 194 ± 25 μN (n=28). Adhesion was measured on a smooth sensor surface, and the results were consistent with intermolecular adhesion. A whole-animal force calculated by assuming every seta engages maximally at once is an extrapolation, not a force demonstrated by a gecko. These results do not rule out every possible mechanical contribution on other surfaces ([Autumn et al., 2000](https://pubmed.ncbi.nlm.nih.gov/10864324/)).
 
-Let us examine each historical hypothesis, its underlying physical scaling, and the critical experiment that ruled it out:
+In 2002, researchers compared live Tokay gecko toes and isolated setae on highly polarizable substrates. Toe shear stress was 0.213 ± 0.007 N/mm² on strongly hydrophobic GaAs and 0.218 ± 0.008 N/mm² on Si, with no significant difference (P > 0.5). This argues against capillary water bridges being necessary and supports van der Waals adhesion under the tested conditions. It does not exclude every secondary effect of humidity ([Autumn et al., 2002](https://pmc.ncbi.nlm.nih.gov/articles/PMC129431/)).
 
-1. <strong>Hypothesis 1: Atmospheric Suction (Micro-Vacuum Cups)</strong>
-   In 1884, the German zoologist Georg Simmermacher proposed that the overlapping subdigital lamellae (scansors) on a gecko's toe act like miniature rubber suction cups, evacuating air from beneath the pad so that ambient atmospheric pressure $P_{\text{atm}}$ pushes the foot against the wall.
-   - <strong>Experimental Falsification</strong>: In 1934, Wolf-Dietrich Dellit placed live geckos inside a vacuum chamber and evacuated the air ($P_{\text{atm}} \to 0$). If suction were responsible, the toes would detach immediately as the pressure differential vanished. Instead, <strong>gecko feet adhered in a hard vacuum with the exact same strength as at standard atmospheric pressure</strong>. Furthermore, suction is bounded by a strict thermodynamic ceiling: even a perfect vacuum cup at sea level cannot generate a tensile stress greater than $1\,\text{atm} = 101.3\,\text{kPa}$. In 2000, Autumn et al. directly measured the adhesive stress of isolated gecko setae and found values of <strong>$\sigma_{\text{ad}} \approx 1,000\,\text{kPa}$ ($1\,\text{MPa} \approx 10\,\text{atm}$)</strong>—ten times higher than the theoretical limit of atmospheric suction!
-
-2. <strong>Hypothesis 2: Chemical Glue or Mucus Secretions (Wet Secretory Adhesion)</strong>
-   In 1830, Johann Georg Wagler suggested that geckos secrete a sticky fluid or mucus from their toes, analogous to insects and amphibians.
-   - <strong>Experimental Falsification</strong>: Histological and anatomical studies proved that reptilian epidermis in geckos consists entirely of cornified <strong>$\beta$-keratin</strong> and possesses <strong>zero secretory glands</strong> on the feet. No liquid or polymeric footprints are deposited during locomotion, and unlike sticky tapes or hydrogels that rapidly foul when exposed to dust, gecko setae are self-cleaning (Hansen & Autumn, 2005).
-
-3. <strong>Hypothesis 3: Pure Coulomb Friction</strong>
-   Early mechanical models argued that the dense array of microscopic bristles merely increases the coefficient of friction $\mu$ against the substrate.
-   - <strong>Experimental Falsification</strong>: Classical Amontons–Coulomb friction $F_f = \mu N$ requires a positive compressive normal load ($N > 0$) pressing the surfaces together. On a vertical wall ($N = 0$) or an overhanging glass ceiling ($\theta = 180^\circ$, where gravity exerts a tensile normal pull $N = -mg < 0$), pure friction without intrinsic tensile adhesion ($F_{\text{ad}} > 0$) yields zero holding capacity.
-
-4. <strong>Hypothesis 4: Micro-Mechanical Interlocking (Micro-Hooks / Crampons)</strong>
-   In 1923, Sunder Lal Hora and later Beni Charan Mahendra (1941) proposed that the microscopic hairs on gecko toes act like miniature climbing crampons or Velcro hooks that mechanically interlock with microscopic ledges, cracks, and asperities on rough walls.
-   - <strong>Experimental Falsification</strong>: Dellit (1934) and Autumn et al. (2000) tested geckos on <strong>atomically flat cleaved muscovite mica</strong> (root-mean-square roughness $R_q < 0.1\,\text{nm}$) and ultra-polished single-crystal silicon wafers ($R_q < 0.5\,\text{nm}$), where surface irregularities are hundreds of times smaller than a single spatula tip ($\sim 200\,\text{nm}$). Rather than slipping, geckos generated their <strong>highest possible adhesive forces on molecularly smooth surfaces</strong>!
-
-5. <strong>Hypothesis 5: Electrostatic Attraction (Contact / Triboelectric Charging)</strong>
-   In 1904, Hermann Schmidt hypothesized that rubbing the keratinous toe pads against dielectric walls generates opposite triboelectric surface charges $\pm\sigma_q$, binding the foot via long-range Coulomb electrostatic attraction $P_{\text{elec}} = \frac{\sigma_q^2}{2\varepsilon_0}$.
-   - <strong>Experimental Falsification</strong>: Dellit (1934) bombarded the air surrounding a clinging gecko's feet with <strong>ionizing X-rays and radioactive radium emissions</strong>, flooding the boundary layer with free ions that instantly neutralized any electrostatic surface charges. The gecko's adhesion remained completely unaffected. Moreover, geckos adhere strongly to electrically grounded metal plates, conductive doped semiconductors, and even submerged hydrophobic substrates in ion-rich water.
-
-6. <strong>Hypothesis 6: Capillary Wet Adhesion (Laplace Meniscus Bridges of Adsorbed Water)</strong>
-   Once suction, glue, friction, interlocking, and electrostatics were eliminated, a fierce scientific debate remained between two nanoscale mechanisms: <strong>Capillary wet adhesion</strong> (championed by Nigel E. Stork, 1980, and explored by Huber et al., 2005) versus <strong>Van der Waals intermolecular dispersion forces</strong> (proposed by Uwe Hiller, 1968, and championed by Autumn et al., 2000, 2002).
-   Under ambient humidity, hydrophilic surfaces adsorb a sub-nanometer film of water molecules from the air. If a concave liquid meniscus of radius of curvature $r_K$ (the Kelvin radius) forms between a spherical tip of radius $R$ and a flat substrate with contact angles $\theta_1, \theta_2$, the surface tension of water ($\gamma_L = 72.8\,\text{mN/m}$ at $20^\circ\text{C}$) creates a negative Laplace pressure $\Delta P_{\text{Laplace}} = -\gamma_L / r_K$, yielding a capillary pull-off force:
-   $$F_{\text{cap}} = 2\pi R \gamma_L (\cos\theta_1 + \cos\theta_2) \quad (\text{or } 4\pi R \gamma_L \cos\theta_c \text{ for symmetric wetting})$$
-   - <strong>The Definitive 2002 *PNAS* Experiment (Autumn et al., 2002)</strong>:
-     To decisively distinguish capillary Laplace forces from van der Waals dispersion forces, Kellar Autumn, Metin Sitti, Jacob Israelachvili, Robert Full, and colleagues designed a crucial test based on surface hydrophobicity versus dielectric polarizability.
-     If capillary water bridges dominate, then on a <strong>strongly hydrophobic substrate</strong> where the water contact angle exceeds $90^\circ$ ($\theta_2 \approx 110^\circ \implies \cos\theta_2 < 0$), concave wetting menisci cannot form and adhesion must collapse. Conversely, if van der Waals (London dispersion) forces dominate, adhesion depends only on the electronic polarizability (refractive index $n$ and dielectric permittivity $\varepsilon$, i.e., the Hamaker constant $A_H$) of the substrate, completely independent of whether the surface is hydrophobic or hydrophilic!
-     Autumn et al. measured both whole-animal toe adhesion and single isolated seta pull-off forces on two semiconductor wafers with high dielectric polarizability:
-     - <strong>Strongly hydrophobic gallium arsenide ($\text{GaAs}$)</strong>: water contact angle $\theta_c \approx 110^\circ$ (water beads up and rolls off), high refractive index $n \approx 3.5$.
-     - <strong>Strongly hydrophilic silicon dioxide ($\text{SiO}_2$ glass/silica)</strong>: water contact angle $\theta_c < 5^\circ$ (completely wetted by water), refractive index $n \approx 1.46$.
-     The experimental result was unequivocal: both live Tokay geckos and isolated single setae generated <strong>statistically indistinguishable shear adhesion ($\sim 200\,\text{kPa}$) on strongly hydrophobic $\text{GaAs}$ and strongly hydrophilic $\text{SiO}_2$</strong>! Meanwhile, on low-polarizability fluorocarbon/hydrocarbon monolayers, adhesion dropped exactly as predicted by van der Waals theory.
-
-Thus, while trace ambient humidity can secondarily soften $\beta$-keratin (lowering its elastic modulus and increasing viscoelastic compliance) or add a minor capillary contribution on highly hydrophilic surfaces at high relative humidity (Huber et al., 2005), the primary, universal physical engine of gecko attachment is <strong>quantum-mechanical van der Waals dispersion attraction</strong>.
-
-| # | Historical Hypothesis | Key Proponents | Proposed Physical Mechanism | Decisive Experimental Falsification |
-| :--- | :--- | :--- | :--- | :--- |
-| <strong>1</strong> | <strong>Atmospheric Suction</strong> | Simmermacher (1884) | Subdigital lamellae act as vacuum cups pushed by $P_{\text{atm}} \approx 101\,\text{kPa}$ | <strong>Works undiminished in hard vacuum ($P \to 0$)</strong> (Dellit 1934); seta stress ($1\,\text{MPa}$) is $10\times$ higher than $1\,\text{atm}$ theoretical limit (Autumn 2000). |
-| <strong>2</strong> | <strong>Sticky Glue / Mucus Secretion</strong> | Wagler (1830) | Epidermal glands secrete adhesive mucus or lipid fluids | Reptilian $\beta$-keratin toe pads have <strong>zero secretory glands (100% dry adhesion)</strong>, leave zero chemical footprints, and self-clean (Hansen & Autumn 2005). |
-| <strong>3</strong> | <strong>Pure Coulomb Friction</strong> | Classical Tribology | High friction coefficient $\mu$ of micro-bristles | Coulomb friction $F_f = \mu N$ requires compressive load $N > 0$ and <strong>fails completely on inverted ceilings ($N = -mg < 0$)</strong> without tensile adhesion. |
-| <strong>4</strong> | <strong>Micro-Mechanical Interlocking</strong> | Hora (1923), Mahendra (1941) | Setae act like micro-crampons hooking onto surface roughness | Geckos adhere strongest to <strong>atomically smooth cleaved muscovite mica ($R_q < 0.1\,\text{nm}$) and polished silicon wafers</strong> (Autumn 2000). |
-| <strong>5</strong> | <strong>Electrostatic Attraction</strong> | Schmidt (1904) | Contact/triboelectric charging creates Coulomb attraction $\sigma_q^2/(2\varepsilon_0)$ | <strong>Ionizing surrounding air with X-rays or radium to bleed off all static charge does not reduce adhesion</strong> (Dellit 1934); works on grounded metals. |
-| <strong>6</strong> | <strong>Capillary Meniscus Bridges</strong> | Stork (1980) | Adsorbed water menisci pull via Laplace pressure $4\pi R\gamma_L\cos\theta_c$ | <strong>Adheres equally strongly ($\sim 200\,\text{kPa}$) to strongly hydrophobic $\text{GaAs}$ ($\theta_c = 110^\circ$) and hydrophilic $\text{SiO}_2$ ($\theta_c < 5^\circ$)</strong> (Autumn et al. 2002). |
-| <strong>7</strong> | <strong>Van der Waals Dispersion Forces</strong> | Hiller (1968), Autumn et al. (2000, 2002) | Quantum zero-point dipole fluctuations (London dispersion) across $10^9$ nano-spatulae | <strong>Confirmed by all experiments</strong>: scales with substrate polarizability (Hamaker constant $A_H$) and operates in vacuum, underwater, and at $-190^\circ\text{C}$. |
-
----
+These studies indicate that suction or friction alone cannot account for the observed attachment, and that secretions are not supported as the primary mechanism. They also do not support electrostatic attraction or capillary bridges as necessary explanations. Friction can still act alongside adhesion, and the experiments do not establish that mechanical interlocking on rough surfaces or humidity effects are always zero. They support a substantial contribution from van der Waals interactions to dry adhesion under the tested conditions.
 
 ## 3. The Seven-Level Hierarchical Architecture of Tokay Gecko Toe Pads
 
 If van der Waals forces act universally between any two atoms brought within a nanometer of one another, an obvious question arises: <strong>why can't a human press their bare palm—or a flat block of rubber—against a glass window and hang from it like a gecko?</strong>
 
-The answer lies in the extreme short range of van der Waals interactions, which decay as $r^{-6}$ between molecules and $D_0^{-3}$ between flat surfaces, becoming negligible beyond a separation gap of $D_0 \approx 0.3\text{–}1.0\,\text{nm}$ ($3\text{–}10\,\text{\AA}$, just two to three atomic diameters). Macroscopically smooth human skin, rubber, and typical building walls possess multi-scale surface roughness with root-mean-square heights of micrometers to tens of micrometers. When a stiff or moderately compliant solid block is pressed against a wall, it touches only at the summits of the three highest asperity peaks; the <strong>real area of molecular contact ($D_0 < 1\,\text{nm}$)</strong> is less than $0.001\%\text{ to }0.01\%$ of the apparent geometric area!
+Van der Waals adhesion becomes important when surfaces approach near-atomic separation. Skin and rubber may look smooth, yet microscopic roughness limits contact. The real contact area depends on surface topography, load, and material compliance, so a single percentage cannot be assigned to all skin or rubber surfaces.
 
 To overcome this "roughness barrier" across every length scale from millimeters down to atomic dimensions, the Tokay gecko (*Gekko gecko*) evolved an extraordinary <strong>seven-level hierarchical mechanical architecture</strong> spanning seven orders of magnitude in size ($10^{-1}\,\text{m}$ down to $10^{-9}\,\text{m}$).
 
 ```mermaid
 flowchart TD
-    L1["Level 1: Whole Tokay Gecko (Gekko gecko)<br/>Body length ~ 0.25–0.35 m | Mass 50–100 g (Weight 0.5–1.0 N)"] --> L2["Level 2: Four Feet & 20 Digits (Toes)<br/>5 radiating digits per foot capable of independent distal-to-proximal curling"]
+    L1["Level 1: Whole Tokay Gecko (Gekko gecko)"] --> L2["Level 2: Four Feet & 20 Digits (Toes)<br/>5 radiating digits per foot capable of independent distal-to-proximal curling"]
     L2 --> L3["Level 3: Subdigital Scansors (Lamellae)<br/>~15–20 overlapping flap-like scansors per toe | Total pad area A₀ ≈ 220 mm² (2.2 cm²)<br/>Backed by compliant vascular blood sinuses & lateral digital tendons"]
     L3 --> L4["Level 4: Keratinous Setae (Micro-Bristle Array)<br/>Length L ≈ 30–130 μm (typ. 100 μm) | Diameter d ≈ 4.2–5 μm | Density ~ 14,000 setae/mm²<br/>~500,000 setae per foot → 2 to 3 million setae across all 4 feet!"]
     L4 --> L5["Level 5: Hierarchical Shaft Branches<br/>Each seta bifurcates through multiple branching tiers (diameter 1–2 μm)"]
@@ -112,72 +65,41 @@ Tracing the hierarchy from macroscopic anatomy to nanoscale ultrastructure revea
    Scanning electron microscopy (SEM) of the scansor epidermis reveals dense, uniform rows of hair-like projections called <strong>setae</strong> (singular: *seta*), composed primarily of disulfide-crosslinked $\beta$-keratin ($\sim 13\text{–}15\,\text{kDa}$ beta-pleated sheet proteins) with a minor $\alpha$-keratin component.
    - Each seta has a length of $L_s \approx 100\,\mu\text{m}$ and a shaft diameter of $d_s \approx 4.2\,\mu\text{m}$ (roughly one-twentieth the diameter of a human hair).
    - Setae are packed in regular quadrate grids at an areal density of $\rho_{\text{seta}} \approx 14,000\,\text{setae/mm}^2$.
-   - Multiplying by the pad area yields <strong>$\sim 500,000\text{ to }650,000$ setae per foot, or $2 \times 10^6\text{ to }3 \times 10^6$ setae across all four feet</strong>.
+   - Autumn et al. (2000) reported nearly $500,000$ setae per foot, or about $2 \times 10^6$ across four feet. Autumn and Peattie (2002) gave a separate whole-animal estimate of $6.5 \times 10^6$ setae; these estimates come from different sources and should remain distinct.
 3. <strong>Branches and Nanoscale Spatulae ($\sim 200\,\text{nm}$ wide, $5\,\text{nm}$ thick)</strong>:
    At its distal end, each seta shaft bifurcates repeatedly into several levels of finer branches ($1\text{–}2\,\mu\text{m}$ in diameter), terminating in a dense brush of <strong>$100\text{ to }1,000$ nanoscale pads called spatulae</strong> (singular: *spatula*, named after their resemblance to a tiny kitchen spatula).
    - Each spatula consists of a slender stalk ($\sim 500\,\text{nm}$ long, $\sim 100\,\text{nm}$ diameter) flaring into a triangular, cup-shaped terminal platelet with a width of $b_s \approx 150\text{–}200\,\text{nm}$ (smaller than the wavelength of visible light!) and an apex thickness of only <strong>$t_s \approx 5\text{–}10\,\text{nm}$</strong>.
    - Across all four feet, a single Tokay gecko deploys between <strong>$2 \times 10^8$ and $2 \times 10^9$ (up to two billion) independent nanoscale spatula tips</strong>!
 
-### 3.2 Solving the Material Paradox: Euler-Bernoulli Cantilever Mechanics and the Dahlquist Criterion for Tack
+### 3.2 Effective Modulus and the Dahlquist Criterion: Model and Measurements
 
-From the standpoint of polymer science and adhesion engineering, the gecko's choice of structural material presents a striking paradox. Bulk reptilian $\beta$-keratin is a stiff, glassy, hydrophobic structural polymer with a Young's elastic modulus of:
+The Dahlquist criterion is an empirical guideline for pressure-sensitive adhesives: a Young’s modulus around 100 kPa or less at room temperature and 1 Hz is associated with tack. It is not a universal physical law or a direct test of gecko adhesion.
 
-$$E_{\text{bulk}} \approx 1.5\text{–}2.5\,\text{GPa} \quad (\text{typical value: } E_{\text{bulk}} \approx 2.0\,\text{GPa})$$
+A simplified model treats a tilted cylindrical seta as a cantilever and the array as a continuum layer:
 
-This is comparable to rigid engineering thermoplastics such as polycarbonate, nylon, or fingernail keratin. If you press a flat block of $2\,\text{GPa}$ hard plastic against a glass wall, it exhibits zero tack and falls immediately.
+$$E_{\mathrm{eff}} = \frac{3\pi}{4\sin\alpha_0} E_{\mathrm{bulk}} \left(\frac{r}{L}\right)^2 \left(\frac{r}{s}\right)^2$$
 
-In pressure-sensitive adhesive (PSA) science, 3M physicist <strong>Carl A. Dahlquist (1966)</strong> established the universal <strong>Dahlquist Criterion for Tack</strong>:
+With E_bulk=2 GPa, r=2.1 μm, L=100 μm, s=8.5 μm, and α₀=45°, the model gives about 179 kPa. This is an idealized estimate, not a measurement. Autumn et al. (2006) measured isolated seta arrays at 83 ± 4.0 kPa during vertical compression, 86 ± 4.4 kPa at +45° along the natural drag direction, and 110 ± 4.7 kPa at −45° against that direction. The arrays behaved as elastic solids with directional stiffness, not as viscoelastic pressure-sensitive tape. The results do not show full criterion compliance in every direction ([Autumn et al., 2006](https://pubmed.ncbi.nlm.nih.gov/16943496/)).
 
-> <strong>The Dahlquist Criterion for Tack (1966)</strong>:
-> For an adhesive material to deform spontaneously under negligible contact pressure, overcome elastic stored energy penalties on micro-rough surfaces, and establish intimate molecular contact within a fraction of a second, its <strong>effective elastic modulus (or storage modulus at $1\,\text{Hz}$) must satisfy</strong>:
-> $$E_{\text{eff}} \le 100\text{–}300\,\text{kPa} \quad (0.1\text{–}0.3\,\text{MPa})$$
-
-Commercial Scotch tape and soft hydrogels meet the Dahlquist criterion by using intrinsically soft, low-glass-transition-temperature ($T_g$) viscoelastic elastomers with bulk modulus $E_{\text{bulk}} \sim 100\,\text{kPa}$. However, if nature grew $100\,\mu\text{m}$-long, high-aspect-ratio nano-hairs out of a soft $100\,\text{kPa}$ rubbery gel, two catastrophic failures would occur immediately:
-1. <strong>Lateral Self-Matting (Bunching / Collapse)</strong>: High-aspect-ratio soft fibers spontaneously stick to their neighbors via van der Waals attraction, collapsing into useless tangled clumps (the Sitti–Fearing / Jagota–Bennison fiber condensation limit).
-2. <strong>Irreversible Fouling and Wear</strong>: Soft tacky polymers permanently trap dust particles, tear under high shear stress, and degrade rapidly in the environment.
-
-How does the gecko achieve an effective modulus of $E_{\text{eff}} \le 100\,\text{kPa}$ while building its hairs out of a clean, wear-resistant, non-fouling $2\,\text{GPa}$ stiff polymer? By exploiting <strong>Euler–Bernoulli Cantilever Beam Mechanics of Angled High-Aspect-Ratio Setae</strong>!
-
-Let us derive the effective continuum elastic modulus $E_{\text{eff}}$ of the seta array from first principles. Model a single seta as a cylindrical cantilever beam of length $L \approx 100\,\mu\text{m}$, radius $r \approx 2.1\,\mu\text{m}$, cross-sectional area $A_c = \pi r^2$, and area moment of inertia $I = \frac{\pi r^4}{4}$, made of bulk $\beta$-keratin with Young's modulus $E_{\text{bulk}} \approx 2.0\,\text{GPa}$. Crucially, the setae do not grow perpendicular ($90^\circ$) to the scansor surface; if they were vertical ($\alpha_0 = 90^\circ$), normal compression would load them axially with an enormous buckling/compression stiffness $k_{\text{axial}} = \frac{E_{\text{bulk}}\pi r^2}{L}$. Instead, unloaded gecko setae are inclined at a rest angle $\alpha_0 \approx 45^\circ$ (and curve distally near their tips).
-
-When a normal displacement $\Delta z$ is applied perpendicular to the substrate, the force $F_N$ bends the tilted cantilever beam transversely (moment arm $L\sin\alpha_0$, transverse deflection $\delta_\perp = \Delta z \sin\alpha_0$). By Euler–Bernoulli beam theory, the normal spring stiffness $k_\perp = F_N / \Delta z$ of a single inclined seta is:
-
-$$k_\perp = \frac{3 E_{\text{bulk}} I}{L^3 \sin^2\alpha_0} = \frac{3\pi E_{\text{bulk}} r^4}{4 L^3 \sin^2\alpha_0}$$
-
-Now consider an array of setae spaced on a square lattice with center-to-center spacing $s \approx 8.5\,\mu\text{m}$ (corresponding to areal density $\rho_s = 1/s^2 \approx 14,000\,\text{setae/mm}^2$). Treating the seta layer of thickness $h_0 = L\sin\alpha_0$ as an effective continuum medium of area $s^2$ per seta, the effective normal Young's modulus $E_{\text{eff}}$ is:
-
-$$E_{\text{eff}} = \frac{\sigma_N}{\varepsilon_N} = \frac{F_N / s^2}{\Delta z / (L\sin\alpha_0)} = \frac{k_\perp L \sin\alpha_0}{s^2} = \frac{3\pi}{4 \sin\alpha_0} E_{\text{bulk}} \left(\frac{r}{L}\right)^2 \left(\frac{r}{s}\right)^2$$
-
-Substituting the anatomical parameters of *Gekko gecko* ($E_{\text{bulk}} = 2.0 \times 10^9\,\text{Pa}$, $r = 2.1\,\mu\text{m}$, $L = 100\,\mu\text{m}$, $s = 8.5\,\mu\text{m}$, $\alpha_0 = 45^\circ$):
-
-$$E_{\text{eff}} \approx \frac{3\pi}{4 \times 0.7071} (2.0 \times 10^9\,\text{Pa}) \left(\frac{2.1}{100}\right)^2 \left(\frac{2.1}{8.5}\right)^2 \approx 3.332 \times (2.0 \times 10^9) \times (4.41 \times 10^{-4}) \times (0.0611) \approx 179\,\text{kPa}$$
-
-When the additional compliance of the curved distal hook, the intermediate branches, and the $5\,\text{nm}$-thin spatula shafts is included in a hierarchical series-spring model ($1/k_{\text{total}} = 1/k_{\text{seta}} + 1/k_{\text{branch}} + 1/k_{\text{spatula}}$), direct micromechanical measurements by Autumn et al. (2006, *J. Exp. Biol.*) demonstrated that the effective elastic modulus of the gecko seta array is:
-
-$$E_{\text{eff, measured}} \approx 80\text{–}100\,\text{kPa}$$
-
-Through pure geometric architecture—specifically the fourth-power slenderness scaling $(r/L)^2 (r/s)^2 \sim 2.7 \times 10^{-5}$ and the tilted cantilever angle $\alpha_0$—evolution reduced the stiffness of rigid $2\,\text{GPa}$ $\beta$-keratin by <strong>more than four orders of magnitude ($20,000\times$ reduction)</strong>, landing squarely inside the <strong>Dahlquist Tack Criterion ($E_{\text{eff}} \le 100\,\text{kPa}$)</strong> without sacrificing the cleanliness, strength, or anti-matting stability of a hard hydrophobic polymer!
-
-### 3.3 Quantitative Force Budget: From a Single Spatula ($10\,\text{nN}$) and Single Seta ($40\text{–}200\,\mu\text{N}$) to Whole-Animal Overcapacity
+### 3.3 Quantitative Force Budget: Single-Spatula and Single-Seta Measurements, and Theoretical Whole-Animal Extrapolations
 
 In their landmark 2000 *Nature* paper (*"Adhesive force of a single gecko foot-hair"*, *Nature* 405:681–685), Autumn, Liang, Hsieh, Zesch, Chan, Kenny, Fearing, and Full used a microfabricated dual-axis piezoresistive silicon MEMS cantilever sensor to measure the forces generated by a single isolated Tokay gecko seta:
 
 1. <strong>Single Spatula Pull-Off Force ($F_{\text{spatula}}$)</strong>:
-   Measured via Atomic Force Microscopy (AFM) by Huber et al. (2005, *PNAS*):
+   Measured by atomic force microscopy by Huber et al. (2005, *Biology Letters*; [primary study](https://pubmed.ncbi.nlm.nih.gov/17148113/)):
    $$F_{\text{spatula}} \approx 10\,\text{nN} \quad (10^{-8}\,\text{N})$$
 2. <strong>Single Seta Adhesive & Shear Force ($F_{\text{seta}}$)</strong>:
    - Under standard contact conditions, a single seta (bearing $100\text{–}1,000$ spatulae) produces an average pull-off/adhesive force of:
      $$F_{\text{seta, avg}} \approx 20\text{–}40\,\mu\text{N}$$
-   - When given a tiny normal preload ($\sim 5\,\mu\text{N}$) followed by a $5\,\mu\text{m}$ proximal shear drag parallel to the substrate to align all spatulae flat against the surface, a single seta generates a peak shear force of:
+   - In the force-record experiment, a single seta received a maximum normal preload of about $15\,\mu\text{N}$ and was then dragged parallel to the substrate by about $5\,\mu\text{m}$. Under these test conditions, the measured peak shear force was:
      $$F_{\parallel,\text{seta, max}} = 194 \pm 25\,\mu\text{N} \approx 200\,\mu\text{N} \quad (\text{supporting } 20\,\text{mg, or } 2,000\times \text{ the mass of the seta itself!})$$
      Dividing $200\,\mu\text{N}$ by the seta's footprint area ($\sim 200\,\mu\text{m}^2$) yields a local shear stress of $\tau_{\text{seta}} \approx 1,000\,\text{kPa} = 1.0\,\text{MPa}$ ($10\,\text{atm}$).
-3. <strong>Whole-Animal Theoretical Maximum Capacity ($2 \times 10^6\text{ to }3 \times 10^6$ Setae)</strong>:
+3. <strong>Whole-Animal Force Estimates (theoretical upper bounds)</strong>:
    - Using the conservative value $F_{\text{seta}} = 40\,\mu\text{N}$ across $2 \times 10^6$ setae ($500,000\text{ setae/foot} \times 4\text{ feet}$):
      $$F_{\text{total, conservative}} = (2 \times 10^6) \times (40 \times 10^{-6}\,\text{N}) = 80\,\text{N} \quad (\approx 8.2\,\text{kgf})$$
-   - Using the peak single-seta capacity $F_{\parallel,\text{seta, max}} = 200\,\mu\text{N}$ across all $2 \times 10^6\text{ to }6.5 \times 10^6$ setae on four feet ($A_0 = 220\,\text{mm}^2 \times 14,000\,\text{setae/mm}^2 \approx 3.08 \times 10^6$ setae):
-     $$F_{\text{total, theoretical max}} \approx 400\,\text{N}\text{ to }1,280\,\text{N} \quad (\text{capable of supporting } 40\text{ to }130\,\text{kg!})$$
-   - In vivo whole-animal clinging tests (Irschick et al., 1996; Autumn et al., 2000) show that a live Tokay gecko with a pad area of $220\,\text{mm}^2$ generates an actual whole-animal shear force of $F_{\text{vivo}} \approx 20\,\text{N}$ ($2\,\text{kgf}$) on its two front feet and $\sim 40\,\text{N}$ ($4\,\text{kgf}$) across all four feet.
-   - Because a $50\text{–}100\,\text{g}$ gecko weighs only $mg \approx 0.5\text{–}1.0\,\text{N}$, <strong>simultaneous attachment of less than $0.04\%\text{ to }2\%$ of its setae is sufficient to support the entire weight of its body on an inverted ceiling!</strong> This massive biomechanical safety factor ($40\times$ in vivo, $>1,000\times$ theoretical) ensures that even when sprinting across rough, dusty, wet, or crumbling bark where $98\%$ of setae fail to find a flat foothold, the gecko never falls.
+   - At the peak measured single-seta shear force $F_{\parallel,\text{seta, max}} \approx 200\,\mu\text{N}$, the result depends on the seta-count estimate. The approximately $500,000$ per-foot estimate in Autumn et al. (2000) gives about $2 \times 10^6$ across four feet and a theoretical $400\,\text{N}$ ($\approx41\,\text{kgf}$). A separate rough count from the reported pad area and density ($220\,\text{mm}^2 \times 14,000\,\text{setae/mm}^2$) is $3.08 \times 10^6$, corresponding to $616\,\text{N}$ ($\approx63\,\text{kgf}$). The distinct $6.5 \times 10^6$ whole-animal estimate cited by Autumn and Peattie (2002) gives $1,300\,\text{N}$ ($\approx133\,\text{kgf}$). All are hypothetical upper bounds assuming every seta simultaneously makes ideally oriented contact, not loads demonstrated in a whole-animal carrying experiment.
+   - <strong>In-vivo clinging test:</strong> Irschick et al. (1996) reported a mean clinging force of $20.04 \pm 1.33\,\text{N}$ for *Gekko gecko* on a nearly vertical surface. Their trial protocol placed both front feet on the force plate and pulled the lizard downward; this result does not establish a four-foot value. The study reported mean body mass $43.4 \pm 1.48\,\text{g}$ for the Tokay sample. ([Primary study and table](https://pubs.usgs.gov/publication/1008035))
+   - The in-vivo result is distinct from the theoretical all-setae upper bounds above. Those bounds assume simultaneous, ideally oriented contact and are not measured whole-animal carrying loads.
 
 ---
 
@@ -246,7 +168,7 @@ Let us apply Rayleigh–Schrödinger perturbation theory:
 
 Notice the profound physical consequences of this equation:
 1. It is directly proportional to Planck's reduced constant $\hbar$: <strong>gecko adhesion is fundamentally a macroscopic manifestation of quantum zero-point fluctuations</strong>.
-2. Unlike Keesom orientation forces ($\propto 1/T$), the London dispersion force is <strong>completely independent of temperature $T$</strong>, explaining why synthetic gecko adhesives continue to function in liquid nitrogen ($77\,\text{K} = -196^\circ\text{C}$) and deep space!
+2. Unlike Keesom orientation forces ($\propto 1/T$), the idealized London dispersion term has no simple $1/T$ dependence. This property alone does not show that an engineered adhesive retains its performance at cryogenic temperatures; that must be established by testing the complete material and contact system.
 3. Because every atom and molecule in the universe possesses polarizable electrons ($\alpha > 0$), London dispersion forces are <strong>strictly attractive and omnidirectional across all materials</strong>.
 
 ### 4.3 Macroscopic Integration: Hugo C. Hamaker (1937) and the Sphere-Plane Force Law
@@ -264,9 +186,9 @@ Let us perform the exact two-step volume integration:
 
    Defining the <strong>Hamaker Constant $A_H$</strong>:
    $$A_H \equiv \pi^2 C \rho_1 \rho_2 \approx 10^{-19}\,\text{J} \quad (100\,\text{zJ})$$
-   we obtain the interaction energy $U_{\text{sphere-plane}}(D_0) = -\frac{A_H R}{6 D_0}$. Differentiating with respect to gap $D_0$ yields the <strong>Macroscopic Van der Waals Force for a Spherical Tip</strong>:
+   we obtain the interaction energy $U_{\text{sphere-plane}}(D_0) = -\frac{A_H R}{6 D_0}$. Differentiating with respect to gap $D_0$ yields the <strong>magnitude of the macroscopic Van der Waals attraction for a spherical tip</strong>:
 
-   $$\boxed{F_{\text{vdW}}(D_0) = -\frac{\partial U_{\text{sphere-plane}}}{\partial D_0} = \frac{A_H R}{6 D_0^2}}$$
+   $$\boxed{|F_{\text{vdW}}(D_0)| = \left|-\frac{\partial U_{\text{sphere-plane}}}{\partial D_0}\right| = \frac{A_H R}{6 D_0^2}}$$
 
    Similarly, for two flat parallel plates separated by gap $D_0$, the van der Waals attractive pressure (stress per unit area) and thermodynamic work of adhesion $W_{\text{ad}}$ are:
    $$P_{\text{vdW}}(D_0) = \frac{A_H}{6\pi D_0^3}, \qquad W_{\text{ad}} = \int_{D_0}^{\infty} P_{\text{vdW}}(D)\,dD = \frac{A_H}{12\pi D_0^2}$$
@@ -276,7 +198,7 @@ Substituting $A_H \approx 1.0 \times 10^{-19}\,\text{J}$, effective spatula tip 
 
 $$F_{\text{vdW, spatula}} = \frac{(1.0 \times 10^{-19}\,\text{J})(1.0 \times 10^{-7}\,\text{m})}{6 \times (3.5 \times 10^{-10}\,\text{m})^2} \approx 1.36 \times 10^{-8}\,\text{N} = 13.6\,\text{nN}$$
 
-This theoretical value ($13.6\,\text{nN}$) matches the direct AFM pull-off measurement of a single gecko spatula by Huber et al. (2005, *PNAS*, $F_{\text{spatula}} \approx 10\,\text{nN}$) with remarkable precision!
+Huber et al. reported an AFM adhesion force of about $10\,\text{nN}$ for an individual spatula (2005, *Biology Letters*). The $13.6\,\text{nN}$ figure here is an illustrative sphere-plane estimate based on assumed values for the Hamaker constant, tip radius, and gap. Its agreement with the measurement is at the order-of-magnitude level; the model does not reproduce the actual contact geometry or environmental conditions.
 
 ### 4.4 Evgeny Lifshitz's Quantum Field Theory of Macroscopic Bodies (1956)
 
@@ -284,9 +206,9 @@ Hamaker's pairwise summation neglects many-body electromagnetic screening: in a 
 
 $$A_{132} \approx \frac{3}{4} k_B T \left(\frac{\varepsilon_1 - \varepsilon_3}{\varepsilon_1 + \varepsilon_3}\right)\left(\frac{\varepsilon_2 - \varepsilon_3}{\varepsilon_2 + \varepsilon_3}\right) + \frac{3\hbar \omega_e}{8\sqrt{2}} \frac{(n_1^2 - n_3^2)(n_2^2 - n_3^2)}{\sqrt{n_1^2 + n_3^2}\sqrt{n_2^2 + n_3^2}\left(\sqrt{n_1^2 + n_3^2} + \sqrt{n_2^2 + n_3^2}\right)}$$
 
-Because the UV quantum dispersion integral (the second term, proportional to $\hbar\omega_e$) accounts for over $90\text{–}95\%$ of $A_{132}$ for non-polar $\beta$-keratin ($n_1 \approx 1.55$) in air ($n_3 = 1.0$), Lifshitz theory immediately explains why:
-- <strong>Geckos stick strongly to hydrophobic $\text{GaAs}$ ($n_2 \approx 3.5$) and hydrophilic $\text{SiO}_2$ ($n_2 \approx 1.46$)</strong>: both have large positive $(n_2^2 - 1)$, giving $A_{132} \sim (0.7\text{–}1.5)\times 10^{-19}\,\text{J}$.
-- <strong>Geckos slip on dry Polytetrafluoroethylene (PTFE / Teflon)</strong>: fluorine's extreme electronegativity tightly locks valence electrons in $\text{C–F}$ bonds, giving PTFE one of the lowest refractive indices of any solid polymer ($n_{\text{PTFE}} \approx 1.35$). The factor $(n_2^2 - 1)$ drops to $0.82$, slashing the Hamaker constant $A_{132}$ by more than half!
+For non-polar $\beta$-keratin in air, this approximation assigns an important contribution to the optical dispersion term. The estimate is sensitive to the dielectric response of all three media and does not by itself predict measured gecko adhesion:
+- <strong>In one dry-adhesion experiment, gecko toes adhered similarly to hydrophobic, polarizable GaAs and hydrophilic SiO$_2$.</strong> The optical approximation alone does not establish a substrate ranking or an exact Hamaker constant.
+- <strong>Adhesion is weak on dry PTFE in reported tests.</strong> PTFE’s low refractive index can contribute to a lower dispersion interaction in this simplified optical approximation, but this calculation alone does not establish the cause or predict adhesion across conditions. Experiments report different behavior on wet PTFE, so the dry-surface result should not be generalized to every environment.
 
 ---
 
@@ -319,7 +241,7 @@ Thus, the <strong>JKR Pull-Off Force $F_{\text{JKR}}^{(1)}$ of a single hemisphe
 
 $$\boxed{F_{\text{JKR}}^{(1)} = \frac{3}{2}\pi W_{\text{ad}} R}$$
 
-*(Note: In the alternative Derjaguin–Muller–Toporov [DMT, 1975] limit applicable to stiffer, smaller-radius tips where the Tabor parameter $\mu_T = \left(\frac{R W_{\text{ad}}^2}{E^{*2} D_0^3}\right)^{1/3} \ll 1$, the pull-off force is $F_{\text{DMT}}^{(1)} = 2\pi W_{\text{ad}} R$. Crucially, in <strong>both</strong> JKR and DMT contact mechanics, the pull-off force scales <strong>linearly with the radius $R$ ($F \propto R^1$, perimeter scaling)</strong> rather than with the contact area $\pi R^2$, and is independent of elastic modulus $E^*$!)*
+*(Note: In the alternative Derjaguin–Muller–Toporov [DMT, 1975] limit applicable to stiffer, smaller-radius tips where the Tabor parameter $\mu_T = \left(\frac{R W_{\text{ad}}^2}{E^{*2} D_0^3}\right)^{1/3} \ll 1$, the pull-off force is $F_{\text{DMT}}^{(1)} = 2\pi W_{\text{ad}} R$. In both JKR and DMT limits, the pull-off force scales linearly with radius and is independent of elastic modulus. The intermediate Maugis–Dugdale regime transitions between these coefficients as its parameter changes; therefore, the same $\sqrt{N}$ contact-splitting factor cannot be assumed when subdivision moves contacts across regimes.)*
 
 ### 5.2 Proof of the Contact Splitting $\sqrt{N}$ Amplification Law (Arzt, Gorb, & Spolenak, 2003)
 
@@ -345,7 +267,7 @@ Let us appreciate the breathtaking power of this $\sqrt{N}$ scaling law:
 - Splitting a contact pad into $N = 10^9$ (one billion) nanoscale spatulae—without changing the apparent pad area $A_0$ or the intrinsic surface chemistry $W_{\text{ad}}$—<strong>multiplies the total adhesive pull-off force by $\sqrt{10^9} \approx 31,623\times$ (over thirty-thousand-fold amplification)!</strong>
 - Physically, why does contact splitting amplify force? Because JKR detachment is governed by perimeter crack propagation ($\propto R$), subdividing an area $\pi R_0^2$ into $N$ circles of radius $R_0/\sqrt{N}$ increases the <strong>total contact perimeter length</strong> from $2\pi R_0$ to $N \cdot 2\pi(R_0/\sqrt{N}) = \sqrt{N} \cdot 2\pi R_0$.
 
-### 5.3 Evolutionary Allometry Across 300 Animal Species and Nanoscale Flaw Insensitivity (Gao & Yao, 2004)
+### 5.3 Allometric Scaling in Comparative Adhesive Structures
 
 Arzt, Gorb, and Spolenak (2003) used the contact splitting equation to explain why heavier climbing animals evolve progressively finer and denser adhesive hairs. Under isometric geometric scaling with characteristic body length $L$:
 - Animal body mass (and weight) scales with volume: $m \propto L^3$.
@@ -359,54 +281,50 @@ Dividing by the pad area $A_0 \propto m^{2/3}$ gives the required <strong>areal 
 
 $$\boxed{\rho_A = \frac{N}{A_0} \propto \frac{m^{4/3}}{m^{2/3}} = m^{2/3}, \qquad d_{\text{tip}} \propto \rho_A^{-1/2} \propto m^{-1/3}}$$
 
-Across 5 orders of magnitude in body mass—from $1\,\text{mg}$ fruit flies and $10\,\text{mg}$ beetles to $50\,\text{mg}$ spiders, $5\,\text{g}$ anole lizards, and $100\,\text{g}$ Tokay geckos—comparative electron microscopy of over 300 species confirmed this exact $\rho_A \propto m^{2/3}$ scaling law!
+Arzt, Gorb, and Spolenak (2003) compared terminal contact-element density $N_A$ with body mass $m$ across hairy attachment systems from several animal groups, including insects, spiders, and geckos. Their reported fit was $\log N_A = 13.8 + 0.699\log m$ ($m$ in kg, $N_A$ in $\text{m}^{-2}$; $R=0.919$), close to the $2/3$ slope predicted by their self-similar contact model. The paper does not report measurements from 300 species; this is a trend in the comparative sample, not proof of a universal law for all animals.
 
-| Taxonomic Group (Representative Species) | Body Mass $m$ | Terminal Tip Diameter $d_{\text{tip}}$ | Areal Density $\rho_A$ ($\text{tips per } 100\,\mu\text{m}^2$) | Primary Adhesion Mechanism |
-| :--- | :--- | :--- | :--- | :--- |
-| <strong>Diptera: Flies</strong> (*Drosophila* / *Calliphora*) | $1\text{–}20\,\text{mg}$ ($10^{-6}\text{–}10^{-5}\,\text{kg}$) | $1,500\text{–}3,000\,\text{nm}$ ($1.5\text{–}3\,\mu\text{m}$) | $\sim 5\text{–}20$ | Wet (Lipid/ Mucus Capillary + Viscous) |
-| <strong>Coleoptera: Beetles</strong> (*Gastrophysa viridula*) | $10\text{–}100\,\text{mg}$ ($10^{-5}\text{–}10^{-4}\,\text{kg}$) | $1,000\text{–}2,000\,\text{nm}$ ($1\text{–}2\,\mu\text{m}$) | $\sim 10\text{–}50$ | Wet (Lipid Emulsion Secretions) |
-| <strong>Araneae: Jumping Spiders</strong> (*Evarcha arcuata*) | $15\text{–}100\,\text{mg}$ ($10^{-5}\text{–}10^{-4}\,\text{kg}$) | $300\text{–}600\,\text{nm}$ | $\sim 150\text{–}300$ | <strong>Dry (Van der Waals Setules)</strong> |
-| <strong>Polychrotidae: Anole Lizards</strong> (*Anolis carolinensis*) | $2\text{–}6\,\text{g}$ ($2\text{–}6 \times 10^{-3}\,\text{kg}$) | $300\text{–}400\,\text{nm}$ | $\sim 400\text{–}600$ | <strong>Dry (Van der Waals Spatulae)</strong> |
-| <strong>Gekkonidae: Tokay Gecko</strong> (*Gekko gecko*) | <strong>$50\text{–}100\,\text{g}$ ($0.05\text{–}0.1\,\text{kg}$)</strong> | <strong>$100\text{–}200\,\text{nm}$ ($5\,\text{nm}$ apex)</strong> | <strong>$\sim 1,000\text{–}2,000$ (Highest in Nature!)</strong> | <strong>Dry (Van der Waals Spatulae)</strong> |
+The paper reports terminal-element diameters from $0.2$ to $5.0\,\mu\text{m}$ in the animals studied. The species-by-species body-mass, density, and adhesion-mechanism values in the previous table were not supported by the reported regression, so that table is omitted.
 
-Why does contact splitting stop around $d_{\text{tip}} \approx 100\text{–}200\,\text{nm}$ in the heaviest geckos? In 2004, <strong>Huajian Gao and Haimin Yao</strong> (*PNAS* 101:7851–7856, *"Shape insensitive optimal adhesion of nanoscale fibrillar structures"*) proved that when the contact radius $r$ of a fiber falls below a critical fracture-mechanics length scale:
+### 5.4 Flaw Insensitivity and Adaptation to Fractal-Rough Surfaces
 
-$$r_{\text{crit}} = \frac{8}{\pi} \frac{E^* W_{\text{ad}}}{\sigma_{\text{th}}^2} \approx 100\text{–}200\,\text{nm}$$
+How does nanoscale contact size relate to robust adhesion? In 2004, <strong>Huajian Gao and Haimin Yao</strong> (*PNAS* 101:7851–7856, *"Shape insensitive optimal adhesion of nanoscale fibrillar structures"*) analyzed when a fiber's adhesion becomes less sensitive to tip shape. For the model and parameter values used here, the critical radius is:
 
-(where $\sigma_{\text{th}} \approx W_{\text{ad}}/D_0 \approx 20\text{–}60\,\text{MPa}$ is the theoretical van der Waals cohesive strength), Griffith stress concentration at the contact edge disappears completely! Below $r_{\text{crit}}$, the interfacial tensile stress becomes uniform across the entire tip area (<strong>flaw insensitivity</strong>), reaching the theoretical molecular strength limit $\sigma_{\text{th}}$ without crack nucleation. Evolution tuned the gecko spatula width ($200\,\text{nm}$) to the exact nanoscale threshold where fracture mechanics transitions from crack-controlled failure to theoretical molecular strength!
+$$r_{\text{crit}} = \frac{8}{\pi} \frac{E^* W_{\text{ad}}}{\sigma_{\text{th}}^2} \approx 170\,\text{nm} \quad (d_{\text{crit}} \approx 340\,\text{nm})$$
+
+(where $\sigma_{\text{th}} \approx W_{\text{ad}}/D_0 \approx 20\text{–}60\,\text{MPa}$ is an approximate theoretical cohesive strength). In Gao and Yao's model, the singular-shape and optimal-shape adhesion strengths converge near a critical size, making adhesion less sensitive to local tip geometry. This is a model result, not proof that cracks cannot nucleate in every real spatula or that gecko spatula dimensions evolved to match this value. The reported $100\text{–}200\,\text{nm}$ spatula width is a width, while $r_{\text{crit}}$ is a radius; they should not be compared as identical measurements.
+
+Many natural surfaces have roughness across multiple length scales; some can be approximated by self-affine power spectra, but the exponent depends on the material and measurement range. Yao and Gao's 2006 hierarchical-fiber model predicts improved flaw tolerance across scales under its assumptions. It also identifies fiber fracture as a limit, so the model does not establish that detachment of one real spatula can never affect neighboring contacts or that whole-pad failure is impossible.
 
 ---
 
-## 6. The Paradox of Effortless Detachment: Unsticking in $15\,\text{ms}$ via Kendall Peeling & Digital Hyperextension
+## 6. Directional Adhesion and Controlled Toe-Pad Release
 
-Having explained how a gecko generates over $1,000\times$ its body weight in adhesion, we must now solve the inverse problem:
-<strong>If a gecko's feet cling so tenaciously, how does it detach each foot in $15\,\text{ms}$ while running at $15\text{ steps/s}$, expending virtually zero metabolic energy and zero measurable vertical pull-off force?</strong>
+Strong attachment and controlled release are separate mechanical questions. Geckos hyperextend their toes during gait to disengage the adhesive pads. For release mechanics, generic thin-film peeling models must be distinguished from the directional adhesion measured in gecko setal arrays and toes.
+<strong>How does a gecko combine strong attachment with controlled release during walking?</strong>
 
-The secret lies in combining <strong>Kevin Kendall's (1971) Elastic Tape Peeling Theory</strong>, <strong>Kellar Autumn's (2006) Frictional Adhesion Law</strong>, and the gecko's unique distal-to-proximal toe-uncurling kinematics known as <strong>Digital Hyperextension</strong>.
+Autumn et al. (2006) did not support explaining gecko toe detachment with a simple tape-peeling force law. Their measurements instead supported frictional adhesion, in which adhesion depends on shear. Toe hyperextension is observed during release, but that kinematic motion does not validate applying Kendall’s peel equation to predict the gecko’s force or a near-zero detachment load.
 
 ```mermaid
 flowchart TD
-    subgraph Attach["1. Attachment Phase (Digital Gripping: ~5 ms)"]
-        A1["Foot touches wall with tiny normal preload"] --> A2["Limb pulls inward/proximally by ~5 μm (Parallel Shear Drag)"]
-        A2 --> A3["Seta shaft angle α drops below critical angle α_c ≈ 30° (to α ≈ 10°–15°)"]
-        A3 --> A4["10⁹ Spatulae flatten at low peel angle θ ≈ 10° → Huge Kendall holding force!"]
+    subgraph Attach["Attachment: shear-dependent frictional adhesion"]
+        A1["Toe pad contacts substrate"] --> A2["Setal array is sheared along its natural curvature"]
+        A2 --> A3["Adhesion increases with shear force"]
     end
-    subgraph Detach["2. Detachment Phase (Digital Hyperextension: ~15 ms)"]
-        D1["Toes curl upward from distal tip to base (Digital Hyperextension)"] --> D2["At the traveling peel front, seta shaft angle exceeds critical α_c ≈ 30°"]
-        D2 --> D3["Stiff seta shaft levers spatula tips to high peel angle θ → 90°"]
-        D3 --> D4["Kendall peel force drops by >50× → Zip-like sequential release with ~0 net force!"]
+    subgraph Detach["Release: observed toe hyperextension"]
+        D1["Toe hyperextends during release"] --> D2["Mean detachment angle: live toe 25.5 ± 0.2°"]
+        D2 --> D3["Isolated array: 24.6 ± 0.9°; isolated seta: 30.0 ± 0.27°"]
     end
     Attach --> Detach
 ```
 
-### 6.1 Derivation of Kenneth Kendall's (1971) Elastic Tape Peeling Equation
+### 6.1 Kendall’s Elastic-Film Peeling Equation (1975) as a General Model
 
-In 1971, <strong>Kevin Kendall</strong> (*J. Phys. D: Appl. Phys.* 4:1191–1197, *"Thin-film peeling—the elastic term"*) modeled the detachment of a flexible ribbon or spatula paddle (width $b$, thickness $d$, Young's modulus $E$) being peeled from a rigid substrate at a <strong>peel angle $\theta$</strong> by a tensile force $F_{\text{peel}}$ directed along the detached strip.
+In 1975, Kendall analyzed the peeling of an elastic film from a rigid substrate. The equation below is a general thin-film result; Autumn et al. (2006) found that a macroscopic tape-peeling force law did not explain gecko toe detachment. Do not use the equation to infer gecko toe forces or release times.
 
 Suppose the peel front advances by an infinitesimal distance $\Delta x$:
 1. <strong>Surface Energy Consumed ($\Delta U_{\text{surf}}$)</strong>:
-   Creating new free area $b \Delta x$ requires thermodynamic work of adhesion:
-   $$\Delta U_{\text{surf}} = b W_{\text{ad}} \Delta x$$
+   Creating new interface of area $b \Delta x$ requires the fracture energy $R(\dot{c})$ per unit area at crack speed $\dot{c}$. Kendall notes that this energy is not the thermodynamic work of adhesion and may include irreversible losses:
+   $$\Delta U_{\text{surf}} = b R(\dot{c}) \Delta x$$
 2. <strong>Elastic Strain Energy Stored in the Newly Peeled Element ($\Delta U_{\text{el}}$)</strong>:
    Once detached from the rigid substrate, the segment $\Delta x$ experiences uniaxial tensile stress $\sigma = \frac{F_{\text{peel}}}{bd}$ and longitudinal strain $\varepsilon = \frac{F_{\text{peel}}}{bdE}$. The elastic strain energy stored in volume $bd\Delta x$ is:
    $$\Delta U_{\text{el}} = \frac{1}{2} (b d \Delta x) E \varepsilon^2 = \frac{F_{\text{peel}}^2}{2 b d E} \Delta x$$
@@ -416,80 +334,44 @@ Suppose the peel front advances by an infinitesimal distance $\Delta x$:
 
 Applying Griffith's energy conservation balance ($\Delta W_{\text{ext}} - \Delta U_{\text{el}} = \Delta U_{\text{surf}}$) and dividing through by $b \Delta x$ yields <strong>Kendall's Exact Elastic Peel Equation</strong>:
 
-$$\boxed{\left(\frac{F_{\text{peel}}}{b}\right)^2 \frac{1}{2 d E} + \frac{F_{\text{peel}}}{b}(1 - \cos\theta) = W_{\text{ad}}}$$
+$$\boxed{\left(\frac{F_{\text{peel}}}{b}\right)^2 \frac{1}{2 d E} + \frac{F_{\text{peel}}}{b}(1 - \cos\theta) = R(\dot{c})}$$
 
-Let us examine the two asymptotic limits of Kendall's equation as a function of peel angle $\theta$:
-- <strong>Regime 1: Low-Angle Shear Drag ($\theta \to 0^\circ\text{–}10^\circ$, Attachment Mode)</strong>
-  When the gecko pulls its foot parallel to the wall ($\theta \to 0^\circ$), the geometric term $(1 - \cos\theta) \approx \frac{\theta^2}{2} \to 0$ vanishes! The first term (elastic stretching) dominates:
-  $$F_{\text{peel}}(\theta \to 0^\circ) = b \sqrt{2 d E W_{\text{ad}}}$$
-  Because $\beta$-keratin has a high bulk modulus $E \approx 2\,\text{GPa}$, $\sqrt{2 d E W_{\text{ad}}}$ is enormous! Even at $\theta = 10^\circ$ in the inextensible limit:
-  $$F_{\text{peel}}(\theta) \approx \frac{b W_{\text{ad}}}{1 - \cos\theta} \implies F_{\text{peel}}(10^\circ) = \frac{b W_{\text{ad}}}{1 - 0.9848} \approx 65.8 \, b W_{\text{ad}} \quad (\text{and } 262 \, b W_{\text{ad}} \text{ at } \theta = 5^\circ!)$$
-- <strong>Regime 2: High-Angle Normal Peeling ($\theta \to 90^\circ\text{–}135^\circ$, Detachment Mode)</strong>
-  When the spatula shaft is tilted perpendicular to the substrate ($\theta = 90^\circ$), $1 - \cos 90^\circ = 1$, and the elastic term becomes negligible:
-  $$F_{\text{peel}}(90^\circ) \approx b W_{\text{ad}}$$
-  Thus, simply rotating the peel angle from $\theta \approx 5^\circ\text{–}10^\circ$ to $\theta = 90^\circ$ <strong>reduces the detachment force by a factor of $65\times\text{ to }260\times$ (roughly two orders of magnitude)!</strong>
+The limiting cases illustrate the film model only. As $\theta \to 0$, the geometric term vanishes and elastic stretching controls the force; for an inextensible film, $F/b \approx R(\dot{c})/(1-\cos\theta)$. These idealized limits are not a quantitative description of gecko setae or toe release.
 
-### 6.2 Frictional Adhesion, Critical Shaft Angle $\alpha_c \approx 30^\circ$, and Digital Hyperextension
+### 6.2 Frictional Adhesion and Measured Detachment Angles
 
-In 2006, Autumn et al. (*J. Exp. Biol.* 209:3569–3579, *"Frictional adhesion: a new angle on gecko attachment"*) discovered that at the scale of a whole seta, this angle-dependent switching is governed by a strict geometric threshold called the <strong>Critical Detachment Shaft Angle $\alpha_c \approx 30^\circ$</strong>:
+Autumn et al. (2006) measured isolated setal arrays and live gecko toes. Adhesion in arrays dragged along their natural curvature increased with shear force. The mean detachment angle was $25.5\pm0.2^\circ$ for a live toe ($N=181$), $24.6\pm0.9^\circ$ for isolated arrays, and $30.0\pm0.27^\circ$ for isolated setae. The near-constant angle across the tested force range supported frictional adhesion and led the authors to reject a macroscopic tape-peeling model for gecko toes.
 
-$$F_{\perp,\text{pull}} \le F_\parallel \tan\alpha_c \approx \frac{F_\parallel}{\sqrt{3}} \quad (\text{for shaft angle } \alpha \le \alpha_c \approx 30^\circ)$$
-
-1. <strong>How the Gecko Locks On ($5\,\text{ms}$)</strong>:
-   Upon placing its foot on the wall, the gecko uncurls its toes, applies a slight normal preload, and pulls the limb inward by just $\sim 5\,\mu\text{m}$. This shear tension bends the curved seta shafts downward to a low angle $\alpha \approx 10^\circ\text{–}15^\circ < 30^\circ$, sliding the spatulae flat against the substrate ($\theta \to 10^\circ$). As long as inward shear tension $F_\parallel$ is maintained (naturally provided by gravity on a vertical wall or by opposing limb pairs pulling inward toward the body center on an inverted ceiling), the seta sustains huge normal and shear loads.
-2. <strong>How the Gecko Releases in $15\,\text{ms}$ (Digital Hyperextension)</strong>:
-   When a human walks, we lift our heel first and push off with our toes. A gecko does the exact opposite: it initiates detachment via <strong>distal-to-proximal Digital Hyperextension</strong>—curling its toes upward and backward starting from the very tip of the toe, exactly like peeling a strip of Scotch tape from its edge!
-   As the hyperextension wave travels proximally down the toe:
-   - Only a narrow line of setae along the moving peel front is rotated at any given microsecond (avoiding pulling all $500,000$ setae at once!).
-   - As each row of setae rotates past the critical shaft angle $\alpha > \alpha_c \approx 30^\circ$, bending stiffness at the seta tip acts like a miniature crowbar, levering the spatulae up to $\theta \approx 90^\circ$ and popping them off spontaneously with <strong>near-zero net force ($< 0.1\,\text{mN}$)</strong>!
-
+Toe hyperextension is a release movement observed in gecko locomotion. It should not be conflated with Kendall’s elastic-film model: the 2006 force measurements do not support using peel angle alone to calculate gecko detachment force, nor do they establish a $15\,\text{ms}$ release time or a force below $0.1\,\text{mN}$.
 ---
 
 ## 7. Contact Self-Cleaning and Biomimetic Engineering (From Stickybot to NASA Space Grippers)
 
-### 7.1 Dry Contact Self-Cleaning Without Water or Soap (Hansen & Autumn, 2005)
+### 7.1 Dry Contact Self-Cleaning (Hansen & Autumn, 2005)
 
-If you drop a strip of pressure-sensitive Scotch tape onto a dusty floor, micron-sized dirt particles coat the surface and permanently destroy its tack. How do geckos sprint across dusty tree bark, sand, and soil every night without clogging their two billion nano-spatulae?
+Hansen and Autumn contaminated live gecko toes and isolated seta arrays with silica–alumina microspheres of mean radius $2.5\,\mu\text{m}$, then measured shear force during repeated contacts with clean glass. After eight simulated steps, live toes recovered a mean $35.65\%$ (SD $34.09\%$) of the force lost to contamination, reaching enough force for one toe to support the animal's body weight. Isolated setal arrays recovered a mean $51.00\%$ (SD $23.64\%$) of lost force after four simulated contacts.
 
-In 2005, <strong>Walter R. Hansen and Kellar Autumn</strong> (*PNAS* 102:385–389, *"Evidence for self-cleaning in gecko setae"*) clogged the feet of live geckos (and isolated seta arrays) with $2.5\,\mu\text{m}$-radius silica microspheres until their adhesion dropped to nearly zero, and then had the geckos walk across clean glass. Remarkably, <strong>after just $4\text{ to }8\text{ steps}$ on clean glass, the gecko's feet shed the dirt particles onto the glass and recovered $70\text{–}80\%$ of their original adhesive force!</strong>
+The authors compared interaction energies for a spherical particle with a wall and with spatulae. In their model for a particle of radius $R_p=2.5\,\mu\text{m}$ and spatula radius $R_s=0.1\,\mu\text{m}$, more than 26 simultaneous spatula contacts would be needed to prevent cleaning (13 in a stated worst case), assuming comparable Hamaker constants and gap distances. The gap distance was not measured, and the authors observed that relatively few spatulae contact a particle. This is therefore a model-based explanation for particles favoring transfer to a clean substrate. They estimated whole-foot inertia to be over two orders of magnitude below a single spatula's adhesion and concluded that cleaning depends on substrate contact, not extra toe movement.
 
-Why do dirt particles spontaneously transfer from the gecko's foot to the wall? The answer follows directly from Hamaker's sphere-plane equation $F_{\text{vdW}} = \frac{A_H R}{6 D_0^2}$:
-- A spherical dust particle of radius $R_p \approx 2,500\,\text{nm}$ ($2.5\,\mu\text{m}$) is $25\times$ larger than the radius of curvature of a single spatula tip ($R_s \approx 100\,\text{nm}$).
-- When the dust particle touches the flat macroscopic wall, its attraction to the wall scales with its large radius $R_p$:
-  $$F_{\text{particle-wall}} = \frac{A_{H,\text{pw}} R_p}{6 D_{\text{pw}}^2}$$
-- Conversely, because the dust particle is highly curved on the micron scale, only a small number ($n \approx 10\text{–}25$) of nanoscale spatulae can simultaneously touch the back of the particle, each with a tiny effective reduced radius $R_{\text{eff}} = \frac{R_p R_s}{R_p + R_s} \approx R_s \ll R_p$:
-  $$F_{\text{particle-setae}} = n \cdot \frac{A_{H,\text{ps}} R_s}{6 D_{\text{ps}}^2}$$
-- So long as $n R_s A_{H,\text{ps}} < R_p A_{H,\text{pw}}$ (which holds for almost all micron-sized dust particles on flat substrates), <strong>the wall pulls harder on the dirt particle than the spatulae do ($F_{\text{particle-wall}} > F_{\text{particle-setae}}$)</strong>! Combined with the rolling and pivoting motion during digital hyperextension, every step strips contaminants off the setae and deposits them onto the substrate.
+### 7.2 Gecko-Inspired Adhesives and Space Grippers
 
-### 7.2 Synthetic Gecko Adhesives, Human Wall-Climbing, and NASA JPL Orbital Debris Grippers
-
-Unlocking the physics of gecko adhesion has inspired a global revolution in biomimetic engineering:
-
-1. <strong>Microfabricated Polymer Pillars (Andre Geim et al., 2003, *Nature Materials*)</strong>:
-   Seven years before winning the 2010 Nobel Prize in Physics for graphene, Andre Geim and colleagues at the University of Manchester used electron-beam lithography and oxygen plasma dry etching to fabricate dense arrays of sub-micron polyimide pillars, demonstrating a $1\,\text{cm}^2$ patch supporting a toy Spider-Man on a horizontal glass ceiling.
-2. <strong>Directional PDMS Microwedges, *Stickybot*, and Human Glass-Wall Climbing (Mark Cutkosky, Elliot Hawkes et al., Stanford University, 2006–2014)</strong>:
-   To replicate the gecko's directional frictional adhesion ($\alpha_c \approx 30^\circ$), Stanford's Biomimetics and Dexterous Manipulation Lab molded polydimethylsiloxane (PDMS) elastomer into slanted, asymmetric micro-wedges. Under zero shear load, the wedges do not stick at all; when pulled downward in shear, the wedges bend over, flatten their faces against the glass, and support high normal and shear loads; when shear load is relaxed, they spring back and detach with zero force. In 2014 (under DARPA's Z-Man program), <strong>a $70\,\text{kg}$ human test subject successfully climbed a vertical glass building wall using a pair of hand-held directional gecko-adhesive paddles</strong> (Hawkes et al., 2014, *J. R. Soc. Interface*)!
-3. <strong>Vertically Aligned Carbon Nanotube (VACNT) Hierarchical Carpets (Qu, Dai et al., 2008, *Science*)</strong>:
-   By growing dense forests of vertically aligned multi-walled carbon nanotubes (MWCNTs, diameter $\sim 10\,\text{nm}$) with curly, entangled non-aligned top tips mimicking the seta-spatula hierarchy, Liming Dai, Zhong Lin Wang, and colleagues achieved a macroscopic shear adhesion stress of <strong>$100\,\text{N/cm}^2$ ($1.0\,\text{MPa}$—ten times stronger than a real Tokay gecko!)</strong> while retaining easy normal peel-off and thermal stability from $-190^\circ\text{C}$ to $+1,000^\circ\text{C}$.
-4. <strong>NASA Jet Propulsion Laboratory (JPL) Space Debris Grippers & ISS *Astrobee* (Aaron Parness, Hao Jiang et al., 2017, *Science Robotics*)</strong>:
-   Orbital space is the ultimate proving ground for van der Waals dry adhesives. In the hard vacuum ($10^{-10}\,\text{Torr}$) and extreme thermal swings ($-150^\circ\text{C}$ to $+120^\circ\text{C}$) of Low Earth Orbit:
-   - Suction cups fail completely ($P_{\text{atm}} = 0$),
-   - Chemical glues outgas, contaminate optical sensors, or freeze into brittle glass below $-50^\circ\text{C}$,
-   - Electromagnets cannot grip non-magnetic aluminum spacecraft hulls, carbon-fiber composites, or silicon solar panels, and
-   - Mechanical claws require a compressive pushing preload that would knock an uncooperative, tumbling defunct satellite or piece of orbital debris spinning away in microgravity.
-   NASA JPL's <strong>Gecko Adhesive Grippers</strong> use opposing pads of directional silicone micro-wedges that touch a target with <strong>nearly zero normal preload</strong>, tension against each other in shear to lock on via pure van der Waals dispersion forces, and release on command over $30,000$ cycles. These grippers have been tested in microgravity and deployed aboard the International Space Station (ISS) to allow free-flying *Astrobee* robots to perch on interior walls.
+1. <strong>Microfabricated pillars (Geim et al., 2003)</strong>: Andre Geim and colleagues at the University of Manchester fabricated polyimide micro-pillars and demonstrated a small Spider-Man toy held against a glass surface.
+2. <strong>Human glass-wall climbing (Hawkes et al., 2015)</strong>: Stanford researchers combined gecko-inspired adhesive patches with a load-sharing mechanism; a 70 kg person climbed vertical glass using $140\,\text{cm}^2$ of adhesive per hand. Release required little effort, not zero force (DOI: 10.1098/rsif.2014.0675). In a separate DARPA Z-Man demonstration, a roughly 99 kg climber ascended and descended 25 ft (about 7.6 m) of glass and carried an additional 50 lb (about 23 kg) in one trial.
+3. <strong>Carbon nanotube arrays (Qu et al., 2008)</strong>: Vertically aligned carbon nanotubes with curly, entangled top segments generated shear adhesion near $100\,\text{N/cm}^2$ and much weaker normal adhesion for easier release. The paper's abstract reports this shear value as almost ten times that of a gecko foot.
+4. <strong>NASA JPL grippers and ISS Astrobee</strong>: The JPL project page describes tests on more than 30 spacecraft surface types and in a cold vacuum chamber. A 2014 JPL report specifies a thermal-vacuum test temperature of −60 °C but gives no retained-performance percentage. NASA reported a separate test of gecko-inspired adhesive with Astrobee aboard the ISS in 2021 ([JPL project](https://www-robotics.jpl.nasa.gov/what-we-do/research-tasks/gecko-like-adhesives-for-orbital-debris-applications/), [2014 JPL report](https://www.jpl.nasa.gov/news/gecko-grippers-get-a-microgravity-test-flight/), [NASA Astrobee report](https://www.nasa.gov/image-article/sticking-around-astrobee-tests-gecko-inspired-adhesives-space/)).
 
 ---
 
-## 8. Synthesis: Nature's Grand Unification of Quantum Physics and Contact Mechanics
+## 8. Synthesis: Gecko Adhesion Across Scales
 
-The humble gecko scampering across a tropical ceiling is a living textbook of theoretical and applied physics:
+Gecko attachment combines intermolecular forces, hierarchical structures, contact mechanics, and movements during walking. Experiments under dry conditions support van der Waals interactions as an important contribution to adhesion. They do not show that surface roughness, humidity, or other environmental effects are negligible in every setting.
 
-1. <strong>Quantum Electrodynamics</strong>: Heisenberg zero-point dipole fluctuations in $\beta$-keratin and substrate atoms generate universal <strong>London dispersion attraction</strong> ($U_{\text{London}} \propto -r^{-6}$), integrating over a spatula tip of radius $R \approx 100\,\text{nm}$ at gap $D_0 \approx 0.35\,\text{nm}$ to yield $F_{\text{vdW}} = \frac{A_H R}{6 D_0^2} \approx 10\,\text{nN}$ per spatula.
-2. <strong>Structural Mechanics & The Dahlquist Criterion</strong>: Tilting stiff, hydrophobic, non-fouling $\beta$-keratin ($E_{\text{bulk}} \approx 2\,\text{GPa}$) into high-aspect-ratio cantilevers ($L \approx 100\,\mu\text{m}, d \approx 4.2\,\mu\text{m}$) reduces the effective array modulus by four orders of magnitude to $E_{\text{eff}} \approx 100\,\text{kPa}$, satisfying Dahlquist's tack criterion to conform intimately to fractal surface roughness.
-3. <strong>JKR Contact Splitting & Fracture Mechanics</strong>: Subdividing the $220\,\text{mm}^2$ toe pad into $N \approx 10^9$ nanoscale spatulae multiplies total pull-off force by $\sqrt{N} \approx 30,000\times$ ($F_{\text{total}}(N) = \sqrt{N} F_{\text{JKR}}^{(1)}$) while shrinking tip dimensions below the Gao–Yao critical crack size ($r_{\text{crit}} \approx 170\,\text{nm}$) to achieve flaw-insensitive theoretical cohesive strength.
-4. <strong>Kendall Peeling & Locomotor Kinematics</strong>: By switching the spatula peel angle from $\theta \approx 10^\circ$ during inward shear gripping to $\theta \approx 90^\circ$ via distal-to-proximal <strong>digital hyperextension</strong> past the critical shaft angle $\alpha_c \approx 30^\circ$, the gecko slashes its required peel force $F_{\text{peel}}(\theta) \approx \frac{b W_{\text{ad}}}{1 - \cos\theta}$ by two orders of magnitude, detaching its foot in $15\,\text{ms}$ while simultaneously shedding dust particles onto the wall.
+1. With assumed parameters, a sphere-plane Hamaker model gives an illustrative estimate of about $13.6\,	ext{nN}$ for one spatula. Huber et al. reported an AFM adhesion force of about $10\,	ext{nN}$ for an individual spatula. This is agreement in order of magnitude; it does not show that the model reproduces the actual contact geometry or environment.
+2. The measured effective modulus of a seta array varies with loading direction. Dahlquist’s value of about $100\,	ext{kPa}$ is an empirical guideline for pressure-sensitive adhesives, not a universal condition that guarantees conformity of every gecko contact to every surface.
+3. In an idealized JKR model with fixed total area, splitting contact into $N$ smaller contacts gives a pull-off force proportional to $\sqrt{N}$. This is a model result under stated assumptions; it does not mean that all real spatulae carry load simultaneously or establish a maximum whole-animal load.
+4. Experiments found shear-dependent frictional adhesion and observed toe hyperextension during release. Contact self-cleaning was also measured under specific test conditions. Kendall’s thin-film peeling equation is a general model, not a measured law for gecko detachment force or release time.
 
+Together, these findings describe a multiscale attachment system whose behavior depends on contact geometry, direction, and test conditions.
 ---
 
 ## References
@@ -502,7 +384,7 @@ The humble gecko scampering across a tropical ceiling is a living textbook of th
 6. Lifshitz, E. M. (1956). "The theory of molecular attractive forces between solids." *Soviet Physics JETP*, 2(1), 73–83.
 7. Dahlquist, C. A. (1966). "Tack." In *Adhesion: Fundamentals and Practice* (pp. 143–151). McLaren and Sons, London.
 8. Johnson, K. L., Kendall, K., & Roberts, A. D. (1971). "Surface energy and the contact of elastic solids." *Proceedings of the Royal Society of London. A. Mathematical and Physical Sciences*, 324(1558), 301–313.
-9. Kendall, K. (1971). "Thin-film peeling—the elastic term." *Journal of Physics D: Applied Physics*, 4(8), 1186–1195.
+9. Kendall, K. (1971). "The adhesion and surface energy of elastic solids." *Journal of Physics D: Applied Physics*, 4(8), 1186–1195. https://doi.org/10.1088/0022-3727/4/8/320.
 10. Autumn, K., Liang, Y. A., Hsieh, S. T., Zesch, W., Chan, W. P., Kenny, T. W., Fearing, R., & Full, R. J. (2000). "Adhesive force of a single gecko foot-hair." *Nature*, 405(6787), 681–685.
 11. Autumn, K., Sitti, M., Liang, Y. A., Peattie, A. M., Hansen, W. R., Sponberg, S., Kenny, T. W., Fearing, R., Israelachvili, J. N., & Full, R. J. (2002). "Evidence for van der Waals adhesion in gecko setae." *Proceedings of the National Academy of Sciences (PNAS)*, 99(19), 12252–12256.
 12. Arzt, E., Gorb, S., & Spolenak, R. (2003). "From micro to nano contacts in biological attachment devices." *Proceedings of the National Academy of Sciences (PNAS)*, 100(19), 10603–10606.
@@ -512,5 +394,11 @@ The humble gecko scampering across a tropical ceiling is a living textbook of th
 16. Huber, G., Mantz, H., Spolenak, R., Mecke, K., Jacobs, K., Gorb, S. N., & Arzt, E. (2005). "Evidence for capillarity contributions to gecko adhesion from single spatula nanomechanical measurements." *Proceedings of the National Academy of Sciences (PNAS)*, 102(45), 16293–16296.
 17. Autumn, K., Dittmore, A., Santos, D., Spenko, M., & Cutkosky, M. (2006). "Frictional adhesion: a new angle on gecko attachment." *Journal of Experimental Biology*, 209(18), 3569–3579.
 18. Qu, L., Dai, L., Stone, M., Xia, Z., & Wang, Z. L. (2008). "Carbon nanotube arrays with strong shear binding-on and easy normal lifting-off." *Science*, 322(5899), 238–242.
-19. Hawkes, E. W., Eason, E. V., Christensen, D. L., & Cutkosky, M. R. (2014). "Human climbing with efficiently scaled gecko-inspired dry adhesives." *Journal of the Royal Society Interface*, 12(102), 20140675.
+19. Hawkes, E. W., Eason, E. V., Christensen, D. L., & Cutkosky, M. R. (2015). "Human climbing with efficiently scaled gecko-inspired dry adhesives." *Journal of the Royal Society Interface*, 12(102), 20140675.
 20. Jiang, H., Hawkes, E. W., Fuller, C., Estrada, M. A., Suresh, S. A., Abcouwer, N., Han, A. K., Wang, S., Ploch, C. J., Parness, A., & Cutkosky, M. R. (2017). "Actuation-controlled gecko adhesive grippers for robotic manipulation on orbital debris." *Science Robotics*, 2(7), eaan4545.
+21. Irschick, D. J., Austin, C. C., Petren, K., Fisher, R. N., Losos, J. B., & Ellers, O. (1996). "A comparative analysis of clinging ability among pad-bearing lizards." *Biological Journal of the Linnean Society*, 59(1), 21–35. https://doi.org/10.1111/j.1095-8312.1996.tb01451.x.
+22. Yao, H., & Gao, H. (2006). "Mechanics of robust and releasable adhesion in biology: Bottom–up designed hierarchical structures of gecko." *Journal of the Mechanics and Physics of Solids*, 54(6), 1120–1146. https://doi.org/10.1016/j.jmps.2006.01.002.
+23. Maugis, D. (1992). "Adhesion of spheres: The JKR-DMT transition using a Dugdale model." *Journal of Colloid and Interface Science*, 150(1), 243–269. https://doi.org/10.1016/0021-9797(92)90285-T.
+24. Kendall, K. (1975). "Thin-film peeling—the elastic term." *Journal of Physics D: Applied Physics*, 8(13), 1449–1452. https://doi.org/10.1088/0022-3727/8/13/005.
+25. Huber, G., Gorb, S. N., Spolenak, R., & Arzt, E. (2005). “Resolving the nanoscale adhesion of individual gecko spatulae by atomic force microscopy.” *Biology Letters*, 1(1), 2–4. https://doi.org/10.1098/rsbl.2004.0254.
+26. Stark, A. Y., Dryden, D. M., Olderman, J., Peterson, K. A., Niewiarowski, P. H., French, R. H., & Dhinojwala, A. (2015). “Adhesive interactions of geckos with wet and dry fluoropolymer substrates.” *Journal of the Royal Society Interface*, 12(108), 20150464. https://doi.org/10.1098/rsif.2015.0464.

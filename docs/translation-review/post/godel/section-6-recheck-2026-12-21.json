@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "article": "post/godel",
+  "reviewedAt": "2026-12-21",
+  "reviewer": "Codex (AI)",
+  "scope": "Section 6 only: compared the Japanese source and all twelve current translations for the second incompleteness theorem, the formalized consistency statement, required derivability conditions, and the limits on Hilbert’s arithmetic consistency program. The article remains partially reviewed.",
+  "sectionHashMethod": "SHA-256 over the exact UTF-8 substring beginning at the # 6. heading and ending immediately before the # 7. heading.",
+  "source": {
+    "path": "content/post/godel/index.md",
+    "fullFileSha256": "5bf0df0ad638661af7e1f2342121f8f02ad0ec0aae251eb7f6ac38e54fc5f50c",
+    "sectionSha256": "e24c0bc6994cbf80314ec7f689f3aaab984121a8f390c38f915f2d76e58e72f5"
+  },
+  "translations": {
+    "index.ar.md": {
+      "fullFileSha256": "475085455893f8c38d2d0c89b01f8ca091163ace498ff412fbe2ff892cf6468f",
+      "sectionSha256": "df9e4235026a04a959b6d81a12a1aab0f013e07a1661de924ec4436c1cd08e92"
+    },
+    "index.de.md": {
+      "fullFileSha256": "c974c9ffd6412785eded8b6eda3bd7c616878191c142fa538994fb16a22f0eec",
+      "sectionSha256": "5ff426fb2e51e43e159685423538d449763c983a08dfbde51d4ac378a02a3f20"
+    },
+    "index.en.md": {
+      "fullFileSha256": "ee9a2810fb554d4d5f347450781dcb6ed5d304e3cd04ee5a8a8be6718818c249",
+      "sectionSha256": "8b03d0b546dc2f45d5bd058c4e40815929a6dc7a62cab830b8d9b3e415c11a21"
+    },
+    "index.es.md": {
+      "fullFileSha256": "54a7c413cc8c1159428f551a61e675b7c03a92ecb49e3405b39659d90c33d374",
+      "sectionSha256": "8dbce70d3467baf319d5e1fe738205dff4a1c7a36f2dfd7e9d134cc384f0793a"
+    },
+    "index.fr.md": {
+      "fullFileSha256": "d898909986c5785df153ac24f63b19ea7ed13f9a00b44a0fcc967ee8d45f9c3a",
+      "sectionSha256": "4c368a7ac3ee8057573d65f5c5db0ed9f58169d834f8b47863360cb771ab323b"
+    },
+    "index.hi.md": {
+      "fullFileSha256": "ade9a7f5df2294b3e368caa44d5d68708eee878e01f76809f54d6a40114e8b26",
+      "sectionSha256": "cbc9f2c8c9097c6e81b45070bf2237abbbf5be439e859ef4d069c1acec852b5f"
+    },
+    "index.id.md": {
+      "fullFileSha256": "84bfe6ad4a5017d499f6c0840d8c0ce68af64a9eb0f27c6886c97f07476cd7eb",
+      "sectionSha256": "4878d6336a3bb9de1e7dbfbe06afeb87cd4acc846c8dbdbcfd72789d89e0ea1e"
+    },
+    "index.ko.md": {
+      "fullFileSha256": "7cb16d8ebf9277e1455c4c119cd68b4c475aa2fefc9b6595c8d7e6455aa24e8b",
+      "sectionSha256": "abbfcad9dccae8053a62e5b939b62b4beb899ae7f3ace619d9f993bba84420a0"
+    },
+    "index.pt.md": {
+      "fullFileSha256": "08f8cb30bc094c5eb59a704713d70e613c95863918c13304f08894b42e3af54f",
+      "sectionSha256": "fb08b32f519b8b8372cb842bb831f1ae183e62df31d646171ed28e4259670139"
+    },
+    "index.ru.md": {
+      "fullFileSha256": "4a650b78aee4267bb9c23b97e8a0f3ecee3afca9bccce0fcc2b88bd0d05f9ef9",
+      "sectionSha256": "e903747387a97a3985294eafb315aab3c4b344c4371c1a85a1870d8cd951a554"
+    },
+    "index.zh-cn.md": {
+      "fullFileSha256": "e6649ed6799982112404a86b4f508a31a4b44074d70f78a8700329cf173d57d2",
+      "sectionSha256": "e6504c27e6577396b63708c5e2a32cb3ad19359b14801c3e52a8265826d81b59"
+    },
+    "index.zh-tw.md": {
+      "fullFileSha256": "eb76fd87f5785bbf312b7f3a7d631bca7a3b7dfa52c2ea5fe30b7e8ab43ec526",
+      "sectionSha256": "c537f12493dbde950a9d071961bd3c30bf9b6b3673814f51ef0ff780b30c9616"
+    }
+  },
+  "findings": [
+    "Replaced the overly broad “a theory that proves its own consistency is inconsistent” explanation with the metatheoretic statement F ⊬ Con(F), explicitly conditioned on sufficient arithmetic, consistency, and the required derivability conditions for the chosen provability predicate.",
+    "Removed the duplicate and inconsistent English explanation and aligned the theorem scope across all thirteen editions.",
+    "Restored the explanatory paragraphs and a clearly metatheoretic formula in both Chinese editions.",
+    "Added a direct citation to the SEP discussion of formalized consistency and derivability conditions."
+  ],
+  "references": [
+    {
+      "url": "https://plato.stanford.edu/entries/goedel-incompleteness/#3.2",
+      "checked": "SEP sections 3.1–3.2 define Con(F), state F ⊬ Con(F) for consistent systems with elementary arithmetic, and explain required derivability conditions."
+    }
+  ],
+  "checks": {
+    "meaning": "Compared the theorem statement, formalized consistency formula, and Hilbert-program implication across all thirteen editions.",
+    "terminology": "Checked formalized consistency, provability predicate, metatheoretic statement, and derivability conditions.",
+    "mathematics": "Replaced an ambiguous conditional formula with F ⊬ Con(F), explicitly labeled metatheoretic in prose.",
+    "code": "No code in section 6.",
+    "links": "The SEP section link and each localized incompleteness-theorems link are present in all thirteen generated article pages."
+  },
+  "buildVerification": {
+    "command": "hugo --contentDir .tmp/godel-review-sections1-3-20261221/content --destination .tmp/godel-review-sections1-3-20261221/public --cleanDestinationDir --minify --logLevel warn",
+    "hugo": "v0.139.0 extended",
+    "exitCode": 0,
+    "articleRoutes": 13,
+    "linkFailures": 0,
+    "warnings": [
+      "The isolated content slice omits search, archives, and JSON-home layouts.",
+      "Existing Portuguese theme translation-key warnings."
+    ],
+    "notChecked": [
+      "Browser-rendered math",
+      "Full-site integration",
+      "Screen-reader accessibility",
+      "Deployed pages"
+    ]
+  },
+  "scopeIncomplete": true,
+  "remaining": [
+    "Rereview sections 7–13 in all twelve translations.",
+    "Complete article-wide formula, citation, link, and diagram checks.",
+    "Obtain native-language review and check rendered and deployed pages after publication."
+  ],
+  "currentVersionHashMethod": "SHA-256 over canonical UTF-8 text (leading BOM removed; CRLF normalized to LF)."
+}

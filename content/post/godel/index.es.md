@@ -8,129 +8,139 @@ categories: ["mathematics", "biography"]
 tags: ["Kurt Gödel", "Teoremas de incompletitud", "Matemáticas", "Lógica", "Historia"]
 ---
 
-# 1. Introducción: Un gigante del intelecto y el cambio de paradigma en las matemáticas
+# 1. Introducción: La vida y la obra de Gödel
+[Kurt Gödel](https://kenji.blog/es/p/godel/) fue uno de los lógicos más destacados del siglo XX. Los **[teoremas de incompletitud](/es/p/godels-incompleteness-theorems/)** que publicó en 1931 mostraron límites importantes de lo que puede demostrarse en sistemas formales capaces de expresar suficiente aritmética. Influyeron profundamente en la lógica matemática y en los fundamentos de las matemáticas, pero no significan que la verdad haya desaparecido de las matemáticas o de la ciencia.
 
-[Kurt Gödel](https://kenji.blog/es/p/godel/) es uno de los lógicos más grandes de la historia, a menudo clasificado junto a Aristóteles y [Gottfried Leibniz](https://kenji.blog/es/p/leibniz/). Los **teoremas de incompletitud** que publicó en 1931 revelaron las limitaciones inherentes a los fundamentos absolutos de las matemáticas, dando un impacto inmensurable a toda la ciencia. Este teorema demostró una brecha inevitable entre "lo que podemos demostrar" y "lo que es verdad", destrozando el sueño de certeza absoluta que mantenían los matemáticos de la época.
+El trabajo de Gödel también abarcó la filosofía, la informática y la cosmología. Este artículo presenta su vida y su obra matemática, su relación con Albert Einstein y algunos acontecimientos de sus últimos años.
 
-Los logros de Gödel van mucho más allá de las meras demostraciones matemáticas, abarcando la filosofía, la informática e incluso la cosmología. En este artículo, profundizaremos en la trayectoria de este genio que cambió para siempre la historia de las matemáticas, explorando los detalles de sus hazañas matemáticas, su profunda amistad con Albert Einstein y la trágica conclusión de sus últimos años desde múltiples perspectivas.
 
 # 2. La crisis en las matemáticas y el programa de [Hilbert](https://kenji.blog/es/p/hilbert/)
 
-Para apreciar verdaderamente el valor del trabajo de Gödel, es necesario comprender en detalle la "crisis fundacional" a la que se enfrentaba el mundo matemático de la época. A finales del siglo XIX, la teoría de conjuntos infinitos, fundada por [Georg Cantor](https://kenji.blog/es/p/cantor/), aportó perspectivas totalmente nuevas y herramientas poderosas a las matemáticas. Sin embargo, pronto se descubrió que albergaba graves paradojas de autorreferencia, como la "paradoja de Russell".
+Para entender el contexto del trabajo de Gödel, conviene recordar los debates de su época sobre los fundamentos de las matemáticas. A finales del siglo XIX, la teoría de conjuntos asociada a [Georg Cantor](https://kenji.blog/es/p/cantor/) aportó nuevas perspectivas y herramientas poderosas. Sin embargo, algunas formas irrestrictas de formar conjuntos conducían a contradicciones, como la [paradoja de Russell](/es/p/russells-paradox/).
 
-[La paradoja de Russell](/es/p/russells-paradox/) considera "el conjunto de todos los conjuntos que no se contienen a sí mismos como miembros". Si este conjunto se contiene a sí mismo, contradice su propia definición; si no se contiene a sí mismo, debe por definición ser un miembro de sí mismo, lo que conduce de nuevo a una contradicción. Este descubrimiento expuso la extrema fragilidad de los fundamentos matemáticos de la época, que se basaban en gran medida en el razonamiento intuitivo.
+Esto ilustra el problema de formar conjuntos sin restricciones; no significa que los fundamentos de las matemáticas en su conjunto dependieran solo del razonamiento intuitivo. Russell trató después esta paradoja entre las contradicciones que su teoría de tipos pretendía resolver, en su artículo de 1908, [Mathematical Logic as Based on the Theory of Types](https://www.jstor.org/stable/2369948).
 
-Para abordar esto, el gran matemático alemán [David Hilbert](https://kenji.blog/es/p/hilbert/) propuso el "programa de [Hilbert](https://kenji.blog/es/p/hilbert/)". Éste tenía como objetivo un enfoque formalista para derivar todos los teoremas matemáticos a partir de un pequeño conjunto de axiomas y reglas mecánicas de inferencia. El objetivo final era demostrar matemáticamente, en un número finito de pasos, que el sistema de axiomas no conduciría en absoluto a una contradicción (consistencia) y que cada proposición verdadera podría demostrarse dentro de ese sistema (completitud). De tener éxito, las matemáticas se asentarían sobre unos cimientos perfectamente sólidos. Los matemáticos de la época creían firmemente en el éxito de este programa, considerando la formalización completa de las matemáticas como una simple cuestión de tiempo.
+David Hilbert propuso un programa para formalizar las matemáticas y demostrar la consistencia de sistemas formales mediante métodos finitistas. La decidibilidad y la completitud también eran cuestiones centrales de los fundamentos matemáticos. Sin embargo, no es preciso resumir el programa de Hilbert como el intento de demostrar toda proposición verdadera a partir de los axiomas de un único sistema.
 
 # 3. Vida temprana y la filosofía del Círculo de Viena
 
-[Kurt Gödel](https://kenji.blog/es/p/godel/) nació el 28 de abril de 1906 en Brünn, Moravia (ahora Brno, República Checa), en el Imperio austrohúngaro. De niño, era extremadamente curioso, preguntando constantemente por las razones de todo, lo que le valió el apodo de "Señor Por Qué" (Herr Warum) por parte de su familia. Aunque era enfermizo, habiendo sufrido de fiebre reumática, demostró un talento extraordinario en sus estudios y siempre obtuvo las mejores calificaciones.
+[Kurt Gödel](https://kenji.blog/es/p/godel/) nació el 28 de abril de 1906 en Brünn (hoy Brno, República Checa), entonces parte de Moravia en el Imperio austrohúngaro. De niño era conocido como «Señor Por Qué» (Herr Warum) por su curiosidad. Se recuperó de fiebre reumática a los seis años; tras leer un libro de medicina a los ocho, llegó a creer que tenía el corazón débil, y la preocupación por su salud lo acompañó toda la vida.
 
-En 1924, Gödel ingresó en la Universidad de Viena. Inicialmente se especializó en física teórica, pero se sintió profundamente conmovido por las conferencias de Philipp Furtwängler sobre teoría de números y se cambió a las matemáticas. También comenzó a asistir a las reuniones del "Círculo de Viena", dirigido por el filósofo Moritz Schlick y que incluía a miembros como Rudolf Carnap.
+En 1924 ingresó en la Universidad de Viena con la intención de estudiar física. Después de asistir a las clases de teoría de números de Philipp Furtwängler, cambió a matemáticas. Como estudiante asistió a reuniones del grupo que más tarde sería el Círculo de Viena y fue admitido formalmente en 1926. El círculo estaba dirigido por el filósofo Moritz Schlick e incluía a Rudolf Carnap.
 
-El Círculo de Viena defendía el positivismo lógico, buscando descartar las proposiciones metafísicas por carecer de sentido y reducir todo el conocimiento científico a la experiencia y la lógica. Interactuar en este entorno le dio a Gödel una profunda apreciación por el rigor y la importancia de la lógica. Sin embargo, el propio Gödel nunca estuvo de acuerdo con su postura antimetafísica, y más tarde desarrolló una fuerte creencia en el "platonismo matemático". Creía que los objetos matemáticos no son creados por la actividad mental humana, sino que existen de manera objetiva e independiente del mundo físico, y que los matemáticos simplemente los "descubren".
+El círculo debatía sobre lenguaje, significado, relaciones lógicas y fundamentos, y contribuyó a la formación del positivismo lógico. Gödel no compartía su postura antimetafísica y más tarde defendió el platonismo matemático: los objetos matemáticos existen objetivamente y los matemáticos los descubren, no los crean.
+
+Las fuentes discrepan sobre el año de ingreso: un perfil del IAS de 2006 indica 1923, mientras que la Universidad de Viena y la Stanford Encyclopedia of Philosophy indican 1924. Aquí seguimos estas dos últimas fuentes.
+
+Fuentes: [biografía del IAS](https://www.ias.edu/kurt-g%C3%B6del-life-work-and-legacy), [perfil de la Universidad de Viena](https://geschichte.univie.ac.at/en/persons/kurt-godel), [exposición del Círculo de Viena](https://online-ausstellungen.wienbibliothek.at/wiener-kreis/en/biografien/kurt-goedel-2/), [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/goedel/).
 
 # 4. El teorema de completitud de la lógica de primer orden
 
-En 1930, en su tesis doctoral presentada a la Universidad de Viena, Gödel demostró de manera brillante el "Teorema de completitud de la lógica de primer orden". La lógica de primer orden es un sistema lógico en el que los cuantificadores (para todo, existe) solo se pueden aplicar a variables, no a predicados.
+Gödel demostró el teorema de completitud de la lógica de primer orden en su tesis doctoral de 1929. Publicó el resultado en 1930 con el título Die Vollständigkeit der Axiome des logischen Funktionenkalküls. En la lógica de primer orden, los cuantificadores ligan variables individuales y no variables de predicado.
 
-En este artículo, Gödel mostró que en la lógica de primer orden, "una proposición que lógicamente es siempre verdadera (una fórmula lógica válida) puede demostrarse necesariamente a partir de los axiomas en un número finito de pasos". Esto significó un éxito parcial del programa de [Hilbert](https://kenji.blog/es/p/hilbert/), garantizando que las reglas de inferencia del sistema lógico eran lo suficientemente poderosas. Muchos matemáticos tenían grandes esperanzas de que esto pudiera servir como trampolín para demostrar también la completitud de la teoría de números (aritmética). Sin embargo, el artículo que Gödel publicó al año siguiente destrozaría esas expectativas por completo.
+Gödel demostró que toda fórmula lógicamente válida de la lógica de primer orden tiene una prueba formal finita. Esto es la completitud semántica de la lógica misma, no la completitud de una teoría aritmética. Los teoremas de incompletitud de 1931 se refieren a teorías formales capaces de expresar suficiente aritmética y que satisfacen las condiciones pertinentes de consistencia y axiomatización efectiva. La incompletitud de esas teorías no contradice la completitud semántica de la lógica de primer orden.
 
-# 5. El impacto del primer teorema de incompletitud y la numeración de Gödel
+Fuentes: Gödel, [Die Vollständigkeit der Axiome des logischen Funktionenkalküls (1930)](https://link.springer.com/article/10.1007/BF01696781); Gödel, [Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I (1931)](https://link.springer.com/article/10.1007/BF01700692); [SEP: Gödel, The Completeness Theorem](https://plato.stanford.edu/entries/goedel/#2.1); [SEP: Gödel Incompleteness Theorems](https://plato.stanford.edu/entries/goedel-incompleteness/).
 
-En 1931, Gödel publicó el artículo "Sobre proposiciones formalmente indecidibles de Principia Mathematica y sistemas afines I". Este artículo presentó el **Primer Teorema de Incompletitud**, que brilla intensamente en la historia de la ciencia.
+# 5. El impacto del [primer teorema de incompletitud](https://kenji.blog/es/p/godels-incompleteness-theorems/) y la numeración de Gödel
 
-El Primer Teorema de Incompletitud se puede enunciar de la siguiente manera: "En cualquier sistema axiomático formal consistente capaz de expresar la aritmética elemental, siempre hay proposiciones que son verdaderas pero que no pueden demostrarse ni refutarse dentro del sistema."
+En 1931, Gödel publicó «Sobre proposiciones formalmente indecidibles de Principia Mathematica y sistemas afines». En ese artículo demostró el primer teorema de incompletitud.
 
-Expresado matemáticamente, para una determinada proposición $G$, se cumple lo siguiente:
+En una formulación moderna que incorpora la mejora de Rosser, el primer teorema afirma que toda teoría formal consistente, axiomatizada de forma efectiva y con aritmética suficiente contiene una oración que la teoría no puede demostrar ni refutar. En su argumento de 1931, Gödel supuso la ω-consistencia para demostrar la independencia de la oración gödeliana que construyó. En 1936, Rosser mostró cómo obtener la independencia a partir de la mera consistencia mediante la construcción de otra oración. Véase la [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/goedel-incompleteness/) para más detalles.
 
-$$ G \iff \neg \text{Prov}( \lceil G \rceil ) $$
+La relación formalizada usada para construir una oración gödeliana $G_T$ suele resumirse así:
 
-Aquí, $\text{Prov}$ representa el predicado "es demostrable dentro del sistema", y $\lceil G \rceil$ denota el número de Gödel de la proposición $G$. En otras palabras, la proposición $G$ afirma de manera autorreferencial: "Yo misma no puedo ser demostrada en este sistema". Si $G$ fuera demostrable, el sistema habría demostrado una proposición falsa (que afirma no ser demostrable), lo que daría lugar a una contradicción. Por lo tanto, mientras el sistema sea consistente, $G$ es indemostrable, y dado que es exactamente lo que afirma ser, es "verdadera".
+$$ G_T \iff \neg \text{Prov}_T( \lceil G_T \rceil ) $$
+
+Aquí, $\text{Prov}_T$ es un predicado aritmetizado de demostrabilidad en la teoría $T$, y $\lceil G_T \rceil$ es el número de Gödel de $G_T$. La expresión es una abreviatura de una construcción aritmetizada. Más precisamente, el lema diagonal produce una oración cuya relación con el predicado de demostrabilidad puede formalizarse dentro de la teoría.
 
 ```mermaid
 flowchart TD
-    A["Sistema axiomático formal"] -->|"Deducción lógica"| B["Verdades demostrables"]
-    A -->|"Relación independiente"| C["Verdad indecidible (Proposición de Gödel)"]
-    A -->|"Análisis metamatemático"| D["Negación de la completitud"]
-    C -->|"Estructura de autorreferencia"| E["Proposición: 'No soy demostrable'"]
-    E -->|"Numeración de Gödel"| F["Conversión a representación aritmética"]
+    A["Teoría T con aritmética suficiente (ω-consistente)"] -->|"Construcción por diagonalización"| B["Oración de Gödel G_T"]
+    B -->|"Bajo los supuestos de la prueba de 1931"| C["Ni G_T ni su negación son demostrables en T"]
+    C -->|"Mejora de Rosser de 1936"| D["Otra oración independiente requiere solo consistencia"]
 ```
 
-Para demostrar este asombroso teorema, Gödel inventó una técnica innovadora conocida como "numeración de Gödel". Éste es un método para convertir símbolos, fórmulas lógicas y demostraciones completas paso a paso en un solo número natural masivo, utilizando la unicidad de la factorización de números primos. Esto permitió que las proposiciones metamatemáticas (como "cierta fórmula lógica es demostrable") se trataran como propiedades puramente aritméticas de los números naturales. Este "Lema Diagonal", que permitía a un sistema lógico hablar sobre sus propios límites (autorreferencia), se considera una de las técnicas de demostración más hermosas de la historia de las matemáticas.
+La numeración de Gödel codifica símbolos, fórmulas y demostraciones mediante números naturales. Gödel empleó la factorización en primos, lo que permite tratar relaciones metamatemáticas como la demostrabilidad como propiedades aritméticas de los números.
 
-# 6. El segundo teorema de incompletitud y el fin del sueño de [Hilbert](https://kenji.blog/es/p/hilbert/)
+Fuentes: Gödel, [Sobre proposiciones formalmente indecidibles de Principia Mathematica y sistemas afines I (1931)](https://link.springer.com/article/10.1007/BF01700692); Rosser, [Extensions of Some Theorems of Gödel and Church (1936)](https://doi.org/10.2307/2269028); [Stanford Encyclopedia of Philosophy: Gödel’s Incompleteness Theorems](https://plato.stanford.edu/entries/goedel-incompleteness/).
 
-Como consecuencia directa del Primer Teorema de Incompletitud, Gödel derivó el aún más poderoso **Segundo Teorema de Incompletitud**. Éste establece: "Un sistema axiomático formal consistente capaz de expresar la aritmética no puede demostrar su propia consistencia dentro de sí mismo."
+# 6. El [segundo teorema de incompletitud](https://kenji.blog/es/p/godels-incompleteness-theorems/) y el fin del sueño de [Hilbert](https://kenji.blog/es/p/hilbert/)
 
-Expresado matemáticamente, es el siguiente:
+El segundo teorema de incompletitud afirma que una teoría formalizada consistente $F$, con aritmética suficiente, no puede demostrar la oración estándar $\mathrm{Con}(F)$ que expresa su propia consistencia, siempre que el predicado aritmetizado de demostrabilidad satisfaga las condiciones de derivabilidad requeridas por el teorema.
 
-$$ \text{Con}(F) \implies \neg \text{Prov}( \lceil \text{Con}(F) \rceil ) $$
+$$ F \nvdash \mathrm{Con}(F) $$
 
-Aquí, $\text{Con}(F)$ es una fórmula lógica que representa que el sistema de axiomas $F$ es consistente. Si el sistema $F$ pudiera demostrar su propia consistencia, el sistema sería en realidad inconsistente.
+Esta es una afirmación metateórica: «$F$ no demuestra $\mathrm{Con}(F)$». El resultado depende de cómo se formalicen la demostrabilidad y la oración de consistencia; por eso son importantes las condiciones de derivabilidad. Decir simplemente que una teoría sería inconsistente si demostrara su propia consistencia omite esas condiciones.
 
-El Segundo Teorema de Incompletitud fue una condena a muerte absoluta para el Programa de [Hilbert](https://kenji.blog/es/p/hilbert/). El gran sueño de [Hilbert](https://kenji.blog/es/p/hilbert/) de demostrar la consistencia de las matemáticas enteramente desde dentro de las propias matemáticas demostró ser imposible en principio. Aquí se estableció una profunda verdad: las matemáticas no pueden garantizar la seguridad de sus propios fundamentos por su propio poder.
+Esto impone una restricción importante al programa de consistencia de Hilbert para la aritmética, pero no excluye demostrar la consistencia de $F$ desde una teoría externa más fuerte.
 
-# 7. Contribuciones a la hipótesis del continuo y el universo constructible (L)
+Fuente: [Stanford Encyclopedia of Philosophy: Gödel’s Incompleteness Theorems, §3.2](https://plato.stanford.edu/entries/goedel-incompleteness/#3.2).
 
-Incluso después de los teoremas de incompletitud, la búsqueda intelectual de Gödel no se detuvo. Abordó la "[Hipótesis del continuo](/es/p/continuum-hypothesis/)", un problema sin resolver de larga data en la teoría de conjuntos y el primero de los 23 problemas de [Hilbert](https://kenji.blog/es/p/hilbert/). Propuesta por Cantor, esta hipótesis postula que "no existe un conjunto cuya cardinalidad esté estrictamente comprendida entre la de los números enteros (infinito numerable) y la de los números reales (el continuo)".
+# 7. Contribuciones a la [hipótesis del continuo](https://kenji.blog/es/p/continuum-hypothesis/) y el universo constructible (L)
 
-$$ 2^{\aleph_0} = \aleph_1 $$
+Gödel continuó investigando la teoría de conjuntos después de los **teoremas de incompletitud**. La hipótesis del continuo (CH), primer problema de Hilbert, afirma que no existe una cardinalidad estrictamente entre la infinitud numerable $\aleph_0$ y la cardinalidad de los números reales $2^{\aleph_0}$. Es equivalente a $2^{\aleph_0}=\aleph_1$.
 
-En 1940, Gödel introdujo el concepto revolucionario del "universo constructible (L)". Se trata de un modelo construido mediante la recopilación sistemática de solo aquellos elementos que se pueden definir lógicamente a partir de conjuntos existentes. Gödel demostró que si la teoría de conjuntos de Zermelo-Fraenkel (ZF) es consistente, entonces el sistema obtenido al agregarle el Axioma de elección (AC) y la [Hipótesis del continuo](/es/p/continuum-hypothesis/) generalizada (GCH) también lo es. Esto demostró que la [hipótesis del continuo](/es/p/continuum-hypothesis/) no contradice los axiomas actuales de las matemáticas. Más tarde, en 1963, Paul Cohen utilizó una técnica llamada forcing para demostrar que la "negación de la [hipótesis del continuo](/es/p/continuum-hypothesis/)" también es consistente, estableciendo así definitivamente que la [hipótesis del continuo](/es/p/continuum-hypothesis/) es una proposición independiente de ZFC.
+El universo constructible $L$ se construye por etapas ordinales: en cada etapa sucesora reúne los subconjuntos definibles sobre la etapa anterior y, en las etapas límite, toma la unión de las etapas previas.
+
+Mediante el universo constructible $L$, Gödel demostró que, si ZF es consistente, también lo es el sistema obtenido al añadirle el axioma de elección (AC) y la hipótesis generalizada del continuo (GCH). Este es un resultado de consistencia relativa; no demuestra la CH en sí.
+
+En 1963, Paul Cohen usó el forcing para mostrar que, si ZFC es consistente, también lo es ZFC junto con la negación de CH. En conjunto, los resultados de Gödel y Cohen muestran que CH es independiente de ZFC, suponiendo que ZFC sea consistente.
+
+Fuentes primarias: Gödel (1938), [The Consistency of the Axiom of Choice and of the Generalized Continuum-Hypothesis](https://pmc.ncbi.nlm.nih.gov/articles/PMC1077160/); Gödel (1940), [The Consistency of the Continuum Hypothesis](https://press.princeton.edu/books/paperback/9780691079271/consistency-of-the-continuum-hypothesis); Cohen (1963), [The Independence of the Continuum Hypothesis](https://pmc.ncbi.nlm.nih.gov/articles/PMC221287/).
 
 # 8. Exilio a América y amistad con Einstein
 
-Cuando Adolf Hitler tomó el poder en Alemania en 1933, la situación política en Europa se deterioró rápidamente. Tras la anexión de Austria (Anschluss) por la Alemania nazi en 1938, la situación en la Universidad de Viena se transformó por completo y Gödel se enfrentó a la inminente amenaza del servicio militar obligatorio. Junto con su esposa Adele, emprendió un viaje agotador, cruzando la Unión Soviética a través del Ferrocarril Transiberiano y atravesando el Océano Pacífico para buscar asilo en los Estados Unidos.
+Tras el Anschluss de 1938, cuando la Alemania nazi anexionó Austria, Gödel temió ser llamado a filas y solicitó un visado para Estados Unidos. Él y su esposa Adele partieron a finales de 1939, viajaron en el ferrocarril Transiberiano y en barco, y llegaron a San Francisco el 4 de marzo de 1940. Se establecieron en Princeton, donde Gödel continuó su trabajo en el Institute for Advanced Study (IAS).
 
-Se instaló en el Instituto de Estudios Avanzados (IAS) en Princeton, Nueva Jersey. Fue aquí donde Gödel desarrolló un profundo vínculo intelectual con Albert Einstein, el mayor físico del siglo XX. Un lógico y un físico, el introvertido y neurótico Gödel y el alegre y extrovertido Einstein. Aunque sus personalidades y campos de investigación eran muy diferentes, se convirtieron en una visión legendaria en Princeton, caminando juntos hacia el Instituto casi todos los días, conversando profundamente en alemán.
+En Princeton, Gödel trabó una estrecha amistad con Albert Einstein. A menudo caminaban juntos hacia el Instituto y de regreso, conversando en alemán sobre la relatividad y la filosofía. La conocida frase atribuida a Einstein según la cual su único motivo para ir al Instituto era volver caminando con Gödel no queda respaldada aquí por una fuente primaria fiable, por lo que se omite.
 
-En sus últimos años, se sabía que Einstein comentaba: "Voy al Instituto solo por el privilegio de caminar a casa con Gödel". Los dos entablaron profundos debates sobre la incompletitud de la mecánica cuántica, la naturaleza fundamental del tiempo, así como la política y la filosofía.
+Fuentes: [biografía del Institute for Advanced Study](https://www.ias.edu/kurt-g%C3%B6del-life-work-and-legacy) y [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/goedel/).
 
-# 9. La métrica de Gödel: El descubrimiento de un universo con tiempo inverso
+# 9. La métrica de Gödel: un universo rotatorio con curvas temporales cerradas
 
-Inspirado por sus interacciones con Einstein, Gödel se sumergió en el estudio de la relatividad general. En 1949, por el 70 cumpleaños de Einstein, Gödel le obsequió con una solución exacta a las ecuaciones de campo de Einstein, que llegó a conocerse como la "métrica de Gödel" o el universo de Gödel.
+Gödel estudió relatividad general durante el periodo en que él y Einstein estaban vinculados al Institute for Advanced Study. En 1949, su artículo “An Example of a New Type of Cosmological Solutions of Einstein’s Field Equations of Gravitation” apareció en un número especial de Reviews of Modern Physics dedicado al 70.º cumpleaños de Einstein. Allí presentó una solución exacta que describe un universo en rotación.
 
-Este modelo cosmológico describe un universo que gira en su conjunto y posee una constante cosmológica negativa adecuada. La característica más sorprendente es que en este universo existen "curvas temporales cerradas". Es decir, demostró matemáticamente que el viaje en el tiempo al pasado es teóricamente posible sin que la materia supere nunca la velocidad de la luz.
+Este modelo cosmológico presenta rotación global y una constante cosmológica negativa, e incluye curvas temporales cerradas. En esta solución particular de la relatividad general, las trayectorias temporales pueden regresar a su propio pasado. Esto no demuestra que los viajes en el tiempo sean físicamente posibles en nuestro universo.
 
-El propio Einstein no pudo ocultar su desconcierto y conmoción por el hecho de que su propia teoría permitiera viajar en el tiempo al pasado, pero el razonamiento matemático de Gödel era impecable. A partir de este resultado, Gödel extrajo la conclusión filosófica de que "el concepto del tiempo no es una realidad física objetiva sino una mera ilusión humana subjetiva", ofreciendo así una defensa basada en la física del idealismo kantiano.
+Gödel relacionó esta solución con cuestiones filosóficas sobre el paso objetivo del tiempo. La existencia de curvas temporales cerradas no demuestra por sí sola que el tiempo sea una ilusión subjetiva; esa es una interpretación filosófica, no una conclusión física derivada únicamente de la solución.
 
 ```mermaid
 flowchart LR
-    A["Ecuaciones de campo de la relatividad general"] -->|"Aplicación del modelo de universo en rotación"| B["Derivación de la métrica de Gödel"]
-    B -->|"Extrema distorsión del espacio-tiempo"| C["Existencia de curvas temporales cerradas"]
-    C -->|"Formación de bucles de causalidad"| D["Posibilidad de viajar en el tiempo al pasado"]
-    D -->|"Interpretación filosófica"| E["Negación de la realidad objetiva del tiempo"]
+    A["Ecuaciones de campo de Einstein"] -->|"Construcción de una solución con rotación"| B["Solución de universo rotatorio de Gödel"]
+    B -->|"Espacio-tiempo definido por la solución"| C["Existen curvas temporales cerradas"]
+    C -->|"Dentro de esta solución"| D["Las trayectorias temporales pueden volver a sucesos anteriores"]
+    D -->|"Alcance del resultado"| E["La solución por sí sola no demuestra esto en nuestro universo ni un viaje en el tiempo realizable"]
 ```
+
+Fuentes: Gödel, [An Example of a New Type of Cosmological Solutions of Einstein’s Field Equations of Gravitation (1949)](https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.21.447); Ellis and Hájek, [Contributions of K. Gödel to Relativity and Cosmology](https://doi.org/10.1017/9781316716939.004).
 
 # 10. Filosofía y prueba ontológica de la existencia de Dios
 
-Gödel no solo fue un matemático puro, sino también un pensador filosófico profundo. Apoyó firmemente el platonismo, como se mencionó anteriormente, y estuvo profundamente dedicado a la filosofía de [Gottfried Leibniz](https://kenji.blog/es/p/leibniz/). Creía que el mundo está construido de manera completamente lógica y racional, y que no hay coincidencias.
+Gödel defendió el platonismo matemático: consideraba que la verdad matemática es objetiva e independiente de nuestras definiciones o construcciones.
 
-Uno de los pináculos de su exploración filosófica fue su formalización de la "Prueba ontológica de la existencia de Dios" en términos lógicos. Utilizando la lógica modal (una lógica que se ocupa de la necesidad y la posibilidad), Gödel reconstruyó estrictamente las pruebas de Dios intentadas por Anselmo y Leibniz en un formato matemático. Axiomatizó el concepto de "propiedades positivas" e intentó demostrar matemáticamente que un ser que posee todas las propiedades positivas (Dios), si existe en un mundo posible, debe existir necesariamente en todos los mundos necesarios.
+A partir de argumentos asociados con Anselmo, Leibniz y otros, formalizó un argumento ontológico en lógica modal de orden superior, con axiomas sobre las «propiedades positivas». Su conclusión formal es que, bajo las premisas y los principios modales adoptados, existe necesariamente un ser que satisface la definición de «semejante a Dios».
 
-La prueba incluye fórmulas de lógica modal tales como:
+La conclusión depende de los axiomas y supuestos modales utilizados. La aceptabilidad de la premisa de posibilidad y de la definición de «propiedad positiva» es una cuestión aparte. Gödel no publicó el argumento; posteriormente se estudiaron y publicaron un manuscrito de alrededor de 1970 y una versión distinta preparada por Dana Scott.
 
-$$ P( \text{God} ) \implies \Box \exists x \; \text{God}(x) $$
+Un estudio formal de 2025 informa de que los axiomas y definiciones de Gödel en el manuscrito de 1970 son inconsistentes tal como están formulados; el estudio analiza por separado sistemas modificados y la versión distinta de Scott.
 
-Aquí, $\Box$ denota "es necesariamente cierto que". Durante su vida, guardó esta prueba en sus cuadernos personales y nunca la publicó, pero fue descubierta después de su muerte y desató un debate masivo en la intersección de la lógica y la teología.
+Fuentes: [estudio de las variantes de Gödel y Scott (2025)](https://link.springer.com/article/10.1007/s00605-025-02078-x) y la [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/ontological-arguments/#Gode).
 
-# 11. El legado para Turing y la informática
+# 11. El legado para [Turing](/es/p/turing/) y la informática
 
-Los teoremas de incompletitud de Gödel y la idea de la numeración de Gödel tuvieron un impacto directo y profundo en el nacimiento de la teoría de la computación. El matemático británico [Alan Turing](https://kenji.blog/es/p/turing/) aplicó la lógica de Gödel para concebir un modelo computacional abstracto conocido como "máquina de Turing", y demostró que hay problemas que no pueden ser resueltos por ningún algoritmo ([el problema de la parada](/es/p/halting-problem/)). Casi al mismo tiempo, Alonzo Church llegó a una conclusión similar utilizando [el cálculo lambda](/es/p/lambda-calculus-functional-programming/).
+Los teoremas de incompletitud de Gödel forman parte de los antecedentes históricos de la teoría de la computabilidad. Sin embargo, Turing no se limitó a aplicar la lógica de Gödel para inventar la máquina de Turing. Formuló su propio modelo de computación y, en su artículo de 1936, mostró que el Entscheidungsproblem no tiene una solución general. Turing distinguió expresamente este resultado del de Gödel sobre proposiciones independientes dentro de un sistema formal. Por la misma época, Alonzo Church obtuvo un resultado relacionado de indecidibilidad mediante el cálculo lambda. Véanse también el [problema de la parada](/es/p/halting-problem/) y el [cálculo lambda](/es/p/lambda-calculus-functional-programming/).
 
-Hoy en día, los teoremas de Gödel también se citan con frecuencia en los debates sobre los límites de la inteligencia artificial (IA). El físico Roger Penrose propuso el "argumento Penrose-Gödel", argumentando que "si bien las máquinas (IA) siguen algoritmos y, por lo tanto, están limitadas por los teoremas de incompletitud, la intuición humana puede ver la verdad, lo que significa que la conciencia humana se basa en procesos no computables". Este debate sobre si la IA puede realmente superar la inteligencia humana sigue provocando intensas discusiones en la actualidad.
+Roger Penrose desarrolló después un argumento que relaciona la incompletitud con la posibilidad de computar el pensamiento humano. Sus premisas son controvertidas; entre ellas figuran la consistencia del sistema formal modelado y si las personas pueden reconocer la verdad de su enunciado de Gödel. Los teoremas de incompletitud, por sí solos, no demuestran que el pensamiento humano sea incomputable ni fijan un límite concreto para la IA.
 
-# 12. Paranoia en sus últimos años y un final trágico
+Fuentes: [Turing (1936), *On Computable Numbers*](https://www.cs.virginia.edu/~robins/Turing_Paper_1936.pdf), [Church (1936), *An Unsolvable Problem of Elementary Number Theory*](https://ics.uci.edu/~lopes/teaching/inf212W12/readings/church.pdf) y la [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/goedel-incompleteness/).
 
-A pesar de poseer un intelecto lógico extraordinario, la mente de Gödel era increíblemente delicada y frágil. A lo largo de su vida, sufrió de hipocondría y paranoia graves. Especialmente en sus últimos años, fue atormentado por el miedo obsesivo de que "alguien está tratando de envenenarme".
+# 12. Últimos años y muerte
 
-Solo comía alimentos preparados y probados personalmente por su esposa Adele, en quien confiaba plenamente. Sin embargo, a finales de 1977, Adele enfermó gravemente y tuvo que ser hospitalizada durante un período prolongado, dejando a Gödel sin nadie que se ocupara de sus comidas. Paralizado por el terror de ser envenenado, se negó a comer por completo. El 14 de enero de 1978, falleció en una cama del Hospital de Princeton.
-
-La causa oficial de muerte fue "desnutrición e inanición causadas por un trastorno de la personalidad". Se dice que en el momento de su muerte, pesaba solo 29 kg. El mayor intelecto lógico en la historia humana tuvo un final profundamente trágico, perdiendo su vida por los miedos más ilógicos.
+Después de sufrir una hemorragia grave a causa de una úlcera duodenal, Gödel siguió una dieta extremadamente estricta y perdió mucho peso. En sus últimos años llegó a estar convencido de que intentaban envenenarlo, por lo que su esposa Adele probaba su comida. Tras el ingreso de Adele en el hospital, Gödel se negó a comer, según la [biografía de MacTutor](https://mathshistory.st-andrews.ac.uk/Biographies/Godel/). La [biografía del Institute for Advanced Study](https://www.ias.edu/kurt-g%C3%B6del-life-work-and-legacy) afirma que sus problemas digestivos y, en particular, su negativa a comer condujeron a su muerte, y sitúa esta en Princeton el 14 de enero de 1978. Por separado, la [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/goedel/) informa de que el certificado de defunción registró «inanición y emaciación debidas a un trastorno de la personalidad». Esto describe lo consignado en el certificado y se distingue del relato biográfico de los hechos.
 
 # 13. Conclusión: Un buscador eterno de la verdad
 
-[Kurt Gödel](https://kenji.blog/es/p/godel/) fue un genio excéntrico que logró la máxima paradoja: demostrar matemáticamente los límites del propio intelecto. Al presentar la profunda verdad de que "no podemos demostrar todo de manera exhaustiva con la lógica", paradójicamente concedió una expansión infinita al ámbito del conocimiento humano.
+El trabajo de Gödel aclaró los límites de lo que puede demostrarse en sistemas formales capaces de expresar suficiente aritmética, y dejó una huella duradera en la lógica y los fundamentos de las matemáticas. Su teorema de completitud, sus resultados de consistencia relativa en teoría de conjuntos, sus trabajos sobre relatividad general y sus aportes a la filosofía de las matemáticas siguen siendo objeto de debate en campos distintos.
 
-Sus logros, que abarcan las matemáticas, la lógica, la filosofía, la física y la informática, han trascendido las fronteras disciplinarias para convertirse en la base de la ciencia moderna. Mientras la humanidad continúe su búsqueda del conocimiento, la luz brillante que dejó Gödel —un hombre que miró incansablemente hacia el abismo de la lógica y las verdades del universo— nunca se desvanecerá.
+Para comprender estas contribuciones hay que distinguir las hipótesis de cada teorema de las interpretaciones filosóficas que se construyen a partir de ellas. La obra de Gödel sigue siendo un punto de partida importante para pensar tanto en la fuerza como en los límites de la demostración matemática.

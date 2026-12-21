@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "article": "post/godel",
+  "reviewedAt": "2026-12-21",
+  "reviewer": "Codex (AI)",
+  "scope": "Section 2 current-version rereview: compared the Japanese source and all twelve translations for set formation, Russell paradox, Russell 1908, Hilbert program, consistency, completeness and decidability. Article remains partially reviewed.",
+  "hashMethod": "SHA-256 over canonical UTF-8 text: remove a leading BOM and normalize CRLF to LF. Section substring starts at its numbered heading and ends before the next numbered heading.",
+  "source": {
+    "fullFileSha256": "5bf0df0ad638661af7e1f2342121f8f02ad0ec0aae251eb7f6ac38e54fc5f50c",
+    "sectionSha256": "efb84d128cffffafb2d58c6adddffaeacfa3180ecb2c54e2c0d1c111707e7166",
+    "path": "content/post/godel/index.md"
+  },
+  "translations": {
+    "index.ar.md": {
+      "fullFileSha256": "475085455893f8c38d2d0c89b01f8ca091163ace498ff412fbe2ff892cf6468f",
+      "sectionSha256": "fafcfd9653dbaffbbc8ec53ad71cbd555d4579683eac1ce8a3a72f3a87aea7a5"
+    },
+    "index.ko.md": {
+      "fullFileSha256": "7cb16d8ebf9277e1455c4c119cd68b4c475aa2fefc9b6595c8d7e6455aa24e8b",
+      "sectionSha256": "3ec9de470f4f48722cb8305cfacde76ad7e583e0b087e051c3563e94d6a4aee8"
+    },
+    "index.id.md": {
+      "fullFileSha256": "84bfe6ad4a5017d499f6c0840d8c0ce68af64a9eb0f27c6886c97f07476cd7eb",
+      "sectionSha256": "2bd8999298c490be9c27934722cd63f9489facc29d88e0f4a2a4a035b7616029"
+    },
+    "index.en.md": {
+      "fullFileSha256": "ee9a2810fb554d4d5f347450781dcb6ed5d304e3cd04ee5a8a8be6718818c249",
+      "sectionSha256": "533175a05a7ef1b51f05c10a3a3215dd669ed9fdf18c71058f571394bbce20a3"
+    },
+    "index.es.md": {
+      "fullFileSha256": "54a7c413cc8c1159428f551a61e675b7c03a92ecb49e3405b39659d90c33d374",
+      "sectionSha256": "1cef28458e4e9d4a7978293d2fa43d1c92dfb99b3fcc80db44c98e6e3cd81270"
+    },
+    "index.hi.md": {
+      "fullFileSha256": "ade9a7f5df2294b3e368caa44d5d68708eee878e01f76809f54d6a40114e8b26",
+      "sectionSha256": "12035d35848ba67785aa24170c1ee08251cd414329c5eace17c0f455e868c650"
+    },
+    "index.zh-cn.md": {
+      "fullFileSha256": "e6649ed6799982112404a86b4f508a31a4b44074d70f78a8700329cf173d57d2",
+      "sectionSha256": "e975f590b81ffda141597a835628de06db343cb96c5aa3b6f41f6da887cce1f0"
+    },
+    "index.fr.md": {
+      "fullFileSha256": "d898909986c5785df153ac24f63b19ea7ed13f9a00b44a0fcc967ee8d45f9c3a",
+      "sectionSha256": "bf5c04a79a92541f5bcbbceb29b836ded7b5f19bff06248f92eec48a3c6d9dc7"
+    },
+    "index.zh-tw.md": {
+      "fullFileSha256": "eb76fd87f5785bbf312b7f3a7d631bca7a3b7dfa52c2ea5fe30b7e8ab43ec526",
+      "sectionSha256": "b6e0b222c9d3ce1476bb11a048790e3f001e23f4afef58fbfe5f3c49a63bf2e0"
+    },
+    "index.pt.md": {
+      "fullFileSha256": "08f8cb30bc094c5eb59a704713d70e613c95863918c13304f08894b42e3af54f",
+      "sectionSha256": "9534ece2ed8431c947942577d34b03d23549bd47918bd3d8a74e404553575147"
+    },
+    "index.ru.md": {
+      "fullFileSha256": "4a650b78aee4267bb9c23b97e8a0f3ecee3afca9bccce0fcc2b88bd0d05f9ef9",
+      "sectionSha256": "b835eea0441a2ba7c2aaef0fb16ca6b4139a95112509cf90942c011ddc28b0bd"
+    },
+    "index.de.md": {
+      "fullFileSha256": "c974c9ffd6412785eded8b6eda3bd7c616878191c142fa538994fb16a22f0eec",
+      "sectionSha256": "646878ce77c243f401e2f126d303b3fbbbece3b9b398e8409e1148920fe9b328"
+    }
+  },
+  "findings": [
+    "Clarified the Japanese description of completeness and the decision problem; the prior wording conflated the two.",
+    "Kept unrestricted set formation distinct from the claim that all mathematics rested on intuition.",
+    "Preserved the scope of Hilbert program: formalization and finitistic consistency proof, with completeness and decidability treated as related foundational questions, not a one-line definition of the program.",
+    "Retained Russell 1908 as a primary-source reference in every edition."
+  ],
+  "references": [
+    {
+      "url": "https://www.jstor.org/stable/2369948",
+      "checked": "Russell 1908 primary paper; verified article title, journal, volume, issue and pages on JSTOR."
+    }
+  ],
+  "checks": {
+    "code": "No code or diagrams.",
+    "mathematics": "No formulas.",
+    "meaning": "Compared set-theoretic and Hilbert-program claims across all 13 editions.",
+    "terminology": "Checked unrestricted set formation, type theory, consistency, completeness, decidability and finitist methods.",
+    "links": "Russell 1908 primary link present in 13 editions; localized Cantor, Russell paradox and Hilbert links are present."
+  },
+  "linkFailures": [],
+  "buildVerification": {
+    "hugo": "v0.139.0 extended",
+    "articleRoutes": 13,
+    "command": "hugo --contentDir .tmp/godel-review-sections1-3-20261221/content --destination .tmp/godel-review-sections1-3-20261221/public --cleanDestinationDir --minify --logLevel warn",
+    "exitCode": 0,
+    "warnings": [
+      "Isolated content slice omits search/archive/JSON-home layouts.",
+      "Existing Portuguese theme translation-key warnings."
+    ],
+    "notChecked": [
+      "Browser rendering",
+      "Full-site integration",
+      "Native-language review",
+      "Deployed pages"
+    ]
+  },
+  "scopeIncomplete": true,
+  "remaining": [
+    "Rereview current section 3 and section 4.",
+    "Complete article-wide link/citation review and inspect rendered output.",
+    "Verify publication and deployed pages after review."
+  ],
+  "currentVersionHashMethod": "SHA-256 over canonical UTF-8 text (leading BOM removed; CRLF normalized to LF)."
+}

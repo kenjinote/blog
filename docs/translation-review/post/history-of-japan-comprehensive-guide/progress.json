@@ -1,33 +1,33 @@
 {
   "version": 1,
   "article": "post/history-of-japan-comprehensive-guide",
-  "status": "scope_incomplete",
-  "reviewedAt": "2026-12-19",
+  "status": "ai_full_scope_alignment_review_current_for_12_translations_pending_native_and_public_checks",
+  "reviewedAt": "2026-12-21",
   "reviewer": "Codex (AI)",
-  "reviewedScope": "Section 1, Yayoi chronology paragraph only; Japanese source plus 12 existing translations.",
+  "reviewedScope": "Full Japanese source and all 12 current translations: prose, terminology, dates, references, links, and Mermaid diagrams. Arabic was reread and corrected on 2026-12-21; remaining validation and native-speaker review are pending.",
   "pending": [
-    "Review all other sections, diagrams, and internal/external links against the source.",
-    "Arrange human/native-speaker checks.",
-    "Run full-site, live deployment, and browser/editor checks."
+    "Arrange native-speaker review for each translation language.",
+    "Browser-render and visually inspect all 12 Mermaid diagrams.",
+    "Run full-site build and published-page link, accessibility, and content checks."
   ],
   "translationHashes": {
-    "post/history-of-japan-comprehensive-guide/index.ar.md": "29a51e1fb3814ea8226be1b18d859aacc2f041c8dadd09905748594010df6c07",
-    "post/history-of-japan-comprehensive-guide/index.de.md": "6d5cb29dc9c0bbd14f589f5ebf6390244f66cebea6e89d0b3ad2e39469beda9b",
-    "post/history-of-japan-comprehensive-guide/index.en.md": "5d5f1dc89eec0a6350f22f284c38ad08989a17f71d503aa71429c1d0d66cb290",
-    "post/history-of-japan-comprehensive-guide/index.es.md": "4545c0604fbe22a9cf99d527cdcccbe3af4e7a11436eac2e35db7a7b33dc1287",
-    "post/history-of-japan-comprehensive-guide/index.fr.md": "95775177b56bf3a4ad3e542490668bcba65f62d2a7379e87f67fac05c329aa30",
-    "post/history-of-japan-comprehensive-guide/index.hi.md": "00809998a76d08eaba0e8d5d3e046d7acf4355e229d1ca1166965729fc9515c8",
-    "post/history-of-japan-comprehensive-guide/index.id.md": "f0c91e2fc4bf160b1f8ae5158b7bdffd3775518eda79660f83fcc8afa27b4d7b",
-    "post/history-of-japan-comprehensive-guide/index.ko.md": "ae080d1c90dae587fe4924a46e9603b216cd41b12a14abc5154b36de551f75f1",
-    "post/history-of-japan-comprehensive-guide/index.pt.md": "ff2b9e2a22c908c63fefe7d6e1e5bc7310f455cf2b871659270feb2d8083566b",
-    "post/history-of-japan-comprehensive-guide/index.ru.md": "9ea7003d8cbe9a266899378fa2e5a5b5d0e051846cf66ebca31024eb4443b3d5",
-    "post/history-of-japan-comprehensive-guide/index.zh-cn.md": "b8daef4812cbdc9a4db47229f0e65e13f426b111631f9efaf53afdcf3b2db93f",
-    "post/history-of-japan-comprehensive-guide/index.zh-tw.md": "6ad7b9626528aedec0e4e834e49b63c4d8f1c05dc810a2340acd981dc3704176"
+    "post/history-of-japan-comprehensive-guide/index.ar.md": "02ae9a7377fd98c613558f22ddc403c736a867417013083aecc843ab416531a1",
+    "post/history-of-japan-comprehensive-guide/index.de.md": "d92ea75fa4ec44cbc577569b277788fae6afa300f1c2cbe704e7436c8546dadc",
+    "post/history-of-japan-comprehensive-guide/index.en.md": "82c757095a603105f27ac568f5fa8e4c7f4612d1d074f8f46328f018181d961c",
+    "post/history-of-japan-comprehensive-guide/index.es.md": "5bd6dbf925f4c8e4e5c60cb45d1fdf39ad8dfacc66269173ab8380686f7292e0",
+    "post/history-of-japan-comprehensive-guide/index.fr.md": "472ff29b4285c05ac78853153aac0907d7f7a14b24554e7af904ff19f3781164",
+    "post/history-of-japan-comprehensive-guide/index.hi.md": "c19146194d45582a5e1ab10d761d8416347ac9108e77245b603a9378e6eab84d",
+    "post/history-of-japan-comprehensive-guide/index.id.md": "9a36ff7cc26db45adb575f707bc70104c6563b35520225464a1fbd853d1e2698",
+    "post/history-of-japan-comprehensive-guide/index.ko.md": "46e9a51c921c238e15e2dd60442dd8be6bf632f31a329a09cb8fb13d03c9fecd",
+    "post/history-of-japan-comprehensive-guide/index.pt.md": "fef1c15f180d9835974e0b64a2dc8a32e30a8ef3ea145a5e1b8548dfa8ada7f9",
+    "post/history-of-japan-comprehensive-guide/index.ru.md": "54d568d4243256c0e14adeda9beaea8311e9d867320daefa309ecd8ef3dd14dc",
+    "post/history-of-japan-comprehensive-guide/index.zh-cn.md": "0f6d389e1829bda4b5e2daca1787507cb51ea6213cbb30dc33acedaf72db2a14",
+    "post/history-of-japan-comprehensive-guide/index.zh-tw.md": "5124fcf20beddfe5cace634aced95316f05db4f2dc33efae27dc7847f10b184b"
   },
-  "sourceHash": "82b89cd5897b495a281fb61a853c99a1d01b2a1ff9a7fcd42f67a38c91f5c11c",
+  "sourceHash": "56163d991e9cdfe4f2c14ab1a3a456ddc6717de0117f0f67afdb24925872a2c5",
   "buildVerification": {
     "tool": "Hugo 0.139.0 extended",
     "result": "passed",
-    "scope": "Isolated build of this article bundle; 13 localized article pages rendered and each included all three cited links."
+    "scope": "Isolated content build generated the Japanese article and all 12 translations; full-site build was interrupted after memory use rose above 9 GB, and full-site/deployed-page checks remain pending."
   }
 }

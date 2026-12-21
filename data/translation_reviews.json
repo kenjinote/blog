@@ -88342,267 +88342,255 @@
     },
     "post/garbage-collection-history-zgc/index.ar.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
-      "translationHash": "ce52564e037d69e879f6cbb47de4608fd8e6f87e617c4673bba34f6f74d31f18",
+      "sourceHash": "9fed31f00a1bfb6d8df8b75c2988d98fbd6872449d0c013a4fc7b8f1c26d231e",
+      "translationHash": "2d4dd3099bc91cda02d59e1bc8da153c6cf24bc58281e12edef47611df00e975",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "evidence": "docs/translation-review/post/garbage-collection-history-zgc/review.json",
-      "evidenceHash": "9677c84a7d43431f04f8c8eb96383415b9a0314fd365316b7d42183eb70bdd67"
+      "evidenceHash": "3409888917b77ed174d731dd6e26a2807b39618680a8887d2393d2f81a607173"
     },
     "post/garbage-collection-history-zgc/index.de.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
-      "translationHash": "7aa2296a1fab27295be2a581462e6bb493ceefd93346b1bc2f92c7cd19f434a4",
+      "sourceHash": "9fed31f00a1bfb6d8df8b75c2988d98fbd6872449d0c013a4fc7b8f1c26d231e",
+      "translationHash": "77e3d5d71d5f5a6f14b4394aaa5e9a477abf1c4b9853f0de5aec05c9d5f13713",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "evidence": "docs/translation-review/post/garbage-collection-history-zgc/review.json",
-      "evidenceHash": "741df151ad54a6ff8b99179f1c03e9c3048eb408125c562017ab218fc12197c0"
+      "evidenceHash": "a9fecd1822b0fabbb4cad1957b88416016d1f1981c24204da1d454b643400201"
     },
     "post/garbage-collection-history-zgc/index.en.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
-      "translationHash": "7927f00a4232908c373314052a5fa7285cabd347b3b822a37e9ef1e12ac19e0b",
+      "sourceHash": "9fed31f00a1bfb6d8df8b75c2988d98fbd6872449d0c013a4fc7b8f1c26d231e",
+      "translationHash": "1809e2e48dc6b6f4e8f468bc7a5cb4a81757201e61dad2e8894c8c49f35e8c4e",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "evidence": "docs/translation-review/post/garbage-collection-history-zgc/review.json",
-      "evidenceHash": "d528335a5c4b57e4ca0b890d1be73f145d96834415bb580acfaa3c34aeae6790"
+      "evidenceHash": "24794409c2925bb1f376d51b6fc2f3734e2d41ac3f5470ddf743f8168f63830b"
     },
     "post/garbage-collection-history-zgc/index.es.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
-      "translationHash": "cc9fafc04ce2bf8c0d5be094ea4eb4900e88ce8f6866bea2f6bedcd994c09613",
+      "sourceHash": "9fed31f00a1bfb6d8df8b75c2988d98fbd6872449d0c013a4fc7b8f1c26d231e",
+      "translationHash": "d10f3001ad9ff524b0f3394bf5b44ff2cbf1f84ef22796e8ef34adeb67d303cf",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "evidence": "docs/translation-review/post/garbage-collection-history-zgc/review.json",
-      "evidenceHash": "680ce1953ee694bd9db03caba715af3d15e8493e0cea4932ee27b41ad01dc493"
+      "evidenceHash": "5b33f064c237c421043424d8da53a395619583871418812f5f6f5a626eee5334"
     },
     "post/garbage-collection-history-zgc/index.fr.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
-      "translationHash": "e768b5f263a871dea63a976a180bf7877371d2809e1fb1055295091a4ff789d8",
+      "sourceHash": "9fed31f00a1bfb6d8df8b75c2988d98fbd6872449d0c013a4fc7b8f1c26d231e",
+      "translationHash": "dc458d803cbc89c9fc4aaf1e498ae1fc0b8f741e6ccbdffeba349bab63bc1716",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "evidence": "docs/translation-review/post/garbage-collection-history-zgc/review.json",
-      "evidenceHash": "2cde61c275d152c2c3bc219104bf03ab205cf7bfca8968983a62decff5639ea7"
+      "evidenceHash": "681ae949ce1b307c40c4cc7e34324efc95f97f0a6313bb33fe63ad96c924e0ad"
     },
     "post/garbage-collection-history-zgc/index.hi.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
-      "translationHash": "686ac23207622b182b26a0500fa08648fef6cbeaef6c59a5afeb9b75ce303723",
+      "sourceHash": "9fed31f00a1bfb6d8df8b75c2988d98fbd6872449d0c013a4fc7b8f1c26d231e",
+      "translationHash": "22691c1b980a95929311f594bd1b3c5f3a0821f784344db293c163264758ebdd",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "evidence": "docs/translation-review/post/garbage-collection-history-zgc/review.json",
-      "evidenceHash": "94136d2cc41d0af2a1accbfa5747e815f95f8fc2d0cab2bbed5232fcc2b03ebd"
+      "evidenceHash": "5a7547458bae78fd7491563870d380c361e683bd7a19ca6f332e13366998cbba"
     },
     "post/garbage-collection-history-zgc/index.id.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
-      "translationHash": "a22d6aa8104989aaa9de14750bc64f25142a18722f8bc50bdef185c8c83586ab",
+      "sourceHash": "9fed31f00a1bfb6d8df8b75c2988d98fbd6872449d0c013a4fc7b8f1c26d231e",
+      "translationHash": "636fdefeda60e3682bcadd7a17d9ebb51af76f693b52bd8c302f8ab78ecb4dad",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "evidence": "docs/translation-review/post/garbage-collection-history-zgc/review.json",
-      "evidenceHash": "64ff46dc567fdc245e5a94589547a48268166cf011f76dc897ef0e5388231322"
+      "evidenceHash": "2a204738ee9248017fb40e1aa36a5493b0c84ad6bfe241fb35a476747aebdcb3"
     },
     "post/garbage-collection-history-zgc/index.ko.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
-      "translationHash": "088d1d30636a8c150945c082b21b657e74a3613f1b434c1b673bc14b5b2a453e",
+      "sourceHash": "9fed31f00a1bfb6d8df8b75c2988d98fbd6872449d0c013a4fc7b8f1c26d231e",
+      "translationHash": "8c9663cbd601738dbad5586b64d9e5501e19c0f85c4910b6f2cfa4b2a50c0482",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "evidence": "docs/translation-review/post/garbage-collection-history-zgc/review.json",
-      "evidenceHash": "ebb0fc237148024a5f15a21956712f5aa8d33ad3911f7f69e23790f3b5420997"
+      "evidenceHash": "d6c64068b6e7fead002e5305150bd482cd840a26192cc238d23c0b5226b72852"
     },
     "post/garbage-collection-history-zgc/index.pt.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
-      "translationHash": "38b1c76b73e2259cf32460a51a9c8944d427b934e36e43e7e78b115d31a7ecb7",
+      "sourceHash": "9fed31f00a1bfb6d8df8b75c2988d98fbd6872449d0c013a4fc7b8f1c26d231e",
+      "translationHash": "f4069fea3798fad4e6cc53fa2e7dabadb482e6fa4800b6145096d66178ffa35f",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "evidence": "docs/translation-review/post/garbage-collection-history-zgc/review.json",
-      "evidenceHash": "8bfbd60ae431374d9012c5cf0828e72cdeea0d4f969d69e2e507183999b118f3"
+      "evidenceHash": "0247235860f7f8c913c5ec87d87d1bf64e984a208a50e909f7b978e485987fb4"
     },
     "post/garbage-collection-history-zgc/index.ru.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
-      "translationHash": "e4b1a407693f2c869a7097f88b61c2109498f17f1e35aaba6ceee61aee83e02e",
+      "sourceHash": "9fed31f00a1bfb6d8df8b75c2988d98fbd6872449d0c013a4fc7b8f1c26d231e",
+      "translationHash": "8991abe2ba707ad4b1a03a1f110b8c68dc4842016662fa5861e002d10f77d2fd",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "evidence": "docs/translation-review/post/garbage-collection-history-zgc/review.json",
-      "evidenceHash": "ab0aa66104b403b6a2d82d43f62ac5862039efdee6cc56b587824147a7feeacd"
+      "evidenceHash": "cda3fdf810047fce2694f9492c5f04489daf70a38208e90ceee4728b4ce7892e"
     },
     "post/garbage-collection-history-zgc/index.zh-cn.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
-      "translationHash": "0f58be5f93f5babf13f521f25388d20830c3d1699086c0ef4f5a5c65926d1d70",
+      "sourceHash": "9fed31f00a1bfb6d8df8b75c2988d98fbd6872449d0c013a4fc7b8f1c26d231e",
+      "translationHash": "6e82760e0f42a27d5348e309421c1de75241906ebed57154ceaced5747ef4781",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "evidence": "docs/translation-review/post/garbage-collection-history-zgc/review.json",
-      "evidenceHash": "010a6b6a3211cfae9adf5c522e05e3be981c310310f5627366a23aa850daa5d5"
+      "evidenceHash": "9246c07e09908b249dee2874a892b3b38e819838bdac103590374eb342aa9b2b"
     },
     "post/garbage-collection-history-zgc/index.zh-tw.md": {
       "source": "post/garbage-collection-history-zgc/index.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "1506a76047592c514592d501da5b873d0cb29d27ab2596d795bf0d3c9c42c90c",
-      "translationHash": "f96a9ae79cb2b3651aa0375e4a0f7ff6e91d6051443a7de7479f30c1277b91d5",
+      "sourceHash": "9fed31f00a1bfb6d8df8b75c2988d98fbd6872449d0c013a4fc7b8f1c26d231e",
+      "translationHash": "5305ddebca697df5813af10f093e0838f80642eed6b9ac6bf10da070d7449757",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "evidence": "docs/translation-review/post/garbage-collection-history-zgc/review.json",
-      "evidenceHash": "d6d055013411a724fc23daf3b68828722125e3bd328fc92df02cc737fb6f3764"
+      "evidenceHash": "bbf311ecaaaa13e19f2e032251734de8cee8eef5c2961071de61691badf3fe05"
     },
     "post/history-of-japan-comprehensive-guide/index.ar.md": {
       "source": "post/history-of-japan-comprehensive-guide/index.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "82b89cd5897b495a281fb61a853c99a1d01b2a1ff9a7fcd42f67a38c91f5c11c",
-      "translationHash": "29a51e1fb3814ea8226be1b18d859aacc2f041c8dadd09905748594010df6c07",
+      "sourceHash": "56163d991e9cdfe4f2c14ab1a3a456ddc6717de0117f0f67afdb24925872a2c5",
+      "translationHash": "02ae9a7377fd98c613558f22ddc403c736a867417013083aecc843ab416531a1",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-japan-comprehensive-guide/review.json",
-      "evidenceHash": "37343dd7714429fe5e6c933d417933aaea6908fe08d0e51070e7198b8eee112b"
+      "evidenceHash": "11b545769c956949a30290cbf44b78483149a8cd0501b23d15108e5ff3bbb379"
     },
     "post/history-of-japan-comprehensive-guide/index.de.md": {
       "source": "post/history-of-japan-comprehensive-guide/index.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "82b89cd5897b495a281fb61a853c99a1d01b2a1ff9a7fcd42f67a38c91f5c11c",
-      "translationHash": "6d5cb29dc9c0bbd14f589f5ebf6390244f66cebea6e89d0b3ad2e39469beda9b",
+      "sourceHash": "56163d991e9cdfe4f2c14ab1a3a456ddc6717de0117f0f67afdb24925872a2c5",
+      "translationHash": "d92ea75fa4ec44cbc577569b277788fae6afa300f1c2cbe704e7436c8546dadc",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-japan-comprehensive-guide/review.json",
-      "evidenceHash": "7a30702e7064042260ca22aae607e2336466e4ce06e1cdea8ec523462cecabac"
+      "evidenceHash": "9c556805d1b347dedfe6b922fab436b0715ca8d0118029eeaee279f4d6e761f1"
     },
     "post/history-of-japan-comprehensive-guide/index.en.md": {
       "source": "post/history-of-japan-comprehensive-guide/index.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "82b89cd5897b495a281fb61a853c99a1d01b2a1ff9a7fcd42f67a38c91f5c11c",
-      "translationHash": "5d5f1dc89eec0a6350f22f284c38ad08989a17f71d503aa71429c1d0d66cb290",
+      "sourceHash": "56163d991e9cdfe4f2c14ab1a3a456ddc6717de0117f0f67afdb24925872a2c5",
+      "translationHash": "82c757095a603105f27ac568f5fa8e4c7f4612d1d074f8f46328f018181d961c",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-japan-comprehensive-guide/review.json",
-      "evidenceHash": "7cf60133b7e784a603523ae7de39cef554f89b8097a385e9809dba6946e5b079"
+      "evidenceHash": "c81da8cbbdc2581e21528ea6f1911f2d93e300cca1f29dc94aa2ed84ae841f0e"
     },
     "post/history-of-japan-comprehensive-guide/index.es.md": {
       "source": "post/history-of-japan-comprehensive-guide/index.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "82b89cd5897b495a281fb61a853c99a1d01b2a1ff9a7fcd42f67a38c91f5c11c",
-      "translationHash": "4545c0604fbe22a9cf99d527cdcccbe3af4e7a11436eac2e35db7a7b33dc1287",
+      "sourceHash": "56163d991e9cdfe4f2c14ab1a3a456ddc6717de0117f0f67afdb24925872a2c5",
+      "translationHash": "5bd6dbf925f4c8e4e5c60cb45d1fdf39ad8dfacc66269173ab8380686f7292e0",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-japan-comprehensive-guide/review.json",
-      "evidenceHash": "c38cd49a17238890c11d0b80cd8589f67018c18d0b58721f0628440960ac7cfd"
+      "evidenceHash": "a5ea76f04ce8230b1c6f23f45a5dac55d8fe8977a25e506a573ed5e6377fb45e"
     },
     "post/history-of-japan-comprehensive-guide/index.fr.md": {
       "source": "post/history-of-japan-comprehensive-guide/index.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "82b89cd5897b495a281fb61a853c99a1d01b2a1ff9a7fcd42f67a38c91f5c11c",
-      "translationHash": "95775177b56bf3a4ad3e542490668bcba65f62d2a7379e87f67fac05c329aa30",
+      "sourceHash": "56163d991e9cdfe4f2c14ab1a3a456ddc6717de0117f0f67afdb24925872a2c5",
+      "translationHash": "472ff29b4285c05ac78853153aac0907d7f7a14b24554e7af904ff19f3781164",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-japan-comprehensive-guide/review.json",
-      "evidenceHash": "bc9457afbfeb35dceaf070d1049e8a1b22d1c3390757dd4c1a7166d9d75109a6"
+      "evidenceHash": "f1cb88006f4885fd47532569d295e97fbb8f42fba99330ce9edba01ebf3dc026"
     },
     "post/history-of-japan-comprehensive-guide/index.hi.md": {
       "source": "post/history-of-japan-comprehensive-guide/index.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "82b89cd5897b495a281fb61a853c99a1d01b2a1ff9a7fcd42f67a38c91f5c11c",
-      "translationHash": "00809998a76d08eaba0e8d5d3e046d7acf4355e229d1ca1166965729fc9515c8",
+      "sourceHash": "56163d991e9cdfe4f2c14ab1a3a456ddc6717de0117f0f67afdb24925872a2c5",
+      "translationHash": "c19146194d45582a5e1ab10d761d8416347ac9108e77245b603a9378e6eab84d",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-japan-comprehensive-guide/review.json",
-      "evidenceHash": "da95ec8de8ea6f26ad21bb81ca9363bafb5f2af8ad4f22c72d75902aeede2d20"
+      "evidenceHash": "652d49aa1e9b412ca5e10a3a2903e0c5947b345d27cd16fdf4711b1430d0024c"
     },
     "post/history-of-japan-comprehensive-guide/index.id.md": {
       "source": "post/history-of-japan-comprehensive-guide/index.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "82b89cd5897b495a281fb61a853c99a1d01b2a1ff9a7fcd42f67a38c91f5c11c",
-      "translationHash": "f0c91e2fc4bf160b1f8ae5158b7bdffd3775518eda79660f83fcc8afa27b4d7b",
+      "sourceHash": "56163d991e9cdfe4f2c14ab1a3a456ddc6717de0117f0f67afdb24925872a2c5",
+      "translationHash": "9a36ff7cc26db45adb575f707bc70104c6563b35520225464a1fbd853d1e2698",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-japan-comprehensive-guide/review.json",
-      "evidenceHash": "80e54d7b737de6d869bd49d745d22bf6e9f0eac805be7f6f86d7b58be349fcb3"
+      "evidenceHash": "12d43811173f925b4b5305f4a56aedde2c01c8b975b1a812ea20d14d3b168e1c"
     },
     "post/history-of-japan-comprehensive-guide/index.ko.md": {
       "source": "post/history-of-japan-comprehensive-guide/index.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "82b89cd5897b495a281fb61a853c99a1d01b2a1ff9a7fcd42f67a38c91f5c11c",
-      "translationHash": "ae080d1c90dae587fe4924a46e9603b216cd41b12a14abc5154b36de551f75f1",
+      "sourceHash": "56163d991e9cdfe4f2c14ab1a3a456ddc6717de0117f0f67afdb24925872a2c5",
+      "translationHash": "46e9a51c921c238e15e2dd60442dd8be6bf632f31a329a09cb8fb13d03c9fecd",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-japan-comprehensive-guide/review.json",
-      "evidenceHash": "31b3c8aab36cf168fcb41639b923b18007ec540c60d9891bf7ae657df624796a"
+      "evidenceHash": "3946d98f1da22e6c348c2045ea1f86f275386317a5509d1d546af39f63b17acc"
     },
     "post/history-of-japan-comprehensive-guide/index.pt.md": {
       "source": "post/history-of-japan-comprehensive-guide/index.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "82b89cd5897b495a281fb61a853c99a1d01b2a1ff9a7fcd42f67a38c91f5c11c",
-      "translationHash": "ff2b9e2a22c908c63fefe7d6e1e5bc7310f455cf2b871659270feb2d8083566b",
+      "sourceHash": "56163d991e9cdfe4f2c14ab1a3a456ddc6717de0117f0f67afdb24925872a2c5",
+      "translationHash": "fef1c15f180d9835974e0b64a2dc8a32e30a8ef3ea145a5e1b8548dfa8ada7f9",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-japan-comprehensive-guide/review.json",
-      "evidenceHash": "0483a7180644ccef5b3bfde8557d2cb41469337b6fee051bffe81605ce9dff28"
+      "evidenceHash": "3500d454061608e02c61bc213aa3a4dc4353795626c9643def674d7484383c6b"
     },
     "post/history-of-japan-comprehensive-guide/index.ru.md": {
       "source": "post/history-of-japan-comprehensive-guide/index.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "82b89cd5897b495a281fb61a853c99a1d01b2a1ff9a7fcd42f67a38c91f5c11c",
-      "translationHash": "9ea7003d8cbe9a266899378fa2e5a5b5d0e051846cf66ebca31024eb4443b3d5",
+      "sourceHash": "56163d991e9cdfe4f2c14ab1a3a456ddc6717de0117f0f67afdb24925872a2c5",
+      "translationHash": "54d568d4243256c0e14adeda9beaea8311e9d867320daefa309ecd8ef3dd14dc",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-japan-comprehensive-guide/review.json",
-      "evidenceHash": "accd8e2955e59fe541869b3b5ef915ab1af47b7ac4739bc74e47762f1800eb3a"
+      "evidenceHash": "82a5f0207a0fa5681ffd27a0cbaea34ab8b372f142f4c6885c67d6d4c5bbe18d"
     },
     "post/history-of-japan-comprehensive-guide/index.zh-cn.md": {
       "source": "post/history-of-japan-comprehensive-guide/index.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "82b89cd5897b495a281fb61a853c99a1d01b2a1ff9a7fcd42f67a38c91f5c11c",
-      "translationHash": "b8daef4812cbdc9a4db47229f0e65e13f426b111631f9efaf53afdcf3b2db93f",
+      "sourceHash": "56163d991e9cdfe4f2c14ab1a3a456ddc6717de0117f0f67afdb24925872a2c5",
+      "translationHash": "0f6d389e1829bda4b5e2daca1787507cb51ea6213cbb30dc33acedaf72db2a14",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-japan-comprehensive-guide/review.json",
-      "evidenceHash": "556733b26af742e82fed05b897250beb8d07d45fe1dda08a26eb2f8f10511855"
+      "evidenceHash": "b5bf30c5e75a145d57b9c0b2c0d8ec1d3ccfc0259c9cb2166d8fce15362f82c5"
     },
     "post/history-of-japan-comprehensive-guide/index.zh-tw.md": {
       "source": "post/history-of-japan-comprehensive-guide/index.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
-      "sourceHash": "82b89cd5897b495a281fb61a853c99a1d01b2a1ff9a7fcd42f67a38c91f5c11c",
-      "translationHash": "6ad7b9626528aedec0e4e834e49b63c4d8f1c05dc810a2340acd981dc3704176",
+      "sourceHash": "56163d991e9cdfe4f2c14ab1a3a456ddc6717de0117f0f67afdb24925872a2c5",
+      "translationHash": "5124fcf20beddfe5cace634aced95316f05db4f2dc33efae27dc7847f10b184b",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/history-of-japan-comprehensive-guide/review.json",
-      "evidenceHash": "3dda10290fe0102ae9a4ada495df9872cd91f150e30ceb667f2925f3e6c7113c"
+      "evidenceHash": "184bcf057c273b674b55deddd235264e309c8d6874138405c29f5897d80ff0d5"
     },
     "post/gauss/index.ar.md": {
       "source": "post/gauss/index.md",
@@ -88870,135 +88858,135 @@
     },
     "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ar.md": {
       "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "97b52a6a0608ec5f21e0883fa6b011e19cb3e97d220e46743845f6eef6428a54",
-      "translationHash": "baf9767690aad3352535968b0723b67d3e17e7465dcdfdd62f572efe7e840cc6",
+      "sourceHash": "1f04f6a6a9a70a7b7f99b3d7a2a312afefbbf73b6980ea96a4ff23b11d875b22",
+      "translationHash": "50fa505c78016cbc9178309c0b2ba91422d8d2f8aa75895ef4574a050680b81d",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/review.json",
-      "evidenceHash": "0b70ab3e6b1c5929ed84fca91dbe6a44d60f5495303f68ac59305ae228c8281a"
+      "evidenceHash": "1fba4273da200733f30dfd45f0c90e87cbe563207a36e0decde1e3f70d94b18a"
     },
     "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.de.md": {
       "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "97b52a6a0608ec5f21e0883fa6b011e19cb3e97d220e46743845f6eef6428a54",
-      "translationHash": "512cbe203444f5eeaad91fee5e91b85ed60bc02de318580e2c0e196b410e9206",
+      "sourceHash": "1f04f6a6a9a70a7b7f99b3d7a2a312afefbbf73b6980ea96a4ff23b11d875b22",
+      "translationHash": "6d0e53b312f54733e00714254a57d9205d689bfca6a504de8ed56c315f10f0b7",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/review.json",
-      "evidenceHash": "f57edea8d54d9ecf8ddb114923fdd75d2f18a47d11e669e50782742277c20e0f"
+      "evidenceHash": "92616857e099e850a97907eaf4ea3d3cc1562e2557d78184bf041d3fd88b6d2f"
     },
     "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.en.md": {
       "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "97b52a6a0608ec5f21e0883fa6b011e19cb3e97d220e46743845f6eef6428a54",
-      "translationHash": "2d2ac9b2ec03396a23856924c431b32f164a3624449980d1c0c0a9c2e5c15b5a",
+      "sourceHash": "1f04f6a6a9a70a7b7f99b3d7a2a312afefbbf73b6980ea96a4ff23b11d875b22",
+      "translationHash": "eba26fa3bdf5336ae5b52bb77e84c79e442fa983488607b38988ea9d2f2be6c0",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/review.json",
-      "evidenceHash": "42c7c000b28d1a28884554be9ce524357507082135e163e75127a5d18f8a573d"
+      "evidenceHash": "7543634568870be97d06cf392dd4884c8d50d59aaa3ca7ed663f80470403748f"
     },
     "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.es.md": {
       "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "97b52a6a0608ec5f21e0883fa6b011e19cb3e97d220e46743845f6eef6428a54",
-      "translationHash": "81779639bff68f643ed48097079129add0337e5133bfed8e74b9eedc662bde62",
+      "sourceHash": "1f04f6a6a9a70a7b7f99b3d7a2a312afefbbf73b6980ea96a4ff23b11d875b22",
+      "translationHash": "6b7e083fb8dbe27f8c03aed2cb6d79c6675fbb21d734d437b64bc1f0e8f0efc6",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/review.json",
-      "evidenceHash": "1a7c34a0a8e2b975912d21de80bed538e10c4e84b7092142484a65bbfcfc4dff"
+      "evidenceHash": "ce3e9d63f2946b30db0fb9a74eca8a37c09cc8876403cfa2121355a4cf5f7c70"
     },
     "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.fr.md": {
       "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "97b52a6a0608ec5f21e0883fa6b011e19cb3e97d220e46743845f6eef6428a54",
-      "translationHash": "b91101d35b174bf764fa282b9064823f94c508ef8b19f9b12023a836c9465624",
+      "sourceHash": "1f04f6a6a9a70a7b7f99b3d7a2a312afefbbf73b6980ea96a4ff23b11d875b22",
+      "translationHash": "616056277af96cd177bb2a20e5bbaf66faf317fa795e4cc032c67153860a1f78",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/review.json",
-      "evidenceHash": "fd0a1ed9ca343497937d3290ef5a1a54fea79b94dca44c155dda85abfcc23e59"
+      "evidenceHash": "68bee112a0d1eb119145bc81adf3475623c69090dea93375788c331c1e1ac829"
     },
     "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.hi.md": {
       "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "97b52a6a0608ec5f21e0883fa6b011e19cb3e97d220e46743845f6eef6428a54",
-      "translationHash": "e831751bbd0865f8639cce701b643503c5a2209235384d8e02e24ffa6be05a02",
+      "sourceHash": "1f04f6a6a9a70a7b7f99b3d7a2a312afefbbf73b6980ea96a4ff23b11d875b22",
+      "translationHash": "719fa448e3759d1fec30c02bdaf319a7f2dc86665195d77e396cc72e46ea4ba4",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/review.json",
-      "evidenceHash": "8b5b1b5af0d19afcaf546fb2a2b14aaf8033e389ab603bfd81a0c22966e95d1a"
+      "evidenceHash": "f1fcb2c61d8488f36c8ebe9e10f829b5036000fc2db8ff600ca9d1166957f2ff"
     },
     "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.id.md": {
       "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "97b52a6a0608ec5f21e0883fa6b011e19cb3e97d220e46743845f6eef6428a54",
-      "translationHash": "e4bd7b6b1924d5f8692f4bbce6520725bfc78c64c1f718e6c65681820026d571",
+      "sourceHash": "1f04f6a6a9a70a7b7f99b3d7a2a312afefbbf73b6980ea96a4ff23b11d875b22",
+      "translationHash": "50f2555c162af5027ca6176585787eb20e2106790e6ee80298eedb94b3def098",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/review.json",
-      "evidenceHash": "d824929d1fa9f19284765ba250c143b216a3fe6e2d82ebf3a0c5dea574de4edb"
+      "evidenceHash": "47ed5cd3060d54186a693cdbce8b1d461bd9950c6ab206f0c723ee46bcb106af"
     },
     "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ko.md": {
       "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "97b52a6a0608ec5f21e0883fa6b011e19cb3e97d220e46743845f6eef6428a54",
-      "translationHash": "b8f5a69f98e2192a2c95f58684d6fe3a26bb4c18127d80f45280722a942271bc",
+      "sourceHash": "1f04f6a6a9a70a7b7f99b3d7a2a312afefbbf73b6980ea96a4ff23b11d875b22",
+      "translationHash": "5c4881b1be1e4800b4c0b7879936e53740c2a63b6a537c073554f886e2055fda",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/review.json",
-      "evidenceHash": "f1571d01df4e42288423f7a59dc56ed482df64279e38da5209e08068528cac06"
+      "evidenceHash": "522e4f093f289602ab3c8fc73bb2e80496122a19af5bd17977a19ebbbc91cf46"
     },
     "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.pt.md": {
       "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "97b52a6a0608ec5f21e0883fa6b011e19cb3e97d220e46743845f6eef6428a54",
-      "translationHash": "b2bdd0d438c14a3ac4a02688f30526ec8fff632bd13fa34cdcbfc6075bcbc5bb",
+      "sourceHash": "1f04f6a6a9a70a7b7f99b3d7a2a312afefbbf73b6980ea96a4ff23b11d875b22",
+      "translationHash": "fe238188ea3f2aa6b631fb20e1efd6d3aee885ab7a4a95f5b5ff5d76ed08de4b",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/review.json",
-      "evidenceHash": "048b9fe5315ff90990f2e2ded1077886724321de0a9ac09b57ba9fdd3a1eeac4"
+      "evidenceHash": "493428577454008542bbc97ae84dad5eb36081c87688c9221eeb8f95ffe823e1"
     },
     "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ru.md": {
       "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "97b52a6a0608ec5f21e0883fa6b011e19cb3e97d220e46743845f6eef6428a54",
-      "translationHash": "d5f1a26696e53bd1bc82e71b4409dae513fef2af4805b47e55aee3eca841e05f",
+      "sourceHash": "1f04f6a6a9a70a7b7f99b3d7a2a312afefbbf73b6980ea96a4ff23b11d875b22",
+      "translationHash": "35809a57c574dc0145f6321aff7bb2ce70feb1df1fa27ccc4742398eff127ea2",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/review.json",
-      "evidenceHash": "f6a420cded8c51db02ca3c5fdc484da764ee7b9f9b23cc7306e825430d05a5da"
+      "evidenceHash": "6a9be175a95f2aaf61f6fdb1693dc64402709f0d8fcc95eadc79df78eb54749a"
     },
     "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.zh-cn.md": {
       "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "97b52a6a0608ec5f21e0883fa6b011e19cb3e97d220e46743845f6eef6428a54",
-      "translationHash": "42f3b4226246a67f5beecce2ff1eebc7a72fcd12b5e4378fdfa688182a2660d5",
+      "sourceHash": "1f04f6a6a9a70a7b7f99b3d7a2a312afefbbf73b6980ea96a4ff23b11d875b22",
+      "translationHash": "2e425aac0aa9b9bdd7a45133e2886f93f4213c775ca0ff8d7b2edfda8830798d",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/review.json",
-      "evidenceHash": "f1ec451dc06453bf51c486187f5c694f9f7c4490ea932cf00288b9bc88aa0038"
+      "evidenceHash": "9405e008964cfdebef474a06d2cef6d69c0aa93462c74f571686a49c4b973a99"
     },
     "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.zh-tw.md": {
       "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "97b52a6a0608ec5f21e0883fa6b011e19cb3e97d220e46743845f6eef6428a54",
-      "translationHash": "d9e161c828d3ce59f3b52b3c2f51465df0f0049a1e71518a1428628bb1ca42a8",
+      "sourceHash": "1f04f6a6a9a70a7b7f99b3d7a2a312afefbbf73b6980ea96a4ff23b11d875b22",
+      "translationHash": "da284be4e17454eab0f69c26b015e7f2fa97cf3a6c84ae5760e748f5f8a6e0f6",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/review.json",
-      "evidenceHash": "13f5a535728454498b9ac535ebf31fe0ecf69c38a2307edb49bea83badb4aed4"
+      "evidenceHash": "b42bc2ac62d854a695495c931a7253fb84c6237f6094a65e040ee5cad38cfa04"
     },
     "post/genai_digital_divide/index.ar.md": {
       "source": "post/genai_digital_divide/index.md",
@@ -89134,267 +89122,267 @@
     },
     "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ar.md": {
       "source": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ja.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "1ea2b58e9f84965189dac950c05c435cf6ebbdb3b0c136ed39891e7a8effc68c",
-      "translationHash": "515a500e7389f75a6a63b13e0a8d6917fe03bd09db1b1b85c99ac8ba3d55ea6e",
+      "sourceHash": "d8f9728731ece6964f19a8f1550529868f243c311f0ba6e475bc3da82f622d84",
+      "translationHash": "e4804e3e758e343bf87d5e2cdfd8898dd4f28f00b8ca98d56d8c341f7a779285",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/genetically-modified-crops-biotechnology-agriculture-safety-future/review.json",
-      "evidenceHash": "ff87d0ee2f1a5eca821114ece994912ae9fdd58c2093486f38024c12d4f50caf"
+      "evidenceHash": "ef98ccd0905a5644b91df76bb8164b83d90a2052da25871f21b0b5632d067be9"
     },
     "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.de.md": {
       "source": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ja.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "1ea2b58e9f84965189dac950c05c435cf6ebbdb3b0c136ed39891e7a8effc68c",
-      "translationHash": "9ce9130b40be2b3a7df5aa993fa1fcf9d42b216b0517d55028c335c1110cd447",
+      "sourceHash": "d8f9728731ece6964f19a8f1550529868f243c311f0ba6e475bc3da82f622d84",
+      "translationHash": "f795a2414175541982c0b8d1258605d187f4c114391e17b12733edb4fed35bef",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/genetically-modified-crops-biotechnology-agriculture-safety-future/review.json",
-      "evidenceHash": "77c918385318ac34eaf06f68a5dfbad92780098a7826af841d778c794c31b0b4"
+      "evidenceHash": "ff3f8c824daa8d0cae9443ec2ce6b0626ea0f3246b25107b440880094280a269"
     },
     "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.en.md": {
       "source": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ja.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "1ea2b58e9f84965189dac950c05c435cf6ebbdb3b0c136ed39891e7a8effc68c",
-      "translationHash": "971431d6d60c5d17b14ffd36a6285cb0378a6ca19865ebaceaa4c7b9fdf696d1",
+      "sourceHash": "d8f9728731ece6964f19a8f1550529868f243c311f0ba6e475bc3da82f622d84",
+      "translationHash": "14c8b96d0256f1105e79ea9c526973da2e33673856db20bf910a56fd2d2fe254",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/genetically-modified-crops-biotechnology-agriculture-safety-future/review.json",
-      "evidenceHash": "063922ce6aa2ea77aa6b71a22a7a5248f7a62f15c5daa167873bb3ebcd22db5e"
+      "evidenceHash": "6eecaccf2ebc06d06e440368159ca4c1f21997f94606bd5465bb906161e45226"
     },
     "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.es.md": {
       "source": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ja.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "1ea2b58e9f84965189dac950c05c435cf6ebbdb3b0c136ed39891e7a8effc68c",
-      "translationHash": "612b7465a1d48b673a53b62e81bd8097bd5fd95d600c875ea3660b3ead0baa00",
+      "sourceHash": "d8f9728731ece6964f19a8f1550529868f243c311f0ba6e475bc3da82f622d84",
+      "translationHash": "e453f4e5825b286bd5e07c513a890dff9efba4bfe99e9d9bb77cd6230d9f70b6",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/genetically-modified-crops-biotechnology-agriculture-safety-future/review.json",
-      "evidenceHash": "02ab604beb3482219f520fe23433d6e7628aab19c6a470cf028c0c580928f387"
+      "evidenceHash": "afbca1cccc79c65621232fc13c01ee437bf1657ecaa12d5c1bf5c9ffc8c8864e"
     },
     "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.fr.md": {
       "source": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ja.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "1ea2b58e9f84965189dac950c05c435cf6ebbdb3b0c136ed39891e7a8effc68c",
-      "translationHash": "896bd854d52091130120bb277a09a6280776edeacb1aadaf6a864da351875bf2",
+      "sourceHash": "d8f9728731ece6964f19a8f1550529868f243c311f0ba6e475bc3da82f622d84",
+      "translationHash": "c4b24c64b5912bf3d17b0cb09b087254db8578482f80a820b048a782725142f0",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/genetically-modified-crops-biotechnology-agriculture-safety-future/review.json",
-      "evidenceHash": "5ef4db37782dc75d77464c53f903a4c0b0d65c07d8e4245c4f61a0c01a7eef92"
+      "evidenceHash": "039ee4f50b068d9d51cae1ee1e82e2473dbd86f21edc31fd1054ef3e1f8748e4"
     },
     "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.hi.md": {
       "source": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ja.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "1ea2b58e9f84965189dac950c05c435cf6ebbdb3b0c136ed39891e7a8effc68c",
-      "translationHash": "40b1a10d0ff30ea78195ac7dabe36154e45fe9a6f4faf8f1fe692673c04fce41",
+      "sourceHash": "d8f9728731ece6964f19a8f1550529868f243c311f0ba6e475bc3da82f622d84",
+      "translationHash": "c7426946c9b93a5e8de20f5421c0eff42ee4fac870b294e5b96c425bc85df211",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/genetically-modified-crops-biotechnology-agriculture-safety-future/review.json",
-      "evidenceHash": "e29844f103b6aae5424f63b7cba1c69d79bfeae8cb20f919775ad47ee72cc653"
+      "evidenceHash": "29afd52554e7593b207c033cc3e6b1e670ae048a23c4563d47447cc073c1270e"
     },
     "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.id.md": {
       "source": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ja.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "1ea2b58e9f84965189dac950c05c435cf6ebbdb3b0c136ed39891e7a8effc68c",
-      "translationHash": "2b5181f912c22705280134f24d4ba825a933238a74f0449ecd851e9b4adfb060",
+      "sourceHash": "d8f9728731ece6964f19a8f1550529868f243c311f0ba6e475bc3da82f622d84",
+      "translationHash": "0fa0ac89f4ca47caa6d5a82f59c5caf38ea664d4de2c1c159915d2fbf2ded315",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/genetically-modified-crops-biotechnology-agriculture-safety-future/review.json",
-      "evidenceHash": "bf193f083fa3235d7f02bb0301948e5863e1245a6fc89e09c65b8842ac96a40f"
+      "evidenceHash": "463b9bf40fd30a59cab5e8ca690bfba9a3e7d6c30dee77e84fc92a31b804a359"
     },
     "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ko.md": {
       "source": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ja.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "1ea2b58e9f84965189dac950c05c435cf6ebbdb3b0c136ed39891e7a8effc68c",
-      "translationHash": "194e3d4d20f3f337d9a35d648377e9fa34ae691b2327501b2119baa430e70ae0",
+      "sourceHash": "d8f9728731ece6964f19a8f1550529868f243c311f0ba6e475bc3da82f622d84",
+      "translationHash": "95ffb73dde917c2d7a8ae8185e5d4ac336bd772c58e6099206b900d5a24c7b0a",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/genetically-modified-crops-biotechnology-agriculture-safety-future/review.json",
-      "evidenceHash": "a828d21962796bae8645dd861de20195841929cfeff895cc9e8bb29f5a99700b"
+      "evidenceHash": "511ce27e5fef8cdd2130ec95914904d6c08bc84c7bfe2b4ac1f1bf0291d7ecb7"
     },
     "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.pt.md": {
       "source": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ja.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "1ea2b58e9f84965189dac950c05c435cf6ebbdb3b0c136ed39891e7a8effc68c",
-      "translationHash": "01262ffbae1c1dc87216d0fb918eebc0e443964dcfbec76d20d41c65d6b437b6",
+      "sourceHash": "d8f9728731ece6964f19a8f1550529868f243c311f0ba6e475bc3da82f622d84",
+      "translationHash": "d981258315fae3e279df68caffd084f4f898f6eac86635565c6360fdcf801401",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/genetically-modified-crops-biotechnology-agriculture-safety-future/review.json",
-      "evidenceHash": "495d3018af3e28d793fd1155949927b2a455f8178c111c1c11c21fdfd1883deb"
+      "evidenceHash": "a4e0ffcb08a60ecbf4513e3559b0964388764244e796702735eda09bc43b62b9"
     },
     "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ru.md": {
       "source": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ja.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "1ea2b58e9f84965189dac950c05c435cf6ebbdb3b0c136ed39891e7a8effc68c",
-      "translationHash": "b8b0930e8bcefc6680f06859b1d80f3d3ae6355ff0447b77f736d04d79ea3edf",
+      "sourceHash": "d8f9728731ece6964f19a8f1550529868f243c311f0ba6e475bc3da82f622d84",
+      "translationHash": "df124e5bdfd77b3ea94037b97714b08c5c3d76bff3e6de8e522707c9ed62b769",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/genetically-modified-crops-biotechnology-agriculture-safety-future/review.json",
-      "evidenceHash": "b218f977d490df9283c34f2c1ae7220ebfd646b800cbcde25b8238d9cac8e3bf"
+      "evidenceHash": "447b8933efe8eef3d4a698a3fe46bfce3c541874b91bb98cf6afcda50e00dc2b"
     },
     "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.zh-cn.md": {
       "source": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ja.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "1ea2b58e9f84965189dac950c05c435cf6ebbdb3b0c136ed39891e7a8effc68c",
-      "translationHash": "f8d83c367e6c3235fa44a13fb241118548c0f98b179387badd2cb72ecd25466b",
+      "sourceHash": "d8f9728731ece6964f19a8f1550529868f243c311f0ba6e475bc3da82f622d84",
+      "translationHash": "ef870bda898f7abea39fa97e631c869a69b5173ec294beb9f0d7b65fd91e858e",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/genetically-modified-crops-biotechnology-agriculture-safety-future/review.json",
-      "evidenceHash": "486ec81f1b336d488ae242f0f699652bd26a1e9c795391f98222635e014d8df1"
+      "evidenceHash": "d3b6c91230b485e3fe31e7135357f562c516d3d90db7df28b442add65a94cc93"
     },
     "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.zh-tw.md": {
       "source": "post/genetically-modified-crops-biotechnology-agriculture-safety-future/index.ja.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "1ea2b58e9f84965189dac950c05c435cf6ebbdb3b0c136ed39891e7a8effc68c",
-      "translationHash": "8842db6def1b11bfbb5ccddb0312f105e4dfd0e15510e594c1b24f1d9304b05a",
+      "sourceHash": "d8f9728731ece6964f19a8f1550529868f243c311f0ba6e475bc3da82f622d84",
+      "translationHash": "41d762bc5d967632043fbdb471597fb8eb8ed3bf0d3fb293a547ea74be9aed07",
       "reviewKind": "ai",
       "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/genetically-modified-crops-biotechnology-agriculture-safety-future/review.json",
-      "evidenceHash": "176f88ca820114ea35c92b537b0b1cbd8f748aebce09229802d8ffda9d549908"
+      "evidenceHash": "309ea309e1e5e0d2419ba5efcfb79fd2e91329b0bc95eb74ba95e2c1d1c65ae2"
     },
     "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ar.md": {
       "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
-      "translationHash": "e0f9fe6befb231c87321e42dde0f3ba66dd1c039bcd5c3b0acc2bba057d06578",
+      "sourceHash": "f54018015b3af8e6d0eb15e076efa5bbc05535f8ad498f61cfe87eba774e13d9",
+      "translationHash": "7a32b1b75603ac4cb7044f92cf315969db9714dac68f2ccafd9d37074d8bf40c",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "evidence": "docs/translation-review/post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/review.json",
-      "evidenceHash": "f7388ea3cba010059c167d2c7d2a66353749c5936295dd8cbcf5070b2a634733"
+      "evidenceHash": "60aaa1e416f113b1d258e4973ef5024c9fad20e12213e435becae1c6912466f7"
     },
     "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.de.md": {
       "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
-      "translationHash": "77828d29108e9a3fbf7f98372c91fa7819e9c9a4adac447194cfb289bd029e63",
+      "sourceHash": "f54018015b3af8e6d0eb15e076efa5bbc05535f8ad498f61cfe87eba774e13d9",
+      "translationHash": "814eb34b92477d110ecc4589ba2b50a6d0b83763f8459fe9307bc6d58bab91c0",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "evidence": "docs/translation-review/post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/review.json",
-      "evidenceHash": "6c004554bc6839bad70875bc64576c8845a126e34e30971b2c7f17a98f4765de"
+      "evidenceHash": "7e6450256f5873420e698af6d1d6fe711ec9e9e9961d3ac4bab5cfbd400655fb"
     },
     "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.en.md": {
       "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
-      "translationHash": "bf5877d41c28259c5068b12321f5581fa32fd4296e8faf3fa01207018ae57234",
+      "sourceHash": "f54018015b3af8e6d0eb15e076efa5bbc05535f8ad498f61cfe87eba774e13d9",
+      "translationHash": "4c97a26b3050598d7fff84297544cbc9652db64622f9988d956e034d9a357766",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "evidence": "docs/translation-review/post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/review.json",
-      "evidenceHash": "d6fee344ed11a3f3acc3d2c45e30d129966084176f68d41284a854ed99610678"
+      "evidenceHash": "aa4d588a3f60a7578a32c5103159bd02a03337ea5619ffe25c3da65226718e8a"
     },
     "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.es.md": {
       "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
-      "translationHash": "0b5ef0584fa39de587fdb81b975ee25417da5b7ada861237fd470e82bb984d6e",
+      "sourceHash": "f54018015b3af8e6d0eb15e076efa5bbc05535f8ad498f61cfe87eba774e13d9",
+      "translationHash": "f133487bf1ab207f91aae052b83458e8040afeb9f6efbc19ea55f51b7b9fc311",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "evidence": "docs/translation-review/post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/review.json",
-      "evidenceHash": "1d2ce4b3b392a28a1929663732e67d86b501702ceb5d0fbcd8365f8d743d36aa"
+      "evidenceHash": "213236405ba28ee1728df1c2806fa8050f0d9ea2a78a9cb0ea772cfa1f3ea4f6"
     },
     "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.fr.md": {
       "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
-      "translationHash": "b66c0871b09a660e75d4b07a45c3578209d40e0e95c0666cf41feab13775142e",
+      "sourceHash": "f54018015b3af8e6d0eb15e076efa5bbc05535f8ad498f61cfe87eba774e13d9",
+      "translationHash": "9eb05c9104eef196eda4603c49819c2683b67ccd58bcac8af32a3f9e42530793",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "evidence": "docs/translation-review/post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/review.json",
-      "evidenceHash": "d1258ccf8469a2a086be1b070ed0a4ae39d1979902d7a5fed7912d6c8c6ee9a9"
+      "evidenceHash": "993ed8a70f4a6e5bc413b69ac8c7d1cba60bb06b4f3596550fcdd7df00f03a67"
     },
     "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.hi.md": {
       "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
-      "translationHash": "7993a8bd7034fa90df0b274e86ac91d854120901784835751c1beafe40f915b9",
+      "sourceHash": "f54018015b3af8e6d0eb15e076efa5bbc05535f8ad498f61cfe87eba774e13d9",
+      "translationHash": "e1cb4611abe18975be07a9f941434cdcbe5672c2bbd38aca446bd3e3ebf2ee29",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "evidence": "docs/translation-review/post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/review.json",
-      "evidenceHash": "2e3f41c30dd97b0b67b874489b51f8ed57be4caa4cf88cfb5c278e8217fa6235"
+      "evidenceHash": "14a2e5d495e6390e2c712253f805d3df19a60f2c01403147a5561b9a721840a6"
     },
     "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.id.md": {
       "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
-      "translationHash": "7b1485931d572e3af322756172592e64528bcd14ba9e0c62c7b1c87b412d448f",
+      "sourceHash": "f54018015b3af8e6d0eb15e076efa5bbc05535f8ad498f61cfe87eba774e13d9",
+      "translationHash": "dfc90f09267caf12b10d5fce173c9063b5e87a44e07583370b2134f373dce1da",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "evidence": "docs/translation-review/post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/review.json",
-      "evidenceHash": "a5211c293bf993a1ae12b9fd401303039317aadf08a2a1908beef489e9c9e99d"
+      "evidenceHash": "06f6404fb8ce92910c6cedcff0d331eb40b584f5e9707a3bd80c48326f0ffb1a"
     },
     "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ko.md": {
       "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
-      "translationHash": "65ee20b3c1e82bec53a0fa7e8b389e46077e2dcbf322229427e3da04d499a768",
+      "sourceHash": "f54018015b3af8e6d0eb15e076efa5bbc05535f8ad498f61cfe87eba774e13d9",
+      "translationHash": "1bcbfe68669fc6e175077a94f0cce8be33acc305a2f2de009cb4c94147896bdf",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "evidence": "docs/translation-review/post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/review.json",
-      "evidenceHash": "99e4d3142cca9a96a4a4f90c6be6737afef4fe95c2d8229d4dc71b99c7609449"
+      "evidenceHash": "833801ee1da61b8a7669618fc2d4772d24d1ba1142dd87d2ac2b26918df916df"
     },
     "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.pt.md": {
       "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
-      "translationHash": "41adf3597109e0f0d07187754b84e0fbf911d8138673e01f9c9eac7f89e0990b",
+      "sourceHash": "f54018015b3af8e6d0eb15e076efa5bbc05535f8ad498f61cfe87eba774e13d9",
+      "translationHash": "2878806b767eb759da52264c9d922cd4a7425c42601e28f7ffa884fa2f5b741d",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "evidence": "docs/translation-review/post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/review.json",
-      "evidenceHash": "a9a690cb5d54c3218de7f79a2c246c3edf49dac6df6a6ed72811c542205f6269"
+      "evidenceHash": "7e55389456acb4075ed77bd71ff9b239bcaea86e167542fe6eef105177f90233"
     },
     "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ru.md": {
       "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
-      "translationHash": "f4d860a14633c69d696620a8447573fe6a09184946d21767dfdaf87311006f4a",
+      "sourceHash": "f54018015b3af8e6d0eb15e076efa5bbc05535f8ad498f61cfe87eba774e13d9",
+      "translationHash": "e3b9ae2c8a09207eec0f426f68c74b2f8ea437847e8a1524bbc4f11255d7dbb2",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "evidence": "docs/translation-review/post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/review.json",
-      "evidenceHash": "eea3cadb3cc1628582252f5fbc89f99e8b0abc5c3922725c0ff56ca6658d756a"
+      "evidenceHash": "70746be33b8eac339e9803de334ea5596b655fd726a368357f80289e33150f10"
     },
     "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.zh-cn.md": {
       "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
-      "translationHash": "1507d6e09bf4055f8a9bad0efbf8ce39d07fc295870c8b99bfc83e23619cadca",
+      "sourceHash": "f54018015b3af8e6d0eb15e076efa5bbc05535f8ad498f61cfe87eba774e13d9",
+      "translationHash": "bb991252d36b7ffb62b040e1bf939a60cf36668ae91345308eb4c6baf4bd46e0",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "evidence": "docs/translation-review/post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/review.json",
-      "evidenceHash": "407331a0dc9f56031d3de491eec22f6a3f7e36632577a1027e6bf571a6047198"
+      "evidenceHash": "90538800134b8c79a8537cfcc257c520d4e9bf920dea709d9f2da9f2034a3367"
     },
     "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.zh-tw.md": {
       "source": "post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/index.ja.md",
-      "reviewedAt": "2026-12-19",
+      "reviewedAt": "2026-12-22",
       "reviewer": "Codex (AI)",
-      "sourceHash": "ab0b08e4807682ceb979c72e4fc100a72cfcc0fb808c3f22a82782996f35d747",
-      "translationHash": "9d08cfd271e53c2dfa788e81331c2bd6e5d3d18ff67394ad8033237867b23eda",
+      "sourceHash": "f54018015b3af8e6d0eb15e076efa5bbc05535f8ad498f61cfe87eba774e13d9",
+      "translationHash": "fb210662b8431e29a9f04ccb9392d0f4dbdb660a03ddb5b2b7af5de2edf23266",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
+      "scopeIncomplete": false,
       "evidence": "docs/translation-review/post/geomagnetism-dynamo-theory-magnetic-reversal-earth-core-physics/review.json",
-      "evidenceHash": "039587cdcc3104f450ec5055c7d710d2b61a395d1befeb49d72229d8a6cd7d61"
+      "evidenceHash": "251a99020a6f8b0229afc8e9820be3844782f12862e7de3cf1666f1c4f2aa53d"
     },
     "post/gettier-problem-epistemology-justified-true-belief-epistemic-luck/index.ar.md": {
       "source": "post/gettier-problem-epistemology-justified-true-belief-epistemic-luck/index.ja.md",
@@ -89917,44 +89905,44 @@
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "sourceHash": "41ce414246b8155461cd29ab4d7cb1a6fd57141bb69b52b6ac03d8075f110e24",
-      "translationHash": "12827830e2422d9cfb94fd673f30e8dce686eb96d4744455f0897b3d06e237b8",
+      "translationHash": "cfeb96e9bf37469837ae27372a3b2309d47fbffbf2760ecde02fa515f47c7402",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/review.json",
-      "evidenceHash": "80090d73635703ab7a61de5dae93e2373dd0b8168db84a8af1234335b3416012",
-      "scopeIncomplete": true
+      "evidenceHash": "9f9f4cb0e5dc11215b1b725f3393b3df0b50586741f35e455ed7540ead48b5bd",
+      "scopeIncomplete": false
     },
     "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.de.md": {
       "source": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ja.md",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "sourceHash": "41ce414246b8155461cd29ab4d7cb1a6fd57141bb69b52b6ac03d8075f110e24",
-      "translationHash": "23c7778114295fc310cd7f1cf9428c70d4acb755dfef6daa85f4a12ce8036eba",
+      "translationHash": "4e4d49d6a04c359bece6af52be1247ccf4bd42a2ef360339394f81a55c510859",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/review.json",
-      "evidenceHash": "0f7c2d57929c4073054a2f0c99f3451d9e9e43eeff4c75eb200bea6e3da01df2",
-      "scopeIncomplete": true
+      "evidenceHash": "60728c721c6daafe5a10321b648bda18d128a5118d7db7dafdccfff3946a98db",
+      "scopeIncomplete": false
     },
     "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.es.md": {
       "source": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ja.md",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "sourceHash": "41ce414246b8155461cd29ab4d7cb1a6fd57141bb69b52b6ac03d8075f110e24",
-      "translationHash": "f7c52a5b3425d6a249baecd069ce0b2efb8cb4cd47eb013cddefc4070a5b6cc4",
+      "translationHash": "e6098d0045a8cfb609b813bebcf4aae2ff7988684c6c6fa83cb2f68ec27c9873",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/review.json",
-      "evidenceHash": "fa3b734ca5f92f50bce271c90a108d759070c3829acd88f9c4d482e5bd60e811",
-      "scopeIncomplete": true
+      "evidenceHash": "a1f1aa94498306180e5694fb3f5d5b9aa224064ad47c151ad6fbf18f1ccac812",
+      "scopeIncomplete": false
     },
     "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.fr.md": {
       "source": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ja.md",
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "sourceHash": "41ce414246b8155461cd29ab4d7cb1a6fd57141bb69b52b6ac03d8075f110e24",
-      "translationHash": "d7ab0d8a7cae270ce89ddff9027e2dd61849cdeb81a0945b325ce1547fcc0a70",
+      "translationHash": "fa314c74f2fe26190c9f843be3d38eadde7f58a727f4b03ccac87334956d21b9",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/review.json",
-      "evidenceHash": "6f8eea27703dd9d6901e5627ca5ae3ca4e08929ba1e8619920b7bd1c8c6c2a16",
-      "scopeIncomplete": true
+      "evidenceHash": "a76c2eb9442dc4ad6a6738fdf4a55ad013328fed4413ffbd1835adb01354fcec",
+      "scopeIncomplete": false
     },
     "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ru.md": {
       "source": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ja.md",
@@ -89964,8 +89952,8 @@
       "translationHash": "0917e81fe72f38ef688290dcce2a1233385098be6db0c3f911eb47f8317130e8",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/review.json",
-      "evidenceHash": "dc29e41ef6828130d66c6897b7e323686d52458e699784f534f39c2629126839",
-      "scopeIncomplete": true
+      "evidenceHash": "03b0eb08e872cb5549e17fce87f7eac60d16af612e2e9b0523f772e1eeeb2777",
+      "scopeIncomplete": false
     },
     "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ar.md": {
       "source": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ja.md",
@@ -89975,8 +89963,8 @@
       "translationHash": "9ecd21309b0d9610d4b68aadec62a3876d34d7edfd8cafbb621a8a95db423e51",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/review.json",
-      "evidenceHash": "48561933d1e43c2bac3e8ad9df9e787fec8d1067d4dd336d182f6d0454861b58",
-      "scopeIncomplete": true
+      "evidenceHash": "5dc6d52f8bcceb6da66c0d8dd298dc9152d939bfbfb67350c6779515b6b1b217",
+      "scopeIncomplete": false
     },
     "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.hi.md": {
       "source": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ja.md",
@@ -89986,8 +89974,8 @@
       "translationHash": "bc7950813a5c13b19a36e63e03566ca66efd38dde5d95f77b8936870170597a8",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/review.json",
-      "evidenceHash": "0a25fa47ff05b36375e012229d64d0335b5ccb15d07d4913d3ab0951ddfa3f2f",
-      "scopeIncomplete": true
+      "evidenceHash": "2a5eef55c6ec861e68717b9f469bde11c3483a9a5b987371c89f323eabe2ec47",
+      "scopeIncomplete": false
     },
     "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.id.md": {
       "source": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ja.md",
@@ -89997,8 +89985,8 @@
       "translationHash": "340ce82310bc79de11b035e8f44aa27de935766722ae00b466995aa5011fdafd",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/review.json",
-      "evidenceHash": "c59aed50ea5d89e9f2a437f29f9f84608be78448f489e828932a245b6772c31b",
-      "scopeIncomplete": true
+      "evidenceHash": "ae924faf650fb73c768ef4dfd5800d6c1168ff0d90de4ce2620ac0f7192a7e09",
+      "scopeIncomplete": false
     },
     "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ko.md": {
       "source": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ja.md",
@@ -90008,8 +89996,8 @@
       "translationHash": "b5300dc44d12f8ddb406cd1e7b0e5b813dbe4fba017e5f6f0cc38bf86e45183d",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/review.json",
-      "evidenceHash": "8efc261555cc2b5414eceb2f56e8c14d774ae0c31ae8b488306fcb824010ef34",
-      "scopeIncomplete": true
+      "evidenceHash": "fb98d4e26a0b5d422f162c753d8066fe997cf6c8df91ec3d196741d19f99f678",
+      "scopeIncomplete": false
     },
     "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.pt.md": {
       "source": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ja.md",
@@ -90019,8 +90007,8 @@
       "translationHash": "d7263d6aa36f294880b3a7809f95e23f2515918312b7fbb3e380be1f8283a0f3",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/review.json",
-      "evidenceHash": "a67fccb22c648ade60d507c6269e66188ae4f137e3712fe4ed3ba85704ad9de3",
-      "scopeIncomplete": true
+      "evidenceHash": "b640dd04d5121a15a6e200cfa3757abc4bfe50151a06a07b755b0810278416f9",
+      "scopeIncomplete": false
     },
     "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.zh-cn.md": {
       "source": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ja.md",
@@ -90030,8 +90018,8 @@
       "translationHash": "0745baaa4a3057e5a7bb05b26239a00bd14fc21b18520e50f638f3c1def2dc44",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/review.json",
-      "evidenceHash": "6cbf09d4810df6b29a963a08872d509b1f6abfed27401ef8c39f3eb3478910bb",
-      "scopeIncomplete": true
+      "evidenceHash": "44a6557928723ff306d54666d7dd84929fdc9ea862bcfe885f9c9e822157a954",
+      "scopeIncomplete": false
     },
     "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.zh-tw.md": {
       "source": "post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/index.ja.md",
@@ -90041,8 +90029,272 @@
       "translationHash": "612bc2477672c94fb06288ded30da75f4a9e6bc9f93d4c3d32f3214827b510a2",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/friedrich-nietzsche-philosophy-nihilism-will-to-power-superman/review.json",
-      "evidenceHash": "bdc938b55ecb9e91975561426ccbb777f26737b6cfe7934d705331696bf410c7",
-      "scopeIncomplete": true
+      "evidenceHash": "b42a08db7bc8e8b6fe522dcb28d497b3f8613d2720ffd345f3444623fb8f6cb5",
+      "scopeIncomplete": false
+    },
+    "post/godel/index.ar.md": {
+      "source": "post/godel/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "5bf0df0ad638661af7e1f2342121f8f02ad0ec0aae251eb7f6ac38e54fc5f50c",
+      "translationHash": "475085455893f8c38d2d0c89b01f8ca091163ace498ff412fbe2ff892cf6468f",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/godel/current-review.json",
+      "evidenceHash": "5306c2d9cd1a68eb81ba792d0767f50f5d0e55e9479b5e62e401f52b30c07e33",
+      "scopeIncomplete": false
+    },
+    "post/godel/index.de.md": {
+      "source": "post/godel/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "5bf0df0ad638661af7e1f2342121f8f02ad0ec0aae251eb7f6ac38e54fc5f50c",
+      "translationHash": "c974c9ffd6412785eded8b6eda3bd7c616878191c142fa538994fb16a22f0eec",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/godel/current-review.json",
+      "evidenceHash": "02749cc073110454306e65cf1c0d6fb394ac363dafce38825895e7e6f3067de4",
+      "scopeIncomplete": false
+    },
+    "post/godel/index.en.md": {
+      "source": "post/godel/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "5bf0df0ad638661af7e1f2342121f8f02ad0ec0aae251eb7f6ac38e54fc5f50c",
+      "translationHash": "ee9a2810fb554d4d5f347450781dcb6ed5d304e3cd04ee5a8a8be6718818c249",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/godel/current-review.json",
+      "evidenceHash": "d771f9d4b451ab5f4e3fa33e25f85c78a20d592410be2340c2ff02525a77921c",
+      "scopeIncomplete": false
+    },
+    "post/godel/index.es.md": {
+      "source": "post/godel/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "5bf0df0ad638661af7e1f2342121f8f02ad0ec0aae251eb7f6ac38e54fc5f50c",
+      "translationHash": "54a7c413cc8c1159428f551a61e675b7c03a92ecb49e3405b39659d90c33d374",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/godel/current-review.json",
+      "evidenceHash": "0a7963a63f6c37cf9418e1c559c6f4462d27105819b225f89f2a2921421e4533",
+      "scopeIncomplete": false
+    },
+    "post/godel/index.fr.md": {
+      "source": "post/godel/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "5bf0df0ad638661af7e1f2342121f8f02ad0ec0aae251eb7f6ac38e54fc5f50c",
+      "translationHash": "d898909986c5785df153ac24f63b19ea7ed13f9a00b44a0fcc967ee8d45f9c3a",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/godel/current-review.json",
+      "evidenceHash": "315111cef9cead797f30b360f1195d2357563a615587bce69a5da30a76c17fb2",
+      "scopeIncomplete": false
+    },
+    "post/godel/index.hi.md": {
+      "source": "post/godel/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "5bf0df0ad638661af7e1f2342121f8f02ad0ec0aae251eb7f6ac38e54fc5f50c",
+      "translationHash": "ade9a7f5df2294b3e368caa44d5d68708eee878e01f76809f54d6a40114e8b26",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/godel/current-review.json",
+      "evidenceHash": "2c7e57c7dd59751e602c621513df86189e8801999030d02f8f7a762490c013b6",
+      "scopeIncomplete": false
+    },
+    "post/godel/index.id.md": {
+      "source": "post/godel/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "5bf0df0ad638661af7e1f2342121f8f02ad0ec0aae251eb7f6ac38e54fc5f50c",
+      "translationHash": "84bfe6ad4a5017d499f6c0840d8c0ce68af64a9eb0f27c6886c97f07476cd7eb",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/godel/current-review.json",
+      "evidenceHash": "0e0fb776cfaf34e7172ed408596643a90976dd2f267ae416323a64aa86079008",
+      "scopeIncomplete": false
+    },
+    "post/godel/index.ko.md": {
+      "source": "post/godel/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "5bf0df0ad638661af7e1f2342121f8f02ad0ec0aae251eb7f6ac38e54fc5f50c",
+      "translationHash": "7cb16d8ebf9277e1455c4c119cd68b4c475aa2fefc9b6595c8d7e6455aa24e8b",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/godel/current-review.json",
+      "evidenceHash": "b47843cdd0a4abca978ffc89c9751b00f32496c6f6bd2a0fa6974c6347e497db",
+      "scopeIncomplete": false
+    },
+    "post/godel/index.pt.md": {
+      "source": "post/godel/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "5bf0df0ad638661af7e1f2342121f8f02ad0ec0aae251eb7f6ac38e54fc5f50c",
+      "translationHash": "08f8cb30bc094c5eb59a704713d70e613c95863918c13304f08894b42e3af54f",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/godel/current-review.json",
+      "evidenceHash": "a5534e88d2a71ae2b463971e2948455c1d4c8273aaf2d7d62a942f484d5b0c24",
+      "scopeIncomplete": false
+    },
+    "post/godel/index.ru.md": {
+      "source": "post/godel/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "5bf0df0ad638661af7e1f2342121f8f02ad0ec0aae251eb7f6ac38e54fc5f50c",
+      "translationHash": "4a650b78aee4267bb9c23b97e8a0f3ecee3afca9bccce0fcc2b88bd0d05f9ef9",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/godel/current-review.json",
+      "evidenceHash": "7d128ebf882234261bbd46ecd2d88a892a2a197fcd91bf969a527b865789a76e",
+      "scopeIncomplete": false
+    },
+    "post/godel/index.zh-cn.md": {
+      "source": "post/godel/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "5bf0df0ad638661af7e1f2342121f8f02ad0ec0aae251eb7f6ac38e54fc5f50c",
+      "translationHash": "e6649ed6799982112404a86b4f508a31a4b44074d70f78a8700329cf173d57d2",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/godel/current-review.json",
+      "evidenceHash": "efa629426130ad6ffc7a53906b02de7dda779a1eac89e34bda50b96aec42d7ea",
+      "scopeIncomplete": false
+    },
+    "post/godel/index.zh-tw.md": {
+      "source": "post/godel/index.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "5bf0df0ad638661af7e1f2342121f8f02ad0ec0aae251eb7f6ac38e54fc5f50c",
+      "translationHash": "eb76fd87f5785bbf312b7f3a7d631bca7a3b7dfa52c2ea5fe30b7e8ab43ec526",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/godel/current-review.json",
+      "evidenceHash": "9e356e9b4ccf0dda93b599ca69cb97871737740ae47613686c5deaf1178bd90a",
+      "scopeIncomplete": false
+    },
+    "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.en.md": {
+      "source": "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.ja.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "a005531057d67e347a9d0d0d8b7adcf7c5cf4ba7ee71e828be32484d27f1a258",
+      "translationHash": "12908c0393badc3264ed6df9f762f1ecd493db2899e1ae5d78b7903f7ff23f89",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/granular-matter-physics-jamming-transition-friction-sand-rheology/review.json",
+      "evidenceHash": "3b27d52291d599b7d5b89b431cd19bbc45b1114ffaa5660a93a285c1a09f3b62",
+      "scopeIncomplete": false
+    },
+    "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.zh-cn.md": {
+      "source": "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.ja.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "a005531057d67e347a9d0d0d8b7adcf7c5cf4ba7ee71e828be32484d27f1a258",
+      "translationHash": "4fbb88e593b848c2c76aa5d270d1d65b42741923124eb17e40a0e85d4e22a0bd",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/granular-matter-physics-jamming-transition-friction-sand-rheology/review.json",
+      "evidenceHash": "90cad7797c2f45261ac99296d69f0091b82b1f1802db517f7d134eba7b5301db",
+      "scopeIncomplete": false
+    },
+    "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.es.md": {
+      "source": "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.ja.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "a005531057d67e347a9d0d0d8b7adcf7c5cf4ba7ee71e828be32484d27f1a258",
+      "translationHash": "272bfbb3b3a7d108698fb2e5bd3cfe06812dbb685f816737f1c2084f0790df30",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/granular-matter-physics-jamming-transition-friction-sand-rheology/review.json",
+      "evidenceHash": "4482b5e4d40fdb4a3c7e72194022ca9c93b6c692a1d4d672445abcb80053198a",
+      "scopeIncomplete": false
+    },
+    "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.ko.md": {
+      "source": "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.ja.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "a005531057d67e347a9d0d0d8b7adcf7c5cf4ba7ee71e828be32484d27f1a258",
+      "translationHash": "d82519b138df07a4969873b846a66772d485aaa4ca05e4d38ede05717aaccfaf",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/granular-matter-physics-jamming-transition-friction-sand-rheology/review.json",
+      "evidenceHash": "a24140e8fd65ddfd0acbad0adfbaabf079eda2ffd986e96a425ae76a4f969eb5",
+      "scopeIncomplete": false
+    },
+    "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.pt.md": {
+      "source": "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.ja.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "a005531057d67e347a9d0d0d8b7adcf7c5cf4ba7ee71e828be32484d27f1a258",
+      "translationHash": "cb499dc37b613a59dfe62bbbf0aa548561d4b0474f0c2c2ad466189cf9784186",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/granular-matter-physics-jamming-transition-friction-sand-rheology/review.json",
+      "evidenceHash": "8825a54c0354515520cd51b36778c90d8500f0032b3a49f89b94b1b50c10e651",
+      "scopeIncomplete": false
+    },
+    "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.zh-tw.md": {
+      "source": "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.ja.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "a005531057d67e347a9d0d0d8b7adcf7c5cf4ba7ee71e828be32484d27f1a258",
+      "translationHash": "df9993eb523d027e309ee67809201cd280affe3e68479a72f429783d9f34d4dc",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/granular-matter-physics-jamming-transition-friction-sand-rheology/review.json",
+      "evidenceHash": "eef2622facfac186915daa55e30a17776852e23adea6123352779a107144edd4",
+      "scopeIncomplete": false
+    },
+    "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.hi.md": {
+      "source": "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.ja.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "a005531057d67e347a9d0d0d8b7adcf7c5cf4ba7ee71e828be32484d27f1a258",
+      "translationHash": "12af2716fb8ea77c75e8200586e962bbca5fdcdc6557b6c8897759baee495068",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/granular-matter-physics-jamming-transition-friction-sand-rheology/review.json",
+      "evidenceHash": "c6a5a0a0695b0c507f0fcdba04626a4cfc334c2fff554521bdf930ec9a0be537",
+      "scopeIncomplete": false
+    },
+    "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.fr.md": {
+      "source": "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.ja.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "a005531057d67e347a9d0d0d8b7adcf7c5cf4ba7ee71e828be32484d27f1a258",
+      "translationHash": "72fd840ba687562f2cfb402680d96b28bdca1bba9c8b38b53d46be0380e7ec7d",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/granular-matter-physics-jamming-transition-friction-sand-rheology/review.json",
+      "evidenceHash": "050d182a2c332f3e14c02ccfdacc7a444dab5b389f1ec9244bb1fbccab3efff2",
+      "scopeIncomplete": false
+    },
+    "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.de.md": {
+      "source": "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.ja.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "a005531057d67e347a9d0d0d8b7adcf7c5cf4ba7ee71e828be32484d27f1a258",
+      "translationHash": "7bab24af25c9c946a8c41e692554752cd1ec210c7eb822f9d5f308bad30082ad",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/granular-matter-physics-jamming-transition-friction-sand-rheology/review.json",
+      "evidenceHash": "36b7514d69fc4390956a3618c0c5f98c303a273d14d23503bb2377365d985efd",
+      "scopeIncomplete": false
+    },
+    "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.ar.md": {
+      "source": "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.ja.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "a005531057d67e347a9d0d0d8b7adcf7c5cf4ba7ee71e828be32484d27f1a258",
+      "translationHash": "6ada1b14c0b8641cc795060c665a3b6556b3486cf024c2578017eabd9040a87c",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/granular-matter-physics-jamming-transition-friction-sand-rheology/review.json",
+      "evidenceHash": "c2689c1566522ac97836e74c204064510144a75237c2df3e9745a13211b26a80",
+      "scopeIncomplete": false
+    },
+    "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.ru.md": {
+      "source": "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.ja.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "a005531057d67e347a9d0d0d8b7adcf7c5cf4ba7ee71e828be32484d27f1a258",
+      "translationHash": "4e67bd532458ba0f0035930917383b045280e7131e5f45aeefc274fe86cdac94",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/granular-matter-physics-jamming-transition-friction-sand-rheology/review.json",
+      "evidenceHash": "6f9ba3b5fd35c6fff5c60db9075c61f92265ea3cc756d926840b316742e38e41",
+      "scopeIncomplete": false
+    },
+    "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.id.md": {
+      "source": "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.ja.md",
+      "reviewedAt": "2026-12-21",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "a005531057d67e347a9d0d0d8b7adcf7c5cf4ba7ee71e828be32484d27f1a258",
+      "translationHash": "4433b30b294c2ee0abe8a80cbdadf33eba171620b6fd4b74995827b059c8b25e",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/granular-matter-physics-jamming-transition-friction-sand-rheology/review.json",
+      "evidenceHash": "401ce16a48a6d534a3cce4a20af7b82dad37c8cd6707f6276d94fba0f9440be0",
+      "scopeIncomplete": false
     }
   },
   "updatedAt": "2026-12-21"
