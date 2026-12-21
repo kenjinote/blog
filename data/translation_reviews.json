@@ -90268,10 +90268,10 @@
       "reviewedAt": "2026-12-21",
       "reviewer": "Codex (AI)",
       "sourceHash": "658ec6db39ea8eb9d6496e9f0f4ce56672dcb3602ab0e9cf0320f0b8fe02d5c1",
-      "translationHash": "dae103986a8281dc467975e2d9452106e6b061a8a8f41ecf094c936a1ddf5718",
+      "translationHash": "e077d6779245d0cde1026381b148f9af93050e1e0d9474d3b0b1183546147996",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/granular-matter-physics-jamming-transition-friction-sand-rheology/review.json",
-      "evidenceHash": "b66d93fe484bcdfe771e4714d5285b0646522f0e007af6fd21ce1fe832c8f6f1",
+      "evidenceHash": "ebb292b1f91d1bb37e18706e8bf399cefc5a2833b14e7ea211547ba5223e72e2",
       "scopeIncomplete": true
     },
     "post/granular-matter-physics-jamming-transition-friction-sand-rheology/index.ru.md": {
